@@ -3,7 +3,9 @@ package app.captef
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performClick
 import app.captef.audio.NoStt
 import app.captef.audio.NoTts
 import app.captef.data.ContentRepo
@@ -82,6 +84,21 @@ class ScreenshotTest {
     @Test fun dialogue() { val c = container(); shot("step-dialogue", c) { SessionScreen(step(c, "a1-01/co") { it is TeachDialogue && it.reveal }, {}) } }
     @Test fun reading() { val c = container(); shot("step-reading", c) { SessionScreen(step(c, "a1-01/ce") { it is Choice }, {}) } }
     @Test fun writing() { val c = container(); shot("step-writing", c) { SessionScreen(step(c, "a1-01/prod") { it is WriteTask }, {}) } }
+
+    private fun checkedShot(name: String, wrong: Boolean) {
+        val c = container()
+        val spec = step(c, "a1-01/g1") { it is Choice && it.why.isNotBlank() }
+        val st = spec.steps.first() as Choice
+        val pick = if (wrong) (st.correct + 1) % st.options.size else st.correct
+        rule.setContent { CapTefTheme(dark = false) { CompositionLocalProvider(LocalApp provides c, LocalNav provides Nav()) { SessionScreen(spec, {}) } } }
+        rule.onNodeWithText(st.options[pick]).performClick()
+        rule.onNodeWithText("بررسی").performClick()
+        rule.waitForIdle()
+        rule.onRoot().captureRoboImage("build/outputs/roborazzi/$name.png")
+    }
+
+    @Test fun feedbackWrong() = checkedShot("step-feedback-wrong", wrong = true)
+    @Test fun feedbackRight() = checkedShot("step-feedback-right", wrong = false)
 
     @Suppress("unused") private fun unused(c: AppContainer) = lessonSpec(c, c.builder.allLessons().first())
 }

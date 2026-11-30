@@ -5,7 +5,13 @@ import android.content.pm.PackageManager
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
 import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -140,37 +146,85 @@ fun GradedFrame(
     explain: (suspend () -> Result<String>)? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    val extra = LocalExtra.current
-    Column(Modifier.fillMaxSize().imePadding()) {
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp)) {
-            Text(instruction, style = MaterialTheme.typography.titleLarge)
-            Spacer(Modifier.height(14.dp))
-            content()
-            Spacer(Modifier.height(12.dp))
-        }
-        if (checked == null) {
-            if (showCheck) Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton("بررسی", enabled = canCheck, onClick = onCheck) }
-        } else {
-            val ok = checked.verdict != Verdict.WRONG
-            val bg = if (ok) extra.successContainer else MaterialTheme.colorScheme.errorContainer
-            val fg = if (ok) extra.success else MaterialTheme.colorScheme.error
-            Column(Modifier.fillMaxWidth().background(bg).padding(horizontal = 20.dp, vertical = 14.dp)) {
-                Text(when (checked.verdict) {
-                    Verdict.CORRECT -> "آفرین! درست است ✓"
-                    Verdict.ACCENT -> "درست است، فقط به اکسان‌ها دقت کن"
-                    Verdict.TYPO -> "تقریباً درست؛ املا را ببین"
-                    Verdict.WRONG -> "درست نبود"
-                }, style = MaterialTheme.typography.titleMedium, color = fg)
-                if (checked.answer.isNotBlank() && checked.verdict != Verdict.CORRECT) {
-                    Spacer(Modifier.height(4.dp))
-                    Text("پاسخ درست:", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    AutoText(checked.answer, Modifier.fillMaxWidth(), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurface)
+    // After checking, the verdict and the teaching note open as a large card in the middle of the
+    // screen: at the bottom edge they sat under the thumb and were easy to miss.
+    var peek by remember(checked) { mutableStateOf(false) }
+    Box(Modifier.fillMaxSize().imePadding()) {
+        Column(Modifier.fillMaxSize()) {
+            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp)) {
+                Text(instruction, style = MaterialTheme.typography.titleLarge)
+                Spacer(Modifier.height(14.dp))
+                content()
+                Spacer(Modifier.height(12.dp))
+            }
+            when {
+                checked == null -> if (showCheck) Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) {
+                    PrimaryButton("بررسی", enabled = canCheck, onClick = onCheck)
                 }
-                if (checked.note.isNotBlank()) AutoText(checked.note, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurface)
-                if (checked.why.isNotBlank()) AutoText(checked.why, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurface)
-                if (!ok && explain != null) AiExplain(explain)
-                Spacer(Modifier.height(10.dp))
-                PrimaryButton("ادامه", color = fg, onClick = onContinue)
+                peek -> Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    SecondaryButton("💡 نمایش نکته", Modifier.weight(1f)) { peek = false }
+                    PrimaryButton("ادامه", Modifier.weight(1f), color = verdictColor(checked.verdict), onClick = onContinue)
+                }
+            }
+        }
+        AnimatedVisibility(
+            visible = checked != null && !peek,
+            enter = fadeIn(tween(160)) + scaleIn(tween(200), initialScale = 0.92f),
+            exit = fadeOut(tween(120)),
+        ) {
+            if (checked != null) FeedbackCard(checked, explain, onContinue, onPeek = { peek = true })
+        }
+    }
+}
+
+@Composable
+private fun verdictColor(v: Verdict): Color =
+    if (v == Verdict.WRONG) MaterialTheme.colorScheme.error else LocalExtra.current.success
+
+@Composable
+private fun FeedbackCard(checked: Checked, explain: (suspend () -> Result<String>)?, onContinue: () -> Unit, onPeek: () -> Unit) {
+    val extra = LocalExtra.current
+    val ok = checked.verdict != Verdict.WRONG
+    val fg = verdictColor(checked.verdict)
+    val tint = if (ok) extra.successContainer else MaterialTheme.colorScheme.errorContainer
+    val big = MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 32.sp)
+    // The scrim swallows taps so the exercise underneath cannot be changed after checking.
+    Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.5f))
+        .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {}
+        .padding(horizontal = 18.dp, vertical = 24.dp), contentAlignment = Alignment.Center) {
+        Surface(Modifier.widthIn(max = 560.dp).fillMaxWidth(), shape = MaterialTheme.shapes.extraLarge,
+            color = MaterialTheme.colorScheme.surface, shadowElevation = 12.dp) {
+            Column(Modifier.heightIn(max = 640.dp)) {
+                Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()).padding(22.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text(when (checked.verdict) { Verdict.CORRECT -> "✅"; Verdict.WRONG -> "❌"; else -> "✍️" }, fontSize = 44.sp)
+                    Text(when (checked.verdict) {
+                        Verdict.CORRECT -> "آفرین! درست است"
+                        Verdict.ACCENT -> "درست است، فقط اکسان‌ها را ببین"
+                        Verdict.TYPO -> "تقریباً درست؛ املا را ببین"
+                        Verdict.WRONG -> "درست نبود"
+                    }, Modifier.padding(top = 6.dp), style = MaterialTheme.typography.headlineSmall, color = fg, textAlign = TextAlign.Center)
+                    if (checked.answer.isNotBlank() && checked.verdict != Verdict.CORRECT) {
+                        Spacer(Modifier.height(14.dp))
+                        Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(tint).padding(14.dp)) {
+                            Text("پاسخ درست", style = MaterialTheme.typography.labelLarge, color = fg)
+                            AutoText(checked.answer, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.headlineSmall,
+                                color = MaterialTheme.colorScheme.onSurface)
+                        }
+                    }
+                    for (text in listOf(checked.note, checked.why).filter { it.isNotBlank() }) {
+                        Spacer(Modifier.height(14.dp))
+                        Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(MaterialTheme.colorScheme.tertiaryContainer).padding(16.dp)) {
+                            Text("💡 نکته", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onTertiaryContainer)
+                            AutoText(text, Modifier.fillMaxWidth().padding(top = 6.dp), style = big, color = MaterialTheme.colorScheme.onTertiaryContainer)
+                        }
+                    }
+                    if (!ok && explain != null) AiExplain(explain)
+                }
+                Column(Modifier.fillMaxWidth().padding(start = 22.dp, end = 22.dp, bottom = 18.dp)) {
+                    PrimaryButton("ادامه", color = fg, onClick = onContinue)
+                    TextButton(onClick = onPeek, modifier = Modifier.align(Alignment.CenterHorizontally)) { Text("👁 دیدن خود تمرین") }
+                }
             }
         }
     }
@@ -183,8 +237,9 @@ private fun AiExplain(explain: suspend () -> Result<String>) {
     var loading by remember { mutableStateOf(false) }
     when {
         loading -> Text("در حال پرسیدن از مربی هوشمند…", Modifier.padding(top = 8.dp), style = MaterialTheme.typography.bodySmall)
-        state != null -> AutoText(state!!, Modifier.fillMaxWidth().padding(top = 8.dp).clip(MaterialTheme.shapes.medium)
-            .background(MaterialTheme.colorScheme.surface).padding(10.dp), style = MaterialTheme.typography.bodyMedium)
+        state != null -> AutoText(state!!, Modifier.fillMaxWidth().padding(top = 12.dp).clip(MaterialTheme.shapes.large)
+            .background(MaterialTheme.colorScheme.surfaceContainerHigh).padding(16.dp),
+            style = MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 32.sp))
         else -> TextButton(onClick = {
             loading = true
             scope.launch { state = explain().getOrElse { it.message ?: "خطا" }; loading = false }
