@@ -1,0 +1,170 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "order": 10,
+  "emoji": "📞",
+  "title": {"fr": "Au téléphone", "fa": "تلفن و ایمیل ساده", "en": "Phone and e-mail"},
+  "goals": [
+    "تلفنی سراغ کسی را بگیرم، پیام بگذارم و اسم و شماره‌ام را حرف‌به‌حرف بگویم",
+    "یک ایمیل ساده و مؤدبانه بنویسم",
+    "با ne … plus / rien / personne منفی بسازم و حرف دیگران را با il dit que نقل کنم"
+  ],
+  "vocab": [
+    {"fr": "appeler", "fa": "زنگ زدن؛ تماس گرفتن", "en": "to call", "pos": "v", "ex": {"fr": "Je vous appelle au sujet de l'annonce.", "fa": "درباره‌ی آگهی با شما تماس می‌گیرم."}, "note": "مفعول مستقیم می‌گیرد: appeler quelqu'un (بدون à). Je l'appelle، نه Je lui appelle."},
+    {"fr": "rappeler", "fa": "دوباره زنگ زدن", "en": "to call back", "pos": "v", "ex": {"fr": "Pouvez-vous me rappeler demain matin ?", "fa": "می‌توانید فردا صبح دوباره به من زنگ بزنید؟"}},
+    {"fr": "l'appel", "fa": "تماس (تلفنی)", "en": "call", "pos": "n", "g": "m", "ex": {"fr": "J'ai manqué trois appels ce matin.", "fa": "امروز صبح سه تماس بی‌پاسخ داشتم."}},
+    {"fr": "le message", "fa": "پیام", "en": "message", "pos": "n", "g": "m", "ex": {"fr": "Vous avez deux nouveaux messages.", "fa": "شما دو پیام جدید دارید."}, "note": "کلمه‌های ‎-age معمولاً مذکرند."},
+    {"fr": "la réponse", "fa": "جواب؛ پاسخ", "en": "answer; reply", "pos": "n", "g": "f", "ex": {"fr": "Merci de votre réponse rapide.", "fa": "از پاسخ سریعتان ممنونم."}},
+    {"fr": "la boîte vocale", "fa": "پیام‌گیر صوتی", "en": "voicemail", "pos": "n", "g": "f", "ex": {"fr": "Laissez un message sur ma boîte vocale.", "fa": "روی پیام‌گیرم پیام بگذارید."}, "note": "در کانادا این را می‌گویند؛ در فرانسه le répondeur."},
+    {"fr": "répondre", "fa": "جواب دادن", "en": "to answer", "pos": "v", "ex": {"fr": "Il ne répond jamais au téléphone.", "fa": "او هیچ‌وقت تلفن را جواب نمی‌دهد."}, "note": "با à می‌آید: répondre à quelqu'un / au téléphone."},
+    {"fr": "raccrocher", "fa": "گوشی را گذاشتن؛ قطع کردن", "en": "to hang up", "pos": "v", "ex": {"fr": "Ne raccrochez pas, s'il vous plaît.", "fa": "لطفاً قطع نکنید."}},
+    {"fr": "la ligne", "fa": "خط", "en": "line", "pos": "n", "g": "f", "ex": {"fr": "Désolé, la ligne est occupée.", "fa": "متأسفم، خط اشغال است."}},
+    {"fr": "le mauvais numéro", "fa": "شماره‌ی اشتباه", "en": "wrong number", "pos": "n", "g": "m", "ex": {"fr": "Désolé, vous avez le mauvais numéro.", "fa": "متأسفم، شماره را اشتباه گرفته‌اید."}},
+    {"fr": "ne quittez pas", "fa": "گوشی دستتان باشد", "en": "hold on, please", "pos": "expr", "ex": {"fr": "Un instant, ne quittez pas.", "fa": "یک لحظه، گوشی دستتان باشد."}},
+    {"fr": "de la part de", "fa": "از طرفِ", "en": "on behalf of; from", "pos": "expr", "ex": {"fr": "C'est de la part de qui ?", "fa": "از طرف چه کسی؟ (شما؟)"}},
+    {"fr": "patienter", "fa": "صبر کردن؛ منتظر ماندن", "en": "to hold; to wait", "pos": "v", "ex": {"fr": "Pouvez-vous patienter un instant ?", "fa": "می‌توانید یک لحظه صبر کنید؟"}},
+    {"fr": "noter", "fa": "یادداشت کردن", "en": "to write down", "pos": "v", "ex": {"fr": "Je note votre numéro de téléphone.", "fa": "شماره‌ی تلفنتان را یادداشت می‌کنم."}, "note": "«C'est noté» یعنی «یادداشت شد»؛ پشت تلفن زیاد می‌شنوی."},
+    {"fr": "absent", "fa": "غایب", "en": "absent; away", "pos": "adj", "ex": {"fr": "Madame Gagnon est absente cette semaine.", "fa": "خانم گانیون این هفته نیست."}, "note": "مؤنث: absente (t خوانده می‌شود)."},
+    {"fr": "le courriel", "fa": "ایمیل", "en": "e-mail", "pos": "n", "g": "m", "ex": {"fr": "Je vous envoie un courriel ce soir.", "fa": "امشب برایتان ایمیل می‌فرستم."}, "note": "کلمه‌ی کانادایی (courrier + électronique). در فرانسه بیشتر می‌گویند un mail."},
+    {"fr": "l'objet", "fa": "موضوع (ایمیل)", "en": "subject (of an e-mail)", "pos": "n", "g": "m", "ex": {"fr": "N'oubliez pas d'écrire l'objet du courriel.", "fa": "فراموش نکنید موضوع ایمیل را بنویسید."}},
+    {"fr": "la pièce jointe", "fa": "پیوست؛ فایل ضمیمه", "en": "attachment", "pos": "n", "g": "f", "ex": {"fr": "Mon CV est en pièce jointe.", "fa": "رزومه‌ام در پیوست است."}},
+    {"fr": "cordialement", "fa": "با احترام (پایان ایمیل)", "en": "kind regards", "pos": "adv", "ex": {"fr": "Merci de votre réponse. Cordialement.", "fa": "از پاسختان ممنونم. با احترام."}},
+    {"fr": "transférer", "fa": "وصل کردن (تماس)؛ فوروارد کردن", "en": "to transfer; to forward", "pos": "v", "ex": {"fr": "Je vais transférer votre courriel à mon collègue.", "fa": "ایمیلتان را برای همکارم می‌فرستم."}},
+    {"fr": "épeler", "fa": "حرف‌به‌حرف گفتن؛ هجی کردن", "en": "to spell", "pos": "v", "ex": {"fr": "Pouvez-vous épeler votre nom, s'il vous plaît ?", "fa": "می‌توانید اسمتان را حرف‌به‌حرف بگویید، لطفاً؟"}},
+    {"fr": "dire", "fa": "گفتن", "en": "to say; to tell", "pos": "v", "ex": {"fr": "Il dit qu'il rappellera demain.", "fa": "می‌گوید فردا دوباره زنگ می‌زند."}, "note": "صرف بی‌قاعده: je dis، il dit، nous disons، vous dites، ils disent. اسم مفعول: dit."},
+    {"fr": "urgent", "fa": "فوری", "en": "urgent", "pos": "adj", "ex": {"fr": "C'est urgent, je dois lui parler aujourd'hui.", "fa": "فوری است، باید امروز با او صحبت کنم."}},
+    {"fr": "composer", "fa": "گرفتن (شماره)", "en": "to dial", "pos": "v", "ex": {"fr": "Composez le zéro, puis attendez un instant.", "fa": "صفر را بگیرید و بعد یک لحظه صبر کنید."}}
+  ],
+  "phrases": [
+    {"fr": "Allô, bonjour, c'est Sara Karimi.", "fa": "الو، سلام، سارا کریمی هستم.", "en": "Hello, this is Sara Karimi."},
+    {"fr": "Je voudrais parler à madame Roy.", "fa": "می‌خواستم با خانم روآ صحبت کنم.", "en": "I would like to speak to Mrs. Roy."},
+    {"fr": "C'est de la part de qui ?", "fa": "شما؟ (از طرف چه کسی؟)", "en": "Who's calling, please?"},
+    {"fr": "Ne quittez pas, s'il vous plaît.", "fa": "لطفاً گوشی دستتان باشد.", "en": "Hold on, please."},
+    {"fr": "Elle n'est plus au bureau.", "fa": "او دیگر در دفتر نیست.", "en": "She is no longer at the office."},
+    {"fr": "Voulez-vous laisser un message ?", "fa": "می‌خواهید پیام بگذارید؟", "en": "Would you like to leave a message?"},
+    {"fr": "Pouvez-vous lui dire que j'ai appelé ?", "fa": "می‌توانید به او بگویید که زنگ زدم؟", "en": "Can you tell him/her that I called?"},
+    {"fr": "Je n'entends rien.", "fa": "هیچ‌چیز نمی‌شنوم.", "en": "I can't hear anything."},
+    {"fr": "Personne ne répond.", "fa": "هیچ‌کس جواب نمی‌دهد.", "en": "Nobody is answering."},
+    {"fr": "Pouvez-vous épeler votre nom ?", "fa": "می‌توانید اسمتان را حرف‌به‌حرف بگویید؟", "en": "Can you spell your name?"},
+    {"fr": "Je vous rappelle demain matin.", "fa": "فردا صبح دوباره به شما زنگ می‌زنم.", "en": "I'll call you back tomorrow morning."},
+    {"fr": "Vous trouverez le document en pièce jointe.", "fa": "مدرک را در پیوست می‌بینید.", "en": "You will find the document attached."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Ne … plus, ne … rien, ne … personne", "fa": "منفی‌های «دیگر نه»، «هیچ‌چیز»، «هیچ‌کس»"},
+      "explain": "سه منفی تازه که **جای pas** می‌نشینند (هیچ‌وقت همراه pas نمی‌آیند):\n**ne … plus** = دیگر نه (متضاد encore)\n**ne … rien** = هیچ‌چیز (متضاد quelque chose)\n**ne … personne** = هیچ‌کس (متضاد quelqu'un)\n\nدر فارسی می‌گوییم «هیچ‌کس **ن**یامد» و فعل منفی می‌ماند؛ در فرانسه هم ne می‌ماند، ولی pas حذف می‌شود: Personne **ne** répond.\n\nدر passé composé: plus و rien بین فعل کمکی و اسم مفعول می‌آیند (Je n'ai **rien** entendu)، اما personne **بعد از** اسم مفعول: Je n'ai vu **personne**.\n\npersonne و rien می‌توانند فاعل هم باشند: **Personne ne** répond. **Rien ne** fonctionne.\n\nبعد از plus هم مثل pas، به‌جای du / de la / des می‌گوییم de: Je n'ai plus **de** batterie.",
+      "table": [
+        ["encore", "ne … plus", "Il ne travaille plus ici."],
+        ["quelque chose", "ne … rien", "Je n'entends rien."],
+        ["quelqu'un", "ne … personne", "Je ne connais personne."],
+        ["quelqu'un (فاعل)", "Personne ne …", "Personne ne répond."]
+      ],
+      "examples": [
+        {"fr": "Madame Roy ne travaille plus ici.", "fa": "خانم روآ دیگر اینجا کار نمی‌کند."},
+        {"fr": "Je n'ai rien compris, pouvez-vous répéter ?", "fa": "هیچ‌چیز نفهمیدم، می‌توانید تکرار کنید؟"},
+        {"fr": "Il n'y a personne au bureau aujourd'hui.", "fa": "امروز هیچ‌کس در دفتر نیست."},
+        {"fr": "Personne n'a laissé de message.", "fa": "هیچ‌کس پیامی نگذاشته است."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Vous avez dit quelque chose ? Non, je n'ai ___ dit.", "answer": "rien", "options": ["personne", "rien", "quelque chose"], "fa": "چیزی گفتید؟ نه، هیچ‌چیز نگفتم.", "why": "متضاد quelque chose می‌شود rien و بین ai و dit می‌آید."},
+        {"type": "cloze", "fr": "Il y a quelqu'un au bureau ? Non, il n'y a ___.", "answer": "personne", "options": ["personne", "quelqu'un", "pas"], "fa": "کسی در دفتر هست؟ نه، هیچ‌کس نیست.", "why": "متضاد quelqu'un می‌شود ne … personne."},
+        {"type": "cloze", "fr": "Monsieur Lavoie a changé de travail : il ne travaille ___ ici.", "answer": "plus", "options": ["rien", "personne", "plus"], "fa": "آقای لاووا کارش را عوض کرده: دیگر اینجا کار نمی‌کند.", "why": "ne … plus یعنی «دیگر نه»: قبلاً کار می‌کرد، حالا نه."},
+        {"type": "choice", "q": "«هیچ‌کس جواب نمی‌دهد.»", "options": ["Personne ne répond pas.", "Personne répond.", "Personne ne répond."], "answer": 2, "why": "personne وقتی فاعل است با ne می‌آید و pas نمی‌گیرد."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je n'ai vu personne.", "Je n'ai personne vu.", "Je n'ai pas vu personne."], "answer": 0, "why": "در passé composé کلمه‌ی personne بعد از اسم مفعول می‌آید و pas ندارد."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je n'ai compris rien.", "Je n'ai rien compris.", "Je n'ai pas rien compris."], "answer": 1, "why": "rien بین فعل کمکی و اسم مفعول می‌آید و pas ندارد."},
+        {"type": "cloze", "fr": "Désolé, je n'ai ___ de batterie, je te rappelle ce soir.", "answer": "plus", "options": ["plus", "rien", "personne"], "fa": "ببخشید، دیگر شارژ ندارم، امشب دوباره زنگ می‌زنم.", "why": "ne … plus de + اسم = دیگر … ندارم."},
+        {"type": "cloze", "fr": "___ n'a laissé de message aujourd'hui.", "answer": "Personne", "options": ["Quelqu'un", "Personne", "Jamais"], "fa": "امروز هیچ‌کس پیامی نگذاشته است.", "why": "فاعل منفی برای آدم‌ها: Personne ne …"},
+        {"type": "order", "fr": "Elle ne travaille plus ici.", "fa": "او دیگر اینجا کار نمی‌کند."},
+        {"type": "order", "fr": "Je n'ai rien entendu.", "fa": "هیچ‌چیز نشنیدم."}
+      ]
+    },
+    {
+      "title": {"fr": "Rapporter des paroles : il dit que …", "fa": "نقل حرف دیگران: il dit que …"},
+      "explain": "برای رساندن پیام یا نقل حرف کسی: **dire que** / **répondre que** + جمله.\n\nسه نکته:\n۱) **que** را هیچ‌وقت حذف نکن. در فارسی «می‌گوید (که) مریض است» بدون «که» هم درست است و در انگلیسی هم that می‌افتد؛ در فرانسه نه: Il dit **qu'**il est malade.\n۲) que جلوی حرف صدادار می‌شود **qu'**: qu'il، qu'elle، qu'on.\n۳) ضمیر و صفت ملکی را با گوینده هماهنگ کن: Paul : « **Je** cherche **mon** téléphone. » → Paul dit qu'**il** cherche **son** téléphone.\n\nوقتی فعل اول در زمان حال است (il dit، elle répond)، زمان فعل دوم عوض نمی‌شود.\n\nپشت تلفن خیلی به کار می‌آید: Pouvez-vous lui dire que j'ai appelé ?",
+      "table": [
+        ["« Je suis malade. »", "Il dit qu'il est malade."],
+        ["« J'ai envoyé le courriel. »", "Elle dit qu'elle a envoyé le courriel."],
+        ["« Nous rappellerons demain. »", "Ils disent qu'ils rappelleront demain."],
+        ["« Mon téléphone ne fonctionne plus. »", "Il dit que son téléphone ne fonctionne plus."]
+      ],
+      "examples": [
+        {"fr": "Sara dit qu'elle arrivera à neuf heures.", "fa": "سارا می‌گوید ساعت نه می‌رسد."},
+        {"fr": "Le médecin répond qu'il n'est pas disponible lundi.", "fa": "دکتر جواب می‌دهد که دوشنبه وقت ندارد."},
+        {"fr": "Pouvez-vous lui dire que j'ai appelé ?", "fa": "می‌توانید به او بگویید که زنگ زدم؟"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Marc dit ___ est en retard.", "answer": "qu'il", "options": ["que il", "qu'il", "il", "qui il"], "fa": "مارک می‌گوید دیرش شده است.", "why": "بعد از dire حتماً que می‌آید و جلوی il می‌شود qu'il."},
+        {"type": "cloze", "fr": "Julie est restée à la maison. Elle dit qu'elle ___ malade.", "answer": "est", "options": ["suis", "es", "est", "êtes"], "fa": "ژولی در خانه مانده است. می‌گوید مریض است.", "why": "«Je suis malade» در نقل‌قول می‌شود elle est malade: فعل با elle صرف می‌شود."},
+        {"type": "choice", "q": "Paul می‌گوید: «J'ai perdu mon téléphone.» نقل درست کدام است؟", "options": ["Paul dit qu'il a perdu mon téléphone.", "Paul dit qu'il a perdu son téléphone.", "Paul dit que j'ai perdu son téléphone."], "answer": 1, "why": "je → il و mon → son، چون تلفنِ خودِ پل است."},
+        {"type": "choice", "q": "Léa می‌گوید: «Je rappellerai demain.» نقل درست کدام است؟", "options": ["Léa dit qu'elle rappellera demain.", "Léa dit que je rappellerai demain.", "Léa dit elle rappellera demain."], "answer": 0, "why": "je → elle، فعل با elle صرف می‌شود و que لازم است."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Il dit il n'a rien reçu.", "Il dit que il n'a rien reçu.", "Il dit qu'il n'a rien reçu."], "answer": 2, "why": "que حذف نمی‌شود و جلوی il کوتاه می‌شود: qu'il."},
+        {"type": "cloze", "fr": "Pouvez-vous lui dire ___ j'ai appelé ?", "answer": "que", "options": ["qu'", "que", "qui", "de"], "fa": "می‌توانید به او بگویید که زنگ زدم؟", "why": "dire que + جمله؛ جلوی j' (حرف بی‌صدا) que کامل می‌ماند."},
+        {"type": "cloze", "fr": "Les clients disent qu'ils ___ rien reçu.", "answer": "n'ont", "options": ["n'a", "n'ont", "n'avez", "ne sont"], "fa": "مشتری‌ها می‌گویند هیچ‌چیز دریافت نکرده‌اند.", "why": "فاعل ils است → ont؛ recevoir با avoir صرف می‌شود."},
+        {"type": "cloze", "fr": "La secrétaire ___ que le docteur est absent.", "answer": "répond", "options": ["répondre", "répondent", "répond"], "fa": "منشی جواب می‌دهد که دکتر نیست.", "why": "فاعل مفرد است (la secrétaire) → répond."},
+        {"type": "order", "fr": "Elle dit qu'elle est occupée.", "fa": "او می‌گوید سرش شلوغ است."},
+        {"type": "order", "fr": "Il répond qu'il n'a pas le temps.", "fa": "او جواب می‌دهد که وقت ندارد."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Un message pour madame Gagnon", "fa": "پیامی برای خانم گانیون"},
+    "context": "سارا به یک مرکز کاریابی زنگ می‌زند تا با مشاورش، خانم گانیون، صحبت کند. مسئول پذیرش جواب می‌دهد.",
+    "lines": [
+      {"s": "A", "name": "La réceptionniste", "fr": "Centre Horizon, bonjour !", "fa": "مرکز اوریزون، سلام!"},
+      {"s": "B", "name": "Sara", "fr": "Bonjour madame. Je voudrais parler à madame Gagnon, s'il vous plaît.", "fa": "سلام خانم. می‌خواستم با خانم گانیون صحبت کنم، لطفاً."},
+      {"s": "A", "name": "La réceptionniste", "fr": "C'est de la part de qui ?", "fa": "شما؟"},
+      {"s": "B", "name": "Sara", "fr": "De Sara Karimi. J'ai appelé ce matin, mais personne n'a répondu.", "fa": "سارا کریمی. امروز صبح زنگ زدم، ولی هیچ‌کس جواب نداد."},
+      {"s": "A", "name": "La réceptionniste", "fr": "Un instant, ne quittez pas. Je suis désolée, elle n'est plus au bureau aujourd'hui. Voulez-vous laisser un message ?", "fa": "یک لحظه، گوشی دستتان باشد. متأسفم، او امروز دیگر در دفتر نیست. می‌خواهید پیام بگذارید؟"},
+      {"s": "B", "name": "Sara", "fr": "Oui, merci. Pouvez-vous lui dire que je ne peux plus venir jeudi ? Je voudrais un autre rendez-vous.", "fa": "بله، ممنون. می‌توانید به او بگویید که من دیگر نمی‌توانم پنجشنبه بیایم؟ یک وقت دیگر می‌خواهم."},
+      {"s": "A", "name": "La réceptionniste", "fr": "C'est noté. Pouvez-vous épeler votre nom et me donner votre numéro ?", "fa": "یادداشت شد. می‌توانید اسمتان را حرف‌به‌حرف بگویید و شماره‌تان را بدهید؟"},
+      {"s": "B", "name": "Sara", "fr": "Bien sûr. Karimi : K, A, R, I, M, I. Mon numéro est le cinq, un, quatre, cinq, cinq, cinq, zéro, un, quatre, deux.", "fa": "حتماً. کریمی: K، A، R، I، M، I. شماره‌ام ۵۱۴ ۵۵۵-۰۱۴۲ است."},
+      {"s": "A", "name": "La réceptionniste", "fr": "Merci, madame Karimi. Madame Gagnon vous rappellera demain matin.", "fa": "ممنون خانم کریمی. خانم گانیون فردا صبح با شما تماس می‌گیرد."},
+      {"s": "B", "name": "Sara", "fr": "Parfait. Merci beaucoup et bonne journée !", "fa": "عالی. خیلی ممنون و روز خوبی داشته باشید!"}
+    ],
+    "questions": [
+      {"q": "چرا سارا نمی‌تواند با خانم گانیون صحبت کند؟", "options": ["خط اشغال است", "او امروز دیگر در دفتر نیست", "او دیگر در این مرکز کار نمی‌کند"], "answer": 1, "why": "«elle n'est plus au bureau aujourd'hui»: فقط امروز دیگر نیست، نه اینکه کارش را عوض کرده باشد."},
+      {"q": "پیام سارا چیست؟", "options": ["پنجشنبه نمی‌تواند بیاید و وقت دیگری می‌خواهد", "پنجشنبه کمی دیر می‌رسد", "دیگر به مشاوره نیاز ندارد"], "answer": 0, "why": "«je ne peux plus venir jeudi» و «Je voudrais un autre rendez-vous»."},
+      {"q": "مسئول پذیرش از سارا چه می‌خواهد؟", "options": ["نشانی و تاریخ تولدش را", "اینکه بعداً دوباره زنگ بزند", "اینکه اسمش را حرف‌به‌حرف بگوید و شماره‌اش را بدهد"], "answer": 2, "why": "در گفت‌وگو می‌شنویم: «Pouvez-vous épeler votre nom et me donner votre numéro ?»."},
+      {"q": "خانم گانیون کِی به سارا زنگ می‌زند؟", "options": ["امروز عصر", "پنجشنبه", "فردا صبح"], "answer": 2, "why": "در گفت‌وگو می‌شنویم: «Madame Gagnon vous rappellera demain matin»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Un courriel à la professeure", "fa": "ایمیلی به معلم"},
+    "kind": "courriel",
+    "fr": "Objet : Absence au cours de jeudi\n\nBonjour madame Tremblay,\nJe ne pourrai pas venir au cours de français jeudi soir : j'ai un rendez-vous important au travail. J'ai téléphoné à l'école ce matin, mais personne n'a répondu et je n'ai rien trouvé sur le site Internet.\nMon ami Hugo dit que nous avons un examen la semaine prochaine. Est-ce que c'est vrai ? Il dit aussi que vous donnerez des exercices jeudi. Pouvez-vous m'envoyer ces exercices par courriel ?\nVous trouverez mon devoir de la semaine dernière en pièce jointe.\nMerci beaucoup de votre aide.\nCordialement,\nSara Karimi",
+    "fa": "موضوع: غیبت در کلاس پنجشنبه\n\nسلام خانم ترامبله،\nمن پنجشنبه شب نمی‌توانم به کلاس فرانسه بیایم: یک قرار مهم کاری دارم. امروز صبح به مدرسه تلفن کردم، ولی هیچ‌کس جواب نداد و در سایت هم چیزی پیدا نکردم.\nدوستم هوگو می‌گوید هفته‌ی آینده امتحان داریم. درست است؟ او همچنین می‌گوید که شما پنجشنبه تمرین می‌دهید. می‌توانید این تمرین‌ها را برایم ایمیل کنید؟\nتکلیف هفته‌ی پیشم را در پیوست می‌بینید.\nاز کمکتان خیلی ممنونم.\nبا احترام،\nسارا کریمی",
+    "questions": [
+      {"q": "سارا این ایمیل را برای چه نوشته است؟", "options": ["برای ثبت‌نام در یک کلاس جدید", "برای خبر دادن غیبتش در کلاس پنجشنبه", "برای شکایت از سایت مدرسه"], "answer": 1, "why": "موضوع ایمیل «Absence au cours de jeudi» است و می‌نویسد «Je ne pourrai pas venir au cours»."},
+      {"q": "چرا سارا پنجشنبه به کلاس نمی‌آید؟", "options": ["یک قرار مهم کاری دارد", "مریض است", "امتحان دارد"], "answer": 0, "why": "در متن آمده است: «j'ai un rendez-vous important au travail»."},
+      {"q": "هوگو درباره‌ی هفته‌ی آینده چه می‌گوید؟", "options": ["کلاس تعطیل است", "معلم غایب است", "امتحان دارند"], "answer": 2, "why": "در متن آمده است: «Hugo dit que nous avons un examen la semaine prochaine»."},
+      {"q": "در پیوست ایمیل چه چیزی هست؟", "options": ["تمرین‌های پنجشنبه", "تکلیف هفته‌ی پیش سارا", "برنامه‌ی امتحان"], "answer": 1, "why": "در متن آمده است: «Vous trouverez mon devoir de la semaine dernière en pièce jointe»."}
+    ]
+  },
+  "pron": {
+    "title": "گفتن شماره‌ی تلفن و هجی کردن اسم",
+    "explain": "پشت تلفن حتماً اسمت را هجی می‌کنی، پس اسم حروف را دقیق بلد باش. تله‌های اصلی:\n**E** = «اُ»، **I** = «ای» (برعکس انگلیسی).\n**G** = «ژه»، **J** = «ژی» (باز هم برعکس انگلیسی!).\n**H** = «اَش»، **W** = «دوبل وه»، **Y** = «ای گرِک».\nدو حرف یکسان: deux L. اکسان: é = e accent aigu.\nدر ایمیل: @ = arobas، نقطه = point، خط تیره = trait d'union.\n\nشماره‌ی تلفن کانادایی ده رقم دارد و معمولاً رقم‌به‌رقم، در سه گروه (۳ ـ ۳ ـ ۴) و با مکث کوتاه بین گروه‌ها گفته می‌شود. بعد از گفتن، از طرف مقابل بخواه تکرار کند: Pouvez-vous répéter ?",
+    "examples": [
+      {"fr": "G comme Gabriel, J comme Julie.", "fa": "G = «ژه»، J = «ژی»"},
+      {"fr": "Karimi : K, A, R, I, M, I.", "fa": "«کا، آ، اِر، ای، اِم، ای»"},
+      {"fr": "cinq, un, quatre, cinq, cinq, cinq, zéro, un, quatre, deux", "fa": "۵۱۴ ۵۵۵-۰۱۴۲ — رقم‌به‌رقم، با مکث بین گروه‌ها"},
+      {"fr": "sara point karimi, arobas, courriel point ca", "fa": "نشانی ایمیل: sara.karimi@courriel.ca"}
+    ]
+  },
+  "writing": {
+    "prompt": "یک ایمیل کوتاه و مؤدبانه بنویس تا وقت ملاقاتت را عوض کنی: موضوع ایمیل را بنویس، بگو چرا نمی‌توانی بیایی، یک روز دیگر پیشنهاد بده و شماره‌ات را بگذار.",
+    "minWords": 40,
+    "model": "Objet : Changement de rendez-vous\n\nBonjour madame Gagnon,\nJ'ai un rendez-vous avec vous jeudi à 10 heures, mais je ne peux plus venir : je travaille ce jour-là. Est-ce que vous êtes disponible vendredi matin ? Mon numéro de téléphone est le 514 555-0142.\nMerci de votre réponse.\nCordialement,\nSara Karimi",
+    "checklist": [
+      "موضوع ایمیل (Objet) را نوشتم",
+      "با Bonjour madame / monsieur شروع کردم و با Cordialement تمام کردم",
+      "از ne … plus استفاده کردم (je ne peux plus venir)",
+      "یک روز دیگر پیشنهاد دادم و شماره‌ام را نوشتم"
+    ]
+  },
+  "speaking": {
+    "prompt": "کسی جواب نمی‌دهد و باید روی پیام‌گیر پیام بگذاری: خودت را معرفی کن، بگو چرا زنگ زده‌ای، شماره‌ات را رقم‌به‌رقم بگو و بخواه که با تو تماس بگیرند.",
+    "model": "Bonjour, c'est Sara Karimi. J'appelle au sujet de mon rendez-vous de jeudi. Je ne peux plus venir et je voudrais un autre rendez-vous. Pouvez-vous me rappeler au cinq, un, quatre, cinq, cinq, cinq, zéro, un, quatre, deux ? Merci et bonne journée.",
+    "hints": ["Bonjour, c'est ...", "J'appelle au sujet de ...", "Je ne peux plus ...", "Pouvez-vous me rappeler au ... ?"]
+  },
+  "tefTip": "در بخش شنیداری TEF Canada پیام‌های پیام‌گیر تلفن هم می‌آید و سؤال معمولاً این است که «چرا این شخص زنگ زده؟». جواب تقریباً همیشه درست بعد از معرفی است: به جمله‌ای که با J'appelle … یا Je vous appelle … شروع می‌شود خوب گوش کن."
+}

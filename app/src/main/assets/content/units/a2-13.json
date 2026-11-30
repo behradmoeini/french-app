@@ -1,0 +1,178 @@
+{
+  "id": "a2-13",
+  "level": "A2",
+  "order": 13,
+  "emoji": "💬",
+  "title": {"fr": "Les relations", "fa": "شخصیت و احساسات", "en": "Character and feelings"},
+  "goals": [
+    "شخصیت یک نفر و احساسات خودم را توصیف کنم",
+    "تعریف کنم با کسی چطور آشنا شدم، دعوا کردم یا آشتی کردم (فعل‌های دوضمیره در passé composé)",
+    "با moi، lui، eux تأکید کنم و با parce que، donc و alors دلیل و نتیجه را بگویم"
+  ],
+  "vocab": [
+    {"fr": "le caractère", "fa": "اخلاق؛ شخصیت", "en": "personality; temperament", "pos": "n", "g": "m", "ex": {"fr": "Mon père a un caractère difficile.", "fa": "پدرم اخلاق سختی دارد."}, "note": "دوست دروغین: شخصیتِ فیلم و داستان می‌شود le personnage، نه le caractère."},
+    {"fr": "gentil", "fa": "مهربان", "en": "kind; nice", "pos": "adj", "ex": {"fr": "Mes voisins sont très gentils avec moi.", "fa": "همسایه‌هایم با من خیلی مهربان‌اند."}, "note": "l آخر خوانده نمی‌شود: «ژانتی». مؤنث: gentille («ژانتیی»)."},
+    {"fr": "sympathique", "fa": "خوش‌برخورد؛ دوست‌داشتنی", "en": "nice; friendly", "pos": "adj", "ex": {"fr": "Notre nouvelle collègue est très sympathique.", "fa": "همکار جدیدمان خیلی خوش‌برخورد است."}, "note": "دوست دروغین: یعنی «خوش‌برخورد»، نه sympathetic انگلیسی (دلسوز). شکل خودمانی: sympa."},
+    {"fr": "timide", "fa": "خجالتی", "en": "shy", "pos": "adj", "ex": {"fr": "Au début, j'étais timide en classe.", "fa": "اولش سر کلاس خجالتی بودم."}},
+    {"fr": "généreux", "fa": "دست‌ودل‌باز؛ بخشنده", "en": "generous", "pos": "adj", "ex": {"fr": "Ma grand-mère est généreuse avec tout le monde.", "fa": "مادربزرگم با همه دست‌ودل‌باز است."}, "note": "مؤنث: généreuse."},
+    {"fr": "têtu", "fa": "لجباز؛ یک‌دنده", "en": "stubborn", "pos": "adj", "ex": {"fr": "Mon fils est têtu comme son père.", "fa": "پسرم مثل پدرش لجباز است."}},
+    {"fr": "bavard", "fa": "پرحرف", "en": "talkative", "pos": "adj", "ex": {"fr": "Léa est bavarde : elle parle tout le temps.", "fa": "لئا پرحرف است: یک‌سره حرف می‌زند."}, "note": "مؤنث: bavarde (d خوانده می‌شود)."},
+    {"fr": "heureux", "fa": "خوشحال؛ خوشبخت", "en": "happy", "pos": "adj", "ex": {"fr": "Je suis heureuse de vivre à Montréal.", "fa": "خوشحالم که در مونترآل زندگی می‌کنم."}, "note": "مؤنث: heureuse. صدای eu مثل deux است."},
+    {"fr": "triste", "fa": "غمگین؛ ناراحت", "en": "sad", "pos": "adj", "ex": {"fr": "Il est triste parce que son ami est parti.", "fa": "او غمگین است چون دوستش رفته است."}},
+    {"fr": "fâché", "fa": "عصبانی؛ دلخور", "en": "angry; upset", "pos": "adj", "ex": {"fr": "Tu es encore fâché contre moi ?", "fa": "هنوز از دست من عصبانی هستی؟"}, "note": "با contre می‌آید: fâché contre quelqu'un."},
+    {"fr": "inquiet", "fa": "نگران", "en": "worried", "pos": "adj", "ex": {"fr": "Ma mère est inquiète quand je voyage seule.", "fa": "وقتی تنها سفر می‌کنم مادرم نگران است."}, "note": "مؤنث: inquiète (t خوانده می‌شود)."},
+    {"fr": "déçu", "fa": "ناامید؛ دلسرد", "en": "disappointed", "pos": "adj", "ex": {"fr": "Je suis déçu, le film était nul.", "fa": "ناامید شدم، فیلم مزخرف بود."}, "note": "دوست دروغین: la déception یعنی «ناامیدی»، نه deception انگلیسی (فریب)."},
+    {"fr": "fier", "fa": "مفتخر؛ سربلند", "en": "proud", "pos": "adj", "ex": {"fr": "Mes parents sont fiers de moi.", "fa": "پدر و مادرم به من افتخار می‌کنند."}, "note": "r آخر خوانده می‌شود. مؤنث: fière. با de می‌آید."},
+    {"fr": "jaloux", "fa": "حسود", "en": "jealous", "pos": "adj", "ex": {"fr": "Son copain est un peu jaloux.", "fa": "دوست‌پسرش کمی حسود است."}, "note": "مؤنث: jalouse."},
+    {"fr": "le copain", "fa": "دوست؛ دوست‌پسر", "en": "friend; boyfriend", "pos": "n", "g": "m", "ex": {"fr": "Elle habite avec son copain depuis un an.", "fa": "او یک سال است با دوست‌پسرش زندگی می‌کند."}, "note": "مؤنث: la copine. با mon / ma معمولاً یعنی دوست‌پسر / دوست‌دختر؛ un copain یعنی یک دوست."},
+    {"fr": "s'entendre", "fa": "با هم کنار آمدن؛ تفاهم داشتن", "en": "to get along", "pos": "v", "ex": {"fr": "Je m'entends bien avec mes collègues.", "fa": "با همکارهایم خوب کنار می‌آیم."}},
+    {"fr": "se disputer", "fa": "دعوا کردن؛ بگومگو کردن", "en": "to argue", "pos": "v", "ex": {"fr": "Ils se sont disputés hier soir.", "fa": "آن‌ها دیشب دعوا کردند."}},
+    {"fr": "s'excuser", "fa": "عذرخواهی کردن", "en": "to apologize", "pos": "v", "ex": {"fr": "Je me suis excusé tout de suite.", "fa": "فوراً عذرخواهی کردم."}},
+    {"fr": "se réconcilier", "fa": "آشتی کردن", "en": "to make up", "pos": "v", "ex": {"fr": "Heureusement, nous nous sommes réconciliés.", "fa": "خوشبختانه آشتی کردیم."}},
+    {"fr": "tomber amoureux", "fa": "عاشق شدن", "en": "to fall in love", "pos": "expr", "ex": {"fr": "Il est tombé amoureux d'une collègue.", "fa": "او عاشق یکی از همکارهایش شده است."}, "note": "مؤنث: tomber amoureuse. با de می‌آید و با être صرف می‌شود."},
+    {"fr": "honnête", "fa": "روراست؛ درستکار", "en": "honest", "pos": "adj", "ex": {"fr": "C'est une personne honnête et très gentille.", "fa": "او آدم روراست و خیلی مهربانی است."}, "note": "h خوانده نمی‌شود: «اُنِت»."},
+    {"fr": "parce que", "fa": "چون؛ زیرا", "en": "because", "pos": "conj", "ex": {"fr": "Je suis content parce que tu es là.", "fa": "خوشحالم چون تو اینجایی."}, "note": "جلوی حرف صدادار: parce qu'il، parce qu'elle."},
+    {"fr": "donc", "fa": "پس؛ بنابراین", "en": "so; therefore", "pos": "conj", "ex": {"fr": "Il était fatigué, donc il est resté chez lui.", "fa": "خسته بود، پس در خانه ماند."}, "note": "c آخر خوانده می‌شود: «دُنک»."},
+    {"fr": "alors", "fa": "پس؛ آن‌وقت", "en": "so; then", "pos": "adv", "ex": {"fr": "Elle ne répondait pas, alors je suis parti.", "fa": "جواب نمی‌داد، من هم رفتم."}, "note": "در گفتار از donc رایج‌تر است. s آخر خوانده نمی‌شود."}
+  ],
+  "phrases": [
+    {"fr": "Je m'entends bien avec lui.", "fa": "با او خوب کنار می‌آیم.", "en": "I get along well with him."},
+    {"fr": "On s'est rencontrés au travail.", "fa": "ما سر کار با هم آشنا شدیم.", "en": "We met at work."},
+    {"fr": "Nous nous sommes disputés hier.", "fa": "دیروز با هم دعوا کردیم.", "en": "We argued yesterday."},
+    {"fr": "Je me suis excusé tout de suite.", "fa": "فوراً عذرخواهی کردم.", "en": "I apologized right away."},
+    {"fr": "Tu es fâché contre moi ?", "fa": "از دست من عصبانی هستی؟", "en": "Are you angry with me?"},
+    {"fr": "Ce n'est pas grave.", "fa": "اشکالی ندارد؛ مهم نیست.", "en": "It doesn't matter."},
+    {"fr": "Moi aussi, je suis triste.", "fa": "من هم ناراحتم.", "en": "I'm sad too."},
+    {"fr": "Moi non plus, je ne comprends pas.", "fa": "من هم نمی‌فهمم.", "en": "I don't understand either."},
+    {"fr": "Je suis fier de toi.", "fa": "به تو افتخار می‌کنم.", "en": "I'm proud of you."},
+    {"fr": "Elle est triste parce qu'il est parti.", "fa": "او غمگین است چون او (مرد) رفته است.", "en": "She is sad because he left."},
+    {"fr": "Qu'est-ce qu'il y a ?", "fa": "چه شده؟", "en": "What's the matter?"},
+    {"fr": "Je me sens bien ici.", "fa": "اینجا حالم خوب است.", "en": "I feel good here."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Les verbes pronominaux au passé composé", "fa": "فعل‌های دوضمیره در passé composé"},
+      "explain": "فعل‌هایی که با se می‌آیند (se lever، se disputer، s'excuser) در passé composé **همیشه با être** صرف می‌شوند، نه avoir.\n\nترتیب: فاعل + **me / te / se / nous / vous / se** + **être** + اسم مفعول\nJe **me suis** levé. Tu **t'es** levé. Il **s'est** levé.\n\nچون فعل کمکی être است، اسم مفعول معمولاً با فاعل مطابقت می‌کند: Elle s'est excus**ée**. Ils se sont disput**és**. Elles se sont réconcili**ées**.\n\nمنفی: ne قبل از ضمیر و pas بعد از être: Je **ne** me suis **pas** excusé.\n\nخیلی از این فعل‌ها با فاعل جمع معنی «یکدیگر» می‌دهند: Ils se sont rencontrés = با هم آشنا شدند.\n\nاشتباه رایج فارسی‌زبان‌ها: استفاده از avoir (مثل J'ai me levé) یا جا انداختن ضمیر. هر دو ضمیر لازم است: **Je me** suis levé.",
+      "table": [
+        ["je me suis excusé(e)", "عذرخواهی کردم"],
+        ["tu t'es excusé(e)", "عذرخواهی کردی"],
+        ["il s'est excusé / elle s'est excusée", "عذرخواهی کرد"],
+        ["nous nous sommes excusé(e)s", "عذرخواهی کردیم"],
+        ["vous vous êtes excusé(e)(s)", "عذرخواهی کردید"],
+        ["ils se sont excusés / elles se sont excusées", "عذرخواهی کردند"]
+      ],
+      "examples": [
+        {"fr": "Sara et Hugo se sont rencontrés au cours de français.", "fa": "سارا و هوگو در کلاس فرانسه با هم آشنا شدند."},
+        {"fr": "Elle s'est fâchée contre son frère.", "fa": "او از دست برادرش عصبانی شد."},
+        {"fr": "Je ne me suis pas disputé avec lui.", "fa": "من با او دعوا نکردم."},
+        {"fr": "Mes parents se sont mariés à Téhéran.", "fa": "پدر و مادرم در تهران ازدواج کردند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Hier, je me ___ levé très tard.", "answer": "suis", "options": ["ai", "suis", "es", "est"], "fa": "دیروز خیلی دیر بیدار شدم.", "why": "فعل‌های دوضمیره با être صرف می‌شوند: je me suis."},
+        {"type": "cloze", "fr": "Elle s'est ___ contre son copain.", "answer": "fâchée", "options": ["fâché", "fâchés", "fâchée", "fâcher"], "fa": "او از دست دوست‌پسرش عصبانی شد.", "why": "فاعل elle است، پس اسم مفعول e می‌گیرد: fâchée."},
+        {"type": "cloze", "fr": "Mes parents se ___ rencontrés à l'université.", "answer": "sont", "options": ["ont", "est", "sont", "sommes"], "fa": "پدر و مادرم در دانشگاه با هم آشنا شدند.", "why": "با être و فاعل جمع (ils) → se sont."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'ai me excusé.", "Je me suis excusé.", "Je suis me excusé."], "answer": 1, "why": "ترتیب: je + me + suis + اسم مفعول."},
+        {"type": "choice", "q": "شکل منفی درست کدام است؟", "options": ["Nous ne nous sommes pas disputés.", "Nous nous ne sommes pas disputés.", "Nous ne sommes pas nous disputés."], "answer": 0, "why": "ne قبل از ضمیر nous و pas بعد از sommes می‌آید."},
+        {"type": "cloze", "fr": "Léa et Marie se sont ___ après la dispute.", "answer": "réconciliées", "options": ["réconcilié", "réconciliés", "réconciliée", "réconciliées"], "fa": "لئا و ماری بعد از دعوا آشتی کردند.", "why": "فاعل دو زن است (مؤنث جمع) → ‎-ées."},
+        {"type": "cloze", "fr": "Tu ___ bien entendu avec tes nouveaux collègues ?", "answer": "t'es", "options": ["t'as", "te suis", "t'es", "s'est"], "fa": "با همکارهای جدیدت خوب کنار آمدی؟", "why": "s'entendre با être صرف می‌شود: tu t'es entendu."},
+        {"type": "cloze", "fr": "Nous nous ___ mariés il y a trois ans.", "answer": "sommes", "options": ["avons", "sommes", "sont", "êtes"], "fa": "ما سه سال پیش ازدواج کردیم.", "why": "با nous و فعل دوضمیره → nous nous sommes."},
+        {"type": "order", "fr": "Ils se sont disputés hier soir.", "fa": "آن‌ها دیشب دعوا کردند."},
+        {"type": "order", "fr": "Je ne me suis pas excusé.", "fa": "من عذرخواهی نکردم."}
+      ]
+    },
+    {
+      "title": {"fr": "Moi, toi, lui, eux ; parce que, donc, alors", "fa": "ضمیرهای تأکیدی (moi، lui، eux) و رابط‌های دلیل و نتیجه"},
+      "explain": "**۱) ضمیرهای تأکیدی:** moi، toi، lui، elle، nous، vous، eux، elles\nفارسی فقط یک «من» دارد، ولی فرانسه بین je و moi فرق می‌گذارد. moi و بقیه را در این جاها می‌گوییم:\n• بعد از حرف اضافه: avec **moi**، chez **eux**، pour **toi** (هرگز avec je یا chez ils)\n• برای تأکید: **Moi**, je reste. **Lui**, il part.\n• تنها یا با aussi / non plus: Et **toi** ? **Moi** aussi. **Moi** non plus.\n• بعد از c'est: C'est **lui**.\nاینجا lui فقط مذکر است؛ برای زن elle می‌گوییم.\n\n**۲) دلیل و نتیجه:**\n**parce que** + دلیل (چون): Je reste **parce que** je suis fatigué.\n**donc** / **alors** + نتیجه (پس): Je suis fatigué, **donc** je reste.\nدقت کن ترتیب برعکس است: بعد از parce que دلیل می‌آید، بعد از donc و alors نتیجه.",
+      "table": [
+        ["je → moi", "avec moi", "با من"],
+        ["tu → toi", "pour toi", "برای تو"],
+        ["il → lui", "chez lui", "خانه‌ی او (مرد)"],
+        ["elle → elle", "sans elle", "بدون او (زن)"],
+        ["nous → nous", "avec nous", "با ما"],
+        ["vous → vous", "chez vous", "خانه‌ی شما"],
+        ["ils → eux", "chez eux", "خانه‌ی آن‌ها"],
+        ["elles → elles", "avec elles", "با آن‌ها (زن‌ها)"]
+      ],
+      "examples": [
+        {"fr": "Moi, je suis calme, mais lui, il est très bavard.", "fa": "من آرامم، ولی او خیلی پرحرف است."},
+        {"fr": "Tu viens chez moi ce soir ?", "fa": "امشب می‌آیی خانه‌ی من؟"},
+        {"fr": "Elle est fâchée parce que tu n'as pas appelé.", "fa": "او عصبانی است چون زنگ نزدی."},
+        {"fr": "Il pleuvait, donc nous sommes restés chez nous.", "fa": "باران می‌آمد، پس در خانه ماندیم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Paul est très gentil. Je m'entends bien avec ___.", "answer": "lui", "options": ["il", "lui", "le", "se"], "fa": "پل خیلی مهربان است. با او خوب کنار می‌آیم.", "why": "بعد از حرف اضافه (avec) ضمیر تأکیدی می‌آید: lui، نه il."},
+        {"type": "cloze", "fr": "Mes parents habitent à Téhéran. Je vais chez ___ cet été.", "answer": "eux", "options": ["ils", "leur", "eux", "les"], "fa": "پدر و مادرم در تهران زندگی می‌کنند. تابستان امسال پیش آن‌ها می‌روم.", "why": "بعد از chez → ضمیر تأکیدی؛ برای ils می‌شود eux."},
+        {"type": "cloze", "fr": "___, je préfère rester à la maison.", "answer": "Moi", "options": ["Je", "Me", "Moi", "Mon"], "fa": "من (که) ترجیح می‌دهم در خانه بمانم.", "why": "برای تأکید قبل از je ضمیر تأکیدی moi می‌آید: Moi, je …"},
+        {"type": "cloze", "fr": "J'adore ce film. Et ___, tu l'aimes ?", "answer": "toi", "options": ["toi", "tu", "te", "ton"], "fa": "من عاشق این فیلمم. تو چطور، دوستش داری؟", "why": "بعد از et و بدون فعل → ضمیر تأکیدی toi."},
+        {"type": "choice", "q": "دوستت می‌گوید «Je n'aime pas les disputes». تو هم همین‌طوری. چه می‌گویی؟", "options": ["Moi aussi.", "Moi non plus.", "Je non plus."], "answer": 1, "why": "بعد از جمله‌ی منفی، «من هم (نه)» می‌شود Moi non plus."},
+        {"type": "cloze", "fr": "Qui a téléphoné, Julie ? Oui, c'est ___.", "answer": "elle", "options": ["la", "il", "elle"], "fa": "کی زنگ زد، ژولی؟ بله، خودش است.", "why": "بعد از c'est ضمیر تأکیدی می‌آید و Julie مؤنث است → elle."},
+        {"type": "cloze", "fr": "Je suis fatigué ___ j'ai mal dormi.", "answer": "parce que", "options": ["donc", "parce que", "alors"], "fa": "خسته‌ام چون بد خوابیدم.", "why": "«بد خوابیدم» دلیل است؛ قبل از دلیل parce que می‌آید."},
+        {"type": "cloze", "fr": "Elle était malade, ___ elle est restée chez elle.", "answer": "donc", "options": ["parce que", "avec", "donc"], "fa": "مریض بود، پس در خانه ماند.", "why": "«در خانه ماند» نتیجه است؛ قبل از نتیجه donc می‌آید."},
+        {"type": "cloze", "fr": "Il ne m'a pas invité, ___ je ne suis pas allé à sa fête.", "answer": "alors", "options": ["alors", "parce que", "chez"], "fa": "دعوتم نکرد، من هم به مهمانی‌اش نرفتم.", "why": "«نرفتم» نتیجه است؛ قبل از نتیجه alors (یا donc) می‌آید."},
+        {"type": "order", "fr": "Elle est triste parce qu'il est parti.", "fa": "او غمگین است چون او (مرد) رفته است."},
+        {"type": "order", "fr": "Moi aussi, je suis fier de toi.", "fa": "من هم به تو افتخار می‌کنم."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Une dispute entre colocataires", "fa": "دعوای دو هم‌خانه"},
+    "context": "لئا می‌بیند که سارا سرحال نیست. سارا تعریف می‌کند که دیشب با هم‌خانه‌اش، کلوئه، دعوا کرده است.",
+    "lines": [
+      {"s": "A", "name": "Léa", "fr": "Salut Sara ! Ça va ? Tu as l'air triste aujourd'hui.", "fa": "سلام سارا! خوبی؟ امروز غمگین به نظر می‌رسی."},
+      {"s": "B", "name": "Sara", "fr": "Bof. Je me suis disputée avec ma colocataire hier soir.", "fa": "ای... دیشب با هم‌خانه‌ام دعوا کردم."},
+      {"s": "A", "name": "Léa", "fr": "Avec Chloé ? Mais vous vous entendez bien, d'habitude ! Qu'est-ce qui s'est passé ?", "fa": "با کلوئه؟ ولی شما که معمولاً خوب با هم کنار می‌آیید! چه شد؟"},
+      {"s": "B", "name": "Sara", "fr": "Elle a invité six amis à la maison, et moi, je devais étudier. Je me suis fâchée parce qu'ils faisaient trop de bruit.", "fa": "شش تا از دوست‌هایش را به خانه دعوت کرد، و من باید درس می‌خواندم. عصبانی شدم چون خیلی سروصدا می‌کردند."},
+      {"s": "A", "name": "Léa", "fr": "Je te comprends. Et elle, qu'est-ce qu'elle a dit ?", "fa": "درکت می‌کنم. او چه گفت؟"},
+      {"s": "B", "name": "Sara", "fr": "Rien ! Elle est allée dans sa chambre, donc je me suis sentie encore plus mal.", "fa": "هیچ! رفت توی اتاقش، برای همین حالم بدتر هم شد."},
+      {"s": "A", "name": "Léa", "fr": "Et ce matin, c'était comment ?", "fa": "و امروز صبح چطور بود؟"},
+      {"s": "B", "name": "Sara", "fr": "Ce matin, elle s'est excusée, et moi aussi. Nous nous sommes réconciliées devant un café.", "fa": "امروز صبح او عذرخواهی کرد، من هم همین‌طور. سر یک فنجان قهوه آشتی کردیم."},
+      {"s": "A", "name": "Léa", "fr": "Tant mieux ! Chloé est un peu têtue, mais elle est très gentille.", "fa": "چه بهتر! کلوئه کمی لجباز است، ولی خیلی مهربان است."},
+      {"s": "B", "name": "Sara", "fr": "Oui, c'est vrai. Alors ce soir, je cuisine pour elle !", "fa": "آره، راست می‌گویی. پس امشب برایش آشپزی می‌کنم!"}
+    ],
+    "questions": [
+      {"q": "سارا با چه کسی دعوا کرده است؟", "options": ["با لئا", "با هم‌خانه‌اش", "با یکی از همکارهایش"], "answer": 1, "why": "در گفت‌وگو می‌شنویم: «Je me suis disputée avec ma colocataire hier soir»."},
+      {"q": "چرا سارا عصبانی شد؟", "options": ["چون مهمان‌ها سروصدا می‌کردند و او باید درس می‌خواند", "چون کلوئه او را به مهمانی دعوت نکرد", "چون کلوئه خانه را تمیز نکرده بود"], "answer": 0, "why": "در گفت‌وگو می‌شنویم: «je devais étudier. Je me suis fâchée parce qu'ils faisaient trop de bruit»."},
+      {"q": "دیشب، بعد از دعوا، کلوئه چه کرد؟", "options": ["عذرخواهی کرد", "از خانه بیرون رفت", "بدون هیچ حرفی به اتاقش رفت"], "answer": 2, "why": "سارا می‌گوید «Rien ! Elle est allée dans sa chambre». عذرخواهی مربوط به امروز صبح است."},
+      {"q": "امروز صبح چه اتفاقی افتاد؟", "options": ["فقط سارا عذرخواهی کرد", "هر دو عذرخواهی کردند و آشتی کردند", "هنوز با هم حرف نمی‌زنند"], "answer": 1, "why": "در گفت‌وگو می‌شنویم: «elle s'est excusée, et moi aussi. Nous nous sommes réconciliées»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Mon voisin et moi", "fa": "من و همسایه‌ام"},
+    "kind": "forum",
+    "fr": "Sujet : Mon voisin et moi, une belle amitié\n\nQuand je suis arrivée à Montréal, je ne connaissais personne et je me sentais très seule. Un jour, je me suis trompée de porte et j'ai sonné chez mon voisin, Gilles, un retraité de soixante-dix ans. Il a ri, puis il m'a invitée à boire un thé chez lui.\nGilles est bavard et un peu têtu, mais il est très généreux. Moi, je suis plutôt timide, donc il parle pour deux !\nNous nous sommes disputés une seule fois, parce que je ne voulais pas goûter sa poutine. Je me suis excusée, j'ai goûté et j'ai adoré !\nAujourd'hui, nous nous entendons très bien. Grâce à lui, je me sens chez moi ici.\nSara",
+    "fa": "موضوع: من و همسایه‌ام، یک دوستی قشنگ\n\nوقتی به مونترآل آمدم، هیچ‌کس را نمی‌شناختم و خیلی احساس تنهایی می‌کردم. یک روز در را اشتباه گرفتم و زنگ خانه‌ی همسایه‌ام، ژیل، را زدم؛ یک بازنشسته‌ی هفتادساله. او خندید و بعد دعوتم کرد خانه‌اش چای بخورم.\nژیل پرحرف و کمی لجباز است، ولی خیلی دست‌ودل‌باز است. من بیشتر خجالتی‌ام، برای همین او جای هر دو نفرمان حرف می‌زند!\nفقط یک بار دعوا کردیم، چون من نمی‌خواستم پوتینِ او را امتحان کنم. عذرخواهی کردم، چشیدم و عاشقش شدم!\nامروز خیلی خوب با هم کنار می‌آییم. به لطف او، اینجا احساس می‌کنم در خانه‌ی خودم هستم.\nسارا",
+    "questions": [
+      {"q": "سارا چطور با ژیل آشنا شد؟", "options": ["در کلاس فرانسه", "اشتباهی زنگ خانه‌ی او را زد", "ژیل او را در خیابان دید"], "answer": 1, "why": "در متن آمده است: «je me suis trompée de porte et j'ai sonné chez mon voisin»."},
+      {"q": "شخصیت ژیل چطور است؟", "options": ["پرحرف، کمی لجباز، ولی دست‌ودل‌باز", "خجالتی و آرام", "حسود و کمی لجباز"], "answer": 0, "why": "«Gilles est bavard et un peu têtu, mais il est très généreux». خجالتی خودِ ساراست."},
+      {"q": "چرا آن‌ها یک بار دعوا کردند؟", "options": ["چون ژیل زیاد حرف می‌زد", "چون سارا دیر به خانه آمد", "چون سارا نمی‌خواست پوتینِ او را بچشد"], "answer": 2, "why": "در متن آمده است: «parce que je ne voulais pas goûter sa poutine»."},
+      {"q": "سارا امروز چه احساسی دارد؟", "options": ["هنوز خیلی تنهاست", "احساس می‌کند اینجا خانه‌ی خودش است", "از دست ژیل دلخور است"], "answer": 1, "why": "در متن آمده است: «Grâce à lui, je me sens chez moi ici»."}
+    ]
+  },
+  "pron": {
+    "title": "کوتاه‌شدن کلمه‌ها در گفتار: y'a، t'es، j'suis",
+    "explain": "در گفتار سریع و دوستانه، فرانسوی‌زبان‌ها بعضی صداها را می‌خورند. لازم نیست خودت این‌طور حرف بزنی، ولی باید **بشنوی و بفهمی**:\n\nil y a → **y'a** («یا»)\ntu es → **t'es** («تِ») / tu as → **t'as** («تا»)\nje suis → **j'suis** («شْوی») / je sais pas → **j'sais pas** («شِه پا»)\nne در منفی می‌افتد: c'est pas grave، j'ai pas le temps.\n\nاین شکل‌ها را در پیام‌های دوستانه شاید ببینی، اما در نوشتن و در موقعیت رسمی همیشه شکل کامل را به کار ببر: il y a، tu es، je ne sais pas.",
+    "examples": [
+      {"fr": "Y'a pas de problème.", "fa": "= Il n'y a pas de problème. — «یا پا دُ پروبلِم»"},
+      {"fr": "T'es fâché ?", "fa": "= Tu es fâché ? — «تِ فاشه؟»"},
+      {"fr": "J'suis fatigué.", "fa": "= Je suis fatigué. — «شْوی فاتیگه»"},
+      {"fr": "T'as raison.", "fa": "= Tu as raison. — «تا رِزُن»"}
+    ]
+  },
+  "writing": {
+    "prompt": "درباره‌ی یک دوست یا یکی از اعضای خانواده بنویس: شخصیتش چطور است، چطور با هم آشنا شدید یا چه خاطره‌ای با هم دارید (یک دعوا و آشتی، مثلاً). از parce que و donc یا alors استفاده کن.",
+    "minWords": 50,
+    "model": "Ma meilleure amie s'appelle Mina. Nous nous sommes rencontrées à l'université, à Téhéran. Elle est drôle, généreuse et un peu bavarde. Moi, je suis plus timide, donc nous sommes très différentes. Un jour, nous nous sommes disputées parce que j'ai oublié son anniversaire. Je me suis excusée et nous nous sommes réconciliées. Aujourd'hui, nous nous appelons toutes les semaines.",
+    "checklist": [
+      "دست‌کم سه صفت برای شخصیت نوشتم و مذکر / مؤنث را رعایت کردم",
+      "دست‌کم دو فعل دوضمیره را در passé composé با être به کار بردم",
+      "از parce que و donc یا alors استفاده کردم",
+      "یک ضمیر تأکیدی (Moi, je … / avec elle / chez lui) به کار بردم"
+    ]
+  },
+  "speaking": {
+    "prompt": "درباره‌ی برادر، خواهر یا بهترین دوستت حرف بزن: اخلاقش چطور است، چرا با هم خوب کنار می‌آیید و آخرین باری که دعوا کردید چه شد.",
+    "model": "Mon frère s'appelle Omid. Il est gentil et très drôle, mais un peu têtu. Moi, je suis plus calme que lui. Nous nous entendons bien parce que nous aimons les mêmes choses. Hier, nous nous sommes disputés au téléphone, alors je l'ai rappelé et je me suis excusé.",
+    "hints": ["Il / Elle est ..., mais un peu ...", "Moi, je suis plus ... que lui / qu'elle.", "Nous nous entendons bien parce que ...", "Nous nous sommes disputés, alors ..."]
+  },
+  "tefTip": "در بخش شنیداری TEF Canada گفت‌وگوهای دوستانه با سرعت طبیعی پخش می‌شوند و پر از شکل‌های کوتاه مثل y'a و t'es هستند؛ گوشَت را از حالا به آن‌ها عادت بده. در نوشتاری هم رابط‌هایی مثل parce que و donc متنت را منسجم‌تر می‌کنند."
+}

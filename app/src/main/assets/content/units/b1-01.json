@@ -1,0 +1,183 @@
+{
+  "id": "b1-01",
+  "level": "B1",
+  "order": 1,
+  "emoji": "📚",
+  "title": {"fr": "Récits de vie", "fa": "روایت دقیق گذشته", "en": "Life stories"},
+  "goals": [
+    "یک ماجرای گذشته را با جزئیات و با سه زمان (passé composé، imparfait و plus-que-parfait) تعریف کنم",
+    "بگویم چه چیزی «قبل از» اتفاق دیگری افتاده بود (رفته بودم، دیده بودم)",
+    "اسم مفعول را بعد از avoir درست مطابقت بدهم (la lettre que j'ai écrite)"
+  ],
+  "vocab": [
+    {"fr": "la jeunesse", "fa": "جوانی", "en": "youth", "pos": "n", "g": "f", "ex": {"fr": "Dans sa jeunesse, mon père voyageait beaucoup.", "fa": "پدرم در جوانی‌اش زیاد سفر می‌کرد."}, "note": "اسم‌های مختوم به -esse مؤنث‌اند: la jeunesse, la vieillesse (پیری)."},
+    {"fr": "la retraite", "fa": "بازنشستگی", "en": "retirement", "pos": "n", "g": "f", "ex": {"fr": "Ma mère a pris sa retraite l'an dernier.", "fa": "مادرم پارسال بازنشسته شد."}, "note": "prendre sa retraite = بازنشسته شدن؛ être à la retraite = بازنشسته بودن."},
+    {"fr": "le décès", "fa": "فوت؛ درگذشت", "en": "death", "pos": "n", "g": "m", "ex": {"fr": "Après le décès de son mari, elle a déménagé.", "fa": "بعد از فوت شوهرش، خانه‌اش را عوض کرد."}, "note": "رسمی‌تر و مؤدبانه‌تر از la mort؛ در فرم‌ها و خبرها می‌آید."},
+    {"fr": "l'étape", "fa": "مرحله", "en": "stage; step", "pos": "n", "g": "f", "ex": {"fr": "C'était une étape importante de ma vie.", "fa": "مرحله‌ی مهمی از زندگی‌ام بود."}},
+    {"fr": "l'événement", "fa": "رویداد؛ اتفاق", "en": "event", "pos": "n", "g": "m", "ex": {"fr": "C'est l'événement le plus heureux de ma vie.", "fa": "این شادترین اتفاق زندگی من است."}, "note": "دو تا é دارد. مثل بیشتر اسم‌های مختوم به -ment مذکر است."},
+    {"fr": "le tournant", "fa": "نقطه‌ی عطف", "en": "turning point", "pos": "n", "g": "m", "ex": {"fr": "Ce voyage a été un tournant dans ma vie.", "fa": "این سفر نقطه‌ی عطفی در زندگی‌ام بود."}, "note": "از فعل tourner (پیچیدن)؛ معنی اصلی‌اش «پیچ جاده» است."},
+    {"fr": "le récit", "fa": "روایت؛ سرگذشت", "en": "account; story", "pos": "n", "g": "m", "ex": {"fr": "Son récit de voyage était passionnant.", "fa": "روایت او از سفرش خیلی جذاب بود."}, "note": "متنی یا گفته‌ای که ماجرایی را تعریف می‌کند. faire le récit de = ماجرایی را تعریف کردن."},
+    {"fr": "réaliser", "fa": "محقق کردن؛ عملی کردن", "en": "to fulfil; to carry out", "pos": "v", "ex": {"fr": "Elle a enfin réalisé son rêve.", "fa": "او بالاخره به آرزویش رسید."}, "note": "دوست دروغین! معنی اصلی‌اش «تحقق بخشیدن» است؛ برای «فهمیدن / متوجه شدن» بگو se rendre compte."},
+    {"fr": "élever", "fa": "بزرگ کردن (بچه)", "en": "to raise; to bring up", "pos": "v", "ex": {"fr": "Ma grand-mère a élevé cinq enfants toute seule.", "fa": "مادربزرگم پنج بچه را تنهایی بزرگ کرد."}, "note": "j'élève، ولی nous élevons (مثل acheter)."},
+    {"fr": "se séparer", "fa": "جدا شدن", "en": "to separate; to split up", "pos": "v", "ex": {"fr": "Mes parents se sont séparés en 2010.", "fa": "پدر و مادرم در سال ۲۰۱۰ از هم جدا شدند."}},
+    {"fr": "la naissance", "fa": "تولد", "en": "birth", "pos": "n", "g": "f", "ex": {"fr": "La naissance de ma fille a changé ma vie.", "fa": "تولد دخترم زندگی‌ام را عوض کرد."}, "note": "از فعل naître. la date de naissance = تاریخ تولد. (جشن تولد = l'anniversaire.)"},
+    {"fr": "la rencontre", "fa": "ملاقات؛ آشنایی", "en": "meeting; encounter", "pos": "n", "g": "f", "ex": {"fr": "Je n'oublierai jamais notre première rencontre.", "fa": "اولین دیدارمان را هیچ‌وقت فراموش نمی‌کنم."}, "note": "از فعل rencontrer که می‌شناسی."},
+    {"fr": "quitter", "fa": "ترک کردن", "en": "to leave (a place, a person)", "pos": "v", "ex": {"fr": "J'ai quitté l'Iran à vingt-cinq ans.", "fa": "در بیست‌وپنج‌سالگی ایران را ترک کردم."}, "note": "همیشه مفعول می‌خواهد: quitter un pays, quitter quelqu'un. بدون مفعول بگو partir."},
+    {"fr": "rejoindre", "fa": "پیوستن به؛ رفتن پیش کسی", "en": "to join; to meet up with", "pos": "v", "ex": {"fr": "Sa femme l'a rejoint six mois plus tard.", "fa": "همسرش شش ماه بعد پیش او رفت."}, "note": "اسم مفعول: rejoint. حال: je rejoins, nous rejoignons."},
+    {"fr": "accueillir", "fa": "پذیرفتن؛ استقبال کردن", "en": "to welcome; to take in", "pos": "v", "ex": {"fr": "Une famille québécoise nous a accueillis.", "fa": "یک خانواده‌ی کبکی ما را پذیرفت."}, "note": "املای سخت: -ueil-. در زمان حال مثل فعل‌های -er صرف می‌شود: j'accueille. اسم: l'accueil."},
+    {"fr": "s'habituer à", "fa": "عادت کردن به", "en": "to get used to", "pos": "v", "ex": {"fr": "Je me suis vite habitué au froid.", "fa": "زود به سرما عادت کردم."}, "note": "à + le = au؛ à + les = aux."},
+    {"fr": "se débrouiller", "fa": "از پس کار برآمدن", "en": "to manage; to get by", "pos": "v", "ex": {"fr": "Au début, je me débrouillais mal en français.", "fa": "اوایل در فرانسه خوب از پس کارم برنمی‌آمدم."}, "note": "خیلی پرکاربرد: Je me débrouille ! = گلیمم را از آب می‌کشم!"},
+    {"fr": "se rendre compte", "fa": "متوجه شدن؛ پی بردن", "en": "to realise", "pos": "expr", "ex": {"fr": "Elle s'est rendu compte qu'elle avait oublié son passeport.", "fa": "متوجه شد که گذرنامه‌اش را جا گذاشته بود."}, "note": "rendu در این عبارت هیچ‌وقت مطابقت نمی‌کند: elle s'est rendu compte. با que یا با de می‌آید."},
+    {"fr": "manquer à", "fa": "باعث دلتنگیِ کسی بودن", "en": "to be missed by", "pos": "v", "ex": {"fr": "Ma famille me manque beaucoup.", "fa": "دلم برای خانواده‌ام خیلی تنگ شده است."}, "note": "manquer را به معنی «از دست دادن» می‌شناسی (manquer le bus). این‌جا ساختار برعکسِ فارسی و انگلیسی است: «Tu me manques» یعنی «دلم برایت تنگ شده» (تو برای من کم هستی)."},
+    {"fr": "le mal du pays", "fa": "دلتنگی برای وطن", "en": "homesickness", "pos": "n", "g": "m", "ex": {"fr": "Le premier hiver, j'avais le mal du pays.", "fa": "زمستان اول، دلم برای وطنم تنگ می‌شد."}, "note": "همیشه با avoir: avoir le mal du pays."},
+    {"fr": "le dépaysement", "fa": "حس غریبگی؛ عوض شدن حال‌وهوا", "en": "change of scene; disorientation", "pos": "n", "g": "m", "ex": {"fr": "Dans le Grand Nord, le dépaysement est total.", "fa": "در شمالِ دور همه‌چیز کاملاً متفاوت و ناآشناست."}, "note": "از dé- + pays: حس کسی که از محیط آشنایش بیرون آمده؛ می‌تواند خوشایند (در سفر) یا سخت (در مهاجرت) باشد."},
+    {"fr": "décoller", "fa": "بلند شدن (هواپیما)", "en": "to take off", "pos": "v", "ex": {"fr": "L'avion a décollé avec deux heures de retard.", "fa": "هواپیما با دو ساعت تأخیر بلند شد."}, "note": "اسم: le décollage. برعکسش: atterrir."},
+    {"fr": "la frontière", "fa": "مرز", "en": "border", "pos": "n", "g": "f", "ex": {"fr": "Nous avons passé la frontière américaine en voiture.", "fa": "با ماشین از مرز آمریکا رد شدیم."}},
+    {"fr": "la douane", "fa": "گمرک", "en": "customs", "pos": "n", "g": "f", "ex": {"fr": "À la douane, on a ouvert nos valises.", "fa": "در گمرک چمدان‌هایمان را باز کردند."}, "note": "le douanier = مأمور گمرک."},
+    {"fr": "atterrir", "fa": "فرود آمدن", "en": "to land", "pos": "v", "ex": {"fr": "L'avion a atterri à Montréal à minuit.", "fa": "هواپیما نیمه‌شب در مونترآل فرود آمد."}, "note": "از la terre (زمین)؛ مثل finir صرف می‌شود. اسم: l'atterrissage."},
+    {"fr": "l'escale", "fa": "توقف بین‌راهی", "en": "stopover", "pos": "n", "g": "f", "ex": {"fr": "Nous avons fait une escale à Istanbul.", "fa": "در استانبول توقف بین‌راهی داشتیم."}, "note": "faire escale à ... = در ... توقف داشتن."},
+    {"fr": "le décalage horaire", "fa": "اختلاف ساعت؛ جت‌لگ", "en": "time difference; jet lag", "pos": "n", "g": "m", "ex": {"fr": "Je dormais mal à cause du décalage horaire.", "fa": "به خاطر اختلاف ساعت بد می‌خوابیدم."}},
+    {"fr": "inoubliable", "fa": "فراموش‌نشدنی", "en": "unforgettable", "pos": "adj", "ex": {"fr": "C'était un voyage inoubliable.", "fa": "سفر فراموش‌نشدنی‌ای بود."}, "note": "in- + oublier + -able؛ مذکر و مؤنثش یکی است."},
+    {"fr": "auparavant", "fa": "پیش از آن؛ قبلاً", "en": "before; previously", "pos": "adv", "ex": {"fr": "Il avait travaillé à Toronto deux ans auparavant.", "fa": "او دو سال پیش از آن در تورنتو کار کرده بود."}, "note": "نشانه‌ی خوبِ plus-que-parfait در روایت."},
+    {"fr": "entre-temps", "fa": "در این میان؛ در این فاصله", "en": "meanwhile", "pos": "adv", "ex": {"fr": "Entre-temps, elle avait trouvé un emploi.", "fa": "در این فاصله، او کار پیدا کرده بود."}}
+  ],
+  "phrases": [
+    {"fr": "Je n'avais jamais vu la neige.", "fa": "هیچ‌وقت برف ندیده بودم.", "en": "I had never seen snow."},
+    {"fr": "Quand il est arrivé, le train était déjà parti.", "fa": "وقتی رسید، قطار رفته بود.", "en": "When he arrived, the train had already left."},
+    {"fr": "À l'époque, j'habitais chez mes parents.", "fa": "آن زمان با پدر و مادرم زندگی می‌کردم.", "en": "Back then, I lived with my parents."},
+    {"fr": "Ma famille me manque beaucoup.", "fa": "دلم برای خانواده‌ام خیلی تنگ شده است.", "en": "I miss my family a lot."},
+    {"fr": "Elle s'est vite habituée à l'hiver.", "fa": "او زود به زمستان عادت کرد.", "en": "She quickly got used to winter."},
+    {"fr": "C'était un moment inoubliable.", "fa": "لحظه‌ی فراموش‌نشدنی‌ای بود.", "en": "It was an unforgettable moment."},
+    {"fr": "Nous avions tout préparé avant le départ.", "fa": "قبل از حرکت همه‌چیز را آماده کرده بودیم.", "en": "We had prepared everything before leaving."},
+    {"fr": "Je me suis rendu compte de mon erreur.", "fa": "متوجه اشتباهم شدم.", "en": "I realised my mistake."},
+    {"fr": "Comment vous êtes-vous rencontrés ?", "fa": "چطور با هم آشنا شدید؟", "en": "How did you meet?"},
+    {"fr": "J'ai quitté mon pays il y a trois ans.", "fa": "سه سال پیش کشورم را ترک کردم.", "en": "I left my country three years ago."},
+    {"fr": "Qu'est-ce qui s'est passé ensuite ?", "fa": "بعدش چه شد؟", "en": "What happened next?"},
+    {"fr": "Les photos que j'ai prises sont magnifiques.", "fa": "عکس‌هایی که گرفته‌ام خیلی قشنگ‌اند.", "en": "The photos I took are beautiful."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Le plus-que-parfait", "fa": "ماضی بعید: plus-que-parfait"},
+      "explain": "**plus-que-parfait** همان «ماضی بعید» فارسی است: «رفته بودم»، «دیده بودم». کاری را نشان می‌دهد که **قبل از** یک کار دیگر در گذشته تمام شده بود.\n\nساختش ساده است: **avoir یا être در imparfait + اسم مفعول**. انتخاب avoir یا être و مطابقت اسم مفعول دقیقاً مثل passé composé است:\nj'ai mangé → j'**avais** mangé\nje suis parti(e) → j'**étais** parti(e)\nje me suis levé(e) → je m'**étais** levé(e)\n\nقیدهای کوتاه (déjà, jamais, encore) بین دو تکه‌ی فعل می‌آیند: il était **déjà** parti.\n\nاشتباه رایج: به‌جای آن passé composé گذاشتن. هر جا در فارسی می‌گویی «...ـه بودم»، در فرانسه plus-que-parfait لازم است: Quand je suis arrivé, le film **avait commencé** (شروع شده بود).",
+      "table": [
+        ["j'avais fini", "j'étais parti(e)", "تمام کرده بودم / رفته بودم"],
+        ["tu avais fini", "tu étais parti(e)", "تمام کرده بودی / رفته بودی"],
+        ["il avait fini", "elle était partie", "تمام کرده بود / رفته بود"],
+        ["nous avions fini", "nous étions parti(e)s", "تمام کرده بودیم / رفته بودیم"],
+        ["vous aviez fini", "vous étiez parti(e)(s)", "تمام کرده بودید / رفته بودید"],
+        ["ils avaient fini", "elles étaient parties", "تمام کرده بودند / رفته بودند"]
+      ],
+      "examples": [
+        {"fr": "Quand je suis arrivé à la gare, le train était déjà parti.", "fa": "وقتی به ایستگاه رسیدم، قطار رفته بود."},
+        {"fr": "Elle était fatiguée parce qu'elle avait mal dormi.", "fa": "خسته بود چون بد خوابیده بود."},
+        {"fr": "Je n'avais jamais pris l'avion avant ce voyage.", "fa": "قبل از این سفر هیچ‌وقت سوار هواپیما نشده بودم."},
+        {"fr": "Nous nous étions rencontrés à l'université.", "fa": "ما در دانشگاه با هم آشنا شده بودیم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Quand je suis rentré, les enfants ___ déjà mangé.", "answer": "avaient", "options": ["avaient", "étaient", "avait", "aviez"], "fa": "وقتی برگشتم، بچه‌ها غذا خورده بودند.", "why": "manger با avoir صرف می‌شود و فاعل (les enfants) جمع است، پس avaient mangé."},
+        {"type": "cloze", "fr": "Nous ___ partis avant la tempête de neige.", "answer": "étions", "options": ["avions", "étions", "étaient", "avait"], "fa": "ما قبل از کولاک راه افتاده بودیم.", "why": "partir با être صرف می‌شود؛ با nous می‌شود nous étions partis."},
+        {"type": "cloze", "fr": "Il a raté son vol parce qu'il ___ son passeport à la maison.", "answer": "avait oublié", "options": ["oubliera", "oublie", "avait oublié", "était oublié"], "fa": "از پروازش جا ماند چون گذرنامه‌اش را در خانه جا گذاشته بود.", "why": "جا گذاشتن قبل از جا ماندن اتفاق افتاده است، پس plus-que-parfait با avoir: avait oublié."},
+        {"type": "cloze", "fr": "À trente ans, Mina n'avait jamais ___ l'avion.", "answer": "pris", "options": ["prendre", "prenait", "prise", "pris"], "fa": "مینا در سی‌سالگی هنوز هیچ‌وقت سوار هواپیما نشده بود.", "why": "بعد از avait اسم مفعول می‌آید: pris. مفعول (l'avion) بعد از فعل است، پس مطابقت نداریم."},
+        {"type": "cloze", "fr": "Nous nous ___ couchés tôt, alors nous n'avons pas entendu le téléphone.", "answer": "étions", "options": ["étions", "avions", "étiez", "étaient"], "fa": "زود خوابیده بودیم، برای همین صدای تلفن را نشنیدیم.", "why": "فعل‌های دوضمیره (se coucher) با être صرف می‌شوند: nous nous étions couchés."},
+        {"type": "cloze", "fr": "Hier, Paul a retrouvé les clés qu'il ___ perdues.", "answer": "avait", "options": ["était", "avait", "avaient", "aura"], "fa": "دیروز پل کلیدهایی را که گم کرده بود پیدا کرد.", "why": "گم کردن قبل از پیدا کردن بوده است، پس plus-que-parfait؛ perdre با avoir صرف می‌شود و فاعل il است: avait perdues."},
+        {"type": "choice", "q": "کدام جمله یعنی «وقتی زنگ زدی، من رفته بودم»؟", "options": ["Quand tu as appelé, je partais.", "Quand tu as appelé, j'étais déjà parti.", "Quand tu as appelé, je suis parti."], "answer": 1, "why": "«رفته بودم» یعنی رفتن قبل از زنگ زدن تمام شده بود: plus-que-parfait (j'étais parti)."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Ils s'avaient rencontrés à Téhéran.", "Ils s'étaient rencontré à Téhéran.", "Ils s'étaient rencontrés à Téhéran."], "answer": 2, "why": "فعل دوضمیره با être می‌آید (s'étaient) و اسم مفعول با فاعل جمع مطابقت می‌کند: rencontrés."},
+        {"type": "order", "fr": "Je n'avais jamais vu la neige.", "fa": "هیچ‌وقت برف ندیده بودم."},
+        {"type": "order", "fr": "Elle avait déjà fini ses études.", "fa": "او قبلاً درسش را تمام کرده بود."}
+      ]
+    },
+    {
+      "title": {"fr": "Trois temps pour raconter et l'accord du participe passé avec avoir", "fa": "روایت با سه زمان و مطابقت اسم مفعول با avoir"},
+      "explain": "در یک روایت خوب سه زمان با هم کار می‌کنند:\n**passé composé** = اتفاق‌های اصلی، پشت سر هم (رسیدم، دیدم).\n**imparfait** = صحنه، توصیف، عادت (هوا سرد بود، می‌رفتم).\n**plus-que-parfait** = چیزی که قبل‌تر اتفاق افتاده بود (رفته بودند).\nمثل فارسی: «وقتی **رسیدم**، برف **می‌بارید** و همه **رفته بودند**.»\n\n**مطابقت با avoir:** اسم مفعول با avoir معمولاً تغییر نمی‌کند: J'ai écrit une lettre. اما اگر مفعول مستقیم (COD) **قبل از** فعل بیاید (با que یا با ضمیرهای le, la, les, me, te, nous, vous)، اسم مفعول با همان مفعول مطابقت می‌کند:\nla lettre **que** j'ai écrit**e** / ces photos, je **les** ai pris**es**.\n\nاین مطابقت فقط در چند فعل شنیده می‌شود (écrit / écrite، pris / prise، fait / faite)، ولی در نوشتن همیشه حساب می‌شود. با lui، leur و en مطابقت نداریم.",
+      "table": [
+        ["J'ai pris ces photos.", "COD بعد از فعل", "بدون مطابقت"],
+        ["Ces photos, je les ai prises.", "COD قبل از فعل (les)", "مطابقت: -es"],
+        ["la ville que j'ai visitée", "COD قبل از فعل (que)", "مطابقت: -e"],
+        ["Je leur ai écrit.", "leur مفعول غیرمستقیم است", "بدون مطابقت"]
+      ],
+      "examples": [
+        {"fr": "Quand je suis sorti de l'aéroport, il neigeait et mon cousin était déjà arrivé.", "fa": "وقتی از فرودگاه بیرون آمدم، برف می‌بارید و پسرعمویم از قبل رسیده بود."},
+        {"fr": "La valise que j'avais achetée était trop petite.", "fa": "چمدانی که خریده بودم خیلی کوچک بود."},
+        {"fr": "Mes amis ? Je les ai rencontrés à Montréal.", "fa": "دوست‌هایم؟ در مونترآل با آن‌ها آشنا شدم."},
+        {"fr": "J'ai téléphoné à mes parents et je leur ai tout raconté.", "fa": "به پدر و مادرم زنگ زدم و همه‌چیز را برایشان تعریف کردم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Les photos que tu as ___ sont très belles.", "answer": "prises", "options": ["pris", "prise", "prises", "prendre"], "fa": "عکس‌هایی که گرفته‌ای خیلی قشنگ‌اند.", "why": "مفعول مستقیم (les photos، مؤنث جمع) با que قبل از فعل آمده است، پس prises."},
+        {"type": "cloze", "fr": "Ma sœur ? Je l'ai ___ à l'aéroport hier.", "answer": "vue", "options": ["vu", "vus", "voir", "vue"], "fa": "خواهرم؟ دیروز در فرودگاه دیدمش.", "why": "l' به جای ma sœur (مؤنث مفرد) آمده و قبل از فعل است، پس vue."},
+        {"type": "cloze", "fr": "Nous avons ___ une maison au bord du lac.", "answer": "loué", "options": ["loué", "louée", "loués", "louer"], "fa": "ما خانه‌ای کنار دریاچه اجاره کردیم.", "why": "مفعول (une maison) بعد از فعل آمده است، پس اسم مفعول تغییر نمی‌کند: loué."},
+        {"type": "cloze", "fr": "J'ai écrit à mes cousines et je leur ai ___ de mon voyage.", "answer": "parlé", "options": ["parlées", "parlé", "parlés", "parler"], "fa": "برای دخترعموهایم نوشتم و از سفرم برایشان گفتم.", "why": "leur مفعول غیرمستقیم است (parler à quelqu'un)؛ با مفعول غیرمستقیم مطابقت نداریم."},
+        {"type": "cloze", "fr": "Il pleuvait quand nous ___ à Vancouver.", "answer": "avons atterri", "options": ["atterrissons", "atterrirons", "avons atterri", "atterrir"], "fa": "وقتی در ونکوور فرود آمدیم، باران می‌بارید.", "why": "فرود آمدن یک اتفاق تمام‌شده وسط صحنه (il pleuvait) است، پس passé composé."},
+        {"type": "cloze", "fr": "Quand j'étais enfant, nous ___ chaque été chez ma grand-mère.", "answer": "allions", "options": ["allons", "irons", "allions"], "fa": "وقتی بچه بودم، هر تابستان به خانه‌ی مادربزرگم می‌رفتیم.", "why": "عادت در گذشته (chaque été) با imparfait بیان می‌شود: nous allions."},
+        {"type": "choice", "q": "کدام جمله درست نوشته شده است؟", "options": ["La lettre que j'ai écrit est longue.", "La lettre que j'ai écrite est longue.", "La lettre que j'ai écrites est longue."], "answer": 1, "why": "la lettre (مؤنث مفرد) با que قبل از فعل آمده است، پس écrite."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Ces valises, je les ai achetées à Téhéran.", "Ces valises, je les ai acheté à Téhéran.", "Ces valises, je les ai achetés à Téhéran."], "answer": 0, "why": "les به جای ces valises (مؤنث جمع) آمده و قبل از فعل است، پس achetées."},
+        {"type": "order", "fr": "Je les ai rencontrés à Montréal.", "fa": "در مونترآل با آن‌ها آشنا شدم."},
+        {"type": "order", "fr": "La ville que j'ai visitée était magnifique.", "fa": "شهری که دیدم فوق‌العاده بود."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Une vie entre deux pays", "fa": "یک زندگی میان دو کشور"},
+    "context": "در یک برنامه‌ی رادیوی محلی، مجری با شیرین گفت‌وگو می‌کند؛ پرستاری ایرانی که ده سال است در شهر شربروک (کبک) زندگی می‌کند.",
+    "lines": [
+      {"s": "A", "name": "L'animateur", "fr": "Bonjour et bienvenue à notre émission. Aujourd'hui, nous recevons Shirin, qui vit à Sherbrooke depuis dix ans. Shirin, pourquoi avez-vous quitté l'Iran ?", "fa": "سلام و به برنامه‌ی ما خوش آمدید. امروز مهمان ما شیرین است که ده سال است در شربروک زندگی می‌کند. شیرین، چرا ایران را ترک کردید؟"},
+      {"s": "B", "name": "Shirin", "fr": "Bonjour. J'avais terminé mes études d'infirmière à Chiraz et je rêvais de découvrir un autre pays. Mon frère s'était installé à Sherbrooke deux ans auparavant, alors j'ai décidé de le rejoindre.", "fa": "سلام. درس پرستاری‌ام را در شیراز تمام کرده بودم و آرزو داشتم کشور دیگری را ببینم. برادرم دو سال پیش از آن در شربروک ساکن شده بود، برای همین تصمیم گرفتم پیش او بروم."},
+      {"s": "A", "name": "L'animateur", "fr": "Vous souvenez-vous de votre arrivée ?", "fa": "روز رسیدنتان را یادتان هست؟"},
+      {"s": "B", "name": "Shirin", "fr": "Très bien ! Nous avons atterri à Montréal en plein mois de janvier. Il faisait moins vingt-cinq. Je n'avais jamais eu aussi froid de ma vie !", "fa": "خیلی خوب! وسط ماه ژانویه در مونترآل فرود آمدیم. هوا منفی بیست‌وپنج درجه بود. در عمرم این‌قدر سردم نشده بود!"},
+      {"s": "A", "name": "L'animateur", "fr": "Et votre frère vous attendait à l'aéroport ?", "fa": "برادرتان در فرودگاه منتظرتان بود؟"},
+      {"s": "B", "name": "Shirin", "fr": "Non, justement ! Sa voiture était tombée en panne sur l'autoroute. J'ai attendu trois heures, seule, avec mes deux valises.", "fa": "نه، اتفاقاً! ماشینش در بزرگراه خراب شده بود. سه ساعت، تنها، با دو چمدانم منتظر ماندم."},
+      {"s": "A", "name": "L'animateur", "fr": "Les premiers mois ont-ils été difficiles ?", "fa": "ماه‌های اول سخت بود؟"},
+      {"s": "B", "name": "Shirin", "fr": "Oui. J'avais suivi des cours de français en Iran, mais je ne comprenais pas l'accent québécois. Et puis, ma mère me manquait énormément.", "fa": "بله. در ایران کلاس فرانسه رفته بودم، ولی لهجه‌ی کبکی را نمی‌فهمیدم. تازه، دلم برای مادرم خیلی تنگ می‌شد."},
+      {"s": "A", "name": "L'animateur", "fr": "Qu'est-ce qui vous a aidée ?", "fa": "چه چیزی به شما کمک کرد؟"},
+      {"s": "B", "name": "Shirin", "fr": "Une voisine, madame Gagnon. Elle m'invitait chez elle tous les dimanches et elle m'a présenté ses amis. Avec elle, je me suis habituée peu à peu à ma nouvelle vie.", "fa": "یک همسایه، خانم گانیون. هر یکشنبه مرا به خانه‌اش دعوت می‌کرد و دوستانش را به من معرفی کرد. با او کم‌کم به زندگی تازه‌ام عادت کردم."},
+      {"s": "A", "name": "L'animateur", "fr": "Et aujourd'hui, avez-vous encore le mal du pays ?", "fa": "و امروز، هنوز دلتان برای وطن تنگ می‌شود؟"},
+      {"s": "B", "name": "Shirin", "fr": "Parfois, bien sûr. Mais je travaille à l'hôpital, j'ai des amis et, l'an dernier, j'ai obtenu la citoyenneté canadienne. Maintenant, chez moi, c'est ici.", "fa": "گاهی، البته. ولی در بیمارستان کار می‌کنم، دوستانی دارم و پارسال تابعیت کانادا را گرفتم. حالا خانه‌ی من این‌جاست."}
+    ],
+    "questions": [
+      {"q": "Pourquoi Shirin a-t-elle choisi Sherbrooke ?", "options": ["Parce que son frère y habitait déjà.", "Parce qu'elle y avait trouvé un emploi d'infirmière.", "Parce qu'elle y avait fait ses études.", "Parce qu'une amie l'avait invitée."], "answer": 0, "why": "می‌گوید: «Mon frère s'était installé à Sherbrooke deux ans auparavant, alors j'ai décidé de le rejoindre»."},
+      {"q": "Pourquoi son frère n'était-il pas à l'aéroport ?", "options": ["Il avait oublié la date.", "Il travaillait à l'hôpital.", "Sa voiture était tombée en panne.", "Il y avait une tempête de neige."], "answer": 2, "why": "شیرین می‌گوید: «Sa voiture était tombée en panne sur l'autoroute»."},
+      {"q": "Qu'est-ce qui était difficile pour Shirin au début ?", "options": ["Trouver un logement.", "Comprendre l'accent québécois.", "Apprendre le français, qu'elle n'avait jamais étudié.", "Travailler la nuit."], "answer": 1, "why": "او قبلاً فرانسه خوانده بود («J'avais suivi des cours de français»)، ولی «je ne comprenais pas l'accent québécois»."},
+      {"q": "Comment madame Gagnon a-t-elle aidé Shirin ?", "options": ["Elle lui a donné des cours de français.", "Elle lui a trouvé un travail.", "Elle l'a logée pendant trois mois.", "Elle l'a invitée souvent et lui a fait rencontrer des gens."], "answer": 3, "why": "شیرین می‌گوید: «Elle m'invitait chez elle tous les dimanches et elle m'a présenté ses amis»."},
+      {"q": "Que veut dire Shirin à la fin de l'entrevue ?", "options": ["Elle veut retourner vivre en Iran.", "Elle se sent maintenant chez elle au Québec.", "Elle n'aime pas sa vie au Canada.", "Elle veut déménager à Montréal."], "answer": 1, "why": "جمله‌ی آخرش «Maintenant, chez moi, c'est ici» نشان می‌دهد که حالا کبک را خانه‌ی خودش می‌داند، هرچند گاهی دلتنگ می‌شود."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Le train qui a changé ma vie", "fa": "قطاری که زندگی‌ام را عوض کرد"},
+    "kind": "récit",
+    "fr": "En 1998, j'avais vingt-quatre ans et je venais de finir mes études à Québec. Je n'avais jamais quitté la province. Cet été-là, j'ai décidé de traverser le Canada en train, de Montréal à Vancouver.\n\nLe deuxième jour, le train s'est arrêté au milieu des Prairies : un orage avait endommagé la voie. Nous avons attendu neuf heures. Les autres voyageurs étaient furieux, mais moi, j'avais le temps. En face de moi, une jeune femme lisait un roman que j'avais adoré. Je lui ai parlé de ce livre, et la conversation a commencé. Elle s'appelait Hélène, elle était infirmière à Winnipeg et elle rentrait chez elle après un séjour chez sa sœur.\n\nQuand le train est enfin reparti, nous avions parlé de tout : de nos familles, de nos rêves, des pays que nous n'avions pas encore visités. À Winnipeg, elle est descendue et m'a laissé son adresse.\n\nLes lettres que nous avons échangées cette année-là, je les ai toutes gardées. Aujourd'hui, Hélène et moi sommes mariés depuis vingt-cinq ans. Je dis souvent merci à cet orage !\n\nMarc, Trois-Rivières",
+    "fa": "سال ۱۹۹۸ بیست‌وچهار سال داشتم و تازه درسم را در شهر کبک تمام کرده بودم. هیچ‌وقت از استان بیرون نرفته بودم. آن تابستان تصمیم گرفتم با قطار از این سر تا آن سر کانادا بروم، از مونترآل تا ونکوور.\n\nروز دوم، قطار وسط دشت‌های مرکزی کانادا ایستاد: توفان به ریل آسیب زده بود. نُه ساعت منتظر ماندیم. مسافرهای دیگر خیلی عصبانی بودند، ولی من وقت داشتم. روبه‌روی من زن جوانی رمانی می‌خواند که من عاشقش بودم. درباره‌ی آن کتاب با او حرف زدم و گفت‌وگو شروع شد. اسمش هلن بود، در وینیپگ پرستار بود و بعد از چند روز اقامت پیش خواهرش به خانه برمی‌گشت.\n\nوقتی قطار بالاخره دوباره راه افتاد، درباره‌ی همه‌چیز حرف زده بودیم: خانواده‌هایمان، آرزوهایمان، کشورهایی که هنوز ندیده بودیم. در وینیپگ پیاده شد و نشانی‌اش را برایم گذاشت.\n\nنامه‌هایی را که آن سال برای هم نوشتیم، همه را نگه داشته‌ام. امروز بیست‌وپنج سال است که من و هلن ازدواج کرده‌ایم. خیلی وقت‌ها از آن توفان تشکر می‌کنم!\n\nمارک، تروآ-ریویر",
+    "questions": [
+      {"q": "Pourquoi le train s'est-il arrêté ?", "options": ["Parce qu'il y avait trop de neige.", "Parce qu'un orage avait endommagé la voie.", "Parce qu'un voyageur était malade.", "Parce que le train était tombé en panne."], "answer": 1, "why": "در متن آمده: «un orage avait endommagé la voie» (توفان به ریل آسیب زده بود)."},
+      {"q": "Comment Marc a-t-il réagi à ce long retard ?", "options": ["Il était furieux, comme les autres voyageurs.", "Il a voulu descendre du train.", "Il est resté calme, parce qu'il n'était pas pressé.", "Il a dormi pendant neuf heures."], "answer": 2, "why": "«Les autres voyageurs étaient furieux, mais moi, j'avais le temps»: او برخلاف بقیه عجله نداشت."},
+      {"q": "Que faisait Hélène dans ce train ?", "options": ["Elle partait en vacances à Vancouver.", "Elle allait voir sa sœur.", "Elle travaillait dans le train.", "Elle rentrait chez elle, à Winnipeg."], "answer": 3, "why": "«elle rentrait chez elle après un séjour chez sa sœur»: دیدار خواهرش تمام شده بود و داشت به خانه برمی‌گشت."},
+      {"q": "Comment Marc et Hélène sont-ils restés en contact après le voyage ?", "options": ["Ils se sont écrit.", "Ils se sont téléphoné chaque semaine.", "Ils se sont revus à Québec le mois suivant.", "Ils ont continué le voyage ensemble jusqu'à Vancouver."], "answer": 0, "why": "استنباط از دو جمله: هلن «m'a laissé son adresse» و مارک از «Les lettres que nous avons échangées» حرف می‌زند؛ پس برای هم نامه نوشته‌اند."},
+      {"q": "Pourquoi l'auteur dit-il « merci à cet orage » ?", "options": ["Parce qu'il aime les orages d'été.", "Parce que ce retard lui a donné le temps de connaître sa future femme.", "Parce qu'il a pu visiter les Prairies.", "Parce que la compagnie lui a offert un autre voyage."], "answer": 1, "why": "اگر توفان قطار را نُه ساعت نگه نداشته بود، او فرصت نمی‌کرد با هلن حرف بزند؛ نویسنده با شوخی می‌گوید این آشنایی را مدیون توفان است."}
+    ]
+  },
+  "pron": {
+    "title": "لیزونِ اختیاری و سطح زبان",
+    "explain": "لیزون‌های اجباری (les‿amis، ils‿ont) و ممنوع (بعد از et) را می‌شناسی. دسته‌ی سومی هم هست: لیزون **اختیاری**. هرچه موقعیت رسمی‌تر باشد (خبر، سخنرانی، بلندخوانی)، بیشتر شنیده می‌شود؛ در گفت‌وگوی دوستانه معمولاً حذف می‌شود.\nجاهای رایج: بعد از شکل‌های être و avoir (c'est‿important، ils étaient‿arrivés)، بعد از pas (pas‿encore) و بعد از قیدهای کوتاه (très‿utile همیشه؛ assez‿utile اختیاری).\nدر آزمون شفاهی لیزون‌های اجباری را حتماً رعایت کن و چند لیزون اختیاری بعد از est و sont بگو تا بیانت مرتب و سنجیده به نظر برسد؛ ولی زیاده‌روی نکن و هیچ‌وقت بعد از et لیزون نکن.",
+    "examples": [
+      {"fr": "C'est important.", "fa": "رسمی: «سِ‌تَمپُرتان» با t؛ دوستانه: «سِ اَمپُرتان» بدون لیزون. هر دو درست است."},
+      {"fr": "Ils étaient arrivés en retard.", "fa": "در خبر و بلندخوانی: étaient‿arrivés با صدای t؛ در محاوره اغلب بدون آن."},
+      {"fr": "Je n'avais pas encore fini.", "fa": "رسمی: pas‿encore با صدای z؛ دوستانه: بدون لیزون."},
+      {"fr": "Nous sommes allés à Québec.", "fa": "دقیق و سنجیده: sommes‿allés با صدای z؛ در محاوره هر دو شکل شنیده می‌شود."}
+    ]
+  },
+  "writing": {
+    "prompt": "برای مجله‌ی یک مرکز آموزش زبان در مونترآل متنی بنویس (دست‌کم ۸۰ کلمه) و روز رسیدنت به یک شهر جدید یا یک سفر مهم زندگی‌ات را تعریف کن. بگو قبلش چه اتفاقی افتاده بود، صحنه چطور بود و چه شد. از هر سه زمان گذشته استفاده کن.",
+    "minWords": 80,
+    "model": "Je n'oublierai jamais mon arrivée à Montréal. C'était en février 2022. J'avais quitté Téhéran vingt heures plus tôt et j'avais fait une longue escale à Istanbul. J'étais très fatiguée à cause du décalage horaire.\n\nQuand l'avion a atterri, il neigeait. À la douane, l'agent m'a posé quelques questions, puis il m'a dit : « Bienvenue au Canada ! » Dans le hall, j'ai cherché ma cousine, mais elle n'était pas là : elle s'était trompée de jour ! Heureusement, j'avais noté son adresse. J'ai pris un taxi et, une heure plus tard, j'ai sonné à sa porte.\n\nCe soir-là, nous avons mangé ensemble et nous avons parlé jusqu'à minuit. Cette journée a été un tournant dans ma vie.",
+    "checklist": [
+      "صحنه را با imparfait توصیف کردم (il neigeait, j'étais ...)",
+      "اتفاق‌های اصلی را با passé composé و به ترتیب نوشتم",
+      "دست‌کم دو بار plus-que-parfait برای اتفاق‌های «قبل‌تر» آوردم",
+      "مطابقت اسم مفعول را چک کردم (با être، و با avoir وقتی مفعول قبل از فعل است)"
+    ]
+  },
+  "speaking": {
+    "prompt": "دوستی از تو می‌پرسد چطور با بهترین دوستت آشنا شدی. در حدود یک دقیقه تعریف کن: آن زمان کجا بودی، قبلش چه شده بود و چه اتفاقی افتاد.",
+    "model": "J'ai rencontré ma meilleure amie, Nadia, il y a huit ans. À l'époque, j'habitais à Téhéran et je travaillais dans une banque. Un soir, je rentrais chez moi en métro et je me suis rendu compte que j'avais perdu mon portefeuille. J'étais très inquiète. Le jour suivant, une jeune femme a sonné chez moi : elle avait trouvé mon portefeuille dans le métro et elle avait vu mon adresse sur ma carte. Je l'ai invitée à prendre un thé, et nous avons parlé pendant trois heures. Depuis ce jour, nous sommes inséparables.",
+    "hints": ["À l'époque, je ...", "Un jour, ...", "Je me suis rendu compte que ...", "Il / Elle avait déjà ...", "Depuis ce jour, ..."]
+  },
+  "tefTip": "در بخش A نوشتاری TEF Canada باید ادامه‌ی یک خبر را بنویسی، یعنی روایت در گذشته. اگر هر سه زمان را درست کنار هم بیاوری (imparfait برای صحنه، passé composé برای اتفاق‌ها، plus-que-parfait برای «قبل‌تر») متنت بلافاصله پخته‌تر به نظر می‌رسد. مطابقت اسم مفعول را هم همیشه در بازخوانی آخر چک کن."
+}

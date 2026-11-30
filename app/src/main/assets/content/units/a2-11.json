@@ -1,0 +1,173 @@
+{
+  "id": "a2-11",
+  "level": "A2",
+  "order": 11,
+  "emoji": "🎬",
+  "title": {"fr": "Les sorties", "fa": "تفریح و نظر دادن", "en": "Going out, opinions"},
+  "goals": [
+    "به یک دوست پیشنهاد بیرون رفتن بدهم و به پیشنهاد او واکنش نشان بدهم",
+    "درباره‌ی یک فیلم یا نمایش نظر ساده بدهم (je trouve que، à mon avis)",
+    "با قیدهای ‎-ment بگویم کاری چطور انجام می‌شود"
+  ],
+  "vocab": [
+    {"fr": "le spectacle", "fa": "نمایش؛ اجرا", "en": "show", "pos": "n", "g": "m", "ex": {"fr": "Le spectacle commence à vingt heures.", "fa": "نمایش ساعت بیست شروع می‌شود."}, "note": "اول کلمه «اِ» اضافه نکن: «سپِکتاکل»."},
+    {"fr": "la pièce de théâtre", "fa": "نمایش‌نامه؛ تئاتر", "en": "play", "pos": "n", "g": "f", "ex": {"fr": "J'ai vu une pièce de théâtre très drôle.", "fa": "یک تئاتر خیلی خنده‌دار دیدم."}, "note": "la pièce به‌تنهایی یعنی «اتاق»؛ اینجا یعنی «نمایش»."},
+    {"fr": "le concert", "fa": "کنسرت", "en": "concert", "pos": "n", "g": "m", "ex": {"fr": "Il y a un concert gratuit au parc.", "fa": "در پارک یک کنسرت رایگان هست."}, "note": "t آخر خوانده نمی‌شود: «کُنسِر»."},
+    {"fr": "l'exposition", "fa": "نمایشگاه", "en": "exhibition", "pos": "n", "g": "f", "ex": {"fr": "L'exposition est ouverte jusqu'à dimanche.", "fa": "نمایشگاه تا یکشنبه باز است."}},
+    {"fr": "le musée", "fa": "موزه", "en": "museum", "pos": "n", "g": "m", "ex": {"fr": "Le musée est fermé le lundi.", "fa": "موزه دوشنبه‌ها تعطیل است."}, "note": "با اینکه به ‎-ée ختم می‌شود، مذکر است."},
+    {"fr": "le festival", "fa": "جشنواره؛ فستیوال", "en": "festival", "pos": "n", "g": "m", "ex": {"fr": "Le festival de jazz commence en juin.", "fa": "جشنواره‌ی جاز در ژوئن شروع می‌شود."}},
+    {"fr": "la séance", "fa": "سانس", "en": "showing; screening", "pos": "n", "g": "f", "ex": {"fr": "La prochaine séance est à dix-neuf heures.", "fa": "سانس بعدی ساعت نوزده است."}, "note": "«سانس» فارسی از همین کلمه است."},
+    {"fr": "la salle", "fa": "سالن", "en": "hall; theatre", "pos": "n", "g": "f", "ex": {"fr": "La salle était pleine hier soir.", "fa": "دیشب سالن پر بود."}},
+    {"fr": "l'acteur", "fa": "بازیگر (مرد)", "en": "actor", "pos": "n", "g": "m", "ex": {"fr": "Cet acteur joue dans beaucoup de films.", "fa": "این بازیگر در فیلم‌های زیادی بازی می‌کند."}, "note": "مؤنث: l'actrice."},
+    {"fr": "l'histoire", "fa": "داستان؛ تاریخ", "en": "story; history", "pos": "n", "g": "f", "ex": {"fr": "L'histoire se passe à Montréal en hiver.", "fa": "داستان در زمستان در مونترآل می‌گذرد."}},
+    {"fr": "la fin", "fa": "پایان؛ آخر", "en": "end; ending", "pos": "n", "g": "f", "ex": {"fr": "Je n'ai pas aimé la fin du film.", "fa": "پایان فیلم را دوست نداشتم."}, "note": "صدای تودماغی دارد، مثل vin."},
+    {"fr": "drôle", "fa": "خنده‌دار؛ بامزه", "en": "funny", "pos": "adj", "ex": {"fr": "Cette comédie est très drôle.", "fa": "این کمدی خیلی خنده‌دار است."}},
+    {"fr": "ennuyeux", "fa": "کسل‌کننده؛ خسته‌کننده", "en": "boring", "pos": "adj", "ex": {"fr": "Le film était long et ennuyeux.", "fa": "فیلم طولانی و کسل‌کننده بود."}, "note": "مؤنث: ennuyeuse."},
+    {"fr": "génial", "fa": "عالی؛ محشر", "en": "great; awesome", "pos": "adj", "ex": {"fr": "Le concert d'hier était génial !", "fa": "کنسرت دیروز محشر بود!"}},
+    {"fr": "émouvant", "fa": "تأثیرگذار؛ احساسی", "en": "moving", "pos": "adj", "ex": {"fr": "C'est une histoire vraie et très émouvante.", "fa": "داستانی واقعی و خیلی تأثیرگذار است."}},
+    {"fr": "nul", "fa": "مزخرف؛ خیلی بد (خودمانی)", "en": "rubbish; awful (informal)", "pos": "adj", "ex": {"fr": "Le début est bien, mais la fin est nulle.", "fa": "اولش خوب است، ولی آخرش مزخرف است."}, "note": "مؤنث: nulle. خودمانی است؛ در موقعیت رسمی بگو mauvais."},
+    {"fr": "les sous-titres", "fa": "زیرنویس", "en": "subtitles", "pos": "n", "g": "m", "ex": {"fr": "Je regarde les films avec des sous-titres.", "fa": "فیلم‌ها را با زیرنویس نگاه می‌کنم."}},
+    {"fr": "la critique", "fa": "نقد", "en": "review", "pos": "n", "g": "f", "ex": {"fr": "Les critiques du spectacle sont excellentes.", "fa": "نقدهای این نمایش عالی است."}},
+    {"fr": "l'avis", "fa": "نظر", "en": "opinion", "pos": "n", "g": "m", "ex": {"fr": "À mon avis, c'est son meilleur film.", "fa": "به نظر من، این بهترین فیلم اوست."}, "note": "s آخر خوانده نمی‌شود: «اَوی»."},
+    {"fr": "penser", "fa": "فکر کردن", "en": "to think", "pos": "v", "ex": {"fr": "Je pense que tu vas adorer ce spectacle.", "fa": "فکر می‌کنم عاشق این نمایش بشوی."}},
+    {"fr": "proposer", "fa": "پیشنهاد دادن", "en": "to suggest", "pos": "v", "ex": {"fr": "Hugo propose un film québécois ce soir.", "fa": "هوگو برای امشب یک فیلم کبکی پیشنهاد می‌دهد."}},
+    {"fr": "avoir envie de", "fa": "دل (کسی) خواستن؛ هوس کردن", "en": "to feel like", "pos": "expr", "ex": {"fr": "J'ai envie de voir une comédie.", "fa": "دلم می‌خواهد یک کمدی ببینم."}},
+    {"fr": "vraiment", "fa": "واقعاً", "en": "really", "pos": "adv", "ex": {"fr": "Les acteurs jouent vraiment bien.", "fa": "بازیگرها واقعاً خوب بازی می‌کنند."}},
+    {"fr": "recommander", "fa": "توصیه کردن", "en": "to recommend", "pos": "v", "ex": {"fr": "Je vous recommande cette exposition.", "fa": "این نمایشگاه را به شما توصیه می‌کنم."}}
+  ],
+  "phrases": [
+    {"fr": "Ça te dit d'aller au cinéma ?", "fa": "پایه‌ای برویم سینما؟", "en": "Do you feel like going to the movies?"},
+    {"fr": "Qu'est-ce que tu penses de ce film ?", "fa": "نظرت درباره‌ی این فیلم چیست؟", "en": "What do you think of this film?"},
+    {"fr": "Je trouve que c'est génial.", "fa": "به نظرم عالی است.", "en": "I think it's great."},
+    {"fr": "Je pense que tu vas aimer.", "fa": "فکر می‌کنم خوشت بیاید.", "en": "I think you'll like it."},
+    {"fr": "À mon avis, c'est trop long.", "fa": "به نظر من، زیادی طولانی است.", "en": "In my opinion, it's too long."},
+    {"fr": "Je suis d'accord avec toi.", "fa": "با تو موافقم.", "en": "I agree with you."},
+    {"fr": "Je ne suis pas d'accord.", "fa": "موافق نیستم.", "en": "I don't agree."},
+    {"fr": "Bonne idée, j'ai envie de sortir !", "fa": "فکر خوبی است، دلم می‌خواهد بروم بیرون!", "en": "Good idea, I feel like going out!"},
+    {"fr": "J'ai vraiment adoré ce spectacle.", "fa": "واقعاً عاشق این نمایش شدم.", "en": "I really loved this show."},
+    {"fr": "C'était drôle, mais un peu long.", "fa": "خنده‌دار بود، ولی کمی طولانی.", "en": "It was funny, but a bit long."},
+    {"fr": "Quelle belle soirée !", "fa": "چه شب قشنگی!", "en": "What a lovely evening!"},
+    {"fr": "On se retrouve à quelle heure ?", "fa": "ساعت چند همدیگر را ببینیم؟", "en": "What time shall we meet?"}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Donner son avis : je trouve que, je pense que", "fa": "نظر دادن: je trouve que، je pense que"},
+      "explain": "سه راه ساده برای گفتن نظر:\n**Je trouve que** … = به نظرم …\n**Je pense que** … = فکر می‌کنم …\n**À mon avis,** … = به نظر من، …\n\nبعد از que یک جمله‌ی کامل می‌آید. **que** حذف نمی‌شود (در فارسی «فکر می‌کنم خوب است» بدون «که» درست است، در فرانسه نه) و جلوی حرف صدادار **qu'** می‌شود: Je pense **qu'**il est drôle.\n\ntrouver اینجا یعنی «نظر داشتن»، نه «پیدا کردن». یک ساخت کوتاه‌تر هم دارد: trouver + اسم یا ضمیر + صفت: Je trouve **ce film** ennuyeux. / Je **le** trouve ennuyeux.\n\nبرای نظر منفی، فعلاً فقط جمله‌ی دوم را منفی کن: Je pense que ce **n'**est **pas** drôle. (ساخت Je ne pense pas que … فعل مخصوصی می‌خواهد که در B1 یاد می‌گیری.)\n\nموافقت و مخالفت: Je suis d'accord. / Je ne suis pas d'accord.",
+      "table": [
+        ["Je trouve que …", "به نظرم …", "Je trouve que la fin est nulle."],
+        ["Je pense que …", "فکر می‌کنم …", "Je pense que tu vas aimer."],
+        ["À mon avis, …", "به نظر من، …", "À mon avis, c'est trop long."],
+        ["Je le / la trouve …", "به نظرم او / آن … است", "Je la trouve très drôle."]
+      ],
+      "examples": [
+        {"fr": "Je trouve que les acteurs jouent très bien.", "fa": "به نظرم بازیگرها خیلی خوب بازی می‌کنند."},
+        {"fr": "Je pense que ce film est trop long.", "fa": "فکر می‌کنم این فیلم زیادی طولانی است."},
+        {"fr": "À mon avis, la musique est magnifique.", "fa": "به نظر من، موسیقی‌اش فوق‌العاده است."},
+        {"fr": "Cette pièce ? Je la trouve un peu ennuyeuse.", "fa": "این نمایش؟ به نظرم کمی کسل‌کننده است."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Je trouve ___ ce film est génial.", "answer": "que", "options": ["qu'", "que", "qui", "de"], "fa": "به نظرم این فیلم عالی است.", "why": "trouver que + جمله؛ جلوی ce (حرف بی‌صدا) que کامل می‌ماند."},
+        {"type": "cloze", "fr": "Je pense ___ adore ce chanteur.", "answer": "qu'elle", "options": ["que elle", "elle", "qu'elle", "qui elle"], "fa": "فکر می‌کنم او عاشق این خواننده است.", "why": "que حذف نمی‌شود و جلوی elle می‌شود qu'elle."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je pense que ce film n'est pas drôle.", "Je pense ce film n'est pas drôle.", "Je pense que ce film ne pas est drôle."], "answer": 0, "why": "que لازم است و ne … pas دور فعل est می‌آید."},
+        {"type": "cloze", "fr": "À mon ___, c'est le meilleur spectacle de l'année.", "answer": "avis", "options": ["pense", "trouve", "avis"], "fa": "به نظر من، این بهترین نمایش سال است.", "why": "عبارت ثابت: à mon avis."},
+        {"type": "cloze", "fr": "Cette actrice ? Je ___ trouve excellente.", "answer": "la", "options": ["le", "la", "lui", "les"], "fa": "این بازیگر زن؟ به نظرم عالی است.", "why": "actrice مؤنث مفرد است → ضمیر مفعول مستقیم la."},
+        {"type": "cloze", "fr": "Ces acteurs ? Je ___ trouve vraiment drôles.", "answer": "les", "options": ["leur", "le", "la", "les"], "fa": "این بازیگرها؟ به نظرم واقعاً بامزه‌اند.", "why": "acteurs جمع است → les (trouver مفعول مستقیم می‌گیرد، نه leur)."},
+        {"type": "choice", "q": "در جمله‌ی «Je trouve que ce musée est intéressant» فعل trouver یعنی چه؟", "options": ["پیدا می‌کنم", "به نظرم", "دنبالش می‌گردم"], "answer": 1, "why": "trouver que برای گفتن نظر است: به نظرم این موزه جالب است."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je trouve que ce film ennuyeux.", "Je trouve ce film est ennuyeux.", "Je trouve ce film ennuyeux."], "answer": 2, "why": "یا trouver + اسم + صفت (بدون que و بدون فعل)، یا trouver que + جمله‌ی کامل."},
+        {"type": "order", "fr": "Je trouve que la fin est géniale.", "fa": "به نظرم پایانش عالی است."},
+        {"type": "order", "fr": "Je pense que tu vas aimer ce concert.", "fa": "فکر می‌کنم از این کنسرت خوشت بیاید."}
+      ]
+    },
+    {
+      "title": {"fr": "Les adverbes en -ment", "fa": "قیدهای ‎-ment: «چطور؟»"},
+      "explain": "قید می‌گوید کاری **چطور** انجام می‌شود؛ مثل «به‌آرامی» در فارسی یا ‎-ly در انگلیسی.\n\nقاعده: **صفت مؤنث + ment**\nlent → lente → **lentement** / heureux → heureuse → **heureusement**\n\nاگر صفت مذکر به حرف صدادار ختم شود، ‎-ment مستقیم به مذکر می‌چسبد: vrai → **vraiment**، facile → **facilement**.\n\nصفت‌های ‎-ent و ‎-ant: → **‎-emment** / **‎-amment** (هر دو «اَمان» خوانده می‌شوند): récent → récemment، courant → couramment.\n\nبی‌قاعده‌های مهم: bon → **bien**، mauvais → **mal**.\n\nجای قید: بعد از فعل (Il parle **lentement**) و قبل از صفت (**vraiment** drôle). در passé composé قیدهای بلند بعد از اسم مفعول می‌آیند (Il a parlé lentement)، ولی vraiment معمولاً وسط می‌نشیند: J'ai **vraiment** aimé.\n\nاشتباه رایج: گذاشتن صفت به‌جای قید. بگو Elle chante **bien**، نه bon.",
+      "table": [
+        ["lent → lente", "lentement", "آهسته"],
+        ["heureux → heureuse", "heureusement", "خوشبختانه"],
+        ["vrai", "vraiment", "واقعاً"],
+        ["facile", "facilement", "به‌راحتی"],
+        ["récent", "récemment", "اخیراً"],
+        ["bon", "bien", "خوب (چطور؟)"]
+      ],
+      "examples": [
+        {"fr": "Les acteurs parlent trop rapidement pour moi.", "fa": "بازیگرها برای من زیادی تند حرف می‌زنند."},
+        {"fr": "Heureusement, il y avait des sous-titres.", "fa": "خوشبختانه زیرنویس داشت."},
+        {"fr": "J'ai vraiment aimé ce spectacle.", "fa": "واقعاً از این نمایش خوشم آمد."},
+        {"fr": "Elle chante bien et elle danse parfaitement.", "fa": "او خوب می‌خواند و عالی می‌رقصد."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Parlez plus ___, s'il vous plaît.", "answer": "lentement", "options": ["lent", "lente", "lentement", "lentment"], "fa": "لطفاً آهسته‌تر صحبت کنید.", "why": "قید از صفت مؤنث ساخته می‌شود: lente + ment."},
+        {"type": "cloze", "fr": "___, il restait deux billets pour le concert.", "answer": "Heureusement", "options": ["Heureusement", "Heureux", "Heureuse", "Heureuxment"], "fa": "خوشبختانه دو بلیت برای کنسرت مانده بود.", "why": "قید از صفت مؤنث ساخته می‌شود: heureux → heureuse → heureusement."},
+        {"type": "cloze", "fr": "Ce film est ___ génial, tu dois le voir !", "answer": "vraiment", "options": ["vrai", "vraiment", "vraiement", "vraie"], "fa": "این فیلم واقعاً عالی است، باید ببینی‌اش!", "why": "vrai به حرف صدادار ختم می‌شود، پس ‎-ment مستقیم به مذکر می‌چسبد."},
+        {"type": "choice", "q": "قید صفت sérieux کدام است؟", "options": ["sérieuxment", "sérieusement", "sérieument"], "answer": 1, "why": "sérieux → مؤنث sérieuse → sérieusement."},
+        {"type": "choice", "q": "قید صفت facile کدام است؟", "options": ["facilement", "facilment", "facilemment"], "answer": 0, "why": "facile خودش به e ختم می‌شود: facile + ment."},
+        {"type": "cloze", "fr": "Cette chanteuse chante très ___.", "answer": "bien", "options": ["bon", "bonne", "bien", "bons"], "fa": "این خواننده خیلی خوب می‌خواند.", "why": "برای توصیف فعل قید لازم است: bien، نه صفت bon."},
+        {"type": "choice", "q": "قید صفت récent کدام است؟", "options": ["récentement", "récentment", "récemment"], "answer": 2, "why": "صفت‌های ‎-ent قید ‎-emment می‌سازند: récemment."},
+        {"type": "cloze", "fr": "J'ai compris ___ l'histoire : les acteurs parlaient lentement.", "answer": "facilement", "options": ["facile", "facilement", "faciles"], "fa": "داستان را به‌راحتی فهمیدم: بازیگرها آهسته حرف می‌زدند.", "why": "برای توصیف فعل (j'ai compris) قید می‌خواهیم: facilement."},
+        {"type": "order", "fr": "J'ai vraiment adoré ce spectacle.", "fa": "واقعاً عاشق این نمایش شدم."},
+        {"type": "order", "fr": "Les acteurs parlent trop rapidement.", "fa": "بازیگرها زیادی تند حرف می‌زنند."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "On sort samedi ?", "fa": "شنبه برویم بیرون؟"},
+    "context": "هوگو به سارا پیشنهاد می‌دهد شنبه شب با هم به سینما بروند. سارا اول کمی مردد است.",
+    "lines": [
+      {"s": "A", "name": "Hugo", "fr": "Salut Sara ! Tu es libre samedi soir ? Ça te dit d'aller au cinéma ?", "fa": "سلام سارا! شنبه شب وقتت آزاد است؟ پایه‌ای برویم سینما؟"},
+      {"s": "B", "name": "Sara", "fr": "Bonne idée ! Qu'est-ce que tu proposes ?", "fa": "فکر خوبی است! چه پیشنهادی داری؟"},
+      {"s": "A", "name": "Hugo", "fr": "Il y a un nouveau film québécois, une comédie. Les critiques disent qu'il est vraiment drôle.", "fa": "یک فیلم جدید کبکی هست، کمدی است. منتقدها می‌گویند واقعاً خنده‌دار است."},
+      {"s": "B", "name": "Sara", "fr": "Une comédie ? Je pense que c'est trop difficile pour moi : les acteurs parlent tellement vite !", "fa": "کمدی؟ فکر می‌کنم برای من زیادی سخت باشد: بازیگرها آن‌قدر تند حرف می‌زنند!"},
+      {"s": "A", "name": "Hugo", "fr": "Ne t'inquiète pas, il y a une séance avec des sous-titres français à dix-neuf heures.", "fa": "نگران نباش، ساعت نوزده یک سانس با زیرنویس فرانسوی هست."},
+      {"s": "B", "name": "Sara", "fr": "Ah, parfait ! Avec les sous-titres, je comprends facilement. Et après, on mange quelque part ?", "fa": "آه، عالی! با زیرنویس راحت می‌فهمم. بعدش جایی غذا بخوریم؟"},
+      {"s": "A", "name": "Hugo", "fr": "Oui ! Je connais un petit restaurant libanais juste à côté. À mon avis, c'est le meilleur du quartier.", "fa": "آره! یک رستوران کوچک لبنانی درست همان بغل می‌شناسم. به نظر من، بهترینِ محله است."},
+      {"s": "B", "name": "Sara", "fr": "Génial ! Les billets coûtent combien ?", "fa": "عالی! بلیت‌ها چند است؟"},
+      {"s": "A", "name": "Hugo", "fr": "Douze dollars. Je les achète ce soir sur Internet. On se retrouve devant le cinéma à dix-huit heures trente ?", "fa": "دوازده دلار. امشب اینترنتی می‌خرمشان. ساعت هجده و سی دقیقه جلوی سینما همدیگر را ببینیم؟"},
+      {"s": "B", "name": "Sara", "fr": "D'accord, à samedi ! J'ai vraiment hâte !", "fa": "باشد، تا شنبه! واقعاً بی‌صبرانه منتظرم!"}
+    ],
+    "questions": [
+      {"q": "هوگو چه پیشنهادی می‌دهد؟", "options": ["شنبه شب به سینما بروند", "شنبه شب به تئاتر بروند", "یکشنبه به کنسرت بروند"], "answer": 0, "why": "در گفت‌وگو می‌شنویم: «Tu es libre samedi soir ? Ça te dit d'aller au cinéma ?»."},
+      {"q": "چرا سارا اول مردد است؟", "options": ["چون بلیت گران است", "چون فیلم کمدی دوست ندارد", "چون فکر می‌کند فهمیدن فیلم برایش سخت است"], "answer": 2, "why": "می‌گوید «c'est trop difficile pour moi : les acteurs parlent tellement vite»."},
+      {"q": "سانسِ زیرنویس‌دار ساعت چند است؟", "options": ["۱۸:۳۰", "۱۹:۰۰", "۱۲:۰۰"], "answer": 1, "why": "«une séance avec des sous-titres français à dix-neuf heures». ساعت ۱۸:۳۰ زمان قرارشان جلوی سینماست."},
+      {"q": "بعد از فیلم چه‌کار می‌کنند؟", "options": ["به خانه‌ی هوگو می‌روند", "در یک رستوران لبنانی غذا می‌خورند", "بلیت‌ها را می‌خرند"], "answer": 1, "why": "سارا می‌پرسد «on mange quelque part ?» و هوگو یک «restaurant libanais juste à côté» پیشنهاد می‌دهد."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Vos avis sur le film", "fa": "نظر شما درباره‌ی فیلم"},
+    "kind": "forum",
+    "fr": "FORUM « Sorties à Montréal » : vos avis sur le film Un hiver à Rimouski\n\nCamille_MTL : J'ai vraiment adoré ! L'histoire est simple, mais émouvante, et les acteurs jouent parfaitement. J'ai ri et j'ai pleuré. Je trouve que c'est le meilleur film québécois de l'année.\n\nMarco88 : Je ne suis pas d'accord. Les paysages sont magnifiques, mais le film dure presque trois heures et il ne se passe rien pendant la première heure. Honnêtement, je l'ai trouvé ennuyeux.\n\nSara_K : J'apprends le français depuis un an. Heureusement, il y avait des sous-titres ! Les acteurs parlent rapidement, mais j'ai compris l'histoire. À mon avis, la fin est un peu triste, mais je recommande ce film.",
+    "fa": "انجمن «تفریح در مونترآل»: نظر شما درباره‌ی فیلم «زمستانی در ریموسکی»\n\nCamille_MTL: واقعاً عاشقش شدم! داستان ساده ولی تأثیرگذار است و بازیگرها عالی بازی می‌کنند. هم خندیدم و هم گریه کردم. به نظرم بهترین فیلم کبکی سال است.\n\nMarco88: من موافق نیستم. مناظرش فوق‌العاده است، ولی فیلم تقریباً سه ساعت طول می‌کشد و در ساعت اول هیچ اتفاقی نمی‌افتد. راستش، به نظرم کسل‌کننده بود.\n\nSara_K: من یک سال است فرانسه یاد می‌گیرم. خوشبختانه زیرنویس داشت! بازیگرها تند حرف می‌زنند، ولی داستان را فهمیدم. به نظر من، پایانش کمی غم‌انگیز است، ولی این فیلم را توصیه می‌کنم.",
+    "questions": [
+      {"q": "نظر Camille درباره‌ی فیلم چیست؟", "options": ["زیادی طولانی است", "بهترین فیلم کبکی سال است", "پایانش خوب نیست"], "answer": 1, "why": "در متن آمده است: «Je trouve que c'est le meilleur film québécois de l'année»."},
+      {"q": "چرا Marco فیلم را دوست نداشت؟", "options": ["چون طولانی است و اولش هیچ اتفاقی نمی‌افتد", "چون بازیگرها بد بازی می‌کنند", "چون زیرنویس نداشت"], "answer": 0, "why": "در متن آمده است: «le film dure presque trois heures et il ne se passe rien pendant la première heure»."},
+      {"q": "Marco از چه چیز فیلم تعریف می‌کند؟", "options": ["از داستان", "از موسیقی", "از مناظر"], "answer": 2, "why": "«Les paysages sont magnifiques, mais …»: فقط از مناظر تعریف می‌کند."},
+      {"q": "چه چیزی به سارا کمک کرد فیلم را بفهمد؟", "options": ["دوستش برایش ترجمه کرد", "زیرنویس", "قبلاً فیلم را دیده بود"], "answer": 1, "why": "در متن آمده است: «Heureusement, il y avait des sous-titres !»."}
+    ]
+  },
+  "pron": {
+    "title": "تأکید و آهنگ جمله‌ی تعجبی",
+    "explain": "در فرانسه‌ی معمولی، تکیه همیشه روی **هجای آخرِ** هر گروه کلمه است. اما وقتی می‌خواهی هیجان یا تأکید نشان بدهی، **هجای اولِ** کلمه‌ی مهم را محکم‌تر و کشیده‌تر می‌گویی: C'est **MA**gnifique ! C'est **VRAI**ment drôle !\n\nدر جمله‌ی تعجبی صدا بالا شروع می‌شود و در آخر **پایین** می‌آید (برعکس سؤال).\n\nدو قالب پرکاربرد: **Quel / Quelle** + اسم ! (Quelle belle soirée !) و **C'est / C'était** + صفت ! (C'était génial !)\n\nدر نوشتن، قبل از علامت تعجب یک فاصله بگذار.",
+    "examples": [
+      {"fr": "C'est génial !", "fa": "تأکید روی «ژه»: «سِ ژِه‌نیال!» — صدا در آخر پایین می‌آید ↘"},
+      {"fr": "Quelle belle soirée !", "fa": "صدا روی Quelle بالاست و بعد پایین می‌آید ↘"},
+      {"fr": "C'était vraiment magnifique !", "fa": "هجای اول vraiment و magnifique محکم‌تر: «وْرِه‌مان»، «ما‌نییفیک»"},
+      {"fr": "Quel film ennuyeux !", "fa": "تعجب منفی — همان آهنگ، صدا در آخر پایین ↘"}
+    ]
+  },
+  "writing": {
+    "prompt": "درباره‌ی فیلم یا نمایشی که تازگی دیده‌ای یک نظر کوتاه برای یک انجمن اینترنتی بنویس: چه دیدی و با چه کسی، نظرت درباره‌ی داستان و بازیگرها چیست، و آیا آن را توصیه می‌کنی؟",
+    "minWords": 45,
+    "model": "Samedi dernier, j'ai vu une comédie québécoise au cinéma avec mon ami Hugo. Je trouve que l'histoire est simple, mais vraiment drôle. Les acteurs jouent très bien. Ils parlent rapidement, mais heureusement il y avait des sous-titres. À mon avis, le film est un peu long. Je pense que c'est un bon film et je le recommande.",
+    "checklist": [
+      "گفتم چه دیدم، کِی و با چه کسی (passé composé)",
+      "از Je trouve que یا Je pense que استفاده کردم و que را جا نینداختم",
+      "دست‌کم دو قید ‎-ment به کار بردم",
+      "گفتم توصیه می‌کنم یا نه"
+    ]
+  },
+  "speaking": {
+    "prompt": "به یک دوست (با tu) پیشنهاد بده آخر هفته با هم بیرون بروید: بگو کجا و کِی، نظرت را درباره‌ی برنامه بگو و سعی کن او را مشتاق کنی.",
+    "model": "Salut Léa ! Tu es libre vendredi soir ? Ça te dit d'aller au festival de jazz ? Il y a un concert gratuit à vingt heures. Je trouve que ce groupe est génial. À mon avis, tu vas vraiment aimer !",
+    "hints": ["Tu es libre ... ?", "Ça te dit de ... ?", "Je trouve que ...", "À mon avis, tu vas ..."]
+  },
+  "tefTip": "در بخش B آزمون شفاهی TEF Canada باید یک دوست را قانع کنی که با تو به برنامه‌ای بیاید. عبارت‌های این درس (Ça te dit … ?، Je trouve que …، À mon avis …) همان ابزارهایی هستند که آنجا لازم داری؛ از حالا با tu تمرینشان کن."
+}

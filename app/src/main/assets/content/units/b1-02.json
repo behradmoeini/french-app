@@ -1,0 +1,185 @@
+{
+  "id": "b1-02",
+  "level": "B1",
+  "order": 2,
+  "emoji": "📰",
+  "title": {"fr": "Faits divers", "fa": "خبر حوادث (بخش A نوشتاری TEF)", "en": "News stories (TEF writing A)"},
+  "goals": [
+    "خبر یک حادثه (دزدی، آتش‌سوزی، تصادف) را بفهمم و اطلاعات اصلی‌اش را پیدا کنم",
+    "با جمله‌ی مجهول و اسم‌سازی از فعل، به سبک روزنامه بنویسم",
+    "ادامه‌ی یک خبر را در قالب بخش A نوشتاری TEF Canada بنویسم (دست‌کم ۸۰ کلمه)"
+  ],
+  "vocab": [
+    {"fr": "le fait divers", "fa": "خبر حوادث", "en": "news item (accident, crime, odd event)", "pos": "n", "g": "m", "ex": {"fr": "J'ai lu ce fait divers dans le journal.", "fa": "این خبر حوادث را در روزنامه خواندم."}, "note": "جمع: les faits divers. خبرهای کوتاه درباره‌ی دزدی، تصادف، آتش‌سوزی و اتفاق‌های عجیب."},
+    {"fr": "voler", "fa": "دزدیدن", "en": "to steal", "pos": "v", "ex": {"fr": "On m'a volé mon portefeuille dans le métro.", "fa": "کیف پولم را در مترو دزدیدند."}, "note": "معنی دیگرش «پرواز کردن» است. اسمش هم دو معنی دارد: le vol = پرواز (که می‌شناسی) و دزدی. voler quelque chose à quelqu'un."},
+    {"fr": "le cambriolage", "fa": "دزدی از خانه یا مغازه", "en": "burglary; break-in", "pos": "n", "g": "m", "ex": {"fr": "Il y a eu trois cambriolages dans le quartier.", "fa": "در محله سه بار از خانه‌ها دزدی شده است."}, "note": "فعل: cambrioler. دزدِ خانه: le cambrioleur."},
+    {"fr": "le voleur", "fa": "دزد", "en": "thief", "pos": "n", "g": "m", "ex": {"fr": "Le voleur est entré par la fenêtre.", "fa": "دزد از پنجره وارد شد."}, "note": "مؤنث: la voleuse."},
+    {"fr": "dérober", "fa": "دزدیدن (زبان مطبوعات)", "en": "to steal (press register)", "pos": "v", "ex": {"fr": "Les voleurs ont dérobé des bijoux.", "fa": "دزدها جواهراتی را دزدیدند."}, "note": "مترادف رسمیِ voler؛ در خبرها زیاد می‌بینی."},
+    {"fr": "l'incendie", "fa": "آتش‌سوزی", "en": "fire (blaze)", "pos": "n", "g": "m", "ex": {"fr": "Un incendie a détruit trois maisons.", "fa": "آتش‌سوزی سه خانه را ویران کرد."}, "note": "با اینکه به e ختم می‌شود مذکر است: un incendie."},
+    {"fr": "le témoin", "fa": "شاهد", "en": "witness", "pos": "n", "g": "m", "ex": {"fr": "Un témoin a vu deux hommes sortir.", "fa": "یک شاهد دیده که دو مرد بیرون آمدند."}, "note": "برای زن هم مذکر است: Elle est le seul témoin."},
+    {"fr": "le témoignage", "fa": "گفته‌ی شاهد؛ شهادت", "en": "testimony; account", "pos": "n", "g": "m", "ex": {"fr": "La police a écouté son témoignage.", "fa": "پلیس به گفته‌های او گوش داد."}, "note": "فعل: témoigner (شهادت دادن)."},
+    {"fr": "l'enquête", "fa": "تحقیق؛ تحقیقات", "en": "investigation", "pos": "n", "g": "f", "ex": {"fr": "La police a ouvert une enquête.", "fa": "پلیس تحقیقات را آغاز کرد."}, "note": "ouvrir une enquête = تحقیقات را شروع کردن. کسی که تحقیق می‌کند: un enquêteur."},
+    {"fr": "le suspect", "fa": "مظنون", "en": "suspect", "pos": "n", "g": "m", "ex": {"fr": "Le suspect a été arrêté hier soir.", "fa": "مظنون دیشب دستگیر شد."}, "note": "ct آخر خوانده نمی‌شود: «سوسپه». مؤنث: la suspecte (این‌جا ct خوانده می‌شود)."},
+    {"fr": "la victime", "fa": "قربانی؛ آسیب‌دیده", "en": "victim", "pos": "n", "g": "f", "ex": {"fr": "La victime a été transportée à l'hôpital.", "fa": "آسیب‌دیده به بیمارستان منتقل شد."}, "note": "همیشه مؤنث است، حتی برای مرد."},
+    {"fr": "les dégâts", "fa": "خسارت", "en": "damage", "pos": "n", "g": "m", "ex": {"fr": "L'orage a causé des dégâts importants.", "fa": "توفان خسارت زیادی به بار آورد."}, "note": "همیشه جمع است؛ ts آخر خوانده نمی‌شود."},
+    {"fr": "blesser", "fa": "زخمی کردن", "en": "to injure", "pos": "v", "ex": {"fr": "Deux personnes ont été blessées dans l'accident.", "fa": "دو نفر در تصادف زخمی شدند."}, "note": "دوست دروغین! ربطی به bless انگلیسی ندارد. un blessé = یک زخمی."},
+    {"fr": "interroger", "fa": "بازجویی کردن؛ سؤال کردن از", "en": "to question", "pos": "v", "ex": {"fr": "Les policiers ont interrogé tous les voisins.", "fa": "پلیس‌ها از همه‌ی همسایه‌ها سؤال کردند."}},
+    {"fr": "l'arrestation", "fa": "دستگیری", "en": "arrest", "pos": "n", "g": "f", "ex": {"fr": "L'arrestation du suspect a duré quelques minutes.", "fa": "دستگیری مظنون چند دقیقه طول کشید."}, "note": "از فعل arrêter که در خبرها یعنی «دستگیر کردن» (نه فقط «متوقف کردن»)."},
+    {"fr": "s'enfuir", "fa": "فرار کردن", "en": "to run away; to flee", "pos": "v", "ex": {"fr": "Le voleur s'est enfui à vélo.", "fa": "دزد با دوچرخه فرار کرد."}, "note": "اسم مفعول: enfui. اسمش: la fuite (فرار)."},
+    {"fr": "le pompier", "fa": "آتش‌نشان", "en": "firefighter", "pos": "n", "g": "m", "ex": {"fr": "Les pompiers sont arrivés en dix minutes.", "fa": "آتش‌نشان‌ها ده دقیقه‌ای رسیدند."}, "note": "مؤنث: la pompière."},
+    {"fr": "les secours", "fa": "نیروهای امداد", "en": "emergency services; rescuers", "pos": "n", "g": "m", "ex": {"fr": "Un passant a appelé les secours.", "fa": "یک رهگذر به نیروهای امداد زنگ زد."}, "note": "s آخر خوانده نمی‌شود. Au secours ! = کمک!"},
+    {"fr": "porter plainte", "fa": "شکایت کردن (نزد پلیس)", "en": "to file a complaint; to press charges", "pos": "expr", "ex": {"fr": "La propriétaire a porté plainte contre lui.", "fa": "صاحب‌خانه از او شکایت کرد."}, "note": "با contre می‌آید: porter plainte contre quelqu'un. اسم: la plainte (شکایت)."},
+    {"fr": "se produire", "fa": "رخ دادن", "en": "to occur; to happen", "pos": "v", "ex": {"fr": "L'accident s'est produit vers minuit.", "fa": "تصادف حدود نیمه‌شب رخ داد."}, "note": "رسمی‌تر از se passer و arriver؛ مخصوص خبرها."},
+    {"fr": "avoir lieu", "fa": "اتفاق افتادن؛ برگزار شدن", "en": "to take place", "pos": "expr", "ex": {"fr": "Le cambriolage a eu lieu pendant la nuit.", "fa": "دزدی در طول شب اتفاق افتاد."}},
+    {"fr": "la veille", "fa": "روز قبل", "en": "the day before", "pos": "n", "g": "f", "ex": {"fr": "La veille, il avait neigé toute la journée.", "fa": "روز قبلش تمام روز برف باریده بود."}, "note": "در روایت گذشته به‌جای hier می‌گوییم la veille."},
+    {"fr": "le lendemain", "fa": "روز بعد؛ فردای آن روز", "en": "the next day", "pos": "n", "g": "m", "ex": {"fr": "Le lendemain, tout le quartier parlait de l'incendie.", "fa": "فردای آن روز، همه‌ی محله از آتش‌سوزی حرف می‌زدند."}, "note": "در روایت گذشته به‌جای demain می‌گوییم le lendemain."},
+    {"fr": "sain et sauf", "fa": "صحیح و سالم", "en": "safe and sound", "pos": "adj", "ex": {"fr": "L'enfant a été retrouvé sain et sauf.", "fa": "بچه صحیح و سالم پیدا شد."}, "note": "مؤنث: saine et sauve؛ جمع: sains et saufs."},
+    {"fr": "éteindre", "fa": "خاموش کردن", "en": "to put out; to switch off", "pos": "v", "ex": {"fr": "Les pompiers ont éteint le feu rapidement.", "fa": "آتش‌نشان‌ها آتش را سریع خاموش کردند."}, "note": "اسم مفعول: éteint. برای چراغ و تلویزیون هم به کار می‌رود. برعکسش: allumer."},
+    {"fr": "la disparition", "fa": "ناپدید شدن؛ گم شدن", "en": "disappearance", "pos": "n", "g": "f", "ex": {"fr": "La disparition du tableau reste un mystère.", "fa": "ناپدید شدن تابلو هنوز یک معماست."}, "note": "از فعل disparaître (ناپدید شدن)."},
+    {"fr": "sur les lieux", "fa": "در محل حادثه", "en": "at the scene", "pos": "expr", "ex": {"fr": "Les policiers sont arrivés rapidement sur les lieux.", "fa": "پلیس‌ها سریع به محل حادثه رسیدند."}, "note": "les lieux (جمع) در خبرها یعنی «محل حادثه»."},
+    {"fr": "la piste", "fa": "سرنخ؛ ردّ", "en": "lead; trail", "pos": "n", "g": "f", "ex": {"fr": "Les enquêteurs suivent plusieurs pistes.", "fa": "مأموران تحقیق چند سرنخ را دنبال می‌کنند."}, "note": "معنی دیگر: مسیر (la piste cyclable = مسیر دوچرخه)."},
+    {"fr": "le passant", "fa": "رهگذر", "en": "passer-by", "pos": "n", "g": "m", "ex": {"fr": "Un passant a tout vu.", "fa": "یک رهگذر همه‌چیز را دید."}, "note": "مؤنث: la passante."},
+    {"fr": "selon", "fa": "به گفته‌ی؛ طبق", "en": "according to", "pos": "prep", "ex": {"fr": "Selon la police, personne n'a été blessé.", "fa": "به گفته‌ی پلیس، کسی زخمی نشده است."}, "note": "ابزار اصلی خبرنویسی: selon un témoin، selon les pompiers."}
+  ],
+  "phrases": [
+    {"fr": "Que s'est-il passé exactement ?", "fa": "دقیقاً چه اتفاقی افتاد؟", "en": "What exactly happened?"},
+    {"fr": "Un témoin a appelé la police.", "fa": "یک شاهد به پلیس زنگ زد.", "en": "A witness called the police."},
+    {"fr": "Personne n'a été blessé.", "fa": "کسی زخمی نشد.", "en": "Nobody was injured."},
+    {"fr": "Le suspect a été arrêté le lendemain.", "fa": "مظنون روز بعد دستگیر شد.", "en": "The suspect was arrested the next day."},
+    {"fr": "Une enquête a été ouverte.", "fa": "تحقیقات آغاز شده است.", "en": "An investigation has been opened."},
+    {"fr": "Les pompiers sont arrivés sur les lieux.", "fa": "آتش‌نشان‌ها به محل حادثه رسیدند.", "en": "The firefighters arrived at the scene."},
+    {"fr": "Le voleur s'est enfui à pied.", "fa": "دزد پیاده فرار کرد.", "en": "The thief fled on foot."},
+    {"fr": "L'incendie a causé d'importants dégâts.", "fa": "آتش‌سوزی خسارت زیادی به بار آورد.", "en": "The fire caused extensive damage."},
+    {"fr": "Selon la police, il s'agit d'un accident.", "fa": "به گفته‌ی پلیس، ماجرا یک حادثه است.", "en": "According to the police, it is an accident."},
+    {"fr": "La victime a porté plainte.", "fa": "قربانی شکایت کرد.", "en": "The victim filed a complaint."},
+    {"fr": "Les faits se sont produits la veille.", "fa": "ماجرا روز قبل رخ داده بود.", "en": "The events occurred the day before."},
+    {"fr": "Tout le monde est sain et sauf.", "fa": "همه صحیح و سالم‌اند.", "en": "Everyone is safe and sound."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "La voix passive", "fa": "جمله‌ی مجهول"},
+      "explain": "در خبرها خودِ اتفاق مهم‌تر از کسی است که آن را انجام داده؛ برای همین جمله‌ی مجهول زیاد می‌بینی. فارسی با «شدن» مجهول می‌سازد (دستگیر **شد**)، فرانسه با **être + اسم مفعول**:\nLa police a arrêté le voleur. → Le voleur **a été arrêté** (par la police).\n\nسه نکته:\n۱. زمان جمله را فعل **être** نشان می‌دهد: est arrêté (حال)، a été arrêté (passé composé)، avait été arrêté (plus-que-parfait)، sera arrêté (آینده).\n۲. اسم مفعول همیشه با **فاعل جمله** مطابقت می‌کند: La voiture a été vol**ée**. Deux personnes ont été bless**ées**.\n۳. انجام‌دهنده‌ی کار اگر گفته شود با **par** می‌آید؛ اغلب حذف می‌شود.\n\nاشتباه رایج: «a été» را با passé composéِ فعل‌های حرکتی قاطی نکن. Il est arrivé = او رسید (معلوم)؛ Il a été arrêté = او دستگیر شد (مجهول).",
+      "table": [
+        ["On ouvre une enquête.", "Une enquête est ouverte.", "حال"],
+        ["On a ouvert une enquête.", "Une enquête a été ouverte.", "passé composé"],
+        ["On avait ouvert une enquête.", "Une enquête avait été ouverte.", "plus-que-parfait"],
+        ["On ouvrira une enquête.", "Une enquête sera ouverte.", "آینده"]
+      ],
+      "examples": [
+        {"fr": "Le dépanneur a été cambriolé pendant la nuit.", "fa": "شب‌هنگام از سوپرمارکت کوچک محله دزدی شد."},
+        {"fr": "Trois personnes ont été blessées dans l'accident.", "fa": "سه نفر در تصادف زخمی شدند."},
+        {"fr": "Les bijoux avaient été cachés dans une poubelle.", "fa": "جواهرات در یک سطل زباله پنهان شده بودند."},
+        {"fr": "Le suspect sera interrogé demain par les enquêteurs.", "fa": "مظنون فردا توسط مأموران تحقیق بازجویی خواهد شد."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "La voiture a été ___ devant la pharmacie.", "answer": "volée", "options": ["volée", "volé", "volés", "voler"], "fa": "ماشین جلوی داروخانه دزدیده شد.", "why": "در مجهول، اسم مفعول با فاعل (la voiture، مؤنث مفرد) مطابقت می‌کند: volée."},
+        {"type": "cloze", "fr": "Deux suspects ont ___ arrêtés hier soir.", "answer": "été", "options": ["étés", "été", "étaient", "eu"], "fa": "دو مظنون دیشب دستگیر شدند.", "why": "مجهول در passé composé: avoir + été + اسم مفعول. خودِ été هیچ‌وقت تغییر نمی‌کند."},
+        {"type": "cloze", "fr": "L'incendie a été éteint ___ les pompiers.", "answer": "par", "options": ["pour", "chez", "par", "à"], "fa": "آتش‌سوزی توسط آتش‌نشان‌ها خاموش شد.", "why": "انجام‌دهنده‌ی کار در جمله‌ی مجهول با par می‌آید."},
+        {"type": "cloze", "fr": "Demain, les témoins ___ interrogés par la police.", "answer": "seront", "options": ["sera", "ont", "sont été", "seront"], "fa": "فردا پلیس از شاهدها بازجویی خواهد کرد.", "why": "Demain آینده می‌خواهد و فاعل جمع است: seront interrogés."},
+        {"type": "cloze", "fr": "La victime ___ transportée à l'hôpital en ambulance.", "answer": "a été", "options": ["a été", "a", "est été", "ont été"], "fa": "آسیب‌دیده با آمبولانس به بیمارستان منتقل شد.", "why": "مجهول در گذشته: a été + اسم مفعول. فعل être در passé composé با avoir صرف می‌شود، نه با être."},
+        {"type": "cloze", "fr": "Quand la police est arrivée, la porte avait été ___.", "answer": "ouverte", "options": ["ouvert", "ouverte", "ouvrir", "ouvertes"], "fa": "وقتی پلیس رسید، در باز شده بود.", "why": "اسم مفعول با فاعل (la porte، مؤنث مفرد) مطابقت می‌کند: ouverte."},
+        {"type": "choice", "q": "مجهولِ جمله‌ی «Un passant a retrouvé le sac.» کدام است؟", "options": ["Le sac est retrouvé par un passant.", "Le sac a été retrouvé par un passant.", "Le sac a retrouvé un passant."], "answer": 1, "why": "جمله‌ی اصلی passé composé است، پس مجهولش هم a été + اسم مفعول می‌شود."},
+        {"type": "choice", "q": "کدام جمله مجهول است؟", "options": ["Les pompiers sont arrivés à minuit.", "Le voleur s'est enfui.", "Le magasin a été fermé par la police."], "answer": 2, "why": "فقط در این جمله فاعل (le magasin) کار را انجام نداده است: a été fermé. دو جمله‌ی دیگر passé composéِ معلوم با être هستند."},
+        {"type": "order", "fr": "Personne n'a été blessé.", "fa": "کسی زخمی نشد."},
+        {"type": "order", "fr": "Une enquête a été ouverte ce matin.", "fa": "امروز صبح تحقیقات آغاز شد."}
+      ]
+    },
+    {
+      "title": {"fr": "La nominalisation et les repères de temps du récit", "fa": "اسم‌سازی از فعل و قیدهای زمان در روایت"},
+      "explain": "تیتر روزنامه‌ها معمولاً فعل ندارد؛ فعل تبدیل به **اسم** می‌شود (nominalisation): On a arrêté un suspect → **Arrestation** d'un suspect. در متن خبر هم با همین اسم‌ها از تکرار فعل جلوگیری می‌کنی و سبکت «مطبوعاتی» می‌شود.\n\nپسوندهای پرکاربرد:\n**-tion** (مؤنث): arrêter → l'arrestation، disparaître → la disparition\n**-ment** (مذکر): changer → le changement، déménager → le déménagement\n**-age** (مذکر): cambrioler → le cambriolage\n**-ure** (مؤنث): fermer → la fermeture، ouvrir → l'ouverture\nبعضی بی‌قاعده‌اند: voler → le vol، s'enfuir → la fuite، mourir → la mort.\n\n**زمان در روایت:** وقتی ماجرایی را در گذشته تعریف می‌کنی، hier و demain عوض می‌شوند: hier → **la veille**، demain → **le lendemain**، aujourd'hui → **ce jour-là**، il y a deux jours → **deux jours plus tôt**، dans deux jours → **deux jours plus tard**.",
+      "table": [
+        ["arrêter", "l'arrestation", "دستگیری"],
+        ["disparaître", "la disparition", "ناپدید شدن"],
+        ["cambrioler", "le cambriolage", "دزدی از خانه یا مغازه"],
+        ["fermer", "la fermeture", "بسته شدن؛ تعطیلی"],
+        ["voler", "le vol", "دزدی"],
+        ["s'enfuir", "la fuite", "فرار"],
+        ["hier → la veille", "demain → le lendemain", "روز قبل / روز بعد"]
+      ],
+      "examples": [
+        {"fr": "Fermeture du pont Jacques-Cartier après un accident", "fa": "بسته شدن پل ژاک-کارتیه پس از یک تصادف (تیتر خبر)"},
+        {"fr": "Après la disparition du tableau, le musée a fermé ses portes.", "fa": "پس از ناپدید شدن تابلو، موزه درهایش را بست."},
+        {"fr": "Le vol a eu lieu lundi ; la veille, un homme avait visité le magasin.", "fa": "دزدی دوشنبه اتفاق افتاد؛ روز قبلش مردی از مغازه دیدن کرده بود."},
+        {"fr": "Le lendemain, la police a retrouvé la voiture à Laval.", "fa": "روز بعد، پلیس ماشین را در لاوال پیدا کرد."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Le suspect a été arrêté mardi. Cette ___ a surpris ses voisins.", "answer": "arrestation", "options": ["arrêt", "arrêter", "arrestation", "arrêté"], "fa": "مظنون سه‌شنبه دستگیر شد. این دستگیری همسایه‌هایش را غافلگیر کرد.", "why": "بعد از cette یک اسم مؤنث لازم است؛ اسمِ فعل arrêter به معنی «دستگیر کردن» می‌شود l'arrestation."},
+        {"type": "cloze", "fr": "Le tableau a disparu dimanche. La ___ du tableau reste un mystère.", "answer": "disparition", "options": ["disparu", "disparaître", "disparue", "disparition"], "fa": "تابلو یکشنبه ناپدید شد. ناپدید شدن تابلو هنوز یک معماست.", "why": "بعد از la اسم می‌آید: disparaître → la disparition."},
+        {"type": "cloze", "fr": "Le pont sera fermé demain. La ___ du pont durera trois jours.", "answer": "fermeture", "options": ["fermeture", "fermé", "fermer", "fermée"], "fa": "پل فردا بسته می‌شود. بسته بودن پل سه روز طول می‌کشد.", "why": "اسمِ فعل fermer با پسوند -ure ساخته می‌شود: la fermeture."},
+        {"type": "cloze", "fr": "On a cambriolé trois maisons. Ces ___ inquiètent les habitants.", "answer": "cambriolages", "options": ["cambriolage", "cambriolages", "cambrioler", "cambriolait"], "fa": "از سه خانه دزدی شده است. این دزدی‌ها ساکنان را نگران کرده است.", "why": "بعد از ces اسم جمع لازم است: cambrioler → le cambriolage → ces cambriolages."},
+        {"type": "cloze", "fr": "L'accident s'est produit le 3 mai. ___, le 2 mai, il avait beaucoup plu.", "answer": "La veille", "options": ["Le lendemain", "Demain", "La veille", "Deux jours plus tard"], "fa": "تصادف سوم مه رخ داد. روز قبلش، دوم مه، خیلی باران باریده بود.", "why": "دوم مه یک روز قبل از تصادف است؛ در روایت گذشته می‌گوییم la veille."},
+        {"type": "cloze", "fr": "Le voleur s'est enfui lundi soir. ___, mardi matin, la police l'a retrouvé.", "answer": "Le lendemain", "options": ["La veille", "Demain", "Deux jours plus tôt", "Le lendemain"], "fa": "دزد دوشنبه شب فرار کرد. روز بعد، صبح سه‌شنبه، پلیس او را پیدا کرد.", "why": "سه‌شنبه روزِ بعد از دوشنبه است؛ در روایت گذشته به‌جای demain می‌گوییم le lendemain."},
+        {"type": "choice", "q": "کدام تیتر برای خبر «On a volé un tableau au musée.» مناسب است؟", "options": ["Vol d'un tableau au musée", "Voler un tableau au musée", "Volé d'un tableau au musée"], "answer": 0, "why": "تیتر با اسم ساخته می‌شود: voler → le vol؛ در تیتر حرف تعریف هم می‌افتد."},
+        {"type": "choice", "q": "اسمِ فعل «s'enfuir» کدام است؟", "options": ["l'enfuite", "la fuite", "le fui"], "answer": 1, "why": "این یکی بی‌قاعده است: s'enfuir → la fuite."},
+        {"type": "choice", "q": "در روایت گذشته، به‌جای «demain» چه می‌گوییم؟", "options": ["la veille", "ce jour-là", "le lendemain"], "answer": 2, "why": "demain → le lendemain؛ hier → la veille؛ aujourd'hui → ce jour-là."},
+        {"type": "order", "fr": "La veille, il avait visité le magasin.", "fa": "روز قبلش، او از مغازه دیدن کرده بود."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Incendie à Trois-Rivières", "fa": "آتش‌سوزی در تروآ-ریویر"},
+    "context": "بخش خبری صبحگاهی یک رادیو در کبک. گوینده‌ی خبر با خبرنگاری که در محل حادثه است و با یک شاهد نوجوان صحبت می‌کند.",
+    "lines": [
+      {"s": "A", "name": "La présentatrice", "fr": "Il est sept heures, voici les nouvelles. À Trois-Rivières, un incendie a détruit un immeuble de six logements la nuit dernière. Notre journaliste Mathieu Roy est sur les lieux. Bonjour, Mathieu.", "fa": "ساعت هفت است، این هم خبرها. در تروآ-ریویر، دیشب آتش‌سوزی یک ساختمان شش‌واحدی را ویران کرد. خبرنگار ما، متیو روآ، در محل حادثه است. سلام متیو."},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Bonjour, Catherine. Oui, le feu s'est déclaré vers deux heures du matin, au deuxième étage de cet immeuble de la rue des Érables.", "fa": "سلام کاترین. بله، آتش حدود ساعت دو بامداد در طبقه‌ی دوم این ساختمان در خیابان اِرابل شروع شد."},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Les douze locataires ont été évacués à temps. Personne n'a été blessé, mais deux personnes ont été conduites à l'hôpital par prudence, parce qu'elles avaient respiré de la fumée.", "fa": "هر دوازده مستأجر به‌موقع از ساختمان خارج شدند. کسی زخمی نشده، ولی دو نفر برای احتیاط به بیمارستان برده شدند، چون دود تنفس کرده بودند."},
+      {"s": "A", "name": "La présentatrice", "fr": "Comment les habitants ont-ils été réveillés ?", "fa": "ساکنان چطور بیدار شدند؟"},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Par un jeune voisin de seize ans. Il est avec moi. Samuel, que s'est-il passé ?", "fa": "یک همسایه‌ی شانزده‌ساله بیدارشان کرد. او کنار من است. ساموئل، چه اتفاقی افتاد؟"},
+      {"s": "C", "name": "Samuel", "fr": "Je rentrais d'une fête et j'ai vu de la fumée qui sortait d'une fenêtre. J'ai appelé les secours, puis j'ai frappé à toutes les portes.", "fa": "داشتم از یک مهمانی برمی‌گشتم که دیدم از یک پنجره دود بیرون می‌آید. به نیروهای امداد زنگ زدم، بعد درِ همه‌ی واحدها را زدم."},
+      {"s": "C", "name": "Samuel", "fr": "Au début, personne ne répondait. Tout le monde dormait. Alors j'ai crié très fort.", "fa": "اولش کسی جواب نمی‌داد. همه خواب بودند. برای همین خیلی بلند داد زدم."},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Les pompiers sont arrivés en moins de dix minutes, mais ils ont mis trois heures à éteindre le feu.", "fa": "آتش‌نشان‌ها در کمتر از ده دقیقه رسیدند، ولی سه ساعت طول کشید تا آتش را خاموش کنند."},
+      {"s": "A", "name": "La présentatrice", "fr": "Est-ce que la cause de l'incendie est connue ?", "fa": "علت آتش‌سوزی مشخص شده است؟"},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Pas encore. Selon les pompiers, il s'agit probablement d'un accident : un appareil de chauffage avait été laissé allumé. Une enquête a été ouverte.", "fa": "هنوز نه. به گفته‌ی آتش‌نشان‌ها، احتمالاً یک حادثه بوده است: یک وسیله‌ی گرمایشی روشن مانده بود. تحقیقات آغاز شده است."},
+      {"s": "A", "name": "La présentatrice", "fr": "Et les locataires, où vont-ils dormir ce soir ?", "fa": "و مستأجرها، امشب کجا می‌خوابند؟"},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Ils ont été accueillis par la Croix-Rouge dans un hôtel du centre-ville. L'immeuble, lui, devra être démoli.", "fa": "صلیب سرخ آن‌ها را در هتلی در مرکز شهر اسکان داده است. خودِ ساختمان باید تخریب شود."}
+    ],
+    "questions": [
+      {"q": "Quel est le sujet de ce reportage ?", "options": ["Un vol dans un immeuble", "Un incendie dans un immeuble d'habitation", "Un accident de la route", "L'ouverture d'un nouvel hôtel"], "answer": 1, "why": "گوینده در همان ابتدا می‌گوید: «un incendie a détruit un immeuble de six logements»."},
+      {"q": "Comment vont les habitants de l'immeuble ?", "options": ["Deux personnes sont gravement blessées.", "Douze personnes ont été blessées.", "Un pompier a été blessé.", "Personne n'est blessé, mais deux personnes ont été conduites à l'hôpital."], "answer": 3, "why": "خبرنگار می‌گوید: «Personne n'a été blessé, mais deux personnes ont été conduites à l'hôpital par prudence» (فقط برای احتیاط)."},
+      {"q": "Qu'a fait Samuel ?", "options": ["Il a appelé les secours et réveillé les voisins.", "Il a éteint le feu lui-même.", "Il a filmé l'incendie.", "Il a conduit deux personnes à l'hôpital."], "answer": 0, "why": "خودش می‌گوید: «J'ai appelé les secours, puis j'ai frappé à toutes les portes»."},
+      {"q": "Que sait-on de la cause de l'incendie ?", "options": ["Un suspect a été arrêté.", "Quelqu'un a mis le feu volontairement.", "Elle est probablement accidentelle.", "Les pompiers refusent d'en parler."], "answer": 2, "why": "«Selon les pompiers, il s'agit probablement d'un accident»: یک وسیله‌ی گرمایشی روشن مانده بود."},
+      {"q": "Pourquoi les locataires vont-ils dormir à l'hôtel ?", "options": ["Parce que la police veut les interroger.", "Parce que leur immeuble n'est plus habitable.", "Parce qu'ils ont peur d'un nouveau vol.", "Parce que l'hôtel appartient au propriétaire de l'immeuble."], "answer": 1, "why": "استنباط: آتش ساختمان را ویران کرده («un incendie a détruit un immeuble») و ساختمان «devra être démoli»؛ پس دیگر نمی‌شود در آن زندگی کرد."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Un cambrioleur trahi par la neige", "fa": "دزدی که برف او را لو داد"},
+    "kind": "fait divers",
+    "fr": "SAGUENAY – Un homme de 34 ans a été arrêté mardi matin, quelques heures après le cambriolage d'un dépanneur de la rue Racine.\n\nSelon la police, le vol a eu lieu vers trois heures du matin. La porte arrière du commerce a été forcée, et environ 800 dollars ont été dérobés dans la caisse, ainsi que plusieurs cartouches de cigarettes. L'alarme, en panne depuis la veille, n'a pas sonné.\n\nLe propriétaire, Jean Bouchard, a découvert les dégâts à son arrivée, à six heures. Les policiers n'ont pas cherché longtemps : il avait neigé pendant la nuit, et des traces de pas menaient du dépanneur à un immeuble situé à deux rues de là. Le suspect dormait dans son appartement quand les agents ont frappé à sa porte. L'argent et les cigarettes ont été retrouvés sous son lit.\n\n« En trente ans de commerce, c'est mon premier cambriolage, a déclaré monsieur Bouchard. Mais je remercie la neige ! » Dès le lendemain, une nouvelle alarme a été installée.\n\nL'homme, déjà connu de la police, sera présenté à un juge jeudi.",
+    "fa": "ساگنه – مردی ۳۴ساله صبح سه‌شنبه، چند ساعت پس از دزدی از یک سوپرمارکت کوچک در خیابان راسین، دستگیر شد.\n\nبه گفته‌ی پلیس، دزدی حدود ساعت سه بامداد اتفاق افتاده است. درِ پشتی مغازه به‌زور باز شده و حدود ۸۰۰ دلار از صندوق، همراه با چند باکس سیگار، دزدیده شده است. دزدگیر که از روز قبل خراب بود، به صدا درنیامد.\n\nصاحب مغازه، ژان بوشار، ساعت شش هنگام رسیدن به مغازه متوجه خسارت شد. پلیس‌ها زیاد دنبال دزد نگشتند: شب برف باریده بود و ردّ پاها از مغازه تا ساختمانی دو خیابان آن‌طرف‌تر می‌رفت. وقتی مأموران درِ خانه‌ی مظنون را زدند، او در آپارتمانش خواب بود. پول و سیگارها زیر تختش پیدا شد.\n\nآقای بوشار گفت: «در سی سال کاسبی، این اولین باری است که از مغازه‌ام دزدی می‌شود. ولی از برف ممنونم!» از همان فردا دزدگیر تازه‌ای نصب شد.\n\nاین مرد که پلیس از قبل او را می‌شناخت، پنجشنبه در برابر قاضی حاضر خواهد شد.",
+    "questions": [
+      {"q": "Qu'est-ce qui a été volé ?", "options": ["De l'argent et des cigarettes", "De l'argent et des bijoux", "Des cigarettes et de l'alcool", "La caisse du magasin"], "answer": 0, "why": "«environ 800 dollars ont été dérobés dans la caisse, ainsi que plusieurs cartouches de cigarettes»: پول از داخل صندوق دزدیده شده، نه خودِ صندوق."},
+      {"q": "Pourquoi l'alarme n'a-t-elle pas sonné ?", "options": ["Le voleur l'avait coupée.", "Le propriétaire avait oublié de l'allumer.", "Elle ne fonctionnait plus depuis la veille.", "Le dépanneur n'avait pas d'alarme."], "answer": 2, "why": "«L'alarme, en panne depuis la veille, n'a pas sonné»: دزدگیر از روز قبل خراب بود."},
+      {"q": "Comment la police a-t-elle retrouvé le suspect ?", "options": ["Un témoin l'avait reconnu.", "Elle a suivi ses traces dans la neige.", "Il avait été filmé par une caméra.", "Il est revenu au dépanneur le matin."], "answer": 1, "why": "شب برف باریده بود و ردّ پاها پلیس را تا خانه‌ی او برد: «il avait neigé pendant la nuit, et des traces de pas menaient du dépanneur à un immeuble»."},
+      {"q": "Que peut-on comprendre au sujet du suspect ?", "options": ["Il travaillait pour monsieur Bouchard.", "Il a agi avec un complice.", "C'est la première fois qu'il a des problèmes avec la police.", "Il habite tout près du dépanneur."], "answer": 3, "why": "استنباط: ردّ پاها به ساختمانی «situé à deux rues de là» می‌رسید و او در آپارتمان خودش خواب بود. «déjà connu de la police» هم گزینه‌ی «اولین بار» را رد می‌کند."},
+      {"q": "Quelle est l'attitude de monsieur Bouchard à la fin de l'article ?", "options": ["Il est furieux contre la police.", "Il garde le sens de l'humour.", "Il veut vendre son commerce.", "Il a peur de retourner travailler."], "answer": 1, "why": "با شوخی می‌گوید: «Mais je remercie la neige !»؛ یعنی با وجود دزدی، خوش‌اخلاقی‌اش را حفظ کرده است."}
+    ]
+  },
+  "pron": {
+    "title": "ریتم خبرخوانی و e خاموش",
+    "explain": "گوینده‌ی خبر جمله را به **گروه‌های ریتمی** کوتاه (۳ تا ۷ هجا) تقسیم می‌کند. در فرانسه تکیه روی کلمه‌ها نیست؛ فقط **هجای آخر هر گروه** کمی کشیده‌تر می‌شود. صدا در پایان هر گروه بالا می‌رود و در پایان جمله پایین می‌آید. اگر مثل فارسی یا انگلیسی روی هر کلمه تکیه بگذاری، ریتم خبر از دست می‌رود.\n\n**e خاموش:** e بدون اکسان در وسط خیلی از کلمه‌های پرکاربرد خبرها خوانده نمی‌شود: le lend(e)main، sam(e)di، rapid(e)ment، la s(e)maine. فقط وقتی می‌ماند که حذفش سه صامت را پشت سر هم بیاورد (مثل appartement). e آخر کلمه هم خوانده نمی‌شود و حرف بی‌صدای قبلش به کلمه‌ی بعد می‌چسبد: la port(e) arrière → «لا پُر تَریِر».",
+    "examples": [
+      {"fr": "Un homme de trente-quatre ans a été arrêté mardi matin.", "fa": "سه گروه: «Un homme de trente-quatre ans» / «a été arrêté» / «mardi matin»؛ تکیه فقط روی ans، -té و -tin."},
+      {"fr": "le lendemain", "fa": "«لُ لاندْمَن»: e وسط کلمه خوانده نمی‌شود (lend'main)."},
+      {"fr": "La porte arrière a été forcée.", "fa": "e آخر porte خوانده نمی‌شود و t به a می‌چسبد: «پُر تَریِر»."},
+      {"fr": "Une enquête a été ouverte.", "fa": "همه‌چیز به هم وصل است: «او نان کِ تا اِ تِ اووِرت»؛ بین کلمه‌ها مکث نکن."}
+    ]
+  },
+  "writing": {
+    "prompt": "بخش A نوشتاری TEF Canada: شروع این خبر را در روزنامه خوانده‌ای. ادامه‌اش را بنویس: دست‌کم ۸۰ کلمه، در چند پاراگراف، سوم‌شخص و با لحن خنثای خبری. اتفاق‌های تازه اضافه کن (بعد چه شد؟ پلیس و شاهدها چه گفتند؟ آخرش چه شد؟) و جمله‌های شروع را دوباره ننویس.\n\nشروع خبر:\n«MONTRÉAL – Hier après-midi, une promeneuse a trouvé un sac à dos dans le parc La Fontaine. À l'intérieur, il y avait cinq mille dollars en billets. Elle a aussitôt apporté le sac au poste de police du quartier.»",
+    "minWords": 80,
+    "model": "Les policiers ont examiné le sac avec attention. Sous les billets, ils ont découvert une facture au nom d'un restaurant du Plateau. Une enquête a été ouverte pour retrouver le propriétaire de l'argent.\n\nLe lendemain matin, un homme de 62 ans s'est présenté au poste. Selon son témoignage, il avait retiré cette somme la veille pour payer ses employés, puis il avait oublié son sac sur un banc. Son identité a été vérifiée et l'argent lui a été rendu.\n\nLe restaurateur a voulu remercier la promeneuse, mais celle-ci a refusé toute récompense. « Cet argent n'était pas à moi », a-t-elle simplement déclaré. Elle a finalement accepté une invitation à souper dans son restaurant.",
+    "checklist": [
+      "شروع خبر را کپی نکردم و اتفاق‌های تازه اضافه کردم",
+      "متنم دست‌کم ۸۰ کلمه و در ۲ یا ۳ پاراگراف است",
+      "سوم‌شخص و لحن خنثی دارد؛ از je و نظر شخصی استفاده نکردم",
+      "زمان‌های گذشته درست‌اند و دست‌کم دو جمله‌ی مجهول دارم (a été ouverte ...)",
+      "از la veille / le lendemain و selon استفاده کردم و پایان خبر روشن است"
+    ]
+  },
+  "speaking": {
+    "prompt": "دیشب در کوچه‌ی شما اتفاقی افتاده است (مثلاً ماشین همسایه را دزدیده‌اند). برای یک دوست تعریف کن: کِی و کجا بود، چه کسی دید، پلیس چه کرد و آخرش چه شد.",
+    "model": "Tu ne sais pas ? Il y a eu un vol dans ma rue hier soir ! La voiture de mon voisin a été volée vers onze heures. Il l'avait garée devant chez lui, comme d'habitude. Une voisine a tout vu de sa fenêtre : deux jeunes ont cassé la vitre et ils sont partis très vite. Elle a appelé la police tout de suite. Les policiers sont arrivés dix minutes plus tard et ils ont écouté son témoignage. Ce matin, bonne nouvelle : la voiture a été retrouvée à Laval, mais les voleurs se sont enfuis. Mon voisin a porté plainte.",
+    "hints": ["Il y a eu ...", "... a été volé(e) / retrouvé(e)", "Un témoin a vu ...", "La police a ouvert une enquête.", "Finalement, ..."]
+  },
+  "tefTip": "در بخش A نوشتاری TEF Canada شروع یک fait divers را می‌دهند و باید ادامه‌اش را بنویسی: دست‌کم ۸۰ کلمه، در چند پاراگراف، سوم‌شخص و با لحن خبری. جمله‌های شروع را تکرار نکن، چون نمره‌ای ندارد؛ یک نقشه‌ی ساده داشته باش: «بعد چه شد؟ ← پلیس یا شاهدها چه گفتند؟ ← آخرش چه شد؟». یک یا دو جمله‌ی مجهول و یک selon متنت را فوراً «خبری» می‌کند."
+}

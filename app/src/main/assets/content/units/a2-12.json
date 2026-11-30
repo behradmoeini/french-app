@@ -1,0 +1,174 @@
+{
+  "id": "a2-12",
+  "level": "A2",
+  "order": 12,
+  "emoji": "📝",
+  "title": {"fr": "Les démarches", "fa": "کارهای اداری و سؤال پرسیدن", "en": "Paperwork, asking for information"},
+  "goals": [
+    "در یک اداره یا پشت تلفن، رسمی و مؤدبانه اطلاعات بخواهم",
+    "درباره‌ی یک آگهی چندین سؤال متنوع بپرسم (پایه‌ی بخش A شفاهی TEF)",
+    "سؤال رسمی با جابه‌جایی فعل و ضمیر بسازم و tout / tous را درست به کار ببرم"
+  ],
+  "vocab": [
+    {"fr": "la démarche", "fa": "کار اداری؛ مرحله‌ی اداری", "en": "(administrative) step; procedure", "pos": "n", "g": "f", "ex": {"fr": "Les démarches sont longues, mais simples.", "fa": "کارهای اداری طولانی ولی ساده است."}, "note": "معمولاً جمع می‌آید: faire des démarches."},
+    {"fr": "le formulaire", "fa": "فرم", "en": "form", "pos": "n", "g": "m", "ex": {"fr": "Où puis-je trouver le formulaire ?", "fa": "فرم را از کجا می‌توانم پیدا کنم؟"}, "note": "دوست دروغین: la forme یعنی «شکل»؛ فرم اداری می‌شود le formulaire."},
+    {"fr": "remplir", "fa": "پر کردن", "en": "to fill in", "pos": "v", "ex": {"fr": "J'ai déjà rempli le formulaire.", "fa": "من قبلاً فرم را پر کرده‌ام."}, "note": "مثل finir صرف می‌شود: je remplis، nous remplissons."},
+    {"fr": "signer", "fa": "امضا کردن", "en": "to sign", "pos": "v", "ex": {"fr": "Signez ici, en bas de la page.", "fa": "اینجا را امضا کنید، پایین صفحه."}, "note": "gn مثل «نی» خوانده می‌شود: «سینیه»."},
+    {"fr": "la pièce d'identité", "fa": "مدرک شناسایی", "en": "piece of ID", "pos": "n", "g": "f", "ex": {"fr": "Avez-vous une pièce d'identité avec photo ?", "fa": "مدرک شناسایی عکس‌دار دارید؟"}},
+    {"fr": "le permis de conduire", "fa": "گواهینامه‌ی رانندگی", "en": "driver's licence", "pos": "n", "g": "m", "ex": {"fr": "Il faut un permis de conduire du Québec.", "fa": "گواهینامه‌ی رانندگی کبک لازم است."}, "note": "s آخر permis خوانده نمی‌شود: «پِرمی»."},
+    {"fr": "le permis de travail", "fa": "اجازه‌ی کار", "en": "work permit", "pos": "n", "g": "m", "ex": {"fr": "J'ai reçu mon permis de travail hier.", "fa": "دیروز اجازه‌ی کارم به دستم رسید."}},
+    {"fr": "la date de naissance", "fa": "تاریخ تولد", "en": "date of birth", "pos": "n", "g": "f", "ex": {"fr": "Quelle est votre date de naissance ?", "fa": "تاریخ تولدتان چیست؟"}},
+    {"fr": "le document", "fa": "مدرک؛ سند", "en": "document", "pos": "n", "g": "m", "ex": {"fr": "Quels documents dois-je apporter ?", "fa": "چه مدارکی باید بیاورم؟"}, "note": "کلمه‌های ‎-ment مذکرند. t آخر خوانده نمی‌شود."},
+    {"fr": "la photocopie", "fa": "فتوکپی", "en": "photocopy", "pos": "n", "g": "f", "ex": {"fr": "Il faut une photocopie de votre passeport.", "fa": "یک فتوکپی از گذرنامه‌تان لازم است."}},
+    {"fr": "le dossier", "fa": "پرونده", "en": "file", "pos": "n", "g": "m", "ex": {"fr": "Votre dossier est complet, madame.", "fa": "خانم، پرونده‌ی شما کامل است."}},
+    {"fr": "la demande", "fa": "درخواست", "en": "application; request", "pos": "n", "g": "f", "ex": {"fr": "J'ai envoyé ma demande la semaine dernière.", "fa": "درخواستم را هفته‌ی پیش فرستادم."}},
+    {"fr": "le renseignement", "fa": "اطلاعات؛ راهنمایی", "en": "(piece of) information", "pos": "n", "g": "m", "ex": {"fr": "Je voudrais un renseignement, s'il vous plaît.", "fa": "یک راهنمایی می‌خواستم، لطفاً."}},
+    {"fr": "demander", "fa": "پرسیدن؛ خواستن", "en": "to ask (for)", "pos": "v", "ex": {"fr": "J'ai demandé un rendez-vous pour lundi.", "fa": "برای دوشنبه وقت خواستم."}, "note": "دوست دروغین: demander یعنی «پرسیدن / خواستن»، نه demand انگلیسی (مطالبه کردن)."},
+    {"fr": "obligatoire", "fa": "اجباری؛ الزامی", "en": "mandatory", "pos": "adj", "ex": {"fr": "La photo est-elle obligatoire ?", "fa": "عکس الزامی است؟"}},
+    {"fr": "valide", "fa": "معتبر", "en": "valid", "pos": "adj", "ex": {"fr": "Votre passeport est-il encore valide ?", "fa": "گذرنامه‌تان هنوز معتبر است؟"}},
+    {"fr": "l'accueil", "fa": "پذیرش؛ اطلاعات", "en": "reception desk", "pos": "n", "g": "m", "ex": {"fr": "Prenez un numéro à l'accueil.", "fa": "از پذیرش یک شماره بگیرید."}, "note": "تلفظ: «اَکُی». املایش سخت است: ‎-ueil."},
+    {"fr": "la signature", "fa": "امضا", "en": "signature", "pos": "n", "g": "f", "ex": {"fr": "Votre signature est obligatoire sur ce document.", "fa": "امضای شما روی این مدرک الزامی است."}},
+    {"fr": "la petite annonce", "fa": "آگهی (نیازمندی‌ها)", "en": "classified ad", "pos": "n", "g": "f", "ex": {"fr": "J'ai lu votre petite annonce sur Internet.", "fa": "آگهی شما را در اینترنت خواندم."}},
+    {"fr": "le tarif", "fa": "تعرفه؛ نرخ", "en": "rate; price", "pos": "n", "g": "m", "ex": {"fr": "Quel est le tarif pour les étudiants ?", "fa": "نرخ برای دانشجوها چقدر است؟"}, "note": "f آخر خوانده می‌شود."},
+    {"fr": "les heures d'ouverture", "fa": "ساعات کاری", "en": "opening hours", "pos": "n", "g": "f", "ex": {"fr": "Quelles sont vos heures d'ouverture ?", "fa": "ساعات کاری شما چیست؟"}},
+    {"fr": "fournir", "fa": "ارائه دادن؛ تهیه کردن", "en": "to provide", "pos": "v", "ex": {"fr": "Vous devez fournir deux photos récentes.", "fa": "باید دو عکس جدید ارائه بدهید."}, "note": "مثل finir صرف می‌شود: je fournis، vous fournissez."},
+    {"fr": "la preuve de résidence", "fa": "مدرک محل سکونت", "en": "proof of address", "pos": "n", "g": "f", "ex": {"fr": "Une facture est une preuve de résidence.", "fa": "قبض یک مدرک محل سکونت است."}},
+    {"fr": "gratuit", "fa": "رایگان؛ مجانی", "en": "free (of charge)", "pos": "adj", "ex": {"fr": "Le service est gratuit pour tous les résidents.", "fa": "این خدمت برای همه‌ی ساکنان رایگان است."}, "note": "مؤنث: gratuite (t خوانده می‌شود). با libre (= آزاد، وقت‌دار) اشتباه نگیر."}
+  ],
+  "phrases": [
+    {"fr": "Je vous appelle au sujet de votre annonce.", "fa": "درباره‌ی آگهی‌تان تماس می‌گیرم.", "en": "I'm calling about your ad."},
+    {"fr": "Pourriez-vous me donner quelques renseignements ?", "fa": "ممکن است چند راهنمایی به من بکنید؟", "en": "Could you give me some information?"},
+    {"fr": "Quels documents dois-je apporter ?", "fa": "چه مدارکی باید بیاورم؟", "en": "Which documents must I bring?"},
+    {"fr": "Faut-il prendre rendez-vous ?", "fa": "باید وقت قبلی گرفت؟", "en": "Is an appointment required?"},
+    {"fr": "Combien de temps faut-il attendre ?", "fa": "چقدر باید منتظر ماند؟", "en": "How long does one have to wait?"},
+    {"fr": "Y a-t-il des frais ?", "fa": "هزینه‌ای دارد؟", "en": "Are there any fees?"},
+    {"fr": "Où puis-je trouver le formulaire ?", "fa": "فرم را از کجا می‌توانم پیدا کنم؟", "en": "Where can I find the form?"},
+    {"fr": "Le bureau est-il ouvert le samedi ?", "fa": "اداره شنبه‌ها باز است؟", "en": "Is the office open on Saturdays?"},
+    {"fr": "Quelles sont vos heures d'ouverture ?", "fa": "ساعات کاری شما چیست؟", "en": "What are your opening hours?"},
+    {"fr": "Pourriez-vous répéter, s'il vous plaît ?", "fa": "ممکن است تکرار کنید، لطفاً؟", "en": "Could you repeat that, please?"},
+    {"fr": "J'ai rempli tous les formulaires.", "fa": "همه‌ی فرم‌ها را پر کرده‌ام.", "en": "I have filled in all the forms."},
+    {"fr": "Tout est clair, merci beaucoup.", "fa": "همه‌چیز روشن است، خیلی ممنون.", "en": "Everything is clear, thank you very much."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "La question avec inversion", "fa": "سؤال رسمی با جابه‌جایی فعل و ضمیر"},
+      "explain": "یک سؤال را سه جور می‌شود پرسید:\nدوستانه: Vous avez un rendez-vous ?\nمعمولی: Est-ce que vous avez un rendez-vous ?\nرسمی: **Avez-vous** un rendez-vous ?\n\nدر شکل رسمی، ضمیر فاعلی **بعد از فعل** می‌آید و با خط تیره به آن می‌چسبد. کلمه‌ی پرسشی اول جمله می‌ماند: Où **habitez-vous** ? Quand **puis-je** venir ? (je peux → puis-je)\n\nاگر فعل به حرف صدادار ختم شود و بعدش il، elle یا on بیاید، یک **-t-** وسطشان می‌گذاریم: A**-t-**il … ? Y a**-t-**il … ? Parle**-t-**elle … ?\n\nاگر فاعل اسم باشد، اسم سر جایش می‌ماند و ضمیرش بعد از فعل تکرار می‌شود: **Le bureau** est**-il** ouvert ?\n\nدر passé composé فقط فعل کمکی جابه‌جا می‌شود: **Avez-vous** reçu ma demande ?\n\nاشتباه رایج: قاطی کردن دو شکل. یا est-ce que، یا جابه‌جایی؛ نه هر دو.",
+      "table": [
+        ["Vous avez une pièce d'identité ?", "Avez-vous une pièce d'identité ?"],
+        ["Il y a des frais ?", "Y a-t-il des frais ?"],
+        ["Je peux venir demain ?", "Puis-je venir demain ?"],
+        ["Le bureau est ouvert ?", "Le bureau est-il ouvert ?"],
+        ["Vous avez reçu ma demande ?", "Avez-vous reçu ma demande ?"]
+      ],
+      "examples": [
+        {"fr": "Où dois-je envoyer le formulaire ?", "fa": "فرم را باید به کجا بفرستم؟"},
+        {"fr": "À quelle heure fermez-vous ?", "fa": "ساعت چند می‌بندید؟"},
+        {"fr": "La photo est-elle obligatoire ?", "fa": "عکس الزامی است؟"},
+        {"fr": "Pourriez-vous m'expliquer les démarches ?", "fa": "ممکن است مراحل کار را برایم توضیح بدهید؟"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "___-vous une pièce d'identité ?", "answer": "Avez", "options": ["As", "Avez", "Ont", "Avoir"], "fa": "مدرک شناسایی دارید؟", "why": "با vous → avez؛ در سؤال رسمی فعل قبل از ضمیر می‌آید: Avez-vous."},
+        {"type": "choice", "q": "کدام درست نوشته شده است؟", "options": ["Y a-il des frais ?", "Y a-t-il des frais ?", "Y-a-t'il des frais ?"], "answer": 1, "why": "بین a و il یک ‎-t- با دو خط تیره می‌آید، بدون آپاستروف."},
+        {"type": "cloze", "fr": "Où ___-je trouver le formulaire ?", "answer": "puis", "options": ["peux", "peut", "puis", "pouvez"], "fa": "فرم را از کجا می‌توانم پیدا کنم؟", "why": "je peux در سؤال با جابه‌جایی می‌شود puis-je."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Le bureau est-il ouvert le samedi ?", "Est le bureau ouvert le samedi ?", "Est-il le bureau ouvert le samedi ?"], "answer": 0, "why": "وقتی فاعل اسم است، اسم اول می‌ماند و ضمیر il بعد از فعل تکرار می‌شود."},
+        {"type": "cloze", "fr": "À quelle heure ___-vous le samedi ?", "answer": "fermez", "options": ["ferme", "fermer", "fermez", "ferment"], "fa": "شنبه‌ها ساعت چند می‌بندید؟", "why": "فعل با vous صرف می‌شود: fermez-vous."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Avez reçu-vous ma demande ?", "Vous avez-reçu ma demande ?", "Avez-vous reçu ma demande ?"], "answer": 2, "why": "در passé composé فقط فعل کمکی و ضمیر جابه‌جا می‌شوند: Avez-vous reçu."},
+        {"type": "cloze", "fr": "La photo est-___ obligatoire ?", "answer": "elle", "options": ["il", "elle", "ils", "la"], "fa": "عکس الزامی است؟", "why": "photo مؤنث مفرد است، پس ضمیرِ تکراری elle است."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Est-ce que avez-vous un rendez-vous ?", "Avez-vous un rendez-vous ?", "Vous avez-vous un rendez-vous ?"], "answer": 1, "why": "est-ce que و جابه‌جایی با هم نمی‌آیند؛ یکی از آن دو کافی است."},
+        {"type": "order", "fr": "Quels documents dois-je apporter ?", "fa": "چه مدارکی باید بیاورم؟"},
+        {"type": "order", "fr": "Pourriez-vous me donner votre adresse ?", "fa": "ممکن است نشانی‌تان را به من بدهید؟"}
+      ]
+    },
+    {
+      "title": {"fr": "Tout, toute, tous, toutes", "fa": "«همه» و «تمامِ»: tout، toute، tous، toutes"},
+      "explain": "**tout** قبل از le / la / les (یا mon، ce …) می‌آید و با اسم مطابقت می‌کند:\n**tout le** dossier = کلِ پرونده\n**toute la** journée = تمام روز\n**tous les** documents = همه‌ی مدارک\n**toutes les** photos = همه‌ی عکس‌ها\n\nدقت کن: **tous les jours** = هر روز، ولی **toute la journée** = تمام روز.\n\n**tout** به‌تنهایی یعنی «همه‌چیز»: Tout est prêt. در passé composé وسط می‌نشیند: J'ai **tout** compris.\n\n**tout le monde** = همه (آدم‌ها). برعکس فارسی، فعلش **مفرد** است: Tout le monde **attend** (نه attendent).\n\nتلفظ: tout و tous (قبل از اسم) هر دو «تو» خوانده می‌شوند؛ toute و toutes «توت».\n\nاشتباه رایج: جا انداختن حرف تعریف. «همه‌ی مدارک» می‌شود tous **les** documents، نه tous documents.",
+      "table": [
+        ["tout le", "tout le formulaire", "کلِ فرم"],
+        ["toute la", "toute la journée", "تمام روز"],
+        ["tous les", "tous les documents", "همه‌ی مدارک"],
+        ["toutes les", "toutes les questions", "همه‌ی سؤال‌ها"],
+        ["tout", "Tout est prêt.", "همه‌چیز آماده است."],
+        ["tout le monde", "Tout le monde attend.", "همه منتظرند."]
+      ],
+      "examples": [
+        {"fr": "Il faut remplir tout le formulaire.", "fa": "باید کل فرم را پر کرد."},
+        {"fr": "Le bureau est ouvert tous les jours.", "fa": "اداره هر روز باز است."},
+        {"fr": "J'ai apporté toutes les photocopies.", "fa": "همه‌ی فتوکپی‌ها را آورده‌ام."},
+        {"fr": "Tout le monde doit prendre un numéro.", "fa": "همه باید شماره بگیرند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Vous devez apporter ___ les documents.", "answer": "tous", "options": ["tout", "toute", "tous", "toutes"], "fa": "باید همه‌ی مدارک را بیاورید.", "why": "documents مذکر و جمع است → tous les."},
+        {"type": "cloze", "fr": "J'ai attendu ___ la journée à l'accueil.", "answer": "toute", "options": ["toute", "tout", "tous", "toutes"], "fa": "تمام روز در پذیرش منتظر ماندم.", "why": "journée مؤنث مفرد است → toute la."},
+        {"type": "cloze", "fr": "Répondez à ___ les questions du formulaire.", "answer": "toutes", "options": ["tous", "toutes", "tout", "toute"], "fa": "به همه‌ی سؤال‌های فرم جواب بدهید.", "why": "questions مؤنث و جمع است → toutes les."},
+        {"type": "cloze", "fr": "Il faut lire ___ le document, puis signer.", "answer": "tout", "options": ["tous", "toute", "toutes", "tout"], "fa": "باید کل سند را خواند و بعد امضا کرد.", "why": "document مذکر مفرد است → tout le."},
+        {"type": "choice", "q": "«اداره هر روز باز است.»", "options": ["Le bureau est ouvert tous les jours.", "Le bureau est ouvert toute la journée.", "Le bureau est ouvert tout le jour."], "answer": 0, "why": "tous les jours = هر روز؛ toute la journée یعنی «تمام روز»."},
+        {"type": "cloze", "fr": "Tout le monde ___ remplir ce formulaire.", "answer": "doit", "options": ["doivent", "doit", "devons", "devez"], "fa": "همه باید این فرم را پر کنند.", "why": "tout le monde فعل مفرد می‌گیرد: doit."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'ai compris tout.", "J'ai tout compris.", "J'ai tous compris."], "answer": 1, "why": "tout (= همه‌چیز) در passé composé بین فعل کمکی و اسم مفعول می‌آید."},
+        {"type": "cloze", "fr": "Merci, ___ est clair maintenant.", "answer": "tout", "options": ["tous", "toute", "tout", "toutes"], "fa": "ممنون، حالا همه‌چیز روشن است.", "why": "tout به‌تنهایی یعنی «همه‌چیز» و فعلش مفرد است."},
+        {"type": "order", "fr": "Le bureau est ouvert tous les jours.", "fa": "اداره هر روز باز است."},
+        {"type": "order", "fr": "J'ai apporté toutes les photocopies.", "fa": "همه‌ی فتوکپی‌ها را آورده‌ام."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Un appel au sujet d'une annonce", "fa": "تماس درباره‌ی یک آگهی"},
+    "context": "سارا آگهی یک دفتر ترجمه‌ی مدارک رسمی را دیده است. او می‌خواهد گواهینامه‌ی رانندگی ایرانی‌اش را ترجمه کند و تلفنی، به شکل رسمی، اطلاعات می‌گیرد.",
+    "lines": [
+      {"s": "A", "name": "L'employé", "fr": "Traductions Laurier, bonjour ! Comment puis-je vous aider ?", "fa": "ترجمه‌ی لوریه، سلام! چطور می‌توانم کمکتان کنم؟"},
+      {"s": "B", "name": "Sara", "fr": "Bonjour monsieur. Je vous appelle au sujet de votre petite annonce. Traduisez-vous les documents du persan au français ?", "fa": "سلام آقا. درباره‌ی آگهی‌تان تماس می‌گیرم. مدارک را از فارسی به فرانسه ترجمه می‌کنید؟"},
+      {"s": "A", "name": "L'employé", "fr": "Oui, madame. Nous traduisons tous les documents officiels : permis de conduire, diplômes, actes de naissance.", "fa": "بله خانم. ما همه‌ی مدارک رسمی را ترجمه می‌کنیم: گواهینامه‌ی رانندگی، مدرک تحصیلی، شناسنامه."},
+      {"s": "B", "name": "Sara", "fr": "Très bien. J'ai un permis de conduire iranien. Quel est le tarif et combien de temps faut-il attendre ?", "fa": "بسیار خوب. من یک گواهینامه‌ی رانندگی ایرانی دارم. نرخ چقدر است و چقدر باید صبر کرد؟"},
+      {"s": "A", "name": "L'employé", "fr": "C'est quarante dollars par page. Votre traduction sera prête dans trois jours.", "fa": "صفحه‌ای چهل دلار است. ترجمه‌ی شما سه روز دیگر آماده می‌شود."},
+      {"s": "B", "name": "Sara", "fr": "Dois-je apporter le document original ? Et faut-il prendre rendez-vous ?", "fa": "باید اصل مدرک را بیاورم؟ و باید وقت قبلی بگیرم؟"},
+      {"s": "A", "name": "L'employé", "fr": "Apportez l'original et une pièce d'identité. Le rendez-vous n'est pas obligatoire : nous sommes ouverts du lundi au samedi, de neuf heures à dix-sept heures.", "fa": "اصل مدرک و یک مدرک شناسایی بیاورید. وقت قبلی الزامی نیست: ما از دوشنبه تا شنبه، از ساعت نه تا هفده باز هستیم."},
+      {"s": "B", "name": "Sara", "fr": "Parfait. Puis-je payer par carte ? Et où se trouve votre bureau exactement ?", "fa": "عالی. می‌توانم با کارت پرداخت کنم؟ و دفترتان دقیقاً کجاست؟"},
+      {"s": "A", "name": "L'employé", "fr": "Oui, nous acceptons toutes les cartes. Nous sommes au deux cent cinquante, rue Laurier, près du métro.", "fa": "بله، همه‌ی کارت‌ها را قبول می‌کنیم. ما در شماره‌ی دویست و پنجاه، خیابان لوریه هستیم، نزدیک مترو."},
+      {"s": "B", "name": "Sara", "fr": "Tout est clair. Merci beaucoup, monsieur, et bonne journée !", "fa": "همه‌چیز روشن است. خیلی ممنون آقا، و روز خوبی داشته باشید!"}
+    ],
+    "questions": [
+      {"q": "سارا برای چه کاری زنگ زده است؟", "options": ["برای گرفتن گواهینامه‌ی رانندگی کبک", "برای ترجمه‌ی گواهینامه‌ی رانندگی ایرانی‌اش", "برای تمدید گذرنامه‌اش"], "answer": 1, "why": "می‌پرسد «Traduisez-vous les documents du persan au français ?» و می‌گوید «J'ai un permis de conduire iranien»."},
+      {"q": "هزینه‌ی ترجمه چقدر است؟", "options": ["صفحه‌ای چهل دلار", "صفحه‌ای چهارده دلار", "کلاً دویست و پنجاه دلار"], "answer": 0, "why": "«C'est quarante dollars par page». عدد ۲۵۰ شماره‌ی پلاک دفتر است."},
+      {"q": "سارا چه چیزهایی باید همراه بیاورد؟", "options": ["دو عکس و یک فتوکپی", "فقط فتوکپی گواهینامه", "اصل مدرک و یک مدرک شناسایی"], "answer": 2, "why": "در گفت‌وگو می‌شنویم: «Apportez l'original et une pièce d'identité»."},
+      {"q": "آیا سارا باید وقت قبلی بگیرد؟", "options": ["بله، تلفنی", "نه، لازم نیست", "بله، فقط برای شنبه‌ها"], "answer": 1, "why": "در گفت‌وگو می‌شنویم: «Le rendez-vous n'est pas obligatoire»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "La carte de citoyen", "fa": "کارت شهروندی"},
+    "kind": "affiche",
+    "fr": "VILLE DE BELMONT\nLa carte de citoyen\n\nLa carte de citoyen est gratuite pour tous les résidents. Avec cette carte, vous pouvez emprunter des livres à la bibliothèque et aller à la piscine municipale à prix réduit.\n\nComment obtenir la carte ?\n1. Remplissez le formulaire à l'accueil de l'hôtel de ville ou en ligne.\n2. Apportez une pièce d'identité avec photo et une preuve de résidence récente (facture d'électricité ou bail).\n3. Signez votre demande. Vous recevrez votre carte par la poste dans dix jours.\n\nHeures d'ouverture : du lundi au vendredi, de 8 h 30 à 16 h 30. Il n'est pas nécessaire de prendre rendez-vous.\nAttention : la carte est valide deux ans.",
+    "fa": "شهر بلمون\nکارت شهروندی\n\nکارت شهروندی برای همه‌ی ساکنان رایگان است. با این کارت می‌توانید از کتابخانه کتاب امانت بگیرید و با قیمت کمتر به استخر شهرداری بروید.\n\nچطور کارت را بگیریم؟\n۱. فرم را در پذیرش ساختمان شهرداری یا به‌صورت اینترنتی پر کنید.\n۲. یک مدرک شناسایی عکس‌دار و یک مدرک جدیدِ محل سکونت (قبض برق یا اجاره‌نامه) بیاورید.\n۳. درخواستتان را امضا کنید. کارتتان ده روز دیگر با پست به دستتان می‌رسد.\n\nساعات کاری: از دوشنبه تا جمعه، از ۸:۳۰ تا ۱۶:۳۰. لازم نیست وقت قبلی بگیرید.\nتوجه: کارت دو سال اعتبار دارد.",
+    "questions": [
+      {"q": "کارت شهروندی برای ساکنان شهر چقدر هزینه دارد؟", "options": ["ده دلار", "هیچ؛ رایگان است", "برای استخر پولی و برای کتابخانه رایگان است"], "answer": 1, "why": "در متن آمده است: «La carte de citoyen est gratuite pour tous les résidents»."},
+      {"q": "کدام‌یک به‌عنوان مدرک محل سکونت قبول می‌شود؟", "options": ["قبض برق", "گذرنامه", "کارت کتابخانه"], "answer": 0, "why": "در متن آمده است: «une preuve de résidence récente (facture d'électricité ou bail)»."},
+      {"q": "کارت چطور به دست شما می‌رسد؟", "options": ["همان روز در پذیرش", "با ایمیل", "ده روز بعد، با پست"], "answer": 2, "why": "در متن آمده است: «Vous recevrez votre carte par la poste dans dix jours»."},
+      {"q": "کدام جمله طبق متن درست است؟", "options": ["برای مراجعه وقت قبلی لازم نیست", "اداره شنبه‌ها هم باز است", "کارت ده سال اعتبار دارد"], "answer": 0, "why": "«Il n'est pas nécessaire de prendre rendez-vous». اداره فقط از دوشنبه تا جمعه باز است و کارت دو سال اعتبار دارد."}
+    ]
+  },
+  "pron": {
+    "title": "تلفظ a-t-il و وصل در سؤال رسمی",
+    "explain": "در سؤال با جابه‌جایی، فعل و ضمیر مثل **یک کلمه** خوانده می‌شوند.\n\n۱) اگر فعل به t یا d ختم شود، این حرف (که معمولاً خوانده نمی‌شود) به il / elle / on وصل می‌شود و صدای «ت» می‌دهد: est-il = «اِتیل»، ont-ils = «اُنتیل»، peut-on = «پُتُن»، prend-elle = «پرانتِل».\n\n۲) اگر فعل به حرف صدادار ختم شود، همان ‎-t- که می‌نویسیم خوانده می‌شود تا دو صدادار به هم نخورند: a-t-il = «اَتیل»، y a-t-il = «یاتیل»، parle-t-elle = «پارلُتِل».\n\n۳) با vous و je وصل خاصی نیست، ولی بین فعل و ضمیر مکث نکن: avez-vous = «اَوه‌وو»، puis-je = «پوئیژ».",
+    "examples": [
+      {"fr": "Y a-t-il des frais ?", "fa": "«یاتیل دِ فرِ؟»"},
+      {"fr": "Le bureau est-il ouvert ?", "fa": "«اِتیل اووِر؟» — t در est خوانده می‌شود"},
+      {"fr": "Quand ouvre-t-il ?", "fa": "«کان اووْرُتیل؟»"},
+      {"fr": "Que peut-on faire ?", "fa": "«کُ پُتُن فِر؟» — t در peut خوانده می‌شود"}
+    ]
+  },
+  "writing": {
+    "prompt": "آگهی یک دفتر ترجمه‌ی مدارک را در اینترنت دیده‌ای. یک ایمیل رسمی بنویس و دست‌کم چهار سؤال بپرس (مثلاً درباره‌ی نرخ، زمان، مدارک لازم و ساعات کاری). دست‌کم دو سؤال را با جابه‌جایی فعل و ضمیر بساز.",
+    "minWords": 45,
+    "model": "Bonjour,\nJ'ai lu votre petite annonce sur Internet et je voudrais quelques renseignements. Traduisez-vous les diplômes du persan au français ? Quel est le tarif par page ? Combien de temps faut-il attendre ? Dois-je apporter les documents originaux ? Enfin, quelles sont vos heures d'ouverture ?\nMerci de votre réponse.\nCordialement,\nSara Karimi",
+    "checklist": [
+      "گفتم آگهی را کجا دیده‌ام و چرا می‌نویسم",
+      "دست‌کم چهار سؤال متفاوت پرسیدم",
+      "دست‌کم دو سؤال را با جابه‌جایی ساختم (Traduisez-vous، Dois-je، Faut-il …)",
+      "قبل از هر علامت سؤال فاصله گذاشتم و با Cordialement تمام کردم"
+    ]
+  },
+  "speaking": {
+    "prompt": "این آگهی را خوانده‌ای: «École de conduite Laurier : cours de conduite pour adultes. Nouveaux groupes en mars.» به آموزشگاه زنگ بزن و به شکل رسمی (با vous) دست‌کم هشت سؤال متنوع بپرس: زمان، مکان، قیمت، مدارک، شرایط.",
+    "model": "Bonjour madame. Je vous appelle au sujet de votre annonce pour les cours de conduite. Pourriez-vous me donner quelques renseignements ? Quand commencent les cours ? Ont-ils lieu le soir ou la fin de semaine ? Combien d'élèves y a-t-il dans un groupe ? Quel est le tarif ? Peut-on payer en plusieurs fois ? Quels documents dois-je apporter ? Faut-il une pièce d'identité avec photo ? Les professeurs parlent-ils anglais ? Où se trouve l'école exactement ? Y a-t-il une date limite ? Merci beaucoup, madame.",
+    "hints": ["Je vous appelle au sujet de ...", "Pourriez-vous me dire ... ?", "Quel est ... ? / Quels sont ... ?", "Faut-il ... ?", "Y a-t-il ... ?", "Où se trouve ... ?"]
+  },
+  "tefTip": "بخش A آزمون شفاهی TEF Canada دقیقاً همین است: یک آگهی می‌بینی و باید تلفنی حدود ده سؤال بپرسی. برای اینکه سؤال کم نیاوری، زاویه‌ها را در ذهنت مرور کن: چه چیزی؟ کِی؟ کجا؟ چقدر؟ چطور؟ چه مدارکی؟ چه شرایطی؟ و هر سؤال را با یک شروع متفاوت بساز (Quel …، Faut-il …، Y a-t-il …، Pourriez-vous …)."
+}

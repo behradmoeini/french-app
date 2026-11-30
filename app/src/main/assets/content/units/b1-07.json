@@ -1,0 +1,187 @@
+{
+  "id": "b1-07",
+  "level": "B1",
+  "order": 7,
+  "emoji": "❓",
+  "title": {"fr": "Se renseigner", "fa": "پرسیدن اطلاعات (بخش A شفاهی TEF)", "en": "Asking for information (TEF speaking A)"},
+  "goals": [
+    "درباره‌ی یک آگهی، تلفنی و با لحن رسمی (vous) حدود ده سؤال دقیق و متنوع بپرسم",
+    "سؤال غیرمستقیم بسازم (Je voudrais savoir si… / Pourriez-vous me dire où…)",
+    "با dont و où اطلاعات را دقیق‌تر کنم و وقتی جواب ناقص است توضیح بیشتر بخواهم"
+  ],
+  "vocab": [
+    {"fr": "se renseigner", "fa": "اطلاعات گرفتن؛ پرس‌وجو کردن", "en": "to inquire", "pos": "v", "ex": {"fr": "Je voudrais me renseigner sur vos cours.", "fa": "می‌خواستم درباره‌ی کلاس‌هایتان اطلاعات بگیرم."}, "note": "se renseigner sur… یا au sujet de… . تلفظ gn مثل «نْی» است."},
+    {"fr": "les coordonnées", "fa": "مشخصات تماس", "en": "contact details", "pos": "n", "g": "f", "ex": {"fr": "Pourriez-vous me laisser vos coordonnées ?", "fa": "ممکن است مشخصات تماستان را به من بدهید؟"}, "note": "همیشه جمع است و یعنی نام، شماره‌ی تلفن، نشانی و ایمیل."},
+    {"fr": "au sujet de", "fa": "درباره‌ی؛ در موردِ", "en": "about; regarding", "pos": "prep", "ex": {"fr": "Je vous appelle au sujet de l'annonce.", "fa": "درباره‌ی آگهی با شما تماس می‌گیرم."}, "note": "جمله‌ی شروعِ تماس تلفنی در بخش A. با le و les ادغام می‌شود: au sujet du cours، au sujet des frais."},
+    {"fr": "davantage", "fa": "بیشتر", "en": "more", "pos": "adv", "ex": {"fr": "Je voudrais en savoir davantage.", "fa": "مایلم بیشتر بدانم."}, "note": "رسمی‌تر از plus و معمولاً آخر جمله می‌آید. یک کلمه است، با d'avantage اشتباه نشود."},
+    {"fr": "confirmer", "fa": "تأیید کردن", "en": "to confirm", "pos": "v", "ex": {"fr": "Pourriez-vous confirmer la date du premier cours ?", "fa": "ممکن است تاریخ اولین جلسه را تأیید کنید؟"}},
+    {"fr": "mensuel", "fa": "ماهانه", "en": "monthly", "pos": "adj", "ex": {"fr": "Le paiement mensuel est de quatre-vingts dollars.", "fa": "پرداخت ماهانه هشتاد دلار است."}, "note": "مؤنث: mensuelle. از mois (ماه) می‌آید."},
+    {"fr": "le dépôt", "fa": "بیعانه؛ ودیعه", "en": "deposit", "pos": "n", "g": "m", "ex": {"fr": "Faut-il verser un dépôt pour réserver ?", "fa": "برای رزرو باید بیعانه داد؟"}, "note": "حروف p و t خوانده نمی‌شوند: «دِپو»."},
+    {"fr": "le versement", "fa": "قسط؛ پرداخت", "en": "instalment; payment", "pos": "n", "g": "m", "ex": {"fr": "On peut payer en trois versements.", "fa": "می‌شود در سه قسط پرداخت کرد."}, "note": "از فعل verser (واریز کردن). کلمه‌های مختوم به ment- مذکرند."},
+    {"fr": "remboursable", "fa": "قابل استرداد", "en": "refundable", "pos": "adj", "ex": {"fr": "Le dépôt est-il remboursable ?", "fa": "بیعانه قابل استرداد است؟"}, "note": "از rembourser (پول را پس دادن). متضاد: non remboursable."},
+    {"fr": "requis", "fa": "لازم؛ موردنیاز", "en": "required", "pos": "adj", "ex": {"fr": "Aucune expérience n'est requise pour ce cours.", "fa": "برای این دوره هیچ تجربه‌ای لازم نیست."}, "note": "مؤنث: requise (این‌جا s خوانده می‌شود: «رُکیز»)."},
+    {"fr": "la condition", "fa": "شرط", "en": "condition", "pos": "n", "g": "f", "ex": {"fr": "Quelles sont les conditions pour s'inscrire ?", "fa": "شرایط ثبت‌نام چیست؟"}, "note": "کلمه‌های مختوم به tion- مؤنث‌اند."},
+    {"fr": "la durée", "fa": "مدت؛ طول", "en": "duration", "pos": "n", "g": "f", "ex": {"fr": "Quelle est la durée du bail ?", "fa": "مدت اجاره‌نامه چقدر است؟"}, "note": "از فعل durer (طول کشیدن): Le cours dure deux heures."},
+    {"fr": "hebdomadaire", "fa": "هفتگی", "en": "weekly", "pos": "adj", "ex": {"fr": "Nous offrons deux cours hebdomadaires.", "fa": "ما هفته‌ای دو کلاس داریم."}, "note": "ماهانه = mensuel؛ سالانه = annuel. حرف h خوانده نمی‌شود."},
+    {"fr": "le débutant", "fa": "مبتدی", "en": "beginner", "pos": "n", "g": "m", "ex": {"fr": "Ce cours est-il ouvert aux débutants ?", "fa": "این دوره برای مبتدی‌ها هم هست؟"}, "note": "مؤنث: la débutante. صفت هم هست: Je suis débutant(e)."},
+    {"fr": "l'attestation", "fa": "گواهی", "en": "certificate", "pos": "n", "g": "f", "ex": {"fr": "Vous recevrez une attestation à la fin du cours.", "fa": "در پایان دوره یک گواهی می‌گیرید."}, "note": "گواهیِ شرکت یا حضور است؛ مدرک تحصیلی رسمی = le diplôme."},
+    {"fr": "le matériel", "fa": "وسایل؛ تجهیزات", "en": "equipment; materials", "pos": "n", "g": "m", "ex": {"fr": "Faut-il apporter son matériel ?", "fa": "باید وسایل خودمان را بیاوریم؟"}, "note": "به این معنی مفرد به کار می‌رود: du matériel."},
+    {"fr": "valable", "fa": "معتبر", "en": "valid", "pos": "adj", "ex": {"fr": "Ce rabais est-il valable toute l'année ?", "fa": "این تخفیف تمام سال معتبر است؟"}, "note": "برای بلیت، کارت، پیشنهاد و تخفیف: valable jusqu'au 30 juin = معتبر تا ۳۰ ژوئن."},
+    {"fr": "prévoir", "fa": "در نظر گرفتن؛ پیش‌بینی کردن", "en": "to plan for; to expect", "pos": "v", "ex": {"fr": "Combien de temps faut-il prévoir pour la visite ?", "fa": "برای بازدید چقدر وقت باید در نظر گرفت؟"}, "note": "مثل voir صرف می‌شود. اسم مفعول: prévu."},
+    {"fr": "supplémentaire", "fa": "اضافی", "en": "additional; extra", "pos": "adj", "ex": {"fr": "Y a-t-il des frais supplémentaires ?", "fa": "هزینه‌ی اضافی هم دارد؟"}, "note": "مذکر و مؤنثش یکی است."},
+    {"fr": "l'emplacement", "fa": "محل؛ موقعیت مکانی", "en": "location", "pos": "n", "g": "m", "ex": {"fr": "L'emplacement du logement est idéal.", "fa": "موقعیت مکانی این خانه عالی است."}, "note": "دام معروف: la location در فرانسه یعنی «اجاره»، نه «مکان»! مکان = l'emplacement."},
+    {"fr": "sur place", "fa": "در محل؛ همان‌جا", "en": "on site", "pos": "expr", "ex": {"fr": "Peut-on payer sur place, le premier jour ?", "fa": "می‌شود روز اول همان‌جا پرداخت کرد؟"}},
+    {"fr": "en personne", "fa": "حضوری", "en": "in person", "pos": "expr", "ex": {"fr": "Dois-je venir en personne pour m'inscrire ?", "fa": "برای ثبت‌نام باید حضوری بیایم؟"}, "note": "متضاد: en ligne (آنلاین) یا par téléphone."},
+    {"fr": "convenir", "fa": "مناسب بودن (برای کسی)", "en": "to suit", "pos": "v", "ex": {"fr": "Le mardi soir me convient très bien.", "fa": "سه‌شنبه‌شب برای من خیلی مناسب است."}, "note": "مثل venir صرف می‌شود ولی با avoir: Cet horaire m'a convenu. ساختار: convenir à quelqu'un."},
+    {"fr": "reporter", "fa": "به بعد موکول کردن", "en": "to postpone", "pos": "v", "ex": {"fr": "Est-il possible de reporter mon rendez-vous ?", "fa": "امکان دارد قرارم را به بعد موکول کنم؟"}, "note": "ربطی به «گزارش دادن» ندارد. لغو کردن = annuler."},
+    {"fr": "l'essai", "fa": "آزمایش؛ امتحان", "en": "trial", "pos": "n", "g": "m", "ex": {"fr": "Le premier cours est un cours d'essai gratuit.", "fa": "جلسه‌ی اول یک جلسه‌ی آزمایشیِ رایگان است."}, "note": "از فعل essayer. à l'essai = به‌صورت آزمایشی."},
+    {"fr": "en cas de", "fa": "در صورتِ", "en": "in case of", "pos": "prep", "ex": {"fr": "Que se passe-t-il en cas d'absence ?", "fa": "در صورت غیبت چه می‌شود؟"}, "note": "بعدش اسمِ بدون حرف تعریف می‌آید: en cas de retard، en cas d'annulation."},
+    {"fr": "le responsable", "fa": "مسئول", "en": "person in charge", "pos": "n", "g": "mf", "ex": {"fr": "Puis-je parler au responsable des inscriptions ?", "fa": "می‌توانم با مسئول ثبت‌نام صحبت کنم؟"}, "note": "مؤنث: la responsable. صفت هم هست: être responsable de… ."},
+    {"fr": "s'adresser à", "fa": "مراجعه کردن به؛ رجوع کردن به", "en": "to contact; to apply to", "pos": "v", "ex": {"fr": "À qui dois-je m'adresser pour m'inscrire ?", "fa": "برای ثبت‌نام باید به چه کسی مراجعه کنم؟"}},
+    {"fr": "joindre", "fa": "تماس گرفتن با؛ پیدا کردن (تلفنی)", "en": "to reach", "pos": "v", "ex": {"fr": "À quel numéro puis-je vous joindre ?", "fa": "با چه شماره‌ای می‌توانم با شما تماس بگیرم؟"}, "note": "صرف: je joins, vous joignez. اسم مفعول: joint. مفعول مستقیم می‌گیرد: joindre quelqu'un."},
+    {"fr": "les modalités", "fa": "نحوه و شرایط", "en": "terms; arrangements", "pos": "n", "g": "f", "ex": {"fr": "Quelles sont les modalités de paiement ?", "fa": "نحوه‌ی پرداخت چگونه است؟"}, "note": "کلمه‌ای رسمی و تقریباً همیشه جمع: les modalités d'inscription، de paiement."}
+  ],
+  "phrases": [
+    {"fr": "Je vous appelle au sujet de votre annonce.", "fa": "درباره‌ی آگهی‌تان با شما تماس می‌گیرم.", "en": "I'm calling about your ad."},
+    {"fr": "Je voudrais avoir quelques renseignements.", "fa": "می‌خواستم چند تا اطلاعات بگیرم.", "en": "I would like some information."},
+    {"fr": "Pourriez-vous me donner plus de détails ?", "fa": "ممکن است جزئیات بیشتری به من بدهید؟", "en": "Could you give me more details?"},
+    {"fr": "Je voudrais savoir si le matériel est fourni.", "fa": "می‌خواستم بدانم وسایل را خودتان می‌دهید یا نه.", "en": "I would like to know whether the equipment is provided."},
+    {"fr": "Quels sont les frais d'inscription ?", "fa": "هزینه‌ی ثبت‌نام چقدر است؟", "en": "What are the registration fees?"},
+    {"fr": "Pourriez-vous préciser la date exacte ?", "fa": "ممکن است تاریخ دقیق را بگویید؟", "en": "Could you specify the exact date?"},
+    {"fr": "Qu'entendez-vous par là ?", "fa": "منظورتان از این حرف چیست؟", "en": "What do you mean by that?"},
+    {"fr": "Y a-t-il un rabais pour les étudiants ?", "fa": "برای دانشجوها تخفیف هست؟", "en": "Is there a discount for students?"},
+    {"fr": "Est-il possible de payer en deux versements ?", "fa": "امکان دارد در دو قسط پرداخت کنم؟", "en": "Is it possible to pay in two instalments?"},
+    {"fr": "Excusez-moi, je n'ai pas bien compris.", "fa": "ببخشید، درست متوجه نشدم.", "en": "Excuse me, I didn't quite understand."},
+    {"fr": "Une dernière question, si vous permettez.", "fa": "اگر اجازه بدهید، یک سؤال آخر.", "en": "One last question, if I may."},
+    {"fr": "Je vous remercie de votre aide.", "fa": "از کمکتان ممنونم.", "en": "Thank you for your help."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "L'inversion et la question indirecte", "fa": "سؤال رسمی: وارونگی و سؤال غیرمستقیم"},
+      "explain": "در بخش A شفاهی باید رسمی بپرسی. دو ابزار داری:\n\n**۱. سؤال با وارونگی** (از A2 می‌شناسی): Avez-vous des places ? Le cours commence-t-il en janvier ? اگر فعل به مصوت ختم شود یک t اضافه می‌شود: Y a-t-il… ? Ferme-t-il… ?\n\n**۲. سؤال غیرمستقیم**: سؤال را داخل یک جمله‌ی مؤدبانه می‌گذاری: Je voudrais savoir… / Pourriez-vous me dire… / J'aimerais savoir…\n• سؤال بله/نه → **si** (این‌جا یعنی «آیا»، نه «اگر»): Je voudrais savoir **si** le cours est complet. جلوی il می‌شود s'il.\n• سؤال با کلمه‌ی پرسشی → همان کلمه می‌ماند: où، quand، combien، comment، à quelle heure.\n\nقانون طلایی: بعد از این مقدمه، ترتیب جمله **عادی** است (فاعل + فعل)؛ نه وارونگی می‌آید، نه est-ce que.\nاشتباه رایج فارسی‌زبان‌ها: «Je voudrais savoir est-ce que…» و «Pourriez-vous me dire où êtes-vous ?»؛ هر دو غلط‌اند.",
+      "table": [
+        ["Y a-t-il un stationnement ?", "Je voudrais savoir s'il y a un stationnement.", "می‌خواستم بدانم پارکینگ هست یا نه."],
+        ["Quand commencez-vous ?", "Pourriez-vous me dire quand vous commencez ?", "ممکن است بگویید کِی شروع می‌کنید؟"],
+        ["Combien coûte-t-il ?", "J'aimerais savoir combien il coûte.", "مایلم بدانم قیمتش چقدر است."]
+      ],
+      "examples": [
+        {"fr": "Je voudrais savoir si le dépôt est remboursable.", "fa": "می‌خواستم بدانم بیعانه قابل استرداد است یا نه."},
+        {"fr": "Pourriez-vous me dire à quelle heure le cours se termine ?", "fa": "ممکن است بگویید کلاس ساعت چند تمام می‌شود؟"},
+        {"fr": "J'aimerais savoir comment je peux m'inscrire.", "fa": "مایلم بدانم چطور می‌توانم ثبت‌نام کنم."},
+        {"fr": "Le matériel est-il fourni ?", "fa": "وسایل را خودتان می‌دهید؟"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Je voudrais savoir ___ le cours est complet.", "answer": "si", "options": ["si", "est-ce que", "que", "quoi"], "fa": "می‌خواستم بدانم کلاس پر شده یا نه.", "why": "سؤال بله/نه در حالت غیرمستقیم با si می‌آید، نه با est-ce que."},
+        {"type": "cloze", "fr": "Pourriez-vous me dire ___ la session se termine ?", "answer": "quand", "options": ["quoi", "quand", "est-ce que", "qui"], "fa": "ممکن است بگویید این دوره کِی تمام می‌شود؟", "why": "کلمه‌ی پرسشیِ زمان (quand) در سؤال غیرمستقیم همان می‌ماند و بعدش ترتیب عادیِ فاعل + فعل می‌آید."},
+        {"type": "cloze", "fr": "J'aimerais savoir ___ coûte l'inscription.", "answer": "combien", "options": ["si", "quel", "combien", "est-ce que"], "fa": "مایلم بدانم ثبت‌نام چقدر هزینه دارد.", "why": "برای پرسیدن قیمت، combien می‌آید: combien coûte… ."},
+        {"type": "cloze", "fr": "Je voudrais savoir ___ y a un rabais pour les familles.", "answer": "s'il", "options": ["s'il", "si il", "est-ce qu'il", "qu'il"], "fa": "می‌خواستم بدانم برای خانواده‌ها تخفیف هست یا نه.", "why": "si جلوی il همیشه کوتاه می‌شود: s'il y a. بعد از Je voudrais savoir هم est-ce que نمی‌آید."},
+        {"type": "cloze", "fr": "À quelle heure le bureau ___ le vendredi ?", "answer": "ferme-t-il", "options": ["ferme-il", "il ferme", "ferme-t-il", "ferme-t-elle"], "fa": "دفتر جمعه‌ها ساعت چند تعطیل می‌شود؟", "why": "در وارونگی با فاعلِ اسمی، ضمیر il (چون le bureau مذکر است) بعد از فعل تکرار می‌شود و چون ferme به مصوت ختم می‌شود، t میانجی لازم است."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je voudrais savoir où êtes-vous situés.", "Je voudrais savoir où est-ce que vous êtes situés.", "Je voudrais savoir où vous êtes situés."], "answer": 2, "why": "در سؤال غیرمستقیم بعد از کلمه‌ی پرسشی، ترتیب عادی می‌آید: فاعل (vous) + فعل (êtes)."},
+        {"type": "choice", "q": "شکل غیرمستقیمِ «Le matériel est-il fourni ?» کدام است؟", "options": ["Je voudrais savoir est-ce que le matériel est fourni.", "Je voudrais savoir si le matériel est fourni.", "Je voudrais savoir si le matériel est-il fourni."], "answer": 1, "why": "سؤال بله/نه → si + ترتیب عادی؛ نه est-ce que و نه وارونگی."},
+        {"type": "choice", "q": "کدام سؤالِ رسمی درست ساخته شده است؟", "options": ["Le dépôt est-il remboursable ?", "Est-il le dépôt remboursable ?", "Le dépôt est remboursable-t-il ?"], "answer": 0, "why": "وقتی فاعل اسم است، اسم اول می‌آید و ضمیرش بلافاصله بعد از فعل تکرار می‌شود: Le dépôt est-il… ?"},
+        {"type": "order", "fr": "Je voudrais savoir si le stationnement est gratuit.", "fa": "می‌خواستم بدانم پارکینگ رایگان است یا نه."},
+        {"type": "order", "fr": "J'aimerais savoir comment je peux vous joindre.", "fa": "مایلم بدانم چطور می‌توانم با شما تماس بگیرم."}
+      ]
+    },
+    {
+      "title": {"fr": "Les pronoms relatifs dont et où", "fa": "ضمیرهای موصولی dont و où"},
+      "explain": "از A2 سه ضمیر موصولی می‌شناسی: qui (فاعل)، que (مفعول) و où (مکان). دو نکته‌ی تازه:\n\n**où برای زمان هم می‌آید**: le jour où، la semaine où، le mois où، au moment où. در فارسی می‌گوییم «روزی که»، ولی در فرانسه le jour que یا le jour quand غلط است.\n\n**dont = de + اسم**. هر وقت فعل یا عبارتِ جمله‌ی دوم با de می‌آید (parler de، avoir besoin de، s'occuper de، être satisfait de)، به‌جای que باید dont بگذاری: le cours **dont** vous parlez. برای مالکیت هم می‌آید: un logement **dont** la cuisine est rénovée (خانه‌ای که آشپزخانه‌اش بازسازی شده).\n\nفارسی برای همه‌ی این‌ها «که» دارد و بعدش یک ضمیر تکرار می‌کند: «دوره‌ای که درباره‌اش حرف می‌زنید». در فرانسه این ضمیر تکرار نمی‌شود: «le cours dont vous en parlez» غلط است.\nراه تشخیص: از خودت بپرس «این فعل با de می‌آید؟» اگر بله → dont.",
+      "table": [
+        ["le cours dont vous parlez", "parler de", "دوره‌ای که درباره‌اش حرف می‌زنید"],
+        ["les documents dont j'ai besoin", "avoir besoin de", "مدارکی که لازم دارم"],
+        ["la rue où se trouve l'école", "où = مکان", "خیابانی که مدرسه در آن است"],
+        ["le jour où le cours commence", "où = زمان", "روزی که دوره شروع می‌شود"]
+      ],
+      "examples": [
+        {"fr": "Le logement dont vous parlez dans l'annonce est-il encore libre ?", "fa": "خانه‌ای که در آگهی از آن حرف زده‌اید هنوز خالی است؟"},
+        {"fr": "Quels sont les documents dont j'ai besoin ?", "fa": "چه مدارکی لازم دارم؟"},
+        {"fr": "Pourriez-vous me donner l'adresse où je dois me présenter ?", "fa": "ممکن است نشانیِ جایی را که باید بیایم به من بدهید؟"},
+        {"fr": "Je ne suis pas libre le jour où la session commence.", "fa": "روزی که دوره شروع می‌شود وقت ندارم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Le cours ___ vous parlez dans l'annonce m'intéresse.", "answer": "dont", "options": ["que", "dont", "où", "qui"], "fa": "دوره‌ای که در آگهی درباره‌اش حرف می‌زنید برایم جالب است.", "why": "parler de quelque chose → چون فعل با de می‌آید، dont لازم است."},
+        {"type": "cloze", "fr": "Voici la liste des documents ___ vous avez besoin.", "answer": "dont", "options": ["dont", "que", "qui", "où"], "fa": "این فهرست مدارکی است که لازم دارید.", "why": "عبارت avoir besoin de با de می‌آید، پس dont لازم است."},
+        {"type": "cloze", "fr": "Quelle est l'adresse du centre ___ les cours ont lieu ?", "answer": "où", "options": ["dont", "que", "qui", "où"], "fa": "نشانی مرکزی که کلاس‌ها در آن برگزار می‌شود چیست؟", "why": "le centre مکان است و کلاس‌ها «در آن» برگزار می‌شوند: où."},
+        {"type": "cloze", "fr": "Je ne peux pas venir le jour ___ la session commence.", "answer": "où", "options": ["que", "où", "quand", "dont"], "fa": "روزی که دوره شروع می‌شود نمی‌توانم بیایم.", "why": "بعد از کلمه‌های زمان (le jour، la semaine، le moment) هم où می‌آید، نه que یا quand."},
+        {"type": "cloze", "fr": "C'est l'appartement ___ j'ai vu les photos sur votre site.", "answer": "dont", "options": ["que", "qui", "dont"], "fa": "این همان آپارتمانی است که عکس‌هایش را در سایتتان دیدم.", "why": "les photos de l'appartement → مالکیت با de، پس dont (= «که عکس‌هایش»)."},
+        {"type": "cloze", "fr": "Le formulaire ___ vous m'avez envoyé est incomplet.", "answer": "que", "options": ["dont", "où", "que", "qui"], "fa": "فرمی که برایم فرستاده‌اید ناقص است.", "why": "envoyer quelque chose بدون de است و le formulaire مفعول مستقیم است: que."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["C'est le logement dont je vous ai parlé.", "C'est le logement dont je vous en ai parlé.", "C'est le logement que je vous ai parlé."], "answer": 0, "why": "parler de → dont؛ و چون dont خودش جای de + اسم را گرفته، دیگر en تکرار نمی‌شود."},
+        {"type": "choice", "q": "«ماهی که در آن اسباب‌کشی می‌کنم» به فرانسه:", "options": ["le mois que je déménage", "le mois où je déménage", "le mois dont je déménage"], "answer": 1, "why": "برای زمان (le mois) از où استفاده می‌کنیم."},
+        {"type": "order", "fr": "Voici les renseignements dont vous avez besoin.", "fa": "این هم اطلاعاتی که لازم دارید."},
+        {"type": "order", "fr": "C'est le quartier où je voudrais habiter.", "fa": "این همان محله‌ای است که دوست دارم در آن زندگی کنم."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Un appel au centre sportif", "fa": "تماس با مرکز ورزشی"},
+    "context": "لیلا آگهی کلاس شنای بزرگسالان را دیده و به مرکز ورزشی گَتینو تلفن می‌زند. کارمند، مثل آزمونگرِ بخش A شفاهی TEF، جواب‌های کوتاه و ناقص می‌دهد و لیلا باید پیگیری کند.",
+    "lines": [
+      {"s": "B", "name": "L'employé", "fr": "Centre sportif de Gatineau, bonjour !", "fa": "مرکز ورزشی گَتینو، بفرمایید!"},
+      {"s": "A", "name": "Leila", "fr": "Bonjour, monsieur. Je vous appelle au sujet de votre annonce pour les cours de natation pour adultes. Je voudrais savoir quand la prochaine session commence.", "fa": "سلام آقا. درباره‌ی آگهی‌تان برای کلاس شنای بزرگسالان تماس می‌گیرم. می‌خواستم بدانم دوره‌ی بعدی کِی شروع می‌شود."},
+      {"s": "B", "name": "L'employé", "fr": "Elle commence en janvier, madame.", "fa": "در ژانویه شروع می‌شود، خانم."},
+      {"s": "A", "name": "Leila", "fr": "Pourriez-vous préciser la date, s'il vous plaît ? Et combien de temps la session dure-t-elle ?", "fa": "ممکن است تاریخ دقیقش را بگویید، لطفاً؟ و این دوره چقدر طول می‌کشد؟"},
+      {"s": "B", "name": "L'employé", "fr": "Elle commence le lundi douze janvier et elle dure dix semaines. Les cours ont lieu le lundi soir, de dix-neuf heures à vingt heures.", "fa": "دوشنبه دوازدهم ژانویه شروع می‌شود و ده هفته طول می‌کشد. کلاس‌ها دوشنبه‌شب‌ها از ساعت هفت تا هشت برگزار می‌شود."},
+      {"s": "A", "name": "Leila", "fr": "Très bien. Je suis débutante : y a-t-il un niveau requis ? Et quel est le tarif ?", "fa": "بسیار خوب. من مبتدی‌ام: سطح خاصی لازم است؟ و هزینه‌اش چقدر است؟"},
+      {"s": "B", "name": "L'employé", "fr": "Aucun niveau n'est requis. Le tarif est de cent quarante dollars, tout inclus.", "fa": "هیچ سطحی لازم نیست. هزینه صد و چهل دلار است، همه‌چیز حساب‌شده."},
+      {"s": "A", "name": "Leila", "fr": "Excusez-moi, qu'entendez-vous par tout inclus ? Le matériel est-il fourni ?", "fa": "ببخشید، منظورتان از «همه‌چیز حساب‌شده» چیست؟ وسایل را خودتان می‌دهید؟"},
+      {"s": "B", "name": "L'employé", "fr": "Les taxes et l'accès au vestiaire sont inclus. Par contre, vous devez apporter votre maillot et votre casque de bain.", "fa": "مالیات و استفاده از رختکن حساب شده است. ولی مایو و کلاه شنا را باید خودتان بیاورید."},
+      {"s": "A", "name": "Leila", "fr": "Je comprends. Y a-t-il un rabais pour les étudiants ? Et j'aimerais savoir comment on peut s'inscrire et quelle est la date limite.", "fa": "متوجه شدم. برای دانشجوها تخفیف هست؟ و مایلم بدانم چطور می‌شود ثبت‌نام کرد و آخرین مهلت کِی است."},
+      {"s": "B", "name": "L'employé", "fr": "Les étudiants ont dix pour cent de rabais. Vous pouvez vous inscrire en ligne ou en personne, jusqu'au vendredi neuf janvier. Mais faites vite : le groupe est presque complet.", "fa": "دانشجوها ده درصد تخفیف دارند. می‌توانید آنلاین یا حضوری ثبت‌نام کنید، تا جمعه نهم ژانویه. ولی عجله کنید: گروه تقریباً پر شده است."},
+      {"s": "A", "name": "Leila", "fr": "Je vous remercie de votre aide, monsieur. Je vais m'inscrire dès aujourd'hui. Bonne journée !", "fa": "از کمکتان ممنونم، آقا. همین امروز ثبت‌نام می‌کنم. روز خوبی داشته باشید!"}
+    ],
+    "questions": [
+      {"q": "Pourquoi Leila téléphone-t-elle au centre sportif ?", "options": ["Pour annuler son inscription.", "Pour obtenir des renseignements sur un cours.", "Pour se plaindre d'un cours.", "Pour offrir ses services comme monitrice."], "answer": 1, "why": "خودش می‌گوید: «Je vous appelle au sujet de votre annonce… Je voudrais savoir quand la prochaine session commence»."},
+      {"q": "Pourquoi Leila demande-t-elle à l'employé de préciser la date ?", "options": ["Parce que la première réponse était incomplète.", "Parce qu'elle a mal entendu.", "Parce que la date a changé.", "Parce qu'elle part en voyage en janvier."], "answer": 0, "why": "کارمند فقط گفته بود «Elle commence en janvier»؛ این جواب کامل نیست، پس لیلا می‌پرسد «Pourriez-vous préciser la date ?»."},
+      {"q": "Combien de temps dure la session ?", "options": ["Un mois", "Douze semaines", "Dix semaines", "Une heure"], "answer": 2, "why": "کارمند می‌گوید: «elle dure dix semaines». عدد douze مربوط به تاریخ (le douze janvier) است و یک ساعت طول هر جلسه است."},
+      {"q": "Qu'est-ce que Leila devra apporter ?", "options": ["Une serviette et un cadenas.", "Rien : tout est fourni.", "Une preuve qu'elle est étudiante.", "Son maillot et son casque de bain."], "answer": 3, "why": "«vous devez apporter votre maillot et votre casque de bain»؛ پس «tout inclus» شامل وسایل شخصی نمی‌شد."},
+      {"q": "Que peut-on déduire de la fin de la conversation ?", "options": ["Leila hésite encore à cause du prix.", "Leila préfère attendre la session suivante.", "Leila va s'inscrire rapidement parce qu'il reste peu de places.", "Leila ira s'inscrire en personne le neuf janvier."], "answer": 2, "why": "کارمند هشدار می‌دهد «le groupe est presque complet» و لیلا جواب می‌دهد «Je vais m'inscrire dès aujourd'hui»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Logement à louer", "fa": "خانه‌ی اجاره‌ای"},
+    "kind": "annonce",
+    "fr": "À LOUER : grand 3½ lumineux, quartier Limoilou, Québec\n\nLogement rénové, dont les fenêtres donnent sur un parc, au deuxième étage d'un immeuble tranquille. Il est situé dans une rue où l'on trouve tous les services : épicerie, pharmacie, garderie. L'arrêt d'autobus est à deux minutes à pied.\n\nLoyer : 1 050 $ par mois. Le chauffage et l'eau chaude sont inclus ; l'électricité et Internet sont à la charge du locataire. Aucun dépôt n'est demandé, mais des références sont requises.\n\nLe logement sera libre le premier juillet. Durée du bail : douze mois. Animaux acceptés à certaines conditions. Stationnement possible derrière l'immeuble, avec des frais supplémentaires.\n\nLes visites ont lieu le samedi, sur rendez-vous seulement. Les personnes intéressées peuvent joindre madame Bélanger par téléphone, le soir de préférence, ou lui écrire un courriel.\n\nNe tardez pas : ce logement ne restera pas libre longtemps !",
+    "fa": "اجاره داده می‌شود: آپارتمان بزرگ و پرنورِ سه‌ونیم (یک‌خوابه)، محله‌ی لیموآلو، شهر کبک\n\nخانه‌ی بازسازی‌شده که پنجره‌هایش رو به پارک باز می‌شود، در طبقه‌ی دوم یک ساختمان آرام. در خیابانی قرار دارد که همه‌ی خدمات در آن پیدا می‌شود: بقالی، داروخانه، مهدکودک. ایستگاه اتوبوس دو دقیقه پیاده فاصله دارد.\n\nاجاره: ماهی ۱٬۰۵۰ دلار. گرمایش و آب گرم در اجاره حساب شده است؛ برق و اینترنت به عهده‌ی مستأجر است. بیعانه‌ای خواسته نمی‌شود، ولی معرف لازم است.\n\nخانه از اول ژوئیه خالی خواهد بود. مدت اجاره‌نامه: دوازده ماه. حیوان خانگی با شرایطی پذیرفته می‌شود. امکان پارکینگ پشت ساختمان، با هزینه‌ی اضافی.\n\nبازدیدها شنبه‌ها و فقط با وقت قبلی انجام می‌شود. علاقه‌مندان می‌توانند تلفنی، ترجیحاً عصرها، با خانم بِلانژه تماس بگیرند یا برایش ایمیل بنویسند.\n\nمعطل نکنید: این خانه زیاد خالی نمی‌ماند!",
+    "questions": [
+      {"q": "Quel est le but de ce texte ?", "options": ["Vendre un appartement.", "Présenter un quartier aux touristes.", "Trouver un locataire pour un logement.", "Chercher un logement à louer."], "answer": 2, "why": "عنوان «À LOUER» است و متن خانه، اجاره و شرایط بازدید را برای مستأجر احتمالی توضیح می‌دهد."},
+      {"q": "Qu'est-ce qui est compris dans le loyer ?", "options": ["Le chauffage et l'eau chaude.", "L'électricité.", "Internet.", "Le stationnement."], "answer": 0, "why": "«Le chauffage et l'eau chaude sont inclus»؛ برق و اینترنت «à la charge du locataire» است و پارکینگ «frais supplémentaires» دارد."},
+      {"q": "Que doit faire une personne qui veut voir le logement ?", "options": ["Se présenter le samedi sans appeler.", "Prendre rendez-vous pour un samedi.", "Verser un dépôt à madame Bélanger.", "Passer à l'immeuble le soir."], "answer": 1, "why": "«Les visites ont lieu le samedi, sur rendez-vous seulement». «le soir» فقط زمان مناسب برای تلفن زدن است."},
+      {"q": "Quelle information faudrait-il demander à madame Bélanger, parce que l'annonce ne la donne pas ?", "options": ["La date où le logement sera libre.", "La durée du bail.", "L'étage où se trouve le logement.", "Le montant des frais de stationnement."], "answer": 3, "why": "آگهی فقط می‌گوید «avec des frais supplémentaires» و مبلغ را نمی‌گوید؛ تاریخ (le premier juillet)، مدت (douze mois) و طبقه (deuxième étage) در متن آمده‌اند."},
+      {"q": "Pourquoi l'annonce se termine-t-elle par « Ne tardez pas » ?", "options": ["Pour pousser le lecteur à appeler rapidement.", "Parce que la propriétaire part en voyage.", "Parce que le loyer va bientôt augmenter.", "Parce que les visites se terminent samedi."], "answer": 0, "why": "جمله‌ی «ce logement ne restera pas libre longtemps» می‌خواهد خواننده را به واکنش سریع تشویق کند؛ درباره‌ی سفر یا افزایش اجاره چیزی گفته نشده است."}
+    ]
+  },
+  "pron": {
+    "title": "لحن رسمی: کامل، آرام، با پیوند",
+    "explain": "در گفت‌وگوی رسمی (تلفن به اداره، بخش A شفاهی) تلفظ هم «رسمی» می‌شود:\n• **ne** را نگه دار: Je **ne** sais pas (نه «chais pas»).\n• کلمه‌ها را کامل بگو و e را نخور: je voudrais، نه «j'voudrais».\n• پیوندهای اختیاری را بیشتر انجام بده: je suis‿intéressé، pas‿encore.\n• در سؤال با وارونگی، آهنگ صدا در آخر جمله بالا می‌رود و t میانجی شنیده می‌شود: Y a-t-il… ? مثل «یاتیل».\n• در پیوند، d مثل t خوانده می‌شود: Quand‿est-il… ? = «کانتِتیل».",
+    "examples": [
+      {"fr": "Pourriez-vous me dire le prix ?", "fa": "آرام و کامل؛ آهنگ صدا روی prix بالا می‌رود"},
+      {"fr": "Y a-t-il un stationnement ?", "fa": "«یاتیل»: t میانجی بین دو مصوت شنیده می‌شود"},
+      {"fr": "Je ne sais pas encore.", "fa": "ne را بگو؛ پیوند pas‿encore: «پازانکُر»"},
+      {"fr": "Quand est-il possible de visiter ?", "fa": "پیوند quand‿est-il: «کانتِتیل»"}
+    ]
+  },
+  "writing": {
+    "prompt": "این آگهی را دیده‌ای: «Atelier d'informatique pour adultes. Petits groupes. Inscrivez-vous maintenant !» اطلاعاتش کم است. یک ایمیل رسمی (۸۰ تا ۱۱۰ کلمه، با vous) بنویس و دست‌کم شش سؤال دقیق بپرس: تاریخ شروع و مدت، سطح لازم، هزینه، وسایل، تخفیف، محل و مهلت ثبت‌نام. هم سؤال مستقیم با وارونگی بیاور هم سؤال غیرمستقیم.",
+    "minWords": 80,
+    "model": "Objet : Demande de renseignements sur l'atelier d'informatique\n\nMadame, Monsieur,\n\nJ'ai lu votre annonce au sujet de l'atelier d'informatique pour adultes et je voudrais avoir quelques renseignements.\n\nD'abord, j'aimerais savoir quand la prochaine session commence et quelle est sa durée. Pourriez-vous aussi me dire si un niveau est requis ? Je suis débutant.\n\nEnsuite, quels sont les frais d'inscription ? Le matériel dont nous avons besoin est-il fourni ? Je voudrais également savoir s'il y a un rabais pour les nouveaux arrivants.\n\nEnfin, pourriez-vous préciser l'adresse où les cours ont lieu et la date limite d'inscription ?\n\nJe vous remercie d'avance de votre réponse.\n\nCordialement,\nReza Moradi",
+    "checklist": [
+      "با Madame, Monsieur شروع کردم و گفتم درباره‌ی کدام آگهی می‌نویسم",
+      "دست‌کم شش سؤال متنوع پرسیدم (تاریخ، مدت، هزینه، وسایل، محل، مهلت)",
+      "دست‌کم دو سؤال غیرمستقیم دارم و بعد از si یا کلمه‌ی پرسشی ترتیب عادی آورده‌ام",
+      "یک بار dont یا où به کار برده‌ام",
+      "با تشکر و یک جمله‌ی پایانیِ مؤدبانه تمام کردم"
+    ]
+  },
+  "speaking": {
+    "prompt": "بخش A شفاهی TEF. این آگهی را خوانده‌ای: «Jardin communautaire du quartier : jardinets à louer pour la saison. Places limitées. Renseignements par téléphone.» (jardinet = یک قطعه‌ی کوچک باغچه). به مسئول تلفن بزن و با vous حدود ده سؤال متنوع بپرس: جای خالی، هزینه، مدت فصل، وسایل، شرایط، مدارک، پارکینگ، مهلت ثبت‌نام. اگر جوابی مبهم بود، توضیح بیشتر بخواه.",
+    "model": "Bonjour, madame. Je vous appelle au sujet de votre annonce pour le jardin communautaire. Pourriez-vous me donner quelques renseignements ?\nD'abord, je voudrais savoir s'il reste des jardinets libres.\nQuel est le tarif pour la saison ?\nPourriez-vous préciser la durée de la saison ?\nLes outils sont-ils fournis ou faut-il apporter son matériel ?\nFaut-il habiter le quartier pour s'inscrire ?\nJ'aimerais savoir quels sont les documents dont j'ai besoin.\nEst-il possible de partager un jardinet avec une amie ?\nY a-t-il un stationnement près du jardin ?\nQuelle est la date limite d'inscription ?\nExcusez-moi, qu'entendez-vous par petit jardinet ? Pourriez-vous me donner les dimensions ?\nJe vous remercie de votre aide, madame. Bonne journée !",
+    "hints": [
+      "Je vous appelle au sujet de votre annonce pour ...",
+      "Je voudrais savoir si ...",
+      "Pourriez-vous me dire quand / où / combien ... ?",
+      "Excusez-moi, pourriez-vous préciser ?",
+      "Une dernière question : ..."
+    ]
+  },
+  "tefTip": "در بخش A شفاهی TEF Canada (۵ دقیقه) تو تلفن می‌زنی و باید حدود ده سؤالِ متنوع با vous بپرسی: قیمت، تاریخ، مکان، شرایط، ثبت‌نام… . آزمونگر عمداً کوتاه و ناقص جواب می‌دهد؛ پس به جوابش گوش بده و پیگیری کن (Pourriez-vous préciser ? / Qu'entendez-vous par… ?). بین سؤال مستقیم با وارونگی و سؤال غیرمستقیم جابه‌جا شو تا تنوع ساختارهایت دیده شود."
+}
