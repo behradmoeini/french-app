@@ -16,7 +16,9 @@ import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
-import app.captef.CapTefApp
+import app.captef.data.ProgressStore
+import app.captef.domain.Srs
+import java.io.File
 import app.captef.MainActivity
 import app.captef.R
 import app.captef.domain.Game
@@ -27,17 +29,16 @@ import java.util.concurrent.TimeUnit
 /** A gentle nudge a few times a day, only while today's goal is still open. */
 class ReminderWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result {
-        val app = applicationContext as? CapTefApp ?: return Result.success()
-        val container = app.container
-        val p = container.store.value
+        // Reads the progress file directly so that a background wake-up does not start the
+        // whole app container (text-to-speech engine, HTTP client).
+        val p = ProgressStore(File(applicationContext.filesDir, "progress.json"), null).value
         if (!p.settings.reminders || !p.settings.onboarded) return Result.success()
         val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
         if (hour < 9 || hour >= 22) return Result.success()
         val today = TextUtil.today()
         val log = Game.todayLog(p, today)
         if (log.xp >= p.settings.dailyGoalXp) return Result.success()
-        container.content.load()
-        val due = container.builder.dueCount(p, today)
+        val due = p.cards.values.count { Srs.isDue(it, today) }
         val streak = Game.currentStreak(p, today)
         val text = when {
             streak > 0 && log.xp == 0 -> "زنجیره‌ی $streak روزه‌ات منتظر است؛ فقط ۵ دقیقه!"

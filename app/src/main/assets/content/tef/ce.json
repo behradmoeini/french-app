@@ -1,0 +1,1384 @@
+{
+  "items": [
+    {
+      "id": "ce-q-01",
+      "level": "A2",
+      "kind": "quotidien",
+      "title": "Affiche",
+      "text": "DÉPANNEUR DU COIN\n\nChers clients,\nÀ partir du lundi 3 mars, le magasin ouvrira à 7 h au lieu de 6 h, du lundi au vendredi. Les horaires du samedi et du dimanche ne changent pas.\nMerci de votre compréhension.",
+      "questions": [
+        {
+          "q": "Que nous apprend cette affiche ?",
+          "options": [
+            "Le magasin sera fermé le samedi et le dimanche.",
+            "Le magasin ouvrira à 6 h à partir du 3 mars.",
+            "Le magasin ouvrira plus tard en semaine.",
+            "Le magasin change d'adresse lundi."
+          ],
+          "answer": 2,
+          "why": "در متن آمده «ouvrira à 7 h au lieu de 6 h»، یعنی مغازه از این به بعد یک ساعت دیرتر باز می‌شود. جمله‌ی «Les horaires du samedi et du dimanche ne changent pas» فقط می‌گوید ساعت کار آخر هفته تغییر نمی‌کند، نه این‌که مغازه تعطیل است."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-02",
+      "level": "A2",
+      "kind": "quotidien",
+      "title": "Texto",
+      "text": "Salut Karim ! Je suis désolée, je ne peux plus venir au cinéma ce soir : ma fille est malade. On remet ça à samedi ? Je t'appelle demain. Bises, Élodie",
+      "questions": [
+        {
+          "q": "Pourquoi Élodie écrit-elle à Karim ?",
+          "options": [
+            "Pour l'inviter au cinéma ce soir.",
+            "Pour annuler une sortie.",
+            "Pour lui dire qu'elle est malade.",
+            "Pour lui demander des nouvelles de sa fille."
+          ],
+          "answer": 1,
+          "why": "Élodie می‌نویسد «je ne peux plus venir au cinéma ce soir»؛ یعنی قرار امشب را لغو می‌کند. دقت کنید: کسی که «malade» است دخترش است («ma fille est malade»)، نه خودش."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-03",
+      "level": "A2",
+      "kind": "quotidien",
+      "title": "Petite annonce",
+      "text": "À LOUER — Montréal, quartier Rosemont\nAppartement 3 ½ au 2e étage, lumineux, à cinq minutes du métro. Chauffage et eau chaude inclus, électricité en supplément. Libre le 1er juillet. Animaux non acceptés.\nVisites le soir seulement, après 18 h. Téléphonez à Mme Gagnon.",
+      "questions": [
+        {
+          "q": "Selon cette annonce, que faut-il payer en plus du loyer ?",
+          "options": [
+            "Le chauffage.",
+            "L'électricité.",
+            "L'eau chaude.",
+            "Le stationnement."
+          ],
+          "answer": 1,
+          "why": "«Chauffage et eau chaude inclus» یعنی گرمایش و آب گرم در اجاره حساب شده‌اند، اما «électricité en supplément» یعنی برق جداگانه پرداخت می‌شود. درباره‌ی پارکینگ هیچ چیزی گفته نشده است."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-04",
+      "level": "A2",
+      "kind": "quotidien",
+      "title": "Panneau",
+      "text": "BIBLIOTHÈQUE MUNICIPALE — SALLE DE LECTURE\n\nMerci de garder le silence.\nLes téléphones doivent rester en mode silencieux. Pour téléphoner, veuillez sortir dans le hall d'entrée.\nIl est permis de boire de l'eau, mais pas de manger.",
+      "questions": [
+        {
+          "q": "Qu'est-ce qui est autorisé dans cette salle ?",
+          "options": [
+            "Téléphoner à voix basse.",
+            "Manger un sandwich.",
+            "Laisser sonner son téléphone.",
+            "Boire de l'eau."
+          ],
+          "answer": 3,
+          "why": "«Il est permis de boire de l'eau, mais pas de manger»: فقط نوشیدن آب مجاز است. برای تلفن‌زدن باید به «hall d'entrée» رفت و تلفن باید «en mode silencieux» بماند."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-05",
+      "level": "A2",
+      "kind": "quotidien",
+      "title": "Avis de passage",
+      "text": "AVIS DE PASSAGE\n\nBonjour,\nNotre livreur est passé chez vous aujourd'hui à 10 h 15, mais vous étiez absent. Votre colis vous attend au bureau de poste de la rue Principale à partir de demain, 13 h. N'oubliez pas d'apporter une pièce d'identité avec photo. Le colis sera gardé pendant quinze jours.",
+      "questions": [
+        {
+          "q": "Que doit faire la personne qui reçoit cet avis ?",
+          "options": [
+            "Aller chercher son colis avec une pièce d'identité.",
+            "Attendre le livreur chez elle demain à 13 h.",
+            "Renvoyer le colis dans les quinze jours.",
+            "Envoyer une photo au bureau de poste."
+          ],
+          "answer": 0,
+          "why": "بسته در «bureau de poste» منتظر گیرنده است و باید «une pièce d'identité avec photo» همراه داشت؛ پس خودش باید برود و آن را بگیرد. «13 h» ساعتی است که بسته از فردا در دفتر پست آماده است، نه زمان آمدن دوباره‌ی مأمور."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-06",
+      "level": "A2",
+      "kind": "quotidien",
+      "title": "Affiche",
+      "text": "CENTRE COMMUNAUTAIRE DES ÉRABLES\n\nCours de natation pour adultes débutants\nTous les mardis soir, de 19 h à 20 h, du 14 janvier au 25 mars.\nInscription obligatoire avant le 10 janvier, à l'accueil ou par téléphone. Places limitées à douze personnes.",
+      "questions": [
+        {
+          "q": "À qui s'adresse cette affiche ?",
+          "options": [
+            "À des enfants débutants en natation.",
+            "À des adultes qui veulent enseigner la natation.",
+            "À des nageurs qui préparent une compétition.",
+            "À des adultes qui ne savent pas encore nager."
+          ],
+          "answer": 3,
+          "why": "«pour adultes débutants» یعنی بزرگسالانی که تازه شروع می‌کنند و هنوز شنا بلد نیستند. کلمه‌ی «débutants» در گزینه‌ی مربوط به بچه‌ها هم آمده، ولی کلاس برای «adultes» است."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-07",
+      "level": "A2",
+      "kind": "quotidien",
+      "title": "Petit mot",
+      "text": "Léa,\nLe plombier passe demain matin entre 8 h et 10 h pour réparer la douche. Je travaille tôt : est-ce que tu peux rester à la maison pour lui ouvrir ? J'ai laissé l'argent dans une enveloppe sur la table. Merci beaucoup !\nThomas",
+      "questions": [
+        {
+          "q": "Que demande Thomas à Léa ?",
+          "options": [
+            "D'appeler un plombier demain matin.",
+            "De payer la réparation avec son propre argent.",
+            "D'être présente pour accueillir le plombier.",
+            "De réparer la douche avant 10 h."
+          ],
+          "answer": 2,
+          "why": "Thomas می‌پرسد «est-ce que tu peux rester à la maison pour lui ouvrir ?»؛ یعنی از Léa می‌خواهد خانه بماند و در را برای لوله‌کش باز کند. لوله‌کش از قبل خبر شده و پول هم «dans une enveloppe» گذاشته شده است."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-08",
+      "level": "A2",
+      "kind": "quotidien",
+      "title": "Étiquette",
+      "text": "SIROP CONTRE LA TOUX\nAdultes et enfants de plus de 12 ans\n\nPrendre une cuillère à soupe trois fois par jour, après les repas. Ne pas dépasser quatre cuillères par jour. Ne pas utiliser pendant plus de cinq jours sans avis médical. Conserver au frais après ouverture.",
+      "questions": [
+        {
+          "q": "Quand faut-il prendre ce sirop ?",
+          "options": [
+            "Avant chaque repas.",
+            "Seulement le soir, au coucher.",
+            "Après avoir mangé.",
+            "Au moins quatre fois par jour."
+          ],
+          "answer": 2,
+          "why": "«après les repas» یعنی بعد از غذا؛ گزینه‌ی درست همین را با «Après avoir mangé» بیان می‌کند. «quatre cuillères par jour» حداکثر مجاز است («Ne pas dépasser»)، نه حداقل."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-09",
+      "level": "B1",
+      "kind": "quotidien",
+      "title": "Avis aux résidents",
+      "text": "AVIS AUX RÉSIDENTS\n\nEn raison de travaux sur les canalisations, l'eau sera coupée dans tout l'immeuble le jeudi 12 juin, de 9 h à 15 h. Nous vous conseillons de faire des réserves d'eau la veille. L'ascenseur et le chauffage ne seront pas touchés par ces travaux. En cas de retard, un nouvel avis sera affiché dans le hall.\n\nLa gérance",
+      "questions": [
+        {
+          "q": "Que recommande cet avis aux résidents ?",
+          "options": [
+            "De ne pas utiliser l'ascenseur le jeudi.",
+            "De remplir des récipients d'eau le mercredi.",
+            "De quitter l'immeuble entre 9 h et 15 h.",
+            "De couper l'eau de leur logement la veille des travaux."
+          ],
+          "answer": 1,
+          "why": "«faire des réserves d'eau la veille» یعنی روز قبل آب ذخیره کنید؛ قطعی آب پنجشنبه است، پس «la veille» می‌شود چهارشنبه. آسانسور هم مشکلی ندارد («L'ascenseur et le chauffage ne seront pas touchés»)."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-10",
+      "level": "B1",
+      "kind": "quotidien",
+      "title": "Publicité",
+      "text": "ÉNERGIE GYM — OFFRE DE RENTRÉE\n\nAbonnez-vous avant le 30 septembre et profitez de deux mois gratuits ! Offre réservée aux nouveaux membres qui s'engagent pour un an. Les cours collectifs sont compris ; seul l'accès au sauna est payant. Première séance d'essai offerte à tous, sans engagement.",
+      "questions": [
+        {
+          "q": "Qui peut profiter des deux mois gratuits ?",
+          "options": [
+            "Les personnes qui s'inscrivent pour la première fois et pour douze mois.",
+            "Tous les membres qui renouvellent leur abonnement avant le 30 septembre.",
+            "Toutes les personnes qui viennent faire une séance d'essai.",
+            "Les nouveaux membres, quelle que soit la durée de leur abonnement."
+          ],
+          "answer": 0,
+          "why": "«Offre réservée aux nouveaux membres qui s'engagent pour un an»: دو شرط لازم است، عضو جدید بودن و تعهد یک‌ساله (دوازده ماه). «séance d'essai» برای همه رایگان است، ولی ربطی به دو ماه رایگان ندارد."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-11",
+      "level": "B1",
+      "kind": "quotidien",
+      "title": "Message de l'école",
+      "text": "Chers parents,\nLa classe de 5e année visitera le Biodôme le vendredi 9 mai. Le départ en autobus se fera à 8 h 30 précises devant l'école ; le retour est prévu vers 15 h. Votre enfant doit apporter un repas froid et une bouteille d'eau. L'autorisation ci-jointe doit être signée et remise à l'enseignante au plus tard mardi. Sans ce document, votre enfant restera à l'école.\nMme Tremblay",
+      "questions": [
+        {
+          "q": "Pourquoi les parents reçoivent-ils ce message ?",
+          "options": [
+            "Pour qu'ils donnent leur accord écrit à une sortie.",
+            "Pour qu'ils accompagnent la classe en autobus.",
+            "Pour qu'ils paient le repas de leur enfant au Biodôme.",
+            "Pour les avertir que l'école sera fermée le vendredi 9 mai."
+          ],
+          "answer": 0,
+          "why": "«L'autorisation ci-jointe doit être signée et remise à l'enseignante»: هدف پیام گرفتن رضایت‌نامه‌ی امضاشده‌ی والدین است. بچه باید «un repas froid» از خانه بیاورد و قرار نیست والدین همراه کلاس بروند."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-12",
+      "level": "B1",
+      "kind": "quotidien",
+      "title": "Note aux employés",
+      "text": "À TOUS LES EMPLOYÉS\n\nLe réfrigérateur de la cuisine sera vidé et nettoyé chaque vendredi à 16 h. Tout ce qui s'y trouve encore à cette heure-là sera jeté, sauf les contenants portant un nom et une date. Merci aussi de laver votre vaisselle vous-même : l'équipe d'entretien ne s'en occupe pas.",
+      "questions": [
+        {
+          "q": "Que se passe-t-il le vendredi à 16 h ?",
+          "options": [
+            "Tous les contenants sont jetés, sans exception.",
+            "L'équipe d'entretien lave la vaisselle des employés.",
+            "Chaque employé doit nettoyer lui-même le réfrigérateur.",
+            "Les aliments non identifiés sont mis à la poubelle."
+          ],
+          "answer": 3,
+          "why": "«Tout ce qui s'y trouve encore ... sera jeté, sauf les contenants portant un nom et une date»: فقط چیزهای بدون نام و تاریخ دور ریخته می‌شوند. کلمه‌ی «sauf» استثنا را نشان می‌دهد، پس «sans exception» غلط است."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-13",
+      "level": "B1",
+      "kind": "quotidien",
+      "title": "Petite annonce",
+      "text": "À VENDRE — Vélo de ville pour femme, acheté l'an dernier, très peu utilisé. Pneus neufs, panier et cadenas fournis. Seul défaut : une petite égratignure sur le cadre. 180 $, prix à discuter. Je ne réponds pas aux textos : appelez-moi après 17 h. Livraison possible dans la ville de Québec seulement.",
+      "questions": [
+        {
+          "q": "Que dit la personne qui vend ce vélo ?",
+          "options": [
+            "Elle vend un vélo neuf qui n'a jamais servi.",
+            "Elle est prête à baisser un peu son prix.",
+            "Elle préfère être contactée par message écrit.",
+            "Elle peut livrer le vélo partout dans la province."
+          ],
+          "answer": 1,
+          "why": "«prix à discuter» یعنی قیمت قابل چانه‌زدن است، پس فروشنده حاضر است کمی تخفیف بدهد. دوچرخه «très peu utilisé» است نه نو، فروشنده به «textos» جواب نمی‌دهد و فقط «dans la ville de Québec seulement» تحویل می‌دهد."
+        }
+      ]
+    },
+    {
+      "id": "ce-q-14",
+      "level": "B1",
+      "kind": "quotidien",
+      "title": "Avis municipal",
+      "text": "VILLE DE SHERBROOKE — OPÉRATION DÉNEIGEMENT\n\nLe déneigement de votre rue aura lieu cette nuit, entre 22 h et 6 h. Le stationnement y est interdit pendant cette période, des deux côtés de la chaussée. Les véhicules laissés sur place seront remorqués aux frais de leur propriétaire. Un stationnement gratuit est mis à votre disposition derrière l'aréna jusqu'à 7 h.",
+      "questions": [
+        {
+          "q": "Que doivent faire les habitants de cette rue ?",
+          "options": [
+            "Garer leur voiture ailleurs pendant la nuit.",
+            "Déneiger eux-mêmes devant leur maison avant 22 h.",
+            "Payer pour stationner derrière l'aréna.",
+            "Laisser leur véhicule d'un seul côté de la rue."
+          ],
+          "answer": 0,
+          "why": "«Le stationnement y est interdit pendant cette période, des deux côtés de la chaussée»: شب نباید ماشین در خیابان بماند، پس باید جای دیگری پارک شود. پارکینگ پشت «aréna» هم «gratuit» است، نه پولی."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-01",
+      "level": "A2",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "Mon frère habite ___ Canada depuis trois ans.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "en",
+            "au",
+            "à",
+            "dans"
+          ],
+          "answer": 1,
+          "why": "Canada اسم کشورِ مذکر است و برای کشورهای مذکر «au» (= à + le) می‌آید: «au Canada». «en» برای کشورهای مؤنث است، مثل «en France»."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-02",
+      "level": "A2",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "Hier soir, nous ___ rentrés très tard à cause de la neige.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "sommes",
+            "avons",
+            "sont",
+            "êtes"
+          ],
+          "answer": 0,
+          "why": "فعل «rentrer» در passé composé با «être» صرف می‌شود و اسم مفعول با فاعل مطابقت می‌کند: «nous sommes rentrés». «avons» برای این فعل درست نیست و «sont» و «êtes» با «nous» جور نیستند."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-03",
+      "level": "A2",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "Ma voisine est très gentille : je ___ téléphone chaque dimanche.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "la",
+            "le",
+            "lui",
+            "leur"
+          ],
+          "answer": 2,
+          "why": "ساختار فعل «téléphoner à quelqu'un» است، پس ضمیر مفعول غیرمستقیم لازم داریم: «je lui téléphone». «la» ضمیر مفعول مستقیم است و این‌جا غلط است؛ «leur» هم جمع است."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-04",
+      "level": "A2",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "Désolé, il n'y a plus ___ pain : il faudra revenir demain matin.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "du",
+            "de",
+            "le",
+            "des"
+          ],
+          "answer": 1,
+          "why": "بعد از نفیِ مقدار («ne ... plus»، «ne ... pas») حرف تعریفِ جزئی «du» به «de» تبدیل می‌شود: «il n'y a plus de pain»."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-05",
+      "level": "A2",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "Le match de hockey a été annulé ___ la tempête.",
+      "questions": [
+        {
+          "q": "Quelle expression complète la phrase ?",
+          "options": [
+            "parce que",
+            "car",
+            "à cause de",
+            "puisque"
+          ],
+          "answer": 2,
+          "why": "بعد از جای خالی یک اسم آمده («la tempête»)، پس «à cause de» لازم است. «parce que»، «car» و «puisque» باید قبل از یک جمله‌ی کامل با فعل بیایند."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-06",
+      "level": "B1",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "C'est un quartier ___ je me sens vraiment bien.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "que",
+            "où",
+            "qui",
+            "dont"
+          ],
+          "answer": 1,
+          "why": "جای خالی به مکان («un quartier») برمی‌گردد و جمله‌ی بعدی فاعل و فعل خودش را دارد، پس ضمیر موصولی «où» درست است: «un quartier où je me sens bien»."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-07",
+      "level": "B1",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "Il faut que vous ___ ce formulaire avant vendredi.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "remplissez",
+            "remplissiez",
+            "remplirez",
+            "remplir"
+          ],
+          "answer": 1,
+          "why": "بعد از «il faut que» وجه التزامی (subjonctif) می‌آید: «que vous remplissiez». «remplissez» حال اخباری و «remplirez» آینده است."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-08",
+      "level": "B1",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "J'aimerais ___ rendez-vous avec le docteur Roy pour la semaine prochaine.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "faire",
+            "mettre",
+            "prendre",
+            "tenir"
+          ],
+          "answer": 2,
+          "why": "ترکیب ثابت در فرانسه «prendre rendez-vous» است (وقت گرفتن). «faire rendez-vous» ترجمه‌ی کلمه‌به‌کلمه است و در فرانسه گفته نمی‌شود."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-09",
+      "level": "B1",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "___ Marc ait beaucoup révisé, il n'a pas réussi son examen de conduite.",
+      "questions": [
+        {
+          "q": "Quelle expression complète la phrase ?",
+          "options": [
+            "Bien que",
+            "Parce que",
+            "Même si",
+            "Alors que"
+          ],
+          "answer": 0,
+          "why": "فعل «ait» در وجه التزامی است و از میان گزینه‌ها فقط «Bien que» با subjonctif می‌آید و تضاد را نشان می‌دهد. «Même si» و «Alors que» با وجه اخباری می‌آیند."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-10",
+      "level": "B1",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "Si j'avais plus de temps libre, je ___ des cours de piano.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "prendrai",
+            "prenais",
+            "prends",
+            "prendrais"
+          ],
+          "answer": 3,
+          "why": "در جمله‌ی شرطیِ غیرواقعی: «si» + imparfait («avais») و در جمله‌ی اصلی conditionnel présent می‌آید: «je prendrais». «prendrai» آینده‌ی ساده است و با «si j'avais» جور نیست."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-11",
+      "level": "B1",
+      "kind": "lacunaire",
+      "title": "Dialogue à compléter",
+      "text": "— Tu as pensé à réserver les billets de train ?\n— Oui, j'___ ai pensé ce matin.",
+      "questions": [
+        {
+          "q": "Quel mot complète le texte ?",
+          "options": [
+            "en",
+            "le",
+            "lui",
+            "y"
+          ],
+          "answer": 3,
+          "why": "«penser à quelque chose» با ضمیر «y» جایگزین می‌شود: «j'y ai pensé». «en» برای ساختارهای با «de» است، مثل «j'en ai parlé»."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-12",
+      "level": "B1",
+      "kind": "lacunaire",
+      "title": "Texte à compléter",
+      "text": "Notre magasin sera fermé pour rénovation du 1er au 15 août. ___, vous pourrez continuer à commander sur notre site Internet pendant cette période.",
+      "questions": [
+        {
+          "q": "Quel mot complète le texte ?",
+          "options": [
+            "En effet",
+            "Par conséquent",
+            "Cependant",
+            "Autrement dit"
+          ],
+          "answer": 2,
+          "why": "جمله‌ی دوم با جمله‌ی اول تضاد دارد (مغازه بسته است، اما می‌شود اینترنتی سفارش داد)، پس «Cependant» (با این حال) درست است. «Par conséquent» نتیجه و «En effet» توضیح را نشان می‌دهد."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-13",
+      "level": "B2",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "La direction a finalement renoncé ___ fermer l'usine de Trois-Rivières.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "à",
+            "de",
+            "pour",
+            "par"
+          ],
+          "answer": 0,
+          "why": "فعل «renoncer» همیشه با حرف اضافه‌ی «à» می‌آید: «renoncer à faire quelque chose» (منصرف شدن از انجام کاری)."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-14",
+      "level": "B2",
+      "kind": "lacunaire",
+      "title": "Texte à compléter",
+      "text": "Le festival d'été se tiendra comme prévu au parc des Chutes. Tous les concerts auront lieu en plein air, ___ le mauvais temps ne contraigne les organisateurs à les déplacer dans la salle municipale.",
+      "questions": [
+        {
+          "q": "Quelle expression complète le texte ?",
+          "options": [
+            "dès que",
+            "puisque",
+            "à moins que",
+            "tant que"
+          ],
+          "answer": 2,
+          "why": "فعل «contraigne» در وجه التزامی و همراه «ne» زائد (explétif) آمده؛ این همان ساختارِ «à moins que ... ne» است، به معنی «مگر این‌که». «dès que»، «puisque» و «tant que» با وجه اخباری می‌آیند."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-15",
+      "level": "B2",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "Cette nouvelle mesure vise à ___ le gaspillage alimentaire dans les cafétérias scolaires.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "rétrécir",
+            "réduire",
+            "raccourcir",
+            "rabaisser"
+          ],
+          "answer": 1,
+          "why": "ترکیب رایج «réduire le gaspillage» (کاهش اسراف) است. «rétrécir» برای کوچک شدن اندازه (مثل لباس)، «raccourcir» برای کوتاه کردن طول یا زمان و «rabaisser» برای تحقیر کردن به کار می‌رود."
+        }
+      ]
+    },
+    {
+      "id": "ce-l-16",
+      "level": "B2",
+      "kind": "lacunaire",
+      "title": "Phrase à compléter",
+      "text": "Le télétravail présente des avantages ___ les entreprises commencent à peine à mesurer l'importance.",
+      "questions": [
+        {
+          "q": "Quel mot complète la phrase ?",
+          "options": [
+            "dont",
+            "que",
+            "où",
+            "auxquels"
+          ],
+          "answer": 0,
+          "why": "ساختار «mesurer l'importance de quelque chose» است؛ چون متمم با «de» ساخته می‌شود، ضمیر موصولی «dont» لازم است: «des avantages dont ... mesurer l'importance»."
+        }
+      ]
+    },
+    {
+      "id": "ce-r-01",
+      "level": "B1",
+      "kind": "rapide",
+      "title": "Logements à louer",
+      "text": "A. Studio meublé à deux pas de l'université. Bail d'un an minimum. Animaux acceptés.\n\nB. Chambre meublée chez l'habitant, dans le quartier universitaire. Location au mois. Animaux interdits.\n\nC. Appartement meublé à dix minutes à pied du campus. Location de courte durée possible, d'un à six mois. Petits animaux bienvenus.\n\nD. Grand logement non meublé près de l'université, libre immédiatement, durée du bail à discuter. Chats acceptés.",
+      "questions": [
+        {
+          "q": "Vous cherchez un logement meublé pour trois mois, près de l'université, et vous avez un chat. Quelle annonce vous convient ?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2,
+          "why": "فقط آگهی C هر سه شرط را دارد: «meublé»، «Location de courte durée possible, d'un à six mois» (پس سه ماه ممکن است) و «Petits animaux bienvenus». A «Bail d'un an minimum» می‌خواهد، B حیوان نمی‌پذیرد («Animaux interdits») و D «non meublé» است."
+        }
+      ]
+    },
+    {
+      "id": "ce-r-02",
+      "level": "B1",
+      "kind": "rapide",
+      "title": "Offres d'emploi",
+      "text": "A. Café du centre-ville cherche serveur ou serveuse, du lundi au vendredi, le matin. Débutants acceptés, formation offerte.\n\nB. Librairie cherche vendeur ou vendeuse pour les samedis et les dimanches. Aucune expérience demandée : nous vous formerons.\n\nC. Restaurant recrute un aide-cuisinier pour les fins de semaine. Deux ans d'expérience exigés.\n\nD. Supermarché offre des postes de caissier, le soir en semaine et le samedi. Une première expérience est souhaitée.",
+      "questions": [
+        {
+          "q": "Vous êtes étudiant, vous n'avez jamais travaillé et vous n'êtes libre que la fin de semaine. Quelle offre vous convient ?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 1,
+          "why": "آگهی B برای «les samedis et les dimanches» است و «Aucune expérience demandée». A در روزهای وسط هفته است، C «Deux ans d'expérience exigés» می‌خواهد و D شب‌های وسط هفته را هم شامل می‌شود و تجربه می‌خواهد."
+        }
+      ]
+    },
+    {
+      "id": "ce-r-03",
+      "level": "B1",
+      "kind": "rapide",
+      "title": "Sorties en famille",
+      "text": "A. Musée des sciences : atelier de robotique pour les 6 à 12 ans, dimanche à 14 h. Entrée : 8 $ par enfant.\n\nB. Bibliothèque du quartier : heure du conte gratuite pour les 3 à 6 ans, samedi à 10 h 30.\n\nC. Cinéma du Parc : dessin animé dimanche à 14 h. Gratuit pour les moins de 4 ans, tarif réduit pour les autres enfants.\n\nD. Parc des Rapides : spectacle de marionnettes en plein air pour toute la famille, dimanche à 15 h. Entrée libre.",
+      "questions": [
+        {
+          "q": "Vous voulez sortir dimanche après-midi avec vos enfants de 5 et 8 ans, sans rien dépenser. Quelle activité choisissez-vous ?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 3,
+          "why": "D روز یکشنبه ساعت ۱۵، «pour toute la famille» و «Entrée libre» (ورود رایگان) است. A پولی است، B روز شنبه و فقط برای ۳ تا ۶ ساله‌هاست و C فقط برای زیر ۴ سال رایگان است."
+        }
+      ]
+    },
+    {
+      "id": "ce-r-04",
+      "level": "B1",
+      "kind": "rapide",
+      "title": "Cours de français",
+      "text": "A. Ateliers de conversation en petit groupe, les mardis et jeudis de 18 h 30 à 20 h, dans nos locaux du centre-ville.\n\nB. Cours du soir en classe : grammaire, orthographe et rédaction de courriels professionnels.\n\nC. Cours de conversation à distance avec un tuteur, à l'heure de votre choix, sept jours sur sept.\n\nD. Stage intensif d'expression orale en classe, du lundi au vendredi, de 9 h à 12 h.",
+      "questions": [
+        {
+          "q": "Vous travaillez toute la journée et vous voulez améliorer votre français parlé, le soir, dans une vraie salle de classe. Quel cours choisissez-vous ?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 0,
+          "why": "A کلاس مکالمه («Ateliers de conversation») است، عصرها («de 18 h 30 à 20 h») و حضوری («dans nos locaux»). B روی نوشتن و گرامر تمرکز دارد، C «à distance» است و D صبح‌ها برگزار می‌شود، یعنی وقتی شما سر کار هستید."
+        }
+      ]
+    },
+    {
+      "id": "ce-r-05",
+      "level": "B1",
+      "kind": "rapide",
+      "title": "Restaurants",
+      "text": "A. Chez Lucie : cuisine du marché, plusieurs plats sans viande à la carte. Salle privée pour les groupes de 30 personnes au maximum. Ouvert tous les soirs.\n\nB. Le Grill du Nord : spécialités de viandes grillées exclusivement. Grande salle pour les groupes. Ouvert sept soirs sur sept.\n\nC. La Verdure : cuisine entièrement végétarienne, ouverte tous les jours. Petite salle chaleureuse de 15 places.\n\nD. Bistro du Port : menu varié avec choix végétariens, grande salle pour les groupes. Fermé le dimanche soir et le lundi.",
+      "questions": [
+        {
+          "q": "Vous organisez un souper pour vingt collègues un lundi soir. L'une de vos collègues est végétarienne. Quel restaurant réservez-vous ?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 0,
+          "why": "A «plusieurs plats sans viande» دارد، تا ۳۰ نفر جا دارد و «Ouvert tous les soirs» است. B فقط گوشت دارد («exclusivement»)، C فقط ۱۵ جا دارد و D دوشنبه‌ها بسته است («Fermé le dimanche soir et le lundi»)."
+        }
+      ]
+    },
+    {
+      "id": "ce-r-06",
+      "level": "B1",
+      "kind": "rapide",
+      "title": "Réparation d'ordinateurs",
+      "text": "A. Info-Service : réparation en atelier en 24 heures. Déposez votre appareil du lundi au vendredi, de 9 h à 17 h.\n\nB. Techni-Dom : un technicien se rend chez vous, du lundi au vendredi. Comptez trois jours après votre appel.\n\nC. PC Express : réparation en magasin pendant que vous attendez, même le dimanche. Sans rendez-vous.\n\nD. Dépannage Éclair : intervention à domicile sept jours sur sept, le jour même de votre appel.",
+      "questions": [
+        {
+          "q": "Votre ordinateur est tombé en panne samedi soir. Vous en avez besoin lundi matin et vous ne pouvez pas sortir de chez vous. Quel service appelez-vous ?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 3,
+          "why": "D «à domicile»، «sept jours sur sept» و «le jour même de votre appel» است؛ پس یکشنبه به خانه‌ی شما می‌آیند. برای A و C باید از خانه بیرون بروید و B فقط از دوشنبه تا جمعه و با سه روز تأخیر می‌آید."
+        }
+      ]
+    },
+    {
+      "id": "ce-r-07",
+      "level": "B1",
+      "kind": "rapide",
+      "title": "Bénévolat",
+      "text": "A. Banque alimentaire : nous cherchons des bénévoles avec voiture pour livrer des paniers le samedi matin.\n\nB. Maison des jeunes : aide aux devoirs pour les élèves du primaire, du lundi au jeudi, de 15 h 30 à 17 h.\n\nC. Centre des jeunes, à côté du métro : bénévoles recherchés pour animer une soirée de jeux avec des adolescents, le mercredi de 18 h à 21 h.\n\nD. Résidence pour aînés : venez tenir compagnie à nos résidents un soir par semaine, au choix. Accessible en autobus.",
+      "questions": [
+        {
+          "q": "Vous voulez faire du bénévolat auprès des jeunes, un soir par semaine. Vous n'avez pas de voiture. Quelle annonce vous intéresse ?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2,
+          "why": "C کار با «adolescents» است، یک شب در هفته («le mercredi de 18 h à 21 h») و «à côté du métro»، پس ماشین لازم نیست. A ماشین می‌خواهد، B بعدازظهر است نه شب، و D با سالمندان است نه جوانان."
+        }
+      ]
+    },
+    {
+      "id": "ce-r-08",
+      "level": "B1",
+      "kind": "rapide",
+      "title": "Forfaits de téléphone",
+      "text": "A. Forfait Liberté : appels illimités partout au Canada et 20 Go de données. Contrat de deux ans.\n\nB. Forfait Simple : sans contrat. Appels illimités partout au Canada et 1 Go de données.\n\nC. Forfait Web : sans contrat. 50 Go de données et 100 minutes d'appels par mois.\n\nD. Forfait Voisin : sans contrat. Appels illimités dans votre province seulement et 2 Go de données.",
+      "questions": [
+        {
+          "q": "Vous voulez un forfait de téléphone sans engagement. Vous appelez souvent votre famille dans d'autres provinces et vous utilisez très peu Internet. Quel forfait choisissez-vous ?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 1,
+          "why": "B «sans contrat» است و «Appels illimités partout au Canada» دارد؛ ۱ گیگ اینترنت هم برای مصرف کم کافی است. A قرارداد دوساله دارد، C فقط ۱۰۰ دقیقه مکالمه دارد و D فقط داخل استان نامحدود است («dans votre province seulement»)."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-01",
+      "level": "B1",
+      "kind": "administratif",
+      "title": "Lettre de la gérance",
+      "text": "Objet : remplacement des fenêtres\n\nMadame, Monsieur,\n\nNous vous informons que les fenêtres de tous les logements de l'immeuble seront remplacées entre le 6 et le 17 octobre. Les ouvriers auront besoin d'entrer dans chaque appartement pendant une journée complète, de 8 h à 17 h.\n\nVotre présence n'est pas obligatoire : si vous devez vous absenter, vous pouvez laisser votre clé au concierge, M. Dubé. En revanche, nous vous demandons de dégager l'espace devant les fenêtres et de retirer les rideaux avant l'arrivée des ouvriers.\n\nLa date prévue pour votre logement vous sera communiquée par courriel au moins une semaine à l'avance. Si cette date ne vous convient pas, veuillez nous en avertir dans les 48 heures.\n\nRecevez, Madame, Monsieur, nos salutations distinguées.\n\nLa gérance",
+      "questions": [
+        {
+          "q": "Que doivent faire les locataires avant les travaux ?",
+          "options": [
+            "Rester chez eux de 8 h à 17 h le jour des travaux.",
+            "Libérer l'accès aux fenêtres et enlever les rideaux.",
+            "Remettre obligatoirement leur clé au concierge.",
+            "Choisir eux-mêmes une date entre le 6 et le 17 octobre."
+          ],
+          "answer": 1,
+          "why": "در نامه آمده «nous vous demandons de dégager l'espace devant les fenêtres et de retirer les rideaux». حضور مستأجر لازم نیست («Votre présence n'est pas obligatoire») و سپردن کلید به سرایدار فقط یک امکان است («vous pouvez»)، نه اجبار."
+        },
+        {
+          "q": "Quel est le but principal de cette lettre ?",
+          "options": [
+            "Annoncer des travaux et expliquer comment s'y préparer.",
+            "Demander aux locataires leur avis sur un projet de travaux.",
+            "S'excuser du retard pris par des travaux.",
+            "Réclamer aux locataires une participation aux frais des travaux."
+          ],
+          "answer": 0,
+          "why": "نامه با «Nous vous informons que...» شروع می‌شود و بعد توضیح می‌دهد مستأجران چه کارهایی باید بکنند؛ یعنی هدف، خبر دادن از تعمیرات و آماده شدن برای آن است. نظر کسی پرسیده نشده و حرفی از هزینه هم نیست."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-02",
+      "level": "B1",
+      "kind": "administratif",
+      "title": "Courriel des ressources humaines",
+      "text": "Objet : votre candidature au poste d'agent d'accueil\n\nBonjour Madame Haddad,\n\nNous avons bien reçu votre candidature et votre profil a retenu notre attention. Nous aimerions vous rencontrer pour un entretien le mardi 18 mars à 10 h, dans nos bureaux du boulevard Laurier.\n\nL'entretien durera environ quarante-cinq minutes et se déroulera en deux parties : une discussion avec la responsable du service, puis un court exercice pratique à l'ordinateur. Merci d'apporter une copie de vos diplômes ; il n'est pas nécessaire de fournir des lettres de recommandation à cette étape.\n\nPourriez-vous confirmer votre présence par retour de courriel d'ici jeudi ? Si vous n'êtes pas disponible ce jour-là, proposez-nous une autre date dans la même semaine.\n\nCordialement,\nJulien Morin\nRessources humaines",
+      "questions": [
+        {
+          "q": "Pourquoi Julien Morin écrit-il à Mme Haddad ?",
+          "options": [
+            "Pour lui annoncer qu'elle est engagée.",
+            "Pour lui demander de compléter son dossier de candidature.",
+            "Pour reporter un entretien à une autre date.",
+            "Pour l'inviter à un entretien d'embauche."
+          ],
+          "answer": 3,
+          "why": "«Nous aimerions vous rencontrer pour un entretien le mardi 18 mars»: این یک دعوت به مصاحبه است. هنوز استخدامی در کار نیست؛ فقط «votre profil a retenu notre attention»."
+        },
+        {
+          "q": "Que doit faire Mme Haddad d'ici jeudi ?",
+          "options": [
+            "Envoyer ses lettres de recommandation.",
+            "Faire un exercice pratique à l'ordinateur.",
+            "Répondre pour dire si elle viendra.",
+            "Rencontrer la responsable du service."
+          ],
+          "answer": 2,
+          "why": "«Pourriez-vous confirmer votre présence par retour de courriel d'ici jeudi ?» یعنی تا پنجشنبه باید با ایمیل خبر بدهد که می‌آید یا نه. «lettres de recommandation» در این مرحله لازم نیست («il n'est pas nécessaire») و تمرین عملی و گفت‌وگو با مسئول در خودِ روز مصاحبه انجام می‌شود."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-03",
+      "level": "B1",
+      "kind": "administratif",
+      "title": "Lettre de la banque",
+      "text": "Objet : votre nouvelle carte de débit\n\nChère cliente, cher client,\n\nVotre carte de débit actuelle arrive à expiration à la fin du mois de mai. Vous trouverez votre nouvelle carte dans cette enveloppe. Pour l'activer, il suffit de l'utiliser une première fois à l'un de nos guichets automatiques avec votre code habituel : vous n'avez donc pas besoin de choisir un nouveau code ni de vous présenter au comptoir.\n\nVotre ancienne carte restera valide jusqu'au 31 mai, à moins que vous n'activiez la nouvelle avant cette date ; dans ce cas, elle cessera aussitôt de fonctionner. Pensez ensuite à la détruire.\n\nSi vous avez enregistré votre carte pour des paiements automatiques, n'oubliez pas de communiquer le nouveau numéro aux entreprises concernées.\n\nVotre conseiller reste à votre disposition pour toute question.\n\nLa Caisse du Saint-Laurent",
+      "questions": [
+        {
+          "q": "Pourquoi la banque envoie-t-elle cette lettre ?",
+          "options": [
+            "Pour accompagner l'envoi d'une carte et dire comment la mettre en service.",
+            "Pour avertir le client que son compte sera fermé à la fin du mois.",
+            "Pour inviter le client à venir chercher sa carte au comptoir.",
+            "Pour proposer au client un nouveau service de paiements automatiques."
+          ],
+          "answer": 0,
+          "why": "در نامه آمده «Vous trouverez votre nouvelle carte dans cette enveloppe» و بعد روش فعال‌سازی توضیح داده می‌شود. کارت قدیمی منقضی می‌شود، نه حساب؛ و لازم نیست به «comptoir» مراجعه کنید."
+        },
+        {
+          "q": "Que se passe-t-il si le client active sa nouvelle carte le 15 mai ?",
+          "options": [
+            "Son ancienne carte reste valide jusqu'au 31 mai.",
+            "Ses paiements automatiques passent d'eux-mêmes sur la nouvelle carte.",
+            "Il doit rapporter son ancienne carte à la banque.",
+            "Son ancienne carte ne fonctionne plus à partir de ce moment-là."
+          ],
+          "answer": 3,
+          "why": "«Votre ancienne carte restera valide jusqu'au 31 mai, à moins que vous n'activiez la nouvelle avant cette date ; dans ce cas, elle cessera aussitôt de fonctionner». «à moins que» یعنی «مگر این‌که»: اگر کارت جدید را ۱۵ مه فعال کنید، کارت قدیمی همان لحظه از کار می‌افتد. شماره‌ی جدید را هم خودتان باید به شرکت‌ها بدهید."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-04",
+      "level": "B1",
+      "kind": "administratif",
+      "title": "Note de service",
+      "text": "NOTE DE SERVICE\nDestinataires : tout le personnel\nObjet : télétravail\n\nÀ compter du 1er février, les employés qui le souhaitent pourront travailler de la maison jusqu'à deux jours par semaine. Ces journées devront être fixées à l'avance avec votre responsable d'équipe, qui pourra les refuser lorsque votre présence au bureau est indispensable.\n\nLe mardi restera une journée de présence pour tous, car c'est le jour des réunions d'équipe. Pendant vos journées de télétravail, vous devrez être joignable par téléphone et par messagerie de 9 h à 16 h.\n\nL'entreprise prête un ordinateur portable ; en revanche, elle ne rembourse pas les frais de connexion Internet.\n\nPour faire une demande, remplissez le formulaire disponible sur l'intranet avant le 20 janvier.\n\nLa direction",
+      "questions": [
+        {
+          "q": "Quelle règle s'applique au télétravail ?",
+          "options": [
+            "Il est possible tous les jours, sauf le mardi.",
+            "Il est obligatoire deux jours par semaine pour tout le personnel.",
+            "Il faut s'entendre d'abord avec son responsable sur les jours choisis.",
+            "Il donne droit au remboursement de la connexion Internet."
+          ],
+          "answer": 2,
+          "why": "«Ces journées devront être fixées à l'avance avec votre responsable d'équipe»: روزهای دورکاری باید از قبل با مسئول تیم هماهنگ شود. دورکاری اختیاری است («les employés qui le souhaitent») و حداکثر دو روز («jusqu'à deux jours par semaine»)، نه هر روز به‌جز سه‌شنبه."
+        },
+        {
+          "q": "Quel est l'objectif de cette note ?",
+          "options": [
+            "Présenter les conditions d'une nouvelle organisation du travail.",
+            "Rappeler aux employés qu'ils doivent assister aux réunions du mardi.",
+            "Annoncer la fin du télétravail dans l'entreprise.",
+            "Demander aux employés d'acheter un ordinateur portable."
+          ],
+          "answer": 0,
+          "why": "یادداشت قواعد یک امکان جدید، یعنی دورکاری از اول فوریه، را توضیح می‌دهد: تعداد روزها، ساعت در دسترس بودن، تجهیزات و روش درخواست. اشاره به جلسه‌های سه‌شنبه فقط یکی از جزئیات است، نه هدف اصلی؛ لپ‌تاپ را هم شرکت امانت می‌دهد («prête»)."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-05",
+      "level": "B1",
+      "kind": "administratif",
+      "title": "Courriel du service à la clientèle",
+      "text": "Objet : votre commande numéro 48213\n\nBonjour Monsieur Nguyen,\n\nNous avons bien reçu votre message du 4 novembre et nous comprenons votre mécontentement. Votre commande aurait dû arriver en cinq jours ; or, elle vous a été livrée avec deux semaines de retard, ce qui n'est pas acceptable.\n\nAprès vérification, ce retard est dû à une erreur de notre entrepôt et non au transporteur. Pour nous faire pardonner, nous vous remboursons les frais de livraison. La somme sera versée sur votre carte de crédit d'ici dix jours ouvrables. Nous vous offrons également une réduction de 15 % sur votre prochain achat, valable jusqu'à la fin de l'année.\n\nEn espérant garder votre confiance, nous vous prions d'accepter toutes nos excuses.\n\nSophie Lavoie\nService à la clientèle, Maison Boréale",
+      "questions": [
+        {
+          "q": "Qu'est-ce que l'entreprise rembourse à M. Nguyen ?",
+          "options": [
+            "Le prix total de sa commande.",
+            "15 % du prix de sa commande.",
+            "Le prix de son prochain achat.",
+            "Le coût du transport de sa commande."
+          ],
+          "answer": 3,
+          "why": "«nous vous remboursons les frais de livraison»: فقط هزینه‌ی ارسال پس داده می‌شود، نه کل مبلغ سفارش. «15 %» تخفیف خرید بعدی است («une réduction de 15 % sur votre prochain achat»)، نه بازپرداخت."
+        },
+        {
+          "q": "Dans quelle intention Sophie Lavoie écrit-elle ?",
+          "options": [
+            "Contester la réclamation d'un client.",
+            "Prévenir un client que sa commande arrivera en retard.",
+            "Demander à un client des précisions sur sa plainte.",
+            "Reconnaître une faute et offrir un dédommagement."
+          ],
+          "answer": 3,
+          "why": "نویسنده اشتباه را می‌پذیرد («une erreur de notre entrepôt»، «ce qui n'est pas acceptable») و برای جبران، بازپرداخت و تخفیف پیشنهاد می‌کند («Pour nous faire pardonner»). سفارش قبلاً رسیده است، پس خبر دادن از تأخیر هدف نامه نیست."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-06",
+      "level": "B2",
+      "kind": "administratif",
+      "title": "Lettre de la municipalité",
+      "text": "Objet : projet de piste cyclable sur l'avenue des Pins\n\nMadame, Monsieur,\n\nLa Ville étudie actuellement l'aménagement d'une piste cyclable protégée sur l'avenue des Pins, entre la rue Cartier et le parc Lafontaine. Ce projet, s'il est adopté, entraînerait la suppression d'une quarantaine de places de stationnement du côté nord de l'avenue ; le côté sud ne serait pas touché.\n\nAvant de prendre une décision, le conseil municipal souhaite recueillir l'opinion des résidents et des commerçants du secteur. Une soirée d'information aura lieu le mercredi 22 avril à 19 h, à la salle du conseil. Les plans y seront présentés et chacun pourra poser ses questions.\n\nLes personnes qui ne peuvent pas se déplacer ont jusqu'au 30 avril pour transmettre leurs commentaires par écrit, au moyen du formulaire en ligne. Aucun avis reçu après cette date ne sera pris en compte.\n\nVeuillez agréer, Madame, Monsieur, nos salutations distinguées.\n\nLe Service de l'urbanisme",
+      "questions": [
+        {
+          "q": "Quelle conséquence le projet aurait-il sur le stationnement ?",
+          "options": [
+            "Le stationnement serait interdit des deux côtés de l'avenue.",
+            "Environ quarante places disparaîtraient d'un seul côté de l'avenue.",
+            "Quarante nouvelles places seraient créées du côté sud.",
+            "Le stationnement deviendrait payant du côté nord."
+          ],
+          "answer": 1,
+          "why": "«la suppression d'une quarantaine de places de stationnement du côté nord de l'avenue ; le côté sud ne serait pas touché»: حدود چهل جای پارک فقط در یک سمت خیابان حذف می‌شود. «une quarantaine» یعنی «حدود چهل» و سمت جنوب تغییری نمی‌کند."
+        },
+        {
+          "q": "Que souhaite obtenir la Ville en envoyant cette lettre ?",
+          "options": [
+            "L'accord des résidents pour supprimer tout le stationnement de l'avenue.",
+            "Une contribution financière des commerçants du secteur.",
+            "Des volontaires pour présenter les plans le 22 avril.",
+            "L'avis des gens du quartier avant de trancher."
+          ],
+          "answer": 3,
+          "why": "«Avant de prendre une décision, le conseil municipal souhaite recueillir l'opinion des résidents et des commerçants du secteur»: شهرداری پیش از تصمیم‌گیری نظر اهالی و کاسب‌های محل را می‌خواهد. پروژه هنوز تصویب نشده است («s'il est adopté»)."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-07",
+      "level": "B2",
+      "kind": "administratif",
+      "title": "Courriel interne",
+      "text": "Objet : formation obligatoire en sécurité informatique\n\nBonjour à toutes et à tous,\n\nÀ la suite des tentatives de fraude par courriel qui ont visé plusieurs de nos services le mois dernier, la direction a décidé de rendre obligatoire une formation en sécurité informatique pour l'ensemble du personnel, y compris les employés à temps partiel et les stagiaires.\n\nCette formation, d'une durée de deux heures, se suit en ligne, au moment qui vous convient, mais elle doit être terminée avant le 15 juin. Elle sera comptée comme du temps de travail. À la fin, un court questionnaire permettra de vérifier vos connaissances ; il faudra obtenir au moins 80 % pour recevoir l'attestation. En cas d'échec, vous pourrez le repasser autant de fois que nécessaire.\n\nPassé le 15 juin, l'accès à la messagerie sera suspendu pour les personnes qui n'auront pas obtenu leur attestation.\n\nMerci de votre collaboration.\n\nNadia Benali\nDirectrice des systèmes d'information",
+      "questions": [
+        {
+          "q": "Qui doit suivre cette formation ?",
+          "options": [
+            "Seulement les services visés par les tentatives de fraude.",
+            "Toutes les personnes qui travaillent dans l'entreprise, sans exception.",
+            "Tout le personnel, sauf les stagiaires et les employés à temps partiel.",
+            "Les employés qui n'ont pas obtenu 80 % au questionnaire."
+          ],
+          "answer": 1,
+          "why": "«pour l'ensemble du personnel, y compris les employés à temps partiel et les stagiaires»: «y compris» یعنی «از جمله»؛ پس همه، حتی پاره‌وقت‌ها و کارآموزها، باید دوره را بگذرانند. گزینه‌ای که «sauf» دارد دقیقاً برعکسِ متن است."
+        },
+        {
+          "q": "Qu'arrivera-t-il à un employé qui n'a toujours pas son attestation le 16 juin ?",
+          "options": [
+            "Il devra suivre la formation en dehors de ses heures de travail.",
+            "Il n'aura plus le droit de repasser le questionnaire.",
+            "Il recevra un avertissement écrit de la direction.",
+            "Il ne pourra plus utiliser sa messagerie professionnelle."
+          ],
+          "answer": 3,
+          "why": "«Passé le 15 juin, l'accès à la messagerie sera suspendu pour les personnes qui n'auront pas obtenu leur attestation»: بعد از ۱۵ ژوئن دسترسی به ایمیل کاری قطع می‌شود. آزمون را می‌توان «autant de fois que nécessaire» تکرار کرد و دوره جزو ساعت کاری حساب می‌شود («comptée comme du temps de travail»)."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-08",
+      "level": "B2",
+      "kind": "administratif",
+      "title": "Lettre de l'assureur",
+      "text": "Objet : votre déclaration de sinistre du 3 février — dossier incomplet\n\nMadame Fortin,\n\nNous accusons réception de votre déclaration concernant le dégât d'eau survenu dans votre cuisine. Avant de pouvoir évaluer le montant de votre indemnité, nous avons besoin de pièces complémentaires.\n\nVous nous avez déjà transmis les photographies des dommages, et nous vous en remercions. Il nous manque toutefois la facture du plombier qui est intervenu en urgence ainsi qu'au moins deux devis pour la remise en état du plancher. Nous vous rappelons qu'aucune réparation définitive ne doit être entreprise avant le passage de notre expert, faute de quoi les frais pourraient rester à votre charge.\n\nNotre expert communiquera avec vous dans les prochains jours pour fixer un rendez-vous. Sans nouvelles de votre part dans un délai de trente jours, nous serons contraints de fermer votre dossier.\n\nVeuillez agréer, Madame Fortin, l'expression de nos sentiments distingués.\n\nMarc Pelletier\nService des réclamations, Assurances du Nord",
+      "questions": [
+        {
+          "q": "Quels documents Mme Fortin doit-elle encore envoyer ?",
+          "options": [
+            "La facture du plombier et plusieurs devis de réparation.",
+            "Les photographies des dommages et la facture du plombier.",
+            "Un seul devis et le rapport de l'expert.",
+            "Sa déclaration de sinistre et des photographies."
+          ],
+          "answer": 0,
+          "why": "«Il nous manque toutefois la facture du plombier ... ainsi qu'au moins deux devis»: فاکتور لوله‌کش و دست‌کم دو پیش‌فاکتور کم است. عکس‌ها قبلاً فرستاده شده‌اند («Vous nous avez déjà transmis les photographies des dommages»)."
+        },
+        {
+          "q": "Que recommande l'assureur à Mme Fortin au sujet des travaux ?",
+          "options": [
+            "De faire réparer le plancher le plus vite possible.",
+            "De payer elle-même toutes les réparations.",
+            "D'attendre la visite de l'expert avant de faire réparer le plancher pour de bon.",
+            "De ne plus faire appel à un plombier en urgence."
+          ],
+          "answer": 2,
+          "why": "«aucune réparation définitive ne doit être entreprise avant le passage de notre expert, faute de quoi les frais pourraient rester à votre charge»: قبل از آمدن کارشناس نباید تعمیر قطعی انجام شود، وگرنه ممکن است هزینه به گردن خودش بیفتد. «faute de quoi» یعنی «در غیر این صورت»."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-09",
+      "level": "B2",
+      "kind": "administratif",
+      "title": "Réponse à une candidature",
+      "text": "Objet : votre candidature au poste de coordonnateur de projets\n\nMonsieur Rahimi,\n\nNous vous remercions de l'intérêt que vous portez à notre organisme et du temps que vous avez consacré à nos deux entretiens.\n\nLe comité de sélection a été sensible à la qualité de votre parcours, en particulier à votre expérience de terrain. Néanmoins, après mûre réflexion, il a retenu une personne dont le profil correspondait davantage aux exigences du poste, notamment en matière de gestion budgétaire.\n\nCette décision ne remet nullement en cause vos compétences. C'est pourquoi nous nous permettons de vous signaler qu'un poste de chargé de communication sera ouvert en septembre ; si celui-ci vous intéresse, nous vous encourageons vivement à nous faire parvenir votre candidature. Avec votre accord, nous conserverons par ailleurs votre dossier pendant un an.\n\nNous vous souhaitons beaucoup de succès dans vos démarches.\n\nClaire Bouchard\nDirectrice générale, Entraide Outaouais",
+      "questions": [
+        {
+          "q": "Que nous apprend cette lettre sur la candidature de M. Rahimi ?",
+          "options": [
+            "Elle a été acceptée pour un poste de chargé de communication.",
+            "Elle sera réexaminée en septembre par le comité de sélection.",
+            "Elle a été refusée faute d'expérience de terrain.",
+            "Elle a été écartée au profit de celle d'une autre personne."
+          ],
+          "answer": 3,
+          "why": "«il a retenu une personne dont le profil correspondait davantage aux exigences du poste»: کمیته فرد دیگری را انتخاب کرده است. «expérience de terrain» نقطه‌ی قوت او بوده، نه دلیل رد شدن؛ و برای شغل «chargé de communication» باید خودش دوباره درخواست بدهد."
+        },
+        {
+          "q": "Quelle attitude Claire Bouchard adopte-t-elle envers M. Rahimi ?",
+          "options": [
+            "Elle lui annonce un refus tout en l'incitant à postuler de nouveau.",
+            "Elle lui reproche de mal maîtriser la gestion budgétaire.",
+            "Elle lui promet le prochain poste disponible.",
+            "Elle reste froide et ne lui donne aucune explication."
+          ],
+          "answer": 0,
+          "why": "لحن نامه محترمانه و دلگرم‌کننده است: خبر رد شدن را می‌دهد («Néanmoins ...») ولی می‌گوید «nous vous encourageons vivement à nous faire parvenir votre candidature». قولی برای استخدام داده نشده، فقط دعوت به درخواست دوباره است؛ سرزنشی هم در کار نیست («ne remet nullement en cause vos compétences»)."
+        }
+      ]
+    },
+    {
+      "id": "ce-a-10",
+      "level": "B2",
+      "kind": "administratif",
+      "title": "Lettre d'une clinique",
+      "text": "Objet : départ à la retraite de la docteure Lemieux\n\nChère patiente, cher patient,\n\nAprès trente et un ans de pratique, la docteure Hélène Lemieux prendra sa retraite le 30 juin prochain. Elle tient à vous remercier de la confiance que vous lui avez accordée.\n\nSoyez rassurés : vous ne vous retrouverez pas sans médecin. À compter du 1er juillet, votre dossier sera automatiquement confié au docteur Samuel Ouellet, qui se joint à notre équipe. Vous n'avez aucune démarche à effectuer, sauf si vous préférez être suivi dans une autre clinique ; dans ce cas, il vous suffit de nous en aviser par écrit pour que nous transférions votre dossier.\n\nLes rendez-vous déjà fixés après le 30 juin sont maintenus, aux mêmes dates et aux mêmes heures. D'ici là, la docteure Lemieux continuera de recevoir ses patients, mais elle n'acceptera plus de nouveaux rendez-vous après le 15 juin.\n\nRecevez nos salutations les meilleures.\n\nLa Clinique médicale du Vieux-Moulin",
+      "questions": [
+        {
+          "q": "Que doit faire un patient qui veut continuer à être suivi dans cette clinique ?",
+          "options": [
+            "Écrire à la clinique pour demander le transfert de son dossier.",
+            "Rien de particulier.",
+            "Prendre un nouveau rendez-vous avant le 15 juin.",
+            "S'inscrire auprès du docteur Ouellet avant le 1er juillet."
+          ],
+          "answer": 1,
+          "why": "«Vous n'avez aucune démarche à effectuer, sauf si vous préférez être suivi dans une autre clinique»: کسی که در همین کلینیک می‌ماند لازم نیست هیچ کاری بکند. نامه نوشتن فقط برای کسانی است که می‌خواهند به کلینیک دیگری بروند («sauf si»)؛ پرونده هم «automatiquement» منتقل می‌شود."
+        },
+        {
+          "q": "Quel est le but principal de cette lettre ?",
+          "options": [
+            "Informer les patients que la clinique va fermer.",
+            "Annoncer un changement de médecin et tranquilliser les patients.",
+            "Inviter les patients à une fête de départ.",
+            "Demander aux patients de se trouver un nouveau médecin."
+          ],
+          "answer": 1,
+          "why": "نامه بازنشستگی دکتر Lemieux و جانشینی دکتر Ouellet را خبر می‌دهد و با «Soyez rassurés : vous ne vous retrouverez pas sans médecin» به بیماران اطمینان می‌دهد. کلینیک بسته نمی‌شود و بیماران لازم نیست دنبال پزشک بگردند."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-01",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Des ruelles qui reverdissent",
+      "text": "À Montréal, on compte aujourd'hui plusieurs centaines de « ruelles vertes » : d'anciens passages bétonnés, coincés entre deux rangées d'immeubles, que les habitants ont eux-mêmes transformés en jardins. L'idée ne vient pas de la mairie, mais des résidents. Ce sont eux qui déposent un projet, retirent une partie de l'asphalte, plantent arbustes et légumes, puis entretiennent le tout, saison après saison. L'arrondissement, lui, se contente de fournir la terre, quelques végétaux et un peu de conseils.\n\nLes bienfaits sont réels. En été, la température y est inférieure de plusieurs degrés à celle des rues voisines, et l'eau de pluie s'infiltre dans le sol au lieu de saturer les égouts. Mais les habitants insistent surtout sur un autre effet, moins mesurable : on se parle davantage. Les enfants jouent dehors, les voisins échangent des tomates et des coups de main.\n\nIl serait pourtant naïf d'y voir une solution miracle. Une ruelle verte ne survit que si un petit groupe de bénévoles s'en occupe ; quand ces personnes déménagent, les plates-bandes sont souvent laissées à l'abandon. Et l'on remarque que ces projets fleurissent surtout dans les quartiers déjà favorisés. Verdir la ville est une excellente chose ; encore faudrait-il que tous les quartiers en profitent.",
+      "questions": [
+        {
+          "q": "Quel rôle l'arrondissement joue-t-il dans ces projets ?",
+          "options": [
+            "Il choisit les ruelles à transformer.",
+            "Il se charge de l'entretien des plantations.",
+            "Il apporte une aide matérielle limitée.",
+            "Il retire l'asphalte avant l'arrivée des résidents."
+          ],
+          "answer": 2,
+          "why": "«L'arrondissement, lui, se contente de fournir la terre, quelques végétaux et un peu de conseils»: «se contente de» یعنی فقط همین کار را می‌کند؛ کمکِ محدودِ مادی. ارائه‌ی پروژه، برداشتن آسفالت و نگهداری همه کار خود ساکنان است."
+        },
+        {
+          "q": "Quelle est la position de l'auteur sur les ruelles vertes ?",
+          "options": [
+            "Il y voit la solution idéale aux problèmes des grandes villes.",
+            "Il estime que ces projets n'ont aucun effet sur l'environnement.",
+            "Il pense que la mairie devrait interdire ces transformations.",
+            "Il approuve l'initiative, mais la juge fragile et inégalement répartie."
+          ],
+          "answer": 3,
+          "why": "نویسنده می‌گوید «Les bienfaits sont réels» و «Verdir la ville est une excellente chose»، اما با «Il serait pourtant naïf d'y voir une solution miracle» و «encore faudrait-il que tous les quartiers en profitent» دو ایراد می‌گیرد: وابستگی به چند داوطلب و تمرکز در محله‌های مرفه."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-02",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Le téléphone reste à la porte",
+      "text": "Depuis la rentrée, les téléphones cellulaires sont interdits dans les salles de classe de nombreuses écoles secondaires. Les enseignants s'en réjouissent presque tous : selon eux, les élèves sont plus attentifs et les conflits liés aux réseaux sociaux ont diminué pendant les cours.\n\nFaut-il pour autant aller plus loin et bannir l'appareil de toute l'école, y compris pendant les pauses et le dîner ? Certaines directions l'ont fait. Dans un établissement de Gatineau, les élèves déposent leur téléphone dans un casier le matin et ne le reprennent qu'en fin de journée. La directrice assure que la cour a changé de visage : on y joue de nouveau au ballon, on y discute.\n\nLes élèves, eux, sont partagés. Si quelques-uns avouent se sentir « libérés », la plupart dénoncent une mesure qui les traite comme des enfants. Quant aux parents, beaucoup tiennent à pouvoir joindre leur adolescent à tout moment.\n\nLes chercheurs invitent à la prudence. Les études disponibles montrent un effet positif sur la concentration, mais rien ne prouve, pour l'instant, que l'interdiction améliore les résultats scolaires ou le bien-être. Surtout, elle ne dit rien de ce qui se passe le soir, à la maison, où les jeunes passent le plus de temps devant leur écran. Interdire est simple ; apprendre à s'en servir demande davantage d'efforts.",
+      "questions": [
+        {
+          "q": "Que font les élèves de l'école de Gatineau ?",
+          "options": [
+            "Ils rangent leur téléphone dans leur sac pendant les cours seulement.",
+            "Ils peuvent utiliser leur téléphone pendant le dîner.",
+            "Ils doivent laisser leur téléphone à la maison.",
+            "Ils se séparent de leur téléphone pendant toute la journée d'école."
+          ],
+          "answer": 3,
+          "why": "«les élèves déposent leur téléphone dans un casier le matin et ne le reprennent qu'en fin de journée»: «ne ... que» یعنی «فقط»؛ تلفن را فقط آخر روز پس می‌گیرند، پس در زنگ تفریح و ناهار هم آن را ندارند."
+        },
+        {
+          "q": "Que laissent entendre les chercheurs cités dans l'article ?",
+          "options": [
+            "L'interdiction fait nettement progresser les notes des élèves.",
+            "L'interdiction nuit à la concentration des élèves.",
+            "Les bienfaits de l'interdiction ne sont que partiellement démontrés.",
+            "Les jeunes utilisent surtout leur téléphone à l'école."
+          ],
+          "answer": 2,
+          "why": "«Les études disponibles montrent un effet positif sur la concentration, mais rien ne prouve, pour l'instant, que l'interdiction améliore les résultats scolaires ou le bien-être»: یعنی فقط بخشی از فایده‌ها ثابت شده است. جوانان هم بیشترین وقت را «le soir, à la maison» پای صفحه‌نمایش می‌گذرانند، نه در مدرسه."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-03",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Quatre jours, et après ?",
+      "text": "Travailler quatre jours et être payé pour cinq : l'idée, longtemps jugée utopique, séduit un nombre croissant d'entreprises québécoises. Une firme de comptabilité de Québec l'a adoptée il y a deux ans. Ses quarante employés travaillent désormais trente-deux heures par semaine, sans perte de salaire. Le bilan dressé par la direction est flatteur : les démissions sont devenues rares, les candidatures affluent et le chiffre d'affaires n'a pas baissé.\n\nComment est-ce possible ? En réduisant ce qui fait perdre du temps, répond le directeur. Les réunions ont été limitées à trente minutes et les courriels internes, réduits au strict nécessaire. « Nous ne travaillons pas moins, nous travaillons autrement », résume-t-il.\n\nCe modèle a toutefois ses limites. Il convient bien aux bureaux, beaucoup moins aux hôpitaux, aux commerces ou aux usines, où il faut assurer une présence continue. Réduire le temps de travail y obligerait à embaucher, alors que la main-d'œuvre manque déjà. Par ailleurs, quelques employés de la firme reconnaissent que leurs journées sont devenues plus intenses et que les pauses entre collègues leur manquent.\n\nLa semaine de quatre jours n'est donc ni une mode passagère ni une recette universelle. Elle mérite d'être essayée là où elle est réalisable, à condition d'en mesurer honnêtement les effets.",
+      "questions": [
+        {
+          "q": "Comment la firme de comptabilité a-t-elle pu raccourcir la semaine de travail ?",
+          "options": [
+            "En éliminant les pertes de temps dans son organisation.",
+            "En embauchant du personnel supplémentaire.",
+            "En diminuant légèrement les salaires.",
+            "En supprimant complètement les réunions."
+          ],
+          "answer": 0,
+          "why": "مدیر می‌گوید «En réduisant ce qui fait perdre du temps»: جلسه‌ها کوتاه و ایمیل‌های داخلی کم شده‌اند. جلسه‌ها «limitées à trente minutes» شده‌اند، نه حذف؛ حقوق هم کم نشده است («sans perte de salaire»)."
+        },
+        {
+          "q": "Quel jugement l'auteur porte-t-il sur la semaine de quatre jours ?",
+          "options": [
+            "C'est une mode qui disparaîtra rapidement.",
+            "Elle devrait être imposée à toutes les entreprises.",
+            "Elle n'apporte rien aux entreprises qui l'ont essayée.",
+            "Elle est intéressante, mais ne peut pas s'appliquer partout."
+          ],
+          "answer": 3,
+          "why": "جمله‌ی پایانی: «ni une mode passagère ni une recette universelle. Elle mérite d'être essayée là où elle est réalisable». یعنی ایده را ارزشمند می‌داند، ولی نه برای همه‌جا (مثلاً بیمارستان‌ها و کارخانه‌ها)."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-04",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Sous le même toit, à soixante ans d'écart",
+      "text": "À Sherbrooke, Margot, 21 ans, étudiante en soins infirmiers, partage depuis septembre la maison de Rita, 83 ans. Elle paie un loyer deux fois moins élevé que celui d'un studio ; en échange, elle sort les poubelles, déneige l'entrée et soupe avec sa logeuse deux soirs par semaine. Toutes deux ont été mises en relation par un organisme qui rencontre les candidats, vérifie leurs références et rédige avec eux une entente écrite.\n\nLa formule répond à deux problèmes à la fois : la pénurie de logements abordables pour les étudiants et l'isolement des personnes âgées, dont beaucoup vivent seules dans des maisons devenues trop grandes. Elle permet aussi à certains aînés de rester chez eux plus longtemps.\n\nReste que ces jumelages demeurent peu nombreux. Les aînés hésitent à ouvrir leur porte à un inconnu, et leurs enfants s'inquiètent parfois davantage qu'eux. Du côté des jeunes, certains s'attendent à un simple logement bon marché et découvrent qu'on leur demande surtout du temps et de l'attention.\n\n« Ce n'est pas une location, c'est une relation », prévient la coordonnatrice de l'organisme. Elle précise que l'étudiant n'est ni un employé ni un soignant : il n'a pas à donner de soins ni à faire le ménage de toute la maison. Les ententes qui durent sont celles où chacun a compris ce que l'autre attendait.",
+      "questions": [
+        {
+          "q": "Que fait l'organisme mentionné dans l'article ?",
+          "options": [
+            "Il sélectionne les participants et encadre leur accord.",
+            "Il loue des studios à moitié prix aux étudiants.",
+            "Il envoie des soignants chez les personnes âgées.",
+            "Il paie une partie du loyer à la place des étudiants."
+          ],
+          "answer": 0,
+          "why": "«un organisme qui rencontre les candidats, vérifie leurs références et rédige avec eux une entente écrite»: این سازمان داوطلبان را گزینش می‌کند و توافق‌نامه را با آن‌ها می‌نویسد. خودش خانه اجاره نمی‌دهد و پرستار هم نمی‌فرستد."
+        },
+        {
+          "q": "Que peut-on déduire des propos de la coordonnatrice ?",
+          "options": [
+            "L'étudiant doit veiller sur la santé de la personne âgée.",
+            "L'étudiant est chargé de tout l'entretien de la maison.",
+            "Cette formule exige un engagement humain, et pas seulement un intérêt financier.",
+            "Cette formule convient à tous les jeunes qui cherchent un loyer peu élevé."
+          ],
+          "answer": 2,
+          "why": "«Ce n'est pas une location, c'est une relation» و این‌که از جوان‌ها «surtout du temps et de l'attention» خواسته می‌شود نشان می‌دهد تعهد انسانی لازم است، نه فقط علاقه به اجاره‌ی ارزان. دانشجو «ni un employé ni un soignant» است، پس مراقبت پزشکی و نظافت کل خانه وظیفه‌ی او نیست."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-05",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Réparer plutôt que jeter",
+      "text": "Un samedi par mois, le sous-sol de la bibliothèque de Rimouski se remplit de grille-pain muets, de lampes capricieuses et de pantalons déchirés. Autour des tables, une dizaine de bénévoles — électriciens à la retraite, couturières, bricoleurs passionnés — tentent de leur redonner vie. L'entrée est libre, le service aussi ; on demande seulement au propriétaire de rester et de participer à la réparation.\n\nCar le but de ces « cafés de réparation » n'est pas uniquement de sauver des objets. Il s'agit aussi de transmettre un savoir-faire qui se perd et de montrer qu'un appareil en panne n'est pas forcément un déchet. Environ six objets sur dix repartent en état de marche. Pour les autres, le diagnostic est souvent le même : la pièce de rechange n'existe plus, ou l'appareil a été conçu de façon à ne pas pouvoir être ouvert.\n\nC'est là que le bât blesse. Tant que les fabricants auront intérêt à vendre du neuf plutôt qu'à faciliter la réparation, la bonne volonté des bénévoles ne suffira pas. Certains pays européens obligent déjà les marques à afficher un « indice de réparabilité » sur leurs produits et à fournir des pièces pendant plusieurs années. On aimerait que nos gouvernements s'en inspirent, au lieu de se contenter d'applaudir les initiatives citoyennes.",
+      "questions": [
+        {
+          "q": "Que demande-t-on aux personnes qui apportent un objet ?",
+          "options": [
+            "De prendre part elles-mêmes à la réparation.",
+            "De payer une petite somme aux bénévoles.",
+            "De laisser l'objet sur place pendant un mois.",
+            "D'apporter la pièce de rechange nécessaire."
+          ],
+          "answer": 0,
+          "why": "«on demande seulement au propriétaire de rester et de participer à la réparation»: تنها خواسته این است که صاحب وسیله بماند و در تعمیر شرکت کند. ورود و خدمات رایگان است («L'entrée est libre, le service aussi»)."
+        },
+        {
+          "q": "Que reproche l'auteur aux gouvernements ?",
+          "options": [
+            "De ne pas financer suffisamment les bibliothèques.",
+            "De féliciter les citoyens sans imposer de règles aux fabricants.",
+            "D'interdire la vente de pièces de rechange.",
+            "D'obliger les marques à afficher un indice de réparabilité."
+          ],
+          "answer": 1,
+          "why": "جمله‌ی آخر: «On aimerait que nos gouvernements s'en inspirent, au lieu de se contenter d'applaudir les initiatives citoyennes». یعنی دولت‌ها فقط تشویق می‌کنند و مثل بعضی کشورهای اروپایی سازنده‌ها را مجبور نمی‌کنند. «indice de réparabilité» چیزی است که نویسنده می‌خواهد، نه چیزی که از آن انتقاد می‌کند."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-06",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Le médecin au bout du fil",
+      "text": "Consulter un médecin sans quitter son salon : pendant la pandémie, des millions de patients ont découvert la téléconsultation, par téléphone ou par vidéo. Beaucoup pensaient qu'elle disparaîtrait une fois la crise passée. Il n'en est rien : elle s'est installée durablement dans les habitudes de nombreuses cliniques.\n\nLes avantages sont évidents pour qui habite loin d'un centre de santé, se déplace difficilement ou ne peut s'absenter du travail. Renouveler une ordonnance, commenter un résultat d'analyse, assurer le suivi d'une maladie chronique bien contrôlée : pour tout cela, l'écran suffit amplement, et il épargne des heures de route et de salle d'attente.\n\nMais la médecine ne se réduit pas à une conversation. À distance, le médecin ne peut ni écouter le cœur, ni palper un ventre, ni remarquer la démarche hésitante d'un patient qui entre dans son bureau. Plusieurs praticiens craignent des diagnostics tardifs. D'autres observent que les personnes âgées ou peu à l'aise avec la technologie, celles-là mêmes qui auraient le plus besoin de soins, sont aussi celles qui profitent le moins de ces services.\n\nLa téléconsultation est un outil précieux, pourvu qu'on la considère comme un complément et non comme un substitut. Le risque serait qu'on s'en serve, par souci d'économie, pour remplacer des médecins que l'on ne parvient plus à recruter en région.",
+      "questions": [
+        {
+          "q": "Selon l'article, dans quel cas la téléconsultation est-elle bien adaptée ?",
+          "options": [
+            "Quand il s'agit de prolonger un traitement déjà prescrit.",
+            "Quand le médecin doit examiner le corps du patient.",
+            "Quand le patient est âgé et maîtrise mal la technologie.",
+            "Quand une maladie chronique est mal contrôlée."
+          ],
+          "answer": 0,
+          "why": "«Renouveler une ordonnance ... : pour tout cela, l'écran suffit amplement»: تمدید نسخه (ادامه‌ی درمانی که قبلاً تجویز شده) از راه دور کاملاً ممکن است. متن از بیماری مزمنِ «bien contrôlée» حرف می‌زند، نه «mal contrôlée»."
+        },
+        {
+          "q": "Que redoute l'auteur ?",
+          "options": [
+            "Que les patients abandonnent complètement la téléconsultation.",
+            "Que la téléconsultation serve de prétexte pour ne plus envoyer de médecins dans les régions.",
+            "Que les cliniques ferment leurs salles d'attente.",
+            "Que la téléconsultation coûte trop cher aux patients."
+          ],
+          "answer": 1,
+          "why": "جمله‌ی آخر: «Le risque serait qu'on s'en serve, par souci d'économie, pour remplacer des médecins que l'on ne parvient plus à recruter en région». نگرانی نویسنده این است که مشاوره‌ی از راه دور بهانه‌ای شود برای نفرستادن پزشک به مناطق دورافتاده."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-07",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Faut-il en finir avec les devoirs ?",
+      "text": "Chaque soir, dans des milliers de cuisines, la même scène se répète : un enfant fatigué, un cahier ouvert, un parent qui s'impatiente. Faut-il continuer à donner des devoirs aux élèves du primaire ? Quelques écoles ont décidé que non et les ont remplacés par vingt minutes de lecture libre.\n\nLes partisans de cette décision rappellent que les recherches n'ont jamais établi de lien clair entre les devoirs et la réussite chez les plus jeunes ; ce lien n'apparaît qu'au secondaire. Ils soulignent aussi que les devoirs creusent les inégalités : l'enfant dont les parents ont du temps et maîtrisent la langue de l'école est aidé, l'autre se débrouille seul.\n\nLeurs adversaires répondent que les devoirs apprennent à s'organiser et qu'ils permettent aux parents de suivre ce qui se fait en classe. L'argument n'est pas sans valeur. Mais on peut douter qu'une page d'exercices remplie à contrecœur à dix-neuf heures enseigne l'autonomie.\n\nÀ mon sens, la question est mal posée. Le problème n'est pas tant le devoir que sa nature : recopier une liste de mots n'a guère d'intérêt, alors que lire, interroger un grand-parent ou mesurer les pièces de la maison prolonge la classe de façon vivante. Plutôt que de supprimer les devoirs, mieux vaudrait les repenser, et veiller à ce qu'aucun enfant n'ait besoin d'un adulte pour les faire.",
+      "questions": [
+        {
+          "q": "Que disent les recherches au sujet des devoirs ?",
+          "options": [
+            "Ils améliorent nettement les résultats dès le primaire.",
+            "Leur utilité n'est démontrée que pour les élèves plus âgés.",
+            "Ils n'ont aucun effet, quel que soit l'âge des élèves.",
+            "Ils réduisent les inégalités entre les familles."
+          ],
+          "answer": 1,
+          "why": "«les recherches n'ont jamais établi de lien clair entre les devoirs et la réussite chez les plus jeunes ; ce lien n'apparaît qu'au secondaire»: «ne ... que» یعنی این رابطه فقط در دبیرستان دیده می‌شود. پس نه «از دبستان» و نه «در هیچ سنی»."
+        },
+        {
+          "q": "Quelle solution l'auteur défend-il ?",
+          "options": [
+            "Supprimer tous les devoirs au primaire.",
+            "Maintenir les devoirs tels qu'ils sont.",
+            "Garder les devoirs en changeant leur contenu.",
+            "Demander aux parents d'aider davantage leurs enfants."
+          ],
+          "answer": 2,
+          "why": "نویسنده می‌گوید «Plutôt que de supprimer les devoirs, mieux vaudrait les repenser»: یعنی تکالیف بماند ولی نوعش عوض شود. او می‌خواهد «aucun enfant n'ait besoin d'un adulte pour les faire»، پس کمک بیشتر والدین راه‌حل او نیست."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-08",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Le retour des librairies de quartier",
+      "text": "On les disait condamnées par le commerce en ligne et le livre numérique. Pourtant, bien des librairies indépendantes se portent mieux qu'il y a dix ans : plusieurs ont ouvert leurs portes récemment, et celles qui existaient déjà voient revenir une clientèle plus jeune.\n\nCe regain ne doit rien au hasard. Les libraires ont compris qu'ils ne pouvaient pas rivaliser avec les géants du Web sur les prix ou la rapidité de livraison. Ils ont donc misé sur ce qu'aucun algorithme n'offre : le conseil d'une personne qui a lu le livre, les rencontres avec des auteurs, les clubs de lecture, l'heure du conte du samedi matin. La librairie est redevenue un lieu où l'on vient passer du temps, et pas seulement faire un achat.\n\nLe tableau n'est pas rose pour autant. Les loyers augmentent, les marges restent minces et beaucoup de ces commerces ne tiennent que grâce à des propriétaires qui comptent rarement leurs heures. Il suffit parfois de quelques mois de travaux dans la rue pour mettre en péril une boutique pourtant appréciée.\n\nLe lecteur a donc sa part de responsabilité. S'attendrir devant une vitrine pleine de livres, puis commander le même titre en ligne pour économiser deux dollars, c'est contribuer à faire disparaître ce que l'on prétend aimer.",
+      "questions": [
+        {
+          "q": "Comment les librairies indépendantes ont-elles regagné des clients ?",
+          "options": [
+            "En vendant leurs livres moins cher que les sites Web.",
+            "En livrant les livres plus rapidement que leurs concurrents.",
+            "En se spécialisant dans le livre numérique.",
+            "En offrant des services et des activités que le commerce en ligne ne propose pas."
+          ],
+          "answer": 3,
+          "why": "کتاب‌فروش‌ها روی چیزی حساب کرده‌اند که «aucun algorithme n'offre»: مشاوره، دیدار با نویسندگان، باشگاه کتاب‌خوانی. متن صریحاً می‌گوید نمی‌توانند «sur les prix ou la rapidité de livraison» رقابت کنند."
+        },
+        {
+          "q": "Quelle attitude l'auteur adopte-t-il envers les lecteurs dans le dernier paragraphe ?",
+          "options": [
+            "Admirative : il salue leur fidélité aux librairies.",
+            "Critique : il dénonce une contradiction dans leur comportement.",
+            "Indifférente : il se contente de décrire leurs habitudes.",
+            "Rassurante : il affirme que leurs achats en ligne sont sans conséquence."
+          ],
+          "answer": 1,
+          "why": "در بند آخر نویسنده رفتار خواننده‌ای را نقد می‌کند که جلوی ویترین احساساتی می‌شود ولی کتاب را آنلاین می‌خرد: «c'est contribuer à faire disparaître ce que l'on prétend aimer». فعل «prétend» (ادعا می‌کند) لحن انتقادی را نشان می‌دهد."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-09",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Quand les citoyens tiennent les cordons de la bourse",
+      "text": "Depuis trois ans, la petite ville de Saint-Anselme réserve une partie de son budget aux projets imaginés par ses habitants. Le principe est simple : chacun peut déposer une idée ; les services municipaux vérifient qu'elle est réalisable et en estiment le coût ; puis la population vote. L'an dernier, les citoyens ont ainsi choisi d'aménager un jardin communautaire et d'éclairer un sentier très fréquenté, de préférence à un nouveau stationnement.\n\nLa mairesse y voit une manière de rapprocher les élus des citoyens. « Les gens découvrent que gérer une ville, c'est faire des choix », dit-elle. De fait, ceux qui participent disent mieux comprendre pourquoi tout ne peut pas être financé.\n\nL'expérience a pourtant un point faible : à peine un habitant sur dix prend part au vote, et ce sont presque toujours les mêmes — des retraités, des propriétaires, des personnes déjà engagées dans des associations. Les locataires, les jeunes et les nouveaux arrivants restent largement absents. Le risque est alors de donner plus de poids encore à ceux qui se font déjà entendre.\n\nLa Ville en est consciente. Cette année, on pourra voter dès seize ans, en ligne ou dans les écoles, et les formulaires seront traduits en plusieurs langues. C'est un pas dans la bonne direction. On jugera toutefois ce budget participatif à sa capacité d'attirer d'autres voix que celles des habitués.",
+      "questions": [
+        {
+          "q": "Quelle étape précède le vote de la population ?",
+          "options": [
+            "Les services de la Ville vérifient si les idées peuvent être réalisées et à quel prix.",
+            "La mairesse choisit les meilleurs projets.",
+            "Les associations classent les projets par ordre d'importance.",
+            "Les habitants financent eux-mêmes une partie des projets."
+          ],
+          "answer": 0,
+          "why": "ترتیب مراحل: «chacun peut déposer une idée ; les services municipaux vérifient qu'elle est réalisable et en estiment le coût ; puis la population vote». پس قبل از رأی‌گیری، شهرداری عملی بودن و هزینه را بررسی می‌کند."
+        },
+        {
+          "q": "Quel est, selon l'article, le principal défaut de cette expérience ?",
+          "options": [
+            "Elle coûte trop cher à la municipalité.",
+            "Elle retire tout pouvoir de décision aux élus.",
+            "Elle mobilise peu de gens, et toujours le même type de citoyens.",
+            "Elle avantage les jeunes et les locataires."
+          ],
+          "answer": 2,
+          "why": "«à peine un habitant sur dix prend part au vote, et ce sont presque toujours les mêmes»: مشارکت کم است و همیشه همان گروه‌ها رأی می‌دهند. جوانان و مستأجران «restent largement absents»، یعنی درست برعکسِ گزینه‌ای که می‌گوید به نفع آن‌هاست."
+        }
+      ]
+    },
+    {
+      "id": "ce-p-10",
+      "level": "B2",
+      "kind": "presse",
+      "title": "Des laitues en janvier",
+      "text": "En janvier, quand le thermomètre descend sous les moins vingt degrés, les laitues poussent pourtant dans une petite ville du Lac-Saint-Jean. Sous d'immenses serres chauffées et éclairées, on y récolte toute l'année des légumes vendus dans les supermarchés de la province. Ces dernières années, la surface des serres n'a cessé d'augmenter, encouragée par des tarifs d'électricité avantageux.\n\nLes consommateurs applaudissent : une tomate cueillie la veille à deux cents kilomètres a plus de goût que celle qui a traversé un continent en camion. Les producteurs, eux, y voient un moyen de réduire la dépendance aux importations, dont la pandémie a montré la fragilité.\n\nFaut-il pour autant parler d'agriculture « verte » ? Les avis divergent. Chauffer et éclairer des hectares de verre en plein hiver consomme une quantité considérable d'énergie. Cette énergie est certes d'origine hydraulique, donc peu polluante, mais elle n'est pas illimitée : chaque kilowatt utilisé par une serre ne servira pas à chauffer un logement ou à faire rouler un autobus électrique. Certains agronomes rappellent d'ailleurs que les légumes d'hiver traditionnels — choux, carottes, betteraves — se conservent des mois sans la moindre lampe.\n\nManger local en février est une belle promesse. Elle ne dispense pas de se demander si l'on a vraiment besoin de fraises fraîches en toute saison.",
+      "questions": [
+        {
+          "q": "Pourquoi les producteurs défendent-ils la culture en serre ?",
+          "options": [
+            "Parce qu'elle consomme très peu d'énergie.",
+            "Parce qu'elle permet d'exporter des légumes sur tout le continent.",
+            "Parce qu'elle rend la province moins dépendante des légumes venus d'ailleurs.",
+            "Parce que les légumes d'hiver traditionnels se conservent mal."
+          ],
+          "answer": 2,
+          "why": "«Les producteurs, eux, y voient un moyen de réduire la dépendance aux importations»: تولیدکنندگان می‌خواهند وابستگی به واردات کم شود. مصرف انرژی این گلخانه‌ها زیاد است («une quantité considérable d'énergie») و سبزی‌های سنتی زمستان اتفاقاً ماه‌ها می‌مانند."
+        },
+        {
+          "q": "Quelle est l'attitude de l'auteur à l'égard des serres d'hiver ?",
+          "options": [
+            "Enthousiaste : il y voit une agriculture parfaitement écologique.",
+            "Hostile : il réclame la fermeture de ces serres.",
+            "Neutre : il ne laisse paraître aucun avis personnel.",
+            "Nuancée : il en reconnaît l'intérêt, mais invite à s'interroger sur nos habitudes."
+          ],
+          "answer": 3,
+          "why": "نویسنده هم مزایا را می‌گوید («une belle promesse») و هم تردید دارد («Faut-il pour autant parler d'agriculture verte ?») و در پایان می‌پرسد آیا واقعاً در هر فصلی توت‌فرنگی تازه لازم داریم. این یعنی نگاهی متعادل همراه با دعوت به فکر کردن."
+        }
+      ]
+    }
+  ]
+}

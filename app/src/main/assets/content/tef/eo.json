@@ -1,0 +1,842 @@
+{"prompts": [
+  {
+    "id": "eo-a-01",
+    "section": "A",
+    "title": "Emploi d'été dans un café",
+    "document": "CAFÉ-TERRASSE LES TROIS ÉRABLES (Vieux-Québec)\nRecherche serveurs et serveuses pour la saison d'été\nTemps plein ou temps partiel\nExpérience souhaitée, bonne humeur indispensable\nSalaire intéressant + pourboires\nAppelez Mme Fortin : 418 555-0142",
+    "prompt": "Vous avez lu cette annonce pour un emploi d'été dans un café et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "آگهی استخدام گارسون برای تابستان در یک کافه در کبک قدیم را دیده‌ای و علاقه‌مندی. به خانم Fortin زنگ می‌زنی؛ آزمونگر نقش او را بازی می‌کند و جواب‌های کوتاه و ناقص می‌دهد. با vous و لحن رسمی حدود ده سؤال بپرس. آگهی خیلی چیزها را نگفته: تاریخ شروع و پایان، ساعت‌ها، دستمزد دقیق، نحوه‌ی تقسیم انعام، لزوم تجربه یا انگلیسی، و روش درخواست. هر جا جواب مبهم بود («salaire intéressant» یعنی چقدر؟) توضیح بیشتر بخواه.",
+    "minutes": 5,
+    "model": [
+      "Bonjour madame, je vous appelle au sujet de votre annonce : le poste de serveur est-il toujours disponible ?",
+      "Pourriez-vous me dire à quelle date commence la saison et jusqu'à quand elle dure ?",
+      "Combien d'heures par semaine représente le temps partiel ?",
+      "Est-ce que les horaires sont fixes ou est-ce qu'ils changent d'une semaine à l'autre ?",
+      "Faut-il travailler les soirs et les fins de semaine ?",
+      "Vous indiquez que l'expérience est souhaitée : est-ce qu'une formation est prévue pour les débutants ?",
+      "J'aimerais savoir quel est le salaire horaire, sans compter les pourboires.",
+      "Vous parlez de pourboires : sont-ils partagés entre tous les employés ?",
+      "Est-il nécessaire de parler anglais pour servir les touristes ?",
+      "Y a-t-il une tenue obligatoire, et est-elle fournie par le café ?",
+      "Comment dois-je poser ma candidature : faut-il vous envoyer un CV ou me présenter sur place ?",
+      "Si ma candidature vous intéresse, quand pourrais-je passer une entrevue ?"
+    ],
+    "useful": [
+      {"fr": "Je vous appelle au sujet de votre annonce.", "fa": "درباره‌ی آگهی‌تان تماس می‌گیرم."},
+      {"fr": "Le poste est-il toujours disponible ?", "fa": "این موقعیت شغلی هنوز خالی است؟"},
+      {"fr": "Pourriez-vous me dire ... ?", "fa": "ممکن است بفرمایید ...؟"},
+      {"fr": "Qu'entendez-vous par salaire intéressant ?", "fa": "منظورتان از «حقوق مناسب» چیست؟"},
+      {"fr": "le salaire horaire", "fa": "دستمزد ساعتی"},
+      {"fr": "poser sa candidature", "fa": "درخواست کار دادن"},
+      {"fr": "passer une entrevue", "fa": "مصاحبه‌ی کاری دادن (واژه‌ی رایج در کبک)"},
+      {"fr": "Je vous remercie de ces précisions.", "fa": "از توضیحاتتان ممنونم."}
+    ]
+  },
+  {
+    "id": "eo-a-02",
+    "section": "A",
+    "title": "Appartement à louer",
+    "document": "À LOUER : beau 4 ½ dans Rosemont (Montréal)\nLumineux, 2e étage, près du métro\nLibre bientôt\nLoyer raisonnable, certains services inclus\nIdéal pour couple ou petite famille\nPropriétaire : M. Gauthier, 514 555-0178",
+    "prompt": "Vous avez lu cette annonce pour un appartement à louer et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "آگهی اجاره‌ی یک آپارتمان «چهار و نیم» در محله‌ی Rosemont مونترال را دیده‌ای. به صاحب‌خانه، آقای Gauthier، زنگ می‌زنی؛ آزمونگر نقش او را دارد. با vous حدود ده سؤال بپرس. آگهی پر از کلمه‌های مبهم است: «libre bientôt» (دقیقاً کی؟)، «loyer raisonnable» (چقدر؟)، «certains services inclus» (کدام‌ها؟)، «près du métro» (چند دقیقه؟). درباره‌ی وسایل، حیوان خانگی، قرارداد و زمان بازدید هم بپرس.",
+    "minutes": 5,
+    "model": [
+      "Bonjour monsieur, j'ai vu votre annonce pour le quatre et demie : est-il encore libre ?",
+      "À partir de quelle date exactement le logement sera-t-il disponible ?",
+      "Quel est le montant du loyer par mois ?",
+      "Vous écrivez que certains services sont inclus : s'agit-il du chauffage, de l'électricité ou d'Internet ?",
+      "Pouvez-vous me dire si la cuisinière et le réfrigérateur sont fournis ?",
+      "À combien de minutes à pied se trouve la station de métro ?",
+      "Est-ce qu'il y a une laveuse et une sécheuse dans l'appartement ou dans l'immeuble ?",
+      "Le quartier est-il calme, et y a-t-il des écoles et des commerces à proximité ?",
+      "J'aimerais savoir si les animaux sont acceptés, car nous avons un chat.",
+      "Y a-t-il un stationnement ou un espace de rangement avec le logement ?",
+      "Quelle est la durée du bail, et quels documents demandez-vous pour le dossier ?",
+      "Serait-il possible de visiter l'appartement cette semaine, en fin de journée par exemple ?"
+    ],
+    "useful": [
+      {"fr": "Le logement est-il encore libre ?", "fa": "خانه هنوز خالی است؟"},
+      {"fr": "Quel est le montant du loyer ?", "fa": "مبلغ اجاره چقدر است؟"},
+      {"fr": "Qu'est-ce qui est inclus exactement ?", "fa": "دقیقاً چه چیزهایی شامل می‌شود؟"},
+      {"fr": "un quatre et demie", "fa": "آپارتمان چهار و نیم (در کبک: دو اتاق‌خواب، پذیرایی، آشپزخانه و حمام)"},
+      {"fr": "signer un bail", "fa": "قرارداد اجاره امضا کردن"},
+      {"fr": "à proximité", "fa": "در نزدیکی"},
+      {"fr": "Serait-il possible de visiter l'appartement ?", "fa": "امکانش هست آپارتمان را ببینم؟"},
+      {"fr": "Je vous rappelle pour confirmer la visite.", "fa": "برای قطعی کردن بازدید دوباره تماس می‌گیرم."}
+    ]
+  },
+  {
+    "id": "eo-a-03",
+    "section": "A",
+    "title": "Ateliers de pâtisserie",
+    "document": "ATELIERS DE PÂTISSERIE POUR ADULTES\nApprenez à réussir croissants, tartes et macarons avec une chef pâtissière\nPetits groupes, ambiance conviviale\nSessions d'automne : inscrivez-vous dès maintenant\nÉcole culinaire La Cuillère d'or, Sherbrooke\nRenseignements : 819 555-0126",
+    "prompt": "Vous avez lu cette annonce pour des ateliers de pâtisserie et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "آگهی کارگاه‌های شیرینی‌پزی برای بزرگسالان در Sherbrooke را دیده‌ای و می‌خواهی ثبت‌نام کنی. به آموزشگاه زنگ می‌زنی؛ آزمونگر نقش مسئول ثبت‌نام را بازی می‌کند. با vous حدود ده سؤال بپرس: تاریخ شروع و تعداد جلسه‌ها، روز و ساعت، مدت هر جلسه، سطح لازم، تعداد نفرات («petits groupes» یعنی چند نفر؟)، قیمت و این‌که مواد اولیه حساب شده یا نه، روش ثبت‌نام و جبران جلسه‌ی غیبت.",
+    "minutes": 5,
+    "model": [
+      "Bonjour, je vous téléphone à propos de vos ateliers de pâtisserie : reste-t-il des places pour l'automne ?",
+      "Quand la session commence-t-elle, et combien de séances comprend-elle ?",
+      "Quel jour et à quelle heure les ateliers ont-ils lieu ?",
+      "Combien de temps dure chaque séance ?",
+      "Je n'ai jamais fait de pâtisserie : est-ce que les cours conviennent aux débutants ?",
+      "Vous parlez de petits groupes : combien de participants y a-t-il au maximum ?",
+      "Pourriez-vous me dire quel est le prix de la session complète ?",
+      "Est-ce que les ingrédients et le matériel sont compris dans ce prix, ou faut-il apporter quelque chose ?",
+      "Peut-on rapporter à la maison ce qu'on a préparé ?",
+      "J'aimerais savoir s'il est possible de s'inscrire à une seule séance pour essayer.",
+      "Comment se fait l'inscription : en ligne, par téléphone ou sur place ?",
+      "Que se passe-t-il si je dois manquer un cours : est-il possible de le reprendre plus tard ?"
+    ],
+    "useful": [
+      {"fr": "Reste-t-il des places ?", "fa": "هنوز جا هست؟"},
+      {"fr": "Les cours conviennent-ils aux débutants ?", "fa": "کلاس‌ها برای مبتدی‌ها مناسب است؟"},
+      {"fr": "Est-ce compris dans le prix ?", "fa": "این در قیمت حساب شده است؟"},
+      {"fr": "Faut-il apporter quelque chose ?", "fa": "باید چیزی با خودم بیاورم؟"},
+      {"fr": "s'inscrire à une séance d'essai", "fa": "در یک جلسه‌ی آزمایشی ثبت‌نام کردن"},
+      {"fr": "Vous parlez de petits groupes : c'est-à-dire ?", "fa": "از گروه‌های کوچک گفته‌اید؛ یعنی چه؟"},
+      {"fr": "reprendre un cours manqué", "fa": "جلسه‌ی ازدست‌رفته را جبران کردن"},
+      {"fr": "Parfait, c'est noté.", "fa": "عالی، یادداشت کردم."}
+    ]
+  },
+  {
+    "id": "eo-a-04",
+    "section": "A",
+    "title": "Croisière aux baleines",
+    "document": "CROISIÈRES AUX BALEINES - TADOUSSAC\nVivez une rencontre inoubliable avec les géants du Saint-Laurent !\nDéparts tous les jours en saison\nBateau confortable ou canot pneumatique\nTarifs réduits pour les familles et les groupes\nRéservations : Croisières du Fjord, 418 555-0193",
+    "prompt": "Vous avez lu cette annonce pour des croisières d'observation des baleines et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "آگهی گشت دریایی تماشای نهنگ در Tadoussac را دیده‌ای و می‌خواهی با خانواده بروی. به شرکت زنگ می‌زنی؛ آزمونگر نقش کارمند رزرو را دارد. با vous حدود ده سؤال بپرس: فصل و ساعت حرکت، مدت گشت، فرق کشتی با قایق بادی، قیمت و تخفیف خانوادگی، این‌که اگر نهنگی دیده نشود یا هوا بد باشد چه می‌شود، لباس لازم، راهنما، محل سوار شدن و روش رزرو. «en saison» و «tarifs réduits» مبهم‌اند؛ دقیقشان را بپرس.",
+    "minutes": 5,
+    "model": [
+      "Bonjour, je souhaiterais des renseignements sur vos croisières : de quel mois à quel mois la saison dure-t-elle ?",
+      "À quelles heures les départs ont-ils lieu, et combien de temps dure la sortie ?",
+      "Quelle différence y a-t-il entre le bateau et le canot pneumatique ?",
+      "Est-ce que le canot pneumatique convient à de jeunes enfants ?",
+      "Pourriez-vous m'indiquer le prix d'un billet pour un adulte ?",
+      "Vous annoncez des tarifs réduits pour les familles : à partir de combien de personnes s'appliquent-ils ?",
+      "Est-on certain de voir des baleines, et que proposez-vous si l'on n'en voit aucune ?",
+      "Que se passe-t-il en cas de mauvais temps : la sortie est-elle reportée ou remboursée ?",
+      "Faut-il apporter des vêtements chauds, ou est-ce que vous fournissez des imperméables ?",
+      "Y a-t-il un guide à bord, et les explications sont-elles données en français ?",
+      "J'aimerais savoir où se trouve le quai d'embarquement et si l'on peut stationner à proximité.",
+      "Doit-on réserver longtemps à l'avance, et peut-on payer par carte au téléphone ?"
+    ],
+    "useful": [
+      {"fr": "Je souhaiterais des renseignements sur vos croisières.", "fa": "می‌خواستم درباره‌ی گشت‌های دریایی‌تان اطلاعاتی بگیرم."},
+      {"fr": "Combien de temps dure la sortie ?", "fa": "گشت چقدر طول می‌کشد؟"},
+      {"fr": "Quelle différence y a-t-il entre ... et ... ?", "fa": "فرق ... با ... چیست؟"},
+      {"fr": "en cas de mauvais temps", "fa": "در صورت بدی هوا"},
+      {"fr": "être reporté ou remboursé", "fa": "به وقت دیگری موکول شدن یا پس دادن پول"},
+      {"fr": "À partir de combien de personnes ... ?", "fa": "از چند نفر به بالا ...؟"},
+      {"fr": "le quai d'embarquement", "fa": "اسکله‌ی سوار شدن"},
+      {"fr": "Si je comprends bien, ...", "fa": "اگر درست فهمیده باشم، ..."}
+    ]
+  },
+  {
+    "id": "eo-a-05",
+    "section": "A",
+    "title": "Service de déménagement",
+    "document": "DÉMÉNAGEMENT EXPRESS\nÉquipe rapide et soignée, camions de toutes tailles\nLocal et longue distance\nEstimation gratuite\nService d'emballage offert en option\nOuvert 7 jours sur 7 - Tél. : 450 555-0111",
+    "prompt": "Vous avez lu cette annonce pour un service de déménagement et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "ماه آینده اسباب‌کشی داری و آگهی یک شرکت باربری را دیده‌ای. زنگ می‌زنی؛ آزمونگر نقش کارمند شرکت را بازی می‌کند. با vous حدود ده سؤال بپرس: در دسترس بودن در تاریخ تو، روش محاسبه‌ی قیمت (ساعتی یا مسافتی)، برآورد رایگان چطور انجام می‌شود، تعداد کارگر، خدمات بسته‌بندی و قیمتش، بیمه و خسارت، هزینه‌های اضافی، بیعانه و شرایط لغو. اگر جواب کلی بود، با یک سؤال دوم دقیق‌ترش کن.",
+    "minutes": 5,
+    "model": [
+      "Bonjour, je dois déménager bientôt et j'aurais quelques questions : êtes-vous disponibles à la fin du mois prochain ?",
+      "Comment calculez-vous vos tarifs : à l'heure ou selon la distance ?",
+      "Combien coûterait environ le déménagement d'un quatre et demie situé au troisième étage sans ascenseur ?",
+      "Vous mentionnez une estimation gratuite : est-ce que quelqu'un se déplace à domicile pour la faire ?",
+      "Combien de déménageurs envoyez-vous pour un logement de cette taille ?",
+      "En quoi consiste exactement le service d'emballage, et quel est son prix ?",
+      "Est-ce que vous fournissez les boîtes et les couvertures de protection ?",
+      "Mes meubles sont-ils assurés pendant le transport ?",
+      "Que se passe-t-il si un objet est cassé ou abîmé : comment se fait le remboursement ?",
+      "Y a-t-il des frais supplémentaires pour les objets lourds, comme un piano ou un réfrigérateur ?",
+      "Faut-il verser un dépôt pour réserver, et quels modes de paiement acceptez-vous ?",
+      "Si je devais changer la date, jusqu'à quand pourrais-je annuler sans frais ?"
+    ],
+    "useful": [
+      {"fr": "J'aurais quelques questions à vous poser.", "fa": "چند سؤال از شما داشتم."},
+      {"fr": "Comment calculez-vous vos tarifs ?", "fa": "نرخ‌هایتان را چطور حساب می‌کنید؟"},
+      {"fr": "obtenir une estimation", "fa": "برآورد قیمت گرفتن"},
+      {"fr": "En quoi consiste exactement ce service ?", "fa": "این خدمت دقیقاً شامل چه چیزی است؟"},
+      {"fr": "des frais supplémentaires", "fa": "هزینه‌های اضافی"},
+      {"fr": "verser un dépôt", "fa": "بیعانه پرداختن"},
+      {"fr": "annuler sans frais", "fa": "بدون جریمه لغو کردن"},
+      {"fr": "Pourriez-vous m'envoyer tout cela par courriel ?", "fa": "می‌شود همه‌ی این‌ها را برایم ایمیل کنید؟"}
+    ]
+  },
+  {
+    "id": "eo-a-06",
+    "section": "A",
+    "title": "Bénévoles pour un festival",
+    "document": "BÉNÉVOLES RECHERCHÉS\nFestival Les Nuits du court métrage, Moncton\nJoignez-vous à une équipe dynamique : accueil, billetterie, logistique\nAucune expérience nécessaire\nNombreux avantages pour nos bénévoles\nContact : Sylvie Arsenault, 506 555-0157",
+    "prompt": "Vous avez lu cette annonce pour devenir bénévole dans un festival de cinéma et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "یک جشنواره‌ی فیلم کوتاه در Moncton دنبال داوطلب می‌گردد و تو علاقه‌مندی. به خانم Arsenault زنگ می‌زنی؛ آزمونگر نقش او را دارد. با vous حدود ده سؤال بپرس: تاریخ جشنواره، چند ساعت در روز، امکان انتخاب ساعت، کارها دقیقاً چیست («logistique» یعنی چه؟)، آموزش قبلی، «nombreux avantages» یعنی چه مزایایی، غذا و رفت‌وآمد، شرط سن یا زبان، و روش ثبت‌نام. روی کلمه‌های مبهم آگهی دست بگذار و مثال بخواه.",
+    "minutes": 5,
+    "model": [
+      "Bonjour madame, j'ai lu que vous recherchiez des bénévoles pour le festival : est-ce encore le cas ?",
+      "Quelles sont les dates exactes du festival ?",
+      "Combien d'heures par jour demandez-vous aux bénévoles ?",
+      "Est-ce que je peux choisir mes horaires, par exemple seulement le soir ou la fin de semaine ?",
+      "Pourriez-vous m'expliquer en quoi consiste le travail à la billetterie ?",
+      "Vous parlez de logistique : de quelles tâches s'agit-il concrètement ?",
+      "Y a-t-il une séance de formation avant le début du festival ?",
+      "Vous mentionnez de nombreux avantages : pourriez-vous me donner des exemples ?",
+      "Est-ce que les bénévoles peuvent assister gratuitement aux projections ?",
+      "Les repas et les frais de transport sont-ils pris en charge ?",
+      "J'aimerais savoir s'il faut avoir un certain âge ou parler anglais pour participer.",
+      "Comment puis-je m'inscrire, et quand saurai-je si ma candidature est retenue ?"
+    ],
+    "useful": [
+      {"fr": "J'ai lu que vous recherchiez des bénévoles.", "fa": "خواندم که دنبال داوطلب می‌گردید."},
+      {"fr": "De quelles tâches s'agit-il concrètement ?", "fa": "مشخصاً چه کارهایی است؟"},
+      {"fr": "Pourriez-vous me donner des exemples ?", "fa": "می‌شود چند مثال بزنید؟"},
+      {"fr": "être pris en charge", "fa": "بر عهده‌ی برگزارکننده بودن (هزینه)"},
+      {"fr": "assister aux projections", "fa": "در نمایش فیلم‌ها حاضر شدن"},
+      {"fr": "Est-ce que je peux choisir mes horaires ?", "fa": "می‌توانم ساعت‌هایم را خودم انتخاب کنم؟"},
+      {"fr": "Ma candidature est-elle retenue ?", "fa": "درخواست من پذیرفته شده است؟"},
+      {"fr": "Je suis disponible dès maintenant.", "fa": "از همین حالا وقتم آزاد است."}
+    ]
+  },
+  {
+    "id": "eo-a-07",
+    "section": "A",
+    "title": "Voiture d'occasion à vendre",
+    "document": "À VENDRE : voiture compacte, 2017\nFaible kilométrage, très propre\nPneus d'hiver inclus\nEntretien régulier\nPrix à discuter\nAppelez Luc après 17 h : 613 555-0164",
+    "prompt": "Vous avez lu cette annonce pour une voiture d'occasion et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "آگهی فروش یک ماشین دست‌دوم مدل ۲۰۱۷ را دیده‌ای. به فروشنده (Luc) زنگ می‌زنی؛ آزمونگر نقش او را بازی می‌کند. با این‌که فروشنده یک فرد عادی است، در بخش A باید رسمی بمانی و vous بگویی. حدود ده سؤال بپرس: برند و مدل، کارکرد دقیق («faible kilométrage» یعنی چند کیلومتر؟)، تصادف، دنده، سرویس‌ها و فاکتورها، وضعیت لاستیک‌های زمستانی، دلیل فروش، قیمت، امکان تست و بررسی مکانیک، و زمان و مکان دیدن ماشین.",
+    "minutes": 5,
+    "model": [
+      "Bonjour monsieur, je vous appelle pour la voiture que vous vendez : est-elle toujours disponible ?",
+      "De quelle marque et de quel modèle s'agit-il ?",
+      "Vous indiquez un faible kilométrage : combien de kilomètres a-t-elle exactement ?",
+      "Est-ce que vous êtes le premier propriétaire ?",
+      "La voiture a-t-elle déjà eu un accident ?",
+      "Est-elle manuelle ou automatique, et combien consomme-t-elle ?",
+      "Pourriez-vous me dire quand le dernier entretien a été fait et si vous avez gardé les factures ?",
+      "Les pneus d'hiver sont-ils en bon état, et sont-ils montés sur des jantes ?",
+      "Puis-je vous demander pourquoi vous vendez cette voiture ?",
+      "Quel prix en demandez-vous, et dans quelle mesure est-il négociable ?",
+      "Serait-il possible de l'essayer et de la faire examiner par un mécanicien avant de me décider ?",
+      "Où et quand pourrais-je venir la voir ?"
+    ],
+    "useful": [
+      {"fr": "Est-elle toujours à vendre ?", "fa": "هنوز برای فروش است؟"},
+      {"fr": "le kilométrage", "fa": "کارکرد خودرو (به کیلومتر)"},
+      {"fr": "le premier propriétaire", "fa": "مالک اول"},
+      {"fr": "Puis-je vous demander pourquoi ... ?", "fa": "می‌توانم بپرسم چرا ...؟"},
+      {"fr": "Le prix est-il négociable ?", "fa": "قیمت جای چانه دارد؟"},
+      {"fr": "essayer la voiture", "fa": "ماشین را امتحان کردن (تست رانندگی)"},
+      {"fr": "faire examiner la voiture par un mécanicien", "fa": "ماشین را به مکانیک نشان دادن"},
+      {"fr": "Je vous rappelle demain pour vous donner ma réponse.", "fa": "فردا دوباره زنگ می‌زنم و جوابم را می‌گویم."}
+    ]
+  },
+  {
+    "id": "eo-a-08",
+    "section": "A",
+    "title": "Fin de semaine nordique",
+    "document": "FIN DE SEMAINE NORDIQUE AU LAC-SAINT-JEAN\nChalet en bois rond, traîneau à chiens et pêche sur glace\nDeux nuits, de janvier à mars\nForfait par personne, plusieurs activités comprises\nPlaces limitées\nAventures Boréales : 418 555-0135",
+    "prompt": "Vous avez lu cette annonce pour une fin de semaine d'hiver en chalet et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "آگهی یک آخر هفته‌ی زمستانی در کلبه‌ی چوبی با سورتمه‌سواری با سگ و ماهیگیری روی یخ در Lac-Saint-Jean را دیده‌ای. به آژانس زنگ می‌زنی؛ آزمونگر نقش کارمند آژانس را دارد. با vous حدود ده سؤال بپرس: تاریخ‌های خالی، قیمت بسته، «plusieurs activités comprises» دقیقاً کدام‌ها، غذا، ظرفیت و امکانات کلبه، نیاز به تجربه، لباس مخصوص سرما، رفت‌وآمد، سن بچه‌ها و شرایط لغو.",
+    "minutes": 5,
+    "model": [
+      "Bonjour, votre fin de semaine nordique m'intéresse : pour quelles dates reste-t-il des places ?",
+      "Quel est le prix du forfait par personne ?",
+      "Vous dites que plusieurs activités sont comprises : lesquelles exactement, et lesquelles sont en supplément ?",
+      "Est-ce que les repas sont inclus dans le forfait ?",
+      "Combien de personnes le chalet peut-il accueillir, et le partage-t-on avec d'autres voyageurs ?",
+      "Le chalet est-il chauffé, et y a-t-il l'eau courante et l'électricité ?",
+      "Faut-il déjà avoir fait du traîneau à chiens, ou est-ce accessible aux débutants ?",
+      "Combien de temps dure la sortie en traîneau, et conduit-on soi-même l'attelage ?",
+      "Pourriez-vous me dire si vous prêtez des vêtements adaptés au grand froid ?",
+      "Comment se rend-on au chalet : est-ce que vous organisez un transport depuis Québec ?",
+      "J'aimerais savoir à partir de quel âge les enfants sont acceptés.",
+      "Si je devais annuler à cause d'une tempête, est-ce que vous me rembourseriez ?"
+    ],
+    "useful": [
+      {"fr": "Votre offre m'intéresse beaucoup.", "fa": "پیشنهاد شما برایم خیلی جالب است."},
+      {"fr": "Qu'est-ce qui est compris dans le forfait ?", "fa": "چه چیزهایی در این بسته حساب شده است؟"},
+      {"fr": "en supplément", "fa": "با هزینه‌ی جداگانه"},
+      {"fr": "Lesquelles exactement ?", "fa": "دقیقاً کدام‌ها؟"},
+      {"fr": "Est-ce accessible aux débutants ?", "fa": "برای مبتدی‌ها هم مناسب است؟"},
+      {"fr": "Comment se rend-on au chalet ?", "fa": "چطور می‌شود به کلبه رفت؟"},
+      {"fr": "À partir de quel âge ... ?", "fa": "از چه سنی ...؟"},
+      {"fr": "réserver une place", "fa": "جا رزرو کردن"}
+    ]
+  },
+  {
+    "id": "eo-a-09",
+    "section": "A",
+    "title": "Centre d'escalade",
+    "document": "CENTRE D'ESCALADE LE SOMMET (Gatineau)\nMurs pour tous les niveaux, de 6 à 77 ans\nCours d'initiation et abonnements\nLocation d'équipement sur place\nOffre spéciale de la rentrée\nInfos : 819 555-0188",
+    "prompt": "Vous avez lu cette annonce pour un centre d'escalade et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "آگهی یک سالن سنگ‌نوردی در Gatineau را دیده‌ای و می‌خواهی این ورزش را شروع کنی. به سالن زنگ می‌زنی؛ آزمونگر نقش کارمند پذیرش را بازی می‌کند. با vous حدود ده سؤال بپرس: ساعت کاری، کلاس مقدماتی (مدت، قیمت، اجباری بودن)، انواع اشتراک، «offre spéciale de la rentrée» چیست و تا کی اعتبار دارد، کرایه‌ی تجهیزات، ایمنی و مربی، کلاس بچه‌ها، توقف موقت اشتراک و امکانات (رختکن، پارکینگ).",
+    "minutes": 5,
+    "model": [
+      "Bonjour, j'aimerais avoir des renseignements sur votre centre d'escalade : quelles sont vos heures d'ouverture ?",
+      "Je n'ai jamais grimpé : comment se déroule le cours d'initiation ?",
+      "Combien de temps dure ce cours, et combien coûte-t-il ?",
+      "Est-il obligatoire de suivre l'initiation avant de prendre un abonnement ?",
+      "Quels types d'abonnements proposez-vous : au mois, à l'année, à la séance ?",
+      "Vous annoncez une offre spéciale de la rentrée : en quoi consiste-t-elle, et jusqu'à quand est-elle valable ?",
+      "Est-ce que la location des chaussons et du baudrier est comprise dans l'abonnement ?",
+      "Peut-on venir grimper sans partenaire, ou faut-il obligatoirement être deux ?",
+      "Y a-t-il des moniteurs sur place pour assurer la sécurité ?",
+      "Pourriez-vous me dire s'il existe des cours pour les enfants le samedi ?",
+      "Est-ce qu'il est possible de suspendre l'abonnement en cas de blessure ou de voyage ?",
+      "Y a-t-il des vestiaires et des douches, et peut-on stationner facilement ?"
+    ],
+    "useful": [
+      {"fr": "Comment se déroule le cours d'initiation ?", "fa": "کلاس مقدماتی چطور برگزار می‌شود؟"},
+      {"fr": "Quels types d'abonnements proposez-vous ?", "fa": "چه نوع اشتراک‌هایی دارید؟"},
+      {"fr": "En quoi consiste cette offre ?", "fa": "این پیشنهاد ویژه شامل چیست؟"},
+      {"fr": "Jusqu'à quand est-elle valable ?", "fa": "تا کی اعتبار دارد؟"},
+      {"fr": "Est-il obligatoire de ... ?", "fa": "آیا ... اجباری است؟"},
+      {"fr": "la location d'équipement", "fa": "کرایه‌ی تجهیزات"},
+      {"fr": "suspendre son abonnement", "fa": "اشتراک را موقتاً متوقف کردن"},
+      {"fr": "Je passerai vous voir cette semaine.", "fa": "همین هفته حضوری می‌آیم."}
+    ]
+  },
+  {
+    "id": "eo-a-10",
+    "section": "A",
+    "title": "Garderie en milieu familial",
+    "document": "GARDERIE EN MILIEU FAMILIAL LES PETITS LOUPS\nDeux places disponibles\nÉducatrice d'expérience, maison avec cour clôturée\nRepas maison et activités éducatives\nQuartier Limoilou, Québec\nMme Bélanger : 418 555-0119",
+    "prompt": "Vous avez lu cette annonce pour une garderie en milieu familial et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "برای فرزند دوساله‌ات دنبال مهدکودک می‌گردی و آگهی یک مهد خانگی (garderie en milieu familial) در محله‌ی Limoilou را دیده‌ای. به خانم Bélanger زنگ می‌زنی؛ آزمونگر نقش مربی را دارد. با vous حدود ده سؤال بپرس: تاریخ شروع، ساعت کاری، تعداد و سن بچه‌ها، برنامه‌ی یک روز، «activités éducatives» یعنی چه، بیرون رفتن، غذا و آلرژی، قیمت، بیماری بچه یا غیبت مربی، تعطیلات و امکان بازدید.",
+    "minutes": 5,
+    "model": [
+      "Bonjour madame, je cherche une garderie pour ma fille de deux ans : vos deux places sont-elles toujours libres ?",
+      "À partir de quelle date pourriez-vous l'accueillir ?",
+      "Quelles sont vos heures d'ouverture, le matin et le soir ?",
+      "Combien d'enfants gardez-vous en tout, et quel âge ont-ils ?",
+      "Pourriez-vous me décrire une journée type ?",
+      "Vous parlez d'activités éducatives : de quel genre d'activités s'agit-il ?",
+      "Est-ce que les enfants sortent dehors tous les jours, même en hiver ?",
+      "Les repas et les collations sont-ils compris, et pouvez-vous tenir compte des allergies ?",
+      "Quel est le tarif par jour ?",
+      "J'aimerais savoir ce qui se passe quand un enfant est malade ou quand vous devez vous absenter.",
+      "La garderie ferme-t-elle pendant les vacances d'été ou les jours fériés ?",
+      "Serait-il possible de venir visiter les lieux avec ma fille avant de prendre une décision ?"
+    ],
+    "useful": [
+      {"fr": "Je cherche une place pour ma fille.", "fa": "برای دخترم دنبال جا می‌گردم."},
+      {"fr": "une journée type", "fa": "برنامه‌ی یک روز معمولی"},
+      {"fr": "De quel genre d'activités s'agit-il ?", "fa": "چه جور فعالیت‌هایی است؟"},
+      {"fr": "tenir compte des allergies", "fa": "آلرژی‌ها را در نظر گرفتن"},
+      {"fr": "Que se passe-t-il quand un enfant est malade ?", "fa": "وقتی بچه‌ای مریض است چه می‌شود؟"},
+      {"fr": "les jours fériés", "fa": "تعطیلات رسمی"},
+      {"fr": "visiter les lieux", "fa": "از محل بازدید کردن"},
+      {"fr": "Cela me rassure, merci.", "fa": "خیالم راحت شد، ممنون."}
+    ]
+  },
+  {
+    "id": "eo-a-11",
+    "section": "A",
+    "title": "École de conduite",
+    "document": "ÉCOLE DE CONDUITE HORIZON\nCours théoriques et pratiques pour obtenir votre permis\nMoniteurs patients et bilingues\nHoraires flexibles, soirs et fins de semaine\nPaiement en plusieurs versements possible\nLongueuil - 450 555-0102",
+    "prompt": "Vous avez lu cette annonce pour une école de conduite et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "می‌خواهی گواهینامه بگیری و آگهی یک آموزشگاه رانندگی در Longueuil را دیده‌ای. زنگ می‌زنی؛ آزمونگر نقش مسئول آموزشگاه را بازی می‌کند. با vous حدود ده سؤال بپرس: تاریخ شروع دوره، تعداد ساعت‌های تئوری و عملی، طول دوره، قیمت کل و تعداد قسط‌ها، حضوری یا آنلاین بودن کلاس‌ها، «horaires flexibles» یعنی چه، نوع ماشین، محل شروع درس‌ها، ماشین روز آزمون و مدارک لازم. درباره‌ی قوانین فقط سؤال کن؛ خودت چیزی را به‌عنوان واقعیت نگو.",
+    "minutes": 5,
+    "model": [
+      "Bonjour, je voudrais apprendre à conduire et j'ai vu votre annonce : quand le prochain cours commence-t-il ?",
+      "Combien d'heures de théorie et combien d'heures de pratique la formation comprend-elle ?",
+      "Sur combien de mois la formation s'étale-t-elle en général ?",
+      "Quel est le prix total du cours ?",
+      "Vous proposez un paiement en plusieurs versements : en combien de fois peut-on payer ?",
+      "Est-ce que les cours théoriques se donnent en classe ou en ligne ?",
+      "Vous parlez d'horaires flexibles : peut-on choisir soi-même les heures des leçons pratiques ?",
+      "Les leçons de conduite se font-elles sur une voiture automatique ou manuelle ?",
+      "Est-ce que le moniteur vient me chercher à la maison, ou dois-je me rendre à l'école ?",
+      "J'ai déjà conduit dans mon pays d'origine : savez-vous si je dois quand même suivre toute la formation ?",
+      "Pourriez-vous me dire si la voiture de l'école est fournie le jour de l'examen pratique ?",
+      "Quels documents faut-il apporter pour s'inscrire ?"
+    ],
+    "useful": [
+      {"fr": "Quand le prochain cours commence-t-il ?", "fa": "دوره‌ی بعدی کی شروع می‌شود؟"},
+      {"fr": "les cours théoriques et pratiques", "fa": "کلاس‌های تئوری و عملی"},
+      {"fr": "payer en plusieurs versements", "fa": "قسطی پرداختن"},
+      {"fr": "En combien de fois peut-on payer ?", "fa": "در چند قسط می‌شود پرداخت کرد؟"},
+      {"fr": "Savez-vous si ... ?", "fa": "می‌دانید که آیا ...؟"},
+      {"fr": "l'examen pratique", "fa": "آزمون عملی رانندگی"},
+      {"fr": "Quels documents faut-il apporter ?", "fa": "چه مدارکی باید بیاورم؟"},
+      {"fr": "Pouvez-vous répéter, s'il vous plaît ? Je n'ai pas bien saisi.", "fa": "می‌شود تکرار کنید؟ درست متوجه نشدم."}
+    ]
+  },
+  {
+    "id": "eo-a-12",
+    "section": "A",
+    "title": "Jardin communautaire",
+    "document": "JARDIN COMMUNAUTAIRE DES TOURNESOLS\nParcelles à louer pour la saison\nCultivez vos légumes au cœur du quartier !\nOutils et conseils sur place\nNombre de parcelles limité\nComité du jardin, Verdun : 514 555-0147",
+    "prompt": "Vous avez lu cette annonce pour la location d'une parcelle dans un jardin communautaire et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+    "fa": "یک باغ محله‌ای (jardin communautaire) در Verdun برای این فصل کرت اجاره می‌دهد و تو می‌خواهی سبزی خودت را بکاری. به کمیته‌ی باغ زنگ می‌زنی؛ آزمونگر نقش یکی از اعضای کمیته را دارد. با vous حدود ده سؤال بپرس: آیا هنوز کرت مانده، اندازه و قیمت، تاریخ شروع و پایان فصل، شرط سکونت در محله، آب و ابزار، ساعت دسترسی، «conseils sur place» را چه کسی و کی می‌دهد، قوانین کاشت، کارهای مشترک، غیبت در تابستان و روش ثبت‌نام.",
+    "minutes": 5,
+    "model": [
+      "Bonjour, j'ai vu que vous louiez des parcelles au jardin des Tournesols : en reste-t-il pour cette saison ?",
+      "Quelle est la superficie d'une parcelle ?",
+      "Combien coûte la location pour toute la saison ?",
+      "De quelle date à quelle date peut-on cultiver sa parcelle ?",
+      "Faut-il habiter le quartier pour avoir le droit de s'inscrire ?",
+      "Vous mentionnez des outils sur place : est-ce que l'eau et le compost sont aussi fournis ?",
+      "À quelles heures le jardin est-il accessible ?",
+      "Je débute en jardinage : qui donne les conseils dont vous parlez, et à quel moment ?",
+      "Est-ce qu'on peut planter ce qu'on veut, ou y a-t-il des règles à respecter ?",
+      "Les membres doivent-ils participer à des tâches communes, comme l'entretien des allées ?",
+      "J'aimerais savoir ce qui se passe si je m'absente deux ou trois semaines pendant l'été.",
+      "Comment se fait l'inscription, et y a-t-il une liste d'attente ?"
+    ],
+    "useful": [
+      {"fr": "En reste-t-il pour cette saison ?", "fa": "برای این فصل هنوز چیزی مانده؟"},
+      {"fr": "une parcelle", "fa": "کرت؛ قطعه‌زمین کوچک"},
+      {"fr": "Faut-il habiter le quartier ?", "fa": "باید ساکن همین محله باشم؟"},
+      {"fr": "Y a-t-il des règles à respecter ?", "fa": "قوانینی هست که باید رعایت شود؟"},
+      {"fr": "les tâches communes", "fa": "کارهای مشترک"},
+      {"fr": "une liste d'attente", "fa": "فهرست انتظار"},
+      {"fr": "Qui s'en occupe, au juste ?", "fa": "دقیقاً چه کسی مسئول این کار است؟"},
+      {"fr": "Merci, c'est très clair maintenant.", "fa": "ممنون، حالا کاملاً روشن شد."}
+    ]
+  },
+  {
+    "id": "eo-b-01",
+    "section": "B",
+    "title": "Service de covoiturage",
+    "document": "COVOITURAGE BORÉAL\nPartagez vos trajets entre la Rive-Sud et le centre-ville de Montréal\nConducteurs : réduisez vos frais d'essence et de stationnement\nPassagers : voyagez pour quelques dollars\nProfils vérifiés, accès aux voies réservées\nInscription gratuite sur l'application",
+    "prompt": "Vous avez lu cette annonce pour un service de covoiturage. Vous en parlez à un(e) ami(e) qui se rend au travail en voiture tous les jours, sans passager, et qui se plaint du prix de l'essence. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire.",
+    "fa": "آگهی یک سرویس هم‌پیمایی (covoiturage) بین Rive-Sud و مرکز مونترال را دیده‌ای. دوستت هر روز تنها با ماشین سر کار می‌رود و از قیمت بنزین می‌نالد. آزمونگر نقش این دوست را بازی می‌کند، از آگهی چیزی نمی‌داند و مدام ایراد می‌گیرد. اول آگهی را برایش خلاصه کن (چیست، برای کیست، چه مزایایی دارد)، بعد با tu و لحن دوستانه قانعش کن ثبت‌نام کند. به هر ایراد جواب بده؛ حرفش را تا حدی قبول کن و بعد استدلال خودت را بیاور.",
+    "minutes": 10,
+    "model": [
+      "Tu te plains toujours du prix de l'essence : avec deux ou trois passagers, tu partagerais les frais et tu économiserais facilement une centaine de dollars par mois.",
+      "Tu pourrais aussi diviser le coût du stationnement au centre-ville, qui te coûte une fortune.",
+      "Grâce aux voies réservées au covoiturage, tu éviterais une bonne partie des bouchons sur le pont et tu arriverais plus tôt au bureau.",
+      "L'inscription est gratuite, alors tu ne risques rien à essayer pendant une semaine ou deux.",
+      "Les profils sont vérifiés, et tu peux lire les commentaires des autres membres avant d'accepter quelqu'un dans ta voiture.",
+      "C'est toi qui choisis tes jours et tes horaires : rien ne t'oblige à prendre des passagers tous les matins.",
+      "Toi qui trouves la route longue et ennuyeuse, tu aurais enfin de la compagnie, et tu rencontrerais peut-être des gens qui travaillent près de ton bureau.",
+      "En plus, moins de voitures sur la route, c'est moins de pollution : tu ferais un geste pour l'environnement sans changer tes habitudes."
+    ],
+    "objections": [
+      "Je n'ai pas envie de faire la conversation à des inconnus à sept heures du matin.",
+      "Et si un passager est en retard ? C'est moi qui vais arriver en retard au travail.",
+      "Mes horaires changent souvent, je ne peux pas m'engager.",
+      "Je n'aime pas l'idée de laisser monter n'importe qui dans ma voiture.",
+      "Pour quelques dollars, ça ne vaut pas la peine de faire des détours.",
+      "Ma voiture, c'est le seul moment de la journée où j'ai la paix."
+    ],
+    "useful": [
+      {"fr": "Tiens, j'ai vu une annonce qui pourrait t'intéresser.", "fa": "راستی، یک آگهی دیدم که شاید به دردت بخورد."},
+      {"fr": "Il s'agit d'un service de covoiturage.", "fa": "یک سرویس هم‌پیمایی است (چند نفر با یک ماشین)."},
+      {"fr": "partager les frais d'essence", "fa": "هزینه‌ی بنزین را تقسیم کردن"},
+      {"fr": "Je comprends, mais rien ne t'oblige à ...", "fa": "می‌فهمم، ولی هیچ‌چیز مجبورت نمی‌کند که ..."},
+      {"fr": "Fais le calcul !", "fa": "خودت حساب کن!"},
+      {"fr": "Tu n'as rien à perdre.", "fa": "چیزی از دست نمی‌دهی."},
+      {"fr": "Essaie au moins une semaine.", "fa": "دست‌کم یک هفته امتحان کن."},
+      {"fr": "Alors, je t'envoie le lien ?", "fa": "خب، لینکش را برایت بفرستم؟"}
+    ]
+  },
+  {
+    "id": "eo-b-02",
+    "section": "B",
+    "title": "Chorale amateur",
+    "document": "LA CHORALE DU QUARTIER RECRUTE !\nChanteurs et chanteuses de tous âges, débutants bienvenus\nRépertoire varié : chanson francophone, pop, gospel\nRépétitions le mardi soir au centre communautaire\nConcert de fin d'année\nPremière répétition gratuite",
+    "prompt": "Vous avez lu cette annonce pour une chorale amateur. Vous en parlez à un(e) ami(e) qui vient de s'installer dans votre ville, qui ne connaît presque personne et qui aime chanter. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire à la chorale avec vous.",
+    "fa": "آگهی یک گروه کُر آماتور در محله را دیده‌ای. دوستت تازه به شهر شما آمده، تقریباً کسی را نمی‌شناسد و آواز خواندن را دوست دارد. آزمونگر نقش او را دارد و بهانه می‌آورد (صدایم خوب نیست، خسته‌ام، خجالت می‌کشم ...). آگهی را معرفی کن و با tu قانعش کن که همراه تو ثبت‌نام کند. استدلال‌ها را به وضعیت خودِ او وصل کن: تنهایی، علاقه به آواز، تمرین زبان فرانسه.",
+    "minutes": 10,
+    "model": [
+      "Tu me disais que tu ne connaissais presque personne ici : dans une chorale, tu rencontrerais d'un seul coup trente ou quarante personnes du quartier.",
+      "Tu chantes tout le temps chez toi, alors autant le faire avec d'autres et en profiter pour progresser.",
+      "Les débutants sont les bienvenus, donc personne ne te demandera de lire une partition ni de passer une audition.",
+      "La première répétition est gratuite : tu peux venir voir comment ça se passe sans t'engager.",
+      "Les répétitions n'ont lieu qu'un soir par semaine, le mardi, ce qui te laisse tout le reste de ton temps libre.",
+      "Le répertoire est varié, avec de la chanson francophone : ce serait aussi une excellente façon d'améliorer ton français et ta prononciation.",
+      "Chanter en groupe, ça détend énormément ; après une journée de travail, tu rentrerais chez toi de bien meilleure humeur.",
+      "Je m'inscris moi aussi, alors on irait ensemble et tu connaîtrais déjà quelqu'un dès le premier soir."
+    ],
+    "objections": [
+      "Je chante faux, je vais avoir honte devant tout le monde.",
+      "Le mardi soir, je n'ai plus d'énergie après le travail.",
+      "Je ne connais aucune chanson en français.",
+      "Un concert devant un public ? Jamais de la vie, j'ai trop le trac.",
+      "Ça doit coûter cher, une inscription pour toute l'année.",
+      "Je ne sais pas si je vais rester longtemps dans cette ville, alors à quoi bon ?"
+    ],
+    "useful": [
+      {"fr": "Devine ce que j'ai trouvé !", "fa": "حدس بزن چه پیدا کردم!"},
+      {"fr": "C'est fait pour toi.", "fa": "این دقیقاً مناسب توست."},
+      {"fr": "Justement, les débutants sont les bienvenus.", "fa": "اتفاقاً از مبتدی‌ها استقبال می‌کنند."},
+      {"fr": "Personne ne te demandera de ...", "fa": "هیچ‌کس از تو نمی‌خواهد که ..."},
+      {"fr": "Tu dis ça parce que tu n'as jamais essayé.", "fa": "این را می‌گویی چون هیچ‌وقت امتحان نکرده‌ای."},
+      {"fr": "avoir le trac", "fa": "ترس صحنه داشتن (دلشوره‌ی قبل از اجرا)"},
+      {"fr": "On irait ensemble.", "fa": "با هم می‌رویم."},
+      {"fr": "Allez, viens au moins à la première répétition !", "fa": "یالا، دست‌کم به اولین تمرین بیا!"}
+    ]
+  },
+  {
+    "id": "eo-b-03",
+    "section": "B",
+    "title": "Formation en programmation web",
+    "document": "DEVENEZ DÉVELOPPEUR WEB EN 12 SEMAINES\nFormation intensive pour adultes en reconversion\nAucun diplôme en informatique exigé\nProjets concrets et accompagnement vers l'emploi\nCours du soir ou de jour, à Montréal ou à distance\nSéance d'information gratuite chaque mois",
+    "prompt": "Vous avez lu cette annonce pour une formation en programmation web. Vous en parlez à un(e) ami(e) qui s'ennuie dans son travail depuis des années et qui rêve de changer de métier. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire à la formation.",
+    "fa": "آگهی یک دوره‌ی فشرده‌ی دوازده‌هفته‌ای برنامه‌نویسی وب برای بزرگسالانی که می‌خواهند شغل عوض کنند را دیده‌ای. دوستت سال‌هاست از کارش خسته است و آرزوی تغییر شغل دارد، اما می‌ترسد. آزمونگر نقش او را بازی می‌کند و ایراد می‌گیرد (سنم بالاست، گران است، وقت ندارم، اگر کار پیدا نکنم؟). آگهی را معرفی کن و با tu قانعش کن؛ از جزئیات آگهی (کلاس شبانه، بدون نیاز به مدرک، جلسه‌ی معرفی رایگان) برای جواب دادن به ایرادها استفاده کن.",
+    "minutes": 10,
+    "model": [
+      "Ça fait des années que tu me répètes que tu t'ennuies au bureau : cette formation est justement conçue pour les adultes qui veulent changer de métier.",
+      "Elle ne dure que douze semaines, donc dans trois mois tu pourrais déjà chercher un nouvel emploi au lieu d'attendre encore des années.",
+      "Aucun diplôme en informatique n'est exigé, et toi qui adores résoudre des problèmes, tu as exactement le bon profil.",
+      "Il y a des cours du soir : tu pourrais garder ton poste actuel pendant la formation et ne prendre aucun risque financier.",
+      "Tu travaillerais sur des projets concrets, que tu pourrais ensuite montrer aux employeurs pendant tes entrevues.",
+      "L'école accompagne ses étudiants vers l'emploi, alors on t'aiderait à préparer ton CV et tes entrevues après le dernier cours.",
+      "Les développeurs peuvent souvent travailler de la maison, ce qui te permettrait enfin d'éviter tes deux heures de transport.",
+      "Il y a une séance d'information gratuite chaque mois : viens au moins écouter, ça ne t'engage à rien, et je t'accompagne si tu veux."
+    ],
+    "objections": [
+      "À mon âge, c'est trop tard pour retourner à l'école.",
+      "Je n'ai jamais rien compris aux ordinateurs.",
+      "Douze semaines, ça me paraît trop court pour apprendre un vrai métier.",
+      "Une formation comme ça doit coûter une fortune.",
+      "Avec le travail et les enfants, je n'aurai jamais le temps d'étudier le soir.",
+      "Et si je ne trouve pas d'emploi après ? J'aurai perdu mon temps et mon argent."
+    ],
+    "useful": [
+      {"fr": "Ça fait des années que tu me dis que ...", "fa": "سال‌هاست به من می‌گویی که ..."},
+      {"fr": "changer de métier", "fa": "شغل عوض کردن"},
+      {"fr": "Il n'est jamais trop tard pour apprendre.", "fa": "برای یاد گرفتن هیچ‌وقت دیر نیست."},
+      {"fr": "Tu as exactement le bon profil.", "fa": "تو دقیقاً همان کسی هستی که به درد این کار می‌خورد."},
+      {"fr": "D'accord, ce n'est pas donné, mais c'est un investissement.", "fa": "قبول، ارزان نیست، ولی سرمایه‌گذاری است."},
+      {"fr": "Ça ne t'engage à rien.", "fa": "هیچ تعهدی برایت نمی‌آورد."},
+      {"fr": "Qu'est-ce qui te retient, au fond ?", "fa": "راستش را بگو، چه چیزی جلویت را گرفته؟"},
+      {"fr": "Je t'accompagne à la séance d'information, si tu veux.", "fa": "اگر بخواهی، تا جلسه‌ی معرفی همراهت می‌آیم."}
+    ]
+  },
+  {
+    "id": "eo-b-04",
+    "section": "B",
+    "title": "Cohabitation entre générations",
+    "document": "UN TOIT, DEUX GÉNÉRATIONS\nÉtudiants : logez chez une personne aînée à petit prix\nChambre meublée dans une maison ou un grand appartement\nEn échange : un peu de présence et quelques services\nJumelage soigné selon vos goûts et vos horaires\nProgramme offert à Québec et à Trois-Rivières",
+    "prompt": "Vous avez lu cette annonce pour un programme de cohabitation entre étudiants et personnes aînées. Vous en parlez à un(e) ami(e) étudiant(e) qui cherche un logement et qui trouve les loyers beaucoup trop chers. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire au programme.",
+    "fa": "آگهی برنامه‌ای را دیده‌ای که دانشجوها را با سالمندان هم‌خانه می‌کند: اتاق مبله با قیمت کم، در ازای کمی هم‌صحبتی و چند کار کوچک. دوست دانشجویت دنبال خانه است و اجاره‌ها برایش خیلی گران است. آزمونگر نقش او را دارد و نگران استقلالش است (نمی‌توانم مهمان بیاورم، دیر برمی‌گردم، اگر با هم نسازیم؟). آگهی را توضیح بده و با tu قانعش کن ثبت‌نام کند؛ روی پس‌انداز، آرامش برای درس و «jumelage» دقیق تکیه کن.",
+    "minutes": 10,
+    "model": [
+      "Tu cherches un logement depuis un mois et tout est hors de prix : avec ce programme, tu aurais une chambre meublée pour une fraction d'un loyer normal.",
+      "La chambre est déjà meublée, alors tu n'aurais ni lit ni bureau à acheter, et ton déménagement tiendrait dans deux valises.",
+      "Tu vivrais dans une vraie maison, au calme, ce qui est bien mieux pour étudier qu'une colocation où l'on fait la fête tous les soirs.",
+      "On te demande seulement un peu de présence et quelques services, comme faire des courses ou sortir les poubelles : ce n'est pas un travail.",
+      "Le jumelage tient compte de tes goûts et de tes horaires, donc on ne te placerait pas avec n'importe qui.",
+      "Toi qui es loin de ta famille, tu aurais quelqu'un avec qui parler le soir, et tu souffrirais moins de la solitude.",
+      "Ce serait aussi l'occasion de pratiquer ton français tous les jours avec une personne qui a mille histoires à raconter sur le Québec.",
+      "Avec l'argent économisé, tu pourrais travailler moins d'heures au restaurant et te concentrer sur tes examens."
+    ],
+    "objections": [
+      "Vivre avec une personne âgée ? Je ne pourrai jamais inviter mes amis.",
+      "Je rentre souvent tard, je vais la déranger.",
+      "Et si on ne s'entend pas du tout ?",
+      "Quelques services, ça veut dire quoi ? Je ne veux pas passer mes soirées à m'occuper de quelqu'un.",
+      "J'ai besoin de mon indépendance, moi.",
+      "Je préfère habiter avec des gens de mon âge."
+    ],
+    "useful": [
+      {"fr": "J'ai peut-être la solution à ton problème de logement.", "fa": "شاید راه‌حل مشکل خانه‌ات را پیدا کرده باشم."},
+      {"fr": "Le principe est simple : ...", "fa": "اصل قضیه ساده است: ..."},
+      {"fr": "en échange de quelques services", "fa": "در ازای چند کار کوچک"},
+      {"fr": "Je te comprends, mais regarde le bon côté.", "fa": "درکت می‌کنم، ولی نیمه‌ی پر لیوان را ببین."},
+      {"fr": "On ne te placerait pas avec n'importe qui.", "fa": "تو را با هر کسی هم‌خانه نمی‌کنند."},
+      {"fr": "Rien ne t'empêche de voir tes amis ailleurs.", "fa": "هیچ‌چیز مانع نمی‌شود که دوستانت را جای دیگری ببینی."},
+      {"fr": "Pense à tout l'argent que tu économiserais.", "fa": "به همه‌ی پولی که پس‌انداز می‌کنی فکر کن."},
+      {"fr": "Renseigne-toi, au moins.", "fa": "دست‌کم پرس‌وجو کن."}
+    ]
+  },
+  {
+    "id": "eo-b-05",
+    "section": "B",
+    "title": "Club de course pour débutants",
+    "document": "CLUB DE COURSE LES LÈVE-TÔT\nProgramme pour débutants : de zéro à cinq kilomètres en dix semaines\nSorties en groupe le mardi et le jeudi à 6 h 30, le samedi à 9 h\nEntraîneur certifié, ambiance amicale\nParc La Fontaine, Montréal\nPremière sortie d'essai gratuite",
+    "prompt": "Vous avez lu cette annonce pour un club de course à pied. Vous en parlez à un(e) ami(e) qui veut se remettre en forme depuis longtemps, mais qui manque de motivation. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire au club avec vous.",
+    "fa": "آگهی یک باشگاه دو برای مبتدی‌ها در پارک La Fontaine مونترال را دیده‌ای: از صفر تا پنج کیلومتر در ده هفته. دوستت مدت‌هاست می‌خواهد دوباره روی فرم بیاید، ولی انگیزه ندارد. آزمونگر نقش او را بازی می‌کند و بهانه می‌آورد (صبح زود، زانودرد، سرما، قبلاً ول کرده‌ام). آگهی را معرفی کن و با tu قانعش کن که با تو ثبت‌نام کند؛ برای هر بهانه جواب مشخصی از خود آگهی یا تجربه‌ات داشته باش.",
+    "minutes": 10,
+    "model": [
+      "Tu me dis depuis un an que tu veux te remettre en forme : ce programme part vraiment de zéro, donc il est fait pour toi.",
+      "L'objectif est raisonnable, cinq kilomètres en dix semaines, et on avance petit à petit en alternant la marche et la course.",
+      "Tu dis que tu manques de motivation, mais quand tout un groupe t'attend au parc, c'est beaucoup plus difficile de rester au lit.",
+      "Il y a un entraîneur certifié qui te montrerait comment courir sans te blesser, ce qui est rassurant quand on débute.",
+      "Les sorties ont lieu au parc La Fontaine, à cinq minutes de chez toi : tu n'aurais même pas besoin de prendre le métro.",
+      "La première sortie est gratuite, alors viens essayer samedi, et si ça ne te plaît pas, on ira prendre un café à la place.",
+      "La course, ça ne coûte presque rien : une bonne paire de chaussures suffit, contrairement à un abonnement dans une salle de sport.",
+      "Après quelques semaines, tu dormirais mieux et tu aurais beaucoup plus d'énergie au travail ; moi, ça m'a complètement changé la vie."
+    ],
+    "objections": [
+      "Six heures et demie du matin ? Tu plaisantes, je ne me lève jamais aussi tôt.",
+      "Je vais traîner derrière tout le monde, c'est gênant.",
+      "J'ai mal aux genoux, la course, ce n'est pas pour moi.",
+      "L'hiver, courir dehors par moins vingt, non merci.",
+      "J'ai déjà essayé de courir et j'ai abandonné au bout de deux semaines.",
+      "Je préfère faire du sport à mon rythme, sans horaire fixe."
+    ],
+    "useful": [
+      {"fr": "Ça te dirait de courir avec moi ?", "fa": "دوست داری با من بدوی؟"},
+      {"fr": "se remettre en forme", "fa": "دوباره سرحال و روی فرم آمدن"},
+      {"fr": "On avance petit à petit.", "fa": "کم‌کم جلو می‌رویم."},
+      {"fr": "Justement, c'est prévu pour les débutants.", "fa": "اتفاقاً برای مبتدی‌ها طراحی شده."},
+      {"fr": "Tu trouves toujours une excuse !", "fa": "تو همیشه یک بهانه پیدا می‌کنی!"},
+      {"fr": "Je te promets que tu ne le regretteras pas.", "fa": "قول می‌دهم پشیمان نشوی."},
+      {"fr": "Si ça ne te plaît pas, on arrête.", "fa": "اگر خوشت نیامد، ول می‌کنیم."},
+      {"fr": "Rendez-vous samedi à neuf heures, d'accord ?", "fa": "قرارمان شنبه ساعت نُه، باشه؟"}
+    ]
+  },
+  {
+    "id": "eo-b-06",
+    "section": "B",
+    "title": "Emploi d'été dans un camp de jour",
+    "document": "CAMP DE JOUR LES EXPLORATEURS\nNous recrutons des animateurs et animatrices pour l'été\nEnfants de 5 à 12 ans : sports, bricolage, sorties, baignade\nFormation payée avant le début du camp\nDu lundi au vendredi, de la fin juin à la mi-août\nEnvoyez votre candidature à la Ville de Drummondville",
+    "prompt": "Vous avez lu cette offre d'emploi pour des animateurs de camp de jour. Vous en parlez à un(e) ami(e) étudiant(e) qui cherche un emploi d'été et qui s'entend très bien avec les enfants. Présentez-lui ce document et essayez de le (la) convaincre de poser sa candidature.",
+    "fa": "شهرداری Drummondville برای اردوی روزانه‌ی تابستانی بچه‌ها (camp de jour) مربی استخدام می‌کند. دوست دانشجویت دنبال کار تابستانی است و با بچه‌ها خیلی خوب کنار می‌آید. آزمونگر نقش او را دارد و تردید می‌کند (خسته‌کننده است، تجربه ندارم، حقوقش کم است، می‌خواستم سفر بروم). آگهی را معرفی کن و با tu قانعش کن درخواست بدهد؛ از جزئیات آگهی (آموزش با حقوق، دوشنبه تا جمعه، پایان در نیمه‌ی اوت) استفاده کن.",
+    "minutes": 10,
+    "model": [
+      "Tu cherches un emploi pour l'été et tu adores les enfants : franchement, ce poste est fait pour toi.",
+      "Tu passerais tes journées dehors à faire du sport et des sorties, au lieu de rester derrière une caisse dans un magasin.",
+      "Le travail est du lundi au vendredi, donc tu aurais tes soirées et toutes tes fins de semaine libres pour voir tes amis.",
+      "Le camp se termine à la mi-août, ce qui te laisserait deux semaines de vraies vacances avant la rentrée.",
+      "La formation est payée et elle a lieu avant le début du camp, alors tu ne commencerais pas sans savoir quoi faire.",
+      "Toi qui veux travailler dans l'enseignement, cette expérience avec des groupes d'enfants serait excellente sur ton CV.",
+      "C'est la Ville qui embauche, donc le salaire est versé régulièrement et les conditions sont sérieuses.",
+      "Tu travaillerais en équipe avec d'autres jeunes de ton âge, et l'ambiance dans ces camps est généralement formidable."
+    ],
+    "objections": [
+      "S'occuper de vingt enfants toute la journée, c'est épuisant.",
+      "Je n'ai jamais fait d'animation, ils ne me prendront pas.",
+      "Ce genre d'emploi est mal payé, non ?",
+      "Et s'il arrive un accident pendant la baignade ? C'est une grosse responsabilité.",
+      "Je voulais plutôt un travail en lien avec mes études.",
+      "Je comptais partir en voyage en juillet."
+    ],
+    "useful": [
+      {"fr": "J'ai pensé à toi en lisant cette annonce.", "fa": "وقتی این آگهی را خواندم یاد تو افتادم."},
+      {"fr": "Ce poste est fait pour toi.", "fa": "این کار انگار برای تو ساخته شده."},
+      {"fr": "poser sa candidature", "fa": "درخواست کار دادن"},
+      {"fr": "Toi qui adores les enfants, ...", "fa": "تو که عاشق بچه‌هایی، ..."},
+      {"fr": "C'est vrai que c'est fatigant, mais ...", "fa": "درست است که خسته‌کننده است، ولی ..."},
+      {"fr": "Ça ferait très bien sur ton CV.", "fa": "برای رزومه‌ات خیلی خوب است."},
+      {"fr": "Tu peux toujours partir en voyage à la fin du mois d'août.", "fa": "آخر ماه اوت هم می‌توانی سفر بروی."},
+      {"fr": "Envoie ta candidature ce soir, avant qu'il soit trop tard.", "fa": "همین امشب درخواستت را بفرست، قبل از این‌که دیر شود."}
+    ]
+  },
+  {
+    "id": "eo-b-07",
+    "section": "B",
+    "title": "Escapade en canot-camping",
+    "document": "ESCAPADE EN CANOT-CAMPING\nTrois jours sur les lacs du parc de la Mauricie\nGuide expérimenté, groupes de huit personnes maximum\nCanots, tentes et repas fournis\nAucune expérience requise\nDéparts chaque vendredi de juin à septembre",
+    "prompt": "Vous avez lu cette annonce pour une escapade en canot-camping. Vous en parlez à un(e) ami(e) qui travaille trop, qui ne quitte jamais la ville et qui passe ses journées devant un écran. Présentez-lui ce document et essayez de le (la) convaincre de partir avec vous.",
+    "fa": "آگهی یک سفر سه‌روزه‌ی قایق‌رانی و چادرزدن (canot-camping) روی دریاچه‌های پارک Mauricie را دیده‌ای. دوستت زیادی کار می‌کند، هیچ‌وقت از شهر بیرون نمی‌رود و تمام روز جلوی صفحه‌نمایش است. آزمونگر نقش او را بازی می‌کند و ایراد می‌گیرد (چادر، پشه، شنا بلد نیستم، بدون اینترنت نمی‌شود، باران). آگهی را معرفی کن و با tu قانعش کن که با تو بیاید؛ نشان بده که همه‌چیز آماده است و به تجربه نیازی نیست.",
+    "minutes": 10,
+    "model": [
+      "Tu travailles sans arrêt et tu ne sors jamais de la ville : trois jours sur un lac, sans courriels ni réunions, te feraient le plus grand bien.",
+      "Ce n'est que trois jours, du vendredi au dimanche, donc tu n'aurais qu'une seule journée de congé à prendre.",
+      "Aucune expérience n'est requise, et le guide t'apprendrait à pagayer dès la première heure.",
+      "Tout est fourni, les canots, les tentes et même les repas : tu n'aurais qu'à apporter tes vêtements et ton sac de couchage.",
+      "Les groupes sont limités à huit personnes, alors l'ambiance est tranquille, rien à voir avec un voyage en autobus avec cinquante touristes.",
+      "Imagine le silence, les couchers de soleil sur le lac et peut-être un orignal au bord de l'eau : tu ne verras jamais ça depuis ton bureau.",
+      "Le parc n'est qu'à deux ou trois heures de route ; on partirait dans ma voiture et on partagerait l'essence.",
+      "Là-bas, il n'y a presque pas de réseau, alors pour une fois tu décrocherais vraiment de ton téléphone et tu reviendrais en pleine forme le lundi."
+    ],
+    "objections": [
+      "Dormir sous la tente ? J'ai mal au dos rien que d'y penser.",
+      "Et les moustiques ? En juin, c'est l'enfer dans le bois.",
+      "Je ne sais pas très bien nager, j'ai peur que le canot se renverse.",
+      "Trois jours sans Internet, c'est impossible avec mon travail.",
+      "S'il pleut tout le temps, on va passer une fin de semaine horrible.",
+      "Je ne fais jamais de sport, je ne tiendrai pas le rythme."
+    ],
+    "useful": [
+      {"fr": "J'ai une proposition à te faire.", "fa": "یک پیشنهاد برایت دارم."},
+      {"fr": "Ça te ferait le plus grand bien.", "fa": "خیلی برایت خوب است."},
+      {"fr": "décrocher du travail", "fa": "ذهن را از کار آزاد کردن"},
+      {"fr": "Tout est fourni.", "fa": "همه‌چیز را خودشان می‌دهند."},
+      {"fr": "Ne t'inquiète pas pour ça.", "fa": "نگران این موضوع نباش."},
+      {"fr": "Au pire, on rentre un jour plus tôt.", "fa": "در بدترین حالت، یک روز زودتر برمی‌گردیم."},
+      {"fr": "Tu exagères un peu, non ?", "fa": "یک کم اغراق نمی‌کنی؟"},
+      {"fr": "Allez, dis oui, on réserve ce soir !", "fa": "یالا، بگو آره، همین امشب رزرو کنیم!"}
+    ]
+  },
+  {
+    "id": "eo-b-08",
+    "section": "B",
+    "title": "Vélo électrique d'occasion",
+    "document": "À VENDRE : VÉLO ÉLECTRIQUE\nAcheté il y a un an, très peu utilisé\nAutonomie d'environ 60 km, batterie amovible\nVendu avec casque, cadenas et sacoches\nMoitié du prix d'un vélo neuf\nEssai possible - Camille, quartier Saint-Roch, Québec",
+    "prompt": "Vous avez lu cette annonce pour un vélo électrique d'occasion. Vous en parlez à un(e) ami(e) qui arrive souvent en retard au travail à cause des embouteillages et qui dépense beaucoup pour sa voiture. Présentez-lui ce document et essayez de le (la) convaincre d'acheter ce vélo.",
+    "fa": "آگهی فروش یک دوچرخه‌ی برقی دست‌دوم در شهر کبک را دیده‌ای: یک‌ساله، کم‌کارکرد، نصف قیمت نو، با کلاه و قفل و خورجین. دوستت به خاطر ترافیک مدام دیر به سر کار می‌رسد و خرج ماشینش زیاد است. آزمونگر نقش او را دارد و ایراد می‌گیرد (زمستان، دزدی، قیمت، باتری دست‌دوم، خطر، باران). آگهی را معرفی کن و با tu قانعش کن دوچرخه را بخرد یا دست‌کم امتحانش کند.",
+    "minutes": 10,
+    "model": [
+      "Tu arrives en retard une fois sur deux à cause des bouchons : à vélo, tu passerais à côté des voitures et ton trajet durerait toujours le même temps.",
+      "Avec l'assistance électrique, tu monterais les côtes sans effort et tu n'arriverais pas en sueur au bureau.",
+      "Il est vendu à la moitié du prix d'un vélo neuf alors qu'il n'a qu'un an et qu'il a très peu roulé : c'est une vraie occasion.",
+      "Le casque, le cadenas et les sacoches sont compris, donc tu n'aurais absolument rien d'autre à acheter.",
+      "Pense à tout ce que tu dépenses en essence et en stationnement : en quelques mois, le vélo serait remboursé.",
+      "Tu habites à huit kilomètres de ton travail et la batterie a une autonomie de soixante kilomètres : tu ne la rechargerais que deux fois par semaine.",
+      "La batterie est amovible, alors tu pourrais la monter chez toi pour la recharger et laisser le vélo en bas.",
+      "Un essai est possible : allons-y ensemble samedi, tu verras bien si ça te plaît avant de te décider."
+    ],
+    "objections": [
+      "Et l'hiver ? Je ne vais quand même pas rouler dans la neige.",
+      "Un vélo électrique, ça se fait voler en deux minutes.",
+      "Même à moitié prix, ça reste une grosse somme.",
+      "Une batterie d'occasion, ça ne dure pas longtemps.",
+      "Rouler au milieu des voitures, je trouve ça dangereux.",
+      "Et les jours de pluie, je fais comment pour arriver au sec ?"
+    ],
+    "useful": [
+      {"fr": "Regarde ce que je viens de trouver.", "fa": "ببین همین الان چه پیدا کردم."},
+      {"fr": "C'est une vraie occasion.", "fa": "واقعاً می‌ارزد؛ فرصت خوبی است."},
+      {"fr": "Fini les embouteillages !", "fa": "دیگر خبری از ترافیک نیست!"},
+      {"fr": "Le vélo serait vite remboursé.", "fa": "پول دوچرخه زود درمی‌آید."},
+      {"fr": "Je sais bien que l'hiver est long, mais ...", "fa": "خوب می‌دانم که زمستان طولانی است، ولی ..."},
+      {"fr": "L'hiver, tu peux toujours reprendre l'autobus.", "fa": "زمستان هم می‌توانی دوباره با اتوبوس بروی."},
+      {"fr": "Ça ne coûte rien d'aller l'essayer.", "fa": "رفتن و امتحان کردنش که خرجی ندارد."},
+      {"fr": "Dépêche-toi, il va partir vite à ce prix-là.", "fa": "عجله کن، با این قیمت زود فروش می‌رود."}
+    ]
+  },
+  {
+    "id": "eo-b-09",
+    "section": "B",
+    "title": "Paniers de légumes biologiques",
+    "document": "PANIERS BIO DE LA FERME DES QUATRE VENTS\nLégumes frais cueillis la veille, de juin à octobre\nPetit ou grand panier chaque semaine\nLivraison dans plusieurs points de chute à Gatineau\nRecettes simples incluses\nAbonnez-vous avant le 1er mai !",
+    "prompt": "Vous avez lu cette annonce pour des paniers de légumes biologiques. Vous en parlez à un(e) ami(e) qui mange souvent des plats préparés et qui dit ne jamais avoir le temps de faire l'épicerie. Présentez-lui ce document et essayez de le (la) convaincre de s'abonner.",
+    "fa": "آگهی یک مزرعه را دیده‌ای که از ژوئن تا اکتبر هر هفته سبد سبزیجات ارگانیک به چند نقطه‌ی تحویل در Gatineau می‌فرستد. دوستت بیشتر غذای آماده می‌خورد و می‌گوید هیچ‌وقت فرصت خرید ندارد. آزمونگر نقش او را بازی می‌کند و ایراد می‌گیرد (آشپزی بلد نیستم، انتخاب با من نیست، گران است، تابستان سفرم). آگهی را معرفی کن و با tu قانعش کن مشترک شود؛ برای هر ایراد راه‌حل عملی بده (سبد کوچک، دستور پخت، شریک شدن سبد).",
+    "minutes": 10,
+    "model": [
+      "Tu dis que tu n'as jamais le temps de faire l'épicerie : là, ton panier t'attendrait chaque semaine, déjà préparé, à un point de chute près de chez toi.",
+      "Les légumes sont cueillis la veille, alors ils sont beaucoup plus frais et plus savoureux que ceux qui traînent une semaine au supermarché.",
+      "Tu manges des plats préparés presque tous les soirs ; avec des légumes sous la main, tu cuisinerais plus souvent et tu te sentirais mieux.",
+      "Il y a des recettes simples dans chaque panier, donc même si tu ne sais pas quoi faire d'un légume, on t'explique tout.",
+      "Il existe un petit panier, parfait pour une personne, donc tu ne gaspillerais rien.",
+      "À la fin du mois, ça te reviendrait moins cher que tous les repas que tu te fais livrer.",
+      "Tu ferais vivre une ferme de la région au lieu d'acheter des légumes qui ont traversé le continent en camion.",
+      "Il faut s'abonner avant le premier mai : si tu veux, on prend un grand panier à deux pour commencer et on le partage."
+    ],
+    "objections": [
+      "Je ne sais pas cuisiner, les légumes vont pourrir dans mon frigo.",
+      "On ne choisit pas ce qu'il y a dans le panier, et il y a plein de légumes que je n'aime pas.",
+      "Le bio, c'est toujours plus cher.",
+      "Je pars trois semaines en vacances cet été, je vais payer pour rien.",
+      "Aller chercher le panier à heure fixe, c'est une contrainte de plus.",
+      "Le soir, quand je rentre, je n'ai aucune envie d'éplucher des carottes."
+    ],
+    "useful": [
+      {"fr": "J'ai trouvé quelque chose qui te simplifierait la vie.", "fa": "چیزی پیدا کرده‌ام که زندگی‌ات را ساده‌تر می‌کند."},
+      {"fr": "un point de chute", "fa": "محل تحویل (سبد را از آن‌جا برمی‌داری)"},
+      {"fr": "Tu n'aurais qu'à passer le prendre.", "fa": "فقط کافی است بروی و برش داری."},
+      {"fr": "Même si tu ne sais pas cuisiner, ...", "fa": "حتی اگر آشپزی بلد نباشی، ..."},
+      {"fr": "Ça te reviendrait moins cher.", "fa": "برایت ارزان‌تر تمام می‌شود."},
+      {"fr": "On pourrait partager un panier.", "fa": "می‌توانیم یک سبد را با هم شریک شویم."},
+      {"fr": "Tu vois, il y a une solution à tout.", "fa": "می‌بینی، هر مشکلی راه‌حلی دارد."},
+      {"fr": "On s'abonne avant le premier mai ?", "fa": "قبل از اول مه مشترک شویم؟"}
+    ]
+  },
+  {
+    "id": "eo-b-10",
+    "section": "B",
+    "title": "Coopérative de garde entre parents",
+    "document": "COOPÉRATIVE DE GARDE LES PARENTS SOLIDAIRES\nÉchangez des heures de garde avec d'autres familles du quartier\nVous gardez les enfants d'un voisin, on garde les vôtres en retour\nSans argent : tout fonctionne avec des points\nRencontre de bienvenue pour faire connaissance\nPlateau-Mont-Royal, Montréal",
+    "prompt": "Vous avez lu cette annonce pour une coopérative de garde entre parents. Vous en parlez à un(e) ami(e) qui a deux jeunes enfants, qui ne sort plus jamais et qui trouve les gardiennes trop chères. Présentez-lui ce document et essayez de le (la) convaincre de rejoindre la coopérative.",
+    "fa": "آگهی یک تعاونی نگهداری از بچه‌ها بین والدین محله را دیده‌ای: تو بچه‌های همسایه را نگه می‌داری، آن‌ها بچه‌های تو را؛ بدون پول و با سیستم امتیاز. دوستت دو بچه‌ی کوچک دارد، دیگر هیچ‌جا نمی‌رود و پرستار بچه (gardienne) برایش گران است. آزمونگر نقش او را دارد و نگران است (به غریبه‌ها اعتماد ندارم، خانه‌ام کوچک است، اگر بچه‌ای آسیب ببیند؟). آگهی را توضیح بده و با tu قانعش کن عضو شود؛ نگرانی‌هایش را جدی بگیر و بعد جواب بده.",
+    "minutes": 10,
+    "model": [
+      "Tu me disais que tu n'avais pas mis les pieds au cinéma depuis deux ans : avec cette coopérative, tu pourrais enfin sortir un soir de temps en temps.",
+      "Ça ne coûte rien, puisque tout fonctionne avec des points : fini les soirées à quatre-vingts dollars de gardienne.",
+      "Ce sont des parents du quartier qui garderaient tes enfants, des gens qui ont eux-mêmes des petits et qui savent s'en occuper.",
+      "Il y a une rencontre de bienvenue, donc tu ferais connaissance avec les autres familles avant de leur confier tes enfants.",
+      "Tes enfants se feraient des amis de leur âge juste à côté de chez vous, et ils seraient ravis d'aller jouer chez eux.",
+      "Garder deux enfants de plus un samedi après-midi, ce n'est pas beaucoup plus de travail quand les tiens sont déjà là, et ils s'amusent ensemble.",
+      "Tu rencontrerais d'autres parents du Plateau, avec qui tu pourrais échanger des conseils, des vêtements ou même partager les trajets vers l'école.",
+      "Tu utilises le système seulement quand tu en as besoin : il n'y a aucune obligation de garder chaque semaine."
+    ],
+    "objections": [
+      "Je ne confie pas mes enfants à des gens que je connais à peine.",
+      "J'ai déjà du mal avec mes deux enfants, alors garder ceux des autres, non merci.",
+      "Et si un enfant se blesse chez moi ? Ce serait ma faute.",
+      "Mon plus jeune pleure dès que je m'en vais, ça ne marchera jamais.",
+      "Mon appartement est trop petit pour accueillir d'autres enfants.",
+      "Il y a sûrement des parents qui profitent du système sans jamais rien donner."
+    ],
+    "useful": [
+      {"fr": "J'ai entendu parler d'une coopérative de garde.", "fa": "درباره‌ی یک تعاونی نگهداری از بچه‌ها شنیده‌ام."},
+      {"fr": "Voilà comment ça marche : ...", "fa": "این‌طوری کار می‌کند: ..."},
+      {"fr": "confier ses enfants à quelqu'un", "fa": "بچه‌ها را به کسی سپردن"},
+      {"fr": "C'est normal d'hésiter, mais ...", "fa": "طبیعی است که مردد باشی، ولی ..."},
+      {"fr": "Tu ferais d'abord connaissance avec les familles.", "fa": "اول با خانواده‌ها آشنا می‌شوی."},
+      {"fr": "Tu as bien le droit de souffler un peu.", "fa": "تو هم حق داری کمی نفس تازه کنی."},
+      {"fr": "Il n'y a aucune obligation.", "fa": "هیچ اجباری در کار نیست."},
+      {"fr": "Viens au moins à la rencontre de bienvenue.", "fa": "دست‌کم به جلسه‌ی آشنایی بیا."}
+    ]
+  },
+  {
+    "id": "eo-b-11",
+    "section": "B",
+    "title": "Ateliers d'improvisation théâtrale",
+    "document": "ATELIERS D'IMPROVISATION THÉÂTRALE POUR ADULTES\nOsez prendre la parole et amusez-vous !\nAucune expérience de la scène nécessaire\nDix séances le jeudi soir, groupe de douze personnes\nAnimés par une comédienne professionnelle\nMaison de la culture de Sherbrooke - soirée portes ouvertes en septembre",
+    "prompt": "Vous avez lu cette annonce pour des ateliers d'improvisation théâtrale. Vous en parlez à un(e) ami(e) timide qui apprend le français et qui a peur de prendre la parole en public. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire.",
+    "fa": "آگهی کارگاه‌های تئاتر بداهه برای بزرگسالان در Sherbrooke را دیده‌ای: ده جلسه، پنجشنبه‌شب‌ها، گروه دوازده‌نفره. دوستت خجالتی است، دارد فرانسه یاد می‌گیرد و از حرف زدن جلوی جمع می‌ترسد. آزمونگر نقش او را بازی می‌کند و مقاومت می‌کند (فرانسه‌ام خوب نیست، به لهجه‌ام می‌خندند، از نگاه دیگران بدم می‌آید). آگهی را معرفی کن و با tu قانعش کن ثبت‌نام کند؛ نشان بده که این کارگاه دقیقاً جواب همان ترس‌هاست.",
+    "minutes": 10,
+    "model": [
+      "Tu me disais que tu perdais tes moyens dès que tu devais parler devant des gens : ces ateliers sont justement faits pour apprendre à oser.",
+      "Aucune expérience n'est nécessaire et tout le monde débute, donc personne ne te jugera.",
+      "Le groupe ne compte que douze personnes : c'est beaucoup moins intimidant qu'une grande classe.",
+      "En improvisation, on parle sans préparer ses phrases ; pour ton français, c'est le meilleur entraînement possible, bien plus efficace qu'un manuel.",
+      "Les erreurs font partie du jeu et font rire tout le monde, alors tu apprendrais à ne plus en avoir peur.",
+      "Ce n'est que dix jeudis soir : c'est un petit engagement, et tu verrais vite des résultats.",
+      "Pense à ton entrevue d'embauche ou à ton examen oral : avec plus d'assurance, tu serais beaucoup plus à l'aise le jour venu.",
+      "Il y a une soirée portes ouvertes en septembre : viens juste regarder avec moi, et tu décideras ensuite."
+    ],
+    "objections": [
+      "Moi, sur une scène ? Je vais rester sans voix.",
+      "Mon français n'est pas assez bon, je ne comprendrai pas les blagues.",
+      "Les autres vont se moquer de mon accent.",
+      "Je déteste qu'on me regarde.",
+      "Le jeudi soir, j'ai déjà mon cours de français.",
+      "Je ne vois pas à quoi ça me servirait dans la vraie vie."
+    ],
+    "useful": [
+      {"fr": "J'ai une idée pour t'aider à prendre confiance en toi.", "fa": "فکری دارم که کمکت کند اعتمادبه‌نفس پیدا کنی."},
+      {"fr": "prendre la parole en public", "fa": "در جمع صحبت کردن"},
+      {"fr": "Personne ne te jugera.", "fa": "هیچ‌کس قضاوتت نمی‌کند."},
+      {"fr": "Les erreurs font partie du jeu.", "fa": "اشتباه کردن جزئی از بازی است."},
+      {"fr": "Au contraire, ton accent a du charme.", "fa": "برعکس، لهجه‌ات بامزه و جذاب است."},
+      {"fr": "C'est en parlant qu'on apprend à parler.", "fa": "آدم با حرف زدن، حرف زدن را یاد می‌گیرد."},
+      {"fr": "Tu te sous-estimes.", "fa": "خودت را دست‌کم می‌گیری."},
+      {"fr": "Viens juste regarder, tu décideras après.", "fa": "فقط بیا تماشا کن، بعد تصمیم می‌گیری."}
+    ]
+  },
+  {
+    "id": "eo-b-12",
+    "section": "B",
+    "title": "Échange de maisons pour les vacances",
+    "document": "ÉCHANGE DE MAISONS ENTRE PARTICULIERS\nPartez en vacances sans payer l'hébergement !\nVous prêtez votre logement, vous habitez celui d'une autre famille\nDes milliers d'offres au Canada et dans le monde\nMembres vérifiés, assurance comprise dans l'adhésion\nAdhésion annuelle - essai gratuit de 30 jours",
+    "prompt": "Vous avez lu cette annonce pour un site d'échange de maisons. Vous en parlez à un(e) ami(e) qui rêve de voyager avec sa famille, mais qui trouve les hôtels beaucoup trop chers. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire.",
+    "fa": "آگهی یک سایت مبادله‌ی خانه برای تعطیلات را دیده‌ای: خانه‌ات را به خانواده‌ای می‌دهی و در خانه‌ی آن‌ها می‌مانی، بدون هزینه‌ی اقامت. دوستت آرزو دارد با خانواده‌اش سفر کند، ولی هتل برایشان خیلی گران است. آزمونگر نقش او را دارد و بدبین است (غریبه در خانه‌ام؟ اگر چیزی بشکنند؟ خانه‌ام کوچک است، حق عضویت). آگهی را توضیح بده و با tu قانعش کن ثبت‌نام کند؛ از «membres vérifiés»، بیمه و دوره‌ی آزمایشی رایگان برای جواب دادن استفاده کن.",
+    "minutes": 10,
+    "model": [
+      "Tu répètes que vous ne partez jamais parce que l'hôtel coûte trop cher pour quatre : avec un échange, l'hébergement ne vous coûterait rien du tout.",
+      "Vous auriez une maison entière, avec une cuisine et des chambres pour les enfants, au lieu d'une seule pièce à l'hôtel.",
+      "En cuisinant sur place, tu économiserais aussi sur les restaurants, qui représentent une grosse partie du budget des vacances.",
+      "Les membres sont vérifiés et une assurance est comprise dans l'adhésion, donc ta maison serait protégée en cas de problème.",
+      "Pendant ton absence, quelqu'un habiterait chez toi, arroserait les plantes et nourrirait même ton chat : c'est plus sûr qu'une maison vide.",
+      "Il y a des milliers d'offres, au Canada comme à l'étranger : tu pourrais commencer par une semaine à Vancouver ou en Gaspésie avant de partir plus loin.",
+      "Tu vivrais dans un vrai quartier, comme les gens de l'endroit, et la famille te laisserait sûrement ses bonnes adresses.",
+      "L'essai est gratuit pendant trente jours : crée ton profil ce soir, regarde les offres, et tu verras bien si quelque chose te tente."
+    ],
+    "objections": [
+      "Laisser des inconnus dormir dans mon lit ? Non merci.",
+      "Et s'ils cassent ou volent quelque chose ?",
+      "Mon appartement est petit et ordinaire, personne n'en voudra.",
+      "Il faut faire un grand ménage avant de partir, c'est beaucoup de travail.",
+      "Avec le calendrier scolaire des enfants, on ne trouvera jamais une famille libre en même temps que nous.",
+      "Une adhésion annuelle, ça veut dire payer même si on ne part pas."
+    ],
+    "useful": [
+      {"fr": "Et si vous partiez enfin en vacances cet été ?", "fa": "چطور است امسال تابستان بالاخره به تعطیلات بروید؟"},
+      {"fr": "Le principe, c'est que chacun prête son logement.", "fa": "اصل ماجرا این است که هر کس خانه‌اش را در اختیار دیگری می‌گذارد."},
+      {"fr": "L'hébergement ne vous coûterait rien.", "fa": "اقامت هیچ خرجی برایتان ندارد."},
+      {"fr": "Je comprends que ça te fasse peur, mais ...", "fa": "می‌فهمم که این موضوع نگرانت می‌کند، ولی ..."},
+      {"fr": "en cas de problème", "fa": "اگر مشکلی پیش بیاید"},
+      {"fr": "Détrompe-toi !", "fa": "اشتباه می‌کنی؛ این‌طور نیست!"},
+      {"fr": "Tu peux annuler pendant l'essai gratuit.", "fa": "در دوره‌ی آزمایشی رایگان می‌توانی لغو کنی."},
+      {"fr": "Crée ton profil, tu verras bien.", "fa": "پروفایلت را بساز، خودت می‌بینی."}
+    ]
+  }
+]}

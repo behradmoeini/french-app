@@ -1,0 +1,637 @@
+{"prompts": [
+  {
+    "id": "ee-a-01",
+    "section": "A",
+    "title": "Un orignal s'offre une baignade à la piscine municipale",
+    "prompt": "Les employés de la piscine extérieure de Rimouski ont eu une surprise de taille en arrivant au travail, mardi matin. Un jeune orignal se tenait au bord du grand bassin et ne semblait pas du tout pressé de repartir.",
+    "fa": "شروع یک خبر کوتاه (fait divers): صبح سه‌شنبه کارکنان استخر روباز شهر Rimouski یک گوزن شمالی جوان (orignal) را کنار استخر دیده‌اند که اصلاً خیال رفتن ندارد. تو باید خبر را ادامه بدهی: حیوان چطور آمده بود، چه کسانی خبر شدند، چه کردند و ماجرا چطور تمام شد. جمله‌های شروع را تکرار یا بازنویسی نکن؛ فقط اتفاق‌های تازه بنویس، با لحن خنثای روزنامه و سوم‌شخص، در چند پاراگراف و دست‌کم ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "Selon le responsable de la piscine, l'animal avait sauté par-dessus la clôture pendant la nuit, sans doute attiré par l'eau. Lorsque les employés se sont approchés, il est entré tranquillement dans le bassin, où il a nagé pendant près d'une heure.\n\nLes agents de protection de la faune ont été appelés vers huit heures. Ils ont expliqué que l'orignal, âgé d'environ deux ans, cherchait probablement à se rafraîchir, car il faisait très chaud depuis plusieurs jours. Par précaution, l'ouverture au public a été retardée.\n\nFinalement, l'animal a été endormi, puis transporté dans une forêt située à trente kilomètres de la ville. Personne n'a été blessé, et la piscine a rouvert ses portes en début d'après-midi, après avoir été entièrement nettoyée.",
+    "plan": [
+      "پاراگراف ۱: بگو حیوان چطور وارد شده بود (plus-que-parfait: il avait sauté) و وقتی کارکنان نزدیک شدند چه کرد.",
+      "پاراگراف ۲: چه کسانی خبر شدند و چه توضیحی دادند؛ یک نقل‌قول غیرمستقیم (Ils ont expliqué que ...) و یک جمله‌ی مجهول (ont été appelés) بیاور.",
+      "پاراگراف ۳: پایان ماجرا: حیوان را کجا بردند، کسی آسیب دید یا نه، استخر کی دوباره باز شد.",
+      "در آخر زمان‌ها را مرور کن: passé composé برای اتفاق‌ها، imparfait برای توصیف هوا و وضعیت."
+    ],
+    "useful": [
+      {"fr": "sans doute attiré par l'eau", "fa": "که احتمالاً به هوای آب آمده بود"},
+      {"fr": "les agents de protection de la faune", "fa": "مأموران حفاظت از حیات وحش"},
+      {"fr": "Ils ont expliqué que ...", "fa": "توضیح دادند که ..."},
+      {"fr": "par précaution", "fa": "محض احتیاط"},
+      {"fr": "être endormi, puis transporté", "fa": "بیهوش و سپس منتقل شدن"},
+      {"fr": "Personne n'a été blessé.", "fa": "کسی آسیب ندید."},
+      {"fr": "rouvrir ses portes", "fa": "دوباره به روی مردم باز شدن"}
+    ]
+  },
+  {
+    "id": "ee-a-02",
+    "section": "A",
+    "title": "Un chauffeur d'autobus trouve 12 000 dollars sous un siège",
+    "prompt": "Vendredi soir, à la fin de son service, un chauffeur d'autobus de Montréal a découvert une enveloppe épaisse sous un siège de son véhicule. À l'intérieur se trouvaient 12 000 dollars en billets, mais aucun nom ni aucune adresse.",
+    "fa": "شروع خبر: یک راننده‌ی اتوبوس در مونترال، آخر شیفت جمعه‌شب، زیر یکی از صندلی‌ها پاکتی با ۱۲ هزار دلار پول نقد پیدا کرده که هیچ نام و نشانی روی آن نیست. خبر را ادامه بده: راننده با پول چه کرد، صاحبش چطور پیدا شد و آخر ماجرا چه شد. شروع متن را دوباره ننویس؛ فقط اطلاعات تازه، با لحن روزنامه‌ای و سوم‌شخص، در چند پاراگراف (حداقل ۸۰ کلمه).",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "Sans hésiter, le chauffeur, Marc Tremblay, a remis l'enveloppe au bureau des objets perdus. Il a déclaré qu'il n'avait jamais pensé à garder cet argent, parce que quelqu'un devait en avoir grand besoin.\n\nGrâce aux caméras de l'autobus, la propriétaire a été retrouvée dès le lendemain. Il s'agissait d'une retraitée de 71 ans qui venait de retirer ses économies pour payer la réparation de son toit. Elle avait posé l'enveloppe à côté d'elle et l'avait oubliée en descendant.\n\nTrès émue, la dame a voulu offrir une récompense au chauffeur, qui l'a refusée. Elle l'a donc invité à souper avec sa famille. De son côté, la société de transport a annoncé qu'il recevrait une médaille pour son honnêteté.",
+    "plan": [
+      "پاراگراف ۱: واکنش راننده (پاکت را تحویل داد) و حرف او به‌صورت نقل‌قول غیرمستقیم: Il a déclaré que ...",
+      "پاراگراف ۲: صاحب پول چطور پیدا شد (مجهول: a été retrouvée) و چرا این‌همه پول همراهش بود (plus-que-parfait: elle avait posé / oubliée).",
+      "پاراگراف ۳: نتیجه: تشکر صاحب پول و تصمیم شرکت اتوبوس‌رانی.",
+      "به شخصیت‌ها نام، سن یا شغل بده تا متن شبیه خبر واقعی شود."
+    ],
+    "useful": [
+      {"fr": "sans hésiter", "fa": "بی‌درنگ"},
+      {"fr": "le bureau des objets perdus", "fa": "دفتر اشیای گم‌شده"},
+      {"fr": "Il a déclaré que ...", "fa": "اظهار کرد که ..."},
+      {"fr": "grâce aux caméras", "fa": "به کمک دوربین‌ها"},
+      {"fr": "Il s'agissait d'une retraitée.", "fa": "او یک خانم بازنشسته بود."},
+      {"fr": "retirer ses économies", "fa": "پس‌انداز خود را از بانک برداشتن"},
+      {"fr": "offrir une récompense", "fa": "پاداش دادن"},
+      {"fr": "pour son honnêteté", "fa": "به خاطر درستکاری‌اش"}
+    ]
+  },
+  {
+    "id": "ee-a-03",
+    "section": "A",
+    "title": "Six voisins restent coincés cinq heures dans un ascenseur",
+    "prompt": "Dimanche après-midi, six habitants d'un immeuble du centre-ville de Québec sont restés bloqués dans l'ascenseur, entre le quatrième et le cinquième étage. Avant ce jour-là, la plupart d'entre eux ne s'étaient jamais adressé la parole.",
+    "fa": "شروع خبر: بعدازظهر یکشنبه شش نفر از ساکنان یک ساختمان در مرکز شهر کبک بین طبقه‌ی چهارم و پنجم در آسانسور گیر کرده‌اند؛ بیشترشان تا آن روز حتی یک کلمه با هم حرف نزده بودند. تو ادامه‌ی خبر را می‌نویسی: کمک کی رسید، در آن چند ساعت چه گذشت و بعدش چه شد. متن شروع را تکرار نکن، لحن خنثی و سوم‌شخص را نگه دار و در چند پاراگراف دست‌کم ۸۰ کلمه بنویس.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "L'alarme a été déclenchée immédiatement, mais le technicien, qui se trouvait à l'autre bout de la ville, n'est arrivé que cinq heures plus tard. Pendant ce temps, il faisait de plus en plus chaud dans la cabine, et un enfant de huit ans commençait à avoir peur.\n\nPour le rassurer, une voisine a proposé un jeu, puis chacun a partagé ce qu'il avait dans son sac : de l'eau, des biscuits et même un gâteau qu'un étudiant venait d'acheter. Un passager a raconté que tout le monde avait fini par rire et par chanter.\n\nLes six voisins ont été libérés vers vingt heures, fatigués mais en bonne santé. Depuis, ils ont décidé d'organiser un repas dans la cour de l'immeuble chaque premier dimanche du mois.",
+    "plan": [
+      "پاراگراف ۱: چه کسی خبر شد و چرا کمک دیر رسید؛ فضای داخل آسانسور را با imparfait توصیف کن (il faisait chaud).",
+      "پاراگراف ۲: همسایه‌ها برای گذراندن وقت چه کردند؛ یک شاهد را به حرف بیاور (Un passager a raconté que ...).",
+      "پاراگراف ۳: آزاد شدنشان (مجهول: ont été libérés) و نتیجه‌ی غیرمنتظره‌ی ماجرا برای روابط همسایه‌ها.",
+      "با pendant ce temps، puis و depuis ترتیب زمانی را روشن کن."
+    ],
+    "useful": [
+      {"fr": "déclencher l'alarme", "fa": "زنگ خطر را به صدا درآوردن"},
+      {"fr": "pendant ce temps", "fa": "در این مدت"},
+      {"fr": "de plus en plus chaud", "fa": "هر لحظه گرم‌تر"},
+      {"fr": "pour le rassurer", "fa": "برای آرام کردن او"},
+      {"fr": "Un passager a raconté que ...", "fa": "یکی از مسافران تعریف کرد که ..."},
+      {"fr": "finir par rire", "fa": "آخرش به خنده افتادن"},
+      {"fr": "être libéré", "fa": "آزاد شدن"},
+      {"fr": "depuis, ...", "fa": "از آن روز به بعد، ..."}
+    ]
+  },
+  {
+    "id": "ee-a-04",
+    "section": "A",
+    "title": "Un perroquet trop bavard fait arrêter deux cambrioleurs",
+    "prompt": "Dans la nuit de lundi à mardi, un homme s'est introduit dans une maison de Sherbrooke pendant que les propriétaires étaient en vacances. Il n'avait pas prévu que le perroquet de la famille, lui, était resté sur place.",
+    "fa": "شروع خبر: شب دوشنبه مردی وارد خانه‌ای در Sherbrooke شده که صاحبانش در سفر بودند؛ اما حساب طوطی خانواده را نکرده بود که در خانه مانده بود. خبر را ادامه بده: دزد چه کرد، طوطی چه نقشی داشت و پلیس چطور به نتیجه رسید. شروع را رونویسی نکن؛ اتفاق‌ها و جزئیات تازه بنویس، با لحن روزنامه و سوم‌شخص، در چند پاراگراف و حداقل ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "Le cambrioleur a pris des bijoux et un ordinateur, puis il a téléphoné à un complice pour lui demander de venir le chercher. Pendant la conversation, il a répété plusieurs fois le prénom de cet ami ainsi que le nom d'une rue.\n\nÀ leur retour, les propriétaires ont constaté que la porte arrière avait été forcée. Ils ont aussi remarqué que leur perroquet, Coco, répétait sans arrêt des mots qu'ils ne lui avaient jamais appris. Ils en ont parlé aux policiers, qui ont d'abord souri avant de vérifier cette piste.\n\nGrâce à ces indices, les deux hommes ont été arrêtés trois jours plus tard. Selon la police, ils ont reconnu les faits, et les objets volés ont été rendus à la famille.",
+    "plan": [
+      "پاراگراف ۱: کارهای دزد را به ترتیب با passé composé بنویس و بگو طوطی چه چیزی شنید.",
+      "پاراگراف ۲: بازگشت صاحب‌خانه‌ها: چه دیدند (مجهول با plus-que-parfait: avait été forcée) و چه چیز عجیبی از طوطی شنیدند.",
+      "پاراگراف ۳: نتیجه‌ی تحقیقات پلیس: دستگیری، اعتراف و پس‌دادن وسایل؛ منبع خبر را ذکر کن (Selon la police, ...).",
+      "مراقب تطابق اسم مفعول در جمله‌های مجهول باش: ont été arrêtés، ont été rendus."
+    ],
+    "useful": [
+      {"fr": "s'introduire dans une maison", "fa": "مخفیانه وارد خانه‌ای شدن"},
+      {"fr": "un complice", "fa": "هم‌دست"},
+      {"fr": "à leur retour", "fa": "هنگام بازگشتشان"},
+      {"fr": "constater que ...", "fa": "متوجه شدن که ..."},
+      {"fr": "La porte avait été forcée.", "fa": "در را به‌زور باز کرده بودند."},
+      {"fr": "grâce à ces indices", "fa": "به لطف این سرنخ‌ها"},
+      {"fr": "reconnaître les faits", "fa": "به کار خود اعتراف کردن"},
+      {"fr": "être rendu à la famille", "fa": "به خانواده بازگردانده شدن"}
+    ]
+  },
+  {
+    "id": "ee-a-05",
+    "section": "A",
+    "title": "Une bouteille à la mer retrouvée trente-deux ans plus tard",
+    "prompt": "En se promenant sur une plage des Îles-de-la-Madeleine, samedi dernier, une adolescente a ramassé une vieille bouteille en verre à moitié enfouie dans le sable. Elle contenait une lettre écrite à la main, datée de l'été 1994.",
+    "fa": "شروع خبر: شنبه‌ی گذشته دختر نوجوانی در ساحل Îles-de-la-Madeleine یک بطری شیشه‌ای قدیمی پیدا کرده که نیمی از آن زیر شن بود و داخلش نامه‌ای دست‌نویس به تاریخ تابستان ۱۹۹۴ قرار داشت. ادامه‌ی خبر با توست: نامه را چه کسی نوشته بود، در آن چه نوشته بود، نویسنده چطور پیدا شد و چه اتفاقی افتاد. شروع را تکرار نکن؛ لحن روزنامه‌ای، سوم‌شخص، چند پاراگراف، حداقل ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "La lettre avait été rédigée par un garçon de dix ans, prénommé Julien, qui passait alors ses vacances en Gaspésie. Il y racontait sa journée de pêche avec son père et demandait à la personne qui trouverait la bouteille de lui répondre. Une adresse était encore lisible au bas de la page.\n\nCurieuse, la jeune fille a publié une photo du message sur Internet. En quelques heures, l'image a été partagée des milliers de fois, et un homme de 42 ans s'est reconnu. Il a expliqué qu'il avait complètement oublié cette bouteille jetée à l'eau.\n\nLes deux correspondants se sont parlé par téléphone dès le lendemain. Julien a promis de venir aux Îles cet été pour remercier l'adolescente en personne.",
+    "plan": [
+      "پاراگراف ۱: محتوای نامه و نویسنده‌اش؛ چون به گذشته‌ی دور برمی‌گردد از plus-que-parfait و imparfait استفاده کن (avait été rédigée، il y racontait).",
+      "پاراگراف ۲: دختر برای پیدا کردن نویسنده چه کرد و نویسنده چه گفت (Il a expliqué que ...).",
+      "پاراگراف ۳: پایان خوش: تماس تلفنی و قرار دیدار.",
+      "حواست به حساب سن‌ها و تاریخ‌ها باشد تا داستان منطقی بماند."
+    ],
+    "useful": [
+      {"fr": "avoir été rédigé par ...", "fa": "به دست ... نوشته شده بودن"},
+      {"fr": "prénommé Julien", "fa": "به نام ژولین"},
+      {"fr": "Il y racontait sa journée.", "fa": "در آن روزش را تعریف می‌کرد."},
+      {"fr": "encore lisible", "fa": "هنوز خوانا"},
+      {"fr": "être partagé des milliers de fois", "fa": "هزاران بار هم‌رسانی شدن"},
+      {"fr": "Il a expliqué que ...", "fa": "توضیح داد که ..."},
+      {"fr": "dès le lendemain", "fa": "از همان فردای آن روز"},
+      {"fr": "en personne", "fa": "حضوری"}
+    ]
+  },
+  {
+    "id": "ee-a-06",
+    "section": "A",
+    "title": "Guidé par son GPS, un touriste se retrouve sur une piste de motoneige",
+    "prompt": "Un touriste européen qui se rendait à son hôtel, près de Mont-Tremblant, a suivi les indications de son GPS sans se poser de questions, mercredi soir. Quelques minutes plus tard, sa voiture de location roulait au milieu d'une piste de motoneige.",
+    "fa": "شروع خبر: چهارشنبه‌شب یک گردشگر اروپایی نزدیک Mont-Tremblant چشم‌بسته به GPS خود اعتماد کرده و چند دقیقه بعد ماشین کرایه‌ای‌اش وسط مسیر مخصوص موتور برفی (motoneige) بوده است. خبر را ادامه بده: چه مشکلی پیش آمد، چه کسی کمکش کرد و ماجرا چطور تمام شد. شروع را بازنویسی نکن؛ رویدادهای تازه، لحن خنثی و سوم‌شخص، چند پاراگراف، دست‌کم ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "Il neigeait fort et la nuit était déjà tombée lorsque le conducteur a compris son erreur. Il a tenté de faire demi-tour, mais sa voiture s'est enfoncée dans la neige. Comme son téléphone ne captait aucun réseau, il a dû attendre dans le froid.\n\nVers vingt-deux heures, il a été découvert par deux motoneigistes qui rentraient chez eux. L'un d'eux a raconté qu'ils avaient d'abord cru à une plaisanterie en apercevant des phares au milieu de la forêt. Ils ont conduit le touriste jusqu'à son hôtel.\n\nLa voiture a été remorquée le lendemain matin, sans aucun dégât. L'homme, qui n'avait jamais conduit en hiver, a déclaré qu'il regarderait désormais les panneaux avant d'écouter son GPS.",
+    "plan": [
+      "پاراگراف ۱: صحنه را با imparfait بساز (Il neigeait، la nuit était tombée) و بگو راننده چه کرد و چرا گیر افتاد.",
+      "پاراگراف ۲: چه کسانی او را پیدا کردند (مجهول: il a été découvert par ...) و چه تعریف کردند (نقل‌قول غیرمستقیم).",
+      "پاراگراف ۳: سرنوشت ماشین و درسی که راننده گرفت (a déclaré qu'il regarderait ...).",
+      "برای علت‌ها از comme و mais استفاده کن تا جمله‌ها به هم وصل شوند."
+    ],
+    "useful": [
+      {"fr": "La nuit était déjà tombée.", "fa": "هوا دیگر تاریک شده بود."},
+      {"fr": "faire demi-tour", "fa": "دور زدن"},
+      {"fr": "s'enfoncer dans la neige", "fa": "در برف فرو رفتن"},
+      {"fr": "ne capter aucun réseau", "fa": "اصلاً آنتن نداشتن"},
+      {"fr": "L'un d'eux a raconté que ...", "fa": "یکی از آن‌ها تعریف کرد که ..."},
+      {"fr": "croire à une plaisanterie", "fa": "فکر کردن که شوخی است"},
+      {"fr": "être remorqué", "fa": "با یدک‌کش برده شدن"},
+      {"fr": "sans aucun dégât", "fa": "بدون هیچ خسارتی"}
+    ]
+  },
+  {
+    "id": "ee-a-07",
+    "section": "A",
+    "title": "À neuf ans, elle sauve son grand-père grâce à un atelier suivi à l'école",
+    "prompt": "Samedi matin, à Trois-Rivières, Léa, neuf ans, jouait aux cartes avec son grand-père quand celui-ci s'est soudainement effondré sur le plancher de la cuisine. La fillette était seule avec lui dans la maison.",
+    "fa": "شروع خبر: صبح شنبه در Trois-Rivières، لئای نه‌ساله با پدربزرگش ورق‌بازی می‌کرد که پدربزرگ ناگهان کف آشپزخانه از حال رفت؛ دخترک با او در خانه تنها بود. ادامه‌ی خبر را بنویس: لئا چه کرد، کمک چطور رسید و حال پدربزرگ چه شد. شروع متن را تکرار نکن؛ فقط اطلاعات تازه، با لحن روزنامه‌ای و سوم‌شخص، در چند پاراگراف و حداقل ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "Sans paniquer, Léa a composé le 911 et a décrit calmement la situation. Elle a précisé que son grand-père respirait mal et qu'il ne répondait plus. Deux semaines plus tôt, elle avait suivi un atelier de premiers soins à l'école.\n\nGuidée par la répartitrice, elle a placé le vieil homme sur le côté, puis elle est allée ouvrir la porte aux ambulanciers, qui sont arrivés en sept minutes. L'homme de 74 ans a été transporté à l'hôpital, où les médecins ont confirmé qu'il avait fait un malaise cardiaque.\n\nIl est aujourd'hui hors de danger et devrait rentrer chez lui dans quelques jours. La direction de l'école, très fière, a annoncé que l'atelier serait désormais offert à tous les élèves.",
+    "plan": [
+      "پاراگراف ۱: واکنش لئا و حرف‌هایش به اورژانس (Elle a précisé que ...)؛ توضیح بده این کار را از کجا یاد گرفته بود (plus-que-parfait).",
+      "پاراگراف ۲: رسیدن آمبولانس و انتقال به بیمارستان (مجهول: a été transporté) و تشخیص پزشکان.",
+      "پاراگراف ۳: حال امروز پدربزرگ و واکنش مدرسه.",
+      "جزئیات عددی (سن، چند دقیقه، چند هفته) متن را خبری‌تر می‌کند."
+    ],
+    "useful": [
+      {"fr": "sans paniquer", "fa": "بدون دستپاچگی"},
+      {"fr": "composer le 911", "fa": "شماره‌ی ۹۱۱ را گرفتن"},
+      {"fr": "Elle a précisé que ...", "fa": "تصریح کرد که ..."},
+      {"fr": "un atelier de premiers soins", "fa": "کارگاه کمک‌های اولیه"},
+      {"fr": "guidée par la répartitrice", "fa": "با راهنمایی اپراتور اورژانس"},
+      {"fr": "être transporté à l'hôpital", "fa": "به بیمارستان منتقل شدن"},
+      {"fr": "faire un malaise cardiaque", "fa": "دچار ناراحتی قلبی شدن"},
+      {"fr": "être hors de danger", "fa": "خطر از سر کسی گذشتن"}
+    ]
+  },
+  {
+    "id": "ee-a-08",
+    "section": "A",
+    "title": "Bloqués par la tempête, cinquante clients passent la nuit à l'épicerie",
+    "prompt": "Jeudi soir, une violente tempête de neige a paralysé la région du Saguenay en moins d'une heure. Une cinquantaine de clients qui faisaient leurs courses dans une épicerie du centre-ville n'ont pas pu rentrer chez eux.",
+    "fa": "شروع خبر: پنجشنبه‌شب کولاک شدیدی در کمتر از یک ساعت منطقه‌ی Saguenay را فلج کرده و حدود پنجاه مشتری که در یک سوپرمارکت مرکز شهر خرید می‌کردند نتوانسته‌اند به خانه برگردند. خبر را ادامه بده: مدیر فروشگاه چه تصمیمی گرفت، شب چطور گذشت و صبح چه شد. شروع را رونویسی نکن؛ رویدادهای تازه، لحن خنثی و سوم‌شخص، چند پاراگراف، دست‌کم ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "Les routes avaient été fermées par la police vers dix-neuf heures, et plus aucun autobus ne circulait. Le gérant du magasin a donc décidé de garder tout le monde à l'intérieur. Il a affirmé qu'il ne pouvait pas laisser ses clients dehors par un froid pareil.\n\nLes employés ont distribué des couvertures et préparé de la soupe avec les produits du magasin. Des lits ont été improvisés entre les rayons, tandis que les enfants regardaient un film sur l'ordinateur du bureau. Malgré l'inquiétude, l'ambiance était plutôt joyeuse.\n\nLes routes ont été dégagées vers six heures du matin, et chacun a pu repartir. Plusieurs clients sont revenus le jour même pour remercier l'équipe avec des fleurs et des chocolats.",
+    "plan": [
+      "پاراگراف ۱: وضعیت جاده‌ها (plus-que-parfait مجهول: avaient été fermées) و تصمیم مدیر با نقل‌قول غیرمستقیم (Il a affirmé que ...).",
+      "پاراگراف ۲: شب در فروشگاه: کارکنان چه کردند (passé composé) و فضا چطور بود (imparfait).",
+      "پاراگراف ۳: صبح روز بعد: باز شدن جاده‌ها و تشکر مشتری‌ها.",
+      "از tandis que و malgré برای ساختن جمله‌های پیچیده‌تر استفاده کن."
+    ],
+    "useful": [
+      {"fr": "Les routes avaient été fermées.", "fa": "جاده‌ها بسته شده بودند."},
+      {"fr": "Plus aucun autobus ne circulait.", "fa": "دیگر هیچ اتوبوسی رفت‌وآمد نمی‌کرد."},
+      {"fr": "Le gérant a affirmé que ...", "fa": "مدیر فروشگاه گفت که ..."},
+      {"fr": "par un froid pareil", "fa": "در چنین سرمایی"},
+      {"fr": "distribuer des couvertures", "fa": "پتو پخش کردن"},
+      {"fr": "tandis que", "fa": "در حالی که"},
+      {"fr": "malgré l'inquiétude", "fa": "با وجود نگرانی"},
+      {"fr": "être dégagé", "fa": "باز و پاک‌سازی شدن (جاده)"}
+    ]
+  },
+  {
+    "id": "ee-a-09",
+    "section": "A",
+    "title": "Un tableau payé cinq dollars dans une vente de garage pourrait valoir une fortune",
+    "prompt": "Il y a trois semaines, une enseignante de Gatineau a acheté un petit paysage pour cinq dollars dans une vente de garage, simplement parce que le cadre lui plaisait. En le nettoyant, elle a remarqué une signature presque effacée dans un coin de la toile.",
+    "fa": "شروع خبر: سه هفته پیش معلمی در Gatineau یک تابلوی منظره‌ی کوچک را در یک حراج خانگی (vente de garage) به پنج دلار خریده، فقط چون از قابش خوشش آمده بود؛ موقع تمیز کردن، امضایی تقریباً پاک‌شده گوشه‌ی بوم دیده است. خبر را ادامه بده: او چه کرد، کارشناسان چه گفتند و سرنوشت تابلو چه شد. شروع را تکرار نکن؛ لحن روزنامه، سوم‌شخص، چند پاراگراف، حداقل ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "Intriguée, elle a envoyé des photos du tableau à un musée de la région. Une spécialiste lui a répondu dès le lendemain et lui a demandé d'apporter l'œuvre le plus vite possible.\n\nAprès plusieurs jours d'analyses, le paysage a été attribué à un peintre québécois du début du vingtième siècle. Selon le musée, cette toile avait disparu depuis plus de soixante ans et pourrait valoir environ 80 000 dollars. Le vendeur, lui, a avoué qu'il l'avait trouvée dans le grenier de ses parents et qu'il la croyait sans valeur.\n\nL'enseignante a finalement décidé de ne pas vendre le tableau. Elle l'a prêté au musée, où il sera exposé à partir du mois prochain.",
+    "plan": [
+      "پاراگراف ۱: اولین قدم خریدار (عکس فرستادن) و جواب کارشناس.",
+      "پاراگراف ۲: نتیجه‌ی بررسی (مجهول: a été attribué à ...)، ارزش احتمالی با conditionnel (pourrait valoir) و حرف فروشنده (a avoué que ...).",
+      "پاراگراف ۳: تصمیم نهایی معلم و آینده‌ی تابلو.",
+      "برای اطلاعاتی که قطعی نیست از selon ... و conditionnel استفاده کن؛ این نشانه‌ی سبک روزنامه‌ای است."
+    ],
+    "useful": [
+      {"fr": "intriguée", "fa": "کنجکاو شده"},
+      {"fr": "après plusieurs jours d'analyses", "fa": "پس از چند روز بررسی"},
+      {"fr": "être attribué à un peintre", "fa": "به یک نقاش نسبت داده شدن"},
+      {"fr": "selon le musée", "fa": "به گفته‌ی موزه"},
+      {"fr": "pourrait valoir environ ...", "fa": "شاید حدود ... بیرزد"},
+      {"fr": "Il a avoué que ...", "fa": "اعتراف کرد که ..."},
+      {"fr": "sans valeur", "fa": "بی‌ارزش"},
+      {"fr": "être exposé", "fa": "به نمایش درآمدن"}
+    ]
+  },
+  {
+    "id": "ee-a-10",
+    "section": "A",
+    "title": "Il se trompe de départ et remporte une course qu'il ne voulait pas faire",
+    "prompt": "Dimanche matin, à Ottawa, un coureur amateur inscrit à l'épreuve de dix kilomètres s'est trompé de ligne de départ. Sans le savoir, il s'est élancé avec les participants du demi-marathon.",
+    "fa": "شروع خبر: صبح یکشنبه در اتاوا دونده‌ای آماتور که در مسابقه‌ی ده کیلومتر ثبت‌نام کرده بود خط شروع را اشتباه گرفته و بی‌آن‌که بداند با شرکت‌کنندگان نیمه‌ماراتن راه افتاده است. خبر را ادامه بده: کی متوجه اشتباهش شد، چه تصمیمی گرفت و نتیجه چه شد. شروع متن را بازنویسی نکن؛ اتفاق‌های تازه، لحن خنثی و سوم‌شخص، چند پاراگراف، حداقل ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "Le coureur, un infirmier de 29 ans, s'est rendu compte de son erreur au douzième kilomètre, lorsqu'il a vu un panneau qu'il ne comprenait pas. Il était trop tard pour revenir en arrière, et il se sentait en forme. Il a donc continué.\n\nÀ la surprise générale, il a franchi la ligne d'arrivée en première position, avec deux minutes d'avance sur le favori. Il a confié aux journalistes qu'il n'avait jamais couru une telle distance et qu'il avait simplement suivi les autres.\n\nAprès une courte discussion, sa victoire a été confirmée par les organisateurs, puisqu'il avait parcouru tout le trajet. Le vainqueur a reçu un trophée et une inscription gratuite pour l'an prochain.",
+    "plan": [
+      "پاراگراف ۱: لحظه‌ای که دونده به اشتباهش پی برد و دلیل ادامه دادنش (imparfait برای حس و حال: il se sentait en forme).",
+      "پاراگراف ۲: پایان غیرمنتظره‌ی مسابقه و حرف او به خبرنگاران (Il a confié que ... + plus-que-parfait).",
+      "پاراگراف ۳: تصمیم برگزارکنندگان (مجهول: a été confirmée par ...) و جایزه.",
+      "هر پاراگراف یک مرحله‌ی تازه از ماجرا باشد، نه تکرار پاراگراف قبل."
+    ],
+    "useful": [
+      {"fr": "se rendre compte de son erreur", "fa": "به اشتباه خود پی بردن"},
+      {"fr": "revenir en arrière", "fa": "به عقب برگشتن"},
+      {"fr": "à la surprise générale", "fa": "در میان تعجب همه"},
+      {"fr": "franchir la ligne d'arrivée", "fa": "از خط پایان گذشتن"},
+      {"fr": "avec deux minutes d'avance sur le favori", "fa": "دو دقیقه جلوتر از بخت اول مسابقه"},
+      {"fr": "Il a confié aux journalistes que ...", "fa": "به خبرنگاران گفت که ..."},
+      {"fr": "être confirmé par les organisateurs", "fa": "از سوی برگزارکنندگان تأیید شدن"},
+      {"fr": "le vainqueur", "fa": "برنده"}
+    ]
+  },
+  {
+    "id": "ee-a-11",
+    "section": "A",
+    "title": "Caché dans un camion de déménagement, un chat parcourt 800 kilomètres",
+    "prompt": "Une famille de Québec cherchait son chat, Biscuit, depuis dix jours et avait collé des affiches dans tout le quartier. Mardi, elle a reçu un appel inattendu d'une clinique vétérinaire de Toronto, à environ 800 kilomètres de là.",
+    "fa": "شروع خبر: خانواده‌ای در شهر کبک ده روز دنبال گربه‌شان «بیسکویی» می‌گشتند و همه‌جای محله آگهی زده بودند؛ سه‌شنبه از یک کلینیک دامپزشکی در تورنتو، حدود ۸۰۰ کیلومتر آن‌طرف‌تر، تماسی غیرمنتظره دریافت کردند. خبر را ادامه بده: گربه چطور سر از آن‌جا درآورده بود، چطور شناسایی شد و چطور به خانه برمی‌گردد. شروع را تکرار نکن؛ لحن روزنامه، سوم‌شخص، چند پاراگراف، دست‌کم ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "Le vétérinaire a expliqué que l'animal avait été identifié grâce à sa micropuce. Il avait été amené la veille par un couple qui venait d'emménager à Toronto.\n\nEn ouvrant leurs boîtes, les nouveaux arrivants avaient entendu des miaulements au fond du camion. Biscuit s'y était glissé pendant le chargement, car ce couple habitait auparavant à deux rues de chez lui. Le chat avait passé tout le voyage caché derrière un canapé, sans eau ni nourriture.\n\nAmaigri mais en bonne santé, il a été soigné pendant quelques jours à la clinique. Samedi, toute la famille a pris la route pour aller le chercher. Les enfants ont affirmé qu'ils ne le laisseraient plus jamais sortir un jour de déménagement.",
+    "plan": [
+      "پاراگراف ۱: توضیح دامپزشک پشت تلفن به‌صورت نقل‌قول غیرمستقیم (a expliqué que ... avait été identifié).",
+      "پاراگراف ۲: بازگشت به گذشته با plus-que-parfait: گربه چطور وارد کامیون شده بود و سفر را چطور گذرانده بود.",
+      "پاراگراف ۳: وضعیت گربه، سفر خانواده برای آوردنش و جمله‌ی پایانی بچه‌ها.",
+      "ترتیب را قاطی نکن: اول تماس، بعد توضیح گذشته، بعد نتیجه."
+    ],
+    "useful": [
+      {"fr": "être identifié grâce à sa micropuce", "fa": "به کمک ریزتراشه‌اش شناسایی شدن"},
+      {"fr": "la veille", "fa": "روز قبل"},
+      {"fr": "venir d'emménager", "fa": "تازه به خانه‌ی جدید آمدن"},
+      {"fr": "se glisser dans le camion", "fa": "یواشکی داخل کامیون خزیدن"},
+      {"fr": "sans eau ni nourriture", "fa": "بدون آب و غذا"},
+      {"fr": "amaigri mais en bonne santé", "fa": "لاغرشده ولی سالم"},
+      {"fr": "prendre la route", "fa": "راهی جاده شدن"},
+      {"fr": "Les enfants ont affirmé que ...", "fa": "بچه‌ها گفتند که ..."}
+    ]
+  },
+  {
+    "id": "ee-a-12",
+    "section": "A",
+    "title": "Erreur de commande : 2 000 croissants livrés au lieu de 200",
+    "prompt": "Lundi matin, la directrice d'une école primaire de Laval attendait 200 croissants pour le déjeuner de fin d'année de ses élèves. À sept heures, un camion s'est garé devant l'école et le livreur a commencé à décharger 2 000 croissants encore chauds.",
+    "fa": "شروع خبر: صبح دوشنبه مدیر یک دبستان در Laval منتظر ۲۰۰ کروسان برای صبحانه‌ی پایان سال دانش‌آموزان بود (در کبک déjeuner یعنی صبحانه)، اما ساعت هفت کامیونی جلوی مدرسه ایستاد و ۲۰۰۰ کروسان داغ تحویل داد. خبر را ادامه بده: اشتباه از کجا بود، با این‌همه کروسان چه کردند و آخرش چه شد. شروع را رونویسی نکن؛ رویدادهای تازه، لحن خنثی و سوم‌شخص، چند پاراگراف، حداقل ۸۰ کلمه.",
+    "minWords": 80,
+    "minutes": 25,
+    "model": "La directrice a d'abord cru à une blague. En vérifiant le bon de commande, elle a toutefois découvert qu'un zéro avait été ajouté par erreur au moment de la saisie en ligne. Le boulanger, joint par téléphone, a répondu qu'il avait travaillé toute la nuit et qu'il ne pouvait pas reprendre la marchandise.\n\nLes élèves ont mangé à leur faim, mais il restait plus de 1 500 croissants. Les enseignants ont alors eu une idée : les enfants les ont vendus aux passants devant l'école, au profit de la bibliothèque.\n\nÀ midi, tout avait été vendu ou offert à un organisme d'aide alimentaire du quartier. Touché par ce geste, le boulanger a finalement réduit sa facture de moitié.",
+    "plan": [
+      "پاراگراف ۱: علت اشتباه (مجهول با plus-que-parfait: un zéro avait été ajouté) و جواب نانوا به‌صورت نقل‌قول غیرمستقیم.",
+      "پاراگراف ۲: راه‌حل: بچه‌ها و معلم‌ها با کروسان‌های اضافه چه کردند.",
+      "پاراگراف ۳: نتیجه: همه‌چیز تا ظهر تمام شد و واکنش نانوا.",
+      "از toutefois، alors و finalement برای نشان دادن چرخش‌های داستان استفاده کن."
+    ],
+    "useful": [
+      {"fr": "croire à une blague", "fa": "فکر کردن که شوخی است"},
+      {"fr": "le bon de commande", "fa": "برگه‌ی سفارش"},
+      {"fr": "par erreur", "fa": "اشتباهی"},
+      {"fr": "joint par téléphone", "fa": "که تلفنی با او تماس گرفتند"},
+      {"fr": "Il a répondu que ...", "fa": "جواب داد که ..."},
+      {"fr": "au profit de la bibliothèque", "fa": "به نفع کتابخانه"},
+      {"fr": "un organisme d'aide alimentaire", "fa": "نهاد کمک غذایی"},
+      {"fr": "réduire la facture de moitié", "fa": "صورت‌حساب را نصف کردن"}
+    ]
+  },
+  {
+    "id": "ee-b-01",
+    "section": "B",
+    "title": "Le télétravail pour tous",
+    "prompt": "Le télétravail devrait devenir la règle pour tous les employés de bureau.",
+    "fa": "در روزنامه خوانده‌ای که «دورکاری باید برای همه‌ی کارمندان اداری قاعده شود». باید نامه‌ای به روزنامه بنویسی و نظرت را بگویی (حداقل ۲۰۰ کلمه). یک سلام کوتاه کافی است؛ در همان خط‌های اول موضعت را روشن کن و دست‌کم سه استدلال با مثال‌های شخصی و مشخص بیاور. نمونه‌ی زیر موضعی میانه دارد: دورکاری خوب است، اما نباید برای همه اجباری شود.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Madame, Monsieur,\n\nJ'ai lu avec intérêt votre article sur le télétravail. Je travaille moi-même à distance trois jours par semaine et, à mon avis, il serait excessif d'en faire une règle pour tous.\n\nJe reconnais d'abord que le télétravail présente de réels avantages. Depuis que je ne passe plus deux heures par jour dans les transports, je dors mieux et je vois davantage mes enfants. Mon entreprise, de son côté, a réduit ses frais de bureau.\n\nCependant, tout le monde ne dispose pas d'un logement adapté. Une de mes collègues, qui vit dans un petit appartement avec deux colocataires, travaille assise sur son lit, faute de place. Pour elle, le bureau reste le seul endroit où elle peut se concentrer.\n\nDe plus, le travail à distance affaiblit les liens entre collègues. Bien que les réunions en ligne soient pratiques, elles ne remplacent pas une conversation autour d'un café. Les nouveaux employés, en particulier, apprennent beaucoup moins vite lorsqu'ils sont seuls devant leur écran, sans personne à qui poser leurs questions.\n\nEnfin, certaines personnes ont du mal à séparer leur vie professionnelle de leur vie privée et finissent par répondre à leurs courriels jusqu'à tard le soir.\n\nPour toutes ces raisons, je pense qu'il vaudrait mieux laisser le choix aux employés. Les entreprises pourraient, par exemple, proposer deux ou trois jours de télétravail par semaine à ceux qui le souhaitent, tout en gardant des journées communes au bureau.\n\nCordialement,\nNima Rahimi",
+    "plan": [
+      "سلام کوتاه (Madame, Monsieur,) و بلافاصله موضعت: دورکاری آری، ولی نه به‌عنوان قاعده‌ی اجباری برای همه.",
+      "استدلال ۱ (امتیاز دادن به طرف مقابل): مزایای واقعی دورکاری با مثالی از زندگی خودت (وقت رفت‌وآمد، خانواده).",
+      "استدلال ۲: همه خانه‌ی مناسب کار ندارند؛ مثال یک همکار مشخص.",
+      "استدلال ۳: رابطه‌ی همکاران ضعیف می‌شود و تازه‌واردها دیرتر یاد می‌گیرند (bien que + subjonctif).",
+      "نتیجه‌ی کوتاه با یک پیشنهاد عملی (conditionnel: pourraient proposer) و خداحافظی ساده."
+    ],
+    "useful": [
+      {"fr": "Il serait excessif d'en faire une règle.", "fa": "قاعده کردن آن زیاده‌روی است."},
+      {"fr": "Je reconnais que ...", "fa": "قبول دارم که ..."},
+      {"fr": "travailler à distance", "fa": "دورکاری کردن"},
+      {"fr": "disposer d'un logement adapté", "fa": "خانه‌ی مناسبِ این کار داشتن"},
+      {"fr": "faute de place", "fa": "به دلیل کمبود جا"},
+      {"fr": "Bien que les réunions en ligne soient pratiques, ...", "fa": "با این‌که جلسه‌های آنلاین راحت‌اند، ..."},
+      {"fr": "affaiblir les liens entre collègues", "fa": "رابطه‌ی بین همکاران را ضعیف کردن"},
+      {"fr": "Il vaudrait mieux laisser le choix aux employés.", "fa": "بهتر است انتخاب را به خود کارمندان واگذار کنیم."}
+    ]
+  },
+  {
+    "id": "ee-b-02",
+    "section": "B",
+    "title": "Des centres-villes sans voitures",
+    "prompt": "Il faudrait interdire complètement les voitures dans le centre des grandes villes.",
+    "fa": "جمله‌ای که در روزنامه خوانده‌ای: «باید ورود خودرو به مرکز شهرهای بزرگ کاملاً ممنوع شود.» نامه‌ای به روزنامه بنویس و بگو چه فکر می‌کنی (حداقل ۲۰۰ کلمه، دست‌کم سه استدلال). سرنامه‌ی رسمی و مقدمه‌ی طولانی امتیازی ندارد؛ مثال‌های شخصی و مشخص امتیاز می‌آورد. نمونه‌ی زیر موافق است، اما شرط می‌گذارد.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Madame, Monsieur,\n\nVotre article sur la place de la voiture en ville m'a beaucoup intéressée. J'habite au centre de Montréal depuis cinq ans et je suis tout à fait favorable à cette interdiction, à condition qu'elle soit bien préparée.\n\nTout d'abord, il s'agit d'une question de santé. Dans ma rue, la circulation est si dense que je n'ouvre presque jamais mes fenêtres. Mon fils, qui est asthmatique, tousse beaucoup plus les jours de forte pollution. Le bruit, lui aussi, nous empêche souvent de dormir avant minuit. Moins de voitures, c'est un air plus propre pour tous.\n\nEnsuite, les rues sans voitures sont plus agréables et plus sûres. L'été dernier, l'avenue voisine a été réservée aux piétons pendant trois mois : les enfants jouaient dehors, les terrasses étaient pleines et, contrairement à ce qu'ils craignaient, les commerçants ont vu leurs ventes augmenter. Beaucoup d'entre eux demandent maintenant que l'expérience soit renouvelée chaque été.\n\nCertes, certaines personnes ne peuvent pas se passer d'un véhicule. Je pense aux personnes âgées ou handicapées, aux livreurs et aux artisans. Il faudrait donc prévoir des exceptions pour eux, ainsi que de grands stationnements à l'entrée de la ville.\n\nEn conclusion, je crois que cette mesure améliorerait notre qualité de vie, pourvu que les transports en commun deviennent plus fréquents et moins chers. Pourquoi ne pas commencer par quelques rues, afin de convaincre les habitants peu à peu ?\n\nCordialement,\nShirin Moradi",
+    "plan": [
+      "سلام کوتاه، اشاره به مقاله و موضع روشن: موافقم، به شرط آمادگی (à condition que + subjonctif).",
+      "استدلال ۱: سلامت؛ مثال از خیابان خودت و فرزندت.",
+      "استدلال ۲: خیابان بدون ماشین دلپذیرتر و امن‌تر است؛ مثال خیابانی که تابستان پیاده‌راه شد.",
+      "استدلال ۳ (concession): بعضی‌ها به ماشین نیاز دارند، پس استثنا و پارکینگ لازم است (Certes ..., il faudrait donc ...).",
+      "جمع‌بندی با شرط (pourvu que) و یک پیشنهاد: شروع از چند خیابان."
+    ],
+    "useful": [
+      {"fr": "Je suis tout à fait favorable à cette interdiction.", "fa": "کاملاً با این ممنوعیت موافقم."},
+      {"fr": "à condition qu'elle soit bien préparée", "fa": "به شرط این‌که خوب آماده شده باشد"},
+      {"fr": "Il s'agit d'une question de santé.", "fa": "این مسئله‌ی سلامت است."},
+      {"fr": "contrairement à ce qu'ils craignaient", "fa": "برخلاف چیزی که از آن می‌ترسیدند"},
+      {"fr": "se passer d'un véhicule", "fa": "بدون خودرو سر کردن"},
+      {"fr": "prévoir des exceptions", "fa": "استثناهایی در نظر گرفتن"},
+      {"fr": "pourvu que les transports en commun deviennent plus fréquents", "fa": "به شرطی که حمل‌ونقل عمومی پررفت‌وآمدتر شود"},
+      {"fr": "améliorer la qualité de vie", "fa": "کیفیت زندگی را بهتر کردن"}
+    ]
+  },
+  {
+    "id": "ee-b-03",
+    "section": "B",
+    "title": "Les devoirs à la maison",
+    "prompt": "Les devoirs à la maison sont inutiles et devraient être supprimés à l'école primaire.",
+    "fa": "در روزنامه آمده: «تکلیف خانه بی‌فایده است و باید در دبستان حذف شود.» در نامه‌ای به روزنامه (حداقل ۲۰۰ کلمه) نظرت را بنویس و دست‌کم سه استدلال را با مثال باز کن. لازم نیست صددرصد موافق یا مخالف باشی؛ موضع میانه هم خوب است، به شرطی که از همان اول روشن باشد. در نمونه‌ی زیر نویسنده می‌گوید تکلیف را باید کم کرد، نه حذف.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Madame, Monsieur,\n\nJe me permets de réagir à l'affirmation publiée dans votre journal au sujet des devoirs. Mère de deux enfants de sept et dix ans, je ne partage pas entièrement ce point de vue : selon moi, il faut alléger les devoirs, mais non les supprimer.\n\nPremièrement, les devoirs permettent aux parents de suivre ce que leurs enfants apprennent. C'est en faisant lire ma fille chaque soir que j'ai remarqué ses difficultés. J'ai pu en parler rapidement à son enseignante, et elle a rattrapé son retard en quelques mois.\n\nDeuxièmement, un petit travail quotidien donne de bonnes habitudes. Un enfant qui apprend à s'organiser dix minutes par jour sera mieux préparé pour le secondaire, où le travail personnel est beaucoup plus important. Mon aîné, par exemple, prépare désormais son sac et révise ses leçons sans que je le lui demande.\n\nIl est vrai, toutefois, que les devoirs trop longs fatiguent les élèves et créent des tensions dans les familles. Mon fils rentre parfois à dix-huit heures après le service de garde ; lui imposer encore une heure d'exercices n'aurait aucun sens. Par ailleurs, tous les parents ne peuvent pas aider leurs enfants, ce qui est injuste.\n\nC'est pourquoi je propose une solution intermédiaire : que les devoirs soient limités à quinze minutes de lecture ou de révision, et qu'une aide gratuite soit offerte à l'école à ceux qui en ont besoin.\n\nCordialement,\nMina Sadeghi",
+    "plan": [
+      "سلام کوتاه، معرفی خودت در یک عبارت (مادر/پدر دو بچه) و موضع: کم کردن آری، حذف نه.",
+      "استدلال ۱: تکلیف به والدین نشان می‌دهد بچه چه یاد می‌گیرد؛ مثال دخترت.",
+      "استدلال ۲: کار روزانه‌ی کوتاه عادت نظم و برنامه‌ریزی می‌سازد.",
+      "استدلال ۳ (concession): تکلیف زیاد خسته‌کننده و ناعادلانه است (Il est vrai, toutefois, que ...).",
+      "پیشنهاد مشخص با subjonctif: que les devoirs soient limités à ..."
+    ],
+    "useful": [
+      {"fr": "Je me permets de réagir à ...", "fa": "اجازه می‌خواهم به ... واکنش نشان بدهم."},
+      {"fr": "Je ne partage pas entièrement ce point de vue.", "fa": "کاملاً با این دیدگاه موافق نیستم."},
+      {"fr": "alléger les devoirs", "fa": "تکالیف را سبک‌تر کردن"},
+      {"fr": "rattraper son retard", "fa": "عقب‌ماندگی را جبران کردن"},
+      {"fr": "donner de bonnes habitudes", "fa": "عادت‌های خوب ایجاد کردن"},
+      {"fr": "Il est vrai, toutefois, que ...", "fa": "با این حال، درست است که ..."},
+      {"fr": "n'avoir aucun sens", "fa": "هیچ معنایی نداشتن"},
+      {"fr": "une solution intermédiaire", "fa": "راه‌حل میانه"}
+    ]
+  },
+  {
+    "id": "ee-b-04",
+    "section": "B",
+    "title": "Traducteurs automatiques et langues étrangères",
+    "prompt": "Grâce aux traducteurs automatiques, il n'est plus nécessaire d'apprendre des langues étrangères.",
+    "fa": "جمله‌ی روزنامه: «با وجود مترجم‌های ماشینی، دیگر لازم نیست زبان خارجی یاد بگیریم.» نامه‌ای به روزنامه بنویس (حداقل ۲۰۰ کلمه) و با دست‌کم سه استدلال از نظرت دفاع کن. این موضوع برای تو که داری فرانسه یاد می‌گیری پر از مثال شخصی است؛ از تجربه‌ی خودت استفاده کن. نمونه‌ی زیر مخالف است.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Bonjour,\n\nDans votre dernier numéro, j'ai lu qu'il ne serait plus nécessaire d'apprendre des langues grâce aux traducteurs automatiques. Je ne suis absolument pas d'accord, et mon expérience me l'a prouvé.\n\nD'abord, une langue ne se limite pas à des mots. Quand je suis arrivé au Québec, j'utilisais une application pour tout traduire. Je comprenais les phrases, mais ni l'humour, ni les expressions, ni le ton de mes collègues. Ce n'est qu'en apprenant le français que j'ai vraiment commencé à me faire des amis.\n\nEnsuite, les machines font encore des erreurs, parfois graves. Un ami a traduit automatiquement un courriel destiné à un client : le message était si maladroit que le client s'est senti insulté, et mon ami a failli perdre un contrat important. Dans le domaine médical ou juridique, je doute qu'on puisse se fier entièrement à un logiciel.\n\nEnfin, parler la langue de l'autre est une marque de respect. Lorsque je dis quelques mots dans la langue de quelqu'un, son visage s'éclaire aussitôt. Je l'ai constaté avec mes voisins portugais, à qui je dis simplement bonjour et merci dans leur langue. Aucun téléphone ne peut créer ce lien.\n\nBien sûr, ces outils rendent de grands services en voyage ou pour lire rapidement un document. Ils devraient cependant rester une aide, et non remplacer l'apprentissage.\n\nJe souhaiterais donc que les écoles continuent d'enseigner au moins deux langues, tout en montrant aux élèves comment utiliser intelligemment ces applications.\n\nCordialement,\nKaveh Jafari",
+    "plan": [
+      "سلام کوتاه و موضع قاطع در دو جمله: مخالفم، و تجربه‌ام این را ثابت کرده.",
+      "استدلال ۱: زبان فقط کلمه نیست (شوخی، لحن، دوستی)؛ مثال از روزهای اول خودت در کبک.",
+      "استدلال ۲: ماشین اشتباه می‌کند؛ مثال ایمیل یک دوست + je doute que + subjonctif.",
+      "استدلال ۳: حرف زدن به زبان دیگران نشانه‌ی احترام است و رابطه می‌سازد.",
+      "یک امتیاز کوتاه به طرف مقابل (Bien sûr ...) و پیشنهاد پایانی با conditionnel."
+    ],
+    "useful": [
+      {"fr": "Je ne suis absolument pas d'accord.", "fa": "به‌هیچ‌وجه موافق نیستم."},
+      {"fr": "Une langue ne se limite pas à des mots.", "fa": "زبان فقط چند کلمه نیست."},
+      {"fr": "Ce n'est qu'en apprenant le français que ...", "fa": "فقط با یاد گرفتن فرانسه بود که ..."},
+      {"fr": "Je doute qu'on puisse se fier à un logiciel.", "fa": "شک دارم بشود به یک نرم‌افزار اعتماد کرد."},
+      {"fr": "une marque de respect", "fa": "نشانه‌ی احترام"},
+      {"fr": "rendre de grands services", "fa": "خیلی به کار آمدن"},
+      {"fr": "rester une aide, et non remplacer l'apprentissage", "fa": "کمک‌حال بماند، نه این‌که جای یادگیری را بگیرد"},
+      {"fr": "un traducteur automatique", "fa": "مترجم ماشینی"}
+    ]
+  },
+  {
+    "id": "ee-b-05",
+    "section": "B",
+    "title": "Des animaux en appartement",
+    "prompt": "Les animaux de compagnie n'ont pas leur place dans un appartement en ville.",
+    "fa": "در روزنامه خوانده‌ای: «جای حیوان خانگی در آپارتمان شهری نیست.» نامه‌ای به روزنامه بنویس و نظرت را با دست‌کم سه استدلالِ بازشده بگو (حداقل ۲۰۰ کلمه). مثال‌ها می‌توانند از زندگی خودت، همسایه‌ها یا دوستانت باشند. نمونه‌ی زیر مخالف این جمله است، ولی قبول دارد که هر حیوانی برای هر خانه‌ای مناسب نیست.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Madame, Monsieur,\n\nVotre article affirmant que les animaux n'ont pas leur place en appartement m'a fait réagir. Je vis avec un chien dans un trois et demie à Québec, et je trouve ce jugement trop sévère.\n\nEn premier lieu, le bien-être d'un animal dépend moins de la taille du logement que du temps qu'on lui consacre. Mon chien sort trois fois par jour et court au parc chaque matin. Le soir, je joue encore avec lui pendant une demi-heure. Il est certainement plus heureux qu'un chien laissé seul toute la journée dans le jardin d'une grande maison.\n\nEn deuxième lieu, les animaux font beaucoup de bien aux citadins. Ma voisine de quatre-vingts ans, qui vit seule, m'a confié que son chat était sa principale compagnie. Quant à moi, je marche davantage et j'ai rencontré la plupart de mes voisins grâce à mes promenades.\n\nJ'admets néanmoins que tous les animaux ne conviennent pas à la vie en ville. Il serait cruel d'enfermer un grand chien très actif dans un studio, et certains propriétaires ne pensent ni au bruit ni à la propreté des trottoirs. Avant d'adopter, il faut que chacun réfléchisse honnêtement à son mode de vie.\n\nPlutôt que de critiquer, on pourrait mieux informer les futurs propriétaires et créer davantage de parcs à chiens dans les quartiers. Ainsi, les animaux et les voisins vivraient mieux ensemble.\n\nBien cordialement,\nJulie Bergeron",
+    "plan": [
+      "سلام کوتاه، وضعیت خودت (با سگ در آپارتمان زندگی می‌کنم) و موضع: این قضاوت زیادی سخت‌گیرانه است.",
+      "استدلال ۱: مهم وقتی است که برای حیوان می‌گذاریم، نه متراژ خانه؛ مقایسه با سگی که در حیاط تنها می‌ماند.",
+      "استدلال ۲: حیوان برای شهرنشین‌ها مفید است؛ مثال همسایه‌ی سالمند و خودت.",
+      "استدلال ۳ (concession): هر حیوانی مناسب شهر نیست (J'admets néanmoins que ... / il faut que chacun réfléchisse).",
+      "پیشنهاد: آگاهی دادن به صاحبان آینده و ساختن پارک سگ (conditionnel)."
+    ],
+    "useful": [
+      {"fr": "Je trouve ce jugement trop sévère.", "fa": "این قضاوت به نظرم زیادی سخت‌گیرانه است."},
+      {"fr": "dépendre moins de la taille que du temps", "fa": "بیشتر به زمان بستگی داشتن تا به اندازه"},
+      {"fr": "le temps qu'on lui consacre", "fa": "وقتی که برایش می‌گذاریم"},
+      {"fr": "faire du bien aux citadins", "fa": "برای شهرنشین‌ها مفید بودن"},
+      {"fr": "J'admets néanmoins que ...", "fa": "با این همه، می‌پذیرم که ..."},
+      {"fr": "Il serait cruel d'enfermer un chien dans un studio.", "fa": "حبس کردن سگ در یک سوئیت بی‌رحمانه است."},
+      {"fr": "Il faut que chacun réfléchisse à son mode de vie.", "fa": "هر کس باید به سبک زندگی‌اش فکر کند."},
+      {"fr": "plutôt que de critiquer", "fa": "به‌جای انتقاد کردن"}
+    ]
+  },
+  {
+    "id": "ee-b-06",
+    "section": "B",
+    "title": "Renoncer à l'avion",
+    "prompt": "Pour protéger la planète, chacun devrait renoncer à prendre l'avion pour ses vacances.",
+    "fa": "جمله‌ی روزنامه: «برای حفظ کره‌ی زمین، هر کس باید از سفر تفریحی با هواپیما چشم بپوشد.» در نامه‌ای به روزنامه (حداقل ۲۰۰ کلمه) بگو موافقی یا نه و دست‌کم سه استدلال با مثال بیاور. برای کسی که خانواده‌اش در کشور دیگری است این موضوع مثال شخصی قوی دارد. نمونه‌ی زیر می‌گوید: کمتر پرواز کنیم، ولی ممنوعیت کامل واقع‌بینانه نیست.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Madame, Monsieur,\n\nJ'ai lu dans votre journal que chacun devrait renoncer à l'avion pour ses vacances. Je comprends cette inquiétude pour la planète, mais une telle règle me paraît irréaliste et, pour certains, injuste.\n\nJe pense d'abord à tous ceux dont la famille vit à l'étranger. Mes parents habitent à dix mille kilomètres d'ici. Si je ne prenais plus l'avion, je ne les verrais plus jamais, et mes enfants grandiraient sans connaître leurs grands-parents. Pour nous, voyager n'est pas un luxe.\n\nPar ailleurs, dans un pays aussi vaste que le Canada, les autres moyens de transport ne sont pas toujours une solution. Traverser le pays en train prend plusieurs jours et coûte souvent plus cher que l'avion. Quant à la voiture, elle pollue elle aussi et demande des journées entières de route, ce qui est impossible quand on ne dispose que de deux semaines de congé.\n\nCela dit, je suis convaincu que nous volons trop. Il n'est pas raisonnable de partir trois jours au soleil à l'autre bout du monde. L'année dernière, j'ai passé mes vacances en Gaspésie plutôt que dans le Sud : j'ai découvert des paysages magnifiques tout en polluant beaucoup moins.\n\nÀ mon sens, il ne s'agit donc pas d'interdire, mais de voyager moins souvent et plus longtemps. Il faudrait aussi que les gouvernements rendent le train plus rapide et plus abordable, afin que nous ayons un véritable choix.\n\nCordialement,\nOmid Karimi",
+    "plan": [
+      "سلام کوتاه و موضع: نگرانی را می‌فهمم، اما این قاعده غیرواقع‌بینانه و برای بعضی ناعادلانه است.",
+      "استدلال ۱: خانواده‌هایی که از هم دورند؛ مثال شخصی با جمله‌ی شرطی (Si je ne prenais plus l'avion, je ne les verrais plus).",
+      "استدلال ۲: در کشور پهناوری مثل کانادا جایگزین‌ها همیشه عملی نیستند.",
+      "استدلال ۳ (concession): با این حال زیادی پرواز می‌کنیم؛ مثال تعطیلات در Gaspésie.",
+      "جمع‌بندی و پیشنهاد: کمتر و طولانی‌تر سفر کنیم + afin que nous ayons ..."
+    ],
+    "useful": [
+      {"fr": "renoncer à l'avion", "fa": "از هواپیما چشم پوشیدن"},
+      {"fr": "Une telle règle me paraît irréaliste.", "fa": "چنین قاعده‌ای به نظرم غیرواقع‌بینانه است."},
+      {"fr": "Si je ne prenais plus l'avion, je ne les verrais plus.", "fa": "اگر دیگر سوار هواپیما نمی‌شدم، دیگر آن‌ها را نمی‌دیدم."},
+      {"fr": "Ce n'est pas un luxe.", "fa": "این تجمل نیست."},
+      {"fr": "Cela dit, ...", "fa": "با این حال، ..."},
+      {"fr": "Il ne s'agit pas d'interdire, mais de voyager moins.", "fa": "حرف از ممنوع کردن نیست، بلکه کمتر سفر کردن است."},
+      {"fr": "afin que nous ayons un véritable choix", "fa": "تا واقعاً حق انتخاب داشته باشیم"},
+      {"fr": "plus abordable", "fa": "مقرون‌به‌صرفه‌تر"}
+    ]
+  },
+  {
+    "id": "ee-b-07",
+    "section": "B",
+    "title": "Le cellulaire à l'école",
+    "prompt": "Les téléphones cellulaires devraient être totalement interdits dans les écoles secondaires.",
+    "fa": "در روزنامه آمده: «تلفن همراه باید در دبیرستان‌ها کاملاً ممنوع شود.» (در کبک به موبایل cellulaire می‌گویند.) نامه‌ای به روزنامه بنویس، موضعت را زود بگو و دست‌کم سه استدلال را با مثال باز کن (حداقل ۲۰۰ کلمه). می‌توانی از دید پدر/مادر، دانش‌آموز سابق یا معلم بنویسی. نمونه‌ی زیر از زبان یک معلم است که موافق است، اما نه «کاملاً».",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Madame, Monsieur,\n\nEnseignant au secondaire depuis douze ans, j'ai lu avec attention votre article sur l'interdiction des cellulaires à l'école. Je suis globalement favorable à cette mesure, même si le mot « totalement » me semble exagéré.\n\nTout d'abord, le téléphone nuit à la concentration. Dans mes classes, un élève qui reçoit un message perd le fil de la leçon pendant plusieurs minutes. Depuis que mon école exige que les appareils soient rangés à l'entrée du cours, les résultats se sont améliorés et l'ambiance est plus calme. Les élèves eux-mêmes reconnaissent qu'ils suivent mieux.\n\nDe plus, les écrans isolent les jeunes. Autrefois, la cafétéria était bruyante ; il y a deux ans, la moitié des élèves y mangeaient en silence, les yeux baissés. Sans téléphone, ils recommencent à discuter et à jouer dehors. Plusieurs parents m'ont d'ailleurs dit que leurs enfants leur paraissaient moins anxieux le soir.\n\nIl ne faudrait pourtant pas tout interdire. Le cellulaire peut être un outil utile, par exemple pour filmer une expérience de sciences ou chercher un mot dans un dictionnaire. En outre, certains élèves en ont besoin pour des raisons médicales, et les parents veulent pouvoir joindre leurs enfants après les cours.\n\nJe proposerais donc que les téléphones restent dans les casiers pendant la journée, sauf lorsque l'enseignant autorise leur usage. Encore faut-il que cette règle soit expliquée aux élèves plutôt qu'imposée sans discussion.\n\nCordialement,\nPhilippe Gagnon",
+    "plan": [
+      "سلام کوتاه، یک عبارت درباره‌ی خودت (معلم/پدر/مادر) و موضع: در کل موافقم، ولی «کاملاً» زیاده‌روی است.",
+      "استدلال ۱: تلفن تمرکز را از بین می‌برد؛ مثال از کلاس و قانون مدرسه (exige que + subjonctif).",
+      "استدلال ۲: صفحه‌نمایش بچه‌ها را منزوی می‌کند؛ مقایسه‌ی قبل و بعد در غذاخوری.",
+      "استدلال ۳ (concession): نباید همه‌چیز را ممنوع کرد؛ کاربرد آموزشی، دلایل پزشکی، تماس والدین.",
+      "پیشنهاد مشخص با conditionnel (Je proposerais que ...) و جمله‌ی پایانی با Encore faut-il que ..."
+    ],
+    "useful": [
+      {"fr": "Je suis globalement favorable à cette mesure.", "fa": "در مجموع با این اقدام موافقم."},
+      {"fr": "nuire à la concentration", "fa": "به تمرکز لطمه زدن"},
+      {"fr": "perdre le fil de la leçon", "fa": "رشته‌ی درس از دست کسی در رفتن"},
+      {"fr": "exiger que les appareils soient rangés", "fa": "الزام کردن که دستگاه‌ها کنار گذاشته شوند"},
+      {"fr": "Il ne faudrait pourtant pas tout interdire.", "fa": "با این حال نباید همه‌چیز را ممنوع کرد."},
+      {"fr": "en outre", "fa": "علاوه بر این"},
+      {"fr": "sauf lorsque l'enseignant autorise leur usage", "fa": "مگر وقتی که معلم اجازه‌ی استفاده بدهد"},
+      {"fr": "Encore faut-il que cette règle soit expliquée.", "fa": "البته به شرطی که این قانون توضیح داده شود."}
+    ]
+  },
+  {
+    "id": "ee-b-08",
+    "section": "B",
+    "title": "Acheter local",
+    "prompt": "Acheter des produits locaux coûte trop cher et ne sert à rien.",
+    "fa": "جمله‌ی روزنامه: «خرید محصولات محلی خیلی گران تمام می‌شود و هیچ فایده‌ای ندارد.» نامه‌ای به روزنامه بنویس (حداقل ۲۰۰ کلمه) و با دست‌کم سه استدلال نظرت را بگو. این جمله دو ادعا دارد (گران است / بی‌فایده است)؛ خوب است به هر دو جواب بدهی. نمونه‌ی زیر مخالف است و از تجربه‌ی خرید در بازار محلی مثال می‌آورد.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Bonjour,\n\nJe souhaite répondre à l'affirmation parue dans votre journal selon laquelle acheter local serait cher et inutile. Cliente d'un marché public depuis des années, je pense exactement le contraire.\n\nPremièrement, les produits locaux ne sont pas toujours plus chers. En saison, je paie mes tomates et mes fraises moins cher au marché qu'à l'épicerie, car il n'y a ni long transport ni intermédiaire. Il suffit d'acheter les fruits et les légumes au bon moment de l'année et, si possible, d'en congeler une partie pour l'hiver.\n\nDeuxièmement, acheter local fait vivre notre région. La ferme où je me procure mes œufs emploie six personnes du village. Si tout le monde achetait des produits importés, ces emplois disparaîtraient et nos campagnes se videraient. Je préfère que mon argent reste dans la région plutôt qu'il parte à l'étranger.\n\nTroisièmement, c'est un geste concret pour l'environnement. Un fruit cueilli à trente kilomètres de chez moi n'a pas besoin de traverser un océan en avion. Il est aussi plus frais et, franchement, bien meilleur.\n\nJe reconnais toutefois que certains produits, comme la viande ou le fromage, restent coûteux pour les familles à petit budget. Il serait donc souhaitable que les municipalités soutiennent les marchés de quartier et que l'origine des aliments soit clairement indiquée dans les épiceries.\n\nSans tout changer, chacun peut remplacer deux ou trois produits par semaine : c'est déjà un bon début.\n\nCordialement,\nLaleh Hosseini",
+    "plan": [
+      "سلام کوتاه، اشاره به جمله‌ی روزنامه با selon laquelle و موضع: دقیقاً برعکس فکر می‌کنم.",
+      "استدلال ۱ (جواب به «گران است»): در فصلش ارزان‌تر است؛ مثال گوجه و توت‌فرنگی در بازار.",
+      "استدلال ۲ (جواب به «بی‌فایده است»): اقتصاد و شغل‌های منطقه؛ مثال مزرعه + جمله‌ی شرطی با conditionnel.",
+      "استدلال ۳: محیط زیست و تازگی محصول.",
+      "یک امتیاز کوتاه (بعضی محصولات واقعاً گران‌اند) + پیشنهاد با subjonctif و جمله‌ی پایانی عملی."
+    ],
+    "useful": [
+      {"fr": "l'affirmation selon laquelle ...", "fa": "این ادعا که ..."},
+      {"fr": "Je pense exactement le contraire.", "fa": "من دقیقاً برعکس فکر می‌کنم."},
+      {"fr": "en saison", "fa": "در فصلش"},
+      {"fr": "ni long transport ni intermédiaire", "fa": "نه حمل‌ونقل طولانی، نه واسطه"},
+      {"fr": "faire vivre notre région", "fa": "چرخ اقتصاد منطقه‌مان را چرخاندن"},
+      {"fr": "un geste concret pour l'environnement", "fa": "کاری عملی برای محیط زیست"},
+      {"fr": "les familles à petit budget", "fa": "خانواده‌های کم‌درآمد"},
+      {"fr": "Il serait souhaitable que l'origine soit indiquée.", "fa": "خوب است که مبدأ محصول مشخص شود."}
+    ]
+  },
+  {
+    "id": "ee-b-09",
+    "section": "B",
+    "title": "Ville ou campagne pour élever des enfants",
+    "prompt": "Pour élever des enfants, il vaut mieux vivre à la campagne qu'en ville.",
+    "fa": "در روزنامه خوانده‌ای: «برای بزرگ کردن بچه، زندگی در روستا بهتر از شهر است.» نامه‌ای به روزنامه بنویس و بگو چه فکر می‌کنی (حداقل ۲۰۰ کلمه، دست‌کم سه استدلال با مثال). مقایسه‌ی شهر و روستا جای خوبی برای نشان دادن ساختارهای مقایسه‌ای و توانایی تعدیل نظر (nuancer) است. نمونه‌ی زیر بیشتر طرف شهر را می‌گیرد، ولی خوبی‌های روستا را هم می‌پذیرد.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Madame, Monsieur,\n\nVous avez publié récemment une affirmation selon laquelle la campagne serait préférable à la ville pour élever des enfants. Ayant grandi dans un village et vivant aujourd'hui à Ottawa avec mes deux filles, je voudrais nuancer cette idée.\n\nBien que la campagne ait beaucoup de charme, avec son calme et ses grands espaces, la ville propose bien plus d'activités. Mes filles suivent des cours de natation et de musique à dix minutes à pied de chez nous. Dans mon village, il fallait rouler quarante minutes pour trouver une piscine, si bien que la plupart des enfants n'apprenaient pas à nager.\n\nEn outre, les services essentiels sont plus proches. Quand ma cadette s'est cassé le bras, nous étions à l'hôpital en un quart d'heure. À la campagne, les familles doivent parfois faire une heure de route pour voir un médecin, et bien davantage pour consulter un spécialiste.\n\nEnfin, les enfants des villes deviennent autonomes plus tôt grâce aux transports en commun, et ils côtoient des camarades de toutes origines, ce qui les ouvre au monde. À douze ans, mon aînée se rend seule à l'école en autobus, et cette liberté lui donne confiance en elle.\n\nEn somme, je ne crois pas qu'il y ait un lieu idéal : tout dépend de la famille. L'essentiel serait que les villes créent davantage de parcs et que les villages conservent leurs écoles et leurs médecins.\n\nCordialement,\nAnne Lavoie",
+    "plan": [
+      "سلام کوتاه، تجربه‌ی خودت از هر دو محیط و موضع: می‌خواهم این نظر را تعدیل کنم.",
+      "استدلال ۱: با این‌که روستا جذاب است (Bien que + subjonctif)، شهر فعالیت‌های بیشتری دارد؛ مثال کلاس شنا.",
+      "استدلال ۲: خدمات ضروری (بیمارستان، پزشک) نزدیک‌تر است؛ مثال دست شکسته‌ی دخترت.",
+      "استدلال ۳: بچه‌های شهر زودتر مستقل می‌شوند و با آدم‌های گوناگون آشنا می‌شوند.",
+      "جمع‌بندی: جای ایده‌آلی وجود ندارد (je ne crois pas qu'il y ait ...) + پیشنهاد برای شهرها و روستاها."
+    ],
+    "useful": [
+      {"fr": "Je voudrais nuancer cette idée.", "fa": "می‌خواهم این نظر را کمی تعدیل کنم."},
+      {"fr": "Bien que la campagne ait beaucoup de charme, ...", "fa": "با این‌که روستا جذابیت زیادی دارد، ..."},
+      {"fr": "à dix minutes à pied de chez nous", "fa": "ده دقیقه پیاده تا خانه‌مان"},
+      {"fr": "si bien que ...", "fa": "به‌طوری که ..."},
+      {"fr": "devenir autonome plus tôt", "fa": "زودتر مستقل شدن"},
+      {"fr": "côtoyer des camarades de toutes origines", "fa": "با هم‌سالانی از هر ملیت و فرهنگ معاشرت کردن"},
+      {"fr": "Je ne crois pas qu'il y ait un lieu idéal.", "fa": "فکر نمی‌کنم جای ایده‌آلی وجود داشته باشد."},
+      {"fr": "en somme", "fa": "خلاصه این‌که"}
+    ]
+  },
+  {
+    "id": "ee-b-10",
+    "section": "B",
+    "title": "Les commerces le dimanche",
+    "prompt": "Tous les commerces devraient être fermés le dimanche.",
+    "fa": "جمله‌ی روزنامه: «همه‌ی مغازه‌ها باید یکشنبه‌ها تعطیل باشند.» نامه‌ای به روزنامه بنویس (حداقل ۲۰۰ کلمه)، موضعت را در خط‌های اول بگو و دست‌کم سه استدلال با مثال‌های مشخص بیاور. به هر دو طرف فکر کن: مشتری‌ها و کارکنان. نمونه‌ی زیر با تعطیلی کامل مخالف است و در پایان یک راه‌حل بینابین پیشنهاد می‌دهد.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Madame, Monsieur,\n\nJ'ai été surpris de lire dans vos pages que tous les commerces devraient fermer le dimanche. Ayant travaillé pendant quatre ans dans une épicerie, je connais bien le sujet et je ne partage pas cet avis.\n\nEn premier lieu, beaucoup de gens n'ont pas d'autre moment pour faire leurs achats. Ma sœur est infirmière et travaille souvent six jours de suite, y compris le samedi. Si les magasins étaient fermés le dimanche, elle devrait faire ses courses le soir, épuisée, après douze heures de service. Il en va de même pour les parents seuls, qui profitent du dimanche pour faire leurs achats avec leurs enfants.\n\nEn deuxième lieu, le travail du dimanche est une source de revenus importante pour les étudiants. C'est grâce à ces heures-là que j'ai pu payer mes études sans m'endetter. De nombreux jeunes seraient pénalisés par une fermeture générale.\n\nJe comprends cependant ceux qui défendent un jour de repos commun. Les employés ont eux aussi une famille, et il est regrettable que certains soient obligés de travailler toutes les fins de semaine. Les petits commerçants, eux, n'ont pas toujours les moyens d'ouvrir sept jours sur sept.\n\nPlutôt qu'une interdiction, je proposerais donc un compromis : que le travail du dimanche reste volontaire et mieux payé, et que les magasins ferment plus tôt ce jour-là, à dix-sept heures par exemple. Chacun y trouverait son compte.\n\nCordialement,\nReza Ahmadi",
+    "plan": [
+      "سلام کوتاه، تجربه‌ات (چهار سال کار در سوپرمارکت) و موضع: با این نظر موافق نیستم.",
+      "استدلال ۱: خیلی‌ها وقت دیگری برای خرید ندارند؛ مثال خواهر پرستار + جمله‌ی شرطی (Si les magasins étaient fermés, elle devrait ...).",
+      "استدلال ۲: کار یکشنبه درآمد مهمی برای دانشجوهاست؛ مثال خودت.",
+      "استدلال ۳ (concession): حق استراحت کارکنان و مشکل مغازه‌های کوچک (il est regrettable que + subjonctif).",
+      "پیشنهاد بینابین: کار داوطلبانه و با دستمزد بیشتر، تعطیلی زودتر."
+    ],
+    "useful": [
+      {"fr": "Je ne partage pas cet avis.", "fa": "با این نظر موافق نیستم."},
+      {"fr": "y compris le samedi", "fa": "از جمله شنبه‌ها"},
+      {"fr": "une source de revenus", "fa": "منبع درآمد"},
+      {"fr": "payer ses études sans s'endetter", "fa": "هزینه‌ی تحصیل را بدون بدهکار شدن پرداختن"},
+      {"fr": "Il est regrettable que certains soient obligés de ...", "fa": "جای تأسف است که بعضی‌ها مجبورند ..."},
+      {"fr": "un jour de repos commun", "fa": "یک روز تعطیل مشترک"},
+      {"fr": "proposer un compromis", "fa": "راه‌حلی بینابین پیشنهاد دادن"},
+      {"fr": "Chacun y trouverait son compte.", "fa": "این‌طوری به نفع همه است."}
+    ]
+  },
+  {
+    "id": "ee-b-11",
+    "section": "B",
+    "title": "Les jeux vidéo et les adolescents",
+    "prompt": "Les jeux vidéo sont une perte de temps pour les adolescents.",
+    "fa": "در روزنامه آمده: «بازی‌های ویدیویی برای نوجوان‌ها وقت تلف کردن است.» نامه‌ای به روزنامه بنویس و نظرت را بگو (حداقل ۲۰۰ کلمه، دست‌کم سه استدلال). مثال‌های مشخص از فرزند، خواهر و برادر یا نوجوانی خودت خیلی بهتر از حرف‌های کلی است. نمونه‌ی زیر از زبان یک پدر است که این نظر را غیرمنصفانه می‌داند، ولی خطر زیاده‌روی را قبول دارد.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Bonjour,\n\nVotre article présentait les jeux vidéo comme une simple perte de temps pour les adolescents. Père d'un garçon de quinze ans et ancien joueur moi-même, je trouve cette opinion injuste.\n\nD'abord, certains jeux développent de vraies compétences. Mon fils joue à des jeux de stratégie dans lesquels il doit gérer un budget, planifier et prendre des décisions rapidement. Comme il y joue en anglais avec des jeunes de plusieurs pays, il a aussi fait d'énormes progrès dans cette langue. Son professeur me l'a d'ailleurs confirmé lors de la dernière rencontre de parents.\n\nEnsuite, jouer est une activité sociale, contrairement à ce que l'on croit. Le samedi soir, il retrouve en ligne ses cousins qui vivent à Vancouver. Ils rient, ils collaborent, et ce lien n'existerait pas sans les jeux.\n\nEnfin, tout loisir a le droit d'être simplement un plaisir. Personne ne reproche à un adolescent de regarder un match de hockey pendant trois heures. Pourquoi serait-on plus sévère avec les jeux ?\n\nJe ne nie pas les risques pour autant. Lorsqu'un jeune joue jusqu'à deux heures du matin, son sommeil et ses résultats scolaires en souffrent. Chez nous, les écrans sont donc éteints à vingt et une heures en semaine.\n\nÀ mon avis, le problème n'est pas le jeu, mais l'excès. Il vaudrait mieux que les parents sachent à quoi jouent leurs enfants et fixent des limites claires avec eux.\n\nCordialement,\nDaniel Roy",
+    "plan": [
+      "سلام کوتاه، یک عبارت درباره‌ی خودت و موضع: این نظر غیرمنصفانه است.",
+      "استدلال ۱: بعضی بازی‌ها مهارت واقعی می‌سازند (برنامه‌ریزی، زبان انگلیسی)؛ مثال پسرت.",
+      "استدلال ۲: بازی فعالیتی اجتماعی است؛ مثال بازی آنلاین با پسرعموها در ونکوور.",
+      "استدلال ۳: تفریح حق دارد فقط تفریح باشد؛ مقایسه با تماشای هاکی و یک سؤال بلاغی.",
+      "امتیاز کوتاه (خطر زیاده‌روی) و پیشنهاد به والدین با Il vaudrait mieux que + subjonctif."
+    ],
+    "useful": [
+      {"fr": "Je trouve cette opinion injuste.", "fa": "این نظر به نظرم غیرمنصفانه است."},
+      {"fr": "développer de vraies compétences", "fa": "مهارت‌های واقعی پرورش دادن"},
+      {"fr": "contrairement à ce que l'on croit", "fa": "برخلاف تصور رایج"},
+      {"fr": "Je ne nie pas les risques pour autant.", "fa": "با این حال خطرها را انکار نمی‌کنم."},
+      {"fr": "Ses résultats scolaires en souffrent.", "fa": "نمره‌های درسی‌اش از این موضوع لطمه می‌بیند."},
+      {"fr": "Le problème n'est pas le jeu, mais l'excès.", "fa": "مشکل خودِ بازی نیست، زیاده‌روی است."},
+      {"fr": "fixer des limites claires", "fa": "حدومرز روشن تعیین کردن"},
+      {"fr": "Il vaudrait mieux que les parents sachent ...", "fa": "بهتر است والدین بدانند ..."}
+    ]
+  },
+  {
+    "id": "ee-b-12",
+    "section": "B",
+    "title": "Les bibliothèques à l'ère d'Internet",
+    "prompt": "Avec Internet, les bibliothèques publiques ne servent plus à rien.",
+    "fa": "جمله‌ی روزنامه: «با وجود اینترنت، کتابخانه‌های عمومی دیگر به هیچ دردی نمی‌خورند.» نامه‌ای به روزنامه بنویس (حداقل ۲۰۰ کلمه) و با دست‌کم سه استدلالِ بازشده نظرت را بگو. اگر خودت از کتابخانه‌ی محله استفاده می‌کنی (کتاب، کارگاه گفت‌وگوی فرانسه، کامپیوتر)، این‌ها بهترین مثال‌ها هستند. نمونه‌ی زیر مخالف است و در پایان پیشنهادی برای به‌روز شدن کتابخانه‌ها می‌دهد.",
+    "minWords": 200,
+    "minutes": 35,
+    "model": "Madame, Monsieur,\n\nJ'ai lu avec étonnement, dans votre édition de samedi, que les bibliothèques publiques ne serviraient plus à rien à l'ère d'Internet. Je fréquente celle de mon quartier chaque semaine et je peux vous assurer du contraire.\n\nPremièrement, tout n'est pas gratuit en ligne. Les livres récents, les journaux et les revues sont payants sur Internet, alors qu'on peut les emprunter sans frais à la bibliothèque. Pour une famille comme la mienne, qui lit beaucoup, cela représente des centaines de dollars économisés chaque année.\n\nDeuxièmement, la bibliothèque est bien plus qu'un lieu où l'on prête des livres. La mienne offre des ateliers de conversation en français, de l'aide aux devoirs et des ordinateurs en accès libre. C'est là que j'ai préparé mon CV et rencontré mes premiers amis à mon arrivée au Canada.\n\nTroisièmement, on y trouve le calme et les conseils qui manquent sur Internet. Devant des millions de résultats, comment savoir quelles informations sont fiables ? Les bibliothécaires, eux, orientent les lecteurs vers des sources sérieuses.\n\nCertes, les habitudes ont changé, et beaucoup de recherches se font désormais à la maison. Les bibliothèques doivent donc continuer à se moderniser.\n\nAu lieu de les fermer, il faudrait qu'elles soient ouvertes plus tard le soir et qu'elles prêtent davantage de livres numériques. Ce serait un excellent investissement pour toute la population.\n\nBien cordialement,\nParisa Azizi",
+    "plan": [
+      "سلام کوتاه، رابطه‌ی خودت با کتابخانه و موضع: می‌توانم خلافش را ثابت کنم.",
+      "استدلال ۱: همه‌چیز در اینترنت رایگان نیست؛ امانت گرفتن رایگان و صرفه‌جویی خانواده.",
+      "استدلال ۲: کتابخانه فقط جای کتاب نیست (کارگاه گفت‌وگو، کمک درسی، کامپیوتر)؛ مثال شخصی از روزهای اول در کانادا.",
+      "استدلال ۳: آرامش و راهنمایی کتابدارها در برابر انبوه اطلاعات نامطمئن اینترنت.",
+      "امتیاز کوتاه (Certes ...) و پیشنهاد: ساعت کاری بیشتر و کتاب دیجیتال (il faudrait qu'elles soient ...)."
+    ],
+    "useful": [
+      {"fr": "Je peux vous assurer du contraire.", "fa": "می‌توانم به شما اطمینان بدهم که برعکس است."},
+      {"fr": "emprunter sans frais", "fa": "رایگان امانت گرفتن"},
+      {"fr": "bien plus qu'un lieu où l'on prête des livres", "fa": "خیلی بیشتر از جایی برای امانت دادن کتاب"},
+      {"fr": "des ordinateurs en accès libre", "fa": "کامپیوترهایی با دسترسی آزاد"},
+      {"fr": "des sources sérieuses", "fa": "منابع معتبر"},
+      {"fr": "Certes, les habitudes ont changé.", "fa": "درست است، عادت‌ها عوض شده‌اند."},
+      {"fr": "au lieu de les fermer", "fa": "به‌جای بستن آن‌ها"},
+      {"fr": "Il faudrait qu'elles soient ouvertes plus tard.", "fa": "باید تا دیروقت‌تر باز باشند."}
+    ]
+  }
+]}

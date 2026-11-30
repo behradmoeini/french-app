@@ -1,0 +1,2892 @@
+{
+  "items": [
+    {
+      "id": "co-c-01",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Au marché",
+      "script": [
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Bonjour, je voudrais un kilo de pommes, s'il vous plaît.",
+          "fa": "سلام، یک کیلو سیب می‌خواستم، لطفاً."
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "Voilà. Les poires sont en promotion aujourd'hui, vous en voulez ?",
+          "fa": "بفرمایید. گلابی‌ها امروز تخفیف دارند، می‌خواهید؟"
+        },
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Non merci, seulement les pommes. Ça fait combien ?",
+          "fa": "نه ممنون، فقط سیب. چقدر می‌شود؟"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "Trois dollars cinquante, madame.",
+          "fa": "سه دلار و پنجاه سنت، خانم."
+        },
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Tenez. Bonne journée !",
+          "fa": "بفرمایید. روز خوبی داشته باشید!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une femme achète des pommes et des poires au marché.",
+            "Une femme cueille des pommes dans un verger.",
+            "Une femme paie des pommes à un marchand de fruits.",
+            "Un marchand pèse des poires pour une cliente."
+          ],
+          "answer": 2,
+          "why": "خانم فقط سیب می‌خرد («Non merci, seulement les pommes») و پولش را می‌دهد («Tenez»). فروشنده گلابی را پیشنهاد می‌کند، اما او قبول نمی‌کند؛ پس گزینه‌هایی که «poires» دارند غلط‌اند."
+        }
+      ]
+    },
+    {
+      "id": "co-c-02",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Un mal de gorge",
+      "script": [
+        {
+          "s": "A",
+          "name": "Pharmacienne",
+          "fr": "Bonjour monsieur, je peux vous aider ?",
+          "fa": "سلام آقا، می‌توانم کمکتان کنم؟"
+        },
+        {
+          "s": "B",
+          "name": "Client",
+          "fr": "Oui, j'ai mal à la gorge depuis hier. Vous avez quelque chose ?",
+          "fa": "بله، از دیروز گلویم درد می‌کند. چیزی دارید؟"
+        },
+        {
+          "s": "A",
+          "name": "Pharmacienne",
+          "fr": "Vous avez de la fièvre ?",
+          "fa": "تب دارید؟"
+        },
+        {
+          "s": "B",
+          "name": "Client",
+          "fr": "Non, pas de fièvre, mais je tousse un peu.",
+          "fa": "نه، تب ندارم، ولی کمی سرفه می‌کنم."
+        },
+        {
+          "s": "A",
+          "name": "Pharmacienne",
+          "fr": "Alors prenez ces pastilles, une toutes les trois heures. Si ça continue, allez voir un médecin.",
+          "fa": "پس این قرص‌های مکیدنی را بگیرید، هر سه ساعت یکی. اگر ادامه داشت، پیش پزشک بروید."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Un homme demande conseil dans une pharmacie.",
+            "Un médecin examine la gorge d'un patient.",
+            "Un homme téléphone pour prendre rendez-vous chez le médecin.",
+            "Un homme qui a de la fièvre est couché dans son lit."
+          ],
+          "answer": 0,
+          "why": "آقا برای گلودردش چیزی می‌خواهد و «pastilles» می‌گیرد؛ خانم هم می‌گوید «Si ça continue, allez voir un médecin»، پس خودش پزشک نیست و این‌جا داروخانه است. مرد تب هم ندارد («pas de fièvre»)."
+        }
+      ]
+    },
+    {
+      "id": "co-c-03",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Dans l'autobus",
+      "script": [
+        {
+          "s": "A",
+          "name": "Passagère",
+          "fr": "Excusez-moi, monsieur, est-ce que cet autobus va au centre-ville ?",
+          "fa": "ببخشید آقا، این اتوبوس به مرکز شهر می‌رود؟"
+        },
+        {
+          "s": "B",
+          "name": "Chauffeur",
+          "fr": "Non, madame. Celui-ci va à l'aéroport. Pour le centre-ville, c'est le vingt-quatre, de l'autre côté de la rue.",
+          "fa": "نه خانم. این یکی به فرودگاه می‌رود. برای مرکز شهر، خط بیست‌وچهار است، آن طرف خیابان."
+        },
+        {
+          "s": "A",
+          "name": "Passagère",
+          "fr": "Ah, je me suis trompée ! Il passe à quelle heure ?",
+          "fa": "آه، اشتباه کردم! ساعت چند می‌آید؟"
+        },
+        {
+          "s": "B",
+          "name": "Chauffeur",
+          "fr": "Dans dix minutes à peu près.",
+          "fa": "تقریباً ده دقیقه‌ی دیگر."
+        },
+        {
+          "s": "A",
+          "name": "Passagère",
+          "fr": "Merci beaucoup, je descends alors.",
+          "fa": "خیلی ممنون، پس پیاده می‌شوم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une femme prend l'autobus pour aller à l'aéroport.",
+            "Une femme attend l'autobus vingt-quatre depuis dix minutes.",
+            "Une femme est montée dans le mauvais autobus et se renseigne auprès du chauffeur.",
+            "Une femme achète un billet pour le centre-ville."
+          ],
+          "answer": 2,
+          "why": "خانم می‌گوید «je me suis trompée» و «je descends alors»: سوار اتوبوس اشتباه شده و از راننده می‌پرسد. اتوبوس به «aéroport» می‌رود، ولی او می‌خواهد به «centre-ville» برود؛ «dix minutes» هم زمان آمدن اتوبوس بعدی است."
+        }
+      ]
+    },
+    {
+      "id": "co-c-04",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Au restaurant",
+      "script": [
+        {
+          "s": "A",
+          "name": "Serveur",
+          "fr": "Vous avez choisi, madame ?",
+          "fa": "انتخاب کرده‌اید، خانم؟"
+        },
+        {
+          "s": "B",
+          "name": "Cliente",
+          "fr": "Oui, je vais prendre la soupe du jour et ensuite le poisson.",
+          "fa": "بله، سوپ روز را می‌خواهم و بعد ماهی."
+        },
+        {
+          "s": "A",
+          "name": "Serveur",
+          "fr": "Je suis désolé, il n'y a plus de poisson ce soir. Je peux vous proposer le poulet rôti.",
+          "fa": "متأسفم، امشب دیگر ماهی نداریم. می‌توانم مرغ بریان را پیشنهاد کنم."
+        },
+        {
+          "s": "B",
+          "name": "Cliente",
+          "fr": "D'accord pour le poulet. Et une carafe d'eau, s'il vous plaît.",
+          "fa": "باشد، مرغ. و یک پارچ آب، لطفاً."
+        },
+        {
+          "s": "A",
+          "name": "Serveur",
+          "fr": "Très bien, je vous apporte ça tout de suite.",
+          "fa": "بسیار خوب، همین الان برایتان می‌آورم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une cliente mange du poisson au restaurant.",
+            "Une cliente demande l'addition au serveur.",
+            "Une femme prépare une soupe et du poulet dans sa cuisine.",
+            "Une cliente commande un repas et doit changer de plat."
+          ],
+          "answer": 3,
+          "why": "خانم ماهی سفارش می‌دهد، اما گارسون می‌گوید «il n'y a plus de poisson ce soir» و او مرغ را قبول می‌کند («D'accord pour le poulet»). پس ماهی نمی‌خورد و هنوز در مرحله‌ی سفارش است، نه صورت‌حساب."
+        }
+      ]
+    },
+    {
+      "id": "co-c-05",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Un colis pour la France",
+      "script": [
+        {
+          "s": "A",
+          "name": "Client",
+          "fr": "Bonjour, je voudrais envoyer ce colis en France.",
+          "fa": "سلام، می‌خواهم این بسته را به فرانسه بفرستم."
+        },
+        {
+          "s": "B",
+          "name": "Employée",
+          "fr": "Par avion ou par bateau ? Par avion, il arrive en une semaine.",
+          "fa": "با هواپیما یا با کشتی؟ با هواپیما یک‌هفته‌ای می‌رسد."
+        },
+        {
+          "s": "A",
+          "name": "Client",
+          "fr": "Par avion, alors. C'est un cadeau pour l'anniversaire de ma mère.",
+          "fa": "پس با هواپیما. هدیه‌ی تولد مادرم است."
+        },
+        {
+          "s": "B",
+          "name": "Employée",
+          "fr": "Posez-le sur la balance, s'il vous plaît. Deux kilos. Ça fait trente-deux dollars.",
+          "fa": "لطفاً آن را روی ترازو بگذارید. دو کیلو. می‌شود سی‌ودو دلار."
+        },
+        {
+          "s": "A",
+          "name": "Client",
+          "fr": "Je peux payer par carte ?",
+          "fa": "می‌توانم با کارت پرداخت کنم؟"
+        },
+        {
+          "s": "B",
+          "name": "Employée",
+          "fr": "Bien sûr.",
+          "fa": "البته."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Un homme reçoit chez lui un colis venu de France.",
+            "Un homme achète un cadeau d'anniversaire dans un magasin.",
+            "Un homme expédie un paquet au bureau de poste.",
+            "Un homme fait peser sa valise à l'aéroport."
+          ],
+          "answer": 2,
+          "why": "آقا می‌گوید «je voudrais envoyer ce colis en France»: دارد بسته‌ای را پست می‌کند. کلمه‌های «avion» و «balance» ممکن است فرودگاه را به ذهن بیاورند، ولی صحبت از فرستادن «colis» است، نه چمدان؛ هدیه هم از قبل خریده شده است."
+        }
+      ]
+    },
+    {
+      "id": "co-c-06",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Changement de programme",
+      "script": [
+        {
+          "s": "A",
+          "name": "Hugo",
+          "fr": "Allô, Camille ? Tu viens toujours courir avec moi au parc ?",
+          "fa": "الو، کامی؟ هنوز هم می‌آیی با من در پارک بدویم؟"
+        },
+        {
+          "s": "B",
+          "name": "Camille",
+          "fr": "Oui, mais regarde dehors, il commence à neiger !",
+          "fa": "آره، ولی بیرون را نگاه کن، دارد برف می‌آید!"
+        },
+        {
+          "s": "A",
+          "name": "Hugo",
+          "fr": "Ah oui, tu as raison. On va à la piscine à la place ?",
+          "fa": "آه آره، راست می‌گویی. به‌جایش برویم استخر؟"
+        },
+        {
+          "s": "B",
+          "name": "Camille",
+          "fr": "Bonne idée. Je prends mon maillot et je te rejoins là-bas dans une demi-heure.",
+          "fa": "فکر خوبی است. مایویم را برمی‌دارم و نیم ساعت دیگر آن‌جا می‌بینمت."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Deux amis courent ensemble dans un parc.",
+            "Deux amis se promènent sous la neige.",
+            "Deux amis décident au téléphone d'aller nager.",
+            "Deux amis se rencontrent par hasard à la piscine."
+          ],
+          "answer": 2,
+          "why": "گفت‌وگو تلفنی است («Allô») و چون برف می‌آید، تصمیم می‌گیرند «à la piscine à la place» بروند. دویدن در پارک برنامه‌ی اول بود که عوض شد، و هنوز به استخر نرسیده‌اند («je te rejoins là-bas dans une demi-heure»)."
+        }
+      ]
+    },
+    {
+      "id": "co-c-07",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "La photocopieuse",
+      "script": [
+        {
+          "s": "A",
+          "name": "Julie",
+          "fr": "Marc, la photocopieuse est encore en panne. Tu sais comment la réparer ?",
+          "fa": "مارک، دستگاه فتوکپی باز خراب شده. بلدی درستش کنی؟"
+        },
+        {
+          "s": "B",
+          "name": "Marc",
+          "fr": "Non, pas du tout. Il faut appeler le technicien.",
+          "fa": "نه، اصلاً. باید به تکنیسین زنگ بزنیم."
+        },
+        {
+          "s": "A",
+          "name": "Julie",
+          "fr": "J'ai déjà appelé, il ne vient que demain matin. Et j'ai besoin de vingt copies pour la réunion de quatorze heures !",
+          "fa": "قبلاً زنگ زده‌ام، فقط فردا صبح می‌آید. و برای جلسه‌ی ساعت دو، بیست تا کپی لازم دارم!"
+        },
+        {
+          "s": "B",
+          "name": "Marc",
+          "fr": "Va au troisième étage, leur machine fonctionne.",
+          "fa": "برو طبقه‌ی سوم، دستگاه آن‌ها کار می‌کند."
+        },
+        {
+          "s": "A",
+          "name": "Julie",
+          "fr": "Bonne idée, merci !",
+          "fa": "فکر خوبی است، ممنون!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une employée cherche une solution parce qu'une machine ne fonctionne pas.",
+            "Un technicien répare la photocopieuse du bureau.",
+            "Deux collègues distribuent des copies pendant une réunion.",
+            "Un employé apporte une nouvelle machine au troisième étage."
+          ],
+          "answer": 0,
+          "why": "دستگاه «en panne» است و Julie دنبال راه‌حل می‌گردد؛ همکارش می‌گوید به طبقه‌ی سوم برود. تکنیسین هنوز نیامده («il ne vient que demain matin»: فقط فردا صبح می‌آید) و جلسه هم هنوز شروع نشده است."
+        }
+      ]
+    },
+    {
+      "id": "co-c-08",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Au magasin de vêtements",
+      "script": [
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Excusez-moi, vous avez ce manteau en taille moyenne ?",
+          "fa": "ببخشید، این پالتو را در سایز متوسط دارید؟"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "En noir, non, il ne me reste que le grand. Mais je l'ai en bleu, en taille moyenne.",
+          "fa": "مشکی‌اش را نه، فقط سایز بزرگ مانده. ولی آبی‌اش را در سایز متوسط دارم."
+        },
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Le bleu est joli aussi. Je peux l'essayer ?",
+          "fa": "آبی هم قشنگ است. می‌توانم امتحانش کنم؟"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "Bien sûr, les cabines sont au fond, à droite.",
+          "fa": "البته، اتاق‌های پرو ته مغازه، سمت راست هستند."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une cliente achète un manteau noir en taille moyenne.",
+            "Une cliente rapporte au magasin un manteau trop grand.",
+            "Une cliente va essayer un manteau bleu dans un magasin.",
+            "Un vendeur range des manteaux dans une cabine."
+          ],
+          "answer": 2,
+          "why": "مشکیِ سایز متوسط موجود نیست («il ne me reste que le grand»: فقط سایز بزرگ مانده)، پس خانم آبی را امتحان می‌کند («Je peux l'essayer ?»). هنوز چیزی نخریده و چیزی هم پس نیاورده است."
+        }
+      ]
+    },
+    {
+      "id": "co-a-01",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "À la gare",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Mesdames et messieurs, votre attention, s'il vous plaît.",
+          "fa": "خانم‌ها و آقایان، لطفاً توجه فرمایید."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Le train numéro soixante-huit à destination de Toronto, dont le départ était prévu à seize heures dix, partira avec un retard d'environ quarante minutes en raison d'un problème technique.",
+          "fa": "قطار شماره‌ی شصت‌وهشت به مقصد تورنتو، که قرار بود ساعت شانزده و ده دقیقه حرکت کند، به‌دلیل نقص فنی با حدود چهل دقیقه تأخیر حرکت خواهد کرد."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Il partira de la voie trois au lieu de la voie cinq.",
+          "fa": "این قطار به‌جای سکوی پنج از سکوی سه حرکت می‌کند."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous vous prions de nous excuser pour ce désagrément.",
+          "fa": "از این بابت پوزش می‌خواهیم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'annonce ce message ?",
+          "options": [
+            "Un train pour Toronto est annulé.",
+            "Un train arrivera de Toronto avec quarante minutes de retard.",
+            "Un train partira de la voie cinq à seize heures dix.",
+            "Un train partira plus tard et d'un autre quai."
+          ],
+          "answer": 3,
+          "why": "قطار «partira avec un retard d'environ quarante minutes» و «de la voie trois au lieu de la voie cinq»: هم دیرتر حرکت می‌کند و هم از سکوی دیگری. قطار «à destination de Toronto» است (به تورنتو می‌رود)، نه این‌که از تورنتو برسد."
+        }
+      ]
+    },
+    {
+      "id": "co-a-02",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "Au supermarché",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Chers clients, bonsoir.",
+          "fa": "مشتریان عزیز، شب به‌خیر."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Votre magasin fermera ses portes dans quinze minutes. Nous vous invitons à vous diriger vers les caisses.",
+          "fa": "فروشگاه تا پانزده دقیقه‌ی دیگر بسته می‌شود. از شما دعوت می‌کنیم به سمت صندوق‌ها بروید."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous vous rappelons que demain, dimanche, le magasin sera ouvert de neuf heures à dix-sept heures.",
+          "fa": "یادآوری می‌کنیم که فردا، یکشنبه، فروشگاه از ساعت نه تا هفده باز خواهد بود."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Merci de votre visite et bonne soirée.",
+          "fa": "از حضورتان سپاسگزاریم، شب خوبی داشته باشید."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi diffuse-t-on cette annonce ?",
+          "options": [
+            "Pour annoncer que le magasin sera fermé dimanche.",
+            "Pour demander aux clients de terminer leurs achats.",
+            "Pour annoncer l'ouverture de nouvelles caisses.",
+            "Pour présenter les promotions de la soirée."
+          ],
+          "answer": 1,
+          "why": "«Votre magasin fermera ses portes dans quinze minutes. Nous vous invitons à vous diriger vers les caisses»: فروشگاه دارد می‌بندد و مشتری‌ها باید خریدشان را تمام کنند. یکشنبه فروشگاه باز است («sera ouvert de neuf heures à dix-sept heures»)."
+        }
+      ]
+    },
+    {
+      "id": "co-a-03",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "À l'aéroport",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Dernier appel pour les passagers du vol Air Boréal quatre cent douze à destination de Vancouver.",
+          "fa": "آخرین اعلام برای مسافران پرواز ایر بورئال چهارصد و دوازده به مقصد ونکوور."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Madame Sylvie Côté et monsieur Paul Côté sont priés de se présenter immédiatement à la porte B douze.",
+          "fa": "از خانم سیلوی کوته و آقای پل کوته خواهش می‌شود فوراً به گیت ب دوازده مراجعه کنند."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "La fermeture des portes aura lieu dans cinq minutes.",
+          "fa": "درها تا پنج دقیقه‌ی دیگر بسته می‌شوند."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que doivent faire les deux personnes nommées dans l'annonce ?",
+          "options": [
+            "Aller chercher leurs bagages.",
+            "Changer de vol pour Vancouver.",
+            "Patienter cinq minutes avant de se présenter à la porte.",
+            "Se dépêcher d'aller embarquer."
+          ],
+          "answer": 3,
+          "why": "«Dernier appel» و «sont priés de se présenter immédiatement à la porte B douze» یعنی باید فوراً برای سوار شدن بروند. «cinq minutes» زمان باقی‌مانده تا بسته شدن درهاست، نه مدتی که باید صبر کنند."
+        }
+      ]
+    },
+    {
+      "id": "co-a-04",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "À l'école",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Attention, à tous les élèves.",
+          "fa": "توجه، همه‌ی دانش‌آموزان."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "En raison de la tempête de neige, les cours de cet après-midi sont annulés. Les autobus scolaires partiront à midi et demi au lieu de quinze heures trente.",
+          "fa": "به‌دلیل کولاک برف، کلاس‌های امروز بعدازظهر لغو شده است. اتوبوس‌های مدرسه به‌جای ساعت پانزده و سی دقیقه، ساعت دوازده و نیم حرکت می‌کنند."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Les élèves qui rentrent à pied doivent d'abord téléphoner à leurs parents depuis le secrétariat.",
+          "fa": "دانش‌آموزانی که پیاده به خانه می‌روند باید اول از دفتر مدرسه به والدینشان تلفن کنند."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Les cours reprendront normalement demain matin, sauf avis contraire.",
+          "fa": "کلاس‌ها فردا صبح طبق معمول برگزار می‌شود، مگر این‌که خلافش اعلام شود."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'annonce la direction de l'école ?",
+          "options": [
+            "L'école sera fermée demain matin.",
+            "Les élèves rentreront chez eux plus tôt que d'habitude.",
+            "Les autobus scolaires ne circuleront pas aujourd'hui.",
+            "Tous les élèves doivent attendre leurs parents au secrétariat."
+          ],
+          "answer": 1,
+          "why": "کلاس‌های بعدازظهر لغو شده و اتوبوس‌ها «à midi et demi au lieu de quinze heures trente» حرکت می‌کنند؛ یعنی بچه‌ها زودتر به خانه می‌روند. فردا کلاس‌ها «reprendront normalement» و فقط پیاده‌ها باید تلفن بزنند، نه این‌که همه منتظر بمانند."
+        }
+      ]
+    },
+    {
+      "id": "co-a-05",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "Dans le métro",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Votre attention, s'il vous plaît.",
+          "fa": "لطفاً توجه فرمایید."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "À la suite d'une panne d'électricité, le service est interrompu sur la ligne orange entre les stations Berri et Laurier, pour une durée indéterminée.",
+          "fa": "به‌دنبال قطعی برق، خدمات خط نارنجی بین ایستگاه‌های بری و لوریه برای مدتی نامشخص متوقف شده است."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Des autobus de remplacement sont à votre disposition à la sortie de la station.",
+          "fa": "اتوبوس‌های جایگزین در خروجی ایستگاه در اختیار شماست."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Le service se poursuit normalement sur les autres lignes. Merci de votre patience.",
+          "fa": "خدمات در خطوط دیگر به‌طور عادی ادامه دارد. از صبر شما سپاسگزاریم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que propose cette annonce aux voyageurs de la ligne orange ?",
+          "options": [
+            "D'attendre quelques minutes sur le quai.",
+            "De poursuivre leur trajet en autobus.",
+            "De prendre la ligne orange dans l'autre direction.",
+            "De se faire rembourser leur billet à la sortie."
+          ],
+          "answer": 1,
+          "why": "«Des autobus de remplacement sont à votre disposition à la sortie de la station»: مسافران می‌توانند با اتوبوس ادامه بدهند. توقف «pour une durée indéterminée» است، پس «چند دقیقه صبر کردن» درست نیست."
+        }
+      ]
+    },
+    {
+      "id": "co-a-06",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "Au centre commercial",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Votre attention, s'il vous plaît.",
+          "fa": "لطفاً توجه فرمایید."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Le petit Noah, cinq ans, attend sa maman au comptoir d'information, au rez-de-chaussée, près de l'entrée principale.",
+          "fa": "نوآ کوچولو، پنج‌ساله، در باجه‌ی اطلاعات در طبقه‌ی همکف، نزدیک ورودی اصلی، منتظر مادرش است."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Il porte un manteau rouge et une tuque bleue.",
+          "fa": "او کاپشن قرمز و کلاه بافتنی آبی پوشیده است."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous répétons : le petit Noah attend sa maman au comptoir d'information.",
+          "fa": "تکرار می‌کنیم: نوآ کوچولو در باجه‌ی اطلاعات منتظر مادرش است."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi fait-on cette annonce ?",
+          "options": [
+            "Un enfant a été séparé de sa mère.",
+            "Une mère a oublié son manteau au comptoir d'information.",
+            "Un enfant a perdu sa tuque près de l'entrée.",
+            "Un magasin de vêtements pour enfants vient d'ouvrir."
+          ],
+          "answer": 0,
+          "why": "«Le petit Noah, cinq ans, attend sa maman au comptoir d'information»: بچه مادرش را گم کرده و منتظر اوست. «manteau rouge» و «tuque bleue» فقط توصیف لباس بچه است، نه چیزهای گم‌شده."
+        }
+      ]
+    },
+    {
+      "id": "co-a-07",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "Avis à la population",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Avis à la population du secteur nord de la ville.",
+          "fa": "اطلاعیه برای ساکنان بخش شمالی شهر."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "À la suite du bris d'une conduite d'eau, il est demandé aux résidents de faire bouillir l'eau du robinet pendant au moins une minute avant de la boire ou de s'en servir pour cuisiner.",
+          "fa": "به‌دنبال شکستگی یک لوله‌ی آب، از ساکنان خواسته می‌شود آب شیر را پیش از نوشیدن یا استفاده برای آشپزی دست‌کم یک دقیقه بجوشانند."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Il n'est pas nécessaire de faire bouillir l'eau pour se laver ou pour faire la lessive.",
+          "fa": "برای شست‌وشوی بدن یا شستن لباس‌ها لازم نیست آب را بجوشانید."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Cet avis reste en vigueur jusqu'à nouvel ordre.",
+          "fa": "این اطلاعیه تا اطلاع ثانوی معتبر است."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que demande-t-on aux habitants ?",
+          "options": [
+            "De ne plus utiliser l'eau pour se laver.",
+            "D'acheter de l'eau en bouteille pour cuisiner.",
+            "De fermer le robinet pendant une minute.",
+            "De ne pas boire l'eau du robinet telle quelle."
+          ],
+          "answer": 3,
+          "why": "باید آب را «faire bouillir ... avant de la boire» یعنی قبل از نوشیدن جوشاند؛ پس نباید آن را همان‌طور که هست نوشید. برای شست‌وشو جوشاندن لازم نیست («Il n'est pas nécessaire ... pour se laver») و «une minute» مدت جوشاندن است."
+        }
+      ]
+    },
+    {
+      "id": "co-a-08",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "Au théâtre",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Mesdames et messieurs, le spectacle va commencer dans cinq minutes. Nous vous prions de regagner vos places et d'éteindre vos téléphones.",
+          "fa": "خانم‌ها و آقایان، نمایش تا پنج دقیقه‌ی دیگر شروع می‌شود. لطفاً به جای خود برگردید و تلفن‌هایتان را خاموش کنید."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous vous rappelons qu'il est interdit de prendre des photos pendant la représentation.",
+          "fa": "یادآوری می‌کنیم که عکس گرفتن در طول اجرا ممنوع است."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "La pièce dure une heure quarante, sans entracte.",
+          "fa": "نمایش یک ساعت و چهل دقیقه طول می‌کشد، بدون آنتراکت."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Les spectateurs retardataires ne pourront entrer dans la salle qu'à la fin de la première scène.",
+          "fa": "تماشاگرانی که دیر برسند فقط در پایان صحنه‌ی اول می‌توانند وارد سالن شوند."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'apprend-on dans cette annonce ?",
+          "options": [
+            "Les photos sont permises sans flash.",
+            "Il n'y aura pas de pause pendant la pièce.",
+            "Les retardataires ne pourront pas entrer du tout.",
+            "Le spectacle commencera avec cinq minutes de retard."
+          ],
+          "answer": 1,
+          "why": "«sans entracte» یعنی بدون وقفه (آنتراکت). دیررسیده‌ها «ne pourront entrer ... qu'à la fin de la première scène»: «ne ... que» یعنی «فقط»، پس می‌توانند وارد شوند ولی فقط بعد از صحنه‌ی اول. «dans cinq minutes» زمان شروع است، نه تأخیر."
+        }
+      ]
+    },
+    {
+      "id": "co-r-01",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Le cabinet du dentiste",
+      "script": [
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Bonjour madame Leclerc, ici le cabinet du docteur Simard.",
+          "fa": "سلام خانم لُکلِر، از مطب دکتر سیمار تماس می‌گیرم."
+        },
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Votre rendez-vous de jeudi à dix heures doit être déplacé, car le docteur sera absent ce jour-là.",
+          "fa": "وقت شما در روز پنجشنبه ساعت ده باید جابه‌جا شود، چون دکتر آن روز نیست."
+        },
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Nous pouvons vous recevoir vendredi à la même heure.",
+          "fa": "می‌توانیم جمعه همان ساعت شما را بپذیریم."
+        },
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Merci de nous rappeler pour confirmer.",
+          "fa": "لطفاً برای تأیید با ما تماس بگیرید."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi le cabinet appelle-t-il madame Leclerc ?",
+          "options": [
+            "Pour lui rappeler son rendez-vous de jeudi.",
+            "Pour annuler définitivement son rendez-vous.",
+            "Pour lui dire que le docteur la recevra jeudi à dix heures.",
+            "Pour lui proposer un autre jour de rendez-vous."
+          ],
+          "answer": 3,
+          "why": "«Votre rendez-vous de jeudi ... doit être déplacé» و «Nous pouvons vous recevoir vendredi à la même heure»: وقت به روز دیگری منتقل می‌شود. این یک یادآوری ساده نیست و وقت هم کاملاً لغو نشده است."
+        }
+      ]
+    },
+    {
+      "id": "co-r-02",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Un service à demander",
+      "script": [
+        {
+          "s": "A",
+          "name": "Mehdi",
+          "fr": "Salut Antoine, c'est Mehdi.",
+          "fa": "سلام آنتوان، مهدی‌ام."
+        },
+        {
+          "s": "A",
+          "name": "Mehdi",
+          "fr": "J'ai un problème : ma voiture ne démarre pas ce matin.",
+          "fa": "یک مشکل دارم: ماشینم امروز صبح روشن نمی‌شود."
+        },
+        {
+          "s": "A",
+          "name": "Mehdi",
+          "fr": "Est-ce que tu peux passer me prendre pour aller au travail ? Je t'attends devant chez moi à sept heures et demie.",
+          "fa": "می‌توانی بیایی دنبالم تا با هم برویم سر کار؟ ساعت هفت و نیم جلوی خانه منتظرت هستم."
+        },
+        {
+          "s": "A",
+          "name": "Mehdi",
+          "fr": "Rappelle-moi vite, s'il te plaît !",
+          "fa": "لطفاً زود به من زنگ بزن!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Mehdi appelle-t-il Antoine ?",
+          "options": [
+            "Pour lui prêter sa voiture.",
+            "Pour le prévenir qu'il n'ira pas travailler.",
+            "Pour lui demander de réparer sa voiture.",
+            "Pour lui demander de l'emmener au travail."
+          ],
+          "answer": 3,
+          "why": "«Est-ce que tu peux passer me prendre pour aller au travail ?» یعنی «می‌توانی بیایی دنبالم؟». ماشین خودش روشن نمی‌شود، ولی از Antoine تعمیر نمی‌خواهد و قصد دارد سر کار برود."
+        }
+      ]
+    },
+    {
+      "id": "co-r-03",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Le garage",
+      "script": [
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "Bonjour monsieur Bélanger, c'est le garage Lafleur.",
+          "fa": "سلام آقای بلانژه، از تعمیرگاه لافلور تماس می‌گیرم."
+        },
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "Votre voiture est prête : nous avons changé les quatre pneus et vérifié les freins.",
+          "fa": "ماشین شما آماده است: هر چهار لاستیک را عوض کردیم و ترمزها را هم بررسی کردیم."
+        },
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "Vous pouvez venir la chercher aujourd'hui avant dix-huit heures, ou demain à partir de huit heures.",
+          "fa": "می‌توانید امروز قبل از ساعت هجده یا فردا از ساعت هشت به بعد بیایید و آن را ببرید."
+        },
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "La facture est de quatre cent vingt dollars. Bonne journée !",
+          "fa": "صورت‌حساب چهارصد و بیست دلار است. روز خوبی داشته باشید!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel est le but de cet appel ?",
+          "options": [
+            "Proposer au client de changer ses freins.",
+            "Dire au client que le travail sur sa voiture est terminé.",
+            "Demander au client d'apporter sa voiture demain à huit heures.",
+            "Annoncer au client que la réparation prendra plus de temps."
+          ],
+          "answer": 1,
+          "why": "«Votre voiture est prête» یعنی کار تمام شده و می‌تواند ماشین را ببرد («venir la chercher»). ترمزها فقط بررسی شده‌اند («vérifié les freins») و «demain à partir de huit heures» زمان تحویل گرفتن است، نه آوردن ماشین."
+        }
+      ]
+    },
+    {
+      "id": "co-r-04",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Message de maman",
+      "script": [
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "Allô Julie, c'est maman.",
+          "fa": "الو ژولی، مامانم."
+        },
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "Je t'appelle pour dimanche : finalement, on fête l'anniversaire de ton père au restaurant, pas à la maison.",
+          "fa": "برای یکشنبه زنگ زدم: آخرش تولد پدرت را در رستوران می‌گیریم، نه در خانه."
+        },
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "J'ai réservé pour midi au restaurant italien, à côté de la gare.",
+          "fa": "برای ظهر در رستوران ایتالیایی کنار ایستگاه قطار جا رزرو کرده‌ام."
+        },
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "Peux-tu apporter le gâteau ? Je t'embrasse.",
+          "fa": "می‌توانی کیک را بیاوری؟ می‌بوسمت."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi la mère de Julie laisse-t-elle ce message ?",
+          "options": [
+            "Pour l'inviter à dîner à la maison dimanche.",
+            "Pour lui demander de réserver un restaurant.",
+            "Pour l'avertir que le repas d'anniversaire se fera ailleurs que prévu.",
+            "Pour lui souhaiter un bon anniversaire."
+          ],
+          "answer": 2,
+          "why": "«finalement, on fête l'anniversaire de ton père au restaurant, pas à la maison»: جای جشن عوض شده است. مادر خودش رزرو کرده («J'ai réservé») و تولدِ پدر است، نه Julie."
+        }
+      ]
+    },
+    {
+      "id": "co-r-05",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "Le propriétaire",
+      "script": [
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "Bonjour madame Diallo, ici Robert Giguère, votre propriétaire. J'ai bien reçu votre message au sujet du chauffage.",
+          "fa": "سلام خانم دیالو، روبر ژیگر هستم، صاحب‌خانه‌تان. پیام شما درباره‌ی گرمایش را دریافت کردم."
+        },
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "Le réparateur ne peut pas venir avant lundi, malheureusement.",
+          "fa": "متأسفانه تعمیرکار قبل از دوشنبه نمی‌تواند بیاید."
+        },
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "En attendant, je vais vous déposer deux radiateurs électriques ce soir, vers dix-neuf heures.",
+          "fa": "تا آن موقع، امشب حدود ساعت نوزده دو بخاری برقی برایتان می‌آورم."
+        },
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "Si vous n'êtes pas là, je les laisserai chez votre voisine du dessous.",
+          "fa": "اگر خانه نباشید، آن‌ها را پیش همسایه‌ی طبقه‌ی پایینتان می‌گذارم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi le propriétaire appelle-t-il ?",
+          "options": [
+            "Pour annoncer la visite du réparateur ce soir à dix-neuf heures.",
+            "Pour proposer une solution provisoire à un problème de chauffage.",
+            "Pour se plaindre de la voisine du dessous.",
+            "Pour demander à la locataire d'acheter des radiateurs électriques."
+          ],
+          "answer": 1,
+          "why": "تعمیرکار «ne peut pas venir avant lundi»، پس صاحب‌خانه «En attendant» (تا آن موقع) دو بخاری برقی می‌آورد: یک راه‌حل موقت. کسی که ساعت نوزده می‌آید خود صاحب‌خانه است، نه تعمیرکار."
+        }
+      ]
+    },
+    {
+      "id": "co-r-06",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "Une candidature",
+      "script": [
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Bonjour monsieur Kaya, ici Isabelle Roy, de l'entreprise Transport Laval.",
+          "fa": "سلام آقای کایا، ایزابل روا هستم از شرکت ترانسپور لاوال."
+        },
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Nous avons bien reçu votre candidature pour le poste de chauffeur-livreur.",
+          "fa": "درخواست شما برای شغل راننده‌ی پخش به دست ما رسیده است."
+        },
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Avant de fixer un entretien, j'aurais besoin de savoir si vous possédez un permis de conduire valide au Québec.",
+          "fa": "قبل از تعیین وقت مصاحبه، لازم است بدانم آیا گواهینامه‌ی رانندگی معتبر در کبک دارید یا نه."
+        },
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Pourriez-vous me rappeler au bureau avant vendredi ? Merci et bonne journée.",
+          "fa": "ممکن است قبل از جمعه با دفتر تماس بگیرید؟ ممنون، روز خوبی داشته باشید."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Isabelle Roy téléphone-t-elle à monsieur Kaya ?",
+          "options": [
+            "Pour fixer la date de son entretien d'embauche.",
+            "Pour lui annoncer qu'il a obtenu le poste.",
+            "Pour lui demander d'envoyer sa candidature avant vendredi.",
+            "Pour obtenir un renseignement qui manque à son dossier."
+          ],
+          "answer": 3,
+          "why": "«Avant de fixer un entretien, j'aurais besoin de savoir si vous possédez un permis de conduire valide»: قبل از هر چیز یک اطلاعات لازم دارد. وقت مصاحبه هنوز تعیین نشده و درخواست هم قبلاً رسیده است («Nous avons bien reçu votre candidature»)."
+        }
+      ]
+    },
+    {
+      "id": "co-r-07",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "La garderie",
+      "script": [
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Bonjour, ce message s'adresse aux parents de Zoé Martin. Ici Karine, de la garderie Les Petits Loups.",
+          "fa": "سلام، این پیام برای والدین زوئه مارتن است. کارین هستم از مهدکودک «له پُتی لو»."
+        },
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Rien de grave, rassurez-vous, mais Zoé a un peu de fièvre depuis la sieste et elle se plaint d'avoir mal à l'oreille.",
+          "fa": "نگران نباشید، چیز مهمی نیست، ولی زوئه از بعد از خواب نیمروز کمی تب دارد و از گوش‌درد شکایت می‌کند."
+        },
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Selon notre règlement, nous ne pouvons pas la garder dans cet état.",
+          "fa": "طبق مقررات ما، نمی‌توانیم او را در این حال نگه داریم."
+        },
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Pourriez-vous venir la chercher dès que possible ? Merci.",
+          "fa": "ممکن است هرچه زودتر بیایید و او را ببرید؟ ممنون."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi la garderie appelle-t-elle ?",
+          "options": [
+            "Pour que les parents viennent récupérer leur fille, qui est souffrante.",
+            "Pour informer les parents d'un changement au règlement.",
+            "Pour annoncer que Zoé a eu un accident grave.",
+            "Pour demander aux parents d'apporter un médicament."
+          ],
+          "answer": 0,
+          "why": "«Pourriez-vous venir la chercher dès que possible ?»: از والدین می‌خواهند بیایند و دخترشان را که تب و گوش‌درد دارد ببرند. مربی می‌گوید «Rien de grave» و «règlement» فقط دلیلِ این درخواست است، نه خبرِ تغییر مقررات."
+        }
+      ]
+    },
+    {
+      "id": "co-r-08",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "Un lave-vaisselle qui fuit",
+      "script": [
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "Bonjour, je m'appelle Laurent Perron. J'ai acheté un lave-vaisselle chez vous il y a trois semaines et il a été installé samedi dernier.",
+          "fa": "سلام، من لوران پرون هستم. سه هفته پیش از شما یک ماشین ظرف‌شویی خریدم که شنبه‌ی گذشته نصب شد."
+        },
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "Depuis, il fuit à chaque lavage et j'ai de l'eau partout sur le plancher.",
+          "fa": "از آن موقع، در هر شست‌وشو نشتی دارد و همه‌ی کف خانه آب می‌شود."
+        },
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "L'appareil est encore sous garantie, alors j'aimerais qu'un technicien passe le plus tôt possible.",
+          "fa": "دستگاه هنوز گارانتی دارد، برای همین می‌خواهم یک تکنیسین هرچه زودتر بیاید."
+        },
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "Vous pouvez me joindre sur mon cellulaire toute la journée. Merci.",
+          "fa": "تمام روز می‌توانید با موبایلم تماس بگیرید. ممنون."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que veut Laurent Perron ?",
+          "options": [
+            "Se faire rembourser son lave-vaisselle.",
+            "Commander un nouveau lave-vaisselle.",
+            "Faire installer son lave-vaisselle samedi.",
+            "Faire réparer un appareil qui fonctionne mal."
+          ],
+          "answer": 3,
+          "why": "«j'aimerais qu'un technicien passe le plus tôt possible»: می‌خواهد تکنیسین بیاید و دستگاهی را که نشتی دارد («il fuit») درست کند. حرفی از پس گرفتن پول نمی‌زند و دستگاه قبلاً نصب شده است («il a été installé samedi dernier»)."
+        }
+      ]
+    },
+    {
+      "id": "co-m-01",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Les voitures au centre-ville",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Faut-il interdire les voitures au centre-ville ?",
+          "fa": "سلام خانم. آیا باید ورود ماشین به مرکز شهر ممنوع شود؟"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Écoutez, moi, je n'ai rien contre l'idée. Moins de bruit, moins de pollution, ce serait agréable. Mais il faudrait d'abord plus d'autobus, et des stationnements à l'entrée de la ville. Sinon, comment font les gens qui habitent en banlieue ? Si on règle ça, alors oui, je suis d'accord.",
+          "fa": "ببینید، من با این ایده مخالفتی ندارم. سروصدای کمتر، آلودگی کمتر، خوشایند است. ولی اول باید اتوبوس بیشتر باشد و در ورودی شهر پارکینگ باشد. وگرنه کسانی که در حومه زندگی می‌کنند چه کنند؟ اگر این حل شود، آن‌وقت بله، موافقم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'interdiction des voitures au centre-ville ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 1,
+          "why": "او می‌گوید «je n'ai rien contre l'idée» ولی شرط می‌گذارد: «Mais il faudrait d'abord plus d'autobus» و «Si on règle ça, alors oui, je suis d'accord». موافقتِ مشروط یعنی «Pour, à certaines conditions»."
+        }
+      ]
+    },
+    {
+      "id": "co-m-02",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Le télétravail",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Le télétravail, vous êtes pour ou contre ?",
+          "fa": "سلام آقا. با دورکاری موافقید یا مخالف؟"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Ah, moi, j'adore ça ! On dit souvent que les gens se sentent isolés à la maison, mais franchement, ce n'est pas mon cas. Je gagne deux heures de transport par jour, je vois davantage mes enfants et je travaille mieux. Je ne vois vraiment aucune raison de revenir en arrière.",
+          "fa": "آه، من عاشقش هستم! خیلی وقت‌ها می‌گویند آدم‌ها در خانه احساس تنهایی می‌کنند، ولی راستش برای من این‌طور نیست. روزی دو ساعت در رفت‌وآمد صرفه‌جویی می‌کنم، بچه‌هایم را بیشتر می‌بینم و بهتر کار می‌کنم. واقعاً هیچ دلیلی نمی‌بینم که به قبل برگردیم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne du télétravail ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 0,
+          "why": "«j'adore ça» و «Je ne vois vraiment aucune raison de revenir en arrière» نشان می‌دهد کاملاً موافق است. ایرادِ «isolés» را فقط نقل می‌کند و فوراً رد می‌کند («ce n'est pas mon cas»)؛ این شرط نیست."
+        }
+      ]
+    },
+    {
+      "id": "co-m-03",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Le vote obligatoire",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il rendre le vote obligatoire ?",
+          "fa": "سلام آقا. آیا باید رأی دادن اجباری شود؟"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Obligatoire ? Ah non, pas question. Voter, c'est un droit, pas une corvée. Si on force les gens, ils vont cocher n'importe quoi, juste pour éviter l'amende. Et puis, ne pas voter, c'est aussi une façon de s'exprimer. Non, vraiment, c'est une mauvaise idée, peu importe comment on l'applique.",
+          "fa": "اجباری؟ نه، به هیچ وجه. رأی دادن حق است، نه بیگاری. اگر مردم را مجبور کنیم، فقط برای این‌که جریمه نشوند هر چیزی را علامت می‌زنند. تازه، رأی ندادن هم یک جور ابراز نظر است. نه، واقعاً فکر بدی است، هر طور هم که اجرا شود."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne du vote obligatoire ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 2,
+          "why": "«Ah non, pas question» و «c'est une mauvaise idée, peu importe comment on l'applique» یعنی به هیچ شکلی قبول ندارد: «Totalement contre». عبارت «peu importe comment» هر شرطی را رد می‌کند."
+        }
+      ]
+    },
+    {
+      "id": "co-m-04",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "L'uniforme à l'école",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Êtes-vous pour ou contre l'uniforme à l'école ?",
+          "fa": "سلام خانم. با لباس فرم در مدرسه موافقید یا مخالف؟"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Oh là là, vous me posez une colle. Je n'ai pas d'enfants, alors je ne me suis jamais posé la question. Certains disent que ça réduit les différences entre les élèves, d'autres que ça ne change rien. Je n'en sais rien, moi. Demandez plutôt à des parents, ils auront sûrement un avis.",
+          "fa": "وای، سؤال سختی پرسیدید. من بچه ندارم، برای همین هیچ‌وقت به این موضوع فکر نکرده‌ام. بعضی‌ها می‌گویند تفاوت بین دانش‌آموزان را کم می‌کند، بعضی دیگر می‌گویند هیچ فرقی نمی‌کند. من که نمی‌دانم. بهتر است از پدر و مادرها بپرسید، حتماً نظری دارند."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'uniforme à l'école ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 3,
+          "why": "او می‌گوید «je ne me suis jamais posé la question» و «Je n'en sais rien, moi» و سؤال را به دیگران حواله می‌دهد. نظر دو طرف را نقل می‌کند ولی خودش موضعی نمی‌گیرد: «Ne se prononce pas»."
+        }
+      ]
+    },
+    {
+      "id": "co-m-05",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des magasins ouverts toute la nuit",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Les magasins devraient-ils pouvoir ouvrir toute la nuit ?",
+          "fa": "سلام خانم. آیا مغازه‌ها باید بتوانند تمام شب باز باشند؟"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Je comprends que ce soit pratique pour ceux qui finissent tard. Mais non, je ne peux pas être d'accord. Derrière la caisse, il y a des employés qui ont une famille, eux aussi. On a déjà les soirs et les dimanches, ça suffit largement. Même avec un meilleur salaire pour eux, je dirais non.",
+          "fa": "می‌فهمم که برای کسانی که دیر کارشان تمام می‌شود راحت است. ولی نه، نمی‌توانم موافق باشم. پشت صندوق کارمندانی هستند که آن‌ها هم خانواده دارند. همین حالا شب‌ها و یکشنبه‌ها باز است، کاملاً کافی است. حتی اگر حقوق بهتری به آن‌ها بدهند، باز می‌گویم نه."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'ouverture des magasins toute la nuit ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 2,
+          "why": "با این‌که اول می‌گوید «Je comprends que ce soit pratique»، بلافاصله می‌گوید «Mais non, je ne peux pas être d'accord» و در آخر «Même avec un meilleur salaire pour eux, je dirais non»: حتی با شرط هم قبول نمی‌کند، پس «Totalement contre» است، نه موافقِ مشروط."
+        }
+      ]
+    },
+    {
+      "id": "co-m-06",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Une taxe sur les boissons sucrées",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il taxer les boissons sucrées ?",
+          "fa": "سلام آقا. آیا باید بر نوشیدنی‌های شیرین مالیات بست؟"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Une taxe de plus, ça ne fait jamais plaisir. Cela dit, si l'argent sert vraiment à la prévention, dans les écoles par exemple, je veux bien. Par contre, si c'est seulement pour remplir les caisses du gouvernement, c'est non. Donc oui, mais qu'on nous dise clairement où va l'argent.",
+          "fa": "یک مالیات دیگر هیچ‌وقت خوشایند نیست. با این حال، اگر پولش واقعاً صرف پیشگیری شود، مثلاً در مدرسه‌ها، قبول دارم. اما اگر فقط برای پر کردن خزانه‌ی دولت باشد، نه. پس بله، ولی باید روشن بگویند پول کجا می‌رود."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne d'une taxe sur les boissons sucrées ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 1,
+          "why": "«si l'argent sert vraiment à la prévention ... je veux bien» و «Donc oui, mais qu'on nous dise clairement où va l'argent»: موافق است به شرط این‌که پول صرف پیشگیری شود. جمله‌ی اول («ça ne fait jamais plaisir») مخالفت نیست، فقط مقدمه است."
+        }
+      ]
+    },
+    {
+      "id": "co-m-07",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des transports en commun gratuits",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Les transports en commun devraient-ils être gratuits ?",
+          "fa": "سلام خانم. آیا حمل‌ونقل عمومی باید رایگان باشد؟"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Oui, cent fois oui ! Ça aiderait les familles, les étudiants, les personnes âgées, tout le monde. Et il y aurait moins de voitures sur les routes. On me répond toujours que ça coûte cher, mais on trouve bien de l'argent pour construire des autoroutes, non ? Pour moi, il n'y a pas à hésiter.",
+          "fa": "بله، صد بار بله! به خانواده‌ها، دانشجوها، سالمندان و همه کمک می‌کند. ماشین‌های کمتری هم در جاده‌ها خواهد بود. همیشه جواب می‌دهند که گران تمام می‌شود، ولی برای ساختن بزرگراه که پول پیدا می‌شود، نه؟ به نظر من جای تردید نیست."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de la gratuité des transports en commun ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 0,
+          "why": "«Oui, cent fois oui !» و «il n'y a pas à hésiter» یعنی بدون هیچ قید و شرطی موافق است. ایرادِ هزینه («ça coûte cher») حرف دیگران است و خودش آن را رد می‌کند."
+        }
+      ]
+    },
+    {
+      "id": "co-m-08",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Les trottinettes électriques",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il autoriser les trottinettes électriques en libre-service dans notre ville ?",
+          "fa": "سلام آقا. آیا باید اسکوترهای برقی اشتراکی در شهر ما مجاز شوند؟"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Surtout pas ! J'en ai vu dans d'autres villes : elles traînent partout sur les trottoirs, les gens roulent trop vite et sans casque. Ma mère est en fauteuil roulant, imaginez-la au milieu de tout ça. On me dit que c'est écologique, mais je n'y crois pas une seconde. Pour moi, c'est non, un point c'est tout.",
+          "fa": "اصلاً و ابداً! در شهرهای دیگر دیده‌ام: همه‌جای پیاده‌رو رها شده‌اند، مردم خیلی تند و بدون کلاه ایمنی می‌رانند. مادرم روی ویلچر است، تصور کنید وسط این همه چه می‌کند. می‌گویند سازگار با محیط زیست است، ولی من یک لحظه هم باور نمی‌کنم. برای من جواب نه است، همین و بس."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne des trottinettes électriques en libre-service ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 2,
+          "why": "«Surtout pas !» و «c'est non, un point c'est tout» مخالفت کامل را نشان می‌دهد. تنها دلیلِ موافقان («c'est écologique») را هم قبول ندارد: «je n'y crois pas une seconde»."
+        }
+      ]
+    },
+    {
+      "id": "co-m-09",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des tablettes à la place des manuels",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Faut-il remplacer les manuels scolaires par des tablettes ?",
+          "fa": "سلام خانم. آیا باید تبلت جای کتاب‌های درسی را بگیرد؟"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Pourquoi pas ? Les sacs des enfants sont beaucoup trop lourds, et une tablette, ça se met à jour facilement. Mais pas pour les tout-petits : au primaire, il faut apprendre à écrire à la main. Et il faudrait que l'école fournisse l'appareil, parce que toutes les familles n'ont pas les moyens. Dans ces conditions-là, je suis d'accord.",
+          "fa": "چرا که نه؟ کیف بچه‌ها خیلی سنگین است و تبلت راحت به‌روز می‌شود. ولی نه برای کوچک‌ترها: در دبستان باید نوشتن با دست را یاد گرفت. مدرسه هم باید دستگاه را بدهد، چون همه‌ی خانواده‌ها توانش را ندارند. با این شرط‌ها موافقم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne du remplacement des manuels scolaires par des tablettes ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 1,
+          "why": "«Pourquoi pas ?» نشان می‌دهد نظرش مثبت است، اما دو شرط دارد: «pas pour les tout-petits» و «il faudrait que l'école fournisse l'appareil». خودش هم می‌گوید «Dans ces conditions-là, je suis d'accord»."
+        }
+      ]
+    },
+    {
+      "id": "co-m-10",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des caméras dans les parcs",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il installer des caméras de surveillance dans les parcs ?",
+          "fa": "سلام آقا. آیا باید در پارک‌ها دوربین مداربسته نصب شود؟"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Hum, c'est difficile à dire. D'un côté, je me sentirais peut-être plus en sécurité le soir. De l'autre, je n'aime pas trop l'idée d'être filmé quand je me promène. Honnêtement, je n'arrive pas à trancher. Il faudrait que j'y réfléchisse plus longtemps avant de vous donner une réponse.",
+          "fa": "اِم، گفتنش سخت است. از یک طرف، شاید شب‌ها احساس امنیت بیشتری بکنم. از طرف دیگر، خیلی خوشم نمی‌آید که موقع قدم زدن از من فیلم بگیرند. راستش نمی‌توانم تصمیم بگیرم. باید بیشتر فکر کنم تا بتوانم جوابی به شما بدهم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'installation de caméras de surveillance dans les parcs ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 3,
+          "why": "او یک دلیل موافق و یک دلیل مخالف می‌آورد («D'un côté ... De l'autre ...») و بعد می‌گوید «je n'arrive pas à trancher» (نمی‌توانم تصمیم بگیرم). شرطی هم نمی‌گذارد؛ پس «Ne se prononce pas»."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-01",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Le vrai prix de la livraison gratuite",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Bonjour à tous. Ce matin, parlons de la livraison gratuite. Gratuite ? Pas vraiment.",
+          "fa": "سلام به همه. امروز صبح درباره‌ی ارسال رایگان حرف بزنیم. رایگان؟ نه واقعاً."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Quelqu'un paie toujours : le commerçant, qui réduit sa marge ou augmente discrètement ses prix ; le livreur, souvent mal payé ; et la planète, puisque des camionnettes à moitié vides sillonnent nos rues pour nous apporter un seul tube de dentifrice.",
+          "fa": "همیشه کسی هزینه‌اش را می‌دهد: فروشنده که سودش را کم می‌کند یا بی‌سروصدا قیمت‌ها را بالا می‌برد؛ مأمور تحویل که اغلب دستمزد کمی می‌گیرد؛ و کره‌ی زمین، چون وانت‌های نیمه‌خالی خیابان‌های ما را زیر پا می‌گذارند تا فقط یک خمیردندان برایمان بیاورند."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Je ne vous demande pas de renoncer aux achats en ligne. Mais on peut regrouper ses commandes, accepter d'attendre trois jours au lieu d'un, ou aller chercher son colis à pied dans un point de dépôt.",
+          "fa": "از شما نمی‌خواهم خرید اینترنتی را کنار بگذارید. ولی می‌شود سفارش‌ها را یک‌جا کرد، قبول کرد که به‌جای یک روز سه روز صبر کنیم، یا پیاده رفت و بسته را از یک مرکز تحویل گرفت."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "La livraison la plus écologique, finalement, c'est celle dont on peut se passer.",
+          "fa": "در نهایت، سازگارترین ارسال با محیط زیست همان است که بشود از آن صرف‌نظر کرد."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que recommande la chroniqueuse ?",
+          "options": [
+            "De ne plus rien acheter en ligne.",
+            "De commander en ligne de manière plus réfléchie.",
+            "De toujours choisir la livraison la plus rapide.",
+            "De donner un pourboire aux livreurs mal payés."
+          ],
+          "answer": 1,
+          "why": "او می‌گوید «Je ne vous demande pas de renoncer aux achats en ligne. Mais on peut regrouper ses commandes, accepter d'attendre trois jours ...»: یعنی خرید اینترنتی بماند، ولی سنجیده‌تر. پس «دیگر هیچ چیز نخریدن» و «سریع‌ترین ارسال» هر دو برخلاف حرف اوست."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-02",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Éloge de la sieste",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Vous arrive-t-il de piquer du nez devant votre écran vers quatorze heures ? Rassurez-vous, c'est tout à fait normal : notre corps est programmé pour une baisse d'énergie en début d'après-midi.",
+          "fa": "برایتان پیش می‌آید که حدود ساعت دو بعدازظهر جلوی صفحه‌نمایش چرت بزنید؟ نگران نباشید، کاملاً طبیعی است: بدن ما طوری تنظیم شده که اوایل بعدازظهر انرژی‌اش افت کند."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Plutôt que de lutter à coups de café, certaines entreprises ont choisi d'installer une salle de repos. Vingt minutes suffisent, pas davantage, sinon on se réveille encore plus fatigué.",
+          "fa": "بعضی شرکت‌ها به‌جای جنگیدن با خواب به کمک قهوه، ترجیح داده‌اند اتاق استراحت درست کنند. بیست دقیقه کافی است، نه بیشتر، وگرنه آدم خسته‌تر از قبل بیدار می‌شود."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Les études sont formelles : après une courte sieste, on fait moins d'erreurs et on est de meilleure humeur.",
+          "fa": "پژوهش‌ها قاطع‌اند: بعد از یک چرت کوتاه، آدم کمتر اشتباه می‌کند و سرحال‌تر است."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Pourtant, chez nous, dormir au bureau reste mal vu, comme si se reposer était un signe de paresse. Il serait temps de changer de regard.",
+          "fa": "با این حال، پیش ما خوابیدن در محل کار هنوز ناپسند است، انگار استراحت کردن نشانه‌ی تنبلی باشد. وقتش رسیده که نگاهمان را عوض کنیم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle idée le chroniqueur défend-il ?",
+          "options": [
+            "La sieste au travail est utile et devrait être mieux acceptée.",
+            "Les employés qui dorment au bureau manquent de sérieux.",
+            "Il faut boire du café pour rester efficace l'après-midi.",
+            "Une longue sieste est plus bénéfique qu'une courte."
+          ],
+          "answer": 0,
+          "why": "او فایده‌های چرت کوتاه را می‌گوید («on fait moins d'erreurs») و در پایان می‌گوید «Il serait temps de changer de regard»: یعنی باید آن را بپذیریم. این‌که خوابیدن نشانه‌ی «paresse» است نظرِ جامعه است که او با آن مخالف است؛ چرت هم نباید از بیست دقیقه بیشتر شود."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-03",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Un deux trois quatre cinq six",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Parlons sécurité. Savez-vous quel est encore l'un des mots de passe les plus utilisés ? Un deux trois quatre cinq six. Eh oui.",
+          "fa": "از امنیت حرف بزنیم. می‌دانید هنوز یکی از پرکاربردترین رمزهای عبور چیست؟ یک دو سه چهار پنج شش. بله."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "On nous répète de choisir des codes compliqués, avec des chiffres et des symboles, et de les changer souvent. Résultat : on les oublie, ou bien on les note sur un bout de papier collé à l'écran.",
+          "fa": "مدام به ما می‌گویند رمزهای پیچیده با عدد و نماد انتخاب کنیم و زود به زود عوضشان کنیم. نتیجه: یا فراموششان می‌کنیم، یا روی تکه کاغذی می‌نویسیم و به صفحه‌نمایش می‌چسبانیم."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Les spécialistes ont changé de discours. Aujourd'hui, ils conseillent plutôt une longue phrase facile à retenir, différente pour chaque site, et un gestionnaire de mots de passe pour s'y retrouver.",
+          "fa": "متخصصان حرفشان را عوض کرده‌اند. امروز بیشتر یک جمله‌ی بلند و آسان برای به خاطر سپردن را توصیه می‌کنند که برای هر سایت فرق کند، به‌اضافه‌ی یک برنامه‌ی مدیریت رمز عبور برای این‌که سردرگم نشویم."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Autrement dit, la longueur compte plus que la complexité. Et pitié, oubliez la date de naissance de votre chat.",
+          "fa": "به بیان دیگر، طول رمز از پیچیدگی‌اش مهم‌تر است. و خواهش می‌کنم، تاریخ تولد گربه‌تان را فراموش کنید."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Selon cette chronique, que conseillent maintenant les spécialistes ?",
+          "options": [
+            "De changer de mot de passe le plus souvent possible.",
+            "D'utiliser des mots de passe longs, mais simples à mémoriser.",
+            "D'écrire ses mots de passe sur un papier près de l'écran.",
+            "D'employer partout le même mot de passe compliqué."
+          ],
+          "answer": 1,
+          "why": "«ils conseillent plutôt une longue phrase facile à retenir, différente pour chaque site» و «la longueur compte plus que la complexité»: رمزِ بلند ولی آسان برای حفظ کردن. عوض کردنِ مکرر توصیه‌ی قدیمی است («ont changé de discours») و رمز باید برای هر سایت متفاوت باشد."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-04",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Laissez vos feuilles tranquilles",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Chaque automne, c'est le même rituel : on ratisse, on remplit des dizaines de sacs et on les aligne au bord du trottoir. Et si on arrêtait ?",
+          "fa": "هر پاییز همان مراسم تکرار می‌شود: برگ‌ها را جمع می‌کنیم، ده‌ها کیسه پر می‌کنیم و کنار پیاده‌رو ردیفشان می‌کنیم. چطور است دست برداریم؟"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Les feuilles mortes ne sont pas des déchets. Déchiquetées par la tondeuse et laissées sur la pelouse, elles nourrissent le sol gratuitement. Au pied des arbustes, elles protègent les racines du gel et abritent des insectes utiles.",
+          "fa": "برگ‌های خشک زباله نیستند. اگر با چمن‌زن خرد شوند و روی چمن بمانند، خاک را رایگان تغذیه می‌کنند. پای بوته‌ها هم ریشه‌ها را از یخ‌زدگی حفظ می‌کنند و پناهگاه حشرات مفیدند."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Attention, je ne dis pas de tout laisser en place : une couche trop épaisse étouffe le gazon, et il faut évidemment dégager les trottoirs et les égouts.",
+          "fa": "البته نمی‌گویم همه را سر جایش بگذارید: لایه‌ی خیلی ضخیم چمن را خفه می‌کند، و طبیعتاً باید پیاده‌روها و دریچه‌های فاضلاب را پاک کرد."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Mais pour le reste, la paresse est ici une vertu. Votre dos et votre jardin vous diront merci.",
+          "fa": "اما در بقیه‌ی موارد، این‌جا تنبلی یک فضیلت است. کمر و باغچه‌تان از شما تشکر خواهند کرد."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que conseille la chroniqueuse à propos des feuilles mortes ?",
+          "options": [
+            "De les ramasser toutes pour protéger le gazon.",
+            "De les laisser partout, y compris sur les trottoirs.",
+            "D'en garder une partie sur le terrain pour enrichir le sol.",
+            "De les mettre dans des sacs au bord de la rue."
+          ],
+          "answer": 2,
+          "why": "برگ‌ها «nourrissent le sol gratuitement»، ولی او می‌گوید «je ne dis pas de tout laisser en place» و «il faut évidemment dégager les trottoirs»: پس فقط بخشی از برگ‌ها بماند، نه همه و نه روی پیاده‌رو. کیسه کردن همان عادتی است که می‌خواهد کنار بگذاریم."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-05",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Trop vieux pour apprendre ?",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "On entend souvent dire qu'après un certain âge, il est trop tard pour apprendre une langue. C'est faux.",
+          "fa": "زیاد می‌شنویم که بعد از یک سنی، برای یاد گرفتن زبان دیگر دیر است. این درست نیست."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Certes, un enfant acquiert plus facilement un bon accent. Mais l'adulte a d'autres atouts : il sait comment il apprend, il comprend la grammaire et, surtout, il sait pourquoi il le fait.",
+          "fa": "درست است که بچه راحت‌تر لهجه‌ی خوب پیدا می‌کند. ولی بزرگسال برگ‌های برنده‌ی دیگری دارد: می‌داند چطور یاد می‌گیرد، گرامر را می‌فهمد و مهم‌تر از همه، می‌داند چرا این کار را می‌کند."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Ce qui lui manque, ce n'est pas la mémoire, c'est le temps, et parfois le courage de faire des fautes devant les autres.",
+          "fa": "چیزی که کم دارد حافظه نیست، وقت است، و گاهی جرئتِ اشتباه کردن جلوی دیگران."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Quinze minutes chaque jour valent mieux que trois heures le dimanche. Alors parlez, trompez-vous, recommencez. Personne ne s'est jamais noyé dans un verbe irrégulier.",
+          "fa": "هر روز پانزده دقیقه بهتر از سه ساعت در روز یکشنبه است. پس حرف بزنید، اشتباه کنید، دوباره شروع کنید. تا حالا کسی در یک فعل بی‌قاعده غرق نشده است."
+        }
+      ],
+      "questions": [
+        {
+          "q": "D'après la chroniqueuse, qu'est-ce qui freine surtout un adulte qui apprend une langue ?",
+          "options": [
+            "Une mémoire moins bonne que celle des enfants.",
+            "La difficulté de comprendre la grammaire.",
+            "L'impossibilité d'apprendre sans professeur.",
+            "Le manque de disponibilité et la peur de se tromper."
+          ],
+          "answer": 3,
+          "why": "«Ce qui lui manque, ce n'est pas la mémoire, c'est le temps, et parfois le courage de faire des fautes devant les autres»: مشکل کمبود وقت و ترس از اشتباه است. او صریحاً می‌گوید مشکل حافظه نیست و بزرگسال گرامر را خوب می‌فهمد («il comprend la grammaire»)."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-06",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Ces abonnements qu'on oublie",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Faites le test ce soir : ouvrez votre relevé bancaire et comptez vos abonnements. Musique, films, application de sport, stockage de photos, journal en ligne.",
+          "fa": "امشب امتحان کنید: صورت‌حساب بانکی‌تان را باز کنید و اشتراک‌هایتان را بشمارید. موسیقی، فیلم، اپلیکیشن ورزش، فضای ذخیره‌ی عکس، روزنامه‌ی آنلاین."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Pris un par un, ils ne coûtent presque rien. Additionnés, ils représentent parfois plus que la facture d'électricité.",
+          "fa": "تک‌تکشان تقریباً هیچ هزینه‌ای ندارند. اما روی هم، گاهی از قبض برق هم بیشتر می‌شوند."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Les entreprises le savent bien : s'abonner se fait en un clic, se désabonner demande cinq étapes et beaucoup de patience. Et le fameux mois d'essai gratuit ? On oublie presque toujours de l'annuler.",
+          "fa": "شرکت‌ها این را خوب می‌دانند: اشتراک گرفتن با یک کلیک انجام می‌شود، لغو کردنش پنج مرحله و کلی حوصله می‌خواهد. و آن ماهِ آزمایشیِ رایگانِ معروف؟ تقریباً همیشه یادمان می‌رود لغوش کنیم."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Mon conseil : une fois par saison, passez vos abonnements en revue et demandez-vous lesquels vous avez réellement utilisés. Vous serez surpris de ce que vous payez pour rien.",
+          "fa": "توصیه‌ی من: هر فصل یک بار اشتراک‌هایتان را مرور کنید و از خودتان بپرسید کدام‌ها را واقعاً استفاده کرده‌اید. از این‌که بابت هیچ چقدر پول می‌دهید تعجب خواهید کرد."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel est le message principal de cette chronique ?",
+          "options": [
+            "Chaque abonnement en ligne coûte très cher.",
+            "Il faut vérifier régulièrement ses abonnements, car leur coût total passe inaperçu.",
+            "Il vaut mieux profiter des mois d'essai gratuits.",
+            "Il est devenu très facile de se désabonner."
+          ],
+          "answer": 1,
+          "why": "توصیه‌ی او: «une fois par saison, passez vos abonnements en revue»، چون «Additionnés, ils représentent parfois plus que la facture d'électricité». هر کدام به‌تنهایی ارزان است («Pris un par un, ils ne coûtent presque rien») و لغو کردن «cinq étapes» لازم دارد، یعنی آسان نیست."
+        }
+      ]
+    },
+    {
+      "id": "co-i-01",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Une épicerie sans emballage",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Aujourd'hui, nous recevons Maude Therrien, qui a ouvert il y a quatre ans une épicerie sans emballage à Trois-Rivières. Maude, comment vous est venue cette idée ?",
+          "fa": "امروز میزبان مود تِریَن هستیم که چهار سال پیش یک خواربارفروشی بدون بسته‌بندی در تروا-ریویر باز کرده است. مود، این فکر چطور به ذهنتان رسید؟"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "En sortant mes poubelles, tout simplement. Je me suis rendu compte que la moitié de mon bac, c'étaient des emballages que j'avais payés et que je jetais aussitôt.",
+          "fa": "خیلی ساده، موقع بیرون بردن زباله‌ها. متوجه شدم نصف سطلم بسته‌بندی‌هایی است که پولشان را داده بودم و فوراً دور می‌انداختم."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Concrètement, comment ça fonctionne chez vous ?",
+          "fa": "در عمل، کار در مغازه‌ی شما چطور پیش می‌رود؟"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "Les clients apportent leurs propres contenants, on les pèse à l'entrée, et ils se servent : farine, riz, huile, savon. Ils achètent exactement la quantité qu'il leur faut.",
+          "fa": "مشتری‌ها ظرف‌های خودشان را می‌آورند، دم در وزنشان می‌کنیم و خودشان برمی‌دارند: آرد، برنج، روغن، صابون. دقیقاً همان مقداری را می‌خرند که لازم دارند."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "On dit souvent que ces commerces sont réservés aux gens aisés.",
+          "fa": "اغلب می‌گویند این مغازه‌ها مخصوص آدم‌های مرفه است."
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "C'est une idée reçue. Certains produits sont plus chers, c'est vrai, parce que je choisis des producteurs locaux. Mais comme on n'achète que ce dont on a besoin, on gaspille moins, et au bout du mois, la facture est souvent la même.",
+          "fa": "این یک تصور غلطِ رایج است. بعضی محصولات گران‌ترند، درست است، چون تولیدکننده‌های محلی را انتخاب می‌کنم. ولی چون فقط همان چیزی را می‌خریم که لازم داریم، کمتر هدر می‌دهیم و آخر ماه، هزینه اغلب همان است."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Quel a été le plus difficile ?",
+          "fa": "سخت‌ترین چیز چه بود؟"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "Changer les habitudes. Les gens sont convaincus, mais ils oublient leurs bocaux à la maison ! Alors j'ai mis en place un système de contenants consignés.",
+          "fa": "عوض کردن عادت‌ها. مردم قانع شده‌اند، ولی شیشه‌هایشان را در خانه جا می‌گذارند! برای همین یک سیستم ظرف‌های امانی با گرویی راه انداختم."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Et l'avenir, comment le voyez-vous ?",
+          "fa": "و آینده را چطور می‌بینید؟"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "Je n'ai pas envie d'ouvrir dix magasins. Je préférerais que les supermarchés s'y mettent : le jour où ils auront tous un rayon de vrac, j'aurai gagné mon pari.",
+          "fa": "دلم نمی‌خواهد ده تا مغازه باز کنم. ترجیح می‌دهم سوپرمارکت‌ها هم وارد این کار شوند: روزی که همه‌شان یک قفسه‌ی فله‌ای داشته باشند، من شرطم را برده‌ام."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que répond Maude Therrien à ceux qui trouvent ce type d'épicerie trop cher ?",
+          "options": [
+            "La dépense totale est comparable, parce qu'on y gaspille moins.",
+            "Tous ses produits sont moins chers qu'au supermarché.",
+            "Ses clients sont surtout des personnes aisées.",
+            "Les producteurs locaux lui font des prix réduits."
+          ],
+          "answer": 0,
+          "why": "او می‌گوید «C'est une idée reçue» و توضیح می‌دهد: «comme on n'achète que ce dont on a besoin, on gaspille moins, et au bout du mois, la facture est souvent la même». بعضی محصولات «plus chers» هستند، پس «همه ارزان‌تر» غلط است."
+        },
+        {
+          "q": "Que souhaite-t-elle pour l'avenir ?",
+          "options": [
+            "Ouvrir une dizaine de magasins.",
+            "Que la grande distribution adopte la vente en vrac.",
+            "Vendre son épicerie à un supermarché.",
+            "Que les supermarchés ferment leur rayon de vrac."
+          ],
+          "answer": 1,
+          "why": "«Je préférerais que les supermarchés s'y mettent : le jour où ils auront tous un rayon de vrac, j'aurai gagné mon pari»: آرزویش این است که سوپرمارکت‌ها هم فروش فله‌ای را شروع کنند. «Je n'ai pas envie d'ouvrir dix magasins» یعنی ده مغازه نمی‌خواهد."
+        }
+      ]
+    },
+    {
+      "id": "co-i-02",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Médecin sur la Côte-Nord",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Docteur Karim Mansouri, vous avez quitté Montréal pour exercer sur la Côte-Nord. Pourquoi ce choix ?",
+          "fa": "دکتر کریم منصوری، شما مونترآل را ترک کردید تا در کوت-نور طبابت کنید. چرا این انتخاب؟"
+        },
+        {
+          "s": "B",
+          "name": "Karim Mansouri",
+          "fr": "Au départ, c'était pour un remplacement de trois mois. Ça fait maintenant huit ans que j'y suis.",
+          "fa": "اولش برای یک جایگزینی سه‌ماهه بود. حالا هشت سال است که آن‌جا هستم."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Qu'est-ce qui vous a retenu ?",
+          "fa": "چه چیزی شما را نگه داشت؟"
+        },
+        {
+          "s": "B",
+          "name": "Karim Mansouri",
+          "fr": "La variété du travail. En ville, je voyais surtout des rhumes et des renouvellements d'ordonnances. Ici, dans la même journée, je fais un accouchement, je soigne une fracture et je suis mes patients âgés à domicile.",
+          "fa": "تنوع کار. در شهر بیشتر سرماخوردگی و تمدید نسخه می‌دیدم. این‌جا در یک روز هم زایمان انجام می‌دهم، هم شکستگی درمان می‌کنم و هم بیماران سالمندم را در خانه‌شان پیگیری می‌کنم."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "N'est-ce pas épuisant ?",
+          "fa": "خسته‌کننده نیست؟"
+        },
+        {
+          "s": "B",
+          "name": "Karim Mansouri",
+          "fr": "Si, parfois. Nous sommes quatre médecins pour un territoire immense, et quand un collègue s'en va, les gardes s'accumulent. C'est d'ailleurs le manque de relève qui m'inquiète, bien plus que la charge de travail.",
+          "fa": "چرا، گاهی. ما چهار پزشک برای منطقه‌ای بسیار وسیع هستیم و وقتی همکاری می‌رود، کشیک‌ها روی هم جمع می‌شود. در واقع نبودنِ نیروی جایگزین است که نگرانم می‌کند، خیلی بیشتر از حجم کار."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Que faudrait-il faire pour attirer de jeunes médecins ?",
+          "fa": "برای جذب پزشکان جوان چه باید کرد؟"
+        },
+        {
+          "s": "B",
+          "name": "Karim Mansouri",
+          "fr": "Les primes, ça ne suffit pas : ceux qui viennent pour l'argent repartent au bout de deux ans. Il faut leur faire découvrir la région pendant leurs études, grâce à des stages. Ceux qui restent sont presque toujours ceux qui y ont déjà mis les pieds.",
+          "fa": "پاداش مالی کافی نیست: آن‌هایی که برای پول می‌آیند بعد از دو سال برمی‌گردند. باید در دوران تحصیل، از راه کارآموزی، منطقه را به آن‌ها شناساند. کسانی که می‌مانند تقریباً همیشه همان‌هایی‌اند که قبلاً پایشان به این‌جا رسیده است."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Vous ne regrettez donc rien ?",
+          "fa": "پس از هیچ چیز پشیمان نیستید؟"
+        },
+        {
+          "s": "B",
+          "name": "Karim Mansouri",
+          "fr": "Les théâtres me manquent, je l'avoue. Mais je connais mes patients par leur prénom, et ça, je ne l'échangerais contre rien au monde.",
+          "fa": "اعتراف می‌کنم که دلم برای تئاتر تنگ می‌شود. ولی بیمارانم را به اسم کوچک می‌شناسم، و این را با هیچ چیز دنیا عوض نمی‌کنم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'est-ce qui a convaincu le docteur Mansouri de rester sur la Côte-Nord ?",
+          "options": [
+            "Les primes offertes aux médecins.",
+            "Le faible nombre de gardes.",
+            "La diversité des soins qu'il y pratique.",
+            "La vie culturelle de la région."
+          ],
+          "answer": 2,
+          "why": "در جواب «Qu'est-ce qui vous a retenu ?» می‌گوید «La variété du travail»: زایمان، شکستگی، ویزیت در خانه. درباره‌ی «primes» می‌گوید کافی نیست، کشیک‌ها زیادند («les gardes s'accumulent») و دلش برای تئاتر تنگ می‌شود."
+        },
+        {
+          "q": "Selon lui, quel est le meilleur moyen d'attirer de jeunes médecins ?",
+          "options": [
+            "Leur permettre de connaître la région pendant leur formation.",
+            "Augmenter fortement les primes.",
+            "Les obliger à y travailler deux ans.",
+            "Réduire la taille du territoire à couvrir."
+          ],
+          "answer": 0,
+          "why": "«Il faut leur faire découvrir la région pendant leurs études, grâce à des stages»: کارآموزی در دوران تحصیل. او می‌گوید «Les primes, ça ne suffit pas» و «deux ans» مدتی است که بعد از آن پول‌دوست‌ها می‌روند، نه یک پیشنهاد."
+        }
+      ]
+    },
+    {
+      "id": "co-i-03",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Enseigner le français aux adultes",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Sophie Marchand, vous enseignez le français à des adultes depuis quinze ans. Qu'est-ce qui a changé dans vos classes ?",
+          "fa": "سوفی مارشان، شما پانزده سال است به بزرگسالان فرانسه درس می‌دهید. در کلاس‌هایتان چه چیزی عوض شده است؟"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Le profil des élèves. Autrefois, j'avais surtout des gens qui pouvaient étudier à plein temps. Aujourd'hui, la plupart travaillent déjà et viennent en classe le soir, fatigués.",
+          "fa": "نوع شاگردها. قبلاً بیشتر کسانی را داشتم که می‌توانستند تمام‌وقت درس بخوانند. امروز بیشترشان کار می‌کنند و شب‌ها خسته به کلاس می‌آیند."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Cela modifie-t-il votre façon d'enseigner ?",
+          "fa": "این موضوع روش تدریس شما را تغییر می‌دهد؟"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Complètement. Je pars de leur quotidien : le courriel du propriétaire, le message de l'école, la conversation avec le patron. La grammaire vient après, quand ils en ont besoin.",
+          "fa": "کاملاً. از زندگی روزمره‌شان شروع می‌کنم: ایمیل صاحب‌خانه، پیام مدرسه، گفت‌وگو با رئیس. گرامر بعداً می‌آید، وقتی به آن نیاز دارند."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Certains disent qu'on peut tout apprendre avec une application.",
+          "fa": "بعضی‌ها می‌گویند همه چیز را می‌شود با یک اپلیکیشن یاد گرفت."
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Les applications sont formidables pour le vocabulaire, et je les recommande. Mais aucune ne vous regarde dans les yeux en attendant votre réponse. Parler, ça s'apprend avec des humains.",
+          "fa": "اپلیکیشن‌ها برای واژگان عالی‌اند و من توصیه‌شان می‌کنم. ولی هیچ‌کدام در چشم شما نگاه نمی‌کند و منتظر جوابتان نمی‌ماند. حرف زدن را با آدم‌ها یاد می‌گیریم."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Quelle est la plus grande difficulté de vos élèves ?",
+          "fa": "بزرگ‌ترین مشکل شاگردهایتان چیست؟"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Ce n'est pas le subjonctif ! C'est d'oser. Beaucoup comprennent très bien, mais se taisent par peur d'être jugés.",
+          "fa": "وجه التزامی نیست! جرئت کردن است. خیلی‌ها خیلی خوب می‌فهمند، ولی از ترس قضاوت شدن ساکت می‌مانند."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Et comment les aidez-vous ?",
+          "fa": "و چطور کمکشان می‌کنید؟"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "J'organise des sorties : au marché, à la bibliothèque. Dès qu'ils réussissent une vraie conversation dehors, quelque chose se débloque.",
+          "fa": "برنامه‌ی بیرون رفتن می‌گذارم: به بازار، به کتابخانه. همین که بیرون از کلاس در یک گفت‌وگوی واقعی موفق می‌شوند، گرهی باز می‌شود."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense Sophie Marchand des applications pour apprendre le français ?",
+          "options": [
+            "Elles sont inutiles et elle les déconseille.",
+            "Elles sont utiles, mais ne remplacent pas les échanges avec des personnes.",
+            "Elles suffisent pour apprendre à parler.",
+            "Elles enseignent mieux la grammaire qu'un professeur."
+          ],
+          "answer": 1,
+          "why": "«Les applications sont formidables pour le vocabulaire, et je les recommande. Mais ... Parler, ça s'apprend avec des humains»: مفیدند، ولی جای تعامل با آدم‌ها را نمی‌گیرند. او آن‌ها را توصیه می‌کند، پس «déconseille» غلط است."
+        },
+        {
+          "q": "D'après elle, qu'est-ce qui gêne le plus ses élèves ?",
+          "options": [
+            "La crainte de prendre la parole.",
+            "La complexité du subjonctif.",
+            "Une mauvaise compréhension du français.",
+            "Le manque de temps pour faire des sorties."
+          ],
+          "answer": 0,
+          "why": "«Ce n'est pas le subjonctif ! C'est d'oser. Beaucoup comprennent très bien, mais se taisent par peur d'être jugés»: مشکل اصلی ترس از حرف زدن است. خودش می‌گوید مشکل subjonctif نیست و شاگردها خوب می‌فهمند."
+        }
+      ]
+    },
+    {
+      "id": "co-i-04",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Les enfants et les écrans",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Nous recevons la psychologue Annie Dufresne. Madame Dufresne, les parents s'inquiètent beaucoup du temps que leurs enfants passent devant les écrans. Ont-ils raison ?",
+          "fa": "میهمان ما روان‌شناس، آنی دوفرِن، است. خانم دوفرن، والدین خیلی نگران زمانی هستند که بچه‌هایشان جلوی صفحه‌نمایش می‌گذرانند. حق دارند؟"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Ils ont raison de se poser la question, mais ils se trompent souvent de cible. On compte les minutes, alors que l'essentiel, c'est ce que l'enfant fait à l'écran et avec qui.",
+          "fa": "حق دارند این سؤال را از خودشان بپرسند، ولی اغلب هدف را اشتباه می‌گیرند. دقیقه‌ها را می‌شماریم، در حالی که اصل ماجرا این است که بچه پای صفحه چه می‌کند و با چه کسی."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "C'est-à-dire ?",
+          "fa": "یعنی چه؟"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Regarder un documentaire avec un parent et en discuter, ce n'est pas la même chose que faire défiler des vidéos seul dans sa chambre pendant une heure. Le temps est identique, l'effet est totalement différent.",
+          "fa": "دیدن یک مستند با پدر یا مادر و حرف زدن درباره‌اش با یک ساعت تنها در اتاق ویدیو رد کردن یکی نیست. زمان یکسان است، اثر کاملاً متفاوت."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Y a-t-il quand même des règles à respecter ?",
+          "fa": "با این حال قاعده‌هایی هست که باید رعایت شود؟"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Deux, surtout. Pas d'écran pendant les repas et pas d'écran dans l'heure qui précède le coucher. Là-dessus, les études sont unanimes : le sommeil en souffre.",
+          "fa": "به‌خصوص دو تا. موقع غذا صفحه‌نمایش نباشد و در یک ساعتِ قبل از خواب هم نباشد. در این مورد پژوهش‌ها هم‌نظرند: خواب آسیب می‌بیند."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Que dire aux parents qui se sentent coupables ?",
+          "fa": "به والدینی که احساس گناه می‌کنند چه باید گفت؟"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Qu'ils commencent par regarder leur propre téléphone ! Un enfant imite ce qu'il voit. Si le parent consulte ses messages à table, aucune règle ne tiendra.",
+          "fa": "این‌که اول به تلفن خودشان نگاه کنند! بچه از چیزی که می‌بیند تقلید می‌کند. اگر پدر یا مادر سر میز پیام‌هایش را نگاه کند، هیچ قاعده‌ای دوام نمی‌آورد."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Faut-il interdire complètement les écrans aux enfants ?",
+          "fa": "آیا باید صفحه‌نمایش را برای بچه‌ها کاملاً ممنوع کرد؟"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Avant deux ans, oui, je le recommande : à cet âge, les écrans n'apportent rien. Ensuite, interdire totalement me paraît irréaliste et même contre-productif : mieux vaut accompagner que priver.",
+          "fa": "قبل از دو سالگی بله، توصیه‌اش می‌کنم: در این سن صفحه‌نمایش هیچ فایده‌ای ندارد. بعد از آن، ممنوعیت کامل به نظرم غیرواقع‌بینانه و حتی نتیجه‌عکس است: همراهی کردن بهتر از محروم کردن است."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Selon Annie Dufresne, à quoi les parents devraient-ils surtout faire attention ?",
+          "options": [
+            "Au nombre exact de minutes passées devant l'écran.",
+            "À la taille de l'écran utilisé.",
+            "À l'âge auquel l'enfant reçoit son premier téléphone.",
+            "Au contenu regardé et à la présence d'un adulte."
+          ],
+          "answer": 3,
+          "why": "«On compte les minutes, alors que l'essentiel, c'est ce que l'enfant fait à l'écran et avec qui»: مهم محتوا و همراهی است، نه شمردن دقیقه‌ها. «alors que» تضاد را نشان می‌دهد؛ یعنی شمردن دقیقه‌ها همان اشتباهِ والدین است."
+        },
+        {
+          "q": "Que pense-t-elle d'une interdiction totale des écrans ?",
+          "options": [
+            "Elle la recommande à tous les âges.",
+            "Elle la trouve irréaliste, même pour les bébés.",
+            "Elle pense qu'elle améliore le sommeil des adolescents.",
+            "Elle ne la conseille que pour les enfants de moins de deux ans."
+          ],
+          "answer": 3,
+          "why": "«Avant deux ans, oui, je le recommande ... Ensuite, interdire totalement me paraît irréaliste et même contre-productif»: ممنوعیت کامل را فقط برای زیر دو سال توصیه می‌کند. «ne ... que» در گزینه‌ی درست یعنی «فقط»."
+        }
+      ]
+    },
+    {
+      "id": "co-i-05",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Vivre en coopérative d'habitation",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Jean-François Paquette, vous dirigez une coopérative d'habitation à Québec. En quoi est-ce différent d'un immeuble locatif ordinaire ?",
+          "fa": "ژان-فرانسوا پاکِت، شما مدیر یک تعاونی مسکن در شهر کبک هستید. فرقش با یک ساختمان اجاره‌ای معمولی چیست؟"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Chez nous, il n'y a pas de propriétaire qui cherche à faire du profit. L'immeuble appartient à la coopérative, et les résidents en sont les membres. Ils paient un loyer, mais ils décident ensemble de tout : le budget, les travaux, les règles de vie.",
+          "fa": "پیش ما صاحب‌خانه‌ای نیست که دنبال سود باشد. ساختمان مال تعاونی است و ساکنان اعضای آن هستند. اجاره می‌دهند، ولی درباره‌ی همه چیز با هم تصمیم می‌گیرند: بودجه، تعمیرات، قواعد زندگی."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Les loyers sont donc plus bas ?",
+          "fa": "پس اجاره‌ها پایین‌تر است؟"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Nettement, oui, puisqu'ils couvrent seulement les coûts réels. Mais il y a une contrepartie : chaque membre doit donner quelques heures par mois. L'un tient la comptabilité, l'autre tond le gazon, un troisième organise les réunions.",
+          "fa": "بله، به‌طور محسوس، چون فقط هزینه‌های واقعی را پوشش می‌دهد. ولی در عوض، هر عضو باید ماهی چند ساعت وقت بگذارد. یکی حسابداری می‌کند، دیگری چمن می‌زند، سومی جلسه‌ها را برگزار می‌کند."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Tout le monde joue le jeu ?",
+          "fa": "همه همکاری می‌کنند؟"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Pas toujours, soyons francs. Il y a des gens qui veulent le loyer sans la participation. C'est notre principale source de conflits, bien avant le bruit ou les poubelles.",
+          "fa": "نه همیشه، روراست باشیم. کسانی هستند که اجاره‌ی ارزان را می‌خواهند ولی مشارکت را نه. این مهم‌ترین منشأ اختلاف‌های ماست، خیلی بیشتر از سروصدا یا زباله‌ها."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Malgré cela, la demande est forte ?",
+          "fa": "با وجود این، تقاضا زیاد است؟"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Énorme. Notre liste d'attente est de plusieurs années. Le problème, ce n'est pas le manque de candidats, c'est le manque de terrains et de financement pour construire.",
+          "fa": "خیلی زیاد. فهرست انتظار ما چند ساله است. مشکل کمبود متقاضی نیست، کمبود زمین و بودجه برای ساختن است."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Qu'attendez-vous des pouvoirs publics ?",
+          "fa": "از مسئولان چه انتظاری دارید؟"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Qu'ils nous réservent des terrains municipaux plutôt que de les vendre au plus offrant. On ne demande pas la charité, on demande une chance de bâtir.",
+          "fa": "این‌که زمین‌های شهرداری را برای ما کنار بگذارند، به‌جای این‌که به بالاترین پیشنهاد بفروشند. ما صدقه نمی‌خواهیم، فرصتی برای ساختن می‌خواهیم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'est-ce qui provoque le plus de tensions dans la coopérative ?",
+          "options": [
+            "Le fait que certains membres ne font pas leur part de travail.",
+            "Le bruit entre voisins.",
+            "Le montant trop élevé des loyers.",
+            "La gestion des poubelles."
+          ],
+          "answer": 0,
+          "why": "«Il y a des gens qui veulent le loyer sans la participation. C'est notre principale source de conflits, bien avant le bruit ou les poubelles»: مشکل اصلی اعضایی‌اند که سهم کارشان را انجام نمی‌دهند. «bien avant» یعنی این مسئله از سروصدا و زباله خیلی مهم‌تر است."
+        },
+        {
+          "q": "Que demande Jean-François Paquette aux autorités ?",
+          "options": [
+            "De verser une aide financière aux locataires.",
+            "De vendre les terrains municipaux au plus offrant.",
+            "De raccourcir la liste d'attente.",
+            "De mettre des terrains publics à la disposition des coopératives."
+          ],
+          "answer": 3,
+          "why": "«Qu'ils nous réservent des terrains municipaux plutôt que de les vendre au plus offrant»: می‌خواهد زمین‌های شهرداری به تعاونی‌ها اختصاص یابد. «plutôt que» یعنی «به‌جای»؛ فروش به بالاترین پیشنهاد دقیقاً چیزی است که نمی‌خواهد."
+        }
+      ]
+    },
+    {
+      "id": "co-i-06",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Un musée qui s'ouvre",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Geneviève Caron, vous dirigez un musée régional dans Charlevoix. Depuis votre arrivée, la fréquentation a doublé. Quel est votre secret ?",
+          "fa": "ژُنویِو کارون، شما مدیر یک موزه‌ی منطقه‌ای در شارلووا هستید. از وقتی آمده‌اید، تعداد بازدیدکنندگان دو برابر شده است. راز شما چیست؟"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "Il n'y a pas de secret ! J'ai simplement arrêté de considérer le musée comme un endroit où l'on vient admirer des objets en silence.",
+          "fa": "رازی در کار نیست! فقط دیگر موزه را جایی نمی‌بینم که آدم‌ها بیایند و در سکوت اشیا را تماشا کنند."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Qu'avez-vous changé, concrètement ?",
+          "fa": "در عمل چه چیزی را تغییر داده‌اید؟"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "D'abord les horaires : nous ouvrons le jeudi soir jusqu'à vingt-deux heures, avec de la musique. Ensuite, nous avons demandé aux habitants de prêter des objets et de raconter leur histoire. L'exposition sur les métiers de la forêt a été montée presque entièrement avec eux.",
+          "fa": "اول ساعت‌های کار: پنجشنبه‌شب‌ها تا ساعت بیست‌ودو باز هستیم، با موسیقی. بعد، از اهالی خواستیم اشیایی را امانت بدهند و داستانشان را تعریف کنند. نمایشگاه شغل‌های جنگل تقریباً به‌طور کامل با کمک آن‌ها برپا شد."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Certains de vos collègues trouvent que c'est du divertissement, pas de la culture.",
+          "fa": "بعضی از همکارانتان معتقدند این سرگرمی است، نه فرهنگ."
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "Je connais la critique. Mais un musée vide ne transmet rien à personne. Je n'ai pas baissé le niveau des expositions ; j'ai baissé la hauteur de la marche à l'entrée.",
+          "fa": "این انتقاد را می‌شناسم. ولی موزه‌ی خالی چیزی به کسی منتقل نمی‌کند. من سطح نمایشگاه‌ها را پایین نیاورده‌ام؛ ارتفاع پله‌ی ورودی را پایین آورده‌ام."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Les touristes sont-ils votre public principal ?",
+          "fa": "آیا مخاطب اصلی شما گردشگران‌اند؟"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "L'été, oui. Mais ma vraie fierté, ce sont les gens d'ici, ceux qui n'étaient jamais entrés et qui reviennent maintenant avec leurs petits-enfants.",
+          "fa": "تابستان‌ها، بله. ولی افتخار واقعی من مردم همین‌جا هستند، کسانی که هیچ‌وقت پا به موزه نگذاشته بودند و حالا با نوه‌هایشان برمی‌گردند."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Un projet pour l'an prochain ?",
+          "fa": "برنامه‌ای برای سال آینده دارید؟"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "Sortir du musée, justement : une exposition itinérante dans les villages qui n'ont ni bibliothèque ni salle de spectacle.",
+          "fa": "اتفاقاً بیرون رفتن از موزه: یک نمایشگاه سیار در روستاهایی که نه کتابخانه دارند و نه سالن نمایش."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Comment Geneviève Caron répond-elle aux critiques de ses collègues ?",
+          "options": [
+            "Elle reconnaît que ses expositions sont surtout du divertissement.",
+            "Elle dit que la culture n'intéresse plus personne.",
+            "Elle explique qu'elle a dû simplifier les expositions pour les touristes.",
+            "Elle affirme avoir rendu le musée plus accessible sans en diminuer la qualité."
+          ],
+          "answer": 3,
+          "why": "«Je n'ai pas baissé le niveau des expositions ; j'ai baissé la hauteur de la marche à l'entrée»: این یک استعاره است؛ یعنی کیفیت همان است، ولی ورود به موزه برای مردم آسان‌تر شده. پس نه قبول می‌کند که فقط سرگرمی است و نه می‌گوید نمایشگاه‌ها را ساده کرده است."
+        },
+        {
+          "q": "De quoi est-elle le plus fière ?",
+          "options": [
+            "D'avoir fait venir des habitants de la région qui ne fréquentaient pas le musée.",
+            "Du nombre de touristes en été.",
+            "Des soirées musicales du jeudi.",
+            "De l'exposition itinérante dans les villages."
+          ],
+          "answer": 0,
+          "why": "«ma vraie fierté, ce sont les gens d'ici, ceux qui n'étaient jamais entrés»: افتخارش اهالی محل‌اند که قبلاً نمی‌آمدند. گردشگران فقط مخاطب تابستان‌اند و نمایشگاه سیار برنامه‌ی سال آینده است، نه دستاوردی که به آن افتخار می‌کند."
+        }
+      ]
+    },
+    {
+      "id": "co-rp-01",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "Un potager sur le toit",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Nous sommes sur le toit d'un supermarché de Montréal. Ici, pas de climatiseurs ni de gravier, mais des rangées de tomates, de fines herbes et de poivrons. Ce potager grand comme une patinoire appartient au magasin, qui vend la récolte directement, deux étages plus bas.",
+          "fa": "ما روی بام یک سوپرمارکت در مونترآل هستیم. این‌جا نه از کولر خبری است و نه از شن، بلکه ردیف‌های گوجه‌فرنگی، سبزی‌های معطر و فلفل دیده می‌شود. این باغچه که به بزرگی یک زمین پاتیناژ است مال خودِ فروشگاه است که محصول را مستقیم، دو طبقه پایین‌تر، می‌فروشد."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Marie-Ève Gauthier, la maraîchère responsable, nous explique l'intérêt du projet.",
+          "fa": "ماری-اِو گوتیه، سبزی‌کارِ مسئول، فایده‌ی این طرح را برایمان توضیح می‌دهد."
+        },
+        {
+          "s": "B",
+          "name": "Marie-Ève Gauthier",
+          "fr": "Les légumes sont cueillis le matin et ils sont sur les tablettes avant midi. Zéro transport, zéro emballage. Et le toit vert garde le magasin plus frais l'été : la facture de climatisation a baissé.",
+          "fa": "سبزی‌ها صبح چیده می‌شوند و قبل از ظهر روی قفسه‌ها هستند. بدون حمل‌ونقل، بدون بسته‌بندی. بام سبز هم تابستان‌ها فروشگاه را خنک‌تر نگه می‌دارد: هزینه‌ی سرمایش پایین آمده است."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Les clients apprécient, même si les prix sont un peu plus élevés que ceux des légumes importés. Mais tout n'est pas simple.",
+          "fa": "مشتری‌ها استقبال می‌کنند، هرچند قیمت‌ها کمی بالاتر از سبزی‌های وارداتی است. اما همه چیز هم ساده نیست."
+        },
+        {
+          "s": "B",
+          "name": "Marie-Ève Gauthier",
+          "fr": "Le vent, là-haut, est notre pire ennemi, bien plus que les insectes. Et la saison est courte : de mai à octobre. L'hiver, le toit ne produit rien.",
+          "fa": "آن بالا، باد بدترین دشمن ماست، خیلی بیشتر از حشرات. فصل هم کوتاه است: از مه تا اکتبر. زمستان‌ها بام هیچ محصولی نمی‌دهد."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Malgré ces limites, l'expérience intéresse d'autres commerces. Reste un obstacle de taille : la plupart des toits existants ne sont pas assez solides pour supporter le poids de la terre. Pour l'instant, cette agriculture en hauteur demeure donc l'exception plutôt que la règle.",
+          "fa": "با وجود این محدودیت‌ها، این تجربه توجه فروشگاه‌های دیگر را هم جلب کرده است. اما یک مانع بزرگ باقی است: بیشتر بام‌های موجود آن‌قدر محکم نیستند که وزن خاک را تحمل کنند. پس فعلاً این کشاورزی در ارتفاع بیشتر استثناست تا قاعده."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel avantage du potager la maraîchère mentionne-t-elle ?",
+          "options": [
+            "Il permet de vendre des légumes moins chers que les légumes importés.",
+            "Il fait baisser les dépenses de climatisation du magasin.",
+            "Il produit des légumes toute l'année.",
+            "Il protège le magasin du vent."
+          ],
+          "answer": 1,
+          "why": "او می‌گوید «le toit vert garde le magasin plus frais l'été : la facture de climatisation a baissé». قیمت‌ها «un peu plus élevés» هستند، بام در زمستان «ne produit rien» و باد «notre pire ennemi» است."
+        },
+        {
+          "q": "Pourquoi ce type de projet reste-t-il rare ?",
+          "options": [
+            "Les clients refusent de payer plus cher.",
+            "Les insectes détruisent les récoltes.",
+            "Peu de bâtiments peuvent porter une telle charge.",
+            "Les autres commerces ne s'y intéressent pas."
+          ],
+          "answer": 2,
+          "why": "«la plupart des toits existants ne sont pas assez solides pour supporter le poids de la terre»: بیشتر بام‌ها تحمل وزن خاک را ندارند. مشتری‌ها راضی‌اند («Les clients apprécient») و فروشگاه‌های دیگر هم علاقه دارند («l'expérience intéresse d'autres commerces»)."
+        }
+      ]
+    },
+    {
+      "id": "co-rp-02",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "Des retraités au volant",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Il est six heures trente à Drummondville, et Gilles Hamel, soixante-sept ans, fait le tour de son autobus jaune avec une lampe de poche. Ancien comptable, il a pris le volant il y a deux ans, comme beaucoup de retraités de la région.",
+          "fa": "ساعت شش و نیم صبح در دراموندویل است و ژیل هامل، شصت‌وهفت‌ساله، با چراغ‌قوه دور اتوبوس زردش می‌چرخد. او که قبلاً حسابدار بوده، دو سال پیش مثل خیلی از بازنشسته‌های منطقه پشت فرمان نشست."
+        },
+        {
+          "s": "B",
+          "name": "Gilles Hamel",
+          "fr": "Je m'ennuyais à la maison. Ici, je travaille le matin et en fin d'après-midi, j'ai mes journées libres et mes étés aussi. Et les enfants, ça garde jeune !",
+          "fa": "در خانه حوصله‌ام سر می‌رفت. این‌جا صبح و آخرِ بعدازظهر کار می‌کنم، وسط روز آزادم و تابستان‌ها هم. تازه، بچه‌ها آدم را جوان نگه می‌دارند!"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Sans ces retraités, plusieurs trajets auraient été supprimés à la rentrée. La directrice du transporteur, Lucie Bernier, ne s'en cache pas.",
+          "fa": "بدون این بازنشسته‌ها، چند مسیر در شروع سال تحصیلی حذف می‌شد. مدیر شرکت حمل‌ونقل، لوسی برنیه، این را پنهان نمی‌کند."
+        },
+        {
+          "s": "C",
+          "name": "Lucie Bernier",
+          "fr": "Plus de la moitié de mes chauffeurs ont plus de soixante ans. Les jeunes ne veulent pas d'un horaire coupé en deux, avec un salaire à temps partiel. Je les comprends, mais ça m'inquiète : dans cinq ans, qui va conduire ?",
+          "fa": "بیش از نیمی از راننده‌های من بالای شصت سال دارند. جوان‌ها ساعت کاریِ دوتکه با حقوق پاره‌وقت نمی‌خواهند. درکشان می‌کنم، ولی نگرانم: پنج سال دیگر چه کسی رانندگی خواهد کرد؟"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Pour attirer de nouveaux candidats, l'entreprise paie désormais la formation et propose aux chauffeurs des heures supplémentaires à l'entretien des véhicules. Résultat encourageant : une dizaine de personnes se sont inscrites, dont plusieurs parents d'élèves.",
+          "fa": "برای جذب متقاضیان جدید، شرکت حالا هزینه‌ی آموزش را می‌پردازد و به راننده‌ها ساعت‌های کاری اضافه در بخش نگهداری خودروها پیشنهاد می‌کند. نتیجه امیدوارکننده است: حدود ده نفر ثبت‌نام کرده‌اند، از جمله چند نفر از والدین دانش‌آموزان."
+        },
+        {
+          "s": "B",
+          "name": "Gilles Hamel",
+          "fr": "Tant que la santé est là, je reste. Mais ne comptez pas sur moi à quatre-vingts ans !",
+          "fa": "تا وقتی سلامتی هست، می‌مانم. ولی در هشتادسالگی روی من حساب نکنید!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi les jeunes sont-ils peu attirés par ce métier, selon la directrice ?",
+          "options": [
+            "Parce que la formation coûte trop cher.",
+            "Parce qu'ils n'aiment pas travailler avec des enfants.",
+            "À cause d'un horaire morcelé et d'un revenu insuffisant.",
+            "Parce qu'il faut travailler pendant l'été."
+          ],
+          "answer": 2,
+          "why": "مدیر می‌گوید «Les jeunes ne veulent pas d'un horaire coupé en deux, avec un salaire à temps partiel»: ساعت کاری دوتکه و درآمد پاره‌وقت. هزینه‌ی آموزش را شرکت می‌دهد و تابستان‌ها اتفاقاً آزاد است («mes étés aussi»)."
+        },
+        {
+          "q": "Que fait l'entreprise pour recruter ?",
+          "options": [
+            "Elle prend en charge la formation et offre du travail complémentaire.",
+            "Elle n'embauche plus que des retraités.",
+            "Elle supprime certains trajets.",
+            "Elle verse une prime aux parents d'élèves."
+          ],
+          "answer": 0,
+          "why": "«l'entreprise paie désormais la formation et propose aux chauffeurs des heures supplémentaires à l'entretien des véhicules»: هزینه‌ی آموزش و ساعت کار اضافه. والدین دانش‌آموزان فقط جزو ثبت‌نام‌کننده‌ها هستند و مسیرها حذف نشده‌اند («auraient été supprimés» وجه شرطی است)."
+        }
+      ]
+    },
+    {
+      "id": "co-rp-03",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "La classe dehors",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Ce matin, il fait moins huit degrés à Saint-Jérôme, et pourtant la classe de troisième année de l'école des Hauteurs n'est pas à l'intérieur. Les vingt-deux élèves sont assis sur des bûches, dans le petit bois derrière la cour. Leur enseignante, Valérie Roy, donne ainsi un cours dehors chaque jour, beau temps, mauvais temps.",
+          "fa": "امروز صبح در سن-ژروم هوا هشت درجه زیر صفر است، و با این حال کلاس سوم مدرسه‌ی «اُتور» داخل ساختمان نیست. بیست‌ودو دانش‌آموز روی کنده‌های چوب، در بیشه‌ی کوچک پشت حیاط نشسته‌اند. معلمشان، والری روا، هر روز، چه هوا خوب باشد چه بد، یک درس را این‌طور در فضای باز می‌دهد."
+        },
+        {
+          "s": "B",
+          "name": "Valérie Roy",
+          "fr": "Aujourd'hui, on fait des mathématiques : ils mesurent le tour des arbres et calculent des moyennes. Dehors, ceux qui ont du mal à rester assis participent enfin. Je fais moins de discipline et plus d'enseignement.",
+          "fa": "امروز ریاضی داریم: دور تنه‌ی درخت‌ها را اندازه می‌گیرند و میانگین حساب می‌کنند. بیرون، آن‌هایی که نشستن برایشان سخت است بالاخره مشارکت می‌کنند. کمتر به انضباط می‌پردازم و بیشتر به درس دادن."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Les parents étaient sceptiques au début, surtout à cause du froid. L'école a donc constitué une réserve de mitaines et de bottes pour les enfants mal équipés.",
+          "fa": "والدین اوایل تردید داشتند، به‌خصوص به خاطر سرما. برای همین مدرسه ذخیره‌ای از دستکش و چکمه برای بچه‌هایی که لباس مناسب ندارند فراهم کرده است."
+        },
+        {
+          "s": "C",
+          "name": "Un père",
+          "fr": "Moi, je craignais qu'ils prennent du retard dans le programme. Finalement, mon fils me raconte ses journées, ce qu'il ne faisait jamais avant.",
+          "fa": "من می‌ترسیدم از برنامه‌ی درسی عقب بمانند. آخرش، پسرم روزهایش را برایم تعریف می‌کند، کاری که قبلاً هیچ‌وقت نمی‌کرد."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Les résultats scolaires, eux, ne sont ni meilleurs ni moins bons que dans les autres classes. Mais la direction note une baisse des absences et des conflits dans la cour. Trois autres enseignants de l'école se préparent à suivre l'exemple l'an prochain, à condition d'obtenir la formation nécessaire.",
+          "fa": "نتایج درسی اما نه بهتر از کلاس‌های دیگر است و نه بدتر. ولی مدیریت مدرسه کاهش غیبت‌ها و درگیری‌ها در حیاط را ثبت کرده است. سه معلم دیگرِ مدرسه آماده می‌شوند سال آینده همین راه را بروند، به شرط این‌که آموزش لازم را دریافت کنند."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel changement l'enseignante observe-t-elle quand elle enseigne dehors ?",
+          "options": [
+            "Les élèves obtiennent de meilleures notes en mathématiques.",
+            "Elle doit consacrer plus de temps à la discipline.",
+            "Les élèves agités s'impliquent davantage.",
+            "Les élèves se plaignent moins du froid."
+          ],
+          "answer": 2,
+          "why": "«Dehors, ceux qui ont du mal à rester assis participent enfin. Je fais moins de discipline et plus d'enseignement»: بچه‌های ناآرام بیشتر مشارکت می‌کنند و او کمتر به انضباط می‌پردازد، نه بیشتر."
+        },
+        {
+          "q": "Que constate la direction de l'école ?",
+          "options": [
+            "Les résultats scolaires se sont nettement améliorés.",
+            "Les élèves manquent moins souvent l'école et se disputent moins.",
+            "Les parents restent opposés au projet.",
+            "Tous les enseignants donneront des cours dehors l'an prochain."
+          ],
+          "answer": 1,
+          "why": "«la direction note une baisse des absences et des conflits dans la cour»: غیبت و درگیری کمتر شده است. نتایج درسی «ni meilleurs ni moins bons» است و فقط «Trois autres enseignants» آن هم «à condition d'obtenir la formation» به این طرح می‌پیوندند، نه همه."
+        }
+      ]
+    },
+    {
+      "id": "co-rp-04",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "La friperie a la cote",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Un samedi après-midi dans une friperie du quartier Limoilou, à Québec. Il faut jouer des coudes pour atteindre les présentoirs. La clientèle a changé : ce ne sont plus seulement des gens au budget serré, mais beaucoup d'adolescents et de jeunes adultes.",
+          "fa": "یک بعدازظهر شنبه در یک فروشگاه لباس دست‌دوم در محله‌ی لیموآلو، در شهر کبک. برای رسیدن به رگال‌ها باید با آرنج راه باز کرد. مشتری‌ها عوض شده‌اند: دیگر فقط آدم‌های کم‌درآمد نیستند، بلکه نوجوان‌ها و جوان‌های زیادی هم می‌آیند."
+        },
+        {
+          "s": "B",
+          "name": "Jeanne",
+          "fr": "Moi, je n'achète presque plus de neuf. C'est moins cher, bien sûr, mais surtout, je trouve des pièces que personne d'autre ne porte. Et je sais que je ne fais pas fabriquer un vêtement de plus.",
+          "fa": "من تقریباً دیگر لباس نو نمی‌خرم. ارزان‌تر است، البته، ولی مهم‌تر این‌که چیزهایی پیدا می‌کنم که هیچ‌کس دیگر نمی‌پوشد. و می‌دانم که باعث تولید یک لباس اضافه نمی‌شوم."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "La gérante, Nathalie Poirier, confirme : ses ventes ont augmenté de moitié en trois ans. Mais ce succès a un revers.",
+          "fa": "مدیر فروشگاه، ناتالی پواریه، تأیید می‌کند: فروشش در سه سال یک‌ونیم برابر شده است. اما این موفقیت روی دیگری هم دارد."
+        },
+        {
+          "s": "C",
+          "name": "Nathalie Poirier",
+          "fr": "On reçoit de plus en plus de dons, mais la qualité baisse. Beaucoup de vêtements bon marché se déforment après trois lavages : on ne peut pas les revendre. On en jette presque un tiers.",
+          "fa": "لباس‌های اهدایی هر روز بیشتر می‌شود، ولی کیفیت پایین می‌آید. خیلی از لباس‌های ارزان‌قیمت بعد از سه بار شستن از ریخت می‌افتند: نمی‌شود دوباره فروختشان. تقریباً یک‌سومشان را دور می‌ریزیم."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Autre effet inattendu : la demande fait monter les prix, au point que certains clients de longue date peinent à s'habiller ici.",
+          "fa": "یک پیامد غیرمنتظره‌ی دیگر: تقاضا قیمت‌ها را بالا می‌برد، تا جایی که بعضی از مشتری‌های قدیمی به‌سختی می‌توانند از این‌جا لباس بخرند."
+        },
+        {
+          "s": "C",
+          "name": "Nathalie Poirier",
+          "fr": "C'est notre dilemme. On veut rester accessibles à ceux qui en ont vraiment besoin. Alors on garde un rayon à prix fixe, très bas, pour les vêtements d'enfants et les manteaux d'hiver.",
+          "fa": "این دوراهیِ ماست. می‌خواهیم برای کسانی که واقعاً نیاز دارند در دسترس بمانیم. برای همین یک بخش با قیمت ثابت و خیلی پایین برای لباس بچه و پالتوی زمستانی نگه داشته‌ایم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Jeanne achète-t-elle surtout des vêtements d'occasion ?",
+          "options": [
+            "Uniquement parce qu'ils coûtent moins cher.",
+            "Parce que les vêtements neufs se déforment au lavage.",
+            "Parce qu'elle a un budget très serré.",
+            "Avant tout pour porter des vêtements originaux."
+          ],
+          "answer": 3,
+          "why": "«C'est moins cher, bien sûr, mais surtout, je trouve des pièces que personne d'autre ne porte»: «mais surtout» دلیل اصلی را نشان می‌دهد، یعنی لباس‌های خاص و متفاوت. قیمت فقط یکی از دلیل‌هاست، پس «Uniquement» غلط است."
+        },
+        {
+          "q": "Quel problème la gérante veut-elle limiter avec son rayon à prix fixe ?",
+          "options": [
+            "La mauvaise qualité des dons reçus.",
+            "La hausse des prix, qui pénalise les clients les plus modestes.",
+            "La baisse des ventes depuis trois ans.",
+            "Le manque de vêtements pour les adolescents."
+          ],
+          "answer": 1,
+          "why": "قیمت‌ها بالا رفته («la demande fait monter les prix») و مشتری‌های قدیمی «peinent à s'habiller ici»؛ بخشِ «à prix fixe, très bas» برای این است که فروشگاه «accessibles à ceux qui en ont vraiment besoin» بماند. فروش بالا رفته، نه پایین."
+        }
+      ]
+    },
+    {
+      "id": "co-d-01",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Les titres de midi",
+      "script": [
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "Bonjour, voici les titres de midi. La Ville de Belle-Rive renonce à son projet de tramway.",
+          "fa": "سلام، این هم عناوین خبری ظهر. شهرداری بل-ریو از طرح تراموای خود دست می‌کشد."
+        },
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "Le maire l'a confirmé ce matin : les coûts estimés ont presque triplé en quatre ans, et la municipalité n'a plus les moyens de poursuivre.",
+          "fa": "شهردار امروز صبح این خبر را تأیید کرد: هزینه‌های برآوردشده در چهار سال تقریباً سه برابر شده و شهرداری دیگر توان ادامه دادن ندارد."
+        },
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "À la place, la Ville promet des voies réservées aux autobus dès l'an prochain.",
+          "fa": "در عوض، شهرداری وعده می‌دهد از سال آینده خطوط ویژه‌ی اتوبوس ایجاد کند."
+        },
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "L'opposition dénonce des années d'études pour rien, tandis que les commerçants du boulevard, qui redoutaient les travaux, se disent soulagés.",
+          "fa": "مخالفان از سال‌ها مطالعه‌ی بی‌نتیجه انتقاد می‌کنند، در حالی که کاسب‌های بلوار که از عملیات ساخت‌وساز می‌ترسیدند، می‌گویند خیالشان راحت شده است."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle est l'information principale de ce bulletin ?",
+          "options": [
+            "Un projet de transport est abandonné pour des raisons financières.",
+            "Les travaux du tramway commenceront l'an prochain.",
+            "Les commerçants protestent contre l'abandon du tramway.",
+            "L'opposition réclame des voies réservées aux autobus."
+          ],
+          "answer": 0,
+          "why": "«La Ville de Belle-Rive renonce à son projet de tramway» چون «les coûts estimés ont presque triplé»: طرح به دلیل مالی کنار گذاشته شده است. کاسب‌ها «soulagés» (آسوده) هستند، نه معترض؛ و خطوط اتوبوس وعده‌ی شهرداری است، نه خواسته‌ی مخالفان."
+        }
+      ]
+    },
+    {
+      "id": "co-d-02",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Tribune des auditeurs",
+      "script": [
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "Moi, ce qui m'agace, c'est qu'on nous demande maintenant un pourboire partout : au comptoir de la boulangerie, au café où je me sers moi-même.",
+          "fa": "چیزی که مرا کلافه می‌کند این است که حالا همه‌جا از ما انعام می‌خواهند: پشت پیشخوان نانوایی، در کافه‌ای که خودم سفارشم را برمی‌دارم."
+        },
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "Je n'ai rien contre le pourboire au restaurant, le serveur le mérite.",
+          "fa": "با انعام دادن در رستوران مشکلی ندارم، گارسون حقش است."
+        },
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "Mais quand la machine me propose dix-huit, vingt ou vingt-cinq pour cent pour un muffin qu'on m'a tendu par-dessus le comptoir, je me sens piégé.",
+          "fa": "ولی وقتی دستگاه برای مافینی که فقط از روی پیشخوان به دستم داده‌اند هجده، بیست یا بیست‌وپنج درصد پیشنهاد می‌کند، احساس می‌کنم در تله افتاده‌ام."
+        },
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "On culpabilise le client au lieu de payer correctement les employés.",
+          "fa": "به‌جای این‌که به کارمندان حقوق درست بدهند، به مشتری احساس گناه می‌دهند."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que critique cet auditeur ?",
+          "options": [
+            "Le pourboire laissé aux serveurs dans les restaurants.",
+            "Le prix trop élevé des muffins.",
+            "L'extension du pourboire à des situations où il n'y a presque pas de service.",
+            "Le salaire trop élevé des employés de café."
+          ],
+          "answer": 2,
+          "why": "او از این ناراحت است که «on nous demande maintenant un pourboire partout»، حتی جایی که خودش سرویس می‌گیرد. انعامِ رستوران را قبول دارد («Je n'ai rien contre le pourboire au restaurant») و معتقد است به کارمندان باید «correctement» حقوق داد، یعنی حقوقشان کم است."
+        }
+      ]
+    },
+    {
+      "id": "co-d-03",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Déclaration de la mairesse",
+      "script": [
+        {
+          "s": "A",
+          "name": "Mairesse",
+          "fr": "Je veux d'abord dire aux familles évacuées que nous ne les laisserons pas tomber.",
+          "fa": "اول می‌خواهم به خانواده‌هایی که تخلیه شده‌اند بگویم که تنهایشان نمی‌گذاریم."
+        },
+        {
+          "s": "A",
+          "name": "Mairesse",
+          "fr": "Le niveau de la rivière a commencé à baisser cette nuit, mais il est trop tôt pour rentrer : tant que les ingénieurs n'auront pas inspecté chaque rue, personne ne sera autorisé à regagner son domicile.",
+          "fa": "سطح آب رودخانه از دیشب شروع به پایین آمدن کرده، ولی برای برگشتن هنوز زود است: تا وقتی مهندسان تک‌تک خیابان‌ها را بازرسی نکرده باشند، هیچ‌کس اجازه ندارد به خانه‌اش برگردد."
+        },
+        {
+          "s": "A",
+          "name": "Mairesse",
+          "fr": "Je sais que l'attente est pénible. Le centre sportif restera ouvert aussi longtemps qu'il le faudra, et une aide financière d'urgence sera versée dès lundi.",
+          "fa": "می‌دانم که انتظار سخت است. مرکز ورزشی تا هر وقت لازم باشد باز می‌ماند و کمک مالی اضطراری از دوشنبه پرداخت خواهد شد."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que dit la mairesse aux sinistrés ?",
+          "options": [
+            "Ils peuvent rentrer, puisque l'eau a baissé.",
+            "Le centre sportif fermera lundi.",
+            "Ils doivent patienter avant de retourner chez eux.",
+            "Les ingénieurs ont déjà inspecté toutes les rues."
+          ],
+          "answer": 2,
+          "why": "«il est trop tôt pour rentrer : tant que les ingénieurs n'auront pas inspecté chaque rue, personne ne sera autorisé à regagner son domicile»: «tant que ... ne ... pas» یعنی «تا وقتی که ... نشده»؛ پس باید صبر کنند. آب پایین آمده ولی این کافی نیست، و دوشنبه روز پرداخت کمک مالی است."
+        }
+      ]
+    },
+    {
+      "id": "co-d-04",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Discussion entre voisins",
+      "script": [
+        {
+          "s": "A",
+          "name": "Martine",
+          "fr": "Franchement, ces logements loués aux touristes, ça vide nos quartiers. Dans mon immeuble, il ne reste que trois vrais voisins.",
+          "fa": "راستش این خانه‌هایی که به گردشگرها اجاره می‌دهند محله‌های ما را خالی می‌کند. در ساختمان من فقط سه همسایه‌ی واقعی مانده است."
+        },
+        {
+          "s": "B",
+          "name": "Denis",
+          "fr": "Je comprends, mais pour beaucoup de propriétaires, c'est ce qui permet de payer l'hypothèque. Et les touristes font vivre les restaurants du coin.",
+          "fa": "می‌فهمم، ولی برای خیلی از مالک‌ها همین است که امکان می‌دهد قسط وام مسکن را بدهند. گردشگرها هم رستوران‌های محل را سرپا نگه می‌دارند."
+        },
+        {
+          "s": "A",
+          "name": "Martine",
+          "fr": "Peut-être, mais pendant ce temps, les familles ne trouvent plus à se loger. Qu'on loue sa propre maison pendant ses vacances, d'accord. Qu'on achète dix appartements pour en faire un hôtel déguisé, non.",
+          "fa": "شاید، ولی در همین حال خانواده‌ها دیگر جایی برای زندگی پیدا نمی‌کنند. این‌که کسی خانه‌ی خودش را موقع تعطیلاتش اجاره بدهد، قبول. این‌که کسی ده آپارتمان بخرد و از آن‌ها یک هتلِ مخفی بسازد، نه."
+        },
+        {
+          "s": "B",
+          "name": "Denis",
+          "fr": "Là-dessus, on se rejoint : il faut distinguer les deux cas.",
+          "fa": "در این مورد هم‌نظریم: باید این دو حالت را از هم جدا کرد."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Sur quel point les deux personnes sont-elles d'accord ?",
+          "options": [
+            "Louer parfois son propre logement et en faire un commerce sont deux choses différentes.",
+            "Il faut interdire toute location aux touristes.",
+            "Les touristes n'apportent rien à l'économie du quartier.",
+            "Un propriétaire doit pouvoir louer autant d'appartements qu'il le souhaite."
+          ],
+          "answer": 0,
+          "why": "Martine بین اجاره دادن خانه‌ی خود («d'accord») و خریدن ده آپارتمان («non») فرق می‌گذارد و Denis می‌گوید «Là-dessus, on se rejoint : il faut distinguer les deux cas». پس هر دو قبول دارند که این دو وضعیت یکی نیستند؛ هیچ‌کدام ممنوعیت کامل نمی‌خواهد."
+        }
+      ]
+    },
+    {
+      "id": "co-d-05",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Publicité à la radio",
+      "script": [
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Vous rêvez de rénover votre cuisine, mais votre budget vous retient ?",
+          "fa": "آرزو دارید آشپزخانه‌تان را بازسازی کنید، ولی بودجه‌تان اجازه نمی‌دهد؟"
+        },
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Chez Rénovation Dumas, jusqu'au trente novembre, ne payez rien avant six mois sur tout projet de plus de cinq mille dollars.",
+          "fa": "در «رنوواسیون دوما»، تا سی‌ام نوامبر، برای هر پروژه‌ی بالای پنج هزار دلار تا شش ماه هیچ مبلغی نپردازید."
+        },
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Attention : cette offre ne s'applique pas aux électroménagers, et l'installation doit être faite par nos équipes.",
+          "fa": "توجه: این پیشنهاد شامل لوازم خانگی برقی نمی‌شود و نصب باید به دست گروه‌های ما انجام شود."
+        },
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Rénovation Dumas : on s'occupe de tout, sauf de la vaisselle !",
+          "fa": "رنوواسیون دوما: همه‌ی کارها با ما، به‌جز شستن ظرف‌ها!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "À quelle condition peut-on profiter de cette offre ?",
+          "options": [
+            "Il faut acheter des électroménagers.",
+            "Il faut payer dans les six premiers mois.",
+            "Il faut confier les travaux à l'entreprise.",
+            "Il faut dépenser moins de cinq mille dollars."
+          ],
+          "answer": 2,
+          "why": "«l'installation doit être faite par nos équipes»: نصب باید به دست خودِ شرکت انجام شود. پیشنهاد شامل «électroménagers» نمی‌شود، پروژه باید «de plus de cinq mille dollars» باشد (بیشتر، نه کمتر) و «ne payez rien avant six mois» یعنی تا شش ماه هیچ پرداختی نیست."
+        }
+      ]
+    },
+    {
+      "id": "co-d-06",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Témoignage",
+      "script": [
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "J'ai été avocate pendant douze ans. Un bon salaire, un beau bureau, et le dimanche soir, une boule dans le ventre.",
+          "fa": "دوازده سال وکیل بودم. حقوق خوب، دفتر قشنگ، و یکشنبه‌شب‌ها دلشوره‌ای که رهایم نمی‌کرد."
+        },
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "Le jour où j'ai annoncé que je partais pour devenir ébéniste, mes collègues ont cru à une blague.",
+          "fa": "روزی که گفتم می‌روم تا نجارِ مبل‌ساز شوم، همکارانم فکر کردند شوخی می‌کنم."
+        },
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "Je ne vais pas vous mentir : je gagne aujourd'hui trois fois moins, et les premières années ont été dures.",
+          "fa": "دروغ نمی‌گویم: امروز یک‌سومِ قبل درآمد دارم و سال‌های اول سخت گذشت."
+        },
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "Mais quand je livre une table que j'ai fabriquée de mes mains, je sais pourquoi je me lève le matin. Si c'était à refaire, je n'attendrais pas aussi longtemps.",
+          "fa": "ولی وقتی میزی را که با دست‌های خودم ساخته‌ام تحویل می‌دهم، می‌دانم چرا صبح‌ها از خواب بیدار می‌شوم. اگر قرار بود دوباره این کار را بکنم، این‌قدر صبر نمی‌کردم."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel regard cette femme porte-t-elle sur son changement de carrière ?",
+          "options": [
+            "Elle l'assume pleinement et regrette seulement de l'avoir fait si tard.",
+            "Elle le regrette à cause de la baisse de ses revenus.",
+            "Elle envisage de retourner à son ancien métier.",
+            "Elle estime que ses collègues avaient raison de ne pas la croire."
+          ],
+          "answer": 0,
+          "why": "«je sais pourquoi je me lève le matin» رضایتش را نشان می‌دهد و «Si c'était à refaire, je n'attendrais pas aussi longtemps» یعنی فقط حسرت می‌خورد که چرا زودتر این کار را نکرده است. کاهش درآمد («trois fois moins») را می‌پذیرد ولی پشیمان نیست."
+        }
+      ]
+    },
+    {
+      "id": "co-d-07",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Bulletin météo",
+      "script": [
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Et maintenant, les prévisions. Profitez bien de la journée d'aujourd'hui, car ça ne durera pas.",
+          "fa": "و حالا پیش‌بینی هوا. از امروز خوب لذت ببرید، چون دوام نخواهد داشت."
+        },
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Le soleil dominera jusqu'en fin d'après-midi sur l'ensemble de la province, avec des températures très douces pour la saison.",
+          "fa": "تا اواخر بعدازظهر در سراسر استان هوا آفتابی خواهد بود، با دمایی بسیار ملایم برای این فصل."
+        },
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Mais dès cette nuit, un front froid arrivera par l'ouest : la pluie se changera en neige sur l'Outaouais et les Laurentides, et on attend une dizaine de centimètres d'ici demain midi.",
+          "fa": "اما از همین امشب یک جبهه‌ی هوای سرد از غرب می‌رسد: در اوتاوه و لورانتید باران به برف تبدیل می‌شود و تا ظهر فردا حدود ده سانتی‌متر برف پیش‌بینی می‌شود."
+        },
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Sur l'est de la province, en revanche, il ne tombera que de la pluie. Prudence sur les routes demain matin.",
+          "fa": "در شرق استان، برعکس، فقط باران خواهد بارید. فردا صبح در جاده‌ها احتیاط کنید."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que prévoit ce bulletin pour demain ?",
+          "options": [
+            "De la neige dans l'ouest et seulement de la pluie dans l'est.",
+            "Du soleil et de la douceur sur toute la province.",
+            "De la neige partout, y compris dans l'est.",
+            "De la pluie dans l'ouest et de la neige dans l'est."
+          ],
+          "answer": 0,
+          "why": "جبهه‌ی سرد «par l'ouest» می‌رسد و در Outaouais و Laurentides (غرب) برف می‌آید؛ اما «Sur l'est de la province, en revanche, il ne tombera que de la pluie»: «ne ... que» یعنی «فقط» باران. آفتاب و هوای ملایم مربوط به امروز است، نه فردا."
+        }
+      ]
+    },
+    {
+      "id": "co-d-08",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Critique de cinéma",
+      "script": [
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "Je suis allé voir Le Dernier Hiver avec beaucoup d'attentes : le réalisateur nous avait offert un premier film magnifique.",
+          "fa": "با انتظار زیاد به دیدن فیلم «آخرین زمستان» رفتم: کارگردان با فیلم اولش اثری باشکوه به ما هدیه داده بود."
+        },
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "Cette fois, les images sont toujours aussi belles, et la jeune actrice principale est une révélation.",
+          "fa": "این بار هم تصویرها به همان زیبایی است و بازیگر جوان نقش اصلی یک کشف واقعی است."
+        },
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "Mais quelle lenteur ! Le scénario tient en trois lignes et s'étire sur deux heures et demie. Au bout d'une heure, je regardais ma montre.",
+          "fa": "اما چقدر کُند! فیلم‌نامه در سه خط خلاصه می‌شود و دو ساعت و نیم کش می‌آید. بعد از یک ساعت، به ساعتم نگاه می‌کردم."
+        },
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "C'est dommage, parce qu'avec quarante minutes de moins, on tenait un grand film. À voir, à la rigueur, pour la photographie.",
+          "fa": "حیف است، چون با چهل دقیقه کمتر، یک فیلم بزرگ داشتیم. فقط اگر خیلی بخواهید، به خاطر فیلم‌برداری‌اش ببینید."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel est l'avis du critique sur ce film ?",
+          "options": [
+            "Il est enthousiaste et le trouve meilleur que le premier.",
+            "Il est déçu : malgré de belles images, le film est beaucoup trop long.",
+            "Il le déconseille à cause du jeu de l'actrice principale.",
+            "Il le juge trop court pour développer son histoire."
+          ],
+          "answer": 1,
+          "why": "او از تصویرها و بازیگر تعریف می‌کند، ولی می‌گوید «Mais quelle lenteur !» و «avec quarante minutes de moins, on tenait un grand film»: فیلم زیادی طولانی است و او ناامید شده («C'est dommage»). بازیگر «une révélation» است، یعنی نقطه‌ی قوت فیلم."
+        }
+      ]
+    }
+  ]
+}

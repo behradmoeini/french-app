@@ -61,7 +61,10 @@ fun SessionScreen(spec: SessionSpec, onExit: () -> Unit, onNext: (() -> Unit)? =
     DisposableEffect(Unit) { onDispose { app.tts.stop(); app.stt.stop() } }
     BackHandler { if (reward != null) onExit() else confirmExit = true }
 
-    LaunchedEffect(ctl.done) { if (ctl.done && reward == null) finish(true) }
+    LaunchedEffect(ctl.done) {
+        if (spec.steps.isEmpty()) onExit()
+        else if (ctl.done && reward == null) finish(true)
+    }
 
     if (confirmExit) {
         AlertDialog(
