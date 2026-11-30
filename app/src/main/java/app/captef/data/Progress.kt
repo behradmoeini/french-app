@@ -1,0 +1,65 @@
+package app.captef.data
+
+import app.captef.domain.Card
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class DayLog(
+    val day: Long,
+    val xp: Int = 0,
+    val seconds: Int = 0,
+    val sessions: Int = 0,
+    val correct: Int = 0,
+    val total: Int = 0,
+    /** Daily quests done today: "review", "lesson", "practice". */
+    val quests: Set<String> = emptySet(),
+)
+
+@Serializable
+data class SkillStat(val correct: Int = 0, val total: Int = 0)
+
+@Serializable
+data class LessonState(val stars: Int = 0, val best: Int = 0, val times: Int = 0, val day: Long = 0)
+
+@Serializable
+data class TefAttempt(
+    val day: Long,
+    val kind: String,
+    val correct: Int = 0,
+    val total: Int = 0,
+    /** Correct / total per CEFR level of the items, e.g. "B2" → "7/12". */
+    val byLevel: Map<String, String> = emptyMap(),
+    val note: String = "",
+)
+
+@Serializable
+data class Settings(
+    val onboarded: Boolean = false,
+    val name: String = "",
+    val dailyGoalXp: Int = 50,
+    val ttsRate: Float = 0.9f,
+    /** "fr-FR" or "fr-CA". */
+    val accent: String = "fr-FR",
+    val model: String = "~google/gemini-flash-latest",
+    val reminders: Boolean = true,
+    val showEnglish: Boolean = true,
+    val autoPlayAudio: Boolean = true,
+    val examDate: Long = 0,
+)
+
+@Serializable
+data class Progress(
+    val cards: Map<String, Card> = emptyMap(),
+    val lessons: Map<String, LessonState> = emptyMap(),
+    val days: Map<Long, DayLog> = emptyMap(),
+    val xp: Int = 0,
+    val streak: Int = 0,
+    val bestStreak: Int = 0,
+    val lastActiveDay: Long = 0,
+    val freezes: Int = 2,
+    val skills: Map<String, SkillStat> = emptyMap(),
+    val achievements: Set<String> = emptySet(),
+    val tef: List<TefAttempt> = emptyList(),
+    val bestMatchScore: Int = 0,
+    val settings: Settings = Settings(),
+)

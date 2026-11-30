@@ -1,0 +1,523 @@
+{
+ "version": 1,
+ "levels": [
+  {
+   "id": "A1",
+   "title": "مبتدی",
+   "subtitle": "از صفر تا جمله‌های ساده‌ی روزمره",
+   "nclc": "NCLC 1-2",
+   "units": [
+    {
+     "id": "a1-01",
+     "emoji": "👋",
+     "title": {
+      "fr": "Bonjour !",
+      "fa": "سلام و معرفی خود",
+      "en": "Hello & introductions"
+     }
+    },
+    {
+     "id": "a1-02",
+     "emoji": "🌍",
+     "title": {
+      "fr": "Qui êtes-vous ?",
+      "fa": "ملیت، شغل و زبان",
+      "en": "Nationality, job, languages"
+     }
+    },
+    {
+     "id": "a1-03",
+     "emoji": "🔢",
+     "title": {
+      "fr": "Mes coordonnées",
+      "fa": "سن، تلفن و نشانی",
+      "en": "Age, phone, address"
+     }
+    },
+    {
+     "id": "a1-04",
+     "emoji": "👨‍👩‍👧",
+     "title": {
+      "fr": "Ma famille",
+      "fa": "خانواده‌ی من",
+      "en": "My family"
+     }
+    },
+    {
+     "id": "a1-05",
+     "emoji": "🎵",
+     "title": {
+      "fr": "Mes goûts",
+      "fa": "علاقه‌ها و سلیقه‌ها",
+      "en": "Likes and dislikes"
+     }
+    },
+    {
+     "id": "a1-06",
+     "emoji": "⏰",
+     "title": {
+      "fr": "Ma journée",
+      "fa": "روز من و ساعت",
+      "en": "My day and the time"
+     }
+    },
+    {
+     "id": "a1-07",
+     "emoji": "🏙️",
+     "title": {
+      "fr": "En ville",
+      "fa": "در شهر و آدرس پرسیدن",
+      "en": "In town, directions"
+     }
+    },
+    {
+     "id": "a1-08",
+     "emoji": "☕",
+     "title": {
+      "fr": "Au café",
+      "fa": "در کافه و رستوران",
+      "en": "At the café"
+     }
+    },
+    {
+     "id": "a1-09",
+     "emoji": "🛒",
+     "title": {
+      "fr": "Les courses",
+      "fa": "خرید کردن",
+      "en": "Shopping"
+     }
+    },
+    {
+     "id": "a1-10",
+     "emoji": "🏠",
+     "title": {
+      "fr": "Chez moi",
+      "fa": "خانه‌ی من",
+      "en": "My home"
+     }
+    },
+    {
+     "id": "a1-11",
+     "emoji": "📅",
+     "title": {
+      "fr": "Rendez-vous",
+      "fa": "قرار گذاشتن و دعوت",
+      "en": "Making plans"
+     }
+    },
+    {
+     "id": "a1-12",
+     "emoji": "⛅",
+     "title": {
+      "fr": "Météo et voyages",
+      "fa": "هوا و سفر",
+      "en": "Weather and travel"
+     }
+    },
+    {
+     "id": "a1-13",
+     "emoji": "⏪",
+     "title": {
+      "fr": "Hier",
+      "fa": "دیروز چه کردم",
+      "en": "Yesterday"
+     }
+    },
+    {
+     "id": "a1-14",
+     "emoji": "📖",
+     "title": {
+      "fr": "Mon histoire",
+      "fa": "زندگی‌نامه و سلامتی",
+      "en": "My story, health"
+     }
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "title": "پایه",
+   "subtitle": "گذشته، آینده و موقعیت‌های روزمره",
+   "nclc": "NCLC 3-4",
+   "units": [
+    {
+     "id": "a2-01",
+     "emoji": "🧒",
+     "title": {
+      "fr": "Souvenirs",
+      "fa": "خاطرات و عادت‌های گذشته",
+      "en": "Memories"
+     }
+    },
+    {
+     "id": "a2-02",
+     "emoji": "😮",
+     "title": {
+      "fr": "Anecdotes",
+      "fa": "تعریف کردن یک ماجرا",
+      "en": "Telling a story"
+     }
+    },
+    {
+     "id": "a2-03",
+     "emoji": "🏢",
+     "title": {
+      "fr": "Se loger",
+      "fa": "پیدا کردن خانه",
+      "en": "Finding housing"
+     }
+    },
+    {
+     "id": "a2-04",
+     "emoji": "🍳",
+     "title": {
+      "fr": "À table",
+      "fa": "آشپزی و مهمانی",
+      "en": "Cooking and meals"
+     }
+    },
+    {
+     "id": "a2-05",
+     "emoji": "🩺",
+     "title": {
+      "fr": "La santé",
+      "fa": "سلامتی و دکتر",
+      "en": "Health"
+     }
+    },
+    {
+     "id": "a2-06",
+     "emoji": "💼",
+     "title": {
+      "fr": "Au travail",
+      "fa": "کار و تجربه‌ی شغلی",
+      "en": "At work"
+     }
+    },
+    {
+     "id": "a2-07",
+     "emoji": "🎓",
+     "title": {
+      "fr": "Les études",
+      "fa": "تحصیل و آینده",
+      "en": "Studies and the future"
+     }
+    },
+    {
+     "id": "a2-08",
+     "emoji": "✈️",
+     "title": {
+      "fr": "Voyager",
+      "fa": "سفر و رزرو",
+      "en": "Travelling"
+     }
+    },
+    {
+     "id": "a2-09",
+     "emoji": "🏦",
+     "title": {
+      "fr": "Les services",
+      "fa": "بانک، پست و خدمات",
+      "en": "Services"
+     }
+    },
+    {
+     "id": "a2-10",
+     "emoji": "📞",
+     "title": {
+      "fr": "Au téléphone",
+      "fa": "تلفن و ایمیل ساده",
+      "en": "Phone and e-mail"
+     }
+    },
+    {
+     "id": "a2-11",
+     "emoji": "🎬",
+     "title": {
+      "fr": "Les sorties",
+      "fa": "تفریح و نظر دادن",
+      "en": "Going out, opinions"
+     }
+    },
+    {
+     "id": "a2-12",
+     "emoji": "📝",
+     "title": {
+      "fr": "Les démarches",
+      "fa": "کارهای اداری و سؤال پرسیدن",
+      "en": "Paperwork, asking for information"
+     }
+    },
+    {
+     "id": "a2-13",
+     "emoji": "💬",
+     "title": {
+      "fr": "Les relations",
+      "fa": "شخصیت و احساسات",
+      "en": "Character and feelings"
+     }
+    },
+    {
+     "id": "a2-14",
+     "emoji": "🧭",
+     "title": {
+      "fr": "Mes projets",
+      "fa": "برنامه‌ها و مهاجرت",
+      "en": "Plans and immigration"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "title": "متوسط",
+   "subtitle": "روایت، نظر دادن و قالب‌های TEF",
+   "nclc": "NCLC 5-6",
+   "units": [
+    {
+     "id": "b1-01",
+     "emoji": "📚",
+     "title": {
+      "fr": "Récits de vie",
+      "fa": "روایت دقیق گذشته",
+      "en": "Life stories"
+     }
+    },
+    {
+     "id": "b1-02",
+     "emoji": "📰",
+     "title": {
+      "fr": "Faits divers",
+      "fa": "خبر حوادث (بخش A نوشتاری TEF)",
+      "en": "News stories (TEF writing A)"
+     }
+    },
+    {
+     "id": "b1-03",
+     "emoji": "⚖️",
+     "title": {
+      "fr": "Règles et souhaits",
+      "fa": "باید و خواسته‌ها",
+      "en": "Rules and wishes"
+     }
+    },
+    {
+     "id": "b1-04",
+     "emoji": "❤️",
+     "title": {
+      "fr": "Sentiments",
+      "fa": "احساسات و تردید",
+      "en": "Feelings and doubt"
+     }
+    },
+    {
+     "id": "b1-05",
+     "emoji": "💡",
+     "title": {
+      "fr": "Conseils et hypothèses",
+      "fa": "توصیه و فرض",
+      "en": "Advice and hypotheses"
+     }
+    },
+    {
+     "id": "b1-06",
+     "emoji": "🤝",
+     "title": {
+      "fr": "Convaincre un ami",
+      "fa": "قانع کردن دوست (بخش B شفاهی TEF)",
+      "en": "Persuading a friend (TEF speaking B)"
+     }
+    },
+    {
+     "id": "b1-07",
+     "emoji": "❓",
+     "title": {
+      "fr": "Se renseigner",
+      "fa": "پرسیدن اطلاعات (بخش A شفاهی TEF)",
+      "en": "Asking for information (TEF speaking A)"
+     }
+    },
+    {
+     "id": "b1-08",
+     "emoji": "🧑‍💼",
+     "title": {
+      "fr": "L'emploi",
+      "fa": "کاریابی و مصاحبه",
+      "en": "Jobs and interviews"
+     }
+    },
+    {
+     "id": "b1-09",
+     "emoji": "📻",
+     "title": {
+      "fr": "Les médias",
+      "fa": "رسانه‌ها و نقل قول",
+      "en": "Media and reported speech"
+     }
+    },
+    {
+     "id": "b1-10",
+     "emoji": "♻️",
+     "title": {
+      "fr": "Consommation et environnement",
+      "fa": "مصرف و محیط زیست",
+      "en": "Consumption and environment"
+     }
+    },
+    {
+     "id": "b1-11",
+     "emoji": "✉️",
+     "title": {
+      "fr": "La lettre formelle",
+      "fa": "نامه‌ی رسمی و شکایت",
+      "en": "Formal letters"
+     }
+    },
+    {
+     "id": "b1-12",
+     "emoji": "🥗",
+     "title": {
+      "fr": "Santé et modes de vie",
+      "fa": "سبک زندگی و تضاد",
+      "en": "Lifestyles, concession"
+     }
+    },
+    {
+     "id": "b1-13",
+     "emoji": "🍁",
+     "title": {
+      "fr": "Vivre au Canada",
+      "fa": "زندگی در کانادا و فرانسه‌ی کبک",
+      "en": "Living in Canada"
+     }
+    },
+    {
+     "id": "b1-14",
+     "emoji": "🗣️",
+     "title": {
+      "fr": "Mon point de vue",
+      "fa": "نوشتن نظر (بخش B نوشتاری TEF)",
+      "en": "My opinion (TEF writing B)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "title": "پیشرفته",
+   "subtitle": "استدلال و هدف نهایی: NCLC 7 به بالا",
+   "nclc": "NCLC 7-8",
+   "units": [
+    {
+     "id": "b2-01",
+     "emoji": "⚔️",
+     "title": {
+      "fr": "Débats de société",
+      "fa": "بحث‌های اجتماعی",
+      "en": "Social debates"
+     }
+    },
+    {
+     "id": "b2-02",
+     "emoji": "🗞️",
+     "title": {
+      "fr": "Courrier des lecteurs",
+      "fa": "نامه به سردبیر (بخش B نوشتاری TEF)",
+      "en": "Letters to the editor (TEF writing B)"
+     }
+    },
+    {
+     "id": "b2-03",
+     "emoji": "🚨",
+     "title": {
+      "fr": "Récit de presse",
+      "fa": "ادامه‌ی خبر به سبک مطبوعات (بخش A نوشتاری TEF)",
+      "en": "Press narrative (TEF writing A)"
+     }
+    },
+    {
+     "id": "b2-04",
+     "emoji": "😔",
+     "title": {
+      "fr": "Regrets et reproches",
+      "fa": "حسرت و سرزنش",
+      "en": "Regrets and reproaches"
+     }
+    },
+    {
+     "id": "b2-05",
+     "emoji": "🎙️",
+     "title": {
+      "fr": "Rapporter et synthétiser",
+      "fa": "نقل و خلاصه کردن",
+      "en": "Reporting and summarising"
+     }
+    },
+    {
+     "id": "b2-06",
+     "emoji": "🎯",
+     "title": {
+      "fr": "Convaincre avec méthode",
+      "fa": "قانع کردن روش‌مند (بخش B شفاهی TEF)",
+      "en": "Methodical persuasion (TEF speaking B)"
+     }
+    },
+    {
+     "id": "b2-07",
+     "emoji": "🔎",
+     "title": {
+      "fr": "Négocier et se renseigner",
+      "fa": "مذاکره و پرسش دقیق (بخش A شفاهی TEF)",
+      "en": "Negotiating, probing (TEF speaking A)"
+     }
+    },
+    {
+     "id": "b2-08",
+     "emoji": "📈",
+     "title": {
+      "fr": "Travail et économie",
+      "fa": "کار و اقتصاد",
+      "en": "Work and the economy"
+     }
+    },
+    {
+     "id": "b2-09",
+     "emoji": "🌡️",
+     "title": {
+      "fr": "Climat, science et numérique",
+      "fa": "اقلیم، علم و فناوری",
+      "en": "Climate, science, digital"
+     }
+    },
+    {
+     "id": "b2-10",
+     "emoji": "🏛️",
+     "title": {
+      "fr": "Le Canada et la francophonie",
+      "fa": "نهادهای کانادا و فرانکوفونی",
+      "en": "Canada and la francophonie"
+     }
+    },
+    {
+     "id": "b2-11",
+     "emoji": "🎭",
+     "title": {
+      "fr": "Registres et implicite",
+      "fa": "لحن، کنایه و سطح زبان",
+      "en": "Registers and implied meaning"
+     }
+    },
+    {
+     "id": "b2-12",
+     "emoji": "🏁",
+     "title": {
+      "fr": "Objectif TEF Canada",
+      "fa": "جمع‌بندی و آمادگی نهایی",
+      "en": "Final TEF preparation"
+     }
+    }
+   ]
+  }
+ ]
+}

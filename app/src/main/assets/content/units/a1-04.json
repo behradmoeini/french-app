@@ -1,0 +1,166 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "order": 4,
+  "emoji": "👨‍👩‍👧",
+  "title": {"fr": "Ma famille", "fa": "خانواده‌ی من", "en": "My family"},
+  "goals": [
+    "اعضای خانواده‌ام را معرفی کنم",
+    "ظاهر یک نفر را ساده توصیف کنم",
+    "از mon / ma / mes و un / une / des و le / la / les درست استفاده کنم"
+  ],
+  "vocab": [
+    {"fr": "la famille", "fa": "خانواده", "en": "family", "pos": "n", "g": "f", "ex": {"fr": "Ma famille est à Téhéran.", "fa": "خانواده‌ام در تهران هستند."}, "note": "«فامیل» فارسی از همین کلمه آمده، ولی famille یعنی «خانواده»، نه «نام خانوادگی». تلفظ: «فَمی‌ی»."},
+    {"fr": "le père", "fa": "پدر", "en": "father", "pos": "n", "g": "m", "ex": {"fr": "Mon père a soixante ans.", "fa": "پدرم شصت سال دارد."}, "note": "خودمانی: papa."},
+    {"fr": "la mère", "fa": "مادر", "en": "mother", "pos": "n", "g": "f", "ex": {"fr": "Ma mère s'appelle Mina.", "fa": "اسم مادرم مینا است."}, "note": "خودمانی: maman."},
+    {"fr": "les parents", "fa": "پدر و مادر؛ والدین", "en": "parents", "pos": "n", "g": "m", "ex": {"fr": "Mes parents sont à Chiraz.", "fa": "پدر و مادرم در شیراز هستند."}, "note": "گاهی به معنی «بستگان» هم می‌آید. ent آخر تودماغی است: «پَران»."},
+    {"fr": "le frère", "fa": "برادر", "en": "brother", "pos": "n", "g": "m", "ex": {"fr": "J'ai un frère à Toronto.", "fa": "من یک برادر در تورنتو دارم."}},
+    {"fr": "la sœur", "fa": "خواهر", "en": "sister", "pos": "n", "g": "f", "ex": {"fr": "Ma sœur est étudiante.", "fa": "خواهرم دانشجو است."}, "note": "œu صدایی بین «اُ» و «اِ» دارد: «سُر» با لب‌های گرد."},
+    {"fr": "le mari", "fa": "شوهر", "en": "husband", "pos": "n", "g": "m", "ex": {"fr": "Son mari est québécois.", "fa": "شوهرش کبکی است."}},
+    {"fr": "la femme", "fa": "زن؛ همسر (خانم)", "en": "woman; wife", "pos": "n", "g": "f", "ex": {"fr": "Sa femme est médecin.", "fa": "همسرش پزشک است."}, "note": "تلفظ: «فَم» (نه «فِم»)."},
+    {"fr": "l'enfant", "fa": "بچه؛ فرزند", "en": "child", "pos": "n", "g": "mf", "ex": {"fr": "Ils ont trois enfants.", "fa": "آن‌ها سه بچه دارند."}, "note": "هر دو en تودماغی‌اند: «آنفان». برای دختر: une enfant."},
+    {"fr": "le fils", "fa": "پسر (فرزند)", "en": "son", "pos": "n", "g": "m", "ex": {"fr": "Leur fils a dix ans.", "fa": "پسرشان ده سال دارد."}, "note": "تلفظ: «فیس»؛ l خوانده نمی‌شود ولی s خوانده می‌شود. جمعش هم fils است."},
+    {"fr": "la fille", "fa": "دختر", "en": "daughter; girl", "pos": "n", "g": "f", "ex": {"fr": "Ils ont une fille, Léa.", "fa": "آن‌ها یک دختر دارند، لئا."}, "note": "تلفظ: «فی‌ی»؛ ll خوانده نمی‌شود. هم «دخترِ کسی» است و هم «دختربچه»."},
+    {"fr": "le grand-père", "fa": "پدربزرگ", "en": "grandfather", "pos": "n", "g": "m", "ex": {"fr": "Mon grand-père est à Tabriz.", "fa": "پدربزرگم در تبریز است."}},
+    {"fr": "la grand-mère", "fa": "مادربزرگ", "en": "grandmother", "pos": "n", "g": "f", "ex": {"fr": "Ma grand-mère a deux sœurs.", "fa": "مادربزرگم دو خواهر دارد."}, "note": "استثنا: با اینکه مؤنث است، grand اینجا e نمی‌گیرد."},
+    {"fr": "l'ami", "fa": "دوست", "en": "friend", "pos": "n", "g": "m", "ex": {"fr": "C'est mon ami Hugo.", "fa": "این دوستم هوگو است."}, "note": "مؤنث: l'amie؛ تلفظ هر دو یکی است. می‌گوییم mon amie (نه ma amie)."},
+    {"fr": "avec", "fa": "با", "en": "with", "pos": "prep", "ex": {"fr": "Sara est avec sa mère.", "fa": "سارا با مادرش است."}},
+    {"fr": "grand", "fa": "قدبلند؛ بزرگ", "en": "tall; big", "pos": "adj", "ex": {"fr": "Mon frère est très grand.", "fa": "برادرم خیلی قدبلند است."}, "note": "مؤنث: grande (d شنیده می‌شود)."},
+    {"fr": "petit", "fa": "کوچک؛ قدکوتاه", "en": "small; short", "pos": "adj", "ex": {"fr": "Ma sœur est petite.", "fa": "خواهرم قدکوتاه است."}, "note": "مؤنث: petite (t شنیده می‌شود)."},
+    {"fr": "jeune", "fa": "جوان", "en": "young", "pos": "adj", "ex": {"fr": "Mes parents ne sont pas jeunes.", "fa": "پدر و مادرم جوان نیستند."}, "note": "مذکر و مؤنثش یکی است."},
+    {"fr": "âgé", "fa": "مسن؛ سال‌خورده", "en": "elderly; old", "pos": "adj", "ex": {"fr": "Mon grand-père est très âgé.", "fa": "پدربزرگم خیلی مسن است."}, "note": "مؤنث: âgée. مؤدبانه‌تر از vieux (پیر) است."},
+    {"fr": "beau", "fa": "زیبا؛ خوش‌قیافه", "en": "beautiful; handsome", "pos": "adj", "ex": {"fr": "Ton fils est très beau !", "fa": "پسرت خیلی خوشگل است!"}, "note": "مؤنثش بی‌قاعده است: belle. تلفظ beau: «بُ»."},
+    {"fr": "brun", "fa": "موقهوه‌ای؛ موتیره", "en": "dark-haired; brown", "pos": "adj", "ex": {"fr": "Mon père est brun.", "fa": "پدرم موهای تیره دارد."}, "note": "مؤنث: brune."},
+    {"fr": "blond", "fa": "بلوند؛ موطلایی", "en": "blond", "pos": "adj", "ex": {"fr": "Sa fille est blonde.", "fa": "دخترش بلوند است."}, "note": "مؤنث: blonde (d شنیده می‌شود)."},
+    {"fr": "les cheveux", "fa": "مو (موی سر)", "en": "hair", "pos": "n", "g": "m", "ex": {"fr": "J'ai les cheveux de mon père.", "fa": "موهایم به پدرم رفته است."}, "note": "همیشه جمع و با les می‌آید: Elle a les cheveux bruns."},
+    {"fr": "les yeux", "fa": "چشم‌ها", "en": "eyes", "pos": "n", "g": "m", "ex": {"fr": "Il a les yeux de sa mère.", "fa": "چشم‌هایش به مادرش رفته است."}, "note": "مفردش بی‌قاعده است: l'œil. با لیِزون: les yeux = «لِزیُ»."}
+  ],
+  "phrases": [
+    {"fr": "Voici ma famille.", "fa": "این خانواده‌ی من است.", "en": "Here is my family."},
+    {"fr": "J'ai un frère et une sœur.", "fa": "من یک برادر و یک خواهر دارم.", "en": "I have a brother and a sister."},
+    {"fr": "Vous avez des enfants ?", "fa": "شما بچه دارید؟", "en": "Do you have children?"},
+    {"fr": "Ma mère s'appelle Mina.", "fa": "اسم مادرم مینا است.", "en": "My mother's name is Mina."},
+    {"fr": "Mon père a soixante ans.", "fa": "پدرم شصت سال دارد.", "en": "My father is sixty."},
+    {"fr": "Elle est grande et brune.", "fa": "او قدبلند و موتیره است.", "en": "She is tall and dark-haired."},
+    {"fr": "Il a les yeux de sa mère.", "fa": "چشم‌هایش به مادرش رفته است.", "en": "He has his mother's eyes."},
+    {"fr": "Mes parents sont à Téhéran.", "fa": "پدر و مادرم در تهران هستند.", "en": "My parents are in Tehran."},
+    {"fr": "C'est le mari de ma sœur.", "fa": "او شوهرِ خواهرم است.", "en": "He is my sister's husband."},
+    {"fr": "Ton frère est marié ?", "fa": "برادرت متأهل است؟", "en": "Is your brother married?"},
+    {"fr": "Nous avons deux filles.", "fa": "ما دو دختر داریم.", "en": "We have two daughters."},
+    {"fr": "Leur fils s'appelle Léo.", "fa": "اسم پسرشان لئو است.", "en": "Their son's name is Léo."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Les possessifs : mon, ma, mes…", "fa": "صفت‌های ملکی: mon, ma, mes و …"},
+      "explain": "صفت ملکی در فرانسه **قبل** از اسم می‌آید و با **جنس و تعدادِ همان اسم** هماهنگ می‌شود، نه با صاحبش (در فارسی «ـَم، ـَت، ـَش» به آخر اسم می‌چسبد):\nmon père (مذکر) — ma mère (مؤنث) — mes parents (جمع)\n\nمهم: **son / sa / ses** هم «مالِ او (مرد)» است و هم «مالِ او (زن)». sa mère یعنی «مادرش»؛ چه مادرِ سارا، چه مادرِ هوگو. اشتباه رایجی که از انگلیسی (his / her) می‌آید همین‌جاست.\n\nجلوی اسم مؤنثی که با حرف صدادار شروع می‌شود، به‌جای ma / ta / sa می‌گوییم mon / ton / son: **mon** amie، **mon** adresse.\n\nبرای «ما، شما، آن‌ها» مذکر و مؤنث یکی است: notre / votre / leur برای مفرد و nos / vos / leurs برای جمع.",
+      "table": [
+        ["mon, ma, mes", "mon père, ma mère, mes parents", "پدرم، مادرم، پدر و مادرم"],
+        ["ton, ta, tes", "ton frère, ta sœur, tes amis", "برادرت، خواهرت، دوستانت"],
+        ["son, sa, ses", "son mari, sa femme, ses enfants", "شوهرش، زنش، بچه‌هایش"],
+        ["notre, nos", "notre fils, nos enfants", "پسرمان، بچه‌هایمان"],
+        ["votre, vos", "votre fille, vos enfants", "دخترتان، بچه‌هایتان"],
+        ["leur, leurs", "leur fils, leurs enfants", "پسرشان، بچه‌هایشان"]
+      ],
+      "examples": [
+        {"fr": "Mon frère s'appelle Omid.", "fa": "اسم برادرم امید است."},
+        {"fr": "Hugo est avec sa mère.", "fa": "هوگو با مادرش است."},
+        {"fr": "Mes parents sont à Téhéran.", "fa": "پدر و مادرم در تهران هستند."},
+        {"fr": "Leurs enfants sont grands.", "fa": "بچه‌هایشان بزرگ هستند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "C'est ___ père.", "answer": "mon", "options": ["ma", "mon", "mes"], "fa": "این پدرم است.", "why": "père مذکر و مفرد است → mon."},
+        {"type": "cloze", "fr": "___ mère est médecin.", "answer": "Ma", "options": ["Ma", "Mon", "Mes"], "fa": "مادرم پزشک است.", "why": "mère مؤنث و مفرد است → ma."},
+        {"type": "cloze", "fr": "___ parents sont à Chiraz.", "answer": "Mes", "options": ["Mon", "Ma", "Mes"], "fa": "پدر و مادرم در شیراز هستند.", "why": "parents جمع است → mes."},
+        {"type": "cloze", "fr": "Sara a un frère. ___ frère s'appelle Omid.", "answer": "Son", "options": ["Sa", "Son", "Ses"], "fa": "سارا یک برادر دارد. اسم برادرش امید است.", "why": "frère مذکر است، پس son. مهم نیست که صاحبش (سارا) زن است."},
+        {"type": "cloze", "fr": "C'est ___ amie Leila.", "answer": "mon", "options": ["mon", "ma", "mes"], "fa": "این دوستم لیلا است.", "why": "amie مؤنث است ولی با حرف صدادار شروع می‌شود، پس mon می‌گوییم نه ma."},
+        {"type": "cloze", "fr": "Monsieur Roy, c'est ___ fille ?", "answer": "votre", "options": ["vos", "ton", "votre"], "fa": "آقای روآ، این دختر شماست؟", "why": "یک دختر (مفرد) و خطاب رسمی → votre. شکل vos برای جمع است."},
+        {"type": "cloze", "fr": "Ils ont deux enfants. ___ enfants sont petits.", "answer": "Leurs", "options": ["Leur", "Leurs", "Son"], "fa": "آن‌ها دو بچه دارند. بچه‌هایشان کوچک‌اند.", "why": "صاحب «آن‌ها» است و enfants جمع است → leurs (با s)."},
+        {"type": "choice", "q": "«مادرش» (مادرِ هوگو) به فرانسه چه می‌شود؟", "options": ["son mère", "sa mère", "ses mère"], "answer": 1, "why": "mère مؤنث است، پس sa؛ جنسِ هوگو اهمیتی ندارد."},
+        {"type": "order", "fr": "Ma sœur a deux enfants.", "fa": "خواهرم دو بچه دارد."},
+        {"type": "order", "fr": "Leur fils s'appelle Léo.", "fa": "اسم پسرشان لئو است."}
+      ]
+    },
+    {
+      "title": {"fr": "Les articles et le pluriel", "fa": "حرف تعریف (un / une / des و le / la / les) و جمع"},
+      "explain": "فارسی حرف تعریف ندارد، ولی در فرانسه تقریباً هیچ اسمی بدون آن نمی‌آید.\n\n**un / une / des** (نامعیّن = «یک، چند تا») برای چیزی که اولین بار از آن حرف می‌زنی:\nJ'ai **un** frère et **une** sœur. Ils ont **des** enfants.\n\n**le / la / l' / les** (معیّن) برای چیزِ مشخص، یا وقتی با **de** می‌گویی مالِ کیست (مثل کسره‌ی اضافه):\nC'est **le** frère **de** Sara. (برادرِ سارا)\n\n**جمع:** به آخر اسم و صفت **s** اضافه می‌شود، ولی خوانده نمی‌شود؛ جمع را از حرف تعریف می‌شنوی: le frère «لُ» / les frères «لِه». برخلاف فارسی، بعد از عدد هم اسم جمع بسته می‌شود: deux frère**s** (دو برادر).",
+      "table": [
+        ["مذکر", "un frère", "le frère"],
+        ["مؤنث", "une sœur", "la sœur"],
+        ["جلوی حرف صدادار", "un ami / une amie", "l'ami / l'amie"],
+        ["جمع", "des enfants", "les enfants"]
+      ],
+      "examples": [
+        {"fr": "J'ai un frère et une sœur.", "fa": "من یک برادر و یک خواهر دارم."},
+        {"fr": "Le frère de Sara s'appelle Omid.", "fa": "اسم برادرِ سارا امید است."},
+        {"fr": "Ils ont des enfants ?", "fa": "آن‌ها بچه دارند؟"},
+        {"fr": "Les enfants de Julie sont blonds.", "fa": "بچه‌های ژولی بلوند هستند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "J'ai ___ sœur.", "answer": "une", "options": ["un", "une", "des"], "fa": "من یک خواهر دارم.", "why": "sœur مؤنث و مفرد است → une."},
+        {"type": "cloze", "fr": "Vous avez ___ enfants ?", "answer": "des", "options": ["un", "une", "des"], "fa": "شما بچه دارید؟", "why": "enfants جمع است (s دارد) → des."},
+        {"type": "cloze", "fr": "C'est ___ mère de Marc.", "answer": "la", "options": ["le", "les", "la"], "fa": "او مادرِ مارک است.", "why": "وقتی با de می‌گوییم مالِ کیست، حرف تعریف معیّن می‌آید؛ mère مؤنث است → la."},
+        {"type": "cloze", "fr": "___ parents de Sara sont à Téhéran.", "answer": "Les", "options": ["Les", "Le", "La"], "fa": "پدر و مادرِ سارا در تهران هستند.", "why": "parents جمع است → les."},
+        {"type": "cloze", "fr": "C'est ___ de Sara.", "answer": "l'ami", "options": ["le ami", "l'ami", "la ami"], "fa": "او دوستِ سارا است.", "why": "جلوی حرف صدادار، le و la هر دو l' می‌شوند."},
+        {"type": "cloze", "fr": "Ils ont deux ___.", "answer": "filles", "options": ["fille", "filles", "la fille"], "fa": "آن‌ها دو دختر دارند.", "why": "بعد از عددِ بیشتر از یک، اسم جمع بسته می‌شود: deux filles."},
+        {"type": "cloze", "fr": "Mes frères sont ___.", "answer": "grands", "options": ["grand", "grande", "grands"], "fa": "برادرهایم قدبلند هستند.", "why": "صفت هم مثل اسم جمع بسته می‌شود: مذکرِ جمع → grands."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'ai frère.", "J'ai un frère.", "J'ai une frère."], "answer": 1, "why": "اسم بدون حرف تعریف نمی‌آید و frère مذکر است → un frère."},
+        {"type": "choice", "q": "«برادرِ سارا» به فرانسه چه می‌شود؟", "options": ["le frère Sara", "Sara frère", "le frère de Sara"], "answer": 2, "why": "کسره‌ی اضافه‌ی فارسی در فرانسه با de ساخته می‌شود: le frère de Sara."},
+        {"type": "order", "fr": "Le mari de ma sœur est médecin.", "fa": "شوهرِ خواهرم پزشک است."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "La photo de famille", "fa": "عکس خانوادگی"},
+    "context": "در زنگ تفریح کلاس، سارا عکس خانواده‌اش را روی گوشی به هوگو نشان می‌دهد.",
+    "lines": [
+      {"s": "A", "name": "Hugo", "fr": "C'est ta famille sur la photo ?", "fa": "این خانواده‌ات است توی عکس؟"},
+      {"s": "B", "name": "Sara", "fr": "Oui. Voici mes parents, mon frère et ma sœur.", "fa": "آره. این پدر و مادرم، برادرم و خواهرم هستند."},
+      {"s": "A", "name": "Hugo", "fr": "Ton frère est très grand ! Il a quel âge ?", "fa": "برادرت خیلی قدبلند است! چند سالش است؟"},
+      {"s": "B", "name": "Sara", "fr": "Omid a trente-cinq ans. Il est marié et il a deux enfants.", "fa": "امید سی‌وپنج سال دارد. متأهل است و دو بچه دارد."},
+      {"s": "A", "name": "Hugo", "fr": "Et ta sœur ? Elle est mariée aussi ?", "fa": "خواهرت چطور؟ او هم متأهل است؟"},
+      {"s": "B", "name": "Sara", "fr": "Non, Nasrin est célibataire. Elle est étudiante à Téhéran.", "fa": "نه، نسرین مجرد است. در تهران دانشجو است."},
+      {"s": "A", "name": "Hugo", "fr": "Elle a les yeux de ta mère !", "fa": "چشم‌هایش به مادرت رفته!"},
+      {"s": "B", "name": "Sara", "fr": "Oui, c'est vrai ! Et moi, j'ai les cheveux de mon père.", "fa": "آره، درست است! و من موهایم به پدرم رفته."}
+    ],
+    "questions": [
+      {"q": "برادر سارا چند سال دارد؟", "options": ["۲۵", "۳۵", "۴۵"], "answer": 1, "why": "سارا می‌گوید: «Omid a trente-cinq ans»."},
+      {"q": "برادر سارا چند بچه دارد؟", "options": ["دو", "سه", "چهار"], "answer": 0, "why": "می‌گوید: «il a deux enfants»."},
+      {"q": "درباره‌ی خواهر سارا کدام درست است؟", "options": ["متأهل است", "دو بچه دارد", "مجرد و دانشجو است"], "answer": 2, "why": "سارا می‌گوید: «Nasrin est célibataire. Elle est étudiante à Téhéran.»"},
+      {"q": "چشم‌های نسرین به چه کسی رفته است؟", "options": ["پدرش", "مادرش", "برادرش"], "answer": 1, "why": "هوگو می‌گوید: «Elle a les yeux de ta mère»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Un message pour Sara", "fa": "پیامی برای سارا"},
+    "kind": "message",
+    "fr": "Salut Sara !\nVoici une photo de ma famille. Mes parents s'appellent Louise et Pierre. Ils sont à Québec. Mon père est grand et brun. Ma mère est petite et blonde.\nJ'ai une sœur, Chloé. Elle a vingt-six ans et elle est infirmière. Son mari s'appelle Karim. Ils ont un fils, Léo. Il a deux ans et il a les yeux de sa mère !\nÀ bientôt,\nHugo",
+    "fa": "سلام سارا!\nاین یک عکس از خانواده‌ی من است. اسم پدر و مادرم لوئیز و پی‌یر است. آن‌ها در شهر کبک هستند. پدرم قدبلند و موتیره است. مادرم قدکوتاه و بلوند است.\nمن یک خواهر دارم، کلوئه. او بیست‌وشش سال دارد و پرستار است. اسم شوهرش کریم است. آن‌ها یک پسر دارند، لئو. او دو سال دارد و چشم‌هایش به مادرش رفته است!\nبه امید دیدار،\nهوگو",
+    "questions": [
+      {"q": "پدر و مادر هوگو کجا هستند؟", "options": ["مونترآل", "کبک", "تورنتو"], "answer": 1, "why": "می‌نویسد: «Ils sont à Québec»."},
+      {"q": "مادر هوگو چه شکلی است؟", "options": ["قدبلند و موتیره", "قدبلند و بلوند", "قدکوتاه و بلوند"], "answer": 2, "why": "«Ma mère est petite et blonde». قدبلند و موتیره (grand et brun) پدر اوست."},
+      {"q": "کریم کیست؟", "options": ["شوهرِ کلوئه", "برادرِ هوگو", "پسرِ کلوئه"], "answer": 0, "why": "بعد از معرفی کلوئه می‌نویسد: «Son mari s'appelle Karim»."},
+      {"q": "لئو چند سال دارد؟", "options": ["بیست‌وشش", "دو", "دوازده"], "answer": 1, "why": "«Il a deux ans». بیست‌وشش (vingt-six) سنِ کلوئه است."}
+    ]
+  },
+  "pron": {
+    "title": "صدای u (مثل tu) در برابر ou (مثل tout)",
+    "explain": "فرانسه دو صدای جدا دارد که فارسی‌زبان‌ها هر دو را «او» می‌شنوند:\n• **ou** همان «او»ی فارسی است: vous، tout، nous.\n• **u** صدایی است که در فارسی نداریم. زبانت را در حالتِ «ای» نگه دار و لب‌هایت را مثل «او» گرد و جمع کن: tu، rue، salut.\nاگر u را «او» بگویی، معنی عوض می‌شود: tu (تو) می‌شود tout (همه) و rue (خیابان) می‌شود roue (چرخ). آن را «یو» هم نگو؛ فقط یک صدای کوتاه است.",
+    "examples": [
+      {"fr": "tu / tout", "fa": "تو / همه — اولی با زبانِ «ای» و لبِ گرد"},
+      {"fr": "rue / roue", "fa": "خیابان / چرخ"},
+      {"fr": "vu / vous", "fa": "دیده / شما"},
+      {"fr": "Tu as une sœur ?", "fa": "تو یک خواهر داری؟ — tu و une هر دو صدای u دارند"}
+    ]
+  },
+  "writing": {
+    "prompt": "خانواده‌ات را در ۴ تا ۵ جمله معرفی کن: اسم و سن پدر یا مادر، خواهر و برادرها، و ظاهر یکی از آن‌ها.",
+    "minWords": 20,
+    "model": "Voici ma famille. Mon père s'appelle Ali, il a soixante ans. Ma mère s'appelle Mina, elle est petite et brune. J'ai un frère, Omid. Il est marié et il a deux enfants.",
+    "checklist": ["از mon / ma / mes درست استفاده کردم", "بعد از J'ai حرف تعریف un / une / des گذاشتم", "صفت‌ها را با مذکر و مؤنث هماهنگ کردم", "سن را با avoir نوشتم"]
+  },
+  "speaking": {
+    "prompt": "یکی از اعضای خانواده‌ات را توصیف کن: اسم، سن، ظاهر و وضعیت تأهل یا شغلش.",
+    "model": "Ma sœur s'appelle Nasrin. Elle a vingt-sept ans. Elle est grande et brune. Elle est célibataire et elle est étudiante.",
+    "hints": ["Mon frère / Ma sœur s'appelle ...", "Il a ... ans. / Elle a ... ans.", "Il est ... / Elle est ...", "Il a les yeux de ..."]
+  },
+  "tefTip": "در نوشتار و گفتارِ آزمون، دو اشتباه فارسی‌زبان‌ها خیلی زود به چشم می‌آید: جا انداختن حرف تعریف (J'ai frère) و انتخاب son / sa بر اساس جنسِ صاحب. هر بار که درباره‌ی خانواده‌ات حرف می‌زنی، روی همین دو نکته تمرکز کن."
+}

@@ -1,0 +1,170 @@
+package app.captef
+
+import app.captef.data.ContentRepo
+import app.captef.data.Progress
+import app.captef.data.ProgressStore
+import app.captef.domain.*
+import app.captef.update.Updater
+import org.junit.Assert.*
+import org.junit.Test
+import java.io.File
+import kotlin.random.Random
+
+class DomainTest {
+    private fun repo(): ContentRepo {
+        // Unit tests run with the module directory as working directory.
+        val root = File("src/main/assets")
+        return ContentRepo { File(root, it).inputStream() }.also { it.load() }
+    }
+
+    @Test fun normalizeAndGrade() {
+        assertEquals(Verdict.CORRECT, TextUtil.gradeTyped("Je m’appelle Sara", listOf("Je m'appelle Sara.")))
+        assertEquals(Verdict.CORRECT, TextUtil.gradeTyped("  comment ça va ? ", listOf("Comment ça va ?")))
+        assertEquals(Verdict.ACCENT, TextUtil.gradeTyped("prenom", listOf("le prénom", "prénom")))
+        assertEquals(Verdict.TYPO, TextUtil.gradeTyped("bonjur", listOf("bonjour")))
+        assertEquals(Verdict.WRONG, TextUtil.gradeTyped("bonsoir", listOf("bonjour")))
+        assertEquals(Verdict.WRONG, TextUtil.gradeTyped("es", listOf("est")))
+        assertEquals(Verdict.WRONG, TextUtil.gradeTyped("", listOf("oui")))
+        assertEquals(Verdict.CORRECT, TextUtil.gradeTyped("soeur", listOf("la sœur", "sœur")))
+    }
+
+    @Test fun tilesKeepPunctuationWithWord() {
+        assertEquals(listOf("Comment", "ça", "va ?"), TextUtil.tiles("Comment ça va ?"))
+        assertEquals(listOf("Je", "m'appelle", "Sara,", "et", "vous ?"), TextUtil.tiles("Je m'appelle Sara, et vous ?"))
+    }
+
+    @Test fun directionDetection() {
+        assertTrue(TextUtil.isRtl("سلام خانم"))
+        assertFalse(TextUtil.isRtl("Bonjour madame"))
+        assertTrue(TextUtil.isRtl("با je همیشه m'appelle می‌آید."))
+    }
+
+    @Test fun speechMatching() {
+        assertEquals(1f, TextUtil.speechMatch("je m'appelle sara", "Je m'appelle Sara."), 0.001f)
+        assertTrue(TextUtil.speechMatch("ils parle français", "Ils parlent français.") > 0.99f)
+        assertTrue(TextUtil.speechMatch("bonjour", "Bonjour madame, comment allez-vous ?") < 0.5f)
+        assertEquals(0f, TextUtil.speechMatch("", "Bonjour"), 0.001f)
+        val words = TextUtil.speechMatchedWords("bonjour madame", "Bonjour monsieur")
+        assertEquals(listOf(true, false), words.map { it.second })
+    }
+
+    @Test fun srsIntervalsGrowAndLapseResets() {
+        var c = Card("v|x")
+        c = Srs.review(c, Grade.GOOD, 100); assertEquals(101L, c.due); assertEquals(1, c.stage)
+        c = Srs.review(c, Grade.GOOD, 101); assertEquals(3, c.ivl)
+        c = Srs.review(c, Grade.GOOD, 104); assertTrue(c.ivl >= 7)
+        val before = c.ivl
+        c = Srs.review(c, Grade.GOOD, 104 + before.toLong()); assertTrue(c.ivl > before)
+        val lapsed = Srs.review(c, Grade.AGAIN, 200)
+        assertEquals(1, lapsed.ivl); assertEquals(1, lapsed.lapses); assertEquals(0, lapsed.reps)
+        assertTrue(lapsed.ease < c.ease); assertTrue(lapsed.stage < c.stage)
+        assertTrue(Srs.review(Card("y", ease = 1.3f), Grade.AGAIN, 1).ease >= 1.3f)
+    }
+
+    @Test fun streakRules() {
+        var p = Progress()
+        p = Game.apply(p, done(), 10).first; assertEquals(1, p.streak)
+        p = Game.apply(p, done(), 10).first; assertEquals(1, p.streak)
+        p = Game.apply(p, done(), 11).first; assertEquals(2, p.streak)
+        // one missed day is covered by a freeze
+        p = Game.apply(p, done(), 13).first; assertEquals(3, p.streak); assertEquals(1, p.freezes)
+        // a long gap breaks it
+        p = Game.apply(p, done(), 20).first; assertEquals(1, p.streak); assertEquals(3, p.bestStreak)
+        assertEquals(0, Game.currentStreak(p, 30))
+        assertEquals(1, Game.currentStreak(p, 21))
+    }
+
+    private fun done() = SessionResult(SessionKind.LESSON, "a1-01/v1", List(10) { Answer("v|$it", Skill.VOCAB, Verdict.CORRECT) }, 120, true)
+
+    @Test fun applySessionSchedulesCardsOnce() {
+        val r = SessionResult(SessionKind.LESSON, "a1-01/v1", listOf(
+            Answer("v|a", Skill.VOCAB, Verdict.CORRECT), Answer("v|a", Skill.VOCAB, Verdict.WRONG),
+            Answer("v|b", Skill.VOCAB, Verdict.CORRECT), Answer("v|b", Skill.CO, Verdict.ACCENT), Answer(null, Skill.CE, Verdict.CORRECT)), 60, true)
+        val (p, reward) = Game.apply(Progress(), r, 50)
+        assertEquals(1, p.cards["v|a"]!!.ivl); assertEquals(0, p.cards["v|a"]!!.reps)
+        assertEquals(1, p.cards["v|b"]!!.reps)
+        assertEquals(2, p.cards.size)
+        assertTrue(reward.xp > 0); assertEquals(reward.xp, p.xp)
+        assertEquals(1, p.lessons["a1-01/v1"]!!.times)
+        assertEquals(4, p.skills.values.sumOf { it.correct })
+        assertTrue("lesson" in p.days[50]!!.quests)
+        assertTrue("first" in p.achievements)
+    }
+
+    @Test fun versionComparison() {
+        assertTrue(Updater.isNewer("1.0.12", "1.0.9"))
+        assertTrue(Updater.isNewer("v1.0.1", "0.0.0-dev"))
+        assertFalse(Updater.isNewer("1.0.9", "1.0.9"))
+        assertFalse(Updater.isNewer("1.0.8", "1.0.9"))
+        assertTrue(Updater.isNewer("1.1", "1.0.99"))
+        val rel = Updater.parseRelease("""{"tag_name":"v1.0.7","body":"notes","assets":[{"name":"x.txt","browser_download_url":"u1"},{"name":"cap-tef-1.0.7.apk","browser_download_url":"https://e/x.apk","size":123}]}""")
+        assertEquals("1.0.7", rel!!.version); assertEquals("https://e/x.apk", rel.apkUrl); assertEquals(123L, rel.size)
+        assertNull(Updater.parseRelease("""{"tag_name":"v1","assets":[]}"""))
+        assertNull(Updater.parseRelease("not json"))
+    }
+
+    @Test fun progressStoreRoundTrip() {
+        val f = File.createTempFile("progress", ".json").also { it.delete() }
+        val s = ProgressStore(f, null)
+        s.update { Game.apply(it, done(), 5).first }
+        s.update { it.copy(freezes = 1) } // second save creates the backup copy
+        val again = ProgressStore(f, null)
+        assertEquals(s.value.xp, again.value.xp)
+        assertEquals(10, again.value.cards.size)
+        f.writeText("{broken")
+        assertEquals(s.value.xp, ProgressStore(f, null).value.xp) // falls back to the .bak copy
+        assertFalse(again.importJson("nope"))
+        assertTrue(again.importJson(s.exportJson()))
+    }
+
+    @Test fun everyUnitLoadsAndEveryLessonBuilds() {
+        val repo = repo()
+        assertTrue(repo.units.isNotEmpty())
+        val b = SessionBuilder(repo, Random(1))
+        var lessons = 0
+        for (u in repo.units) {
+            val ls = b.lessonsOf(u)
+            assertEquals(ls.size, ls.map { it.id }.toSet().size)
+            for (l in ls) {
+                val steps = b.build(l, Progress(), 1)
+                assertTrue("${l.id} is empty", steps.isNotEmpty())
+                lessons++
+                for (s in steps) when (s) {
+                    is Choice -> { assertTrue("${l.id}: ${s.prompt}", s.correct in s.options.indices); assertEquals(s.options.size, s.options.toSet().size); assertTrue(s.options.size >= 2) }
+                    is Build -> { assertTrue(s.bank.containsAll(s.solution)); assertTrue(s.solution.isNotEmpty()) }
+                    is TypeIn -> assertTrue(s.accepted.isNotEmpty() && s.accepted.all { it.isNotBlank() })
+                    is Match -> assertEquals(s.pairs.size, s.pairs.map { it.second }.toSet().size)
+                    else -> {}
+                }
+            }
+        }
+        assertTrue(lessons >= 9)
+        assertEquals("a1-01/v1", b.nextLesson(Progress())!!.id)
+    }
+
+    @Test fun reviewUsesTheLadder() {
+        val repo = repo()
+        val b = SessionBuilder(repo, Random(2))
+        val u = repo.units.first()
+        val v = u.vocab.first { !it.fr.contains(' ') }
+        val id = ContentRepo.vocabId(v)
+        assertTrue(b.fromCard(Card(id, stage = 0)) is Choice)
+        assertTrue(b.fromCard(Card(id, stage = 4)) is TypeIn)
+        val pid = ContentRepo.phraseId(u.phrases.first())
+        assertTrue(b.fromCard(Card(pid, stage = 0)) is Build)
+        assertTrue(b.fromCard(Card(pid, stage = 3)) is Say)
+        assertNull(b.fromCard(Card("v|does-not-exist")))
+        val p = Progress(cards = mapOf(id to Card(id, due = 5), pid to Card(pid, due = 99)))
+        assertEquals(1, b.dueCount(p, 10)); assertEquals(1, b.review(p, 10).size)
+    }
+
+    @Test fun tefBankAssembles() {
+        val repo = repo()
+        for (bank in listOf(repo.tefCe, repo.tefCo)) for (item in bank.items) for (q in item.questions) {
+            assertTrue(item.id, q.answer in q.options.indices)
+        }
+        if (repo.tefCe.items.size >= 40) assertEquals(40, TefExam.questionCount(TefExam.assemble(repo.tefCe, false, true, Random(3))))
+        assertEquals(7, repo.tefGuide.scoreTable.size)
+        assertTrue(repo.resources.groups.isNotEmpty())
+    }
+}

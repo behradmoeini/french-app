@@ -1,0 +1,193 @@
+{
+  "id": "b2-05",
+  "level": "B2",
+  "order": 5,
+  "emoji": "🎙️",
+  "title": {"fr": "Rapporter et synthétiser", "fa": "نقل و خلاصه کردن", "en": "Reporting and summarising"},
+  "goals": [
+    "حرف‌های یک نفر را با فعلی در زمان گذشته نقل کنم و زمان‌ها را درست تغییر بدهم",
+    "با فعل نقلِ مناسب (affirmer, nier, souligner, prétendre…) نشان بدهم گوینده چه موضعی دارد",
+    "یک مصاحبه‌ی رادیویی را در چند جمله‌ی منظم خلاصه کنم و برداشت خودم را بگویم"
+  ],
+  "vocab": [
+    {"fr": "affirmer", "fa": "با قاطعیت گفتن؛ اظهار کردن", "en": "to state; to assert", "pos": "v", "ex": {"fr": "Elle affirme que le projet est utile.", "fa": "او با قاطعیت می‌گوید که این طرح مفید است."}, "note": "قوی‌تر از dire است: گوینده از حرفش مطمئن است."},
+    {"fr": "nier", "fa": "انکار کردن", "en": "to deny", "pos": "v", "ex": {"fr": "Il nie avoir reçu cette lettre.", "fa": "او انکار می‌کند که این نامه را دریافت کرده است."}, "note": "nier + مصدر گذشته (avoir reçu) بدون de؛ یا nier que + التزامی."},
+    {"fr": "souligner", "fa": "تأکید کردن؛ برجسته کردن", "en": "to stress; to underline", "pos": "v", "ex": {"fr": "Elle a souligné l'urgence de la situation.", "fa": "او بر فوریت وضعیت تأکید کرد."}},
+    {"fr": "prétendre", "fa": "ادعا کردن", "en": "to claim", "pos": "v", "ex": {"fr": "Il prétend qu'il n'était pas au courant.", "fa": "او ادعا می‌کند که در جریان نبوده است."}, "note": "دوست دروغین! معادل pretend انگلیسی نیست (وانمود کردن = faire semblant). نشان می‌دهد راوی به این حرف شک دارد."},
+    {"fr": "préciser", "fa": "دقیق‌تر گفتن؛ مشخص کردن", "en": "to specify; to clarify", "pos": "v", "ex": {"fr": "Le ministre a précisé la date du vote.", "fa": "وزیر تاریخ رأی‌گیری را مشخص کرد."}},
+    {"fr": "reconnaître", "fa": "اذعان کردن؛ پذیرفتن", "en": "to admit; to acknowledge", "pos": "v", "ex": {"fr": "Elle reconnaît qu'elle a fait une erreur.", "fa": "او می‌پذیرد که اشتباه کرده است."}, "note": "معنی اولش «شناختن» است؛ در نقل‌قول یعنی قبول کردنِ چیزی که به نفع خودِ گوینده نیست."},
+    {"fr": "rappeler", "fa": "یادآوری کردن", "en": "to remind; to point out", "pos": "v", "ex": {"fr": "Il a rappelé que la loi existait déjà.", "fa": "او یادآوری کرد که این قانون از قبل وجود داشت."}, "note": "قبلاً به معنی «دوباره زنگ زدن» دیده‌ای؛ اینجا یعنی چیزی را به یاد مخاطب آوردن."},
+    {"fr": "laisser entendre", "fa": "تلویحاً گفتن؛ غیرمستقیم فهماندن", "en": "to imply; to hint", "pos": "expr", "ex": {"fr": "Elle a laissé entendre qu'elle démissionnerait.", "fa": "او تلویحاً گفت که استعفا خواهد داد."}},
+    {"fr": "démentir", "fa": "تکذیب کردن", "en": "to deny (officially)", "pos": "v", "ex": {"fr": "Le ministère a démenti cette information.", "fa": "وزارتخانه این خبر را تکذیب کرد."}, "note": "مثل mentir صرف می‌شود: il dément, ils démentent. بیشتر برای تکذیب رسمیِ یک خبر یا شایعه."},
+    {"fr": "s'engager à", "fa": "متعهد شدن به؛ قول دادن", "en": "to commit to; to pledge", "pos": "v", "ex": {"fr": "Le maire s'est engagé à réduire les dépenses.", "fa": "شهردار متعهد شد که هزینه‌ها را کم کند."}},
+    {"fr": "déplorer", "fa": "ابراز تأسف کردن از", "en": "to deplore; to regret", "pos": "v", "ex": {"fr": "L'opposition déplore le manque de transparence.", "fa": "مخالفان از نبودِ شفافیت ابراز تأسف می‌کنند."}},
+    {"fr": "esquiver", "fa": "طفره رفتن از", "en": "to dodge; to evade", "pos": "v", "ex": {"fr": "Le candidat a esquivé la question.", "fa": "نامزد از جواب دادن به سؤال طفره رفت."}},
+    {"fr": "les propos", "fa": "گفته‌ها؛ اظهارات", "en": "remarks; words", "pos": "n", "g": "m", "ex": {"fr": "Ses propos ont surpris tout le monde.", "fa": "حرف‌هایش همه را غافلگیر کرد."}, "note": "تقریباً همیشه جمع است؛ s آخر خوانده نمی‌شود."},
+    {"fr": "la déclaration", "fa": "اظهارنظر؛ بیانیه", "en": "statement", "pos": "n", "g": "f", "ex": {"fr": "Sa déclaration a provoqué de vives réactions.", "fa": "اظهارنظر او واکنش‌های تندی به دنبال داشت."}},
+    {"fr": "le porte-parole", "fa": "سخنگو", "en": "spokesperson", "pos": "n", "g": "mf", "ex": {"fr": "Le porte-parole a répondu aux journalistes.", "fa": "سخنگو به خبرنگاران جواب داد."}, "note": "برای مرد و زن یک شکل دارد: le / la porte-parole."},
+    {"fr": "la mairesse", "fa": "شهردار (زن)", "en": "mayor (woman)", "pos": "n", "g": "f", "ex": {"fr": "La mairesse présentera son budget demain.", "fa": "شهردار فردا بودجه‌اش را ارائه می‌کند."}, "note": "در کبک به شهردارِ زن la mairesse می‌گویند؛ در فرانسه la maire. مذکر: le maire."},
+    {"fr": "l'élu", "fa": "مقام منتخب؛ نماینده‌ی منتخب مردم", "en": "elected official", "pos": "n", "g": "m", "ex": {"fr": "Les élus ont voté contre le projet.", "fa": "منتخبان به این طرح رأی منفی دادند."}, "note": "مؤنث: l'élue. از فعل élire (انتخاب کردن) می‌آید."},
+    {"fr": "le conseil municipal", "fa": "شورای شهر", "en": "city council", "pos": "n", "g": "m", "ex": {"fr": "Le conseil municipal se réunit lundi soir.", "fa": "شورای شهر دوشنبه‌شب جلسه دارد."}},
+    {"fr": "le mandat", "fa": "دوره‌ی مسئولیت", "en": "term of office; mandate", "pos": "n", "g": "m", "ex": {"fr": "Son mandat se termine dans un an.", "fa": "دوره‌ی مسئولیت او یک سال دیگر تمام می‌شود."}},
+    {"fr": "la campagne électorale", "fa": "کارزار انتخاباتی", "en": "election campaign", "pos": "n", "g": "f", "ex": {"fr": "La campagne électorale commence en septembre.", "fa": "کارزار انتخاباتی در سپتامبر شروع می‌شود."}, "note": "campagne به‌تنهایی به معنی «بیرون شهر، روستا» هم هست."},
+    {"fr": "le scrutin", "fa": "رأی‌گیری", "en": "vote; ballot", "pos": "n", "g": "m", "ex": {"fr": "Le scrutin aura lieu le 2 novembre.", "fa": "رأی‌گیری روز دوم نوامبر برگزار می‌شود."}, "note": "in آخرِ کلمه خیشومی است و n جدا خوانده نمی‌شود."},
+    {"fr": "l'opposition", "fa": "مخالفان؛ اپوزیسیون", "en": "the opposition", "pos": "n", "g": "f", "ex": {"fr": "L'opposition réclame un débat public.", "fa": "مخالفان خواستار یک مناظره‌ی عمومی‌اند."}},
+    {"fr": "la mesure", "fa": "اقدام؛ تدبیر", "en": "measure", "pos": "n", "g": "f", "ex": {"fr": "Cette mesure touchera surtout les familles.", "fa": "این اقدام بیشتر روی خانواده‌ها اثر می‌گذارد."}},
+    {"fr": "l'enjeu", "fa": "مسئله‌ی اصلی؛ آنچه در میان است", "en": "issue; what is at stake", "pos": "n", "g": "m", "ex": {"fr": "Le logement est l'enjeu principal du scrutin.", "fa": "مسکن مسئله‌ی اصلی این انتخابات است."}},
+    {"fr": "le bilan", "fa": "کارنامه؛ جمع‌بندی", "en": "record; assessment", "pos": "n", "g": "m", "ex": {"fr": "La mairesse défend le bilan de son équipe.", "fa": "شهردار از کارنامه‌ی تیمش دفاع می‌کند."}, "note": "dresser / faire le bilan = جمع‌بندی کردن، کارنامه ارائه دادن."},
+    {"fr": "l'auditeur", "fa": "شنونده (رادیو)", "en": "listener", "pos": "n", "g": "m", "ex": {"fr": "Les auditeurs peuvent poser leurs questions.", "fa": "شنوندگان می‌توانند سؤال‌هایشان را بپرسند."}, "note": "مؤنث: l'auditrice."},
+    {"fr": "l'animateur", "fa": "مجری (برنامه)", "en": "host; presenter", "pos": "n", "g": "m", "ex": {"fr": "L'animateur a relancé son invité deux fois.", "fa": "مجری دو بار سؤالش را از مهمان تکرار کرد."}, "note": "مؤنث: l'animatrice."},
+    {"fr": "la synthèse", "fa": "جمع‌بندی؛ خلاصه‌ی منسجم", "en": "summary; synthesis", "pos": "n", "g": "f", "ex": {"fr": "Faites une synthèse de cet entretien.", "fa": "این گفت‌وگو را جمع‌بندی کنید."}, "note": "یعنی نکته‌های اصلی را کوتاه و منظم، با کلمه‌های خودت بازگو کنی."},
+    {"fr": "en substance", "fa": "در اصل؛ به‌طور خلاصه", "en": "in essence", "pos": "expr", "ex": {"fr": "Elle a dit, en substance, qu'elle resterait.", "fa": "او در اصل گفت که می‌ماند."}},
+    {"fr": "quant à", "fa": "اما درباره‌ی؛ در موردِ", "en": "as for", "pos": "prep", "ex": {"fr": "Quant au budget, il sera voté demain.", "fa": "اما درباره‌ی بودجه، فردا به رأی گذاشته می‌شود."}, "note": "با t نوشته می‌شود (نه quand). quant à + le = quant au."}
+  ],
+  "phrases": [
+    {"fr": "Elle a affirmé qu'elle tiendrait ses promesses.", "fa": "او با قاطعیت گفت که به وعده‌هایش عمل خواهد کرد.", "en": "She stated that she would keep her promises."},
+    {"fr": "Il a nié avoir dit cela.", "fa": "او انکار کرد که چنین چیزی گفته است.", "en": "He denied having said that."},
+    {"fr": "Selon lui, la situation s'était améliorée.", "fa": "به گفته‌ی او، وضعیت بهتر شده بود.", "en": "According to him, the situation had improved."},
+    {"fr": "Elle a souligné que le budget était limité.", "fa": "او تأکید کرد که بودجه محدود است.", "en": "She stressed that the budget was limited."},
+    {"fr": "Il prétend que tout va bien.", "fa": "او ادعا می‌کند که همه‌چیز خوب است.", "en": "He claims that everything is fine."},
+    {"fr": "Elle a reconnu qu'il y avait eu des retards.", "fa": "او اذعان کرد که تأخیرهایی پیش آمده بود.", "en": "She admitted that there had been delays."},
+    {"fr": "Il a demandé si la mesure serait maintenue.", "fa": "او پرسید که آیا این اقدام ادامه خواهد داشت.", "en": "He asked whether the measure would be kept."},
+    {"fr": "Elle a laissé entendre qu'elle se représenterait.", "fa": "او تلویحاً گفت که دوباره نامزد خواهد شد.", "en": "She hinted that she would run again."},
+    {"fr": "Pour résumer, deux idées se dégagent.", "fa": "خلاصه اینکه، دو نکته‌ی اصلی به چشم می‌آید.", "en": "To sum up, two ideas stand out."},
+    {"fr": "Quant à l'opposition, elle reste sceptique.", "fa": "اما مخالفان همچنان بدبین‌اند.", "en": "As for the opposition, it remains sceptical."},
+    {"fr": "Elle a précisé que les travaux commenceraient au printemps.", "fa": "او مشخص کرد که کارها در بهار شروع خواهد شد.", "en": "She specified that the work would begin in spring."},
+    {"fr": "En substance, elle défend son bilan.", "fa": "در اصل، او از کارنامه‌اش دفاع می‌کند.", "en": "In essence, she is defending her record."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Le discours rapporté au passé", "fa": "نقل‌قول غیرمستقیم در گذشته"},
+      "explain": "وقتی حرف کسی را با فعلی در زمان گذشته نقل می‌کنی (il a dit que…, elle a affirmé que…)، زمانِ فعلِ جمله‌ی نقل‌شده **یک پله عقب می‌رود**. به این می‌گویند «تطابق زمان‌ها».\n\nدر فارسی زمانِ اصلی را نگه می‌داریم («گفت که **می‌آید**»)؛ برای همین فارسی‌زبان‌ها اغلب می‌گویند *il a dit qu'il vient*. در فرانسه‌ی معیار باید گفت: il a dit qu'il **venait**.\n\nسه نکته‌ی دیگر:\n• سؤال بله/نه با **si** نقل می‌شود و سؤالِ que / qu'est-ce que با **ce que**؛ دیگر نه وارونگی داریم نه علامت سؤال.\n• جمله‌ی امری می‌شود **de + مصدر**: il m'a demandé **de** patienter.\n• قیدهای زمان هم عوض می‌شوند: demain ← le lendemain، hier ← la veille، aujourd'hui ← ce jour-là.\n\nimparfait و conditionnel تغییری نمی‌کنند.",
+      "table": [
+        ["présent → imparfait", "Je suis prête. → … qu'elle était prête.", "حال ← ماضی استمراری"],
+        ["passé composé → plus-que-parfait", "J'ai voté. → … qu'elle avait voté.", "ماضی نقلی ← ماضی بعید"],
+        ["futur → conditionnel", "Je viendrai. → … qu'elle viendrait.", "آینده ← شرطی"],
+        ["impératif → de + infinitif", "Patientez ! → … de patienter.", "امر ← de + مصدر"],
+        ["demain / hier", "le lendemain / la veille", "فردا / دیروز ← روز بعد / روز قبل"]
+      ],
+      "examples": [
+        {"fr": "Elle a déclaré qu'elle était fière de son bilan.", "fa": "او اعلام کرد که به کارنامه‌اش افتخار می‌کند."},
+        {"fr": "Il a affirmé qu'ils avaient baissé les taxes.", "fa": "او با قاطعیت گفت که مالیات‌ها را کم کرده‌اند."},
+        {"fr": "Elle a promis que la ligne serait prête en mars.", "fa": "او قول داد که خط در ماه مارس آماده خواهد بود."},
+        {"fr": "Le journaliste lui a demandé si elle serait candidate.", "fa": "خبرنگار از او پرسید که آیا نامزد خواهد شد."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "En 2019, le maire avait promis que le pont ___ prêt l'année suivante.", "answer": "serait", "options": ["serait", "sera", "soit", "a été"], "fa": "در سال ۲۰۱۹ شهردار قول داده بود که پل سال بعد آماده خواهد شد.", "why": "آینده در نقل‌قولی که فعل اصلی‌اش گذشته است به conditionnel تبدیل می‌شود: sera ← serait."},
+        {"type": "cloze", "fr": "Ce jour-là, la mairesse a expliqué qu'elle ___ rencontré les résidents la veille.", "answer": "avait", "options": ["avait", "a", "aura", "ait"], "fa": "آن روز شهردار توضیح داد که روز قبل با ساکنان دیدار کرده بود.", "why": "passé composé در نقل‌قولِ گذشته به plus-que-parfait تبدیل می‌شود: a rencontré ← avait rencontré."},
+        {"type": "cloze", "fr": "Le journaliste lui a demandé ___ elle comptait se représenter.", "answer": "si", "options": ["si", "est-ce que", "que", "ce que"], "fa": "خبرنگار از او پرسید که آیا قصد دارد دوباره نامزد شود.", "why": "سؤال بله/نه در نقل‌قول غیرمستقیم با si می‌آید؛ est-ce que حذف می‌شود."},
+        {"type": "choice", "q": "جمله‌ی اصلی (یک ماه پیش گفته شده): Je donnerai ma réponse demain. نقل درست کدام است؟", "options": ["Elle a dit qu'elle donnera sa réponse demain.", "Elle a dit qu'elle donnait sa réponse la veille.", "Elle a dit qu'elle donnerait sa réponse le lendemain."], "answer": 2, "why": "futur به conditionnel تبدیل می‌شود (donnerait) و demain به le lendemain."},
+        {"type": "cloze", "fr": "Le maire a demandé aux citoyens ___ patienter encore quelques mois.", "answer": "de", "options": ["de", "à", "que", "pour"], "fa": "شهردار از شهروندان خواست که چند ماه دیگر صبر کنند.", "why": "جمله‌ی امری در نقل‌قول می‌شود de + مصدر: demander à quelqu'un de faire."},
+        {"type": "choice", "q": "جمله‌ی اصلی: Nous avons baissé les taxes. نقل درست کدام است؟", "options": ["Il a affirmé qu'ils aient baissé les taxes.", "Il a affirmé qu'ils avaient baissé les taxes.", "Il a affirmé qu'ils baisseraient les taxes.", "Il a affirmé d'avoir baissé les taxes."], "answer": 1, "why": "passé composé ← plus-que-parfait. بعد از affirmer التزامی نمی‌آید و مصدر هم بدون de می‌آید (affirmer avoir baissé)."},
+        {"type": "cloze", "fr": "Elle a voulu savoir ___ les citoyens pensaient du projet.", "answer": "ce que", "options": ["ce que", "qu'est-ce que", "que", "quoi"], "fa": "او می‌خواست بداند شهروندان درباره‌ی این طرح چه فکر می‌کنند.", "why": "qu'est-ce que در نقل‌قول غیرمستقیم به ce que تبدیل می‌شود."},
+        {"type": "cloze", "fr": "Il y a trois ans, il avait assuré que les travaux ___ avant l'hiver suivant.", "answer": "se termineraient", "options": ["se termineraient", "se terminent", "se termineront", "se terminer"], "fa": "سه سال پیش او اطمینان داده بود که کارها پیش از زمستانِ بعد تمام خواهد شد.", "why": "فعل اصلی گذشته است (avait assuré)، پس آینده به conditionnel تبدیل می‌شود."},
+        {"type": "order", "fr": "Elle a affirmé qu'elle avait tenu parole.", "fa": "او با قاطعیت گفت که به قولش عمل کرده بود."},
+        {"type": "order", "fr": "Il a demandé si le projet serait abandonné.", "fa": "او پرسید که آیا طرح کنار گذاشته خواهد شد."}
+      ]
+    },
+    {
+      "title": {"fr": "Choisir le verbe introducteur", "fa": "انتخاب فعلِ نقل: affirmer, nier, souligner, prétendre…"},
+      "explain": "فعل **dire** خنثی است. در خلاصه‌نویسی و گزارش، با انتخابِ فعلِ نقل نشان می‌دهی گوینده **چطور** حرف زده و خودت چقدر حرفش را باور داری:\n\n• **affirmer**: با اطمینان گفتن. **souligner**: روی نکته‌ای تأکید کردن. **préciser**: جزئیات اضافه کردن.\n• **reconnaître / admettre**: قبول کردنِ چیزی که به ضرر خودِ گوینده است.\n• **nier**: انکار کردن. **démentir**: تکذیبِ رسمیِ یک خبر.\n• **laisser entendre**: غیرمستقیم فهماندن.\n• **prétendre**: ادعا کردن؛ یعنی راوی شک دارد. مراقب باش: معادل pretend انگلیسی نیست (وانمود کردن = faire semblant).\n\nساختار: اگر فاعلِ دو فعل یکی باشد، می‌توانی مصدر بیاوری، بدون de: Il affirme **avoir** raison. Elle nie **avoir menti**. بعد از nier que در زبان سنجیده التزامی می‌آید: Il nie que ce **soit** vrai. دقت کن: insister **sur** quelque chose، ولی souligner quelque chose.",
+      "table": [
+        ["affirmer", "با قاطعیت گفتن"],
+        ["souligner", "تأکید کردن"],
+        ["préciser", "دقیق‌تر کردن؛ جزئیات دادن"],
+        ["reconnaître", "اذعان کردن (به ضرر خود)"],
+        ["nier / démentir", "انکار کردن / تکذیب کردن"],
+        ["laisser entendre", "تلویحاً گفتن"],
+        ["prétendre", "ادعا کردن (راوی شک دارد)"]
+      ],
+      "examples": [
+        {"fr": "Le maire affirme avoir tenu toutes ses promesses.", "fa": "شهردار با قاطعیت می‌گوید که به همه‌ی وعده‌هایش عمل کرده است."},
+        {"fr": "Elle a reconnu que le projet avait pris du retard.", "fa": "او اذعان کرد که طرح عقب افتاده بود."},
+        {"fr": "Il nie avoir menti aux citoyens.", "fa": "او انکار می‌کند که به شهروندان دروغ گفته باشد."},
+        {"fr": "L'opposition prétend que les chiffres sont faux.", "fa": "مخالفان ادعا می‌کنند که آمار نادرست است."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Le ministre ___ avoir reçu de l'argent : selon lui, tout est faux.", "answer": "nie", "options": ["nie", "souligne", "reconnaît", "précise"], "fa": "وزیر انکار می‌کند که پولی گرفته باشد: به گفته‌ی او همه‌اش دروغ است.", "why": "«tout est faux» یعنی او انکار می‌کند: nier + avoir + اسم مفعول."},
+        {"type": "cloze", "fr": "Après avoir longtemps refusé de l'admettre, la mairesse ___ enfin que le déficit avait augmenté.", "answer": "a reconnu", "options": ["a reconnu", "a nié", "a prétendu", "a démenti"], "fa": "شهردار بعد از مدت‌ها که حاضر نبود قبول کند، سرانجام اذعان کرد که کسری بودجه بیشتر شده بود.", "why": "reconnaître یعنی سرانجام پذیرفتنِ چیزی ناخوشایند؛ «refusé de l'admettre … enfin» همین را نشان می‌دهد."},
+        {"type": "choice", "q": "خبرنگار می‌نویسد: Il prétend être innocent. این جمله چه چیزی را می‌رساند؟", "options": ["او وانمود می‌کند بی‌گناه است.", "خبرنگار مطمئن است که او بی‌گناه است.", "او می‌گوید بی‌گناه است، ولی خبرنگار شک دارد."], "answer": 2, "why": "prétendre = ادعا کردن، با این بار معنایی که راوی حرف را تأیید نمی‌کند. «وانمود کردن» می‌شود faire semblant."},
+        {"type": "cloze", "fr": "Elle n'a rien dit clairement, mais elle a ___ qu'elle quitterait la politique.", "answer": "laissé entendre", "options": ["laissé entendre", "démenti", "nié", "juré"], "fa": "او چیزی را به‌روشنی نگفت، اما تلویحاً فهماند که سیاست را کنار خواهد گذاشت.", "why": "وقتی کسی چیزی را غیرمستقیم می‌رساند: laisser entendre que."},
+        {"type": "cloze", "fr": "Le porte-parole a ___ la rumeur d'une démission : le ministre reste en poste.", "answer": "démenti", "options": ["démenti", "confirmé", "reconnu", "souligné"], "fa": "سخنگو شایعه‌ی استعفا را تکذیب کرد: وزیر سر کارش می‌ماند.", "why": "وزیر می‌ماند، پس شایعه نادرست بوده است: démentir une rumeur."},
+        {"type": "cloze", "fr": "L'élue a ___ deux fois sur ce point : pour elle, c'est la priorité.", "answer": "insisté", "options": ["insisté", "souligné", "affirmé", "précisé"], "fa": "این مقام منتخب دو بار روی این نکته پافشاری کرد: از نظر او اولویت همین است.", "why": "فقط insister با sur می‌آید؛ souligner مفعول مستقیم می‌گیرد (souligner ce point)."},
+        {"type": "cloze", "fr": "Il affirme ___ toujours respecté la loi.", "answer": "avoir", "options": ["avoir", "d'avoir", "qu'il", "être"], "fa": "او با قاطعیت می‌گوید که همیشه قانون را رعایت کرده است.", "why": "affirmer + مصدر گذشته، بدون de: affirmer avoir respecté."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Elle a nié d'être au courant.", "Elle a nié avoir été au courant.", "Elle a nié qu'elle soit pas au courant."], "answer": 1, "why": "nier + مصدر بدون de می‌آید: nier avoir été."},
+        {"type": "cloze", "fr": "Il a annoncé des travaux, puis il a ___ qu'ils dureraient six mois.", "answer": "précisé", "options": ["précisé", "nié", "démenti", "esquivé"], "fa": "او از کارهای عمرانی خبر داد و بعد مشخص کرد که شش ماه طول می‌کشد.", "why": "او جزئیاتی به خبرش اضافه می‌کند: préciser que."},
+        {"type": "order", "fr": "Il a nié avoir menti aux électeurs.", "fa": "او انکار کرد که به رأی‌دهندگان دروغ گفته است."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "L'invitée du matin : la mairesse fait son bilan", "fa": "مهمان صبح: شهردار از کارنامه‌اش می‌گوید"},
+    "context": "در یک برنامه‌ی صبحگاهی رادیو در کبک، امیلی (مجری) با هلن بوشار، شهردار شهر خیالی ریویر-او-پن، گفت‌وگو می‌کند. یک سال به انتخابات شهرداری مانده است.",
+    "lines": [
+      {"s": "A", "name": "Émilie, animatrice", "fr": "Bonjour à tous. Ce matin, je reçois Hélène Bouchard, mairesse de Rivière-aux-Pins. Madame Bouchard, il reste un an avant le scrutin. Quel bilan faites-vous de votre mandat ?", "fa": "سلام به همه. امروز صبح میزبان هلن بوشار، شهردار ریویر-او-پن، هستم. خانم بوشار، یک سال تا رأی‌گیری مانده است. کارنامه‌ی دوره‌ی مسئولیت‌تان را چطور ارزیابی می‌کنید؟"},
+      {"s": "B", "name": "Hélène Bouchard", "fr": "Bonjour. Écoutez, je suis fière de ce bilan. Nous avons rénové trois écoles et, surtout, nous avons lancé la nouvelle ligne d'autobus rapide que j'avais promise.", "fa": "سلام. ببینید، من به این کارنامه افتخار می‌کنم. سه مدرسه را بازسازی کرده‌ایم و مهم‌تر از همه، خط جدید اتوبوس تندرو را که قولش را داده بودم راه انداخته‌ایم."},
+      {"s": "A", "name": "Émilie, animatrice", "fr": "L'opposition affirme pourtant que ce projet a coûté deux fois plus cher que prévu.", "fa": "با این حال مخالفان می‌گویند این طرح دو برابرِ پیش‌بینی هزینه برداشته است."},
+      {"s": "B", "name": "Hélène Bouchard", "fr": "C'est faux. Les coûts ont augmenté de quinze pour cent, pas de cent pour cent. Et, euh, je le reconnais, il y a eu des retards sur le chantier.", "fa": "این درست نیست. هزینه‌ها پانزده درصد بالا رفته، نه صد درصد. و، اِم، قبول دارم که کار ساخت با تأخیر روبه‌رو شد."},
+      {"s": "A", "name": "Émilie, animatrice", "fr": "Des retards de combien de temps ?", "fa": "چقدر تأخیر؟"},
+      {"s": "B", "name": "Hélène Bouchard", "fr": "De huit mois. Mais la ligne sera en service dès le mois de mars, je m'y engage.", "fa": "هشت ماه. اما خط از ماه مارس راه می‌افتد؛ این را تعهد می‌دهم."},
+      {"s": "A", "name": "Émilie, animatrice", "fr": "Parlons des taxes. Allez-vous les augmenter l'an prochain ?", "fa": "برویم سراغ مالیات‌ها. سال آینده آن‌ها را بالا می‌برید؟"},
+      {"s": "B", "name": "Hélène Bouchard", "fr": "Ben, vous savez, rien n'est décidé. Le conseil municipal votera le budget en décembre. Ce que je peux dire, c'est que le logement restera notre priorité.", "fa": "خب، می‌دانید، هنوز هیچ تصمیمی گرفته نشده. شورای شهر در دسامبر به بودجه رأی می‌دهد. چیزی که می‌توانم بگویم این است که مسکن اولویت ما باقی می‌ماند."},
+      {"s": "A", "name": "Émilie, animatrice", "fr": "Vous ne répondez pas vraiment à ma question.", "fa": "واقعاً به سؤال من جواب نمی‌دهید."},
+      {"s": "B", "name": "Hélène Bouchard", "fr": "Je vous réponds honnêtement : je ne peux pas promettre ce qui ne dépend pas seulement de moi.", "fa": "صادقانه جواب می‌دهم: نمی‌توانم درباره‌ی چیزی قول بدهم که فقط به من بستگی ندارد."},
+      {"s": "A", "name": "Émilie, animatrice", "fr": "Dernière question : serez-vous candidate l'an prochain ?", "fa": "سؤال آخر: سال آینده نامزد می‌شوید؟"},
+      {"s": "B", "name": "Hélène Bouchard", "fr": "Disons que j'ai encore beaucoup de projets pour cette ville. Je l'annoncerai en temps voulu.", "fa": "بگذارید این‌طور بگویم که هنوز برای این شهر طرح‌های زیادی دارم. در زمان مناسب اعلامش می‌کنم."},
+      {"s": "A", "name": "Émilie, animatrice", "fr": "Merci, madame la mairesse. Chers auditeurs, on se retrouve après les nouvelles.", "fa": "ممنون، خانم شهردار. شنوندگان عزیز، بعد از اخبار دوباره با شما هستیم."}
+    ],
+    "questions": [
+      {"q": "Quel est le sujet principal de cet entretien ?", "options": ["L'ouverture officielle d'une ligne d'autobus", "Le bilan de la mairesse à un an des élections", "Le vote du budget par le conseil municipal", "La candidature d'une élue de l'opposition"], "answer": 1, "why": "مجری از همان اول می‌پرسد: «il reste un an avant le scrutin. Quel bilan faites-vous de votre mandat ?». اتوبوس و بودجه فقط بخشی از این کارنامه‌اند."},
+      {"q": "Que dit la mairesse au sujet du coût du projet d'autobus ?", "options": ["Il a doublé à cause des retards du chantier.", "Il est resté conforme à ce qui était prévu.", "Il sera voté en décembre par le conseil.", "Il a dépassé les prévisions, mais bien moins que ne le dit l'opposition."], "answer": 3, "why": "می‌گوید: «Les coûts ont augmenté de quinze pour cent, pas de cent pour cent»؛ یعنی افزایش بوده، اما نه دو برابر."},
+      {"q": "Que reconnaît madame Bouchard ?", "options": ["Que les travaux ont pris du retard", "Que les taxes augmenteront l'an prochain", "Que le projet a coûté deux fois plus cher", "Que trois écoles n'ont pas été rénovées"], "answer": 0, "why": "«je le reconnais, il y a eu des retards sur le chantier»؛ بعد هم می‌گوید هشت ماه."},
+      {"q": "Comment la mairesse réagit-elle à la question sur les taxes ?", "options": ["Elle promet qu'elles n'augmenteront pas.", "Elle annonce une hausse pour financer le logement.", "Elle évite de s'engager et renvoie au vote du conseil.", "Elle refuse d'en parler avant le scrutin."], "answer": 2, "why": "می‌گوید «rien n'est décidé» و «Le conseil municipal votera le budget en décembre»؛ مجری هم می‌گوید: «Vous ne répondez pas vraiment à ma question»."},
+      {"q": "Que peut-on déduire de la dernière réponse de la mairesse ?", "options": ["Elle a décidé de quitter la politique municipale.", "Elle envisage sans doute de se représenter, sans le dire ouvertement.", "Elle annoncera sa candidature après les nouvelles.", "Elle n'a plus de projets pour la ville."], "answer": 1, "why": "«j'ai encore beaucoup de projets pour cette ville» و «Je l'annoncerai en temps voulu»: نه می‌گوید آری، نه می‌گوید نه، اما معلوم است که می‌خواهد بماند."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "La mairesse Bouchard défend son bilan, mais esquive la question des taxes", "fa": "شهردار بوشار از کارنامه‌اش دفاع می‌کند، اما از سؤال مالیات‌ها طفره می‌رود"},
+    "kind": "article",
+    "fr": "RIVIÈRE-AUX-PINS — Invitée hier matin à l'émission « Le Grand Entretien », la mairesse Hélène Bouchard a dressé un bilan flatteur de son mandat, à un an du scrutin municipal.\n\nElle a d'abord rappelé que trois écoles avaient été rénovées et que la ligne d'autobus rapide, promise pendant sa campagne électorale, était enfin lancée. À l'opposition, qui prétend que le projet a coûté deux fois plus cher que prévu, elle a répondu que c'était faux : selon elle, la hausse des coûts se limiterait à quinze pour cent. Elle a toutefois reconnu que le chantier avait pris huit mois de retard et s'est engagée à ce que la ligne soit en service dès le mois de mars.\n\nSur les taxes, en revanche, l'élue s'est montrée beaucoup moins précise. Relancée par l'animatrice, elle a seulement indiqué que rien n'était décidé et que le conseil municipal voterait le budget en décembre. Elle a souligné que le logement resterait la priorité de son équipe, sans expliquer comment elle comptait la financer.\n\nQuant à son avenir politique, madame Bouchard a laissé entendre qu'elle pourrait être candidate, en ajoutant qu'elle l'annoncerait « en temps voulu ».\n\nJoint par téléphone, le porte-parole de l'opposition a déploré « un exercice de communication » et a affirmé que les citoyens attendaient des réponses claires. Difficile de lui donner tort : on retiendra de cet entretien une mairesse sûre de son bilan, mais étonnamment discrète dès qu'il s'agit de l'avenir.",
+    "fa": "ریویر-او-پن — هلن بوشار، شهردار، که دیروز صبح مهمان برنامه‌ی «گفت‌وگوی بزرگ» بود، یک سال مانده به انتخابات شهرداری کارنامه‌ای درخشان از دوره‌ی مسئولیتش ارائه داد.\n\nاو ابتدا یادآوری کرد که سه مدرسه بازسازی شده و خط اتوبوس تندرو، که در کارزار انتخاباتی‌اش وعده داده بود، سرانجام راه افتاده است. در پاسخ به مخالفان که ادعا می‌کنند این طرح دو برابرِ پیش‌بینی هزینه برداشته، گفت که این حرف نادرست است: به گفته‌ی او افزایش هزینه‌ها از پانزده درصد بیشتر نیست. با این حال اذعان کرد که کار ساخت هشت ماه عقب افتاده و متعهد شد که خط از ماه مارس راه بیفتد.\n\nاما درباره‌ی مالیات‌ها، این مقام منتخب بسیار کمتر دقیق بود. وقتی مجری دوباره سؤالش را پیش کشید، فقط گفت که هنوز هیچ تصمیمی گرفته نشده و شورای شهر در ماه دسامبر به بودجه رأی خواهد داد. او تأکید کرد که مسکن اولویت تیمش باقی خواهد ماند، بی‌آنکه توضیح دهد هزینه‌ی آن را چگونه می‌خواهد تأمین کند.\n\nدرباره‌ی آینده‌ی سیاسی‌اش هم خانم بوشار تلویحاً گفت که ممکن است نامزد شود و افزود که این را «در زمان مناسب» اعلام خواهد کرد.\n\nسخنگوی مخالفان، که تلفنی با او تماس گرفتیم، از «یک نمایش تبلیغاتی» ابراز تأسف کرد و گفت شهروندان منتظر پاسخ‌های روشن‌اند. سخت می‌شود به او حق نداد: آنچه از این گفت‌وگو در یاد می‌ماند شهرداری است که به کارنامه‌اش اطمینان دارد، اما همین که پای آینده به میان می‌آید به طرز عجیبی کم‌حرف می‌شود.",
+    "questions": [
+      {"q": "Quel est le but principal de cet article ?", "options": ["Annoncer la candidature de la mairesse au prochain scrutin", "Présenter le budget voté par le conseil municipal", "Résumer une entrevue radiophonique et en proposer une lecture critique", "Publier la réponse officielle de l'opposition"], "answer": 2, "why": "متن گفته‌های شهردار را در برنامه‌ی رادیویی نقل می‌کند (elle a rappelé que…, elle a reconnu que…) و در پایان داوری هم می‌کند: «Difficile de lui donner tort»."},
+      {"q": "D'après l'article, qu'a admis la mairesse ?", "options": ["Le chantier n'a pas respecté le calendrier prévu.", "Le projet a coûté le double du montant prévu.", "Les taxes seront augmentées en décembre.", "Le logement n'est plus sa priorité."], "answer": 0, "why": "«Elle a toutefois reconnu que le chantier avait pris huit mois de retard». دو برابر شدنِ هزینه را او رد کرده است (c'était faux)."},
+      {"q": "Pourquoi le journaliste emploie-t-il le verbe « prétend » à propos de l'opposition ?", "options": ["Pour montrer que l'opposition fait semblant de critiquer", "Pour indiquer qu'il partage l'avis de l'opposition", "Pour rappeler que l'opposition a présenté ses excuses", "Pour signaler que cette affirmation n'est pas vérifiée"], "answer": 3, "why": "prétendre = ادعا کردن؛ راوی با این فعل نشان می‌دهد که درستیِ حرف را تأیید نمی‌کند. به معنی «وانمود کردن» (faire semblant) نیست."},
+      {"q": "Que sait-on de l'avenir politique de madame Bouchard ?", "options": ["Elle a annoncé sa candidature pendant l'émission.", "Sa candidature est probable, mais elle n'est pas confirmée.", "Elle renoncera à se présenter en temps voulu.", "Elle attend le vote du budget pour se décider."], "answer": 1, "why": "«a laissé entendre qu'elle pourrait être candidate» و «elle l'annoncerait en temps voulu»: فقط اشاره‌ای غیرمستقیم است، نه اعلام رسمی."},
+      {"q": "Quelle est l'attitude de l'auteur envers la mairesse ?", "options": ["Il admire la clarté de ses réponses sur les taxes.", "Il lui reproche d'avoir un mauvais bilan.", "Il juge qu'elle est restée trop vague sur ses intentions.", "Il reste neutre et ne donne aucun avis."], "answer": 2, "why": "«beaucoup moins précise»، «sans expliquer comment»، «Difficile de lui donner tort» و «étonnamment discrète dès qu'il s'agit de l'avenir» نشان می‌دهد نویسنده او را مبهم می‌داند."}
+    ]
+  },
+  "pron": {
+    "title": "کلمه‌های پرکننده‌ی گفتار: euh, ben, du coup, genre, tu sais",
+    "explain": "در گفت‌وگوی واقعی (و در فایل‌های شنیداری آزمون) آدم‌ها وسط حرف مکث می‌کنند و کلمه‌هایی می‌گویند که معنای خاصی ندارند. لازم نیست آن‌ها را ترجمه کنی؛ فقط باید بشناسی‌شان تا حواست از اصل حرف پرت نشود.\n\n• **euh** = «اِم…»: گوینده دارد فکر می‌کند.\n• **ben** (شکل کوتاهِ bien؛ با واکه‌ی خیشومیِ in خوانده می‌شود) = «خب…».\n• **du coup** = «در نتیجه؛ خب پس». در فرانسه خیلی رایج است.\n• **genre** = «مثلاً؛ یه چیزی تو مایه‌های».\n• **tu sais / vous savez** (در کبک: t'sais) = «می‌دونی…».\n\nخودت در آزمون شفاهی زیاد از این‌ها استفاده نکن؛ به‌جای euh طولانی بگو «Eh bien…» یا «Disons que…».",
+    "examples": [
+      {"fr": "Euh, je ne sais pas trop.", "fa": "«اِم… خیلی مطمئن نیستم.» euh فقط مکث است."},
+      {"fr": "Ben, ça dépend des jours.", "fa": "«خب، بستگی به روزش داره.» ben با واکه‌ی خیشومی خوانده می‌شود."},
+      {"fr": "Il était en retard, du coup on a commencé sans lui.", "fa": "«دیر کرده بود، برای همین بدون او شروع کردیم.» du coup = در نتیجه."},
+      {"fr": "Il y avait, genre, deux cents personnes.", "fa": "«مثلاً یه دویست نفری بودند.» genre اینجا معنای «نوع» ندارد."},
+      {"fr": "C'est compliqué, tu sais.", "fa": "«پیچیده‌ست، می‌دونی.» tu sais سؤال نیست و جواب نمی‌خواهد."}
+    ]
+  },
+  "writing": {
+    "prompt": "دوستت کریم مصاحبه‌ی رادیوییِ شهردار را نشنیده است. در یک ایمیل ۱۲۰ تا ۱۶۰ کلمه‌ای برایش خلاصه کن که شهردار چه گفت: کارنامه، مالیات‌ها، نامزدی. همه‌چیز را در گذشته نقل کن، دست‌کم چهار فعلِ نقلِ متفاوت به کار ببر و در پایان برداشت خودت را در یک جمله بنویس.",
+    "minWords": 120,
+    "model": "Bonjour Karim,\n\nTu m'as demandé ce que la mairesse avait dit hier à la radio. Voici l'essentiel.\n\nD'abord, elle a défendu son bilan : elle a rappelé que trois écoles avaient été rénovées et que la ligne d'autobus rapide était lancée. Elle a nié que le projet ait coûté deux fois plus cher que prévu, mais elle a reconnu que le chantier avait pris huit mois de retard. Elle a promis que la ligne serait en service en mars.\n\nEnsuite, l'animatrice lui a demandé si elle augmenterait les taxes. Là, elle est restée vague : elle a simplement répondu que le conseil municipal voterait le budget en décembre.\n\nEnfin, elle a laissé entendre qu'elle serait candidate l'an prochain, sans le confirmer.\n\nBref, elle semblait sûre d'elle, mais j'aurais aimé des réponses plus claires.\n\nÀ bientôt,\nNima",
+    "checklist": [
+      "بعد از فعلِ نقلِ گذشته، زمان‌ها را یک پله عقب بردم (était, avaient été, serait…)",
+      "دست‌کم چهار فعلِ نقلِ متفاوت به کار بردم (rappeler, nier, reconnaître, laisser entendre…)",
+      "سؤال را با si نقل کردم، بدون علامت سؤال",
+      "متن را با D'abord / Ensuite / Enfin مرتب کردم و برداشت خودم را در آخر نوشتم"
+    ]
+  },
+  "speaking": {
+    "prompt": "همکارت مصاحبه‌ی شهردار را نشنیده است. در حدود یک دقیقه برایش تعریف کن: سه نکته‌ی اصلی و برداشت خودت. از فعل‌های نقلِ متنوع استفاده کن و زمان‌ها را در گذشته نگه دار.",
+    "model": "Hier matin, la mairesse était l'invitée de la radio. En gros, elle a dit trois choses. Premièrement, elle a défendu son bilan : elle a rappelé qu'elle avait lancé la ligne d'autobus rapide, mais elle a reconnu qu'il y avait eu huit mois de retard. Deuxièmement, quand l'animatrice lui a demandé si elle augmenterait les taxes, elle a esquivé la question en disant que le conseil municipal déciderait en décembre. Enfin, elle a laissé entendre qu'elle se représenterait. Personnellement, j'ai trouvé qu'elle était sûre d'elle, mais pas très claire.",
+    "hints": [
+      "Elle a d'abord rappelé que…",
+      "Elle a reconnu que…",
+      "Quand on lui a demandé si…, elle a répondu que…",
+      "Elle a laissé entendre que…",
+      "En résumé, …"
+    ]
+  },
+  "tefTip": "در مصاحبه‌ها و گزارش‌های رادیوییِ بخش شنیداری TEF، سؤال‌ها اغلب می‌پرسند مهمان چه چیزی را «تأیید می‌کند»، «انکار می‌کند» یا «قبول دارد». هنگام گوش دادن، کنار هر نکته موضع گوینده را هم یادداشت کن (+ / − / ؟). در بخش خواندن هم فعل‌هایی مثل prétendre و reconnaître کلیدِ سؤال‌های «نظر نویسنده» هستند."
+}

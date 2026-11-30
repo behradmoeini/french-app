@@ -1,0 +1,189 @@
+{
+  "id": "b1-06",
+  "level": "B1",
+  "order": 6,
+  "emoji": "🤝",
+  "title": {"fr": "Convaincre un ami", "fa": "قانع کردن دوست (بخش B شفاهی TEF)", "en": "Persuading a friend (TEF speaking B)"},
+  "goals": [
+    "یک آگهی را برای دوستم معرفی کنم و او را به شرکت در آن فعالیت تشویق کنم",
+    "دلیل‌هایم را با d'abord، en plus و d'ailleurs مرتب کنم و با par contre و pourtant به مخالفت‌ها جواب بدهم",
+    "با ضمیرهای en و y از تکرار جلوگیری کنم (J'y pense، J'en ai envie)"
+  ],
+  "vocab": [
+    {"fr": "le bénévolat", "fa": "کار داوطلبانه", "en": "volunteering", "pos": "n", "g": "m", "ex": {"fr": "Je fais du bénévolat le samedi matin.", "fa": "شنبه‌صبح‌ها کار داوطلبانه می‌کنم."}, "note": "با faire می‌آید: faire du bénévolat. در کانادا برای تازه‌واردها راه خوبی برای تمرین زبان و پیدا کردن آشناست."},
+    {"fr": "le bénévole", "fa": "داوطلب", "en": "volunteer", "pos": "n", "g": "mf", "ex": {"fr": "L'organisme cherche des bénévoles pour samedi.", "fa": "این سازمان برای شنبه دنبال داوطلب می‌گردد."}, "note": "مؤنث: la bénévole. صفت هم هست: un travail bénévole."},
+    {"fr": "l'organisme", "fa": "سازمان؛ نهاد", "en": "organization", "pos": "n", "g": "m", "ex": {"fr": "Cet organisme aide les nouveaux arrivants.", "fa": "این سازمان به تازه‌واردها کمک می‌کند."}, "note": "در کبک un organisme communautaire یعنی سازمان مردم‌نهادِ محله."},
+    {"fr": "la banque alimentaire", "fa": "بانک غذا", "en": "food bank", "pos": "n", "g": "f", "ex": {"fr": "La banque alimentaire prépare des paniers chaque semaine.", "fa": "بانک غذا هر هفته سبدهای غذا آماده می‌کند."}},
+    {"fr": "le don", "fa": "کمک اهدایی؛ هدیه", "en": "donation", "pos": "n", "g": "m", "ex": {"fr": "Chaque don aide une famille du quartier.", "fa": "هر کمک اهدایی به یک خانواده‌ی محله کمک می‌کند."}, "note": "تودماغی تلفظ می‌شود و n شنیده نمی‌شود. faire un don = اهدا کردن."},
+    {"fr": "donner un coup de main", "fa": "کمک کردن (دوستانه)", "en": "to lend a hand", "pos": "expr", "ex": {"fr": "Tu peux me donner un coup de main ?", "fa": "می‌توانی یک کمکی به من بکنی؟"}, "note": "خودمانی است؛ با دوستان و همکاران. رسمی‌تر: aider."},
+    {"fr": "participer", "fa": "شرکت کردن", "en": "to take part", "pos": "v", "ex": {"fr": "J'aimerais participer à cet atelier.", "fa": "دوست دارم در این کارگاه شرکت کنم."}, "note": "همیشه با à می‌آید: participer à quelque chose. با ضمیر: j'y participe."},
+    {"fr": "s'engager", "fa": "متعهد شدن؛ قول دادن", "en": "to commit oneself", "pos": "v", "ex": {"fr": "Je ne veux pas m'engager pour un an.", "fa": "نمی‌خواهم برای یک سال متعهد شوم."}},
+    {"fr": "convaincre", "fa": "قانع کردن", "en": "to convince", "pos": "v", "ex": {"fr": "Tu m'as convaincu, je viens avec toi.", "fa": "قانعم کردی، با تو می‌آیم."}, "note": "صرف: je convaincs, nous convainquons. اسم مفعول: convaincu."},
+    {"fr": "hésiter", "fa": "تردید داشتن؛ دودل بودن", "en": "to hesitate", "pos": "v", "ex": {"fr": "J'hésite encore entre les deux activités.", "fa": "هنوز بین این دو فعالیت دودلم."}},
+    {"fr": "l'argument", "fa": "دلیل؛ استدلال", "en": "argument (reason)", "pos": "n", "g": "m", "ex": {"fr": "Ton argument est bon, mais j'hésite.", "fa": "دلیلت خوب است، ولی دودلم."}, "note": "در فرانسه یعنی «دلیل»، نه «دعوا» (برخلاف argument انگلیسی)."},
+    {"fr": "l'avantage", "fa": "مزیت؛ خوبی", "en": "advantage", "pos": "n", "g": "m", "ex": {"fr": "Le grand avantage, c'est le prix.", "fa": "مزیت بزرگش قیمت است."}, "note": "کلمه‌های مختوم به age- معمولاً مذکرند: un avantage."},
+    {"fr": "l'inconvénient", "fa": "عیب؛ ایراد", "en": "drawback", "pos": "n", "g": "m", "ex": {"fr": "Le seul inconvénient, c'est la distance.", "fa": "تنها ایرادش دوری راه است."}, "note": "سه مصوت تودماغی دارد: in ،con ،ent. حرف t آخر خوانده نمی‌شود."},
+    {"fr": "l'occasion", "fa": "فرصت", "en": "opportunity", "pos": "n", "g": "f", "ex": {"fr": "C'est une belle occasion de rencontrer des gens.", "fa": "فرصت خوبی برای آشنا شدن با آدم‌هاست."}, "note": "d'occasion یعنی «دست‌دوم»: une auto d'occasion."},
+    {"fr": "rater", "fa": "از دست دادن", "en": "to miss (informal)", "pos": "v", "ex": {"fr": "Ne rate pas cette occasion !", "fa": "این فرصت را از دست نده!"}, "note": "خودمانی است؛ رسمی‌تر: manquer. rater l'autobus = به اتوبوس نرسیدن."},
+    {"fr": "profiter", "fa": "استفاده کردن؛ بهره بردن", "en": "to make the most of", "pos": "v", "ex": {"fr": "Il faut profiter de l'été à Montréal.", "fa": "باید از تابستان مونترآل استفاده کرد."}, "note": "profiter de + اسم. با ضمیر: j'en profite. بار منفیِ «سوءاستفاده» ندارد."},
+    {"fr": "la rencontre", "fa": "آشنایی؛ دیدار", "en": "encounter; meeting", "pos": "n", "g": "f", "ex": {"fr": "J'ai fait de belles rencontres au club.", "fa": "در باشگاه با آدم‌های خوبی آشنا شدم."}, "note": "faire des rencontres = با آدم‌های تازه آشنا شدن."},
+    {"fr": "l'ambiance", "fa": "جو؛ حال‌وهوا", "en": "atmosphere", "pos": "n", "g": "f", "ex": {"fr": "L'ambiance est très bonne dans ce groupe.", "fa": "جو این گروه خیلی خوب است."}, "note": "کلمه‌های مختوم به ance- مؤنث‌اند."},
+    {"fr": "enrichissant", "fa": "پربار؛ آموزنده", "en": "rewarding", "pos": "adj", "ex": {"fr": "Le bénévolat est une expérience enrichissante.", "fa": "کار داوطلبانه تجربه‌ی پرباری است."}, "note": "از riche (ثروتمند)؛ یعنی چیزی که آدم را از نظر تجربه «غنی» می‌کند."},
+    {"fr": "débordé", "fa": "خیلی گرفتار", "en": "swamped", "pos": "adj", "ex": {"fr": "Je suis débordée cette semaine, désolée.", "fa": "این هفته خیلی گرفتارم، ببخشید."}, "note": "بهانه‌ی شماره‌ی یکِ دوستت در آزمون! از déborder (سرریز شدن)."},
+    {"fr": "l'atelier", "fa": "کارگاه", "en": "workshop", "pos": "n", "g": "m", "ex": {"fr": "La bibliothèque offre un atelier de cuisine gratuit.", "fa": "کتابخانه یک کارگاه آشپزی رایگان برگزار می‌کند."}, "note": "حرف r آخر خوانده نمی‌شود: «اَتُلیه». همان «آتلیه»ی فارسی است، ولی به معنی کارگاه و کلاس عملی."},
+    {"fr": "le plein air", "fa": "فضای باز؛ طبیعت‌گردی", "en": "the outdoors", "pos": "n", "g": "m", "ex": {"fr": "J'adore les activités de plein air.", "fa": "عاشق فعالیت‌های فضای بازم."}, "note": "در کبک خیلی رایج است: un club de plein air، un magasin de plein air."},
+    {"fr": "se débrouiller", "fa": "از پس کاری برآمدن؛ گلیم خود را از آب کشیدن", "en": "to manage; to get by", "pos": "v", "ex": {"fr": "Ne t'inquiète pas, tu vas te débrouiller.", "fa": "نگران نباش، از پسش برمی‌آیی."}},
+    {"fr": "tenter", "fa": "وسوسه کردن؛ جذاب بودن برای", "en": "to tempt; to appeal to", "pos": "v", "ex": {"fr": "Une sortie en raquettes, ça te tente ?", "fa": "یک گردش با کفش برفی، پایه‌ای؟"}, "note": "Ça te tente ? = «پایه‌ای؟ دوست داری؟». جمله‌ی عالی برای شروع دعوت."},
+    {"fr": "en plus", "fa": "به‌علاوه؛ تازه", "en": "what's more", "pos": "adv", "ex": {"fr": "C'est gratuit et, en plus, c'est amusant.", "fa": "رایگان است و تازه، سرگرم‌کننده هم هست."}, "note": "وقتی به معنی «به‌علاوه» است، s آخر خوانده می‌شود: «آن پلوس»."},
+    {"fr": "d'ailleurs", "fa": "وانگهی؛ اتفاقاً", "en": "besides; in fact", "pos": "adv", "ex": {"fr": "Je connais ce club ; d'ailleurs, j'y vais souvent.", "fa": "این باشگاه را می‌شناسم؛ اتفاقاً زیاد آن‌جا می‌روم."}, "note": "با ailleurs (جای دیگر) اشتباه نشود."},
+    {"fr": "par contre", "fa": "ولی در عوض؛ از طرف دیگر", "en": "on the other hand", "pos": "adv", "ex": {"fr": "C'est loin ; par contre, c'est gratuit.", "fa": "دور است؛ ولی در عوض رایگان است."}, "note": "در گفتار خیلی رایج است. شکل رسمی‌ترش (en revanche) را بعداً می‌بینی."},
+    {"fr": "pourtant", "fa": "با این حال؛ با وجود این", "en": "yet; however", "pos": "adv", "ex": {"fr": "Il fait froid, pourtant j'ai envie de sortir.", "fa": "هوا سرد است، با این حال دلم می‌خواهد بیرون بروم."}, "note": "حرف t آخر خوانده نمی‌شود."},
+    {"fr": "franchement", "fa": "راستش؛ صادقانه", "en": "frankly", "pos": "adv", "ex": {"fr": "Franchement, tu devrais essayer une fois.", "fa": "راستش، باید یک بار امتحان کنی."}},
+    {"fr": "ça vaut la peine", "fa": "می‌ارزد", "en": "it's worth it", "pos": "expr", "ex": {"fr": "C'est un peu loin, mais ça vaut la peine.", "fa": "کمی دور است، ولی می‌ارزد."}, "note": "از فعل valoir (ارزیدن). Ça vaut la peine d'essayer = به امتحانش می‌ارزد."}
+  ],
+  "phrases": [
+    {"fr": "J'ai vu une annonce intéressante.", "fa": "یک آگهی جالب دیدم.", "en": "I saw an interesting ad."},
+    {"fr": "Tu devrais venir avec moi.", "fa": "باید با من بیایی.", "en": "You should come with me."},
+    {"fr": "Qu'est-ce que tu en penses ?", "fa": "نظرت درباره‌اش چیست؟", "en": "What do you think of it?"},
+    {"fr": "Franchement, ça vaut la peine.", "fa": "راستش، می‌ارزد.", "en": "Frankly, it's worth it."},
+    {"fr": "Je comprends, mais pense aux avantages.", "fa": "می‌فهمم، ولی به خوبی‌هایش فکر کن.", "en": "I understand, but think of the advantages."},
+    {"fr": "Tu as raison, par contre c'est gratuit.", "fa": "حق با توست، ولی در عوض رایگان است.", "en": "You're right, but on the other hand it's free."},
+    {"fr": "Tu n'as rien à perdre.", "fa": "چیزی برای از دست دادن نداری.", "en": "You have nothing to lose."},
+    {"fr": "On pourrait y aller ensemble.", "fa": "می‌توانیم با هم برویم.", "en": "We could go there together."},
+    {"fr": "Je suis sûr que ça va te plaire.", "fa": "مطمئنم خوشت می‌آید.", "en": "I'm sure you'll like it."},
+    {"fr": "Et si tu essayais une fois ?", "fa": "چطور است یک بار امتحان کنی؟", "en": "What if you tried once?"},
+    {"fr": "Allez, laisse-toi tenter !", "fa": "یالا، دل را به دریا بزن!", "en": "Come on, give in to temptation!"},
+    {"fr": "Alors, c'est d'accord pour samedi ?", "fa": "خب، پس شنبه قبول است؟", "en": "So, is Saturday a deal?"}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "D'abord, en plus, d'ailleurs, par contre, pourtant", "fa": "کلمه‌های ربط برای قانع کردن"},
+      "explain": "برای قانع کردن، دلیل‌هایت باید مرتب و به‌هم‌وصل باشند. این پنج کلمه کار را راه می‌اندازند:\n\n**d'abord** = اول از همه (دلیل اول)\n**en plus** = به‌علاوه، تازه (دلیل بعدی را اضافه می‌کند)\n**d'ailleurs** = وانگهی، اتفاقاً (یک دلیل یا مثالِ کناری که حرف قبلی را تأیید می‌کند)\n**par contre** = ولی در عوض (دو چیز را مقابل هم می‌گذارد: یک نکته‌ی منفی و یک نکته‌ی مثبت)\n**pourtant** = با این حال، ولی آخر (چیزی که با حرف قبلی جور درنمی‌آید و انتظارش را نداشتیم)\n\nاشتباه رایج: pourtant را به‌جای par contre نگذار. pourtant یعنی «عجیب است که…»، par contre یعنی «از طرف دیگر…». همه‌ی این کلمه‌ها معمولاً اول جمله می‌آیند و بعدشان ویرگول می‌گذاریم.\n\nدر بخش B شفاهی TEF جواب دادن به مخالفت‌های دوستت معمولاً با همین دو کلمه‌ی آخر شروع می‌شود.",
+      "table": [
+        ["d'abord", "D'abord, c'est gratuit.", "اول از همه، رایگان است."],
+        ["en plus", "En plus, c'est près d'ici.", "به‌علاوه، نزدیک است."],
+        ["d'ailleurs", "D'ailleurs, mon frère y va aussi.", "اتفاقاً برادرم هم می‌رود."],
+        ["par contre", "Par contre, il faut se lever tôt.", "ولی در عوض باید زود بیدار شد."],
+        ["pourtant", "Pourtant, tu adores le sport !", "ولی تو که عاشق ورزشی!"]
+      ],
+      "examples": [
+        {"fr": "D'abord, c'est gratuit. En plus, c'est à côté de chez toi.", "fa": "اول از همه، رایگان است. به‌علاوه، کنار خانه‌ات است."},
+        {"fr": "Je connais bien cet organisme ; d'ailleurs, ma sœur y travaille.", "fa": "این سازمان را خوب می‌شناسم؛ اتفاقاً خواهرم آن‌جا کار می‌کند."},
+        {"fr": "C'est vrai que c'est tôt. Par contre, on finit à midi.", "fa": "درست است که زود است. ولی در عوض ظهر تمام می‌شود."},
+        {"fr": "Tu dis que tu es fatigué ; pourtant, tu sors tous les soirs !", "fa": "می‌گویی خسته‌ای؛ با این حال هر شب بیرون می‌روی!"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "___, je te présente l'annonce ; ensuite, je t'explique mon idée.", "answer": "D'abord", "options": ["D'abord", "En plus", "Pourtant", "Par contre"], "fa": "اول آگهی را برایت معرفی می‌کنم؛ بعد فکرم را توضیح می‌دهم.", "why": "ensuite (بعد) نشان می‌دهد که قبلش «اول» لازم است: d'abord … ensuite."},
+        {"type": "cloze", "fr": "L'activité est gratuite et, ___, on nous offre le repas.", "answer": "en plus", "options": ["pourtant", "en plus", "par contre", "d'abord"], "fa": "فعالیت رایگان است و تازه، غذا هم به ما می‌دهند.", "why": "یک نکته‌ی مثبتِ دیگر به نکته‌ی مثبت اول اضافه می‌شود: en plus."},
+        {"type": "cloze", "fr": "Tu dis que tu n'as pas le temps ; ___, tu passes trois heures par jour sur ton téléphone.", "answer": "pourtant", "options": ["d'abord", "donc", "pourtant", "d'ailleurs"], "fa": "می‌گویی وقت نداری؛ با این حال روزی سه ساعت با گوشی‌ات می‌گذرانی.", "why": "جمله‌ی دوم با جمله‌ی اول جور درنمی‌آید؛ برای این تناقض pourtant می‌آید."},
+        {"type": "cloze", "fr": "Le samedi, je travaille. ___, le dimanche, je suis libre toute la journée.", "answer": "Par contre", "options": ["Par contre", "En plus", "D'abord", "D'ailleurs"], "fa": "شنبه‌ها کار می‌کنم. ولی در عوض یکشنبه‌ها تمام روز آزادم.", "why": "شنبه (منفی) و یکشنبه (مثبت) مقابل هم قرار می‌گیرند: par contre."},
+        {"type": "cloze", "fr": "Je n'ai pas envie de sortir ce soir ; ___, il pleut.", "answer": "d'ailleurs", "options": ["pourtant", "par contre", "d'ailleurs"], "fa": "امشب حوصله‌ی بیرون رفتن ندارم؛ وانگهی، باران هم می‌آید.", "why": "باران یک دلیلِ کناری است که حرف قبلی را تأیید می‌کند: d'ailleurs."},
+        {"type": "cloze", "fr": "J'ai déjà fait du bénévolat. ___, j'ai rencontré ma meilleure amie là-bas.", "answer": "D'ailleurs", "options": ["Par contre", "Pourtant", "D'ailleurs"], "fa": "من قبلاً کار داوطلبانه کرده‌ام. اتفاقاً بهترین دوستم را همان‌جا پیدا کردم.", "why": "جمله‌ی دوم مثالی است که حرف اول را کامل و تأیید می‌کند، نه این‌که با آن مخالف باشد: d'ailleurs."},
+        {"type": "choice", "q": "کدام جمله منطقی است؟", "options": ["Il a beaucoup d'expérience, par contre il a été choisi.", "Il a beaucoup d'expérience, pourtant il n'a pas été choisi.", "Il a beaucoup d'expérience, d'abord il a été choisi."], "answer": 1, "why": "تجربه‌ی زیاد دارد ولی انتخاب نشده؛ نتیجه‌ی غیرمنتظره با pourtant بیان می‌شود."},
+        {"type": "choice", "q": "دوستت می‌گوید «C'est trop loin». می‌خواهی حرفش را قبول کنی و بعد یک نکته‌ی مثبت بگویی:", "options": ["C'est vrai, d'abord il y a un autobus direct.", "C'est vrai, donc il y a un autobus direct.", "C'est vrai, par contre il y a un autobus direct."], "answer": 2, "why": "اول قبول می‌کنی (C'est vrai) و بعد با par contre نکته‌ی مثبت را مقابلش می‌گذاری."},
+        {"type": "order", "fr": "En plus, tu vas rencontrer des gens.", "fa": "به‌علاوه، با آدم‌های تازه آشنا می‌شوی."},
+        {"type": "order", "fr": "Pourtant, tu m'avais dit oui hier.", "fa": "ولی تو که دیروز به من گفته بودی باشد."}
+      ]
+    },
+    {
+      "title": {"fr": "Les pronoms en et y", "fa": "ضمیرهای en و y به‌جای «de + چیز» و «à + چیز»"},
+      "explain": "در A2 دیدی که **en** جای مقدار می‌نشیند (J'en veux deux) و **y** جای مکان (J'y vais). حالا کاربرد مهم‌ترشان:\n\n**en** = de + یک چیز. با فعل‌هایی که de می‌گیرند: parler de، avoir besoin de، avoir envie de، profiter de، penser de.\n**y** = à + یک چیز. با فعل‌هایی که à می‌گیرند: penser à، réfléchir à، participer à، s'intéresser à.\n\nدر فارسی می‌گوییم «درباره‌اش»، «به آن»، «از آن» و آن را بعد از اسم می‌آوریم؛ در فرانسه این ضمیر کوچک **قبل از فعل** می‌آید: J'y pense. اگر فعل دوم مصدر باشد، قبل از مصدر: Je vais y réfléchir. در جمله‌ی امری، بعد از فعل و با خط تیره: Penses-y ! Profites-en !\n\nاشتباه رایج: برای آدم‌ها en و y نمی‌آید. می‌گوییم Je pense à lui (نه J'y pense) و Je parle de lui.",
+      "table": [
+        ["parler de → en", "J'en parle.", "درباره‌اش حرف می‌زنم."],
+        ["avoir besoin de → en", "J'en ai besoin.", "به آن احتیاج دارم."],
+        ["penser à → y", "J'y pense.", "به آن فکر می‌کنم."],
+        ["participer à → y", "J'y participe.", "در آن شرکت می‌کنم."]
+      ],
+      "examples": [
+        {"fr": "Cette annonce ? Tout le monde en parle.", "fa": "این آگهی؟ همه درباره‌اش حرف می‌زنند."},
+        {"fr": "C'est une bonne idée, je vais y réfléchir.", "fa": "فکر خوبی است، درباره‌اش فکر می‌کنم."},
+        {"fr": "Tu as trois jours de congé : profites-en !", "fa": "سه روز مرخصی داری: ازش استفاده کن!"},
+        {"fr": "L'atelier de samedi ? Oui, j'y participe.", "fa": "کارگاه شنبه؟ بله، در آن شرکت می‌کنم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Ton offre m'intéresse : je vais ___ réfléchir.", "answer": "y", "options": ["en", "y", "le", "lui"], "fa": "پیشنهادت برایم جالب است: درباره‌اش فکر می‌کنم.", "why": "réfléchir à quelque chose → à + چیز = y، و قبل از مصدر می‌آید."},
+        {"type": "cloze", "fr": "Le bénévolat ? Mon frère ___ fait depuis deux ans.", "answer": "en", "options": ["y", "en", "lui", "leur"], "fa": "کار داوطلبانه؟ برادرم دو سال است که انجامش می‌دهد.", "why": "faire du bénévolat → du + اسم = en."},
+        {"type": "cloze", "fr": "Tu as lu l'annonce ? On ___ parle même à la radio.", "answer": "en", "options": ["en", "y", "lui", "la"], "fa": "آگهی را خوانده‌ای؟ حتی در رادیو هم درباره‌اش حرف می‌زنند.", "why": "parler de quelque chose → de + چیز = en."},
+        {"type": "cloze", "fr": "La réunion est à sept heures. Tu ___ participes ?", "answer": "y", "options": ["la", "en", "lui", "y"], "fa": "جلسه ساعت هفت است. در آن شرکت می‌کنی؟", "why": "participer à quelque chose → à + چیز = y."},
+        {"type": "cloze", "fr": "Venir avec vous ? Bien sûr que nous ___ avons envie !", "answer": "en", "options": ["en", "y", "le", "lui"], "fa": "با شما بیاییم؟ معلوم است که دلمان می‌خواهد!", "why": "avoir envie de quelque chose → de + چیز = en."},
+        {"type": "cloze", "fr": "Garde ce guide : tu vas ___ avoir besoin samedi.", "answer": "en", "options": ["y", "le", "en", "lui"], "fa": "این راهنما را نگه دار: شنبه لازمت می‌شود.", "why": "avoir besoin de quelque chose → en، و قبل از مصدر avoir می‌آید."},
+        {"type": "choice", "q": "«به دوستم فکر می‌کنم.» با ضمیر چه می‌گوییم؟", "options": ["J'y pense.", "Je pense à lui.", "J'en pense."], "answer": 1, "why": "برای آدم‌ها y نمی‌آید؛ از à + ضمیر تأکیدی استفاده می‌کنیم: à lui، à elle."},
+        {"type": "choice", "q": "«از این فرصت استفاده کن!»", "options": ["Profites-en !", "Profites-y !", "En profites !"], "answer": 0, "why": "profiter de → en. در امری ضمیر بعد از فعل می‌آید و برای راحتی تلفظ به فعل s اضافه می‌شود: Profites-en !"},
+        {"type": "order", "fr": "Qu'est-ce que tu en penses ?", "fa": "نظرت درباره‌اش چیست؟"},
+        {"type": "order", "fr": "On pourrait y aller ensemble samedi.", "fa": "می‌توانیم شنبه با هم آن‌جا برویم."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Viens faire du bénévolat avec moi !", "fa": "بیا با من کار داوطلبانه کن!"},
+    "context": "نیما در مونترآل یک آگهی خوانده و می‌خواهد دوستش کلوئه را قانع کند که با او بیاید. کلوئه، مثل آزمونگرِ بخش B شفاهی TEF، چیزی از آگهی نمی‌داند و مدام بهانه می‌آورد.",
+    "lines": [
+      {"s": "A", "name": "Nima", "fr": "Salut Chloé ! Écoute, j'ai vu une annonce qui devrait t'intéresser. Un organisme du quartier, Partage Rosemont, cherche des bénévoles pour sa banque alimentaire.", "fa": "سلام کلوئه! گوش کن، یک آگهی دیدم که باید برایت جالب باشد. یک سازمان محلی به اسم «پارتاژ رُزمون» برای بانک غذایش دنبال داوطلب می‌گردد."},
+      {"s": "B", "name": "Chloé", "fr": "Du bénévolat ? Tu sais, je suis débordée en ce moment. Je n'ai vraiment pas le temps.", "fa": "کار داوطلبانه؟ می‌دانی که، این روزها خیلی گرفتارم. واقعاً وقت ندارم."},
+      {"s": "A", "name": "Nima", "fr": "Je comprends. Pourtant, ça ne prend pas beaucoup de temps : c'est seulement le samedi matin, de neuf heures à midi. Et on peut y aller une fois par mois, si on veut.", "fa": "می‌فهمم. با این حال وقت زیادی نمی‌گیرد: فقط شنبه‌صبح‌هاست، از نُه تا ظهر. و اگر بخواهیم می‌توانیم ماهی یک بار برویم."},
+      {"s": "B", "name": "Chloé", "fr": "Le samedi matin, je dors ! Et puis, je n'ai jamais fait ça, moi. Je serais complètement perdue.", "fa": "من شنبه‌صبح‌ها خوابم! تازه، من هیچ‌وقت چنین کاری نکرده‌ام. کاملاً گیج می‌شوم."},
+      {"s": "A", "name": "Nima", "fr": "Justement, aucune expérience n'est nécessaire. D'abord, il y a une petite formation de trente minutes. En plus, on travaille toujours à deux, alors tu te débrouillerais très bien.", "fa": "اتفاقاً هیچ تجربه‌ای لازم نیست. اول از همه، یک آموزش کوتاه نیم‌ساعته هست. به‌علاوه، همیشه دونفره کار می‌کنیم، پس خیلی خوب از پسش برمی‌آیی."},
+      {"s": "B", "name": "Chloé", "fr": "Peut-être. Par contre, c'est loin de chez moi, Rosemont.", "fa": "شاید. ولی خب، رُزمون از خانه‌ی من دور است."},
+      {"s": "A", "name": "Nima", "fr": "C'est vrai que ce n'est pas à côté. Par contre, c'est à deux minutes du métro, et moi, j'y vais en auto : je peux passer te chercher.", "fa": "درست است که نزدیک نیست. ولی در عوض دو دقیقه با مترو فاصله دارد، و من خودم با ماشین می‌روم: می‌توانم بیایم دنبالت."},
+      {"s": "B", "name": "Chloé", "fr": "Hum. Et qu'est-ce qu'on y gagne, à part se lever tôt ?", "fa": "هوم. و جز زود بیدار شدن، چه چیزی گیرمان می‌آید؟"},
+      {"s": "A", "name": "Nima", "fr": "Beaucoup de choses ! On rencontre des gens du quartier, l'ambiance est super, et le dîner est offert. D'ailleurs, mon colocataire y va depuis un an et il adore ça.", "fa": "خیلی چیزها! با آدم‌های محله آشنا می‌شویم، جو عالی است، و ناهار هم مهمانشان هستیم. اتفاقاً هم‌خانه‌ام یک سال است که می‌رود و عاشقش است."},
+      {"s": "B", "name": "Chloé", "fr": "Bon, j'avoue que ça a l'air sympathique. Mais je ne veux pas m'engager pour toute l'année.", "fa": "خب، قبول دارم که جالب به نظر می‌رسد. ولی نمی‌خواهم برای کل سال قول بدهم."},
+      {"s": "A", "name": "Nima", "fr": "Tu n'as pas besoin de t'engager. Viens une fois, samedi prochain, et si ça ne te plaît pas, tu arrêtes. Franchement, ça vaut la peine d'essayer.", "fa": "لازم نیست قول بدهی. یک بار بیا، همین شنبه‌ی آینده، و اگر خوشت نیامد دیگر نیا. راستش، به امتحانش می‌ارزد."},
+      {"s": "B", "name": "Chloé", "fr": "D'accord, tu m'as convaincue. Mais samedi, tu apportes le café !", "fa": "باشد، قانعم کردی. ولی شنبه قهوه با تو!"}
+    ],
+    "questions": [
+      {"q": "Pourquoi Nima parle-t-il de cette annonce à Chloé ?", "options": ["Il veut qu'elle vienne faire du bénévolat avec lui.", "Il veut lui trouver un emploi payé.", "Il a besoin d'aide pour déménager.", "Il veut lui vendre des paniers de nourriture."], "answer": 0, "why": "نیما می‌گوید سازمان «cherche des bénévoles» و در تمام گفت‌وگو تلاش می‌کند کلوئه را قانع کند: «Viens une fois, samedi prochain»."},
+      {"q": "Quelle est la première objection de Chloé ?", "options": ["C'est trop loin de chez elle.", "Elle n'a pas d'expérience.", "Elle manque de temps.", "Elle ne veut pas s'engager."], "answer": 2, "why": "اولین بهانه‌اش این است: «je suis débordée en ce moment. Je n'ai vraiment pas le temps». بقیه‌ی بهانه‌ها بعداً می‌آیند."},
+      {"q": "Que propose Nima pour régler le problème de la distance ?", "options": ["De lui payer son billet de métro.", "De passer la chercher en auto.", "De choisir un organisme plus proche.", "D'y aller ensemble à vélo."], "answer": 1, "why": "می‌گوید: «j'y vais en auto : je peux passer te chercher»."},
+      {"q": "Qu'est-ce que les bénévoles reçoivent gratuitement ?", "options": ["Un billet de métro", "Un petit salaire", "Un panier de nourriture", "Le dîner"], "answer": 3, "why": "نیما می‌گوید «le dîner est offert». در کبک le dîner یعنی ناهار."},
+      {"q": "À la fin, que décide Chloé ?", "options": ["Elle veut encore y réfléchir.", "Elle s'engage pour toute l'année.", "Elle accepte d'essayer une fois.", "Elle refuse poliment."], "answer": 2, "why": "نیما پیشنهاد می‌دهد «Viens une fois» و کلوئه جواب می‌دهد «D'accord, tu m'as convaincue»؛ قبلش هم گفته بود نمی‌خواهد برای کل سال قول بدهد."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Mon expérience du bénévolat", "fa": "تجربه‌ی من از کار داوطلبانه"},
+    "kind": "forum",
+    "fr": "Sujet : Mon expérience du bénévolat\n\nBonjour à tous,\nJe suis arrivée à Québec il y a huit mois. Au début, je ne connaissais personne et je parlais peu français. Une voisine m'a conseillé de faire du bénévolat. Franchement, j'ai hésité : je cherchais un emploi et je pensais que je n'avais pas de temps à perdre.\nFinalement, j'ai essayé. Depuis six mois, je donne un coup de main chaque mercredi soir dans un organisme qui aide les aînés. D'abord, mon français a beaucoup progressé, parce que j'y parle avec tout le monde. En plus, j'ai fait de belles rencontres. D'ailleurs, une autre bénévole m'a parlé du poste que j'occupe aujourd'hui dans une pharmacie !\nPar contre, il faut être honnête : ce n'est pas payé et, certains soirs, on est fatigué. Pourtant, je ne regrette rien.\nSi vous hésitez, essayez une fois. Vous n'avez rien à perdre !\nShirin",
+    "fa": "موضوع: تجربه‌ی من از کار داوطلبانه\n\nسلام به همه،\nهشت ماه پیش به شهر کبک آمدم. اوایل کسی را نمی‌شناختم و فرانسه را کم حرف می‌زدم. یکی از همسایه‌ها به من توصیه کرد کار داوطلبانه بکنم. راستش دودل بودم: دنبال کار می‌گشتم و فکر می‌کردم وقتی برای تلف کردن ندارم.\nبالاخره امتحان کردم. شش ماه است که هر چهارشنبه‌شب در سازمانی که به سالمندان کمک می‌کند کمک می‌کنم. اول از همه، فرانسه‌ام خیلی پیشرفت کرده، چون آن‌جا با همه حرف می‌زنم. به‌علاوه، با آدم‌های خوبی آشنا شده‌ام. اتفاقاً یکی دیگر از داوطلب‌ها درباره‌ی شغلی که امروز در یک داروخانه دارم با من حرف زد!\nولی باید روراست بود: پولی در کار نیست و بعضی شب‌ها آدم خسته است. با این حال از هیچ‌چیز پشیمان نیستم.\nاگر دودلید، یک بار امتحان کنید. چیزی برای از دست دادن ندارید!\nشیرین",
+    "questions": [
+      {"q": "Pourquoi Shirin écrit-elle ce message ?", "options": ["Pour demander des conseils aux membres du forum.", "Pour encourager les lecteurs à essayer le bénévolat.", "Pour se plaindre de son organisme.", "Pour annoncer qu'elle cherche un emploi."], "answer": 1, "why": "تجربه‌اش را تعریف می‌کند و در پایان خواننده را تشویق می‌کند: «Si vous hésitez, essayez une fois»."},
+      {"q": "Au début, que pensait Shirin du bénévolat ?", "options": ["Que c'était une perte de temps pour quelqu'un qui cherche du travail.", "Que c'était réservé aux personnes qui parlent bien français.", "Que c'était trop fatigant pour elle.", "Que c'était la meilleure façon de trouver un emploi."], "answer": 0, "why": "می‌نویسد: «je cherchais un emploi et je pensais que je n'avais pas de temps à perdre»؛ یعنی آن را وقت تلف کردن می‌دانست."},
+      {"q": "Comment Shirin a-t-elle trouvé son emploi actuel ?", "options": ["L'organisme lui a offert un poste payé.", "Sa voisine travaille dans une pharmacie.", "Grâce à une personne rencontrée au bénévolat.", "Elle a répondu à une annonce sur le forum."], "answer": 2, "why": "«une autre bénévole m'a parlé du poste que j'occupe aujourd'hui dans une pharmacie»؛ پس از طریق آشنایی در همان سازمان به این کار رسیده است."},
+      {"q": "Quel inconvénient Shirin mentionne-t-elle ?", "options": ["L'ambiance n'est pas toujours bonne.", "L'organisme est loin de chez elle.", "L'horaire change souvent.", "On est parfois fatigué le soir."], "answer": 3, "why": "بعد از par contre می‌گوید: «ce n'est pas payé et, certains soirs, on est fatigué»."},
+      {"q": "Aujourd'hui, quelle est l'opinion de Shirin sur son expérience ?", "options": ["Elle veut arrêter bientôt.", "Elle est satisfaite : pour elle, les avantages sont plus importants que les inconvénients.", "Elle regrette sa décision.", "Elle trouve que le bénévolat devrait être payé."], "answer": 1, "why": "بعد از گفتن ایرادها می‌نویسد «Pourtant, je ne regrette rien» و به دیگران هم توصیه‌اش می‌کند."}
+    ]
+  },
+  "pron": {
+    "title": "تکیه‌ی تأکیدی برای قانع کردن",
+    "explain": "در فرانسه‌ی معمولی، تکیه روی هجای آخرِ هر گروه از کلمه‌هاست. ولی وقتی می‌خواهی کسی را قانع کنی، یک تکیه‌ی اضافه روی **هجای اول** کلمه‌ی مهم می‌گذاری و صامتِ اولش را کمی می‌کشی: c'est **VRAI**ment bien، c'est **GRA**tuit، **FRAN**chement.\nاین تکیه را فقط روی یک یا دو کلمه در هر جمله بگذار (vraiment، super، gratuit، rien، absolument)، وگرنه مصنوعی می‌شود. موقع قبول کردنِ حرف طرف (C'est vrai…) صدا کمی بالا می‌ماند و بعد از mais یا par contre محکم پایین می‌آید.",
+    "examples": [
+      {"fr": "C'est vraiment une belle occasion !", "fa": "روی هجای اول vraiment تأکید کن: «وْرِمان»"},
+      {"fr": "Franchement, ça vaut la peine.", "fa": "صامت‌های اول franchement را کمی بکش، بعد یک مکث کوتاه"},
+      {"fr": "C'est gratuit, complètement gratuit !", "fa": "بار دوم gratuit را محکم‌تر بگو: تکرار + تکیه"},
+      {"fr": "Tu n'as absolument rien à perdre.", "fa": "تکیه روی هجای اول absolument و روی rien"}
+    ]
+  },
+  "writing": {
+    "prompt": "این آگهی را در کتابخانه‌ی محله دیده‌ای: «Atelier de conversation en français, tous les jeudis soir, de 18 h à 19 h 30. Gratuit, ouvert à tous.» دوستت داریوش خجالتی است و دودل. در یک پیام دوستانه (۷۰ تا ۹۰ کلمه، با tu) آگهی را معرفی کن، دو سه دلیل بیاور، به یک مخالفت احتمالی جواب بده و دوباره دعوتش کن.",
+    "minWords": 70,
+    "model": "Salut Dariush !\nJ'ai vu une annonce à la bibliothèque : il y a un atelier de conversation en français tous les jeudis soir, de dix-huit heures à dix-neuf heures trente. Ça te tente ?\nD'abord, c'est gratuit. En plus, c'est à cinq minutes de chez toi. D'ailleurs, ma voisine y participe depuis un mois et elle a déjà fait beaucoup de progrès.\nJe sais que tu es timide. Pourtant, tout le monde est là pour apprendre, alors personne ne te jugera. Viens une fois avec moi : si ça ne te plaît pas, on n'y retourne pas.\nAlors, c'est d'accord pour jeudi ?\nSara",
+    "checklist": [
+      "آگهی را معرفی کردم: چه چیزی، کجا، کِی",
+      "دست‌کم دو دلیل با d'abord / en plus / d'ailleurs آوردم",
+      "به یک مخالفت احتمالی با pourtant یا par contre جواب دادم",
+      "با tu نوشتم و آخر پیام دوباره دعوت کردم",
+      "دست‌کم یک بار از en یا y استفاده کردم"
+    ]
+  },
+  "speaking": {
+    "prompt": "بخش B شفاهی TEF. این آگهی را خوانده‌ای: «Club de plein air de Montréal : sortie en raquettes au parc du Mont-Royal, dimanche à 10 h. Raquettes prêtées, guide sur place, 5 $.» دوستت زمستان و سرما را دوست ندارد. آگهی را برایش معرفی کن و قانعش کن که با تو بیاید. بهانه‌هایش را پیش‌بینی کن (سرما، بلد نبودن، زود بودن ساعت) و به هرکدام جواب بده.",
+    "model": "Salut ! Écoute, j'ai lu une annonce intéressante. Un club de plein air organise une sortie en raquettes dimanche matin, au parc du Mont-Royal. Ça te tente ? D'abord, ça coûte seulement cinq dollars, et les raquettes sont prêtées. En plus, il y a un guide, alors les débutants sont les bienvenus. Je sais que tu n'aimes pas le froid. Pourtant, quand on marche, on se réchauffe vite ! Tu dis que tu n'as jamais essayé ? Justement, moi non plus : on va apprendre ensemble. C'est vrai que dix heures, c'est tôt pour un dimanche. Par contre, on rentre à midi et tu as tout l'après-midi pour te reposer. D'ailleurs, ma collègue y est allée le mois dernier et elle a adoré. Allez, viens avec moi, tu n'as rien à perdre !",
+    "hints": [
+      "J'ai lu une annonce intéressante : ...",
+      "D'abord, ... En plus, ...",
+      "Je comprends. Pourtant, ...",
+      "C'est vrai que ... Par contre, ...",
+      "Allez, viens, tu n'as rien à perdre !"
+    ]
+  },
+  "tefTip": "در بخش B شفاهی TEF Canada (۱۰ دقیقه) آزمونگر نقش دوستت را بازی می‌کند: چیزی از آگهی نمی‌داند و عمداً پشت‌سرهم مخالفت می‌کند. اول آگهی را کامل معرفی کن، بعد برای هر مخالفت این چهار قدم را برو: قبول کن (C'est vrai que…)، جواب بده (par contre / pourtant)، یک مثال بیاور (d'ailleurs…) و دوباره دعوت کن (Allez, viens !). با tu حرف بزن و زود تسلیم نشو."
+}

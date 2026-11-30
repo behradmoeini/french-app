@@ -1,0 +1,169 @@
+{
+  "id": "a1-14",
+  "level": "A1",
+  "order": 14,
+  "emoji": "📖",
+  "title": {"fr": "Mon histoire", "fa": "زندگی‌نامه و سلامتی", "en": "My story, health"},
+  "goals": [
+    "زندگی‌نامه‌ی کوتاهم را بگویم (کجا به دنیا آمدم، کِی به کانادا آمدم)",
+    "فعل‌های حرکتی را در گذشته با être صرف کنم و اسم مفعول را هماهنگ کنم",
+    "بگویم کجایم درد می‌کند و همین الان چه کاری کرده‌ام (je viens de ...)"
+  ],
+  "vocab": [
+    {"fr": "naître", "fa": "به دنیا آمدن", "en": "to be born", "pos": "v", "ex": {"fr": "Je suis née à Chiraz en 1995.", "fa": "من سال ۱۹۹۵ در شیراز به دنیا آمدم."}, "note": "اسم مفعول بی‌قاعده: né (مؤنث: née). تقریباً همیشه در گذشته می‌آید: je suis né(e)."},
+    {"fr": "mourir", "fa": "مردن؛ فوت کردن", "en": "to die", "pos": "v", "ex": {"fr": "Mon grand-père est mort en 2010.", "fa": "پدربزرگم سال ۲۰۱۰ فوت کرد."}, "note": "اسم مفعول بی‌قاعده: mort (مؤنث: morte؛ اینجا t خوانده می‌شود)."},
+    {"fr": "la vie", "fa": "زندگی", "en": "life", "pos": "n", "g": "f", "ex": {"fr": "J'aime ma vie au Canada.", "fa": "زندگی‌ام در کانادا را دوست دارم."}},
+    {"fr": "devenir", "fa": "شدن؛ تبدیل شدن به", "en": "to become", "pos": "v", "ex": {"fr": "Elle est devenue infirmière en 2020.", "fa": "او سال ۲۰۲۰ پرستار شد."}, "note": "مثل venir صرف می‌شود؛ اسم مفعول: devenu. بعد از آن شغل بدون حرف تعریف می‌آید."},
+    {"fr": "arriver", "fa": "رسیدن", "en": "to arrive", "pos": "v", "ex": {"fr": "Je suis arrivé au Canada il y a un an.", "fa": "یک سال پیش به کانادا رسیدم."}, "note": "در گذشته با être صرف می‌شود: je suis arrivé(e)."},
+    {"fr": "rester", "fa": "ماندن", "en": "to stay", "pos": "v", "ex": {"fr": "Nous sommes restés deux ans à Toronto.", "fa": "ما دو سال در تورنتو ماندیم."}, "note": "دوست دروغین! rest انگلیسی (استراحت کردن) نیست؛ یعنی «ماندن». استراحت کردن = se reposer."},
+    {"fr": "retourner", "fa": "برگشتن (به جایی)", "en": "to go back", "pos": "v", "ex": {"fr": "Elle est retournée en Iran en mars.", "fa": "او در ماه مارس به ایران برگشت."}, "note": "در گذشته با être صرف می‌شود: je suis retourné(e)."},
+    {"fr": "déménager", "fa": "اسباب‌کشی کردن", "en": "to move (house)", "pos": "v", "ex": {"fr": "Nous avons déménagé à Laval en juillet.", "fa": "ما در ژوئیه به لاوال اسباب‌کشی کردیم."}, "note": "با avoir صرف می‌شود: j'ai déménagé. در کبک اول ژوئیه روز معروف اسباب‌کشی است!"},
+    {"fr": "entrer", "fa": "وارد شدن", "en": "to enter; to come in", "pos": "v", "ex": {"fr": "Elle est entrée dans la cuisine.", "fa": "او وارد آشپزخانه شد."}, "note": "با dans می‌آید: entrer dans le salon. در گذشته با être."},
+    {"fr": "monter", "fa": "بالا رفتن؛ سوار شدن", "en": "to go up; to get on", "pos": "v", "ex": {"fr": "Je suis monté au troisième étage.", "fa": "به طبقه‌ی سوم بالا رفتم."}, "note": "monter dans l'autobus = سوار اتوبوس شدن. در گذشته با être."},
+    {"fr": "descendre", "fa": "پایین آمدن؛ پیاده شدن", "en": "to go down; to get off", "pos": "v", "ex": {"fr": "Nous sommes descendus à la station Berri.", "fa": "در ایستگاه بری پیاده شدیم."}, "note": "اسم مفعول: descendu. descendre de l'autobus = از اتوبوس پیاده شدن."},
+    {"fr": "tomber", "fa": "افتادن؛ زمین خوردن", "en": "to fall", "pos": "v", "ex": {"fr": "Hier, je suis tombé dans l'escalier.", "fa": "دیروز در راه‌پله زمین خوردم."}, "note": "در گذشته با être صرف می‌شود. tomber malade = مریض شدن."},
+    {"fr": "malade", "fa": "مریض؛ بیمار", "en": "ill; sick", "pos": "adj", "ex": {"fr": "Je suis malade, je reste à la maison.", "fa": "مریضم، در خانه می‌مانم."}, "note": "مذکر و مؤنث یکی است."},
+    {"fr": "la fièvre", "fa": "تب", "en": "fever", "pos": "n", "g": "f", "ex": {"fr": "Mon fils a de la fièvre ce matin.", "fa": "پسرم امروز صبح تب دارد."}, "note": "avoir de la fièvre = تب داشتن."},
+    {"fr": "avoir mal", "fa": "درد داشتن", "en": "to hurt; to be in pain", "pos": "expr", "ex": {"fr": "Où est-ce que vous avez mal ?", "fa": "کجایتان درد می‌کند؟"}, "note": "avoir mal à + عضو بدن: au dos، à la tête، aux dents."},
+    {"fr": "la tête", "fa": "سر", "en": "head", "pos": "n", "g": "f", "ex": {"fr": "J'ai mal à la tête.", "fa": "سرم درد می‌کند."}},
+    {"fr": "le ventre", "fa": "شکم", "en": "belly; stomach", "pos": "n", "g": "m", "ex": {"fr": "Le bébé a mal au ventre.", "fa": "بچه دل‌درد دارد."}, "note": "en تودماغی است؛ n خوانده نمی‌شود."},
+    {"fr": "le dos", "fa": "کمر؛ پشت", "en": "back", "pos": "n", "g": "m", "ex": {"fr": "Il a mal au dos : il a déménagé hier.", "fa": "کمرش درد می‌کند: دیروز اسباب‌کشی کرده است."}, "note": "s خوانده نمی‌شود: «دو»."},
+    {"fr": "la gorge", "fa": "گلو", "en": "throat", "pos": "n", "g": "f", "ex": {"fr": "J'ai mal à la gorge et j'ai de la fièvre.", "fa": "گلویم درد می‌کند و تب دارم."}},
+    {"fr": "la dent", "fa": "دندان", "en": "tooth", "pos": "n", "g": "f", "ex": {"fr": "J'ai mal aux dents, je vais chez le dentiste.", "fa": "دندانم درد می‌کند، پیش دندان‌پزشک می‌روم."}, "note": "t خوانده نمی‌شود و en تودماغی است. «دندان» فارسی و dent فرانسه هم‌ریشه‌اند!"},
+    {"fr": "le bras", "fa": "بازو؛ دست (از شانه تا مچ)", "en": "arm", "pos": "n", "g": "m", "ex": {"fr": "Elle est tombée : elle a mal au bras.", "fa": "او زمین خورده است: دستش درد می‌کند."}, "note": "s خوانده نمی‌شود. در فارسی به همه‌اش «دست» می‌گوییم؛ در فرانسه le bras (از شانه تا مچ) و la main (از مچ به پایین) جدا هستند."},
+    {"fr": "la main", "fa": "دست (از مچ به پایین)", "en": "hand", "pos": "n", "g": "f", "ex": {"fr": "Je me lave les mains.", "fa": "دست‌هایم را می‌شویم."}, "note": "با اینکه به e ختم نمی‌شود مؤنث است. ain تودماغی است."},
+    {"fr": "la jambe", "fa": "پا (از ران تا مچ)؛ ساق", "en": "leg", "pos": "n", "g": "f", "ex": {"fr": "J'ai mal aux jambes après le sport.", "fa": "بعد از ورزش پاهایم درد می‌کند."}, "note": "در فارسی به همه‌اش «پا» می‌گوییم؛ در فرانسه la jambe (از ران تا مچ) و le pied (از مچ به پایین) جدا هستند."},
+    {"fr": "le pied", "fa": "پا (از مچ به پایین)", "en": "foot", "pos": "n", "g": "m", "ex": {"fr": "Je vais au travail à pied.", "fa": "پیاده سر کار می‌روم."}, "note": "d خوانده نمی‌شود: «پیه». à pied = پیاده."}
+  ],
+  "phrases": [
+    {"fr": "Elle est née à Chiraz.", "fa": "او در شیراز به دنیا آمده است.", "en": "She was born in Shiraz."},
+    {"fr": "Il est arrivé au Canada en mars.", "fa": "او در ماه مارس به کانادا رسید.", "en": "He arrived in Canada in March."},
+    {"fr": "Ils sont restés deux ans à Toronto.", "fa": "آن‌ها دو سال در تورنتو ماندند.", "en": "They stayed in Toronto for two years."},
+    {"fr": "Elle est allée chez le médecin.", "fa": "او پیش دکتر رفت.", "en": "She went to the doctor's."},
+    {"fr": "Je viens de finir mon travail.", "fa": "همین الان کارم را تمام کردم.", "en": "I've just finished my work."},
+    {"fr": "Il vient de partir.", "fa": "او همین الان رفت.", "en": "He has just left."},
+    {"fr": "J'ai mal à la tête.", "fa": "سرم درد می‌کند.", "en": "I have a headache."},
+    {"fr": "Où est-ce que vous avez mal ?", "fa": "کجایتان درد می‌کند؟", "en": "Where does it hurt?"},
+    {"fr": "Il est tombé dans l'escalier.", "fa": "او در راه‌پله زمین خورد.", "en": "He fell on the stairs."},
+    {"fr": "Vous êtes né en quelle année ?", "fa": "شما چه سالی به دنیا آمده‌اید؟", "en": "What year were you born?"},
+    {"fr": "Je suis malade et j'ai de la fièvre.", "fa": "مریضم و تب دارم.", "en": "I'm ill and I have a fever."},
+    {"fr": "Nous avons déménagé en juillet.", "fa": "ما در ژوئیه اسباب‌کشی کردیم.", "en": "We moved in July."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Le passé composé avec être", "fa": "گذشته با être و هماهنگی اسم مفعول"},
+      "explain": "حدود پانزده فعل، بیشترشان فعل‌های **حرکت و تغییر حالت**، در passé composé به‌جای avoir با **être** صرف می‌شوند:\n\naller، venir، arriver، partir، entrer، sortir، monter، descendre، rester، tomber، retourner، devenir، naître، mourir\n\nJe **suis allé** au travail. (نه J'ai allé)\n\nفرق مهم با avoir: اینجا اسم مفعول مثل صفت با **فاعل** هماهنگ می‌شود؛ مؤنث **e** می‌گیرد، جمع **s** و مؤنثِ جمع **es**:\nIl est arrivé · Elle est arrivé**e** · Ils sont arrivé**s** · Elles sont arrivé**es**\n\nدر بیشتر فعل‌ها این e و s فقط نوشته می‌شوند و تلفظ یکی است.\n\nمنفی: Je **ne** suis **pas** sorti.\n\nاسم مفعول‌های بی‌قاعده: venir → **venu**، devenir → **devenu**، naître → **né**، mourir → **mort**، descendre → **descendu**، partir → **parti**، sortir → **sorti**.\n\nبقیه‌ی فعل‌ها (manger، faire، déménager ...) همان avoir را می‌گیرند.",
+      "table": [
+        ["je suis", "allé / allée", "رفتم"],
+        ["tu es", "venu / venue", "آمدی"],
+        ["il est", "parti", "او (مذکر) رفت"],
+        ["elle est", "partie", "او (مؤنث) رفت"],
+        ["nous sommes", "arrivés / arrivées", "رسیدیم"],
+        ["vous êtes", "resté(e)(s)", "ماندید"],
+        ["ils sont", "sortis", "آن‌ها (مذکر) بیرون رفتند"],
+        ["elles sont", "sorties", "آن‌ها (مؤنث) بیرون رفتند"]
+      ],
+      "examples": [
+        {"fr": "Sara est née à Chiraz en 1995.", "fa": "سارا سال ۱۹۹۵ در شیراز به دنیا آمد."},
+        {"fr": "Elle est arrivée à Montréal il y a un an.", "fa": "او یک سال پیش به مونترآل رسید."},
+        {"fr": "Hier, nous sommes allés au cinéma.", "fa": "دیروز به سینما رفتیم."},
+        {"fr": "Mes parents ne sont pas venus au Canada.", "fa": "پدر و مادرم به کانادا نیامده‌اند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Hier, je ___ allé au travail en métro.", "answer": "suis", "options": ["suis", "ai", "es", "est"], "fa": "دیروز با مترو سر کار رفتم.", "why": "aller با être صرف می‌شود و با je می‌شود suis."},
+        {"type": "cloze", "fr": "Elle ___ arrivée au Canada en 2023.", "answer": "est", "options": ["est", "a", "es", "sont"], "fa": "او سال ۲۰۲۳ به کانادا رسید.", "why": "arriver با être صرف می‌شود: elle est arrivée."},
+        {"type": "cloze", "fr": "Sara est ___ à Chiraz.", "answer": "née", "options": ["née", "né", "nés", "naître"], "fa": "سارا در شیراز به دنیا آمده است.", "why": "سارا مؤنث است، پس اسم مفعول e می‌گیرد: née."},
+        {"type": "cloze", "fr": "Mes amis sont ___ à huit heures.", "answer": "partis", "options": ["partis", "parti", "partie", "partir"], "fa": "دوستانم ساعت هشت رفتند.", "why": "mes amis مذکر و جمع است: partis با s."},
+        {"type": "cloze", "fr": "Léa et Nadia sont ___ au restaurant.", "answer": "allées", "options": ["allées", "allés", "allée", "allé"], "fa": "لئا و نادیا به رستوران رفتند.", "why": "دو خانم، یعنی مؤنث و جمع: allées."},
+        {"type": "cloze", "fr": "Samedi, nous ___ déménagé à Laval.", "answer": "avons", "options": ["avons", "sommes", "sont", "avez"], "fa": "شنبه به لاوال اسباب‌کشی کردیم.", "why": "déménager با avoir صرف می‌شود: nous avons déménagé."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'ai allé au cinéma.", "Je suis allé au cinéma.", "Je suis aller au cinéma."], "answer": 1, "why": "aller با être صرف می‌شود و اسم مفعولش allé است."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Elle est tombé hier.", "Elle a tombé hier.", "Elle est tombée hier."], "answer": 2, "why": "tomber با être می‌آید و با elle اسم مفعول e می‌گیرد: tombée."},
+        {"type": "order", "fr": "Je ne suis pas sorti hier soir.", "fa": "دیشب بیرون نرفتم."},
+        {"type": "order", "fr": "Ils sont montés au troisième étage.", "fa": "آن‌ها به طبقه‌ی سوم بالا رفتند."}
+      ]
+    },
+    {
+      "title": {"fr": "Venir de + infinitif ; avoir mal à", "fa": "«همین الان» با venir de و گفتن درد با avoir mal à"},
+      "explain": "**۱. گذشته‌ی خیلی نزدیک:** برای کاری که «همین الان» یا «تازه» انجام شده: **venir** (زمان حال) + **de** + مصدر.\nJe **viens de** manger = همین الان غذا خوردم.\nجلوی حرف صدادار، de می‌شود d': Il vient **d'**arriver.\nاین ساختار قرینه‌ی futur proche است: Je **vais** manger (الان می‌خواهم بخورم) و Je **viens de** manger (الان خوردم).\nبا venir de + کشور اشتباه نشود: Je viens d'Iran = اهل ایرانم.\n\n**۲. درد:** در فارسی می‌گوییم «سرم درد می‌کند»؛ در فرانسه می‌گویند «من درد دارم در سر»: J'**ai mal à la** tête. صاحبِ عضو را فاعل نشان می‌دهد، نه mon یا ma: نگو J'ai mal à ma tête.\nà با حرف تعریف ترکیب می‌شود: à + le = **au** و à + les = **aux**:\nJ'ai mal **au** dos · **à la** gorge · **aux** dents\n\nفرق دارد با Je suis malade (مریضم).",
+      "table": [
+        ["je viens de", "manger", "همین الان خوردم"],
+        ["il vient d'", "arriver", "تازه رسیده است"],
+        ["avoir mal au", "dos, ventre, bras, pied", "اسم مذکر"],
+        ["avoir mal à la", "tête, gorge, main, jambe", "اسم مؤنث"],
+        ["avoir mal aux", "dents, jambes, pieds", "اسم جمع"]
+      ],
+      "examples": [
+        {"fr": "Je viens de parler avec le médecin.", "fa": "همین الان با دکتر حرف زدم."},
+        {"fr": "Nous venons d'arriver à Montréal.", "fa": "ما تازه به مونترآل رسیده‌ایم."},
+        {"fr": "J'ai mal à la gorge et à la tête.", "fa": "گلو و سرم درد می‌کند."},
+        {"fr": "Il est tombé et il a mal au bras.", "fa": "او زمین خورده و دستش درد می‌کند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Je ___ de finir mon travail.", "answer": "viens", "options": ["viens", "vais", "vient", "suis"], "fa": "همین الان کارم را تمام کردم.", "why": "«همین الان» = venir de + مصدر و با je می‌شود viens."},
+        {"type": "cloze", "fr": "Elle vient ___ partir.", "answer": "de", "options": ["de", "à", "du", "des"], "fa": "او همین الان رفت.", "why": "بعد از venir برای گذشته‌ی نزدیک همیشه de + مصدر می‌آید."},
+        {"type": "cloze", "fr": "Nous ___ de déménager à Laval.", "answer": "venons", "options": ["venons", "allons", "venez", "viennent"], "fa": "ما تازه به لاوال اسباب‌کشی کرده‌ایم.", "why": "با nous شکل venir می‌شود venons؛ بعد از allons حرف de نمی‌آید."},
+        {"type": "cloze", "fr": "J'ai mal ___ tête.", "answer": "à la", "options": ["à la", "au", "aux", "à"], "fa": "سرم درد می‌کند.", "why": "tête مؤنث است: à la tête."},
+        {"type": "cloze", "fr": "Il a mal ___ dos.", "answer": "au", "options": ["au", "à la", "aux", "à le"], "fa": "کمرش درد می‌کند.", "why": "dos مذکر است: à + le = au."},
+        {"type": "cloze", "fr": "Elle a mal ___ dents.", "answer": "aux", "options": ["aux", "au", "à la", "à les"], "fa": "دندان‌هایش درد می‌کند.", "why": "dents جمع است: à + les = aux."},
+        {"type": "choice", "q": "«همین الان غذا خوردم» به فرانسه؟", "options": ["Je vais manger.", "Je viens de manger.", "Je viens manger."], "answer": 1, "why": "venir de + مصدر یعنی «همین الان»؛ je vais manger یعنی «می‌خواهم بخورم»."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'ai mal à ma tête.", "Je suis mal à la tête.", "J'ai mal à la tête."], "answer": 2, "why": "درد با avoir mal à گفته می‌شود و عضو بدن le / la / les می‌گیرد، نه mon / ma."},
+        {"type": "order", "fr": "Je viens de prendre un café.", "fa": "همین الان یک قهوه خوردم."},
+        {"type": "order", "fr": "Mon fils a mal à la gorge.", "fa": "پسرم گلودرد دارد."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Chez le médecin", "fa": "در مطب دکتر"},
+    "context": "سارا چند روزی است حالش خوب نیست و به یک درمانگاه در مونترآل رفته است. دکتر از او سؤال می‌پرسد.",
+    "lines": [
+      {"s": "A", "name": "Médecin", "fr": "Bonjour madame Karimi. Où est-ce que vous avez mal ?", "fa": "سلام خانم کریمی. کجایتان درد می‌کند؟"},
+      {"s": "B", "name": "Sara", "fr": "Bonjour docteur. J'ai mal à la gorge et à la tête.", "fa": "سلام دکتر. گلو و سرم درد می‌کند."},
+      {"s": "A", "name": "Médecin", "fr": "Vous avez de la fièvre ?", "fa": "تب دارید؟"},
+      {"s": "B", "name": "Sara", "fr": "Oui. Hier, je suis restée au lit : je ne suis pas allée au travail.", "fa": "بله. دیروز در تخت ماندم: سر کار نرفتم."},
+      {"s": "A", "name": "Médecin", "fr": "Qu'est-ce que vous avez fait dimanche ?", "fa": "یکشنبه چه کار کردید؟"},
+      {"s": "B", "name": "Sara", "fr": "Je suis allée au parc avec des amis. Nous sommes restés trois heures dans la neige !", "fa": "با دوستانم به پارک رفتم. سه ساعت در برف ماندیم!"},
+      {"s": "A", "name": "Médecin", "fr": "Ce n'est pas grave : c'est un rhume. Vous devez rester à la maison et boire beaucoup d'eau.", "fa": "چیز مهمی نیست: سرماخوردگی است. باید در خانه بمانید و زیاد آب بخورید."},
+      {"s": "B", "name": "Sara", "fr": "D'accord. Merci, docteur !", "fa": "چشم. ممنون، دکتر!"}
+    ],
+    "questions": [
+      {"q": "سارا کجایش درد می‌کند؟", "options": ["گلو و سر", "شکم و کمر", "دندان"], "answer": 0, "why": "سارا می‌گوید «J'ai mal à la gorge et à la tête»."},
+      {"q": "سارا دیروز چه کار کرد؟", "options": ["سر کار رفت", "در تخت ماند", "به پارک رفت"], "answer": 1, "why": "«Hier, je suis restée au lit»؛ پارک برای یکشنبه بود و سر کار هم نرفت."},
+      {"q": "سارا و دوستانش چقدر در برف ماندند؟", "options": ["یک ساعت", "دو ساعت", "سه ساعت"], "answer": 2, "why": "سارا می‌گوید «Nous sommes restés trois heures dans la neige»."},
+      {"q": "دکتر به سارا چه می‌گوید؟", "options": ["در خانه بماند و زیاد آب بخورد", "به بیمارستان برود", "فردا سر کار برود"], "answer": 0, "why": "دکتر می‌گوید «Vous devez rester à la maison et boire beaucoup d'eau»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Portrait d'une nouvelle Montréalaise", "fa": "معرفی یک مونترآلیِ تازه‌وارد"},
+    "kind": "article",
+    "fr": "Portrait : Sara Karimi, nouvelle Montréalaise\n\nSara est née à Chiraz, en Iran, en 1995. Elle est allée à l'université à Téhéran et elle est devenue ingénieure. En 2023, elle est partie au Canada. Elle est arrivée à Montréal en hiver : il a fait très froid ! Elle est restée un mois chez une amie, puis elle a trouvé un appartement. Elle vient de commencer un nouveau travail.",
+    "fa": "معرفی: سارا کریمی، مونترآلیِ تازه‌وارد\n\nسارا سال ۱۹۹۵ در شیراز، در ایران، به دنیا آمد. در تهران به دانشگاه رفت و مهندس شد. سال ۲۰۲۳ به کانادا رفت. زمستان به مونترآل رسید: هوا خیلی سرد بود! یک ماه خانه‌ی یکی از دوستانش ماند، بعد یک آپارتمان پیدا کرد. او تازه کار جدیدی را شروع کرده است.",
+    "questions": [
+      {"q": "سارا کجا به دنیا آمده است؟", "options": ["تهران", "شیراز", "مونترآل"], "answer": 1, "why": "در متن آمده: «Sara est née à Chiraz, en Iran»."},
+      {"q": "سارا در تهران چه کار کرد؟", "options": ["به دانشگاه رفت", "آپارتمان پیدا کرد", "کار جدیدی شروع کرد"], "answer": 0, "why": "«Elle est allée à l'université à Téhéran»، یعنی در تهران به دانشگاه رفت."},
+      {"q": "سارا وقتی به مونترآل رسید، اول کجا زندگی کرد؟", "options": ["در هتل", "در آپارتمان خودش", "خانه‌ی یک دوست"], "answer": 2, "why": "«Elle est restée un mois chez une amie»: chez une amie یعنی خانه‌ی یک دوست."},
+      {"q": "«Elle vient de commencer un nouveau travail» یعنی چه؟", "options": ["تازه کار جدیدی شروع کرده است", "می‌خواهد کار جدیدی شروع کند", "از سر کار جدیدش می‌آید"], "answer": 0, "why": "venir de + مصدر یعنی کاری که همین تازگی انجام شده است."}
+    ]
+  },
+  "pron": {
+    "title": "فرق «س» و «ز»: ils sont و ils ont",
+    "explain": "فارسی هر دو صدای «س» و «ز» را دارد، پس تلفظشان سخت نیست؛ مشکل این است که بدانی کِی کدام را بگویی، چون در passé composé معنی را عوض می‌کند:\n\n**ils sont** با «س» = آن‌ها هستند (فعل être)\n**ils ont** با «ز» = آن‌ها دارند (فعل avoir)؛ این «ز» همان s آخر ils است که در liaison به ont می‌چسبد.\n\nپس: Ils **s**ont partis (رفتند) با «س»، ولی Ils ont mangé (خوردند) با «ز».\n\nقاعده‌های املا:\ns اول کلمه و ss = «س»: sortir، poisson، dessert\ns بین دو حرف صدادار = «ز»: maison، valise، désert\nz همیشه «ز»: zéro، douze\nدر liaison، حرف‌های s و x همیشه «ز» می‌شوند: les amis، vous avez، deux ans، elles ont.\n\nجفت‌های خطرناک: poisson (ماهی) و poison (سم)؛ dessert (دسر) و désert (بیابان).",
+    "examples": [
+      {"fr": "ils sont / ils ont", "fa": "هستند (با «س») / دارند (با «ز»)"},
+      {"fr": "Elles sont arrivées. / Elles ont mangé.", "fa": "رسیدند (با «س») / خوردند (با «ز»)"},
+      {"fr": "le poisson / le poison", "fa": "ماهی (با «س») / سم (با «ز»)"},
+      {"fr": "nous savons / nous avons", "fa": "می‌دانیم (با «س») / داریم (با «ز» در liaison)"}
+    ]
+  },
+  "writing": {
+    "prompt": "زندگی‌نامه‌ی کوتاه خودت را در ۴ تا ۵ جمله بنویس: کجا و چه سالی به دنیا آمدی، کجا درس خواندی یا کار کردی، و کِی به شهر فعلی‌ات آمدی.",
+    "minWords": 25,
+    "model": "Je suis née à Chiraz en 1995. Je suis allée à l'université à Téhéran, puis j'ai travaillé trois ans. Je suis arrivée à Montréal en 2023. Je suis restée un mois chez une amie. Maintenant, j'habite à Laval et je viens de trouver un travail.",
+    "checklist": ["با فعل‌های حرکتی از être استفاده کردم (je suis né، je suis arrivé)", "اگر خانم هستم، به اسم مفعول e اضافه کردم (née، arrivée)", "با بقیه‌ی فعل‌ها avoir نوشتم (j'ai travaillé)", "سال را با en و شهر را با à نوشتم"]
+  },
+  "speaking": {
+    "prompt": "پیش دکتر هستی: بگو کجایت درد می‌کند، تب داری یا نه، و دیروز چه کردی.",
+    "model": "Bonjour docteur. J'ai mal à la gorge et au ventre. J'ai un peu de fièvre. Hier, je suis resté à la maison et j'ai beaucoup dormi.",
+    "hints": ["J'ai mal à la / au / aux ...", "J'ai de la fièvre.", "Hier, je suis resté(e) ..."]
+  },
+  "tefTip": "در بخش نوشتاری TEF Canada متن را در زمان گذشته می‌نویسی و غلط‌های هماهنگی (elle est arrivée، ils sont partis) خیلی به چشم می‌آیند. بعد از نوشتن، یک بار متنت را فقط برای همین مرور کن: فعل با être است؟ فاعل مؤنث است یا جمع؟"
+}

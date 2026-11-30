@@ -1,0 +1,167 @@
+{
+  "id": "a1-07",
+  "level": "A1",
+  "order": 7,
+  "emoji": "🏙️",
+  "title": {"fr": "En ville", "fa": "در شهر و آدرس پرسیدن", "en": "In town, directions"},
+  "goals": [
+    "بپرسم یک مکان کجاست و جوابش را بفهمم",
+    "راه را به کسی نشان بدهم (مستقیم، چپ، راست)",
+    "بگویم با چه وسیله‌ای به جایی می‌روم",
+    "از au / à la / aux، وجه امری و il y a استفاده کنم"
+  ],
+  "vocab": [
+    {"fr": "la ville", "fa": "شهر", "en": "city; town", "pos": "n", "g": "f", "ex": {"fr": "J'adore la ville de Québec.", "fa": "من عاشق شهر کبک هستم."}, "note": "تلفظ: «ویل»؛ اینجا ll خوانده می‌شود (برخلاف fille)."},
+    {"fr": "la banque", "fa": "بانک", "en": "bank", "pos": "n", "g": "f", "ex": {"fr": "La banque est à côté de la pharmacie.", "fa": "بانک کنار داروخانه است."}, "note": "همان «بانک» خودمان است، ولی an تودماغی است و n خوانده نمی‌شود."},
+    {"fr": "la pharmacie", "fa": "داروخانه", "en": "pharmacy", "pos": "n", "g": "f", "ex": {"fr": "Il y a une pharmacie près d'ici ?", "fa": "این نزدیکی‌ها داروخانه هست؟"}, "note": "ph همیشه صدای «ف» می‌دهد."},
+    {"fr": "l'hôpital", "fa": "بیمارستان", "en": "hospital", "pos": "n", "g": "m", "ex": {"fr": "Chloé travaille à l'hôpital.", "fa": "کلوئه در بیمارستان کار می‌کند."}, "note": "h خوانده نمی‌شود: «اُپیتال». جمعش بی‌قاعده است: les hôpitaux."},
+    {"fr": "l'école", "fa": "مدرسه", "en": "school", "pos": "n", "g": "f", "ex": {"fr": "Les enfants vont à l'école à pied.", "fa": "بچه‌ها پیاده به مدرسه می‌روند."}},
+    {"fr": "le parc", "fa": "پارک", "en": "park", "pos": "n", "g": "m", "ex": {"fr": "Le dimanche, nous allons au parc.", "fa": "یکشنبه‌ها به پارک می‌رویم."}, "note": "c آخر خوانده می‌شود: «پارک»."},
+    {"fr": "la bibliothèque", "fa": "کتابخانه", "en": "library", "pos": "n", "g": "f", "ex": {"fr": "Je vais à la bibliothèque le samedi.", "fa": "من شنبه‌ها به کتابخانه می‌روم."}, "note": "دوستِ دروغین: la librairie یعنی «کتاب‌فروشی»، نه library انگلیسی."},
+    {"fr": "la station", "fa": "ایستگاه (مترو)", "en": "(metro) station", "pos": "n", "g": "f", "ex": {"fr": "La station de métro est en face du parc.", "fa": "ایستگاه مترو روبه‌روی پارک است."}, "note": "برای مترو: la station؛ برای اتوبوس: l'arrêt. اینجا t صدای «س» می‌دهد: «سْتاسیُن»."},
+    {"fr": "l'arrêt", "fa": "ایستگاه (اتوبوس)؛ توقف", "en": "(bus) stop", "pos": "n", "g": "m", "ex": {"fr": "L'arrêt d'autobus est à droite.", "fa": "ایستگاه اتوبوس سمت راست است."}, "note": "t آخر خوانده نمی‌شود. روی تابلوهای ایست در کبک هم نوشته‌اند: ARRÊT."},
+    {"fr": "le métro", "fa": "مترو", "en": "metro; subway", "pos": "n", "g": "m", "ex": {"fr": "Je vais au travail en métro.", "fa": "من با مترو سر کار می‌روم."}, "note": "وسیله‌ی نقلیه با en می‌آید: en métro، en autobus، en voiture."},
+    {"fr": "l'autobus", "fa": "اتوبوس", "en": "bus", "pos": "n", "g": "m", "ex": {"fr": "Prenez l'autobus 24.", "fa": "سوار اتوبوس ۲۴ شوید."}, "note": "در گفتار معمولاً کوتاهش می‌کنند: le bus. در هر دو، s آخر خوانده می‌شود."},
+    {"fr": "le vélo", "fa": "دوچرخه", "en": "bicycle", "pos": "n", "g": "m", "ex": {"fr": "Hugo va à l'université à vélo.", "fa": "هوگو با دوچرخه به دانشگاه می‌رود."}, "note": "استثنا: می‌گوییم à vélo (نه en vélo)."},
+    {"fr": "la voiture", "fa": "ماشین؛ خودرو", "en": "car", "pos": "n", "g": "f", "ex": {"fr": "Mon père va au travail en voiture.", "fa": "پدرم با ماشین سر کار می‌رود."}, "note": "«ماشین» فارسی = la voiture. کلمه‌ی la machine در فرانسه یعنی «دستگاه»."},
+    {"fr": "à pied", "fa": "پیاده", "en": "on foot", "pos": "expr", "ex": {"fr": "C'est à dix minutes à pied.", "fa": "پیاده ده دقیقه راه است."}, "note": "d خوانده نمی‌شود: «اَ پیِه»."},
+    {"fr": "il y a", "fa": "هست؛ وجود دارد", "en": "there is; there are", "pos": "expr", "ex": {"fr": "Il y a un parc à côté de l'école.", "fa": "کنار مدرسه یک پارک هست."}, "note": "برای مفرد و جمع یک شکل دارد. تلفظ: «ایلیا»."},
+    {"fr": "où", "fa": "کجا", "en": "where", "pos": "adv", "ex": {"fr": "Où est la station de métro ?", "fa": "ایستگاه مترو کجاست؟"}, "note": "با اکسان = کجا؛ بدون اکسان (ou) = یا. تلفظ هر دو یکی است."},
+    {"fr": "tourner", "fa": "پیچیدن؛ چرخیدن", "en": "to turn", "pos": "v", "ex": {"fr": "Tournez à droite après la banque.", "fa": "بعد از بانک به راست بپیچید."}},
+    {"fr": "traverser", "fa": "رد شدن (از خیابان)؛ عبور کردن", "en": "to cross", "pos": "v", "ex": {"fr": "Traversez le parc.", "fa": "از وسط پارک رد شوید."}, "note": "بدون حرف اضافه می‌آید: traverser la rue."},
+    {"fr": "à droite", "fa": "سمت راست؛ به راست", "en": "on the right; to the right", "pos": "adv", "ex": {"fr": "La pharmacie est à droite.", "fa": "داروخانه سمت راست است."}, "note": "t خوانده می‌شود: «دْغوات». la première rue à droite = اولین خیابان سمت راست؛ la deuxième = دومین."},
+    {"fr": "à gauche", "fa": "سمت چپ؛ به چپ", "en": "on the left; to the left", "pos": "adv", "ex": {"fr": "Le parc est à gauche de l'école.", "fa": "پارک سمت چپ مدرسه است."}},
+    {"fr": "tout droit", "fa": "مستقیم", "en": "straight ahead", "pos": "adv", "ex": {"fr": "Allez tout droit, c'est à cinq minutes.", "fa": "مستقیم بروید، پنج دقیقه راه است."}, "note": "تله‌ی شنیداری: droit (مستقیم، بدون صدای «ت») ≠ droite (راست، با صدای «ت»)."},
+    {"fr": "à côté de", "fa": "کنارِ", "en": "next to", "pos": "prep", "ex": {"fr": "J'habite à côté de la bibliothèque.", "fa": "من کنار کتابخانه زندگی می‌کنم."}},
+    {"fr": "en face de", "fa": "روبه‌روی", "en": "opposite; across from", "pos": "prep", "ex": {"fr": "L'arrêt est en face de l'hôpital.", "fa": "ایستگاه روبه‌روی بیمارستان است."}},
+    {"fr": "près de", "fa": "نزدیکِ", "en": "near", "pos": "prep", "ex": {"fr": "L'école est près du parc.", "fa": "مدرسه نزدیک پارک است."}, "note": "متضادش: loin de (دور از). près d'ici = همین نزدیکی‌ها."}
+  ],
+  "phrases": [
+    {"fr": "Pardon, où est la station de métro ?", "fa": "ببخشید، ایستگاه مترو کجاست؟", "en": "Excuse me, where is the metro station?"},
+    {"fr": "Il y a une pharmacie près d'ici ?", "fa": "این نزدیکی‌ها داروخانه هست؟", "en": "Is there a pharmacy near here?"},
+    {"fr": "Allez tout droit.", "fa": "مستقیم بروید.", "en": "Go straight ahead."},
+    {"fr": "Tournez à gauche.", "fa": "به چپ بپیچید.", "en": "Turn left."},
+    {"fr": "Prenez la première rue à droite.", "fa": "وارد اولین خیابان سمت راست شوید.", "en": "Take the first street on the right."},
+    {"fr": "C'est à côté de la banque.", "fa": "کنار بانک است.", "en": "It's next to the bank."},
+    {"fr": "C'est loin d'ici ?", "fa": "از اینجا دور است؟", "en": "Is it far from here?"},
+    {"fr": "Non, c'est à cinq minutes à pied.", "fa": "نه، پیاده پنج دقیقه راه است.", "en": "No, it's a five-minute walk."},
+    {"fr": "Je vais au travail en métro.", "fa": "من با مترو سر کار می‌روم.", "en": "I go to work by metro."},
+    {"fr": "Traversez le parc.", "fa": "از وسط پارک رد شوید.", "en": "Cross the park."},
+    {"fr": "L'arrêt d'autobus est en face de l'école.", "fa": "ایستگاه اتوبوس روبه‌روی مدرسه است.", "en": "The bus stop is opposite the school."},
+    {"fr": "Je cherche la rue Cartier.", "fa": "دنبال خیابان کارتیه می‌گردم.", "en": "I'm looking for Cartier Street."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Au, à la, à l', aux", "fa": "à + حرف تعریف: au، à la، à l'، aux"},
+      "explain": "حرف اضافه‌ی **à** (به، در) وقتی به **le** یا **les** می‌رسد، با آن یکی می‌شود:\n\nà + le = **au** → Je vais **au** parc.\nà + les = **aux** → Il parle **aux** enfants.\nà + la = **à la** (بدون تغییر) → à la banque\nà + l' = **à l'** (بدون تغییر) → à l'hôpital\n\n«à le» و «à les» در فرانسه وجود ندارد. پس برای انتخاب درست باید جنسِ اسم را بدانی؛ به همین دلیل هر اسم را با حرف تعریفش حفظ کن.\n\nبرای **de** هم همین اتفاق می‌افتد: de + le = **du**، de + les = **des** → à côté **du** parc؛ ولی à côté **de la** banque و en face **de l'**hôpital.\n\nاسم شهرها حرف تعریف ندارد: à Montréal.",
+      "table": [
+        ["à + le", "au", "au parc"],
+        ["à + la", "à la", "à la banque"],
+        ["à + l'", "à l'", "à l'école"],
+        ["à + les", "aux", "aux enfants"],
+        ["de + le", "du", "à côté du parc"],
+        ["de + les", "des", "près des écoles"]
+      ],
+      "examples": [
+        {"fr": "Je vais au parc avec les enfants.", "fa": "من با بچه‌ها به پارک می‌روم."},
+        {"fr": "Elle travaille à l'hôpital.", "fa": "او در بیمارستان کار می‌کند."},
+        {"fr": "Nous allons à la bibliothèque.", "fa": "ما به کتابخانه می‌رویم."},
+        {"fr": "La banque est à côté du métro.", "fa": "بانک کنار مترو است."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Je vais ___ parc.", "answer": "au", "options": ["à la", "au", "à l'", "aux"], "fa": "من به پارک می‌روم.", "why": "parc مذکر است: à + le = au."},
+        {"type": "cloze", "fr": "Chloé travaille ___.", "answer": "à l'hôpital", "options": ["à l'hôpital", "au hôpital", "à la hôpital"], "fa": "کلوئه در بیمارستان کار می‌کند.", "why": "جلوی حرف صدادار یا h بی‌صدا همیشه à l' می‌آید، چه مذکر چه مؤنث."},
+        {"type": "cloze", "fr": "Le professeur parle ___ étudiants.", "answer": "aux", "options": ["au", "aux", "à la"], "fa": "معلم با دانشجوها حرف می‌زند.", "why": "étudiants جمع است: à + les = aux."},
+        {"type": "cloze", "fr": "La pharmacie est à côté ___ parc.", "answer": "du", "options": ["de la", "des", "de le", "du"], "fa": "داروخانه کنار پارک است.", "why": "parc مذکر است: de + le = du. شکل «de le» وجود ندارد."},
+        {"type": "cloze", "fr": "L'arrêt est en face ___ bibliothèque.", "answer": "de la", "options": ["du", "de la", "des"], "fa": "ایستگاه روبه‌روی کتابخانه است.", "why": "bibliothèque مؤنث است و de la تغییری نمی‌کند."},
+        {"type": "cloze", "fr": "Nous allons ___ Toronto.", "answer": "à", "options": ["au", "à la", "à"], "fa": "ما به تورنتو می‌رویم.", "why": "اسم شهر حرف تعریف ندارد، پس فقط à."},
+        {"type": "cloze", "fr": "Je joue ___ hockey avec mes amis.", "answer": "au", "options": ["à la", "aux", "au", "à l'"], "fa": "من با دوستانم هاکی بازی می‌کنم.", "why": "بازی و ورزش با jouer à می‌آید و می‌گوییم le hockey، پس au hockey."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je vais à le cinéma.", "Je vais au cinéma.", "Je vais à cinéma."], "answer": 1, "why": "à + le همیشه au می‌شود و اسم بدون حرف تعریف نمی‌آید."},
+        {"type": "choice", "q": "«کنارِ مدرسه» به فرانسه چه می‌شود؟", "options": ["à côté du école", "à côté l'école", "à côté de l'école"], "answer": 2, "why": "école با حرف صدادار شروع می‌شود، پس de l' بدون تغییر می‌ماند."},
+        {"type": "order", "fr": "La banque est à côté du parc.", "fa": "بانک کنار پارک است."}
+      ]
+    },
+    {
+      "title": {"fr": "L'impératif et il y a", "fa": "وجه امری (Tournez !) و il y a"},
+      "explain": "برای نشان دادن راه از **وجه امری** استفاده می‌کنیم. ساختنش ساده است: همان شکلِ زمان حال را بگو، ولی **بدون ضمیر فاعلی**:\nvous tournez → **Tournez !** — vous prenez → **Prenez !** — vous allez → **Allez !**\n\nبه غریبه‌ها در خیابان همیشه شکل vous را بگو. شکل tu برای دوستان است و در فعل‌های -er (و aller)، s آخر می‌افتد: tu tournes → **Tourne !**، tu vas → **Va !**؛ ولی Prends ! s را نگه می‌دارد.\n\nمنفی: **Ne** tournez **pas** à droite.\n\nبرای گفتن «… هست» از **il y a** استفاده می‌کنیم که برای مفرد و جمع یک شکل دارد: Il y a **une** banque. Il y a **des** parcs. برای سؤال کافی است لحنت را بالا ببری: Il y a une pharmacie près d'ici ?\n\n(ستون‌های جدول: مصدر، شکل tu، شکل vous)",
+      "table": [
+        ["tourner", "Tourne !", "Tournez !"],
+        ["traverser", "Traverse !", "Traversez !"],
+        ["aller", "Va !", "Allez !"],
+        ["prendre", "Prends !", "Prenez !"]
+      ],
+      "examples": [
+        {"fr": "Prenez la rue Cartier et tournez à gauche.", "fa": "وارد خیابان کارتیه شوید و به چپ بپیچید."},
+        {"fr": "Traversez le parc, c'est tout droit.", "fa": "از وسط پارک رد شوید، مستقیم است."},
+        {"fr": "Hugo, tourne à droite !", "fa": "هوگو، بپیچ به راست!"},
+        {"fr": "Il y a un arrêt d'autobus en face de la banque.", "fa": "روبه‌روی بانک یک ایستگاه اتوبوس هست."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "___ à gauche, madame.", "answer": "Tournez", "options": ["Tourner", "Tournes", "Tournez"], "fa": "به چپ بپیچید، خانم.", "why": "خطاب رسمی (madame) → شکل vous بدون ضمیر: Tournez."},
+        {"type": "cloze", "fr": "Hugo, ___ la rue Cartier !", "answer": "prends", "options": ["prends", "prend", "prendre"], "fa": "هوگو، وارد خیابان کارتیه شو!", "why": "امرِ tu از prendre می‌شود prends و s را نگه می‌دارد."},
+        {"type": "cloze", "fr": "Sara, ___ à droite !", "answer": "tourne", "options": ["tournes", "tourne", "tourner"], "fa": "سارا، بپیچ به راست!", "why": "در امرِ tu فعل‌های -er، حرف s آخر می‌افتد: tourne."},
+        {"type": "cloze", "fr": "Ne ___ pas la rue ici !", "answer": "traversez", "options": ["traverser", "traverses", "traversez"], "fa": "اینجا از خیابان رد نشوید!", "why": "امر منفی: ne + فعلِ امری + pas. شکل امری برای vous می‌شود traversez."},
+        {"type": "cloze", "fr": "Il y ___ une banque près d'ici ?", "answer": "a", "options": ["est", "a", "ont"], "fa": "این نزدیکی‌ها بانک هست؟", "why": "عبارت ثابت است: il y a (با فعل avoir)."},
+        {"type": "cloze", "fr": "___ deux pharmacies à côté du métro.", "answer": "Il y a", "options": ["Il y a", "Ils sont", "Il y ont"], "fa": "کنار مترو دو داروخانه هست.", "why": "il y a برای جمع هم تغییر نمی‌کند."},
+        {"type": "choice", "q": "به یک رهگذر غریبه می‌گویی «مستقیم بروید»:", "options": ["Va tout droit.", "Allez tout droit.", "Vous aller tout droit."], "answer": 1, "why": "با غریبه‌ها شکل vous را به کار می‌بریم: Allez. شکل Va برای tu است."},
+        {"type": "choice", "q": "«سوار مترو شوید» (امری، رسمی) کدام است؟", "options": ["Prendez le métro.", "Prends le métro.", "Prenez le métro."], "answer": 2, "why": "شکل vous از prendre می‌شود prenez. شکل Prends برای tu است و «prendez» وجود ندارد."},
+        {"type": "order", "fr": "Prenez la première rue à droite.", "fa": "وارد اولین خیابان سمت راست شوید."},
+        {"type": "order", "fr": "Il y a une pharmacie près d'ici ?", "fa": "این نزدیکی‌ها داروخانه هست؟"}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Où est la pharmacie ?", "fa": "داروخانه کجاست؟"},
+    "context": "سارا در خیابان دنبال داروخانه می‌گردد و از یک خانم رهگذر آدرس می‌پرسد.",
+    "lines": [
+      {"s": "A", "name": "Sara", "fr": "Pardon, madame. Il y a une pharmacie près d'ici ?", "fa": "ببخشید خانم. این نزدیکی‌ها داروخانه هست؟"},
+      {"s": "B", "name": "Passante", "fr": "Oui, il y a une pharmacie rue Cartier, à côté de la banque.", "fa": "بله، در خیابان کارتیه یک داروخانه هست، کنار بانک."},
+      {"s": "A", "name": "Sara", "fr": "C'est loin ?", "fa": "دور است؟"},
+      {"s": "B", "name": "Passante", "fr": "Non, c'est à cinq minutes à pied. Allez tout droit et prenez la deuxième rue à gauche.", "fa": "نه، پیاده پنج دقیقه راه است. مستقیم بروید و وارد دومین خیابان سمت چپ شوید."},
+      {"s": "A", "name": "Sara", "fr": "Tout droit, et la deuxième rue à gauche. D'accord.", "fa": "مستقیم، و دومین خیابان سمت چپ. باشه."},
+      {"s": "B", "name": "Passante", "fr": "Ensuite, traversez la rue. La pharmacie est en face du parc.", "fa": "بعد، از خیابان رد شوید. داروخانه روبه‌روی پارک است."},
+      {"s": "A", "name": "Sara", "fr": "Merci beaucoup, madame !", "fa": "خیلی ممنون، خانم!"},
+      {"s": "B", "name": "Passante", "fr": "De rien. Bonne journée !", "fa": "خواهش می‌کنم. روز خوبی داشته باشید!"}
+    ],
+    "questions": [
+      {"q": "سارا دنبال چه جایی می‌گردد؟", "options": ["بانک", "داروخانه", "پارک"], "answer": 1, "why": "می‌پرسد: «Il y a une pharmacie près d'ici ?»."},
+      {"q": "تا آنجا پیاده چقدر راه است؟", "options": ["پنج دقیقه", "ده دقیقه", "پانزده دقیقه"], "answer": 0, "why": "خانم رهگذر می‌گوید: «c'est à cinq minutes à pied»."},
+      {"q": "سارا باید وارد کدام خیابان شود؟", "options": ["اولین خیابان سمت چپ", "دومین خیابان سمت راست", "دومین خیابان سمت چپ"], "answer": 2, "why": "«prenez la deuxième rue à gauche»: یعنی دومین خیابان، سمت چپ."},
+      {"q": "داروخانه کجاست؟", "options": ["روبه‌روی پارک", "روبه‌روی بانک", "کنار پارک"], "answer": 0, "why": "«La pharmacie est en face du parc» و کنارِ بانک است (à côté de la banque)، نه روبه‌روی آن."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Bibliothèque du Parc", "fa": "کتابخانه‌ی پارک"},
+    "kind": "affiche",
+    "fr": "Bibliothèque du Parc\nAdresse : 35, rue des Érables, en face du parc et à côté de l'école.\nEn métro : allez à la station Champlain. Tournez à droite et allez tout droit : c'est à cinq minutes à pied.\nEn autobus : prenez le 47. L'arrêt est en face de la bibliothèque.\nÀ vélo : il y a un stationnement pour les vélos.\nBienvenue !",
+    "fa": "کتابخانه‌ی پارک\nنشانی: خیابان اِرابل، پلاک ۳۵، روبه‌روی پارک و کنار مدرسه.\nبا مترو: به ایستگاه شامپلن بروید. به راست بپیچید و مستقیم بروید: پیاده پنج دقیقه راه است.\nبا اتوبوس: سوار خط ۴۷ شوید. ایستگاه روبه‌روی کتابخانه است.\nبا دوچرخه: پارکینگ دوچرخه هست.\nخوش آمدید!",
+    "questions": [
+      {"q": "کتابخانه کجاست؟", "options": ["کنار پارک و روبه‌روی مدرسه", "روبه‌روی ایستگاه مترو", "روبه‌روی پارک و کنار مدرسه"], "answer": 2, "why": "در نشانی آمده است: «en face du parc et à côté de l'école»."},
+      {"q": "از ایستگاه مترو چطور باید رفت؟", "options": ["به چپ بپیچید و مستقیم بروید", "به راست بپیچید و مستقیم بروید", "از خیابان رد شوید"], "answer": 1, "why": "«Tournez à droite et allez tout droit»: à droite یعنی به راست."},
+      {"q": "کدام اتوبوس به کتابخانه می‌رود؟", "options": ["۴۷", "۳۵", "۵"], "answer": 0, "why": "«prenez le 47». عدد ۳۵ پلاک ساختمان است و ۵ دقیقه‌ی پیاده‌روی."},
+      {"q": "برای دوچرخه‌ها چه چیزی هست؟", "options": ["ایستگاه اتوبوس", "پارکینگ", "چیزی نیست"], "answer": 1, "why": "«il y a un stationnement pour les vélos»؛ stationnement در کبک یعنی پارکینگ."}
+    ]
+  },
+  "pron": {
+    "title": "صدای تودماغی on (مثل bon) در برابر o (مثل beau)",
+    "explain": "**on** و **om** یک مصوتِ تودماغی‌اند: لب‌ها را مثل «اُ» گرد کن و هوا را هم‌زمان از بینی بیرون بده. حرف n یا m خوانده نمی‌شود و زبانت نباید به سقف دهان بخورد.\nفارسی‌زبان‌ها معمولاً آن را «اُن» می‌گویند و n را کامل تلفظ می‌کنند؛ این‌طوری bon شبیه bonne (مؤنث) شنیده می‌شود.\nدر مقابل، **o / au / eau** یک «اُ»ی ساده و دهانی است. فرقشان معنی را عوض می‌کند: bon (خوب) / beau (زیبا).\nاگر بعد از n یک حرف صدادار بیاید، دیگر تودماغی نیست: bonne.",
+    "examples": [
+      {"fr": "bon / beau", "fa": "خوب / زیبا — اولی تودماغی، دومی «بُ»ی ساده"},
+      {"fr": "mon / mot", "fa": "مالِ من / کلمه"},
+      {"fr": "ton / tôt", "fa": "مالِ تو / زود"},
+      {"fr": "Nous allons au parc.", "fa": "ما به پارک می‌رویم. — allons تودماغی است، au دهانی"}
+    ]
+  },
+  "writing": {
+    "prompt": "به دوستت پیام بده و بگو از ایستگاه مترو چطور به خانه‌ات بیاید (۳ تا ۴ جمله، امری با tu).",
+    "minWords": 20,
+    "model": "Salut Hugo ! Prends le métro et va à la station Champlain. Tourne à gauche et va tout droit. Traverse le parc : j'habite en face de la pharmacie, à côté de la banque.",
+    "checklist": ["فعل‌های امری را بدون ضمیر tu نوشتم", "در Tourne و Va حرف s نگذاشتم", "از au / à la / du / de la درست استفاده کردم", "دست‌کم دو کلمه‌ی جهت (à gauche، tout droit …) به کار بردم"]
+  },
+  "speaking": {
+    "prompt": "یک رهگذر از تو می‌پرسد «Où est la banque ?». راه را مؤدبانه (با vous) نشانش بده.",
+    "model": "Allez tout droit et prenez la deuxième rue à droite. Traversez la rue. La banque est à côté de la pharmacie. C'est à cinq minutes à pied.",
+    "hints": ["Allez tout droit ...", "Prenez la première / la deuxième rue à ...", "Traversez ...", "C'est à côté de ... / en face de ..."]
+  },
+  "tefTip": "گفت‌وگوهای کوتاهِ اول بخش شنیداری آزمون درباره‌ی موقعیت‌های روزمره‌اند و آدرس پرسیدن یکی از رایج‌ترین آن‌هاست. گوشَت را به فرق droite (با «ت») و tout droit (بدون «ت») و به کلمه‌های à côté de و en face de عادت بده؛ یک کلمه‌ی کوچک می‌تواند جواب را عوض کند."
+}

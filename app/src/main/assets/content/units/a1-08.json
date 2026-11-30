@@ -1,0 +1,171 @@
+{
+  "id": "a1-08",
+  "level": "A1",
+  "order": 8,
+  "emoji": "☕",
+  "title": {"fr": "Au café", "fa": "در کافه و رستوران", "en": "At the café"},
+  "goals": [
+    "در کافه یا رستوران غذا و نوشیدنی سفارش بدهم",
+    "قیمت را بپرسم و صورت‌حساب بخواهم",
+    "عددهای ۷۰ تا ۱۰۰۰ را بفهمم و بگویم"
+  ],
+  "vocab": [
+    {"fr": "le café", "fa": "قهوه؛ کافه", "en": "coffee; café", "pos": "n", "g": "m", "ex": {"fr": "Je prends un café au lait.", "fa": "من یک شیرقهوه می‌خورم."}, "note": "هم نوشیدنی است هم مکان؛ در فارسی هم «کافه» می‌گوییم."},
+    {"fr": "le thé", "fa": "چای", "en": "tea", "pos": "n", "g": "m", "ex": {"fr": "Je voudrais un thé, s'il vous plaît.", "fa": "یک چای می‌خواستم، لطفاً."}, "note": "h خوانده نمی‌شود: «تِ»."},
+    {"fr": "l'eau", "fa": "آب", "en": "water", "pos": "n", "g": "f", "ex": {"fr": "Je voudrais de l'eau, s'il vous plaît.", "fa": "آب می‌خواستم، لطفاً."}, "note": "مؤنث است. سه حرف eau فقط یک صدا دارند: «اُ»."},
+    {"fr": "le lait", "fa": "شیر", "en": "milk", "pos": "n", "g": "m", "ex": {"fr": "Je prends du lait dans mon café.", "fa": "من در قهوه‌ام شیر می‌ریزم."}, "note": "t خوانده نمی‌شود: «لِ»."},
+    {"fr": "le jus", "fa": "آب‌میوه", "en": "juice", "pos": "n", "g": "m", "ex": {"fr": "Un jus d'orange pour moi, s'il vous plaît.", "fa": "برای من یک آب‌پرتقال، لطفاً."}, "note": "s خوانده نمی‌شود و u همان u فرانسوی است، نه «او»."},
+    {"fr": "le sucre", "fa": "شکر؛ قند", "en": "sugar", "pos": "n", "g": "m", "ex": {"fr": "Je ne prends pas de sucre.", "fa": "من شکر نمی‌خورم."}},
+    {"fr": "le pain", "fa": "نان", "en": "bread", "pos": "n", "g": "m", "ex": {"fr": "Elle mange du pain le matin.", "fa": "او صبح‌ها نان می‌خورد."}, "note": "ain یک واکه‌ی تودماغی است؛ n خوانده نمی‌شود."},
+    {"fr": "le fromage", "fa": "پنیر", "en": "cheese", "pos": "n", "g": "m", "ex": {"fr": "J'aime le fromage, mais pas le lait.", "fa": "پنیر دوست دارم، ولی شیر نه."}, "note": "کلمه‌هایی که به age ختم می‌شوند معمولاً مذکرند."},
+    {"fr": "le poulet", "fa": "مرغ", "en": "chicken", "pos": "n", "g": "m", "ex": {"fr": "Je voudrais du poulet avec de la salade.", "fa": "مرغ با سالاد می‌خواستم."}, "note": "t خوانده نمی‌شود: «پوله»."},
+    {"fr": "la soupe", "fa": "سوپ", "en": "soup", "pos": "n", "g": "f", "ex": {"fr": "Le soir, il mange de la soupe.", "fa": "شب‌ها او سوپ می‌خورد."}, "note": "همان «سوپ» فارسی است."},
+    {"fr": "la salade", "fa": "سالاد", "en": "salad", "pos": "n", "g": "f", "ex": {"fr": "Je prends une salade et un sandwich.", "fa": "من یک سالاد و یک ساندویچ می‌گیرم."}, "note": "همان «سالاد»؛ d خوانده می‌شود چون بعدش e آمده است."},
+    {"fr": "le plat", "fa": "غذا (در رستوران)؛ خوراک اصلی", "en": "dish; main course", "pos": "n", "g": "m", "ex": {"fr": "Le plat du jour est très bon.", "fa": "غذای روز خیلی خوب است."}, "note": "t خوانده نمی‌شود. le plat du jour = غذای روز."},
+    {"fr": "le dessert", "fa": "دسر", "en": "dessert", "pos": "n", "g": "m", "ex": {"fr": "Vous prenez un dessert, madame ?", "fa": "دسر میل دارید، خانم؟"}, "note": "همان «دسر». ss صدای «س» می‌دهد؛ با le désert (بیابان، با صدای «ز») اشتباه نشود."},
+    {"fr": "la boisson", "fa": "نوشیدنی", "en": "drink", "pos": "n", "g": "f", "ex": {"fr": "Et comme boisson, madame ?", "fa": "و نوشیدنی چه میل دارید، خانم؟"}, "note": "از فعل boire می‌آید. on آخرش تودماغی است."},
+    {"fr": "boire", "fa": "نوشیدن", "en": "to drink", "pos": "v", "ex": {"fr": "Je bois du thé, pas de café.", "fa": "من چای می‌نوشم، نه قهوه."}, "note": "بی‌قاعده: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent."},
+    {"fr": "manger", "fa": "خوردن (غذا)", "en": "to eat", "pos": "v", "ex": {"fr": "Nous mangeons au restaurant le samedi.", "fa": "شنبه‌ها در رستوران غذا می‌خوریم."}, "note": "با nous یک e اضافه می‌شود تا g نرم بماند: nous mangeons."},
+    {"fr": "le serveur", "fa": "پیشخدمت؛ گارسون", "en": "waiter", "pos": "n", "g": "m", "ex": {"fr": "Le serveur parle français et anglais.", "fa": "پیشخدمت فرانسه و انگلیسی حرف می‌زند."}, "note": "مؤنث: la serveuse."},
+    {"fr": "l'addition", "fa": "صورت‌حساب", "en": "bill; check", "pos": "n", "g": "f", "ex": {"fr": "L'addition, s'il vous plaît !", "fa": "صورت‌حساب، لطفاً!"}, "note": "در کبک خیلی وقت‌ها می‌گویند la facture. کلمه‌هایی که به tion ختم می‌شوند مؤنث‌اند و «سیون» خوانده می‌شوند."},
+    {"fr": "le menu", "fa": "منو", "en": "menu", "pos": "n", "g": "m", "ex": {"fr": "Vous avez un menu en anglais ?", "fa": "منوی انگلیسی دارید؟"}, "note": "همان «منو»، ولی با u فرانسوی، نه «او»."},
+    {"fr": "soixante-dix", "fa": "هفتاد", "en": "seventy", "pos": "num", "ex": {"fr": "Mon père a soixante-dix ans.", "fa": "پدرم هفتاد سال دارد."}, "note": "یعنی «شصت + ده». ۷۱ = soixante et onze، ۷۲ = soixante-douze."},
+    {"fr": "quatre-vingts", "fa": "هشتاد", "en": "eighty", "pos": "num", "ex": {"fr": "Ça fait quatre-vingts dollars.", "fa": "می‌شود هشتاد دلار."}, "note": "یعنی «چهار تا بیست». فقط خودِ ۸۰ یک s دارد؛ ۸۱ = quatre-vingt-un (بدون s و بدون et)."},
+    {"fr": "quatre-vingt-dix", "fa": "نود", "en": "ninety", "pos": "num", "ex": {"fr": "Ma grand-mère a quatre-vingt-dix ans.", "fa": "مادربزرگم نود سال دارد."}, "note": "یعنی «هشتاد + ده». ۹۱ = quatre-vingt-onze، ۹۹ = quatre-vingt-dix-neuf."},
+    {"fr": "cent", "fa": "صد", "en": "hundred", "pos": "num", "ex": {"fr": "Ça fait cent dix dollars, madame.", "fa": "می‌شود صد و ده دلار، خانم."}, "note": "t خوانده نمی‌شود و en تودماغی است. deux cents (۲۰۰) s می‌گیرد، ولی deux cent dix (۲۱۰) نه."},
+    {"fr": "mille", "fa": "هزار", "en": "thousand", "pos": "num", "ex": {"fr": "Il y a mille étudiants à l'université.", "fa": "در دانشگاه هزار دانشجو هست."}, "note": "هیچ‌وقت s نمی‌گیرد: deux mille. تلفظ: «میل»."}
+  ],
+  "phrases": [
+    {"fr": "Je voudrais un café, s'il vous plaît.", "fa": "یک قهوه می‌خواستم، لطفاً.", "en": "I would like a coffee, please."},
+    {"fr": "Qu'est-ce que vous prenez ?", "fa": "چه میل دارید؟", "en": "What will you have?"},
+    {"fr": "Je prends le plat du jour.", "fa": "من غذای روز را می‌گیرم.", "en": "I'll have the dish of the day."},
+    {"fr": "Vous avez du thé ?", "fa": "چای دارید؟", "en": "Do you have tea?"},
+    {"fr": "Je ne bois pas de café.", "fa": "من قهوه نمی‌خورم.", "en": "I don't drink coffee."},
+    {"fr": "L'addition, s'il vous plaît.", "fa": "صورت‌حساب، لطفاً.", "en": "The bill, please."},
+    {"fr": "Ça fait combien ?", "fa": "چقدر می‌شود؟", "en": "How much is it?"},
+    {"fr": "Ça fait quinze dollars.", "fa": "می‌شود پانزده دلار.", "en": "That's fifteen dollars."},
+    {"fr": "J'ai faim et j'ai soif.", "fa": "گرسنه‌ام و تشنه‌ام.", "en": "I'm hungry and thirsty."},
+    {"fr": "Un verre d'eau, s'il vous plaît.", "fa": "یک لیوان آب، لطفاً.", "en": "A glass of water, please."},
+    {"fr": "C'est très bon, merci.", "fa": "خیلی خوشمزه است، ممنون.", "en": "It's very good, thank you."},
+    {"fr": "Une table pour deux, s'il vous plaît.", "fa": "یک میز دونفره، لطفاً.", "en": "A table for two, please."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Les articles partitifs", "fa": "du، de la، de l' و pas de: «مقداری از»"},
+      "explain": "در فارسی می‌گوییم «نان می‌خورم» یا «چای می‌خواهم» و هیچ کلمه‌ای قبل از اسم نمی‌آید. در فرانسه این ممکن نیست: وقتی از «مقداری نامشخص» از چیزی حرف می‌زنی که شمرده نمی‌شود، باید **du** (مذکر)، **de la** (مؤنث) یا **de l'** (جلوی حرف صدادار) بگذاری. برای چیزهای شمردنیِ جمع، **des** می‌آید.\n\nدر جمله‌ی منفی همه‌ی این‌ها **de** (یا **d'**) می‌شوند:\nJe bois **du** café. → Je ne bois **pas de** café.\n\nدقت کن: بعد از aimer، adorer و détester همیشه le / la / les می‌آید، چون درباره‌ی کلِ آن چیز حرف می‌زنی: J'aime **le** café، ولی Je bois **du** café.\n\nاشتباه رایج فارسی‌زبان‌ها حذف این کلمه است: نگو Je mange pain؛ بگو Je mange **du** pain.",
+      "table": [
+        ["du", "du pain, du fromage", "مذکر"],
+        ["de la", "de la soupe, de la salade", "مؤنث"],
+        ["de l'", "de l'eau", "جلوی حرف صدادار"],
+        ["des", "des sandwichs", "جمع"],
+        ["pas de / pas d'", "pas de pain, pas d'eau", "منفی"]
+      ],
+      "examples": [
+        {"fr": "Je voudrais du pain et du fromage.", "fa": "نان و پنیر می‌خواستم."},
+        {"fr": "Elle boit de l'eau.", "fa": "او آب می‌نوشد."},
+        {"fr": "Nous ne prenons pas de dessert.", "fa": "ما دسر نمی‌خوریم."},
+        {"fr": "J'aime le thé. Je bois du thé le matin.", "fa": "چای دوست دارم. صبح‌ها چای می‌خورم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Je mange ___ pain le matin.", "answer": "du", "options": ["du", "de la", "de l'", "des"], "fa": "صبح‌ها نان می‌خورم.", "why": "pain مذکر است و مقدارش نامشخص: du pain."},
+        {"type": "cloze", "fr": "Elle prend ___ soupe.", "answer": "de la", "options": ["du", "de la", "de l'", "des"], "fa": "او سوپ می‌خورد.", "why": "soupe مؤنث است: de la soupe."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je bois du eau.", "Je bois de la eau.", "Je bois de l'eau."], "answer": 2, "why": "eau با حرف صدادار شروع می‌شود، پس de l' می‌آید."},
+        {"type": "cloze", "fr": "Je ne bois pas ___ café.", "answer": "de", "options": ["de", "du", "de la", "des"], "fa": "من قهوه نمی‌خورم.", "why": "در جمله‌ی منفی du به de تبدیل می‌شود: pas de café."},
+        {"type": "cloze", "fr": "Il n'y a pas ___ sucre dans mon café.", "answer": "de", "options": ["de", "du", "de la", "de l'"], "fa": "در قهوه‌ی من شکر نیست.", "why": "بعد از pas فقط de می‌آید: pas de sucre."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'aime du fromage.", "J'aime le fromage.", "J'aime de fromage."], "answer": 1, "why": "بعد از aimer حرف تعریف معین می‌آید: le fromage."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Nous n'avons pas d'eau.", "Nous n'avons pas de l'eau.", "Nous n'avons pas du eau."], "answer": 0, "why": "در منفی de l' به de تبدیل می‌شود و جلوی حرف صدادار d' می‌شود: pas d'eau."},
+        {"type": "cloze", "fr": "Tu prends ___ sucre dans ton thé ?", "answer": "du", "options": ["du", "de la", "des", "de l'"], "fa": "در چایت شکر می‌ریزی؟", "why": "sucre مذکر است و با حرف بی‌صدا شروع می‌شود: du sucre."},
+        {"type": "order", "fr": "Je ne mange pas de fromage.", "fa": "من پنیر نمی‌خورم."},
+        {"type": "order", "fr": "Mon fils ne boit pas de lait.", "fa": "پسرم شیر نمی‌خورد."}
+      ]
+    },
+    {
+      "title": {"fr": "Je voudrais ; les nombres de 70 à 1000", "fa": "سفارش مؤدبانه با je voudrais و عددهای ۷۰ تا ۱۰۰۰"},
+      "explain": "برای سفارش دادن، **je voudrais** (می‌خواستم / مایلم) مؤدبانه‌ترین راه است؛ je veux (می‌خواهم) در کافه و مغازه بی‌ادبانه به نظر می‌رسد. فعلاً آن را مثل یک عبارت آماده یاد بگیر: Je voudrais + اسم (un café، du pain) یا + مصدر (Je voudrais payer). در کافه **je prends** هم خیلی رایج است.\n\nقیمت را با **Ça fait combien ?** می‌پرسی و جواب می‌شنوی: Ça fait ... dollars.\n\nعددهای ۷۰ تا ۹۹ «حسابی» ساخته می‌شوند: ۷۰ = شصت + ده، ۸۰ = چهار × بیست، ۹۰ = چهار × بیست + ده. پس ۷۵ می‌شود soixante-quinze (۶۰ + ۱۵) و ۹۵ می‌شود quatre-vingt-quinze (۸۰ + ۱۵).\n\nوقتی soixante یا quatre-vingt می‌شنوی عجله نکن؛ صبر کن تا عدد تمام شود!",
+      "table": [
+        ["70", "soixante-dix", "۶۰ + ۱۰"],
+        ["71", "soixante et onze", "۶۰ + ۱۱"],
+        ["77", "soixante-dix-sept", "۶۰ + ۱۷"],
+        ["80", "quatre-vingts", "۴ × ۲۰"],
+        ["81", "quatre-vingt-un", "۸۰ + ۱"],
+        ["90", "quatre-vingt-dix", "۸۰ + ۱۰"],
+        ["99", "quatre-vingt-dix-neuf", "۸۰ + ۱۹"],
+        ["100", "cent", "صد"],
+        ["250", "deux cent cinquante", "دویست و پنجاه"],
+        ["1000", "mille", "هزار"]
+      ],
+      "examples": [
+        {"fr": "Je voudrais un thé et un croissant.", "fa": "یک چای و یک کروسان می‌خواستم."},
+        {"fr": "Je voudrais payer, s'il vous plaît.", "fa": "می‌خواستم حساب کنم، لطفاً."},
+        {"fr": "Ça fait soixante-quinze dollars.", "fa": "می‌شود هفتاد و پنج دلار."},
+        {"fr": "Ma grand-mère a quatre-vingt-douze ans.", "fa": "مادربزرگم نود و دو سال دارد."}
+      ],
+      "drills": [
+        {"type": "choice", "q": "quatre-vingt-douze چه عددی است؟", "options": ["۷۲", "۸۲", "۹۲"], "answer": 2, "why": "quatre-vingts یعنی ۸۰ و douze یعنی ۱۲؛ ۸۰ + ۱۲ = ۹۲."},
+        {"type": "choice", "q": "soixante-seize چه عددی است؟", "options": ["۶۶", "۷۶", "۹۶"], "answer": 1, "why": "soixante یعنی ۶۰ و seize یعنی ۱۶؛ ۶۰ + ۱۶ = ۷۶."},
+        {"type": "choice", "q": "عدد ۸۱ به فرانسه چه می‌شود؟", "options": ["quatre-vingt-un", "quatre-vingts et un", "quatre-vingt-onze"], "answer": 0, "why": "در ۸۱ نه et می‌آید و نه s: quatre-vingt-un. quatre-vingt-onze یعنی ۹۱."},
+        {"type": "cloze", "fr": "Quatre-vingts plus dix, ça fait ___.", "answer": "quatre-vingt-dix", "options": ["quatre-vingt-dix", "soixante-dix", "quatre-vingt-dix-neuf"], "fa": "هشتاد به‌اضافه‌ی ده می‌شود نود.", "why": "۸۰ + ۱۰ = ۹۰ یعنی quatre-vingt-dix."},
+        {"type": "cloze", "fr": "Je ___ un café et un verre d'eau, s'il vous plaît.", "answer": "voudrais", "options": ["voudrais", "vais", "ai", "es"], "fa": "یک قهوه و یک لیوان آب می‌خواستم، لطفاً.", "why": "برای سفارش مؤدبانه: je voudrais + اسم."},
+        {"type": "choice", "q": "در کافه کدام مؤدبانه‌تر است؟", "options": ["Je veux un café.", "Je voudrais un café, s'il vous plaît.", "Un café !"], "answer": 1, "why": "je voudrais همراه s'il vous plaît مؤدبانه‌ترین شکل سفارش است."},
+        {"type": "choice", "q": "«می‌شود هشتاد و پنج دلار» به فرانسه؟", "options": ["Ça fait quatre-vingt-cinq dollars.", "Ça fait soixante-quinze dollars.", "Ça fait quatre-vingt-quinze dollars."], "answer": 0, "why": "۸۵ = quatre-vingt-cinq (۸۰ + ۵)؛ soixante-quinze یعنی ۷۵ و quatre-vingt-quinze یعنی ۹۵."},
+        {"type": "cloze", "fr": "Trois cents plus sept cents, ça fait ___.", "answer": "mille", "options": ["mille", "cent", "quatre-vingts"], "fa": "سیصد به‌اضافه‌ی هفتصد می‌شود هزار.", "why": "۳۰۰ + ۷۰۰ = ۱۰۰۰ یعنی mille."},
+        {"type": "order", "fr": "Je voudrais payer, s'il vous plaît.", "fa": "می‌خواستم حساب کنم، لطفاً."},
+        {"type": "order", "fr": "Ça fait quatre-vingt-dix dollars.", "fa": "می‌شود نود دلار."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Au café du quartier", "fa": "در کافه‌ی محله"},
+    "context": "سارا و هوگو بعد از کلاس به یک کافه در مونترآل می‌روند. پیشخدمت سفارش می‌گیرد و در آخر سارا حساب می‌کند.",
+    "lines": [
+      {"s": "A", "name": "Serveur", "fr": "Bonjour ! Qu'est-ce que vous prenez ?", "fa": "سلام! چه میل دارید؟"},
+      {"s": "B", "name": "Sara", "fr": "Bonjour. Je voudrais un thé et un sandwich au poulet, s'il vous plaît.", "fa": "سلام. یک چای و یک ساندویچ مرغ می‌خواستم، لطفاً."},
+      {"s": "C", "name": "Hugo", "fr": "Pour moi, un café au lait. Vous avez des croissants ?", "fa": "برای من یک شیرقهوه. کروسان دارید؟"},
+      {"s": "A", "name": "Serveur", "fr": "Désolé, il n'y a pas de croissants aujourd'hui. Mais nous avons du gâteau au chocolat.", "fa": "متأسفم، امروز کروسان نداریم. ولی کیک شکلاتی داریم."},
+      {"s": "C", "name": "Hugo", "fr": "Très bien, je prends du gâteau.", "fa": "خیلی خوب، من کیک می‌گیرم."},
+      {"s": "B", "name": "Sara", "fr": "L'addition, s'il vous plaît. Ça fait combien ?", "fa": "صورت‌حساب، لطفاً. چقدر می‌شود؟"},
+      {"s": "A", "name": "Serveur", "fr": "Ça fait vingt-trois dollars soixante-quinze.", "fa": "می‌شود بیست و سه دلار و هفتاد و پنج سنت."},
+      {"s": "B", "name": "Sara", "fr": "Voilà vingt-cinq dollars. Merci, bonne journée !", "fa": "بفرمایید، بیست و پنج دلار. ممنون، روز خوبی داشته باشید!"}
+    ],
+    "questions": [
+      {"q": "سارا چه نوشیدنی‌ای سفارش می‌دهد؟", "options": ["چای", "شیرقهوه", "آب‌پرتقال"], "answer": 0, "why": "سارا می‌گوید «Je voudrais un thé»؛ café au lait سفارش هوگو است."},
+      {"q": "چرا هوگو کروسان نمی‌خورد؟", "options": ["چون کروسان دوست ندارد", "چون کافه امروز کروسان ندارد", "چون گرسنه نیست"], "answer": 1, "why": "پیشخدمت می‌گوید «il n'y a pas de croissants aujourd'hui»."},
+      {"q": "هوگو به‌جای کروسان چه می‌گیرد؟", "options": ["ساندویچ مرغ", "سالاد", "کیک شکلاتی"], "answer": 2, "why": "پیشخدمت «gâteau au chocolat» پیشنهاد می‌دهد و هوگو می‌گوید «je prends du gâteau»."},
+      {"q": "صورت‌حساب چقدر می‌شود؟", "options": ["۲۳ دلار و ۶۵ سنت", "۲۰ دلار و ۷۵ سنت", "۲۳ دلار و ۷۵ سنت"], "answer": 2, "why": "«vingt-trois dollars soixante-quinze»: vingt-trois یعنی ۲۳ و soixante-quinze یعنی ۷۵."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Le menu du midi", "fa": "منوی ناهار"},
+    "kind": "menu",
+    "fr": "Café Chez Louise\nMenu du midi\n\nSoupe du jour : 6 $\nSalade au poulet : 14 $\nSandwich au fromage : 11 $\nPlat du jour (poisson et riz) : 18 $\nGâteau au chocolat ou tarte au sucre : 7 $\nCafé, thé ou jus d'orange : 3 $\n\nLe midi, le café est gratuit avec le plat du jour !\nNous ne prenons pas la carte de crédit.",
+    "fa": "کافه شه لوئیز\nمنوی ناهار\n\nسوپ روز: ۶ دلار\nسالاد مرغ: ۱۴ دلار\nساندویچ پنیر: ۱۱ دلار\nغذای روز (ماهی و برنج): ۱۸ دلار\nکیک شکلاتی یا تارت شکر: ۷ دلار\nقهوه، چای یا آب‌پرتقال: ۳ دلار\n\nظهرها قهوه همراه غذای روز رایگان است!\nکارت اعتباری قبول نمی‌کنیم.",
+    "questions": [
+      {"q": "این متن چیست؟", "options": ["منوی ناهار یک کافه", "آگهی استخدام پیشخدمت", "دعوت به یک جشن"], "answer": 0, "why": "بالای متن نوشته «Menu du midi» و زیرش غذاها با قیمت آمده‌اند."},
+      {"q": "غذای روز چیست؟", "options": ["مرغ و سالاد", "ماهی و برنج", "سوپ و ساندویچ"], "answer": 1, "why": "«Plat du jour (poisson et riz)»: poisson یعنی ماهی و riz یعنی برنج."},
+      {"q": "قهوه چه وقت رایگان است؟", "options": ["همراه هر دسر", "همیشه", "ظهر، همراه غذای روز"], "answer": 2, "why": "در متن آمده: «Le midi, le café est gratuit avec le plat du jour»؛ le midi یعنی ظهر."},
+      {"q": "در این کافه با چه چیزی نمی‌شود پول داد؟", "options": ["پول نقد", "کارت اعتباری", "دلار"], "answer": 1, "why": "آخر متن نوشته: «Nous ne prenons pas la carte de crédit»، یعنی کارت اعتباری قبول نمی‌کنند."}
+    ]
+  },
+  "pron": {
+    "title": "an و on: دو واکه‌ی تودماغی؛ و عددهای ۷۰ تا ۹۹",
+    "explain": "فرانسه واکه‌های «تودماغی» دارد: هوا هم‌زمان از دهان و بینی بیرون می‌آید و **n خوانده نمی‌شود**. فارسی‌زبان‌ها معمولاً آن را «آن» یا «اُن» با n کامل می‌گویند؛ این کار را نکن.\n\n**an / en / am / em** = /ɑ̃/: دهان باز، مثل «آ» که از بینی بیاید: cent، vent، enfant.\n**on / om** = /ɔ̃/: لب‌ها گرد و جمع، مثل «اُ» که از بینی بیاید: son، bon، onze.\n\nفرق این دو معنی را عوض می‌کند: cent (صد) و son (صدا)؛ le vent (باد) و ils vont (می‌روند).\n\nدر عددها: soixante، trente و cent صدای /ɑ̃/ دارند و onze صدای /ɔ̃/. عددهای ۷۰ تا ۹۹ را هر روز بلند تمرین کن: soixante-dix، quatre-vingts، quatre-vingt-dix.",
+    "examples": [
+      {"fr": "cent / son", "fa": "صد / صدا — اولی با دهان باز، دومی با لب‌های گرد؛ n خوانده نمی‌شود"},
+      {"fr": "le vent / ils vont", "fa": "باد / آن‌ها می‌روند — فقط واکه فرق می‌کند"},
+      {"fr": "soixante-douze", "fa": "۷۲ — an در soixante تودماغی است"},
+      {"fr": "quatre-vingt-onze", "fa": "۹۱ — on در onze با لب‌های گرد"}
+    ]
+  },
+  "writing": {
+    "prompt": "در کافه هستی. در ۳ تا ۴ جمله سفارش بده: یک نوشیدنی و یک خوراکی بخواه، بگو چه چیزی نمی‌خوری یا نمی‌نوشی، و صورت‌حساب بخواه.",
+    "minWords": 15,
+    "model": "Bonjour ! Je voudrais un thé et une salade au poulet, s'il vous plaît. Je ne prends pas de sucre. Vous avez du pain ? L'addition, s'il vous plaît.",
+    "checklist": ["با Bonjour شروع کردم و s'il vous plaît گفتم", "از Je voudrais استفاده کردم", "دست‌کم یک du / de la / de l' نوشتم", "در جمله‌ی منفی pas de نوشتم"]
+  },
+  "speaking": {
+    "prompt": "نقش مشتری را بازی کن: به پیشخدمت سلام کن، یک نوشیدنی و یک غذا سفارش بده و قیمت را بپرس.",
+    "model": "Bonjour monsieur. Je voudrais un café au lait et un sandwich au fromage, s'il vous plaît. Ça fait combien ?",
+    "hints": ["Je voudrais ...", "Vous avez du / de la ... ?", "Ça fait combien ?"]
+  },
+  "tefTip": "در بخش شنیداری TEF Canada هر فایل صوتی فقط یک بار پخش می‌شود و قیمت‌ها و شماره‌ها زیاد شنیده می‌شوند. عددهای ۷۰ تا ۹۹ بیشترین اشتباه را می‌سازند: با شنیدن soixante یا quatre-vingt عجله نکن و تا آخر عدد گوش بده."
+}

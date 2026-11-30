@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- tricolour compass needle: "cap" = heading -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54,54m-27,0a27,27 0,1 1,54 0a27,27 0,1 1,-54 0"/>
+    <path android:fillColor="#FF1F3A8A" android:pathData="M54,30 L45,54 L54,54 Z"/>
+    <path android:fillColor="#FF3B5BDB" android:pathData="M54,30 L63,54 L54,54 Z"/>
+    <path android:fillColor="#FFE03131" android:pathData="M54,78 L45,54 L54,54 Z"/>
+    <path android:fillColor="#FFFA5252" android:pathData="M54,78 L63,54 L54,54 Z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54,54m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+</vector>

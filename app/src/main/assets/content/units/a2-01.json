@@ -1,0 +1,169 @@
+{
+  "id": "a2-01",
+  "level": "A2",
+  "order": 1,
+  "emoji": "🧒",
+  "title": {"fr": "Souvenirs", "fa": "خاطرات و عادت‌های گذشته", "en": "Memories"},
+  "goals": [
+    "از عادت‌ها و کارهای همیشگی‌ام در گذشته حرف بزنم",
+    "دوران کودکی و مدرسه‌ام را توصیف کنم",
+    "فعل‌ها را در زمان imparfait صرف کنم"
+  ],
+  "vocab": [
+    {"fr": "l'enfance", "fa": "کودکی؛ بچگی", "en": "childhood", "pos": "n", "g": "f", "ex": {"fr": "J'ai passé mon enfance à Chiraz.", "fa": "کودکی‌ام را در شیراز گذراندم."}},
+    {"fr": "le souvenir", "fa": "خاطره", "en": "memory", "pos": "n", "g": "m", "ex": {"fr": "J'ai de beaux souvenirs de mon école.", "fa": "از مدرسه‌ام خاطره‌های قشنگی دارم."}, "note": "معنی دیگرش «سوغاتی» است، مثل souvenir در انگلیسی."},
+    {"fr": "se souvenir de", "fa": "به یاد آوردن؛ به یاد داشتن", "en": "to remember", "pos": "v", "ex": {"fr": "Je me souviens de mon premier professeur.", "fa": "اولین معلمم را به یاد دارم."}, "note": "مثل venir صرف می‌شود: je me souviens, tu te souviens, il se souvient. شعار رسمی کبک هم همین است: Je me souviens."},
+    {"fr": "autrefois", "fa": "در گذشته؛ قدیم‌ها", "en": "in the past; formerly", "pos": "adv", "ex": {"fr": "Autrefois, les familles étaient très grandes.", "fa": "قدیم‌ها خانواده‌ها خیلی بزرگ بودند."}},
+    {"fr": "avant", "fa": "قبلاً؛ پیش از این", "en": "before; previously", "pos": "adv", "ex": {"fr": "Avant, j'habitais chez mes parents.", "fa": "قبلاً پیش پدر و مادرم زندگی می‌کردم."}, "note": "وقتی تنها و اول جمله می‌آید یعنی «قبلاً» و معمولاً بعدش imparfait داریم."},
+    {"fr": "à l'époque", "fa": "آن زمان؛ آن موقع‌ها", "en": "back then; at the time", "pos": "expr", "ex": {"fr": "À l'époque, nous n'avions pas Internet.", "fa": "آن موقع‌ها اینترنت نداشتیم."}},
+    {"fr": "d'habitude", "fa": "معمولاً", "en": "usually", "pos": "adv", "ex": {"fr": "D'habitude, je rentrais à pied.", "fa": "معمولاً پیاده به خانه برمی‌گشتم."}},
+    {"fr": "grandir", "fa": "بزرگ شدن؛ قد کشیدن", "en": "to grow up", "pos": "v", "ex": {"fr": "J'ai grandi dans une petite ville.", "fa": "من در یک شهر کوچک بزرگ شدم."}, "note": "مثل finir صرف می‌شود: nous grandissons → je grandissais."},
+    {"fr": "l'école primaire", "fa": "دبستان", "en": "primary school", "pos": "n", "g": "f", "ex": {"fr": "Mon fils va à l'école primaire du quartier.", "fa": "پسرم به دبستان محله می‌رود."}},
+    {"fr": "l'élève", "fa": "دانش‌آموز", "en": "pupil; student", "pos": "n", "g": "mf", "ex": {"fr": "Il y avait trente élèves dans ma classe.", "fa": "در کلاس من سی دانش‌آموز بود."}, "note": "élève برای مدرسه است؛ به دانشجوی دانشگاه étudiant می‌گویند."},
+    {"fr": "le camarade de classe", "fa": "هم‌کلاسی", "en": "classmate", "pos": "n", "g": "m", "ex": {"fr": "Je jouais avec mes camarades de classe.", "fa": "با هم‌کلاسی‌هایم بازی می‌کردم."}, "note": "مؤنث: la camarade de classe."},
+    {"fr": "la cour", "fa": "حیاط (مدرسه)", "en": "schoolyard; courtyard", "pos": "n", "g": "f", "ex": {"fr": "Les enfants jouent dans la cour.", "fa": "بچه‌ها در حیاط بازی می‌کنند."}, "note": "با le cours (کلاس، درس) اشتباه نشود؛ تلفظ هر دو یکی است."},
+    {"fr": "la récréation", "fa": "زنگ تفریح", "en": "recess; break", "pos": "n", "g": "f", "ex": {"fr": "À la récréation, nous jouions au ballon.", "fa": "زنگ تفریح توپ‌بازی می‌کردیم."}},
+    {"fr": "les devoirs", "fa": "تکلیف (مدرسه)؛ مشق", "en": "homework", "pos": "n", "g": "m", "ex": {"fr": "Je faisais mes devoirs après l'école.", "fa": "بعد از مدرسه تکلیف‌هایم را انجام می‌دادم."}, "note": "به این معنی همیشه جمع است: faire ses devoirs."},
+    {"fr": "la matière", "fa": "درس (ماده‌ی درسی)", "en": "school subject", "pos": "n", "g": "f", "ex": {"fr": "Ma matière préférée était l'histoire.", "fa": "درس مورد علاقه‌ام تاریخ بود."}},
+    {"fr": "la note", "fa": "نمره", "en": "grade; mark", "pos": "n", "g": "f", "ex": {"fr": "J'avais de bonnes notes en français.", "fa": "در فرانسه نمره‌های خوبی می‌گرفتم."}, "note": "معنی دیگرش «یادداشت» است."},
+    {"fr": "le bulletin", "fa": "کارنامه", "en": "report card", "pos": "n", "g": "m", "ex": {"fr": "J'avais toujours un bon bulletin.", "fa": "همیشه کارنامه‌ی خوبی داشتم."}, "note": "شکل کاملش: le bulletin scolaire."},
+    {"fr": "apprendre par cœur", "fa": "از بر کردن؛ حفظ کردن", "en": "to learn by heart", "pos": "expr", "ex": {"fr": "Nous apprenions des poèmes par cœur.", "fa": "شعرها را از بر می‌کردیم."}},
+    {"fr": "sévère", "fa": "سخت‌گیر", "en": "strict", "pos": "adj", "ex": {"fr": "Notre professeur de mathématiques était sévère.", "fa": "معلم ریاضی ما سخت‌گیر بود."}},
+    {"fr": "sage", "fa": "حرف‌گوش‌کن؛ آرام (برای بچه)", "en": "well-behaved; good", "pos": "adj", "ex": {"fr": "Ma sœur était sage, mais pas moi !", "fa": "خواهرم بچه‌ی آرامی بود، ولی من نه!"}},
+    {"fr": "la bêtise", "fa": "شیطنت؛ کار احمقانه", "en": "silly thing; mischief", "pos": "n", "g": "f", "ex": {"fr": "Mon frère faisait souvent des bêtises.", "fa": "برادرم زیاد شیطنت می‌کرد."}, "note": "بیشتر با faire می‌آید: faire des bêtises."},
+    {"fr": "punir", "fa": "تنبیه کردن", "en": "to punish", "pos": "v", "ex": {"fr": "Le directeur punissait les élèves en retard.", "fa": "مدیر دانش‌آموزهایی را که دیر می‌آمدند تنبیه می‌کرد."}, "note": "مثل finir صرف می‌شود."},
+    {"fr": "le jouet", "fa": "اسباب‌بازی", "en": "toy", "pos": "n", "g": "m", "ex": {"fr": "Mon jouet préféré était un petit train.", "fa": "اسباب‌بازی مورد علاقه‌ام یک قطار کوچک بود."}, "note": "از فعل jouer (بازی کردن) می‌آید. t آخر خوانده نمی‌شود."},
+    {"fr": "le dessin animé", "fa": "کارتون؛ انیمیشن", "en": "cartoon", "pos": "n", "g": "m", "ex": {"fr": "Le samedi matin, je regardais des dessins animés.", "fa": "شنبه صبح‌ها کارتون تماشا می‌کردم."}}
+  ],
+  "phrases": [
+    {"fr": "Quand j'étais petit, j'habitais à Téhéran.", "fa": "وقتی کوچک بودم، در تهران زندگی می‌کردم.", "en": "When I was little, I lived in Tehran."},
+    {"fr": "Tu étais comment à l'école ?", "fa": "تو در مدرسه چطور بچه‌ای بودی؟", "en": "What were you like at school?"},
+    {"fr": "J'avais de bonnes notes en mathématiques.", "fa": "در ریاضی نمره‌های خوبی می‌گرفتم.", "en": "I had good grades in maths."},
+    {"fr": "Avant, je jouais dehors tous les jours.", "fa": "قبلاً هر روز بیرون بازی می‌کردم.", "en": "Before, I used to play outside every day."},
+    {"fr": "Qu'est-ce que tu faisais après l'école ?", "fa": "بعد از مدرسه چه کار می‌کردی؟", "en": "What did you use to do after school?"},
+    {"fr": "Nous allions chez mes grands-parents chaque été.", "fa": "هر تابستان به خانه‌ی پدربزرگ و مادربزرگم می‌رفتیم.", "en": "We used to go to my grandparents' every summer."},
+    {"fr": "Il y avait un grand jardin.", "fa": "یک باغچه‌ی بزرگ بود.", "en": "There was a big garden."},
+    {"fr": "Je me souviens de mon premier professeur.", "fa": "اولین معلمم را به یاد دارم.", "en": "I remember my first teacher."},
+    {"fr": "À l'époque, la vie était simple.", "fa": "آن موقع‌ها زندگی ساده بود.", "en": "Back then, life was simple."},
+    {"fr": "C'était le bon temps !", "fa": "چه روزهای خوبی بود!", "en": "Those were the days!"},
+    {"fr": "Mon école n'était pas loin de la maison.", "fa": "مدرسه‌ام از خانه دور نبود.", "en": "My school wasn't far from home."},
+    {"fr": "Je faisais souvent des bêtises.", "fa": "زیاد شیطنت می‌کردم.", "en": "I often got up to mischief."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "L'imparfait : la formation", "fa": "ساختن زمان imparfait"},
+      "explain": "**imparfait** همان «گذشته‌ی استمراری» است؛ تقریباً برابر «می‌رفتم، می‌خوردم» در فارسی.\n\nساختنش ساده است: شکل **nous** فعل را در زمان حال بگیر، **-ons** را بردار و این پایانه‌ها را بگذار: **-ais, -ais, -ait, -ions, -iez, -aient**.\nnous parl**ons** → je parl**ais**\nnous finiss**ons** → je finiss**ais**\nnous pren**ons** → je pren**ais**\n\nتنها استثنا **être** است: j'**ét**ais, tu étais, il était, nous étions…\n\nتلفظ سه پایانه‌ی -ais, -ait, -aient یکی است. در نوشتن مراقب دو چیز باش: nous mang**e**ons → je mang**e**ais و nous commen**ç**ons → je commen**ç**ais.",
+      "table": [
+        ["je", "parlais", "حرف می‌زدم"],
+        ["tu", "parlais", "حرف می‌زدی"],
+        ["il / elle / on", "parlait", "حرف می‌زد"],
+        ["nous", "parlions", "حرف می‌زدیم"],
+        ["vous", "parliez", "حرف می‌زدید"],
+        ["ils / elles", "parlaient", "حرف می‌زدند"],
+        ["être", "j'étais, nous étions", "بودم، بودیم"],
+        ["avoir", "j'avais, nous avions", "داشتم، داشتیم"],
+        ["faire", "je faisais, nous faisions", "می‌کردم، می‌کردیم (تلفظ: «فُزه»)"]
+      ],
+      "examples": [
+        {"fr": "Je parlais persan à la maison.", "fa": "در خانه فارسی حرف می‌زدم."},
+        {"fr": "Nous finissions l'école à quinze heures.", "fa": "مدرسه‌مان ساعت سه بعدازظهر تمام می‌شد."},
+        {"fr": "Mes parents avaient une petite voiture.", "fa": "پدر و مادرم یک ماشین کوچک داشتند."},
+        {"fr": "C'était une belle époque.", "fa": "دوران قشنگی بود."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Quand j'étais petit, je ___ au ballon dans la rue.", "answer": "jouais", "options": ["jouait", "jouais", "jouions", "jouiez"], "fa": "وقتی کوچک بودم، در کوچه توپ‌بازی می‌کردم.", "why": "با je پایانه‌ی -ais می‌آید: je jouais."},
+        {"type": "cloze", "fr": "Avant, nous ___ à Ispahan.", "answer": "habitions", "options": ["habitais", "habitiez", "habitions", "habitaient"], "fa": "قبلاً در اصفهان زندگی می‌کردیم.", "why": "با nous پایانه‌ی -ions می‌آید: nous habitions."},
+        {"type": "cloze", "fr": "Mes parents ___ une vieille voiture rouge.", "answer": "avaient", "options": ["avait", "avions", "avais", "avaient"], "fa": "پدر و مادرم یک ماشین قرمز قدیمی داشتند.", "why": "mes parents = ils؛ پایانه‌ی جمع -aient است: ils avaient."},
+        {"type": "cloze", "fr": "Tu ___ sage à l'école ?", "answer": "étais", "options": ["étais", "était", "étiez", "étaient"], "fa": "تو در مدرسه بچه‌ی آرامی بودی؟", "why": "être تنها فعل بی‌قاعده در imparfait است: tu étais."},
+        {"type": "cloze", "fr": "Les cours ___ à quinze heures.", "answer": "finissaient", "options": ["finissait", "finissions", "finissaient", "finissiez"], "fa": "کلاس‌ها ساعت سه بعدازظهر تمام می‌شدند.", "why": "فعل‌های مثل finir در imparfait هم -iss- دارند: nous finissons → ils finissaient."},
+        {"type": "cloze", "fr": "Dans mon village, il y ___ une seule école.", "answer": "avait", "options": ["était", "avait", "avaient"], "fa": "در روستای من فقط یک مدرسه بود.", "why": "شکل imparfait عبارت il y a می‌شود il y avait و همیشه مفرد می‌ماند."},
+        {"type": "choice", "q": "کدام املا درست است؟", "options": ["je mangais", "je mangeais", "je mangeai"], "answer": 1, "why": "برای اینکه g صدای «ژ» بدهد، قبل از a یک e می‌ماند: nous mangeons → je mangeais."},
+        {"type": "choice", "q": "شکل imparfait فعل faire برای vous کدام است؟", "options": ["vous faisiez", "vous faitiez", "vous fassiez"], "answer": 0, "why": "imparfait از شکل nous ساخته می‌شود: nous faisons → vous faisiez."},
+        {"type": "order", "fr": "Nous habitions dans une petite maison.", "fa": "ما در یک خانه‌ی کوچک زندگی می‌کردیم."},
+        {"type": "order", "fr": "Mon père travaillait dans une banque.", "fa": "پدرم در یک بانک کار می‌کرد."}
+      ]
+    },
+    {
+      "title": {"fr": "L'imparfait : habitudes et descriptions", "fa": "کاربرد imparfait: عادت و توصیف در گذشته"},
+      "explain": "imparfait سه کاربرد اصلی دارد:\n\n**۱. عادت‌های گذشته** (کاری که بارها تکرار می‌شد): Je **jouais** dans la rue tous les jours.\nنشانه‌هایش: avant, autrefois, à l'époque, d'habitude, souvent, tous les jours, chaque été, quand j'étais petit(e).\n\n**۲. توصیف در گذشته** (آدم‌ها، جاها، هوا، سن، احساس): La maison **était** grande. Il **faisait** chaud. J'**avais** dix ans.\n\n**۳. مقایسه‌ی قبل و حالا**: Avant, je **prenais** l'autobus ; maintenant, je **prends** le métro.\n\nدر فارسی هم همین را با «می‌» می‌سازیم: «هر روز بازی می‌کردم». فقط دقت کن که «بودم» و «داشتم» در فارسی «می‌» نمی‌گیرند، ولی در فرانسه باز هم imparfait هستند: j'étais, j'avais.",
+      "examples": [
+        {"fr": "Quand j'étais petite, j'adorais les dessins animés.", "fa": "وقتی کوچک بودم، عاشق کارتون بودم."},
+        {"fr": "Chaque été, nous allions au bord de la mer.", "fa": "هر تابستان به کنار دریا می‌رفتیم."},
+        {"fr": "Avant, je travaillais à Téhéran ; maintenant, je travaille à Montréal.", "fa": "قبلاً در تهران کار می‌کردم؛ حالا در مونترآل کار می‌کنم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Quand j'étais enfant, je ___ beaucoup de dessins animés.", "answer": "regardais", "options": ["regarde", "regardais", "vais regarder"], "fa": "وقتی بچه بودم، خیلی کارتون تماشا می‌کردم.", "why": "«وقتی بچه بودم» از یک عادت در گذشته حرف می‌زند → imparfait."},
+        {"type": "cloze", "fr": "Maintenant, j'habite à Montréal, mais avant, j'___ à Chiraz.", "answer": "habitais", "options": ["habitais", "habite", "habiter"], "fa": "حالا در مونترآل زندگی می‌کنم، ولی قبلاً در شیراز زندگی می‌کردم.", "why": "avant (قبلاً) در برابر maintenant: وضعیت گذشته → imparfait."},
+        {"type": "cloze", "fr": "Aujourd'hui, je ___ le métro, mais à l'époque, je prenais l'autobus.", "answer": "prends", "options": ["prenais", "prenait", "prends"], "fa": "امروز مترو سوار می‌شوم، ولی آن موقع‌ها اتوبوس سوار می‌شدم.", "why": "Aujourd'hui زمان حال می‌خواهد؛ imparfait فقط برای «آن موقع‌ها» است."},
+        {"type": "cloze", "fr": "Quand nous étions petits, nous ___ chez nos grands-parents chaque été.", "answer": "allions", "options": ["allons", "allaient", "allions"], "fa": "وقتی کوچک بودیم، هر تابستان به خانه‌ی پدربزرگ و مادربزرگ‌مان می‌رفتیم.", "why": "عادت تکراری در گذشته (chaque été) و فاعل nous → nous allions."},
+        {"type": "cloze", "fr": "Ma grand-mère ___ soixante ans et elle était très active.", "answer": "avait", "options": ["avait", "était", "a"], "fa": "مادربزرگم شصت سال داشت و خیلی فعال بود.", "why": "سن را با avoir می‌گوییم و توصیف در گذشته imparfait می‌خواهد: elle avait."},
+        {"type": "cloze", "fr": "___, les gens écrivaient des lettres ; aujourd'hui, ils envoient des messages.", "answer": "Autrefois", "options": ["Demain", "Autrefois", "Bientôt"], "fa": "قدیم‌ها مردم نامه می‌نوشتند؛ امروز پیام می‌فرستند.", "why": "فعل écrivaient در imparfait است، پس نشانه‌ی زمان گذشته لازم داریم: Autrefois."},
+        {"type": "choice", "q": "«آن موقع‌ها هر تابستان به شمال می‌رفتیم.» به فرانسه:", "options": ["À l'époque, nous allons dans le Nord chaque été.", "À l'époque, nous allions dans le Nord chaque été.", "À l'époque, nous allons aller dans le Nord chaque été."], "answer": 1, "why": "«می‌رفتیم» یک عادت گذشته است → imparfait: nous allions."},
+        {"type": "choice", "q": "کدام جمله یک توصیف در گذشته است؟", "options": ["Il fait froid aujourd'hui.", "Il va faire froid demain.", "Il faisait froid et il y avait de la neige."], "answer": 2, "why": "faisait و il y avait در imparfait هستند و هوای گذشته را توصیف می‌کنند."},
+        {"type": "order", "fr": "Quand j'étais petite, j'adorais l'école.", "fa": "وقتی کوچک بودم، عاشق مدرسه بودم."},
+        {"type": "order", "fr": "Il y avait beaucoup d'enfants dans ma rue.", "fa": "در کوچه‌ی ما بچه‌های زیادی بودند."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Souvenirs d'enfance", "fa": "خاطرات کودکی"},
+    "context": "سارا و همکارش ژولین موقع استراحت درباره‌ی بچگی‌شان حرف می‌زنند. سارا در شیراز بزرگ شده و ژولین در ریموسکی، شهری در شرق کبک.",
+    "lines": [
+      {"s": "A", "name": "Julien", "fr": "Sara, tu habitais où quand tu étais petite ?", "fa": "سارا، وقتی کوچک بودی کجا زندگی می‌کردی؟"},
+      {"s": "B", "name": "Sara", "fr": "J'habitais à Chiraz, dans le sud de l'Iran. Nous avions une maison avec un grand jardin.", "fa": "در شیراز زندگی می‌کردم، در جنوب ایران. خانه‌ای با یک حیاط بزرگ داشتیم."},
+      {"s": "A", "name": "Julien", "fr": "Et qu'est-ce que tu faisais après l'école ?", "fa": "بعد از مدرسه چه کار می‌کردی؟"},
+      {"s": "B", "name": "Sara", "fr": "Je faisais mes devoirs, puis je jouais dans la rue avec mes cousins. Et toi, tu étais comment à l'école ?", "fa": "تکلیف‌هایم را انجام می‌دادم، بعد با پسرعموهایم در کوچه بازی می‌کردم. تو چی؟ در مدرسه چطور بچه‌ای بودی؟"},
+      {"s": "A", "name": "Julien", "fr": "Moi, je n'étais pas très sage ! Je parlais beaucoup en classe et je faisais souvent des bêtises.", "fa": "من خیلی بچه‌ی آرامی نبودم! سر کلاس زیاد حرف می‌زدم و مدام شیطنت می‌کردم."},
+      {"s": "B", "name": "Sara", "fr": "Vraiment ? Moi, j'étais une élève sérieuse. J'avais de bonnes notes, surtout en mathématiques.", "fa": "واقعاً؟ من دانش‌آموز درس‌خوانی بودم. نمره‌هایم خوب بود، مخصوصاً در ریاضی."},
+      {"s": "A", "name": "Julien", "fr": "Et l'hiver, il neigeait à Chiraz ?", "fa": "زمستان‌ها در شیراز برف می‌آمد؟"},
+      {"s": "B", "name": "Sara", "fr": "Non, il ne neigeait pas souvent. Il faisait doux.", "fa": "نه، زیاد برف نمی‌آمد. هوا ملایم بود."},
+      {"s": "A", "name": "Julien", "fr": "Chez nous, à Rimouski, il y avait de la neige de novembre à avril. Je jouais au hockey sur le lac tous les samedis.", "fa": "پیش ما، در ریموسکی، از نوامبر تا آوریل برف بود. هر شنبه روی دریاچه هاکی بازی می‌کردم."},
+      {"s": "B", "name": "Sara", "fr": "Quelle chance ! Moi, à l'époque, je voyais la neige seulement à la télévision.", "fa": "خوش به حالت! من آن موقع‌ها برف را فقط در تلویزیون می‌دیدم."}
+    ],
+    "questions": [
+      {"q": "سارا در بچگی کجا زندگی می‌کرد؟", "options": ["در تهران", "در شیراز", "در ریموسکی"], "answer": 1, "why": "سارا می‌گوید: «J'habitais à Chiraz, dans le sud de l'Iran»."},
+      {"q": "ژولین در مدرسه چطور بچه‌ای بود؟", "options": ["پرحرف و شیطان", "آرام و درس‌خوان", "خجالتی و ساکت"], "answer": 0, "why": "خودش می‌گوید: «je n'étais pas très sage»، «Je parlais beaucoup en classe» و «je faisais souvent des bêtises»."},
+      {"q": "سارا مخصوصاً در کدام درس نمره‌های خوبی می‌گرفت؟", "options": ["فرانسه", "تاریخ", "ریاضی"], "answer": 2, "why": "می‌گوید: «J'avais de bonnes notes, surtout en mathématiques»."},
+      {"q": "ژولین شنبه‌ها چه کار می‌کرد؟", "options": ["برف را از تلویزیون تماشا می‌کرد", "روی دریاچه هاکی بازی می‌کرد", "با پسرعموهایش در کوچه بازی می‌کرد"], "answer": 1, "why": "می‌گوید: «Je jouais au hockey sur le lac tous les samedis»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Votre école primaire, c'était comment ?", "fa": "دبستان شما چطور بود؟"},
+    "kind": "forum",
+    "fr": "Sujet : Votre école primaire, c'était comment ?\n\nLouise, 62 ans, Trois-Rivières\nQuand j'étais petite, j'habitais à la campagne, près de Trois-Rivières. Mon école était très petite : il y avait seulement quarante élèves. Le matin, je marchais deux kilomètres avec mon frère, même en hiver ! Notre professeure, madame Gagnon, était sévère mais juste. Nous apprenions des poèmes par cœur et nous avions des devoirs tous les soirs. À la récréation, les garçons jouaient au ballon et les filles sautaient à la corde dans la cour. Nous n'avions pas d'ordinateur, pas de téléphone, mais nous étions heureux. Aujourd'hui, mes petits-enfants prennent l'autobus scolaire et font leurs devoirs sur une tablette. La vie change !",
+    "fa": "موضوع: دبستان شما چطور بود؟\n\nلوئیز، ۶۲ ساله، تروا-ریویر\nوقتی کوچک بودم، در روستا، نزدیک تروا-ریویر زندگی می‌کردم. مدرسه‌ام خیلی کوچک بود: فقط چهل دانش‌آموز داشت. صبح‌ها با برادرم دو کیلومتر پیاده می‌رفتم، حتی در زمستان! معلم‌مان، خانم گانیون، سخت‌گیر ولی منصف بود. شعرها را از بر می‌کردیم و هر شب تکلیف داشتیم. زنگ تفریح پسرها توپ‌بازی می‌کردند و دخترها در حیاط طناب‌بازی می‌کردند. نه کامپیوتر داشتیم، نه تلفن، ولی خوشحال بودیم. امروز نوه‌هایم با اتوبوس مدرسه می‌روند و تکلیف‌هایشان را روی تبلت انجام می‌دهند. زندگی عوض می‌شود!",
+    "questions": [
+      {"q": "لوئیز چطور به مدرسه می‌رفت؟", "options": ["با اتوبوس مدرسه", "با ماشین پدرش", "پیاده، با برادرش"], "answer": 2, "why": "می‌نویسد: «je marchais deux kilomètres avec mon frère». اتوبوس مدرسه (l'autobus scolaire) مال نوه‌هایش است."},
+      {"q": "خانم گانیون چطور معلمی بود؟", "options": ["سخت‌گیر ولی منصف", "مهربان و آسان‌گیر", "جوان و شوخ"], "answer": 0, "why": "در متن آمده: «était sévère mais juste»."},
+      {"q": "زنگ تفریح دخترها چه کار می‌کردند؟", "options": ["توپ‌بازی می‌کردند", "طناب‌بازی می‌کردند", "شعر حفظ می‌کردند"], "answer": 1, "why": "«les filles sautaient à la corde dans la cour»؛ توپ‌بازی کار پسرها بود."},
+      {"q": "کدام جمله درباره‌ی نوه‌های لوئیز درست است؟", "options": ["هر روز دو کیلومتر پیاده می‌روند", "تکلیف‌هایشان را روی تبلت انجام می‌دهند", "کامپیوتر و تلفن ندارند"], "answer": 1, "why": "در متن آمده: «mes petits-enfants prennent l'autobus scolaire et font leurs devoirs sur une tablette»."}
+    ]
+  },
+  "pron": {
+    "title": "j'ai parlé یا je parlais؟ فرق é و ais",
+    "explain": "پایانه‌ی passé composé یعنی é صدای «اِ»ی بسته دارد (/e/)، تقریباً مثل «ـِ» در کلمه‌ی «دِل». پایانه‌های imparfait یعنی -ais, -ait, -aient صدای «اِ»ی باز دارند (/ɛ/): دهان بیشتر باز می‌شود، مثل e در bed انگلیسی. در فرانسه‌ی کبک این فرق خیلی واضح شنیده می‌شود.\n\nیک سرنخ مطمئن‌تر هم هست: در passé composé قبل از فعل، ai / as / a می‌شنوی (j'ai parlé)؛ در imparfait نه (je parlais).",
+    "examples": [
+      {"fr": "j'ai parlé / je parlais", "fa": "حرف زدم / حرف می‌زدم — اولی é بسته، دومی ais باز"},
+      {"fr": "j'ai mangé / je mangeais", "fa": "خوردم / می‌خوردم"},
+      {"fr": "il a habité / il habitait", "fa": "زندگی کرد / زندگی می‌کرد"},
+      {"fr": "J'ai joué au hockey. / Je jouais au hockey.", "fa": "هاکی بازی کردم (یک بار). / هاکی بازی می‌کردم (عادت)."}
+    ]
+  },
+  "writing": {
+    "prompt": "در ۴ تا ۵ جمله از کودکی‌ات بنویس: کجا زندگی می‌کردی، مدرسه‌ات چطور بود و بعد از مدرسه چه کار می‌کردی.",
+    "minWords": 40,
+    "model": "Quand j'étais petite, j'habitais à Chiraz avec mes parents et mon frère. Notre maison était petite, mais il y avait un beau jardin. J'allais à l'école à pied. J'aimais beaucoup les mathématiques et j'avais de bonnes notes. Après l'école, je faisais mes devoirs, puis je jouais dans la rue avec mes camarades.",
+    "checklist": [
+      "با Quand j'étais petit(e) شروع کردم",
+      "فعل‌های عادت و توصیف را در imparfait گذاشتم",
+      "دست‌کم یک نشانه‌ی زمان مثل avant، d'habitude یا tous les jours آوردم",
+      "پایانه‌ها را چک کردم: با je پایانه‌ی -ais و با nous پایانه‌ی -ions"
+    ]
+  },
+  "speaking": {
+    "prompt": "حدود یک دقیقه درباره‌ی دبستانت حرف بزن: مدرسه چطور بود، معلم‌ها چطور بودند و چه درسی را دوست داشتی.",
+    "model": "Mon école primaire était près de la maison. Il y avait trente élèves dans ma classe. Notre professeure était sévère, mais elle expliquait bien. Ma matière préférée était le dessin. À la récréation, je jouais dans la cour avec mes camarades.",
+    "hints": ["Mon école était ...", "Il y avait ...", "Ma matière préférée était ...", "À la récréation, je ..."]
+  },
+  "tefTip": "در بخش A نوشتاری TEF Canada باید ادامه‌ی یک خبر حادثه را بنویسی. صحنه و توصیف‌ها (هوا، آدم‌ها، حال‌وهوا) همیشه با imparfait نوشته می‌شوند؛ پس il y avait، c'était و il faisait را از همین حالا ملکه‌ی ذهنت کن."
+}

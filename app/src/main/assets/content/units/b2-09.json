@@ -1,0 +1,191 @@
+{
+  "id": "b2-09",
+  "level": "B2",
+  "order": 9,
+  "emoji": "🌡️",
+  "title": {"fr": "Climat, science et numérique", "fa": "اقلیم، علم و فناوری", "en": "Climate, science, digital"},
+  "goals": [
+    "بتوانم یک فرایند علمی یا فنی را قدم‌به‌قدم توضیح بدهم",
+    "بتوانم فایده‌ها و خطرهای یک فناوری را بسنجم و موضعی متعادل بگیرم",
+    "بتوانم participe présent و gérondif را به کار ببرم و به‌جای مجهول از on، se faire و فعل دوضمیره استفاده کنم"
+  ],
+  "vocab": [
+    {"fr": "le dérèglement climatique", "fa": "اختلال اقلیمی؛ به‌هم‌ریختگی آب‌وهوا", "en": "climate disruption", "pos": "n", "g": "m", "ex": {"fr": "Le dérèglement climatique touche déjà le Nord.", "fa": "اختلال اقلیمی از همین حالا شمال را تحت تأثیر قرار داده است."}, "note": "در رسانه‌ها کنار changement climatique زیاد شنیده می‌شود. dérégler یعنی «از تنظیم خارج کردن»."},
+    {"fr": "les gaz à effet de serre", "fa": "گازهای گلخانه‌ای", "en": "greenhouse gases", "pos": "n", "g": "m", "ex": {"fr": "Il faut réduire les gaz à effet de serre.", "fa": "باید گازهای گلخانه‌ای را کاهش داد."}, "note": "z آخر gaz خوانده می‌شود: «گاز». مخفف رایج در خبرها: les GES."},
+    {"fr": "l'empreinte carbone", "fa": "ردپای کربن", "en": "carbon footprint", "pos": "n", "g": "f", "ex": {"fr": "Le train réduit notre empreinte carbone.", "fa": "قطار ردپای کربن ما را کم می‌کند."}},
+    {"fr": "la canicule", "fa": "موج گرما؛ گرمای شدید", "en": "heat wave", "pos": "n", "g": "f", "ex": {"fr": "La canicule a duré dix jours.", "fa": "موج گرما ده روز طول کشید."}},
+    {"fr": "la sécheresse", "fa": "خشکسالی", "en": "drought", "pos": "n", "g": "f", "ex": {"fr": "La sécheresse menace les récoltes de la région.", "fa": "خشکسالی محصولات منطقه را تهدید می‌کند."}},
+    {"fr": "la fonte des glaces", "fa": "ذوب شدن یخ‌ها", "en": "melting of the ice", "pos": "n", "g": "f", "ex": {"fr": "La fonte des glaces s'accélère dans l'Arctique.", "fa": "ذوب شدن یخ‌ها در قطب شمال سرعت گرفته است."}, "note": "از فعل fondre (ذوب شدن)."},
+    {"fr": "le feu de forêt", "fa": "آتش‌سوزی جنگل", "en": "forest fire; wildfire", "pos": "n", "g": "m", "ex": {"fr": "Un feu de forêt a détruit plusieurs chalets.", "fa": "یک آتش‌سوزی جنگل چند کلبه را نابود کرد."}, "note": "در کانادا همین را می‌گویند؛ در فرانسه incendie de forêt هم رایج است. جمع: des feux de forêt."},
+    {"fr": "la transition énergétique", "fa": "گذار انرژی", "en": "energy transition", "pos": "n", "g": "f", "ex": {"fr": "La transition énergétique coûtera cher, mais elle est nécessaire.", "fa": "گذار انرژی گران تمام خواهد شد، اما لازم است."}},
+    {"fr": "les combustibles fossiles", "fa": "سوخت‌های فسیلی", "en": "fossil fuels", "pos": "n", "g": "m", "ex": {"fr": "Nous dépendons encore des combustibles fossiles.", "fa": "ما هنوز به سوخت‌های فسیلی وابسته‌ایم."}},
+    {"fr": "l'éolienne", "fa": "توربین بادی", "en": "wind turbine", "pos": "n", "g": "f", "ex": {"fr": "On installe des éoliennes le long du fleuve.", "fa": "در امتداد رودخانه توربین بادی نصب می‌کنند."}, "note": "صفتش هم همین است: l'énergie éolienne = انرژی بادی."},
+    {"fr": "la sobriété", "fa": "کم‌مصرفی؛ قناعت در مصرف", "en": "restraint; (energy) sobriety", "pos": "n", "g": "f", "ex": {"fr": "La sobriété énergétique commence à la maison.", "fa": "کم‌مصرفی در انرژی از خانه شروع می‌شود."}, "note": "یعنی «کمتر مصرف کردن»، نه فقط «بهینه مصرف کردن»."},
+    {"fr": "énergivore", "fa": "پرمصرف (از نظر انرژی)", "en": "energy-hungry", "pos": "adj", "ex": {"fr": "Ce vieux réfrigérateur est très énergivore.", "fa": "این یخچال قدیمی خیلی پرمصرف است."}, "note": "پسوند vore یعنی «خورنده»، مثل carnivore (گوشت‌خوار)."},
+    {"fr": "atténuer", "fa": "کاهش دادن؛ تخفیف دادن", "en": "to mitigate; to lessen", "pos": "v", "ex": {"fr": "Les arbres atténuent la chaleur en ville.", "fa": "درخت‌ها گرمای شهر را کم می‌کنند."}},
+    {"fr": "aggraver", "fa": "وخیم‌تر کردن؛ تشدید کردن", "en": "to worsen; to aggravate", "pos": "v", "ex": {"fr": "La pollution aggrave les maladies respiratoires.", "fa": "آلودگی بیماری‌های تنفسی را تشدید می‌کند."}},
+    {"fr": "émettre", "fa": "منتشر کردن (گاز، صدا)", "en": "to emit", "pos": "v", "ex": {"fr": "Un avion émet beaucoup de gaz.", "fa": "هواپیما گاز زیادی منتشر می‌کند."}, "note": "مثل mettre صرف می‌شود: il émet, ils émettent, émis. اسمش: une émission."},
+    {"fr": "la biodiversité", "fa": "تنوع زیستی", "en": "biodiversity", "pos": "n", "g": "f", "ex": {"fr": "La biodiversité recule un peu partout.", "fa": "تنوع زیستی تقریباً همه‌جا رو به کاهش است."}},
+    {"fr": "le seuil", "fa": "آستانه؛ حد", "en": "threshold", "pos": "n", "g": "m", "ex": {"fr": "Nous avons dépassé un seuil critique.", "fa": "ما از یک آستانه‌ی بحرانی گذشته‌ایم."}, "note": "تلفظ: تقریباً «سُی»؛ حرف l خوانده نمی‌شود."},
+    {"fr": "les données", "fa": "داده‌ها", "en": "data", "pos": "n", "g": "f", "ex": {"fr": "Ces données viennent de trois satellites.", "fa": "این داده‌ها از سه ماهواره می‌آیند."}},
+    {"fr": "l'intelligence artificielle", "fa": "هوش مصنوعی", "en": "artificial intelligence", "pos": "n", "g": "f", "ex": {"fr": "L'intelligence artificielle transforme la médecine.", "fa": "هوش مصنوعی پزشکی را دگرگون می‌کند."}, "note": "مخفف فرانسوی‌اش IA است، نه AI."},
+    {"fr": "l'algorithme", "fa": "الگوریتم", "en": "algorithm", "pos": "n", "g": "m", "ex": {"fr": "Cet algorithme classe les images médicales.", "fa": "این الگوریتم تصاویر پزشکی را دسته‌بندی می‌کند."}, "note": "th مثل t خوانده می‌شود و تکیه روی هجای آخر است: «اَلگُریتم»."},
+    {"fr": "le biais", "fa": "سوگیری", "en": "bias", "pos": "n", "g": "m", "ex": {"fr": "Un algorithme peut reproduire nos biais.", "fa": "یک الگوریتم می‌تواند سوگیری‌های ما را تکرار کند."}, "note": "s آخر خوانده نمی‌شود: «بیِه»."},
+    {"fr": "automatiser", "fa": "خودکار کردن", "en": "to automate", "pos": "v", "ex": {"fr": "L'usine a automatisé une partie des tâches.", "fa": "کارخانه بخشی از کارها را خودکار کرده است."}},
+    {"fr": "encadrer", "fa": "ضابطه‌مند کردن؛ قانون‌مند کردن", "en": "to regulate; to set a framework for", "pos": "v", "ex": {"fr": "Il faut encadrer l'usage de ces outils.", "fa": "باید استفاده از این ابزارها را ضابطه‌مند کرد."}, "note": "معنی اصلی: قاب کردن (un cadre = قاب). در خبرها یعنی «برای چیزی چارچوب قانونی گذاشتن»."},
+    {"fr": "la vie privée", "fa": "حریم خصوصی", "en": "privacy", "pos": "n", "g": "f", "ex": {"fr": "Cette application menace notre vie privée.", "fa": "این برنامه حریم خصوصی ما را تهدید می‌کند."}},
+    {"fr": "la percée", "fa": "پیشرفت چشمگیر؛ دستاورد بزرگ", "en": "breakthrough", "pos": "n", "g": "f", "ex": {"fr": "C'est une percée majeure contre le cancer.", "fa": "این یک دستاورد بزرگ در برابر سرطان است."}},
+    {"fr": "le dépistage", "fa": "غربالگری", "en": "screening", "pos": "n", "g": "m", "ex": {"fr": "Le dépistage précoce sauve des vies.", "fa": "غربالگری زودهنگام جان آدم‌ها را نجات می‌دهد."}},
+    {"fr": "le diagnostic", "fa": "تشخیص (بیماری)", "en": "diagnosis", "pos": "n", "g": "m", "ex": {"fr": "Le médecin a confirmé le diagnostic.", "fa": "پزشک تشخیص را تأیید کرد."}, "note": "اینجا gn استثنائاً جدا خوانده می‌شود: «دیاگ‌نُستیک»، با تکیه روی هجای آخر."},
+    {"fr": "l'effet secondaire", "fa": "عارضه‌ی جانبی", "en": "side effect", "pos": "n", "g": "m", "ex": {"fr": "Ce traitement a peu d'effets secondaires.", "fa": "این درمان عوارض جانبی کمی دارد."}, "note": "در secondaire حرف c صدای «گ» می‌دهد: «سُگُندِر»."},
+    {"fr": "fiable", "fa": "قابل‌اعتماد؛ مطمئن", "en": "reliable", "pos": "adj", "ex": {"fr": "Ces résultats ne sont pas encore fiables.", "fa": "این نتایج هنوز قابل‌اعتماد نیستند."}},
+    {"fr": "le principe de précaution", "fa": "اصل احتیاط", "en": "precautionary principle", "pos": "n", "g": "m", "ex": {"fr": "Le principe de précaution s'applique ici.", "fa": "اینجا اصل احتیاط صدق می‌کند."}}
+  ],
+  "phrases": [
+    {"fr": "Comment ça fonctionne, concrètement ?", "fa": "در عمل چطور کار می‌کند؟", "en": "How does it work, concretely?"},
+    {"fr": "Il faut peser le pour et le contre.", "fa": "باید خوب و بدش را سبک‌سنگین کرد.", "en": "You have to weigh the pros and cons."},
+    {"fr": "Les risques l'emportent sur les avantages.", "fa": "خطرها به فایده‌ها می‌چربد.", "en": "The risks outweigh the benefits."},
+    {"fr": "À long terme, tout le monde y gagne.", "fa": "در بلندمدت همه سود می‌برند.", "en": "In the long run, everyone wins."},
+    {"fr": "Cela risque de nuire à la santé.", "fa": "این ممکن است به سلامت آسیب بزند.", "en": "This may harm health."},
+    {"fr": "Les experts tirent la sonnette d'alarme.", "fa": "کارشناسان زنگ خطر را به صدا درآورده‌اند.", "en": "Experts are sounding the alarm."},
+    {"fr": "Tout dépend de l'usage qu'on en fait.", "fa": "همه‌چیز به این بستگی دارد که چطور از آن استفاده کنیم.", "en": "It all depends on how we use it."},
+    {"fr": "On ne peut pas tout prévoir.", "fa": "نمی‌شود همه‌چیز را پیش‌بینی کرد.", "en": "You can't foresee everything."},
+    {"fr": "Les résultats restent à confirmer.", "fa": "نتایج هنوز باید تأیید شوند.", "en": "The results remain to be confirmed."},
+    {"fr": "Mieux vaut prévenir que guérir.", "fa": "پیشگیری بهتر از درمان است.", "en": "Prevention is better than cure."},
+    {"fr": "Le jeu en vaut la chandelle.", "fa": "به زحمتش می‌ارزد.", "en": "It's worth the effort."},
+    {"fr": "Cette technologie se développe à toute vitesse.", "fa": "این فناوری با سرعت تمام در حال گسترش است.", "en": "This technology is developing at full speed."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Participe présent et gérondif", "fa": "participe présent و gérondif: «با انجامِ…»، «در حالی که…»"},
+      "explain": "**participe présent** از ریشه‌ی nous در زمان حال ساخته می‌شود: nous finiss**ons** → finiss**ant**. سه استثنا دارد: **étant**، **ayant**، **sachant**. این شکل هیچ‌وقت تغییر نمی‌کند.\n\n۱) **participe présent** تنها (بدون en) بیشتر مالِ نوشتار رسمی است و جای «qui + فعل» یا یک علت را می‌گیرد: les personnes **habitant** ici (= qui habitent ici)؛ La demande **augmentant**, les prix montent (= چون تقاضا بالا می‌رود).\n\n۲) **gérondif** = en + participe présent. هم‌زمانی، شیوه یا شرط را نشان می‌دهد؛ مثل «با + مصدر» یا «در حالی که» در فارسی: On pollue moins **en prenant** le train. همراه tout یعنی «با اینکه»: **tout en sachant** que…\n\nاشتباه رایج: فاعلِ gérondif باید همان فاعلِ جمله‌ی اصلی باشد. «En sortant, la pluie a commencé» غلط است، چون باران که بیرون نرفته!",
+      "table": [
+        ["parler", "parlant", "en parlant"],
+        ["finir", "finissant", "en finissant"],
+        ["prendre", "prenant", "en prenant"],
+        ["être", "étant", "en étant"],
+        ["avoir", "ayant", "en ayant"],
+        ["savoir", "sachant", "en sachant"]
+      ],
+      "examples": [
+        {"fr": "En isolant sa maison, on consomme moins d'énergie.", "fa": "با عایق‌بندی خانه، انرژی کمتری مصرف می‌کنیم."},
+        {"fr": "Les entreprises utilisant ces données doivent le dire.", "fa": "شرکت‌هایی که از این داده‌ها استفاده می‌کنند باید آن را اعلام کنند."},
+        {"fr": "Les températures augmentant, les glaciers reculent.", "fa": "چون دما بالا می‌رود، یخچال‌های طبیعی عقب می‌نشینند."},
+        {"fr": "Elle défend ce projet tout en reconnaissant ses limites.", "fa": "او از این طرح دفاع می‌کند، با اینکه محدودیت‌هایش را قبول دارد."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "On réduit sa facture de chauffage ___ mieux son logement.", "answer": "en isolant", "options": ["en isolant", "isolé", "en isolé", "isoler"], "fa": "با عایق‌بندی بهتر خانه، قبض گرمایش کم می‌شود.", "why": "شیوه‌ی انجام کار با gérondif بیان می‌شود: en + isolant."},
+        {"type": "cloze", "fr": "Les personnes ___ près du fleuve ont été évacuées.", "answer": "habitant", "options": ["habitant", "en habitant", "habitent", "habitées"], "fa": "افرادی که نزدیک رودخانه زندگی می‌کنند تخلیه شدند.", "why": "participe présent بدون en جای «qui habitent» را می‌گیرد و تغییر نمی‌کند."},
+        {"type": "cloze", "fr": "___ que la glace fond plus vite, les chercheurs s'inquiètent.", "answer": "Sachant", "options": ["Sachant", "Savant", "En su", "Savoir"], "fa": "پژوهشگران، چون می‌دانند یخ سریع‌تر آب می‌شود، نگران‌اند.", "why": "participe présent فعل savoir بی‌قاعده است: sachant (نه savant که یعنی «دانشمند»)."},
+        {"type": "cloze", "fr": "L'algorithme apprend ___ des millions d'images.", "answer": "en analysant", "options": ["en analysant", "en analysé", "analysé", "à analysant"], "fa": "الگوریتم با تحلیل میلیون‌ها تصویر یاد می‌گیرد.", "why": "بعد از en همیشه شکل ‎-ant می‌آید، نه participe passé."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["En sortant du laboratoire, la pluie a commencé.", "En sortant du laboratoire, j'ai vu qu'il pleuvait."], "answer": 1, "why": "فاعل gérondif باید با فاعل جمله‌ی اصلی یکی باشد: «من» بیرون رفتم و «من» دیدم؛ باران از آزمایشگاه بیرون نرفته است."},
+        {"type": "cloze", "fr": "La sécheresse ___, les agriculteurs ont demandé de l'aide.", "answer": "s'aggravant", "options": ["s'aggravant", "en s'aggravant", "s'aggraver", "s'aggravé"], "fa": "چون خشکسالی شدیدتر می‌شد، کشاورزان کمک خواستند.", "why": "فاعل‌ها فرق دارند (la sécheresse / les agriculteurs)، پس gérondif ممکن نیست؛ participe présent با فاعلِ خودش علت را نشان می‌دهد."},
+        {"type": "cloze", "fr": "N'___ pas reçu de réponse, elle a relancé le laboratoire.", "answer": "ayant", "options": ["ayant", "étant", "avoir", "eu"], "fa": "چون جوابی نگرفته بود، دوباره با آزمایشگاه تماس گرفت.", "why": "recevoir با avoir صرف می‌شود؛ شکل مرکب: n'ayant pas reçu = چون دریافت نکرده بود."},
+        {"type": "choice", "q": "در جمله‌ی «En prenant le train, vous polluez moins.» بخش اول چه معنایی دارد؟", "options": ["Si vous prenez le train", "Bien que vous preniez le train", "Avant de prendre le train"], "answer": 0, "why": "اینجا gérondif شرط را نشان می‌دهد: اگر با قطار بروید، کمتر آلوده می‌کنید."},
+        {"type": "order", "fr": "Elle a trouvé la solution en changeant de méthode.", "fa": "او با عوض کردن روش، راه‌حل را پیدا کرد."},
+        {"type": "cloze", "fr": "Tout ___ les progrès de la médecine, il reste prudent.", "answer": "en reconnaissant", "options": ["en reconnaissant", "reconnu", "à reconnaître", "en reconnu"], "fa": "با اینکه پیشرفت‌های پزشکی را قبول دارد، محتاط می‌ماند.", "why": "tout + gérondif یعنی «با اینکه / در عین حال که»: tout en reconnaissant."}
+      ]
+    },
+    {
+      "title": {"fr": "Éviter le passif : on, se faire, verbe pronominal", "fa": "فرار از مجهول: on، se faire و فعل دوضمیره"},
+      "explain": "در فارسیِ نوشتاری و در انگلیسی مجهول زیاد است («گفته شد»، it was said)، اما فرانسوی‌زبان‌ها اغلب از آن فرار می‌کنند. سه راه دارند:\n\n۱) **on** + فعل معلوم: **On a découvert** un nouveau traitement (= Un nouveau traitement a été découvert).\n\n۲) **فعل دوضمیره با معنی مجهول**، برای چیزها و حقیقت‌های کلی: Ce médicament **se vend** sans ordonnance. Ça ne **se fait** pas.\n\n۳) **se faire + مصدر**، برای آدم‌ها (چه خودشان خواسته باشند، چه نه): Elle **s'est fait vacciner**. Il **s'est fait voler** son téléphone. در این ساختار fait هیچ‌وقت تطابق نمی‌گیرد.\n\nاشتباه رایج: «به من گفتند / به من گفته شد» را نمی‌شود J'ai été dit ترجمه کرد، چون می‌گوییم dire **à** quelqu'un. فقط: **On m'a dit**. همین‌طور: on m'a demandé، on m'a répondu، on m'a conseillé.",
+      "table": [
+        ["On a volé son vélo.", "دوچرخه‌اش را دزدیده‌اند."],
+        ["Il s'est fait voler son vélo.", "دوچرخه‌اش را از او دزدیدند."],
+        ["Ce vélo se vend bien.", "این دوچرخه خوب فروش می‌رود."],
+        ["On m'a dit d'attendre.", "به من گفتند منتظر بمانم."]
+      ],
+      "examples": [
+        {"fr": "On a mis au point un nouveau test de dépistage.", "fa": "یک آزمایش غربالگری جدید ساخته شده است."},
+        {"fr": "Cette maladie se soigne de mieux en mieux.", "fa": "این بیماری روزبه‌روز بهتر درمان می‌شود."},
+        {"fr": "Je me suis fait vacciner à la pharmacie.", "fa": "در داروخانه واکسن زدم."},
+        {"fr": "Elle s'est fait pirater son compte.", "fa": "حساب کاربری‌اش هک شد."}
+      ],
+      "drills": [
+        {"type": "choice", "q": "«به من گفته‌اند که نتایج فردا منتشر می‌شود.» کدام ترجمه درست است؟", "options": ["J'ai été dit que les résultats sortiraient demain.", "On m'a dit que les résultats sortiraient demain.", "Je me suis dit que les résultats sortiraient demain."], "answer": 1, "why": "dire «à quelqu'un» است و مجهول نمی‌شود؛ باید on بیاید: On m'a dit. جمله‌ی سوم یعنی «با خودم گفتم»."},
+        {"type": "cloze", "fr": "Elle s'est ___ vacciner contre la grippe hier.", "answer": "fait", "options": ["fait", "faite", "faire", "fais"], "fa": "او دیروز واکسن آنفلوانزا زد.", "why": "در se faire + مصدر، fait همیشه بدون تغییر می‌ماند، حتی با فاعل مؤنث."},
+        {"type": "cloze", "fr": "Ce mot ___ surtout au Québec.", "answer": "s'emploie", "options": ["s'emploie", "emploie", "est employant", "s'employé"], "fa": "این واژه بیشتر در کبک به کار می‌رود.", "why": "فعل دوضمیره با معنی مجهول: s'emploie = est employé."},
+        {"type": "cloze", "fr": "Il s'est fait ___ son mot de passe par un faux courriel.", "answer": "voler", "options": ["voler", "volé", "volant", "vole"], "fa": "رمز عبورش با یک ایمیل جعلی دزدیده شد.", "why": "بعد از se faire همیشه مصدر می‌آید: se faire voler."},
+        {"type": "choice", "q": "جمله‌ی «Les données ont été piratées.» را بدون مجهول بگو.", "options": ["On a piraté les données.", "Les données ont piraté.", "On a été piraté les données."], "answer": 0, "why": "وقتی نمی‌دانیم چه کسی کار را کرده، on + فعل معلوم می‌گذاریم."},
+        {"type": "cloze", "fr": "Au Québec, ___ produit beaucoup d'électricité grâce aux barrages.", "answer": "on", "options": ["on", "se", "ils", "nous"], "fa": "در کبک به لطف سدها برق زیادی تولید می‌شود.", "why": "produit سوم‌شخص مفرد است و فاعلِ نامشخص می‌خواهد: on."},
+        {"type": "cloze", "fr": "Les maladies rares ___ souvent trop tard.", "answer": "se détectent", "options": ["se détectent", "se détecte", "détectent", "est détecté"], "fa": "بیماری‌های نادر اغلب خیلی دیر تشخیص داده می‌شوند.", "why": "فعل دوضمیره با معنی مجهول، جمع چون فاعل les maladies است: se détectent."},
+        {"type": "order", "fr": "On m'a demandé de remplir un formulaire.", "fa": "از من خواستند یک فرم پر کنم."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je me suis faite opérée du genou.", "J'ai fait m'opérer du genou.", "Je me suis fait opérer du genou."], "answer": 2, "why": "se faire + مصدر: fait بدون تطابق و فعل دوم به شکل مصدر (opérer)."},
+        {"type": "order", "fr": "Cette maladie se soigne de mieux en mieux.", "fa": "این بیماری روزبه‌روز بهتر درمان می‌شود."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Une intelligence artificielle contre les feux de forêt", "fa": "هوش مصنوعی در برابر آتش‌سوزی جنگل‌ها"},
+    "context": "برنامه‌ی علمی رادیو. مجری با یک پژوهشگر درباره‌ی ابزاری گفت‌وگو می‌کند که با هوش مصنوعی خطر آتش‌سوزی جنگل را پیش‌بینی می‌کند.",
+    "lines": [
+      {"s": "A", "name": "Julien", "fr": "Bonjour et bienvenue à Science en tête. Chaque été, les feux de forêt reviennent dans l'actualité. Mon invitée, la chercheuse Nadia Rahimi, tente de les prévoir grâce à l'intelligence artificielle. Bonjour, madame Rahimi.", "fa": "سلام و به برنامه‌ی «علم در سر» خوش آمدید. هر تابستان آتش‌سوزی جنگل‌ها دوباره خبرساز می‌شود. مهمان من، نادیا رحیمی، پژوهشگر، تلاش می‌کند به کمک هوش مصنوعی آن‌ها را پیش‌بینی کند. سلام خانم رحیمی."},
+      {"s": "B", "name": "Nadia Rahimi", "fr": "Bonjour, et merci de l'invitation.", "fa": "سلام، ممنون از دعوتتان."},
+      {"s": "A", "name": "Julien", "fr": "Concrètement, comment fonctionne votre outil ?", "fa": "در عمل، ابزار شما چطور کار می‌کند؟"},
+      {"s": "B", "name": "Nadia Rahimi", "fr": "C'est assez simple à expliquer. En croisant des données sur la température, le vent et l'humidité des sols, l'algorithme calcule chaque matin le risque d'incendie, secteur par secteur.", "fa": "توضیحش نسبتاً ساده است. الگوریتم با کنار هم گذاشتن داده‌های دما، باد و رطوبت خاک، هر روز صبح خطر آتش‌سوزی را منطقه به منطقه حساب می‌کند."},
+      {"s": "A", "name": "Julien", "fr": "Et ces prévisions sont-elles fiables ?", "fa": "و آیا این پیش‌بینی‌ها قابل‌اعتمادند؟"},
+      {"s": "B", "name": "Nadia Rahimi", "fr": "De plus en plus. L'été dernier, l'outil a signalé trois départs de feu sur quatre avec deux jours d'avance. Cela dit, il se trompe encore, surtout dans les régions où l'on manque de données.", "fa": "روزبه‌روز بیشتر. تابستان گذشته این ابزار از هر چهار آتش‌سوزی، شروع سه‌تا را دو روز زودتر هشدار داد. با این حال هنوز اشتباه می‌کند، به‌خصوص در مناطقی که داده کم داریم."},
+      {"s": "A", "name": "Julien", "fr": "Certains pompiers disent qu'ils n'ont pas besoin d'une machine pour savoir qu'une forêt sèche brûle facilement.", "fa": "بعضی آتش‌نشان‌ها می‌گویند برای اینکه بدانند جنگل خشک راحت آتش می‌گیرد به ماشین نیازی ندارند."},
+      {"s": "B", "name": "Nadia Rahimi", "fr": "Ils ont raison, et je ne prétends pas le contraire. L'outil ne remplace personne. Il permet simplement de décider plus tôt où envoyer les équipes, tout en laissant le dernier mot aux gens de terrain.", "fa": "حق با آن‌هاست و من خلافش را ادعا نمی‌کنم. این ابزار جای هیچ‌کس را نمی‌گیرد. فقط کمک می‌کند زودتر تصمیم بگیریم گروه‌ها را کجا بفرستیم، در حالی که حرف آخر را همچنان نیروهای میدانی می‌زنند."},
+      {"s": "A", "name": "Julien", "fr": "Vos calculs demandent beaucoup d'énergie. N'est-ce pas contradictoire quand on travaille sur le climat ?", "fa": "محاسبات شما انرژی زیادی می‌خواهد. برای کسی که روی اقلیم کار می‌کند این تناقض نیست؟"},
+      {"s": "B", "name": "Nadia Rahimi", "fr": "La question se pose, en effet. Nos serveurs sont énergivores, je ne vais pas le nier. Mais nous les faisons tourner la nuit, avec de l'électricité d'origine hydraulique, et nous publions notre consommation chaque année.", "fa": "بله، این سؤال واقعاً مطرح است. سرورهای ما پرمصرف‌اند و انکارش نمی‌کنم. اما آن‌ها را شب‌ها و با برق آبی به کار می‌اندازیم و هر سال میزان مصرفمان را منتشر می‌کنیم."},
+      {"s": "A", "name": "Julien", "fr": "Dernière question : qu'est-ce qui vous inquiète le plus ?", "fa": "سؤال آخر: چه چیزی بیشتر از همه نگرانتان می‌کند؟"},
+      {"s": "B", "name": "Nadia Rahimi", "fr": "Qu'on se croie protégé par la technologie. Prévoir un feu, ce n'est pas l'empêcher. Si l'on continue à émettre autant de gaz à effet de serre, aucun algorithme ne suffira.", "fa": "اینکه خیال کنیم فناوری از ما محافظت می‌کند. پیش‌بینی آتش به معنی جلوگیری از آن نیست. اگر همین‌قدر گاز گلخانه‌ای منتشر کنیم، هیچ الگوریتمی کافی نخواهد بود."},
+      {"s": "A", "name": "Julien", "fr": "Nadia Rahimi, merci beaucoup.", "fa": "نادیا رحیمی، خیلی ممنون."}
+    ],
+    "questions": [
+      {"q": "Que fait l'outil présenté par l'invitée ?", "options": ["Il mesure en temps réel la température des sols.", "Il évalue chaque jour le danger d'incendie, zone par zone.", "Il envoie automatiquement les équipes de pompiers.", "Il éteint les départs de feu en deux jours."], "answer": 1, "why": "می‌گوید: «l'algorithme calcule chaque matin le risque d'incendie, secteur par secteur». دما فقط یکی از داده‌هاست و تصمیم فرستادن گروه‌ها با آدم‌هاست."},
+      {"q": "Que dit la chercheuse de la fiabilité de son outil ?", "options": ["Elle est totale depuis l'été dernier.", "Elle est meilleure dans les régions sans données.", "Elle progresse, mais des erreurs subsistent là où l'information manque.", "Elle reste trop faible pour que l'outil soit utile."], "answer": 2, "why": "«De plus en plus» یعنی رو به بهبود است، اما «il se trompe encore, surtout dans les régions où l'on manque de données»."},
+      {"q": "Comment réagit-elle à la remarque des pompiers ?", "options": ["Elle leur donne raison et précise le rôle limité de l'outil.", "Elle prétend que la machine en sait plus qu'eux.", "Elle annonce que l'outil les remplacera bientôt.", "Elle évite de répondre et change de sujet."], "answer": 0, "why": "«Ils ont raison… L'outil ne remplace personne»؛ ابزار فقط کمک می‌کند زودتر تصمیم بگیرند. دقت کن: je ne prétends pas یعنی «ادعا نمی‌کنم»."},
+      {"q": "Quelle attitude adopte-t-elle sur la consommation d'énergie de ses serveurs ?", "options": ["Elle nie que ses calculs soient énergivores.", "Elle juge la question contradictoire et refuse d'y répondre.", "Elle promet d'arrêter les serveurs la nuit.", "Elle admet le problème et explique comment son équipe le limite."], "answer": 3, "why": "«je ne vais pas le nier» یعنی مشکل را می‌پذیرد؛ بعد راه‌حل‌ها را می‌گوید: کار در شب، برق آبی و انتشار میزان مصرف."},
+      {"q": "Que veut-elle faire comprendre à la fin de l'entrevue ?", "options": ["Les algorithmes suffiront bientôt à empêcher les feux.", "Il faut cesser de se fier aux prévisions.", "La technologie ne dispense pas de réduire les émissions.", "Les gaz à effet de serre n'ont aucun lien avec les incendies."], "answer": 2, "why": "استنباط از جمله‌ی آخر: «Prévoir un feu, ce n'est pas l'empêcher… aucun algorithme ne suffira». یعنی فناوری جای کاهش انتشار گازها را نمی‌گیرد."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Intelligence artificielle : alliée ou fardeau pour le climat ?", "fa": "هوش مصنوعی: یار اقلیم یا بار اضافه؟"},
+    "kind": "article",
+    "fr": "Intelligence artificielle : alliée ou fardeau pour le climat ?\n\nOn nous le répète sur tous les tons : l'intelligence artificielle sauvera la planète. En optimisant les réseaux électriques, en prévoyant les canicules ou en réduisant le gaspillage dans les usines, elle permettrait de diminuer sensiblement nos émissions. L'argument est séduisant, et il n'est pas faux.\n\nSeulement, on oublie souvent le revers de la médaille. Les centres de données faisant tourner ces programmes sont extrêmement énergivores, et il faut d'énormes quantités d'eau pour les refroidir. Une question posée à un robot conversationnel consommerait, selon plusieurs études, nettement plus d'électricité qu'une simple recherche en ligne. La demande explosant, certaines entreprises du secteur voient leur empreinte carbone repartir à la hausse, tout en promettant la neutralité pour demain.\n\nFaut-il pour autant renoncer à ces outils ? Ce serait absurde. Un algorithme qui aide un médecin à repérer une tumeur plus tôt ou un agriculteur à économiser l'eau rend un service réel. Mais produire des images amusantes par millions ne relève pas de la même urgence. La question n'est donc pas de savoir si l'on est pour ou contre la technologie, mais à quoi l'on choisit de la consacrer.\n\nTant que les entreprises ne publieront pas de chiffres vérifiables sur leur consommation, le débat restera faussé. Avant de se faire dicter ses choix par des promesses publicitaires, le citoyen a le droit de savoir ce que coûte réellement chaque clic. La sobriété, elle, ne se programme pas : elle se décide.\n\nClaire Vaillancourt, chroniqueuse",
+    "fa": "هوش مصنوعی: یار اقلیم یا بار اضافه؟\n\nبا هر لحنی برایمان تکرار می‌کنند: هوش مصنوعی سیاره را نجات خواهد داد. گفته می‌شود که با بهینه کردن شبکه‌های برق، پیش‌بینی موج‌های گرما یا کم کردن اتلاف در کارخانه‌ها می‌تواند انتشار گازهای ما را به شکل محسوسی کاهش دهد. استدلال جذابی است و غلط هم نیست.\n\nفقط اینکه اغلب روی دیگر سکه را فراموش می‌کنیم. مراکز داده‌ای که این برنامه‌ها را به کار می‌اندازند به‌شدت پرمصرف‌اند و برای خنک کردنشان مقدار عظیمی آب لازم است. به گفته‌ی چند پژوهش، یک سؤال از یک ربات گفت‌وگو به‌مراتب بیشتر از یک جست‌وجوی ساده‌ی اینترنتی برق مصرف می‌کند. چون تقاضا به‌شدت بالا رفته، بعضی شرکت‌های این بخش می‌بینند که ردپای کربنشان دوباره رو به افزایش است، در حالی که برای فردا وعده‌ی «کربنِ صفر» می‌دهند.\n\nآیا با این حساب باید این ابزارها را کنار گذاشت؟ مضحک است. الگوریتمی که به پزشک کمک می‌کند تومور را زودتر پیدا کند یا به کشاورز کمک می‌کند در آب صرفه‌جویی کند، خدمتی واقعی انجام می‌دهد. اما تولید میلیون‌ها تصویر بامزه همان فوریت را ندارد. پس مسئله این نیست که موافق فناوری هستیم یا مخالف آن؛ مسئله این است که تصمیم می‌گیریم آن را صرف چه کاری کنیم.\n\nتا وقتی شرکت‌ها آمار قابل‌راستی‌آزمایی از مصرفشان منتشر نکنند، این بحث منحرف باقی می‌ماند. شهروند، پیش از آنکه وعده‌های تبلیغاتی انتخاب‌هایش را به او دیکته کنند، حق دارد بداند هر کلیک واقعاً چقدر هزینه دارد. کم‌مصرفی را نمی‌شود برنامه‌نویسی کرد؛ باید درباره‌اش تصمیم گرفت.\n\nکلر وایانکور، ستون‌نویس",
+    "questions": [
+      {"q": "Dans le premier paragraphe, que pense l'auteure de l'idée que l'intelligence artificielle aidera le climat ?", "options": ["Qu'elle est entièrement fausse.", "Qu'elle contient une part de vérité.", "Qu'elle est prouvée et indiscutable.", "Qu'elle ne séduit plus personne."], "answer": 1, "why": "«L'argument est séduisant, et il n'est pas faux»: یعنی تا حدی درست است؛ اما conditionnel در «permettrait» و ادامه‌ی متن نشان می‌دهد آن را قطعی نمی‌داند."},
+      {"q": "Quel problème l'auteure souligne-t-elle à propos des centres de données ?", "options": ["Ils gaspillent l'eau des usines.", "Ils tombent en panne pendant les canicules.", "Ils servent à refroidir les réseaux électriques.", "Ils exigent beaucoup d'électricité et d'eau."], "answer": 3, "why": "«extrêmement énergivores» (برق زیاد) و «d'énormes quantités d'eau pour les refroidir» (آب زیاد). گزینه‌های دیگر فقط واژه‌های متن را جابه‌جا کرده‌اند."},
+      {"q": "Que sous-entend l'auteure en évoquant des entreprises « promettant la neutralité pour demain » ?", "options": ["Que leurs engagements contredisent leurs résultats actuels.", "Qu'elles atteindront bientôt la neutralité.", "Que leur empreinte carbone diminue déjà.", "Qu'elles refusent de faire des promesses."], "answer": 0, "why": "استنباط: ردپای کربنشان «repartir à la hausse» است، «tout en promettant» (در حالی که وعده می‌دهند). این تضاد لحن انتقادی نویسنده را نشان می‌دهد."},
+      {"q": "Pourquoi l'auteure oppose-t-elle le médecin aux « images amusantes » ?", "options": ["Pour prouver que les médecins se trompent moins que les algorithmes.", "Pour demander l'interdiction des images produites par ordinateur.", "Pour montrer que tous les usages ne se valent pas.", "Pour affirmer que la technologie est inutile en agriculture."], "answer": 2, "why": "یکی «rend un service réel» و دیگری «ne relève pas de la même urgence»؛ نتیجه‌اش: باید پرسید فناوری را «à quoi l'on choisit de la consacrer»."},
+      {"q": "Quel est le but principal de ce texte ?", "options": ["Convaincre les lecteurs de renoncer à ces outils.", "Réclamer de la transparence et un usage réfléchi de cette technologie.", "Faire la publicité d'une technologie plus sobre.", "Expliquer le fonctionnement technique d'un algorithme."], "answer": 1, "why": "نویسنده کنار گذاشتن ابزارها را «absurde» می‌داند، اما «chiffres vérifiables» می‌خواهد و می‌گوید کم‌مصرفی «se décide»: شفافیت و انتخاب آگاهانه."}
+    ]
+  },
+  "pron": {
+    "title": "تکیه در واژه‌های علمیِ مشترک با انگلیسی",
+    "explain": "واژه‌های علمی فرانسه و انگلیسی شبیه هم نوشته می‌شوند، اما آهنگشان فرق دارد. در انگلیسی تکیه جایی وسط کلمه می‌افتد و بقیه‌ی هجاها «خورده» می‌شوند (techNOlogy). در فرانسه همه‌ی هجاها واضح و تقریباً هم‌اندازه‌اند و فقط **هجای آخر** کمی کشیده‌تر می‌شود: tech-no-lo-**gie**.\n\nخبر خوب: فارسی هم معمولاً تکیه را روی هجای آخر می‌گذارد («فناوری»، «الگوریتم»). پس اگر انگلیسی را فراموش کنی و «فارسی‌وار» بخوانی، به فرانسه نزدیک‌تری. فقط مراقب باش هیچ مصوتی را حذف نکنی و حرف‌های بی‌صدای آخر را (مثل t در climat) نخوانی.",
+    "examples": [
+      {"fr": "la technologie", "fa": "تِک‌نُ‌لُ‌ژی — چهار هجای هم‌اندازه، تکیه روی «ژی» (نه مثل techNOlogy)"},
+      {"fr": "le diagnostic", "fa": "دیاگ‌نُس‌تیک — تکیه روی «تیک»؛ g و n جدا خوانده می‌شوند"},
+      {"fr": "un algorithme", "fa": "اَل‌گُ‌ریتم — th مثل t؛ تکیه روی «ریتم» (نه مثل ALgorithm)"},
+      {"fr": "le climat, climatique", "fa": "کلیما، کلیماتیک — t در climat خوانده نمی‌شود؛ تکیه همیشه روی هجای آخر"}
+    ]
+  },
+  "writing": {
+    "prompt": "شهرداری محل زندگی‌ات می‌خواهد نزدیک محله‌ی شما چند توربین بادی نصب کند و از ساکنان نظر خواسته است. در حدود ۱۵۰ کلمه نامه‌ای به شورای شهر بنویس: بگو این طرح چه چیزی را عوض می‌کند، فایده‌ها و خطرهایش را بسنج و در پایان شرط‌هایت را بگو. دست‌کم یک gérondif، یک participe présent و یک جایگزین مجهول (on، se faire یا فعل دوضمیره) به کار ببر.",
+    "minWords": 150,
+    "model": "Madame la Mairesse, Mesdames et Messieurs les membres du conseil,\n\nAyant pris connaissance du projet d'éoliennes au nord de notre quartier, je souhaite vous faire part de mon avis.\n\nSur le principe, j'y suis favorable. En produisant une électricité propre à proximité, la ville réduirait son empreinte carbone tout en créant des emplois locaux. Les revenus tirés du parc pourraient en outre financer l'isolation des bâtiments publics, ce qui ferait baisser nos dépenses à long terme.\n\nJe ne veux pas pour autant minimiser les risques. Le bruit inquiète les familles vivant près du site, et on connaît encore mal les effets de ces installations sur les oiseaux migrateurs. Un projet imposé sans discussion se ferait rejeter par une partie de la population, ce qui serait regrettable.\n\nC'est pourquoi je vous demande trois choses : qu'une étude indépendante soit menée sur le bruit, que ses résultats se discutent en assemblée publique et que les éoliennes soient installées à une distance suffisante des habitations.\n\nÀ ces conditions, ce projet me paraît être une chance pour notre ville.\n\nVeuillez agréer, Madame la Mairesse, mes salutations distinguées.\n\nNima Sadeghi",
+    "checklist": [
+      "موضعم را در همان پاراگراف اول یا دوم روشن گفتم",
+      "هم فایده‌ها و هم خطرها را آوردم و با رابط‌هایی مثل pour autant یا c'est pourquoi به هم وصل کردم",
+      "دست‌کم یک gérondif (en produisant) و یک participe présent (ayant، vivant) به کار بردم",
+      "به‌جای مجهول از on، se faire یا فعل دوضمیره استفاده کردم",
+      "نامه را با فرمول رسمی شروع و تمام کردم"
+    ]
+  },
+  "speaking": {
+    "prompt": "دوستت می‌گوید کارهای فردی برای اقلیم هیچ فایده‌ای ندارد. در یک تا دو دقیقه قانعش کن که در چالش «یک ماه بدون ماشین» محله شرکت کند: توضیح بده چطور کار می‌کند، سختی‌ها و خطرهایش را بپذیر و به آن‌ها جواب بده. با tu حرف بزن.",
+    "model": "Je sais que tu penses que les gestes individuels ne changent rien, et tu n'as pas complètement tort : une seule personne ne va pas arrêter le dérèglement climatique. Mais regarde comment ça marche. Pendant un mois, on laisse la voiture à la maison et on se déplace en autobus, à vélo ou en covoiturage. En participant à trente, on évite des centaines de trajets et, surtout, on se fait entendre par la ville, qui promet d'ajouter une ligne d'autobus si le défi fonctionne. Bien sûr, il y a des risques : arriver en retard, ou se faire surprendre par la pluie. Mais on s'organise en s'entraidant, et tu économiseras de l'essence. Franchement, en essayant un mois, qu'est-ce que tu risques ?",
+    "hints": [
+      "Tu n'as pas complètement tort, mais...",
+      "Regarde comment ça marche : ...",
+      "En participant, on...",
+      "Bien sûr, il y a des risques : ...",
+      "Franchement, qu'est-ce que tu risques ?"
+    ]
+  },
+  "tefTip": "در مقاله‌های مطبوعاتیِ سطح بالا participe présent زیاد می‌بینی؛ آن را در ذهنت به «qui + فعل» یا «comme / puisque» برگردان تا جمله روشن شود. برای سؤال‌های «نظر نویسنده چیست؟» دنبال واژه‌هایی مثل seulement، pour autant و mais بگرد: نظر واقعی معمولاً بعد از آن‌ها می‌آید، نه در جمله‌ی اول."
+}

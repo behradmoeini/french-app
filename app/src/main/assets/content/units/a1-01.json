@@ -1,0 +1,148 @@
+{
+  "id": "a1-01",
+  "level": "A1",
+  "order": 1,
+  "emoji": "👋",
+  "title": {"fr": "Bonjour !", "fa": "سلام و معرفی خود", "en": "Hello & introductions"},
+  "goals": [
+    "سلام و خداحافظی کنم (رسمی و دوستانه)",
+    "اسم خودم را بگویم و اسم طرف مقابل را بپرسم",
+    "فرق tu و vous را بدانم"
+  ],
+  "vocab": [
+    {"fr": "bonjour", "fa": "سلام؛ روز بخیر", "en": "hello; good morning", "pos": "expr", "ex": {"fr": "Bonjour, madame !", "fa": "سلام خانم!"}, "note": "از صبح تا عصر، در هر موقعیتی (رسمی و غیررسمی)."},
+    {"fr": "bonsoir", "fa": "عصر بخیر؛ شب بخیر (هنگام سلام)", "en": "good evening", "pos": "expr", "ex": {"fr": "Bonsoir, monsieur !", "fa": "عصر بخیر آقا!"}},
+    {"fr": "salut", "fa": "سلام (دوستانه)؛ خداحافظ (دوستانه)", "en": "hi; bye", "pos": "expr", "ex": {"fr": "Salut, Léa !", "fa": "سلام لئا!"}, "note": "فقط با دوستان و خانواده. t آخر خوانده نمی‌شود."},
+    {"fr": "au revoir", "fa": "خداحافظ", "en": "goodbye", "pos": "expr", "ex": {"fr": "Au revoir, à demain !", "fa": "خداحافظ، تا فردا!"}},
+    {"fr": "à bientôt", "fa": "به امید دیدار؛ فعلاً", "en": "see you soon", "pos": "expr", "ex": {"fr": "Merci et à bientôt !", "fa": "ممنون و به امید دیدار!"}},
+    {"fr": "bonne journée", "fa": "روز خوبی داشته باشید", "en": "have a nice day", "pos": "expr", "ex": {"fr": "Au revoir et bonne journée !", "fa": "خداحافظ و روز خوبی داشته باشید!"}},
+    {"fr": "merci", "fa": "ممنون؛ مرسی", "en": "thank you", "pos": "expr", "ex": {"fr": "Merci beaucoup !", "fa": "خیلی ممنون!"}, "note": "همان «مرسی» خودمان است!"},
+    {"fr": "s'il vous plaît", "fa": "لطفاً (رسمی)", "en": "please (formal)", "pos": "expr", "ex": {"fr": "Un café, s'il vous plaît.", "fa": "یک قهوه، لطفاً."}},
+    {"fr": "pardon", "fa": "ببخشید", "en": "sorry; excuse me", "pos": "expr", "ex": {"fr": "Pardon, monsieur.", "fa": "ببخشید آقا."}},
+    {"fr": "oui", "fa": "بله", "en": "yes", "pos": "adv", "ex": {"fr": "Oui, merci.", "fa": "بله، ممنون."}},
+    {"fr": "non", "fa": "نه", "en": "no", "pos": "adv", "ex": {"fr": "Non, merci.", "fa": "نه، ممنون."}},
+    {"fr": "monsieur", "fa": "آقا", "en": "sir; Mr.", "pos": "n", "g": "m", "ex": {"fr": "Bonjour, monsieur Martin.", "fa": "سلام آقای مارتن."}, "note": "تلفظ: «مُسیو». on اول مثل «مُ» خوانده می‌شود و r آخر خوانده نمی‌شود."},
+    {"fr": "madame", "fa": "خانم", "en": "madam; Mrs.", "pos": "n", "g": "f", "ex": {"fr": "Merci, madame.", "fa": "ممنون خانم."}},
+    {"fr": "je", "fa": "من", "en": "I", "pos": "pron", "ex": {"fr": "Je m'appelle Sara.", "fa": "اسم من سارا است."}},
+    {"fr": "tu", "fa": "تو", "en": "you (informal)", "pos": "pron", "ex": {"fr": "Tu t'appelles comment ?", "fa": "اسمت چیه؟"}},
+    {"fr": "vous", "fa": "شما", "en": "you (formal / plural)", "pos": "pron", "ex": {"fr": "Vous vous appelez comment ?", "fa": "اسم شما چیست؟"}},
+    {"fr": "il", "fa": "او (مذکر)", "en": "he", "pos": "pron", "ex": {"fr": "Il s'appelle Paul.", "fa": "اسم او پل است."}},
+    {"fr": "elle", "fa": "او (مؤنث)", "en": "she", "pos": "pron", "ex": {"fr": "Elle s'appelle Marie.", "fa": "اسم او ماری است."}},
+    {"fr": "le prénom", "fa": "اسم کوچک", "en": "first name", "pos": "n", "g": "m", "ex": {"fr": "Mon prénom, c'est Ali.", "fa": "اسم کوچک من علی است."}},
+    {"fr": "le nom", "fa": "نام خانوادگی؛ اسم", "en": "last name; name", "pos": "n", "g": "m", "ex": {"fr": "Votre nom, s'il vous plaît ?", "fa": "نام خانوادگی شما، لطفاً؟"}},
+    {"fr": "comment", "fa": "چطور؛ چگونه", "en": "how", "pos": "adv", "ex": {"fr": "Comment ça va ?", "fa": "حالت چطوره؟"}},
+    {"fr": "ça va", "fa": "خوبم؛ خوبی؟", "en": "I'm fine; how's it going?", "pos": "expr", "ex": {"fr": "Ça va bien, merci.", "fa": "خوبم، ممنون."}, "note": "هم سؤال است (Ça va ?) هم جواب (Ça va.)."},
+    {"fr": "bien", "fa": "خوب", "en": "well; good", "pos": "adv", "ex": {"fr": "Je vais bien.", "fa": "حالم خوب است."}},
+    {"fr": "enchanté", "fa": "خوشوقتم", "en": "nice to meet you", "pos": "adj", "ex": {"fr": "Enchanté, madame.", "fa": "خوشوقتم خانم."}, "note": "خانم‌ها می‌نویسند enchantée؛ تلفظ هر دو یکی است."}
+  ],
+  "phrases": [
+    {"fr": "Je m'appelle Sara.", "fa": "اسم من سارا است.", "en": "My name is Sara."},
+    {"fr": "Comment vous appelez-vous ?", "fa": "اسم شما چیست؟ (رسمی)", "en": "What is your name? (formal)"},
+    {"fr": "Tu t'appelles comment ?", "fa": "اسمت چیه؟ (دوستانه)", "en": "What's your name? (informal)"},
+    {"fr": "Comment allez-vous ?", "fa": "حال شما چطور است؟ (رسمی)", "en": "How are you? (formal)"},
+    {"fr": "Ça va bien, merci. Et vous ?", "fa": "خوبم، ممنون. شما چطور؟", "en": "I'm fine, thanks. And you?"},
+    {"fr": "Enchanté, monsieur.", "fa": "خوشوقتم آقا.", "en": "Nice to meet you, sir."},
+    {"fr": "Au revoir et bonne journée !", "fa": "خداحافظ و روز خوبی داشته باشید!", "en": "Goodbye and have a nice day!"},
+    {"fr": "Pardon, vous êtes madame Dubois ?", "fa": "ببخشید، شما خانم دوبوا هستید؟", "en": "Excuse me, are you Mrs. Dubois?"},
+    {"fr": "Salut, ça va ?", "fa": "سلام، خوبی؟", "en": "Hi, how's it going?"},
+    {"fr": "Elle s'appelle Marie.", "fa": "اسم او ماری است.", "en": "Her name is Marie."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "S'appeler", "fa": "گفتن اسم با فعل s'appeler"},
+      "explain": "برای گفتن اسم از فعل **s'appeler** (نامیده شدن) استفاده می‌کنیم. در فرانسه فعل برای هر شخص شکل متفاوتی دارد؛ به این کار «صرف فعل» می‌گویند.\n\nدقت کن که قبل از فعل یک ضمیر کوچک هم می‌آید (me, te, se, vous). جلوی حرف صدادار، e می‌افتد و آپاستروف می‌گیرد: je **m'**appelle.\n\nتلفظ appelle و appelles و appelle یکی است: «اَپِل».",
+      "table": [
+        ["je", "m'appelle", "اسم من ... است"],
+        ["tu", "t'appelles", "اسم تو ... است"],
+        ["il / elle", "s'appelle", "اسم او ... است"],
+        ["vous", "vous appelez", "اسم شما ... است"]
+      ],
+      "examples": [
+        {"fr": "Je m'appelle Reza.", "fa": "اسم من رضا است."},
+        {"fr": "Tu t'appelles Léa ?", "fa": "اسم تو لئا است؟"},
+        {"fr": "Vous vous appelez comment ?", "fa": "اسم شما چیست؟"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Je ___ Nadia.", "answer": "m'appelle", "options": ["m'appelle", "t'appelles", "s'appelle", "vous appelez"], "fa": "اسم من نادیا است.", "why": "با je همیشه m'appelle می‌آید."},
+        {"type": "cloze", "fr": "Il ___ Thomas.", "answer": "s'appelle", "options": ["m'appelle", "t'appelles", "s'appelle", "vous appelez"], "fa": "اسم او توما است.", "why": "با il و elle → s'appelle."},
+        {"type": "cloze", "fr": "Tu ___ comment ?", "answer": "t'appelles", "options": ["m'appelle", "t'appelles", "s'appelle", "vous appelez"], "fa": "اسمت چیه؟", "why": "با tu → t'appelles (با s در آخر)."},
+        {"type": "cloze", "fr": "Vous ___ madame Roy ?", "answer": "vous appelez", "options": ["m'appelle", "t'appelles", "s'appelle", "vous appelez"], "fa": "اسم شما خانم روآ است؟", "why": "با vous → vous appelez. دو تا vous پشت سر هم می‌آید و درست است."},
+        {"type": "cloze", "fr": "Elle ___ Camille.", "answer": "s'appelle", "options": ["s'appelle", "m'appelle", "t'appelles"], "fa": "اسم او کامی است.", "why": "elle مثل il صرف می‌شود: s'appelle."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je m'appelle Omid.", "Je s'appelle Omid.", "Je appelle Omid."], "answer": 0, "why": "برای je ضمیر me لازم است که جلوی حرف صدادار m' می‌شود."},
+        {"type": "order", "fr": "Je m'appelle Sara, et vous ?", "fa": "اسم من سارا است، و شما؟"},
+        {"type": "order", "fr": "Comment vous appelez-vous ?", "fa": "اسم شما چیست؟"}
+      ]
+    },
+    {
+      "title": {"fr": "Tu ou vous ?", "fa": "tu یا vous؟"},
+      "explain": "فرانسه مثل فارسی «تو» و «شما» دارد:\n\n**tu** = تو → دوست، خانواده، بچه‌ها، هم‌سن‌وسال‌های صمیمی.\n**vous** = شما → غریبه‌ها، بزرگ‌ترها، محیط کار و اداره، و همچنین وقتی با چند نفر حرف می‌زنی.\n\nهر وقت شک داشتی **vous** بگو؛ مؤدبانه‌تر است. در آزمون شفاهی TEF هم بخش A رسمی است (vous) و بخش B دوستانه (tu)، پس این فرق از همین حالا مهم است.\n\nعبارت‌های جفت:\nSalut / Bonjour — Ça va ? / Comment allez-vous ? — s'il te plaît / s'il vous plaît — Et toi ? / Et vous ?",
+      "examples": [
+        {"fr": "Salut Léa, tu vas bien ?", "fa": "سلام لئا، خوبی؟"},
+        {"fr": "Bonjour madame, vous allez bien ?", "fa": "سلام خانم، حال شما خوب است؟"}
+      ],
+      "drills": [
+        {"type": "choice", "q": "به مسئول پذیرش هتل چه می‌گویی؟", "options": ["Bonjour, comment allez-vous ?", "Salut, ça va ?"], "answer": 0, "why": "با غریبه‌ها و در موقعیت رسمی: Bonjour و vous."},
+        {"type": "choice", "q": "به دوست صمیمی‌ات چه می‌گویی؟", "options": ["Bonjour monsieur, comment allez-vous ?", "Salut, ça va ?"], "answer": 1, "why": "با دوستان: Salut و tu."},
+        {"type": "cloze", "fr": "Bonjour madame, comment ___ appelez-vous ?", "answer": "vous", "options": ["vous", "tu", "te"], "fa": "سلام خانم، اسم شما چیست؟", "why": "موقعیت رسمی است (madame) پس vous."},
+        {"type": "cloze", "fr": "Salut ! ___ t'appelles comment ?", "answer": "Tu", "options": ["Tu", "Vous", "Il"], "fa": "سلام! اسمت چیه؟", "why": "Salut دوستانه است و t'appelles فقط با tu می‌آید."},
+        {"type": "cloze", "fr": "Ça va bien, merci. Et ___ , monsieur ?", "answer": "vous", "options": ["vous", "toi", "tu"], "fa": "خوبم، ممنون. شما چطور آقا؟", "why": "با monsieur رسمی حرف می‌زنیم: Et vous ?"},
+        {"type": "choice", "q": "«لطفاً» به یک غریبه:", "options": ["s'il vous plaît", "s'il te plaît"], "answer": 0, "why": "vous برای غریبه‌ها؛ s'il te plaît فقط برای کسانی که به آن‌ها tu می‌گویی."},
+        {"type": "order", "fr": "Bonjour madame, comment allez-vous ?", "fa": "سلام خانم، حال شما چطور است؟"}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Premier jour au cours de français", "fa": "روز اول کلاس فرانسه"},
+    "context": "سارا تازه به مونترآل آمده و روز اول کلاس زبان است. معلم (آقای لوران) با او احوال‌پرسی می‌کند و بعد یک هم‌کلاسی (هوگو) سر صحبت را باز می‌کند.",
+    "lines": [
+      {"s": "A", "name": "M. Laurent", "fr": "Bonjour madame ! Comment vous appelez-vous ?", "fa": "سلام خانم! اسم شما چیست؟"},
+      {"s": "B", "name": "Sara", "fr": "Bonjour monsieur. Je m'appelle Sara Karimi.", "fa": "سلام آقا. اسم من سارا کریمی است."},
+      {"s": "A", "name": "M. Laurent", "fr": "Enchanté, Sara. Comment allez-vous ?", "fa": "خوشوقتم سارا. حال شما چطور است؟"},
+      {"s": "B", "name": "Sara", "fr": "Ça va bien, merci. Et vous ?", "fa": "خوبم، ممنون. شما چطور؟"},
+      {"s": "A", "name": "M. Laurent", "fr": "Très bien, merci.", "fa": "خیلی خوب، ممنون."},
+      {"s": "C", "name": "Hugo", "fr": "Salut ! Moi, c'est Hugo. Tu t'appelles comment ?", "fa": "سلام! من هوگو هستم. اسمت چیه؟"},
+      {"s": "B", "name": "Sara", "fr": "Salut Hugo ! Je m'appelle Sara. Ça va ?", "fa": "سلام هوگو! اسم من سارا است. خوبی؟"},
+      {"s": "C", "name": "Hugo", "fr": "Oui, ça va. À bientôt, Sara !", "fa": "آره، خوبم. فعلاً، سارا!"}
+    ],
+    "questions": [
+      {"q": "اسم معلم چیست؟", "options": ["آقای لوران", "هوگو", "آقای کریمی"], "answer": 0, "why": "سارا به او می‌گوید Bonjour monsieur و اسمش M. Laurent است."},
+      {"q": "سارا با معلم چطور حرف می‌زند؟", "options": ["رسمی، با vous", "دوستانه، با tu"], "answer": 0, "why": "می‌گوید «Et vous ?»."},
+      {"q": "هوگو با سارا چطور حرف می‌زند؟", "options": ["رسمی، با vous", "دوستانه، با tu"], "answer": 1, "why": "می‌گوید «Salut» و «Tu t'appelles comment ?»."},
+      {"q": "حال سارا چطور است؟", "options": ["خوب است", "خوب نیست", "نمی‌گوید"], "answer": 0, "why": "می‌گوید «Ça va bien, merci»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Un message de bienvenue", "fa": "یک پیام خوشامد"},
+    "kind": "message",
+    "fr": "Bonjour Sara !\nJe m'appelle Julie Tremblay. Je suis votre professeure de français. Le cours est le lundi et le mercredi.\nBienvenue à Montréal et à bientôt !\nJulie",
+    "fa": "سلام سارا!\nاسم من ژولی ترامبله است. من معلم فرانسه شما هستم. کلاس دوشنبه‌ها و چهارشنبه‌هاست.\nبه مونترآل خوش آمدید و به امید دیدار!\nژولی",
+    "questions": [
+      {"q": "این پیام را چه کسی نوشته است؟", "options": ["ژولی", "سارا", "هوگو"], "answer": 0, "why": "«Je m'appelle Julie Tremblay» و امضای آخر پیام."},
+      {"q": "ژولی کیست؟", "options": ["معلم فرانسه", "هم‌کلاسی سارا", "دوست سارا"], "answer": 0, "why": "خودش می‌گوید: «Je suis votre professeure de français»."},
+      {"q": "Tremblay چیست؟", "options": ["نام خانوادگی (le nom)", "اسم کوچک (le prénom)", "اسم شهر"], "answer": 0, "why": "در «Julie Tremblay»، Julie اسم کوچک و Tremblay نام خانوادگی است."},
+      {"q": "«à bientôt» یعنی چه؟", "options": ["به امید دیدار", "خوش آمدید", "شب بخیر"], "answer": 0, "why": "à bientôt = به امید دیدار / فعلاً."}
+    ]
+  },
+  "pron": {
+    "title": "حروف آخری که خوانده نمی‌شوند",
+    "explain": "در فرانسه معمولاً حرف بی‌صدای آخر کلمه خوانده نمی‌شود، مخصوصاً s, t, d, x, p و e بدون اکسان. مثلاً در salut حرف t و در vous حرف s خوانده نمی‌شود.\nاستثنای معروف: حروف c, r, f, l (کلمه‌ی CaReFuL) اغلب خوانده می‌شوند: bonjour, bonsoir.",
+    "examples": [
+      {"fr": "salut", "fa": "«سَلو» — t خوانده نمی‌شود"},
+      {"fr": "vous", "fa": "«وو» — s خوانده نمی‌شود"},
+      {"fr": "comment", "fa": "«کُمان» — t خوانده نمی‌شود"},
+      {"fr": "bonjour", "fa": "«بُنژور» — r خوانده می‌شود"}
+    ]
+  },
+  "writing": {
+    "prompt": "در ۲ تا ۳ جمله خودت را به یک هم‌کلاسی جدید معرفی کن: سلام کن، اسمت را بگو و حالش را بپرس.",
+    "minWords": 8,
+    "model": "Salut ! Je m'appelle Sara. Et toi, tu t'appelles comment ? Ça va ?",
+    "checklist": ["سلام کردم (Salut / Bonjour)", "از Je m'appelle استفاده کردم", "یک سؤال پرسیدم و قبل از علامت سؤال فاصله گذاشتم"]
+  },
+  "speaking": {
+    "prompt": "به معلم جدیدت سلام کن، اسمت را بگو و حالش را بپرس (رسمی).",
+    "model": "Bonjour monsieur. Je m'appelle Sara. Comment allez-vous ?",
+    "hints": ["Bonjour monsieur / madame", "Je m'appelle ...", "Comment allez-vous ?"]
+  },
+  "tefTip": "در آزمون شفاهی TEF Canada اولین چیزی که آزمونگر می‌شنود سلام و شروع مکالمه‌ی توست. یک شروع روان و مؤدبانه (Bonjour madame/monsieur ...) از همان اول تأثیر خوبی می‌گذارد."
+}
