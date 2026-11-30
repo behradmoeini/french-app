@@ -90,7 +90,9 @@ class SessionBuilder(private val repo: ContentRepo, private val rng: Random = Ra
             g.shuffled(rng).forEachIndexed { i, v ->
                 steps += if (i % 2 == 0) wordToMeaning(unit, v) else audioToMeaning(unit, v)
             }
-            if (g.size >= 3) steps += Match(g.shuffled(rng).map { it.fr to shortFa(it.fa) })
+            // Two words of a group may share their first meaning; a matching board needs unique sides.
+            val pairs = g.shuffled(rng).distinctBy { shortFa(it.fa) }.distinctBy { it.fr }
+            if (pairs.size >= 3) steps += Match(pairs.map { it.fr to shortFa(it.fa) })
         }
         words.shuffled(rng).take(3).forEach { steps += meaningToWord(unit, it) }
         words.filter { typable(it) }.shuffled(rng).take(2).forEach { steps += typeWord(it) }
