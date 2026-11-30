@@ -1,0 +1,194 @@
+{
+  "id": "b2-08",
+  "level": "B2",
+  "order": 8,
+  "emoji": "📈",
+  "title": {"fr": "Travail et économie", "fa": "کار و اقتصاد", "en": "Work and the economy"},
+  "goals": [
+    "یک مشکل اقتصادی (تورم، بحران مسکن، اعتصاب) را با علت‌ها و پیامدهایش توضیح بدهم",
+    "با اسم‌سازی (nominalisation) جمله‌هایم را فشرده و مطبوعاتی کنم",
+    "از en raison de، faute de، si bien que و d'où درست استفاده کنم و عددهای بلند و سرواژه‌ها را بفهمم"
+  ],
+  "vocab": [
+    {"fr": "la pénurie", "fa": "کمبود", "en": "shortage", "pos": "n", "g": "f", "ex": {"fr": "La pénurie de logements touche tout le pays.", "fa": "کمبود مسکن همه‌ی کشور را درگیر کرده است."}, "note": "بعدش de بدون حرف تعریف می‌آید: une pénurie de main-d'œuvre."},
+    {"fr": "la main-d'œuvre", "fa": "نیروی کار", "en": "workforce; labour", "pos": "n", "g": "f", "ex": {"fr": "Le secteur manque de main-d'œuvre qualifiée.", "fa": "این بخش با کمبود نیروی کار ماهر روبه‌روست."}, "note": "همیشه مفرد است؛ œu مثل œ در کلمه‌ی sœur خوانده می‌شود."},
+    {"fr": "le pouvoir d'achat", "fa": "قدرت خرید", "en": "purchasing power", "pos": "n", "g": "m", "ex": {"fr": "Le pouvoir d'achat des ménages diminue.", "fa": "قدرت خرید خانوارها کم می‌شود."}, "note": "در متن‌های اقتصادی les ménages یعنی «خانوارها»، نه نظافت خانه."},
+    {"fr": "l'inflation", "fa": "تورم", "en": "inflation", "pos": "n", "g": "f", "ex": {"fr": "L'inflation ralentit depuis quelques mois.", "fa": "تورم از چند ماه پیش کند شده است."}},
+    {"fr": "la flambée", "fa": "جهش ناگهانی (قیمت)", "en": "surge; spike", "pos": "n", "g": "f", "ex": {"fr": "La flambée des loyers inquiète les locataires.", "fa": "جهش اجاره‌ها مستأجران را نگران کرده است."}, "note": "از فعل flamber (شعله‌ور شدن) می‌آید: قیمتی که «آتش می‌گیرد»."},
+    {"fr": "le taux d'intérêt", "fa": "نرخ بهره", "en": "interest rate", "pos": "n", "g": "m", "ex": {"fr": "La banque a relevé son taux d'intérêt.", "fa": "بانک نرخ بهره‌اش را بالا برد."}, "note": "حرف x در taux خوانده نمی‌شود."},
+    {"fr": "le taux d'inoccupation", "fa": "نرخ خالی بودن مسکن اجاره‌ای", "en": "vacancy rate", "pos": "n", "g": "m", "ex": {"fr": "Le taux d'inoccupation est très bas ici.", "fa": "نرخ خالی بودن مسکن اینجا خیلی پایین است."}, "note": "اصطلاح رایج خبرهای کبک است؛ هرچه پایین‌تر باشد، پیدا کردن خانه سخت‌تر است."},
+    {"fr": "le syndicat", "fa": "اتحادیه‌ی کارگری؛ سندیکا", "en": "union", "pos": "n", "g": "m", "ex": {"fr": "Le syndicat a rejeté l'offre de la direction.", "fa": "اتحادیه پیشنهاد مدیریت را رد کرد."}, "note": "همان «سندیکا»ی خودمان است؛ حرف t آخر خوانده نمی‌شود."},
+    {"fr": "la grève", "fa": "اعتصاب", "en": "strike", "pos": "n", "g": "f", "ex": {"fr": "Les chauffeurs sont en grève depuis lundi.", "fa": "راننده‌ها از دوشنبه در اعتصاب‌اند."}, "note": "ترکیب‌های رایج: être en grève، faire la grève، déclencher une grève."},
+    {"fr": "la convention collective", "fa": "پیمان دسته‌جمعی کار", "en": "collective agreement", "pos": "n", "g": "f", "ex": {"fr": "La convention collective est échue depuis un an.", "fa": "یک سال از پایان مهلت پیمان دسته‌جمعی می‌گذرد."}},
+    {"fr": "la revendication", "fa": "مطالبه", "en": "demand; claim", "pos": "n", "g": "f", "ex": {"fr": "Les salaires sont leur principale revendication.", "fa": "دستمزد مطالبه‌ی اصلی آن‌هاست."}, "note": "فعلِ آن revendiquer است."},
+    {"fr": "le salarié", "fa": "حقوق‌بگیر؛ کارمند", "en": "employee", "pos": "n", "g": "m", "ex": {"fr": "L'entreprise compte deux cents salariés.", "fa": "این شرکت دویست کارمند دارد."}, "note": "مؤنثِ آن la salariée است."},
+    {"fr": "le licenciement", "fa": "اخراج؛ تعدیل نیرو", "en": "dismissal; layoff", "pos": "n", "g": "m", "ex": {"fr": "L'usine annonce le licenciement de trente personnes.", "fa": "کارخانه از اخراج سی نفر خبر می‌دهد."}, "note": "در کبک برای تعدیلِ (اغلب موقتِ) نیرو می‌گویند la mise à pied."},
+    {"fr": "l'embauche", "fa": "استخدام", "en": "hiring", "pos": "n", "g": "f", "ex": {"fr": "L'embauche de dix infirmières est prévue.", "fa": "استخدام ده پرستار در برنامه است."}, "note": "مؤنث است؛ از فعل embaucher بدون هیچ پسوندی ساخته شده است."},
+    {"fr": "l'usager", "fa": "استفاده‌کننده (از خدمات عمومی)؛ مسافر", "en": "user (of a public service)", "pos": "n", "g": "m", "ex": {"fr": "Les usagers attendent l'autobus depuis une heure.", "fa": "مسافران یک ساعت است که منتظر اتوبوس‌اند."}, "note": "برای خدمات عمومی مثل اتوبوس، مترو و بیمارستان به کار می‌رود؛ مؤنثِ آن l'usagère است."},
+    {"fr": "la croissance", "fa": "رشد (اقتصادی)", "en": "growth", "pos": "n", "g": "f", "ex": {"fr": "La croissance économique reste faible cette année.", "fa": "رشد اقتصادی امسال همچنان ضعیف است."}},
+    {"fr": "le ralentissement", "fa": "کند شدن؛ افت سرعت", "en": "slowdown", "pos": "n", "g": "m", "ex": {"fr": "On observe un ralentissement de l'économie.", "fa": "کند شدن اقتصاد دیده می‌شود."}, "note": "از فعل ralentir می‌آید؛ اسم‌هایی که به ment ختم می‌شوند مذکرند."},
+    {"fr": "l'hypothèque", "fa": "وام مسکن (رهنی)", "en": "mortgage", "pos": "n", "g": "f", "ex": {"fr": "Ils ont renouvelé leur hypothèque à un taux élevé.", "fa": "آن‌ها وام مسکن‌شان را با نرخ بالا تمدید کردند."}, "note": "در کبک برای وام خرید خانه همین را می‌گویند؛ در فرانسه بیشتر می‌گویند prêt immobilier."},
+    {"fr": "l'entente", "fa": "توافق", "en": "agreement; deal", "pos": "n", "g": "f", "ex": {"fr": "Aucune entente n'a été conclue hier soir.", "fa": "دیشب هیچ توافقی حاصل نشد."}, "note": "در کبک برای توافق میان اتحادیه و کارفرما رایج است؛ در فرانسه بیشتر می‌گویند un accord."},
+    {"fr": "la rémunération", "fa": "دستمزد؛ حقوق و مزایا", "en": "pay; remuneration", "pos": "n", "g": "f", "ex": {"fr": "Le conflit porte sur la rémunération.", "fa": "اختلاف بر سر دستمزد است."}, "note": "املایش را دقت کن: rémunération، نه «rénumération»."},
+    {"fr": "abordable", "fa": "مقرون‌به‌صرفه؛ قابل‌پرداخت", "en": "affordable", "pos": "adj", "ex": {"fr": "On manque de logements abordables en ville.", "fa": "در شهر مسکنِ مقرون‌به‌صرفه کم است."}},
+    {"fr": "s'endetter", "fa": "زیر بار قرض رفتن", "en": "to get into debt", "pos": "v", "ex": {"fr": "Bien des familles s'endettent pour se loger.", "fa": "خیلی از خانواده‌ها برای داشتن سرپناه زیر بار قرض می‌روند."}, "note": "از اسم la dette (بدهی) ساخته شده است."},
+    {"fr": "grimper", "fa": "(قیمت) بالا رفتن", "en": "to climb; to soar", "pos": "v", "ex": {"fr": "Les prix ont grimpé de huit pour cent.", "fa": "قیمت‌ها هشت درصد بالا رفته‌اند."}, "note": "عبارت grimper en flèche یعنی سر به فلک کشیدن."},
+    {"fr": "stagner", "fa": "راکد ماندن؛ درجا زدن", "en": "to stagnate", "pos": "v", "ex": {"fr": "Les salaires stagnent depuis trois ans.", "fa": "دستمزدها سه سال است که درجا می‌زنند."}, "note": "استثناست: gn در این فعل جدا خوانده می‌شود، «گ» و بعد «ن»."},
+    {"fr": "freiner", "fa": "کند کردن؛ جلوی چیزی را گرفتن", "en": "to slow down; to curb", "pos": "v", "ex": {"fr": "La hausse des taux freine la construction.", "fa": "بالا رفتن نرخ‌ها ساخت‌وساز را کند می‌کند."}},
+    {"fr": "engendrer", "fa": "به بار آوردن؛ باعث شدن", "en": "to cause; to generate", "pos": "v", "ex": {"fr": "La pénurie engendre une hausse des prix.", "fa": "کمبود باعث بالا رفتن قیمت‌ها می‌شود."}},
+    {"fr": "en raison de", "fa": "به دلیلِ", "en": "because of; owing to", "pos": "prep", "ex": {"fr": "Le magasin ferme en raison de la grève.", "fa": "مغازه به دلیل اعتصاب تعطیل می‌شود."}, "note": "خنثی و رسمی است؛ à cause de بار منفی دارد و grâce à بار مثبت."},
+    {"fr": "faute de", "fa": "به علت نبودِ", "en": "for lack of", "pos": "prep", "ex": {"fr": "Faute de personnel, le café ferme le lundi.", "fa": "کافه به علت نبودِ کارمند دوشنبه‌ها تعطیل است."}, "note": "بعدش اسمِ بدون حرف تعریف یا مصدر می‌آید: faute de temps، faute d'avoir réservé."},
+    {"fr": "si bien que", "fa": "به‌طوری که؛ در نتیجه", "en": "so that; with the result that", "pos": "conj", "ex": {"fr": "Tout coûte cher, si bien qu'on épargne moins.", "fa": "همه‌چیز گران است، به‌طوری که کمتر پس‌انداز می‌کنیم."}, "note": "بعدش وجه اخباری می‌آید، نه التزامی."},
+    {"fr": "d'où", "fa": "از همین رو؛ و همین است دلیلِ", "en": "hence", "pos": "adv", "ex": {"fr": "Les loyers montent, d'où l'inquiétude des locataires.", "fa": "اجاره‌ها بالا می‌رود؛ نگرانی مستأجران هم از همین‌جاست."}, "note": "قبلاً به معنی «از کجا» دیده‌ای؛ اینجا نتیجه را معرفی می‌کند و بعدش فقط اسم می‌آید، نه فعل."}
+  ],
+  "phrases": [
+    {"fr": "Les prix ont grimpé en flèche.", "fa": "قیمت‌ها سر به فلک کشیده‌اند.", "en": "Prices have soared."},
+    {"fr": "Le pouvoir d'achat des ménages recule.", "fa": "قدرت خرید خانوارها کم می‌شود.", "en": "Household purchasing power is falling."},
+    {"fr": "Faute de logements, les loyers explosent.", "fa": "به علت نبودِ مسکن، اجاره‌ها سرسام‌آور بالا می‌رود.", "en": "For lack of housing, rents are exploding."},
+    {"fr": "La grève a été déclenchée lundi matin.", "fa": "اعتصاب دوشنبه‌صبح آغاز شد.", "en": "The strike was called on Monday morning."},
+    {"fr": "Les salaires ne suivent pas l'inflation.", "fa": "دستمزدها پابه‌پای تورم بالا نمی‌روند.", "en": "Wages are not keeping up with inflation."},
+    {"fr": "Le syndicat réclame une hausse des salaires.", "fa": "اتحادیه خواهان افزایش دستمزدهاست.", "en": "The union is demanding a pay rise."},
+    {"fr": "Le vol est annulé en raison d'une grève.", "fa": "پرواز به دلیل اعتصاب لغو شده است.", "en": "The flight is cancelled owing to a strike."},
+    {"fr": "D'où la colère des locataires.", "fa": "خشم مستأجران هم از همین‌جاست.", "en": "Hence the tenants' anger."},
+    {"fr": "Les négociations sont dans l'impasse.", "fa": "مذاکرات به بن‌بست رسیده است.", "en": "The negotiations are deadlocked."},
+    {"fr": "Le coût de la vie ne cesse d'augmenter.", "fa": "هزینه‌ی زندگی مدام بالا می‌رود.", "en": "The cost of living keeps rising."},
+    {"fr": "Beaucoup de familles peinent à se loger.", "fa": "خیلی از خانواده‌ها به‌سختی سرپناه پیدا می‌کنند.", "en": "Many families struggle to find housing."},
+    {"fr": "Les deux parties ont conclu une entente.", "fa": "دو طرف به توافق رسیدند.", "en": "The two sides reached an agreement."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "La nominalisation", "fa": "اسم‌سازی: از فعل و صفت به اسم"},
+      "explain": "زبان مطبوعات و اقتصاد به‌جای جمله‌ی کامل، **اسم** به کار می‌برد:\nLes prix augmentent, et cela inquiète les familles. ← **L'augmentation des prix** inquiète les familles.\n\nفارسی هم دقیقاً همین کار را می‌کند: «قیمت‌ها افزایش می‌یابند» ← «**افزایشِ** قیمت‌ها». فاعلِ فعل با **de** (مثل کسره‌ی اضافه) به اسم وصل می‌شود و قید به صفت تبدیل می‌شود: augmenter **fortement** ← une **forte** augmentation.\n\nپسوندهای رایج و جنسشان:\n• **-tion / -sion** (مؤنث): augmenter ← l'augmentation\n• **-ment** (مذکر): licencier ← le licenciement\n• **-ure** (مؤنث): fermer ← la fermeture\n• **-té** (مؤنث، از صفت): rare ← la rareté\n• بدون پسوند: hausser ← la hausse، baisser ← la baisse، reculer ← le recul، reprendre ← la reprise\n\nاسم‌سازی برای تیتر، برای خلاصه‌نویسی و بعد از en raison de و faute de لازم است.",
+      "table": [
+        ["augmenter", "l'augmentation (f)", "افزایش"],
+        ["fermer", "la fermeture", "بسته شدن؛ تعطیلی"],
+        ["licencier", "le licenciement", "اخراج"],
+        ["ralentir", "le ralentissement", "کند شدن"],
+        ["reculer", "le recul", "کاهش؛ پس‌رفت"],
+        ["rare", "la rareté", "کمیابی"]
+      ],
+      "examples": [
+        {"fr": "L'augmentation des loyers pèse sur les ménages.", "fa": "افزایش اجاره‌ها بر خانوارها فشار می‌آورد."},
+        {"fr": "La fermeture de l'usine touche trois cents salariés.", "fa": "بسته شدن کارخانه سیصد کارمند را درگیر می‌کند."},
+        {"fr": "Forte baisse du pouvoir d'achat cette année.", "fa": "کاهش شدید قدرت خرید در سال جاری."},
+        {"fr": "Le ralentissement de la construction aggrave la crise.", "fa": "کند شدن ساخت‌وساز بحران را بدتر می‌کند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "La ___ de l'usine a entraîné la perte de deux cents emplois.", "answer": "fermeture", "options": ["fermeture", "fermer", "fermée", "fermant"], "fa": "بسته شدن کارخانه باعث از دست رفتن دویست شغل شد.", "why": "بعد از حرف تعریف la اسم لازم است و اسمِ فعل fermer می‌شود la fermeture."},
+        {"type": "cloze", "fr": "Le ___ de l'économie inquiète les entreprises.", "answer": "ralentissement", "options": ["ralentissement", "ralentir", "ralentie", "ralentit"], "fa": "کند شدن اقتصاد شرکت‌ها را نگران می‌کند.", "why": "اسمِ فعل ralentir با پسوند ment ساخته می‌شود و مذکر است: le ralentissement."},
+        {"type": "cloze", "fr": "Les syndicats dénoncent le ___ de cinquante salariés.", "answer": "licenciement", "options": ["licenciement", "licencier", "licencié", "licencie"], "fa": "اتحادیه‌ها به اخراج پنجاه کارمند اعتراض دارند.", "why": "اسمِ فعل licencier می‌شود le licenciement و «de cinquante salariés» مثل مضاف‌الیه به آن وصل می‌شود."},
+        {"type": "choice", "q": "جمله‌ی Les loyers augmentent fortement را به تیتر روزنامه تبدیل کن.", "options": ["Fortement augmentation des loyers", "Forte augmenter des loyers", "Forte augmentation des loyers"], "answer": 2, "why": "فعل به اسم (augmentation) و قید به صفت (forte) تبدیل می‌شود و فاعل با de می‌آید."},
+        {"type": "cloze", "fr": "La ___ des logements abordables fait grimper les prix.", "answer": "rareté", "options": ["rareté", "rare", "rarement", "raréfier"], "fa": "کمیابیِ مسکنِ مقرون‌به‌صرفه قیمت‌ها را بالا می‌برد.", "why": "از صفت rare با پسوند té اسمِ مؤنث ساخته می‌شود: la rareté."},
+        {"type": "cloze", "fr": "L'___ de cent nouveaux employés est prévue cet automne.", "answer": "embauche", "options": ["embauche", "embaucher", "embauché", "embauchant"], "fa": "استخدام صد کارمند جدید برای این پاییز پیش‌بینی شده است.", "why": "اسمِ فعل embaucher بدون پسوند ساخته می‌شود و مؤنث است: l'embauche؛ برای همین prévue هم مؤنث آمده است."},
+        {"type": "choice", "q": "معادل اسمیِ Les salaires ont baissé کدام است؟", "options": ["le baissement des salaires", "la baisse des salaires", "la baissure des salaires"], "answer": 1, "why": "اسمِ فعل baisser بدون پسوند ساخته می‌شود: la baisse."},
+        {"type": "cloze", "fr": "Les économistes prévoient une ___ de la croissance l'an prochain.", "answer": "reprise", "options": ["reprise", "reprendre", "reprenant", "reprit"], "fa": "اقتصاددان‌ها برای سال آینده از سر گرفته شدنِ رشد را پیش‌بینی می‌کنند.", "why": "اسمِ فعل reprendre می‌شود la reprise؛ بعد از une فقط اسم می‌تواند بیاید."},
+        {"type": "order", "fr": "La hausse des prix inquiète les ménages.", "fa": "بالا رفتن قیمت‌ها خانوارها را نگران می‌کند."},
+        {"type": "order", "fr": "La fermeture de l'usine a surpris tout le monde.", "fa": "بسته شدن کارخانه همه را غافلگیر کرد."}
+      ]
+    },
+    {
+      "title": {"fr": "En raison de, faute de, si bien que, d'où", "fa": "علت و نتیجه در سطح B2: en raison de، faute de، si bien que، d'où"},
+      "explain": "چهار ابزار برای علت و نتیجه:\n\n**en raison de + اسم** = «به دلیلِ». خنثی و رسمی است (à cause de بار منفی دارد و grâce à بار مثبت): en raison **de la** grève.\n\n**faute de + اسمِ بدون حرف تعریف / مصدر** = «چون … نیست / نبود»: faute **de** logements، faute **d'avoir** réservé. نگو *faute des logements*.\n\n**si bien que + وجه اخباری** = «به‌طوری که؛ در نتیجه»: Les prix montent, si bien que les gens **achètent** moins. التزامی نمی‌آید.\n\n**d'où + اسم** = «و همین است دلیلِ…». بعدش **فعل نمی‌آید**: …, d'où **la colère** des locataires (نه *d'où les locataires sont en colère*). برای همین d'où و اسم‌سازی همیشه با هم می‌آیند.\n\nدو تای اول **علت** را می‌آورند و دو تای آخر **نتیجه** را.",
+      "table": [
+        ["en raison de + nom", "cause (neutre, formelle)", "به دلیلِ"],
+        ["faute de + nom / infinitif", "cause = manque", "به علت نبودِ"],
+        ["si bien que + indicatif", "conséquence", "به‌طوری که؛ در نتیجه"],
+        ["d'où + nom", "conséquence (résultat nommé)", "از همین رو"]
+      ],
+      "examples": [
+        {"fr": "Le service est réduit en raison de la grève.", "fa": "خدمات به دلیل اعتصاب کم شده است."},
+        {"fr": "Faute de main-d'œuvre, le chantier a pris du retard.", "fa": "به علت نبودِ نیروی کار، کار ساخت عقب افتاده است."},
+        {"fr": "Les loyers montent, si bien que les jeunes restent chez leurs parents.", "fa": "اجاره‌ها بالا می‌رود، به‌طوری که جوان‌ها در خانه‌ی پدر و مادرشان می‌مانند."},
+        {"fr": "L'offre est insuffisante, d'où la flambée des prix.", "fa": "عرضه کافی نیست؛ جهش قیمت‌ها هم از همین‌جاست."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Le chantier a été retardé ___ la pénurie de main-d'œuvre.", "answer": "en raison de", "options": ["en raison de", "faute de", "si bien que", "d'où"], "fa": "کار ساخت به دلیل کمبود نیروی کار عقب افتاد.", "why": "علت با یک اسمِ دارای حرف تعریف آمده (la pénurie)، پس en raison de؛ بعد از faute de حرف تعریف نمی‌آید."},
+        {"type": "cloze", "fr": "___ personnel, le restaurant ferme deux jours par semaine.", "answer": "Faute de", "options": ["Faute de", "En raison de", "Si bien que", "D'où"], "fa": "رستوران به علت نبودِ کارمند هفته‌ای دو روز تعطیل است.", "why": "اسمِ بدون حرف تعریف (personnel) و معنای «نبودِ…» فقط با faute de جور است."},
+        {"type": "cloze", "fr": "Les taux d'intérêt ont monté, ___ les ménages hésitent à acheter.", "answer": "si bien que", "options": ["si bien que", "d'où", "faute de", "en raison de"], "fa": "نرخ‌های بهره بالا رفته، به‌طوری که خانوارها برای خرید تردید دارند.", "why": "بعد از جای خالی یک جمله‌ی کامل با فعل آمده، پس si bien que؛ بعد از d'où فقط اسم می‌آید."},
+        {"type": "cloze", "fr": "Les loyers ont bondi de dix pour cent, ___ la colère des locataires.", "answer": "d'où", "options": ["d'où", "si bien que", "faute de", "parce que"], "fa": "اجاره‌ها ده درصد جهش کرده؛ خشم مستأجران هم از همین‌جاست.", "why": "نتیجه با یک اسم بیان شده (la colère)، بدون فعل، پس d'où."},
+        {"type": "cloze", "fr": "Faute ___ trouvé un logement, il vit encore chez ses parents.", "answer": "d'avoir", "options": ["d'avoir", "avoir", "de", "qu'il a"], "fa": "چون خانه‌ای پیدا نکرده، هنوز پیش پدر و مادرش زندگی می‌کند.", "why": "ساختار faute de + مصدر گذشته: faute d'avoir trouvé."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["D'où les salariés sont en grève.", "D'où la grève des salariés.", "D'où que les salariés font la grève."], "answer": 1, "why": "بعد از d'où فعل نمی‌آید و باید نتیجه را با اسم گفت: la grève des salariés."},
+        {"type": "cloze", "fr": "L'inflation dépasse les hausses de salaire, si bien que beaucoup de familles ne ___ plus épargner.", "answer": "peuvent", "options": ["peuvent", "puissent", "pouvoir", "pu"], "fa": "تورم از افزایش دستمزدها جلو زده، به‌طوری که خیلی از خانواده‌ها دیگر نمی‌توانند پس‌انداز کنند.", "why": "بعد از si bien que وجه اخباری می‌آید، نه التزامی: peuvent."},
+        {"type": "cloze", "fr": "Le vol a été annulé en raison ___ grève des pilotes.", "answer": "d'une", "options": ["d'une", "de", "une", "qu'une"], "fa": "پرواز به دلیل اعتصاب خلبان‌ها لغو شد.", "why": "بعد از en raison de اسم با حرف تعریف می‌آید: en raison d'une grève؛ فقط بعد از faute de حرف تعریف حذف می‌شود."},
+        {"type": "order", "fr": "Faute de temps, la réunion a été annulée.", "fa": "به علت نبودِ وقت، جلسه لغو شد."},
+        {"type": "order", "fr": "Les prix montent, d'où l'inquiétude des familles.", "fa": "قیمت‌ها بالا می‌رود؛ نگرانی خانواده‌ها هم از همین‌جاست."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Chronique économique : pourquoi est-il si difficile de se loger ?", "fa": "بخش اقتصادی: چرا پیدا کردن خانه این‌قدر سخت شده است؟"},
+    "context": "در بخش اقتصادیِ یک برنامه‌ی رادیویی صبحگاهی در کبک، مارک (مجری) از نادیا بنعلی، اقتصاددان، می‌پرسد چرا پیدا کردن خانه این‌قدر سخت شده است.",
+    "lines": [
+      {"s": "A", "name": "Marc, animateur", "fr": "Bienvenue à notre chronique économique. Ce matin, on parle de la crise du logement avec l'économiste Nadia Benali. Nadia, pourquoi est-il devenu si difficile de se loger ?", "fa": "به بخش اقتصادی برنامه خوش آمدید. امروز صبح با نادیا بنعلی، اقتصاددان، درباره‌ی بحران مسکن حرف می‌زنیم. نادیا، چرا پیدا کردن خانه این‌قدر سخت شده است؟"},
+      {"s": "B", "name": "Nadia Benali", "fr": "Bonjour Marc. Il y a d'abord un problème d'offre : on ne construit pas assez. Dans plusieurs villes de la province, le taux d'inoccupation est tombé sous la barre d'un pour cent.", "fa": "سلام مارک. اول از همه مشکل عرضه داریم: به اندازه‌ی کافی ساخته نمی‌شود. در چند شهر استان، نرخ خالی بودن مسکن به زیر یک درصد رسیده است."},
+      {"s": "A", "name": "Marc, animateur", "fr": "Concrètement, qu'est-ce que ça veut dire, un pour cent ?", "fa": "به زبان ساده، یک درصد یعنی چه؟"},
+      {"s": "B", "name": "Nadia Benali", "fr": "Ça veut dire que sur cent logements locatifs, un seul est libre. Les locataires n'ont donc presque aucun choix, d'où la flambée des loyers.", "fa": "یعنی از هر صد واحد اجاره‌ای فقط یکی خالی است. پس مستأجرها تقریباً هیچ حق انتخابی ندارند؛ جهش اجاره‌ها هم از همین‌جاست."},
+      {"s": "A", "name": "Marc, animateur", "fr": "Et pourquoi ne construit-on pas davantage ?", "fa": "و چرا بیشتر نمی‌سازند؟"},
+      {"s": "B", "name": "Nadia Benali", "fr": "Pour deux raisons. D'une part, la hausse des taux d'intérêt a freiné les promoteurs. D'autre part, faute de main-d'œuvre, les chantiers avancent lentement.", "fa": "به دو دلیل. از یک طرف، بالا رفتن نرخ‌های بهره سازنده‌ها را عقب نگه داشته است. از طرف دیگر، به علت نبودِ نیروی کار، کارگاه‌های ساختمانی کند پیش می‌روند."},
+      {"s": "A", "name": "Marc, animateur", "fr": "Pendant ce temps, les salaires suivent-ils ?", "fa": "در این مدت، دستمزدها هم پابه‌پا بالا رفته‌اند؟"},
+      {"s": "B", "name": "Nadia Benali", "fr": "Pas vraiment. Les loyers ont augmenté plus vite que les salaires, si bien que beaucoup de ménages consacrent maintenant plus du tiers de leur revenu au logement.", "fa": "نه چندان. اجاره‌ها تندتر از دستمزدها بالا رفته‌اند، به‌طوری که خیلی از خانوارها حالا بیش از یک‌سوم درآمدشان را خرج مسکن می‌کنند."},
+      {"s": "A", "name": "Marc, animateur", "fr": "Les syndicats réclament justement des hausses de salaire. Est-ce la solution ?", "fa": "اتحادیه‌ها اتفاقاً خواهان افزایش دستمزدند. راه‌حل همین است؟"},
+      {"s": "B", "name": "Nadia Benali", "fr": "C'est une partie de la réponse, mais ça ne crée aucun logement. À mon avis, la priorité, c'est la construction de logements abordables, avec l'aide des gouvernements.", "fa": "بخشی از جواب است، اما هیچ خانه‌ای به وجود نمی‌آورد. به نظر من اولویت، ساخت مسکنِ مقرون‌به‌صرفه با کمک دولت‌هاست."},
+      {"s": "A", "name": "Marc, animateur", "fr": "Faut-il s'attendre à une amélioration cette année ?", "fa": "باید امسال منتظر بهبود باشیم؟"},
+      {"s": "B", "name": "Nadia Benali", "fr": "Honnêtement, non. Un immeuble ne se construit pas en six mois. Il faudra être patient, et ce n'est pas ce que les familles ont envie d'entendre.", "fa": "راستش را بخواهید، نه. یک ساختمان در شش ماه ساخته نمی‌شود. باید صبور بود، و این چیزی نیست که خانواده‌ها دوست داشته باشند بشنوند."},
+      {"s": "A", "name": "Marc, animateur", "fr": "Merci, Nadia Benali. On se retrouve la semaine prochaine.", "fa": "ممنون، نادیا بنعلی. هفته‌ی آینده دوباره با شما هستیم."}
+    ],
+    "questions": [
+      {"q": "Quel est le thème de cette chronique ?", "options": ["Une grève des travailleurs de la construction", "La baisse des taux d'intérêt", "Les causes de la crise du logement et les solutions possibles", "Les négociations salariales dans la fonction publique"], "answer": 2, "why": "مجری می‌گوید «on parle de la crise du logement» و می‌پرسد «pourquoi est-il devenu si difficile de se loger ?»؛ در ادامه هم علت‌ها و راه‌حل مطرح می‌شود."},
+      {"q": "Selon l'économiste, que signifie un taux d'inoccupation d'un pour cent ?", "options": ["Presque tous les logements à louer sont déjà occupés.", "Les loyers ont augmenté d'un pour cent.", "Un locataire sur cent a perdu son logement.", "Un pour cent des logements sont abordables."], "answer": 0, "why": "«sur cent logements locatifs, un seul est libre»: یعنی نود و نه واحد از صد واحد پر است."},
+      {"q": "Pourquoi les chantiers avancent-ils lentement ?", "options": ["Parce que les syndicats sont en grève", "Parce que les gouvernements refusent d'aider", "Parce que les familles sont trop endettées", "Parce qu'on manque de travailleurs"], "answer": 3, "why": "«faute de main-d'œuvre, les chantiers avancent lentement»؛ عبارت faute de main-d'œuvre یعنی به علت نبودِ نیروی کار."},
+      {"q": "Que pense Nadia Benali des hausses de salaire ?", "options": ["Elles sont la cause principale de la flambée des loyers.", "Elles sont utiles, mais elles ne règlent pas le manque de logements.", "Elles suffiraient à résoudre la crise.", "Elles freinent la construction de logements."], "answer": 1, "why": "«C'est une partie de la réponse, mais ça ne crée aucun logement»: اول قبول می‌کند و بعد محدودیتش را می‌گوید."},
+      {"q": "Quel est le ton de l'économiste à la fin de l'entrevue ?", "options": ["Optimiste : la situation s'améliorera en six mois.", "Indifférent : le sujet ne la concerne pas.", "Lucide : elle ne prévoit pas d'amélioration rapide.", "Alarmiste : elle annonce une récession imminente."], "answer": 2, "why": "«Honnêtement, non. Un immeuble ne se construit pas en six mois. Il faudra être patient»: واقع‌بین است؛ نه خوش‌بین است و نه فاجعه‌ای را پیش‌بینی می‌کند."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Transport en commun : la grève se poursuit à Val-des-Érables", "fa": "حمل‌ونقل عمومی: اعتصاب در وال-دِ-زِرابل ادامه دارد"},
+    "kind": "article",
+    "fr": "Pour le troisième jour consécutif, aucun autobus ne circule à Val-des-Érables. Les quelque 300 chauffeurs de la société de transport ont déclenché lundi une grève illimitée, faute d'entente sur le renouvellement de leur convention collective, échue depuis huit mois.\n\nAu cœur du conflit : la rémunération. Le syndicat réclame une augmentation de 15 % sur trois ans, en raison de la flambée du coût de la vie. « Nos membres ont perdu du pouvoir d'achat chaque année depuis la pandémie », fait valoir sa présidente, Josée Lavoie. La direction, elle, plafonne son offre à 9 %. Elle affirme ne pas pouvoir aller plus loin sans hausser les tarifs ou réduire le service.\n\nÀ ce désaccord s'ajoute la question des horaires. Les départs à la retraite ne sont pas remplacés, si bien que les heures supplémentaires se multiplient, d'où l'épuisement dénoncé par les chauffeurs. La société reconnaît d'ailleurs peiner à recruter.\n\nEn attendant, ce sont les usagers qui paient la note. Étudiants, aînés, travailleurs sans voiture : des milliers de personnes doivent se débrouiller autrement. Plusieurs commerçants du centre-ville signalent déjà un recul de leur clientèle.\n\nUn médiateur a été nommé hier par le gouvernement. Reste à savoir si les deux parties sauront faire preuve de souplesse. Chacune a de bons arguments, mais plus le conflit dure, moins la population aura de patience pour les écouter.",
+    "fa": "برای سومین روز پیاپی هیچ اتوبوسی در وال-دِ-زِرابل حرکت نمی‌کند. حدود ۳۰۰ راننده‌ی شرکت حمل‌ونقل، به علت نرسیدن به توافق بر سر تمدید پیمان دسته‌جمعی‌شان که هشت ماه از پایان مهلتش می‌گذرد، از دوشنبه اعتصاب نامحدود را آغاز کرده‌اند.\n\nدر کانون این کشمکش دستمزد قرار دارد. اتحادیه به دلیل جهش هزینه‌ی زندگی خواهان افزایش ۱۵ درصدی در سه سال است. ژوزه لاووآ، رئیس اتحادیه، استدلال می‌کند: «اعضای ما از زمان همه‌گیری هر سال بخشی از قدرت خریدشان را از دست داده‌اند.» اما مدیریت سقف پیشنهادش را ۹ درصد گذاشته است و می‌گوید بدون بالا بردن کرایه‌ها یا کم کردن خدمات نمی‌تواند از این فراتر برود.\n\nبه این اختلاف، مسئله‌ی ساعت‌های کاری هم اضافه می‌شود. به‌جای بازنشسته‌ها کسی استخدام نمی‌شود، به‌طوری که اضافه‌کاری روزبه‌روز بیشتر می‌شود؛ فرسودگی‌ای که راننده‌ها از آن شکایت دارند هم از همین‌جاست. خودِ شرکت هم اذعان می‌کند که در جذب نیرو مشکل دارد.\n\nدر این میان، تاوانش را مسافران می‌دهند. دانشجویان، سالمندان، کارکنانِ بدون خودرو: هزاران نفر باید جور دیگری کارشان را راه بیندازند. چند کاسبِ مرکز شهر هم از همین حالا از کم شدن مشتری‌هایشان خبر می‌دهند.\n\nدیروز دولت یک میانجی تعیین کرد. باید دید دو طرف می‌توانند انعطاف نشان بدهند یا نه. هر دو استدلال‌های خوبی دارند، اما هرچه این کشمکش طولانی‌تر شود، مردم حوصله‌ی کمتری برای شنیدن حرف‌هایشان خواهند داشت.",
+    "questions": [
+      {"q": "Pourquoi les chauffeurs ont-ils cessé le travail ?", "options": ["Parce que la direction a réduit le service", "Parce que les négociations sur leur contrat de travail n'ont pas abouti", "Parce qu'un médiateur a été nommé", "Parce que les tarifs ont été haussés"], "answer": 1, "why": "«faute d'entente sur le renouvellement de leur convention collective»: یعنی چون بر سر تمدید پیمان کاری‌شان توافقی حاصل نشده است."},
+      {"q": "Sur quoi le désaccord porte-t-il principalement ?", "options": ["Sur l'ampleur de l'augmentation des salaires", "Sur l'âge du départ à la retraite", "Sur le prix des billets d'autobus", "Sur la nomination du médiateur"], "answer": 0, "why": "«Au cœur du conflit : la rémunération»؛ اتحادیه ۱۵ درصد می‌خواهد و مدیریت تا ۹ درصد می‌آید."},
+      {"q": "D'après l'article, pourquoi les chauffeurs sont-ils épuisés ?", "options": ["Ils font la grève depuis huit mois.", "Ils doivent se débrouiller sans voiture.", "Ils ont perdu leur clientèle au centre-ville.", "Ils travaillent davantage parce que les retraités ne sont pas remplacés."], "answer": 3, "why": "«Les départs à la retraite ne sont pas remplacés, si bien que les heures supplémentaires se multiplient, d'où l'épuisement»: زنجیره‌ی علت و نتیجه همین است."},
+      {"q": "Que peut-on déduire de la position de la direction ?", "options": ["Elle prévoit de remplacer les chauffeurs en grève.", "Elle refuse toute augmentation de salaire.", "Selon elle, céder au syndicat aurait un coût pour les usagers.", "Elle juge que le coût de la vie n'a pas augmenté."], "answer": 2, "why": "«ne pas pouvoir aller plus loin sans hausser les tarifs ou réduire le service»: یعنی افزایش بیشتر دستمزد به گرانیِ کرایه یا کم شدن خدمات برای مسافران تمام می‌شود. مدیریت افزایش را رد نکرده و ۹ درصد پیشنهاد داده است."},
+      {"q": "Quelle est l'attitude de l'auteur à l'égard du conflit ?", "options": ["Il prend clairement le parti du syndicat.", "Il comprend les deux camps, mais s'inquiète surtout pour la population.", "Il reproche au gouvernement d'avoir nommé un médiateur.", "Il estime que la direction a de meilleurs arguments."], "answer": 1, "why": "«Chacune a de bons arguments» نشان می‌دهد طرف هیچ‌کدام را نمی‌گیرد، و «ce sont les usagers qui paient la note» و جمله‌ی آخر نشان می‌دهد نگرانیِ اصلی‌اش مردم‌اند."}
+    ]
+  },
+  "pron": {
+    "title": "سرواژه‌ها و عددهای بلند",
+    "explain": "**سرواژه‌ها (sigles)** در خبرهای اقتصادی زیادند و معمولاً **حرف‌به‌حرف** خوانده می‌شوند، با اسم فرانسویِ حروف:\n• le **PIB** = «پِ ای بِ» (تولید ناخالص داخلی)\n• une **PME** = «پِ اِم اُ» (شرکت کوچک و متوسط)\n• la **TPS** و la **TVQ** = «تِ پِ اِس» و «تِ وِ کو» (مالیات فروش فدرال و مالیات فروش کبک)\n\nدام‌ها: **E** خوانده می‌شود «اُ»، **G** می‌شود «ژِ» و **J** می‌شود «ژی» (برعکسِ انگلیسی)، **Q** می‌شود «کو» با u فرانسوی و **H** می‌شود «اَش». بعضی سرواژه‌ها مثل یک کلمه خوانده می‌شوند: le cégep، la RAMQ («رَمک»).\n\n**عددهای بلند** را گروه‌گروه بگو و بشنو: 1 250 000 = un million | deux cent cinquante | mille. دقت کن: **un milliard** یعنی هزار میلیون (billion انگلیسی). اعشار با **virgule** خوانده می‌شود: 2,5 % = deux virgule cinq pour cent.",
+    "examples": [
+      {"fr": "le PIB du Québec", "fa": "«پِ ای بِ»: تولید ناخالص داخلی کبک."},
+      {"fr": "une PME de quarante salariés", "fa": "«پِ اِم اُ»: یک شرکت کوچک با چهل کارمند."},
+      {"fr": "la TPS et la TVQ", "fa": "«تِ پِ اِس» و «تِ وِ کو»: دو مالیات فروش که روی فاکتورهای کبک می‌بینی."},
+      {"fr": "deux virgule cinq pour cent", "fa": "۲٫۵ درصد؛ در فرانسه اعشار را با ویرگول می‌نویسند و می‌خوانند."},
+      {"fr": "un million deux cent cinquante mille dollars", "fa": "۱٬۲۵۰٬۰۰۰ دلار؛ سه گروه: میلیون، صدگان، هزار."},
+      {"fr": "trois cent mille emplois", "fa": "۳۰۰٬۰۰۰ شغل؛ اینجا cent حرف s نمی‌گیرد چون بعدش mille آمده است."}
+    ]
+  },
+  "writing": {
+    "prompt": "برای خبرنامه‌ی محله‌تان یک متن ۱۳۰ تا ۱۷۰ کلمه‌ای بنویس و گرانیِ خوراک را توضیح بده: دو یا سه علت، پیامدها و یک راه‌حل پیشنهادی. دست‌کم سه اسم‌سازی (la hausse de…, l'augmentation de…) به کار ببر و از en raison de، faute de، si bien que و d'où استفاده کن.",
+    "minWords": 130,
+    "model": "Depuis deux ans, la hausse du prix des aliments pèse lourdement sur le budget des familles de notre quartier. Comment expliquer cette situation ?\n\nD'abord, l'augmentation des coûts de transport et d'énergie se répercute sur les prix en magasin. Ensuite, en raison de la pénurie de main-d'œuvre, les producteurs doivent offrir de meilleurs salaires, ce qui fait grimper leurs dépenses. Enfin, faute de concurrence, quelques grandes chaînes fixent les prix à leur guise.\n\nLes conséquences sont visibles : les salaires stagnent alors que l'épicerie coûte de plus en plus cher, si bien que beaucoup de ménages réduisent leurs achats de fruits et de légumes frais. Les banques alimentaires, elles, reçoivent de plus en plus de demandes, d'où l'inquiétude des organismes communautaires.\n\nQue faire ? À mon avis, la création d'une épicerie coopérative dans le quartier permettrait d'offrir des produits locaux à prix abordable. Une telle initiative ne réglerait pas tout, mais elle redonnerait un peu de pouvoir d'achat aux familles.",
+    "checklist": [
+      "متن سه بخش دارد: علت‌ها، پیامدها، راه‌حل",
+      "دست‌کم سه اسم‌سازی به کار بردم (la hausse, l'augmentation, la création…)",
+      "بعد از en raison de اسم با حرف تعریف آوردم و بعد از faute de اسمِ بدون حرف تعریف",
+      "بعد از si bien que جمله با فعل اخباری و بعد از d'où فقط اسم آوردم",
+      "راه‌حل را با conditionnel پیشنهاد دادم (permettrait, redonnerait)"
+    ]
+  },
+  "speaking": {
+    "prompt": "در حدود یک دقیقه توضیح بده چرا مسکن در شهر تو گران شده است: دو یا سه علت، یک پیامد و یک راه‌حل. دست‌کم سه تا از این‌ها را به کار ببر: en raison de، faute de، si bien que، d'où.",
+    "model": "Dans ma ville, se loger est devenu très difficile, et je vois trois raisons à cela. Premièrement, on ne construit pas assez : faute de main-d'œuvre, les chantiers prennent du retard. Deuxièmement, en raison de la hausse des taux d'intérêt, beaucoup de gens renoncent à acheter et restent locataires. Résultat : la demande augmente, d'où la flambée des loyers. Les salaires, eux, n'ont pas suivi, si bien que de nombreuses familles consacrent près de la moitié de leur revenu au logement. À mon avis, la solution passe par la construction de logements abordables.",
+    "hints": [
+      "Je vois trois raisons à cela.",
+      "Faute de…, …",
+      "En raison de la hausse de…, …",
+      "…, si bien que…",
+      "…, d'où…",
+      "À mon avis, la solution passe par…"
+    ]
+  },
+  "tefTip": "تیترها و مقاله‌های مطبوعاتیِ بخش خواندن TEF پر از اسم‌سازی‌اند (hausse، recul، fermeture، embauche)؛ اگر فعلِ پشتِ هر اسم را بشناسی، متن را خیلی سریع‌تر می‌فهمی. در نوشتار بخش B هم یک زنجیره‌ی علت و نتیجه با en raison de، si bien que و d'où استدلالت را منسجم‌تر و سطح زبانت را بالاتر نشان می‌دهد."
+}

@@ -1,0 +1,185 @@
+{
+  "id": "b2-03",
+  "level": "B2",
+  "order": 3,
+  "emoji": "🚨",
+  "title": {"fr": "Récit de presse", "fa": "ادامه‌ی خبر به سبک مطبوعات (بخش A نوشتاری TEF)", "en": "Press narrative (TEF writing A)"},
+  "goals": [
+    "ادامه‌ی یک خبر حوادث را در چند پاراگراف، با رویدادهای تازه و لحن بی‌طرف مطبوعاتی بنویسم (بخش A نوشتاری TEF)",
+    "زمان‌های روایت را درست ترکیب کنم و خبرِ تأییدنشده را با conditionnel (aurait، serait) گزارش کنم",
+    "passé simple را در متن بشناسم و تاریخ و عددها را در خبرِ سریع رادیو بفهمم"
+  ],
+  "vocab": [
+    {"fr": "un sinistré", "fa": "حادثه‌دیده (کسی که خانه‌اش آسیب دیده)", "en": "disaster victim", "pos": "n", "g": "m", "ex": {"fr": "Les sinistrés ont été logés dans une école.", "fa": "حادثه‌دیدگان را در یک مدرسه اسکان دادند."}, "note": "مؤنث: une sinistrée. خودِ حادثه‌ی خسارت‌بار را un sinistre می‌گویند."},
+    {"fr": "une inondation", "fa": "سیل؛ آب‌گرفتگی", "en": "flood", "pos": "n", "g": "f", "ex": {"fr": "Les inondations ont touché trois cents maisons.", "fa": "سیل به سیصد خانه آسیب زده است."}},
+    {"fr": "le verglas", "fa": "یخ‌زدگی سطح زمین؛ یخ‌باران", "en": "black ice; freezing rain", "pos": "n", "g": "m", "ex": {"fr": "Le verglas a rendu les routes dangereuses.", "fa": "یخ‌زدگی جاده‌ها را خطرناک کرده است."}, "note": "s آخر خوانده نمی‌شود: «وِرگلا». در کبک زمستان‌ها زیاد در خبرها می‌شنوی."},
+    {"fr": "une panne de courant", "fa": "قطعی برق", "en": "power outage", "pos": "n", "g": "f", "ex": {"fr": "Une panne de courant a touché tout le quartier.", "fa": "قطعی برق کل محله را فرا گرفت."}},
+    {"fr": "les décombres", "fa": "آوار", "en": "rubble", "pos": "n", "g": "m", "ex": {"fr": "Un chien a été retrouvé vivant sous les décombres.", "fa": "سگی زنده از زیر آوار پیدا شد."}, "note": "همیشه جمع و مذکر است."},
+    {"fr": "un rescapé", "fa": "نجات‌یافته؛ بازمانده", "en": "survivor", "pos": "n", "g": "m", "ex": {"fr": "Les rescapés ont raconté leur nuit d'angoisse.", "fa": "نجات‌یافتگان از شب پراضطرابشان گفتند."}, "note": "مؤنث: une rescapée."},
+    {"fr": "les lieux", "fa": "محل حادثه", "en": "the scene", "pos": "n", "g": "m", "ex": {"fr": "La police est toujours sur les lieux.", "fa": "پلیس هنوز در محل حادثه است."}, "note": "در خبر حوادث به شکل جمع می‌آید: sur les lieux، quitter les lieux."},
+    {"fr": "les circonstances", "fa": "چگونگی و شرایط (حادثه)", "en": "circumstances", "pos": "n", "g": "f", "ex": {"fr": "Les circonstances de l'accident restent inconnues.", "fa": "چگونگی وقوع حادثه هنوز معلوم نیست."}},
+    {"fr": "un malfaiteur", "fa": "تبهکار", "en": "criminal; wrongdoer", "pos": "n", "g": "m", "ex": {"fr": "Les malfaiteurs sont entrés par une fenêtre.", "fa": "تبهکاران از پنجره وارد شدند."}},
+    {"fr": "une effraction", "fa": "ورود با شکستن در یا قفل", "en": "break-in; forced entry", "pos": "n", "g": "f", "ex": {"fr": "Il n'y a aucune trace d'effraction.", "fa": "هیچ اثری از شکستن در یا قفل نیست."}, "note": "عبارت رایج: entrer par effraction."},
+    {"fr": "un délit", "fa": "جرم؛ بزه", "en": "offence", "pos": "n", "g": "m", "ex": {"fr": "Conduire sans permis est un délit.", "fa": "رانندگی بدون گواهینامه جرم است."}, "note": "t آخر خوانده نمی‌شود. un délit de fuite یعنی فرار از صحنه‌ی تصادف."},
+    {"fr": "un mobile", "fa": "انگیزه (ی جرم)", "en": "motive", "pos": "n", "g": "m", "ex": {"fr": "Les enquêteurs ignorent encore le mobile du crime.", "fa": "بازپرس‌ها هنوز انگیزه‌ی جنایت را نمی‌دانند."}, "note": "دوست دروغین: اینجا یعنی «انگیزه»، نه تلفن همراه (در کبک: le cellulaire)."},
+    {"fr": "un procès", "fa": "محاکمه؛ دادرسی", "en": "trial", "pos": "n", "g": "m", "ex": {"fr": "Le procès s'ouvrira en janvier à Québec.", "fa": "محاکمه در ژانویه در شهر کبک آغاز می‌شود."}, "note": "s آخر خوانده نمی‌شود: «پروسه»."},
+    {"fr": "un tribunal", "fa": "دادگاه", "en": "court", "pos": "n", "g": "m", "ex": {"fr": "L'affaire sera jugée par le tribunal.", "fa": "دادگاه به این پرونده رسیدگی می‌کند."}, "note": "جمع آن des tribunaux است."},
+    {"fr": "un accusé", "fa": "متهم", "en": "defendant; accused", "pos": "n", "g": "m", "ex": {"fr": "L'accusé a nié les faits devant le juge.", "fa": "متهم در برابر قاضی اتهام‌ها را رد کرد."}, "note": "مؤنث: une accusée."},
+    {"fr": "un verdict", "fa": "رأی دادگاه", "en": "verdict", "pos": "n", "g": "m", "ex": {"fr": "Le jury rendra son verdict demain.", "fa": "هیئت منصفه فردا رأیش را اعلام می‌کند."}, "note": "هر دو حرف آخر خوانده می‌شوند: «وِردیکت»."},
+    {"fr": "une peine", "fa": "مجازات؛ حکم", "en": "sentence; penalty", "pos": "n", "g": "f", "ex": {"fr": "Il risque une peine de cinq ans de prison.", "fa": "او با پنج سال حبس روبه‌روست."}, "note": "معنی دیگرش «غم؛ زحمت» است: ça vaut la peine."},
+    {"fr": "évacuer", "fa": "تخلیه کردن", "en": "to evacuate", "pos": "v", "ex": {"fr": "Les pompiers ont évacué tout l'immeuble.", "fa": "آتش‌نشان‌ها کل ساختمان را تخلیه کردند."}},
+    {"fr": "s'effondrer", "fa": "فرو ریختن", "en": "to collapse", "pos": "v", "ex": {"fr": "Le toit s'est effondré sous le poids de la neige.", "fa": "سقف زیر سنگینی برف فرو ریخت."}},
+    {"fr": "se propager", "fa": "گسترش یافتن؛ سرایت کردن", "en": "to spread", "pos": "v", "ex": {"fr": "Le feu s'est propagé aux maisons voisines.", "fa": "آتش به خانه‌های مجاور سرایت کرد."}},
+    {"fr": "maîtriser", "fa": "مهار کردن", "en": "to bring under control", "pos": "v", "ex": {"fr": "L'incendie a été maîtrisé vers minuit.", "fa": "آتش‌سوزی حدود نیمه‌شب مهار شد."}},
+    {"fr": "survenir", "fa": "رخ دادن؛ پیش آمدن", "en": "to occur", "pos": "v", "ex": {"fr": "L'accident est survenu à l'heure de pointe.", "fa": "تصادف در ساعت اوج رفت‌وآمد رخ داد."}, "note": "مثل venir با être صرف می‌شود: il est survenu."},
+    {"fr": "interpeller", "fa": "دستگیر کردن؛ بازداشت کردن", "en": "to arrest; to apprehend", "pos": "v", "ex": {"fr": "Deux suspects ont été interpellés ce matin.", "fa": "دو مظنون امروز صبح دستگیر شدند."}, "note": "فعل رایج مطبوعات به‌جای arrêter است."},
+    {"fr": "avouer", "fa": "اعتراف کردن", "en": "to confess", "pos": "v", "ex": {"fr": "L'homme a fini par tout avouer.", "fa": "مرد سرانجام به همه‌چیز اعتراف کرد."}},
+    {"fr": "comparaître", "fa": "در دادگاه حاضر شدن", "en": "to appear in court", "pos": "v", "ex": {"fr": "Le suspect comparaîtra lundi au palais de justice.", "fa": "مظنون دوشنبه در دادگستری حاضر می‌شود."}, "note": "مثل connaître صرف می‌شود: il comparaît، il a comparu."},
+    {"fr": "condamner", "fa": "محکوم کردن", "en": "to sentence; to convict", "pos": "v", "ex": {"fr": "Elle a été condamnée à six mois de prison.", "fa": "او به شش ماه حبس محکوم شد."}, "note": "حرف m خوانده نمی‌شود: «کُندانه»."},
+    {"fr": "prendre la fuite", "fa": "فرار کردن؛ متواری شدن", "en": "to flee", "pos": "expr", "ex": {"fr": "Le conducteur a pris la fuite après l'accident.", "fa": "راننده بعد از تصادف فرار کرد."}},
+    {"fr": "présumé", "fa": "مظنون به؛ احتمالی", "en": "alleged", "pos": "adj", "ex": {"fr": "L'auteur présumé du vol a dix-neuf ans.", "fa": "عامل احتمالی سرقت نوزده سال دارد."}, "note": "تا پیش از حکم دادگاه، مطبوعات همیشه présumé می‌نویسند."},
+    {"fr": "indemne", "fa": "سالم؛ بدون آسیب", "en": "unharmed", "pos": "adj", "ex": {"fr": "Le pilote est sorti indemne de l'accident.", "fa": "خلبان از حادثه جان سالم به در برد."}, "note": "حرف‌های mn هر دو خوانده می‌شوند: «اَندِمن»."},
+    {"fr": "grièvement", "fa": "به‌شدت (زخمی)", "en": "seriously (injured)", "pos": "adv", "ex": {"fr": "Une passagère a été grièvement blessée.", "fa": "یک مسافر زن به‌شدت زخمی شد."}, "note": "فقط با blessé و brûlé می‌آید؛ در بقیه‌ی موارد gravement می‌گویند."}
+  ],
+  "phrases": [
+    {"fr": "L'incident est survenu vers vingt-deux heures.", "fa": "حادثه حدود ساعت ده شب رخ داد.", "en": "The incident occurred around ten p.m."},
+    {"fr": "Selon un témoin, le conducteur roulait vite.", "fa": "به گفته‌ی یک شاهد، راننده تند می‌رفت.", "en": "According to a witness, the driver was going fast."},
+    {"fr": "Une enquête a été ouverte.", "fa": "تحقیقات آغاز شده است.", "en": "An investigation has been opened."},
+    {"fr": "Le suspect aurait agi seul.", "fa": "گویا مظنون به‌تنهایی عمل کرده است.", "en": "The suspect reportedly acted alone."},
+    {"fr": "Les causes du sinistre restent inconnues.", "fa": "علت حادثه هنوز معلوم نیست.", "en": "The causes of the disaster remain unknown."},
+    {"fr": "Personne n'a été blessé.", "fa": "کسی زخمی نشده است.", "en": "No one was injured."},
+    {"fr": "Les pompiers ont rapidement maîtrisé les flammes.", "fa": "آتش‌نشان‌ها به‌سرعت شعله‌ها را مهار کردند.", "en": "Firefighters quickly brought the flames under control."},
+    {"fr": "L'homme a été conduit au poste de police.", "fa": "مرد را به پاسگاه پلیس بردند.", "en": "The man was taken to the police station."},
+    {"fr": "Les habitants ont pu regagner leur domicile.", "fa": "ساکنان توانستند به خانه‌هایشان برگردند.", "en": "Residents were able to return home."},
+    {"fr": "Il pourrait s'agir d'un acte volontaire.", "fa": "ممکن است این کار عمدی بوده باشد.", "en": "It could be a deliberate act."},
+    {"fr": "Le procès aura lieu le mois prochain.", "fa": "محاکمه ماه آینده برگزار می‌شود.", "en": "The trial will take place next month."},
+    {"fr": "Les dégâts s'élèvent à plusieurs milliers de dollars.", "fa": "خسارت به چند هزار دلار می‌رسد.", "en": "The damage amounts to several thousand dollars."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Les temps du récit de presse", "fa": "زمان‌های روایت در خبر و شناختن passé simple"},
+      "explain": "خبر حوادث با سه زمان روایت می‌شود، درست مثل فارسی:\n\n**passé composé** = رویدادهای اصلی، پشت سر هم (آتش گرفت، رسیدند، دستگیر شد).\n**imparfait** = زمینه و وضعیت (برف می‌بارید، ساکنان خواب بودند).\n**plus-que-parfait** = آنچه پیش از ماجرا رخ داده بود (در را قفل نکرده بود).\n\nدر متن‌های مطبوعاتی و ادبی زمان چهارمی هم می‌بینی: **passé simple** (il arriva، ils furent). معنایش همان passé composé است، فقط نوشتاری و رسمی‌تر. لازم نیست خودت به کارش ببری؛ فقط باید **بشناسی‌اش**. در بخش A نوشتاری TEF با passé composé بنویس.\n\nنشانه‌هایش در سوم شخص: -a / -èrent (arriva، arrivèrent)، -it / -irent (prit، prirent)، -ut / -urent (put، purent). چند شکل بی‌قاعده‌ی پرکاربرد را در جدول ببین.",
+      "table": [
+        ["il fut / ils furent", "être", "il a été"],
+        ["il eut / ils eurent", "avoir", "il a eu"],
+        ["il fit / ils firent", "faire", "il a fait"],
+        ["il vint / ils vinrent", "venir", "il est venu"],
+        ["il prit / ils prirent", "prendre", "il a pris"],
+        ["il vit / ils virent", "voir", "il a vu"],
+        ["il dit / ils dirent", "dire", "il a dit"]
+      ],
+      "examples": [
+        {"fr": "Il neigeait depuis le matin quand l'autobus a quitté la route.", "fa": "از صبح برف می‌بارید که اتوبوس از جاده منحرف شد."},
+        {"fr": "Le conducteur, qui avait remarqué la glace, roulait lentement.", "fa": "راننده که متوجه یخ شده بود، آهسته می‌راند."},
+        {"fr": "Les pompiers arrivèrent vers minuit et évacuèrent les passagers.", "fa": "آتش‌نشان‌ها حدود نیمه‌شب رسیدند و مسافران را تخلیه کردند. (passé simple = sont arrivés، ont évacué)"},
+        {"fr": "Le juge prit la parole, puis l'accusé fut conduit hors de la salle.", "fa": "قاضی شروع به صحبت کرد، سپس متهم را از سالن بیرون بردند. (prit = a pris، fut = a été)"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Quand la police est arrivée, les malfaiteurs ___ déjà pris la fuite.", "answer": "avaient", "options": ["avaient", "ont", "auront", "avoir"], "fa": "وقتی پلیس رسید، تبهکاران دیگر فرار کرده بودند.", "why": "فرار پیش از رسیدن پلیس تمام شده بود، پس plus-que-parfait لازم است: avaient pris."},
+        {"type": "cloze", "fr": "Il ___ depuis deux heures quand le toit s'est effondré.", "answer": "neigeait", "options": ["neigeait", "a neigé", "neigera", "neige"], "fa": "دو ساعت بود برف می‌بارید که سقف فرو ریخت.", "why": "زمینه‌ای که هنگام رویداد اصلی ادامه داشت (depuis … quand) با imparfait می‌آید."},
+        {"type": "cloze", "fr": "Soudain, un camion ___ la voiture qui le précédait.", "answer": "a percuté", "options": ["a percuté", "percutait", "percutera", "percuter"], "fa": "ناگهان کامیونی به ماشین جلویی‌اش کوبید.", "why": "Soudain یک رویداد ناگهانی و تمام‌شده را می‌آورد، پس passé composé."},
+        {"type": "cloze", "fr": "L'homme, qui ___ de prison la veille, a été interpellé dans un bar.", "answer": "était sorti", "options": ["était sorti", "sort", "sortira", "sortirait"], "fa": "مرد، که روز قبل از زندان آزاد شده بود، در یک بار دستگیر شد.", "why": "la veille یعنی «روز قبل از آن»؛ کاری که قبل از رویداد اصلی انجام شده plus-que-parfait می‌خواهد."},
+        {"type": "cloze", "fr": "Les passagers ___ depuis une heure lorsque le train est enfin reparti.", "answer": "attendaient", "options": ["attendaient", "ont attendu", "attendront", "attendent"], "fa": "مسافران یک ساعت بود منتظر بودند که قطار بالاخره دوباره راه افتاد.", "why": "انتظار وضعیتی ادامه‌دار در گذشته است (depuis … lorsque)، پس imparfait."},
+        {"type": "choice", "q": "«Les pompiers arrivèrent sur les lieux.» معادل این جمله در زبان روزمره کدام است؟", "options": ["Les pompiers sont arrivés sur les lieux.", "Les pompiers arrivaient sur les lieux.", "Les pompiers arriveront sur les lieux."], "answer": 0, "why": "arrivèrent شکل passé simple است و همان معنی passé composé را دارد: sont arrivés."},
+        {"type": "choice", "q": "«Il fut condamné à deux ans de prison.» fut شکل passé simple کدام فعل است؟", "options": ["faire", "falloir", "être", "avoir"], "answer": 2, "why": "fut سوم شخص passé simple از فعل être است: il fut = il a été."},
+        {"type": "choice", "q": "در جمله‌ی «Le suspect prit la fuite»، فعل prit یعنی:", "options": ["prenait", "a pris", "prendra"], "answer": 1, "why": "prit شکل passé simple از prendre است و معادل a pris است."},
+        {"type": "order", "fr": "Le feu s'est propagé en quelques minutes.", "fa": "آتش در چند دقیقه گسترش یافت."},
+        {"type": "order", "fr": "Les habitants dormaient quand l'alarme a sonné.", "fa": "ساکنان خواب بودند که آژیر به صدا درآمد."}
+      ]
+    },
+    {
+      "title": {"fr": "Le conditionnel de presse", "fa": "conditionnel برای خبرِ تأییدنشده (aurait، serait)"},
+      "explain": "روزنامه‌نگار وقتی خبری را از منبعی شنیده ولی هنوز تأیید نشده است، فعل را به **conditionnel** می‌برد. این conditionnel هیچ ربطی به «اگر» ندارد و نباید آن را would ترجمه کنی؛ معادل فارسی‌اش «گویا / ظاهراً / گفته می‌شود» است.\n\nبرای زمان حال، **conditionnel présent**: Le suspect **serait** à Toronto (گویا مظنون در تورنتوست).\nبرای گذشته، **conditionnel passé** = avoir یا être در conditionnel + participe passé: Le feu **aurait pris** dans la cuisine؛ Deux hommes **seraient entrés** par le garage.\n\nاین فعل معمولاً با selon، d'après یا il s'agirait de همراه است. در ادامه‌ی خبر در TEF، آن را برای **علت‌ها و فرضیه‌ها** به کار ببر و واقعیت‌های قطعی (ساعت، مکان، تعداد مجروحان) را با passé composé بنویس. همین تفاوت است که نوشته‌ات را «مطبوعاتی» می‌کند.",
+      "table": [
+        ["Le feu a pris dans la cuisine.", "واقعیت قطعی", "آتش از آشپزخانه شروع شد."],
+        ["Le feu aurait pris dans la cuisine.", "خبر تأییدنشده (گذشته)", "گویا آتش از آشپزخانه شروع شده است."],
+        ["Le suspect serait à Toronto.", "خبر تأییدنشده (حال)", "گویا مظنون در تورنتوست."]
+      ],
+      "examples": [
+        {"fr": "Selon un témoin, la voiture aurait grillé un feu rouge.", "fa": "به گفته‌ی یک شاهد، ماشین گویا از چراغ قرمز رد شده است."},
+        {"fr": "Les malfaiteurs seraient repartis à bord d'une camionnette blanche.", "fa": "تبهکاران ظاهراً با یک وانت سفید رفته‌اند."},
+        {"fr": "D'après la police, il s'agirait d'un incendie criminel.", "fa": "به گفته‌ی پلیس، احتمالاً آتش‌سوزی عمدی بوده است."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Le feu ___ pris dans la cuisine, selon une source non confirmée.", "answer": "aurait", "options": ["aurait", "serait", "aurai", "auraient"], "fa": "طبق یک منبع تأییدنشده، گویا آتش از آشپزخانه شروع شده است.", "why": "prendre با avoir صرف می‌شود و فاعل (le feu) مفرد است: aurait pris."},
+        {"type": "cloze", "fr": "Les deux suspects ___ partis en direction de Toronto, d'après un témoin.", "answer": "seraient", "options": ["seraient", "auraient", "serait", "sera"], "fa": "به گفته‌ی یک شاهد، دو مظنون گویا به سمت تورنتو رفته‌اند.", "why": "partir با être صرف می‌شود و فاعل جمع است: seraient partis."},
+        {"type": "choice", "q": "«Le conducteur aurait bu avant de prendre le volant.» یعنی چه؟", "options": ["گفته می‌شود راننده قبل از رانندگی مشروب خورده است، ولی هنوز تأیید نشده.", "راننده قطعاً قبل از رانندگی مشروب خورده بود.", "راننده اگر می‌توانست قبل از رانندگی مشروب می‌خورد."], "answer": 0, "why": "conditionnel passé در خبر یعنی «گویا»؛ روزنامه‌نگار مسئولیت درستی خبر را به عهده نمی‌گیرد."},
+        {"type": "cloze", "fr": "Le bilan est encore provisoire : il y ___ au moins trois blessés.", "answer": "aurait", "options": ["aurait", "auraient", "aurai", "ait"], "fa": "آمار هنوز موقتی است: گویا دست‌کم سه نفر زخمی شده‌اند.", "why": "il y a در conditionnel می‌شود il y aurait و همیشه مفرد می‌ماند، حتی اگر اسمِ بعدش جمع باشد."},
+        {"type": "choice", "q": "کدام جمله یک واقعیت تأییدشده را بیان می‌کند؟", "options": ["Le suspect aurait été interpellé à son domicile.", "Le suspect serait toujours en fuite.", "Le suspect a été interpellé à son domicile."], "answer": 2, "why": "فقط passé composé (a été interpellé) خبر را قطعی می‌گوید؛ دو جمله‌ی دیگر با conditionnel تردید را نشان می‌دهند."},
+        {"type": "cloze", "fr": "D'après nos informations, la victime ___ le malfaiteur.", "answer": "connaîtrait", "options": ["connaîtrait", "connaîtrais", "connaîtront", "connaisse"], "fa": "طبق اطلاعات ما، قربانی گویا تبهکار را می‌شناسد.", "why": "خبر تأییدنشده درباره‌ی حال: conditionnel présent، سوم شخص مفرد با پایان‌ه‌ی ait."},
+        {"type": "cloze", "fr": "Le voleur ___ agi seul, mais la police n'exclut aucune piste.", "answer": "aurait", "options": ["aurait", "serait", "aurais", "auront"], "fa": "دزد گویا به‌تنهایی عمل کرده، ولی پلیس هیچ احتمالی را کنار نمی‌گذارد.", "why": "agir با avoir صرف می‌شود و فاعل سوم شخص مفرد است: aurait agi."},
+        {"type": "choice", "q": "خبر هنوز تأیید نشده است. کدام جمله این را نشان می‌دهد؟", "options": ["Le feu a pris dans la cuisine.", "Le feu aurait pris dans la cuisine.", "Le feu prendra dans la cuisine."], "answer": 1, "why": "conditionnel passé (aurait pris) نشان می‌دهد که این فقط یک فرضیه است."},
+        {"type": "order", "fr": "Le suspect aurait pris la fuite à pied.", "fa": "مظنون گویا پیاده فرار کرده است."},
+        {"type": "order", "fr": "Selon la police, il s'agirait d'un accident.", "fa": "به گفته‌ی پلیس، احتمالاً حادثه بوده است."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Le journal de dix-huit heures", "fa": "اخبار ساعت شش بعدازظهر"},
+    "context": "بخش خبری یک رادیوی کبکی در یک چهارشنبه‌ی زمستانی. گوینده با خبرنگاری که در محل توفان یخ‌باران است صحبت می‌کند و بعد خبری از دادگاه می‌دهد. به عددها و روزها دقت کن.",
+    "lines": [
+      {"s": "A", "name": "Présentatrice", "fr": "Bonsoir, il est dix-huit heures, voici le journal. La tempête de verglas qui frappe le sud du Québec depuis mardi prive encore d'électricité cent quatre-vingt mille foyers. Notre journaliste Julien Morin est sur place, à Saint-Hyacinthe. Julien, quelle est la situation ?", "fa": "شب بخیر، ساعت شش بعدازظهر است و این هم خبرها. توفان یخ‌باران که از سه‌شنبه جنوب کبک را درگیر کرده، هنوز صد و هشتاد هزار خانه را بی‌برق گذاشته است. خبرنگار ما، ژولین مورن، در محل حادثه در سنت‌ایاسنت است. ژولین، اوضاع چطور است؟"},
+      {"s": "B", "name": "Julien Morin", "fr": "Elle s'améliore lentement, Claire. Hier soir, on comptait encore trois cent mille abonnés sans courant. Mais ici, plusieurs rues restent fermées : des dizaines d'arbres se sont effondrés sous le poids de la glace.", "fa": "کم‌کم دارد بهتر می‌شود، کلر. دیشب هنوز سیصد هزار مشترک برق نداشتند. ولی اینجا چند خیابان همچنان بسته است: ده‌ها درخت زیر سنگینی یخ فرو افتاده‌اند."},
+      {"s": "A", "name": "Présentatrice", "fr": "Y a-t-il des victimes ?", "fa": "تلفاتی هم داشته است؟"},
+      {"s": "B", "name": "Julien Morin", "fr": "Le bilan est heureusement léger : quatre blessés, dont un grièvement. Il s'agit d'un homme de soixante-douze ans, qui serait tombé de son toit en voulant enlever la glace.", "fa": "خوشبختانه آمار سبک است: چهار مجروح که حال یکی‌شان وخیم است. او مردی هفتادودوساله است که گویا وقتی می‌خواسته یخ را از روی بام خانه‌اش بردارد، از آنجا افتاده است."},
+      {"s": "A", "name": "Présentatrice", "fr": "Et les sinistrés, où passent-ils la nuit ?", "fa": "و حادثه‌دیده‌ها شب را کجا می‌گذرانند؟"},
+      {"s": "B", "name": "Julien Morin", "fr": "La Ville a ouvert deux centres d'hébergement. Environ quatre cent cinquante personnes y ont dormi la nuit dernière. Les autres ont été accueillies par des proches.", "fa": "شهرداری دو مرکز اسکان باز کرده است. دیشب حدود چهارصد و پنجاه نفر آنجا خوابیدند. بقیه را بستگانشان پذیرفته‌اند."},
+      {"s": "A", "name": "Présentatrice", "fr": "Les écoles rouvriront-elles demain ?", "fa": "مدرسه‌ها فردا باز می‌شوند؟"},
+      {"s": "B", "name": "Julien Morin", "fr": "Pas toutes. Seize écoles sur vingt-trois resteront fermées jeudi, le temps de vérifier les toits et le chauffage.", "fa": "نه همه. از بیست‌وسه مدرسه، شانزده‌تا پنجشنبه هم تعطیل می‌مانند تا سقف‌ها و سیستم گرمایش بررسی شود."},
+      {"s": "A", "name": "Présentatrice", "fr": "Et quand le courant sera-t-il rétabli ?", "fa": "و برق کی وصل می‌شود؟"},
+      {"s": "B", "name": "Julien Morin", "fr": "D'après le porte-parole d'Hydro-Québec, quatre-vingt-dix pour cent des clients devraient retrouver l'électricité d'ici vendredi soir. Dans les secteurs isolés, en revanche, il faudra patienter jusqu'à dimanche.", "fa": "به گفته‌ی سخنگوی ایدرو-کبک، نود درصد مشترکان باید تا جمعه‌شب دوباره برق داشته باشند. در عوض، در مناطق دورافتاده باید تا یکشنبه صبر کرد."},
+      {"s": "A", "name": "Présentatrice", "fr": "Merci, Julien. Un mot de justice, maintenant. Le procès de l'ancien maire de Val-des-Pins s'est ouvert ce matin à Québec. Accusé d'avoir détourné un million deux cent mille dollars entre deux mille dix-sept et deux mille vingt et un, il a plaidé non coupable. Le verdict est attendu le seize juin.", "fa": "ممنون ژولین. حالا خبری از دادگاه. محاکمه‌ی شهردار پیشین وال‌دِپَن امروز صبح در شهر کبک آغاز شد. او که متهم است بین سال‌های دو هزار و هفده تا دو هزار و بیست‌ویک یک میلیون و دویست هزار دلار اختلاس کرده، خود را بی‌گناه دانست. رأی دادگاه شانزدهم ژوئن اعلام می‌شود."},
+      {"s": "A", "name": "Présentatrice", "fr": "C'était l'essentiel de l'actualité. Prochain bulletin à dix-neuf heures.", "fa": "این بود مهم‌ترین خبرها. بخش خبری بعدی ساعت هفت."}
+    ],
+    "questions": [
+      {"q": "Combien de foyers sont encore privés d'électricité au moment du journal ?", "options": ["300 000", "180 000", "90 000", "450"], "answer": 1, "why": "گوینده می‌گوید «cent quatre-vingt mille foyers» یعنی ۱۸۰٬۰۰۰. عدد «trois cent mille» مربوط به دیشب است و «quatre cent cinquante» تعداد افراد در مراکز اسکان."},
+      {"q": "Qu'est-il arrivé à l'homme de soixante-douze ans ?", "options": ["Il aurait fait une chute en dégageant son toit.", "Un arbre se serait effondré sur lui.", "Il aurait glissé dans une rue fermée.", "Il se serait blessé dans un centre d'hébergement."], "answer": 0, "why": "«qui serait tombé de son toit en voulant enlever la glace»: گویا هنگام برداشتن یخ از بام افتاده است. درخت‌ها و خیابان‌های بسته در خبر هستند، ولی ربطی به او ندارند."},
+      {"q": "Selon Hydro-Québec, quand la plupart des clients retrouveront-ils l'électricité ?", "options": ["Jeudi matin", "Vendredi soir au plus tard", "Dimanche", "Mardi prochain"], "answer": 1, "why": "«quatre-vingt-dix pour cent des clients devraient retrouver l'électricité d'ici vendredi soir». یکشنبه فقط برای «les secteurs isolés» است."},
+      {"q": "Combien d'écoles accueilleront leurs élèves jeudi ?", "options": ["Seize", "Vingt-trois", "Sept", "Aucune"], "answer": 2, "why": "«Seize écoles sur vingt-trois resteront fermées» یعنی ۲۳ − ۱۶ = ۷ مدرسه باز می‌شود."},
+      {"q": "Que sait-on de l'ancien maire de Val-des-Pins ?", "options": ["Il a été condamné ce matin à Québec.", "Il a reconnu avoir détourné de l'argent.", "Il rejette les accusations portées contre lui.", "Son procès commencera le seize juin."], "answer": 2, "why": "«il a plaidé non coupable» یعنی اتهام را نپذیرفته است. محاکمه همین امروز شروع شده و شانزدهم ژوئن تاریخ اعلام رأی است."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Sherbrooke : un cambrioleur présumé retrouvé endormi chez ses victimes", "fa": "شربروک: سارق احتمالی در خانه‌ی قربانیانش خوابش برده بود"},
+    "kind": "fait divers",
+    "fr": "Un homme de 34 ans a été interpellé dimanche matin dans une maison du quartier nord de Sherbrooke, où il s'était introduit pendant la nuit. Les propriétaires, qui rentraient d'une fin de semaine à Québec, l'ont découvert profondément endormi sur le canapé du salon.\n\nSelon la police, le suspect serait entré par effraction vers 2 h du matin en forçant la porte du garage. Il aurait ensuite rassemblé dans un sac de sport des bijoux, deux tablettes et une somme d'argent, avant de se servir dans le réfrigérateur. Plusieurs bouteilles vides ont été retrouvées près de lui.\n\n« J'ai d'abord cru que c'était mon beau-frère », a raconté la propriétaire, encore sous le choc. Son mari a aussitôt composé le 911 pendant que le couple attendait dehors. Arrivés sur les lieux en moins de dix minutes, les policiers ont dû secouer l'homme à plusieurs reprises pour le réveiller. Celui-ci n'a opposé aucune résistance.\n\nL'individu, déjà condamné en 2022 pour des faits semblables, aurait avoué qu'il comptait repartir avant l'aube. Il comparaîtra mardi au palais de justice de Sherbrooke, où il devra répondre d'introduction par effraction et de vol.\n\nAucun objet n'a disparu, mais la porte du garage a été sérieusement endommagée. Le porte-parole du Service de police rappelle qu'il vaut mieux ne jamais affronter soi-même un intrus et appeler immédiatement les secours.",
+    "fa": "مردی ۳۴ ساله صبح یکشنبه در خانه‌ای در محله‌ی شمالی شربروک دستگیر شد؛ خانه‌ای که شب‌هنگام واردش شده بود. صاحبان خانه که از تعطیلات آخر هفته در شهر کبک برمی‌گشتند، او را در حالی پیدا کردند که روی کاناپه‌ی اتاق نشیمن به خواب عمیقی فرو رفته بود.\n\nبه گفته‌ی پلیس، مظنون گویا حدود ساعت ۲ بامداد با شکستن قفل درِ گاراژ وارد خانه شده است. ظاهراً بعد جواهرات، دو تبلت و مقداری پول را در یک ساک ورزشی جمع کرده و سپس سراغ یخچال رفته است. چند بطری خالی کنار او پیدا شده است.\n\nخانم صاحب‌خانه که هنوز شوکه بود، تعریف کرد: «اول فکر کردم برادرشوهرم است.» شوهرش بلافاصله با ۹۱۱ تماس گرفت و زن و شوهر بیرون منتظر ماندند. مأموران پلیس که در کمتر از ده دقیقه به محل رسیدند، ناچار شدند مرد را چند بار تکان بدهند تا بیدار شود. او هیچ مقاومتی نکرد.\n\nاین فرد که پیش‌تر در سال ۲۰۲۲ به خاطر اعمال مشابه محکوم شده بود، گویا اعتراف کرده که قصد داشته پیش از سپیده‌دم برود. او سه‌شنبه در دادگستری شربروک حاضر می‌شود و باید درباره‌ی ورود غیرقانونی به خانه و سرقت پاسخ بدهد.\n\nهیچ وسیله‌ای گم نشده، اما درِ گاراژ آسیب جدی دیده است. سخنگوی اداره‌ی پلیس یادآوری می‌کند که بهتر است هیچ‌وقت خودتان با فرد مزاحم روبه‌رو نشوید و فوراً با نیروهای امداد تماس بگیرید.",
+    "questions": [
+      {"q": "Comment le suspect a-t-il été découvert ?", "options": ["Des voisins ont entendu du bruit dans le garage.", "Des policiers faisaient une ronde dans le quartier.", "Les occupants de la maison l'ont trouvé à leur retour.", "Le beau-frère de la propriétaire l'a surpris au salon."], "answer": 2, "why": "«Les propriétaires, qui rentraient d'une fin de semaine à Québec, l'ont découvert»: صاحبان خانه هنگام برگشتن او را پیدا کردند."},
+      {"q": "Parmi ces informations, laquelle est présentée comme non confirmée ?", "options": ["L'homme a été interpellé dimanche matin.", "L'homme est entré vers 2 h en forçant la porte du garage.", "Les policiers sont arrivés en moins de dix minutes.", "La porte du garage a été endommagée."], "answer": 1, "why": "متن می‌گوید «le suspect serait entré par effraction vers 2 h»: فعل در conditionnel است، یعنی هنوز تأیید نشده. سه مورد دیگر با passé composé و به شکل قطعی آمده‌اند."},
+      {"q": "Comment l'interpellation s'est-elle déroulée ?", "options": ["Sans difficulté : une fois réveillé, l'homme s'est laissé arrêter.", "L'homme a tenté de prendre la fuite par le garage.", "Le couple a retenu l'homme jusqu'à l'arrivée des policiers.", "Les policiers ont dû employer la force face à sa résistance."], "answer": 0, "why": "پلیس فقط مجبور شد او را تکان بدهد تا بیدار شود و «Celui-ci n'a opposé aucune résistance»، یعنی بدون مقاومت دستگیر شد."},
+      {"q": "Que peut-on déduire de la présence de bouteilles vides près du suspect ?", "options": ["Qu'il avait apporté sa propre nourriture.", "Que les propriétaires avaient fait une fête avant de partir.", "Que plusieurs malfaiteurs étaient présents.", "Qu'il s'est probablement endormi après avoir bu."], "answer": 3, "why": "او «s'est servi dans le réfrigérateur»، بطری‌های خالی کنارش بود و آن‌قدر عمیق خوابیده بود که به‌سختی بیدار شد؛ نتیجه‌ی منطقی این است که بعد از نوشیدن خوابش برده است."},
+      {"q": "Pourquoi l'article se termine-t-il par les propos du porte-parole de la police ?", "options": ["Pour critiquer la réaction du couple.", "Pour donner au public un conseil de prudence.", "Pour annoncer de nouvelles arrestations.", "Pour préciser la peine que risque le suspect."], "answer": 1, "why": "سخنگو «rappelle qu'il vaut mieux ne jamais affronter soi-même un intrus»: این یک توصیه‌ی ایمنی به خوانندگان است."}
+    ]
+  },
+  "pron": {
+    "title": "تاریخ و عدد در خبرِ سریع",
+    "explain": "در خبر رادیو عددها و تاریخ‌ها سریع و بدون تکرار گفته می‌شوند. چند نکته که گوش فارسی‌زبان را نجات می‌دهد:\n\n۱. عددهای ۷۰ تا ۹۹ را «جمع» بشنو: soixante-douze = ۶۰ + ۱۲، quatre-vingt-dix = ۸۰ + ۱۰. تا کلمه‌ی بعد از soixante یا quatre-vingt را نشنیده‌ای، عدد را ننویس.\n\n۲. six و dix قبل از صامت «سی» و «دی» می‌شوند (dix blessés)، قبل از مصوت «سیز» و «دیز» (dix heures) و تنها که باشند «سیس» و «دیس».\n\n۳. سال‌ها کامل گفته می‌شوند: deux mille vingt et un. تاریخ با le و بدون de می‌آید: le seize juin؛ فقط روز اول ماه premier است.\n\n۴. mille هیچ‌وقت s نمی‌گیرد؛ cent و vingt (در quatre-vingts) فقط وقتی s می‌گیرند که عددی بعدشان نیاید: trois cents، ولی trois cent mille.",
+    "examples": [
+      {"fr": "soixante-douze ans", "fa": "۷۲ سال: ۶۰ + ۱۲؛ با soixante-deux (۶۲) اشتباه نشود"},
+      {"fr": "quatre-vingt-dix pour cent", "fa": "۹۰ درصد: ۴ × ۲۰ + ۱۰"},
+      {"fr": "dix blessés, dix évacués", "fa": "اولی «دی بلسه»، دومی «دیز اواکوئه»"},
+      {"fr": "le seize juin deux mille vingt et un", "fa": "۱۶ ژوئن ۲۰۲۱؛ سال کامل خوانده می‌شود"},
+      {"fr": "cent quatre-vingt mille foyers", "fa": "۱۸۰٬۰۰۰ خانه؛ quatre-vingt قبل از mille بدون s است"}
+    ]
+  },
+  "writing": {
+    "prompt": "بخش A نوشتاری TEF (۲۵ دقیقه، دست‌کم ۸۰ کلمه). شروع این خبر را بخوان و آن را در چند پاراگراف ادامه بده. شروع خبر را دوباره ننویس، رویدادهای تازه اضافه کن و لحن بی‌طرف مطبوعاتی (سوم شخص) را نگه دار:\n«Une résidente de Trois-Rivières a eu une étrange surprise, hier matin, en ouvrant la porte de son garage : sa voiture avait disparu, et une autre, beaucoup plus luxueuse, était stationnée à sa place.»",
+    "minWords": 80,
+    "model": "Inquiète, la propriétaire a immédiatement appelé la police. Les agents ont constaté que le véhicule de luxe, une berline noire, avait été déclaré volé trois jours plus tôt à Montréal.\n\nSelon les premiers éléments de l'enquête, les malfaiteurs auraient abandonné la berline pour repartir avec une voiture plus discrète. Une voisine affirme avoir entendu un bruit de moteur vers quatre heures du matin, sans y prêter attention.\n\nLa voiture de la résidente a finalement été retrouvée en fin de journée, intacte, dans le stationnement d'un centre commercial de Québec. Deux hommes d'une vingtaine d'années ont été interpellés à proximité. Ils devraient comparaître cette semaine.\n\n« Désormais, je verrouillerai mon garage », a confié la victime, soulagée.",
+    "checklist": [
+      "شروع خبر را رونویسی نکردم و مستقیم ادامه دادم",
+      "دست‌کم سه رویداد تازه اضافه کردم (واکنش، تحقیقات، سرانجام) و آن‌ها را در چند پاراگراف نوشتم",
+      "لحنم بی‌طرف است: سوم شخص، بدون je و بدون نظر شخصی",
+      "رویدادها را با passé composé، زمینه را با imparfait و اتفاق‌های قبلی را با plus-que-parfait نوشتم",
+      "برای فرضیه‌ها از conditionnel استفاده کردم (auraient abandonné) و یک نقل قول کوتاه آوردم",
+      "متنم دست‌کم ۸۰ کلمه دارد"
+    ]
+  },
+  "speaking": {
+    "prompt": "تو گزارشگر رادیو هستی. در حدود یک دقیقه یک خبر حوادث (مثلاً آتش‌سوزی در یک ساختمان) را گزارش کن: کجا و کِی، چه شد، آمار، و علتِ احتمالی با conditionnel.",
+    "model": "Un incendie s'est déclaré la nuit dernière, vers deux heures du matin, dans un immeuble de trois étages du centre-ville de Gatineau. Les pompiers, arrivés rapidement sur les lieux, ont évacué une trentaine de locataires et ont maîtrisé les flammes en moins d'une heure. Deux personnes, légèrement intoxiquées par la fumée, ont été conduites à l'hôpital. Selon les premiers éléments de l'enquête, le feu aurait pris dans une cuisine du deuxième étage. Les dégâts sont importants : six logements sont inhabitables. Les sinistrés ont été hébergés pour la nuit dans un gymnase du quartier.",
+    "hints": ["Un incendie s'est déclaré ...", "Les pompiers ont évacué ...", "Selon les premiers éléments de l'enquête, le feu aurait ...", "Les sinistrés ont été ..."]
+  },
+  "tefTip": "بخش A نوشتاری TEF Canada: ۲۵ دقیقه و دست‌کم ۸۰ کلمه. شروع یک خبر حوادث را می‌دهند و تو باید آن را در چند پاراگراف ادامه بدهی. هرگز شروع خبر را رونویسی نکن، رویدادهای تازه بیاور (واکنش، تحقیقات، سرانجام) و لحن بی‌طرف مطبوعاتی را نگه دار: سوم شخص، بدون je و بدون نظر شخصی. یک conditionnel برای علت احتمالی و یک نقل قول کوتاه از شاهد، متن را واقعاً شبیه خبر می‌کند."
+}

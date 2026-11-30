@@ -1,0 +1,194 @@
+{
+  "id": "b2-12",
+  "level": "B2",
+  "order": 12,
+  "emoji": "🏁",
+  "title": {"fr": "Objectif TEF Canada", "fa": "جمع‌بندی و آمادگی نهایی", "en": "Final TEF preparation"},
+  "goals": [
+    "بتوانم خطاهای پرتکراری را که در نوشتار و گفتار TEF نمره کم می‌کنند (تطابق، وجه فعل، حرف اضافه، رابط) در کار خودم پیدا و اصلاح کنم",
+    "بتوانم واژه‌های صورت سؤال‌ها را بفهمم و با رابط‌ها و عبارت‌های استدلالیِ سطح بالا متن و گفتارم را سازمان بدهم",
+    "بتوانم در قالب آزمون یک نامه‌ی ۲۰۰ کلمه‌ای به روزنامه بنویسم و دوستی را درباره‌ی یک آگهی قانع کنم"
+  ],
+  "vocab": [
+    {"fr": "l'épreuve", "fa": "آزمون؛ بخش آزمون", "en": "test; exam section", "pos": "n", "g": "f", "ex": {"fr": "L'épreuve écrite dure soixante minutes.", "fa": "آزمون نوشتاری شصت دقیقه طول می‌کشد."}, "note": "به معنی «سختی، عذاب» هم هست: une épreuve difficile."},
+    {"fr": "l'énoncé", "fa": "صورتِ سؤال؛ متن سؤال", "en": "wording of the question; statement", "pos": "n", "g": "m", "ex": {"fr": "Relisez l'énoncé avant de choisir.", "fa": "قبل از انتخاب، صورت سؤال را دوباره بخوانید."}},
+    {"fr": "cocher", "fa": "تیک زدن؛ علامت زدن", "en": "to tick; to check", "pos": "v", "ex": {"fr": "Cochez la bonne réponse.", "fa": "جواب درست را علامت بزنید."}},
+    {"fr": "le brouillon", "fa": "چرک‌نویس", "en": "rough draft", "pos": "n", "g": "m", "ex": {"fr": "Je note d'abord mon plan au brouillon.", "fa": "اول طرحم را در چرک‌نویس یادداشت می‌کنم."}},
+    {"fr": "l'extrait", "fa": "بخشی از متن یا صدا؛ قطعه", "en": "excerpt", "pos": "n", "g": "m", "ex": {"fr": "Vous allez entendre un extrait d'émission.", "fa": "بخشی از یک برنامه‌ی رادیویی را خواهید شنید."}},
+    {"fr": "l'interlocuteur", "fa": "طرفِ گفت‌وگو؛ مخاطب", "en": "the person you are talking to", "pos": "n", "g": "m", "ex": {"fr": "Regardez votre interlocuteur quand vous parlez.", "fa": "وقتی حرف می‌زنید به طرف گفت‌وگویتان نگاه کنید."}, "note": "مؤنث آن l'interlocutrice است."},
+    {"fr": "l'examinateur", "fa": "آزمونگر", "en": "examiner", "pos": "n", "g": "m", "ex": {"fr": "Saluez poliment l'examinateur en arrivant.", "fa": "موقع رسیدن، مؤدبانه به آزمونگر سلام کنید."}, "note": "مؤنث آن l'examinatrice است."},
+    {"fr": "reformuler", "fa": "به بیان دیگر گفتن؛ بازگو کردن", "en": "to rephrase", "pos": "v", "ex": {"fr": "Pourriez-vous reformuler votre question ?", "fa": "ممکن است سؤالتان را جور دیگری بگویید؟"}, "note": "اگر در بخش شفاهی چیزی را نفهمیدی، همین جمله‌ی مثال نجاتت می‌دهد."},
+    {"fr": "justifier", "fa": "دلیل آوردن؛ توجیه کردن", "en": "to justify; to give reasons for", "pos": "v", "ex": {"fr": "Justifiez votre opinion par des exemples.", "fa": "نظرتان را با مثال مستدل کنید."}},
+    {"fr": "illustrer", "fa": "با مثال روشن کردن", "en": "to illustrate", "pos": "v", "ex": {"fr": "Illustrez chaque argument par un exemple précis.", "fa": "هر استدلال را با یک مثال دقیق روشن کنید."}},
+    {"fr": "hors sujet", "fa": "خارج از موضوع", "en": "off topic", "pos": "adj", "ex": {"fr": "Ce paragraphe est complètement hors sujet.", "fa": "این پاراگراف کاملاً خارج از موضوع است."}, "note": "حرف h در hors از نوع aspiré است و liaison نمی‌گیرد؛ s آخر هم خوانده نمی‌شود."},
+    {"fr": "prendre position", "fa": "موضع گرفتن", "en": "to take a stand", "pos": "v", "ex": {"fr": "Prenez clairement position dès l'introduction.", "fa": "از همان مقدمه موضعتان را روشن کنید."}},
+    {"fr": "en premier lieu", "fa": "در وهله‌ی اول؛ نخست", "en": "in the first place; firstly", "pos": "adv", "ex": {"fr": "En premier lieu, cette mesure coûte cher.", "fa": "در وهله‌ی اول، این اقدام گران تمام می‌شود."}, "note": "ادامه‌اش می‌شود en deuxième lieu و en dernier lieu."},
+    {"fr": "par ailleurs", "fa": "از سوی دیگر؛ علاوه بر این", "en": "moreover; furthermore", "pos": "adv", "ex": {"fr": "Par ailleurs, le quartier manque de parcs.", "fa": "علاوه بر این، محله پارک کم دارد."}, "note": "آن را با d'ailleurs (وانگهی، راستی) اشتباه نگیر."},
+    {"fr": "qui plus est", "fa": "از این گذشته؛ تازه", "en": "what is more", "pos": "adv", "ex": {"fr": "C'est cher et, qui plus est, inutile.", "fa": "گران است و تازه، بی‌فایده هم هست."}, "note": "اینجا plus به est می‌چسبد و liaison با صدای «ز» دارد: «کی پلو زِ»."},
+    {"fr": "en d'autres termes", "fa": "به عبارت دیگر", "en": "in other words", "pos": "adv", "ex": {"fr": "En d'autres termes, rien ne changera.", "fa": "به عبارت دیگر، هیچ‌چیز عوض نخواهد شد."}, "note": "هم‌معنی autrement dit است و برای بازگو کردن یک فکر با واژه‌های ساده‌تر به کار می‌رود."},
+    {"fr": "en ce qui concerne", "fa": "در خصوصِ؛ درباره‌ی", "en": "as far as … is concerned", "pos": "prep", "ex": {"fr": "En ce qui concerne le prix, je reste prudent.", "fa": "در خصوص قیمت، من محتاط می‌مانم."}},
+    {"fr": "dans la mesure où", "fa": "از آن جهت که؛ تا جایی که", "en": "insofar as", "pos": "conj", "ex": {"fr": "J'approuve, dans la mesure où tous en profitent.", "fa": "موافقم، از آن جهت که همه از آن بهره می‌برند."}, "note": "بعد از آن indicatif می‌آید، نه subjonctif."},
+    {"fr": "étant donné que", "fa": "با توجه به اینکه؛ از آنجا که", "en": "given that", "pos": "conj", "ex": {"fr": "Étant donné que les loyers augmentent, il faut agir.", "fa": "با توجه به اینکه اجاره‌ها بالا می‌رود، باید کاری کرد."}},
+    {"fr": "d'autant plus que", "fa": "به‌خصوص که؛ به‌ویژه که", "en": "all the more so since", "pos": "conj", "ex": {"fr": "Je reste, d'autant plus qu'il pleut.", "fa": "می‌مانم، به‌خصوص که باران هم می‌بارد."}},
+    {"fr": "quoi qu'il en soit", "fa": "هر چه باشد؛ در هر حال", "en": "be that as it may", "pos": "expr", "ex": {"fr": "Quoi qu'il en soit, le débat reste ouvert.", "fa": "در هر حال، بحث همچنان باز است."}, "note": "quoi que جدا نوشته می‌شود (= هر چه)؛ quoique سرهم یعنی «با اینکه»."},
+    {"fr": "en définitive", "fa": "در نهایت؛ سرانجام", "en": "ultimately; when all is said and done", "pos": "adv", "ex": {"fr": "En définitive, chacun doit faire sa part.", "fa": "در نهایت، هر کس باید سهم خودش را انجام دهد."}, "note": "دوست دروغین است: یعنی «در نهایت»، نه definitely انگلیسی."},
+    {"fr": "pour ma part", "fa": "من به سهم خودم؛ تا جایی که به من مربوط است", "en": "for my part; as for me", "pos": "expr", "ex": {"fr": "Pour ma part, je reste optimiste.", "fa": "من به سهم خودم خوش‌بین می‌مانم."}, "note": "برای اینکه نظر خودت را از نظر دیگران جدا کنی؛ حرف t آخر خوانده نمی‌شود."},
+    {"fr": "il est indéniable que", "fa": "انکارناپذیر است که", "en": "it is undeniable that", "pos": "expr", "ex": {"fr": "Il est indéniable que les prix ont augmenté.", "fa": "انکارناپذیر است که قیمت‌ها بالا رفته‌اند."}, "note": "چون یقین را نشان می‌دهد، بعد از آن indicatif می‌آید."},
+    {"fr": "force est de constater que", "fa": "ناگزیر باید پذیرفت که", "en": "one has to admit that", "pos": "expr", "ex": {"fr": "Force est de constater que rien n'a changé.", "fa": "ناگزیر باید پذیرفت که هیچ‌چیز عوض نشده است."}},
+    {"fr": "il n'en reste pas moins que", "fa": "با این همه، این واقعیت باقی است که", "en": "the fact remains that", "pos": "expr", "ex": {"fr": "Il n'en reste pas moins que le risque existe.", "fa": "با این همه، این واقعیت باقی است که خطر وجود دارد."}, "note": "بعد از یک امتیاز (certes…) می‌آید و حرف اصلی تو را برمی‌گرداند."},
+    {"fr": "remettre en cause", "fa": "زیر سؤال بردن", "en": "to call into question", "pos": "v", "ex": {"fr": "Cette étude remet en cause nos habitudes.", "fa": "این پژوهش عادت‌های ما را زیر سؤال می‌برد."}},
+    {"fr": "mettre en avant", "fa": "برجسته کردن؛ پیش کشیدن", "en": "to highlight; to put forward", "pos": "v", "ex": {"fr": "Il met en avant l'argument économique.", "fa": "او استدلال اقتصادی را پیش می‌کشد."}},
+    {"fr": "tenir compte de", "fa": "در نظر گرفتن", "en": "to take into account", "pos": "v", "ex": {"fr": "Il faut tenir compte de l'avis des habitants.", "fa": "باید نظر ساکنان را در نظر گرفت."}},
+    {"fr": "aller à l'encontre de", "fa": "مغایر بودن با؛ برخلافِ چیزی بودن", "en": "to go against", "pos": "v", "ex": {"fr": "Cette décision va à l'encontre du bon sens.", "fa": "این تصمیم با عقل سلیم مغایر است."}}
+  ],
+  "phrases": [
+    {"fr": "Je me permets de réagir à votre article.", "fa": "به خودم اجازه می‌دهم به مقاله‌ی شما واکنش نشان دهم.", "en": "I am taking the liberty of responding to your article."},
+    {"fr": "Je ne partage pas cet avis.", "fa": "من با این نظر موافق نیستم.", "en": "I do not share this view."},
+    {"fr": "Permettez-moi de nuancer ce propos.", "fa": "اجازه بدهید این گفته را کمی تعدیل کنم.", "en": "Allow me to qualify that statement."},
+    {"fr": "Prenons un exemple concret.", "fa": "یک مثال عینی بزنیم.", "en": "Let's take a concrete example."},
+    {"fr": "Pour conclure, je reste convaincu du contraire.", "fa": "در پایان، من همچنان به عکسِ این معتقدم.", "en": "To conclude, I remain convinced of the opposite."},
+    {"fr": "J'aurais quelques questions à vous poser.", "fa": "چند سؤال از شما داشتم.", "en": "I have a few questions to ask you."},
+    {"fr": "Pourriez-vous me donner plus de précisions ?", "fa": "ممکن است توضیح دقیق‌تری به من بدهید؟", "en": "Could you give me more details?"},
+    {"fr": "Si j'ai bien compris, c'est gratuit ?", "fa": "اگر درست فهمیده باشم، رایگان است؟", "en": "If I understood correctly, it's free?"},
+    {"fr": "Je vous remercie de ces renseignements.", "fa": "از این اطلاعات سپاسگزارم.", "en": "Thank you for this information."},
+    {"fr": "Je comprends ton hésitation, mais réfléchis.", "fa": "تردیدت را می‌فهمم، اما فکر کن.", "en": "I understand your hesitation, but think about it."},
+    {"fr": "Qu'est-ce que tu as à perdre ?", "fa": "چه چیزی برای از دست دادن داری؟", "en": "What have you got to lose?"},
+    {"fr": "Fais-moi confiance, tu ne le regretteras pas.", "fa": "به من اعتماد کن، پشیمان نمی‌شوی.", "en": "Trust me, you won't regret it."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Accords et modes : les erreurs qui coûtent des points", "fa": "تطابق‌ها و وجه فعل: خطاهایی که نمره کم می‌کنند"},
+      "explain": "بیشترِ نمره‌هایی که در نوشتار و گفتار از دست می‌رود به چند خطای تکراری برمی‌گردد. پیش از تحویل، این فهرست را مرور کن:\n\n**۱) تطابق‌ها.** صفت با اسم؛ participe با **être** با فاعل (elles sont arriv**ées**)؛ با **avoir** فقط با مفعول مستقیمِ **قبل** از فعل (les mesures qu'on a pris**es**). چون فارسی تطابق ندارد، باید آگاهانه چک کنی. بعد از la plupart des… فعل جمع است.\n\n**۲) وجه فعل.**\n• یقین و نظر مثبت → indicatif: Je pense / Il est évident que c'**est** utile.\n• شک، نفیِ نظر، خواسته، احساس، ضرورت، bien que، pour que → subjonctif: Je doute que ce **soit** utile.\n• **espérer que** → indicatif (اغلب آینده): J'espère que vous **viendrez**.\n• شرط: **si + imparfait → conditionnel**. بعد از si هرگز conditionnel یا futur نمی‌آید: Si j'**avais** le temps, je **viendrais**.",
+      "table": [
+        ["Je pense que", "+ indicatif", "c'est vrai"],
+        ["Je ne pense pas que", "+ subjonctif", "ce soit vrai"],
+        ["J'espère que", "+ indicatif", "ce sera possible"],
+        ["Il faut que / bien que", "+ subjonctif", "ce soit possible"],
+        ["Si + imparfait", "→ conditionnel", "si c'était possible, je viendrais"]
+      ],
+      "examples": [
+        {"fr": "Les raisons que vous avez données ne me convainquent pas.", "fa": "دلیل‌هایی که آورده‌اید مرا قانع نمی‌کند."},
+        {"fr": "Je ne crois pas que la gratuité soit la solution.", "fa": "فکر نمی‌کنم رایگان کردن راه‌حل باشد."},
+        {"fr": "Si chacun faisait un effort, la ville serait plus propre.", "fa": "اگر هر کس تلاشی می‌کرد، شهر تمیزتر می‌شد."},
+        {"fr": "J'espère que ma lettre retiendra votre attention.", "fa": "امیدوارم نامه‌ام توجه شما را جلب کند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Les mesures que la ville a ___ sont insuffisantes.", "answer": "prises", "options": ["prises", "pris", "prise", "prendre"], "fa": "اقدام‌هایی که شهر انجام داده کافی نیست.", "why": "مفعول مستقیم (les mesures، مؤنث جمع) قبل از avoir آمده است، پس participe تطابق می‌گیرد: prises."},
+        {"type": "cloze", "fr": "Je doute que cette solution ___ la meilleure.", "answer": "soit", "options": ["soit", "est", "sera", "était"], "fa": "شک دارم که این راه‌حل بهترین باشد.", "why": "بعد از douter que (شک) همیشه subjonctif می‌آید: soit."},
+        {"type": "cloze", "fr": "J'espère que vous ___ lire ma lettre jusqu'au bout.", "answer": "pourrez", "options": ["pourrez", "puissiez", "pouvoir", "pu"], "fa": "امیدوارم بتوانید نامه‌ام را تا آخر بخوانید.", "why": "بعد از espérer que وجه indicatif می‌آید (اینجا آینده)، نه subjonctif."},
+        {"type": "cloze", "fr": "Si la ville ___ dans les pistes cyclables, il y aurait moins de voitures.", "answer": "investissait", "options": ["investissait", "investirait", "investira", "investisse"], "fa": "اگر شهر روی مسیرهای دوچرخه سرمایه‌گذاری می‌کرد، ماشین کمتری بود.", "why": "شرطِ غیرواقعی: بعد از si زمان imparfait می‌آید و conditionnel فقط در جمله‌ی اصلی است."},
+        {"type": "cloze", "fr": "Bien que le projet ___ cher, il me semble nécessaire.", "answer": "soit", "options": ["soit", "est", "sera", "serait"], "fa": "با اینکه این طرح گران است، به نظرم لازم است.", "why": "بعد از bien que همیشه subjonctif می‌آید."},
+        {"type": "cloze", "fr": "Il est évident que le télétravail ___ des avantages.", "answer": "a", "options": ["a", "ait", "avoir", "ayant"], "fa": "واضح است که دورکاری مزایایی دارد.", "why": "il est évident que یقین را نشان می‌دهد، پس indicatif لازم است: a."},
+        {"type": "cloze", "fr": "La plupart des gens ___ d'accord avec cette idée.", "answer": "sont", "options": ["sont", "est", "soit", "être"], "fa": "بیشتر مردم با این فکر موافق‌اند.", "why": "بعد از la plupart des + اسم جمع، فعل جمع می‌آید: sont."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Si j'aurais le temps, je ferais du bénévolat.", "Si j'avais le temps, je ferais du bénévolat.", "Si j'avais le temps, je ferai du bénévolat."], "answer": 1, "why": "الگوی شرط غیرواقعی این است: si + imparfait و در جمله‌ی اصلی conditionnel présent."},
+        {"type": "cloze", "fr": "Elles se sont ___ compte du problème trop tard.", "answer": "rendu", "options": ["rendu", "rendues", "rendue", "rendus"], "fa": "آن‌ها خیلی دیر متوجه مشکل شدند.", "why": "در se rendre compte مفعول مستقیم واژه‌ی compte است که بعد از فعل آمده، پس participe بدون تغییر می‌ماند."},
+        {"type": "order", "fr": "Je doute que ce soit une bonne idée.", "fa": "شک دارم که این فکر خوبی باشد."}
+      ]
+    },
+    {
+      "title": {"fr": "Verbe + préposition et connecteurs", "fa": "فعل + حرف اضافه و رابط‌های منطقی"},
+      "explain": "**۱) فعل + حرف اضافه.** حرف اضافه را نمی‌شود از فارسی یا انگلیسی حدس زد؛ باید با خودِ فعل حفظ شود.\n• با **à**: s'intéresser à، participer à، réfléchir à، renoncer à، hésiter à، permettre **à** quelqu'un **de** faire.\n• با **de**: dépendre de (نه sur!)، profiter de، bénéficier de، manquer de، décider de، se rendre compte de، remercier de.\n• **بدون حرف اضافه**: attendre، chercher، écouter، regarder.\n\n**۲) رابط‌ها.** هر رابط یک رابطه‌ی منطقی دارد و ساختار خودش را می‌خواهد:\n• علت: car، puisque، étant donné que\n• نتیجه: donc، par conséquent، c'est pourquoi\n• تضاد: pourtant، en revanche\n• امتیاز دادن: **bien que + subjonctif**؛ **malgré + اسم** (malgré que غلط است)\n• افزودن: par ailleurs، qui plus est\n\nاشتباه رایج: شروع جمله با Car؛ و نوشتن en effet (= «در واقع، چون») به‌جای en fait (= «در حقیقت، برخلاف تصور»).",
+      "table": [
+        ["dépendre de", "Tout dépend du prix.", "همه‌چیز به قیمت بستگی دارد."],
+        ["s'intéresser à", "Je m'intéresse à ce débat.", "به این بحث علاقه دارم."],
+        ["participer à", "Elle participe à la réunion.", "در جلسه شرکت می‌کند."],
+        ["permettre à quelqu'un de", "Cela permet aux jeunes de voter.", "این به جوانان امکان می‌دهد رأی بدهند."],
+        ["malgré + nom", "malgré la pluie", "با وجود باران"],
+        ["bien que + subjonctif", "bien qu'il pleuve", "با اینکه باران می‌بارد"]
+      ],
+      "examples": [
+        {"fr": "Beaucoup de familles bénéficient de ce programme.", "fa": "خانواده‌های زیادی از این برنامه بهره‌مند می‌شوند."},
+        {"fr": "Je vous remercie de m'avoir lu.", "fa": "سپاسگزارم که نوشته‌ام را خواندید."},
+        {"fr": "Malgré ses défauts, ce projet mérite notre appui.", "fa": "با وجود عیب‌هایش، این طرح شایسته‌ی حمایت ماست."},
+        {"fr": "Les prix montent ; c'est pourquoi les gens s'inquiètent.", "fa": "قیمت‌ها بالا می‌رود؛ برای همین مردم نگران‌اند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Tout dépend ___ budget dont on dispose.", "answer": "du", "options": ["du", "au", "sur le", "dans le"], "fa": "همه‌چیز به بودجه‌ای که در اختیار داریم بستگی دارد.", "why": "dépendre همیشه با de می‌آید: de + le = du. «dépendre sur» ترجمه‌ی غلط از انگلیسی است."},
+        {"type": "cloze", "fr": "De plus en plus de jeunes s'intéressent ___ politique.", "answer": "à la", "options": ["à la", "de la", "dans la", "la"], "fa": "جوانان بیشتر و بیشتری به سیاست علاقه‌مند می‌شوند.", "why": "می‌گوییم s'intéresser «à» quelque chose، پس à la politique."},
+        {"type": "cloze", "fr": "Cette mesure permettrait ___ familles d'économiser.", "answer": "aux", "options": ["aux", "les", "des", "pour les"], "fa": "این اقدام به خانواده‌ها امکان می‌دهد پس‌انداز کنند.", "why": "ساختار این است: permettre «à» quelqu'un «de» faire؛ à + les = aux."},
+        {"type": "cloze", "fr": "J'ai longtemps hésité ___ vous écrire.", "answer": "à", "options": ["à", "de", "pour", "en"], "fa": "مدت‌ها برای نوشتن به شما تردید داشتم.", "why": "بعد از hésiter حرف اضافه‌ی à و مصدر می‌آید."},
+        {"type": "cloze", "fr": "___ son coût élevé, ce projet mérite d'être soutenu.", "answer": "Malgré", "options": ["Malgré", "Bien que", "Pourtant", "Car"], "fa": "با وجود هزینه‌ی بالایش، این طرح شایسته‌ی حمایت است.", "why": "بعد از جای خالی یک گروه اسمی آمده (son coût élevé)، پس malgré؛ bien que جمله و subjonctif می‌خواهد."},
+        {"type": "cloze", "fr": "Le loyer a augmenté ; ___, beaucoup de familles quittent le quartier.", "answer": "par conséquent", "options": ["par conséquent", "pourtant", "en revanche", "car"], "fa": "اجاره بالا رفته است؛ در نتیجه، خانواده‌های زیادی محله را ترک می‌کنند.", "why": "جمله‌ی دوم نتیجه‌ی جمله‌ی اول است، پس رابط نتیجه لازم است: par conséquent."},
+        {"type": "cloze", "fr": "Je soutiens cette idée, ___ elle profite à tout le monde.", "answer": "car", "options": ["car", "donc", "pourtant", "malgré"], "fa": "از این فکر حمایت می‌کنم، چون به سود همه است.", "why": "جمله‌ی دوم علت را می‌گوید، پس car؛ دقت کن که car وسط جمله و بعد از ویرگول می‌آید."},
+        {"type": "cloze", "fr": "Le transport en commun est moins cher. ___, il pollue moins.", "answer": "Qui plus est", "options": ["Qui plus est", "En revanche", "Autrement dit", "Pourtant"], "fa": "حمل‌ونقل عمومی ارزان‌تر است. از این گذشته، کمتر هم آلوده می‌کند.", "why": "یک مزیت دوم به اولی اضافه می‌شود، پس رابط افزودن لازم است: qui plus est."},
+        {"type": "choice", "q": "کدام جمله در نوشتار رسمی درست است؟", "options": ["Bien que ce soit cher, j'y suis favorable.", "Malgré que c'est cher, j'y suis favorable.", "Bien que c'est cher, j'y suis favorable."], "answer": 0, "why": "بعد از bien que باید subjonctif بیاید (ce soit) و «malgré que» در نوشتار پذیرفته نیست."},
+        {"type": "order", "fr": "Je vous remercie de l'attention portée à ma lettre.", "fa": "از توجهی که به نامه‌ام کردید سپاسگزارم."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Faut-il rendre l'autobus gratuit ?", "fa": "آیا باید اتوبوس را رایگان کرد؟"},
+    "context": "مصاحبه‌ی رادیویی، شبیه سندهای بخش شنیداری آزمون. مجری با یک شهرساز درباره‌ی رایگان کردن حمل‌ونقل عمومی گفت‌وگو می‌کند. به رابط‌هایی که موضع مهمان را نشان می‌دهند دقت کن.",
+    "lines": [
+      {"s": "A", "name": "Pascale", "fr": "Faut-il rendre l'autobus gratuit ? L'idée fait son chemin dans plusieurs villes. Pour en parler, je reçois l'urbaniste Karim Benali. Bonjour.", "fa": "آیا باید اتوبوس را رایگان کرد؟ این فکر در چند شهر دارد جا می‌افتد. برای صحبت درباره‌اش، میزبان کریم بن‌علی، شهرساز، هستم. سلام."},
+      {"s": "B", "name": "Karim Benali", "fr": "Bonjour, Pascale.", "fa": "سلام پاسکال."},
+      {"s": "A", "name": "Pascale", "fr": "À première vue, la gratuité a tout pour plaire. Vous êtes pourtant réservé.", "fa": "در نگاه اول، رایگان بودن همه‌چیزش خوشایند است. با این حال شما با احتیاط به آن نگاه می‌کنید."},
+      {"s": "B", "name": "Karim Benali", "fr": "Réservé, oui, mais pas opposé. Force est de constater que, là où on l'a essayée, la fréquentation a augmenté. Seulement, ce ne sont pas toujours les automobilistes qui montent dans l'autobus : ce sont surtout des piétons et des cyclistes.", "fa": "با احتیاط، بله، اما مخالف نیستم. ناگزیر باید پذیرفت که هر جا امتحانش کرده‌اند، تعداد مسافران بیشتر شده است. فقط اینکه همیشه راننده‌های ماشین نیستند که سوار اتوبوس می‌شوند: بیشتر پیاده‌ها و دوچرخه‌سوارها هستند."},
+      {"s": "A", "name": "Pascale", "fr": "Autrement dit, on ne retire pas de voitures des routes ?", "fa": "به بیان دیگر، ماشینی از جاده‌ها کم نمی‌شود؟"},
+      {"s": "B", "name": "Karim Benali", "fr": "Très peu. Ce qui décide un automobiliste à laisser sa voiture, ce n'est pas un billet moins cher, c'est un autobus qui passe souvent et qui arrive à l'heure. Le prix compte, bien sûr, d'autant plus que tout augmente, mais la qualité du service pèse davantage.", "fa": "خیلی کم. چیزی که راننده را راضی می‌کند ماشینش را بگذارد، بلیت ارزان‌تر نیست؛ اتوبوسی است که زود به زود می‌آید و سر وقت می‌رسد. البته قیمت مهم است، به‌خصوص که همه‌چیز گران می‌شود، اما کیفیت خدمات وزن بیشتری دارد."},
+      {"s": "A", "name": "Pascale", "fr": "Les partisans de la gratuité mettent en avant la justice sociale.", "fa": "طرفداران رایگان شدن، عدالت اجتماعی را پیش می‌کشند."},
+      {"s": "B", "name": "Karim Benali", "fr": "Et ils ont raison sur ce point. Pour une famille à faible revenu, le transport représente une dépense lourde. C'est pourquoi je défends plutôt une gratuité ciblée : les jeunes, les aînés, les personnes sans emploi.", "fa": "و در این مورد حق با آن‌هاست. برای یک خانواده‌ی کم‌درآمد، رفت‌وآمد هزینه‌ی سنگینی است. برای همین من بیشتر از رایگان بودنِ هدفمند دفاع می‌کنم: برای جوانان، سالمندان و افراد بیکار."},
+      {"s": "A", "name": "Pascale", "fr": "Et qui paierait ?", "fa": "و چه کسی هزینه‌اش را می‌دهد؟"},
+      {"s": "B", "name": "Karim Benali", "fr": "C'est toute la question. Si une ville renonce aux recettes des billets sans prévoir d'autre financement, elle finira par réduire le service. On aurait alors un autobus gratuit, mais qui ne passe plus.", "fa": "اصل مسئله همین است. اگر شهری بدون پیش‌بینی منبع مالی دیگر از درآمد بلیت‌ها چشم بپوشد، آخرش خدمات را کم می‌کند. آن‌وقت اتوبوسی داریم که رایگان است، اما دیگر نمی‌آید."},
+      {"s": "A", "name": "Pascale", "fr": "En définitive, que conseillez-vous aux élus ?", "fa": "در نهایت، به مسئولان منتخب چه توصیه‌ای می‌کنید؟"},
+      {"s": "B", "name": "Karim Benali", "fr": "D'investir d'abord dans la fréquence et la fiabilité, quitte à décevoir ceux qui attendent une annonce spectaculaire. La gratuité peut venir ensuite, par étapes.", "fa": "اینکه اول روی تعداد سرویس‌ها و قابل‌اعتماد بودنشان سرمایه‌گذاری کنند، حتی اگر کسانی که منتظر یک خبر پرسروصدا هستند ناامید شوند. رایگان شدن می‌تواند بعداً و مرحله به مرحله بیاید."},
+      {"s": "A", "name": "Pascale", "fr": "Karim Benali, merci.", "fa": "کریم بن‌علی، ممنون."}
+    ],
+    "questions": [
+      {"q": "Quelle est la position générale de l'invité sur la gratuité de l'autobus ?", "options": ["Il s'y oppose totalement.", "Il la défend sans réserve.", "Il y est favorable sous une forme limitée et progressive.", "Il refuse de se prononcer."], "answer": 2, "why": "«Réservé, oui, mais pas opposé»؛ بعد از «une gratuité ciblée» دفاع می‌کند و می‌گوید رایگان شدن می‌تواند «par étapes» بیاید."},
+      {"q": "Selon lui, qui profite surtout de l'autobus gratuit, là où il existe ?", "options": ["Des gens qui se déplaçaient déjà sans voiture.", "Des automobilistes qui laissent leur voiture à la maison.", "Des familles qui n'avaient jamais pris l'autobus.", "Des touristes de passage."], "answer": 0, "why": "«ce ne sont pas toujours les automobilistes… ce sont surtout des piétons et des cyclistes»: یعنی کسانی که از قبل هم بدون ماشین رفت‌وآمد می‌کردند."},
+      {"q": "D'après l'invité, qu'est-ce qui convainc le plus un automobiliste de changer ses habitudes ?", "options": ["Un billet moins cher.", "La hausse générale des prix.", "Un souci de justice sociale.", "Un service fréquent et ponctuel."], "answer": 3, "why": "«ce n'est pas un billet moins cher, c'est un autobus qui passe souvent et qui arrive à l'heure»؛ قیمت مهم است اما «la qualité du service pèse davantage»."},
+      {"q": "Que veut-il dire par « un autobus gratuit, mais qui ne passe plus » ?", "options": ["Que les autobus gratuits tombent plus souvent en panne.", "Que sans nouvelles ressources, la gratuité dégraderait le service.", "Que la ville a l'intention de supprimer des lignes.", "Que les usagers refuseraient de monter dans un autobus gratuit."], "answer": 1, "why": "استنباط: اگر شهر از «recettes des billets» بگذرد «sans prévoir d'autre financement»، آخرش «réduire le service» می‌کند."},
+      {"q": "Que recommande-t-il aux élus ?", "options": ["De faire une annonce spectaculaire.", "D'améliorer le service avant de supprimer les tarifs.", "De rendre l'autobus gratuit pour tous dès maintenant.", "D'augmenter le prix des billets pour financer le réseau."], "answer": 1, "why": "«D'investir d'abord dans la fréquence et la fiabilité… La gratuité peut venir ensuite»؛ عبارت quitte à décevoir نشان می‌دهد خبر پرسروصدا را توصیه نمی‌کند."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Ce que j'aurais aimé savoir avant l'examen", "fa": "آنچه دوست داشتم قبل از آزمون بدانم"},
+    "kind": "forum",
+    "fr": "Forum « Réussir en français » — Message de Shirin, Québec\n\nBonjour à toutes et à tous,\n\nJ'ai passé le TEF Canada le mois dernier et, comme vos conseils m'ont beaucoup aidée, je tiens à partager les miens.\n\nMa première erreur, lors des examens blancs, a été de vouloir tout comprendre. En compréhension écrite, on dispose de soixante minutes pour quarante questions : impossible de lire chaque texte deux fois. J'ai donc appris à lire d'abord la question, puis à chercher l'information. Et quand j'hésitais, je cochais quand même une réponse, puisqu'une erreur n'enlève aucun point.\n\nÀ l'oral, le piège est différent. Chaque document n'étant diffusé qu'une seule fois, il ne sert à rien de s'accrocher à un mot inconnu : pendant qu'on y réfléchit, la suite nous échappe. Mieux vaut accepter de perdre un détail que de perdre le fil.\n\nPour l'expression écrite, je me suis imposé une règle : cinq minutes de plan, puis cinq minutes de relecture à la fin. C'est en me relisant que j'ai corrigé mes fautes les plus bêtes, des accords oubliés pour la plupart. Des idées simples, bien organisées et bien reliées valent mieux que des phrases compliquées qu'on ne maîtrise pas.\n\nEnfin, à l'épreuve orale, souriez et posez vos questions sans attendre. Le silence ne rapporte rien.\n\nUn dernier mot : la régularité compte plus que le talent. Vingt minutes par jour pendant six mois m'ont menée plus loin que des fins de semaine entières de révision.\n\nBon courage !",
+    "fa": "انجمن «موفقیت در فرانسه» — پیام شیرین، از کبک\n\nسلام به همگی،\n\nمن ماه پیش در آزمون TEF Canada شرکت کردم و چون توصیه‌های شما خیلی کمکم کرد، دلم می‌خواهد من هم توصیه‌های خودم را با شما در میان بگذارم.\n\nاولین اشتباهم در آزمون‌های آزمایشی این بود که می‌خواستم همه‌چیز را بفهمم. در درک مطلب برای چهل سؤال شصت دقیقه وقت داریم: محال است هر متن را دو بار بخوانیم. برای همین یاد گرفتم اول سؤال را بخوانم و بعد دنبال اطلاعات بگردم. و وقتی شک داشتم، باز هم یک گزینه را علامت می‌زدم، چون جواب غلط هیچ نمره‌ای کم نمی‌کند.\n\nدر شنیداری تله چیز دیگری است. چون هر فایل فقط یک بار پخش می‌شود، چسبیدن به یک کلمه‌ی ناآشنا هیچ فایده‌ای ندارد: تا به آن فکر کنیم، ادامه‌ی صحبت از دستمان می‌رود. بهتر است قبول کنیم یک نکته‌ی جزئی را از دست بدهیم تا اینکه رشته‌ی کلام را گم کنیم.\n\nبرای بیان نوشتاری یک قانون برای خودم گذاشتم: پنج دقیقه برای طرح و پنج دقیقه در پایان برای بازخوانی. با همین بازخوانی بود که احمقانه‌ترین غلط‌هایم را درست کردم؛ بیشترشان تطابق‌هایی بود که فراموش کرده بودم. ایده‌های ساده که خوب مرتب شده و خوب به هم وصل شده باشند، بهتر از جمله‌های پیچیده‌ای است که بر آن‌ها مسلط نیستیم.\n\nو بالاخره، در آزمون شفاهی لبخند بزنید و بدون معطلی سؤال‌هایتان را بپرسید. سکوت هیچ نمره‌ای نمی‌آورد.\n\nحرف آخر: نظم مهم‌تر از استعداد است. روزی بیست دقیقه به مدت شش ماه مرا خیلی جلوتر برد تا آخر هفته‌هایی که تمامشان را صرف مرور می‌کردم.\n\nموفق باشید!",
+    "questions": [
+      {"q": "Quelle habitude Shirin a-t-elle abandonnée pour la compréhension écrite ?", "options": ["Lire la question avant le texte.", "Chercher à saisir chaque texte dans son intégralité.", "Cocher une réponse en cas de doute.", "S'entraîner avec des examens blancs."], "answer": 1, "why": "«Ma première erreur… a été de vouloir tout comprendre»؛ سه گزینه‌ی دیگر کارهایی است که انجام می‌دهد، نه عادتی که کنار گذاشته باشد."},
+      {"q": "Pourquoi répondait-elle même lorsqu'elle n'était pas sûre ?", "options": ["Parce qu'elle n'avait pas le temps de relire.", "Parce que quarante questions, c'est peu.", "Parce qu'une mauvaise réponse n'est pas pénalisée.", "Parce qu'elle avait tout compris."], "answer": 2, "why": "«je cochais quand même une réponse, puisqu'une erreur n'enlève aucun point»: جواب غلط نمره‌ی منفی ندارد."},
+      {"q": "Que conseille-t-elle face à un mot inconnu pendant l'écoute ?", "options": ["De continuer à suivre sans s'y arrêter.", "D'y réfléchir jusqu'à le comprendre.", "D'attendre que le document soit diffusé de nouveau.", "De demander à l'examinateur de reformuler."], "answer": 0, "why": "«il ne sert à rien de s'accrocher à un mot inconnu» و «Mieux vaut… perdre un détail que de perdre le fil»؛ هر سند هم «qu'une seule fois» پخش می‌شود."},
+      {"q": "Que peut-on déduire de sa remarque sur la relecture ?", "options": ["Qu'elle ne connaissait pas les règles d'accord.", "Que la relecture lui faisait perdre un temps précieux.", "Qu'elle écrivait des phrases trop simples.", "Que ses erreurs venaient souvent de l'inattention plutôt que d'un manque de connaissances."], "answer": 3, "why": "استنباط: «mes fautes les plus bêtes, des accords oubliés»؛ «oubliés» یعنی قاعده را می‌دانست و فقط دقت نکرده بود، چون خودش توانست آن‌ها را اصلاح کند."},
+      {"q": "Dans quel but Shirin écrit-elle ce message ?", "options": ["Pour annoncer qu'elle a réussi son examen.", "Pour faire profiter les autres de son expérience, comme on l'a fait pour elle.", "Pour critiquer l'organisation de l'épreuve.", "Pour demander des conseils avant de se présenter à l'examen."], "answer": 1, "why": "«comme vos conseils m'ont beaucoup aidée, je tiens à partager les miens». دقت کن: passer un examen یعنی «امتحان دادن»، نه «قبول شدن»؛ او هیچ‌جا از نتیجه‌اش حرف نمی‌زند."}
+    ]
+  },
+  "pron": {
+    "title": "مرور نهایی با ضبط صدای خودت",
+    "explain": "بهترین معلم تلفظ در این مرحله صدای ضبط‌شده‌ی خودت است. هر روز یک دقیقه از یک متن (مثلاً نامه‌ی نمونه‌ی همین درس) را با گوشی ضبط کن، گوش بده و این پنج مورد را چک کن:\n\n۱) **u / ou**: آیا tu و tout فرق دارند؟\n۲) **مصوت‌های خیشومی**: آیا bon، vin و blanc را بدون «ن» گفتی؟\n۳) **حروف آخر**: آیا s، t و d آخر کلمه را نخواندی؟\n۴) **liaisonهای اجباری**: vous‿avez، ils‿ont (با صدای «ز»).\n۵) **آهنگ جمله**: آیا هر گروه معنایی را یک‌نفس گفتی و تکیه را روی هجای آخرش گذاشتی؟\n\nهر بار فقط روی **یک** مورد تمرکز کن، دوباره ضبط کن و مقایسه کن. چهار جمله‌ی زیر هر کدام یکی از این تله‌ها را دارند.",
+    "examples": [
+      {"fr": "Tu as tout vu dans la rue du Musée ?", "fa": "تله‌ی u / ou: در tu، vu، rue، du و Musée لب‌ها غنچه و زبان جلو است؛ فقط tout صدای «او» دارد."},
+      {"fr": "Mon voisin prend un bon vin blanc.", "fa": "هر سه مصوت خیشومی در این جمله هست: mon و bon، voisin و vin، prend و blanc؛ «ن» را جدا تلفظ نکن."},
+      {"fr": "Ils ont des amis, ils sont attentifs.", "fa": "در ils‿ont صدای «ز» می‌شنویم (دارند) و در ils sont صدای «س» (هستند)؛ این دو را واضح از هم جدا کن."},
+      {"fr": "Je voudrais savoir si le cours est complet.", "fa": "حروف آخر در voudrais، cours، est و complet خوانده نمی‌شوند."}
+    ]
+  },
+  "writing": {
+    "prompt": "قالب بخش B آزمون نوشتاری (۳۵ دقیقه، حداقل ۲۰۰ کلمه). در یک روزنامه خوانده‌ای: « Apprendre une langue à l'âge adulte est une perte de temps : les applications de traduction suffisent. » نامه‌ای به روزنامه بنویس و به این گفته واکنش نشان بده: موضعت را روشن بگو، سه استدلال با مثال بیاور و نتیجه‌گیری کن.",
+    "minWords": 200,
+    "model": "Madame, Monsieur,\n\nJ'ai lu dans votre édition de samedi qu'il serait inutile d'apprendre une langue à l'âge adulte, puisque les applications de traduction suffiraient. Je me permets de réagir, car je ne partage pas du tout cet avis.\n\nEn premier lieu, traduire n'est pas communiquer. Une application peut m'aider à commander un repas, mais elle ne me permettra jamais de plaisanter avec un collègue ni de rassurer mon enfant chez le médecin. Arrivée au Québec il y a deux ans, j'ai constaté que les portes se sont ouvertes le jour où j'ai pu parler sans téléphone à la main.\n\nPar ailleurs, la langue est la clé de la vie professionnelle. Quel employeur confierait des responsabilités à quelqu'un qui dépend d'une machine pour comprendre une réunion ? Dans mon cas, c'est en suivant des cours du soir que j'ai obtenu un poste plus intéressant.\n\nEnfin, apprendre une langue, c'est découvrir une culture. Les chansons, l'humour et les sous-entendus ne se traduisent pas : ils se vivent. Qui plus est, cet effort, dit-on, entretient la mémoire à tout âge.\n\nCertes, ces outils rendent service, et il serait absurde de s'en priver en voyage. Il n'en reste pas moins qu'ils ne remplacent pas un véritable échange.\n\nEn définitive, loin d'être une perte de temps, l'apprentissage d'une langue à l'âge adulte est, à mon sens, un investissement dont on profite toute sa vie.\n\nJe vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nShirin Moradi",
+    "checklist": [
+      "در پاراگراف اول گفته‌ی روزنامه را بازگو کردم و موضعم را روشن گفتم",
+      "سه استدلال آوردم، هر کدام در یک پاراگراف و با یک مثال مشخص",
+      "هر پاراگراف با یک رابط شروع می‌شود (En premier lieu، Par ailleurs، Enfin، En définitive)",
+      "یک امتیاز به نظر مخالف دادم و بعد حرف خودم را برگرداندم (Certes… Il n'en reste pas moins que…)",
+      "تطابق‌ها، وجه فعل‌ها (subjonctif / conditionnel) و حرف اضافه‌ی فعل‌ها را بازخوانی کردم",
+      "دست‌کم ۲۰۰ کلمه نوشتم و نامه فرمول آغاز و پایان دارد"
+    ]
+  },
+  "speaking": {
+    "prompt": "قالب بخش B آزمون شفاهی (۱۰ دقیقه، قانع کردن یک دوست). این آگهی را دیده‌ای: « Chorale Les Voix du quartier — Nous cherchons de nouvelles voix ! Répétitions le mardi soir. Aucune expérience demandée. Première séance gratuite. Concert en juin. » دوستت از وقتی به این شهر آمده تقریباً کسی را نمی‌شناسد، اما می‌گوید بلد نیست آواز بخواند و بعد از کار خسته است. آگهی را برایش معرفی کن و قانعش کن که با تو بیاید. با tu حرف بزن و به ایرادهایش جواب بده.",
+    "model": "Écoute, j'ai vu une annonce qui est faite pour toi : la chorale du quartier cherche de nouvelles voix. Je sais ce que tu vas me dire : tu ne sais pas chanter. Justement, aucune expérience n'est demandée, et la plupart des membres sont des débutants comme nous. En plus, la première séance est gratuite, alors qu'est-ce que tu as à perdre ? Tu me disais que tu ne connaissais presque personne depuis ton arrivée : c'est l'occasion idéale de rencontrer des gens du quartier et de pratiquer ton français sans même t'en rendre compte. Les répétitions ont lieu le mardi soir. Tu es fatigué après le travail, je comprends, mais chanter détend bien plus qu'une soirée devant un écran. Et si ça ne te plaît pas, tu arrêtes, tout simplement. Imagine-toi sur scène au concert de juin ! Allez, je t'accompagne mardi : on y va ensemble ?",
+    "hints": [
+      "J'ai vu une annonce qui est faite pour toi.",
+      "Je sais ce que tu vas me dire : ...",
+      "Justement, ...",
+      "Qu'est-ce que tu as à perdre ?",
+      "Je comprends, mais...",
+      "Allez, on y va ensemble ?"
+    ]
+  },
+  "tefTip": "چون جواب غلط نمره‌ی منفی ندارد، در درک مطلب و شنیداری هیچ سؤالی را بی‌جواب نگذار. در بخش B نوشتاری (۳۵ دقیقه، حداقل ۲۰۰ کلمه) پنج دقیقه‌ی آخر را فقط برای بازخوانی نگه دار و به همین ترتیب چک کن: تطابق‌ها، وجه فعل بعد از que و si، حرف اضافه‌ی فعل‌ها و رابط اول هر پاراگراف."
+}

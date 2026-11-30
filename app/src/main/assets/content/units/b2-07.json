@@ -1,0 +1,191 @@
+{
+  "id": "b2-07",
+  "level": "B2",
+  "order": 7,
+  "emoji": "🔎",
+  "title": {"fr": "Négocier et se renseigner", "fa": "مذاکره و پرسش دقیق (بخش A شفاهی TEF)", "en": "Negotiating, probing (TEF speaking A)"},
+  "goals": [
+    "درباره‌ی یک آگهی، تلفنی و رسمی (با vous) حدود ده سؤال دقیق و متنوع بپرسم",
+    "وقتی جواب ناقص است پیگیری کنم، حرف طرف را بازگو کنم و توضیح بخواهم (Si je comprends bien… / C'est-à-dire ?)",
+    "با lequel، auquel و dans quelle mesure سؤال دقیق بسازم و شرط‌های قرارداد، بیمه و اجاره را بفهمم"
+  ],
+  "vocab": [
+    {"fr": "la cession de bail", "fa": "واگذاری اجاره‌نامه", "en": "lease transfer", "pos": "n", "g": "f", "ex": {"fr": "Je cherche une cession de bail pour mars.", "fa": "برای ماه مارس دنبال یک واگذاری اجاره‌نامه می‌گردم."}, "note": "در کبک رایج است: مستأجر فعلی اجاره‌نامه‌اش را به تو منتقل می‌کند. فعلِ آن céder son bail است."},
+    {"fr": "le préavis", "fa": "اطلاع قبلی (کتبی)", "en": "notice", "pos": "n", "g": "m", "ex": {"fr": "Le contrat exige un préavis écrit.", "fa": "قرارداد اطلاع قبلیِ کتبی می‌خواهد."}, "note": "حرف s آخر خوانده نمی‌شود."},
+    {"fr": "la résiliation", "fa": "فسخ", "en": "cancellation; termination", "pos": "n", "g": "f", "ex": {"fr": "Les frais de résiliation sont élevés.", "fa": "هزینه‌ی فسخ بالاست."}, "note": "فعلِ آن résilier است که قبلاً دیده‌ای: résilier un contrat."},
+    {"fr": "la pénalité", "fa": "جریمه", "en": "penalty", "pos": "n", "g": "f", "ex": {"fr": "Y a-t-il une pénalité en cas d'annulation ?", "fa": "در صورت لغو، جریمه‌ای هست؟"}},
+    {"fr": "le renouvellement", "fa": "تمدید", "en": "renewal", "pos": "n", "g": "m", "ex": {"fr": "Le renouvellement du bail est automatique.", "fa": "تمدید اجاره‌نامه خودکار است."}, "note": "اسم با دو l نوشته می‌شود ولی مصدرِ آن با یک l: renouveler."},
+    {"fr": "l'échéance", "fa": "سررسید؛ موعد", "en": "due date; expiry", "pos": "n", "g": "f", "ex": {"fr": "Le contrat arrive à échéance en juin.", "fa": "قرارداد در ماه ژوئن به سررسید می‌رسد."}},
+    {"fr": "la clause", "fa": "بند (قرارداد)", "en": "clause", "pos": "n", "g": "f", "ex": {"fr": "Cette clause figure dans le bail.", "fa": "این بند در اجاره‌نامه آمده است."}},
+    {"fr": "la franchise", "fa": "فرانشیز (سهم خودت از خسارت)", "en": "deductible", "pos": "n", "g": "f", "ex": {"fr": "La franchise est de cinq cents dollars.", "fa": "فرانشیز پانصد دلار است."}, "note": "همان «فرانشیز» بیمه در فارسی است. معنی دیگرش «صراحت» است: en toute franchise."},
+    {"fr": "la prime", "fa": "حق بیمه", "en": "premium", "pos": "n", "g": "f", "ex": {"fr": "La prime d'assurance augmente chaque année.", "fa": "حق بیمه هر سال بیشتر می‌شود."}, "note": "معنی دیگرش «پاداش» است: une prime de fin d'année."},
+    {"fr": "la couverture", "fa": "پوشش (بیمه)", "en": "coverage", "pos": "n", "g": "f", "ex": {"fr": "Cette couverture inclut-elle le vol ?", "fa": "این پوشش سرقت را هم شامل می‌شود؟"}, "note": "معنی اصلی‌اش «پتو» و «جلد» است؛ در بیمه یعنی خطرهایی که بیمه جبران می‌کند. فعلِ آن couvrir است."},
+    {"fr": "le sinistre", "fa": "حادثه‌ی خسارت‌بار (در بیمه)", "en": "claim; loss", "pos": "n", "g": "m", "ex": {"fr": "Vous devez déclarer le sinistre rapidement.", "fa": "باید حادثه را سریع اعلام کنید."}},
+    {"fr": "l'assureur", "fa": "بیمه‌گر؛ شرکت بیمه", "en": "insurer", "pos": "n", "g": "m", "ex": {"fr": "Mon assureur m'a envoyé le contrat.", "fa": "بیمه‌گرم قرارداد را برایم فرستاد."}},
+    {"fr": "souscrire", "fa": "(بیمه، قرارداد) گرفتن؛ امضا کردن", "en": "to take out; to sign up for", "pos": "v", "ex": {"fr": "J'aimerais souscrire une assurance habitation.", "fa": "می‌خواهم بیمه‌ی مسکن بگیرم."}, "note": "مثل écrire صرف می‌شود: je souscris، nous souscrivons، j'ai souscrit."},
+    {"fr": "la mensualité", "fa": "قسط ماهانه", "en": "monthly payment", "pos": "n", "g": "f", "ex": {"fr": "Les mensualités sont de quatre-vingts dollars.", "fa": "قسط‌های ماهانه هشتاد دلار است."}, "note": "از صفت mensuel (ماهانه) ساخته شده است."},
+    {"fr": "le supplément", "fa": "هزینه‌ی اضافی", "en": "extra charge", "pos": "n", "g": "m", "ex": {"fr": "Faut-il payer un supplément pour le stationnement ?", "fa": "برای پارکینگ باید هزینه‌ی اضافی داد؟"}},
+    {"fr": "le plafond", "fa": "سقف (مبلغ)", "en": "cap; ceiling", "pos": "n", "g": "m", "ex": {"fr": "Le plafond de remboursement est assez bas.", "fa": "سقف بازپرداخت نسبتاً پایین است."}, "note": "معنی اصلی‌اش سقفِ اتاق است؛ حرف d آخر خوانده نمی‌شود. فعلِ آن plafonner است."},
+    {"fr": "s'appliquer", "fa": "اعمال شدن؛ شامل شدن", "en": "to apply", "pos": "v", "ex": {"fr": "Ce rabais s'applique aux nouveaux clients.", "fa": "این تخفیف شامل مشتریان جدید می‌شود."}, "note": "در آگهی‌ها جمله‌ی Certaines conditions s'appliquent یعنی شرط‌هایی هست که نگفته‌اند؛ پس بپرس!"},
+    {"fr": "stipuler", "fa": "تصریح کردن", "en": "to stipulate", "pos": "v", "ex": {"fr": "Le bail stipule que les animaux sont interdits.", "fa": "اجاره‌نامه تصریح می‌کند که نگهداری حیوان ممنوع است."}},
+    {"fr": "être tenu de", "fa": "موظف بودن به", "en": "to be required to", "pos": "expr", "ex": {"fr": "Le locataire est tenu de s'assurer.", "fa": "مستأجر موظف است بیمه بگیرد."}, "note": "صفت tenu با فاعل مطابقت می‌کند: elle est tenue de payer."},
+    {"fr": "à la charge de", "fa": "بر عهده‌ی؛ به هزینه‌ی", "en": "payable by; at the expense of", "pos": "prep", "ex": {"fr": "L'électricité est à la charge du locataire.", "fa": "هزینه‌ی برق بر عهده‌ی مستأجر است."}},
+    {"fr": "sous réserve de", "fa": "مشروط به", "en": "subject to", "pos": "prep", "ex": {"fr": "L'offre est valable sous réserve de disponibilité.", "fa": "این پیشنهاد مشروط به موجود بودن معتبر است."}},
+    {"fr": "le cas échéant", "fa": "در صورت لزوم؛ اگر چنین موردی باشد", "en": "if applicable; should the case arise", "pos": "expr", "ex": {"fr": "Indiquez, le cas échéant, votre numéro de client.", "fa": "اگر شماره‌ی مشتری دارید، آن را بنویسید."}},
+    {"fr": "en vigueur", "fa": "معتبر؛ جاری", "en": "in force; current", "pos": "expr", "ex": {"fr": "Ce tarif est en vigueur jusqu'en juin.", "fa": "این قیمت تا ماه ژوئن معتبر است."}},
+    {"fr": "en sus", "fa": "جدا از این مبلغ؛ علاوه بر آن", "en": "extra; on top", "pos": "expr", "ex": {"fr": "Les taxes sont en sus.", "fa": "مالیات جداگانه حساب می‌شود."}, "note": "حرف s آخر خوانده می‌شود. در آگهی‌های کانادایی زیاد می‌بینی: taxes en sus."},
+    {"fr": "autrement dit", "fa": "به عبارت دیگر", "en": "in other words", "pos": "expr", "ex": {"fr": "Autrement dit, le prix n'est pas garanti.", "fa": "به عبارت دیگر، قیمت تضمین‌شده نیست."}},
+    {"fr": "dans quelle mesure", "fa": "تا چه حد", "en": "to what extent", "pos": "expr", "ex": {"fr": "Dans quelle mesure le prix peut-il changer ?", "fa": "قیمت تا چه حد ممکن است تغییر کند؟"}},
+    {"fr": "négocier", "fa": "مذاکره کردن؛ چانه زدن", "en": "to negotiate", "pos": "v", "ex": {"fr": "J'aimerais négocier la date d'entrée.", "fa": "می‌خواهم درباره‌ی تاریخ ورود مذاکره کنم."}, "note": "صفتِ آن négociable است: Le prix est-il négociable ?"},
+    {"fr": "en contrepartie", "fa": "در عوض", "en": "in return", "pos": "expr", "ex": {"fr": "En contrepartie, je signe pour deux ans.", "fa": "در عوض، قرارداد دوساله امضا می‌کنم."}},
+    {"fr": "moyennant", "fa": "در ازای", "en": "in exchange for; for", "pos": "prep", "ex": {"fr": "Vous pouvez annuler moyennant des frais.", "fa": "در ازای پرداخت هزینه می‌توانید لغو کنید."}, "note": "رسمی است و در قراردادها و آگهی‌ها زیاد می‌آید: moyennant un supplément."},
+    {"fr": "le devis", "fa": "برآورد قیمت", "en": "quote; estimate", "pos": "n", "g": "m", "ex": {"fr": "Pourriez-vous m'envoyer un devis détaillé ?", "fa": "ممکن است یک برآورد قیمتِ دقیق برایم بفرستید؟"}, "note": "حرف s آخر خوانده نمی‌شود. در کبک به آن la soumission هم می‌گویند."}
+  ],
+  "phrases": [
+    {"fr": "J'appelle au sujet de votre annonce.", "fa": "درباره‌ی آگهی‌تان تماس می‌گیرم.", "en": "I'm calling about your ad."},
+    {"fr": "Pourriez-vous préciser ce qui est inclus ?", "fa": "ممکن است مشخص کنید چه چیزهایی شامل می‌شود؟", "en": "Could you specify what is included?"},
+    {"fr": "Si je comprends bien, le chauffage est compris.", "fa": "اگر درست فهمیده باشم، گرمایش جزو آن است.", "en": "If I understand correctly, heating is included."},
+    {"fr": "Qu'entendez-vous par là, exactement ?", "fa": "منظورتان از این حرف دقیقاً چیست؟", "en": "What exactly do you mean by that?"},
+    {"fr": "Dans quelle mesure le prix est-il négociable ?", "fa": "قیمت تا چه حد قابل مذاکره است؟", "en": "To what extent is the price negotiable?"},
+    {"fr": "À quelle date le contrat prend-il fin ?", "fa": "قرارداد در چه تاریخی تمام می‌شود؟", "en": "On what date does the contract end?"},
+    {"fr": "Y a-t-il des frais en sus ?", "fa": "هزینه‌ی جداگانه‌ای هم هست؟", "en": "Are there any additional fees?"},
+    {"fr": "Autrement dit, il faut payer une pénalité ?", "fa": "به عبارت دیگر، باید جریمه داد؟", "en": "In other words, there is a penalty to pay?"},
+    {"fr": "Laquelle de ces formules me conseillez-vous ?", "fa": "کدام‌یک از این طرح‌ها را به من توصیه می‌کنید؟", "en": "Which of these plans do you recommend?"},
+    {"fr": "Pourriez-vous me le confirmer par écrit ?", "fa": "ممکن است این را کتبی به من تأیید کنید؟", "en": "Could you confirm that in writing?"},
+    {"fr": "Permettez-moi d'insister sur un dernier point.", "fa": "اجازه بدهید روی یک نکته‌ی آخر تأکید کنم.", "en": "Allow me to press one last point."},
+    {"fr": "Je vous remercie de ces précisions.", "fa": "از این توضیحات ممنونم.", "en": "Thank you for these details."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Lequel, auquel, dans quelle mesure", "fa": "سؤال دقیق با lequel، auquel و dans quelle mesure"},
+      "explain": "وقتی طرف جواب کلی می‌دهد («چند طرح داریم»، «هزینه‌هایی دارد»)، باید با یک سؤال دقیق‌تر پیگیری کنی.\n\n**lequel** = «کدام‌یک؟». جای اسمی می‌نشیند که قبلاً گفته شده، پس با آن **مطابقت** می‌کند: lequel, laquelle, lesquels, lesquelles. در فارسی «کدام» همیشه یک شکل دارد؛ برای همین این مطابقت را فراموش می‌کنیم.\n\nاگر فعل با **à** یا **de** می‌آید، ادغام می‌شود: penser à ← **auquel** ؟ / parler de ← **duquel** ؟ (ولی: à laquelle، de laquelle). با حرف‌اضافه‌های دیگر جدا می‌ماند: pour lequel، avec laquelle.\n\n**dans quelle mesure** = «تا چه حد؟». به‌جای سؤال بله/نه، طرف را مجبور می‌کند توضیح بدهد:\nLe prix est-il négociable ? ← **Dans quelle mesure** le prix est-il négociable ?\n\nدر موقعیت رسمی بعد از این کلمه‌ها وارونگی می‌آید: Lequel me conseillez-vous ?",
+      "table": [
+        ["lequel / laquelle", "lesquels / lesquelles", "کدام‌یک / کدام‌ها"],
+        ["auquel / à laquelle", "auxquels / auxquelles", "به کدام‌یک / به کدام‌ها"],
+        ["duquel / de laquelle", "desquels / desquelles", "از کدام‌یک / از کدام‌ها"]
+      ],
+      "examples": [
+        {"fr": "Vous avez deux forfaits : lequel est sans engagement ?", "fa": "دو بسته دارید: کدام‌یک بدون تعهد است؟"},
+        {"fr": "Parmi ces options, laquelle me conseillez-vous ?", "fa": "از میان این گزینه‌ها، کدام‌یک را به من توصیه می‌کنید؟"},
+        {"fr": "Auquel de ces numéros puis-je vous joindre ?", "fa": "با کدام‌یک از این شماره‌ها می‌توانم با شما تماس بگیرم؟"},
+        {"fr": "Dans quelle mesure la franchise est-elle négociable ?", "fa": "فرانشیز تا چه حد قابل مذاکره است؟"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Vous offrez deux formules : ___ comprend l'assurance ?", "answer": "laquelle", "options": ["laquelle", "lequel", "lesquelles", "auquel"], "fa": "دو طرح ارائه می‌کنید: کدام‌یک بیمه را هم شامل می‌شود؟", "why": "کلمه‌ی formule مؤنث و اینجا منظور یکی از آن‌هاست، پس laquelle؛ فعل comprend هم مفرد است."},
+        {"type": "cloze", "fr": "Il y a trois forfaits. ___ me conseillez-vous ?", "answer": "Lequel", "options": ["Lequel", "Laquelle", "Auquel", "Duquel"], "fa": "سه بسته هست. کدام‌یک را به من توصیه می‌کنید؟", "why": "کلمه‌ی forfait مذکر است و conseiller مفعول مستقیم می‌گیرد، پس حرف اضافه لازم نیست: lequel."},
+        {"type": "cloze", "fr": "Vous parlez de plusieurs frais : ___ dois-je m'attendre ?", "answer": "auxquels", "options": ["auxquels", "lesquels", "desquels", "auquel"], "fa": "از چند هزینه حرف می‌زنید: باید منتظر کدام‌ها باشم؟", "why": "فعل s'attendre با à می‌آید و frais مذکرِ جمع است: à + lesquels = auxquels."},
+        {"type": "cloze", "fr": "Parmi ces garanties, ___ sont obligatoires ?", "answer": "lesquelles", "options": ["lesquelles", "lesquels", "laquelle", "auxquelles"], "fa": "از میان این پوشش‌ها، کدام‌ها اجباری‌اند؟", "why": "کلمه‌ی garanties مؤنثِ جمع است و فعل sont هم جمع است: lesquelles."},
+        {"type": "cloze", "fr": "Vous mentionnez deux contrats : ___ parlez-vous exactement ?", "answer": "duquel", "options": ["duquel", "lequel", "auquel", "laquelle"], "fa": "به دو قرارداد اشاره می‌کنید: دقیقاً از کدام‌یک حرف می‌زنید؟", "why": "فعل parler با de می‌آید و contrat مذکر است: de + lequel = duquel."},
+        {"type": "cloze", "fr": "Dans quelle ___ puis-je modifier le contrat après la signature ?", "answer": "mesure", "options": ["mesure", "manière", "quantité", "façon"], "fa": "بعد از امضا تا چه حد می‌توانم قرارداد را تغییر بدهم؟", "why": "عبارت ثابت dans quelle mesure یعنی «تا چه حد»؛ با manière و façon حرف اضافه‌ی de می‌آید (de quelle manière)."},
+        {"type": "cloze", "fr": "___ de ces deux adresses dois-je envoyer le formulaire ?", "answer": "À laquelle", "options": ["À laquelle", "Laquelle", "De laquelle", "Auquel"], "fa": "فرم را باید به کدام‌یک از این دو نشانی بفرستم؟", "why": "فعل envoyer با à می‌آید و adresse مؤنث است؛ در مؤنث ادغام نمی‌شود: à laquelle."},
+        {"type": "choice", "q": "فروشنده می‌گوید: Certains frais s'appliquent. بهترین سؤال پیگیری کدام است؟", "options": ["Laquelle, précisément ?", "Auquel, précisément ?", "Lesquels, précisément ?"], "answer": 2, "why": "کلمه‌ی frais مذکرِ جمع است، پس «کدام‌ها؟» می‌شود lesquels."},
+        {"type": "order", "fr": "Dans quelle mesure le loyer est-il négociable ?", "fa": "اجاره تا چه حد قابل مذاکره است؟"},
+        {"type": "order", "fr": "Lequel de ces forfaits est le moins cher ?", "fa": "کدام‌یک از این بسته‌ها از همه ارزان‌تر است؟"}
+      ]
+    },
+    {
+      "title": {"fr": "Les relatifs composés", "fa": "ضمیرهای موصولی مرکب: dans lequel، pour laquelle، auquel…"},
+      "explain": "در فارسی می‌گوییم «قراردادی **که** شرایط **در آن** نوشته شده». فرانسه «که + در آن» را یک‌جا جمع می‌کند: le contrat **dans lequel** figurent les conditions.\n\nقاعده: **حرف اضافه + lequel / laquelle / lesquels / lesquelles** (مطابق با اسمِ قبل):\n• la raison **pour laquelle** j'appelle\n• la période **pendant laquelle** le prix est garanti\n• les conditions **auxquelles** je dois répondre (à + lesquelles)\n• le délai **au cours duquel** on peut annuler (au cours de + lequel)\n\nبرای **اشخاص** معمولاً **حرف اضافه + qui** می‌آید: la personne **à qui** je dois écrire.\nاگر حرف اضافه فقط **de** باشد، **dont** می‌آید: l'offre **dont** vous parlez.\n\nاشتباه رایج: فقط que گذاشتن و حرف اضافه را آخر جمله آوردن (مثل انگلیسی)، مثلاً *la raison que j'appelle pour*. در فرانسه حرف اضافه همیشه **قبل از** ضمیر موصولی می‌آید.",
+      "table": [
+        ["dans + le contrat", "le contrat dans lequel…", "قراردادی که در آن…"],
+        ["pour + la raison", "la raison pour laquelle…", "دلیلی که به خاطر آن…"],
+        ["à + les conditions", "les conditions auxquelles…", "شرایطی که به آن‌ها…"],
+        ["au cours de + le délai", "le délai au cours duquel…", "مهلتی که در طی آن…"],
+        ["à + une personne", "la personne à qui…", "کسی که به او…"]
+      ],
+      "examples": [
+        {"fr": "C'est la raison pour laquelle je vous appelle.", "fa": "به همین دلیل است که با شما تماس می‌گیرم."},
+        {"fr": "Voici les conditions auxquelles l'offre est soumise.", "fa": "این‌ها شرایطی است که این پیشنهاد تابع آن‌هاست."},
+        {"fr": "Quelle est la période pendant laquelle le tarif est garanti ?", "fa": "دوره‌ای که در آن قیمت تضمین شده چقدر است؟"},
+        {"fr": "Je cherche la personne à qui envoyer mon dossier.", "fa": "دنبال کسی می‌گردم که باید پرونده‌ام را برایش بفرستم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "C'est la raison pour ___ je vous appelle.", "answer": "laquelle", "options": ["laquelle", "lequel", "que", "quoi"], "fa": "به همین دلیل است که با شما تماس می‌گیرم.", "why": "بعد از حرف اضافه‌ی pour برای اسمِ مؤنثِ raison ضمیر laquelle می‌آید."},
+        {"type": "cloze", "fr": "Voici le contrat dans ___ figurent toutes les conditions.", "answer": "lequel", "options": ["lequel", "laquelle", "que", "dont"], "fa": "این همان قراردادی است که همه‌ی شرایط در آن آمده است.", "why": "کلمه‌ی contrat مذکر است و بعد از dans ضمیر lequel می‌آید؛ بعد از حرف اضافه نمی‌شود que گذاشت."},
+        {"type": "cloze", "fr": "Quelles sont les conditions ___ je dois répondre pour obtenir ce tarif ?", "answer": "auxquelles", "options": ["auxquelles", "lesquelles", "dont", "auxquels"], "fa": "برای گرفتن این قیمت باید چه شرایطی داشته باشم؟", "why": "ساختار répondre à des conditions با à است و conditions مؤنثِ جمع است: à + lesquelles = auxquelles."},
+        {"type": "cloze", "fr": "Pourriez-vous préciser la période pendant ___ le prix est garanti ?", "answer": "laquelle", "options": ["laquelle", "lequel", "que", "où"], "fa": "ممکن است مشخص کنید قیمت در چه دوره‌ای تضمین شده است؟", "why": "کلمه‌ی période مؤنث است و بعد از pendant ضمیر laquelle می‌آید."},
+        {"type": "cloze", "fr": "Je voudrais parler à la personne ___ je dois envoyer mon dossier.", "answer": "à qui", "options": ["à qui", "que", "dont", "auquel"], "fa": "می‌خواهم با کسی صحبت کنم که باید پرونده‌ام را برایش بفرستم.", "why": "برای اشخاص بعد از حرف اضافه معمولاً qui می‌آید: envoyer à quelqu'un ← à qui."},
+        {"type": "cloze", "fr": "Il y a un délai de dix jours au cours ___ vous pouvez annuler.", "answer": "duquel", "options": ["duquel", "dont", "lequel", "de qui"], "fa": "یک مهلت ده‌روزه هست که در طی آن می‌توانید لغو کنید.", "why": "بعد از حرف اضافه‌ی مرکبی که به de ختم می‌شود (au cours de) ضمیر duquel می‌آید، نه dont."},
+        {"type": "cloze", "fr": "L'assurance ___ vous parlez couvre-t-elle les dégâts d'eau ?", "answer": "dont", "options": ["dont", "que", "à laquelle", "laquelle"], "fa": "بیمه‌ای که از آن حرف می‌زنید خسارت آب را هم پوشش می‌دهد؟", "why": "فعل parler با de می‌آید و وقتی حرف اضافه فقط de باشد ضمیر dont به کار می‌رود."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["C'est l'offre que je m'intéresse.", "C'est l'offre à laquelle je m'intéresse.", "C'est l'offre dont je m'intéresse."], "answer": 1, "why": "فعل s'intéresser با à می‌آید و offre مؤنث است: à laquelle."},
+        {"type": "order", "fr": "C'est le forfait auquel je pensais.", "fa": "این همان بسته‌ای است که به آن فکر می‌کردم."},
+        {"type": "order", "fr": "Voici la raison pour laquelle j'hésite.", "fa": "این همان دلیلی است که به خاطرش تردید دارم."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Un appel au sujet d'une cession de bail", "fa": "تماس تلفنی درباره‌ی واگذاری اجاره‌نامه"},
+    "context": "لیلا احمدی آگهی واگذاری اجاره‌نامه‌ی یک آپارتمان چهارونیم (4½) را در محله‌ی رُزمونِ مونترآل دیده و به خانم کوته، مستأجر فعلی، زنگ می‌زند. خانم کوته مثل آزمونگرِ بخش A جواب‌های کوتاه و ناقص می‌دهد؛ ببین لیلا چطور پیگیری می‌کند.",
+    "lines": [
+      {"s": "A", "name": "Leila Ahmadi", "fr": "Bonjour madame, Leila Ahmadi à l'appareil. J'appelle au sujet de votre annonce pour la cession de bail d'un quatre et demie dans Rosemont. L'annonce indique un loyer de 1250 dollars par mois : qu'est-ce que ce montant comprend, exactement ?", "fa": "سلام خانم، لیلا احمدی هستم. درباره‌ی آگهی‌تان برای واگذاری اجاره‌نامه‌ی یک آپارتمان چهارونیم در رُزمون تماس می‌گیرم. در آگهی اجاره‌ی ماهانه ۱۲۵۰ دلار نوشته شده؛ این مبلغ دقیقاً شامل چه چیزهایی است؟"},
+      {"s": "B", "name": "Madame Côté", "fr": "Bonjour madame. Oh, presque tout.", "fa": "سلام خانم. اوه، تقریباً همه‌چیز."},
+      {"s": "A", "name": "Leila Ahmadi", "fr": "C'est-à-dire ? Le chauffage et l'électricité sont-ils inclus ?", "fa": "یعنی چه؟ گرمایش و برق هم جزو آن است؟"},
+      {"s": "B", "name": "Madame Côté", "fr": "Le chauffage, oui. L'électricité, elle, est à la charge du locataire.", "fa": "گرمایش بله. اما برق بر عهده‌ی مستأجر است."},
+      {"s": "A", "name": "Leila Ahmadi", "fr": "Je vois. Et jusqu'à quelle date le bail est-il en vigueur ?", "fa": "متوجهم. و اجاره‌نامه تا چه تاریخی معتبر است؟"},
+      {"s": "B", "name": "Madame Côté", "fr": "Jusqu'au 30 juin. Ensuite, il se renouvelle, avec une petite augmentation.", "fa": "تا ۳۰ ژوئن. بعد از آن تمدید می‌شود، با یک افزایش کوچک."},
+      {"s": "A", "name": "Leila Ahmadi", "fr": "Pourriez-vous préciser de quel ordre serait cette augmentation ?", "fa": "ممکن است مشخص کنید این افزایش حدوداً چقدر خواهد بود؟"},
+      {"s": "B", "name": "Madame Côté", "fr": "Le propriétaire a parlé d'environ trois pour cent. Et il exige une assurance habitation, c'est une clause du bail.", "fa": "صاحبخانه از حدود سه درصد حرف زده است. بیمه‌ی مسکن هم می‌خواهد؛ این یکی از بندهای اجاره‌نامه است."},
+      {"s": "A", "name": "Leila Ahmadi", "fr": "Si je comprends bien, le loyer passerait à près de 1290 dollars en juillet, et l'assurance est en sus. Par ailleurs, dans quelle mesure la date d'emménagement est-elle négociable ? Je ne serai libre que le 15 mars.", "fa": "اگر درست فهمیده باشم، اجاره از ژوئیه به نزدیک ۱۲۹۰ دلار می‌رسد و بیمه هم جداست. از طرف دیگر، تاریخ اسباب‌کشی تا چه حد قابل مذاکره است؟ من تازه ۱۵ مارس آزاد می‌شوم."},
+      {"s": "B", "name": "Madame Côté", "fr": "Ça peut s'arranger, à condition que vous payiez le mois de mars au complet.", "fa": "می‌شود کاری‌اش کرد، به شرطی که اجاره‌ی ماه مارس را کامل بپردازید."},
+      {"s": "A", "name": "Leila Ahmadi", "fr": "Entendu. Serait-il possible de visiter le logement samedi ? Et auquel des deux numéros de l'annonce dois-je vous rappeler pour confirmer l'heure ?", "fa": "بسیار خب. امکانش هست شنبه خانه را ببینم؟ و برای هماهنگ کردن ساعت، به کدام‌یک از دو شماره‌ی آگهی زنگ بزنم؟"},
+      {"s": "B", "name": "Madame Côté", "fr": "Samedi à dix heures, ça me convient. Rappelez-moi plutôt sur mon cellulaire.", "fa": "شنبه ساعت ده برای من خوب است. ترجیحاً به موبایلم زنگ بزنید."},
+      {"s": "A", "name": "Leila Ahmadi", "fr": "C'est noté. Je vous remercie de ces précisions, madame. À samedi !", "fa": "یادداشت کردم. از توضیحاتتان ممنونم، خانم. تا شنبه!"}
+    ],
+    "questions": [
+      {"q": "Pourquoi Leila téléphone-t-elle à madame Côté ?", "options": ["Pour se plaindre d'une augmentation de loyer", "Pour obtenir des précisions sur un logement dont le bail est à reprendre", "Pour résilier son assurance habitation", "Pour annuler une visite prévue samedi"], "answer": 1, "why": "از همان اول می‌گوید: «J'appelle au sujet de votre annonce pour la cession de bail» و بعد درباره‌ی اجاره، تاریخ و بازدید سؤال می‌پرسد."},
+      {"q": "Qu'est-ce qui n'est pas compris dans le loyer ?", "options": ["Le chauffage seulement", "Le chauffage et l'électricité", "Rien : tout est inclus", "L'électricité et l'assurance habitation"], "answer": 3, "why": "«L'électricité, elle, est à la charge du locataire» و لیلا جمع‌بندی می‌کند: «l'assurance est en sus». گرمایش جزو اجاره است (Le chauffage, oui)."},
+      {"q": "Que fait Leila quand madame Côté parle d'une « petite augmentation » ?", "options": ["Elle demande un chiffre, puis vérifie qu'elle a bien compris en calculant le nouveau loyer.", "Elle refuse l'augmentation et propose de garder le même loyer.", "Elle change de sujet pour parler de la visite.", "Elle demande à parler directement au propriétaire."], "answer": 0, "why": "اول می‌پرسد «de quel ordre serait cette augmentation ?» و بعد بازگو می‌کند: «Si je comprends bien, le loyer passerait à près de 1290 dollars»."},
+      {"q": "À quelle condition Leila peut-elle emménager le 15 mars ?", "options": ["Si elle paie seulement la moitié du mois", "Si le propriétaire augmente le loyer de trois pour cent", "Si elle paie quand même le mois de mars en entier", "Si elle visite le logement avant samedi"], "answer": 2, "why": "«à condition que vous payiez le mois de mars au complet»؛ عبارت au complet یعنی کامل."},
+      {"q": "Que peut-on dire des réponses de madame Côté ?", "options": ["Elles sont détaillées dès la première question.", "Elles montrent qu'elle ne veut plus céder son bail.", "Elles sont impolies envers Leila.", "Elles sont souvent incomplètes, ce qui oblige Leila à relancer."], "answer": 3, "why": "جواب‌هایی مثل «Oh, presque tout» و «une petite augmentation» مبهم‌اند و لیلا هر بار مجبور می‌شود پیگیری کند: «C'est-à-dire ?»، «Pourriez-vous préciser… ?»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Forfait Duo Liberté : lisez les petits caractères", "fa": "بسته‌ی «دوئو لیبرته»: حروف ریز را هم بخوانید"},
+    "kind": "annonce",
+    "fr": "BORÉAL TÉLÉCOM\nForfait Duo Liberté : Internet et mobile enfin réunis !\n\nPourquoi payer deux factures quand une seule suffit ? Avec le forfait Duo Liberté, profitez d'Internet haute vitesse illimité à la maison et d'un forfait mobile avec appels illimités partout au Canada, à partir de 75 $ par mois*.\n\nVos avantages :\n- installation rapide par un technicien, sur rendez-vous ;\n- modem fourni ;\n- service à la clientèle en français, sept jours sur sept ;\n- un mois gratuit si vous transférez votre numéro actuel**.\n\nEt ce n'est pas tout : en regroupant vos services, vous simplifiez votre budget et vous n'avez plus qu'un seul numéro à composer en cas de problème.\n\nVous déménagez ? Votre forfait vous suit, sous réserve de la disponibilité du réseau à votre nouvelle adresse.\n\nNouveaux arrivants au Canada : aucune vérification de crédit n'est exigée, moyennant un dépôt remboursable.\n\nOffre d'une durée limitée. Appelez-nous au 1 800 555-0142 ou passez dans l'une de nos boutiques pour connaître les modalités.\n\n* Tarif promotionnel en vigueur pendant les 12 premiers mois d'un contrat de 24 mois ; le tarif courant s'applique ensuite. Données mobiles : 20 Go par mois ; des frais supplémentaires s'appliquent au-delà. Frais d'installation et taxes en sus. Des frais de résiliation s'appliquent en cas d'annulation avant l'échéance du contrat.\n** Le mois gratuit est crédité sur la troisième facture.",
+    "fa": "بورئال تله‌کام\nبسته‌ی «دوئو لیبرته»: اینترنت و موبایل، بالاخره یک‌جا!\n\nوقتی یک قبض کافی است، چرا دو قبض بپردازید؟ با بسته‌ی دوئو لیبرته از اینترنت پرسرعتِ نامحدود در خانه و یک طرح موبایل با تماس نامحدود در سراسر کانادا بهره‌مند شوید؛ از ماهی ۷۵ دلار*.\n\nمزیت‌های شما:\n- نصب سریع توسط تکنیسین، با تعیین وقت قبلی؛\n- مودم در اختیار شما قرار می‌گیرد؛\n- خدمات مشتریان به زبان فرانسه، هفت روز هفته؛\n- یک ماه رایگان اگر شماره‌ی فعلی‌تان را منتقل کنید**.\n\nو این همه‌اش نیست: با یکی کردن خدماتتان، حساب‌وکتابتان ساده‌تر می‌شود و اگر مشکلی پیش بیاید فقط باید با یک شماره تماس بگیرید.\n\nاسباب‌کشی می‌کنید؟ بسته‌تان همراهتان می‌آید، مشروط به اینکه شبکه در نشانی جدیدتان در دسترس باشد.\n\nتازه‌واردان به کانادا: در ازای یک ودیعه‌ی قابل‌برگشت، هیچ اعتبارسنجی لازم نیست.\n\nاین پیشنهاد مدت محدودی دارد. برای آگاهی از شرایط، با شماره‌ی 1 800 555-0142 تماس بگیرید یا به یکی از فروشگاه‌های ما سر بزنید.\n\n* قیمت تبلیغاتی در ۱۲ ماه اولِ یک قرارداد ۲۴ماهه معتبر است؛ پس از آن قیمت عادی اعمال می‌شود. داده‌ی موبایل: ۲۰ گیگابایت در ماه؛ بیش از آن هزینه‌ی اضافی دارد. هزینه‌ی نصب و مالیات جداگانه حساب می‌شود. در صورت لغو پیش از سررسید قرارداد، هزینه‌ی فسخ اعمال می‌شود.\n** ماه رایگان در قبض سوم به حساب شما منظور می‌شود.",
+    "questions": [
+      {"q": "Quel est le but de ce document ?", "options": ["Informer les clients d'une hausse de tarif", "Expliquer comment résilier un contrat", "Promouvoir une offre groupée de télécommunications", "Annoncer l'ouverture d'une nouvelle boutique"], "answer": 2, "why": "متن یک آگهی تبلیغاتی است: «Forfait Duo Liberté : Internet et mobile enfin réunis !» و «Offre d'une durée limitée»."},
+      {"q": "Pendant combien de temps le client paie-t-il le tarif de 75 $ par mois ?", "options": ["Pendant la première année seulement", "Pendant les 24 mois du contrat", "Jusqu'à la troisième facture", "Tant qu'il ne déménage pas"], "answer": 0, "why": "«Tarif promotionnel en vigueur pendant les 12 premiers mois d'un contrat de 24 mois»؛ یعنی فقط سال اول."},
+      {"q": "Que peut-on déduire au sujet du prix à partir du treizième mois ?", "options": ["Il restera à 75 $, taxes en sus.", "Il baissera grâce au mois gratuit.", "Il dépendra du nombre d'appels au Canada.", "Il sera différent, sans doute plus élevé, mais l'annonce n'en donne pas le montant."], "answer": 3, "why": "«le tarif courant s'applique ensuite»: قیمتِ ۷۵ دلار «promotionnel» است، پس قیمت عادی بالاتر است، اما مبلغش هیچ‌جا نوشته نشده؛ این دقیقاً سؤالی است که باید پشت تلفن بپرسی."},
+      {"q": "Que doit faire un nouvel arrivant pour profiter de l'offre ?", "options": ["Fournir une vérification de crédit", "Verser une somme qui lui sera rendue plus tard", "Transférer son numéro actuel", "Signer un contrat de 12 mois"], "answer": 1, "why": "«aucune vérification de crédit n'est exigée, moyennant un dépôt remboursable»: یعنی در ازای ودیعه‌ای که بعداً پس داده می‌شود."},
+      {"q": "Pourquoi les conditions marquées d'un astérisque sont-elles placées à la fin ?", "options": ["Pour rappeler que l'offre est d'une durée limitée", "Pour mettre en valeur les avantages et rendre les restrictions moins visibles", "Pour expliquer en détail le fonctionnement du réseau", "Pour encourager le client à résilier avant l'échéance"], "answer": 1, "why": "بالای آگهی فقط مزیت‌ها آمده (illimité، gratuit، à partir de 75 $) و محدودیت‌ها (۱۲ ماه، ۲۰ Go، frais en sus، frais de résiliation) با حروف ریز به آخر رفته‌اند؛ این انتخابِ تبلیغاتیِ نویسنده است."}
+    ]
+  },
+  "pron": {
+    "title": "قیمت و تاریخ با سرعت بالا، در گفت‌وگوی رسمی",
+    "explain": "پشت تلفن، قیمت و تاریخ را تند می‌گویند و فقط یک بار. چند دامِ رایج:\n\n• **۶۰ تا ۹۹**: soixante-quinze (۷۵) با soixante-cinq (۶۵)، و quatre-vingt-quinze (۹۵) با quatre-vingt-cinq (۸۵) خیلی شبیه‌اند. به کلمه‌ی آخر گوش بده.\n• قبل از حرف بی‌صدا، حرف آخرِ six، huit و dix خوانده نمی‌شود: dix dollars («دی دُلار»)، huit mois. قبل از حرف صدادار وصل می‌شوند: dix heures («دیزور») که با deux heures («دُزور») اشتباه می‌شود.\n• روز اول ماه **le premier** است (نه le un): le premier mars. بقیه‌ی روزها عدد معمولی‌اند: le trente juin.\n• هزارگان: mille deux cent cinquante؛ کلمه‌ی mille هیچ‌وقت s نمی‌گیرد.\n\nراه نجات در آزمون: عدد را تکرار کن و تأیید بگیر. این کار هم مؤدبانه و رسمی است (با vous)، هم یک «بازگویی» است که امتیاز دارد.",
+    "examples": [
+      {"fr": "soixante-quinze dollars par mois", "fa": "ماهی ۷۵ دلار؛ با soixante-cinq (۶۵) اشتباه نشود."},
+      {"fr": "du premier mars au trente juin", "fa": "از اول مارس تا سی‌ام ژوئن؛ برای روز اول ماه premier می‌گوییم."},
+      {"fr": "un contrat de vingt-quatre mois", "fa": "یک قرارداد ۲۴ماهه؛ در vingt-quatre حرف t خوانده می‌شود."},
+      {"fr": "à dix heures, pas à deux heures", "fa": "ساعت ده، نه ساعت دو؛ تفاوت فقط در واکه است."},
+      {"fr": "Vous avez bien dit quatre-vingt-quinze dollars ?", "fa": "«فرمودید نود و پنج دلار؟» عدد را تکرار کن تا تأیید بگیری."}
+    ]
+  },
+  "writing": {
+    "prompt": "این آگهی را دیده‌ای: «Assurance locataire à partir de 19 $ par mois. Deux formules. Certaines conditions s'appliquent.» یک ایمیل رسمی ۱۳۰ تا ۱۸۰ کلمه‌ای به شرکت بیمه بنویس و دست‌کم شش سؤال دقیق بپرس: پوشش‌ها و سقف آن‌ها، تفاوت دو طرح، فرانشیز، مدت اعتبار قیمت، شرایط فسخ. از lequel / laquelle، یک ضمیر موصولی مرکب و dans quelle mesure استفاده کن.",
+    "minWords": 130,
+    "model": "Objet : Demande de précisions sur votre assurance locataire\n\nMadame, Monsieur,\n\nJ'ai lu avec intérêt votre publicité pour une assurance locataire à partir de 19 $ par mois. Avant de souscrire, je souhaiterais obtenir quelques précisions.\n\nTout d'abord, pourriez-vous m'indiquer les garanties auxquelles ce tarif donne droit ? Les dégâts d'eau et le vol sont-ils couverts, et jusqu'à quel plafond ? Par ailleurs, votre publicité mentionne deux formules : laquelle conviendrait le mieux à un logement de quatre pièces ?\n\nJ'aimerais également connaître le montant de la franchise en cas de sinistre, ainsi que la période pendant laquelle le tarif annoncé est garanti. Dans quelle mesure la prime peut-elle augmenter lors du renouvellement ?\n\nEnfin, quelles sont les modalités de résiliation ? Suis-je tenue de respecter un préavis et, le cas échéant, une pénalité s'applique-t-elle ?\n\nJe vous remercie d'avance de votre réponse et vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nLeila Ahmadi",
+    "checklist": [
+      "لحن رسمی است: Madame, Monsieur، vous، وارونگی در سؤال‌ها و فرمول پایانی",
+      "دست‌کم شش سؤالِ متفاوت پرسیدم (پوشش، سقف، طرح‌ها، فرانشیز، مدت قیمت، فسخ)",
+      "یک lequel / laquelle و یک ضمیر موصولی مرکب (auxquelles، pendant laquelle…) به کار بردم",
+      "با dans quelle mesure یک سؤالِ «تا چه حد» پرسیدم",
+      "سؤال‌ها را با Tout d'abord / Par ailleurs / Enfin مرتب کردم"
+    ]
+  },
+  "speaking": {
+    "prompt": "آگهی «Forfait Duo Liberté» را که در بخش خواندن دیدی جلوی چشمت بگذار. به شرکت Boréal Télécom زنگ بزن (رسمی، با vous) و حدود ده سؤال بپرس. چیزی را که در آگهی نوشته شده نپرس؛ سراغ چیزهایی برو که مبهم است یا در حروف ریز پنهان شده. دست‌کم یک بار با Si je comprends bien یا Autrement dit حرف طرف را بازگو کن.",
+    "model": "Bonjour monsieur. J'ai lu votre annonce pour le forfait Duo Liberté et j'aimerais obtenir quelques précisions.\nQuel est le tarif courant qui s'applique après les douze premiers mois ?\nÀ combien s'élèvent les frais d'installation ?\nSi je comprends bien, je m'engage pour vingt-quatre mois : quels sont les frais de résiliation si je dois annuler avant l'échéance ?\nLes vingt gigaoctets de données sont-ils valables partout au Canada, et que se passe-t-il si je les dépasse ?\nQuel est le montant du dépôt demandé aux nouveaux arrivants, et dans quel délai est-il remboursé ?\nDans quelle mesure la vitesse de connexion est-elle garantie ?\nLe mois gratuit est crédité sur la troisième facture : autrement dit, je paie normalement les deux premiers mois ?\nLes appels vers l'étranger sont-ils inclus, ou faut-il payer un supplément ?\nQuel est le délai pour obtenir un rendez-vous avec le technicien ?\nPourriez-vous m'envoyer ces conditions par écrit avant que je prenne ma décision ?\nJe vous remercie de ces précisions, monsieur. Bonne journée !",
+    "hints": [
+      "J'appelle au sujet de votre annonce.",
+      "Pourriez-vous préciser… ?",
+      "Si je comprends bien, …",
+      "C'est-à-dire ?",
+      "Dans quelle mesure… ?",
+      "Autrement dit, … ?"
+    ]
+  },
+  "tefTip": "در بخش A آزمون شفاهی TEF Canada (۵ دقیقه) باید درباره‌ی یک آگهی حدود ده سؤال متنوع بپرسی، رسمی و با vous. آزمونگر عمداً جواب‌های ناقص می‌دهد و کسی نمره‌ی خوب می‌گیرد که پیگیری کند: «C'est-à-dire ?»، «Si je comprends bien…»، «Dans quelle mesure… ?». چیزی را که در آگهی نوشته شده نپرس؛ سراغ چیزهایی برو که نوشته نشده، مثل ستاره‌ها و «certaines conditions»."
+}
