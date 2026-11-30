@@ -1,0 +1,177 @@
+{
+  "id": "b1-12",
+  "level": "B1",
+  "order": 12,
+  "emoji": "🥗",
+  "title": {"fr": "Santé et modes de vie", "fa": "سبک زندگی و تضاد", "en": "Lifestyles, concession"},
+  "goals": [
+    "درباره‌ی سبک زندگی، تغذیه، خواب و استرس حرف بزنم و نظر بدهم",
+    "با bien que، même si، malgré و alors que تضاد و «با این‌که» را بیان کنم",
+    "h aspiré را از h muet تشخیص بدهم (l'hôpital ولی le hockey)"
+  ],
+  "vocab": [
+    {"fr": "le mode de vie", "fa": "سبک زندگی", "en": "lifestyle", "pos": "n", "g": "m", "ex": {"fr": "Elle a changé de mode de vie après son accident.", "fa": "بعد از تصادفش سبک زندگی‌اش را عوض کرد."}, "note": "دقت کن: le mode (شیوه) مذکر است، ولی la mode (مُد لباس) مؤنث."},
+    {"fr": "l'alimentation", "fa": "تغذیه؛ خوراک", "en": "diet; nutrition", "pos": "n", "g": "f", "ex": {"fr": "Une bonne alimentation protège le cœur.", "fa": "تغذیه‌ی خوب از قلب محافظت می‌کند."}, "note": "یعنی آنچه هر روز می‌خوری. ولی «رژیم لاغری» می‌شود le régime."},
+    {"fr": "équilibré", "fa": "متعادل", "en": "balanced", "pos": "adj", "ex": {"fr": "Je prépare des repas équilibrés pour mes enfants.", "fa": "برای بچه‌هایم غذاهای متعادل درست می‌کنم."}, "note": "در گفتار می‌گویند manger équilibré = متعادل غذا خوردن."},
+    {"fr": "le sommeil", "fa": "خواب", "en": "sleep", "pos": "n", "g": "m", "ex": {"fr": "Le sommeil est essentiel pour la mémoire.", "fa": "خواب برای حافظه ضروری است."}, "note": "avoir sommeil = خواب‌آلود بودن. «رؤیا» چیز دیگری است: le rêve."},
+    {"fr": "sédentaire", "fa": "کم‌تحرک؛ پشت‌میزنشین", "en": "sedentary", "pos": "adj", "ex": {"fr": "Mon travail de bureau est très sédentaire.", "fa": "کار اداری من خیلی کم‌تحرک است."}, "note": "مذکر و مؤنثش یکی است. اسمش: la sédentarité (کم‌تحرکی)."},
+    {"fr": "le surpoids", "fa": "اضافه‌وزن", "en": "overweight", "pos": "n", "g": "m", "ex": {"fr": "Le médecin dit que je suis en surpoids.", "fa": "دکتر می‌گوید اضافه‌وزن دارم."}, "note": "être en surpoids = اضافه‌وزن داشتن. ds آخر خوانده نمی‌شود: «سورپوآ»."},
+    {"fr": "le régime", "fa": "رژیم (غذایی)", "en": "diet", "pos": "n", "g": "m", "ex": {"fr": "Il suit un régime sans sel.", "fa": "او رژیم بدون نمک دارد."}, "note": "همان «رژیم» فارسی است. suivre un régime یا être au régime = رژیم گرفتن."},
+    {"fr": "grignoter", "fa": "ریزه‌خواری کردن؛ ناخنک زدن", "en": "to snack; to nibble", "pos": "v", "ex": {"fr": "Je grignote souvent devant la télévision.", "fa": "اغلب جلوی تلویزیون ریزه‌خواری می‌کنم."}, "note": "gn مثل «نْی» خوانده می‌شود: «گرینیُته»."},
+    {"fr": "transformé", "fa": "فراوری‌شده", "en": "processed", "pos": "adj", "ex": {"fr": "Évitez les aliments transformés, trop salés.", "fa": "از غذاهای فراوری‌شده که خیلی شورند دوری کنید."}, "note": "les aliments transformés = غذاهای صنعتی و آماده. از فعل transformer (تبدیل کردن) می‌آید."},
+    {"fr": "la malbouffe", "fa": "غذای ناسالم؛ هله‌هوله", "en": "junk food", "pos": "n", "g": "f", "ex": {"fr": "La malbouffe coûte souvent moins cher.", "fa": "غذای ناسالم اغلب ارزان‌تر تمام می‌شود."}, "note": "کلمه‌ای غیررسمی است (mal + bouffe) ولی در رسانه‌های کبک و فرانسه خیلی رایج است."},
+    {"fr": "l'activité physique", "fa": "فعالیت بدنی", "en": "physical activity", "pos": "n", "g": "f", "ex": {"fr": "Trente minutes d'activité physique par jour suffisent.", "fa": "روزی سی دقیقه فعالیت بدنی کافی است."}, "note": "در متن‌های بهداشتی به‌جای le sport همین را می‌گویند، چون پیاده‌روی و کار خانه را هم شامل می‌شود."},
+    {"fr": "se détendre", "fa": "آرام شدن؛ خستگی درکردن", "en": "to relax", "pos": "v", "ex": {"fr": "Je lis un roman pour me détendre.", "fa": "برای آرام شدن رمان می‌خوانم."}, "note": "صرفش مثل attendre است: je me détends, je me suis détendu. اسمش: la détente."},
+    {"fr": "l'épuisement", "fa": "فرسودگی؛ خستگی مفرط", "en": "exhaustion; burnout", "pos": "n", "g": "m", "ex": {"fr": "Elle est en arrêt de travail pour épuisement.", "fa": "او به خاطر فرسودگی در مرخصی استعلاجی است."}, "note": "در کبک به‌جای burn-out می‌گویند l'épuisement professionnel. صفتش épuisé است (ازپاافتاده)."},
+    {"fr": "l'anxiété", "fa": "اضطراب", "en": "anxiety", "pos": "n", "g": "f", "ex": {"fr": "L'anxiété l'empêche de dormir.", "fa": "اضطراب نمی‌گذارد بخوابد."}, "note": "صفتش anxieux / anxieuse است. پسوند té- → مؤنث."},
+    {"fr": "la santé mentale", "fa": "سلامت روان", "en": "mental health", "pos": "n", "g": "f", "ex": {"fr": "On parle plus de santé mentale aujourd'hui.", "fa": "امروز بیشتر از سلامت روان حرف می‌زنند."}},
+    {"fr": "la prévention", "fa": "پیشگیری", "en": "prevention", "pos": "n", "g": "f", "ex": {"fr": "La prévention coûte moins cher que les soins.", "fa": "پیشگیری از درمان ارزان‌تر تمام می‌شود."}, "note": "فعلش prévenir دو معنی دارد: «پیشگیری کردن» و «از قبل خبر دادن»."},
+    {"fr": "le dépistage", "fa": "غربالگری", "en": "screening", "pos": "n", "g": "m", "ex": {"fr": "Mon médecin m'a proposé un test de dépistage.", "fa": "پزشکم یک آزمایش غربالگری به من پیشنهاد کرد."}, "note": "یعنی آزمایش برای پیدا کردن بیماری قبل از این‌که نشانه‌ای داشته باشد. پسوند age- → مذکر."},
+    {"fr": "le tabagisme", "fa": "استعمال دخانیات", "en": "smoking (as a health issue)", "pos": "n", "g": "m", "ex": {"fr": "La ville lutte contre le tabagisme.", "fa": "شهر با استعمال دخانیات مبارزه می‌کند."}, "note": "کلمه‌ی رسمی و رسانه‌ای است. در گفتار می‌گویند fumer (سیگار کشیدن). «دخانیات» = le tabac که c آخرش خوانده نمی‌شود."},
+    {"fr": "nuire à", "fa": "آسیب زدن به؛ ضرر داشتن برای", "en": "to harm", "pos": "v", "ex": {"fr": "Le manque de sommeil nuit à la concentration.", "fa": "کم‌خوابی به تمرکز آسیب می‌زند."}, "note": "صرفش مثل conduire است: il nuit, ils nuisent. همیشه با à می‌آید."},
+    {"fr": "nocif", "fa": "مضر؛ زیان‌آور", "en": "harmful", "pos": "adj", "ex": {"fr": "Ce produit est nocif pour les poumons.", "fa": "این ماده برای ریه‌ها مضر است."}, "note": "مؤنث: nocive. همیشه با pour می‌آید: nocif pour la santé."},
+    {"fr": "bénéfique", "fa": "مفید؛ سودمند", "en": "beneficial", "pos": "adj", "ex": {"fr": "La marche est bénéfique pour le moral.", "fa": "پیاده‌روی برای روحیه مفید است."}, "note": "متضاد nocif است. مذکر و مؤنثش یکی است."},
+    {"fr": "l'espérance de vie", "fa": "امید به زندگی", "en": "life expectancy", "pos": "n", "g": "f", "ex": {"fr": "L'espérance de vie augmente dans ce pays.", "fa": "امید به زندگی در این کشور بالا می‌رود."}, "note": "ترکیبش درست مثل فارسی است: espérance (امید) + de vie (به زندگی)."},
+    {"fr": "la maladie chronique", "fa": "بیماری مزمن", "en": "chronic illness", "pos": "n", "g": "f", "ex": {"fr": "Le diabète est une maladie chronique.", "fa": "دیابت یک بیماری مزمن است."}, "note": "در chronique حروف ch مثل «ک» خوانده می‌شود: «کرونیک»."},
+    {"fr": "garder la forme", "fa": "روی فرم ماندن؛ سرحال ماندن", "en": "to stay in shape", "pos": "expr", "ex": {"fr": "Je nage pour garder la forme.", "fa": "برای این‌که روی فرم بمانم شنا می‌کنم."}, "note": "همان «فرم» فارسی است. être en forme = سرحال بودن."},
+    {"fr": "la liste d'attente", "fa": "فهرست انتظار", "en": "waiting list", "pos": "n", "g": "f", "ex": {"fr": "Nous sommes sur la liste d'attente depuis un an.", "fa": "یک سال است که در فهرست انتظاریم."}, "note": "در کانادا برای پیدا کردن پزشک خانواده معمولاً باید در فهرست انتظار ثبت‌نام کنی."},
+    {"fr": "la clinique sans rendez-vous", "fa": "درمانگاه بدون نوبت", "en": "walk-in clinic", "pos": "n", "g": "f", "ex": {"fr": "Je suis allé à la clinique sans rendez-vous.", "fa": "به درمانگاه بدون نوبت رفتم."}, "note": "در کانادا برای مشکل‌های غیراورژانسی، وقتی پزشکت در دسترس نیست، به این‌جا می‌روند."},
+    {"fr": "se priver de", "fa": "خود را محروم کردن از", "en": "to deprive oneself of; to go without", "pos": "v", "ex": {"fr": "Elle ne se prive pas de dessert.", "fa": "او خودش را از دسر محروم نمی‌کند."}, "note": "بعد از de حرف تعریف نمی‌آید: se priver de sucre."},
+    {"fr": "souffrir de", "fa": "رنج بردن از؛ مبتلا بودن به", "en": "to suffer from", "pos": "v", "ex": {"fr": "Mon père souffre de diabète depuis dix ans.", "fa": "پدرم ده سال است دیابت دارد."}, "note": "صرفش مثل ouvrir است: je souffre, j'ai souffert."},
+    {"fr": "le manque", "fa": "کمبود؛ نبودِ", "en": "lack", "pos": "n", "g": "m", "ex": {"fr": "Le manque d'exercice est mauvais pour le cœur.", "fa": "کم‌تحرکی برای قلب بد است."}, "note": "le manque de + اسم بدون حرف تعریف: le manque de temps. فعلش manquer de است."},
+    {"fr": "sauter un repas", "fa": "یک وعده غذا را نخوردن", "en": "to skip a meal", "pos": "expr", "ex": {"fr": "Je saute souvent un repas quand je travaille.", "fa": "وقتی کار می‌کنم اغلب یک وعده را نمی‌خورم."}, "note": "sauter در اصل یعنی «پریدن»؛ این‌جا یعنی «از روی چیزی پریدن و انجامش ندادن»."}
+  ],
+  "phrases": [
+    {"fr": "Je mange équilibré, même si c'est difficile.", "fa": "متعادل غذا می‌خورم، حتی اگر سخت باشد.", "en": "I eat a balanced diet, even if it's hard."},
+    {"fr": "Bien qu'il soit fatigué, il fait du sport.", "fa": "با این‌که خسته است، ورزش می‌کند.", "en": "Although he is tired, he exercises."},
+    {"fr": "Malgré le stress, je dors assez bien.", "fa": "با وجود استرس، نسبتاً خوب می‌خوابم.", "en": "Despite the stress, I sleep fairly well."},
+    {"fr": "Il faudrait que tu dormes davantage.", "fa": "باید بیشتر بخوابی.", "en": "You should sleep more."},
+    {"fr": "Je n'arrive pas à me détendre.", "fa": "نمی‌توانم آرام بشوم.", "en": "I can't manage to relax."},
+    {"fr": "Le tabac nuit gravement à la santé.", "fa": "دخانیات به‌شدت به سلامتی آسیب می‌زند.", "en": "Tobacco seriously harms your health."},
+    {"fr": "J'essaie de bouger un peu chaque jour.", "fa": "سعی می‌کنم هر روز کمی تحرک داشته باشم.", "en": "I try to move a little every day."},
+    {"fr": "Tu devrais éviter de sauter des repas.", "fa": "بهتر است وعده‌های غذا را حذف نکنی.", "en": "You should avoid skipping meals."},
+    {"fr": "Je suis sur une liste d'attente.", "fa": "در فهرست انتظار هستم.", "en": "I am on a waiting list."},
+    {"fr": "Elle a arrêté de fumer l'an dernier.", "fa": "او پارسال سیگار را ترک کرد.", "en": "She quit smoking last year."},
+    {"fr": "Je marche beaucoup, alors que lui conduit partout.", "fa": "من زیاد پیاده می‌روم، در حالی که او همه‌جا با ماشین می‌رود.", "en": "I walk a lot, whereas he drives everywhere."},
+    {"fr": "Prends soin de toi, c'est important.", "fa": "مراقب خودت باش، مهم است.", "en": "Take care of yourself, it's important."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Bien que + subjonctif, même si + indicatif", "fa": "«با این‌که» و «حتی اگر»"},
+      "explain": "هر دو یعنی «با این‌که / هرچند»، ولی وجه فعلِ بعدشان فرق دارد:\n\n**bien que + subjonctif**: Bien qu'il **soit** fatigué, il sort. (رسمی‌تر، مناسب نوشتار)\n**même si + indicatif**: Même s'il **est** fatigué, il sort. (رایج در گفتار)\n\nدام ترجمه: در فارسی بعد از «با این‌که» فعل اخباری می‌آید (با این‌که خسته **است**)، ولی در فرانسه bien que همیشه subjonctif می‌خواهد. پس «bien qu'il est» غلط است.\n\nتفاوت معنایی کوچک: bien que درباره‌ی یک واقعیت است (او واقعاً خسته است)؛ même si می‌تواند فرض هم باشد (حتی اگر خسته باشد). بعد از même si هیچ‌وقت futur یا conditionnel نمی‌آید: même s'il **fait** froid demain.\n\nصرف‌های پرکاربرد subjonctif را مرور کن: soit، ait، fasse، puisse، sache، aille.\n\nجلوی il و ils: bien qu'il، même s'il؛ ولی même si elle.",
+      "table": [
+        ["bien que + subjonctif", "Bien qu'elle ait le temps, …", "با این‌که وقت دارد، …"],
+        ["même si + indicatif", "Même si elle a le temps, …", "حتی اگر وقت داشته باشد، …"]
+      ],
+      "examples": [
+        {"fr": "Bien que je fasse attention, je grossis.", "fa": "با این‌که مراقبم، چاق می‌شوم."},
+        {"fr": "Même si je suis fatigué, je vais courir.", "fa": "حتی اگر خسته باشم، می‌روم بدوم."},
+        {"fr": "Bien qu'il sache que c'est nocif, il fume un paquet par jour.", "fa": "با این‌که می‌داند مضر است، روزی یک پاکت سیگار می‌کشد."},
+        {"fr": "Je ne changerai pas d'avis, même si tu insistes.", "fa": "نظرم را عوض نمی‌کنم، حتی اگر اصرار کنی."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Bien qu'il ___ fatigué, il va au gym trois fois par semaine.", "answer": "soit", "options": ["est", "soit", "sera", "était"], "fa": "با این‌که خسته است، هفته‌ای سه بار به باشگاه می‌رود.", "why": "بعد از bien que همیشه subjonctif می‌آید: il soit."},
+        {"type": "cloze", "fr": "Même si elle ___ peu, elle se sent en forme.", "answer": "dort", "options": ["dorme", "dormira", "dort", "dormir"], "fa": "حتی اگر کم بخوابد، احساس سرحالی می‌کند.", "why": "بعد از même si فعل indicatif می‌آید، نه subjonctif و نه futur: elle dort."},
+        {"type": "cloze", "fr": "___ je fasse attention à mon alimentation, je grignote le soir.", "answer": "Bien que", "options": ["Même si", "Parce que", "Bien que", "Alors que"], "fa": "با این‌که مراقب تغذیه‌ام هستم، شب‌ها ریزه‌خواری می‌کنم.", "why": "فعل fasse در وجه subjonctif است و از این چهار کلمه فقط bien que subjonctif می‌گیرد."},
+        {"type": "cloze", "fr": "___ je fais du sport, je n'arrive pas à maigrir.", "answer": "Même si", "options": ["Même si", "Bien que", "Malgré", "Pour que"], "fa": "حتی با این‌که ورزش می‌کنم، نمی‌توانم لاغر شوم.", "why": "فعل fais در وجه indicatif است؛ bien que و pour que به subjonctif نیاز دارند و بعد از malgré فقط اسم می‌آید."},
+        {"type": "cloze", "fr": "Bien que nous ___ un médecin de famille, l'attente est longue.", "answer": "ayons", "options": ["avons", "aurons", "avions", "ayons"], "fa": "با این‌که پزشک خانواده داریم، انتظار طولانی است.", "why": "subjonctif فعل avoir برای nous می‌شود ayons."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Bien qu'elle sait que c'est nocif, elle fume.", "Bien qu'elle sache que c'est nocif, elle fume.", "Bien qu'elle saura que c'est nocif, elle fume."], "answer": 1, "why": "بعد از bien que باید subjonctif بیاید و subjonctif فعل savoir می‌شود sache."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Bien que le médecin lui dit de se reposer, il travaille.", "Même si le médecin lui dise de se reposer, il travaille.", "Bien que le médecin lui dise de se reposer, il travaille."], "answer": 2, "why": "bien que با subjonctif (dise) می‌آید و même si با indicatif (dit)؛ فقط جمله‌ی سوم این قاعده را رعایت کرده است."},
+        {"type": "cloze", "fr": "Je viendrai marcher avec toi même s'il ___ froid.", "answer": "fait", "options": ["fasse", "fera", "ferait", "fait"], "fa": "حتی اگر هوا سرد باشد، می‌آیم با تو پیاده‌روی کنم.", "why": "بعد از même si (مثل si) فقط indicatif présent می‌آید، حتی وقتی درباره‌ی آینده حرف می‌زنیم."},
+        {"type": "order", "fr": "Bien qu'il pleuve, elle sort courir.", "fa": "با این‌که باران می‌بارد، برای دویدن بیرون می‌رود."},
+        {"type": "order", "fr": "Même si je suis stressé, je dors bien.", "fa": "حتی اگر استرس داشته باشم، خوب می‌خوابم."}
+      ]
+    },
+    {
+      "title": {"fr": "Malgré + nom, alors que + indicatif", "fa": "«با وجودِ» و «در حالی که»"},
+      "explain": "**malgré + اسم** = با وجودِ / علی‌رغمِ. بعدش فقط اسم (یا ضمیر) می‌آید، نه جمله:\nMalgré **la pluie**, il court. / Malgré **sa fatigue**, elle travaille.\nاگر فعل داری، باید bien que یا même si بگویی: Bien qu'il pleuve… در فرانسه‌ی معیار «malgré que» ننویس.\n\n**alors que + indicatif** = در حالی که. دو واقعیت را روبه‌روی هم می‌گذارد:\nJe dors huit heures, **alors que** mon mari dort cinq heures.\nگاهی هم مثل bien que کمی تعجب یا انتقاد در خودش دارد: Il fume **alors qu'**il est malade.\n\nخلاصه‌ی این درس:\nmalgré → اسم\nalors que و même si → indicatif\nbien que → subjonctif\n\nیک عبارت آماده: **malgré tout** = با همه‌ی این‌ها.\n\nاشتباه رایج فارسی‌زبان‌ها: چون «با وجود این‌که» در فارسی جمله می‌گیرد، بعد از malgré هم جمله می‌گذارند.",
+      "table": [
+        ["malgré + nom", "Malgré le froid, …", "با وجود سرما، …"],
+        ["alors que + indicatif", "… alors qu'il est malade.", "… در حالی که مریض است."],
+        ["bien que + subjonctif", "Bien qu'il soit malade, …", "با این‌که مریض است، …"]
+      ],
+      "examples": [
+        {"fr": "Malgré son âge, ma grand-mère marche tous les jours.", "fa": "مادربزرگم با وجود سنش هر روز پیاده‌روی می‌کند."},
+        {"fr": "Je cuisine tous les soirs, alors que mon frère commande toujours.", "fa": "من هر شب آشپزی می‌کنم، در حالی که برادرم همیشه غذا سفارش می‌دهد."},
+        {"fr": "Il continue à fumer alors qu'il tousse beaucoup.", "fa": "او به سیگار کشیدن ادامه می‌دهد، در حالی که خیلی سرفه می‌کند."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "___ la pluie, ils ont marché une heure.", "answer": "Malgré", "options": ["Bien que", "Malgré", "Même si", "Alors que"], "fa": "با وجود باران، یک ساعت پیاده‌روی کردند.", "why": "بعد از جای خالی فقط یک اسم آمده (la pluie)، پس malgré لازم است؛ سه گزینه‌ی دیگر جمله‌ی کامل می‌خواهند."},
+        {"type": "cloze", "fr": "Mon frère dort huit heures, ___ moi, je dors à peine cinq heures.", "answer": "alors que", "options": ["alors que", "malgré", "bien que", "pour que"], "fa": "برادرم هشت ساعت می‌خوابد، در حالی که من به‌زور پنج ساعت می‌خوابم.", "why": "دو واقعیت مقایسه شده‌اند و فعل dors در وجه indicatif است، پس alors que درست است."},
+        {"type": "cloze", "fr": "Malgré ___, elle continue à travailler douze heures par jour.", "answer": "sa fatigue", "options": ["elle est fatiguée", "être fatiguée", "sa fatigue"], "fa": "با وجود خستگی‌اش، همچنان روزی دوازده ساعت کار می‌کند.", "why": "بعد از malgré فقط اسم می‌آید (sa fatigue)، نه جمله و نه مصدر."},
+        {"type": "cloze", "fr": "Il fume encore ___ les conseils de son médecin.", "answer": "malgré", "options": ["alors que", "même si", "bien que", "malgré"], "fa": "با وجود توصیه‌های پزشکش هنوز سیگار می‌کشد.", "why": "les conseils de son médecin یک گروه اسمی است و فعل ندارد، پس فقط malgré ممکن است."},
+        {"type": "cloze", "fr": "Beaucoup d'adultes dorment peu, alors que le sommeil ___ essentiel.", "answer": "est", "options": ["soit", "est", "être"], "fa": "خیلی از بزرگسالان کم می‌خوابند، در حالی که خواب ضروری است.", "why": "بعد از alors que فعل در وجه indicatif می‌آید: est."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Malgré il est malade, il travaille.", "Malgré sa maladie, il travaille.", "Malgré d'être malade, il travaille."], "answer": 1, "why": "malgré مستقیم با اسم می‌آید: malgré sa maladie."},
+        {"type": "choice", "q": "کدام جمله همان معنیِ «Bien qu'il soit stressé, il dort bien.» را دارد؟", "options": ["Grâce à son stress, il dort bien.", "À cause de son stress, il dort bien.", "Malgré son stress, il dort bien."], "answer": 2, "why": "bien que + جمله همان معنیِ malgré + اسم را دارد؛ grâce à و à cause de علت را نشان می‌دهند، نه تضاد."},
+        {"type": "cloze", "fr": "Je vais au gym ___ je n'ai pas toujours envie d'y aller.", "answer": "même si", "options": ["malgré", "même si", "bien que", "pour que"], "fa": "به باشگاه می‌روم، حتی اگر همیشه حوصله‌ی رفتن نداشته باشم.", "why": "فعل ai در وجه indicatif است؛ bien que و pour que به subjonctif (aie) نیاز دارند و malgré جمله نمی‌گیرد."},
+        {"type": "order", "fr": "Malgré le froid, je cours chaque matin.", "fa": "با وجود سرما، هر روز صبح می‌دوم."},
+        {"type": "order", "fr": "Il fume alors qu'il est malade.", "fa": "او سیگار می‌کشد، در حالی که مریض است."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Chronique santé à la radio", "fa": "برنامه‌ی سلامت در رادیو"},
+    "context": "در یک برنامه‌ی رادیویی در کبک، مجری (کاترین) با یک پزشک خانواده درباره‌ی خواب، تغذیه و کمبود وقت گفت‌وگو می‌کند.",
+    "lines": [
+      {"s": "A", "name": "Catherine", "fr": "Bonjour et bienvenue à notre chronique santé. Aujourd'hui, je reçois la docteure Hélène Gagnon, médecin de famille à Sherbrooke. Bonjour, docteure.", "fa": "سلام و به برنامه‌ی سلامت ما خوش آمدید. امروز میزبان دکتر هلن گانیون، پزشک خانواده در شربروک، هستم. سلام دکتر."},
+      {"s": "B", "name": "Docteure Gagnon", "fr": "Bonjour, Catherine.", "fa": "سلام کاترین."},
+      {"s": "A", "name": "Catherine", "fr": "Vous dites que vos patients connaissent les règles d'une vie saine. Pourtant, ils ne les appliquent pas. Pourquoi ?", "fa": "شما می‌گویید بیمارانتان قواعد زندگی سالم را می‌دانند. با این حال به آن‌ها عمل نمی‌کنند. چرا؟"},
+      {"s": "B", "name": "Docteure Gagnon", "fr": "C'est vrai. Bien qu'ils sachent qu'il faut bouger et bien manger, la plupart manquent de temps. Entre le travail et les enfants, ils grignotent et ils sautent des repas.", "fa": "درست است. با این‌که می‌دانند باید تحرک داشت و خوب غذا خورد، بیشترشان وقت کم می‌آورند. بین کار و بچه‌ها، ریزه‌خواری می‌کنند و وعده‌های غذا را حذف می‌کنند."},
+      {"s": "A", "name": "Catherine", "fr": "Et le sommeil ?", "fa": "و خواب؟"},
+      {"s": "B", "name": "Docteure Gagnon", "fr": "C'est le problème numéro un dans mon bureau. Beaucoup de gens dorment moins de six heures, alors qu'un adulte a besoin de sept à huit heures. Le manque de sommeil nuit à la mémoire et augmente l'anxiété.", "fa": "این مشکل شماره‌ی یک در مطب من است. خیلی‌ها کمتر از شش ساعت می‌خوابند، در حالی که یک بزرگسال به هفت تا هشت ساعت نیاز دارد. کم‌خوابی به حافظه آسیب می‌زند و اضطراب را بیشتر می‌کند."},
+      {"s": "A", "name": "Catherine", "fr": "Que conseillez-vous à quelqu'un qui est très occupé ?", "fa": "به کسی که خیلی سرش شلوغ است چه توصیه‌ای می‌کنید؟"},
+      {"s": "B", "name": "Docteure Gagnon", "fr": "De commencer petit. Même si vous avez seulement dix minutes, allez marcher. Malgré le froid, une promenade en hiver est très bénéfique.", "fa": "این‌که از کم شروع کند. حتی اگر فقط ده دقیقه وقت دارید، بروید پیاده‌روی. با وجود سرما، یک قدم زدن در زمستان خیلی مفید است."},
+      {"s": "A", "name": "Catherine", "fr": "Faut-il suivre un régime strict ?", "fa": "آیا باید رژیم سفت‌وسخت گرفت؟"},
+      {"s": "B", "name": "Docteure Gagnon", "fr": "Non, je ne crois pas aux régimes. Je préfère que mes patients mangent de tout, sans se priver, mais en évitant les aliments transformés.", "fa": "نه، من به رژیم‌ها اعتقادی ندارم. ترجیح می‌دهم بیمارانم از همه‌چیز بخورند، بدون این‌که خودشان را محروم کنند، ولی از غذاهای فراوری‌شده دوری کنند."},
+      {"s": "A", "name": "Catherine", "fr": "Un dernier conseil pour nos auditeurs ?", "fa": "آخرین توصیه برای شنوندگان ما؟"},
+      {"s": "B", "name": "Docteure Gagnon", "fr": "N'attendez pas d'être malade pour consulter. La prévention reste le meilleur médicament. Et prenez le temps de vous détendre chaque jour.", "fa": "برای رفتن پیش پزشک منتظر نمانید تا مریض شوید. پیشگیری همچنان بهترین دارو است. و هر روز برای آرام شدن وقت بگذارید."}
+    ],
+    "questions": [
+      {"q": "Qui est l'invitée de l'émission ?", "options": ["Une nutritionniste de Montréal", "Une médecin de famille de Sherbrooke", "Une professeure de sport", "Une journaliste spécialisée en santé"], "answer": 1, "why": "مجری او را این‌طور معرفی می‌کند: «la docteure Hélène Gagnon, médecin de famille à Sherbrooke»."},
+      {"q": "Selon elle, pourquoi les gens ne suivent-ils pas les règles d'une vie saine ?", "options": ["Ils ne connaissent pas ces règles.", "Ils n'ont pas assez d'argent.", "Ils n'ont pas assez de temps.", "Ils ne font pas confiance aux médecins."], "answer": 2, "why": "دکتر می‌گوید: «Bien qu'ils sachent […], la plupart manquent de temps»؛ قواعد را می‌دانند ولی وقت ندارند."},
+      {"q": "Quel est le problème le plus fréquent chez ses patients ?", "options": ["Le manque de sommeil", "Le surpoids", "Le tabagisme"], "answer": 0, "why": "در جواب سؤال درباره‌ی خواب می‌گوید: «C'est le problème numéro un dans mon bureau»."},
+      {"q": "Que pense la docteure Gagnon des régimes stricts ?", "options": ["Elle les recommande à tous ses patients.", "Elle les trouve utiles en hiver.", "Elle n'y est pas favorable."], "answer": 2, "why": "می‌گوید «je ne crois pas aux régimes» و ترجیح می‌دهد بیمارانش «mangent de tout, sans se priver»."},
+      {"q": "Que peut-on déduire du conseil de « commencer petit » ?", "options": ["Il faut s'inscrire dans un centre sportif.", "Un peu d'exercice vaut mieux que pas d'exercice du tout.", "Il vaut mieux ne pas sortir quand il fait froid."], "answer": 1, "why": "می‌گوید «Même si vous avez seulement dix minutes, allez marcher»؛ یعنی همان مقدار کم هم ارزش دارد و سرما هم بهانه نیست."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Bouger plus, même en hiver", "fa": "تحرک بیشتر، حتی در زمستان"},
+    "kind": "article",
+    "fr": "Sherbrooke — Un sondage réalisé cet automne auprès de 800 employés de bureau de la région montre que leur mode de vie reste très sédentaire. Bien que neuf personnes sur dix sachent que l'activité physique est bénéfique pour la santé, seulement une sur trois bouge au moins trente minutes par jour.\n\nLes raisons sont connues : le manque de temps, la fatigue et, bien sûr, l'hiver. « Malgré mes bonnes intentions, je rentre chez moi épuisée et je m'installe devant la télévision », explique Julie, comptable et mère de deux enfants.\n\nPourtant, des solutions simples existent. Une entreprise de la ville offre à ses employés une pause active de quinze minutes chaque après-midi. Même si certains étaient sceptiques au début, la majorité y participe aujourd'hui, et les congés de maladie ont diminué.\n\nPour la kinésiologue Annie Roy, il ne faut pas attendre le printemps. « On n'a pas besoin d'un abonnement coûteux. Marcher, monter les escaliers, pelleter la neige : tout compte », rappelle-t-elle.",
+    "fa": "شربروک — نظرسنجی‌ای که این پاییز از ۸۰۰ کارمند اداری منطقه انجام شده نشان می‌دهد سبک زندگی آن‌ها همچنان بسیار کم‌تحرک است. با این‌که از هر ده نفر نُه نفر می‌دانند فعالیت بدنی برای سلامتی مفید است، فقط یک نفر از هر سه نفر روزی دست‌کم سی دقیقه تحرک دارد.\n\nدلیل‌ها شناخته‌شده‌اند: کمبود وقت، خستگی و البته زمستان. ژولی، حسابدار و مادر دو فرزند، توضیح می‌دهد: «با وجود نیت خوبم، ازپاافتاده به خانه برمی‌گردم و جلوی تلویزیون می‌نشینم.»\n\nبا این حال راه‌حل‌های ساده‌ای وجود دارد. یکی از شرکت‌های شهر هر بعدازظهر یک استراحت فعال پانزده‌دقیقه‌ای به کارمندانش می‌دهد. حتی اگر بعضی‌ها در آغاز تردید داشتند، امروز بیشترشان در آن شرکت می‌کنند و مرخصی‌های استعلاجی کم شده است.\n\nبه نظر آنی روآ، متخصص حرکت‌شناسی، نباید منتظر بهار ماند. او یادآوری می‌کند: «به اشتراک گران‌قیمت نیازی نیست. پیاده‌روی، بالا رفتن از پله‌ها، پارو کردن برف: همه‌اش حساب است.»",
+    "questions": [
+      {"q": "Que montre le sondage ?", "options": ["Les employés de bureau bougent trop peu.", "Les employés ignorent les bienfaits de l'activité physique.", "Les employés font plus de sport en hiver.", "La majorité des employés bouge trente minutes par jour."], "answer": 0, "why": "«leur mode de vie reste très sédentaire» و «seulement une sur trois bouge au moins trente minutes par jour». فایده‌ی ورزش را می‌دانند (neuf sur dix)."},
+      {"q": "Pourquoi Julie ne fait-elle pas d'exercice le soir ?", "options": ["Elle n'aime pas le sport.", "Elle est trop fatiguée après le travail.", "Elle doit s'occuper de ses enfants."], "answer": 1, "why": "خودش می‌گوید: «je rentre chez moi épuisée»؛ épuisée یعنی ازپاافتاده."},
+      {"q": "Quel a été l'effet de la pause active dans l'entreprise ?", "options": ["Les employés quittent le bureau plus tôt.", "La plupart des employés refusent d'y participer.", "Il y a moins d'absences pour maladie."], "answer": 2, "why": "«les congés de maladie ont diminué»: مرخصی‌های استعلاجی کم شده است."},
+      {"q": "Que laisse entendre Annie Roy à propos des centres sportifs ?", "options": ["Ils sont indispensables en hiver.", "Ils ne sont pas nécessaires pour rester actif.", "Ils devraient être gratuits."], "answer": 1, "why": "می‌گوید «On n'a pas besoin d'un abonnement coûteux» و فعالیت‌های ساده‌ی روزمره را مثال می‌زند؛ پس باشگاه لازم نیست."},
+      {"q": "Quel est le but principal de cet article ?", "options": ["Faire la publicité d'une entreprise de Sherbrooke", "Critiquer les employés de bureau", "Expliquer comment pelleter la neige", "Encourager les lecteurs à bouger, même un peu"], "answer": 3, "why": "مقاله بعد از طرح مشکل، راه‌حل‌های ساده نشان می‌دهد و با جمله‌ی «tout compte» تمام می‌شود؛ هدفش تشویق خواننده است."}
+    ]
+  },
+  "pron": {
+    "title": "h aspiré و h muet",
+    "explain": "در فرانسه h هیچ‌وقت تلفظ نمی‌شود (برخلاف «ه» فارسی و h انگلیسی)، ولی دو جور رفتار دارد:\n\nh muet (بیشترِ کلمه‌ها): انگار h وجود ندارد؛ elision و liaison انجام می‌شود: l'hôpital، l'heure، j'habite، les hommes («لِ‌زُم»).\n\nh aspiré: باز هم تلفظ نمی‌شود، ولی مثل یک دیوار است؛ نه elision دارد، نه liaison: le hockey، la hanche، les haricots («لِ اَریکو»)، en haut («آن اُ»).\n\nراه تشخیص متأسفانه فقط حفظ کردن است. در فرهنگ لغت h aspiré را با یک ستاره نشان می‌دهند. پرکاربردها: le hockey، le hasard، la hausse، la honte، le handicap، le héros، le hamburger، le homard، haut، huit.\n\nاشتباه رایج فارسی‌زبان‌ها: تلفظ کردن h مثل «ه». نگو «هُکی»؛ بگو «اُکِ».",
+    "examples": [
+      {"fr": "l'hôpital, les hôpitaux", "fa": "h muet: «لُپیتال» و «لِ‌زُپیتو»، با elision و liaison"},
+      {"fr": "Les enfants jouent au hockey.", "fa": "h aspiré: می‌گوییم au hockey و le hockey، نه «à l'hockey»"},
+      {"fr": "les habitudes alimentaires", "fa": "h muet: با liaison خوانده می‌شود: «لِ‌زَبیتود»"},
+      {"fr": "les haricots verts", "fa": "h aspiré: بدون liaison: «لِ اَریکو»، نه «لِ‌زَریکو»"}
+    ]
+  },
+  "writing": {
+    "prompt": "در یک انجمن اینترنتی این سؤال مطرح شده: «Peut-on vraiment rester en forme quand on travaille à temps plein ?» در ۸۰ تا ۱۰۰ کلمه جواب بده: نظرت را بگو، از تجربه‌ی خودت مثال بزن و دست‌کم سه ساختار تضاد به کار ببر (bien que، même si، malgré، alors que).",
+    "minWords": 80,
+    "model": "Bonjour à tous,\n\nÀ mon avis, oui, c'est possible, même si ce n'est pas toujours facile. Je travaille quarante heures par semaine dans un bureau, donc mon travail est très sédentaire. Bien que je sois souvent fatigué le soir, je marche trente minutes après le souper, malgré le froid. Le midi, mes collègues mangent de la malbouffe, alors que moi, j'apporte un repas équilibré de la maison. Je ne me prive pas de dessert, mais j'évite de grignoter devant la télévision. Le plus important, selon moi, c'est le sommeil : je me couche avant onze heures. Bref, il faut de petites habitudes, pas un régime strict.",
+    "checklist": [
+      "نظرم را از همان جمله‌ی اول گفتم",
+      "bien que را با subjonctif نوشتم (bien que je sois…)",
+      "بعد از malgré فقط اسم آوردم",
+      "دست‌کم پنج واژه‌ی این درس را به کار بردم"
+    ]
+  },
+  "speaking": {
+    "prompt": "دوستت سامان خیلی استرس دارد، کم می‌خوابد و اصلاً ورزش نمی‌کند. قانعش کن که با تو به گروه پیاده‌روی محله (club de marche) بیاید. به بهانه‌هایش («وقت ندارم»، «هوا سرد است») با même si، malgré و bien que جواب بده. با tu حرف بزن، مثل بخش B شفاهی TEF.",
+    "model": "Écoute, Saman, je m'inquiète un peu pour toi. Tu dors mal, tu sautes des repas et tu ne bouges presque plus. Viens avec moi au club de marche du quartier ! C'est le mardi et le jeudi soir, et c'est gratuit. Je sais que tu manques de temps, mais même si tu es très occupé, une heure par semaine, c'est possible. Et malgré le froid, on se sent vraiment bien après. Bien que je sois aussi fatigué que toi après le travail, je dors beaucoup mieux depuis que je marche. Allez, essaie une fois, et si tu n'aimes pas ça, je ne t'en parlerai plus !",
+    "hints": ["Je m'inquiète pour toi, parce que ...", "Même si tu es occupé, ...", "Malgré le froid, ...", "Essaie une fois, tu verras !"]
+  },
+  "tefTip": "در بخش B نوشتاری و گفتاری TEF Canada، وقتی اول حرف طرف مقابل را تا حدی قبول می‌کنی و بعد نظر خودت را می‌گویی (bien que…، même si…، malgré…)، استدلالت پخته‌تر به نظر می‌رسد و ساختارهایت متنوع‌تر می‌شود. فقط مراقب باش: bien que + subjonctif، même si + indicatif، malgré + اسم."
+}
