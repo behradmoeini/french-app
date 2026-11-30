@@ -1,0 +1,181 @@
+{
+  "id": "b1-13",
+  "level": "B1",
+  "order": 13,
+  "emoji": "🍁",
+  "title": {"fr": "Vivre au Canada", "fa": "زندگی در کانادا و فرانسه‌ی کبک", "en": "Living in Canada"},
+  "goals": [
+    "واژه‌ها و اصطلاح‌های رایج کبک را بفهمم (magasiner، dépanneur، tuque، chum…)",
+    "ویژگی‌های تلفظ کبکی را هنگام شنیدن تشخیص بدهم (tu → «تسو»، پرسش با «-tu»)",
+    "با c'est… qui / que و ne… que روی یک بخش جمله تأکید کنم",
+    "فرق دولت فدرال و دولت استانی را ساده توضیح بدهم"
+  ],
+  "vocab": [
+    {"fr": "magasiner", "fa": "خرید کردن؛ مغازه‌گردی کردن", "en": "to shop; to go shopping", "pos": "v", "ex": {"fr": "On magasine souvent le samedi après-midi.", "fa": "ما اغلب شنبه بعدازظهر خرید می‌رویم."}, "note": "مخصوص کبک است. در فرانسه می‌گویند faire les magasins یا faire du shopping. اسمش: le magasinage."},
+    {"fr": "le dépanneur", "fa": "مغازه‌ی کوچک محله؛ سوپری", "en": "convenience store", "pos": "n", "g": "m", "ex": {"fr": "Le dépanneur est ouvert jusqu'à minuit.", "fa": "سوپری محله تا نیمه‌شب باز است."}, "note": "در کبک مغازه‌ای است که تا دیروقت باز است. ولی در فرانسه dépanneur یعنی تعمیرکار ماشین یا لوازم خانگی!"},
+    {"fr": "le char", "fa": "ماشین (محاوره‌ای)", "en": "car (informal)", "pos": "n", "g": "m", "ex": {"fr": "Mon char ne démarre pas ce matin.", "fa": "ماشینم امروز صبح روشن نمی‌شود."}, "note": "در کبک و خودمانی است؛ فقط برای فهمیدن یاد بگیر و خودت بگو la voiture یا l'auto. در فرانسه char یعنی ارابه یا تانک."},
+    {"fr": "la tuque", "fa": "کلاه بافتنی زمستانی", "en": "winter hat; beanie", "pos": "n", "g": "f", "ex": {"fr": "Mets ta tuque, il fait moins quinze.", "fa": "کلاهت را سرت کن، هوا منفی پانزده است."}, "note": "مخصوص کاناداست. در فرانسه به آن le bonnet می‌گویند."},
+    {"fr": "le cellulaire", "fa": "تلفن همراه؛ موبایل", "en": "cell phone", "pos": "n", "g": "m", "ex": {"fr": "J'ai oublié mon cellulaire au bureau.", "fa": "موبایلم را در اداره جا گذاشته‌ام."}, "note": "در کانادا این‌طور می‌گویند (خودمانی: le cell). در فرانسه می‌گویند le portable."},
+    {"fr": "la blonde", "fa": "دوست‌دختر (محاوره‌ای)", "en": "girlfriend (informal)", "pos": "n", "g": "f", "ex": {"fr": "Il habite avec sa blonde à Québec.", "fa": "او با دوست‌دخترش در شهر کبک زندگی می‌کند."}, "note": "در کبک، حتی اگر موهایش مشکی باشد! در فرانسه می‌گویند la copine و آن‌جا une blonde فقط یعنی زن موبور."},
+    {"fr": "le chum", "fa": "دوست‌پسر؛ رفیق (محاوره‌ای)", "en": "boyfriend; buddy (informal)", "pos": "n", "g": "m", "ex": {"fr": "Son chum travaille dans la construction.", "fa": "دوست‌پسرش در کار ساختمان است."}, "note": "در کبک، از انگلیسی آمده و «چام» تلفظ می‌شود. در فرانسه می‌گویند le copain."},
+    {"fr": "la mitaine", "fa": "دستکش بی‌انگشت زمستانی", "en": "mitten", "pos": "n", "g": "f", "ex": {"fr": "J'ai perdu une mitaine dans l'autobus.", "fa": "یک لنگه دستکشم را در اتوبوس گم کردم."}, "note": "مخصوص کاناداست. در فرانسه به آن la moufle می‌گویند."},
+    {"fr": "le bas", "fa": "جوراب", "en": "sock", "pos": "n", "g": "m", "ex": {"fr": "Mets des bas chauds dans tes bottes.", "fa": "توی چکمه‌هایت جوراب گرم بپوش."}, "note": "در کبک به هر جورابی می‌گویند. در فرانسه جوراب معمولی la chaussette است و les bas فقط جوراب بلند زنانه."},
+    {"fr": "le banc de neige", "fa": "توده‌ی برف (کنار خیابان)", "en": "snowbank", "pos": "n", "g": "m", "ex": {"fr": "L'auto est restée prise dans un banc de neige.", "fa": "ماشین در یک توده‌ی برف گیر کرد."}, "note": "مخصوص کاناداست. در فرانسه به آن la congère می‌گویند. c آخرِ banc خوانده نمی‌شود."},
+    {"fr": "le temps des fêtes", "fa": "ایام تعطیلات کریسمس و سال نو", "en": "the holiday season", "pos": "n", "g": "m", "ex": {"fr": "Je retourne à Téhéran pendant le temps des fêtes.", "fa": "در تعطیلات کریسمس و سال نو به تهران برمی‌گردم."}, "note": "در کبک این‌طور می‌گویند. در فرانسه می‌گویند les fêtes de fin d'année. تبریکش: Joyeuses fêtes !"},
+    {"fr": "le breuvage", "fa": "نوشیدنی", "en": "drink; beverage", "pos": "n", "g": "m", "ex": {"fr": "Le breuvage est inclus dans le menu.", "fa": "نوشیدنی در قیمت منو حساب شده است."}, "note": "در کبک رایج است (مثل beverage انگلیسی). در فرانسه می‌گویند la boisson."},
+    {"fr": "la piastre", "fa": "دلار (محاوره‌ای)", "en": "buck; dollar (informal)", "pos": "n", "g": "f", "ex": {"fr": "Ça m'a coûté vingt piastres.", "fa": "بیست دلار برایم آب خورد."}, "note": "در کبک و خودمانی است و معمولاً «پیاس» تلفظ می‌شود. فقط برای فهمیدن یاد بگیر؛ خودت بگو dollar."},
+    {"fr": "niaiser", "fa": "سربه‌سر گذاشتن؛ وقت تلف کردن", "en": "to kid; to fool around", "pos": "v", "ex": {"fr": "Arrête de niaiser, on est en retard !", "fa": "این‌قدر وقت تلف نکن، دیرمان شده!"}, "note": "در کبک و خودمانی است. Tu me niaises ? یعنی «شوخی می‌کنی؟»؛ در فرانسه می‌گویند Tu plaisantes ?"},
+    {"fr": "jaser", "fa": "گپ زدن", "en": "to chat", "pos": "v", "ex": {"fr": "On a jasé pendant deux heures.", "fa": "دو ساعت گپ زدیم."}, "note": "در کبک رایج است. در فرانسه می‌گویند bavarder یا discuter."},
+    {"fr": "achaler", "fa": "کلافه کردن؛ مزاحم شدن (محاوره‌ای)", "en": "to bother; to annoy (informal)", "pos": "v", "ex": {"fr": "Arrête de m'achaler avec tes questions !", "fa": "این‌قدر با سؤال‌هایت کلافه‌ام نکن!"}, "note": "در کبک و خودمانی است. در فرانسه می‌گویند embêter یا déranger."},
+    {"fr": "pantoute", "fa": "اصلاً؛ به‌هیچ‌وجه (محاوره‌ای)", "en": "not at all (informal)", "pos": "adv", "ex": {"fr": "Je ne suis pas fatigué pantoute.", "fa": "اصلاً خسته نیستم."}, "note": "در کبک و خودمانی، به معنی pas du tout است. فقط برای فهمیدن یاد بگیر و در نوشتن به کار نبر."},
+    {"fr": "présentement", "fa": "در حال حاضر؛ الان", "en": "currently; right now", "pos": "adv", "ex": {"fr": "Le directeur est présentement en réunion.", "fa": "مدیر در حال حاضر در جلسه است."}, "note": "در کانادا بسیار رایج است، حتی در متن‌های رسمی. در فرانسه می‌گویند actuellement یا en ce moment."},
+    {"fr": "bienvenue", "fa": "خواهش می‌کنم (در جواب تشکر)", "en": "you're welcome", "pos": "expr", "ex": {"fr": "Merci pour ton aide ! — Bienvenue !", "fa": "ممنون از کمکت! — خواهش می‌کنم!"}, "note": "در کبک، ترجمه‌ی you're welcome است. در فرانسه در جواب merci می‌گویند De rien و bienvenue فقط یعنی «خوش آمدید»."},
+    {"fr": "fédéral", "fa": "فدرال", "en": "federal", "pos": "adj", "ex": {"fr": "Le passeport est un document fédéral.", "fa": "گذرنامه یک مدرک فدرال است."}, "note": "جمع مذکرش fédéraux است. دولت فدرال در اتاوا است و خودمانی به آن le fédéral می‌گویند."},
+    {"fr": "provincial", "fa": "استانی", "en": "provincial", "pos": "adj", "ex": {"fr": "La santé est un domaine provincial.", "fa": "سلامت در حوزه‌ی اختیار استان است."}, "note": "جمع مذکرش provinciaux است. کانادا ده استان (provinces) و سه قلمرو (territoires) دارد."},
+    {"fr": "relever de", "fa": "در حوزه‌ی مسئولیتِ … بودن", "en": "to fall under; to be the responsibility of", "pos": "v", "ex": {"fr": "L'éducation relève des provinces.", "fa": "آموزش در حوزه‌ی مسئولیت استان‌هاست."}, "note": "فعلی رسمی است و صرفش مثل acheter است: il relève، با è."},
+    {"fr": "la sacoche", "fa": "کیف دستی زنانه", "en": "purse; handbag", "pos": "n", "g": "f", "ex": {"fr": "Elle a oublié sa sacoche dans le métro.", "fa": "او کیفش را در مترو جا گذاشته است."}, "note": "در کبک به کیف زنانه می‌گویند. در فرانسه می‌گویند le sac à main و آن‌جا sacoche یعنی کیف بنددار یا کیف دوچرخه."},
+    {"fr": "francophone", "fa": "فرانسوی‌زبان", "en": "French-speaking; French speaker", "pos": "adj", "ex": {"fr": "Mes voisins sont francophones.", "fa": "همسایه‌هایم فرانسوی‌زبان‌اند."}, "note": "متضادش در کانادا anglophone است. کسی که زبان مادری‌اش هیچ‌کدام نیست allophone نامیده می‌شود."},
+    {"fr": "tantôt", "fa": "کمی بعد؛ کمی پیش", "en": "in a little while; a little while ago", "pos": "adv", "ex": {"fr": "Je te rappelle tantôt.", "fa": "کمی بعد دوباره به تو زنگ می‌زنم."}, "note": "در کبک هم برای آینده‌ی نزدیک است، هم گذشته‌ی نزدیک (Je l'ai vu tantôt). در فرانسه می‌گویند tout à l'heure."},
+    {"fr": "l'accent", "fa": "لهجه", "en": "accent", "pos": "n", "g": "m", "ex": {"fr": "J'aime beaucoup l'accent de Montréal.", "fa": "لهجه‌ی مونترآل را خیلی دوست دارم."}, "note": "معنی دیگرش علامت روی حروف است (é, è, ê). t آخر خوانده نمی‌شود."},
+    {"fr": "barrer", "fa": "قفل کردن", "en": "to lock", "pos": "v", "ex": {"fr": "As-tu barré la porte en partant ?", "fa": "موقع رفتن در را قفل کردی؟"}, "note": "در کبک به این معنی است. در فرانسه می‌گویند fermer à clé و آن‌جا barrer یعنی «خط زدن» یا «بستن راه»."},
+    {"fr": "déneiger", "fa": "برف‌روبی کردن", "en": "to clear the snow from", "pos": "v", "ex": {"fr": "La ville déneige les rues pendant la nuit.", "fa": "شهرداری شب‌ها خیابان‌ها را برف‌روبی می‌کند."}, "note": "اسمش le déneigement است. صرفش مثل manger است: nous déneigeons."},
+    {"fr": "c'est correct", "fa": "اشکالی ندارد؛ خوب است", "en": "it's okay; that's fine", "pos": "expr", "ex": {"fr": "Je suis en retard, désolé. — C'est correct !", "fa": "ببخشید، دیر کردم. — اشکالی ندارد!"}, "note": "در کبک خیلی پرکاربرد است. در فرانسه می‌گویند Ce n'est pas grave و آن‌جا correct فقط یعنی «درست»."},
+    {"fr": "faire l'épicerie", "fa": "خرید خوراکی و مایحتاج خانه کردن", "en": "to do the grocery shopping", "pos": "expr", "ex": {"fr": "Je fais l'épicerie le jeudi soir.", "fa": "پنجشنبه شب‌ها خرید خانه را انجام می‌دهم."}, "note": "در کبک این‌طور می‌گویند. در فرانسه می‌گویند faire les courses."}
+  ],
+  "phrases": [
+    {"fr": "On va magasiner en fin de semaine ?", "fa": "آخر هفته برویم خرید؟", "en": "Shall we go shopping this weekend?"},
+    {"fr": "C'est mon chum qui conduit.", "fa": "دوست‌پسرم است که رانندگی می‌کند.", "en": "It's my boyfriend who is driving."},
+    {"fr": "Je n'ai que mon cellulaire sur moi.", "fa": "فقط موبایلم همراهم است.", "en": "I only have my cell phone on me."},
+    {"fr": "Le dépanneur du coin ferme à minuit.", "fa": "سوپری سر کوچه نیمه‌شب می‌بندد.", "en": "The corner store closes at midnight."},
+    {"fr": "N'oublie pas ta tuque, il fait froid !", "fa": "کلاهت یادت نرود، هوا سرد است!", "en": "Don't forget your hat, it's cold!"},
+    {"fr": "C'est correct, ne t'inquiète pas.", "fa": "اشکالی ندارد، نگران نباش.", "en": "It's fine, don't worry."},
+    {"fr": "Tu me niaises ou tu es sérieux ?", "fa": "شوخی می‌کنی یا جدی می‌گویی؟", "en": "Are you kidding me or are you serious?"},
+    {"fr": "Je t'envoie un courriel tantôt.", "fa": "کمی بعد برایت ایمیل می‌فرستم.", "en": "I'll send you an e-mail in a little while."},
+    {"fr": "Tout le monde parle français ici.", "fa": "این‌جا همه فرانسه حرف می‌زنند.", "en": "Everybody speaks French here."},
+    {"fr": "C'est la province qui gère la santé.", "fa": "استان است که سلامت را اداره می‌کند.", "en": "It's the province that manages health care."},
+    {"fr": "Bienvenue, ça m'a fait plaisir.", "fa": "خواهش می‌کنم، خوشحال شدم کمک کردم.", "en": "You're welcome, it was my pleasure."},
+    {"fr": "Chacun a son accent, c'est normal.", "fa": "هر کس لهجه‌ی خودش را دارد، طبیعی است.", "en": "Everyone has their own accent, that's normal."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "C'est … qui, c'est … que et ne … que", "fa": "تأکید و «فقط»"},
+      "explain": "برای تأکید روی یک بخش جمله، آن را بین **c'est** و **qui / que** می‌گذاریم:\n\n**c'est … qui** → تأکید روی فاعل: Mon chum conduit. → C'est **mon chum** qui conduit. (دوست‌پسرم است که رانندگی می‌کند.)\n**c'est … que** → تأکید روی هر چیز دیگر (مفعول، مکان، زمان): C'est **au dépanneur** que j'achète le lait. / C'est **demain** qu'il arrive.\n\nبا ضمیر، شکل تأکیدی می‌آید و فعل با آن مطابقت می‌کند: C'est **moi** qui **ai** appelé. برای جمع: Ce sont mes voisins qui…\n\n**ne … que** = فقط (= seulement). نفی نیست! Je **n'**ai **que** dix dollars = فقط ده دلار دارم. کلمه‌ی que درست قبل از چیزی می‌آید که محدودش می‌کنی.\n\nدر فارسی همین‌ها را با «… است که» و «فقط» می‌گوییم. این ساختارها در گفتار کبکی و فرانسوی خیلی زیادند، پس برای شنیدن مهم‌اند.",
+      "table": [
+        ["c'est + sujet + qui", "C'est Léa qui paie.", "لئا است که پول می‌دهد."],
+        ["c'est + autre élément + que", "C'est ici que j'habite.", "این‌جاست که زندگی می‌کنم."],
+        ["ne … que", "Il ne boit que de l'eau.", "او فقط آب می‌نوشد."]
+      ],
+      "examples": [
+        {"fr": "C'est la province qui délivre le permis de conduire.", "fa": "استان است که گواهینامه‌ی رانندگی صادر می‌کند."},
+        {"fr": "C'est en janvier qu'il fait le plus froid.", "fa": "در ژانویه است که هوا از همیشه سردتر است."},
+        {"fr": "C'est moi qui ai fait l'épicerie hier.", "fa": "من بودم که دیروز خرید خانه را انجام دادم."},
+        {"fr": "Nous n'avons qu'une voiture.", "fa": "ما فقط یک ماشین داریم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "C'est ma voisine ___ m'a expliqué ce mot.", "answer": "qui", "options": ["que", "qui", "dont", "où"], "fa": "همسایه‌ام بود که این کلمه را برایم توضیح داد.", "why": "ma voisine فاعلِ فعل a expliqué است، پس c'est … qui لازم است."},
+        {"type": "cloze", "fr": "C'est au dépanneur ___ j'achète mon pain.", "answer": "que", "options": ["qui", "dont", "que"], "fa": "از سوپری محله است که نانم را می‌خرم.", "why": "au dépanneur مکان است، نه فاعل (فاعل je است)؛ برای هر چیزی جز فاعل c'est … que می‌آید."},
+        {"type": "cloze", "fr": "C'est en hiver ___ les routes sont dangereuses.", "answer": "que", "options": ["que", "qui", "dont"], "fa": "در زمستان است که جاده‌ها خطرناک‌اند.", "why": "en hiver زمان است و فاعلِ جمله les routes است، پس que."},
+        {"type": "cloze", "fr": "C'est ___ qui ai téléphoné hier.", "answer": "moi", "options": ["je", "me", "moi", "mon"], "fa": "من بودم که دیروز زنگ زدم.", "why": "بعد از c'est ضمیر تأکیدی می‌آید (moi، toi، lui…) و فعل ai با «من» مطابقت کرده است."},
+        {"type": "cloze", "fr": "Ce sont mes voisins ___ m'ont appris ces expressions.", "answer": "qui", "options": ["qui", "que", "dont"], "fa": "همسایه‌هایم بودند که این اصطلاح‌ها را یادم دادند.", "why": "mes voisins فاعلِ فعل ont appris است، پس qui."},
+        {"type": "choice", "q": "روی «mon chum» تأکید کن: Mon chum conduit.", "options": ["C'est mon chum que conduit.", "C'est mon chum qui conduit.", "Il est mon chum qui conduit."], "answer": 1, "why": "تأکید روی فاعل با c'est … qui ساخته می‌شود."},
+        {"type": "cloze", "fr": "Ce magasin ___ vend que des produits du Québec.", "answer": "ne", "options": ["pas", "que", "n'", "ne"], "fa": "این مغازه فقط محصولات کبک می‌فروشد.", "why": "ساختار «فقط» دو تکه است: ne قبل از فعل و que بعد از آن؛ جلوی حرف بی‌صدا (vend) شکل کامل ne می‌آید."},
+        {"type": "choice", "q": "«Je n'ai que dix dollars.» یعنی چه؟", "options": ["فقط ده دلار دارم.", "ده دلار ندارم.", "دیگر ده دلار ندارم."], "answer": 0, "why": "ne … que نفی نیست و معنی «فقط» می‌دهد (= J'ai seulement dix dollars)."},
+        {"type": "order", "fr": "C'est ici que je fais mon épicerie.", "fa": "این‌جاست که خرید خانه‌ام را انجام می‌دهم."},
+        {"type": "order", "fr": "Je n'ai que dix dollars sur moi.", "fa": "فقط ده دلار همراهم است."}
+      ]
+    },
+    {
+      "title": {"fr": "Les indéfinis : chaque, chacun, certains, plusieurs, aucun", "fa": "واژه‌های نامعین: هر، بعضی، چندین، هیچ"},
+      "explain": "این کلمه‌ها درباره‌ی افراد یا چیزهای نامشخص حرف می‌زنند:\n\n**chaque** + اسم مفرد (هر): chaque province. بدون اسم می‌شود **chacun / chacune** (هر کدام): Chacun a son accent.\n**certains / certaines** (بعضی) و **plusieurs** (چندین) → جمع: Certains mots sont différents. کلمه‌ی plusieurs هیچ‌وقت تغییر نمی‌کند.\n**quelques** + اسم جمع (چند تا): quelques jours.\n**aucun / aucune … ne** (هیچ) → مفرد، با ne و بدون pas: Aucun magasin **n'**est ouvert.\n**tout le monde** (همه) → فعل **مفرد**: Tout le monde **parle** français.\n**n'importe qui / quoi / où / quand** = هر کس / هر چیز / هر جا / هر وقت (فرقی نمی‌کند).\n\nاشتباه‌های رایج فارسی‌زبان‌ها: چون «همه می‌آیند» در فارسی جمع است، می‌نویسند «tout le monde viennent» که غلط است. و در جمله‌ی «هیچ … نیست» یا ne را جا می‌اندازند یا pas اضافه می‌کنند.",
+      "table": [
+        ["chaque + nom", "chaque ville", "هر شهر"],
+        ["chacun(e)", "Chacun paie sa part.", "هر کس سهم خودش را می‌دهد."],
+        ["certains / plusieurs", "plusieurs amis", "چندین دوست"],
+        ["aucun(e) … ne", "Aucun bus ne passe.", "هیچ اتوبوسی رد نمی‌شود."],
+        ["n'importe où", "Assieds-toi n'importe où.", "هر جا خواستی بنشین."]
+      ],
+      "examples": [
+        {"fr": "Chaque province a son propre gouvernement.", "fa": "هر استان دولت خودش را دارد."},
+        {"fr": "Certains mots québécois n'existent pas en France.", "fa": "بعضی کلمه‌های کبکی در فرانسه وجود ندارند."},
+        {"fr": "Aucun de mes collègues ne parle persan.", "fa": "هیچ‌کدام از همکارانم فارسی حرف نمی‌زنند."},
+        {"fr": "N'importe qui peut poser une question.", "fa": "هر کسی می‌تواند سؤال بپرسد."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Tout le monde ___ français à Québec.", "answer": "parle", "options": ["parlent", "parle", "parlons", "parlez"], "fa": "در شهر کبک همه فرانسه حرف می‌زنند.", "why": "tout le monde از نظر دستوری مفرد است (مثل il)، پس فعل مفرد می‌آید: parle."},
+        {"type": "cloze", "fr": "___ province a son propre système de santé.", "answer": "Chaque", "options": ["Chacune", "Plusieurs", "Chaque", "Certains"], "fa": "هر استان نظام سلامت خودش را دارد.", "why": "قبل از اسم مفرد chaque می‌آید؛ chacune تنها و بدون اسم به کار می‌رود."},
+        {"type": "cloze", "fr": "Les provinces sont différentes : ___ a ses propres lois.", "answer": "chacune", "options": ["chaque", "chacune", "plusieurs", "certaines"], "fa": "استان‌ها با هم فرق دارند: هر کدام قانون‌های خودش را دارد.", "why": "این‌جا اسمی بعدش نیامده و فعل مفرد است (a)، پس ضمیر chacune لازم است (province مؤنث است)."},
+        {"type": "cloze", "fr": "Je n'ai ___ ami à Montréal pour le moment.", "answer": "aucun", "options": ["aucun", "aucune", "plusieurs", "chacun"], "fa": "فعلاً هیچ دوستی در مونترآل ندارم.", "why": "ne … aucun یعنی «هیچ»؛ ami مذکر و مفرد است، پس aucun."},
+        {"type": "cloze", "fr": "___ mots québécois viennent de l'anglais, mais pas tous.", "answer": "Certains", "options": ["Chaque", "Aucun", "Chacun", "Certains"], "fa": "بعضی کلمه‌های کبکی از انگلیسی آمده‌اند، ولی نه همه.", "why": "mots جمع است و «mais pas tous» نشان می‌دهد فقط بخشی از آن‌ها؛ certains با اسم جمع می‌آید."},
+        {"type": "cloze", "fr": "Au Québec, on trouve un dépanneur ___ : il y en a partout.", "answer": "n'importe où", "options": ["n'importe qui", "n'importe où", "n'importe quoi", "quelqu'un"], "fa": "در کبک هر جا بروی سوپری محله پیدا می‌شود: همه‌جا هست.", "why": "صحبت از مکان است (partout)، پس n'importe où یعنی «هر جا»."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Chacun ont leur accent.", "Chacun a son accent.", "Chaque a son accent."], "answer": 1, "why": "chacun مفرد است (فعل a و صفت ملکی son) و برخلاف chaque بدون اسم می‌آید."},
+        {"type": "choice", "q": "«N'importe qui peut apprendre le français.» یعنی چه؟", "options": ["هیچ‌کس نمی‌تواند فرانسه یاد بگیرد.", "فقط بعضی‌ها می‌توانند فرانسه یاد بگیرند.", "هر کسی می‌تواند فرانسه یاد بگیرد."], "answer": 2, "why": "n'importe qui یعنی «هر کس، فرقی نمی‌کند چه کسی»؛ با وجود n' منفی نیست."},
+        {"type": "order", "fr": "Plusieurs de mes amis parlent trois langues.", "fa": "چند نفر از دوستانم سه زبان حرف می‌زنند."},
+        {"type": "order", "fr": "Aucun de mes voisins ne parle anglais.", "fa": "هیچ‌کدام از همسایه‌هایم انگلیسی حرف نمی‌زنند."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "On va magasiner ?", "fa": "برویم خرید؟"},
+    "context": "آرش تازه به مونترآل آمده است. همکار کبکی‌اش، ملانی، او را برای آخر هفته دعوت می‌کند و چند کلمه‌ی کبکی به کار می‌برد که آرش هنوز نمی‌شناسد.",
+    "lines": [
+      {"s": "A", "name": "Mélanie", "fr": "Salut Arash ! Tu viens-tu magasiner avec nous en fin de semaine ?", "fa": "سلام آرش! آخر هفته با ما می‌آیی خرید؟"},
+      {"s": "B", "name": "Arash", "fr": "Magasiner, c'est faire les magasins, c'est ça ? Oui, avec plaisir. Je n'ai qu'un petit manteau, et il me faut aussi une tuque et des mitaines.", "fa": "magasiner یعنی مغازه‌گردی، درست است؟ بله، با کمال میل. من فقط یک کاپشن نازک دارم و یک کلاه و دستکش هم لازم دارم."},
+      {"s": "A", "name": "Mélanie", "fr": "Bonne idée, on annonce moins vingt pour samedi. C'est au centre-ville qu'on trouve les meilleurs prix.", "fa": "فکر خوبی است، برای شنبه منفی بیست اعلام کرده‌اند. در مرکز شهر است که بهترین قیمت‌ها پیدا می‌شود."},
+      {"s": "B", "name": "Arash", "fr": "On y va en métro ?", "fa": "با مترو می‌رویم؟"},
+      {"s": "A", "name": "Mélanie", "fr": "Non, c'est mon chum qui conduit. Il vient d'acheter un nouveau char.", "fa": "نه، دوست‌پسرم رانندگی می‌کند. تازه یک ماشین نو خریده است."},
+      {"s": "B", "name": "Arash", "fr": "Ton chum, c'est un ami ?", "fa": "chum یعنی دوستت؟"},
+      {"s": "A", "name": "Mélanie", "fr": "C'est mon amoureux ! Ici, on dit mon chum et ma blonde. Tout le monde parle comme ça.", "fa": "یعنی عشقم! این‌جا می‌گوییم chum و blonde. همه همین‌طور حرف می‌زنند."},
+      {"s": "B", "name": "Arash", "fr": "Je comprends. Et le stationnement au centre-ville, c'est cher ?", "fa": "فهمیدم. پارکینگ در مرکز شهر گران است؟"},
+      {"s": "A", "name": "Mélanie", "fr": "Oui, quinze piastres pour la journée, c'est-à-dire quinze dollars. On se retrouve samedi à dix heures devant le dépanneur. Je t'envoie l'adresse par courriel tantôt.", "fa": "بله، روزی پانزده «پیاستر»، یعنی پانزده دلار. شنبه ساعت ده جلوی سوپری محله همدیگر را می‌بینیم. کمی بعد نشانی را با ایمیل برایت می‌فرستم."},
+      {"s": "B", "name": "Arash", "fr": "Parfait. Merci beaucoup, Mélanie !", "fa": "عالی. خیلی ممنون ملانی!"},
+      {"s": "A", "name": "Mélanie", "fr": "Bienvenue ! À samedi.", "fa": "خواهش می‌کنم! تا شنبه."}
+    ],
+    "questions": [
+      {"q": "Que propose Mélanie à Arash ?", "options": ["D'aller faire des achats pendant le week-end", "De l'aider à déménager samedi", "D'aller souper au centre-ville"], "answer": 0, "why": "می‌گوید «Tu viens-tu magasiner avec nous en fin de semaine ?»؛ magasiner یعنی خرید رفتن و fin de semaine یعنی آخر هفته."},
+      {"q": "Pourquoi Arash a-t-il besoin d'une tuque et de mitaines ?", "options": ["Parce qu'il a perdu ses vêtements d'hiver", "Parce qu'il va faire très froid", "Parce qu'il veut offrir un cadeau"], "answer": 1, "why": "آرش فقط «un petit manteau» دارد و ملانی می‌گوید «on annonce moins vingt pour samedi»؛ پس برای سرمای شدید لباس گرم لازم دارد."},
+      {"q": "Qui va conduire samedi ?", "options": ["Mélanie", "Un collègue d'Arash", "L'amoureux de Mélanie"], "answer": 2, "why": "«c'est mon chum qui conduit» و بعد توضیح می‌دهد: «C'est mon amoureux»."},
+      {"q": "Combien coûte le stationnement pour une journée ?", "options": ["Cinq dollars", "Quinze dollars", "Vingt dollars", "Cinquante dollars"], "answer": 1, "why": "«quinze piastres pour la journée, c'est-à-dire quinze dollars». عدد vingt مربوط به دمای هواست."},
+      {"q": "À la fin, que veut dire Mélanie quand elle répond « Bienvenue » ?", "options": ["Sois le bienvenu chez moi", "À bientôt", "De rien"], "answer": 2, "why": "در کبک Bienvenue در جواب Merci یعنی «خواهش می‌کنم» (= De rien)."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Six mois à Québec : les mots que je ne comprenais pas", "fa": "شش ماه در شهر کبک: کلمه‌هایی که نمی‌فهمیدم"},
+    "kind": "forum",
+    "fr": "Quand je suis arrivé à Québec, en janvier, je pensais bien parler français. Pourtant, dès le premier jour, plusieurs mots m'ont surpris.\n\nMon propriétaire m'a dit : « Le dépanneur est au coin de la rue. » J'ai cru qu'il parlait d'un garagiste ! En réalité, c'est une petite épicerie qui ferme tard. Un collègue m'a ensuite proposé d'aller « magasiner en fin de semaine ». Et quand j'ai remercié une voisine, elle m'a répondu « Bienvenue ! », alors que j'habitais l'immeuble depuis un mois.\n\nCe n'est pas le vocabulaire qui a été le plus difficile, c'est l'administration. Ici, chaque gouvernement a son rôle : c'est le fédéral qui délivre les passeports, alors que la carte d'assurance maladie et le permis de conduire relèvent de la province. Au début, je me trompais toujours de bureau.\n\nAujourd'hui, je comprends presque tout. Mon conseil aux nouveaux arrivants : n'ayez pas peur de poser des questions. Personne ne se moquera de vous ; au contraire, les gens adorent expliquer leurs expressions.",
+    "fa": "وقتی در ماه ژانویه به شهر کبک رسیدم، فکر می‌کردم فرانسه را خوب حرف می‌زنم. با این حال، از همان روز اول چند کلمه غافلگیرم کرد.\n\nصاحب‌خانه‌ام به من گفت: «dépanneur سر کوچه است.» فکر کردم از یک تعمیرکار ماشین حرف می‌زند! در واقع یک بقالی کوچک است که تا دیروقت باز است. بعد یک همکار پیشنهاد کرد «آخر هفته برویم خرید» (magasiner). و وقتی از یکی از همسایه‌ها تشکر کردم، جواب داد «Bienvenue!»، در حالی که یک ماه بود در آن ساختمان زندگی می‌کردم.\n\nسخت‌ترین چیز واژه‌ها نبود، کارهای اداری بود. این‌جا هر دولت نقش خودش را دارد: دولت فدرال است که گذرنامه صادر می‌کند، در حالی که کارت بیمه‌ی سلامت و گواهینامه‌ی رانندگی در حوزه‌ی مسئولیت استان است. اوایل همیشه به اداره‌ی اشتباهی می‌رفتم.\n\nامروز تقریباً همه‌چیز را می‌فهمم. توصیه‌ام به تازه‌واردها: از سؤال پرسیدن نترسید. هیچ‌کس شما را مسخره نخواهد کرد؛ برعکس، مردم عاشق این‌اند که اصطلاح‌هایشان را توضیح بدهند.",
+    "questions": [
+      {"q": "Qu'est-ce que l'auteur a d'abord compris quand on lui a parlé du « dépanneur » ?", "options": ["Un garagiste", "Une petite épicerie", "Un voisin de l'immeuble"], "answer": 0, "why": "«J'ai cru qu'il parlait d'un garagiste !»؛ بعداً فهمید که در کبک یعنی «une petite épicerie»."},
+      {"q": "Pourquoi la réponse de sa voisine l'a-t-elle surpris ?", "options": ["Elle ne lui avait jamais parlé avant.", "Il a cru qu'elle lui souhaitait la bienvenue, un mois après son arrivée.", "Elle lui a répondu en anglais."], "answer": 1, "why": "می‌نویسد «alors que j'habitais l'immeuble depuis un mois»؛ یعنی Bienvenue را «خوش آمدید» فهمیده، در حالی که دیگر تازه‌وارد نبوده است."},
+      {"q": "Selon le texte, qui s'occupe du permis de conduire ?", "options": ["La ville", "Le gouvernement fédéral", "La province"], "answer": 2, "why": "در متن آمده: «la carte d'assurance maladie et le permis de conduire relèvent de la province»؛ دولت فدرال فقط گذرنامه را صادر می‌کند."},
+      {"q": "Qu'est-ce qui a été le plus difficile pour l'auteur ?", "options": ["L'accent québécois", "Le vocabulaire", "Les démarches administratives", "L'hiver"], "answer": 2, "why": "خودش می‌گوید: «Ce n'est pas le vocabulaire qui a été le plus difficile, c'est l'administration»؛ یعنی کارهای اداری."},
+      {"q": "Dans quel but l'auteur a-t-il écrit ce message ?", "options": ["Pour critiquer la façon de parler des Québécois", "Pour se plaindre de l'administration", "Pour trouver un logement à Québec", "Pour rassurer et conseiller les nouveaux arrivants"], "answer": 3, "why": "متن با «Mon conseil aux nouveaux arrivants : n'ayez pas peur…» تمام می‌شود؛ هدفش دلگرمی دادن و راهنمایی است."}
+    ]
+  },
+  "pron": {
+    "title": "تلفظ کبکی: «تسو» و «دزی»، و پرسش با «-tu»",
+    "explain": "این‌ها را فقط باید بشناسی و بفهمی؛ خودت همان فرانسه‌ی معیار را حرف بزن.\n\n۱) در کبک t و d قبل از i و u کمی «س» و «ز» می‌گیرند: tu ← «تسو»، petit ← «پِتسی»، dire ← «دزیر»، mardi ← «مَردزی»، du ← «دزو». قبل از واکه‌های دیگر تغییری نمی‌کنند (ta، tout، dos). در فرانسه این اتفاق نمی‌افتد.\n\n۲) در گفتار خودمانی کبک، برای سؤال بله/نه یک «-tu» بعد از فعل می‌آید که ربطی به ضمیر «تو» ندارد و مثل «آیا» عمل می‌کند: Tu viens-tu ? = Est-ce que tu viens ? / C'est-tu loin ? = Est-ce que c'est loin ? / Il fait-tu froid ? در فرانسه این ساختار وجود ندارد و در نوشتار رسمی هم هرگز به کار نمی‌رود.\n\n۳) دو نشانه‌ی دیگر: moi و toi گاهی «مُوِه» و «تُوِه» شنیده می‌شوند، و واکه‌های کشیده دوصدایی می‌شوند (père ← «پائِر»).",
+    "examples": [
+      {"fr": "Tu dis que c'est difficile ?", "fa": "در کبک می‌شنوی «تسو دزی…»؛ معنی همان است"},
+      {"fr": "Tu viens-tu magasiner mardi ?", "fa": "یعنی Est-ce que tu viens… ؟ tu دوم فقط نشانه‌ی سؤال است؛ mardi هم «مَردزی» شنیده می‌شود"},
+      {"fr": "C'est-tu correct pour toi ?", "fa": "یعنی «برایت خوب است؟» (در فرانسه‌ی معیار: Est-ce que ça te va ?)"},
+      {"fr": "Il fait-tu froid dehors ?", "fa": "یعنی «بیرون سرد است؟» (در فرانسه‌ی معیار: Est-ce qu'il fait froid dehors ?)"}
+    ]
+  },
+  "writing": {
+    "prompt": "دوستت مریم ماه آینده به مونترآل می‌آید. یک ایمیل دوستانه (۸۰ تا ۱۰۰ کلمه) برایش بنویس: سه چهار کلمه‌ی کبکی را که باید بشناسد توضیح بده و بگو گذرنامه و کارت بیمه‌ی سلامت با کدام دولت است. از c'est… qui/que و ne… que استفاده کن.",
+    "minWords": 80,
+    "model": "Salut Maryam,\n\nJ'ai hâte de te voir à Montréal ! Avant ton arrivée, voici quelques mots utiles. Ici, on ne dit pas « faire du shopping », on dit « magasiner ». Le « dépanneur », c'est une petite épicerie ouverte tard le soir, et une « tuque », c'est un bonnet d'hiver : apportes-en une ! Si quelqu'un te répond « bienvenue » après un merci, cela veut simplement dire « de rien ».\n\nPour les papiers, c'est le gouvernement fédéral qui s'occupe du passeport, mais c'est la province qui donne la carte d'assurance maladie. Ne t'inquiète pas : il n'y a que quelques mots à apprendre, et tout le monde est patient.\n\nÀ bientôt,\nNasrin",
+    "checklist": [
+      "سه یا چهار کلمه‌ی کبکی را با معادل معیارشان توضیح دادم",
+      "یک جمله با c'est… qui و یک جمله با ne… que نوشتم",
+      "گفتم کدام کار با دولت فدرال و کدام با استان است",
+      "لحنم دوستانه است (tu) ولی جمله‌هایم به فرانسه‌ی معیار است"
+    ]
+  },
+  "speaking": {
+    "prompt": "هم‌خانه‌ی جدیدت تازه از فرانسه آمده و چند کلمه‌ی کبکی را نمی‌فهمد. برایش توضیح بده dépanneur، fin de semaine و cellulaire یعنی چه و در فرانسه چه می‌گویند. بعد در یک جمله بگو کدام دولت مسئول سلامت است.",
+    "model": "Tu vas voir, ce n'est pas compliqué. Ici, le dépanneur, c'est la petite épicerie du coin qui reste ouverte tard ; ce n'est pas un garagiste comme en France. La fin de semaine, c'est tout simplement le week-end. Et quand on te demande ton numéro de cellulaire, on veut ton numéro de portable. Il n'y a que quelques mots à apprendre, et chacun te les expliquera avec plaisir. Une dernière chose : c'est la province, et non le fédéral, qui s'occupe de la santé. C'est donc au gouvernement du Québec que tu dois demander ta carte d'assurance maladie.",
+    "hints": ["Ici, on dit ... ; en France, on dit ...", "Le dépanneur, c'est tout simplement ...", "C'est la province qui ...", "Il n'y a que ..."]
+  },
+  "tefTip": "در بخش شنیداری ممکن است گوینده‌هایی با لهجه‌های مختلف، از جمله کبکی، بشنوی. اگر «تسو» و «دزی» و کلمه‌هایی مثل courriel، fin de semaine و présentement را بشناسی، غافلگیر نمی‌شوی. ولی در نوشتن و صحبت کردن فرانسه‌ی معیار به کار ببر؛ کلمه‌های خودمانی مثل char یا pantoute جایشان در آزمون نیست."
+}

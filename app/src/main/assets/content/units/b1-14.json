@@ -1,0 +1,184 @@
+{
+  "id": "b1-14",
+  "level": "B1",
+  "order": 14,
+  "emoji": "🗣️",
+  "title": {"fr": "Mon point de vue", "fa": "نوشتن نظر (بخش B نوشتاری TEF)", "en": "My opinion (TEF writing B)"},
+  "goals": [
+    "یک نامه‌ی نظر (بخش B نوشتاری TEF) با دست‌کم سه استدلال و مثال بنویسم",
+    "متنم را با رابط‌های منطقی ساختار بدهم: tout d'abord، de plus، cependant، en conclusion",
+    "بعد از عبارت‌های نظر، وجه درست فعل را انتخاب کنم (indicatif، subjonctif، conditionnel)"
+  ],
+  "vocab": [
+    {"fr": "le télétravail", "fa": "دورکاری", "en": "remote work; telework", "pos": "n", "g": "m", "ex": {"fr": "Le télétravail me fait gagner deux heures.", "fa": "دورکاری دو ساعت در وقتم صرفه‌جویی می‌کند."}, "note": "être en télétravail = دورکار بودن. فعلش télétravailler است."},
+    {"fr": "à distance", "fa": "از راه دور", "en": "remotely", "pos": "adv", "ex": {"fr": "Elle suit ses cours à distance.", "fa": "او کلاس‌هایش را از راه دور می‌گذراند."}, "note": "هم برای کار، هم برای درس: travailler à distance، les cours à distance."},
+    {"fr": "en présentiel", "fa": "حضوری", "en": "in person; on site", "pos": "adv", "ex": {"fr": "Nous travaillons en présentiel deux jours par semaine.", "fa": "ما هفته‌ای دو روز حضوری کار می‌کنیم."}, "note": "متضاد à distance است. در کبک en personne هم زیاد می‌گویند."},
+    {"fr": "la productivité", "fa": "بهره‌وری", "en": "productivity", "pos": "n", "g": "f", "ex": {"fr": "La productivité a augmenté cette année.", "fa": "بهره‌وری امسال بالا رفته است."}, "note": "پسوند té- → مؤنث. صفتش productif / productive است."},
+    {"fr": "l'isolement", "fa": "انزوا؛ تنهایی", "en": "isolation", "pos": "n", "g": "m", "ex": {"fr": "L'isolement est le grand risque du télétravail.", "fa": "انزوا خطر بزرگ دورکاری است."}, "note": "صفتش isolé است (منزوی). s بین دو واکه مثل «ز» خوانده می‌شود."},
+    {"fr": "concilier", "fa": "با هم سازگار کردن؛ جور کردن", "en": "to reconcile; to balance", "pos": "v", "ex": {"fr": "Il est difficile de concilier travail et famille.", "fa": "جور کردن کار و خانواده سخت است."}, "note": "la conciliation travail-famille در کبک اصطلاح بسیار رایجی است."},
+    {"fr": "l'équilibre", "fa": "تعادل", "en": "balance", "pos": "n", "g": "m", "ex": {"fr": "Je cherche un meilleur équilibre de vie.", "fa": "دنبال تعادل بهتری در زندگی‌ام هستم."}, "note": "با وجود e آخر، مذکر است: un équilibre. صفتش équilibré است."},
+    {"fr": "le déplacement", "fa": "رفت‌وآمد؛ جابه‌جایی", "en": "travel; commute; trip", "pos": "n", "g": "m", "ex": {"fr": "Mes déplacements me coûtent très cher.", "fa": "رفت‌وآمدهایم خیلی برایم گران تمام می‌شود."}, "note": "فعلش se déplacer است (رفت‌وآمد کردن). être en déplacement = در سفر کاری بودن."},
+    {"fr": "le transport en commun", "fa": "حمل‌ونقل عمومی", "en": "public transit", "pos": "n", "g": "m", "ex": {"fr": "Je prends le transport en commun chaque matin.", "fa": "هر روز صبح از حمل‌ونقل عمومی استفاده می‌کنم."}, "note": "در کانادا مفردش رایج است؛ در فرانسه جمع می‌بندند: les transports en commun."},
+    {"fr": "l'embouteillage", "fa": "راه‌بندان؛ ترافیک", "en": "traffic jam", "pos": "n", "g": "m", "ex": {"fr": "Je perds une heure dans les embouteillages.", "fa": "یک ساعت در ترافیک تلف می‌کنم."}, "note": "از bouteille (بطری) می‌آید! خودمانی‌اش le bouchon است و در کبک la congestion هم می‌گویند."},
+    {"fr": "les heures de pointe", "fa": "ساعات اوج رفت‌وآمد", "en": "rush hour", "pos": "n", "g": "f", "ex": {"fr": "Le métro est plein aux heures de pointe.", "fa": "مترو در ساعات اوج پر است."}, "note": "همیشه جمع است و با aux می‌آید: aux heures de pointe."},
+    {"fr": "le covoiturage", "fa": "هم‌پیمایی؛ استفاده‌ی اشتراکی از خودرو", "en": "carpooling", "pos": "n", "g": "m", "ex": {"fr": "Le covoiturage réduit le nombre de voitures.", "fa": "هم‌پیمایی تعداد ماشین‌ها را کم می‌کند."}, "note": "faire du covoiturage. پسوند age- → مذکر."},
+    {"fr": "la piste cyclable", "fa": "مسیر دوچرخه", "en": "bike path", "pos": "n", "g": "f", "ex": {"fr": "La ville a construit une nouvelle piste cyclable.", "fa": "شهرداری یک مسیر دوچرخه‌ی تازه ساخته است."}, "note": "کسی که دوچرخه‌سواری می‌کند le cycliste یا la cycliste است."},
+    {"fr": "la gratuité", "fa": "رایگان بودن", "en": "free access; being free of charge", "pos": "n", "g": "f", "ex": {"fr": "La gratuité du transport aiderait les familles.", "fa": "رایگان بودن حمل‌ونقل به خانواده‌ها کمک می‌کرد."}, "note": "اسمِ صفت gratuit است. پسوند té- → مؤنث."},
+    {"fr": "l'automobiliste", "fa": "راننده‌ی خودرو", "en": "motorist; driver", "pos": "n", "g": "mf", "ex": {"fr": "Les automobilistes paient déjà beaucoup de taxes.", "fa": "راننده‌ها همین حالا هم مالیات زیادی می‌دهند."}, "note": "مذکر و مؤنثش یکی است: un automobiliste / une automobiliste."},
+    {"fr": "l'écran", "fa": "صفحه‌ی نمایش", "en": "screen", "pos": "n", "g": "m", "ex": {"fr": "Les enfants passent trop de temps devant les écrans.", "fa": "بچه‌ها بیش از حد جلوی صفحه‌ی نمایش وقت می‌گذرانند."}, "note": "le temps d'écran = مدت استفاده از موبایل، تبلت و تلویزیون."},
+    {"fr": "la dépendance", "fa": "وابستگی؛ اعتیاد", "en": "dependence; addiction", "pos": "n", "g": "f", "ex": {"fr": "La dépendance aux écrans touche aussi les adultes.", "fa": "اعتیاد به صفحه‌ی نمایش بزرگسالان را هم درگیر می‌کند."}, "note": "با à می‌آید: la dépendance à + اسم. صفتش dépendant de است."},
+    {"fr": "la concentration", "fa": "تمرکز", "en": "concentration", "pos": "n", "g": "f", "ex": {"fr": "Le bruit nuit à la concentration des élèves.", "fa": "سروصدا به تمرکز دانش‌آموزان آسیب می‌زند."}, "note": "فعلش se concentrer sur است (تمرکز کردن روی)."},
+    {"fr": "néfaste", "fa": "زیان‌بار", "en": "harmful", "pos": "adj", "ex": {"fr": "Cette habitude est néfaste pour le sommeil.", "fa": "این عادت برای خواب زیان‌بار است."}, "note": "هم‌معنی nocif است، ولی بیشتر برای اثرها و پیامدها به کار می‌رود: des effets néfastes."},
+    {"fr": "surveiller", "fa": "نظارت کردن؛ مراقب بودن", "en": "to monitor; to supervise", "pos": "v", "ex": {"fr": "Les parents doivent surveiller le temps d'écran.", "fa": "پدر و مادرها باید بر مدت استفاده از صفحه‌ی نمایش نظارت کنند."}, "note": "دوست دروغین: معنی survey انگلیسی (نظرسنجی) را ندارد؛ نظرسنجی می‌شود le sondage."},
+    {"fr": "le point de vue", "fa": "دیدگاه؛ نقطه‌نظر", "en": "point of view", "pos": "n", "g": "m", "ex": {"fr": "Je ne partage pas votre point de vue.", "fa": "با دیدگاه شما موافق نیستم."}, "note": "جمعش les points de vue است. partager un point de vue = هم‌نظر بودن."},
+    {"fr": "l'affirmation", "fa": "گفته؛ ادعا", "en": "statement; claim", "pos": "n", "g": "f", "ex": {"fr": "Cette affirmation me semble exagérée.", "fa": "این گفته به نظرم اغراق‌آمیز است."}, "note": "در بخش B نوشتاری باید به یک affirmation واکنش نشان بدهی. فعلش affirmer است."},
+    {"fr": "être favorable à", "fa": "موافق بودن با", "en": "to be in favour of", "pos": "expr", "ex": {"fr": "Je suis favorable à cette mesure.", "fa": "من با این اقدام موافقم."}, "note": "رسمی‌تر از être pour است و برای نامه به روزنامه مناسب‌تر."},
+    {"fr": "s'opposer à", "fa": "مخالفت کردن با", "en": "to oppose", "pos": "v", "ex": {"fr": "Plusieurs citoyens s'opposent à ce projet.", "fa": "چندین شهروند با این طرح مخالف‌اند."}, "note": "رسمی‌تر از être contre است. اسمش l'opposition است."},
+    {"fr": "estimer", "fa": "بر این باور بودن؛ ارزیابی کردن", "en": "to consider; to reckon", "pos": "v", "ex": {"fr": "J'estime que cette idée est dangereuse.", "fa": "بر این باورم که این فکر خطرناک است."}, "note": "estimer que + indicatif؛ رسمی‌تر از penser que است."},
+    {"fr": "convaincu", "fa": "متقاعد؛ مطمئن", "en": "convinced", "pos": "adj", "ex": {"fr": "Je suis convaincue que c'est possible.", "fa": "مطمئنم که این کار شدنی است."}, "note": "از فعل convaincre می‌آید (قانع کردن). être convaincu que + indicatif."},
+    {"fr": "il me semble que", "fa": "به نظرم می‌رسد که", "en": "it seems to me that", "pos": "expr", "ex": {"fr": "Il me semble que vous oubliez un point.", "fa": "به نظرم می‌رسد یک نکته را فراموش کرده‌اید."}, "note": "با indicatif می‌آید. ولی il semble que (بدون me) معمولاً subjonctif می‌گیرد."},
+    {"fr": "la mesure", "fa": "اقدام؛ تدبیر", "en": "measure", "pos": "n", "g": "f", "ex": {"fr": "Le gouvernement a pris des mesures sévères.", "fa": "دولت اقدام‌های سخت‌گیرانه‌ای انجام داده است."}, "note": "prendre des mesures = اقدام کردن. معنی دیگرش «اندازه» است."},
+    {"fr": "inciter à", "fa": "ترغیب کردن به؛ تشویق کردن به", "en": "to encourage to; to prompt to", "pos": "v", "ex": {"fr": "Des prix bas incitent à prendre l'autobus.", "fa": "قیمت‌های پایین مردم را به سوار شدن اتوبوس ترغیب می‌کند."}, "note": "inciter quelqu'un à + مصدر. رسمی‌تر از encourager است."},
+    {"fr": "la qualité de vie", "fa": "کیفیت زندگی", "en": "quality of life", "pos": "n", "g": "f", "ex": {"fr": "Le télétravail améliore ma qualité de vie.", "fa": "دورکاری کیفیت زندگی مرا بهتر می‌کند."}, "note": "یک استدلال همه‌کاره برای نامه‌ی نظر: améliorer la qualité de vie."}
+  ],
+  "phrases": [
+    {"fr": "Je vous écris pour réagir à votre article.", "fa": "برای واکنش به مقاله‌تان برایتان می‌نویسم.", "en": "I am writing to react to your article."},
+    {"fr": "Je ne partage pas ce point de vue.", "fa": "با این دیدگاه موافق نیستم.", "en": "I do not share this point of view."},
+    {"fr": "À mon avis, cette affirmation est exagérée.", "fa": "به نظر من این گفته اغراق‌آمیز است.", "en": "In my opinion, this statement is exaggerated."},
+    {"fr": "Je suis tout à fait favorable à cette mesure.", "fa": "من کاملاً با این اقدام موافقم.", "en": "I am entirely in favour of this measure."},
+    {"fr": "Tout d'abord, le télétravail fait gagner du temps.", "fa": "اول از همه، دورکاری باعث صرفه‌جویی در وقت می‌شود.", "en": "First of all, remote work saves time."},
+    {"fr": "De plus, on dépense moins d'argent.", "fa": "علاوه بر این، آدم پول کمتری خرج می‌کند.", "en": "Moreover, you spend less money."},
+    {"fr": "Cependant, il faut penser à l'isolement.", "fa": "با این حال باید به انزوا هم فکر کرد.", "en": "However, we must think about isolation."},
+    {"fr": "Prenons l'exemple de ma ville.", "fa": "شهر خودم را مثال بزنیم.", "en": "Let's take the example of my city."},
+    {"fr": "C'est pourquoi je m'oppose à cette idée.", "fa": "به همین دلیل با این فکر مخالفم.", "en": "That is why I oppose this idea."},
+    {"fr": "Il me semble que c'est une erreur.", "fa": "به نظرم می‌رسد که این یک اشتباه است.", "en": "It seems to me that this is a mistake."},
+    {"fr": "Il faudrait que la ville agisse rapidement.", "fa": "لازم است شهرداری سریع اقدام کند.", "en": "The city should act quickly."},
+    {"fr": "En conclusion, je reste convaincu de son utilité.", "fa": "در پایان، همچنان به مفید بودنش باور دارم.", "en": "In conclusion, I remain convinced of its usefulness."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Les connecteurs logiques", "fa": "رابط‌های منطقی برای ساختن متن"},
+      "explain": "یک متنِ نظر خوب مثل مسیری علامت‌گذاری‌شده است. این رابط‌ها نسخه‌ی «نوشتاریِ» همان‌هایی‌اند که در گفتار یاد گرفتی (d'abord، en plus، par contre، donc):\n\n**ترتیب استدلال‌ها:** tout d'abord ← ensuite ← de plus ← enfin\n**توضیح و دلیل:** en effet (چون در واقع…)\n**مثال:** par exemple\n**نتیجه:** c'est pourquoi، par conséquent\n**تضاد:** cependant (= mais، ولی رسمی‌تر)\n**جمع‌بندی:** en conclusion، pour conclure\n\nاین رابط‌ها معمولاً اول جمله می‌آیند و بعدشان ویرگول می‌گذاریم: Cependant, je ne suis pas d'accord. فقط بعد از c'est pourquoi ویرگول نمی‌آید.\n\nدو دام: en effet جمله‌ی قبل را توضیح می‌دهد و «در نتیجه» معنی نمی‌دهد (آن می‌شود par conséquent). en fait هم چیز دیگری است (راستش، برخلاف تصور).\n\nدر یک متن ۲۰۰ کلمه‌ای پنج شش رابط کافی است؛ هر پاراگراف را با یکی شروع کن.",
+      "table": [
+        ["tout d'abord", "اول از همه"],
+        ["ensuite / de plus", "بعد / علاوه بر این"],
+        ["en effet", "چون در واقع"],
+        ["par exemple", "مثلاً"],
+        ["c'est pourquoi / par conséquent", "به همین دلیل / در نتیجه"],
+        ["cependant", "با این حال؛ اما"],
+        ["en conclusion", "در پایان؛ نتیجه این‌که"]
+      ],
+      "examples": [
+        {"fr": "Tout d'abord, le télétravail réduit les déplacements.", "fa": "اول از همه، دورکاری رفت‌وآمدها را کم می‌کند."},
+        {"fr": "En effet, je gagne deux heures par jour.", "fa": "چون در واقع روزی دو ساعت وقت اضافه پیدا می‌کنم."},
+        {"fr": "Cependant, certains employés souffrent d'isolement.", "fa": "با این حال بعضی کارمندان از انزوا رنج می‌برند."},
+        {"fr": "C'est pourquoi je propose une solution mixte.", "fa": "به همین دلیل یک راه‌حل ترکیبی پیشنهاد می‌کنم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "J'ai trois arguments. ___, le télétravail fait gagner du temps.", "answer": "Tout d'abord", "options": ["Enfin", "Tout d'abord", "Cependant", "Par conséquent"], "fa": "سه استدلال دارم. اول از همه، دورکاری باعث صرفه‌جویی در وقت می‌شود.", "why": "اولین استدلال از یک فهرست را با tout d'abord شروع می‌کنیم."},
+        {"type": "cloze", "fr": "Le télétravail réduit les déplacements. ___, il y a moins d'embouteillages.", "answer": "Par conséquent", "options": ["Par conséquent", "Cependant", "Pourtant", "Tout d'abord"], "fa": "دورکاری رفت‌وآمدها را کم می‌کند. در نتیجه ترافیک کمتر می‌شود.", "why": "جمله‌ی دوم نتیجه‌ی جمله‌ی اول است، پس par conséquent؛ cependant و pourtant تضاد را نشان می‌دهند."},
+        {"type": "cloze", "fr": "Les écrans sont utiles à l'école. ___, ils peuvent nuire à la concentration.", "answer": "Cependant", "options": ["En effet", "C'est pourquoi", "Cependant", "De plus"], "fa": "صفحه‌های نمایش در مدرسه مفیدند. با این حال می‌توانند به تمرکز آسیب بزنند.", "why": "جمله‌ی دوم با اولی در تضاد است (مفید ≠ مضر)، پس cependant."},
+        {"type": "cloze", "fr": "Je suis favorable à cette mesure. ___, elle améliorerait la qualité de vie de tous.", "answer": "En effet", "options": ["Cependant", "Par contre", "Pourtant", "En effet"], "fa": "من با این اقدام موافقم. چون در واقع کیفیت زندگی همه را بهتر می‌کرد.", "why": "جمله‌ی دوم دلیلِ موافقت را توضیح می‌دهد؛ en effet برای توضیح و تأیید جمله‌ی قبل است."},
+        {"type": "cloze", "fr": "Le vélo est bon pour la santé. ___, il ne coûte presque rien.", "answer": "De plus", "options": ["De plus", "Cependant", "C'est pourquoi", "En conclusion"], "fa": "دوچرخه برای سلامتی خوب است. علاوه بر این تقریباً هیچ خرجی ندارد.", "why": "یک مزیت دوم به مزیت اول اضافه شده است؛ برای اضافه کردن یک استدلال هم‌جهت de plus می‌آید."},
+        {"type": "cloze", "fr": "Les villes font des efforts pour les cyclistes. ___, ma ville a construit trois pistes cyclables cette année.", "answer": "Par exemple", "options": ["Cependant", "Par exemple", "Pourtant", "En conclusion"], "fa": "شهرها برای دوچرخه‌سوارها تلاش می‌کنند. مثلاً شهر من امسال سه مسیر دوچرخه ساخته است.", "why": "جمله‌ی دوم یک نمونه‌ی مشخص از حرف کلیِ جمله‌ی اول است، پس par exemple."},
+        {"type": "cloze", "fr": "J'ai présenté mes trois arguments. ___, je pense que le télétravail doit rester un choix.", "answer": "En conclusion", "options": ["Tout d'abord", "Par exemple", "En conclusion"], "fa": "سه استدلالم را گفتم. در پایان، فکر می‌کنم دورکاری باید یک انتخاب بماند.", "why": "استدلال‌ها تمام شده و نوبت جمع‌بندی است؛ جمع‌بندی با en conclusion شروع می‌شود."},
+        {"type": "choice", "q": "کدام رابط یک فکرِ مخالف را معرفی می‌کند؟", "options": ["en effet", "de plus", "cependant", "par conséquent"], "answer": 2, "why": "cependant یعنی «با این حال» و تضاد را نشان می‌دهد؛ بقیه برای توضیح، اضافه کردن و نتیجه‌اند."},
+        {"type": "order", "fr": "C'est pourquoi je m'oppose à cette mesure.", "fa": "به همین دلیل با این اقدام مخالفم."},
+        {"type": "order", "fr": "En conclusion, je reste favorable au télétravail.", "fa": "در پایان، همچنان با دورکاری موافقم."}
+      ]
+    },
+    {
+      "title": {"fr": "Indicatif, subjonctif ou conditionnel ?", "fa": "مرور وجه‌ها بعد از عبارت‌های نظر"},
+      "explain": "در نامه‌ی نظر مدام بین سه وجه جابه‌جا می‌شوی. این جدول را در ذهن داشته باش:\n\n**indicatif** (واقعیت و اطمینان): je pense que، je crois que، j'estime que، il me semble que، je suis convaincu que، même si.\n→ Je pense que c'**est** utile.\n\n**subjonctif** (شک، لزوم، خواست، هدف، تضاد): je ne pense pas que، il faut que، il est important que، je voudrais que، pour que، bien que.\n→ Je ne pense pas que ce **soit** utile.\n\n**conditionnel** (پیشنهاد مؤدبانه و فرض): il faudrait، on pourrait، ce serait، و بعد از si + imparfait.\n→ Si le métro était gratuit, je le **prendrais**.\n\nاشتباه رایج: چون در فارسی بعد از «فکر می‌کنم» گاهی التزامی می‌آید (فکر می‌کنم خوب **باشد**)، فارسی‌زبان‌ها بعد از je pense que هم subjonctif می‌گذارند. در فرانسه فقط شکل منفی (je ne pense pas que) subjonctif می‌خواهد.",
+      "table": [
+        ["je pense que / il me semble que", "+ indicatif", "… c'est juste."],
+        ["je ne pense pas que / il faut que / bien que", "+ subjonctif", "… ce soit juste."],
+        ["si + imparfait", "+ conditionnel", "… ce serait juste."]
+      ],
+      "examples": [
+        {"fr": "Je suis convaincu que cette mesure est nécessaire.", "fa": "مطمئنم که این اقدام لازم است."},
+        {"fr": "Il faut que les employeurs fassent confiance à leurs équipes.", "fa": "کارفرماها باید به تیم‌هایشان اعتماد کنند."},
+        {"fr": "Si j'habitais plus près, j'irais au travail à vélo.", "fa": "اگر نزدیک‌تر زندگی می‌کردم، با دوچرخه سر کار می‌رفتم."},
+        {"fr": "Je ne crois pas que l'interdiction soit la meilleure solution.", "fa": "فکر نمی‌کنم ممنوعیت بهترین راه‌حل باشد."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Je pense que le télétravail ___ une bonne solution.", "answer": "est", "options": ["soit", "est", "être", "sois"], "fa": "فکر می‌کنم دورکاری راه‌حل خوبی است.", "why": "بعد از je pense que (مثبت) فعل در وجه indicatif می‌آید: est."},
+        {"type": "cloze", "fr": "Je ne pense pas que la gratuité ___ possible partout.", "answer": "soit", "options": ["soit", "est", "sera", "être"], "fa": "فکر نمی‌کنم رایگان بودن همه‌جا ممکن باشد.", "why": "je ne pense pas que شک را نشان می‌دهد و subjonctif می‌خواهد: soit."},
+        {"type": "cloze", "fr": "Il faut que la ville ___ plus de pistes cyclables.", "answer": "construise", "options": ["construit", "construira", "construise", "construire"], "fa": "شهرداری باید مسیرهای دوچرخه‌ی بیشتری بسازد.", "why": "بعد از il faut que همیشه subjonctif می‌آید: qu'elle construise."},
+        {"type": "cloze", "fr": "Si le transport en commun était gratuit, je ___ ma voiture à la maison.", "answer": "laisserais", "options": ["laisserai", "laisse", "laisserait", "laisserais"], "fa": "اگر حمل‌ونقل عمومی رایگان بود، ماشینم را در خانه می‌گذاشتم.", "why": "si + imparfait با conditionnel présent کامل می‌شود و با je پایانه‌ی ais- می‌آید: laisserais."},
+        {"type": "cloze", "fr": "Il est important que chaque parent ___ ce que font ses enfants en ligne.", "answer": "sache", "options": ["sait", "sache", "saura", "savoir"], "fa": "مهم است که هر پدر و مادری بداند فرزندانش در اینترنت چه می‌کنند.", "why": "il est important que لزوم را بیان می‌کند و subjonctif می‌گیرد؛ subjonctif فعل savoir می‌شود sache."},
+        {"type": "cloze", "fr": "Bien que le télétravail ___ des avantages, il ne convient pas à tout le monde.", "answer": "ait", "options": ["a", "aura", "ait", "avait"], "fa": "با این‌که دورکاری مزیت‌هایی دارد، برای همه مناسب نیست.", "why": "بعد از bien que همیشه subjonctif می‌آید و subjonctif فعل avoir می‌شود ait."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je pense que ce soit une bonne idée.", "Je pense que c'est une bonne idée.", "Je pense que ce être une bonne idée."], "answer": 1, "why": "je pense que در شکل مثبت با indicatif می‌آید: c'est."},
+        {"type": "choice", "q": "کدام جمله یک پیشنهاد مؤدبانه‌ی درست است؟", "options": ["On pourrait limité les écrans à l'école.", "On pourra limitant les écrans à l'école.", "On pourrait limiter les écrans à l'école."], "answer": 2, "why": "برای پیشنهاد مؤدبانه conditionnel می‌آید (on pourrait) و بعد از pouvoir فعل به شکل مصدر می‌ماند: limiter."},
+        {"type": "order", "fr": "Je ne crois pas que ce soit utile.", "fa": "فکر نمی‌کنم این کار مفید باشد."},
+        {"type": "order", "fr": "Il me semble que cette mesure est nécessaire.", "fa": "به نظرم می‌رسد که این اقدام لازم است."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Tribune téléphonique : les cellulaires à l'école", "fa": "برنامه‌ی تلفنی رادیو: موبایل در مدرسه"},
+    "context": "در یک برنامه‌ی رادیویی، شنوندگان زنگ می‌زنند و نظرشان را درباره‌ی ممنوع کردن موبایل در دبیرستان می‌گویند. مجری (ایزابل) با دو شنونده حرف می‌زند: کریم و سیلوی.",
+    "lines": [
+      {"s": "A", "name": "Isabelle", "fr": "Bonsoir à tous. Notre question du jour : faut-il interdire les cellulaires dans les écoles secondaires ? Nous avons un premier auditeur en ligne. Karim, bonsoir.", "fa": "شب همگی بخیر. پرسش امروز ما: آیا باید موبایل را در دبیرستان‌ها ممنوع کرد؟ اولین شنونده روی خط است. کریم، شب بخیر."},
+      {"s": "B", "name": "Karim", "fr": "Bonsoir, Isabelle. Moi, je suis tout à fait favorable à l'interdiction.", "fa": "شب بخیر ایزابل. من کاملاً با ممنوعیت موافقم."},
+      {"s": "A", "name": "Isabelle", "fr": "Pour quelles raisons ?", "fa": "به چه دلیل‌هایی؟"},
+      {"s": "B", "name": "Karim", "fr": "Tout d'abord, les écrans nuisent à la concentration. Mon fils me dit que la moitié de sa classe regarde des vidéos pendant les cours.", "fa": "اول از همه، صفحه‌های نمایش به تمرکز آسیب می‌زنند. پسرم می‌گوید نصف کلاسشان سر درس ویدیو تماشا می‌کنند."},
+      {"s": "A", "name": "Isabelle", "fr": "Et ensuite ?", "fa": "و بعد؟"},
+      {"s": "B", "name": "Karim", "fr": "Ensuite, les jeunes ne se parlent plus pendant les pauses. Je suis convaincu qu'ils seraient plus heureux sans leur téléphone.", "fa": "بعد هم، جوان‌ها دیگر در زنگ تفریح با هم حرف نمی‌زنند. مطمئنم بدون تلفنشان خوشحال‌تر می‌بودند."},
+      {"s": "A", "name": "Isabelle", "fr": "Merci, Karim. Nous avons maintenant Sylvie, qui est enseignante à Gatineau. Sylvie, partagez-vous ce point de vue ?", "fa": "ممنون کریم. حالا سیلوی روی خط است که در گاتینو معلم است. سیلوی، شما هم همین دیدگاه را دارید؟"},
+      {"s": "C", "name": "Sylvie", "fr": "Pas complètement. Il est vrai que le cellulaire dérange souvent. Cependant, je ne pense pas qu'une interdiction totale soit la solution.", "fa": "نه کاملاً. درست است که موبایل اغلب مزاحم است. با این حال فکر نمی‌کنم ممنوعیت کامل راه‌حل باشد."},
+      {"s": "A", "name": "Isabelle", "fr": "Que proposez-vous, alors ?", "fa": "پس شما چه پیشنهادی دارید؟"},
+      {"s": "C", "name": "Sylvie", "fr": "Dans ma classe, les élèves déposent leur appareil dans une boîte au début du cours. Par contre, ils peuvent le reprendre pour certaines activités, par exemple une recherche.", "fa": "در کلاس من، دانش‌آموزان اول درس دستگاهشان را در یک جعبه می‌گذارند. در عوض می‌توانند برای بعضی فعالیت‌ها، مثلاً یک جست‌وجو، آن را پس بگیرند."},
+      {"s": "A", "name": "Isabelle", "fr": "Donc, vous préférez des règles claires plutôt qu'une interdiction.", "fa": "پس شما قانون‌های روشن را به ممنوعیت ترجیح می‌دهید."},
+      {"s": "C", "name": "Sylvie", "fr": "Exactement. Il faut que les jeunes apprennent à utiliser cet outil, parce qu'ils en auront besoin toute leur vie.", "fa": "دقیقاً. جوان‌ها باید یاد بگیرند از این ابزار استفاده کنند، چون تمام عمر به آن نیاز خواهند داشت."}
+    ],
+    "questions": [
+      {"q": "Quel est le sujet de l'émission ?", "options": ["Le prix des cellulaires pour les jeunes", "L'interdiction des cellulaires à l'école secondaire", "Les cours à distance au secondaire", "La dépendance des adultes aux écrans"], "answer": 1, "why": "مجری می‌پرسد: «faut-il interdire les cellulaires dans les écoles secondaires ?»."},
+      {"q": "Quelle est la position de Karim sur l'interdiction ?", "options": ["Totalement pour", "Pour, à certaines conditions", "Totalement contre", "Ne se prononce pas"], "answer": 0, "why": "کریم می‌گوید: «je suis tout à fait favorable à l'interdiction»؛ tout à fait یعنی کاملاً."},
+      {"q": "Quel argument Karim donne-t-il en premier ?", "options": ["Les téléphones coûtent trop cher aux familles.", "Les jeunes dorment mal à cause des écrans.", "Les élèves sont moins concentrés en classe."], "answer": 2, "why": "«Tout d'abord, les écrans nuisent à la concentration»: اولین استدلالش تمرکز دانش‌آموزان است."},
+      {"q": "Que pense Sylvie d'une interdiction totale ?", "options": ["Elle l'applique déjà dans sa classe.", "Elle pense que ce n'est pas la bonne solution.", "Elle la trouve nécessaire au secondaire."], "answer": 1, "why": "«je ne pense pas qu'une interdiction totale soit la solution»؛ او در کلاسش قانون دارد، نه ممنوعیت کامل."},
+      {"q": "Que laisse entendre Sylvie à la fin de l'appel ?", "options": ["Les jeunes n'auront bientôt plus besoin de téléphone.", "Les parents sont responsables du problème.", "L'école doit apprendre aux jeunes à bien utiliser le téléphone."], "answer": 2, "why": "می‌گوید «Il faut que les jeunes apprennent à utiliser cet outil»؛ یعنی مدرسه باید استفاده‌ی درست را یاد بدهد، نه این‌که فقط ممنوع کند."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Courrier des lecteurs : le télétravail pour tous ?", "fa": "نامه‌ی خوانندگان: دورکاری برای همه؟"},
+    "kind": "lettre",
+    "fr": "Bonjour,\n\nJ'ai lu dans votre journal que « le télétravail devrait devenir la règle pour tous les employés de bureau ». Je ne partage pas entièrement ce point de vue : à mon avis, le télétravail doit rester un choix.\n\nTout d'abord, il est vrai que travailler à distance fait gagner du temps. Moi-même, j'évite deux heures d'embouteillages par jour et je peux enfin souper avec mes enfants.\n\nCependant, tout le monde n'a pas un bureau tranquille à la maison. Ma collègue, par exemple, travaille sur la table de sa cuisine, dans un petit appartement qu'elle partage avec deux colocataires.\n\nDe plus, l'isolement est un vrai danger. Bien que les réunions en ligne soient pratiques, elles ne remplacent pas les discussions autour d'un café. Plusieurs membres de mon équipe se sentent seuls et moins motivés.\n\nEn conclusion, il me semble qu'une formule mixte, avec deux ou trois jours en présentiel, serait la meilleure solution. Il faudrait surtout que chaque employé puisse choisir.\n\nLeila Ahmadi, Montréal",
+    "fa": "سلام،\n\nدر روزنامه‌ی شما خواندم که «دورکاری باید برای همه‌ی کارمندان اداری قاعده شود». من کاملاً با این دیدگاه موافق نیستم: به نظر من دورکاری باید یک انتخاب بماند.\n\nاول از همه، درست است که کار از راه دور باعث صرفه‌جویی در وقت می‌شود. خود من روزی دو ساعت کمتر در ترافیک می‌مانم و بالاخره می‌توانم با بچه‌هایم شام بخورم.\n\nبا این حال، همه در خانه یک اتاق کار آرام ندارند. مثلاً همکارم روی میز آشپزخانه‌اش کار می‌کند، در آپارتمان کوچکی که با دو هم‌خانه شریک است.\n\nعلاوه بر این، انزوا یک خطر واقعی است. با این‌که جلسه‌های آنلاین راحت‌اند، جای گپ‌های دور یک فنجان قهوه را نمی‌گیرند. چند نفر از اعضای تیم من احساس تنهایی می‌کنند و انگیزه‌شان کمتر شده است.\n\nدر پایان، به نظرم می‌رسد یک شیوه‌ی ترکیبی، با دو یا سه روز کار حضوری، بهترین راه‌حل باشد. مهم‌تر از همه لازم است هر کارمند بتواند خودش انتخاب کند.\n\nلیلا احمدی، مونترآل",
+    "questions": [
+      {"q": "Pourquoi Leila Ahmadi écrit-elle au journal ?", "options": ["Pour réagir à une affirmation qu'elle y a lue", "Pour chercher un emploi en télétravail", "Pour se plaindre de son employeur", "Pour remercier un journaliste"], "answer": 0, "why": "نامه با «J'ai lu dans votre journal que…» شروع می‌شود و بلافاصله نظرش را درباره‌ی آن جمله می‌گوید."},
+      {"q": "Quelle est sa position sur le télétravail obligatoire pour tous ?", "options": ["Elle y est totalement favorable.", "Elle est contre toute forme de télétravail.", "Elle accepte le télétravail, mais refuse qu'il soit imposé à tous."], "answer": 2, "why": "«Je ne partage pas entièrement ce point de vue : à mon avis, le télétravail doit rester un choix»؛ با دورکاری مخالف نیست، با اجباری شدنش مخالف است."},
+      {"q": "Quel avantage du télétravail reconnaît-elle ?", "options": ["On dépense moins pour le logement.", "On perd moins de temps dans les déplacements.", "On travaille mieux en équipe."], "answer": 1, "why": "«travailler à distance fait gagner du temps» و مثالش: «j'évite deux heures d'embouteillages par jour»."},
+      {"q": "Que montre l'exemple de sa collègue ?", "options": ["Tous les logements ne sont pas adaptés au travail à la maison.", "Les colocataires travaillent tous à distance.", "Les loyers sont trop élevés à Montréal."], "answer": 0, "why": "این مثال بعد از جمله‌ی «tout le monde n'a pas un bureau tranquille à la maison» آمده و همان را نشان می‌دهد؛ درباره‌ی اجاره‌بها چیزی نمی‌گوید."},
+      {"q": "Quelle solution propose-t-elle à la fin ?", "options": ["Le retour au bureau cinq jours par semaine", "Des réunions en ligne plus courtes", "Quelques jours au bureau et le reste à la maison"], "answer": 2, "why": "«une formule mixte, avec deux ou trois jours en présentiel»: چند روز حضوری و بقیه از خانه."}
+    ]
+  },
+  "pron": {
+    "title": "بلندخوانی: مکث‌ها و گروه‌های نفَس",
+    "explain": "وقتی متنی را بلند می‌خوانی یا استدلالت را شفاهی می‌گویی، جمله را به گروه‌های معنایی سه تا هفت هجایی تقسیم کن. داخل هر گروه کلمه‌ها به هم می‌چسبند (enchaînement و liaison) و فقط هجای آخر گروه کشیده‌تر می‌شود.\n\nکجا مکث کنیم؟\n۱) بعد از رابطِ اول جمله: Tout d'abord / …\n۲) بین نهاد طولانی و فعل: Les employés de mon bureau / travaillent à distance.\n۳) قبل از que، qui، parce que و mais.\n۴) سرِ ویرگول مکث کوتاه (صدا بالا می‌ماند ↗)، سرِ نقطه مکث بلند (صدا پایین می‌آید ↘).\n\nکجا مکث نکنیم؟ بین حرف تعریف و اسم، بین ضمیر و فعل، و بین اسم و صفتش (les écrans، nous avons).\n\nاشتباه رایج فارسی‌زبان‌ها: مکث بعد از هر کلمه و تکیه روی اول کلمه‌ها. تمرین: متن را با خط مورب (/) علامت بزن و بعد بخوان.",
+    "examples": [
+      {"fr": "À mon avis, le télétravail doit rester un choix.", "fa": "دو گروه: À mon avis ↗ / le télétravail doit rester un choix ↘"},
+      {"fr": "Tout d'abord, travailler à distance fait gagner du temps.", "fa": "سه گروه: Tout d'abord ↗ / travailler à distance ↗ / fait gagner du temps ↘"},
+      {"fr": "Les réunions en ligne ne remplacent pas les discussions autour d'un café.", "fa": "مکث بین نهاد و فعل: Les réunions en ligne ↗ / ne remplacent pas ↗ / les discussions autour d'un café ↘"},
+      {"fr": "Je pense que cette mesure est utile, mais qu'elle coûte trop cher.", "fa": "قبل از que و mais نفس بگیر: Je pense ↗ / que cette mesure est utile ↗ / mais qu'elle coûte trop cher ↘"}
+    ]
+  },
+  "writing": {
+    "prompt": "بخش B نوشتاری TEF Canada (۳۵ دقیقه، دست‌کم ۲۰۰ کلمه). در یک روزنامه این جمله را خوانده‌ای:\n«Le transport en commun devrait être gratuit pour tous.»\nنامه‌ای به روزنامه بنویس و نظرت را بگو. دست‌کم سه استدلال بیاور و هر کدام را با توضیح یا مثال شخصی پرورش بده. یک سلام کوتاه کافی است؛ سربرگ و نشانی لازم نیست.",
+    "minWords": 200,
+    "model": "Bonjour,\n\nJ'ai lu dans votre journal que « le transport en commun devrait être gratuit pour tous ». Je suis tout à fait favorable à cette idée, et voici pourquoi.\n\nTout d'abord, la gratuité aiderait les familles qui ont un petit budget. Dans ma ville, une famille de quatre personnes doit acheter quatre cartes mensuelles : c'est une dépense très lourde. Si l'autobus était gratuit, ces familles pourraient utiliser cet argent pour se nourrir ou se loger.\n\nEnsuite, cette mesure serait bénéfique pour l'environnement et pour la circulation. En effet, beaucoup d'automobilistes prennent leur voiture parce que le métro leur coûte presque aussi cher que l'essence. Quand je vivais à Téhéran, je perdais deux heures par jour dans les embouteillages. Je suis convaincu que la gratuité inciterait des milliers de personnes à laisser leur voiture à la maison.\n\nEnfin, le transport gratuit améliorerait la qualité de vie de tous. Les étudiants, les personnes âgées et les nouveaux arrivants pourraient se déplacer librement pour étudier, se faire soigner ou chercher un emploi. Par exemple, mon voisin a déjà refusé un travail parce que les déplacements lui coûtaient trop cher.\n\nCertains diront que cette mesure coûterait trop cher à la ville. Cependant, il me semble que les routes et les stationnements coûtent encore plus cher à tout le monde.\n\nEn conclusion, bien que la gratuité demande un effort financier important, je pense que c'est un excellent investissement pour l'avenir. Il faudrait que nos villes aient le courage d'essayer.\n\nReza Karimi",
+    "checklist": [
+      "با یک سلام کوتاه شروع کردم و در همان دو جمله‌ی اول گفتم موافقم یا مخالف",
+      "سه استدلال جدا نوشتم و هر کدام یک توضیح یا مثال شخصی دارد",
+      "هر پاراگراف با یک رابط شروع می‌شود (Tout d'abord، Ensuite، Enfin، En conclusion)",
+      "وجه فعل‌ها را چک کردم: je pense que + indicatif، il faudrait que + subjonctif، si + imparfait → conditionnel",
+      "متنم دست‌کم ۲۰۰ کلمه است و مقدمه‌ی طولانی و کلی ندارد"
+    ]
+  },
+  "speaking": {
+    "prompt": "دوستت هر روز تنها با ماشین سر کار می‌رود و از ترافیک و خرج بنزین گله می‌کند. قانعش کن که covoiturage را امتحان کند: سه دلیل بیاور، با رابط‌ها مرتبشان کن و به یک ایراد او جواب بده. با tu حرف بزن، مثل بخش B شفاهی TEF.",
+    "model": "Écoute, tu te plains tous les jours des embouteillages et du prix de l'essence. Pourquoi tu n'essaies pas le covoiturage ? D'abord, tu partagerais les frais, donc tu dépenserais beaucoup moins chaque mois. Ensuite, à plusieurs dans la voiture, on peut prendre la voie réservée et arriver plus vite au bureau. En plus, c'est beaucoup moins stressant : un jour tu conduis, le lendemain tu te reposes ou tu discutes avec les autres. Je sais que tu aimes être libre de tes horaires. Pourtant, tu pars déjà à la même heure chaque matin ! Et même si ça ne te plaît pas, tu pourras toujours arrêter. Il faut vraiment que tu essaies, au moins une semaine.",
+    "hints": ["D'abord, ... Ensuite, ... En plus, ...", "Je sais que ..., pourtant ...", "Si tu essayais, tu ...", "Il faut vraiment que tu ..."]
+  },
+  "tefTip": "بخش B نوشتاری TEF Canada: ۳۵ دقیقه و دست‌کم ۲۰۰ کلمه. یک سلام کوتاه (Bonjour,) کافی است و سربرگ نامه لازم نیست. موضعت را همان اول بگو و وقتت را صرف سه استدلال شخصی با مثال کن، نه یک مقدمه‌ی طولانی و کلی که به هر موضوعی می‌خورد. چند دقیقه‌ی آخر را برای بازخوانی نگه دار: مطابقت‌ها، وجه فعل‌ها و هم‌آواها."
+}
