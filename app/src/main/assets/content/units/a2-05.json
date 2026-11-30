@@ -1,0 +1,165 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "order": 5,
+  "emoji": "🩺",
+  "title": {"fr": "La santé", "fa": "سلامتی و دکتر", "en": "Health"},
+  "goals": [
+    "علائم بیماری‌ام را برای پزشک یا داروساز توضیح بدهم",
+    "وقت دکتر بگیرم و توصیه‌های پزشک را بفهمم",
+    "با le، la، les از تکرار اسم جلوگیری کنم و با il faut بگویم چه کاری لازم است"
+  ],
+  "vocab": [
+    {"fr": "le symptôme", "fa": "علامت بیماری؛ نشانه", "en": "symptom", "pos": "n", "g": "m", "ex": {"fr": "Quels sont vos symptômes ?", "fa": "چه علائمی دارید؟"}, "note": "p خوانده می‌شود: «سَمپتُم»."},
+    {"fr": "le rhume", "fa": "سرماخوردگی", "en": "cold", "pos": "n", "g": "m", "ex": {"fr": "J'ai un rhume, ce n'est pas grave.", "fa": "سرما خورده‌ام، چیز مهمی نیست."}, "note": "h خوانده نمی‌شود و u همان u فرانسوی است."},
+    {"fr": "la grippe", "fa": "آنفلوآنزا", "en": "flu", "pos": "n", "g": "f", "ex": {"fr": "Elle a la grippe et elle reste au lit.", "fa": "آنفلوآنزا گرفته و در رختخواب می‌ماند."}},
+    {"fr": "tousser", "fa": "سرفه کردن", "en": "to cough", "pos": "v", "ex": {"fr": "Je tousse beaucoup la nuit.", "fa": "شب‌ها خیلی سرفه می‌کنم."}, "note": "اسمش: la toux (سرفه)؛ x خوانده نمی‌شود."},
+    {"fr": "la douleur", "fa": "درد", "en": "pain", "pos": "n", "g": "f", "ex": {"fr": "J'ai une douleur dans le dos.", "fa": "در کمرم درد دارم."}},
+    {"fr": "l'allergie", "fa": "آلرژی؛ حساسیت", "en": "allergy", "pos": "n", "g": "f", "ex": {"fr": "J'ai une allergie au pollen.", "fa": "به گرده‌ی گل حساسیت دارم."}, "note": "همان «آلرژی» فارسی. صفتش: allergique à."},
+    {"fr": "le vaccin", "fa": "واکسن", "en": "vaccine", "pos": "n", "g": "m", "ex": {"fr": "Le vaccin contre la grippe est important.", "fa": "واکسن آنفلوآنزا مهم است."}, "note": "همان «واکسن» فارسی، ولی آخرش واکه‌ی خیشومی است و n خوانده نمی‌شود: «وَکسَن»."},
+    {"fr": "se sentir", "fa": "حس کردن (حال خود)", "en": "to feel", "pos": "v", "ex": {"fr": "Je me sens mal ce matin.", "fa": "امروز صبح حالم خوب نیست."}, "note": "صرف: je me sens, il se sent, nous nous sentons."},
+    {"fr": "guérir", "fa": "خوب شدن؛ درمان کردن", "en": "to recover; to cure", "pos": "v", "ex": {"fr": "Avec du repos, vous allez guérir vite.", "fa": "با استراحت زود خوب می‌شوید."}, "note": "مثل finir صرف می‌شود."},
+    {"fr": "examiner", "fa": "معاینه کردن", "en": "to examine", "pos": "v", "ex": {"fr": "Le médecin examine mon genou.", "fa": "پزشک زانویم را معاینه می‌کند."}},
+    {"fr": "avaler", "fa": "قورت دادن؛ بلعیدن", "en": "to swallow", "pos": "v", "ex": {"fr": "J'ai mal à la gorge quand j'avale.", "fa": "وقتی چیزی قورت می‌دهم گلویم درد می‌گیرد."}},
+    {"fr": "respirer", "fa": "نفس کشیدن", "en": "to breathe", "pos": "v", "ex": {"fr": "Respirez fort, s'il vous plaît.", "fa": "لطفاً نفس عمیق بکشید."}},
+    {"fr": "le médecin de famille", "fa": "پزشک خانواده", "en": "family doctor", "pos": "n", "g": "m", "ex": {"fr": "Je cherche un médecin de famille.", "fa": "دنبال یک پزشک خانواده می‌گردم."}},
+    {"fr": "la clinique", "fa": "درمانگاه؛ کلینیک", "en": "clinic", "pos": "n", "g": "f", "ex": {"fr": "La clinique ouvre à huit heures.", "fa": "درمانگاه ساعت هشت باز می‌شود."}, "note": "در کبک clinique sans rendez-vous یعنی درمانگاهی که بدون وقت قبلی بیمار می‌پذیرد."},
+    {"fr": "l'urgence", "fa": "اورژانس", "en": "emergency (room)", "pos": "n", "g": "f", "ex": {"fr": "Il est allé à l'urgence hier soir.", "fa": "دیشب به اورژانس رفت."}, "note": "در کبک مفرد است: l'urgence؛ در فرانسه جمع: les urgences."},
+    {"fr": "prendre rendez-vous", "fa": "وقت گرفتن", "en": "to make an appointment", "pos": "expr", "ex": {"fr": "Je voudrais prendre rendez-vous avec le médecin.", "fa": "می‌خواهم از دکتر وقت بگیرم."}},
+    {"fr": "la carte d'assurance maladie", "fa": "کارت بیمه‌ی درمانی", "en": "health insurance card", "pos": "n", "g": "f", "ex": {"fr": "Apportez votre carte d'assurance maladie.", "fa": "کارت بیمه‌ی درمانی‌تان را بیاورید."}, "note": "در کبک کارتِ RAMQ است و در گفتار به آن la carte soleil هم می‌گویند."},
+    {"fr": "l'ordonnance", "fa": "نسخه (پزشک)", "en": "prescription", "pos": "n", "g": "f", "ex": {"fr": "La pharmacienne lit mon ordonnance.", "fa": "داروساز نسخه‌ام را می‌خواند."}, "note": "در کبک la prescription هم می‌شنوی."},
+    {"fr": "le médicament", "fa": "دارو", "en": "medicine; drug", "pos": "n", "g": "m", "ex": {"fr": "Je prends ce médicament le matin.", "fa": "این دارو را صبح‌ها می‌خورم."}, "note": "دارو را در فرانسه «می‌گیرند»: prendre un médicament (نه manger)."},
+    {"fr": "le comprimé", "fa": "قرص", "en": "tablet; pill", "pos": "n", "g": "m", "ex": {"fr": "Prenez un comprimé après le repas.", "fa": "بعد از غذا یک قرص بخورید."}},
+    {"fr": "le pharmacien", "fa": "داروساز", "en": "pharmacist", "pos": "n", "g": "m", "ex": {"fr": "Le pharmacien explique l'ordonnance.", "fa": "داروساز نسخه را توضیح می‌دهد."}, "note": "مؤنث: la pharmacienne."},
+    {"fr": "grave", "fa": "جدی؛ وخیم", "en": "serious", "pos": "adj", "ex": {"fr": "Heureusement, ce n'est pas grave.", "fa": "خوشبختانه چیز جدی‌ای نیست."}, "note": "Ce n'est pas grave در گفتار یعنی «اشکالی ندارد» هم هست."},
+    {"fr": "le genou", "fa": "زانو", "en": "knee", "pos": "n", "g": "m", "ex": {"fr": "J'ai mal au genou gauche.", "fa": "زانوی چپم درد می‌کند."}, "note": "جمع: les genoux."},
+    {"fr": "l'épaule", "fa": "شانه", "en": "shoulder", "pos": "n", "g": "f", "ex": {"fr": "Il a une douleur à l'épaule.", "fa": "شانه‌اش درد می‌کند."}}
+  ],
+  "phrases": [
+    {"fr": "Je ne me sens pas bien.", "fa": "حالم خوب نیست.", "en": "I don't feel well."},
+    {"fr": "Je tousse et j'ai de la fièvre.", "fa": "سرفه می‌کنم و تب دارم.", "en": "I'm coughing and I have a fever."},
+    {"fr": "Quels sont vos symptômes ?", "fa": "چه علائمی دارید؟", "en": "What are your symptoms?"},
+    {"fr": "Je voudrais prendre rendez-vous, s'il vous plaît.", "fa": "می‌خواهم وقت بگیرم، لطفاً.", "en": "I'd like to make an appointment, please."},
+    {"fr": "Vous avez votre carte d'assurance maladie ?", "fa": "کارت بیمه‌ی درمانی‌تان همراهتان است؟", "en": "Do you have your health insurance card?"},
+    {"fr": "Oui, je l'ai. La voici.", "fa": "بله، دارم. بفرمایید.", "en": "Yes, I have it. Here it is."},
+    {"fr": "Il faut prendre ce médicament le soir.", "fa": "این دارو را باید شب خورد.", "en": "You have to take this medicine in the evening."},
+    {"fr": "Prenez-le après le repas.", "fa": "آن را بعد از غذا بخورید.", "en": "Take it after the meal."},
+    {"fr": "Ne le prenez pas avec du café.", "fa": "آن را با قهوه نخورید.", "en": "Don't take it with coffee."},
+    {"fr": "Il faut rester au lit trois jours.", "fa": "باید سه روز در رختخواب ماند.", "en": "You have to stay in bed for three days."},
+    {"fr": "Ce n'est pas grave.", "fa": "چیز جدی‌ای نیست.", "en": "It's not serious."},
+    {"fr": "J'ai une allergie à ce médicament.", "fa": "به این دارو حساسیت دارم.", "en": "I'm allergic to this medicine."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Les pronoms le, la, l', les", "fa": "ضمیرهای مفعولی le، la، l'، les"},
+      "explain": "ضمیرهای **le, la, l', les** جای یک اسمِ مشخص را می‌گیرند که مفعول مستقیم جمله است (همان که در فارسی «را» می‌گیرد):\n\nJe prends **le médicament**. → Je **le** prends. (آن را می‌خورم.)\nJe connais **la pharmacienne**. → Je **la** connais.\nJ'achète **les comprimés**. → Je **les** achète.\n\nجلوی حرف صدادار، le و la می‌شوند **l'**: Je **l'**ai. Elle **l'**examine.\n\nجای ضمیر با فارسی فرق دارد: در فرانسه **قبل از فعل** می‌آید. در منفی: Je **ne le** prends **pas**. با دو فعل، قبل از مصدر: Je vais **le** prendre. Tu peux **l'**appeler.\n\nضمیرهای me, te, nous, vous هم همین‌جا می‌نشینند: Le médecin **vous** examine.\n\nفرق با en (درس قبل): en برای مقدارِ نامشخص است (du sirop → j'en prends)، ولی le / la / les برای چیزِ مشخص (ce sirop, mon sirop → je le prends).",
+      "table": [
+        ["le", "مذکر", "Ce médicament ? Je le prends."],
+        ["la", "مؤنث", "L'ordonnance ? Je la donne."],
+        ["l'", "جلوی حرف صدادار", "Ma carte ? Je l'ai."],
+        ["les", "جمع", "Les comprimés ? Je les avale."]
+      ],
+      "examples": [
+        {"fr": "Tu connais la docteure Roy ? — Oui, je la connais bien.", "fa": "دکتر روآ را می‌شناسی؟ — بله، خوب می‌شناسمش."},
+        {"fr": "Ce sirop est bon ; je le prends tous les soirs.", "fa": "این شربت خوب است؛ هر شب می‌خورمش."},
+        {"fr": "Mes médicaments ? Je ne les trouve pas !", "fa": "داروهایم؟ پیدایشان نمی‌کنم!"},
+        {"fr": "L'ordonnance, je vais la donner au pharmacien.", "fa": "نسخه را به داروساز می‌دهم."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Tu prends ce médicament ? — Oui, je ___ prends le soir.", "answer": "le", "options": ["le", "la", "les"], "fa": "این دارو را می‌خوری؟ — بله، شب‌ها می‌خورمش.", "why": "médicament مذکر و مفرد است → le."},
+        {"type": "cloze", "fr": "Vous avez votre carte d'assurance maladie ? — Oui, je ___ dans mon sac.", "answer": "l'ai", "options": ["la ai", "les ai", "l'ai"], "fa": "کارت بیمه‌ی درمانی‌تان را دارید؟ — بله، توی کیفم است.", "why": "carte مؤنث و مفرد است → la، که جلوی حرف صدادارِ ai می‌شود l'."},
+        {"type": "cloze", "fr": "Ces comprimés, vous ___ avalez avec un verre d'eau.", "answer": "les", "options": ["le", "les", "la"], "fa": "این قرص‌ها را با یک لیوان آب قورت می‌دهید.", "why": "comprimés جمع است → les."},
+        {"type": "cloze", "fr": "L'ordonnance ? Je vais ___ donner au pharmacien.", "answer": "la", "options": ["le", "la", "les"], "fa": "نسخه؟ آن را به داروساز می‌دهم.", "why": "ordonnance مؤنث است → la؛ با دو فعل، ضمیر قبل از مصدر می‌آید."},
+        {"type": "cloze", "fr": "Je ne connais pas ce médecin. Et toi, tu ___ connais ?", "answer": "le", "options": ["les", "la", "le"], "fa": "من این پزشک را نمی‌شناسم. تو او را می‌شناسی؟", "why": "ce médecin مذکر و مفرد است → le."},
+        {"type": "cloze", "fr": "La docteure Roy est très gentille. Ses patients ___ beaucoup.", "answer": "l'aiment", "options": ["l'aiment", "la aiment", "les aiment"], "fa": "دکتر روآ خیلی مهربان است. بیمارانش او را خیلی دوست دارند.", "why": "«او» (یک نفر، مؤنث) = la، که جلوی aiment می‌شود l'."},
+        {"type": "choice", "q": "شکل منفی درست کدام است؟", "options": ["Je ne prends la pas.", "Je la ne prends pas.", "Je ne la prends pas."], "answer": 2, "why": "ضمیر به فعل می‌چسبد و ne … pas دورِ هر دو می‌آید: Je ne la prends pas."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Tu peux l'appeler demain.", "Tu le peux appeler demain.", "Tu peux appeler le demain."], "answer": 0, "why": "با دو فعل، ضمیر قبل از مصدر می‌آید: Tu peux l'appeler."},
+        {"type": "order", "fr": "Je le prends trois fois par jour.", "fa": "آن را روزی سه بار می‌خورم."},
+        {"type": "order", "fr": "Je ne les trouve pas.", "fa": "پیدایشان نمی‌کنم."}
+      ]
+    },
+    {
+      "title": {"fr": "Il faut + infinitif ; l'impératif avec un pronom", "fa": "il faut و فعل امر با ضمیر"},
+      "explain": "**Il faut + مصدر** = «باید / لازم است». این il به کسی اشاره نمی‌کند (مثل il در il y a) و فعل همیشه همین شکل را دارد:\n**Il faut** boire beaucoup d'eau. (باید آب زیاد خورد.)\nمنفی: **Il ne faut pas** sortir. (نباید بیرون رفت.)\nدر فارسی «باید» با فعل صرف‌شده می‌آید (باید بروم)؛ اینجا بعد از il faut فقط مصدر می‌گذاریم.\n\n**امر + ضمیر**\nدر امر مثبت، ضمیر **بعد از فعل** می‌آید و با خط تیره وصل می‌شود:\nPrenez **ce comprimé**. → Prenez-**le**.\nAppelle **la clinique**. → Appelle-**la**.\n\nدر امر منفی، ضمیر به جای همیشگی‌اش **قبل از فعل** برمی‌گردد:\nNe **le** prenez pas. Ne **l'**appelle pas.\n\nدقت کن: me در امر مثبت می‌شود **moi**: Appelez-**moi** demain. (فردا به من زنگ بزنید.)",
+      "examples": [
+        {"fr": "Il faut prendre rendez-vous à la clinique.", "fa": "باید از درمانگاه وقت گرفت."},
+        {"fr": "Il ne faut pas oublier votre carte.", "fa": "نباید کارتتان را فراموش کنید."},
+        {"fr": "Voici votre ordonnance : apportez-la à la pharmacie.", "fa": "این نسخه‌ی شماست: آن را به داروخانه ببرید."},
+        {"fr": "Ce médicament est fort : ne le prenez pas le matin.", "fa": "این دارو قوی است: صبح آن را نخورید."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Vous avez la grippe : il faut ___ beaucoup d'eau.", "answer": "boire", "options": ["buvez", "boire", "bois"], "fa": "آنفلوآنزا گرفته‌اید: باید آب زیاد بخورید.", "why": "بعد از il faut همیشه مصدر می‌آید: il faut boire."},
+        {"type": "cloze", "fr": "Il ne ___ pas prendre ce médicament avec de l'alcool.", "answer": "faut", "options": ["faut", "fait", "faux"], "fa": "نباید این دارو را با الکل خورد.", "why": "«نباید» = il ne faut pas + مصدر."},
+        {"type": "cloze", "fr": "Voici votre ordonnance. ___ à la pharmacie.", "answer": "Apportez-la", "options": ["La apportez", "Apportez-la", "Apportez-le"], "fa": "این نسخه‌ی شماست. آن را به داروخانه ببرید.", "why": "در امر مثبت ضمیر بعد از فعل می‌آید؛ ordonnance مؤنث است → Apportez-la."},
+        {"type": "cloze", "fr": "Ce sirop est pour la toux. ___ le soir.", "answer": "Prenez-le", "options": ["Prenez-le", "Le prenez", "Prenez-la"], "fa": "این شربت برای سرفه است. آن را شب بخورید.", "why": "sirop مذکر است → le، و در امر مثبت بعد از فعل می‌آید: Prenez-le."},
+        {"type": "cloze", "fr": "Ces comprimés sont forts. Ne ___ pas le matin.", "answer": "les prenez", "options": ["prenez-les", "le prenez", "les prenez"], "fa": "این قرص‌ها قوی‌اند. آن‌ها را صبح نخورید.", "why": "در امر منفی ضمیر قبل از فعل برمی‌گردد و comprimés جمع است: Ne les prenez pas."},
+        {"type": "cloze", "fr": "J'ai les résultats de vos examens. ___ demain matin, s'il vous plaît.", "answer": "Appelez-moi", "options": ["Appelez-moi", "Appelez-me", "Me appelez"], "fa": "جواب آزمایش‌هایتان پیش من است. لطفاً فردا صبح به من زنگ بزنید.", "why": "در امر مثبت me می‌شود moi و بعد از فعل می‌آید: Appelez-moi."},
+        {"type": "choice", "q": "شکل منفیِ «Appelle-le !» کدام است؟", "options": ["N'appelle-le pas !", "Ne l'appelle pas !", "Ne appelle pas le !"], "answer": 1, "why": "در امر منفی ضمیر قبل از فعل می‌آید: Ne l'appelle pas."},
+        {"type": "choice", "q": "«Il faut prendre rendez-vous.» یعنی چه؟", "options": ["باید وقت گرفت.", "او وقت می‌گیرد.", "وقت گرفتن ممکن نیست."], "answer": 0, "why": "il faut + مصدر یعنی «باید»؛ il اینجا به کسی اشاره نمی‌کند."},
+        {"type": "order", "fr": "Il faut prendre rendez-vous à la clinique.", "fa": "باید از درمانگاه وقت گرفت."},
+        {"type": "order", "fr": "Ne les prenez pas le matin.", "fa": "آن‌ها را صبح نخورید."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "À la clinique sans rendez-vous", "fa": "در درمانگاه بدون وقت قبلی"},
+    "context": "سارا چند روز است مریض است و به یک درمانگاه بدون وقت قبلی در مونترآل رفته است. دکتر روآ او را معاینه می‌کند.",
+    "lines": [
+      {"s": "A", "name": "Dre Roy", "fr": "Bonjour madame Karimi. Vous avez votre carte d'assurance maladie ?", "fa": "سلام خانم کریمی. کارت بیمه‌ی درمانی‌تان همراهتان است؟"},
+      {"s": "B", "name": "Sara", "fr": "Oui, je l'ai. La voici.", "fa": "بله، دارم. بفرمایید."},
+      {"s": "A", "name": "Dre Roy", "fr": "Merci. Quels sont vos symptômes ?", "fa": "ممنون. چه علائمی دارید؟"},
+      {"s": "B", "name": "Sara", "fr": "Je tousse beaucoup et j'ai de la fièvre. Ça a commencé lundi.", "fa": "خیلی سرفه می‌کنم و تب دارم. از دوشنبه شروع شده."},
+      {"s": "A", "name": "Dre Roy", "fr": "Je vais vous examiner. Respirez fort, s'il vous plaît. Bien. Ce n'est pas grave : c'est une grippe.", "fa": "شما را معاینه می‌کنم. لطفاً نفس عمیق بکشید. خوب است. چیز جدی‌ای نیست: آنفلوآنزاست."},
+      {"s": "B", "name": "Sara", "fr": "Est-ce qu'il faut prendre des médicaments ?", "fa": "باید دارو بخورم؟"},
+      {"s": "A", "name": "Dre Roy", "fr": "Oui. Voici votre ordonnance. Ces comprimés, prenez-les matin et soir, après le repas.", "fa": "بله. این نسخه‌ی شماست. این قرص‌ها را صبح و شب، بعد از غذا بخورید."},
+      {"s": "B", "name": "Sara", "fr": "D'accord. Est-ce que je peux aller au travail demain ?", "fa": "چشم. فردا می‌توانم سر کار بروم؟"},
+      {"s": "A", "name": "Dre Roy", "fr": "Non, ne sortez pas. Il faut rester à la maison trois jours et boire beaucoup d'eau.", "fa": "نه، بیرون نروید. باید سه روز در خانه بمانید و آب زیاد بخورید."},
+      {"s": "B", "name": "Sara", "fr": "Très bien. Merci, docteure. Bonne journée !", "fa": "بسیار خوب. ممنون خانم دکتر. روز خوبی داشته باشید!"}
+    ],
+    "questions": [
+      {"q": "سارا چه علائمی دارد؟", "options": ["سرفه و تب", "درد زانو و شانه", "حساسیت به یک دارو"], "answer": 0, "why": "می‌گوید: «Je tousse beaucoup et j'ai de la fièvre»."},
+      {"q": "بیماری سارا از کی شروع شده است؟", "options": ["از دیروز", "از دوشنبه", "از سه روز پیش"], "answer": 1, "why": "می‌گوید: «Ça a commencé lundi». عدد trois مربوط به روزهای استراحت است."},
+      {"q": "سارا قرص‌ها را کی باید بخورد؟", "options": ["فقط شب، قبل از خواب", "صبح و شب، قبل از غذا", "صبح و شب، بعد از غذا"], "answer": 2, "why": "دکتر می‌گوید: «prenez-les matin et soir, après le repas»."},
+      {"q": "سارا چند روز باید در خانه بماند؟", "options": ["سه روز", "دو روز", "یک هفته"], "answer": 0, "why": "دکتر می‌گوید: «Il faut rester à la maison trois jours»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Avis aux patients", "fa": "اطلاعیه برای بیماران"},
+    "kind": "affiche",
+    "fr": "CLINIQUE MÉDICALE DU PARC\nAvis aux patients\n\nPour un rendez-vous : téléphonez à la clinique ou prenez rendez-vous en ligne.\nSans rendez-vous : il faut arriver avant 8 h. Les places sont limitées.\nVotre carte d'assurance maladie : apportez-la et présentez-la à l'accueil.\nVous toussez ou vous avez de la fièvre ? Mettez un masque. Il y en a à l'entrée.\nVotre ordonnance : ne la perdez pas ! Le pharmacien va la demander.\nIl ne faut pas téléphoner à la clinique pour une urgence grave : appelez le 911.\n\nMerci et bonne santé !",
+    "fa": "درمانگاه پزشکی پارک\nاطلاعیه برای بیماران\n\nبرای وقت گرفتن: به درمانگاه تلفن کنید یا آنلاین وقت بگیرید.\nبدون وقت قبلی: باید قبل از ساعت ۸ برسید. جا محدود است.\nکارت بیمه‌ی درمانی: آن را بیاورید و به پذیرش نشان بدهید.\nسرفه می‌کنید یا تب دارید؟ ماسک بزنید. دم در ماسک هست.\nنسخه‌تان: آن را گم نکنید! داروساز آن را از شما می‌خواهد.\nبرای مورد اورژانسی جدی نباید به درمانگاه تلفن کنید: با ۹۱۱ تماس بگیرید.\n\nممنون و سلامت باشید!",
+    "questions": [
+      {"q": "بدون وقت قبلی، کی باید به درمانگاه برسیم؟", "options": ["قبل از ساعت ۸", "بعد از ساعت ۸", "هر ساعتی که بخواهیم"], "answer": 0, "why": "در متن آمده: «Sans rendez-vous : il faut arriver avant 8 h»."},
+      {"q": "کارت بیمه‌ی درمانی را باید به چه کسی نشان بدهیم؟", "options": ["به داروساز", "به پذیرش درمانگاه", "به اورژانس"], "answer": 1, "why": "«apportez-la et présentez-la à l'accueil»؛ la یعنی کارت."},
+      {"q": "چه کسانی باید ماسک بزنند؟", "options": ["همه‌ی بیماران", "فقط کسانی که وقت قبلی ندارند", "کسانی که سرفه می‌کنند یا تب دارند"], "answer": 2, "why": "در متن آمده: «Vous toussez ou vous avez de la fièvre ? Mettez un masque»."},
+      {"q": "برای یک مورد اورژانسی جدی چه باید کرد؟", "options": ["به درمانگاه تلفن کرد", "با ۹۱۱ تماس گرفت", "آنلاین وقت گرفت"], "answer": 1, "why": "در متن آمده: «Il ne faut pas téléphoner à la clinique pour une urgence grave : appelez le 911»."}
+    ]
+  },
+  "pron": {
+    "title": "لیزون: کجا اجباری است و کجا ممنوع؟",
+    "explain": "لیزون یعنی حرف بی‌صدای آخرِ یک کلمه (که معمولاً خوانده نمی‌شود) به واکه‌ی اول کلمه‌ی بعد بچسبد؛ در A1 با vous avez («ووزَوه») آشنا شدی.\n\n**اجباری:** بین حرف تعریف یا صفت و اسم (les enfants، un ami، mon ordonnance)، بین ضمیر و فعل (vous avez، ils ont، je les ai، il y en a) و بعد از très، dans، chez، en.\n\n**ممنوع:** بعد از et، بین اسمی که فاعل است و فعل (le patient | attend) و بین اسم مفرد و صفتِ بعدش (un médicament | efficace).\n\nدر لیزون s و x صدای «ز» می‌دهند و d صدای «ت».",
+    "examples": [
+      {"fr": "Vous avez mal ?", "fa": "«ووزَوه» — لیزون اجباری بین ضمیر و فعل"},
+      {"fr": "Je les ai dans mon sac.", "fa": "«له‌زه» — لیزون اجباری بین les و فعل"},
+      {"fr": "Le patient attend.", "fa": "بدون لیزون — t آخر patient به attend نمی‌چسبد"},
+      {"fr": "un médecin et une infirmière", "fa": "بعد از et هیچ‌وقت لیزون نداریم: «اِ اون» نه «اِت اون»"}
+    ]
+  },
+  "writing": {
+    "prompt": "به مدیرت یک پیام کوتاه بنویس: بگو مریضی، چه علائمی داری، دکتر چه گفته و کی به سر کار برمی‌گردی.",
+    "minWords": 40,
+    "model": "Bonjour madame Lavoie,\nJe suis malade aujourd'hui. J'ai de la fièvre, je tousse beaucoup et j'ai mal à la tête. Ce matin, j'ai vu le médecin à la clinique : c'est la grippe. Il faut rester au lit trois jours. J'ai des médicaments : je les prends matin et soir. Je vais revenir au travail lundi.\nMerci et bonne journée,\nSara",
+    "checklist": [
+      "علائمم را گفتم (j'ai de la fièvre, je tousse, j'ai mal à …)",
+      "یک جمله با il faut نوشتم",
+      "دست‌کم یک بار از le / la / les به‌جای اسم استفاده کردم",
+      "پیام را با سلام و خداحافظی مؤدبانه نوشتم"
+    ]
+  },
+  "speaking": {
+    "prompt": "در داروخانه هستی. به داروساز بگو چه مشکلی داری و از کی شروع شده، و بپرس دارو را چطور باید مصرف کنی.",
+    "model": "Bonjour monsieur. Je ne me sens pas bien : j'ai un rhume et je tousse beaucoup, surtout la nuit. Ça a commencé samedi. Est-ce que vous avez un sirop pour la toux ? Est-ce qu'il faut le prendre avant ou après le repas ? Merci beaucoup !",
+    "hints": ["Je ne me sens pas bien : ...", "Ça a commencé ...", "Est-ce que vous avez ... ?", "Est-ce qu'il faut le prendre ... ?"]
+  },
+  "tefTip": "در بخش شنیداری TEF Canada پیام‌های کوتاه مثل پیغام تلفنی یا اطلاعیه زیاد می‌آید. کلیدشان همین‌هاست: il faut، il ne faut pas و فعل امر (apportez-la, ne le prenez pas). هر وقت این‌ها را شنیدی، بدان که دستور یا توصیه‌ی اصلی همان‌جاست."
+}

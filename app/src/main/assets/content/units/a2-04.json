@@ -1,0 +1,170 @@
+{
+  "id": "a2-04",
+  "level": "A2",
+  "order": 4,
+  "emoji": "🍳",
+  "title": {"fr": "À table", "fa": "آشپزی و مهمانی", "en": "Cooking and meals"},
+  "goals": [
+    "یک دستور پخت ساده را بفهمم و مرحله‌هایش را بگویم",
+    "از مهمان پذیرایی کنم و سر میز حرف بزنم",
+    "با ضمیر en از تکرار اسم‌ها جلوگیری کنم"
+  ],
+  "vocab": [
+    {"fr": "la recette", "fa": "دستور پخت", "en": "recipe", "pos": "n", "g": "f", "ex": {"fr": "C'est une recette de ma grand-mère.", "fa": "این دستور پخت مادربزرگم است."}},
+    {"fr": "l'ingrédient", "fa": "ماده‌ی لازم (برای غذا)", "en": "ingredient", "pos": "n", "g": "m", "ex": {"fr": "Il y a cinq ingrédients dans cette recette.", "fa": "این دستور پنج ماده‌ی لازم دارد."}, "note": "تلفظ: «اَنگرِدیان»؛ t آخر خوانده نمی‌شود."},
+    {"fr": "le déjeuner", "fa": "صبحانه (کبک)؛ ناهار (فرانسه)", "en": "breakfast (Québec); lunch (France)", "pos": "n", "g": "m", "ex": {"fr": "Au déjeuner, je mange des œufs.", "fa": "برای صبحانه تخم‌مرغ می‌خورم."}, "note": "در کبک وعده‌ی صبح است. در فرانسه صبحانه le petit déjeuner است و le déjeuner یعنی ناهار."},
+    {"fr": "le dîner", "fa": "ناهار (کبک)؛ شام (فرانسه)", "en": "lunch (Québec); dinner (France)", "pos": "n", "g": "m", "ex": {"fr": "Je prends mon dîner au bureau à midi.", "fa": "ناهارم را ساعت دوازده در دفتر می‌خورم."}, "note": "در کبک وعده‌ی ظهر است؛ در فرانسه وعده‌ی شب."},
+    {"fr": "le souper", "fa": "شام (کبک)", "en": "supper; dinner (Québec)", "pos": "n", "g": "m", "ex": {"fr": "Le souper est prêt à dix-huit heures.", "fa": "شام ساعت شش عصر آماده است."}, "note": "خلاصه‌ی کبک: le déjeuner صبح، le dîner ظهر، le souper شب. فعل‌هایشان هم همین است: déjeuner, dîner, souper."},
+    {"fr": "l'invité", "fa": "مهمان", "en": "guest", "pos": "n", "g": "m", "ex": {"fr": "Nos invités arrivent à sept heures.", "fa": "مهمان‌هایمان ساعت هفت می‌رسند."}, "note": "مؤنث: l'invitée."},
+    {"fr": "apporter", "fa": "آوردن (چیزی را)", "en": "to bring", "pos": "v", "ex": {"fr": "J'apporte le dessert ce soir.", "fa": "امشب دسر را من می‌آورم."}},
+    {"fr": "mettre la table", "fa": "میز را چیدن", "en": "to set the table", "pos": "expr", "ex": {"fr": "Les enfants mettent la table.", "fa": "بچه‌ها میز را می‌چینند."}},
+    {"fr": "servir", "fa": "سرو کردن؛ پذیرایی کردن", "en": "to serve", "pos": "v", "ex": {"fr": "Je sers le thé après le souper.", "fa": "بعد از شام چای می‌آورم."}, "note": "صرف: je sers, tu sers, il sert, nous servons. سر میز: Servez-vous ! = بفرمایید، بکشید!"},
+    {"fr": "goûter", "fa": "چشیدن؛ مزه کردن", "en": "to taste", "pos": "v", "ex": {"fr": "Goûte la soupe, s'il te plaît.", "fa": "لطفاً سوپ را بچش."}},
+    {"fr": "couper", "fa": "بریدن؛ خرد کردن", "en": "to cut", "pos": "v", "ex": {"fr": "Je coupe les tomates en petits morceaux.", "fa": "گوجه‌ها را ریز خرد می‌کنم."}},
+    {"fr": "mélanger", "fa": "مخلوط کردن؛ هم زدن", "en": "to mix", "pos": "v", "ex": {"fr": "Mélangez le beurre et le sucre.", "fa": "کره و شکر را مخلوط کنید."}},
+    {"fr": "ajouter", "fa": "اضافه کردن", "en": "to add", "pos": "v", "ex": {"fr": "J'ajoute un peu de sel.", "fa": "کمی نمک اضافه می‌کنم."}},
+    {"fr": "verser", "fa": "ریختن (مایع)", "en": "to pour", "pos": "v", "ex": {"fr": "Versez le lait dans le bol.", "fa": "شیر را در کاسه بریزید."}},
+    {"fr": "faire cuire", "fa": "پختن", "en": "to cook (something)", "pos": "v", "ex": {"fr": "Je fais cuire le riz vingt minutes.", "fa": "برنج را بیست دقیقه می‌پزم."}, "note": "cuisiner یعنی آشپزی کردن به‌طور کلی؛ faire cuire یعنی چیزی را روی حرارت پختن."},
+    {"fr": "laisser", "fa": "گذاشتن (بماند)؛ رها کردن", "en": "to leave; to let", "pos": "v", "ex": {"fr": "Laissez le gâteau dans le four.", "fa": "کیک را در فر بگذارید بماند."}},
+    {"fr": "la casserole", "fa": "قابلمه", "en": "saucepan; pot", "pos": "n", "g": "f", "ex": {"fr": "Mets de l'eau dans la casserole.", "fa": "در قابلمه آب بریز."}},
+    {"fr": "la poêle", "fa": "ماهیتابه", "en": "frying pan", "pos": "n", "g": "f", "ex": {"fr": "Je fais cuire les œufs dans une poêle.", "fa": "تخم‌مرغ‌ها را در ماهیتابه می‌پزم."}, "note": "تلفظ: «پوال»."},
+    {"fr": "le four", "fa": "فر", "en": "oven", "pos": "n", "g": "m", "ex": {"fr": "Le poulet est dans le four.", "fa": "مرغ توی فر است."}},
+    {"fr": "le bol", "fa": "کاسه", "en": "bowl", "pos": "n", "g": "m", "ex": {"fr": "Je prends un bol de soupe.", "fa": "یک کاسه سوپ می‌خورم."}},
+    {"fr": "la cuillère à soupe", "fa": "قاشق غذاخوری", "en": "tablespoon", "pos": "n", "g": "f", "ex": {"fr": "Ajoutez une cuillère à soupe d'huile.", "fa": "یک قاشق غذاخوری روغن اضافه کنید."}, "note": "قاشق چای‌خوری: la cuillère à thé (کبک) یا la cuillère à café (فرانسه)."},
+    {"fr": "la farine", "fa": "آرد", "en": "flour", "pos": "n", "g": "f", "ex": {"fr": "Il n'y a pas de farine à la maison.", "fa": "در خانه آرد نداریم."}},
+    {"fr": "l'huile", "fa": "روغن", "en": "oil", "pos": "n", "g": "f", "ex": {"fr": "Je cuisine avec de l'huile d'olive.", "fa": "با روغن زیتون آشپزی می‌کنم."}, "note": "h خوانده نمی‌شود: «اوئیل»."},
+    {"fr": "le sirop d'érable", "fa": "شیره‌ی افرا", "en": "maple syrup", "pos": "n", "g": "m", "ex": {"fr": "Les Québécois adorent le sirop d'érable.", "fa": "کبکی‌ها عاشق شیره‌ی افرا هستند."}, "note": "p آخر sirop خوانده نمی‌شود: «سیرو»."}
+  ],
+  "phrases": [
+    {"fr": "Le souper est prêt, à table !", "fa": "شام آماده است، بیایید سر میز!", "en": "Supper is ready, come to the table!"},
+    {"fr": "Servez-vous, s'il vous plaît !", "fa": "بفرمایید، بکشید!", "en": "Please help yourself!"},
+    {"fr": "Tu en veux un peu ?", "fa": "کمی (از این) می‌خواهی؟", "en": "Do you want some?"},
+    {"fr": "Oui, j'en veux bien, merci.", "fa": "بله، می‌خواهم، ممنون.", "en": "Yes, I'd like some, thanks."},
+    {"fr": "Non merci, je n'en veux pas.", "fa": "نه ممنون، نمی‌خواهم.", "en": "No thanks, I don't want any."},
+    {"fr": "Il y en a dans le frigo.", "fa": "توی یخچال هست.", "en": "There is some in the fridge."},
+    {"fr": "Ajoutez une cuillère à soupe d'huile.", "fa": "یک قاشق غذاخوری روغن اضافه کنید.", "en": "Add a tablespoon of oil."},
+    {"fr": "Ne mettez pas trop de sel.", "fa": "نمک زیاد نریزید.", "en": "Don't put in too much salt."},
+    {"fr": "N'oublie pas le dessert !", "fa": "دسر را فراموش نکن!", "en": "Don't forget the dessert!"},
+    {"fr": "Qu'est-ce que je peux apporter ?", "fa": "چه چیزی می‌توانم بیاورم؟", "en": "What can I bring?"},
+    {"fr": "Mmm, c'est vraiment délicieux !", "fa": "به‌به، واقعاً خوشمزه است!", "en": "Mmm, it's really delicious!"},
+    {"fr": "Laissez cuire dix minutes à feu doux.", "fa": "بگذارید ده دقیقه با شعله‌ی کم بپزد.", "en": "Let it cook for ten minutes over low heat."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Le pronom en", "fa": "ضمیر en (برای مقدار)"},
+      "explain": "ضمیر **en** جای «**de** + اسم» را می‌گیرد تا اسم را تکرار نکنیم؛ یعنی جای اسم‌هایی که با du, de la, de l', des, pas de یا با یک مقدار می‌آیند:\n\nTu veux **du thé** ? — Oui, j'**en** veux. (= du thé)\n\nاگر عدد یا مقدار داریم، آن را نگه می‌داریم و آخر جمله می‌گذاریم:\nTu as **des œufs** ? — Oui, j'**en** ai **six**.\nJ'**en** prends **un peu**.\n\nجای en همیشه **قبل از فعل** است. در منفی: Je **n'en** veux **pas**. با دو فعل، قبل از مصدر: Je vais **en** acheter. با il y a: Il **y en a**.\n\nفارسی چنین ضمیری ندارد؛ ما یا اسم را تکرار می‌کنیم یا هیچ نمی‌گوییم: «نان داری؟ — آره، دارم.» در فرانسه نمی‌شود فقط گفت Oui, j'ai؛ باید بگویی **Oui, j'en ai**.",
+      "table": [
+        ["du pain → en", "J'en veux.", "(از آن) می‌خواهم."],
+        ["با عدد یا مقدار", "J'en prends deux.", "دو تا برمی‌دارم."],
+        ["منفی", "Je n'en veux pas.", "نمی‌خواهم."],
+        ["با دو فعل", "Je vais en acheter.", "می‌خواهم بخرم."],
+        ["با il y a", "Il y en a.", "هست؛ داریم."]
+      ],
+      "examples": [
+        {"fr": "Tu veux de la soupe ? — Oui, j'en veux bien.", "fa": "سوپ می‌خواهی؟ — بله، می‌خواهم."},
+        {"fr": "Il y a du lait ? — Oui, il y en a dans le frigo.", "fa": "شیر داریم؟ — بله، توی یخچال هست."},
+        {"fr": "Tu as des tomates ? — Non, je n'en ai pas.", "fa": "گوجه داری؟ — نه، ندارم."},
+        {"fr": "J'adore ces biscuits : j'en prends trois !", "fa": "عاشق این بیسکویت‌ها هستم: سه تا برمی‌دارم!"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Tu veux du gâteau ? — Oui, ___ bien, merci.", "answer": "j'en veux", "options": ["je veux en", "j'en veux", "je veux du"], "fa": "کیک می‌خواهی؟ — بله، می‌خواهم، ممنون.", "why": "en جای du gâteau می‌آید و قبل از فعل می‌نشیند: j'en veux."},
+        {"type": "cloze", "fr": "Il y a des œufs ? — Oui, il y ___ six.", "answer": "en a", "options": ["en a", "a en", "a des"], "fa": "تخم‌مرغ داریم؟ — بله، شش تا هست.", "why": "با il y a ترتیب همیشه y + en + a است: il y en a six."},
+        {"type": "cloze", "fr": "Vous prenez du sucre ? — Non merci, je n'___ pas.", "answer": "en prends", "options": ["prends en", "en prend", "en prends"], "fa": "شکر می‌خورید؟ — نه ممنون، نمی‌خورم.", "why": "در منفی en بین ne و فعل می‌آید: je n'en prends pas (با je: prends)."},
+        {"type": "cloze", "fr": "Tu veux combien de tomates ? — J'en veux ___.", "answer": "trois", "options": ["des", "trois", "les"], "fa": "چند تا گوجه می‌خواهی؟ — سه تا می‌خواهم.", "why": "با en، عدد یا مقدار را آخر جمله نگه می‌داریم: J'en veux trois."},
+        {"type": "cloze", "fr": "J'adore les crêpes ! Je vais ___ une autre.", "answer": "en prendre", "options": ["en prendre", "prendre en", "en prends"], "fa": "عاشق کرپ هستم! یکی دیگر برمی‌دارم.", "why": "با دو فعل، en قبل از مصدر می‌آید: je vais en prendre."},
+        {"type": "cloze", "fr": "Tu as acheté du lait ? — Oui, j'___ deux litres.", "answer": "en ai acheté", "options": ["ai en acheté", "en ai acheté", "ai acheté en"], "fa": "شیر خریدی؟ — بله، دو لیتر خریدم.", "why": "در passé composé هم en قبل از فعل کمکی می‌آید: j'en ai acheté."},
+        {"type": "choice", "q": "جواب درست به سؤال «Tu manges de la viande ?» کدام است؟", "options": ["Oui, je mange en.", "Oui, j'en mange.", "Oui, j'en mange de la viande."], "answer": 1, "why": "en جای de la viande می‌آید، قبل از فعل؛ دیگر اسم را تکرار نمی‌کنیم."},
+        {"type": "choice", "q": "در جمله‌ی «Des pommes ? J'en veux un kilo.» کلمه‌ی en جای چیست؟", "options": ["un kilo", "je", "des pommes"], "answer": 2, "why": "Je veux un kilo de pommes → J'en veux un kilo؛ en جای pommes آمده است."},
+        {"type": "order", "fr": "Je n'en veux pas, merci.", "fa": "نمی‌خواهم، ممنون."},
+        {"type": "order", "fr": "Il y en a dans le frigo.", "fa": "توی یخچال هست."}
+      ]
+    },
+    {
+      "title": {"fr": "L'impératif affirmatif et négatif", "fa": "امر و نهی"},
+      "explain": "فعل امر را از A1 می‌شناسی: فعل بدون فاعل، در سه شکل tu، nous و vous: **Coupe** ! **Coupons** ! **Coupez** !\n\nیادآوری: در فعل‌های گروه -er (و aller) شکل tu حرف **s** ندارد: tu coupes → **Coupe** ! ولی بقیه دارند: **Prends** ! **Mets** ! **Fais** !\n\n**امر منفی (نهی):** فعل را بین **ne** و **pas** بگذار:\n**Ne** coupe **pas** le pain.\n**N'**ajoutez **pas** de sel.\n\nمثل هر جمله‌ی منفی، du / de la / des بعد از pas می‌شود **de**: Ajoutez **du** sel → N'ajoutez pas **de** sel.\n\nدو فعل بی‌قاعده‌ی پرکاربرد: être → **sois, soyez** و avoir → **aie, ayez**.\n\nدستورهای پخت در فرانسه معمولاً با شکل vous نوشته می‌شوند: Mélangez, ajoutez, versez… درست مثل فارسی: «هم بزنید، اضافه کنید».",
+      "table": [
+        ["tu", "Coupe ! / Ne coupe pas !", "ببُر! / نبُر!"],
+        ["nous", "Coupons ! / Ne coupons pas !", "ببُریم! / نبُریم!"],
+        ["vous", "Coupez ! / Ne coupez pas !", "ببُرید! / نبُرید!"]
+      ],
+      "examples": [
+        {"fr": "Mélangez la farine et les œufs.", "fa": "آرد و تخم‌مرغ‌ها را مخلوط کنید."},
+        {"fr": "N'ajoutez pas de sucre.", "fa": "شکر اضافه نکنید."},
+        {"fr": "Goûte la sauce, mais ne mange pas le gâteau !", "fa": "سس را بچش، ولی کیک را نخور!"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Les enfants, ___ les légumes en petits morceaux, s'il vous plaît.", "answer": "coupez", "options": ["coupes", "coupez", "coupent"], "fa": "بچه‌ها، لطفاً سبزیجات را ریز خرد کنید.", "why": "با چند نفر حرف می‌زنیم (s'il vous plaît) → امر با vous: coupez."},
+        {"type": "cloze", "fr": "Léa, ___ la table, s'il te plaît !", "answer": "mets", "options": ["mets", "mettez", "met"], "fa": "لئا، لطفاً میز را بچین!", "why": "s'il te plaît یعنی با tu حرف می‌زنیم؛ امرِ mettre برای tu می‌شود mets (با s)."},
+        {"type": "cloze", "fr": "S'il te plaît, n'___ pas le dessert !", "answer": "oublie", "options": ["oublies", "oubliez", "oublie"], "fa": "لطفاً دسر را فراموش نکن!", "why": "با tu و فعل‌های -er، امر s ندارد: n'oublie pas."},
+        {"type": "cloze", "fr": "Ne ___ pas trop de sel, s'il vous plaît.", "answer": "mettez", "options": ["mettez", "mets", "mettre"], "fa": "لطفاً نمک زیاد نریزید.", "why": "s'il vous plaît → امر منفی با vous: ne mettez pas."},
+        {"type": "cloze", "fr": "N'ajoutez pas ___ sucre : le sirop est très sucré.", "answer": "de", "options": ["du", "de", "des"], "fa": "شکر اضافه نکنید: شیره خیلی شیرین است.", "why": "بعد از pas، حرف du می‌شود de: pas de sucre."},
+        {"type": "cloze", "fr": "Attention, c'est chaud ! Ne ___ pas la casserole.", "answer": "touchez", "options": ["touches", "toucher", "touchez"], "fa": "مواظب باشید، داغ است! به قابلمه دست نزنید.", "why": "بین ne و pas باید فعل امر بیاید؛ از این سه فقط touchez شکل امر است (امر با tu می‌شود touche، بدون s)."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Ne pas mangez trop vite.", "Mangez ne pas trop vite.", "Ne mangez pas trop vite."], "answer": 2, "why": "در نهی، فعل بین ne و pas می‌آید: Ne mangez pas."},
+        {"type": "choice", "q": "شکل منفیِ «Ajoute du sel !» کدام است؟", "options": ["N'ajoute pas de sel !", "N'ajoutes pas du sel !", "Ne pas ajoute de sel !"], "answer": 0, "why": "ne … pas دور فعل می‌آید، امر با tu بدون s است و du بعد از pas می‌شود de."},
+        {"type": "order", "fr": "N'oubliez pas le sirop d'érable !", "fa": "شیره‌ی افرا را فراموش نکنید!"},
+        {"type": "order", "fr": "Mélangez la farine et les œufs.", "fa": "آرد و تخم‌مرغ‌ها را مخلوط کنید."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Un souper chez Sara", "fa": "شام در خانه‌ی سارا"},
+    "context": "سارا دوستانش را برای شام دعوت کرده است. ژولین زودتر از بقیه می‌رسد و در آشپزخانه به سارا کمک می‌کند.",
+    "lines": [
+      {"s": "A", "name": "Sara", "fr": "Bienvenue, Julien ! Entre, le souper est presque prêt.", "fa": "خوش آمدی ژولین! بیا تو، شام تقریباً آماده است."},
+      {"s": "B", "name": "Julien", "fr": "Merci ! Ça sent très bon. J'ai apporté une tarte au sirop d'érable pour le dessert.", "fa": "ممنون! چه بوی خوبی می‌آید. برای دسر یک تارت شیره‌ی افرا آورده‌ام."},
+      {"s": "A", "name": "Sara", "fr": "Oh, merci ! Tu veux du jus de pomme ?", "fa": "وای، ممنون! آب سیب می‌خواهی؟"},
+      {"s": "B", "name": "Julien", "fr": "Oui, j'en veux bien un verre. Qu'est-ce que tu prépares ?", "fa": "آره، یک لیوان می‌خواهم. چه درست می‌کنی؟"},
+      {"s": "A", "name": "Sara", "fr": "Un plat iranien : du poulet avec du riz au safran. Goûte la sauce, s'il te plaît. Elle est assez salée ?", "fa": "یک غذای ایرانی: مرغ با برنج زعفرانی. لطفاً سس را بچش. نمکش کافی است؟"},
+      {"s": "B", "name": "Julien", "fr": "Mmm, elle est parfaite ! N'ajoute pas de sel.", "fa": "به‌به، عالی است! نمک اضافه نکن."},
+      {"s": "A", "name": "Sara", "fr": "Tu peux mettre la table ? Les assiettes sont dans le placard.", "fa": "می‌توانی میز را بچینی؟ بشقاب‌ها توی کابینت است."},
+      {"s": "B", "name": "Julien", "fr": "Bien sûr. Il y en a six ici. On est combien ce soir ?", "fa": "البته. اینجا شش تا هست. امشب چند نفریم؟"},
+      {"s": "A", "name": "Sara", "fr": "Nous sommes quatre : Chloé et Marc arrivent à sept heures.", "fa": "چهار نفریم: کلوئه و مارک ساعت هفت می‌رسند."},
+      {"s": "B", "name": "Julien", "fr": "Parfait. Et après le souper, ne fais pas la vaisselle : c'est mon travail !", "fa": "عالی. بعد از شام هم ظرف‌ها را نشور: این کار من است!"}
+    ],
+    "questions": [
+      {"q": "ژولین چه چیزی آورده است؟", "options": ["یک تارت شیره‌ی افرا", "آب سیب", "برنج زعفرانی"], "answer": 0, "why": "می‌گوید: «J'ai apporté une tarte au sirop d'érable pour le dessert»."},
+      {"q": "ژولین درباره‌ی سس چه می‌گوید؟", "options": ["کم‌نمک است", "عالی است و نمک نمی‌خواهد", "خیلی تند است"], "answer": 1, "why": "می‌گوید: «elle est parfaite ! N'ajoute pas de sel»."},
+      {"q": "امشب چند نفر شام می‌خورند؟", "options": ["شش نفر", "هفت نفر", "چهار نفر"], "answer": 2, "why": "سارا می‌گوید: «Nous sommes quatre». six تعداد بشقاب‌ها و sept ساعت رسیدن مهمان‌هاست."},
+      {"q": "بعد از شام چه کسی ظرف‌ها را می‌شوید؟", "options": ["سارا", "کلوئه و مارک", "ژولین"], "answer": 2, "why": "ژولین می‌گوید: «ne fais pas la vaisselle : c'est mon travail»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Crêpes au sirop d'érable", "fa": "کرپ با شیره‌ی افرا"},
+    "kind": "recette",
+    "fr": "Crêpes au sirop d'érable\nPour 4 personnes. Préparation : 10 minutes. Cuisson : 20 minutes.\n\nIngrédients : 1 tasse de farine, 2 œufs, 1 tasse et demie de lait, 1 cuillère à soupe d'huile, un peu de sel, du beurre, du sirop d'érable.\n\n1. Dans un grand bol, mélangez la farine et le sel.\n2. Ajoutez les œufs et l'huile, puis versez le lait lentement. Mélangez bien.\n3. Laissez reposer la pâte 30 minutes. N'ajoutez pas de sucre : le sirop est très sucré !\n4. Faites chauffer une poêle avec un peu de beurre. Versez un peu de pâte et faites cuire une minute de chaque côté.\n5. Servez les crêpes chaudes avec du sirop d'érable. Vous n'en avez pas ? Utilisez du miel.",
+    "fa": "کرپ با شیره‌ی افرا\nبرای ۴ نفر. آماده‌سازی: ۱۰ دقیقه. پخت: ۲۰ دقیقه.\n\nمواد لازم: ۱ پیمانه آرد، ۲ تخم‌مرغ، یک و نیم پیمانه شیر، ۱ قاشق غذاخوری روغن، کمی نمک، کره، شیره‌ی افرا.\n\n۱. در یک کاسه‌ی بزرگ، آرد و نمک را مخلوط کنید.\n۲. تخم‌مرغ‌ها و روغن را اضافه کنید، بعد شیر را آرام‌آرام بریزید. خوب هم بزنید.\n۳. بگذارید خمیر ۳۰ دقیقه استراحت کند. شکر اضافه نکنید: شیره خیلی شیرین است!\n۴. یک ماهیتابه را با کمی کره داغ کنید. کمی خمیر بریزید و هر طرف را یک دقیقه بپزید.\n۵. کرپ‌ها را داغ با شیره‌ی افرا سرو کنید. شیره‌ی افرا ندارید؟ از عسل استفاده کنید.",
+    "questions": [
+      {"q": "این دستور برای چند نفر است؟", "options": ["دو نفر", "چهار نفر", "ده نفر"], "answer": 1, "why": "بالای دستور آمده: «Pour 4 personnes». عدد ۲ تعداد تخم‌مرغ‌ها و ۱۰ زمان آماده‌سازی است."},
+      {"q": "خمیر چه مدت باید استراحت کند؟", "options": ["۱۰ دقیقه", "۲۰ دقیقه", "۳۰ دقیقه"], "answer": 2, "why": "مرحله‌ی ۳: «Laissez reposer la pâte 30 minutes»."},
+      {"q": "چرا به خمیر شکر اضافه نمی‌کنیم؟", "options": ["چون شیره‌ی افرا خودش خیلی شیرین است", "چون کرپ باید شور باشد", "چون شکر خمیر را خراب می‌کند"], "answer": 0, "why": "در متن آمده: «N'ajoutez pas de sucre : le sirop est très sucré»."},
+      {"q": "اگر شیره‌ی افرا نداشته باشیم، چه کار کنیم؟", "options": ["کره‌ی بیشتری بزنیم", "از عسل استفاده کنیم", "به خمیر شکر اضافه کنیم"], "answer": 1, "why": "«Vous n'en avez pas ? Utilisez du miel»؛ en یعنی شیره‌ی افرا."}
+    ]
+  },
+  "pron": {
+    "title": "e که ناپدید می‌شود: samedi → sam'di",
+    "explain": "حرف e بدون اکسان (همان صدای کوتاه je و le) در گفتار عادی خیلی وقت‌ها حذف می‌شود، به شرط اینکه تلفظ سخت نشود. مثلاً samedi را «سَمدی» می‌گویند، نه «سَمُدی»، و petit می‌شود «پتی».\n\nاین حذف اجباری نیست و در گفتار شمرده e را هم می‌شنوی؛ ولی برای فهمیدن فرانسه‌ی واقعی (و بخش شنیداری TEF) باید گوشت به آن عادت کند.\n\nفارسی‌زبان‌ها برعکس، دوست دارند بین حرف‌های بی‌صدا یک واکه اضافه کنند؛ اینجا لازم نیست!",
+    "examples": [
+      {"fr": "samedi", "fa": "شنبه — «سَمدی» (sam'di)"},
+      {"fr": "maintenant", "fa": "حالا — «مَنت‌نان» (maint'nant)"},
+      {"fr": "la casserole", "fa": "قابلمه — «کَس‌رُل» (cass'role)"},
+      {"fr": "Je voudrais un petit café.", "fa": "یک قهوه‌ی کوچک می‌خواهم — «اَن پتی کافه» (un p'tit café)"}
+    ]
+  },
+  "writing": {
+    "prompt": "دستور یک غذای ساده را که بلدی (مثلاً سالاد، املت یا چای ایرانی) در ۵ تا ۶ مرحله با فعل امر بنویس. یک نهی (ne … pas) هم داشته باش.",
+    "minWords": 40,
+    "model": "Salade Shirazi\nCoupez deux concombres, deux tomates et un oignon en petits morceaux. Mettez les légumes dans un grand bol. Ajoutez deux cuillères à soupe d'huile d'olive et le jus d'un citron. Ajoutez un peu de sel, mais n'ajoutez pas de sucre. Mélangez bien. Laissez la salade au frigo vingt minutes. Servez froid, avec du pain.",
+    "checklist": [
+      "فعل‌ها را به شکل امر با vous نوشتم (Coupez, Ajoutez …)",
+      "مقدارها را نوشتم (deux, un peu de, une cuillère à soupe de)",
+      "یک جمله‌ی نهی با ne … pas دارم",
+      "بعد از pas به‌جای du / de la از de استفاده کردم"
+    ]
+  },
+  "speaking": {
+    "prompt": "مهمان داری. به او خوشامد بگو، نوشیدنی تعارف کن و بگو چه پخته‌ای. دست‌کم یک بار از en استفاده کن.",
+    "model": "Bienvenue ! Entre, le souper est prêt. Tu veux du thé ou du jus ? Ce soir, j'ai préparé une soupe et du poulet avec du riz. Goûte la soupe : elle n'est pas trop salée ? Il y a aussi de la salade. Tu en veux ? Sers-toi !",
+    "hints": ["Bienvenue ! Entre ...", "Tu veux du ... ou de la ... ?", "J'ai préparé ...", "Tu en veux ?"]
+  },
+  "tefTip": "در بخش شنیداری TEF Canada گفت‌وگوهای روزمره فقط یک بار پخش می‌شوند و آدم‌ها مدام می‌گویند j'en veux، il y en a، je n'en ai pas. اگر گوشَت en را بشناسد و بدانی جای چه اسمی آمده، جواب را راحت‌تر پیدا می‌کنی."
+}

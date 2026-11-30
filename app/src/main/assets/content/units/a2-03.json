@@ -1,0 +1,167 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "order": 3,
+  "emoji": "🏢",
+  "title": {"fr": "Se loger", "fa": "پیدا کردن خانه", "en": "Finding housing"},
+  "goals": [
+    "یک آگهی اجاره را بخوانم و اطلاعات مهمش را پیدا کنم",
+    "دو آپارتمان را با هم مقایسه کنم (بزرگ‌تر، ارزان‌تر، بهترین)",
+    "با qui، que و où درباره‌ی یک خانه توضیح بیشتری بدهم"
+  ],
+  "vocab": [
+    {"fr": "le logement", "fa": "مسکن؛ محل سکونت", "en": "housing; dwelling", "pos": "n", "g": "m", "ex": {"fr": "Je cherche un logement près du métro.", "fa": "دنبال خانه‌ای نزدیک مترو می‌گردم."}, "note": "در کبک به آپارتمان اجاره‌ای معمولاً logement می‌گویند."},
+    {"fr": "le loyer", "fa": "اجاره‌بها؛ کرایه", "en": "rent", "pos": "n", "g": "m", "ex": {"fr": "Le loyer est de 1 200 dollars par mois.", "fa": "اجاره ماهی ۱۲۰۰ دلار است."}, "note": "تلفظ: «لوایه»."},
+    {"fr": "le bail", "fa": "اجاره‌نامه؛ قرارداد اجاره", "en": "lease", "pos": "n", "g": "m", "ex": {"fr": "Nous signons le bail demain matin.", "fa": "فردا صبح اجاره‌نامه را امضا می‌کنیم."}, "note": "تلفظ: «بای». جمع: les baux. در کبک خیلی از اجاره‌نامه‌ها یک‌ساله‌اند و اول ژوئیه شروع می‌شوند."},
+    {"fr": "le locataire", "fa": "مستأجر", "en": "tenant", "pos": "n", "g": "m", "ex": {"fr": "Il y a dix locataires dans l'immeuble.", "fa": "در ساختمان ده مستأجر هست."}, "note": "مؤنث: la locataire."},
+    {"fr": "le propriétaire", "fa": "صاحب‌خانه؛ مالک", "en": "landlord; owner", "pos": "n", "g": "m", "ex": {"fr": "Le propriétaire habite au premier étage.", "fa": "صاحب‌خانه در طبقه‌ی اول زندگی می‌کند."}, "note": "مؤنث: la propriétaire. در گفتار: le proprio."},
+    {"fr": "le colocataire", "fa": "هم‌خانه", "en": "roommate; flatmate", "pos": "n", "g": "m", "ex": {"fr": "Mon colocataire fait bien la cuisine.", "fa": "هم‌خانه‌ام خوب آشپزی می‌کند."}, "note": "مؤنث: la colocataire. در کبک در گفتار: le coloc."},
+    {"fr": "louer", "fa": "اجاره کردن؛ اجاره دادن", "en": "to rent", "pos": "v", "ex": {"fr": "Je loue un petit appartement à Verdun.", "fa": "یک آپارتمان کوچک در وردن اجاره کرده‌ام."}, "note": "هم برای مستأجر است، هم برای صاحب‌خانه. روی تابلوها: À louer = اجاره داده می‌شود."},
+    {"fr": "l'annonce", "fa": "آگهی", "en": "ad; advertisement", "pos": "n", "g": "f", "ex": {"fr": "J'ai vu votre annonce sur Internet.", "fa": "آگهی شما را در اینترنت دیدم."}},
+    {"fr": "l'immeuble", "fa": "ساختمان (آپارتمانی)", "en": "apartment building", "pos": "n", "g": "m", "ex": {"fr": "Notre immeuble a six étages.", "fa": "ساختمان ما شش طبقه دارد."}, "note": "به ساختمان چندطبقه و چندواحدی می‌گویند؛ la maison خانه‌ی مستقل است."},
+    {"fr": "disponible", "fa": "خالی؛ قابل تحویل؛ در دسترس", "en": "available", "pos": "adj", "ex": {"fr": "L'appartement est disponible en juillet.", "fa": "آپارتمان از ژوئیه خالی است."}},
+    {"fr": "le quatre et demie", "fa": "آپارتمان دوخوابه (۴½)", "en": "two-bedroom apartment (4½)", "pos": "n", "g": "m", "ex": {"fr": "Nous cherchons un quatre et demie à Rosemont.", "fa": "دنبال یک آپارتمان دوخوابه در رُزمون می‌گردیم."}, "note": "در کبک اتاق‌ها را می‌شمارند: آشپزخانه + پذیرایی + دو اتاق‌خواب = ۴ و حمام = ½. پس ۳½ یعنی یک‌خوابه. در آگهی‌ها: 4½."},
+    {"fr": "chauffé", "fa": "با گرمایش (هزینه‌ی گرمایش در اجاره است)", "en": "heated (heating included)", "pos": "adj", "ex": {"fr": "C'est un logement chauffé, près du parc.", "fa": "خانه‌ای است با گرمایش، نزدیک پارک."}, "note": "در آگهی‌های کبک یعنی هزینه‌ی گرمایش با صاحب‌خانه است؛ در زمستان کانادا مهم است!"},
+    {"fr": "meublé", "fa": "مبله", "en": "furnished", "pos": "adj", "ex": {"fr": "Je loue un studio meublé.", "fa": "یک استودیوی مبله اجاره کرده‌ام."}, "note": "از le meuble می‌آید؛ همان «مبل» فارسی، ولی در فرانسه یعنی هر وسیله‌ی خانه (میز، تخت، کمد)."},
+    {"fr": "rénové", "fa": "بازسازی‌شده", "en": "renovated", "pos": "adj", "ex": {"fr": "La cuisine est rénovée et très moderne.", "fa": "آشپزخانه بازسازی‌شده و خیلی مدرن است."}},
+    {"fr": "inclus", "fa": "شامل؛ در قیمت حساب‌شده", "en": "included", "pos": "adj", "ex": {"fr": "L'eau chaude est incluse dans le loyer.", "fa": "آب گرم در اجاره حساب شده است."}, "note": "مؤنث: incluse (s خوانده می‌شود: «اَنکلوز»)."},
+    {"fr": "l'électricité", "fa": "برق", "en": "electricity", "pos": "n", "g": "f", "ex": {"fr": "L'électricité n'est pas incluse.", "fa": "برق در اجاره حساب نشده است."}},
+    {"fr": "la laveuse", "fa": "ماشین لباسشویی", "en": "washing machine", "pos": "n", "g": "f", "ex": {"fr": "Il y a une laveuse dans la cuisine.", "fa": "یک ماشین لباسشویی در آشپزخانه هست."}, "note": "کلمه‌ی کبکی؛ در فرانسه la machine à laver. خشک‌کن: la sécheuse."},
+    {"fr": "le stationnement", "fa": "پارکینگ؛ جای پارک", "en": "parking", "pos": "n", "g": "m", "ex": {"fr": "Le stationnement est derrière l'immeuble.", "fa": "پارکینگ پشت ساختمان است."}, "note": "در کبک؛ در فرانسه le parking."},
+    {"fr": "le sous-sol", "fa": "زیرزمین", "en": "basement", "pos": "n", "g": "m", "ex": {"fr": "Le logement au sous-sol est moins cher.", "fa": "خانه‌ی زیرزمین ارزان‌تر است."}},
+    {"fr": "le voisin", "fa": "همسایه", "en": "neighbour", "pos": "n", "g": "m", "ex": {"fr": "Mes voisins sont très gentils.", "fa": "همسایه‌هایم خیلی مهربان‌اند."}, "note": "مؤنث: la voisine."},
+    {"fr": "bruyant", "fa": "پرسروصدا", "en": "noisy", "pos": "adj", "ex": {"fr": "La rue est bruyante le soir.", "fa": "خیابان شب‌ها پرسروصداست."}, "note": "از le bruit (سروصدا) می‌آید."},
+    {"fr": "tranquille", "fa": "آرام؛ ساکت", "en": "quiet; peaceful", "pos": "adj", "ex": {"fr": "C'est un quartier tranquille.", "fa": "محله‌ی آرامی است."}, "note": "اینجا ll مثل «ل» خوانده می‌شود: «ترانکیل»."},
+    {"fr": "lumineux", "fa": "پرنور؛ روشن", "en": "bright; full of light", "pos": "adj", "ex": {"fr": "Le salon est grand et lumineux.", "fa": "پذیرایی بزرگ و پرنور است."}, "note": "مؤنث: lumineuse."},
+    {"fr": "le quartier", "fa": "محله", "en": "neighbourhood", "pos": "n", "g": "m", "ex": {"fr": "J'aime beaucoup mon nouveau quartier.", "fa": "محله‌ی جدیدم را خیلی دوست دارم."}, "note": "r آخر خوانده نمی‌شود: «کارتیه»."}
+  ],
+  "phrases": [
+    {"fr": "Je cherche un quatre et demie.", "fa": "دنبال یک آپارتمان دوخوابه می‌گردم.", "en": "I'm looking for a two-bedroom apartment."},
+    {"fr": "Le loyer est de combien par mois ?", "fa": "اجاره ماهی چقدر است؟", "en": "How much is the rent per month?"},
+    {"fr": "Est-ce que le chauffage est inclus ?", "fa": "گرمایش در اجاره حساب شده؟", "en": "Is heating included?"},
+    {"fr": "Le logement est disponible le premier juillet.", "fa": "خانه از اول ژوئیه خالی است.", "en": "The apartment is available on July 1st."},
+    {"fr": "Est-ce que je peux visiter l'appartement ?", "fa": "می‌توانم آپارتمان را ببینم؟", "en": "Can I view the apartment?"},
+    {"fr": "C'est plus cher que mon ancien logement.", "fa": "از خانه‌ی قبلی‌ام گران‌تر است.", "en": "It's more expensive than my old place."},
+    {"fr": "Ce quartier est moins bruyant.", "fa": "این محله کم‌سروصداتر است.", "en": "This neighbourhood is less noisy."},
+    {"fr": "C'est le logement le plus tranquille.", "fa": "این آرام‌ترین خانه است.", "en": "It's the quietest apartment."},
+    {"fr": "J'ai un voisin qui joue du piano.", "fa": "همسایه‌ای دارم که پیانو می‌زند.", "en": "I have a neighbour who plays the piano."},
+    {"fr": "C'est le quartier où je travaille.", "fa": "این محله‌ای است که در آن کار می‌کنم.", "en": "It's the neighbourhood where I work."},
+    {"fr": "L'appartement que je préfère est au sous-sol.", "fa": "آپارتمانی که ترجیح می‌دهم در زیرزمین است.", "en": "The apartment I prefer is in the basement."},
+    {"fr": "J'appelle pour l'annonce du logement à louer.", "fa": "برای آگهی خانه‌ی اجاره‌ای زنگ می‌زنم.", "en": "I'm calling about the ad for the apartment for rent."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Le comparatif et le superlatif", "fa": "مقایسه: «…‌تر» و «…‌ترین»"},
+      "explain": "برای مقایسه‌ی دو چیز:\n**plus** + صفت + **que** (…‌تر از)\n**moins** + صفت + **que** (کمتر … از)\n**aussi** + صفت + **que** (به همان اندازه …)\nLe studio est **moins cher que** le quatre et demie.\n\nصفت مثل همیشه با اسم هماهنگ می‌شود: Cette rue est plus bruyant**e** que l'autre.\n\nبا اسم: **plus de / moins de / autant de** + اسم: Il y a **moins de** bruit ici.\n\nدو استثنای مهم: bon → **meilleur(e)** (نه plus bon) و bien → **mieux** (نه plus bien).\n\nبرای «…‌ترین»: **le / la / les plus** (یا moins) + صفت، و بعدش **de** (نه dans): C'est le quartier **le plus tranquille de** Montréal.\n\nدر فارسی «تر» و «ترین» به صفت می‌چسبد؛ در فرانسه کلمه‌ای جدا قبل از صفت می‌آید و «از» همیشه **que** است.",
+      "table": [
+        ["plus … que", "…‌تر از", "plus grand que"],
+        ["moins … que", "کمتر … از", "moins cher que"],
+        ["aussi … que", "به اندازه‌ی", "aussi tranquille que"],
+        ["le / la / les plus …", "…‌ترین", "le plus grand"],
+        ["bon → meilleur", "بهتر (صفت)", "un meilleur quartier"],
+        ["bien → mieux", "بهتر (قید)", "je dors mieux"]
+      ],
+      "examples": [
+        {"fr": "Mon nouveau logement est plus grand que l'ancien.", "fa": "خانه‌ی جدیدم از قبلی بزرگ‌تر است."},
+        {"fr": "Le quartier est aussi tranquille que mon village.", "fa": "این محله به اندازه‌ی روستای من آرام است."},
+        {"fr": "C'est la chambre la plus lumineuse de l'appartement.", "fa": "این پرنورترین اتاق آپارتمان است."},
+        {"fr": "Ici, je dors mieux : il y a moins de bruit.", "fa": "اینجا بهتر می‌خوابم: سروصدا کمتر است."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Le studio coûte 800 $ et le quatre et demie coûte 1 400 $. Le studio est ___ cher.", "answer": "moins", "options": ["plus", "moins", "aussi"], "fa": "استودیو ۸۰۰ دلار و آپارتمان دوخوابه ۱۴۰۰ دلار است. استودیو ارزان‌تر است.", "why": "۸۰۰ از ۱۴۰۰ کمتر است → moins cher (ارزان‌تر)."},
+        {"type": "cloze", "fr": "Cet appartement est plus grand ___ mon studio.", "answer": "que", "options": ["de", "que", "comme"], "fa": "این آپارتمان از استودیوی من بزرگ‌تر است.", "why": "در مقایسه «از» همیشه que است، نه de."},
+        {"type": "cloze", "fr": "C'est le quartier le plus tranquille ___ la ville.", "answer": "de", "options": ["de", "que", "comme"], "fa": "این آرام‌ترین محله‌ی شهر است.", "why": "بعد از «…‌ترین» برای گفتن محدوده de می‌آید: le plus tranquille de la ville."},
+        {"type": "cloze", "fr": "C'est la ___ chambre de l'appartement : elle est grande et tranquille.", "answer": "meilleure", "options": ["mieux", "plus bonne", "meilleure"], "fa": "این بهترین اتاق آپارتمان است: بزرگ و آرام است.", "why": "bon → meilleur؛ چون chambre مؤنث است: la meilleure. mieux قید است و قبل از اسم نمی‌آید."},
+        {"type": "cloze", "fr": "Je dors ___ dans mon nouveau logement.", "answer": "mieux", "options": ["mieux", "meilleur", "plus bien"], "fa": "در خانه‌ی جدیدم بهتر می‌خوابم.", "why": "با فعل (dormir) قید لازم داریم: bien → mieux."},
+        {"type": "cloze", "fr": "Il y a ___ bruit ici que dans mon ancien quartier.", "answer": "moins de", "options": ["moins", "moins de", "moins que"], "fa": "اینجا سروصدا کمتر از محله‌ی قبلی‌ام است.", "why": "قبل از اسم (bruit) باید de بیاید: moins de bruit."},
+        {"type": "cloze", "fr": "Nous payons 950 $ tous les deux : mon loyer est ___ cher que ton loyer.", "answer": "aussi", "options": ["plus", "autant", "aussi"], "fa": "هر دو ۹۵۰ دلار می‌پردازیم: اجاره‌ی من به اندازه‌ی اجاره‌ی تو است.", "why": "قیمت‌ها برابرند → aussi + صفت. autant با اسم می‌آید (autant de)."},
+        {"type": "choice", "q": "«این ارزان‌ترین آپارتمانِ ساختمان است.» به فرانسه:", "options": ["C'est l'appartement moins cher que l'immeuble.", "C'est l'appartement le moins cher de l'immeuble.", "C'est le moins appartement cher dans l'immeuble."], "answer": 1, "why": "«…‌ترین» = le moins + صفت، و بعدش de: le moins cher de l'immeuble."},
+        {"type": "order", "fr": "Cet appartement est plus grand que ma chambre.", "fa": "این آپارتمان از اتاق من بزرگ‌تر است."},
+        {"type": "order", "fr": "C'est le quartier le plus tranquille de Montréal.", "fa": "این آرام‌ترین محله‌ی مونترآل است."}
+      ]
+    },
+    {
+      "title": {"fr": "Les pronoms relatifs qui, que, où", "fa": "«که» در فرانسه: qui، que، où"},
+      "explain": "با qui، que و où دو جمله را به هم وصل می‌کنیم. فارسی برای هر سه «که» دارد، ولی فرانسه فرق می‌گذارد:\n\n**qui** = فاعلِ جمله‌ی دوم؛ بعدش بلافاصله **فعل** می‌آید:\nJ'ai un voisin **qui joue** du piano. (همسایه می‌نوازد.)\n\n**que / qu'** = مفعولِ جمله‌ی دوم؛ بعدش **فاعل** می‌آید:\nLe logement **que je visite** est grand. (من آن را می‌بینم.)\n\n**où** = مکان یا زمان:\nC'est le quartier **où** je travaille.\n\nراه میان‌بر: بعد از جای خالی فعل می‌بینی؟ → qui. فاعل (je, tu, il, mon ami…) می‌بینی؟ → que.\n\nاشتباه رایج فارسی‌زبان‌ها: می‌گوییم «آپارتمانی که دیدمش»، ولی در فرانسه ضمیر اضافه نمی‌آید: l'appartement que j'ai vu (نه que je l'ai vu).\n\nque جلوی حرف صدادار می‌شود qu'، ولی qui هیچ‌وقت کوتاه نمی‌شود.",
+      "examples": [
+        {"fr": "C'est un appartement qui est près du métro.", "fa": "آپارتمانی است که نزدیک متروست."},
+        {"fr": "Voici le logement que je préfère.", "fa": "این خانه‌ای است که ترجیح می‌دهم."},
+        {"fr": "Je cherche un quartier où il y a des parcs.", "fa": "دنبال محله‌ای می‌گردم که پارک داشته باشد."},
+        {"fr": "Le propriétaire qu'elle connaît est très gentil.", "fa": "صاحب‌خانه‌ای که او می‌شناسد خیلی مهربان است."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "C'est un appartement ___ est près du métro.", "answer": "qui", "options": ["qui", "que", "où"], "fa": "آپارتمانی است که نزدیک متروست.", "why": "بعد از جای خالی فعل (est) آمده؛ پس فاعل لازم داریم → qui."},
+        {"type": "cloze", "fr": "Le logement ___ je visite demain est à Rosemont.", "answer": "que", "options": ["qui", "où", "que"], "fa": "خانه‌ای که فردا می‌بینم در رُزمون است.", "why": "بعد از جای خالی فاعل (je) آمده و logement مفعولِ visite است → que."},
+        {"type": "cloze", "fr": "C'est l'immeuble ___ je travaille.", "answer": "où", "options": ["que", "où", "qui"], "fa": "این ساختمانی است که در آن کار می‌کنم.", "why": "ساختمان مکانِ کار است (در آن کار می‌کنم) → où."},
+        {"type": "cloze", "fr": "Je cherche un quartier ___ il y a un grand parc.", "answer": "où", "options": ["où", "qui", "que"], "fa": "دنبال محله‌ای می‌گردم که یک پارک بزرگ داشته باشد.", "why": "محله مکان است (در آن پارک هست) → où."},
+        {"type": "cloze", "fr": "Le quatre et demie ___ nous louons est chauffé.", "answer": "que", "options": ["qui", "que", "où"], "fa": "آپارتمان دوخوابه‌ای که اجاره کرده‌ایم گرمایش دارد.", "why": "بعد از جای خالی فاعل (nous) آمده → que."},
+        {"type": "cloze", "fr": "J'ai un colocataire ___ fait très bien la cuisine.", "answer": "qui", "options": ["que", "où", "qui"], "fa": "هم‌خانه‌ای دارم که خیلی خوب آشپزی می‌کند.", "why": "بعد از جای خالی فعل (fait) آمده → qui."},
+        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["C'est l'appartement que je l'aime.", "C'est l'appartement qui j'aime.", "C'est l'appartement que j'aime."], "answer": 2, "why": "مفعول → que، و برخلاف فارسی («که دوستش دارم») ضمیر اضافه نمی‌آید."},
+        {"type": "choice", "q": "«خانه‌ای که در آن بزرگ شدم کوچک بود.» به فرانسه:", "options": ["La maison où j'ai grandi était petite.", "La maison que j'ai grandi était petite.", "La maison qui j'ai grandi était petite."], "answer": 0, "why": "«در آن» یعنی مکان → où."},
+        {"type": "order", "fr": "J'ai un voisin qui joue du piano.", "fa": "همسایه‌ای دارم که پیانو می‌زند."},
+        {"type": "order", "fr": "C'est le logement que je préfère.", "fa": "این خانه‌ای است که ترجیح می‌دهم."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Un appel pour un logement", "fa": "تماس تلفنی برای یک خانه"},
+    "context": "سارا آگهی یک آپارتمان دوخوابه را دیده و به صاحب‌خانه، آقای گانیون، زنگ می‌زند تا اطلاعات بیشتری بگیرد.",
+    "lines": [
+      {"s": "A", "name": "Sara", "fr": "Bonjour monsieur, j'appelle pour le quatre et demie de la rue Saint-Denis. Est-ce qu'il est disponible ?", "fa": "سلام آقا، برای آپارتمان دوخوابه‌ی خیابان سن‌دُنی زنگ می‌زنم. خالی است؟"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Oui madame, il est libre le premier juillet. C'est un logement rénové, au deuxième étage.", "fa": "بله خانم، از اول ژوئیه خالی است. خانه بازسازی شده و در طبقه‌ی دوم است."},
+      {"s": "A", "name": "Sara", "fr": "Le loyer est de combien par mois ?", "fa": "اجاره ماهی چقدر است؟"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Mille deux cent cinquante dollars par mois, chauffé. L'électricité n'est pas incluse.", "fa": "ماهی هزار و دویست و پنجاه دلار، با گرمایش. برق حساب نشده است."},
+      {"s": "A", "name": "Sara", "fr": "C'est un peu plus cher que mon studio, mais c'est plus grand. Est-ce que le quartier est tranquille ?", "fa": "کمی از استودیوی من گران‌تر است، ولی بزرگ‌تر است. محله آرام است؟"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Oui, c'est la rue la plus tranquille du quartier. Et le métro est à cinq minutes à pied.", "fa": "بله، آرام‌ترین خیابان محله است. مترو هم پیاده پنج دقیقه راه است."},
+      {"s": "A", "name": "Sara", "fr": "Parfait. Est-ce qu'il y a une laveuse dans l'appartement ?", "fa": "عالی. آپارتمان ماشین لباسشویی دارد؟"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Non, mais il y a une laveuse et une sécheuse au sous-sol, pour les locataires.", "fa": "نه، ولی در زیرزمین یک لباسشویی و یک خشک‌کن برای مستأجرها هست."},
+      {"s": "A", "name": "Sara", "fr": "Très bien. Est-ce que je peux visiter le logement demain soir ?", "fa": "خیلی خوب. می‌توانم فردا عصر خانه را ببینم؟"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Bien sûr. Demain à dix-huit heures, à l'adresse qui est dans l'annonce.", "fa": "البته. فردا ساعت شش عصر، به نشانی‌ای که در آگهی هست."}
+    ],
+    "questions": [
+      {"q": "آپارتمان از کی خالی می‌شود؟", "options": ["از اول ژوئن", "از اول ژوئیه", "از فردا عصر"], "answer": 1, "why": "آقای گانیون می‌گوید: «il est libre le premier juillet»."},
+      {"q": "کدام هزینه در اجاره حساب نشده است؟", "options": ["گرمایش", "هیچ‌کدام؛ همه‌چیز در اجاره است", "برق"], "answer": 2, "why": "اجاره chauffé است (با گرمایش)، ولی «L'électricité n'est pas incluse»."},
+      {"q": "ماشین لباسشویی کجاست؟", "options": ["در زیرزمین ساختمان", "داخل آپارتمان", "این ساختمان لباسشویی ندارد"], "answer": 0, "why": "آقای گانیون می‌گوید: «il y a une laveuse et une sécheuse au sous-sol, pour les locataires»."},
+      {"q": "سارا استودیوی فعلی‌اش را با این آپارتمان چطور مقایسه می‌کند؟", "options": ["استودیوی او گران‌تر و بزرگ‌تر است", "هر دو یک قیمت‌اند", "استودیوی او ارزان‌تر ولی کوچک‌تر است"], "answer": 2, "why": "می‌گوید آپارتمان جدید «un peu plus cher que mon studio, mais … plus grand» است؛ پس استودیو ارزان‌تر و کوچک‌تر است."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Deux logements à louer", "fa": "دو خانه‌ی اجاره‌ای"},
+    "kind": "annonce",
+    "fr": "À LOUER — Plateau-Mont-Royal\nBeau 4½ rénové au 3e étage d'un immeuble tranquille qui est près du parc. Deux chambres, cuisine moderne, grand balcon. Chauffé, eau chaude incluse. Laveuse et sécheuse au sous-sol. Métro à 5 minutes à pied. Chats acceptés. Loyer : 1 480 $ par mois. Bail de 12 mois. Libre le 1er juillet. Appelez Marc au 514 555-0188.\n\nÀ LOUER — Verdun\nGrand 3½ meublé au sous-sol d'une maison. Une chambre. Électricité et Internet inclus. Stationnement dans la rue. Quartier agréable où il y a beaucoup de commerces. Métro à 15 minutes à pied. Loyer : 1 050 $ par mois. Disponible maintenant. Visites le samedi : appelez Lucie au 514 555-0142.",
+    "fa": "اجاره — پلاتو-مون-رویال\nآپارتمان دوخوابه‌ی (۴½) زیبا و بازسازی‌شده در طبقه‌ی سوم یک ساختمان آرام که نزدیک پارک است. دو اتاق‌خواب، آشپزخانه‌ی مدرن، بالکن بزرگ. با گرمایش، آب گرم هم حساب شده. لباسشویی و خشک‌کن در زیرزمین. مترو پیاده ۵ دقیقه. گربه پذیرفته می‌شود. اجاره: ماهی ۱۴۸۰ دلار. اجاره‌نامه‌ی ۱۲ ماهه. از اول ژوئیه خالی است. تلفن مارک: 514 555-0188.\n\nاجاره — وردن\nآپارتمان یک‌خوابه‌ی (۳½) بزرگ و مبله در زیرزمین یک خانه. یک اتاق‌خواب. برق و اینترنت حساب شده. جای پارک در خیابان. محله‌ای دلپذیر که مغازه‌های زیادی دارد. مترو پیاده ۱۵ دقیقه. اجاره: ماهی ۱۰۵۰ دلار. همین حالا قابل تحویل. بازدید شنبه‌ها: تلفن لوسی: 514 555-0142.",
+    "questions": [
+      {"q": "کدام آپارتمان ارزان‌تر است؟", "options": ["آپارتمان پلاتو", "آپارتمان وردن", "هر دو یک قیمت‌اند"], "answer": 1, "why": "وردن 1 050 $ و پلاتو 1 480 $ است؛ پس آپارتمان وردن moins cher است."},
+      {"q": "در آگهی پلاتو چه چیزی در اجاره حساب شده است؟", "options": ["برق و اینترنت", "جای پارک", "گرمایش و آب گرم"], "answer": 2, "why": "در آگهی اول آمده: «Chauffé, eau chaude incluse». برق و اینترنت مال آگهی وردن است."},
+      {"q": "کدام آپارتمان به مترو نزدیک‌تر است؟", "options": ["آپارتمان پلاتو", "آپارتمان وردن", "فاصله‌ی هر دو برابر است"], "answer": 0, "why": "پلاتو: «Métro à 5 minutes à pied»؛ وردن: «à 15 minutes»."},
+      {"q": "آپارتمان وردن از کی قابل اجاره است؟", "options": ["از اول ژوئیه", "از شنبه", "از همین حالا"], "answer": 2, "why": "«Disponible maintenant». شنبه فقط روز بازدید است و اول ژوئیه مال آگهی پلاتوست."}
+    ]
+  },
+  "pron": {
+    "title": "lui یا Louis؟ دو نیم‌واکه‌ی شبیه هم",
+    "explain": "فرانسه دو «نیم‌واکه» دارد که برای فارسی‌زبان‌ها شبیه هم‌اند:\n\n/w/ همان «و» در «وای» است و با ou یا oi نوشته می‌شود: oui, Louis, louer, moi.\n\n/ɥ/ با u + واکه نوشته می‌شود (ui, ué, ua): lui, huit, nuit, bruit, cuisine, juillet. برای گفتنش لب‌ها را مثل u فرانسوی (همان صدای tu) غنچه کن و زبان را جلو نگه دار، بعد سریع به واکه‌ی بعدی برو.\n\nفارسی‌زبان‌ها معمولاً lui را مثل Louis («لویی») می‌گویند. این‌طور تمرین کن: tu → tu-i → lui.",
+    "examples": [
+      {"fr": "lui / Louis", "fa": "او / لویی (اسم) — اولی با /ɥ/، دومی با /w/"},
+      {"fr": "huit / oui", "fa": "هشت / بله"},
+      {"fr": "le bruit, la nuit, en juillet", "fa": "سروصدا، شب، در ژوئیه — هر سه با /ɥ/"},
+      {"fr": "Louis loue un logement en juillet.", "fa": "لویی در ژوئیه خانه‌ای اجاره می‌کند — Louis و loue با /w/؛ juillet با /ɥ/"}
+    ]
+  },
+  "writing": {
+    "prompt": "برای یک دوست بنویس که دو خانه دیده‌ای. در ۵ تا ۶ جمله آن‌ها را مقایسه کن و بگو کدام را ترجیح می‌دهی.",
+    "minWords": 45,
+    "model": "J'ai visité deux logements cette semaine. Le premier est un quatre et demie qui est près du métro. Il est plus grand et plus tranquille, mais le loyer est plus cher. Le deuxième est un studio meublé au sous-sol. Il est moins cher, mais il est moins lumineux. Le logement que je préfère, c'est le premier : c'est le meilleur pour ma famille.",
+    "checklist": [
+      "از plus … que یا moins … que استفاده کردم",
+      "یک «…‌ترین» یا meilleur آوردم",
+      "دست‌کم یک جمله با qui، que یا où دارم",
+      "صفت‌ها را با اسم هماهنگ کردم"
+    ]
+  },
+  "speaking": {
+    "prompt": "به صاحب‌خانه زنگ زده‌ای. بگو برای کدام آگهی تماس گرفته‌ای و چهار سؤال بپرس: خالی بودن، اجاره، هزینه‌ها و بازدید.",
+    "model": "Bonjour madame, j'appelle pour l'annonce du quatre et demie. Est-ce qu'il est disponible ? Le loyer est de combien par mois ? Est-ce que le chauffage et l'électricité sont inclus ? Est-ce que je peux visiter le logement samedi ?",
+    "hints": ["J'appelle pour l'annonce ...", "Le loyer est de combien ?", "Est-ce que ... est inclus ?", "Est-ce que je peux visiter ... ?"]
+  },
+  "tefTip": "در بخش A شفاهی TEF Canada یک آگهی جلویت می‌گذارند (مثلاً آگهی اجاره) و باید تلفنی و رسمی درباره‌اش سؤال بپرسی. واژه‌های این درس (loyer, bail, chauffé, inclus, disponible) را حاضر و آماده داشته باش و سؤال‌هایت را با Est-ce que و vous بساز."
+}
