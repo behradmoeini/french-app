@@ -3,163 +3,1050 @@
   "level": "B2",
   "order": 4,
   "emoji": "😔",
-  "title": {"fr": "Regrets et reproches", "fa": "حسرت و سرزنش", "en": "Regrets and reproaches"},
+  "title": {
+    "fr": "Regrets et reproches",
+    "fa": "حسرت و سرزنش",
+    "en": "Regrets and reproaches"
+  },
   "goals": [
     "حسرت گذشته را بیان کنم و بگویم چه کاری را باید می‌کردم یا می‌توانستم بکنم",
     "با si + plus-que-parfait و conditionnel passé از گذشته‌ی غیرواقعی حرف بزنم و مؤدبانه سرزنش کنم",
     "futur antérieur را به کار ببرم و j'aurais dû را از j'aurai dû تشخیص بدهم"
   ],
   "vocab": [
-    {"fr": "le regret", "fa": "حسرت؛ پشیمانی", "en": "regret", "pos": "n", "g": "m", "ex": {"fr": "Mon seul regret est d'avoir arrêté mes études.", "fa": "تنها حسرتم این است که درسم را رها کردم."}, "note": "t آخر خوانده نمی‌شود: «رُگره»."},
-    {"fr": "un reproche", "fa": "سرزنش؛ گله", "en": "reproach", "pos": "n", "g": "m", "ex": {"fr": "Elle m'a fait des reproches toute la soirée.", "fa": "او تمام شب از من گله کرد."}, "note": "با فعل faire می‌آید: faire un reproche à quelqu'un."},
-    {"fr": "le remords", "fa": "عذاب وجدان", "en": "remorse", "pos": "n", "g": "m", "ex": {"fr": "Il est rongé par le remords.", "fa": "عذاب وجدان او را از درون می‌خورد."}, "note": "در مفرد هم با s نوشته می‌شود و ds آخرش خوانده نمی‌شود: «رُمُر»."},
-    {"fr": "la culpabilité", "fa": "احساس گناه", "en": "guilt", "pos": "n", "g": "f", "ex": {"fr": "Un sentiment de culpabilité l'empêche de dormir.", "fa": "احساس گناه نمی‌گذارد بخوابد."}, "note": "صفتش coupable است: se sentir coupable."},
-    {"fr": "la rancune", "fa": "کینه", "en": "grudge; resentment", "pos": "n", "g": "f", "ex": {"fr": "Je ne lui garde aucune rancune.", "fa": "هیچ کینه‌ای از او به دل ندارم."}, "note": "عبارت رایج: garder rancune à quelqu'un."},
-    {"fr": "la nostalgie", "fa": "دلتنگی برای گذشته", "en": "nostalgia", "pos": "n", "g": "f", "ex": {"fr": "Elle parle de son pays avec nostalgie.", "fa": "او با دلتنگی از کشورش حرف می‌زند."}, "note": "همان «نوستالژی» خودمان است."},
-    {"fr": "un échec", "fa": "شکست؛ ناکامی", "en": "failure", "pos": "n", "g": "m", "ex": {"fr": "Cet échec m'a beaucoup appris.", "fa": "این شکست چیزهای زیادی به من یاد داد."}, "note": "تلفظ: «اِشِک». جمعش les échecs به معنی «شطرنج» هم هست."},
-    {"fr": "une maladresse", "fa": "حرف یا کار نسنجیده؛ ناشیگری", "en": "blunder; clumsiness", "pos": "n", "g": "f", "ex": {"fr": "Pardonne-moi cette maladresse, je ne voulais pas te blesser.", "fa": "این حرف نسنجیده را ببخش، نمی‌خواستم ناراحتت کنم."}, "note": "blesser یعنی «رنجاندن؛ زخمی کردن» و ربطی به bless انگلیسی ندارد."},
-    {"fr": "un dilemme", "fa": "دوراهی", "en": "dilemma", "pos": "n", "g": "m", "ex": {"fr": "Rester ou partir : c'est un vrai dilemme.", "fa": "ماندن یا رفتن: این یک دوراهی واقعی است."}, "note": "با اینکه به e ختم می‌شود مذکر است؛ با دو m نوشته می‌شود."},
-    {"fr": "une reconversion", "fa": "تغییر مسیر شغلی", "en": "career change", "pos": "n", "g": "f", "ex": {"fr": "À quarante ans, il a réussi sa reconversion.", "fa": "او در چهل‌سالگی با موفقیت شغلش را عوض کرد."}},
-    {"fr": "le recul", "fa": "فاصله‌ی زمانی برای قضاوت", "en": "hindsight; distance", "pos": "n", "g": "m", "ex": {"fr": "Avec le recul, je comprends mieux mes parents.", "fa": "حالا که با فاصله نگاه می‌کنم، پدر و مادرم را بهتر می‌فهمم."}, "note": "avec le recul یعنی «حالا که زمان گذشته است»؛ prendre du recul یعنی فاصله گرفتن."},
-    {"fr": "un sacrifice", "fa": "فداکاری؛ گذشت", "en": "sacrifice", "pos": "n", "g": "m", "ex": {"fr": "Mes parents ont fait beaucoup de sacrifices.", "fa": "پدر و مادرم خیلی فداکاری کردند."}},
-    {"fr": "reprocher", "fa": "سرزنش کردن؛ ایراد گرفتن", "en": "to reproach; to blame for", "pos": "v", "ex": {"fr": "Elle me reproche de ne jamais téléphoner.", "fa": "او از من گله دارد که هیچ‌وقت زنگ نمی‌زنم."}, "note": "ساختار: reprocher quelque chose à quelqu'un یا reprocher à quelqu'un de + مصدر."},
-    {"fr": "s'en vouloir", "fa": "از دست خود عصبانی بودن؛ خود را سرزنش کردن", "en": "to be angry with oneself", "pos": "v", "ex": {"fr": "Je m'en veux de ne pas t'avoir écouté.", "fa": "از خودم عصبانی‌ام که به حرفت گوش نکردم."}, "note": "ساختار: s'en vouloir de + مصدر. گذشته: je m'en suis voulu."},
-    {"fr": "renoncer à", "fa": "صرف‌نظر کردن از؛ دست کشیدن از", "en": "to give up", "pos": "v", "ex": {"fr": "Il a renoncé à son rêve de devenir médecin.", "fa": "او از رؤیای پزشک شدن دست کشید."}},
-    {"fr": "assumer", "fa": "مسئولیتِ (چیزی) را پذیرفتن", "en": "to take responsibility for", "pos": "v", "ex": {"fr": "J'assume entièrement ma décision.", "fa": "من مسئولیت تصمیمم را کاملاً می‌پذیرم."}, "note": "دوست دروغین: assume انگلیسی (فرض کردن) در فرانسه supposer است."},
-    {"fr": "commettre", "fa": "مرتکب شدن", "en": "to commit; to make (a mistake)", "pos": "v", "ex": {"fr": "Tout le monde commet des erreurs.", "fa": "همه مرتکب اشتباه می‌شوند."}, "note": "مثل mettre صرف می‌شود: j'ai commis une erreur."},
-    {"fr": "gâcher", "fa": "هدر دادن؛ خراب کردن", "en": "to waste; to spoil", "pos": "v", "ex": {"fr": "Ne gâche pas cette chance.", "fa": "این شانس را هدر نده."}},
-    {"fr": "négliger", "fa": "غفلت کردن از؛ نادیده گرفتن", "en": "to neglect", "pos": "v", "ex": {"fr": "J'ai trop négligé ma santé.", "fa": "من بیش از حد از سلامتی‌ام غافل شدم."}},
-    {"fr": "saisir", "fa": "غنیمت شمردن؛ گرفتن", "en": "to seize; to grasp", "pos": "v", "ex": {"fr": "Il faut savoir saisir sa chance.", "fa": "باید بلد باشی از شانست استفاده کنی."}, "note": "saisir une occasion یعنی فرصتی را غنیمت شمردن."},
-    {"fr": "décevoir", "fa": "ناامید کردن؛ توی ذوق زدن", "en": "to disappoint", "pos": "v", "ex": {"fr": "Je ne voulais pas décevoir mes parents.", "fa": "نمی‌خواستم پدر و مادرم را ناامید کنم."}, "note": "دوست دروغین: یعنی «ناامید کردن»، نه «فریب دادن» (tromper). اسمش la déception است."},
-    {"fr": "se résigner à", "fa": "تن دادن به؛ ناچار پذیرفتن", "en": "to resign oneself to", "pos": "v", "ex": {"fr": "Elle s'est résignée à vendre la maison.", "fa": "او ناچار به فروختن خانه تن داد."}, "note": "resign انگلیسی به معنی «استعفا دادن» در فرانسه démissionner است."},
-    {"fr": "mûrir", "fa": "پخته شدن؛ بالغ شدن", "en": "to mature; to ripen", "pos": "v", "ex": {"fr": "Cette épreuve m'a fait mûrir.", "fa": "این سختی مرا پخته‌تر کرد."}, "note": "درباره‌ی میوه هم به کار می‌رود و یعنی «رسیدن»."},
-    {"fr": "s'obstiner", "fa": "لجاجت کردن؛ پافشاری کردن", "en": "to persist stubbornly", "pos": "v", "ex": {"fr": "Il s'obstine à refuser toute aide.", "fa": "او با لجاجت هر کمکی را رد می‌کند."}, "note": "ساختار: s'obstiner à + مصدر."},
-    {"fr": "tirer une leçon de", "fa": "درس گرفتن از", "en": "to learn a lesson from", "pos": "expr", "ex": {"fr": "J'ai tiré une leçon de cette expérience.", "fa": "از این تجربه درس گرفتم."}},
-    {"fr": "tourner la page", "fa": "گذشته را پشت سر گذاشتن", "en": "to turn the page; to move on", "pos": "expr", "ex": {"fr": "Il est temps de tourner la page.", "fa": "وقتش است که گذشته را پشت سر بگذاریم."}},
-    {"fr": "sur un coup de tête", "fa": "بی‌فکر؛ از روی هوسِ آنی", "en": "on impulse", "pos": "expr", "ex": {"fr": "J'ai démissionné sur un coup de tête.", "fa": "بی‌فکر و یک‌دفعه استعفا دادم."}},
-    {"fr": "si seulement", "fa": "ای کاش", "en": "if only", "pos": "expr", "ex": {"fr": "Si seulement j'avais su !", "fa": "ای کاش می‌دانستم!"}, "note": "برای حسرت گذشته، بعدش plus-que-parfait می‌آید."},
-    {"fr": "remettre à plus tard", "fa": "به بعد موکول کردن", "en": "to put off", "pos": "expr", "ex": {"fr": "Je remets toujours cette décision à plus tard.", "fa": "همیشه این تصمیم را به بعد موکول می‌کنم."}},
-    {"fr": "amer", "fa": "تلخ", "en": "bitter", "pos": "adj", "ex": {"fr": "Il garde un souvenir amer de cette époque.", "fa": "او خاطره‌ی تلخی از آن دوره دارد."}, "note": "مؤنث: amère. r آخر خوانده می‌شود."}
+    {
+      "fr": "le regret",
+      "fa": "حسرت؛ پشیمانی",
+      "en": "regret",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon seul regret est d'avoir arrêté mes études.",
+        "fa": "تنها حسرتم این است که درسم را رها کردم."
+      },
+      "note": "t آخر خوانده نمی‌شود: «رُگره»."
+    },
+    {
+      "fr": "un reproche",
+      "fa": "سرزنش؛ گله",
+      "en": "reproach",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle m'a fait des reproches toute la soirée.",
+        "fa": "او تمام شب از من گله کرد."
+      },
+      "note": "با فعل faire می‌آید: faire un reproche à quelqu'un."
+    },
+    {
+      "fr": "le remords",
+      "fa": "عذاب وجدان",
+      "en": "remorse",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il est rongé par le remords.",
+        "fa": "عذاب وجدان او را از درون می‌خورد."
+      },
+      "note": "در مفرد هم با s نوشته می‌شود و ds آخرش خوانده نمی‌شود: «رُمُر»."
+    },
+    {
+      "fr": "la culpabilité",
+      "fa": "احساس گناه",
+      "en": "guilt",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Un sentiment de culpabilité l'empêche de dormir.",
+        "fa": "احساس گناه نمی‌گذارد بخوابد."
+      },
+      "note": "صفتش coupable است: se sentir coupable."
+    },
+    {
+      "fr": "la rancune",
+      "fa": "کینه",
+      "en": "grudge; resentment",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je ne lui garde aucune rancune.",
+        "fa": "هیچ کینه‌ای از او به دل ندارم."
+      },
+      "note": "عبارت رایج: garder rancune à quelqu'un."
+    },
+    {
+      "fr": "la nostalgie",
+      "fa": "دلتنگی برای گذشته",
+      "en": "nostalgia",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle parle de son pays avec nostalgie.",
+        "fa": "او با دلتنگی از کشورش حرف می‌زند."
+      },
+      "note": "همان «نوستالژی» خودمان است."
+    },
+    {
+      "fr": "un échec",
+      "fa": "شکست؛ ناکامی",
+      "en": "failure",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet échec m'a beaucoup appris.",
+        "fa": "این شکست چیزهای زیادی به من یاد داد."
+      },
+      "note": "تلفظ: «اِشِک». جمعش les échecs به معنی «شطرنج» هم هست."
+    },
+    {
+      "fr": "une maladresse",
+      "fa": "حرف یا کار نسنجیده؛ ناشیگری",
+      "en": "blunder; clumsiness",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Pardonne-moi cette maladresse, je ne voulais pas te blesser.",
+        "fa": "این حرف نسنجیده را ببخش، نمی‌خواستم ناراحتت کنم."
+      },
+      "note": "blesser یعنی «رنجاندن؛ زخمی کردن» و ربطی به bless انگلیسی ندارد."
+    },
+    {
+      "fr": "un dilemme",
+      "fa": "دوراهی",
+      "en": "dilemma",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Rester ou partir : c'est un vrai dilemme.",
+        "fa": "ماندن یا رفتن: این یک دوراهی واقعی است."
+      },
+      "note": "با اینکه به e ختم می‌شود مذکر است؛ با دو m نوشته می‌شود."
+    },
+    {
+      "fr": "une reconversion",
+      "fa": "تغییر مسیر شغلی",
+      "en": "career change",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "À quarante ans, il a réussi sa reconversion.",
+        "fa": "او در چهل‌سالگی با موفقیت شغلش را عوض کرد."
+      }
+    },
+    {
+      "fr": "le recul",
+      "fa": "فاصله‌ی زمانی برای قضاوت",
+      "en": "hindsight; distance",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Avec le recul, je comprends mieux mes parents.",
+        "fa": "حالا که با فاصله نگاه می‌کنم، پدر و مادرم را بهتر می‌فهمم."
+      },
+      "note": "avec le recul یعنی «حالا که زمان گذشته است»؛ prendre du recul یعنی فاصله گرفتن."
+    },
+    {
+      "fr": "un sacrifice",
+      "fa": "فداکاری؛ گذشت",
+      "en": "sacrifice",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mes parents ont fait beaucoup de sacrifices.",
+        "fa": "پدر و مادرم خیلی فداکاری کردند."
+      }
+    },
+    {
+      "fr": "reprocher",
+      "fa": "سرزنش کردن؛ ایراد گرفتن",
+      "en": "to reproach; to blame for",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle me reproche de ne jamais téléphoner.",
+        "fa": "او از من گله دارد که هیچ‌وقت زنگ نمی‌زنم."
+      },
+      "note": "ساختار: reprocher quelque chose à quelqu'un یا reprocher à quelqu'un de + مصدر."
+    },
+    {
+      "fr": "s'en vouloir",
+      "fa": "از دست خود عصبانی بودن؛ خود را سرزنش کردن",
+      "en": "to be angry with oneself",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'en veux de ne pas t'avoir écouté.",
+        "fa": "از خودم عصبانی‌ام که به حرفت گوش نکردم."
+      },
+      "note": "ساختار: s'en vouloir de + مصدر. گذشته: je m'en suis voulu."
+    },
+    {
+      "fr": "renoncer à",
+      "fa": "صرف‌نظر کردن از؛ دست کشیدن از",
+      "en": "to give up",
+      "pos": "v",
+      "ex": {
+        "fr": "Il a renoncé à son rêve de devenir médecin.",
+        "fa": "او از رؤیای پزشک شدن دست کشید."
+      }
+    },
+    {
+      "fr": "assumer",
+      "fa": "مسئولیتِ (چیزی) را پذیرفتن",
+      "en": "to take responsibility for",
+      "pos": "v",
+      "ex": {
+        "fr": "J'assume entièrement ma décision.",
+        "fa": "من مسئولیت تصمیمم را کاملاً می‌پذیرم."
+      },
+      "note": "دوست دروغین: assume انگلیسی (فرض کردن) در فرانسه supposer است."
+    },
+    {
+      "fr": "commettre",
+      "fa": "مرتکب شدن",
+      "en": "to commit; to make (a mistake)",
+      "pos": "v",
+      "ex": {
+        "fr": "Tout le monde commet des erreurs.",
+        "fa": "همه مرتکب اشتباه می‌شوند."
+      },
+      "note": "مثل mettre صرف می‌شود: j'ai commis une erreur."
+    },
+    {
+      "fr": "gâcher",
+      "fa": "هدر دادن؛ خراب کردن",
+      "en": "to waste; to spoil",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne gâche pas cette chance.",
+        "fa": "این شانس را هدر نده."
+      }
+    },
+    {
+      "fr": "négliger",
+      "fa": "غفلت کردن از؛ نادیده گرفتن",
+      "en": "to neglect",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai trop négligé ma santé.",
+        "fa": "من بیش از حد از سلامتی‌ام غافل شدم."
+      }
+    },
+    {
+      "fr": "saisir",
+      "fa": "غنیمت شمردن؛ گرفتن",
+      "en": "to seize; to grasp",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut savoir saisir sa chance.",
+        "fa": "باید بلد باشی از شانست استفاده کنی."
+      },
+      "note": "saisir une occasion یعنی فرصتی را غنیمت شمردن."
+    },
+    {
+      "fr": "décevoir",
+      "fa": "ناامید کردن؛ توی ذوق زدن",
+      "en": "to disappoint",
+      "pos": "v",
+      "ex": {
+        "fr": "Je ne voulais pas décevoir mes parents.",
+        "fa": "نمی‌خواستم پدر و مادرم را ناامید کنم."
+      },
+      "note": "دوست دروغین: یعنی «ناامید کردن»، نه «فریب دادن» (tromper). اسمش la déception است."
+    },
+    {
+      "fr": "se résigner à",
+      "fa": "تن دادن به؛ ناچار پذیرفتن",
+      "en": "to resign oneself to",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle s'est résignée à vendre la maison.",
+        "fa": "او ناچار به فروختن خانه تن داد."
+      },
+      "note": "resign انگلیسی به معنی «استعفا دادن» در فرانسه démissionner است."
+    },
+    {
+      "fr": "mûrir",
+      "fa": "پخته شدن؛ بالغ شدن",
+      "en": "to mature; to ripen",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette épreuve m'a fait mûrir.",
+        "fa": "این سختی مرا پخته‌تر کرد."
+      },
+      "note": "درباره‌ی میوه هم به کار می‌رود و یعنی «رسیدن»."
+    },
+    {
+      "fr": "s'obstiner",
+      "fa": "لجاجت کردن؛ پافشاری کردن",
+      "en": "to persist stubbornly",
+      "pos": "v",
+      "ex": {
+        "fr": "Il s'obstine à refuser toute aide.",
+        "fa": "او با لجاجت هر کمکی را رد می‌کند."
+      },
+      "note": "ساختار: s'obstiner à + مصدر."
+    },
+    {
+      "fr": "tirer une leçon de",
+      "fa": "درس گرفتن از",
+      "en": "to learn a lesson from",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai tiré une leçon de cette expérience.",
+        "fa": "از این تجربه درس گرفتم."
+      }
+    },
+    {
+      "fr": "tourner la page",
+      "fa": "گذشته را پشت سر گذاشتن",
+      "en": "to turn the page; to move on",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il est temps de tourner la page.",
+        "fa": "وقتش است که گذشته را پشت سر بگذاریم."
+      }
+    },
+    {
+      "fr": "sur un coup de tête",
+      "fa": "بی‌فکر؛ از روی هوسِ آنی",
+      "en": "on impulse",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai démissionné sur un coup de tête.",
+        "fa": "بی‌فکر و یک‌دفعه استعفا دادم."
+      }
+    },
+    {
+      "fr": "si seulement",
+      "fa": "ای کاش",
+      "en": "if only",
+      "pos": "expr",
+      "ex": {
+        "fr": "Si seulement j'avais su !",
+        "fa": "ای کاش می‌دانستم!"
+      },
+      "note": "برای حسرت گذشته، بعدش plus-que-parfait می‌آید."
+    },
+    {
+      "fr": "remettre à plus tard",
+      "fa": "به بعد موکول کردن",
+      "en": "to put off",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je remets toujours cette décision à plus tard.",
+        "fa": "همیشه این تصمیم را به بعد موکول می‌کنم."
+      }
+    },
+    {
+      "fr": "amer",
+      "fa": "تلخ",
+      "en": "bitter",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il garde un souvenir amer de cette époque.",
+        "fa": "او خاطره‌ی تلخی از آن دوره دارد."
+      },
+      "note": "مؤنث: amère. r آخر خوانده می‌شود."
+    }
   ],
   "phrases": [
-    {"fr": "J'aurais dû t'écouter.", "fa": "باید به حرفت گوش می‌کردم.", "en": "I should have listened to you."},
-    {"fr": "Si j'avais su, je serais resté.", "fa": "اگر می‌دانستم، می‌ماندم.", "en": "If I had known, I would have stayed."},
-    {"fr": "Tu aurais pu me prévenir !", "fa": "می‌توانستی خبرم کنی!", "en": "You could have warned me!"},
-    {"fr": "Je m'en veux terriblement.", "fa": "خیلی از دست خودم عصبانی‌ام.", "en": "I am terribly angry with myself."},
-    {"fr": "Il ne fallait pas partir si vite.", "fa": "نباید این‌قدر زود می‌رفتی.", "en": "You shouldn't have left so quickly."},
-    {"fr": "À ta place, j'aurais refusé.", "fa": "اگر جای تو بودم، قبول نمی‌کردم.", "en": "In your place, I would have refused."},
-    {"fr": "Je regrette de ne pas avoir insisté.", "fa": "پشیمانم که اصرار نکردم.", "en": "I regret not having insisted."},
-    {"fr": "Ce qui est fait est fait.", "fa": "کاری است که شده.", "en": "What's done is done."},
-    {"fr": "J'aurais mieux fait de me taire.", "fa": "بهتر بود ساکت می‌ماندم.", "en": "I would have done better to keep quiet."},
-    {"fr": "Tu n'aurais pas dû lui dire ça.", "fa": "نباید این را به او می‌گفتی.", "en": "You shouldn't have told him that."},
-    {"fr": "Avec le recul, c'était une erreur.", "fa": "حالا که نگاه می‌کنم، اشتباه بود.", "en": "With hindsight, it was a mistake."},
-    {"fr": "Quand tu auras fini, appelle-moi.", "fa": "وقتی تمام کردی، به من زنگ بزن.", "en": "When you have finished, call me."}
+    {
+      "fr": "J'aurais dû t'écouter.",
+      "fa": "باید به حرفت گوش می‌کردم.",
+      "en": "I should have listened to you."
+    },
+    {
+      "fr": "Si j'avais su, je serais resté.",
+      "fa": "اگر می‌دانستم، می‌ماندم.",
+      "en": "If I had known, I would have stayed."
+    },
+    {
+      "fr": "Tu aurais pu me prévenir !",
+      "fa": "می‌توانستی خبرم کنی!",
+      "en": "You could have warned me!"
+    },
+    {
+      "fr": "Je m'en veux terriblement.",
+      "fa": "خیلی از دست خودم عصبانی‌ام.",
+      "en": "I am terribly angry with myself."
+    },
+    {
+      "fr": "Il ne fallait pas partir si vite.",
+      "fa": "نباید این‌قدر زود می‌رفتی.",
+      "en": "You shouldn't have left so quickly."
+    },
+    {
+      "fr": "À ta place, j'aurais refusé.",
+      "fa": "اگر جای تو بودم، قبول نمی‌کردم.",
+      "en": "In your place, I would have refused."
+    },
+    {
+      "fr": "Je regrette de ne pas avoir insisté.",
+      "fa": "پشیمانم که اصرار نکردم.",
+      "en": "I regret not having insisted."
+    },
+    {
+      "fr": "Ce qui est fait est fait.",
+      "fa": "کاری است که شده.",
+      "en": "What's done is done."
+    },
+    {
+      "fr": "J'aurais mieux fait de me taire.",
+      "fa": "بهتر بود ساکت می‌ماندم.",
+      "en": "I would have done better to keep quiet."
+    },
+    {
+      "fr": "Tu n'aurais pas dû lui dire ça.",
+      "fa": "نباید این را به او می‌گفتی.",
+      "en": "You shouldn't have told him that."
+    },
+    {
+      "fr": "Avec le recul, c'était une erreur.",
+      "fa": "حالا که نگاه می‌کنم، اشتباه بود.",
+      "en": "With hindsight, it was a mistake."
+    },
+    {
+      "fr": "Quand tu auras fini, appelle-moi.",
+      "fa": "وقتی تمام کردی، به من زنگ بزن.",
+      "en": "When you have finished, call me."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le conditionnel passé et si + plus-que-parfait", "fa": "گذشته‌ی غیرواقعی: حسرت، سرزنش و «اگر … بود»"},
-      "explain": "برای حرف زدن از گذشته‌ای که **اتفاق نیفتاد**، دو ابزار لازم داری.\n\n**conditionnel passé** = avoir یا être در conditionnel présent + participe passé: j'aurais fait، je serais parti(e).\nحسرت: J'**aurais dû** étudier (باید درس می‌خواندم)؛ J'**aurais aimé** venir (دلم می‌خواست بیایم).\nسرزنش: Tu **aurais pu** me prévenir ! (می‌توانستی خبرم کنی!)\n\n**فرضِ غیرواقعی در گذشته**: Si + **plus-que-parfait**، بعد conditionnel passé: Si j'**avais su**, je **serais venu** (اگر می‌دانستم، می‌آمدم). اگر نتیجه به زمان حال مربوط باشد، conditionnel présent می‌آید: Si j'avais accepté, je **serais** riche aujourd'hui.\n\nغلط معروف، حتی نزد خودِ فرانسوی‌زبان‌ها: بعد از si هرگز conditionnel نمی‌آید؛ «Si j'aurais su» غلط است. فارسی در هر دو طرف جمله «می‌دانستم … می‌آمدم» می‌گوید، ولی فرانسه دو زمان متفاوت می‌خواهد.",
+      "title": {
+        "fr": "Le conditionnel passé et si + plus-que-parfait",
+        "fa": "گذشته‌ی غیرواقعی: حسرت، سرزنش و «اگر … بود»"
+      },
+      "explain": "**گذشته‌ای که اتفاق نیفتاد**\nبرای حرف زدن از حسرت‌ها، سرزنش‌ها و «اگر آن موقع…»، دو ابزار لازم داری: conditionnel passé و si + plus-que-parfait. **conditionnel passé** = avoir یا être در conditionnel présent + participe passé:\navoir: j'aurais، tu aurais، il aurait، nous **aurions**، vous auriez، ils auraient\nêtre: je serais، tu serais، il **serait**، nous **serions**، vous seriez، ils seraient\nفعل‌هایی که در passé composé با être می‌آیند (partir، venir، rester، arriver…) این‌جا هم être می‌گیرند: je serais venu(e)، nous serions partis.\n\n**حسرت و سرزنش**\n**حسرت:** J'**aurais dû** étudier (باید درس می‌خواندم، ولی نخواندم). J'**aurais aimé** venir (دلم می‌خواست بیایم).\n**سرزنش:** Tu **aurais pu** m'appeler ! (می‌توانستی به من زنگ بزنی!) Tu aurais dû me dire la vérité.\n**جای کسی بودن:** À ta place, j'**aurais accepté** ce poste (اگر جای تو بودم، این شغل را قبول می‌کردم). Sans ton aide, j'aurais abandonné.\nبعد از dû، pu و aimé فعل دوم مصدر است. دقت کن: je devrais (باید؛ توصیه برای حال و آینده) با j'aurais dû (باید … می‌کردم؛ حسرتِ گذشته) فرق دارد.\n\n**si + plus-que-parfait**\nبرای فرضِ غیرواقعی در گذشته، بعد از si **plus-que-parfait** می‌آید (avoir یا être در imparfait + participe passé) و در جمله‌ی اصلی conditionnel passé: Si j'**avais su**, je **serais venu**. Si j'**avais fini** mes études, j'aurais trouvé un meilleur emploi. Nous **serions** restés plus longtemps si tu nous avais invités. اگر نتیجه به **زمان حال** مربوط است (اغلب با aujourd'hui یا maintenant)، conditionnel présent می‌آید: Si mon frère avait étudié, il **serait** médecin aujourd'hui.\n\n**دام بزرگ: بعد از si هرگز conditionnel**\n«Si j'aurais su» غلط معروفی است، حتی نزد خودِ فرانسوی‌زبان‌ها. فارسی در هر دو طرف جمله شکل مشابهی می‌گوید («اگر **می‌دانستم**، **می‌آمدم**»)، ولی فرانسه دو زمان متفاوت می‌خواهد: بعد از si → plus-que-parfait، در جمله‌ی اصلی ← conditionnel. دام دوم: avoir و être را قاطی نکن: nous **serions** partis، ولی nous **aurions** refusé. دام سوم: si جلوی il و ils به s' تبدیل می‌شود (s'il n'avait pas neigé)، ولی جلوی elle نه.",
       "table": [
-        ["j'aurais dû + infinitif", "حسرت: باید … می‌کردم", "J'aurais dû t'écouter."],
-        ["tu aurais pu + infinitif", "سرزنش: می‌توانستی …", "Tu aurais pu m'appeler."],
-        ["si + plus-que-parfait", "conditionnel passé", "Si j'avais su, je serais venu."],
-        ["si + plus-que-parfait", "conditionnel présent (نتیجه در حال)", "Si j'avais accepté, je serais riche."]
+        [
+          "avoir au conditionnel",
+          "j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient",
+          "+ participe passé"
+        ],
+        [
+          "être au conditionnel",
+          "je serais, tu serais, il serait, nous serions, vous seriez, ils seraient",
+          "+ participe passé (accord)"
+        ],
+        [
+          "j'aurais dû + infinitif",
+          "حسرت: باید … می‌کردم",
+          "J'aurais dû t'écouter."
+        ],
+        [
+          "tu aurais pu + infinitif",
+          "سرزنش: می‌توانستی …",
+          "Tu aurais pu m'appeler."
+        ],
+        [
+          "si + plus-que-parfait",
+          "conditionnel passé",
+          "Si j'avais su, je serais venu."
+        ],
+        [
+          "si + plus-que-parfait",
+          "conditionnel présent (نتیجه در حال)",
+          "Si j'avais accepté, je serais riche aujourd'hui."
+        ]
       ],
       "examples": [
-        {"fr": "J'aurais aimé faire des études de médecine.", "fa": "دلم می‌خواست پزشکی بخوانم (ولی نخواندم)."},
-        {"fr": "Tu aurais dû me dire la vérité.", "fa": "باید حقیقت را به من می‌گفتی."},
-        {"fr": "Si nous étions partis plus tôt, nous n'aurions pas raté l'avion.", "fa": "اگر زودتر راه افتاده بودیم، هواپیما را از دست نمی‌دادیم."},
-        {"fr": "Si elle avait appris l'anglais, elle travaillerait à Toronto aujourd'hui.", "fa": "اگر انگلیسی یاد گرفته بود، امروز در تورنتو کار می‌کرد."}
+        {
+          "fr": "J'aurais aimé faire des études de médecine.",
+          "fa": "دلم می‌خواست پزشکی بخوانم (ولی نخواندم)."
+        },
+        {
+          "fr": "Tu aurais dû me dire la vérité.",
+          "fa": "باید حقیقت را به من می‌گفتی."
+        },
+        {
+          "fr": "Si nous étions partis plus tôt, nous n'aurions pas raté l'avion.",
+          "fa": "اگر زودتر راه افتاده بودیم، هواپیما را از دست نمی‌دادیم."
+        },
+        {
+          "fr": "Si elle avait appris l'anglais, elle travaillerait à Toronto aujourd'hui.",
+          "fa": "اگر انگلیسی یاد گرفته بود، امروز در تورنتو کار می‌کرد."
+        },
+        {
+          "fr": "À ta place, j'aurais accepté ce poste.",
+          "fa": "اگر جای تو بودم، این شغل را قبول می‌کردم."
+        },
+        {
+          "fr": "Si j'avais fini mes études, j'aurais trouvé un meilleur emploi.",
+          "fa": "اگر درسم را تمام کرده بودم، شغل بهتری پیدا می‌کردم."
+        },
+        {
+          "fr": "Si nous avions écouté nos parents, nous n'aurions pas gâché cette occasion.",
+          "fa": "اگر به حرف پدر و مادرمان گوش داده بودیم، این فرصت را هدر نمی‌دادیم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Si tu aurais demandé, je t'aurais aidé.",
+          "right": "Si tu avais demandé, je t'aurais aidé.",
+          "why": "بعد از si هرگز conditionnel نمی‌آید؛ برای گذشته‌ی غیرواقعی plus-que-parfait لازم است."
+        },
+        {
+          "wrong": "Nous aurions partis plus tôt.",
+          "right": "Nous serions partis plus tôt.",
+          "why": "partir با être صرف می‌شود، پس conditionnel passé آن serions partis است."
+        },
+        {
+          "wrong": "Je devrais étudier davantage l'an dernier.",
+          "right": "J'aurais dû étudier davantage l'an dernier.",
+          "why": "حسرتِ گذشته با j'aurais dû گفته می‌شود؛ je devrais برای حال و آینده است."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Si j'avais su, je ___ plus tôt.", "answer": "serais venu", "options": ["serais venu", "suis venu", "viendrai", "étais venu"], "fa": "اگر می‌دانستم، زودتر می‌آمدم.", "why": "بعد از si + plus-que-parfait، نتیجه‌ی غیرواقعی در گذشته با conditionnel passé می‌آید: serais venu."},
-        {"type": "cloze", "fr": "Si tu ___ ton travail plus tôt, tu aurais pu sortir.", "answer": "avais fini", "options": ["avais fini", "aurais fini", "as fini", "finirais"], "fa": "اگر کارت را زودتر تمام کرده بودی، می‌توانستی بیرون بروی.", "why": "بعد از si هرگز conditionnel نمی‌آید؛ برای گذشته‌ی غیرواقعی plus-que-parfait لازم است: avais fini."},
-        {"type": "cloze", "fr": "Tu ___ me prévenir que tu serais en retard !", "answer": "aurais pu", "options": ["aurais pu", "aurait pu", "aurai pu", "auriez pu"], "fa": "می‌توانستی خبرم کنی که دیر می‌رسی!", "why": "سرزنش با conditionnel passé می‌آید و با tu پایان‌ه‌ی ais لازم است: tu aurais pu."},
-        {"type": "cloze", "fr": "Nous ___ partis plus tôt s'il n'avait pas neigé.", "answer": "serions", "options": ["serions", "aurions", "serons", "étions"], "fa": "اگر برف نباریده بود، زودتر راه می‌افتادیم.", "why": "partir با être صرف می‌شود و نتیجه‌ی غیرواقعی conditionnel passé می‌خواهد: nous serions partis."},
-        {"type": "cloze", "fr": "Si elle avait accepté ce poste à Toronto, elle ___ aujourd'hui directrice.", "answer": "serait", "options": ["serait", "serais", "sera", "était"], "fa": "اگر آن شغل را در تورنتو قبول کرده بود، امروز مدیر بود.", "why": "aujourd'hui نشان می‌دهد نتیجه به زمان حال مربوط است، پس conditionnel présent: elle serait."},
-        {"type": "cloze", "fr": "À votre place, nous ___ refusé cette offre.", "answer": "aurions", "options": ["aurions", "avions", "aurons", "serions"], "fa": "اگر جای شما بودیم، این پیشنهاد را رد می‌کردیم.", "why": "à votre place یک فرض غیرواقعی است؛ refuser با avoir صرف می‌شود: nous aurions refusé."},
-        {"type": "choice", "q": "می‌خواهی بگویی «باید بیشتر درس می‌خواندم (ولی نخواندم)». کدام درست است؟", "options": ["Je devrais étudier davantage.", "J'aurais dû étudier davantage.", "Je dois étudier davantage."], "answer": 1, "why": "حسرتِ کاری که در گذشته انجام نشد با j'aurais dû + مصدر گفته می‌شود؛ je devrais توصیه برای حال یا آینده است."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Si j'aurais su, je ne serais pas venu.", "Si j'avais su, je ne suis pas venu.", "Si j'avais su, je ne serais pas venu."], "answer": 2, "why": "الگو این است: si + plus-que-parfait و بعد conditionnel passé. بعد از si هیچ‌وقت conditionnel نمی‌آید."},
-        {"type": "order", "fr": "Tu aurais dû m'en parler avant.", "fa": "باید قبلش با من درباره‌اش حرف می‌زدی."},
-        {"type": "order", "fr": "Sans ton aide, j'aurais abandonné.", "fa": "بدون کمک تو، رها می‌کردم."}
+        {
+          "type": "cloze",
+          "fr": "Si j'avais su, je ___ plus tôt.",
+          "answer": "serais venu",
+          "options": [
+            "serais venu",
+            "suis venu",
+            "viendrai",
+            "étais venu"
+          ],
+          "fa": "اگر می‌دانستم، زودتر می‌آمدم.",
+          "why": "بعد از si + plus-que-parfait، نتیجه‌ی غیرواقعی در گذشته با conditionnel passé می‌آید: serais venu."
+        },
+        {
+          "type": "cloze",
+          "fr": "Si tu ___ ton travail plus tôt, tu aurais pu sortir.",
+          "answer": "avais fini",
+          "options": [
+            "avais fini",
+            "aurais fini",
+            "as fini",
+            "finirais"
+          ],
+          "fa": "اگر کارت را زودتر تمام کرده بودی، می‌توانستی بیرون بروی.",
+          "why": "بعد از si هرگز conditionnel نمی‌آید؛ برای گذشته‌ی غیرواقعی plus-que-parfait لازم است: avais fini."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ me prévenir que tu serais en retard !",
+          "answer": "aurais pu",
+          "options": [
+            "aurais pu",
+            "aurait pu",
+            "aurai pu",
+            "auriez pu"
+          ],
+          "fa": "می‌توانستی خبرم کنی که دیر می‌رسی!",
+          "why": "سرزنش با conditionnel passé می‌آید و با tu پایانه‌ی ais لازم است: tu aurais pu."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ partis plus tôt s'il n'avait pas neigé.",
+          "answer": "serions",
+          "options": [
+            "serions",
+            "aurions",
+            "serons",
+            "étions"
+          ],
+          "fa": "اگر برف نباریده بود، زودتر راه می‌افتادیم.",
+          "why": "partir با être صرف می‌شود و نتیجه‌ی غیرواقعی conditionnel passé می‌خواهد: nous serions partis."
+        },
+        {
+          "type": "cloze",
+          "fr": "Si elle avait accepté ce poste à Toronto, elle ___ aujourd'hui directrice.",
+          "answer": "serait",
+          "options": [
+            "serait",
+            "serais",
+            "sera",
+            "était"
+          ],
+          "fa": "اگر آن شغل را در تورنتو قبول کرده بود، امروز مدیر بود.",
+          "why": "aujourd'hui نشان می‌دهد نتیجه به زمان حال مربوط است، پس conditionnel présent: elle serait."
+        },
+        {
+          "type": "cloze",
+          "fr": "À votre place, nous ___ refusé cette offre.",
+          "answer": "aurions",
+          "options": [
+            "aurions",
+            "avions",
+            "aurons",
+            "serions"
+          ],
+          "fa": "اگر جای شما بودیم، این پیشنهاد را رد می‌کردیم.",
+          "why": "à votre place یک فرض غیرواقعی است؛ refuser با avoir صرف می‌شود: nous aurions refusé."
+        },
+        {
+          "type": "choice",
+          "q": "می‌خواهی بگویی «باید بیشتر درس می‌خواندم (ولی نخواندم)». کدام درست است؟",
+          "options": [
+            "Je devrais étudier davantage.",
+            "J'aurais dû étudier davantage.",
+            "Je dois étudier davantage."
+          ],
+          "answer": 1,
+          "why": "حسرتِ کاری که در گذشته انجام نشد با j'aurais dû + مصدر گفته می‌شود؛ je devrais توصیه برای حال یا آینده است."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Si j'aurais su, je ne serais pas venu.",
+            "Si j'avais su, je ne suis pas venu.",
+            "Si j'avais su, je ne serais pas venu."
+          ],
+          "answer": 2,
+          "why": "الگو این است: si + plus-que-parfait و بعد conditionnel passé. بعد از si هیچ‌وقت conditionnel نمی‌آید."
+        },
+        {
+          "type": "order",
+          "fr": "Tu aurais dû m'en parler avant.",
+          "fa": "باید قبلش با من درباره‌اش حرف می‌زدی."
+        },
+        {
+          "type": "order",
+          "fr": "Sans ton aide, j'aurais abandonné.",
+          "fa": "بدون کمک تو، رها می‌کردم."
+        }
       ]
     },
     {
-      "title": {"fr": "Le futur antérieur", "fa": "آینده‌ی کامل: «وقتی تمام کرده باشم»"},
-      "explain": "**futur antérieur** = avoir یا être در futur simple + participe passé: j'aurai fini، je serai arrivé(e). سه کاربرد دارد:\n\n۱. کاری که **قبل از** کار دیگری در آینده تمام شده است، بعد از quand، dès que، une fois que، lorsque: Quand tu **auras fini**, appelle-moi. فارسی اینجا ماضی التزامی یا گذشته‌ی ساده می‌گوید (وقتی تمام کرده باشی / وقتی تمام کردی) و انگلیسی present perfect؛ فرانسه حتماً آینده می‌خواهد.\n۲. مهلت: D'ici vendredi, j'**aurai terminé** (تا جمعه تمامش کرده‌ام).\n۳. حدس درباره‌ی گذشته: Il n'est pas là ; il **aura oublié** (حتماً یادش رفته است).\n\nبا conditionnel passé اشتباهش نکن: j'**aurai** dû و j'**aurais** dû فقط یک s فرق دارند. به معنی جمله نگاه کن: حسرت و سرزنش با -ais می‌آید؛ کاری که تا زمانی در آینده تمام می‌شود با -ai.",
+      "title": {
+        "fr": "Le futur antérieur",
+        "fa": "آینده‌ی کامل: «وقتی تمام کرده باشم»"
+      },
+      "explain": "**ساخت و کاربرد اول**\n**futur antérieur** = avoir یا être در futur simple + participe passé:\navoir: j'aurai، tu **auras**، il aura، nous **aurons**، vous aurez، ils auront\nêtre: je serai، tu seras، elle **sera**، nous serons، vous serez، ils seront\nکاربرد اول: کاری که در آینده، **قبل از** کار دیگری تمام می‌شود، بعد از **quand**، **lorsque**، **dès que** (به محض این‌که) و **une fois que** (همین که): Quand tu **auras rempli** ton dossier, appelle-moi. Dès qu'elle **sera arrivée**, nous mangerons. Une fois que nous **aurons** vendu la maison, nous déménagerons.\n\n**مهلت و حدس**\nکاربرد دوم، **مهلت**: کاری که تا زمانی مشخص در آینده تمام شده است، معمولاً با d'ici (تا) یا dans (… دیگر): D'ici juin, nous aurons **déposé** notre dossier. Dans un an, j'aurai terminé mes études.\nکاربرد سوم، **حدس درباره‌ی گذشته**: Il n'est pas là ; il **aura oublié** (حتماً یادش رفته). Elle aura raté son autobus.\nبعد از فعل کمکی همیشه participe passé می‌آید (déposé، fini، oublié)، نه مصدر. با être مطابقت را هم فراموش نکن: elle sera arrivée، ils seront partis.\n\n**فرق با فارسی و انگلیسی**\nبعد از quand و dès que، وقتی درباره‌ی آینده حرف می‌زنیم، فارسی ماضی ساده یا ماضی التزامی می‌گوید («وقتی تمام **کردی** / تمام کرده **باشی**، زنگ بزن») و انگلیسی present perfect (when you have finished). فرانسه حتماً آینده می‌خواهد: Quand tu **auras fini**, appelle-moi. اگر دو کار هم‌زمان‌اند، futur simple کافی است: Quand tu arriveras, je t'appellerai. اگر یکی قبل از دیگری تمام می‌شود، futur antérieur.\n\n**aurai یا aurais؟**\nj'**aurai** dû و j'**aurais** dû تلفظ تقریباً یکسانی دارند و فقط یک s فرق دارند. به معنی جمله نگاه کن: **حسرت، سرزنش و فرض غیرواقعی** ← conditionnel passé با -ais: J'aurais dû partir plus tôt. Si nous avions su, nous **serions** restés à Montréal. **کاری که تا زمانی در آینده تمام می‌شود** ← futur antérieur با -ai، -as، -a، -ons: J'aurai fini avant midi. پس nous serons partis (futur antérieur) با nous serions partis (conditionnel passé) فرق دارد.",
       "table": [
-        ["quand / dès que + futur antérieur", "futur simple", "Dès que j'aurai fini, je t'appellerai."],
-        ["d'ici + date", "futur antérieur", "D'ici lundi, il aura répondu."],
-        ["حدس درباره‌ی گذشته", "futur antérieur", "Elle aura raté son train."]
+        [
+          "avoir au futur",
+          "j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront",
+          "+ participe passé"
+        ],
+        [
+          "être au futur",
+          "je serai, tu seras, elle sera, nous serons, vous serez, ils seront",
+          "+ participe passé (accord)"
+        ],
+        [
+          "quand / dès que + futur antérieur",
+          "futur simple",
+          "Dès que j'aurai fini, je t'appellerai."
+        ],
+        [
+          "d'ici + date",
+          "futur antérieur",
+          "D'ici lundi, il aura répondu."
+        ],
+        [
+          "حدس درباره‌ی گذشته",
+          "futur antérieur",
+          "Elle aura raté son train."
+        ],
+        [
+          "futur antérieur ≠ conditionnel passé",
+          "j'aurai fini ≠ j'aurais dû",
+          "nous serons partis ≠ nous serions partis"
+        ]
       ],
       "examples": [
-        {"fr": "Quand vous aurez lu le contrat, nous en discuterons.", "fa": "وقتی قرارداد را خواندید، درباره‌اش صحبت می‌کنیم."},
-        {"fr": "Dans un an, j'aurai terminé mes études.", "fa": "یک سال دیگر درسم را تمام کرده‌ام."},
-        {"fr": "Elle n'est pas encore là : elle aura raté son autobus.", "fa": "هنوز نیامده است: حتماً به اتوبوسش نرسیده."}
+        {
+          "fr": "Quand vous aurez lu le contrat, nous en discuterons.",
+          "fa": "وقتی قرارداد را خواندید، درباره‌اش صحبت می‌کنیم."
+        },
+        {
+          "fr": "Dans un an, j'aurai terminé mes études.",
+          "fa": "یک سال دیگر درسم را تمام کرده‌ام."
+        },
+        {
+          "fr": "Elle n'est pas encore là : elle aura raté son autobus.",
+          "fa": "هنوز نیامده است: حتماً به اتوبوسش نرسیده."
+        },
+        {
+          "fr": "Dès que j'aurai reçu la réponse, je te l'annoncerai.",
+          "fa": "به محض این‌که جواب را بگیرم، خبرش را به تو می‌دهم."
+        },
+        {
+          "fr": "Une fois que tu auras pris du recul, tu comprendras.",
+          "fa": "همین که کمی از ماجرا فاصله بگیری، می‌فهمی."
+        },
+        {
+          "fr": "Il n'a pas répondu : il aura mal compris le message.",
+          "fa": "جواب نداده است: حتماً پیام را بد فهمیده."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Quand tu as fini, appelle-moi.",
+          "right": "Quand tu auras fini, appelle-moi.",
+          "why": "کار در آینده و قبل از زنگ زدن تمام می‌شود، پس بعد از quand futur antérieur لازم است."
+        },
+        {
+          "wrong": "D'ici lundi, j'aurai déposer mon dossier.",
+          "right": "D'ici lundi, j'aurai déposé mon dossier.",
+          "why": "بعد از فعل کمکی participe passé می‌آید، نه مصدر."
+        },
+        {
+          "wrong": "Dès qu'elle aura arrivée, nous partirons.",
+          "right": "Dès qu'elle sera arrivée, nous partirons.",
+          "why": "arriver با être صرف می‌شود: elle sera arrivée."
+        },
+        {
+          "wrong": "J'aurai dû partir plus tôt.",
+          "right": "J'aurais dû partir plus tôt.",
+          "why": "حسرت گذشته conditionnel passé است و با -ais نوشته می‌شود؛ aurai شکل futur است."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Quand tu ___ ce formulaire, envoie-le-moi.", "answer": "auras rempli", "options": ["auras rempli", "aurais rempli", "avais rempli", "remplirais"], "fa": "وقتی این فرم را پر کردی، برایم بفرستش.", "why": "پر کردن فرم باید قبل از فرستادن، در آینده، تمام شده باشد: futur antérieur بعد از quand."},
-        {"type": "cloze", "fr": "Dans dix ans, nous ___ fini de payer la maison.", "answer": "aurons", "options": ["aurons", "aurions", "avions", "ayons"], "fa": "ده سال دیگر قسط خانه را تمام کرده‌ایم.", "why": "کاری که تا زمانی مشخص در آینده تمام می‌شود با futur antérieur می‌آید: nous aurons fini."},
-        {"type": "cloze", "fr": "Dès qu'elle ___ arrivée, nous passerons à table.", "answer": "sera", "options": ["sera", "serait", "aura", "était"], "fa": "به محض اینکه برسد، سر میز می‌رویم.", "why": "arriver با être صرف می‌شود و بعد از dès que در آینده futur antérieur می‌آید: elle sera arrivée."},
-        {"type": "cloze", "fr": "Je te rappellerai une fois que nous ___ pris une décision.", "answer": "aurons", "options": ["aurons", "aurions", "avions", "ayons"], "fa": "همین که تصمیم گرفتیم، دوباره به تو زنگ می‌زنم.", "why": "une fois que + futur antérieur: تصمیم قبل از تماس، در آینده، گرفته می‌شود."},
-        {"type": "cloze", "fr": "D'ici la fin du mois, j'aurai ___ ma demande de résidence permanente.", "answer": "déposé", "options": ["déposé", "déposer", "déposais", "déposerai"], "fa": "تا آخر ماه درخواست اقامت دائمم را ثبت کرده‌ام.", "why": "بعد از فعل کمکی (j'aurai) اسم مفعول می‌آید: déposé، نه مصدر."},
-        {"type": "cloze", "fr": "Si nous avions eu le choix, nous ___ restés à Québec.", "answer": "serions", "options": ["serions", "serons", "étions", "sommes"], "fa": "اگر حق انتخاب داشتیم، در شهر کبک می‌ماندیم.", "why": "اینجا آینده در کار نیست؛ فرض غیرواقعی در گذشته conditionnel passé می‌خواهد: serions restés، نه serons."},
-        {"type": "choice", "q": "«Il n'est pas venu : il aura oublié le rendez-vous.» اینجا futur antérieur چه چیزی را نشان می‌دهد؟", "options": ["یک حدسِ تقریباً مطمئن درباره‌ی گذشته", "یک حسرت", "کاری که در آینده انجام خواهد شد"], "answer": 0, "why": "futur antérieur می‌تواند حدس درباره‌ی اتفاقی در گذشته باشد: «حتماً قرار را فراموش کرده است»."},
-        {"type": "choice", "q": "کدام جمله حسرت گذشته را بیان می‌کند؟", "options": ["J'aurai fini avant midi.", "Je partirai plus tôt.", "J'aurais dû partir plus tôt."], "answer": 2, "why": "j'aurais dû (با s) conditionnel passé است و حسرت را می‌گوید؛ j'aurai fini یعنی «تا ظهر تمام کرده‌ام»."},
-        {"type": "order", "fr": "Je partirai quand j'aurai terminé.", "fa": "وقتی تمام کردم، می‌روم."},
-        {"type": "order", "fr": "Dans un an, tu auras tout oublié.", "fa": "یک سال دیگر همه‌چیز را فراموش کرده‌ای."}
+        {
+          "type": "cloze",
+          "fr": "Quand tu ___ ce formulaire, envoie-le-moi.",
+          "answer": "auras rempli",
+          "options": [
+            "auras rempli",
+            "aurais rempli",
+            "avais rempli",
+            "remplirais"
+          ],
+          "fa": "وقتی این فرم را پر کردی، برایم بفرستش.",
+          "why": "پر کردن فرم باید قبل از فرستادن، در آینده، تمام شده باشد: futur antérieur بعد از quand."
+        },
+        {
+          "type": "cloze",
+          "fr": "Dans dix ans, nous ___ fini de payer la maison.",
+          "answer": "aurons",
+          "options": [
+            "aurons",
+            "aurions",
+            "avions",
+            "ayons"
+          ],
+          "fa": "ده سال دیگر قسط خانه را تمام کرده‌ایم.",
+          "why": "کاری که تا زمانی مشخص در آینده تمام می‌شود با futur antérieur می‌آید: nous aurons fini."
+        },
+        {
+          "type": "cloze",
+          "fr": "Dès qu'elle ___ arrivée, nous passerons à table.",
+          "answer": "sera",
+          "options": [
+            "sera",
+            "serait",
+            "aura",
+            "était"
+          ],
+          "fa": "به محض اینکه برسد، سر میز می‌رویم.",
+          "why": "arriver با être صرف می‌شود و بعد از dès que در آینده futur antérieur می‌آید: elle sera arrivée."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je te rappellerai une fois que nous ___ pris une décision.",
+          "answer": "aurons",
+          "options": [
+            "aurons",
+            "aurions",
+            "avions",
+            "ayons"
+          ],
+          "fa": "همین که تصمیم گرفتیم، دوباره به تو زنگ می‌زنم.",
+          "why": "une fois que + futur antérieur: تصمیم قبل از تماس، در آینده، گرفته می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "D'ici la fin du mois, j'aurai ___ ma demande de résidence permanente.",
+          "answer": "déposé",
+          "options": [
+            "déposé",
+            "déposer",
+            "déposais",
+            "déposerai"
+          ],
+          "fa": "تا آخر ماه درخواست اقامت دائمم را ثبت کرده‌ام.",
+          "why": "بعد از فعل کمکی (j'aurai) اسم مفعول می‌آید: déposé، نه مصدر."
+        },
+        {
+          "type": "cloze",
+          "fr": "Si nous avions eu le choix, nous ___ restés à Québec.",
+          "answer": "serions",
+          "options": [
+            "serions",
+            "serons",
+            "étions",
+            "sommes"
+          ],
+          "fa": "اگر حق انتخاب داشتیم، در شهر کبک می‌ماندیم.",
+          "why": "اینجا آینده در کار نیست؛ فرض غیرواقعی در گذشته conditionnel passé می‌خواهد: serions restés، نه serons."
+        },
+        {
+          "type": "choice",
+          "q": "«Il n'est pas venu : il aura oublié le rendez-vous.» اینجا futur antérieur چه چیزی را نشان می‌دهد؟",
+          "options": [
+            "یک حدسِ تقریباً مطمئن درباره‌ی گذشته",
+            "یک حسرت",
+            "کاری که در آینده انجام خواهد شد"
+          ],
+          "answer": 0,
+          "why": "futur antérieur می‌تواند حدس درباره‌ی اتفاقی در گذشته باشد: «حتماً قرار را فراموش کرده است»."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله حسرت گذشته را بیان می‌کند؟",
+          "options": [
+            "J'aurai fini avant midi.",
+            "Je partirai plus tôt.",
+            "J'aurais dû partir plus tôt."
+          ],
+          "answer": 2,
+          "why": "j'aurais dû (با s) conditionnel passé است و حسرت را می‌گوید؛ j'aurai fini یعنی «تا ظهر تمام کرده‌ام»."
+        },
+        {
+          "type": "order",
+          "fr": "Je partirai quand j'aurai terminé.",
+          "fa": "وقتی تمام کردم، می‌روم."
+        },
+        {
+          "type": "order",
+          "fr": "Dans un an, tu auras tout oublié.",
+          "fa": "یک سال دیگر همه‌چیز را فراموش کرده‌ای."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Si c'était à refaire", "fa": "اگر قرار بود دوباره شروع کنم"},
+    "title": {
+      "fr": "Si c'était à refaire",
+      "fa": "اگر قرار بود دوباره شروع کنم"
+    },
     "context": "یک برنامه‌ی رادیویی در کبک درباره‌ی انتخاب‌های زندگی. مجری با فرید منصوری گفت‌وگو می‌کند؛ مهندسی که بیست سال پیش از تهران آمده و حالا در ریموسکی نانوایی دارد.",
     "lines": [
-      {"s": "A", "name": "Animatrice", "fr": "Bonsoir et bienvenue à notre émission, Si c'était à refaire. Mon invité, Farid Mansouri, a quitté Téhéran il y a vingt ans. Ingénieur de formation, il est aujourd'hui boulanger à Rimouski. Farid, regrettez-vous d'avoir changé de métier ?", "fa": "شب بخیر و به برنامه‌ی ما، «اگر قرار بود دوباره شروع کنم»، خوش آمدید. مهمان من، فرید منصوری، بیست سال پیش تهران را ترک کرده است. او که تحصیلاتش مهندسی است، امروز در ریموسکی نانواست. فرید، از اینکه شغلتان را عوض کرده‌اید پشیمانید؟"},
-      {"s": "B", "name": "Farid Mansouri", "fr": "Honnêtement, non. Mais je mentirais si je disais que tout a été facile. Les premières années, je m'en suis beaucoup voulu d'avoir entraîné ma famille dans cette aventure.", "fa": "راستش را بخواهید، نه. ولی دروغ گفته‌ام اگر بگویم همه‌چیز آسان بود. سال‌های اول خیلی خودم را سرزنش می‌کردم که خانواده‌ام را وارد این ماجرا کرده‌ام."},
-      {"s": "A", "name": "Animatrice", "fr": "Qu'est-ce que vous auriez fait autrement ?", "fa": "چه کاری را جور دیگری انجام می‌دادید؟"},
-      {"s": "B", "name": "Farid Mansouri", "fr": "J'aurais dû me renseigner avant de partir. Je pensais que mon diplôme serait reconnu tout de suite. Si j'avais su qu'il faudrait reprendre des études, j'aurais commencé les démarches depuis l'Iran.", "fa": "باید قبل از رفتن پرس‌وجو می‌کردم. فکر می‌کردم مدرکم فوراً به رسمیت شناخته می‌شود. اگر می‌دانستم باید دوباره درس بخوانم، کارهای اداری را از همان ایران شروع می‌کردم."},
-      {"s": "A", "name": "Animatrice", "fr": "Et vous n'avez jamais repris ces études ?", "fa": "و هیچ‌وقت آن درس را از سر نگرفتید؟"},
-      {"s": "B", "name": "Farid Mansouri", "fr": "J'ai essayé pendant un an, le soir, après le travail. Puis notre fille est née, et j'ai renoncé. Sur le moment, je l'ai vécu comme un échec.", "fa": "یک سال تلاش کردم، شب‌ها، بعد از کار. بعد دخترمان به دنیا آمد و من منصرف شدم. آن موقع این را یک شکست می‌دیدم."},
-      {"s": "A", "name": "Animatrice", "fr": "Et aujourd'hui ?", "fa": "و امروز؟"},
-      {"s": "B", "name": "Farid Mansouri", "fr": "Avec le recul, je vois ce tournant comme une chance. Si j'étais resté ingénieur, je n'aurais jamais découvert ce métier. Et je n'aurais sans doute pas rencontré la moitié du quartier, qui passe chaque matin à la boulangerie !", "fa": "حالا که با فاصله نگاه می‌کنم، آن نقطه‌ی عطف را یک شانس می‌بینم. اگر مهندس مانده بودم، هیچ‌وقت این حرفه را کشف نمی‌کردم. و احتمالاً با نصف اهالی محله هم آشنا نمی‌شدم که هر روز صبح به نانوایی سر می‌زنند!"},
-      {"s": "A", "name": "Animatrice", "fr": "Votre famille vous a-t-elle fait des reproches ?", "fa": "خانواده‌تان سرزنشتان کردند؟"},
-      {"s": "B", "name": "Farid Mansouri", "fr": "Ma femme, jamais. Mon père, en revanche, aurait voulu que je fasse une grande carrière. Il me l'a souvent reproché au téléphone. Il est décédé avant d'avoir pu venir ici, et c'est sans doute mon seul vrai regret : il n'aura jamais vu ce que j'ai construit.", "fa": "همسرم، هرگز. در عوض، پدرم دلش می‌خواست من شغل بزرگی داشته باشم. بارها پشت تلفن این را به رخم کشید. او پیش از آنکه بتواند به اینجا بیاید از دنیا رفت و شاید این تنها حسرت واقعی من باشد: او هیچ‌وقت آنچه را ساخته‌ام ندید."},
-      {"s": "A", "name": "Animatrice", "fr": "Que diriez-vous à quelqu'un qui hésite à tout recommencer ailleurs ?", "fa": "به کسی که مردد است همه‌چیز را جای دیگری از نو شروع کند چه می‌گویید؟"},
-      {"s": "B", "name": "Farid Mansouri", "fr": "De bien se préparer, mais de ne pas attendre le moment parfait. Dans dix ans, on aura oublié les difficultés. Ce qu'on n'oublie pas, ce sont les occasions qu'on n'a pas saisies.", "fa": "که خوب آماده شود، ولی منتظر لحظه‌ی بی‌نقص نماند. ده سال دیگر سختی‌ها را فراموش کرده‌ایم. چیزی که فراموش نمی‌شود فرصت‌هایی است که غنیمت نشمرده‌ایم."},
-      {"s": "A", "name": "Animatrice", "fr": "Merci, Farid Mansouri, et longue vie à votre boulangerie.", "fa": "ممنون فرید منصوری، و نانوایی‌تان پررونق باد."}
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Bonsoir et bienvenue à notre émission, Si c'était à refaire. Mon invité, Farid Mansouri, a quitté Téhéran il y a vingt ans. Ingénieur de formation, il est aujourd'hui boulanger à Rimouski. Farid, regrettez-vous d'avoir changé de métier ?",
+        "fa": "شب بخیر و به برنامه‌ی ما، «اگر قرار بود دوباره شروع کنم»، خوش آمدید. مهمان من، فرید منصوری، بیست سال پیش تهران را ترک کرده است. او که تحصیلاتش مهندسی است، امروز در ریموسکی نانواست. فرید، از اینکه شغلتان را عوض کرده‌اید پشیمانید؟"
+      },
+      {
+        "s": "B",
+        "name": "Farid Mansouri",
+        "fr": "Honnêtement, non. Mais je mentirais si je disais que tout a été facile. Les premières années, je m'en suis beaucoup voulu d'avoir entraîné ma famille dans cette aventure.",
+        "fa": "راستش را بخواهید، نه. ولی دروغ گفته‌ام اگر بگویم همه‌چیز آسان بود. سال‌های اول خیلی خودم را سرزنش می‌کردم که خانواده‌ام را وارد این ماجرا کرده‌ام."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Qu'est-ce que vous auriez fait autrement ?",
+        "fa": "چه کاری را جور دیگری انجام می‌دادید؟"
+      },
+      {
+        "s": "B",
+        "name": "Farid Mansouri",
+        "fr": "J'aurais dû me renseigner avant de partir. Je pensais que mon diplôme serait reconnu tout de suite. Si j'avais su qu'il faudrait reprendre des études, j'aurais commencé les démarches depuis l'Iran.",
+        "fa": "باید قبل از رفتن پرس‌وجو می‌کردم. فکر می‌کردم مدرکم فوراً به رسمیت شناخته می‌شود. اگر می‌دانستم باید دوباره درس بخوانم، کارهای اداری را از همان ایران شروع می‌کردم."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Et vous n'avez jamais repris ces études ?",
+        "fa": "و هیچ‌وقت آن درس را از سر نگرفتید؟"
+      },
+      {
+        "s": "B",
+        "name": "Farid Mansouri",
+        "fr": "J'ai essayé pendant un an, le soir, après le travail. Puis notre fille est née, et j'ai renoncé. Sur le moment, je l'ai vécu comme un échec.",
+        "fa": "یک سال تلاش کردم، شب‌ها، بعد از کار. بعد دخترمان به دنیا آمد و من منصرف شدم. آن موقع این را یک شکست می‌دیدم."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Et aujourd'hui ?",
+        "fa": "و امروز؟"
+      },
+      {
+        "s": "B",
+        "name": "Farid Mansouri",
+        "fr": "Avec le recul, je vois ce tournant comme une chance. Si j'étais resté ingénieur, je n'aurais jamais découvert ce métier. Et je n'aurais sans doute pas rencontré la moitié du quartier, qui passe chaque matin à la boulangerie !",
+        "fa": "حالا که با فاصله نگاه می‌کنم، آن نقطه‌ی عطف را یک شانس می‌بینم. اگر مهندس مانده بودم، هیچ‌وقت این حرفه را کشف نمی‌کردم. و احتمالاً با نصف اهالی محله هم آشنا نمی‌شدم که هر روز صبح به نانوایی سر می‌زنند!"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Votre famille vous a-t-elle fait des reproches ?",
+        "fa": "خانواده‌تان سرزنشتان کردند؟"
+      },
+      {
+        "s": "B",
+        "name": "Farid Mansouri",
+        "fr": "Ma femme, jamais. Mon père, en revanche, aurait voulu que je fasse une grande carrière. Il me l'a souvent reproché au téléphone. Il est décédé avant d'avoir pu venir ici, et c'est sans doute mon seul vrai regret : il n'aura jamais vu ce que j'ai construit.",
+        "fa": "همسرم، هرگز. در عوض، پدرم دلش می‌خواست من شغل بزرگی داشته باشم. بارها پشت تلفن این را به رخم کشید. او پیش از آنکه بتواند به اینجا بیاید از دنیا رفت و شاید این تنها حسرت واقعی من باشد: او هیچ‌وقت آنچه را ساخته‌ام ندید."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Que diriez-vous à quelqu'un qui hésite à tout recommencer ailleurs ?",
+        "fa": "به کسی که مردد است همه‌چیز را جای دیگری از نو شروع کند چه می‌گویید؟"
+      },
+      {
+        "s": "B",
+        "name": "Farid Mansouri",
+        "fr": "De bien se préparer, mais de ne pas attendre le moment parfait. Dans dix ans, on aura oublié les difficultés. Ce qu'on n'oublie pas, ce sont les occasions qu'on n'a pas saisies.",
+        "fa": "که خوب آماده شود، ولی منتظر لحظه‌ی بی‌نقص نماند. ده سال دیگر سختی‌ها را فراموش کرده‌ایم. چیزی که فراموش نمی‌شود فرصت‌هایی است که غنیمت نشمرده‌ایم."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Merci, Farid Mansouri, et longue vie à votre boulangerie.",
+        "fa": "ممنون فرید منصوری، و نانوایی‌تان پررونق باد."
+      }
     ],
     "questions": [
-      {"q": "Qu'est-ce que Farid Mansouri se reproche à propos de son départ ?", "options": ["D'avoir choisi le Québec plutôt qu'un autre pays.", "De ne pas s'être suffisamment informé avant de partir.", "D'avoir quitté son emploi d'ingénieur à Téhéran.", "D'être parti sans sa famille."], "answer": 1, "why": "«J'aurais dû me renseigner avant de partir»: حسرتش این است که قبل از رفتن خوب پرس‌وجو نکرده بود."},
-      {"q": "Pourquoi a-t-il abandonné ses études au Québec ?", "options": ["Son diplôme a finalement été reconnu.", "Les cours du soir ont été supprimés.", "La naissance de sa fille l'a amené à y renoncer.", "Il a trouvé un emploi d'ingénieur."], "answer": 2, "why": "«Puis notre fille est née, et j'ai renoncé»: بعد از تولد دخترش از ادامه‌ی درس دست کشید."},
-      {"q": "Comment considère-t-il aujourd'hui son changement de métier ?", "options": ["Comme un échec qu'il n'a jamais accepté.", "Comme un sacrifice imposé par sa famille.", "Comme une erreur de jeunesse.", "Comme un événement finalement heureux."], "answer": 3, "why": "«Avec le recul, je vois ce tournant comme une chance»؛ کلمه‌ی échec فقط احساسِ آن زمانِ او بود («Sur le moment»)."},
-      {"q": "Quelle était l'attitude de son père ?", "options": ["Il regrettait que son fils n'ait pas fait la carrière espérée.", "Il était fier de la boulangerie de son fils.", "Il refusait de lui parler au téléphone.", "Il l'encourageait à tout recommencer ailleurs."], "answer": 0, "why": "«Mon père … aurait voulu que je fasse une grande carrière. Il me l'a souvent reproché»: پدرش از اینکه او شغل بزرگی نداشت ناراضی بود و هرگز نانوایی را ندید."},
-      {"q": "Que veut dire Farid Mansouri à la fin de l'entrevue ?", "options": ["Qu'il faut attendre le moment idéal pour partir.", "Qu'on regrette moins ses efforts que les chances qu'on a laissé passer.", "Que les difficultés ne s'oublient jamais.", "Qu'il vaut mieux partir sans trop se préparer."], "answer": 1, "why": "«on aura oublié les difficultés. Ce qu'on n'oublie pas, ce sont les occasions qu'on n'a pas saisies»: سختی‌ها فراموش می‌شود، ولی فرصت‌های ازدست‌رفته نه."}
+      {
+        "q": "Qu'est-ce que Farid Mansouri se reproche à propos de son départ ?",
+        "options": [
+          "D'avoir choisi le Québec plutôt qu'un autre pays.",
+          "De ne pas s'être suffisamment informé avant de partir.",
+          "D'avoir quitté son emploi d'ingénieur à Téhéran.",
+          "D'être parti sans sa famille."
+        ],
+        "answer": 1,
+        "why": "«J'aurais dû me renseigner avant de partir»: حسرتش این است که قبل از رفتن خوب پرس‌وجو نکرده بود."
+      },
+      {
+        "q": "Pourquoi a-t-il abandonné ses études au Québec ?",
+        "options": [
+          "Son diplôme a finalement été reconnu.",
+          "Les cours du soir ont été supprimés.",
+          "La naissance de sa fille l'a amené à y renoncer.",
+          "Il a trouvé un emploi d'ingénieur."
+        ],
+        "answer": 2,
+        "why": "«Puis notre fille est née, et j'ai renoncé»: بعد از تولد دخترش از ادامه‌ی درس دست کشید."
+      },
+      {
+        "q": "Comment considère-t-il aujourd'hui son changement de métier ?",
+        "options": [
+          "Comme un échec qu'il n'a jamais accepté.",
+          "Comme un sacrifice imposé par sa famille.",
+          "Comme une erreur de jeunesse.",
+          "Comme un événement finalement heureux."
+        ],
+        "answer": 3,
+        "why": "«Avec le recul, je vois ce tournant comme une chance»؛ کلمه‌ی échec فقط احساسِ آن زمانِ او بود («Sur le moment»)."
+      },
+      {
+        "q": "Quelle était l'attitude de son père ?",
+        "options": [
+          "Il regrettait que son fils n'ait pas fait la carrière espérée.",
+          "Il était fier de la boulangerie de son fils.",
+          "Il refusait de lui parler au téléphone.",
+          "Il l'encourageait à tout recommencer ailleurs."
+        ],
+        "answer": 0,
+        "why": "«Mon père … aurait voulu que je fasse une grande carrière. Il me l'a souvent reproché»: پدرش از اینکه او شغل بزرگی نداشت ناراضی بود و هرگز نانوایی را ندید."
+      },
+      {
+        "q": "Que veut dire Farid Mansouri à la fin de l'entrevue ?",
+        "options": [
+          "Qu'il faut attendre le moment idéal pour partir.",
+          "Qu'on regrette moins ses efforts que les chances qu'on a laissé passer.",
+          "Que les difficultés ne s'oublient jamais.",
+          "Qu'il vaut mieux partir sans trop se préparer."
+        ],
+        "answer": 1,
+        "why": "«on aura oublié les difficultés. Ce qu'on n'oublie pas, ce sont les occasions qu'on n'a pas saisies»: سختی‌ها فراموش می‌شود، ولی فرصت‌های ازدست‌رفته نه."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Ce poste que j'ai refusé", "fa": "شغلی که ردش کردم"},
+    "title": {
+      "fr": "Ce poste que j'ai refusé",
+      "fa": "شغلی که ردش کردم"
+    },
     "kind": "témoignage",
     "fr": "Il y a quinze ans, j'ai refusé un poste à Vancouver. On me proposait de diriger une équipe, avec un salaire que je n'ai jamais retrouvé depuis. J'avais trente et un ans, un amoureux à Québec et une mère malade à Chicoutimi. J'ai dit non en deux jours, presque sur un coup de tête.\n\nLongtemps, je me suis reproché cette décision. Chaque fois qu'une promotion m'échappait, la même phrase revenait : si tu étais partie, tu serais directrice aujourd'hui. J'en voulais à mon patron, qui ne m'avait pas retenue, à mon conjoint, qui ne m'aurait pas suivie, et surtout à moi-même.\n\nPuis ma mère est morte, il y a six ans. J'étais près d'elle. Ce jour-là, j'ai compris que mon regret reposait sur un mensonge : je comparais ma vie réelle, avec ses fatigues, à une vie imaginaire où tout aurait été parfait. Or, rien ne dit que j'aurais été heureuse là-bas. J'aurais peut-être réussi ma carrière ; j'aurais certainement manqué les dernières années de ma mère.\n\nJe ne prétends pas avoir fait le bon choix. Je dis seulement qu'il n'existait pas de bon choix, et que j'ai dû apprendre à assumer le mien. Aujourd'hui, quand une jeune collègue hésite devant une offre, je ne lui donne aucun conseil. Je lui pose une seule question : dans vingt ans, quand tu auras oublié le salaire, de quoi voudras-tu te souvenir ?\n\nMarie-Ève, 46 ans, Québec",
     "fa": "پانزده سال پیش، پیشنهاد کاری در ونکوور را رد کردم. قرار بود مدیر یک تیم بشوم، با حقوقی که از آن زمان دیگر هیچ‌وقت به آن نرسیده‌ام. سی‌ویک سال داشتم، نامزدی در شهر کبک و مادری بیمار در شیکوتیمی. ظرف دو روز «نه» گفتم، تقریباً بی‌فکر و یک‌دفعه.\n\nمدت‌ها خودم را به خاطر این تصمیم سرزنش می‌کردم. هر بار که ترفیعی از دستم می‌رفت، همان جمله برمی‌گشت: اگر رفته بودی، امروز مدیر بودی. از رئیسم دلخور بودم که نگهم نداشته بود، از همسرم که حاضر نمی‌شد همراهم بیاید، و بیش از همه از خودم.\n\nبعد، شش سال پیش، مادرم از دنیا رفت. من کنارش بودم. آن روز فهمیدم حسرتم بر یک دروغ بنا شده است: زندگی واقعی‌ام را، با همه‌ی خستگی‌هایش، با زندگی‌ای خیالی مقایسه می‌کردم که در آن همه‌چیز بی‌نقص می‌بود. حال آنکه هیچ معلوم نیست آنجا خوشبخت می‌شدم. شاید در کارم موفق می‌شدم؛ اما به‌یقین سال‌های آخر عمر مادرم را از دست می‌دادم.\n\nادعا نمی‌کنم انتخاب درستی کرده‌ام. فقط می‌گویم انتخاب درستی وجود نداشت و ناچار شدم یاد بگیرم مسئولیت انتخاب خودم را بپذیرم. امروز وقتی همکار جوانی جلوی یک پیشنهاد کاری مردد می‌ماند، هیچ توصیه‌ای به او نمی‌کنم. فقط یک سؤال از او می‌پرسم: بیست سال دیگر، وقتی حقوقش را فراموش کرده باشی، دلت می‌خواهد چه چیزی را به یاد بیاوری؟\n\nماری-اِو، ۴۶ ساله، شهر کبک",
     "questions": [
-      {"q": "Pourquoi l'auteure a-t-elle refusé le poste à Vancouver ?", "options": ["Le salaire proposé était insuffisant.", "Des attaches personnelles la retenaient au Québec.", "Son patron lui a demandé de rester.", "Elle ne voulait pas diriger une équipe."], "answer": 1, "why": "او «un amoureux à Québec et une mère malade à Chicoutimi» داشت؛ دلیلش شخصی بود، نه حقوق (که خیلی هم خوب بود)."},
-      {"q": "Que s'est-elle reproché pendant des années ?", "options": ["D'avoir quitté Québec trop vite.", "De ne pas avoir assez soigné sa mère.", "D'avoir mal conseillé une jeune collègue.", "D'avoir laissé passer une chance professionnelle."], "answer": 3, "why": "«si tu étais partie, tu serais directrice aujourd'hui»: خودش را سرزنش می‌کرد که یک فرصت شغلی را از دست داده است."},
-      {"q": "Qu'a-t-elle compris à la mort de sa mère ?", "options": ["Qu'elle idéalisait la vie qu'elle n'avait pas vécue.", "Qu'elle aurait été plus heureuse à Vancouver.", "Que son conjoint l'aurait finalement suivie.", "Qu'elle avait menti à sa mère."], "answer": 0, "why": "«je comparais ma vie réelle … à une vie imaginaire où tout aurait été parfait»: او زندگیِ نزیسته را بی‌نقص تصور می‌کرد. «mensonge» اینجا دروغی است که به خودش می‌گفت."},
-      {"q": "Quel regard porte-t-elle aujourd'hui sur sa décision ?", "options": ["Elle est certaine d'avoir fait le meilleur choix.", "Elle continue d'en vouloir à son entourage.", "Elle l'accepte, sans prétendre qu'elle était la bonne.", "Elle la regrette plus que jamais."], "answer": 2, "why": "«Je ne prétends pas avoir fait le bon choix … j'ai dû apprendre à assumer le mien»: تصمیمش را می‌پذیرد بی‌آنکه بگوید درست بوده است."},
-      {"q": "Que suggère la question qu'elle pose à ses jeunes collègues ?", "options": ["Que le salaire est le critère le plus durable.", "Qu'à long terme, l'argent compte moins que ce que l'on aura vécu.", "Qu'il faut toujours refuser de partir loin de sa famille.", "Qu'il faut attendre vingt ans avant de juger une décision."], "answer": 1, "why": "«quand tu auras oublié le salaire, de quoi voudras-tu te souvenir ?»: حقوق فراموش می‌شود؛ آنچه می‌ماند تجربه‌های زندگی است. او صریحاً می‌گوید هیچ توصیه‌ای نمی‌کند، پس گزینه‌ی «همیشه رد کن» درست نیست."}
+      {
+        "q": "Pourquoi l'auteure a-t-elle refusé le poste à Vancouver ?",
+        "options": [
+          "Le salaire proposé était insuffisant.",
+          "Des attaches personnelles la retenaient au Québec.",
+          "Son patron lui a demandé de rester.",
+          "Elle ne voulait pas diriger une équipe."
+        ],
+        "answer": 1,
+        "why": "او «un amoureux à Québec et une mère malade à Chicoutimi» داشت؛ دلیلش شخصی بود، نه حقوق (که خیلی هم خوب بود)."
+      },
+      {
+        "q": "Que s'est-elle reproché pendant des années ?",
+        "options": [
+          "D'avoir quitté Québec trop vite.",
+          "De ne pas avoir assez soigné sa mère.",
+          "D'avoir mal conseillé une jeune collègue.",
+          "D'avoir laissé passer une chance professionnelle."
+        ],
+        "answer": 3,
+        "why": "«si tu étais partie, tu serais directrice aujourd'hui»: خودش را سرزنش می‌کرد که یک فرصت شغلی را از دست داده است."
+      },
+      {
+        "q": "Qu'a-t-elle compris à la mort de sa mère ?",
+        "options": [
+          "Qu'elle idéalisait la vie qu'elle n'avait pas vécue.",
+          "Qu'elle aurait été plus heureuse à Vancouver.",
+          "Que son conjoint l'aurait finalement suivie.",
+          "Qu'elle avait menti à sa mère."
+        ],
+        "answer": 0,
+        "why": "«je comparais ma vie réelle … à une vie imaginaire où tout aurait été parfait»: او زندگیِ نزیسته را بی‌نقص تصور می‌کرد. «mensonge» اینجا دروغی است که به خودش می‌گفت."
+      },
+      {
+        "q": "Quel regard porte-t-elle aujourd'hui sur sa décision ?",
+        "options": [
+          "Elle est certaine d'avoir fait le meilleur choix.",
+          "Elle continue d'en vouloir à son entourage.",
+          "Elle l'accepte, sans prétendre qu'elle était la bonne.",
+          "Elle la regrette plus que jamais."
+        ],
+        "answer": 2,
+        "why": "«Je ne prétends pas avoir fait le bon choix … j'ai dû apprendre à assumer le mien»: تصمیمش را می‌پذیرد بی‌آنکه بگوید درست بوده است."
+      },
+      {
+        "q": "Que suggère la question qu'elle pose à ses jeunes collègues ?",
+        "options": [
+          "Que le salaire est le critère le plus durable.",
+          "Qu'à long terme, l'argent compte moins que ce que l'on aura vécu.",
+          "Qu'il faut toujours refuser de partir loin de sa famille.",
+          "Qu'il faut attendre vingt ans avant de juger une décision."
+        ],
+        "answer": 1,
+        "why": "«quand tu auras oublié le salaire, de quoi voudras-tu te souvenir ?»: حقوق فراموش می‌شود؛ آنچه می‌ماند تجربه‌های زندگی است. او صریحاً می‌گوید هیچ توصیه‌ای نمی‌کند، پس گزینه‌ی «همیشه رد کن» درست نیست."
+      }
     ]
   },
   "pron": {
     "title": "j'aurais dû یا j'aurai dû؟",
     "explain": "در فرانسه‌ی معیار، پایان‌ه‌ی ai (آینده) با «اِ»ی بسته و پایان‌ه‌ی ais (conditionnel) با «اِ»ی باز تلفظ می‌شود: j'aurai مثل é (لب‌ها کشیده و دهان بسته‌تر) و j'aurais مثل è (دهان بازتر).\n\nدر کبک این فرق معمولاً خوب شنیده می‌شود، ولی خیلی از فرانسوی‌ها هر دو را یک‌جور می‌گویند. پس در دیکته و شنیدار به معنی جمله تکیه کن: حسرت یا سرزنش با ais نوشته می‌شود؛ کاری که تا زمانی در آینده تمام می‌شود با ai.\n\nخبر خوب: در بقیه‌ی شخص‌ها فرق کاملاً شنیدنی است: tu auras / tu aurais، il aura / il aurait، nous aurons / nous aurions. اگر شک داری، جمله را در ذهنت با il بگو.",
     "examples": [
-      {"fr": "J'aurai fini à midi.", "fa": "آینده: «ژُره» با اِ بسته، مثل é"},
-      {"fr": "J'aurais dû partir.", "fa": "حسرت: «ژُرِه» با اِ باز، مثل è"},
-      {"fr": "Il aura oublié.", "fa": "«ایل اُرا»: حتماً فراموش کرده است"},
-      {"fr": "Il aurait oublié.", "fa": "«ایل اُرِه»: (اگر …) فراموش می‌کرد؛ گویا فراموش کرده"},
-      {"fr": "Nous aurons fini.", "fa": "«نوزُرُن»: تمام کرده‌ایم (در آینده)"},
-      {"fr": "Nous aurions fini.", "fa": "«نوزُریُن»: تمام کرده بودیم (اگر …)"}
+      {
+        "fr": "J'aurai fini à midi.",
+        "fa": "آینده: «ژُره» با اِ بسته، مثل é"
+      },
+      {
+        "fr": "J'aurais dû partir.",
+        "fa": "حسرت: «ژُرِه» با اِ باز، مثل è"
+      },
+      {
+        "fr": "Il aura oublié.",
+        "fa": "«ایل اُرا»: حتماً فراموش کرده است"
+      },
+      {
+        "fr": "Il aurait oublié.",
+        "fa": "«ایل اُرِه»: (اگر …) فراموش می‌کرد؛ گویا فراموش کرده"
+      },
+      {
+        "fr": "Nous aurons fini.",
+        "fa": "«نوزُرُن»: تمام کرده‌ایم (در آینده)"
+      },
+      {
+        "fr": "Nous aurions fini.",
+        "fa": "«نوزُریُن»: تمام کرده بودیم (اگر …)"
+      }
     ]
   },
   "writing": {
@@ -177,7 +1064,12 @@
   "speaking": {
     "prompt": "دوستت بی‌فکر استعفا داده و حالا پشیمان است. حدود یک دقیقه با او حرف بزن: دوستانه بگو چه کاری باید می‌کرد، بگو خودت اگر جای او بودی چه می‌کردی، و در پایان یک پیشنهاد برای آینده بده.",
     "model": "Franchement, tu aurais dû m'en parler avant de démissionner. Je ne te fais pas de reproches, mais à ta place, j'aurais attendu d'avoir signé un autre contrat. Si tu avais patienté deux mois, tu aurais touché ta prime et tu aurais eu le temps de chercher tranquillement. Moi aussi, j'ai fait cette erreur il y a cinq ans : j'ai quitté mon poste sur un coup de tête, et je l'ai regretté. Bon, ce qui est fait est fait. Quand tu auras mis ton CV à jour, envoie-le-moi : je le transmettrai à ma directrice.",
-    "hints": ["Tu aurais dû ...", "À ta place, j'aurais ...", "Si tu avais ..., tu aurais ...", "Quand tu auras ..., envoie-le-moi."]
+    "hints": [
+      "Tu aurais dû ...",
+      "À ta place, j'aurais ...",
+      "Si tu avais ..., tu aurais ...",
+      "Quand tu auras ..., envoie-le-moi."
+    ]
   },
   "tefTip": "در بخش B شفاهی TEF Canada (قانع کردن یک دوست) و در نامه‌ی نظر، یک جمله‌ی «گذشته‌ی غیرواقعی» استدلالت را قوی‌تر می‌کند، مثلاً: «Si j'avais connu ce programme plus tôt, j'aurais gagné deux ans.» فقط یادت باشد که بعد از si هرگز conditionnel نمی‌آید: si j'avais su، نه si j'aurais su."
 }

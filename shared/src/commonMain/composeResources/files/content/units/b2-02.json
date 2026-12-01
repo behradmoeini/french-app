@@ -3,163 +3,1038 @@
   "level": "B2",
   "order": 2,
   "emoji": "🗞️",
-  "title": {"fr": "Courrier des lecteurs", "fa": "نامه به سردبیر (بخش B نوشتاری TEF)", "en": "Letters to the editor (TEF writing B)"},
+  "title": {
+    "fr": "Courrier des lecteurs",
+    "fa": "نامه به سردبیر (بخش B نوشتاری TEF)",
+    "en": "Letters to the editor (TEF writing B)"
+  },
   "goals": [
     "نامه‌ای به یک روزنامه بنویسم و درباره‌ی جمله‌ای که در آن خوانده‌ام با دست‌کم سه استدلالِ بسط‌یافته نظر بدهم (بخش B نوشتاری TEF)",
     "با en outre، or، néanmoins، toutefois و en revanche استدلالم را پیش ببرم، نظر مخالف را نقل کنم و ردش کنم",
     "دام‌های دیکته (اسم مفعول، tout/tous، leur/leurs) را که یک‌جور شنیده می‌شوند تشخیص بدهم"
   ],
   "vocab": [
-    {"fr": "la une", "fa": "صفحه‌ی اول روزنامه", "en": "front page", "pos": "n", "g": "f", "ex": {"fr": "Ce scandale fait la une de tous les journaux.", "fa": "این رسوایی تیتر اول همه‌ی روزنامه‌هاست."}, "note": "faire la une یعنی تیتر اول شدن. الیزیون ندارد: la une، نه l'une."},
-    {"fr": "un éditorial", "fa": "سرمقاله", "en": "editorial", "pos": "n", "g": "m", "ex": {"fr": "L'éditorial de ce matin critique le gouvernement.", "fa": "سرمقاله‌ی امروز صبح از دولت انتقاد می‌کند."}, "note": "جمع آن des éditoriaux است."},
-    {"fr": "le courrier des lecteurs", "fa": "ستون نامه‌های خوانندگان", "en": "letters to the editor", "pos": "n", "g": "m", "ex": {"fr": "Ma lettre a paru dans le courrier des lecteurs.", "fa": "نامه‌ام در ستون نامه‌های خوانندگان چاپ شد."}},
-    {"fr": "la rédaction", "fa": "هیئت تحریریه", "en": "editorial staff; newsroom", "pos": "n", "g": "f", "ex": {"fr": "La rédaction a reçu des centaines de lettres.", "fa": "تحریریه صدها نامه دریافت کرده است."}, "note": "معنی دیگرش «نگارش» است: la rédaction d'une lettre."},
-    {"fr": "un abonné", "fa": "مشترک (روزنامه، سرویس)", "en": "subscriber", "pos": "n", "g": "m", "ex": {"fr": "Le journal compte cent mille abonnés.", "fa": "این روزنامه صد هزار مشترک دارد."}, "note": "مؤنث: une abonnée. فعلش s'abonner à است."},
-    {"fr": "un chroniqueur", "fa": "ستون‌نویس", "en": "columnist", "pos": "n", "g": "m", "ex": {"fr": "Ce chroniqueur écrit sur la vie politique.", "fa": "این ستون‌نویس درباره‌ی زندگی سیاسی می‌نویسد."}, "note": "مؤنث: une chroniqueuse."},
-    {"fr": "une tribune", "fa": "یادداشتِ نظر (از نویسنده‌ی مهمان)", "en": "opinion piece; op-ed", "pos": "n", "g": "f", "ex": {"fr": "Une médecin signe une tribune dans le journal.", "fa": "یک پزشک یادداشتی در روزنامه منتشر کرده است."}},
-    {"fr": "une prise de position", "fa": "موضع‌گیری", "en": "stance; stand", "pos": "n", "g": "f", "ex": {"fr": "Sa prise de position a surpris ses lecteurs.", "fa": "موضع‌گیری او خوانندگانش را غافلگیر کرد."}},
-    {"fr": "un parti pris", "fa": "جانب‌داری؛ نگاه یک‌طرفه", "en": "bias", "pos": "n", "g": "m", "ex": {"fr": "Je regrette le parti pris de ce journaliste.", "fa": "از جانب‌داری این روزنامه‌نگار متأسفم."}},
-    {"fr": "un constat", "fa": "واقعیتِ مشاهده‌شده؛ جمع‌بندی", "en": "observation; finding", "pos": "n", "g": "m", "ex": {"fr": "Je partage votre constat, mais pas votre conclusion.", "fa": "با مشاهده‌ی شما موافقم، ولی با نتیجه‌گیری‌تان نه."}, "note": "از فعل constater می‌آید و t آخرش خوانده نمی‌شود."},
-    {"fr": "un préjugé", "fa": "پیش‌داوری", "en": "prejudice", "pos": "n", "g": "m", "ex": {"fr": "Cet article repose sur un vieux préjugé.", "fa": "این مقاله بر یک پیش‌داوری قدیمی تکیه دارد."}},
-    {"fr": "contester", "fa": "زیر سؤال بردن؛ نپذیرفتن", "en": "to dispute; to challenge", "pos": "v", "ex": {"fr": "Personne ne conteste ces chiffres.", "fa": "هیچ‌کس این ارقام را زیر سؤال نمی‌برد."}},
-    {"fr": "approuver", "fa": "تأیید کردن؛ موافق بودن با", "en": "to approve of", "pos": "v", "ex": {"fr": "J'approuve entièrement cette initiative.", "fa": "من این ابتکار را کاملاً تأیید می‌کنم."}, "note": "مفعول مستقیم می‌گیرد و de لازم ندارد: approuver une décision."},
-    {"fr": "s'indigner", "fa": "برآشفتن؛ خشمگین شدن", "en": "to be outraged", "pos": "v", "ex": {"fr": "Les lecteurs s'indignent de cette décision.", "fa": "خوانندگان از این تصمیم برآشفته‌اند."}, "note": "با اسم: s'indigner de؛ با جمله: s'indigner que + subjonctif."},
-    {"fr": "se réjouir", "fa": "خوشحال شدن", "en": "to be delighted", "pos": "v", "ex": {"fr": "Je me réjouis que vous abordiez ce sujet.", "fa": "خوشحالم که به این موضوع می‌پردازید."}, "note": "با جمله: se réjouir que + subjonctif؛ با اسم: se réjouir de."},
-    {"fr": "nuancer", "fa": "تعدیل کردن؛ دقیق‌تر و ملایم‌تر گفتن", "en": "to qualify; to nuance", "pos": "v", "ex": {"fr": "Permettez-moi de nuancer cette idée.", "fa": "اجازه بدهید این فکر را کمی تعدیل کنم."}},
-    {"fr": "démontrer", "fa": "ثابت کردن؛ نشان دادن", "en": "to demonstrate; to prove", "pos": "v", "ex": {"fr": "Plusieurs études démontrent le contraire.", "fa": "چندین پژوهش خلاف این را ثابت می‌کنند."}},
-    {"fr": "réfuter", "fa": "رد کردن (با دلیل)", "en": "to refute", "pos": "v", "ex": {"fr": "Il est facile de réfuter cet argument.", "fa": "رد کردن این استدلال آسان است."}},
-    {"fr": "admettre", "fa": "پذیرفتن؛ قبول داشتن", "en": "to admit; to concede", "pos": "v", "ex": {"fr": "J'admets que la question est complexe.", "fa": "قبول دارم که مسئله پیچیده است."}, "note": "مثل mettre صرف می‌شود: j'admets، j'ai admis."},
-    {"fr": "redouter", "fa": "بیم داشتن از؛ ترسیدن از", "en": "to dread; to fear", "pos": "v", "ex": {"fr": "Je redoute les conséquences de cette décision.", "fa": "از پیامدهای این تصمیم بیم دارم."}, "note": "رسمی‌تر از avoir peur de است؛ با جمله: redouter que + subjonctif."},
-    {"fr": "mettre en doute", "fa": "در درستیِ چیزی تردید کردن", "en": "to cast doubt on", "pos": "v", "ex": {"fr": "Personne ne met en doute votre bonne foi.", "fa": "هیچ‌کس در حسن نیت شما تردید ندارد."}},
-    {"fr": "dénoncer", "fa": "محکوم کردن؛ افشا کردن", "en": "to denounce; to condemn", "pos": "v", "ex": {"fr": "Cette lettre dénonce le manque de logements.", "fa": "این نامه کمبود مسکن را محکوم می‌کند."}},
-    {"fr": "en outre", "fa": "افزون بر این", "en": "furthermore", "pos": "adv", "ex": {"fr": "Ce projet coûte cher et, en outre, il pollue.", "fa": "این طرح گران است و افزون بر این، آلودگی هم دارد."}},
-    {"fr": "or", "fa": "حال آنکه؛ اما (در استدلال)", "en": "yet; now (in reasoning)", "pos": "conj", "ex": {"fr": "On dit que c'est gratuit. Or, rien n'est gratuit.", "fa": "می‌گویند رایگان است. حال آنکه هیچ‌چیز رایگان نیست."}, "note": "با ou (یا) و با l'or (طلا) اشتباه نشود؛ r آن خوانده می‌شود."},
-    {"fr": "néanmoins", "fa": "با این حال", "en": "nevertheless", "pos": "adv", "ex": {"fr": "C'est risqué. Néanmoins, il faut essayer.", "fa": "خطرناک است. با این حال باید امتحان کرد."}, "note": "تلفظ: «نِ‌آن‌موَن»؛ s آخر خوانده نمی‌شود."},
-    {"fr": "toutefois", "fa": "با این همه؛ ولی", "en": "however", "pos": "adv", "ex": {"fr": "Je comprends votre choix. Toutefois, je le regrette.", "fa": "انتخابتان را درک می‌کنم. با این همه، از آن متأسفم."}},
-    {"fr": "en revanche", "fa": "در عوض؛ در مقابل", "en": "on the other hand", "pos": "adv", "ex": {"fr": "Le train est lent ; en revanche, il pollue peu.", "fa": "قطار کند است؛ در عوض، آلودگی کمی دارد."}, "note": "شکل رسمی‌ترِ par contre است."},
-    {"fr": "à juste titre", "fa": "به‌حق؛ به‌درستی", "en": "rightly", "pos": "expr", "ex": {"fr": "Vous rappelez, à juste titre, que les loyers augmentent.", "fa": "شما به‌درستی یادآوری می‌کنید که اجاره‌ها بالا می‌رود."}},
-    {"fr": "il va de soi que", "fa": "بدیهی است که", "en": "it goes without saying that", "pos": "expr", "ex": {"fr": "Il va de soi que chacun reste libre.", "fa": "بدیهی است که هر کس آزاد می‌ماند."}},
-    {"fr": "en tant que", "fa": "به عنوانِ", "en": "as (in my capacity as)", "pos": "prep", "ex": {"fr": "En tant que mère, je me sens concernée.", "fa": "به عنوان مادر، احساس می‌کنم این موضوع به من مربوط است."}, "note": "بعدش حرف تعریف نمی‌آید: en tant que parent، نه en tant qu'un parent."}
+    {
+      "fr": "la une",
+      "fa": "صفحه‌ی اول روزنامه",
+      "en": "front page",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ce scandale fait la une de tous les journaux.",
+        "fa": "این رسوایی تیتر اول همه‌ی روزنامه‌هاست."
+      },
+      "note": "faire la une یعنی تیتر اول شدن. الیزیون ندارد: la une، نه l'une."
+    },
+    {
+      "fr": "un éditorial",
+      "fa": "سرمقاله",
+      "en": "editorial",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'éditorial de ce matin critique le gouvernement.",
+        "fa": "سرمقاله‌ی امروز صبح از دولت انتقاد می‌کند."
+      },
+      "note": "جمع آن des éditoriaux است."
+    },
+    {
+      "fr": "le courrier des lecteurs",
+      "fa": "ستون نامه‌های خوانندگان",
+      "en": "letters to the editor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ma lettre a paru dans le courrier des lecteurs.",
+        "fa": "نامه‌ام در ستون نامه‌های خوانندگان چاپ شد."
+      }
+    },
+    {
+      "fr": "la rédaction",
+      "fa": "هیئت تحریریه",
+      "en": "editorial staff; newsroom",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La rédaction a reçu des centaines de lettres.",
+        "fa": "تحریریه صدها نامه دریافت کرده است."
+      },
+      "note": "معنی دیگرش «نگارش» است: la rédaction d'une lettre."
+    },
+    {
+      "fr": "un abonné",
+      "fa": "مشترک (روزنامه، سرویس)",
+      "en": "subscriber",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le journal compte cent mille abonnés.",
+        "fa": "این روزنامه صد هزار مشترک دارد."
+      },
+      "note": "مؤنث: une abonnée. فعلش s'abonner à است."
+    },
+    {
+      "fr": "un chroniqueur",
+      "fa": "ستون‌نویس",
+      "en": "columnist",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce chroniqueur écrit sur la vie politique.",
+        "fa": "این ستون‌نویس درباره‌ی زندگی سیاسی می‌نویسد."
+      },
+      "note": "مؤنث: une chroniqueuse."
+    },
+    {
+      "fr": "une tribune",
+      "fa": "یادداشتِ نظر (از نویسنده‌ی مهمان)",
+      "en": "opinion piece; op-ed",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Une médecin signe une tribune dans le journal.",
+        "fa": "یک پزشک یادداشتی در روزنامه منتشر کرده است."
+      }
+    },
+    {
+      "fr": "une prise de position",
+      "fa": "موضع‌گیری",
+      "en": "stance; stand",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Sa prise de position a surpris ses lecteurs.",
+        "fa": "موضع‌گیری او خوانندگانش را غافلگیر کرد."
+      }
+    },
+    {
+      "fr": "un parti pris",
+      "fa": "جانب‌داری؛ نگاه یک‌طرفه",
+      "en": "bias",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je regrette le parti pris de ce journaliste.",
+        "fa": "از جانب‌داری این روزنامه‌نگار متأسفم."
+      }
+    },
+    {
+      "fr": "un constat",
+      "fa": "واقعیتِ مشاهده‌شده؛ جمع‌بندی",
+      "en": "observation; finding",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je partage votre constat, mais pas votre conclusion.",
+        "fa": "با مشاهده‌ی شما موافقم، ولی با نتیجه‌گیری‌تان نه."
+      },
+      "note": "از فعل constater می‌آید و t آخرش خوانده نمی‌شود."
+    },
+    {
+      "fr": "un préjugé",
+      "fa": "پیش‌داوری",
+      "en": "prejudice",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet article repose sur un vieux préjugé.",
+        "fa": "این مقاله بر یک پیش‌داوری قدیمی تکیه دارد."
+      }
+    },
+    {
+      "fr": "contester",
+      "fa": "زیر سؤال بردن؛ نپذیرفتن",
+      "en": "to dispute; to challenge",
+      "pos": "v",
+      "ex": {
+        "fr": "Personne ne conteste ces chiffres.",
+        "fa": "هیچ‌کس این ارقام را زیر سؤال نمی‌برد."
+      }
+    },
+    {
+      "fr": "approuver",
+      "fa": "تأیید کردن؛ موافق بودن با",
+      "en": "to approve of",
+      "pos": "v",
+      "ex": {
+        "fr": "J'approuve entièrement cette initiative.",
+        "fa": "من این ابتکار را کاملاً تأیید می‌کنم."
+      },
+      "note": "مفعول مستقیم می‌گیرد و de لازم ندارد: approuver une décision."
+    },
+    {
+      "fr": "s'indigner",
+      "fa": "برآشفتن؛ خشمگین شدن",
+      "en": "to be outraged",
+      "pos": "v",
+      "ex": {
+        "fr": "Les lecteurs s'indignent de cette décision.",
+        "fa": "خوانندگان از این تصمیم برآشفته‌اند."
+      },
+      "note": "با اسم: s'indigner de؛ با جمله: s'indigner que + subjonctif."
+    },
+    {
+      "fr": "se réjouir",
+      "fa": "خوشحال شدن",
+      "en": "to be delighted",
+      "pos": "v",
+      "ex": {
+        "fr": "Je me réjouis que vous abordiez ce sujet.",
+        "fa": "خوشحالم که به این موضوع می‌پردازید."
+      },
+      "note": "با جمله: se réjouir que + subjonctif؛ با اسم: se réjouir de."
+    },
+    {
+      "fr": "nuancer",
+      "fa": "تعدیل کردن؛ دقیق‌تر و ملایم‌تر گفتن",
+      "en": "to qualify; to nuance",
+      "pos": "v",
+      "ex": {
+        "fr": "Permettez-moi de nuancer cette idée.",
+        "fa": "اجازه بدهید این فکر را کمی تعدیل کنم."
+      }
+    },
+    {
+      "fr": "démontrer",
+      "fa": "ثابت کردن؛ نشان دادن",
+      "en": "to demonstrate; to prove",
+      "pos": "v",
+      "ex": {
+        "fr": "Plusieurs études démontrent le contraire.",
+        "fa": "چندین پژوهش خلاف این را ثابت می‌کنند."
+      }
+    },
+    {
+      "fr": "réfuter",
+      "fa": "رد کردن (با دلیل)",
+      "en": "to refute",
+      "pos": "v",
+      "ex": {
+        "fr": "Il est facile de réfuter cet argument.",
+        "fa": "رد کردن این استدلال آسان است."
+      }
+    },
+    {
+      "fr": "admettre",
+      "fa": "پذیرفتن؛ قبول داشتن",
+      "en": "to admit; to concede",
+      "pos": "v",
+      "ex": {
+        "fr": "J'admets que la question est complexe.",
+        "fa": "قبول دارم که مسئله پیچیده است."
+      },
+      "note": "مثل mettre صرف می‌شود: j'admets، j'ai admis."
+    },
+    {
+      "fr": "redouter",
+      "fa": "بیم داشتن از؛ ترسیدن از",
+      "en": "to dread; to fear",
+      "pos": "v",
+      "ex": {
+        "fr": "Je redoute les conséquences de cette décision.",
+        "fa": "از پیامدهای این تصمیم بیم دارم."
+      },
+      "note": "رسمی‌تر از avoir peur de است؛ با جمله: redouter que + subjonctif."
+    },
+    {
+      "fr": "mettre en doute",
+      "fa": "در درستیِ چیزی تردید کردن",
+      "en": "to cast doubt on",
+      "pos": "v",
+      "ex": {
+        "fr": "Personne ne met en doute votre bonne foi.",
+        "fa": "هیچ‌کس در حسن نیت شما تردید ندارد."
+      }
+    },
+    {
+      "fr": "dénoncer",
+      "fa": "محکوم کردن؛ افشا کردن",
+      "en": "to denounce; to condemn",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette lettre dénonce le manque de logements.",
+        "fa": "این نامه کمبود مسکن را محکوم می‌کند."
+      }
+    },
+    {
+      "fr": "en outre",
+      "fa": "افزون بر این",
+      "en": "furthermore",
+      "pos": "adv",
+      "ex": {
+        "fr": "Ce projet coûte cher et, en outre, il pollue.",
+        "fa": "این طرح گران است و افزون بر این، آلودگی هم دارد."
+      }
+    },
+    {
+      "fr": "or",
+      "fa": "حال آنکه؛ اما (در استدلال)",
+      "en": "yet; now (in reasoning)",
+      "pos": "conj",
+      "ex": {
+        "fr": "On dit que c'est gratuit. Or, rien n'est gratuit.",
+        "fa": "می‌گویند رایگان است. حال آنکه هیچ‌چیز رایگان نیست."
+      },
+      "note": "با ou (یا) و با l'or (طلا) اشتباه نشود؛ r آن خوانده می‌شود."
+    },
+    {
+      "fr": "néanmoins",
+      "fa": "با این حال",
+      "en": "nevertheless",
+      "pos": "adv",
+      "ex": {
+        "fr": "C'est risqué. Néanmoins, il faut essayer.",
+        "fa": "خطرناک است. با این حال باید امتحان کرد."
+      },
+      "note": "تلفظ: «نِ‌آن‌موَن»؛ s آخر خوانده نمی‌شود."
+    },
+    {
+      "fr": "toutefois",
+      "fa": "با این همه؛ ولی",
+      "en": "however",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je comprends votre choix. Toutefois, je le regrette.",
+        "fa": "انتخابتان را درک می‌کنم. با این همه، از آن متأسفم."
+      }
+    },
+    {
+      "fr": "en revanche",
+      "fa": "در عوض؛ در مقابل",
+      "en": "on the other hand",
+      "pos": "adv",
+      "ex": {
+        "fr": "Le train est lent ; en revanche, il pollue peu.",
+        "fa": "قطار کند است؛ در عوض، آلودگی کمی دارد."
+      },
+      "note": "شکل رسمی‌ترِ par contre است."
+    },
+    {
+      "fr": "à juste titre",
+      "fa": "به‌حق؛ به‌درستی",
+      "en": "rightly",
+      "pos": "expr",
+      "ex": {
+        "fr": "Vous rappelez, à juste titre, que les loyers augmentent.",
+        "fa": "شما به‌درستی یادآوری می‌کنید که اجاره‌ها بالا می‌رود."
+      }
+    },
+    {
+      "fr": "il va de soi que",
+      "fa": "بدیهی است که",
+      "en": "it goes without saying that",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il va de soi que chacun reste libre.",
+        "fa": "بدیهی است که هر کس آزاد می‌ماند."
+      }
+    },
+    {
+      "fr": "en tant que",
+      "fa": "به عنوانِ",
+      "en": "as (in my capacity as)",
+      "pos": "prep",
+      "ex": {
+        "fr": "En tant que mère, je me sens concernée.",
+        "fa": "به عنوان مادر، احساس می‌کنم این موضوع به من مربوط است."
+      },
+      "note": "بعدش حرف تعریف نمی‌آید: en tant que parent، نه en tant qu'un parent."
+    }
   ],
   "phrases": [
-    {"fr": "J'ai lu votre article avec intérêt.", "fa": "مقاله‌ی شما را با علاقه خواندم.", "en": "I read your article with interest."},
-    {"fr": "Je souhaite réagir à cette affirmation.", "fa": "می‌خواهم به این ادعا واکنش نشان بدهم.", "en": "I wish to respond to this statement."},
-    {"fr": "Cette affirmation me paraît très discutable.", "fa": "این ادعا به نظرم خیلی جای بحث دارد.", "en": "This statement seems very debatable to me."},
-    {"fr": "En tant que parent, je me sens concerné.", "fa": "به عنوان پدر یا مادر، این موضوع به من مربوط است.", "en": "As a parent, I feel concerned."},
-    {"fr": "Tout d'abord, les chiffres disent le contraire.", "fa": "اول از همه، آمار خلاف این را می‌گوید.", "en": "First of all, the figures say the opposite."},
-    {"fr": "Prenons un exemple concret.", "fa": "یک مثال عینی بزنیم.", "en": "Let us take a concrete example."},
-    {"fr": "Or, la réalité est bien différente.", "fa": "حال آنکه واقعیت کاملاً فرق دارد.", "en": "Yet the reality is quite different."},
-    {"fr": "En revanche, je comprends votre inquiétude.", "fa": "در عوض، نگرانی شما را درک می‌کنم.", "en": "On the other hand, I understand your concern."},
-    {"fr": "Il va de soi que rien n'est parfait.", "fa": "بدیهی است که هیچ‌چیز بی‌نقص نیست.", "en": "It goes without saying that nothing is perfect."},
-    {"fr": "Voilà pourquoi je conteste votre conclusion.", "fa": "برای همین است که نتیجه‌گیری شما را نمی‌پذیرم.", "en": "That is why I dispute your conclusion."},
-    {"fr": "Pour toutes ces raisons, je reste optimiste.", "fa": "به همه‌ی این دلیل‌ها، خوش‌بین می‌مانم.", "en": "For all these reasons, I remain optimistic."},
-    {"fr": "J'espère que ma lettre sera publiée.", "fa": "امیدوارم نامه‌ام چاپ شود.", "en": "I hope my letter will be published."}
+    {
+      "fr": "J'ai lu votre article avec intérêt.",
+      "fa": "مقاله‌ی شما را با علاقه خواندم.",
+      "en": "I read your article with interest."
+    },
+    {
+      "fr": "Je souhaite réagir à cette affirmation.",
+      "fa": "می‌خواهم به این ادعا واکنش نشان بدهم.",
+      "en": "I wish to respond to this statement."
+    },
+    {
+      "fr": "Cette affirmation me paraît très discutable.",
+      "fa": "این ادعا به نظرم خیلی جای بحث دارد.",
+      "en": "This statement seems very debatable to me."
+    },
+    {
+      "fr": "En tant que parent, je me sens concerné.",
+      "fa": "به عنوان پدر یا مادر، این موضوع به من مربوط است.",
+      "en": "As a parent, I feel concerned."
+    },
+    {
+      "fr": "Tout d'abord, les chiffres disent le contraire.",
+      "fa": "اول از همه، آمار خلاف این را می‌گوید.",
+      "en": "First of all, the figures say the opposite."
+    },
+    {
+      "fr": "Prenons un exemple concret.",
+      "fa": "یک مثال عینی بزنیم.",
+      "en": "Let us take a concrete example."
+    },
+    {
+      "fr": "Or, la réalité est bien différente.",
+      "fa": "حال آنکه واقعیت کاملاً فرق دارد.",
+      "en": "Yet the reality is quite different."
+    },
+    {
+      "fr": "En revanche, je comprends votre inquiétude.",
+      "fa": "در عوض، نگرانی شما را درک می‌کنم.",
+      "en": "On the other hand, I understand your concern."
+    },
+    {
+      "fr": "Il va de soi que rien n'est parfait.",
+      "fa": "بدیهی است که هیچ‌چیز بی‌نقص نیست.",
+      "en": "It goes without saying that nothing is perfect."
+    },
+    {
+      "fr": "Voilà pourquoi je conteste votre conclusion.",
+      "fa": "برای همین است که نتیجه‌گیری شما را نمی‌پذیرم.",
+      "en": "That is why I dispute your conclusion."
+    },
+    {
+      "fr": "Pour toutes ces raisons, je reste optimiste.",
+      "fa": "به همه‌ی این دلیل‌ها، خوش‌بین می‌مانم.",
+      "en": "For all these reasons, I remain optimistic."
+    },
+    {
+      "fr": "J'espère que ma lettre sera publiée.",
+      "fa": "امیدوارم نامه‌ام چاپ شود.",
+      "en": "I hope my letter will be published."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "En outre, or, néanmoins, toutefois, en revanche", "fa": "پنج رابط برای نامه‌ی استدلالی"},
-      "explain": "در نامه‌ی استدلالی، این پنج رابط سطح نوشته را بالا می‌برند. هر کدام کار منطقی خودش را دارد:\n\n**en outre** = افزون بر این؛ استدلالی **هم‌جهت** اضافه می‌کند (رسمی‌ترِ de plus).\n**or** = «حال آنکه / اما واقعیت این است که»؛ واقعیتی می‌آورد که با ادعای قبلی جور درنمی‌آید و راه را برای نتیجه باز می‌کند. با ou (یا) و donc (پس) اشتباه نشود.\n**néanmoins** و **toutefois** = با این حال؛ چیزی را می‌پذیری ولی محدودش می‌کنی (هم‌معنی cependant).\n**en revanche** = در عوض؛ **دو چیز** را روبه‌روی هم می‌گذارد، معمولاً یکی منفی و یکی مثبت (رسمی‌ترِ par contre).\n\nجای معمولشان اول جمله و قبل از ویرگول است، ولی néanmoins، toutefois و en revanche وسط جمله هم می‌آیند: Je reste **toutefois** prudent.",
+      "title": {
+        "fr": "En outre, or, néanmoins, toutefois, en revanche",
+        "fa": "پنج رابط برای نامه‌ی استدلالی"
+      },
+      "explain": "**رابط‌های سطح B2**\nدر بخش B نوشتاری (نامه به روزنامه) فقط داشتن نظر کافی نیست؛ باید استدلال‌ها را دقیق به هم وصل کنی. در B1 با de plus، cependant، par contre و donc کار کردی. این پنج رابط نسخه‌ی رسمی‌تر و دقیق‌ترِ آن‌هاست و نوشته را «روزنامه‌ای» می‌کند: en outre، or، néanmoins، toutefois، en revanche. هر کدام کار منطقی مشخصی دارد و نمی‌شود آن‌ها را به‌جای هم گذاشت. جای معمولشان اول جمله است، بعد از نقطه یا نقطه‌ویرگول، و بعدشان ویرگول می‌آید.\n\n**افزودن و تضاد**\n**en outre** = افزون بر این؛ استدلالی **هم‌جهت** اضافه می‌کند (رسمی‌ترِ de plus): Le centre-ville est mal desservi. En outre, les stationnements y sont rares. هر دو جمله عیب‌اند.\n**néanmoins** و **toutefois** = با این حال، با این همه؛ اول چیزی را می‌پذیری و بعد محدودش می‌کنی (هم‌معنی cependant): Cette mesure est populaire. Néanmoins, elle coûtera très cher. این دو وسط جمله هم می‌آیند: Je reste **toutefois** prudent.\n**en revanche** = در عوض؛ **دو چیز** را با دو وضع متضاد مقایسه می‌کند (رسمی‌ترِ par contre): Mon frère adore l'hiver ; moi, en revanche, je le supporte mal.\n\n**or: رابطی که فارسی‌زبان‌ها اشتباه می‌فهمند**\n**or** یعنی «حال آن‌که»، «اما واقعیت این است که». بعد از یک ادعا یا یک قاعده، واقعیتی را می‌آورد که با آن جور درنمی‌آید، و معمولاً راه را برای نتیجه‌گیری باز می‌کند: On affirme que les jeunes ne lisent plus. Or, ils n'ont jamais autant écrit. or همیشه اول جمله و با ویرگول می‌آید. آن را با **ou** (یا) اشتباه نگیر، و با **donc** یا **ainsi** (پس، بنابراین) هم قاطی‌اش نکن: آن‌ها نتیجه می‌آورند، ولی or یک واقعیتِ مخالف.\n\n**دام‌ها**\n۱. en revanche برای مقایسه‌ی **دو چیز** است؛ وقتی فقط یک چیز را محدود می‌کنی («مزیت دارد، ولی…»)، toutefois یا néanmoins بهتر است. ۲. en outre هرگز تضاد نمی‌آورد؛ اگر جمله‌ی دوم برخلاف اولی است، en outre غلط است. ۳. فارسی‌زبان‌ها گاهی or را مثل انگلیسی «یا» می‌خوانند؛ در فرانسه «یا» فقط ou است. ۴. همه‌ی این رابط‌ها را پشت سر هم نچین؛ ارزیاب طبیعی بودن متن را می‌سنجد و سه چهار رابط دقیق بهتر از ده رابط تصادفی است.",
       "table": [
-        ["en outre", "افزودن استدلالِ هم‌جهت", "= de plus"],
-        ["or", "واقعیتی که ادعا را به چالش می‌کشد", "≠ ou ، ≠ donc"],
-        ["néanmoins / toutefois", "پذیرفتن و محدود کردن", "= cependant"],
-        ["en revanche", "تقابل دو چیز", "= par contre"]
+        [
+          "en outre",
+          "افزودن استدلالِ هم‌جهت",
+          "= de plus"
+        ],
+        [
+          "or",
+          "واقعیتی که ادعا را به چالش می‌کشد",
+          "≠ ou ، ≠ donc"
+        ],
+        [
+          "néanmoins / toutefois",
+          "پذیرفتن و محدود کردن",
+          "= cependant"
+        ],
+        [
+          "en revanche",
+          "تقابل دو چیز",
+          "= par contre"
+        ],
+        [
+          "donc / ainsi",
+          "نتیجه",
+          "≠ or"
+        ]
       ],
       "examples": [
-        {"fr": "Le centre-ville est mal desservi. En outre, les stationnements y sont rares.", "fa": "مرکز شهر دسترسی خوبی ندارد. افزون بر این، پارکینگ هم آنجا کم است."},
-        {"fr": "On affirme que les jeunes ne lisent plus. Or, ils n'ont jamais autant écrit.", "fa": "ادعا می‌کنند جوان‌ها دیگر نمی‌خوانند. حال آنکه هیچ‌وقت این‌قدر ننوشته‌اند."},
-        {"fr": "Cette mesure est populaire. Néanmoins, elle coûtera très cher.", "fa": "این اقدام محبوب است. با این حال، خیلی گران تمام می‌شود."},
-        {"fr": "Mon frère adore l'hiver ; moi, en revanche, je le supporte mal.", "fa": "برادرم عاشق زمستان است؛ من، در عوض، به‌سختی تحملش می‌کنم."}
+        {
+          "fr": "Le centre-ville est mal desservi. En outre, les stationnements y sont rares.",
+          "fa": "مرکز شهر دسترسی خوبی ندارد. افزون بر این، پارکینگ هم آن‌جا کم است."
+        },
+        {
+          "fr": "On affirme que les jeunes ne lisent plus. Or, ils n'ont jamais autant écrit.",
+          "fa": "ادعا می‌کنند جوان‌ها دیگر نمی‌خوانند. حال آن‌که هیچ‌وقت این‌قدر ننوشته‌اند."
+        },
+        {
+          "fr": "Cette mesure est populaire. Néanmoins, elle coûtera très cher.",
+          "fa": "این اقدام محبوب است. با این حال، خیلی گران تمام می‌شود."
+        },
+        {
+          "fr": "Mon frère adore l'hiver ; moi, en revanche, je le supporte mal.",
+          "fa": "برادرم عاشق زمستان است؛ من، در عوض، به‌سختی تحملش می‌کنم."
+        },
+        {
+          "fr": "Le projet est intéressant. Toutefois, son coût reste élevé.",
+          "fa": "طرح جالبی است. با این همه، هزینه‌اش همچنان بالاست."
+        },
+        {
+          "fr": "Votre éditorial est convaincant ; je reste néanmoins prudent.",
+          "fa": "سرمقاله‌ی شما قانع‌کننده است؛ با این حال من همچنان محتاطم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Vous préférez la version papier or la version numérique ?",
+          "right": "Vous préférez la version papier ou la version numérique ?",
+          "why": "«یا» در فرانسه ou است؛ or واقعیتی مخالف را معرفی می‌کند."
+        },
+        {
+          "wrong": "Le loyer est cher. En outre, l'appartement est très lumineux.",
+          "right": "Le loyer est cher. En revanche, l'appartement est très lumineux.",
+          "why": "یک عیب در برابر یک حُسن آمده است؛ برای این تقابل en revanche لازم است، نه en outre که هم‌جهت است."
+        },
+        {
+          "wrong": "Le métro est rapide. Or, je le prends tous les jours.",
+          "right": "Le métro est rapide. C'est pourquoi je le prends tous les jours.",
+          "why": "جمله‌ی دوم نتیجه است، نه واقعیتی مخالف؛ or برای نتیجه به کار نمی‌رود."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Ce quartier est bruyant. ___, les loyers y sont très élevés.", "answer": "En outre", "options": ["En outre", "En revanche", "Par conséquent", "En effet"], "fa": "این محله پرسروصداست. افزون بر این، اجاره‌ها هم آنجا خیلی بالاست.", "why": "هر دو جمله عیب محله را می‌گویند (هم‌جهت‌اند)، پس رابطِ افزودن لازم است: En outre."},
-        {"type": "cloze", "fr": "Ce quartier est bruyant. ___, il est très bien desservi par le métro.", "answer": "En revanche", "options": ["En revanche", "En outre", "Par conséquent", "En effet"], "fa": "این محله پرسروصداست. در عوض، دسترسی‌اش با مترو خیلی خوب است.", "why": "یک عیب در برابر یک حُسن قرار گرفته است؛ برای این تقابل En revanche می‌آید."},
-        {"type": "cloze", "fr": "On nous promet que cette réforme réduira les impôts. ___, aucun chiffre ne le prouve.", "answer": "Or", "options": ["Or", "Donc", "En outre", "Ainsi"], "fa": "وعده می‌دهند که این اصلاحات مالیات را کم می‌کند. حال آنکه هیچ رقمی این را ثابت نمی‌کند.", "why": "جمله‌ی دوم واقعیتی می‌آورد که وعده را زیر سؤال می‌برد؛ این کار Or است، نه Donc (نتیجه) و نه En outre (افزودن)."},
-        {"type": "cloze", "fr": "Le télétravail présente des avantages évidents. ___, il ne convient pas à tous les métiers.", "answer": "Toutefois", "options": ["Toutefois", "En outre", "C'est pourquoi", "Par exemple"], "fa": "دورکاری مزیت‌های روشنی دارد. با این همه، برای همه‌ی شغل‌ها مناسب نیست.", "why": "اول چیزی پذیرفته می‌شود و بعد محدود می‌شود؛ این کارِ Toutefois است."},
-        {"type": "cloze", "fr": "Votre article est bien documenté ; je reste ___ en désaccord avec sa conclusion.", "answer": "néanmoins", "options": ["néanmoins", "en outre", "donc", "en effet"], "fa": "مقاله‌ی شما مستند است؛ با این حال همچنان با نتیجه‌گیری‌اش مخالفم.", "why": "تعریف از مقاله و بعد مخالفت: رابطِ تضاد لازم است و néanmoins می‌تواند وسط جمله هم بیاید."},
-        {"type": "cloze", "fr": "Les journaux papier perdent des lecteurs ; les sites d'information, ___, en gagnent chaque année.", "answer": "en revanche", "options": ["en revanche", "en outre", "par conséquent", "en effet"], "fa": "روزنامه‌های کاغذی خواننده از دست می‌دهند؛ در عوض، سایت‌های خبری هر سال خواننده‌ی بیشتری پیدا می‌کنند.", "why": "دو چیز (روزنامه‌ی کاغذی و سایت خبری) با دو وضع متضاد مقایسه شده‌اند: en revanche."},
-        {"type": "choice", "q": "«or» در کدام جمله درست به کار رفته است؟", "options": ["Tu veux du thé or du café ?", "Il pleut, or je prends mon parapluie.", "Tout citoyen devrait voter. Or, beaucoup de jeunes s'abstiennent."], "answer": 2, "why": "or واقعیتی را می‌آورد که با جمله‌ی قبل در تضاد است؛ برای «یا» ou و برای نتیجه donc لازم است."},
-        {"type": "choice", "q": "کدام کلمه هم‌معنی toutefois است؟", "options": ["de plus", "cependant", "en effet", "par conséquent"], "answer": 1, "why": "toutefois مثل cependant و néanmoins تضاد و محدودیت را نشان می‌دهد."},
-        {"type": "order", "fr": "Toutefois, je ne partage pas votre conclusion.", "fa": "با این همه، با نتیجه‌گیری شما موافق نیستم."},
-        {"type": "order", "fr": "Or, les chiffres démontrent le contraire.", "fa": "حال آنکه آمار خلاف این را ثابت می‌کند."}
+        {
+          "type": "cloze",
+          "fr": "Ce quartier est bruyant. ___, les loyers y sont très élevés.",
+          "answer": "En outre",
+          "options": [
+            "En outre",
+            "En revanche",
+            "Par conséquent",
+            "En effet"
+          ],
+          "fa": "این محله پرسروصداست. افزون بر این، اجاره‌ها هم آنجا خیلی بالاست.",
+          "why": "هر دو جمله عیب محله را می‌گویند (هم‌جهت‌اند)، پس رابطِ افزودن لازم است: En outre."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce quartier est bruyant. ___, il est très bien desservi par le métro.",
+          "answer": "En revanche",
+          "options": [
+            "En revanche",
+            "En outre",
+            "Par conséquent",
+            "En effet"
+          ],
+          "fa": "این محله پرسروصداست. در عوض، دسترسی‌اش با مترو خیلی خوب است.",
+          "why": "یک عیب در برابر یک حُسن قرار گرفته است؛ برای این تقابل En revanche می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "On nous promet que cette réforme réduira les impôts. ___, aucun chiffre ne le prouve.",
+          "answer": "Or",
+          "options": [
+            "Or",
+            "Donc",
+            "En outre",
+            "Ainsi"
+          ],
+          "fa": "وعده می‌دهند که این اصلاحات مالیات را کم می‌کند. حال آنکه هیچ رقمی این را ثابت نمی‌کند.",
+          "why": "جمله‌ی دوم واقعیتی می‌آورد که وعده را زیر سؤال می‌برد؛ این کار Or است، نه Donc (نتیجه) و نه En outre (افزودن)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le télétravail présente des avantages évidents. ___, il ne convient pas à tous les métiers.",
+          "answer": "Toutefois",
+          "options": [
+            "Toutefois",
+            "En outre",
+            "C'est pourquoi",
+            "Par exemple"
+          ],
+          "fa": "دورکاری مزیت‌های روشنی دارد. با این همه، برای همه‌ی شغل‌ها مناسب نیست.",
+          "why": "اول چیزی پذیرفته می‌شود و بعد محدود می‌شود؛ این کارِ Toutefois است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Votre article est bien documenté ; je reste ___ en désaccord avec sa conclusion.",
+          "answer": "néanmoins",
+          "options": [
+            "néanmoins",
+            "en outre",
+            "donc",
+            "en effet"
+          ],
+          "fa": "مقاله‌ی شما مستند است؛ با این حال همچنان با نتیجه‌گیری‌اش مخالفم.",
+          "why": "تعریف از مقاله و بعد مخالفت: رابطِ تضاد لازم است و néanmoins می‌تواند وسط جمله هم بیاید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les journaux papier perdent des lecteurs ; les sites d'information, ___, en gagnent chaque année.",
+          "answer": "en revanche",
+          "options": [
+            "en revanche",
+            "en outre",
+            "par conséquent",
+            "en effet"
+          ],
+          "fa": "روزنامه‌های کاغذی خواننده از دست می‌دهند؛ در عوض، سایت‌های خبری هر سال خواننده‌ی بیشتری پیدا می‌کنند.",
+          "why": "دو چیز (روزنامه‌ی کاغذی و سایت خبری) با دو وضع متضاد مقایسه شده‌اند: en revanche."
+        },
+        {
+          "type": "choice",
+          "q": "«or» در کدام جمله درست به کار رفته است؟",
+          "options": [
+            "Tu veux du thé or du café ?",
+            "Il pleut, or je prends mon parapluie.",
+            "Tout citoyen devrait voter. Or, beaucoup de jeunes s'abstiennent."
+          ],
+          "answer": 2,
+          "why": "or واقعیتی را می‌آورد که با جمله‌ی قبل در تضاد است؛ برای «یا» ou و برای نتیجه donc لازم است."
+        },
+        {
+          "type": "choice",
+          "q": "کدام کلمه هم‌معنی toutefois است؟",
+          "options": [
+            "de plus",
+            "cependant",
+            "en effet",
+            "par conséquent"
+          ],
+          "answer": 1,
+          "why": "toutefois مثل cependant و néanmoins تضاد و محدودیت را نشان می‌دهد."
+        },
+        {
+          "type": "order",
+          "fr": "Toutefois, je ne partage pas votre conclusion.",
+          "fa": "با این همه، با نتیجه‌گیری شما موافق نیستم."
+        },
+        {
+          "type": "order",
+          "fr": "Or, les chiffres démontrent le contraire.",
+          "fa": "حال آنکه آمار خلاف این را ثابت می‌کند."
+        }
       ]
     },
     {
-      "title": {"fr": "Thèse et antithèse : rapporter une opinion, puis la réfuter", "fa": "نقل نظر مخالف و رد کردن آن"},
-      "explain": "در بخش B نوشتاری باید به جمله‌ای از یک روزنامه واکنش نشان بدهی. قوی‌ترین نامه‌ها نظر مخالف (**thèse**) را منصفانه نقل می‌کنند و بعد ردش می‌کنند (**antithèse**). سه حرکت:\n\n۱. **نقل نظر دیگری**: Selon l'auteur, … / Certains soutiennent que … / On entend souvent dire que … برای فاصله گرفتن از ادعا، conditionnel بیاور: les livres **seraient** inutiles.\n۲. **پذیرفتنِ بخشی از آن**: Il est vrai que … / J'admets que … + **indicatif**.\n۳. **رد کردن**: Néanmoins, … / Contrairement à ce qu'affirme l'auteur, … / Je doute que … + **subjonctif** / Il n'en reste pas moins que … + indicatif (= با این همه، این واقعیت سر جایش است که …).\n\nدام رایج: بعد از Il est vrai que و J'admets que وجه التزامی نمی‌آید، چون داری واقعیتی را تأیید می‌کنی؛ ولی بعد از Je doute que می‌آید.",
+      "title": {
+        "fr": "Thèse et antithèse : rapporter une opinion, puis la réfuter",
+        "fa": "نقل نظر مخالف و رد کردن آن"
+      },
+      "explain": "**ساختار نامه‌ی واکنشی**\nدر بخش B نوشتاری TEF باید به جمله‌ای از یک روزنامه واکنش نشان بدهی. قوی‌ترین نامه‌ها نظر مخالف (**thèse**) را منصفانه نقل می‌کنند، بخشی از آن را می‌پذیرند و بعد ردش می‌کنند (**antithèse**). این کار نشان می‌دهد نظرت سنجیده است، نه احساسی. سه حرکت داری: نقل کردن، پذیرفتن، رد کردن. در هر حرکت حواست به **وجه فعل** بعد از que باشد، چون بعضی عبارت‌ها indicatif می‌خواهند و بعضی subjonctif.\n\n**۱. نقل نظر دیگری**\nSelon l'auteur, … / D'après votre chroniqueur, … / Certains **soutiennent** que … / On entend souvent dire que …\nبعد از soutenir que، affirmer que و prétendre que وجه **indicatif** می‌آید: Certains soutiennent que les réseaux sociaux **informent** mieux que les journaux. برای فاصله گرفتن از ادعا، conditionnel بیاور: Selon l'auteur, les bibliothèques **seraient** inutiles (یعنی «به ادعای او»، نه نظر من). ولی فعل‌های احساس مثل **se réjouir que**، **s'indigner que**، **déplorer que** و **redouter que** subjonctif می‌خواهند: Certains redoutent que la presse **disparaisse**.\n\n**۲. پذیرفتن و ۳. رد کردن**\n**پذیرفتن بخشی از حرف:** Il est vrai que … / J'admets que … + **indicatif**، چون واقعیتی را تأیید می‌کنی: Il est vrai que les journaux papier **sont** chers.\n**رد کردن:** Néanmoins, … / **Contrairement à ce qu'**affirme l'auteur, … / Je doute que … + **subjonctif**: Je doute que cette solution **soit** réaliste.\nعبارت ثابت **Il n'en reste pas moins que** + indicatif یعنی «با این همه، این واقعیت سر جایش است که …»: Il n'en reste pas moins que la lecture **est** essentielle.\n\n**دام‌ها**\n۱. بعد از il est vrai que و j'admets que subjonctif نگذار؛ «Il est vrai que le problème soit grave» غلط است. ولی بعد از je doute que همیشه subjonctif می‌آید. ۲. contrairement همیشه با **à** می‌آید: contrairement à l'auteur، contrairement à ce que pense l'auteur. ۳. au contraire (برعکس) جدا و بدون à به کار می‌رود و نمی‌تواند جای contrairement à بنشیند. الگوی آماده‌ی یک پاراگراف: Il est vrai que … ; néanmoins, … En effet, …",
       "table": [
-        ["Selon l'auteur, ...", "نقل نظر دیگری", "+ indicatif یا conditionnel"],
-        ["Il est vrai que ...", "پذیرفتنِ بخشی از آن", "+ indicatif"],
-        ["Je doute que ...", "تردید و رد", "+ subjonctif"],
-        ["Il n'en reste pas moins que ...", "با این همه، واقعیت این است که", "+ indicatif"]
+        [
+          "Selon l'auteur, ...",
+          "نقل نظر دیگری",
+          "+ indicatif یا conditionnel"
+        ],
+        [
+          "Certains soutiennent que ...",
+          "نقل ادعا",
+          "+ indicatif"
+        ],
+        [
+          "se réjouir que / s'indigner que / déplorer que / redouter que",
+          "واکنش احساسی",
+          "+ subjonctif"
+        ],
+        [
+          "Il est vrai que ... / J'admets que ...",
+          "پذیرفتنِ بخشی از آن",
+          "+ indicatif"
+        ],
+        [
+          "Je doute que ...",
+          "تردید و رد",
+          "+ subjonctif"
+        ],
+        [
+          "Contrairement à ce qu'affirme l'auteur, ...",
+          "رد کردن",
+          "+ indicatif"
+        ],
+        [
+          "Il n'en reste pas moins que ...",
+          "با این همه، واقعیت این است که",
+          "+ indicatif"
+        ]
       ],
       "examples": [
-        {"fr": "Selon l'auteur, les bibliothèques seraient devenues inutiles.", "fa": "به گفته‌ی نویسنده، کتابخانه‌ها (گویا) بی‌فایده شده‌اند."},
-        {"fr": "Il est vrai que tout le monde possède un téléphone ; néanmoins, tout le monde ne sait pas s'informer.", "fa": "درست است که همه تلفن دارند؛ با این حال، همه بلد نیستند چطور خبر و اطلاعات پیدا کنند."},
-        {"fr": "Contrairement à ce qu'affirme votre chroniqueur, les jeunes lisent beaucoup.", "fa": "برخلاف ادعای ستون‌نویس شما، جوان‌ها زیاد می‌خوانند."},
-        {"fr": "Je doute que cette solution soit réaliste.", "fa": "تردید دارم که این راه‌حل واقع‌بینانه باشد."}
+        {
+          "fr": "Selon l'auteur, les bibliothèques seraient devenues inutiles.",
+          "fa": "به گفته‌ی نویسنده، کتابخانه‌ها (گویا) بی‌فایده شده‌اند."
+        },
+        {
+          "fr": "Il est vrai que tout le monde possède un téléphone ; néanmoins, tout le monde ne sait pas s'informer.",
+          "fa": "درست است که همه تلفن دارند؛ با این حال، همه بلد نیستند چطور خبر و اطلاعات پیدا کنند."
+        },
+        {
+          "fr": "Contrairement à ce qu'affirme votre chroniqueur, les jeunes lisent beaucoup.",
+          "fa": "برخلاف ادعای ستون‌نویس شما، جوان‌ها زیاد می‌خوانند."
+        },
+        {
+          "fr": "Je doute que cette solution soit réaliste.",
+          "fa": "تردید دارم که این راه‌حل واقع‌بینانه باشد."
+        },
+        {
+          "fr": "Certains soutiennent que les réseaux sociaux informent mieux que les journaux.",
+          "fa": "بعضی‌ها مدعی‌اند که شبکه‌های اجتماعی بهتر از روزنامه‌ها اطلاع‌رسانی می‌کنند."
+        },
+        {
+          "fr": "Je déplore que la rédaction n'ait pas consulté les lecteurs.",
+          "fa": "متأسفم که تحریریه با خوانندگان مشورت نکرده است."
+        },
+        {
+          "fr": "Il n'en reste pas moins que la lecture est essentielle.",
+          "fa": "با این همه، این واقعیت سر جایش است که کتاب‌خواندن ضروری است."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il est vrai que le problème soit grave.",
+          "right": "Il est vrai que le problème est grave.",
+          "why": "il est vrai que واقعیتی را تأیید می‌کند و indicatif می‌خواهد."
+        },
+        {
+          "wrong": "Je doute que cette réforme est utile.",
+          "right": "Je doute que cette réforme soit utile.",
+          "why": "بعد از douter que همیشه subjonctif می‌آید."
+        },
+        {
+          "wrong": "Contrairement ce que dit l'auteur, les jeunes lisent.",
+          "right": "Contrairement à ce que dit l'auteur, les jeunes lisent beaucoup.",
+          "why": "contrairement همیشه با à می‌آید: contrairement à ce que …"
+        },
+        {
+          "wrong": "Certains se réjouissent que la presse va disparaître.",
+          "right": "Certains se réjouissent que la presse disparaisse.",
+          "why": "فعل‌های احساس مثل se réjouir que با subjonctif می‌آیند، نه indicatif."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Il est vrai que les écrans ___ partout, mais ils ne remplacent pas les professeurs.", "answer": "sont", "options": ["sont", "soient", "étant", "être"], "fa": "درست است که صفحه‌نمایش‌ها همه‌جا هستند، ولی جای معلم را نمی‌گیرند.", "why": "Il est vrai que واقعیتی را تأیید می‌کند، پس indicatif می‌آید: sont."},
-        {"type": "cloze", "fr": "Je doute que cette mesure ___ efficace.", "answer": "soit", "options": ["soit", "est", "sera", "serait"], "fa": "تردید دارم که این اقدام مؤثر باشد.", "why": "بعد از douter que همیشه subjonctif می‌آید: soit."},
-        {"type": "cloze", "fr": "___ à ce qu'affirme l'auteur, les jeunes lisent encore.", "answer": "Contrairement", "options": ["Contrairement", "Malgré", "Pourtant", "Au contraire"], "fa": "برخلاف ادعای نویسنده، جوان‌ها هنوز کتاب می‌خوانند.", "why": "ساختار ثابت contrairement à ce que … است؛ سه گزینه‌ی دیگر با à ce que ساخته نمی‌شوند."},
-        {"type": "cloze", "fr": "___ l'auteur de l'article, les bibliothèques seraient inutiles.", "answer": "Selon", "options": ["Selon", "Pendant", "Malgré", "Parmi"], "fa": "به گفته‌ی نویسنده‌ی مقاله، کتابخانه‌ها بی‌فایده‌اند.", "why": "برای نقل نظر دیگری Selon می‌آید؛ conditionnelِ seraient نشان می‌دهد این ادعای اوست، نه نظر تو."},
-        {"type": "cloze", "fr": "Les transports en commun sont lents, c'est vrai. Il n'en reste pas ___ qu'ils sont indispensables.", "answer": "moins", "options": ["moins", "plus", "peu", "mieux"], "fa": "حمل‌ونقل عمومی کند است، درست. با این همه، ضروری بودنش سر جایش است.", "why": "عبارت ثابت il n'en reste pas moins que است، یعنی «با این همه، این واقعیت پابرجاست که …»."},
-        {"type": "cloze", "fr": "Certains ___ que la presse écrite va disparaître ; je pense le contraire.", "answer": "soutiennent", "options": ["soutiennent", "déplorent", "s'indignent", "se réjouissent"], "fa": "بعضی‌ها مدعی‌اند که مطبوعات چاپی از بین می‌رود؛ من خلاف این فکر می‌کنم.", "why": "فعل va در indicatif است؛ از این چهار فعل فقط soutenir que با indicatif می‌آید و سه فعل دیگر subjonctif می‌خواهند."},
-        {"type": "cloze", "fr": "J'admets que le sujet ___ complexe ; je conteste toutefois vos chiffres.", "answer": "est", "options": ["est", "soit", "être", "ait"], "fa": "قبول دارم که موضوع پیچیده است؛ با این همه ارقام شما را نمی‌پذیرم.", "why": "J'admets que یک واقعیت را می‌پذیرد، پس indicatif می‌آید: est."},
-        {"type": "choice", "q": "می‌خواهی اول تا حدی حق را به نویسنده بدهی و بعد مخالفت کنی. کدام جمله این کار را می‌کند؟", "options": ["Le problème existe, donc la solution proposée est mauvaise.", "Il est vrai que le problème existe ; néanmoins, la solution proposée est mauvaise.", "Le problème n'existe pas ; en outre, la solution proposée est mauvaise."], "answer": 1, "why": "Il est vrai que بخشی از حرف طرف را می‌پذیرد و néanmoins مخالفت را می‌آورد؛ این همان الگوی «پذیرفتن و رد کردن» است."},
-        {"type": "order", "fr": "Je doute que ce soit la bonne solution.", "fa": "تردید دارم که این راه‌حل درستی باشد."},
-        {"type": "order", "fr": "Il est vrai que le problème existe.", "fa": "درست است که این مشکل وجود دارد."}
+        {
+          "type": "cloze",
+          "fr": "Il est vrai que les écrans ___ partout, mais ils ne remplacent pas les professeurs.",
+          "answer": "sont",
+          "options": [
+            "sont",
+            "soient",
+            "étant",
+            "être"
+          ],
+          "fa": "درست است که صفحه‌نمایش‌ها همه‌جا هستند، ولی جای معلم را نمی‌گیرند.",
+          "why": "Il est vrai que واقعیتی را تأیید می‌کند، پس indicatif می‌آید: sont."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je doute que cette mesure ___ efficace.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "serait"
+          ],
+          "fa": "تردید دارم که این اقدام مؤثر باشد.",
+          "why": "بعد از douter que همیشه subjonctif می‌آید: soit."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ à ce qu'affirme l'auteur, les jeunes lisent encore.",
+          "answer": "Contrairement",
+          "options": [
+            "Contrairement",
+            "Malgré",
+            "Pourtant",
+            "Au contraire"
+          ],
+          "fa": "برخلاف ادعای نویسنده، جوان‌ها هنوز کتاب می‌خوانند.",
+          "why": "ساختار ثابت contrairement à ce que … است؛ سه گزینه‌ی دیگر با à ce que ساخته نمی‌شوند."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ l'auteur de l'article, les bibliothèques seraient inutiles.",
+          "answer": "Selon",
+          "options": [
+            "Selon",
+            "Pendant",
+            "Malgré",
+            "Parmi"
+          ],
+          "fa": "به گفته‌ی نویسنده‌ی مقاله، کتابخانه‌ها بی‌فایده‌اند.",
+          "why": "برای نقل نظر دیگری Selon می‌آید؛ conditionnelِ seraient نشان می‌دهد این ادعای اوست، نه نظر تو."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les transports en commun sont lents, c'est vrai. Il n'en reste pas ___ qu'ils sont indispensables.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "plus",
+            "peu",
+            "mieux"
+          ],
+          "fa": "حمل‌ونقل عمومی کند است، درست. با این همه، ضروری بودنش سر جایش است.",
+          "why": "عبارت ثابت il n'en reste pas moins que است، یعنی «با این همه، این واقعیت پابرجاست که …»."
+        },
+        {
+          "type": "cloze",
+          "fr": "Certains ___ que la presse écrite va disparaître ; je pense le contraire.",
+          "answer": "soutiennent",
+          "options": [
+            "soutiennent",
+            "déplorent",
+            "s'indignent",
+            "se réjouissent"
+          ],
+          "fa": "بعضی‌ها مدعی‌اند که مطبوعات چاپی از بین می‌رود؛ من خلاف این فکر می‌کنم.",
+          "why": "فعل va در indicatif است؛ از این چهار فعل فقط soutenir que با indicatif می‌آید و سه فعل دیگر subjonctif می‌خواهند."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'admets que le sujet ___ complexe ; je conteste toutefois vos chiffres.",
+          "answer": "est",
+          "options": [
+            "est",
+            "soit",
+            "être",
+            "ait"
+          ],
+          "fa": "قبول دارم که موضوع پیچیده است؛ با این همه ارقام شما را نمی‌پذیرم.",
+          "why": "J'admets que یک واقعیت را می‌پذیرد، پس indicatif می‌آید: est."
+        },
+        {
+          "type": "choice",
+          "q": "می‌خواهی اول تا حدی حق را به نویسنده بدهی و بعد مخالفت کنی. کدام جمله این کار را می‌کند؟",
+          "options": [
+            "Le problème existe, donc la solution proposée est mauvaise.",
+            "Il est vrai que le problème existe ; néanmoins, la solution proposée est mauvaise.",
+            "Le problème n'existe pas ; en outre, la solution proposée est mauvaise."
+          ],
+          "answer": 1,
+          "why": "Il est vrai que بخشی از حرف طرف را می‌پذیرد و néanmoins مخالفت را می‌آورد؛ این همان الگوی «پذیرفتن و رد کردن» است."
+        },
+        {
+          "type": "order",
+          "fr": "Je doute que ce soit la bonne solution.",
+          "fa": "تردید دارم که این راه‌حل درستی باشد."
+        },
+        {
+          "type": "order",
+          "fr": "Il est vrai que le problème existe.",
+          "fa": "درست است که این مشکل وجود دارد."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Dans les coulisses du courrier des lecteurs", "fa": "پشت صحنه‌ی ستون نامه‌های خوانندگان"},
+    "title": {
+      "fr": "Dans les coulisses du courrier des lecteurs",
+      "fa": "پشت صحنه‌ی ستون نامه‌های خوانندگان"
+    },
     "context": "یک مصاحبه‌ی رادیویی. روزنامه‌نگار با سوفی بلانژه گفت‌وگو می‌کند؛ او در یک روزنامه‌ی بزرگ مونترآل نامه‌های خوانندگان را انتخاب می‌کند.",
     "lines": [
-      {"s": "A", "name": "Journaliste", "fr": "Chaque jour, des dizaines de lecteurs écrivent à leur journal. Pour en parler, je reçois Sophie Bélanger, responsable du courrier des lecteurs dans un grand quotidien montréalais. Bonjour Sophie. Combien de lettres recevez-vous ?", "fa": "هر روز ده‌ها خواننده برای روزنامه‌شان نامه می‌نویسند. برای صحبت در این باره، میزبان سوفی بلانژه هستم، مسئول ستون نامه‌های خوانندگان در یکی از روزنامه‌های بزرگ مونترآل. سلام سوفی. چند نامه به دستتان می‌رسد؟"},
-      {"s": "B", "name": "Sophie Bélanger", "fr": "Bonjour. Environ deux cents par semaine. Or, nous ne pouvons en publier qu'une quinzaine. Il faut donc choisir, et ce n'est jamais facile.", "fa": "سلام. حدود دویست نامه در هفته. اما فقط می‌توانیم حدود پانزده‌تا را چاپ کنیم. پس باید انتخاب کرد و این کار هیچ‌وقت آسان نیست."},
-      {"s": "A", "name": "Journaliste", "fr": "Justement, comment choisissez-vous ?", "fa": "اتفاقاً سؤال همین است؛ چطور انتخاب می‌کنید؟"},
-      {"s": "B", "name": "Sophie Bélanger", "fr": "Je cherche d'abord une position claire. Si, après trois lignes, je ne sais toujours pas ce que pense l'auteur, je passe à la lettre suivante.", "fa": "اول دنبال یک موضع روشن می‌گردم. اگر بعد از سه خط هنوز ندانم نویسنده چه فکر می‌کند، می‌روم سراغ نامه‌ی بعدی."},
-      {"s": "A", "name": "Journaliste", "fr": "Les lecteurs écrivent-ils surtout pour protester ?", "fa": "خواننده‌ها بیشتر برای اعتراض می‌نویسند؟"},
-      {"s": "B", "name": "Sophie Bélanger", "fr": "Souvent, oui. Ils s'indignent, ils contestent un éditorial. Toutefois, la colère ne suffit pas. Une bonne lettre démontre quelque chose : elle avance deux ou trois arguments, et chacun s'appuie sur un exemple vécu.", "fa": "اغلب، بله. برآشفته می‌شوند، با یک سرمقاله مخالفت می‌کنند. با این همه، خشم کافی نیست. نامه‌ی خوب چیزی را ثابت می‌کند: دو سه استدلال می‌آورد و هر کدام بر یک تجربه‌ی واقعی تکیه دارد."},
-      {"s": "A", "name": "Journaliste", "fr": "Un exemple vécu, c'est-à-dire ?", "fa": "تجربه‌ی واقعی یعنی چه؟"},
-      {"s": "B", "name": "Sophie Bélanger", "fr": "La semaine dernière, une infirmière a réagi à un article sur les urgences. Elle n'a pas écrit que tout allait mal. Elle a raconté une nuit de travail, heure par heure. C'était bien plus convaincant qu'un long discours.", "fa": "هفته‌ی پیش پرستاری به مقاله‌ای درباره‌ی اورژانس‌ها واکنش نشان داد. ننوشت که همه‌چیز خراب است. یک شب کاری‌اش را ساعت‌به‌ساعت تعریف کرد. این خیلی قانع‌کننده‌تر از یک سخنرانی طولانی بود."},
-      {"s": "A", "name": "Journaliste", "fr": "Et quels sont les défauts qui vous font refuser une lettre ?", "fa": "و چه ایرادهایی باعث می‌شود نامه‌ای را رد کنید؟"},
-      {"s": "B", "name": "Sophie Bélanger", "fr": "Les introductions interminables, les insultes, et les lettres qui répètent l'article sans rien y ajouter. En revanche, une faute d'orthographe ne me dérange pas : nous corrigeons.", "fa": "مقدمه‌های بی‌پایان، توهین، و نامه‌هایی که مقاله را تکرار می‌کنند بی‌آنکه چیزی به آن اضافه کنند. در عوض، غلط املایی اذیتم نمی‌کند: ما تصحیحش می‌کنیم."},
-      {"s": "A", "name": "Journaliste", "fr": "Publiez-vous aussi les lettres qui critiquent votre propre journal ?", "fa": "نامه‌هایی را که از روزنامه‌ی خودتان انتقاد می‌کنند هم چاپ می‌کنید؟"},
-      {"s": "B", "name": "Sophie Bélanger", "fr": "Bien sûr, et je dirais même que ce sont mes préférées. Un journal qui ne publierait que des compliments perdrait vite la confiance de ses abonnés.", "fa": "البته، و حتی می‌گویم این‌ها نامه‌های محبوب من‌اند. روزنامه‌ای که فقط تعریف و تمجید چاپ کند، خیلی زود اعتماد مشترکانش را از دست می‌دهد."},
-      {"s": "A", "name": "Journaliste", "fr": "Sophie Bélanger, merci, et bonne lecture.", "fa": "سوفی بلانژه، ممنون، و مطالعه‌ی خوبی داشته باشید."}
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Chaque jour, des dizaines de lecteurs écrivent à leur journal. Pour en parler, je reçois Sophie Bélanger, responsable du courrier des lecteurs dans un grand quotidien montréalais. Bonjour Sophie. Combien de lettres recevez-vous ?",
+        "fa": "هر روز ده‌ها خواننده برای روزنامه‌شان نامه می‌نویسند. برای صحبت در این باره، میزبان سوفی بلانژه هستم، مسئول ستون نامه‌های خوانندگان در یکی از روزنامه‌های بزرگ مونترآل. سلام سوفی. چند نامه به دستتان می‌رسد؟"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Bonjour. Environ deux cents par semaine. Or, nous ne pouvons en publier qu'une quinzaine. Il faut donc choisir, et ce n'est jamais facile.",
+        "fa": "سلام. حدود دویست نامه در هفته. اما فقط می‌توانیم حدود پانزده‌تا را چاپ کنیم. پس باید انتخاب کرد و این کار هیچ‌وقت آسان نیست."
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Justement, comment choisissez-vous ?",
+        "fa": "اتفاقاً سؤال همین است؛ چطور انتخاب می‌کنید؟"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Je cherche d'abord une position claire. Si, après trois lignes, je ne sais toujours pas ce que pense l'auteur, je passe à la lettre suivante.",
+        "fa": "اول دنبال یک موضع روشن می‌گردم. اگر بعد از سه خط هنوز ندانم نویسنده چه فکر می‌کند، می‌روم سراغ نامه‌ی بعدی."
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Les lecteurs écrivent-ils surtout pour protester ?",
+        "fa": "خواننده‌ها بیشتر برای اعتراض می‌نویسند؟"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Souvent, oui. Ils s'indignent, ils contestent un éditorial. Toutefois, la colère ne suffit pas. Une bonne lettre démontre quelque chose : elle avance deux ou trois arguments, et chacun s'appuie sur un exemple vécu.",
+        "fa": "اغلب، بله. برآشفته می‌شوند، با یک سرمقاله مخالفت می‌کنند. با این همه، خشم کافی نیست. نامه‌ی خوب چیزی را ثابت می‌کند: دو سه استدلال می‌آورد و هر کدام بر یک تجربه‌ی واقعی تکیه دارد."
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Un exemple vécu, c'est-à-dire ?",
+        "fa": "تجربه‌ی واقعی یعنی چه؟"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "La semaine dernière, une infirmière a réagi à un article sur les urgences. Elle n'a pas écrit que tout allait mal. Elle a raconté une nuit de travail, heure par heure. C'était bien plus convaincant qu'un long discours.",
+        "fa": "هفته‌ی پیش پرستاری به مقاله‌ای درباره‌ی اورژانس‌ها واکنش نشان داد. ننوشت که همه‌چیز خراب است. یک شب کاری‌اش را ساعت‌به‌ساعت تعریف کرد. این خیلی قانع‌کننده‌تر از یک سخنرانی طولانی بود."
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Et quels sont les défauts qui vous font refuser une lettre ?",
+        "fa": "و چه ایرادهایی باعث می‌شود نامه‌ای را رد کنید؟"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Les introductions interminables, les insultes, et les lettres qui répètent l'article sans rien y ajouter. En revanche, une faute d'orthographe ne me dérange pas : nous corrigeons.",
+        "fa": "مقدمه‌های بی‌پایان، توهین، و نامه‌هایی که مقاله را تکرار می‌کنند بی‌آنکه چیزی به آن اضافه کنند. در عوض، غلط املایی اذیتم نمی‌کند: ما تصحیحش می‌کنیم."
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Publiez-vous aussi les lettres qui critiquent votre propre journal ?",
+        "fa": "نامه‌هایی را که از روزنامه‌ی خودتان انتقاد می‌کنند هم چاپ می‌کنید؟"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Bien sûr, et je dirais même que ce sont mes préférées. Un journal qui ne publierait que des compliments perdrait vite la confiance de ses abonnés.",
+        "fa": "البته، و حتی می‌گویم این‌ها نامه‌های محبوب من‌اند. روزنامه‌ای که فقط تعریف و تمجید چاپ کند، خیلی زود اعتماد مشترکانش را از دست می‌دهد."
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Sophie Bélanger, merci, et bonne lecture.",
+        "fa": "سوفی بلانژه، ممنون، و مطالعه‌ی خوبی داشته باشید."
+      }
     ],
     "questions": [
-      {"q": "Que fait Sophie Bélanger lorsqu'elle ne saisit pas rapidement l'opinion de l'auteur ?", "options": ["Elle lui écrit pour demander des précisions.", "Elle abandonne la lecture de sa lettre.", "Elle corrige la lettre avant de la publier.", "Elle ne publie que les trois premières lignes."], "answer": 1, "why": "«Si, après trois lignes, je ne sais toujours pas ce que pense l'auteur, je passe à la lettre suivante»: نامه را کنار می‌گذارد."},
-      {"q": "Selon elle, qu'est-ce qui rend une lettre convaincante ?", "options": ["Un ton indigné et beaucoup de colère.", "Une longue introduction qui résume l'article.", "Quelques arguments fondés sur une expérience personnelle.", "Un grand nombre de chiffres officiels."], "answer": 2, "why": "«elle avance deux ou trois arguments, et chacun s'appuie sur un exemple vécu»؛ او صریحاً می‌گوید «la colère ne suffit pas»."},
-      {"q": "Pourquoi cite-t-elle la lettre de l'infirmière ?", "options": ["Pour montrer qu'un récit concret vaut mieux que des généralités.", "Pour prouver que les urgences fonctionnent mal.", "Pour expliquer qu'une lettre doit être très longue.", "Pour rappeler que les lecteurs protestent trop."], "answer": 0, "why": "پرستار «n'a pas écrit que tout allait mal» بلکه یک شب کاری را تعریف کرد و این «bien plus convaincant qu'un long discours» بود: روایت عینی بهتر از کلی‌گویی است."},
-      {"q": "Quelle est son attitude à l'égard des fautes d'orthographe ?", "options": ["Elle refuse les lettres qui en contiennent.", "Elle les juge aussi graves que les insultes.", "Elle demande aux lecteurs de récrire leur lettre.", "Elle y attache peu d'importance, puisque le journal les corrige."], "answer": 3, "why": "«une faute d'orthographe ne me dérange pas : nous corrigeons»: برایش مهم نیست چون روزنامه تصحیح می‌کند."},
-      {"q": "Que pense-t-elle des lettres qui critiquent son journal ?", "options": ["Elles font perdre des abonnés au journal.", "Elle les apprécie, car elles renforcent la crédibilité du journal.", "Elle les publie rarement, faute de place.", "Elles sont trop souvent insultantes."], "answer": 1, "why": "«ce sont mes préférées» و روزنامه‌ای که فقط تعریف چاپ کند «perdrait vite la confiance de ses abonnés»؛ پس انتقاد اعتماد خواننده را حفظ می‌کند."}
+      {
+        "q": "Que fait Sophie Bélanger lorsqu'elle ne saisit pas rapidement l'opinion de l'auteur ?",
+        "options": [
+          "Elle lui écrit pour demander des précisions.",
+          "Elle abandonne la lecture de sa lettre.",
+          "Elle corrige la lettre avant de la publier.",
+          "Elle ne publie que les trois premières lignes."
+        ],
+        "answer": 1,
+        "why": "«Si, après trois lignes, je ne sais toujours pas ce que pense l'auteur, je passe à la lettre suivante»: نامه را کنار می‌گذارد."
+      },
+      {
+        "q": "Selon elle, qu'est-ce qui rend une lettre convaincante ?",
+        "options": [
+          "Un ton indigné et beaucoup de colère.",
+          "Une longue introduction qui résume l'article.",
+          "Quelques arguments fondés sur une expérience personnelle.",
+          "Un grand nombre de chiffres officiels."
+        ],
+        "answer": 2,
+        "why": "«elle avance deux ou trois arguments, et chacun s'appuie sur un exemple vécu»؛ او صریحاً می‌گوید «la colère ne suffit pas»."
+      },
+      {
+        "q": "Pourquoi cite-t-elle la lettre de l'infirmière ?",
+        "options": [
+          "Pour montrer qu'un récit concret vaut mieux que des généralités.",
+          "Pour prouver que les urgences fonctionnent mal.",
+          "Pour expliquer qu'une lettre doit être très longue.",
+          "Pour rappeler que les lecteurs protestent trop."
+        ],
+        "answer": 0,
+        "why": "پرستار «n'a pas écrit que tout allait mal» بلکه یک شب کاری را تعریف کرد و این «bien plus convaincant qu'un long discours» بود: روایت عینی بهتر از کلی‌گویی است."
+      },
+      {
+        "q": "Quelle est son attitude à l'égard des fautes d'orthographe ?",
+        "options": [
+          "Elle refuse les lettres qui en contiennent.",
+          "Elle les juge aussi graves que les insultes.",
+          "Elle demande aux lecteurs de récrire leur lettre.",
+          "Elle y attache peu d'importance, puisque le journal les corrige."
+        ],
+        "answer": 3,
+        "why": "«une faute d'orthographe ne me dérange pas : nous corrigeons»: برایش مهم نیست چون روزنامه تصحیح می‌کند."
+      },
+      {
+        "q": "Que pense-t-elle des lettres qui critiquent son journal ?",
+        "options": [
+          "Elles font perdre des abonnés au journal.",
+          "Elle les apprécie, car elles renforcent la crédibilité du journal.",
+          "Elle les publie rarement, faute de place.",
+          "Elles sont trop souvent insultantes."
+        ],
+        "answer": 1,
+        "why": "«ce sont mes préférées» و روزنامه‌ای که فقط تعریف چاپ کند «perdrait vite la confiance de ses abonnés»؛ پس انتقاد اعتماد خواننده را حفظ می‌کند."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Non, les bibliothèques ne sont pas dépassées", "fa": "نه، کتابخانه‌ها کهنه نشده‌اند"},
+    "title": {
+      "fr": "Non, les bibliothèques ne sont pas dépassées",
+      "fa": "نه، کتابخانه‌ها کهنه نشده‌اند"
+    },
     "kind": "lettre",
     "fr": "Bonjour,\n\nDans votre édition de samedi, un chroniqueur affirmait que « les bibliothèques publiques n'ont plus de raison d'être à l'ère d'Internet ». Abonnée à votre journal depuis des années et mère de deux enfants, je conteste vivement cette affirmation.\n\nTout d'abord, tout le monde n'a pas Internet à la maison. Dans mon quartier de Montréal-Nord, je vois chaque jour des élèves faire leurs devoirs à la bibliothèque parce que leur famille n'a ni ordinateur ni connexion fiable. Fermer ce lieu, ce serait leur fermer une porte.\n\nEn outre, une bibliothèque offre bien plus que des livres. La nôtre propose des ateliers de francisation, de l'aide pour remplir les formulaires et une heure du conte où mes fils ont appris à aimer la lecture. Quand je suis arrivée au Québec, c'est là que j'ai rencontré mes premières amies.\n\nVotre chroniqueur soutient enfin que tout se trouve en ligne. Or, trouver une information ne signifie pas savoir l'évaluer. Les bibliothécaires nous aident justement à distinguer une source sérieuse d'une rumeur, ce qu'aucun moteur de recherche ne fait à notre place.\n\nJe reconnais que ces établissements coûtent cher et que certains sont peu fréquentés. Néanmoins, la solution consiste à les moderniser, non à les supprimer.\n\nPour toutes ces raisons, j'espère que nos élus continueront d'investir dans ces lieux qui, loin d'être dépassés, n'ont jamais été aussi nécessaires.\n\nMaryam Tehrani, Montréal",
     "fa": "سلام،\n\nدر شماره‌ی شنبه‌ی شما، یکی از ستون‌نویسان ادعا کرده بود که «در عصر اینترنت، کتابخانه‌های عمومی دیگر دلیلی برای وجود ندارند». من که سال‌هاست مشترک روزنامه‌ی شما هستم و دو فرزند دارم، با این ادعا به‌شدت مخالفم.\n\nاول از همه، همه در خانه اینترنت ندارند. در محله‌ی من، مونترآل شمالی، هر روز دانش‌آموزانی را می‌بینم که تکالیفشان را در کتابخانه انجام می‌دهند، چون خانواده‌شان نه رایانه دارد و نه اتصال مطمئن. بستن این مکان یعنی بستن یک در به روی آن‌ها.\n\nافزون بر این، کتابخانه خیلی بیشتر از کتاب عرضه می‌کند. کتابخانه‌ی ما کارگاه‌های آموزش فرانسه، کمک برای پر کردن فرم‌ها و ساعت قصه‌گویی دارد؛ همان‌جا که پسرهایم یاد گرفتند کتاب‌خواندن را دوست داشته باشند. وقتی به کبک آمدم، اولین دوستانم را همان‌جا پیدا کردم.\n\nستون‌نویس شما سرانجام مدعی است که همه‌چیز در اینترنت پیدا می‌شود. حال آنکه پیدا کردن یک خبر یا اطلاع به معنی توانایی سنجیدن آن نیست. کتابدارها دقیقاً کمکمان می‌کنند منبع معتبر را از شایعه تشخیص بدهیم؛ کاری که هیچ موتور جست‌وجویی به‌جای ما نمی‌کند.\n\nقبول دارم که این مراکز پرهزینه‌اند و بعضی‌شان کم‌مراجعه. با این حال، راه‌حل نوسازی آن‌هاست، نه حذفشان.\n\nبه همه‌ی این دلیل‌ها، امیدوارم نمایندگان منتخب ما همچنان در این مکان‌ها سرمایه‌گذاری کنند؛ مکان‌هایی که نه‌تنها کهنه نشده‌اند، بلکه هیچ‌وقت تا این اندازه لازم نبوده‌اند.\n\nمریم تهرانی، مونترآل",
     "questions": [
-      {"q": "Dans quel but Maryam Tehrani écrit-elle au journal ?", "options": ["Pour féliciter un chroniqueur de son article.", "Pour s'opposer à une opinion parue dans le journal.", "Pour réclamer l'ouverture d'une bibliothèque dans son quartier.", "Pour se plaindre des services de sa bibliothèque."], "answer": 1, "why": "«je conteste vivement cette affirmation»: او با ادعای ستون‌نویس مخالفت می‌کند."},
-      {"q": "Que montre l'exemple des élèves de son quartier ?", "options": ["Que les jeunes préfèrent les livres aux écrans.", "Que les écoles donnent trop de devoirs.", "Que la bibliothèque est trop peu fréquentée.", "Que tous les foyers ne sont pas équipés pour le numérique."], "answer": 3, "why": "آن‌ها در کتابخانه درس می‌خوانند «parce que leur famille n'a ni ordinateur ni connexion fiable»، یعنی همه‌ی خانه‌ها امکانات دیجیتال ندارند."},
-      {"q": "Quel rôle la bibliothèque a-t-elle joué pour l'auteure à son arrivée au Québec ?", "options": ["Elle y a trouvé un emploi.", "Elle y a rempli ses formulaires d'immigration.", "Elle y a noué ses premières relations.", "Elle y a suivi des ateliers de francisation."], "answer": 2, "why": "«c'est là que j'ai rencontré mes premières amies». کارگاه‌ها و فرم‌ها خدمات کتابخانه‌اند، ولی او نمی‌گوید خودش از آن‌ها استفاده کرده است."},
-      {"q": "Que veut dire l'auteure lorsqu'elle écrit que « trouver une information ne signifie pas savoir l'évaluer » ?", "options": ["Qu'un accompagnement humain reste nécessaire pour juger de la fiabilité des sources.", "Qu'Internet contient peu d'informations utiles.", "Que les moteurs de recherche sont trop lents.", "Que les bibliothécaires connaissent toutes les réponses."], "answer": 0, "why": "جمله‌ی بعد توضیح می‌دهد: کتابدارها کمک می‌کنند «distinguer une source sérieuse d'une rumeur»؛ یعنی برای سنجیدن منبع به کمک انسانی نیاز داریم."},
-      {"q": "Quelle attitude l'auteure adopte-t-elle face aux arguments opposés aux siens ?", "options": ["Elle les ignore complètement.", "Elle finit par donner raison au chroniqueur.", "Elle en admet une partie, tout en maintenant sa position.", "Elle les tourne en ridicule."], "answer": 2, "why": "«Je reconnais que ces établissements coûtent cher … Néanmoins, la solution consiste à les moderniser»: بخشی را می‌پذیرد ولی سر موضعش می‌ماند."}
+      {
+        "q": "Dans quel but Maryam Tehrani écrit-elle au journal ?",
+        "options": [
+          "Pour féliciter un chroniqueur de son article.",
+          "Pour s'opposer à une opinion parue dans le journal.",
+          "Pour réclamer l'ouverture d'une bibliothèque dans son quartier.",
+          "Pour se plaindre des services de sa bibliothèque."
+        ],
+        "answer": 1,
+        "why": "«je conteste vivement cette affirmation»: او با ادعای ستون‌نویس مخالفت می‌کند."
+      },
+      {
+        "q": "Que montre l'exemple des élèves de son quartier ?",
+        "options": [
+          "Que les jeunes préfèrent les livres aux écrans.",
+          "Que les écoles donnent trop de devoirs.",
+          "Que la bibliothèque est trop peu fréquentée.",
+          "Que tous les foyers ne sont pas équipés pour le numérique."
+        ],
+        "answer": 3,
+        "why": "آن‌ها در کتابخانه درس می‌خوانند «parce que leur famille n'a ni ordinateur ni connexion fiable»، یعنی همه‌ی خانه‌ها امکانات دیجیتال ندارند."
+      },
+      {
+        "q": "Quel rôle la bibliothèque a-t-elle joué pour l'auteure à son arrivée au Québec ?",
+        "options": [
+          "Elle y a trouvé un emploi.",
+          "Elle y a rempli ses formulaires d'immigration.",
+          "Elle y a noué ses premières relations.",
+          "Elle y a suivi des ateliers de francisation."
+        ],
+        "answer": 2,
+        "why": "«c'est là que j'ai rencontré mes premières amies». کارگاه‌ها و فرم‌ها خدمات کتابخانه‌اند، ولی او نمی‌گوید خودش از آن‌ها استفاده کرده است."
+      },
+      {
+        "q": "Que veut dire l'auteure lorsqu'elle écrit que « trouver une information ne signifie pas savoir l'évaluer » ?",
+        "options": [
+          "Qu'un accompagnement humain reste nécessaire pour juger de la fiabilité des sources.",
+          "Qu'Internet contient peu d'informations utiles.",
+          "Que les moteurs de recherche sont trop lents.",
+          "Que les bibliothécaires connaissent toutes les réponses."
+        ],
+        "answer": 0,
+        "why": "جمله‌ی بعد توضیح می‌دهد: کتابدارها کمک می‌کنند «distinguer une source sérieuse d'une rumeur»؛ یعنی برای سنجیدن منبع به کمک انسانی نیاز داریم."
+      },
+      {
+        "q": "Quelle attitude l'auteure adopte-t-elle face aux arguments opposés aux siens ?",
+        "options": [
+          "Elle les ignore complètement.",
+          "Elle finit par donner raison au chroniqueur.",
+          "Elle en admet une partie, tout en maintenant sa position.",
+          "Elle les tourne en ridicule."
+        ],
+        "answer": 2,
+        "why": "«Je reconnais que ces établissements coûtent cher … Néanmoins, la solution consiste à les moderniser»: بخشی را می‌پذیرد ولی سر موضعش می‌ماند."
+      }
     ]
   },
   "pron": {
     "title": "دام‌های دیکته: آنچه یک‌جور شنیده می‌شود",
     "explain": "در دیکته، بیشترِ غلط‌ها از شکل‌هایی می‌آید که یک‌جور شنیده می‌شوند ولی جور دیگری نوشته می‌شوند. سه دام اصلی:\n\n۱. é / er / ez: شکل‌های publié، publier و publiez هر سه «پوبلیه» شنیده می‌شوند. آزمون: به‌جای فعل، vendre بگذار. اگر vendu جور درآمد، é بنویس؛ اگر vendre، er.\n\n۲. tout / tous: در tous les jours حرف s خوانده نمی‌شود («تو»)، ولی وقتی tous ضمیر است (= همه‌شان) خوانده می‌شود («توس»): ils sont tous là.\n\n۳. leur / leurs: هر دو یک‌جور خوانده می‌شوند. قبل از فعل (= به آن‌ها) همیشه leur بدون s می‌آید: je leur écris. قبل از اسم جمع: leurs lettres. جلوی مصوت، لیزونِ «ز» جمع را لو می‌دهد: leurs idées.",
     "examples": [
-      {"fr": "Ils ont publié ma lettre ; ils vont publier la vôtre.", "fa": "هر دو «پوبلیه»: اولی مثل vendu (پس é)، دومی مثل vendre (پس er)"},
-      {"fr": "Tous les lecteurs ont écrit ; ils sont tous en colère.", "fa": "اولی «تو» (قبل از les)، دومی «توس» (ضمیر: همه‌شان)"},
-      {"fr": "Je leur ai répondu ; leurs lettres étaient très claires.", "fa": "leur قبل از فعل هرگز s نمی‌گیرد؛ leurs قبل از اسم جمع می‌آید"},
-      {"fr": "Leurs idées sont intéressantes, mais leur exemple est faible.", "fa": "در leurs idées صدای «ز» شنیده می‌شود؛ در leur exemple نه"}
+      {
+        "fr": "Ils ont publié ma lettre ; ils vont publier la vôtre.",
+        "fa": "هر دو «پوبلیه»: اولی مثل vendu (پس é)، دومی مثل vendre (پس er)"
+      },
+      {
+        "fr": "Tous les lecteurs ont écrit ; ils sont tous en colère.",
+        "fa": "اولی «تو» (قبل از les)، دومی «توس» (ضمیر: همه‌شان)"
+      },
+      {
+        "fr": "Je leur ai répondu ; leurs lettres étaient très claires.",
+        "fa": "leur قبل از فعل هرگز s نمی‌گیرد؛ leurs قبل از اسم جمع می‌آید"
+      },
+      {
+        "fr": "Leurs idées sont intéressantes, mais leur exemple est faible.",
+        "fa": "در leurs idées صدای «ز» شنیده می‌شود؛ در leur exemple نه"
+      }
     ]
   },
   "writing": {
@@ -178,7 +1053,12 @@
   "speaking": {
     "prompt": "در روزنامه خوانده‌ای: «Les journaux papier n'ont plus d'avenir.» حدود یک دقیقه واکنش نشان بده: موضعت را بگو، دو دلیل بیاور، یک نکته را به طرف مقابل بده (Je reconnais que …) و نتیجه بگیر.",
     "model": "J'ai lu que les journaux papier n'auraient plus d'avenir. Je ne partage pas cet avis. Tout d'abord, beaucoup de lecteurs restent attachés au papier : mon père lit son journal chaque matin et ne s'informe jamais sur un écran. En outre, je trouve qu'on lit mieux sur papier : on est moins distrait et on prend le temps de finir un article. Je reconnais que les abonnements diminuent et que l'information en ligne est plus rapide. Néanmoins, rapide ne veut pas dire fiable. À mon avis, le journal papier ne disparaîtra pas ; il deviendra plus rare, mais aussi plus soigné.",
-    "hints": ["Je ne partage pas cet avis.", "Tout d'abord, ... En outre, ...", "Je reconnais que ... Néanmoins, ...", "À mon avis, ..."]
+    "hints": [
+      "Je ne partage pas cet avis.",
+      "Tout d'abord, ... En outre, ...",
+      "Je reconnais que ... Néanmoins, ...",
+      "À mon avis, ..."
+    ]
   },
   "tefTip": "بخش B نوشتاری TEF Canada: ۳۵ دقیقه و دست‌کم ۲۰۰ کلمه. جمله‌ای از یک روزنامه می‌خوانی و باید در نامه‌ای به همان روزنامه، با دست‌کم سه استدلالِ بسط‌یافته نظرت را بگویی. فقط یک سلام کوتاه بنویس (سربرگ و نشانی لازم نیست)، موضعت را همان اول روشن کن و برای هر استدلال یک مثال شخصی بیاور؛ مقدمه و نتیجه‌ی طولانی و کلیشه‌ای فقط وقت و کلمه هدر می‌دهد."
 }

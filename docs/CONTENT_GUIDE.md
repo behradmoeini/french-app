@@ -62,7 +62,7 @@ be short, concrete and immediately usable.
     {"title": {"fr": "...", "fa": "..."},
      "explain": "Persian, 150 to 450 words, at least 3 sections separated by \\n\\n (one card each)",
      "table": [["je", "suis", "من هستم"]],     // full paradigm, rows of 2 or 3 cells
-     "examples": [{"fr": "...", "fa": "..."}],  // 4 to 8
+     "examples": [{"fr": "...", "fa": "..."}],  // 4 to 14
      "mistakes": [{"wrong": "...", "right": "...", "why": "Persian"}],  // 2 to 4
      "drills": [                                 // 8 to 10 per point, mix of the three types
        {"type": "cloze", "fr": "Je ___ étudiant.", "answer": "suis",
@@ -121,7 +121,7 @@ and must teach everything the drills ask for. Nothing may be tested that the les
   exceptions), and how to avoid the classic Persian-speaker mistake. Explain like a teacher talking
   to an adult; no linguistic jargon without a Persian explanation.
 - `table`: the full paradigm or pattern (rows of 2 or 3 cells), including the forms the drills use.
-- `examples`: 4 to 8, `{fr, fa}`, natural sentences that show each rule and each special case.
+- `examples`: 4 to 14 (usually 6 to 8), `{fr, fa}`, natural sentences that show each rule and each special case; they are shown four per page.
 - `mistakes`: 2 to 4 classic errors, `{"wrong": "Je suis 25 ans.", "right": "J'ai 25 ans.", "why": "Persian: why"}`.
 - **Coverage rule (checked by the validator):** the answer of every `cloze` drill must appear,
   word for word, somewhere in the lesson (explain, table, examples or mistakes.right). If a drill

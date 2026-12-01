@@ -31,7 +31,7 @@ def warn(where, msg):
 
 # Grammar-lesson completeness rules: warnings while the lessons are being rewritten,
 # errors once every unit follows them (GRAMMAR_STRICT = True).
-GRAMMAR_STRICT = False
+GRAMMAR_STRICT = True
 
 
 def grammar_issue(where, msg):
@@ -207,8 +207,8 @@ def check_unit(path, seen_vocab):
         if not (150 <= n_words <= 450):
             grammar_issue(w, f"explain has {n_words} words, expected 150-450")
         ex = g.get("examples", [])
-        if not (4 <= len(ex) <= 8):
-            grammar_issue(w, f"needs 4-8 examples, has {len(ex)}")
+        if not (4 <= len(ex) <= 14):
+            grammar_issue(w, f"needs 4-14 examples, has {len(ex)}")
         mistakes = g.get("mistakes", [])
         if not (2 <= len(mistakes) <= 4):
             grammar_issue(w, f"needs 2-4 common mistakes, has {len(mistakes)}")

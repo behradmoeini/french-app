@@ -3,164 +3,1051 @@
   "level": "B2",
   "order": 1,
   "emoji": "⚔️",
-  "title": {"fr": "Débats de société", "fa": "بحث‌های اجتماعی", "en": "Social debates"},
+  "title": {
+    "fr": "Débats de société",
+    "fa": "بحث‌های اجتماعی",
+    "en": "Social debates"
+  },
   "goals": [
     "بتوانم استدلال موافقان و مخالفان یک موضوع اجتماعی را منصفانه بیان کنم و بعد موضع خودم را بگویم",
     "بعد از bien que، pour que، avant que، sans que و à condition que وجه التزامی (subjonctif) به کار ببرم و بدانم کِی مصدر کافی است",
     "در یک بحث نوبت بگیرم، مؤدبانه حرف طرف مقابل را قطع کنم و روی نکته‌ی اصلی تأکید بگذارم"
   ],
   "vocab": [
-    {"fr": "une inégalité", "fa": "نابرابری", "en": "inequality", "pos": "n", "g": "f", "ex": {"fr": "Les inégalités de revenus augmentent d'année en année.", "fa": "نابرابری درآمدها سال‌به‌سال بیشتر می‌شود."}, "note": "بیشتر به شکل جمع می‌آید: les inégalités sociales."},
-    {"fr": "une tendance", "fa": "گرایش؛ روند", "en": "trend", "pos": "n", "g": "f", "ex": {"fr": "Cette tendance s'observe partout au Canada.", "fa": "این روند در همه‌جای کانادا دیده می‌شود."}},
-    {"fr": "les mœurs", "fa": "آداب و رفتارهای اجتماعی", "en": "customs; social mores", "pos": "n", "g": "f", "ex": {"fr": "Les mœurs ont beaucoup changé en cinquante ans.", "fa": "آداب و رفتارهای اجتماعی در پنجاه سال خیلی عوض شده است."}, "note": "همیشه جمع و مؤنث است. خیلی‌ها s آخر را تلفظ می‌کنند: «مُرس»."},
-    {"fr": "le fossé", "fa": "شکاف", "en": "gap; divide", "pos": "n", "g": "m", "ex": {"fr": "Le fossé entre les générations se creuse.", "fa": "شکاف میان نسل‌ها عمیق‌تر می‌شود."}},
-    {"fr": "la parité", "fa": "برابری سهم زنان و مردان", "en": "gender parity", "pos": "n", "g": "f", "ex": {"fr": "La parité progresse lentement en politique.", "fa": "برابری سهم زنان و مردان در سیاست آهسته پیش می‌رود."}, "note": "اسم‌هایی که به -té ختم می‌شوند تقریباً همیشه مؤنث‌اند."},
-    {"fr": "le lien social", "fa": "پیوند اجتماعی", "en": "social bond", "pos": "n", "g": "m", "ex": {"fr": "Le bénévolat renforce le lien social.", "fa": "کار داوطلبانه پیوند اجتماعی را محکم‌تر می‌کند."}},
-    {"fr": "le bien-être", "fa": "رفاه؛ آسایش", "en": "well-being", "pos": "n", "g": "m", "ex": {"fr": "Le bien-être des employés compte autant que les profits.", "fa": "آسایش کارمندان به اندازه‌ی سود اهمیت دارد."}},
-    {"fr": "la charge mentale", "fa": "بار ذهنی (فکرِ دائمیِ کارهای خانه)", "en": "mental load", "pos": "n", "g": "f", "ex": {"fr": "La charge mentale pèse souvent sur les mères.", "fa": "بار ذهنی اغلب روی دوش مادرهاست."}},
-    {"fr": "l'épuisement professionnel", "fa": "فرسودگی شغلی", "en": "burnout", "pos": "n", "g": "m", "ex": {"fr": "Il a vécu un épuisement professionnel l'an dernier.", "fa": "او پارسال دچار فرسودگی شغلی شد."}, "note": "در گفتار روزمره burn-out هم می‌گویند."},
-    {"fr": "le congé parental", "fa": "مرخصی والدین (بعد از تولد فرزند)", "en": "parental leave", "pos": "n", "g": "m", "ex": {"fr": "De plus en plus de pères prennent un congé parental.", "fa": "پدرهای بیشتر و بیشتری مرخصی والدین می‌گیرند."}},
-    {"fr": "le taux de natalité", "fa": "نرخ زادوولد", "en": "birth rate", "pos": "n", "g": "m", "ex": {"fr": "Le taux de natalité baisse depuis dix ans.", "fa": "نرخ زادوولد ده سال است که پایین می‌آید."}, "note": "x در taux خوانده نمی‌شود: «تو»."},
-    {"fr": "le vieillissement", "fa": "سالخوردگی؛ پیر شدن (جمعیت)", "en": "ageing", "pos": "n", "g": "m", "ex": {"fr": "Le vieillissement de la population inquiète les économistes.", "fa": "سالخوردگی جمعیت اقتصاددان‌ها را نگران می‌کند."}},
-    {"fr": "le proche aidant", "fa": "مراقبِ خانوادگی (از بیمار یا سالمند)", "en": "family caregiver", "pos": "n", "g": "m", "ex": {"fr": "Un proche aidant s'occupe d'un parent malade.", "fa": "مراقب خانوادگی از یکی از بستگان بیمارش نگهداری می‌کند."}, "note": "اصطلاح رایج در کبک. مؤنث: la proche aidante."},
-    {"fr": "un partisan", "fa": "طرفدار؛ موافق", "en": "supporter; advocate", "pos": "n", "g": "m", "ex": {"fr": "Les partisans de la réforme sont nombreux.", "fa": "طرفداران این اصلاحات زیادند."}, "note": "مؤنث: une partisane."},
-    {"fr": "un opposant", "fa": "مخالف", "en": "opponent", "pos": "n", "g": "m", "ex": {"fr": "Les opposants au projet ont manifesté hier.", "fa": "مخالفان طرح دیروز تظاهرات کردند."}, "note": "بعدش à می‌آید: un opposant à la loi. مؤنث: une opposante."},
-    {"fr": "un aîné", "fa": "سالمند؛ فرزند بزرگ‌تر", "en": "senior; elder", "pos": "n", "g": "m", "ex": {"fr": "Les aînés veulent rester chez eux le plus longtemps possible.", "fa": "سالمندان می‌خواهند تا جایی که می‌شود در خانه‌ی خودشان بمانند."}, "note": "در کبک به‌جای personnes âgées معمولاً les aînés می‌گویند. مؤنث: une aînée."},
-    {"fr": "la précarité", "fa": "بی‌ثباتی (شغلی و مالی)", "en": "insecurity; precariousness", "pos": "n", "g": "f", "ex": {"fr": "Beaucoup de jeunes vivent dans la précarité.", "fa": "بسیاری از جوان‌ها در بی‌ثباتی شغلی و مالی زندگی می‌کنند."}},
-    {"fr": "une revendication", "fa": "مطالبه؛ خواسته", "en": "demand; claim", "pos": "n", "g": "f", "ex": {"fr": "Les employés ont présenté leurs revendications.", "fa": "کارمندان مطالباتشان را مطرح کردند."}},
-    {"fr": "remettre en question", "fa": "زیر سؤال بردن", "en": "to call into question", "pos": "v", "ex": {"fr": "Les jeunes remettent en question ce modèle.", "fa": "جوان‌ها این الگو را زیر سؤال می‌برند."}},
-    {"fr": "s'épanouir", "fa": "شکوفا شدن؛ احساس رضایت کردن", "en": "to flourish; to feel fulfilled", "pos": "v", "ex": {"fr": "Elle s'épanouit dans son nouveau travail.", "fa": "او در کار جدیدش شکوفا شده است."}},
-    {"fr": "privilégier", "fa": "ترجیح دادن؛ اولویت دادن به", "en": "to favour; to give priority to", "pos": "v", "ex": {"fr": "Cette entreprise privilégie le travail d'équipe.", "fa": "این شرکت کار گروهی را در اولویت می‌گذارد."}},
-    {"fr": "souple", "fa": "منعطف؛ انعطاف‌پذیر", "en": "flexible", "pos": "adj", "ex": {"fr": "Elle cherche un emploi aux horaires souples.", "fa": "او دنبال کاری با ساعت‌های منعطف می‌گردد."}},
-    {"fr": "compromettre", "fa": "به خطر انداختن", "en": "to jeopardise", "pos": "v", "ex": {"fr": "Ce retard compromet l'avenir du projet.", "fa": "این تأخیر آینده‌ی طرح را به خطر می‌اندازد."}, "note": "مثل mettre صرف می‌شود: il a compromis."},
-    {"fr": "favoriser", "fa": "کمک کردن به؛ زمینه‌ی چیزی را فراهم کردن", "en": "to foster; to promote", "pos": "v", "ex": {"fr": "Cette loi favorise l'égalité des chances.", "fa": "این قانون به برابری فرصت‌ها کمک می‌کند."}},
-    {"fr": "susciter", "fa": "برانگیختن؛ به وجود آوردن", "en": "to arouse; to give rise to", "pos": "v", "ex": {"fr": "Cette proposition suscite un vif débat.", "fa": "این پیشنهاد بحث داغی به راه انداخته است."}, "note": "sc جلوی i مثل «س» خوانده می‌شود: «سوسیته»."},
-    {"fr": "peser le pour et le contre", "fa": "سبک‌سنگین کردن", "en": "to weigh the pros and cons", "pos": "expr", "ex": {"fr": "Avant de décider, pesons le pour et le contre.", "fa": "قبل از تصمیم گرفتن، خوب سبک‌سنگین کنیم."}},
-    {"fr": "d'une part", "fa": "از یک سو", "en": "on the one hand", "pos": "expr", "ex": {"fr": "D'une part c'est utile, d'autre part c'est cher.", "fa": "از یک سو مفید است، از سوی دیگر گران."}, "note": "جفتش d'autre part (از سوی دیگر) است."},
-    {"fr": "à mon sens", "fa": "به نظر من", "en": "in my view", "pos": "expr", "ex": {"fr": "À mon sens, cette loi arrive trop tard.", "fa": "به نظر من، این قانون خیلی دیر آمده است."}, "note": "s آخر sens خوانده می‌شود: «سانس»."},
-    {"fr": "controversé", "fa": "بحث‌برانگیز", "en": "controversial", "pos": "adj", "ex": {"fr": "C'est un sujet très controversé.", "fa": "این موضوع خیلی بحث‌برانگیز است."}},
-    {"fr": "équitable", "fa": "منصفانه؛ عادلانه", "en": "fair", "pos": "adj", "ex": {"fr": "Il faut un partage équitable des tâches.", "fa": "باید کارها منصفانه تقسیم شود."}}
+    {
+      "fr": "une inégalité",
+      "fa": "نابرابری",
+      "en": "inequality",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les inégalités de revenus augmentent d'année en année.",
+        "fa": "نابرابری درآمدها سال‌به‌سال بیشتر می‌شود."
+      },
+      "note": "بیشتر به شکل جمع می‌آید: les inégalités sociales."
+    },
+    {
+      "fr": "une tendance",
+      "fa": "گرایش؛ روند",
+      "en": "trend",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette tendance s'observe partout au Canada.",
+        "fa": "این روند در همه‌جای کانادا دیده می‌شود."
+      }
+    },
+    {
+      "fr": "les mœurs",
+      "fa": "آداب و رفتارهای اجتماعی",
+      "en": "customs; social mores",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les mœurs ont beaucoup changé en cinquante ans.",
+        "fa": "آداب و رفتارهای اجتماعی در پنجاه سال خیلی عوض شده است."
+      },
+      "note": "همیشه جمع و مؤنث است. خیلی‌ها s آخر را تلفظ می‌کنند: «مُرس»."
+    },
+    {
+      "fr": "le fossé",
+      "fa": "شکاف",
+      "en": "gap; divide",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le fossé entre les générations se creuse.",
+        "fa": "شکاف میان نسل‌ها عمیق‌تر می‌شود."
+      }
+    },
+    {
+      "fr": "la parité",
+      "fa": "برابری سهم زنان و مردان",
+      "en": "gender parity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La parité progresse lentement en politique.",
+        "fa": "برابری سهم زنان و مردان در سیاست آهسته پیش می‌رود."
+      },
+      "note": "اسم‌هایی که به -té ختم می‌شوند تقریباً همیشه مؤنث‌اند."
+    },
+    {
+      "fr": "le lien social",
+      "fa": "پیوند اجتماعی",
+      "en": "social bond",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bénévolat renforce le lien social.",
+        "fa": "کار داوطلبانه پیوند اجتماعی را محکم‌تر می‌کند."
+      }
+    },
+    {
+      "fr": "le bien-être",
+      "fa": "رفاه؛ آسایش",
+      "en": "well-being",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bien-être des employés compte autant que les profits.",
+        "fa": "آسایش کارمندان به اندازه‌ی سود اهمیت دارد."
+      }
+    },
+    {
+      "fr": "la charge mentale",
+      "fa": "بار ذهنی (فکرِ دائمیِ کارهای خانه)",
+      "en": "mental load",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La charge mentale pèse souvent sur les mères.",
+        "fa": "بار ذهنی اغلب روی دوش مادرهاست."
+      }
+    },
+    {
+      "fr": "l'épuisement professionnel",
+      "fa": "فرسودگی شغلی",
+      "en": "burnout",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il a vécu un épuisement professionnel l'an dernier.",
+        "fa": "او پارسال دچار فرسودگی شغلی شد."
+      },
+      "note": "در گفتار روزمره burn-out هم می‌گویند."
+    },
+    {
+      "fr": "le congé parental",
+      "fa": "مرخصی والدین (بعد از تولد فرزند)",
+      "en": "parental leave",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "De plus en plus de pères prennent un congé parental.",
+        "fa": "پدرهای بیشتر و بیشتری مرخصی والدین می‌گیرند."
+      }
+    },
+    {
+      "fr": "le taux de natalité",
+      "fa": "نرخ زادوولد",
+      "en": "birth rate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le taux de natalité baisse depuis dix ans.",
+        "fa": "نرخ زادوولد ده سال است که پایین می‌آید."
+      },
+      "note": "x در taux خوانده نمی‌شود: «تو»."
+    },
+    {
+      "fr": "le vieillissement",
+      "fa": "سالخوردگی؛ پیر شدن (جمعیت)",
+      "en": "ageing",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vieillissement de la population inquiète les économistes.",
+        "fa": "سالخوردگی جمعیت اقتصاددان‌ها را نگران می‌کند."
+      }
+    },
+    {
+      "fr": "le proche aidant",
+      "fa": "مراقبِ خانوادگی (از بیمار یا سالمند)",
+      "en": "family caregiver",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un proche aidant s'occupe d'un parent malade.",
+        "fa": "مراقب خانوادگی از یکی از بستگان بیمارش نگهداری می‌کند."
+      },
+      "note": "اصطلاح رایج در کبک. مؤنث: la proche aidante."
+    },
+    {
+      "fr": "un partisan",
+      "fa": "طرفدار؛ موافق",
+      "en": "supporter; advocate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les partisans de la réforme sont nombreux.",
+        "fa": "طرفداران این اصلاحات زیادند."
+      },
+      "note": "مؤنث: une partisane."
+    },
+    {
+      "fr": "un opposant",
+      "fa": "مخالف",
+      "en": "opponent",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les opposants au projet ont manifesté hier.",
+        "fa": "مخالفان طرح دیروز تظاهرات کردند."
+      },
+      "note": "بعدش à می‌آید: un opposant à la loi. مؤنث: une opposante."
+    },
+    {
+      "fr": "un aîné",
+      "fa": "سالمند؛ فرزند بزرگ‌تر",
+      "en": "senior; elder",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les aînés veulent rester chez eux le plus longtemps possible.",
+        "fa": "سالمندان می‌خواهند تا جایی که می‌شود در خانه‌ی خودشان بمانند."
+      },
+      "note": "در کبک به‌جای personnes âgées معمولاً les aînés می‌گویند. مؤنث: une aînée."
+    },
+    {
+      "fr": "la précarité",
+      "fa": "بی‌ثباتی (شغلی و مالی)",
+      "en": "insecurity; precariousness",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Beaucoup de jeunes vivent dans la précarité.",
+        "fa": "بسیاری از جوان‌ها در بی‌ثباتی شغلی و مالی زندگی می‌کنند."
+      }
+    },
+    {
+      "fr": "une revendication",
+      "fa": "مطالبه؛ خواسته",
+      "en": "demand; claim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les employés ont présenté leurs revendications.",
+        "fa": "کارمندان مطالباتشان را مطرح کردند."
+      }
+    },
+    {
+      "fr": "remettre en question",
+      "fa": "زیر سؤال بردن",
+      "en": "to call into question",
+      "pos": "v",
+      "ex": {
+        "fr": "Les jeunes remettent en question ce modèle.",
+        "fa": "جوان‌ها این الگو را زیر سؤال می‌برند."
+      }
+    },
+    {
+      "fr": "s'épanouir",
+      "fa": "شکوفا شدن؛ احساس رضایت کردن",
+      "en": "to flourish; to feel fulfilled",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle s'épanouit dans son nouveau travail.",
+        "fa": "او در کار جدیدش شکوفا شده است."
+      }
+    },
+    {
+      "fr": "privilégier",
+      "fa": "ترجیح دادن؛ اولویت دادن به",
+      "en": "to favour; to give priority to",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette entreprise privilégie le travail d'équipe.",
+        "fa": "این شرکت کار گروهی را در اولویت می‌گذارد."
+      }
+    },
+    {
+      "fr": "souple",
+      "fa": "منعطف؛ انعطاف‌پذیر",
+      "en": "flexible",
+      "pos": "adj",
+      "ex": {
+        "fr": "Elle cherche un emploi aux horaires souples.",
+        "fa": "او دنبال کاری با ساعت‌های منعطف می‌گردد."
+      }
+    },
+    {
+      "fr": "compromettre",
+      "fa": "به خطر انداختن",
+      "en": "to jeopardise",
+      "pos": "v",
+      "ex": {
+        "fr": "Ce retard compromet l'avenir du projet.",
+        "fa": "این تأخیر آینده‌ی طرح را به خطر می‌اندازد."
+      },
+      "note": "مثل mettre صرف می‌شود: il a compromis."
+    },
+    {
+      "fr": "favoriser",
+      "fa": "کمک کردن به؛ زمینه‌ی چیزی را فراهم کردن",
+      "en": "to foster; to promote",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette loi favorise l'égalité des chances.",
+        "fa": "این قانون به برابری فرصت‌ها کمک می‌کند."
+      }
+    },
+    {
+      "fr": "susciter",
+      "fa": "برانگیختن؛ به وجود آوردن",
+      "en": "to arouse; to give rise to",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette proposition suscite un vif débat.",
+        "fa": "این پیشنهاد بحث داغی به راه انداخته است."
+      },
+      "note": "sc جلوی i مثل «س» خوانده می‌شود: «سوسیته»."
+    },
+    {
+      "fr": "peser le pour et le contre",
+      "fa": "سبک‌سنگین کردن",
+      "en": "to weigh the pros and cons",
+      "pos": "expr",
+      "ex": {
+        "fr": "Avant de décider, pesons le pour et le contre.",
+        "fa": "قبل از تصمیم گرفتن، خوب سبک‌سنگین کنیم."
+      }
+    },
+    {
+      "fr": "d'une part",
+      "fa": "از یک سو",
+      "en": "on the one hand",
+      "pos": "expr",
+      "ex": {
+        "fr": "D'une part c'est utile, d'autre part c'est cher.",
+        "fa": "از یک سو مفید است، از سوی دیگر گران."
+      },
+      "note": "جفتش d'autre part (از سوی دیگر) است."
+    },
+    {
+      "fr": "à mon sens",
+      "fa": "به نظر من",
+      "en": "in my view",
+      "pos": "expr",
+      "ex": {
+        "fr": "À mon sens, cette loi arrive trop tard.",
+        "fa": "به نظر من، این قانون خیلی دیر آمده است."
+      },
+      "note": "s آخر sens خوانده می‌شود: «سانس»."
+    },
+    {
+      "fr": "controversé",
+      "fa": "بحث‌برانگیز",
+      "en": "controversial",
+      "pos": "adj",
+      "ex": {
+        "fr": "C'est un sujet très controversé.",
+        "fa": "این موضوع خیلی بحث‌برانگیز است."
+      }
+    },
+    {
+      "fr": "équitable",
+      "fa": "منصفانه؛ عادلانه",
+      "en": "fair",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il faut un partage équitable des tâches.",
+        "fa": "باید کارها منصفانه تقسیم شود."
+      }
+    }
   ],
   "phrases": [
-    {"fr": "Je suis plutôt favorable à cette mesure.", "fa": "من نسبتاً با این اقدام موافقم.", "en": "I am rather in favour of this measure."},
-    {"fr": "Je ne partage pas votre point de vue.", "fa": "من با دیدگاه شما موافق نیستم.", "en": "I don't share your point of view."},
-    {"fr": "Permettez-moi de terminer, s'il vous plaît.", "fa": "لطفاً اجازه بدهید حرفم را تمام کنم.", "en": "Please let me finish."},
-    {"fr": "Je vous arrête tout de suite.", "fa": "همین‌جا حرفتان را قطع می‌کنم.", "en": "Let me stop you right there."},
-    {"fr": "Là-dessus, nous sommes d'accord.", "fa": "در این مورد هم‌نظریم.", "en": "On that point, we agree."},
-    {"fr": "Il faut peser le pour et le contre.", "fa": "باید خوب سبک‌سنگین کرد.", "en": "We must weigh the pros and cons."},
-    {"fr": "C'est justement là que je voulais en venir.", "fa": "این دقیقاً همان نکته‌ای است که می‌خواستم به آن برسم.", "en": "That is exactly the point I was getting at."},
-    {"fr": "Tout dépend des conditions de travail.", "fa": "همه‌چیز به شرایط کار بستگی دارد.", "en": "It all depends on the working conditions."},
-    {"fr": "À mon sens, le débat est mal posé.", "fa": "به نظر من، صورت‌مسئله غلط طرح شده است.", "en": "In my view, the debate is wrongly framed."},
-    {"fr": "Ce n'est pas le fond du problème.", "fa": "اصل مسئله این نیست.", "en": "That is not the heart of the problem."},
-    {"fr": "Je reviens à ce que vous disiez.", "fa": "برمی‌گردم به حرفی که می‌زدید.", "en": "Let me come back to what you were saying."},
-    {"fr": "Bien que ce soit difficile, c'est faisable.", "fa": "با اینکه سخت است، شدنی است.", "en": "Although it is difficult, it can be done."}
+    {
+      "fr": "Je suis plutôt favorable à cette mesure.",
+      "fa": "من نسبتاً با این اقدام موافقم.",
+      "en": "I am rather in favour of this measure."
+    },
+    {
+      "fr": "Je ne partage pas votre point de vue.",
+      "fa": "من با دیدگاه شما موافق نیستم.",
+      "en": "I don't share your point of view."
+    },
+    {
+      "fr": "Permettez-moi de terminer, s'il vous plaît.",
+      "fa": "لطفاً اجازه بدهید حرفم را تمام کنم.",
+      "en": "Please let me finish."
+    },
+    {
+      "fr": "Je vous arrête tout de suite.",
+      "fa": "همین‌جا حرفتان را قطع می‌کنم.",
+      "en": "Let me stop you right there."
+    },
+    {
+      "fr": "Là-dessus, nous sommes d'accord.",
+      "fa": "در این مورد هم‌نظریم.",
+      "en": "On that point, we agree."
+    },
+    {
+      "fr": "Il faut peser le pour et le contre.",
+      "fa": "باید خوب سبک‌سنگین کرد.",
+      "en": "We must weigh the pros and cons."
+    },
+    {
+      "fr": "C'est justement là que je voulais en venir.",
+      "fa": "این دقیقاً همان نکته‌ای است که می‌خواستم به آن برسم.",
+      "en": "That is exactly the point I was getting at."
+    },
+    {
+      "fr": "Tout dépend des conditions de travail.",
+      "fa": "همه‌چیز به شرایط کار بستگی دارد.",
+      "en": "It all depends on the working conditions."
+    },
+    {
+      "fr": "À mon sens, le débat est mal posé.",
+      "fa": "به نظر من، صورت‌مسئله غلط طرح شده است.",
+      "en": "In my view, the debate is wrongly framed."
+    },
+    {
+      "fr": "Ce n'est pas le fond du problème.",
+      "fa": "اصل مسئله این نیست.",
+      "en": "That is not the heart of the problem."
+    },
+    {
+      "fr": "Je reviens à ce que vous disiez.",
+      "fa": "برمی‌گردم به حرفی که می‌زدید.",
+      "en": "Let me come back to what you were saying."
+    },
+    {
+      "fr": "Bien que ce soit difficile, c'est faisable.",
+      "fa": "با اینکه سخت است، شدنی است.",
+      "en": "Although it is difficult, it can be done."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le subjonctif après certaines conjonctions", "fa": "وجه التزامی بعد از bien que، pour que، avant que، sans que، à condition que"},
-      "explain": "بعضی حرف‌ربط‌ها همیشه فعلِ بعد از خود را به **subjonctif** می‌برند، چون از چیزی حرف می‌زنند که واقعیتِ قطعی نیست: هدف، شرط، تضاد یا کاری که هنوز انجام نشده است.\n\n**bien que** = با اینکه (تضاد)\n**pour que** = برای اینکه (هدف)\n**avant que** = قبل از اینکه\n**sans que** = بدون اینکه\n**à condition que** = به شرط اینکه\n\nدر فارسی هم بعد از «برای اینکه» و «قبل از اینکه» وجه التزامی می‌آید (برای اینکه **بفهمی**)، پس منطقش آشناست. دام اصلی **bien que** است: در فارسی می‌گوییم «با اینکه خسته **است**» (اخباری)، ولی در فرانسه فقط bien qu'il **soit** fatigué درست است.\n\nحواست باشد: **parce que**، **même si**، **alors que** و **après que** با indicatif می‌آیند.",
+      "title": {
+        "fr": "Le subjonctif après certaines conjonctions",
+        "fa": "وجه التزامی بعد از bien que، pour que، avant que، sans que، à condition que"
+      },
+      "explain": "**چرا subjonctif؟**\nبعضی حرف‌ربط‌ها همیشه فعلِ بعدشان را به **subjonctif** می‌برند، چون از چیزی حرف می‌زنند که هنوز واقعیتِ قطعی نیست یا گوینده از زاویه‌ی ذهنی به آن نگاه می‌کند: هدف، شرط، تضاد، یا کاری که هنوز انجام نشده. در بحث‌های اجتماعی TEF، چه در بخش B شفاهی و چه در نامه‌ی نظر، این رابط‌ها ابزار اصلی تو برای ساختن جمله‌هایی مثل «موافقم، به شرط این‌که…» و «با این‌که…، …» هستند و نشان می‌دهند در سطح B2 می‌نویسی.\n\n**پنج حرف ربط و معنی‌شان**\n**bien que** = با این‌که (تضاد): Bien que la mesure **soit** controversée, je la soutiens.\n**pour que** = برای این‌که، تا (هدف): Je répète pour que vous **compreniez** bien ma position.\n**avant que** = قبل از این‌که: Agissons avant qu'il ne **soit** trop tard. این ne اضافی در نوشتار رسمی می‌آید و جمله را منفی نمی‌کند؛ می‌توانی حذفش کنی.\n**sans que** = بدون این‌که: Il a démissionné sans que ses parents le **sachent**.\n**à condition que** = به شرط این‌که: Je reste dans cette entreprise à condition qu'elle me **permette** de m'épanouir.\n\n**subjonctif passé برای کارِ تمام‌شده**\nاگر کارِ بخشِ subjonctif **قبل از** فعل اصلی تمام شده باشد، subjonctif passé می‌آید: avoir یا être در subjonctif + participe passé.\navoir: que j'aie، que tu aies، qu'il ait، que nous ayons، qu'ils **aient** + participe passé\nêtre: que je sois، que tu **sois**، qu'il soit، qu'ils soient + participe passé\nBien que les salaires **aient augmenté**, le coût de la vie reste élevé. Je signerai le contrat à condition que l'entreprise **ait accepté** mes conditions. فارسی هم این‌جا ماضی التزامی می‌گوید: «پذیرفته **باشد**».\n\n**دام‌ها: کدام رابط‌ها subjonctif نمی‌گیرند؟**\nدام اصلی **bien que** است: در فارسی می‌گوییم «با این‌که حق **دارد**» (اخباری)، ولی در فرانسه فقط bien qu'il **ait** raison درست است. دام دوم رابط‌هایی‌اند که معنی‌شان نزدیک است ولی **indicatif** می‌گیرند: **parce que**، **même si**، **alors que**، **pendant que** و **après que**. پس می‌گوییم même si les citoyens **ont** protesté، ولی bien que les citoyens **aient** protesté. قبل از نوشتن، به خودِ رابط نگاه کن، نه به فعل فارسی.",
       "table": [
-        ["bien que", "با اینکه", "Bien qu'il soit tard, je reste."],
-        ["pour que", "برای اینکه", "Je répète pour que tu comprennes."],
-        ["avant que", "قبل از اینکه", "Rentrons avant qu'il pleuve."],
-        ["sans que", "بدون اینکه", "Il est sorti sans que je le voie."],
-        ["à condition que", "به شرط اینکه", "J'accepte à condition que tu viennes."]
+        [
+          "bien que",
+          "با این‌که",
+          "Bien qu'il soit tard, je reste."
+        ],
+        [
+          "pour que",
+          "برای این‌که",
+          "Je répète pour que vous compreniez."
+        ],
+        [
+          "avant que (ne)",
+          "قبل از این‌که",
+          "Partons avant qu'il ne soit trop tard."
+        ],
+        [
+          "sans que",
+          "بدون این‌که",
+          "Il est parti sans que ses parents le sachent."
+        ],
+        [
+          "à condition que",
+          "به شرط این‌که",
+          "J'accepte à condition qu'on me permette de travailler à distance."
+        ],
+        [
+          "subjonctif passé",
+          "کارِ تمام‌شده",
+          "Bien que les citoyens aient protesté, la loi a été adoptée."
+        ],
+        [
+          "parce que, même si, alors que, pendant que, après que",
+          "+ indicatif",
+          "Même s'il a raison, personne ne l'écoute."
+        ]
       ],
       "examples": [
-        {"fr": "Bien que les salaires aient augmenté, le coût de la vie reste élevé.", "fa": "با اینکه حقوق‌ها بالا رفته، هزینه‌ی زندگی همچنان زیاد است."},
-        {"fr": "Il faut plus de garderies pour que les parents puissent travailler.", "fa": "مهدکودک‌های بیشتری لازم است تا پدر و مادرها بتوانند کار کنند."},
-        {"fr": "Le projet a été voté sans que la population soit consultée.", "fa": "طرح تصویب شد بی‌آنکه از مردم نظرخواهی شود."},
-        {"fr": "Je suis d'accord, à condition que la mesure soit équitable.", "fa": "موافقم، به شرط اینکه این اقدام منصفانه باشد."}
+        {
+          "fr": "Bien que les salaires aient augmenté, le coût de la vie reste élevé.",
+          "fa": "با این‌که حقوق‌ها بالا رفته، هزینه‌ی زندگی همچنان زیاد است."
+        },
+        {
+          "fr": "Il faut plus de garderies pour que les parents puissent travailler.",
+          "fa": "مهدکودک‌های بیشتری لازم است تا پدر و مادرها بتوانند کار کنند."
+        },
+        {
+          "fr": "Le projet a été voté sans que la population soit consultée.",
+          "fa": "طرح تصویب شد بی‌آن‌که از مردم نظرخواهی شود."
+        },
+        {
+          "fr": "Je suis d'accord, à condition que la mesure soit équitable.",
+          "fa": "موافقم، به شرط این‌که این اقدام منصفانه باشد."
+        },
+        {
+          "fr": "Je reste dans cette entreprise à condition qu'elle me permette de m'épanouir.",
+          "fa": "در این شرکت می‌مانم به شرط این‌که بگذارد پیشرفت کنم و شکوفا شوم."
+        },
+        {
+          "fr": "Il a démissionné sans que ses parents le sachent.",
+          "fa": "او استعفا داد بی‌آن‌که پدر و مادرش خبردار شوند."
+        },
+        {
+          "fr": "Je vous répète ma question pour que vous compreniez bien ma position.",
+          "fa": "سؤالم را تکرار می‌کنم تا موضعم را خوب درک کنید."
+        },
+        {
+          "fr": "Même si beaucoup de citoyens ont protesté, la réforme a été adoptée.",
+          "fa": "با این‌که خیلی از شهروندان اعتراض کردند، اصلاحات تصویب شد."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Bien que la mesure est controversée, je la soutiens.",
+          "right": "Bien que la mesure soit controversée, je la soutiens.",
+          "why": "بعد از bien que همیشه subjonctif می‌آید، حتی وقتی در فارسی فعل اخباری می‌گوییم."
+        },
+        {
+          "wrong": "Même si les salaires aient augmenté, la vie reste chère.",
+          "right": "Même si les salaires ont augmenté, la vie reste chère.",
+          "why": "même si با indicatif می‌آید، نه subjonctif."
+        },
+        {
+          "wrong": "J'accepte à condition que vous me laissez du temps.",
+          "right": "J'accepte à condition que vous me laissiez du temps.",
+          "why": "à condition que شرط را می‌گوید و subjonctif می‌خواهد: vous laissiez."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Bien que le télétravail ___ pratique, il isole certains employés.", "answer": "soit", "options": ["soit", "est", "sera", "était"], "fa": "با اینکه دورکاری راحت است، بعضی کارمندان را منزوی می‌کند.", "why": "بعد از bien que همیشه subjonctif می‌آید: soit، نه est."},
-        {"type": "cloze", "fr": "Je vous explique ma position pour que vous ___ mon choix.", "answer": "compreniez", "options": ["compreniez", "comprenez", "comprendrez", "comprendre"], "fa": "موضعم را برایتان توضیح می‌دهم تا انتخابم را درک کنید.", "why": "pour que هدف را می‌گوید و subjonctif می‌خواهد: vous compreniez."},
-        {"type": "cloze", "fr": "Il faut agir avant qu'il ___ trop tard.", "answer": "soit", "options": ["soit", "est", "sera", "serait"], "fa": "باید پیش از آنکه خیلی دیر شود کاری کرد.", "why": "avant que + subjonctif، چون آن اتفاق هنوز نیفتاده است."},
-        {"type": "cloze", "fr": "Elle a changé d'emploi sans que ses collègues le ___.", "answer": "sachent", "options": ["sachent", "savent", "sauront", "savoir"], "fa": "او کارش را عوض کرد بی‌آنکه همکارانش باخبر شوند.", "why": "sans que + subjonctif؛ subjonctifِ savoir می‌شود sachent."},
-        {"type": "cloze", "fr": "J'accepte ce poste à condition que l'entreprise me ___ travailler de chez moi.", "answer": "permette", "options": ["permette", "permet", "permettra", "permettre"], "fa": "این شغل را قبول می‌کنم به شرط اینکه شرکت اجازه بدهد از خانه کار کنم.", "why": "à condition que شرط را می‌گوید و subjonctif می‌خواهد: permette."},
-        {"type": "cloze", "fr": "Le projet a été adopté ___ les opposants aient protesté.", "answer": "bien que", "options": ["bien que", "même si", "alors que", "parce que"], "fa": "طرح تصویب شد با اینکه مخالفان اعتراض کرده بودند.", "why": "فعل aient protesté در subjonctif است و از این چهار رابط فقط bien que با subjonctif می‌آید."},
-        {"type": "cloze", "fr": "Je te prête ma voiture ___ tu sois rentré avant minuit.", "answer": "à condition que", "options": ["à condition que", "parce que", "même si", "pendant que"], "fa": "ماشینم را به تو قرض می‌دهم به شرط اینکه قبل از نیمه‌شب برگشته باشی.", "why": "tu sois rentré در subjonctif است؛ فقط à condition que این وجه را می‌خواهد."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Bien qu'il a raison, personne ne l'écoute.", "Bien qu'il ait raison, personne ne l'écoute.", "Bien qu'il aura raison, personne ne l'écoute."], "answer": 1, "why": "بعد از bien que فقط subjonctif درست است: il ait، حتی اگر در فارسی بگوییم «با اینکه حق دارد»."},
-        {"type": "order", "fr": "Parlons-en avant qu'il soit trop tard.", "fa": "پیش از آنکه خیلی دیر شود درباره‌اش حرف بزنیم."},
-        {"type": "order", "fr": "Il est parti sans que je le sache.", "fa": "او رفت بی‌آنکه من بدانم."}
+        {
+          "type": "cloze",
+          "fr": "Bien que le télétravail ___ pratique, il isole certains employés.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "était"
+          ],
+          "fa": "با اینکه دورکاری راحت است، بعضی کارمندان را منزوی می‌کند.",
+          "why": "بعد از bien que همیشه subjonctif می‌آید: soit، نه est."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je vous explique ma position pour que vous ___ mon choix.",
+          "answer": "compreniez",
+          "options": [
+            "compreniez",
+            "comprenez",
+            "comprendrez",
+            "comprendre"
+          ],
+          "fa": "موضعم را برایتان توضیح می‌دهم تا انتخابم را درک کنید.",
+          "why": "pour que هدف را می‌گوید و subjonctif می‌خواهد: vous compreniez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut agir avant qu'il ___ trop tard.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "serait"
+          ],
+          "fa": "باید پیش از آنکه خیلی دیر شود کاری کرد.",
+          "why": "avant que + subjonctif، چون آن اتفاق هنوز نیفتاده است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a changé d'emploi sans que ses collègues le ___.",
+          "answer": "sachent",
+          "options": [
+            "sachent",
+            "savent",
+            "sauront",
+            "savoir"
+          ],
+          "fa": "او کارش را عوض کرد بی‌آنکه همکارانش باخبر شوند.",
+          "why": "sans que + subjonctif؛ subjonctifِ savoir می‌شود sachent."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'accepte ce poste à condition que l'entreprise me ___ travailler de chez moi.",
+          "answer": "permette",
+          "options": [
+            "permette",
+            "permet",
+            "permettra",
+            "permettre"
+          ],
+          "fa": "این شغل را قبول می‌کنم به شرط اینکه شرکت اجازه بدهد از خانه کار کنم.",
+          "why": "à condition que شرط را می‌گوید و subjonctif می‌خواهد: permette."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le projet a été adopté ___ les opposants aient protesté.",
+          "answer": "bien que",
+          "options": [
+            "bien que",
+            "même si",
+            "alors que",
+            "parce que"
+          ],
+          "fa": "طرح تصویب شد با اینکه مخالفان اعتراض کرده بودند.",
+          "why": "فعل aient protesté در subjonctif است و از این چهار رابط فقط bien que با subjonctif می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je te prête ma voiture ___ tu sois rentré avant minuit.",
+          "answer": "à condition que",
+          "options": [
+            "à condition que",
+            "parce que",
+            "même si",
+            "pendant que"
+          ],
+          "fa": "ماشینم را به تو قرض می‌دهم به شرط اینکه قبل از نیمه‌شب برگشته باشی.",
+          "why": "tu sois rentré در subjonctif است؛ فقط à condition que این وجه را می‌خواهد."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Bien qu'il a raison, personne ne l'écoute.",
+            "Bien qu'il ait raison, personne ne l'écoute.",
+            "Bien qu'il aura raison, personne ne l'écoute."
+          ],
+          "answer": 1,
+          "why": "بعد از bien que فقط subjonctif درست است: il ait، حتی اگر در فارسی بگوییم «با اینکه حق دارد»."
+        },
+        {
+          "type": "order",
+          "fr": "Parlons-en avant qu'il soit trop tard.",
+          "fa": "پیش از آنکه خیلی دیر شود درباره‌اش حرف بزنیم."
+        },
+        {
+          "type": "order",
+          "fr": "Il est parti sans que je le sache.",
+          "fa": "او رفت بی‌آنکه من بدانم."
+        }
       ]
     },
     {
-      "title": {"fr": "Subjonctif ou infinitif ?", "fa": "que + subjonctif یا حرف اضافه + مصدر؟"},
-      "explain": "وقتی فاعلِ دو بخش جمله **یکی** است، فرانسه به‌جای que + subjonctif از **حرف اضافه + مصدر** استفاده می‌کند:\n\npour que → **pour** + infinitif\navant que → **avant de** + infinitif\nsans que → **sans** + infinitif\nà condition que → **à condition de** + infinitif\n\nمثلاً «پس‌انداز می‌کنم برای اینکه خانه بخرم» می‌شود J'économise **pour acheter** une maison، نه pour que j'achète. در فارسی در هر دو حالت «برای اینکه + التزامی» می‌گوییم؛ برای همین فارسی‌زبان‌ها زیاد pour que je … می‌سازند که در فرانسه سنگین و نادرست است.\n\nاستثنا: **bien que** شکل مصدری ندارد. حتی اگر فاعل یکی باشد، همان subjonctif می‌آید: Bien qu'**il soit** malade, il travaille.",
+      "title": {
+        "fr": "Subjonctif ou infinitif ?",
+        "fa": "que + subjonctif یا حرف اضافه + مصدر؟"
+      },
+      "explain": "**یک فاعل یا دو فاعل؟**\nهمه‌ی حرف‌ربط‌های درس قبل یک سؤال مشترک دارند: آیا فاعلِ دو بخش جمله یکی است؟ اگر **دو فاعل متفاوت** داری، que + subjonctif لازم است: Elle économise **pour que ses enfants aillent** à l'université (او پس‌انداز می‌کند، بچه‌ها به دانشگاه می‌روند). ولی اگر **فاعل یکی** است، فرانسه que را کنار می‌گذارد و از **حرف اضافه + مصدر** استفاده می‌کند: Je fais des économies **pour acheter** une maison (من پس‌انداز می‌کنم، من می‌خرم). این قاعده جمله را سبک‌تر و طبیعی‌تر می‌کند.\n\n**جفت‌های کامل**\npour que → **pour** + مصدر: Elle travaille à temps partiel pour s'occuper de son père.\navant que → **avant de** + مصدر: Réfléchissez bien avant **de** prendre position. (de را جا نینداز.)\nsans que → **sans** + مصدر: Il est parti sans **dire** un mot.\nà condition que → **à condition de** + مصدر: On peut critiquer cette mesure à condition **de** proposer une solution.\nafin que → **afin de** + مصدر.\nبعد از این حرف‌های اضافه فعل همیشه **مصدر** است: sans dire، نه sans dise یا sans dit. برعکس، بعد از que هیچ‌وقت مصدر نمی‌آید.\n\n**استثنا: bien que**\n**bien que** شکل مصدری ندارد. حتی وقتی فاعل یکی است، باز همان bien que + subjonctif می‌آید: Bien qu'elle **ait** un bon salaire, elle a du mal à économiser (او حقوق خوبی دارد، او به‌سختی پس‌انداز می‌کند). Bien qu'elle **soit** débordée, elle reste souriante. اگر جمله‌ی کوتاه‌تری بخواهی، می‌توانی از malgré + اسم استفاده کنی: Malgré son bon salaire, elle a du mal à économiser. یادت باشد subjonctif را با فاعل دوم صرف می‌کنی: sans que les employés **soient** consultés.\n\n**دام فارسی‌زبان‌ها**\nدر فارسی در هر دو حالت «برای این‌که + التزامی» می‌گوییم: «پس‌انداز می‌کنم برای این‌که خانه **بخرم**» و «برای این‌که بچه‌هایم درس **بخوانند**». برای همین فارسی‌زبان‌ها زیاد pour que je … می‌سازند که در فرانسه نادرست است. قبل از نوشتن، فاعل دو فعل را مقایسه کن: یکی است؟ ← حرف اضافه + مصدر. متفاوت است؟ ← que + subjonctif. و استثنا را فراموش نکن: bien que همیشه با subjonctif.",
       "table": [
-        ["pour que + subjonctif", "pour + infinitif", "Je parle fort pour être entendu."],
-        ["avant que + subjonctif", "avant de + infinitif", "Réfléchis avant de répondre."],
-        ["sans que + subjonctif", "sans + infinitif", "Il est parti sans dire un mot."],
-        ["à condition que + subjonctif", "à condition de + infinitif", "Tu réussiras à condition de travailler."]
+        [
+          "pour que + subjonctif",
+          "pour + infinitif",
+          "Je parle fort pour être entendu."
+        ],
+        [
+          "avant que + subjonctif",
+          "avant de + infinitif",
+          "Réfléchis avant de répondre."
+        ],
+        [
+          "sans que + subjonctif",
+          "sans + infinitif",
+          "Il est parti sans dire un mot."
+        ],
+        [
+          "à condition que + subjonctif",
+          "à condition de + infinitif",
+          "Tu réussiras à condition de travailler."
+        ],
+        [
+          "afin que + subjonctif",
+          "afin de + infinitif",
+          "Il étudie afin de changer de métier."
+        ],
+        [
+          "bien que + subjonctif",
+          "pas d'infinitif",
+          "Bien qu'il soit malade, il travaille."
+        ]
       ],
       "examples": [
-        {"fr": "Elle travaille à temps partiel pour s'occuper de son père.", "fa": "او پاره‌وقت کار می‌کند تا از پدرش مراقبت کند. (فاعل یکی است)"},
-        {"fr": "Elle travaille à temps partiel pour que son père ne soit pas seul.", "fa": "او پاره‌وقت کار می‌کند تا پدرش تنها نباشد. (دو فاعل)"},
-        {"fr": "Ils ont pris cette décision sans consulter les employés.", "fa": "آن‌ها بدون مشورت با کارمندان این تصمیم را گرفتند."},
-        {"fr": "Bien qu'elle soit débordée, elle reste souriante.", "fa": "با اینکه سرش خیلی شلوغ است، خوش‌رو می‌ماند."}
+        {
+          "fr": "Elle travaille à temps partiel pour s'occuper de son père.",
+          "fa": "او پاره‌وقت کار می‌کند تا از پدرش مراقبت کند. (فاعل یکی است)"
+        },
+        {
+          "fr": "Elle travaille à temps partiel pour que son père ne soit pas seul.",
+          "fa": "او پاره‌وقت کار می‌کند تا پدرش تنها نباشد. (دو فاعل)"
+        },
+        {
+          "fr": "Ils ont pris cette décision sans consulter les employés.",
+          "fa": "آن‌ها بدون مشورت با کارمندان این تصمیم را گرفتند."
+        },
+        {
+          "fr": "Bien qu'elle soit débordée, elle reste souriante.",
+          "fa": "با این‌که سرش خیلی شلوغ است، خوش‌رو می‌ماند."
+        },
+        {
+          "fr": "Elle économise pour que ses enfants aillent à l'université.",
+          "fa": "او پس‌انداز می‌کند تا بچه‌هایش به دانشگاه بروند."
+        },
+        {
+          "fr": "Réfléchissez bien avant de prendre position.",
+          "fa": "قبل از موضع گرفتن خوب فکر کنید."
+        },
+        {
+          "fr": "On peut critiquer cette mesure à condition de proposer une solution.",
+          "fa": "می‌شود از این اقدام انتقاد کرد، به شرط این‌که راه‌حلی پیشنهاد شود."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'étudie le soir pour que je réussisse l'examen.",
+          "right": "J'étudie le soir pour réussir l'examen.",
+          "why": "فاعل هر دو فعل یکی است (je)، پس pour + مصدر می‌آید، نه pour que."
+        },
+        {
+          "wrong": "Réfléchis avant répondre.",
+          "right": "Réfléchis avant de répondre.",
+          "why": "قبل از مصدر باید avant de بگوییم؛ de حذف نمی‌شود."
+        },
+        {
+          "wrong": "Il a accepté sans qu'il lise le contrat.",
+          "right": "Il a accepté sans lire le contrat.",
+          "why": "با فاعل یکسان sans + مصدر می‌آید، نه sans que + subjonctif."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je fais des économies ___ acheter une maison.", "answer": "pour", "options": ["pour", "pour que", "afin que", "bien que"], "fa": "پس‌انداز می‌کنم تا خانه بخرم.", "why": "فاعل هر دو کار «من» است، پس pour + مصدر؛ بعد از pour que و afin que مصدر نمی‌آید."},
-        {"type": "cloze", "fr": "Je fais des économies ___ mes enfants puissent étudier.", "answer": "pour que", "options": ["pour que", "pour", "afin de", "sans"], "fa": "پس‌انداز می‌کنم تا بچه‌هایم بتوانند درس بخوانند.", "why": "دو فاعل متفاوت (je و mes enfants) → pour que + subjonctif."},
-        {"type": "cloze", "fr": "Réfléchis bien avant ___ signer ce contrat.", "answer": "de", "options": ["de", "que", "à"], "fa": "قبل از امضای این قرارداد خوب فکر کن.", "why": "قبل از مصدر: avant de. شکل avant que فقط جلوی یک جمله‌ی کامل می‌آید."},
-        {"type": "cloze", "fr": "Elle est partie sans ___ au revoir.", "answer": "dire", "options": ["dire", "dise", "dit", "disant"], "fa": "او بدون خداحافظی رفت.", "why": "فاعل یکی است → sans + مصدر: sans dire."},
-        {"type": "cloze", "fr": "Il a pris sa décision sans que sa famille ___ consultée.", "answer": "soit", "options": ["soit", "est", "être", "sera"], "fa": "او تصمیمش را گرفت بی‌آنکه با خانواده‌اش مشورت شود.", "why": "فاعل دوم (sa famille) فرق دارد → sans que + subjonctif: soit."},
-        {"type": "choice", "q": "کدام جمله درست و طبیعی است؟", "options": ["Je travaille le soir pour que je finisse plus vite.", "Je travaille le soir pour finir plus vite.", "Je travaille le soir pour que finir plus vite."], "answer": 1, "why": "فاعل هر دو فعل je است، پس pour + مصدر. pour que je … با فاعل یکسان در فرانسه به کار نمی‌رود."},
-        {"type": "cloze", "fr": "Vous pouvez participer au débat à condition ___ respecter les autres.", "answer": "de", "options": ["de", "que", "à", "pour"], "fa": "می‌توانید در بحث شرکت کنید به شرط اینکه به دیگران احترام بگذارید.", "why": "قبل از مصدر: à condition de. اگر جمله‌ی کامل بیاید: à condition que vous respectiez …"},
-        {"type": "cloze", "fr": "Bien qu'elle ___ deux emplois, elle a du mal à payer son loyer.", "answer": "ait", "options": ["ait", "a", "avoir", "aura"], "fa": "با اینکه دو شغل دارد، به‌سختی اجاره‌اش را می‌دهد.", "why": "bien que شکل مصدری ندارد؛ حتی با فاعل یکسان subjonctif می‌آید: elle ait."},
-        {"type": "order", "fr": "Appelle-moi avant de prendre ta décision.", "fa": "قبل از اینکه تصمیمت را بگیری به من زنگ بزن."},
-        {"type": "order", "fr": "Parle plus fort pour que tout le monde entende.", "fa": "بلندتر حرف بزن تا همه بشنوند."}
+        {
+          "type": "cloze",
+          "fr": "Je fais des économies ___ acheter une maison.",
+          "answer": "pour",
+          "options": [
+            "pour",
+            "pour que",
+            "afin que",
+            "bien que"
+          ],
+          "fa": "پس‌انداز می‌کنم تا خانه بخرم.",
+          "why": "فاعل هر دو کار «من» است، پس pour + مصدر؛ بعد از pour que و afin que مصدر نمی‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je fais des économies ___ mes enfants puissent étudier.",
+          "answer": "pour que",
+          "options": [
+            "pour que",
+            "pour",
+            "afin de",
+            "sans"
+          ],
+          "fa": "پس‌انداز می‌کنم تا بچه‌هایم بتوانند درس بخوانند.",
+          "why": "دو فاعل متفاوت (je و mes enfants) → pour que + subjonctif."
+        },
+        {
+          "type": "cloze",
+          "fr": "Réfléchis bien avant ___ signer ce contrat.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "fa": "قبل از امضای این قرارداد خوب فکر کن.",
+          "why": "قبل از مصدر: avant de. شکل avant que فقط جلوی یک جمله‌ی کامل می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle est partie sans ___ au revoir.",
+          "answer": "dire",
+          "options": [
+            "dire",
+            "dise",
+            "dit",
+            "disant"
+          ],
+          "fa": "او بدون خداحافظی رفت.",
+          "why": "فاعل یکی است → sans + مصدر: sans dire."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il a pris sa décision sans que sa famille ___ consultée.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "être",
+            "sera"
+          ],
+          "fa": "او تصمیمش را گرفت بی‌آنکه با خانواده‌اش مشورت شود.",
+          "why": "فاعل دوم (sa famille) فرق دارد → sans que + subjonctif: soit."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست و طبیعی است؟",
+          "options": [
+            "Je travaille le soir pour que je finisse plus vite.",
+            "Je travaille le soir pour finir plus vite.",
+            "Je travaille le soir pour que finir plus vite."
+          ],
+          "answer": 1,
+          "why": "فاعل هر دو فعل je است، پس pour + مصدر. pour que je … با فاعل یکسان در فرانسه به کار نمی‌رود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous pouvez participer au débat à condition ___ respecter les autres.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à",
+            "pour"
+          ],
+          "fa": "می‌توانید در بحث شرکت کنید به شرط اینکه به دیگران احترام بگذارید.",
+          "why": "قبل از مصدر: à condition de. اگر جمله‌ی کامل بیاید: à condition que vous respectiez …"
+        },
+        {
+          "type": "cloze",
+          "fr": "Bien qu'elle ___ deux emplois, elle a du mal à payer son loyer.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "a",
+            "avoir",
+            "aura"
+          ],
+          "fa": "با اینکه دو شغل دارد، به‌سختی اجاره‌اش را می‌دهد.",
+          "why": "bien que شکل مصدری ندارد؛ حتی با فاعل یکسان subjonctif می‌آید: elle ait."
+        },
+        {
+          "type": "order",
+          "fr": "Appelle-moi avant de prendre ta décision.",
+          "fa": "قبل از اینکه تصمیمت را بگیری به من زنگ بزن."
+        },
+        {
+          "type": "order",
+          "fr": "Parle plus fort pour que tout le monde entende.",
+          "fa": "بلندتر حرف بزن تا همه بشنوند."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Faut-il adopter la semaine de quatre jours ?", "fa": "آیا باید هفته‌ی کاری چهارروزه را بپذیریم؟"},
+    "title": {
+      "fr": "Faut-il adopter la semaine de quatre jours ?",
+      "fa": "آیا باید هفته‌ی کاری چهارروزه را بپذیریم؟"
+    },
     "context": "یک مناظره‌ی رادیویی در کبک. مجری از دو مهمان می‌پرسد: مارک گانیون، مدیر یک شرکت انفورماتیک، و نادیا حداد، صاحب یک رستوران.",
     "lines": [
-      {"s": "A", "name": "Animatrice", "fr": "Bienvenue à notre débat de la semaine. Ce soir, une question qui divise : faut-il adopter la semaine de quatre jours ? Marc Gagnon, vous dirigez une entreprise de Québec qui l'a fait. Pourquoi ?", "fa": "به بحث هفتگی ما خوش آمدید. امشب سراغ پرسشی می‌رویم که نظرها را دو دسته کرده است: آیا باید هفته‌ی کاری چهارروزه را بپذیریم؟ مارک گانیون، شما مدیر شرکتی در شهر کبک هستید که این کار را کرده است. چرا؟"},
-      {"s": "B", "name": "Marc Gagnon", "fr": "Parce que mes employés étaient épuisés. Depuis deux ans, ils travaillent quatre jours sans que leur salaire ait baissé, et notre productivité n'a pas diminué, bien au contraire.", "fa": "چون کارمندانم فرسوده شده بودند. دو سال است که چهار روز کار می‌کنند بی‌آنکه حقوقشان کم شده باشد، و بهره‌وری ما هم پایین نیامده؛ درست برعکس."},
-      {"s": "C", "name": "Nadia Haddad", "fr": "Je vous arrête tout de suite. Ce qui fonctionne dans un bureau d'informatique ne fonctionne pas partout. Je tiens un restaurant : si je ferme un jour de plus, je perds des clients.", "fa": "همین‌جا حرفتان را قطع می‌کنم. چیزی که در یک دفتر انفورماتیک جواب می‌دهد همه‌جا جواب نمی‌دهد. من رستوران دارم: اگر یک روز بیشتر تعطیل کنم، مشتری از دست می‌دهم."},
-      {"s": "B", "name": "Marc Gagnon", "fr": "Permettez-moi de terminer. Je ne dis pas que c'est facile. Bien que la transition ait été compliquée, personne chez nous ne voudrait revenir en arrière.", "fa": "اجازه بدهید حرفم را تمام کنم. نمی‌گویم آسان است. با اینکه دوره‌ی گذار پیچیده بود، هیچ‌کس در شرکت ما حاضر نیست به قبل برگردد."},
-      {"s": "A", "name": "Animatrice", "fr": "Nadia Haddad, vous êtes donc contre ?", "fa": "نادیا حداد، پس شما مخالفید؟"},
-      {"s": "C", "name": "Nadia Haddad", "fr": "Pas contre le principe, mais contre une loi qui l'imposerait à tous. Pour que les petits commerces puissent suivre, il faudrait embaucher, et nous manquons déjà de personnel.", "fa": "با اصلش مخالف نیستم، با قانونی مخالفم که آن را به همه تحمیل کند. برای اینکه کسب‌وکارهای کوچک بتوانند همراه شوند، باید نیرو استخدام کرد، و ما همین حالا هم کمبود نیرو داریم."},
-      {"s": "A", "name": "Animatrice", "fr": "Marc Gagnon, que répondez-vous à cet argument ?", "fa": "مارک گانیون، به این استدلال چه جوابی می‌دهید؟"},
-      {"s": "B", "name": "Marc Gagnon", "fr": "Là-dessus, nous sommes d'accord : il ne faut rien imposer. Mais les jeunes remettent en question notre rapport au travail. Une entreprise qui refuse de s'adapter aura du mal à recruter.", "fa": "در این مورد هم‌نظریم: نباید چیزی را تحمیل کرد. ولی جوان‌ها رابطه‌ی ما با کار را زیر سؤال می‌برند. شرکتی که حاضر به تطبیق نباشد، برای جذب نیرو به مشکل می‌خورد."},
-      {"s": "C", "name": "Nadia Haddad", "fr": "C'est justement là que je voulais en venir. Recruter, oui, mais à condition que l'État nous aide. Sinon, seules les grandes entreprises pourront offrir cet avantage, et le fossé se creusera.", "fa": "این دقیقاً همان نکته‌ای است که می‌خواستم به آن برسم. جذب نیرو، بله، ولی به شرط اینکه دولت کمکمان کند. وگرنه فقط شرکت‌های بزرگ می‌توانند این امتیاز را بدهند و شکاف عمیق‌تر می‌شود."},
-      {"s": "A", "name": "Animatrice", "fr": "Autrement dit, vous craignez une société à deux vitesses.", "fa": "به بیان دیگر، از جامعه‌ای دوسرعته می‌ترسید."},
-      {"s": "C", "name": "Nadia Haddad", "fr": "Exactement. D'une part, des employés de bureau qui s'épanouissent ; d'autre part, des serveurs et des infirmières qui continuent comme avant.", "fa": "دقیقاً. از یک سو کارمندان اداری که شکوفا می‌شوند؛ از سوی دیگر پیشخدمت‌ها و پرستارهایی که مثل قبل ادامه می‌دهند."},
-      {"s": "B", "name": "Marc Gagnon", "fr": "Ce risque existe, je le reconnais. Raison de plus pour en discuter avant que chaque entreprise décide seule dans son coin.", "fa": "این خطر وجود دارد، قبول دارم. همین دلیل دیگری است که درباره‌اش بحث کنیم، پیش از آنکه هر شرکت تنها و برای خودش تصمیم بگیرد."},
-      {"s": "A", "name": "Animatrice", "fr": "Merci à tous les deux. Le débat, on le voit, est loin d'être terminé.", "fa": "از هر دوی شما ممنونم. پیداست که این بحث هنوز تمام نشده است."}
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Bienvenue à notre débat de la semaine. Ce soir, une question qui divise : faut-il adopter la semaine de quatre jours ? Marc Gagnon, vous dirigez une entreprise de Québec qui l'a fait. Pourquoi ?",
+        "fa": "به بحث هفتگی ما خوش آمدید. امشب سراغ پرسشی می‌رویم که نظرها را دو دسته کرده است: آیا باید هفته‌ی کاری چهارروزه را بپذیریم؟ مارک گانیون، شما مدیر شرکتی در شهر کبک هستید که این کار را کرده است. چرا؟"
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Parce que mes employés étaient épuisés. Depuis deux ans, ils travaillent quatre jours sans que leur salaire ait baissé, et notre productivité n'a pas diminué, bien au contraire.",
+        "fa": "چون کارمندانم فرسوده شده بودند. دو سال است که چهار روز کار می‌کنند بی‌آنکه حقوقشان کم شده باشد، و بهره‌وری ما هم پایین نیامده؛ درست برعکس."
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "Je vous arrête tout de suite. Ce qui fonctionne dans un bureau d'informatique ne fonctionne pas partout. Je tiens un restaurant : si je ferme un jour de plus, je perds des clients.",
+        "fa": "همین‌جا حرفتان را قطع می‌کنم. چیزی که در یک دفتر انفورماتیک جواب می‌دهد همه‌جا جواب نمی‌دهد. من رستوران دارم: اگر یک روز بیشتر تعطیل کنم، مشتری از دست می‌دهم."
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Permettez-moi de terminer. Je ne dis pas que c'est facile. Bien que la transition ait été compliquée, personne chez nous ne voudrait revenir en arrière.",
+        "fa": "اجازه بدهید حرفم را تمام کنم. نمی‌گویم آسان است. با اینکه دوره‌ی گذار پیچیده بود، هیچ‌کس در شرکت ما حاضر نیست به قبل برگردد."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Nadia Haddad, vous êtes donc contre ?",
+        "fa": "نادیا حداد، پس شما مخالفید؟"
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "Pas contre le principe, mais contre une loi qui l'imposerait à tous. Pour que les petits commerces puissent suivre, il faudrait embaucher, et nous manquons déjà de personnel.",
+        "fa": "با اصلش مخالف نیستم، با قانونی مخالفم که آن را به همه تحمیل کند. برای اینکه کسب‌وکارهای کوچک بتوانند همراه شوند، باید نیرو استخدام کرد، و ما همین حالا هم کمبود نیرو داریم."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Marc Gagnon, que répondez-vous à cet argument ?",
+        "fa": "مارک گانیون، به این استدلال چه جوابی می‌دهید؟"
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Là-dessus, nous sommes d'accord : il ne faut rien imposer. Mais les jeunes remettent en question notre rapport au travail. Une entreprise qui refuse de s'adapter aura du mal à recruter.",
+        "fa": "در این مورد هم‌نظریم: نباید چیزی را تحمیل کرد. ولی جوان‌ها رابطه‌ی ما با کار را زیر سؤال می‌برند. شرکتی که حاضر به تطبیق نباشد، برای جذب نیرو به مشکل می‌خورد."
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "C'est justement là que je voulais en venir. Recruter, oui, mais à condition que l'État nous aide. Sinon, seules les grandes entreprises pourront offrir cet avantage, et le fossé se creusera.",
+        "fa": "این دقیقاً همان نکته‌ای است که می‌خواستم به آن برسم. جذب نیرو، بله، ولی به شرط اینکه دولت کمکمان کند. وگرنه فقط شرکت‌های بزرگ می‌توانند این امتیاز را بدهند و شکاف عمیق‌تر می‌شود."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Autrement dit, vous craignez une société à deux vitesses.",
+        "fa": "به بیان دیگر، از جامعه‌ای دوسرعته می‌ترسید."
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "Exactement. D'une part, des employés de bureau qui s'épanouissent ; d'autre part, des serveurs et des infirmières qui continuent comme avant.",
+        "fa": "دقیقاً. از یک سو کارمندان اداری که شکوفا می‌شوند؛ از سوی دیگر پیشخدمت‌ها و پرستارهایی که مثل قبل ادامه می‌دهند."
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Ce risque existe, je le reconnais. Raison de plus pour en discuter avant que chaque entreprise décide seule dans son coin.",
+        "fa": "این خطر وجود دارد، قبول دارم. همین دلیل دیگری است که درباره‌اش بحث کنیم، پیش از آنکه هر شرکت تنها و برای خودش تصمیم بگیرد."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Merci à tous les deux. Le débat, on le voit, est loin d'être terminé.",
+        "fa": "از هر دوی شما ممنونم. پیداست که این بحث هنوز تمام نشده است."
+      }
     ],
     "questions": [
-      {"q": "Qu'est-ce qui a changé dans l'entreprise de Marc Gagnon ?", "options": ["Les salaires ont baissé, mais les employés sont moins fatigués.", "Le temps de travail a diminué sans perte de salaire ni de productivité.", "La productivité a diminué, mais personne ne veut revenir en arrière.", "L'entreprise a dû embaucher parce qu'elle manquait de personnel."], "answer": 1, "why": "او می‌گوید: «ils travaillent quatre jours sans que leur salaire ait baissé, et notre productivité n'a pas diminué». گزینه‌های دیگر همان کلمه‌ها را دارند ولی معنی را وارونه می‌کنند."},
-      {"q": "Quelle est la position de Nadia Haddad sur la semaine de quatre jours ?", "options": ["Elle s'y oppose totalement, quel que soit le secteur.", "Elle souhaite qu'une loi l'impose à toutes les entreprises.", "Elle n'a pas d'opinion, car elle ne l'a jamais essayée.", "Elle en accepte l'idée, mais refuse qu'elle devienne obligatoire."], "answer": 3, "why": "«Pas contre le principe, mais contre une loi qui l'imposerait à tous»: با اصل ایده مخالف نیست، با اجباری شدنش مخالف است."},
-      {"q": "Sur quel point les deux invités sont-ils d'accord ?", "options": ["La mesure ne doit pas être imposée à tout le monde.", "La semaine de quatre jours convient à tous les métiers.", "L'État n'a pas à aider les petits commerces.", "Les jeunes ne veulent plus travailler."], "answer": 0, "why": "مارک گانیون می‌گوید: «Là-dessus, nous sommes d'accord : il ne faut rien imposer»."},
-      {"q": "Que craint Nadia Haddad si l'État n'intervient pas ?", "options": ["Que les grandes entreprises ferment un jour de plus.", "Que les restaurants perdent tous leurs clients.", "Que les inégalités entre travailleurs s'aggravent.", "Que les jeunes refusent de travailler dans les bureaux."], "answer": 2, "why": "«seules les grandes entreprises pourront offrir cet avantage, et le fossé se creusera»؛ مجری هم آن را «une société à deux vitesses» خلاصه می‌کند، یعنی نابرابری بیشتر."},
-      {"q": "Comment Marc Gagnon réagit-il à la dernière objection de Nadia Haddad ?", "options": ["Il la rejette et répète que tout est facile.", "Il admet qu'elle est fondée et souhaite une discussion collective.", "Il change d'avis et renonce à la semaine de quatre jours.", "Il s'énerve et refuse de poursuivre le débat."], "answer": 1, "why": "«Ce risque existe, je le reconnais. Raison de plus pour en discuter»: ایراد را می‌پذیرد و خواهان بحث جمعی است."}
+      {
+        "q": "Qu'est-ce qui a changé dans l'entreprise de Marc Gagnon ?",
+        "options": [
+          "Les salaires ont baissé, mais les employés sont moins fatigués.",
+          "Le temps de travail a diminué sans perte de salaire ni de productivité.",
+          "La productivité a diminué, mais personne ne veut revenir en arrière.",
+          "L'entreprise a dû embaucher parce qu'elle manquait de personnel."
+        ],
+        "answer": 1,
+        "why": "او می‌گوید: «ils travaillent quatre jours sans que leur salaire ait baissé, et notre productivité n'a pas diminué». گزینه‌های دیگر همان کلمه‌ها را دارند ولی معنی را وارونه می‌کنند."
+      },
+      {
+        "q": "Quelle est la position de Nadia Haddad sur la semaine de quatre jours ?",
+        "options": [
+          "Elle s'y oppose totalement, quel que soit le secteur.",
+          "Elle souhaite qu'une loi l'impose à toutes les entreprises.",
+          "Elle n'a pas d'opinion, car elle ne l'a jamais essayée.",
+          "Elle en accepte l'idée, mais refuse qu'elle devienne obligatoire."
+        ],
+        "answer": 3,
+        "why": "«Pas contre le principe, mais contre une loi qui l'imposerait à tous»: با اصل ایده مخالف نیست، با اجباری شدنش مخالف است."
+      },
+      {
+        "q": "Sur quel point les deux invités sont-ils d'accord ?",
+        "options": [
+          "La mesure ne doit pas être imposée à tout le monde.",
+          "La semaine de quatre jours convient à tous les métiers.",
+          "L'État n'a pas à aider les petits commerces.",
+          "Les jeunes ne veulent plus travailler."
+        ],
+        "answer": 0,
+        "why": "مارک گانیون می‌گوید: «Là-dessus, nous sommes d'accord : il ne faut rien imposer»."
+      },
+      {
+        "q": "Que craint Nadia Haddad si l'État n'intervient pas ?",
+        "options": [
+          "Que les grandes entreprises ferment un jour de plus.",
+          "Que les restaurants perdent tous leurs clients.",
+          "Que les inégalités entre travailleurs s'aggravent.",
+          "Que les jeunes refusent de travailler dans les bureaux."
+        ],
+        "answer": 2,
+        "why": "«seules les grandes entreprises pourront offrir cet avantage, et le fossé se creusera»؛ مجری هم آن را «une société à deux vitesses» خلاصه می‌کند، یعنی نابرابری بیشتر."
+      },
+      {
+        "q": "Comment Marc Gagnon réagit-il à la dernière objection de Nadia Haddad ?",
+        "options": [
+          "Il la rejette et répète que tout est facile.",
+          "Il admet qu'elle est fondée et souhaite une discussion collective.",
+          "Il change d'avis et renonce à la semaine de quatre jours.",
+          "Il s'énerve et refuse de poursuivre le débat."
+        ],
+        "answer": 1,
+        "why": "«Ce risque existe, je le reconnais. Raison de plus pour en discuter»: ایراد را می‌پذیرد و خواهان بحث جمعی است."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Trois générations sous le même toit : retour en arrière ou solution d'avenir ?", "fa": "سه نسل زیر یک سقف: بازگشت به گذشته یا راه‌حل آینده؟"},
+    "title": {
+      "fr": "Trois générations sous le même toit : retour en arrière ou solution d'avenir ?",
+      "fa": "سه نسل زیر یک سقف: بازگشت به گذشته یا راه‌حل آینده؟"
+    },
     "kind": "article",
     "fr": "Longtemps considérée comme une habitude du passé, la cohabitation entre grands-parents, parents et enfants gagne du terrain au Canada. D'un recensement à l'autre, le nombre de foyers réunissant trois générations augmente, surtout dans les grandes villes, où les loyers explosent.\n\nPour ses partisans, la formule ne manque pas d'atouts. Les jeunes parents économisent sur le logement et la garde des enfants ; les aînés, quant à eux, échappent à la solitude. « Ma mère va chercher les petits à l'école, et moi, je m'occupe d'elle sans avoir à traverser la ville », résume Leila, 38 ans, qui vit à Laval avec son mari, ses deux fils et sa mère.\n\nTout n'est pas rose pour autant. Bien que la famille y gagne financièrement, l'intimité du couple en souffre, et ce sont encore les femmes qui portent l'essentiel de la charge mentale. Des sociologues craignent par ailleurs que cette solidarité privée ne serve d'excuse aux gouvernements pour investir moins dans les services aux personnes âgées.\n\nFaut-il alors y voir un simple effet de la crise du logement ? Ce serait oublier que, pour bien des familles venues d'ailleurs, vivre ensemble n'a jamais cessé d'être la norme. La cohabitation peut être une chance, à condition qu'elle soit choisie et non subie, et que chacun dispose d'un espace à soi. Sans ces conditions, le rêve familial risque de tourner au huis clos.",
     "fa": "هم‌خانه شدن پدربزرگ‌ها و مادربزرگ‌ها، والدین و فرزندان، که مدت‌ها عادتی متعلق به گذشته به شمار می‌رفت، در کانادا رو به گسترش است. از هر سرشماری تا سرشماری بعد، شمار خانه‌هایی که سه نسل را دور هم جمع می‌کنند بیشتر می‌شود، به‌ویژه در شهرهای بزرگ که اجاره‌ها سر به فلک می‌کشد.\n\nبه باور طرفدارانش، این شیوه امتیازهای زیادی دارد. پدر و مادرهای جوان در هزینه‌ی مسکن و نگهداری بچه‌ها صرفه‌جویی می‌کنند؛ سالمندان هم از تنهایی نجات پیدا می‌کنند. لیلا، ۳۸ ساله، که با شوهر، دو پسر و مادرش در لاوال زندگی می‌کند، خلاصه می‌گوید: «مادرم بچه‌ها را از مدرسه می‌آورد و من هم بدون اینکه مجبور باشم از این سر شهر به آن سر بروم، از او مراقبت می‌کنم.»\n\nبا این همه، همه‌چیز هم گل‌وبلبل نیست. با اینکه خانواده از نظر مالی سود می‌برد، حریم خصوصی زن و شوهر آسیب می‌بیند و هنوز هم زنان‌اند که بخش اصلی بار ذهنی را به دوش می‌کشند. از این گذشته، برخی جامعه‌شناسان نگران‌اند که این همبستگی خصوصی بهانه‌ای شود تا دولت‌ها کمتر در خدمات سالمندان سرمایه‌گذاری کنند.\n\nپس آیا باید آن را صرفاً نتیجه‌ی بحران مسکن دانست؟ در این صورت فراموش کرده‌ایم که برای بسیاری از خانواده‌هایی که از جاهای دیگر آمده‌اند، زندگی در کنار هم هیچ‌وقت از رواج نیفتاده است. هم‌خانگی می‌تواند یک فرصت باشد، به شرط اینکه انتخاب شده باشد نه تحمیل، و هر کس فضایی برای خودش داشته باشد. بدون این شرط‌ها، رؤیای خانوادگی ممکن است به زندانی دربسته تبدیل شود.",
     "questions": [
-      {"q": "Selon l'article, pourquoi la cohabitation entre générations progresse-t-elle surtout dans les grandes villes ?", "options": ["Parce que les aînés y sont plus nombreux.", "Parce que les gouvernements l'encouragent.", "Parce que se loger y coûte de plus en plus cher.", "Parce que les écoles y sont plus éloignées."], "answer": 2, "why": "«surtout dans les grandes villes, où les loyers explosent»: دلیل، گرانی مسکن است."},
-      {"q": "Quel avantage Leila tire-t-elle de cette situation ?", "options": ["Elle peut prendre soin de sa mère sans longs déplacements.", "Elle n'a plus besoin de travailler.", "Elle a davantage d'intimité avec son mari.", "Elle a pu acheter une maison à Laval."], "answer": 0, "why": "«je m'occupe d'elle sans avoir à traverser la ville»: بدون رفت‌وآمد طولانی از مادرش مراقبت می‌کند."},
-      {"q": "Que redoutent certains sociologues ?", "options": ["Que les familles cessent de s'entraider.", "Que les personnes âgées refusent de vivre avec leurs enfants.", "Que les services aux aînés deviennent trop chers pour les familles.", "Que l'État compte sur les familles pour dépenser moins."], "answer": 3, "why": "«que cette solidarité privée ne serve d'excuse aux gouvernements pour investir moins»: نگرانی این است که دولت به بهانه‌ی کمک خانواده‌ها کمتر خرج کند."},
-      {"q": "Que laisse entendre l'auteur à propos des familles immigrantes ?", "options": ["Elles découvrent la cohabitation à cause de la crise du logement.", "Pour beaucoup d'entre elles, ce mode de vie est une tradition et non une nouveauté.", "Elles s'opposent à la cohabitation entre générations.", "Elles souffrent plus que les autres du manque d'intimité."], "answer": 1, "why": "«pour bien des familles venues d'ailleurs, vivre ensemble n'a jamais cessé d'être la norme»: برای آن‌ها این شیوه همیشه عادی بوده، نه نتیجه‌ی بحران."},
-      {"q": "Quelle est la position de l'auteur sur la cohabitation ?", "options": ["Il la condamne comme un retour en arrière.", "Il y voit la solution idéale à la crise du logement.", "Il y est favorable, pourvu que certaines conditions soient réunies.", "Il reste neutre et ne donne aucun avis."], "answer": 2, "why": "«La cohabitation peut être une chance, à condition qu'elle soit choisie et non subie»: موافق است، اما مشروط؛ نه رد می‌کند و نه آن را راه‌حل بی‌نقص می‌داند."}
+      {
+        "q": "Selon l'article, pourquoi la cohabitation entre générations progresse-t-elle surtout dans les grandes villes ?",
+        "options": [
+          "Parce que les aînés y sont plus nombreux.",
+          "Parce que les gouvernements l'encouragent.",
+          "Parce que se loger y coûte de plus en plus cher.",
+          "Parce que les écoles y sont plus éloignées."
+        ],
+        "answer": 2,
+        "why": "«surtout dans les grandes villes, où les loyers explosent»: دلیل، گرانی مسکن است."
+      },
+      {
+        "q": "Quel avantage Leila tire-t-elle de cette situation ?",
+        "options": [
+          "Elle peut prendre soin de sa mère sans longs déplacements.",
+          "Elle n'a plus besoin de travailler.",
+          "Elle a davantage d'intimité avec son mari.",
+          "Elle a pu acheter une maison à Laval."
+        ],
+        "answer": 0,
+        "why": "«je m'occupe d'elle sans avoir à traverser la ville»: بدون رفت‌وآمد طولانی از مادرش مراقبت می‌کند."
+      },
+      {
+        "q": "Que redoutent certains sociologues ?",
+        "options": [
+          "Que les familles cessent de s'entraider.",
+          "Que les personnes âgées refusent de vivre avec leurs enfants.",
+          "Que les services aux aînés deviennent trop chers pour les familles.",
+          "Que l'État compte sur les familles pour dépenser moins."
+        ],
+        "answer": 3,
+        "why": "«que cette solidarité privée ne serve d'excuse aux gouvernements pour investir moins»: نگرانی این است که دولت به بهانه‌ی کمک خانواده‌ها کمتر خرج کند."
+      },
+      {
+        "q": "Que laisse entendre l'auteur à propos des familles immigrantes ?",
+        "options": [
+          "Elles découvrent la cohabitation à cause de la crise du logement.",
+          "Pour beaucoup d'entre elles, ce mode de vie est une tradition et non une nouveauté.",
+          "Elles s'opposent à la cohabitation entre générations.",
+          "Elles souffrent plus que les autres du manque d'intimité."
+        ],
+        "answer": 1,
+        "why": "«pour bien des familles venues d'ailleurs, vivre ensemble n'a jamais cessé d'être la norme»: برای آن‌ها این شیوه همیشه عادی بوده، نه نتیجه‌ی بحران."
+      },
+      {
+        "q": "Quelle est la position de l'auteur sur la cohabitation ?",
+        "options": [
+          "Il la condamne comme un retour en arrière.",
+          "Il y voit la solution idéale à la crise du logement.",
+          "Il y est favorable, pourvu que certaines conditions soient réunies.",
+          "Il reste neutre et ne donne aucun avis."
+        ],
+        "answer": 2,
+        "why": "«La cohabitation peut être une chance, à condition qu'elle soit choisie et non subie»: موافق است، اما مشروط؛ نه رد می‌کند و نه آن را راه‌حل بی‌نقص می‌داند."
+      }
     ]
   },
   "pron": {
     "title": "نوبت گرفتن و تأکید در بحث",
     "explain": "در بحث، آهنگ صدا به اندازه‌ی خودِ کلمه‌ها مهم است.\n\nنگه داشتن نوبت: تا وقتی حرفت تمام نشده، آخرِ هر گروه کلمه صدایت را بالا نگه دار؛ فرانسوی‌زبان این را نشانه‌ی «هنوز ادامه دارد» می‌داند. فقط در پایان واقعی جمله صدا پایین می‌آید.\n\nقطع کردن مؤدبانه: جمله‌ی کوتاه با آهنگ پایین‌رونده و محکم.\n\nتأکید: تکیه‌ی عادی فرانسه روی هجای آخر گروه است، ولی برای تأکید، هجای اول کلمه را محکم و کشیده می‌گویند (absolument، impossible). روش دیگر این است که کلمه‌ی اصلی را با یک مکث جدا کنی: Moi, je …\n\nتقابل: روی عنصر اول صدا بالا می‌رود و روی دومی پایین می‌آید.",
     "examples": [
-      {"fr": "Permettez-moi de terminer.", "fa": "آهنگ پایین‌رونده و محکم: نوبت هنوز با من است"},
-      {"fr": "C'est absolument impossible !", "fa": "تأکید روی هجای اول: «اَب‌سولومان»، «اَن‌پوسیبل»"},
-      {"fr": "Moi, je pense le contraire.", "fa": "مکث کوتاه بعد از Moi؛ گوینده خودش را از بقیه جدا می‌کند"},
-      {"fr": "Ce n'est pas une loi, c'est un choix.", "fa": "تقابل: روی loi صدا بالا می‌رود و روی choix پایین می‌آید"}
+      {
+        "fr": "Permettez-moi de terminer.",
+        "fa": "آهنگ پایین‌رونده و محکم: نوبت هنوز با من است"
+      },
+      {
+        "fr": "C'est absolument impossible !",
+        "fa": "تأکید روی هجای اول: «اَب‌سولومان»، «اَن‌پوسیبل»"
+      },
+      {
+        "fr": "Moi, je pense le contraire.",
+        "fa": "مکث کوتاه بعد از Moi؛ گوینده خودش را از بقیه جدا می‌کند"
+      },
+      {
+        "fr": "Ce n'est pas une loi, c'est un choix.",
+        "fa": "تقابل: روی loi صدا بالا می‌رود و روی choix پایین می‌آید"
+      }
     ]
   },
   "writing": {
@@ -178,7 +1065,12 @@
   "speaking": {
     "prompt": "دوستت می‌پرسد نظرت درباره‌ی هفته‌ی کاری چهارروزه چیست. حدود یک دقیقه حرف بزن: یک مزیت، یک عیب، و در پایان موضع خودت همراه با یک شرط (à condition que).",
     "model": "C'est une question difficile, parce qu'il y a du pour et du contre. D'une part, travailler quatre jours permettrait de mieux concilier travail et famille, et les employés seraient moins fatigués. D'autre part, je comprends les petits commerces : bien que l'idée soit séduisante, ils n'ont pas toujours les moyens d'embaucher. Quant à moi, j'y suis plutôt favorable, à condition que les salaires ne baissent pas et que chaque entreprise reste libre de choisir. Pour que ça marche, il faudrait commencer par un essai de quelques mois.",
-    "hints": ["D'une part, ... D'autre part, ...", "Bien que l'idée soit séduisante, ...", "Quant à moi, j'y suis plutôt favorable.", "... à condition que les salaires ne baissent pas."]
+    "hints": [
+      "D'une part, ... D'autre part, ...",
+      "Bien que l'idée soit séduisante, ...",
+      "Quant à moi, j'y suis plutôt favorable.",
+      "... à condition que les salaires ne baissent pas."
+    ]
   },
   "tefTip": "در بخش B نوشتاری و شفاهی TEF Canada، استدلال وقتی قانع‌کننده‌تر است که نشان بدهی نظر مخالف را هم دیده‌ای. یک جمله با bien que + subjonctif (مثلاً «Bien que cette mesure soit coûteuse, elle me paraît nécessaire») دقیقاً همین کار را می‌کند؛ دو سه نمونه‌ی آماده با bien que و à condition que حفظ کن تا زیر فشار زمان هم درست صرفشان کنی."
 }
