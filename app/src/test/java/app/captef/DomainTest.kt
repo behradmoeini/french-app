@@ -141,7 +141,7 @@ class DomainTest {
             }
         }
         assertTrue(lessons >= 9)
-        assertEquals("a1-01/v1", b.nextLesson(Progress())!!.id)
+        assertEquals("a1-01/l1", b.nextLesson(Progress())!!.id)
     }
 
     @Test fun reviewUsesTheLadder() {
@@ -201,5 +201,46 @@ class DomainTest {
         assertEquals(19_999L, TextUtil.today(utcMidnight - 1, 0))
         assertEquals(20_000L, TextUtil.today(utcMidnight - 1, 3_600_000L)) // already 00:59 in UTC+1
         assertEquals(19_999L, TextUtil.today(utcMidnight + 1, -3_600_000L)) // still 23:00 in UTC-1
+    }
+
+    @Test fun everyUnitTeachesBeforeItTests() {
+        val repo = repo()
+        val b = SessionBuilder(repo, Random(4))
+        for (u in repo.units) {
+            val ls = b.lessonsOf(u)
+            val learn = ls.filter { it.kind == LessonKind.LEARN }
+            assertEquals(u.id, u.grammar.size, learn.size)
+            // The unit opens with its whole grammar lesson.
+            assertTrue(u.id, ls.take(learn.size).all { it.kind == LessonKind.LEARN })
+            for (l in learn) {
+                val steps = b.build(l, Progress(), 1)
+                assertTrue(l.id, steps.isNotEmpty() && steps.all { it is LessonPage })
+            }
+            // Every practice session starts by recalling the rule.
+            for (l in ls.filter { it.kind == LessonKind.GRAMMAR }) assertTrue(l.id, b.build(l, Progress(), 1).first() is LessonRecap)
+        }
+    }
+
+    @Test fun lessonsUnlockInOrder() {
+        val b = SessionBuilder(repo(), Random(5))
+        val all = b.allLessons()
+        var p = Progress()
+        assertTrue(b.unlocked(all[0], p))
+        assertFalse(b.unlocked(all[1], p))
+        p = Game.apply(p, SessionResult(SessionKind.LESSON, all[0].id, emptyList(), 30, true), 1).first
+        assertTrue(b.unlocked(all[0], p)) // finished lessons stay open
+        assertTrue(b.unlocked(all[1], p))
+        assertFalse(b.unlocked(all[2], p))
+        assertEquals(all[0].id.substringBefore('/'), all[1].id.substringBefore('/'))
+    }
+
+    @Test fun exercisesLinkBackToTheirLesson() {
+        val repo = repo()
+        val b = SessionBuilder(repo, Random(6))
+        val u = repo.units.first()
+        assertEquals(listOf(u.grammar[0]), b.lessonFor(ContentRepo.drillId(u, 0, 0)))
+        assertEquals(u.grammar, b.lessonFor(ContentRepo.phraseId(u.phrases.first())))
+        assertTrue(b.lessonFor(ContentRepo.vocabId(u.vocab.first())).isEmpty())
+        assertTrue(b.lessonFor(null).isEmpty())
     }
 }

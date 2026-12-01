@@ -60,9 +60,10 @@ be short, concrete and immediately usable.
   ],
   "grammar": [          // 1 or 2 points
     {"title": {"fr": "...", "fa": "..."},
-     "explain": "Persian, 60 to 160 words, concrete, compares with Persian/English where useful",
-     "table": [["je", "suis", "من هستم"]],     // optional, rows of 2 or 3 cells
-     "examples": [{"fr": "...", "fa": "..."}],  // 2 to 4
+     "explain": "Persian, 150 to 450 words, at least 3 sections separated by \\n\\n (one card each)",
+     "table": [["je", "suis", "من هستم"]],     // full paradigm, rows of 2 or 3 cells
+     "examples": [{"fr": "...", "fa": "..."}],  // 4 to 8
+     "mistakes": [{"wrong": "...", "right": "...", "why": "Persian"}],  // 2 to 4
      "drills": [                                 // 8 to 10 per point, mix of the three types
        {"type": "cloze", "fr": "Je ___ étudiant.", "answer": "suis",
         "options": ["suis", "es", "est", "êtes"], "fa": "من دانشجو هستم.", "why": "..."},
@@ -107,8 +108,25 @@ be short, concrete and immediately usable.
   dictation and speaking, so keep them unambiguous and 3 to 9 words long. No proper-noun clutter.
 
 **grammar**
-- Explain like a teacher talking to an adult: the rule, when to use it, the classic mistake a
-  Persian speaker makes. No linguistic jargon without a Persian explanation.
+
+The learner reads the whole grammar lesson of a unit **before** any other exercise or example of
+that unit: the app opens every unit with it, card by card. So the lesson must be complete on its own
+and must teach everything the drills ask for. Nothing may be tested that the lesson did not show.
+
+- `explain`: Persian, 150 to 450 words, split into **at least 3 sections separated by a blank line**
+  (`\n\n`). Each section becomes one card, so each must stand on its own (60 to 120 words). Start a
+  section with a bold heading when useful (`**منفی کردن جمله**\n...`). Cover, in this order: what the
+  form is for (with a Persian or English comparison where it helps), how it is built (step by step),
+  every special case the drills use (elision, irregular forms, spelling changes, agreement,
+  exceptions), and how to avoid the classic Persian-speaker mistake. Explain like a teacher talking
+  to an adult; no linguistic jargon without a Persian explanation.
+- `table`: the full paradigm or pattern (rows of 2 or 3 cells), including the forms the drills use.
+- `examples`: 4 to 8, `{fr, fa}`, natural sentences that show each rule and each special case.
+- `mistakes`: 2 to 4 classic errors, `{"wrong": "Je suis 25 ans.", "right": "J'ai 25 ans.", "why": "Persian: why"}`.
+- **Coverage rule (checked by the validator):** the answer of every `cloze` drill must appear,
+  word for word, somewhere in the lesson (explain, table, examples or mistakes.right). If a drill
+  needs `n'avez`, the lesson shows `n'avez` (or the drill changes).
+- Every drill tests a rule stated in `explain`, and its `why` names that rule in one Persian sentence.
 - `cloze`: `answer` must be one of `options`; 3 or 4 options; exactly one option yields a correct
   sentence; options differ meaningfully (no two that could both be right).
 - `choice`: 2 to 4 options, `answer` is the zero-based index. Vary the position of the right answer.

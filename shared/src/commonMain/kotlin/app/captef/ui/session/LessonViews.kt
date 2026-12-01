@@ -1,0 +1,168 @@
+package app.captef.ui.session
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
+import app.captef.data.GrammarPoint
+import app.captef.domain.LessonPart
+import app.captef.domain.LessonPage
+import app.captef.domain.LessonRecap
+import app.captef.domain.SessionBuilder
+import app.captef.domain.TextUtil
+import app.captef.ui.components.*
+import app.captef.ui.theme.LocalExtra
+
+private val lessonText @Composable get() = MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 33.sp)
+
+@Composable
+private fun LessonHeader(g: GrammarPoint, page: Int? = null, pages: Int? = null) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Text("📖 درس", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+        Spacer(Modifier.weight(1f))
+        if (page != null && pages != null) Pill("${faNum(page + 1)} از ${faNum(pages)}")
+    }
+    AutoText(g.title.fa, Modifier.fillMaxWidth().padding(top = 6.dp), style = MaterialTheme.typography.headlineSmall)
+    if (g.title.fr.isNotBlank()) Fr(g.title.fr, Modifier.fillMaxWidth(), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    Spacer(Modifier.height(14.dp))
+}
+
+@Composable
+fun LessonSectionBody(text: String) {
+    // A section may start with a bold heading line; every line keeps its own direction.
+    text.split("\n").filter { it.isNotBlank() }.forEach { line ->
+        AutoText(line, Modifier.fillMaxWidth().padding(bottom = 10.dp), style = lessonText)
+    }
+}
+
+@Composable
+fun LessonTable(g: GrammarPoint) {
+    SectionCard(padding = 4.dp) {
+        g.table.forEachIndexed { i, row ->
+            if (i > 0) HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+            Ltr {
+                Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                    row.forEachIndexed { ci, cell ->
+                        val w = if (row.size == 3) (if (ci == 2) 1.3f else 1f) else 1f
+                        AutoText(cell, Modifier.weight(w), style = MaterialTheme.typography.bodyLarge.copy(fontSize = 17.sp),
+                            fontWeight = if (ci == 1 || (row.size == 2 && ci == 0)) FontWeight.Bold else null,
+                            color = if (ci == row.size - 1 && TextUtil.isRtl(cell)) MaterialTheme.colorScheme.onSurfaceVariant else Color.Unspecified)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun LessonMistakes(g: GrammarPoint) {
+    val extra = LocalExtra.current
+    g.mistakes.forEach { m ->
+        Column(Modifier.fillMaxWidth().padding(vertical = 6.dp).clip(MaterialTheme.shapes.large)
+            .background(MaterialTheme.colorScheme.surface).padding(14.dp)) {
+            Fr("✗  ${m.wrong}", Modifier.fillMaxWidth(), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.error)
+            Fr("✓  ${m.right}", Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.titleMedium, color = extra.success)
+            if (m.why.isNotBlank()) AutoText(m.why, Modifier.fillMaxWidth().padding(top = 6.dp), style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+/** One page of the grammar lesson. */
+@Composable
+fun LessonPageView(step: LessonPage, onNext: () -> Unit) {
+    val last = step.page == step.pages - 1
+    TeachFrame(button = if (last) "درس را خواندم ✓" else "ادامه", onNext = onNext) {
+        LessonHeader(step.g, step.page, step.pages)
+        when (val part = step.part) {
+            is LessonPart.Section -> LessonSectionBody(part.text)
+            LessonPart.Table -> {
+                Text("جدول", style = MaterialTheme.typography.titleMedium)
+                Spacer(Modifier.height(8.dp))
+                LessonTable(step.g)
+            }
+            is LessonPart.Examples -> {
+                Text("مثال‌ها؛ هر کدام را بشنو و بلند تکرار کن", style = MaterialTheme.typography.titleMedium)
+                Spacer(Modifier.height(8.dp))
+                SectionCard { part.items.forEach { ExampleRow(it.fr, it.fa) } }
+            }
+            LessonPart.Mistakes -> {
+                Text("اشتباه‌های رایج", style = MaterialTheme.typography.titleMedium)
+                Spacer(Modifier.height(4.dp))
+                LessonMistakes(step.g)
+            }
+        }
+        if (last) {
+            Spacer(Modifier.height(12.dp))
+            Banner("بعد از واژه‌های این درس، تمرین همین نکته‌ها می‌آید. هر وقت لازم شد، دکمه‌ی «📖 درس» داخل تمرین‌ها همین درس را دوباره باز می‌کند.",
+                MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
+        }
+    }
+}
+
+/** The whole lesson on one scrolling page (lesson notes, and the "lesson" button inside exercises). */
+@Composable
+fun LessonSheet(points: List<GrammarPoint>, modifier: Modifier = Modifier) {
+    Column(modifier) {
+        points.forEachIndexed { i, g ->
+            if (i > 0) { Spacer(Modifier.height(20.dp)); HorizontalDivider(); Spacer(Modifier.height(20.dp)) }
+            LessonHeader(g)
+            SessionBuilder.lessonParts(g).forEach { part ->
+                when (part) {
+                    is LessonPart.Section -> LessonSectionBody(part.text)
+                    LessonPart.Table -> { LessonTable(g); Spacer(Modifier.height(12.dp)) }
+                    is LessonPart.Examples -> { SectionCard { part.items.forEach { ExampleRow(it.fr, it.fa) } }; Spacer(Modifier.height(12.dp)) }
+                    LessonPart.Mistakes -> {
+                        Text("اشتباه‌های رایج", style = MaterialTheme.typography.titleMedium)
+                        LessonMistakes(g)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun LessonDialog(points: List<GrammarPoint>, onClose: () -> Unit) {
+    Dialog(onDismissRequest = onClose, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+        Surface(Modifier.fillMaxSize().safeDrawingPadding(), color = MaterialTheme.colorScheme.background) {
+            Column(Modifier.fillMaxSize()) {
+                Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    IconButton(onClick = onClose) { Text("✕", fontSize = 22.sp) }
+                    Text("درس", style = MaterialTheme.typography.titleLarge)
+                }
+                LessonSheet(points, Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp))
+                Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton("برگشت به تمرین", onClick = onClose) }
+            }
+        }
+    }
+}
+
+/** Opens a practice session: the rule at a glance, with the full lesson one tap away. */
+@Composable
+fun LessonRecapView(step: LessonRecap, onNext: () -> Unit) {
+    var full by remember { mutableStateOf(false) }
+    TeachFrame(button = "شروع تمرین", onNext = onNext) {
+        Text("🧩 مرور سریع پیش از تمرین", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+        AutoText(step.g.title.fa, Modifier.fillMaxWidth().padding(top = 6.dp), style = MaterialTheme.typography.headlineSmall)
+        Fr(step.g.title.fr, Modifier.fillMaxWidth(), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Spacer(Modifier.height(12.dp))
+        if (step.g.table.isNotEmpty()) { LessonTable(step.g); Spacer(Modifier.height(12.dp)) }
+        SectionCard { step.g.examples.take(3).forEach { ExampleRow(it.fr, it.fa) } }
+        Spacer(Modifier.height(12.dp))
+        SecondaryButton("📖 خواندن دوباره‌ی کل درس", Modifier.fillMaxWidth()) { full = true }
+    }
+    if (full) LessonDialog(listOf(step.g)) { full = false }
+}

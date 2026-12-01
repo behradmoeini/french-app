@@ -102,6 +102,8 @@ private fun StepHost(step: Step, ctl: SessionController) {
         is TeachWord -> TeachWordView(step, ctl::next)
         is TeachPhrase -> TeachPhraseView(step, ctl::next)
         is TeachGrammar -> TeachGrammarView(step, ctl::next)
+        is LessonPage -> LessonPageView(step, ctl::next)
+        is LessonRecap -> LessonRecapView(step, ctl::next)
         is TeachPron -> TeachPronView(step, ctl::next)
         is TeachDialogue -> TeachDialogueView(step, ctl::next)
         is TeachReading -> TeachReadingView(step, ctl::next)
@@ -137,15 +139,23 @@ fun GradedFrame(
     onContinue: () -> Unit,
     showCheck: Boolean = true,
     explain: (suspend () -> Result<String>)? = null,
+    cardId: String? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
+    val app = LocalApp.current
+    val lesson = remember(cardId) { app.builder.lessonFor(cardId) }
+    var showLesson by remember { mutableStateOf(false) }
+    if (showLesson) LessonDialog(lesson) { showLesson = false }
     // After checking, the verdict and the teaching note open as a large card in the middle of the
     // screen: at the bottom edge they sat under the thumb and were easy to miss.
     var peek by remember(checked) { mutableStateOf(false) }
     Box(Modifier.fillMaxSize().imePadding()) {
         Column(Modifier.fillMaxSize()) {
             Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp)) {
-                Text(instruction, style = MaterialTheme.typography.titleLarge)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(instruction, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
+                    if (lesson.isNotEmpty()) TextButton(onClick = { showLesson = true }) { Text("📖 درس") }
+                }
                 Spacer(Modifier.height(14.dp))
                 content()
                 Spacer(Modifier.height(12.dp))
@@ -516,6 +526,7 @@ private fun ChoiceView(step: Choice, ctl: SessionController) {
             if (say.isNotBlank() && !TextUtil.isRtl(say)) app.tts.speak(say)
         },
         onContinue = ctl::next,
+        cardId = step.cardId,
         explain = if (app.tutor.configured) ({
             app.tutor.explain(step.prompt.ifBlank { step.audio.orEmpty() }, step.options.getOrElse(selected) { "" }, step.options[step.correct], step.why)
         }) else null,
@@ -568,6 +579,7 @@ private fun BuildView(step: Build, ctl: SessionController) {
             app.tts.speak(step.sentence)
         },
         onContinue = ctl::next,
+        cardId = step.cardId,
         explain = if (app.tutor.configured) ({
             app.tutor.explain(step.prompt.ifBlank { step.sentence }, chosen.joinToString(" ") { step.bank[it] }, step.sentence, step.why)
         }) else null,
@@ -656,6 +668,7 @@ private fun TypeView(step: TypeIn, ctl: SessionController) {
         checked = checked,
         onCheck = ::check,
         onContinue = ctl::next,
+        cardId = step.cardId,
         explain = if (app.tutor.configured && !step.audioOnly) ({ app.tutor.explain(step.prompt, value.text, step.accepted.first(), step.why) }) else null,
     ) {
         if (step.audio != null) {

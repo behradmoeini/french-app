@@ -80,7 +80,11 @@ class ScreenshotTest {
     @Test fun build() { val c = container(); shot("step-build", c) { SessionScreen(step(c, "a1-01/p1") { it is Build }, {}) } }
     @Test fun type() { val c = container(); shot("step-type", c) { SessionScreen(step(c, "a1-01/v1") { it is TypeIn }, {}) } }
     @Test fun say() { val c = container(); shot("step-say", c) { SessionScreen(step(c, "a1-01/p1") { it is Say }, {}) } }
-    @Test fun grammar() { val c = container(); shot("step-grammar", c) { SessionScreen(step(c, "a1-01/g1") { it is TeachGrammar }, {}) } }
+    @Test fun grammar() { val c = container(); shot("step-grammar", c) { SessionScreen(step(c, "a1-01/g1") { it is LessonRecap }, {}) } }
+    @Test fun lessonText() { val c = container(); shot("lesson-1-text", c) { SessionScreen(step(c, "a1-01/l1") { it is LessonPage && it.part is LessonPart.Section }, {}) } }
+    @Test fun lessonTable() { val c = container(); shot("lesson-2-table", c) { SessionScreen(step(c, "a1-01/l1") { it is LessonPage && it.part == LessonPart.Table }, {}) } }
+    @Test fun lessonExamples() { val c = container(); shot("lesson-3-examples", c) { SessionScreen(step(c, "a1-01/l1") { it is LessonPage && it.part is LessonPart.Examples }, {}) } }
+    @Test fun unitLocked() { val c = container(); c.store.update { it.copy(settings = it.settings.copy(onboarded = true)) }; shot("unit-locked", c) { UnitScreen("a1-01") } }
     @Test fun dialogue() { val c = container(); shot("step-dialogue", c) { SessionScreen(step(c, "a1-01/co") { it is TeachDialogue && it.reveal }, {}) } }
     @Test fun reading() { val c = container(); shot("step-reading", c) { SessionScreen(step(c, "a1-01/ce") { it is Choice }, {}) } }
     @Test fun writing() { val c = container(); shot("step-writing", c) { SessionScreen(step(c, "a1-01/prod") { it is WriteTask }, {}) } }

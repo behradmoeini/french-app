@@ -29,6 +29,15 @@ def warn(where, msg):
     warnings.append(f"{where}: {msg}")
 
 
+# Grammar-lesson completeness rules: warnings while the lessons are being rewritten,
+# errors once every unit follows them (GRAMMAR_STRICT = True).
+GRAMMAR_STRICT = False
+
+
+def grammar_issue(where, msg):
+    (err if GRAMMAR_STRICT else warn)(where, msg)
+
+
 def check_fr(where, s, allow_newline=False):
     if not isinstance(s, str) or not s.strip():
         err(where, "empty French string")
@@ -188,9 +197,27 @@ def check_unit(path, seen_vocab):
         for row in g.get("table", []):
             if not (2 <= len(row) <= 3) or not all(isinstance(c, str) and c.strip() for c in row):
                 err(w, f"bad table row {row}")
+        # The grammar lesson is read in full before any exercise of the unit, so it must teach
+        # everything the drills ask for (rules in GRAMMAR_RULES below).
+        explain = g.get("explain", "")
+        sections = [x for x in explain.split("\n\n") if x.strip()]
+        n_words = len(words(explain))
+        if len(sections) < 3:
+            grammar_issue(w, f"explain needs at least 3 sections separated by a blank line, has {len(sections)}")
+        if not (150 <= n_words <= 450):
+            grammar_issue(w, f"explain has {n_words} words, expected 150-450")
         ex = g.get("examples", [])
-        if not (2 <= len(ex) <= 5):
-            err(w, f"needs 2-5 examples, has {len(ex)}")
+        if not (4 <= len(ex) <= 8):
+            grammar_issue(w, f"needs 4-8 examples, has {len(ex)}")
+        mistakes = g.get("mistakes", [])
+        if not (2 <= len(mistakes) <= 4):
+            grammar_issue(w, f"needs 2-4 common mistakes, has {len(mistakes)}")
+        for m in mistakes:
+            check_fr(w + ".mistake.wrong", m.get("wrong", ""))
+            check_fr(w + ".mistake.right", m.get("right", ""))
+            check_fa(w + ".mistake.why", m.get("why", ""))
+        taught = " ".join([explain] + [" ".join(r) for r in g.get("table", [])]
+                          + [e.get("fr", "") for e in ex] + [m.get("right", "") for m in mistakes]).lower()
         for e in ex:
             check_fr(w + ".example", e.get("fr", ""))
             check_fa(w + ".example.fa", e.get("fa", ""))
@@ -222,6 +249,8 @@ def check_unit(path, seen_vocab):
                     err(dw, f"duplicate options {opts}")
                 if d.get("answer") not in opts:
                     err(dw, f"answer {d.get('answer')!r} not in options {opts}")
+                elif str(d.get("answer")).lower() not in taught:
+                    grammar_issue(dw, f"answer {d.get('answer')!r} never appears in the lesson (explain, table, examples or mistakes)")
                 for o in opts:
                     check_fr(dw + ".option", o)
                 check_fa(dw + ".fa", d.get("fa", ""))

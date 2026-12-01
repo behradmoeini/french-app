@@ -2,6 +2,7 @@ package app.captef.domain
 
 import app.captef.data.ContentRepo
 import app.captef.data.Dialogue
+import app.captef.data.GrammarPoint
 import app.captef.data.Drill
 import app.captef.data.Progress
 import app.captef.data.Question
@@ -15,19 +16,26 @@ class SessionBuilder(private val repo: ContentRepo, private val rng: Random = Ra
 
     // ---------- lesson plan ----------
 
+    /**
+     * The sessions of a unit, in the order they unlock. The grammar lesson comes first, read in
+     * full before any word, example or exercise of the unit; its practice follows the words.
+     */
     fun lessonsOf(unit: UnitContent): List<LessonRef> {
         val out = ArrayList<LessonRef>()
+        unit.grammar.forEachIndexed { i, g ->
+            out += LessonRef("${unit.id}/l${i + 1}", unit.id, LessonKind.LEARN, i, "درس: " + g.title.fa.ifBlank { g.title.fr })
+        }
         val vChunks = vocabChunks(unit)
         vChunks.forEachIndexed { i, _ ->
             out += LessonRef("${unit.id}/v${i + 1}", unit.id, LessonKind.VOCAB, i, "واژه‌ها ${fa(i + 1)}")
+        }
+        unit.grammar.forEachIndexed { i, g ->
+            out += LessonRef("${unit.id}/g${i + 1}", unit.id, LessonKind.GRAMMAR, i, "تمرین: " + g.title.fa.ifBlank { g.title.fr })
         }
         val pChunks = phraseChunks(unit)
         pChunks.forEachIndexed { i, _ ->
             out += LessonRef("${unit.id}/p${i + 1}", unit.id, LessonKind.PHRASES, i,
                 if (pChunks.size > 1) "جمله‌های کاربردی ${fa(i + 1)}" else "جمله‌های کاربردی")
-        }
-        unit.grammar.forEachIndexed { i, g ->
-            out += LessonRef("${unit.id}/g${i + 1}", unit.id, LessonKind.GRAMMAR, i, g.title.fa.ifBlank { g.title.fr })
         }
         if (unit.dialogue != null) out += LessonRef("${unit.id}/co", unit.id, LessonKind.LISTENING, 0, "شنیداری: ${unit.dialogue.title.fa}")
         if (unit.reading != null) out += LessonRef("${unit.id}/ce", unit.id, LessonKind.READING, 0, "خواندن: ${unit.reading.title.fa}")
@@ -47,6 +55,25 @@ class SessionBuilder(private val repo: ContentRepo, private val rng: Random = Ra
 
     /** The first lesson not yet completed, in course order. */
     fun nextLesson(p: Progress): LessonRef? = allLessons().firstOrNull { (p.lessons[it.id]?.times ?: 0) == 0 }
+
+    /**
+     * A lesson opens once every lesson before it in the course is done, so that nothing is
+     * practised before it was taught. Finished lessons stay open for revision.
+     */
+    fun unlocked(lesson: LessonRef, p: Progress): Boolean {
+        if ((p.lessons[lesson.id]?.times ?: 0) > 0) return true
+        return nextLesson(p)?.id == lesson.id
+    }
+
+    /** The grammar lesson(s) behind a card, for the "lesson" button inside an exercise. */
+    fun lessonFor(cardId: String?): List<GrammarPoint> {
+        if (cardId == null) return emptyList()
+        return when {
+            cardId.startsWith("d|") -> repo.drill(cardId)?.let { listOf(it.second) }.orEmpty()
+            cardId.startsWith("p|") -> repo.phrase(cardId)?.first?.grammar.orEmpty()
+            else -> emptyList()
+        }
+    }
 
     private fun vocabChunks(u: UnitContent): List<List<Vocab>> {
         if (u.vocab.isEmpty()) return emptyList()
@@ -69,6 +96,7 @@ class SessionBuilder(private val repo: ContentRepo, private val rng: Random = Ra
         val core = when (lesson.kind) {
             LessonKind.VOCAB -> vocabLesson(unit, vocabChunks(unit).getOrElse(lesson.index) { emptyList() })
             LessonKind.PHRASES -> phraseLesson(phraseChunks(unit).getOrElse(lesson.index) { emptyList() })
+            LessonKind.LEARN -> learnLesson(unit, lesson.index)
             LessonKind.GRAMMAR -> grammarLesson(unit, lesson.index)
             LessonKind.LISTENING -> listeningLesson(unit)
             LessonKind.READING -> readingLesson(unit)
@@ -77,7 +105,8 @@ class SessionBuilder(private val repo: ContentRepo, private val rng: Random = Ra
         }
         // Interleave a few due cards from earlier lessons as a warm-up.
         val own = core.filterIsInstance<Graded>().mapNotNull { it.cardId }.toSet()
-        val warm = if (lesson.kind == LessonKind.CHECKPOINT) emptyList() else
+        // Reading the lesson is not interrupted by exercises.
+        val warm = if (lesson.kind == LessonKind.CHECKPOINT || lesson.kind == LessonKind.LEARN) emptyList() else
             dueCards(p, today).filter { it.id !in own }.take(3).mapNotNull { fromCard(it) }
         return warm + core
     }
@@ -112,10 +141,15 @@ class SessionBuilder(private val repo: ContentRepo, private val rng: Random = Ra
         return steps
     }
 
+    private fun learnLesson(unit: UnitContent, index: Int): List<Step> {
+        val g = unit.grammar.getOrNull(index) ?: return emptyList()
+        return lessonParts(g).let { parts -> parts.mapIndexed { i, part -> LessonPage(g, part, i, parts.size) } }
+    }
+
     private fun grammarLesson(unit: UnitContent, index: Int): List<Step> {
         val g = unit.grammar.getOrNull(index) ?: return emptyList()
         val steps = ArrayList<Step>()
-        steps += TeachGrammar(g)
+        steps += LessonRecap(g)
         g.drills.forEachIndexed { di, d -> drillStep(ContentRepo.drillId(unit, index, di), d, typed = false)?.let { steps += it } }
         return steps
     }
@@ -317,6 +351,16 @@ class SessionBuilder(private val repo: ContentRepo, private val rng: Random = Ra
     }
 
     companion object {
+        /** A grammar point as a sequence of pages: each explanation section, the table, the examples, the mistakes. */
+        fun lessonParts(g: GrammarPoint): List<LessonPart> {
+            val parts = ArrayList<LessonPart>()
+            g.explain.split(Regex("\\n\\s*\\n")).map { it.trim() }.filter { it.isNotEmpty() }.forEach { parts += LessonPart.Section(it) }
+            if (g.table.isNotEmpty()) parts += LessonPart.Table
+            g.examples.chunked(4).forEach { parts += LessonPart.Examples(it) }
+            if (g.mistakes.isNotEmpty()) parts += LessonPart.Mistakes
+            return parts
+        }
+
         private val FILLERS = listOf("le", "la", "les", "un", "une", "de", "à", "et", "est", "pas", "je", "tu", "il", "nous", "vous", "en", "du", "que", "ne", "au")
         private val FA_DIGITS = "۰۱۲۳۴۵۶۷۸۹"
 

@@ -36,6 +36,20 @@ sealed interface Graded : Step {
 data class TeachWord(val v: Vocab) : Step
 data class TeachPhrase(val p: Tri) : Step
 data class TeachGrammar(val g: GrammarPoint) : Step
+
+/** One part of a grammar lesson, read before any exercise of the unit. */
+sealed interface LessonPart {
+    data class Section(val text: String) : LessonPart
+    data object Table : LessonPart
+    data class Examples(val items: List<app.captef.data.Tri>) : LessonPart
+    data object Mistakes : LessonPart
+}
+
+/** A page of the grammar lesson: [part] of point [g], page [page] of [pages] within that point. */
+data class LessonPage(val g: GrammarPoint, val part: LessonPart, val page: Int, val pages: Int) : Step
+
+/** The short reminder of a grammar point that opens its practice session. */
+data class LessonRecap(val g: GrammarPoint) : Step
 data class TeachPron(val p: PronTip) : Step
 data class TeachDialogue(val d: Dialogue, val reveal: Boolean) : Step
 data class TeachReading(val r: Reading) : Step
@@ -104,9 +118,10 @@ data class WriteTask(val task: WritingTask, val level: String) : Step
 data class SpeakTask(val task: SpeakingTask, val level: String) : Step
 
 enum class LessonKind(val fa: String, val emoji: String) {
+    LEARN("درس", "📖"),
     VOCAB("واژه‌ها", "🔤"),
     PHRASES("جمله‌های کاربردی", "💬"),
-    GRAMMAR("دستور زبان", "🧩"),
+    GRAMMAR("تمرین دستور", "🧩"),
     LISTENING("شنیداری", "🎧"),
     READING("خواندن", "📖"),
     PRODUCTION("گفتن و نوشتن", "🗣️"),

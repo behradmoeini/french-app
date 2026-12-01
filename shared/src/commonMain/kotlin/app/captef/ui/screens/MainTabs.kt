@@ -33,6 +33,7 @@ import app.captef.ui.Screen
 import app.captef.ui.components.*
 import app.captef.ui.lessonSpec
 import app.captef.ui.reviewSpec
+import app.captef.ui.session.LessonDialog
 import app.captef.ui.session.SessionSpec
 import app.captef.ui.theme.LocalExtra
 import kotlinx.coroutines.launch
@@ -239,7 +240,10 @@ fun UnitScreen(unitId: String) {
     val p by app.store.state.collectAsStateWithLifecycle()
     val unit = app.content.unit(unitId) ?: run { nav.pop(); return }
     val lessons = remember(unitId) { app.builder.lessonsOf(unit) }
-    val nextId = lessons.firstOrNull { (p.lessons[it.id]?.times ?: 0) == 0 }?.id
+    val nextId = remember(p.lessons) { app.builder.nextLesson(p)?.id }
+    var notes by remember { mutableStateOf(false) }
+    var lockedTip by remember { mutableStateOf("") }
+    if (notes) LessonDialog(unit.grammar) { notes = false }
     Page("${unit.level} · ${unit.title.fa}", onBack = nav::pop) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(unit.emoji, fontSize = 44.sp)
@@ -254,18 +258,33 @@ fun UnitScreen(unitId: String) {
             Text("بعد از این درس می‌توانم:", style = MaterialTheme.typography.titleSmall)
             unit.goals.forEach { Bullet(it, mark = "✓") }
         }
+        Spacer(Modifier.height(10.dp))
+        if (unit.grammar.isNotEmpty()) SecondaryButton("📖 درس‌نامه‌ی این بخش (هر وقت خواستی بخوان)", Modifier.fillMaxWidth()) { notes = true }
+        if (lockedTip.isNotBlank()) {
+            Spacer(Modifier.height(8.dp))
+            Banner(lockedTip, MaterialTheme.colorScheme.tertiaryContainer, MaterialTheme.colorScheme.onTertiaryContainer)
+        }
         Spacer(Modifier.height(12.dp))
         lessons.forEach { l ->
             val st = p.lessons[l.id]
             val isNext = l.id == nextId
+            val open = app.builder.unlocked(l, p)
             SectionCard(Modifier.padding(vertical = 4.dp), padding = 12.dp,
-                color = if (isNext) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
-                onClick = { nav.push(Screen.Session(lessonSpec(app, l))) }) {
+                color = when {
+                    isNext -> MaterialTheme.colorScheme.primaryContainer
+                    open -> MaterialTheme.colorScheme.surface
+                    else -> MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f)
+                },
+                onClick = {
+                    if (open) nav.push(Screen.Session(lessonSpec(app, l)))
+                    else lockedTip = "🔒 جلسه‌ها به ترتیب باز می‌شوند تا هیچ تمرینی پیش از درسش نیاید. اول «${app.builder.nextLesson(p)?.title.orEmpty()}» را تمام کن."
+                }) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(l.kind.emoji, fontSize = 24.sp)
+                    Text(if (open) l.kind.emoji else "🔒", fontSize = 24.sp)
                     Spacer(Modifier.width(12.dp))
                     Column(Modifier.weight(1f)) {
-                        Text(l.title, style = MaterialTheme.typography.titleSmall, maxLines = 2)
+                        Text(l.title, style = MaterialTheme.typography.titleSmall, maxLines = 2,
+                            color = if (open) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.outline)
                         Text(l.kind.fa, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     if (st != null && st.times > 0) Stars(st.stars) else if (isNext) Pill("شروع", color = MaterialTheme.colorScheme.primary, content = MaterialTheme.colorScheme.onPrimary)

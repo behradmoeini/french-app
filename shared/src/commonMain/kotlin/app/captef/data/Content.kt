@@ -69,7 +69,12 @@ data class GrammarPoint(
     val table: List<List<String>> = emptyList(),
     val examples: List<Tri> = emptyList(),
     val drills: List<Drill> = emptyList(),
+    val mistakes: List<Mistake> = emptyList(),
 )
+
+/** A classic error and its correction, shown at the end of a grammar lesson. */
+@Serializable
+data class Mistake(val wrong: String, val right: String, val why: String = "")
 
 /**
  * type = "cloze": [fr] has one "___", [answer] fills it, [options] are the choices.
