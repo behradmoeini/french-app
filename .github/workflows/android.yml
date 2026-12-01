@@ -12,9 +12,11 @@ on:
 permissions:
   contents: write
 
+# A new push waits for the running build instead of cancelling it, so every started iOS build
+# (the slow one) reaches the release.
 concurrency:
   group: build-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 env:
   VERSION_CODE: ${{ github.run_number }}
@@ -203,3 +205,10 @@ jobs:
           URL="https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION_NAME/$IPA"
           python3 tools/altstore_source.py "$VERSION_NAME" "$VERSION_CODE" "$URL" "$(stat -c%s "$IPA")" "$GITHUB_REPOSITORY" > altstore-source.json
           gh release upload "v$VERSION_NAME" "$IPA" altstore-source.json --clobber
+          # A fixed address for AltStore / SideStore, always pointing to the newest working iOS build:
+          # https://github.com/<repo>/releases/download/altstore/altstore-source.json
+          gh release view altstore > /dev/null 2>&1 || gh release create altstore --prerelease \
+            --title "AltStore source (newest iOS build)" \
+            --notes "Add https://github.com/$GITHUB_REPOSITORY/releases/download/altstore/altstore-source.json in AltStore or SideStore (Sources)." \
+            --target "$GITHUB_SHA"
+          gh release upload altstore altstore-source.json --clobber

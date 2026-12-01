@@ -3,7 +3,7 @@
 
 Usage: altstore_source.py <version> <build> <ipa-url> <ipa-size> <repo>
 The source is published as a release asset, so its stable address is
-https://github.com/<repo>/releases/latest/download/altstore-source.json
+https://github.com/<repo>/releases/download/altstore/altstore-source.json
 """
 import datetime
 import json

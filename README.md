@@ -34,7 +34,7 @@ refreshes them automatically while AltServer runs on the same Wi-Fi.
 
 1. Install AltStore (https://altstore.io) or SideStore (https://sidestore.io) on the iPhone.
 2. In AltStore: Browse → Sources → + and add
-   `https://github.com/behradmoeini/french-app/releases/latest/download/altstore-source.json`.
+   `https://github.com/behradmoeini/french-app/releases/download/altstore/altstore-source.json`.
 3. Install **Cap TEF** from that source. New versions then show up in AltStore's Updates tab,
    and the app itself offers them on launch.
 
