@@ -18,6 +18,41 @@ object TextUtil {
         return fa * 2 >= latin
     }
 
+    // Unicode bidi isolates: the text between them is laid out as one block in its own direction.
+    private const val LRI = '\u2066'
+    private const val RLI = '\u2067'
+    private const val PDI = '\u2069'
+
+    /** A French stretch inside Persian text: words, digits and the punctuation of the sentence. */
+    // It may start with a hyphen ("-er") and end with an apostrophe ("m'", "qu'").
+    private val latinRun = Regex("-?[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9](?:[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9'’\\- .,!?;:…/]*[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9.!?…'’])?")
+
+    /** A Persian stretch inside French text. */
+    private val arabicRun = Regex("[\\u0600-\\u06FF](?:[\\u0600-\\u06FF\\u200C ،؛]*[\\u0600-\\u06FF؟])?")
+
+    /**
+     * Wraps every French stretch of a Persian line (and every Persian stretch of a French line)
+     * in a bidi isolate. Without it, the punctuation and spaces between French phrases take the
+     * Persian direction: lists of French phrases come out in the wrong order and "?" jumps to
+     * the other side of the phrase.
+     */
+    fun isolateRuns(s: String, rtl: Boolean): String {
+        if (rtl) {
+            if (s.none { it in 'A'..'Z' || it in 'a'..'z' || it in 'À'..'ÿ' }) return s
+            return latinRun.replace(s) { m ->
+                var run = m.value
+                // "Et toi ?." : the final full stop closes the Persian sentence, not the French one.
+                var tail = ""
+                if (run.length >= 2 && run.last() == '.' && run[run.length - 2] in "?!") { tail = "."; run = run.dropLast(1) }
+                // Short phrases ("Et toi ?") are kept on one line.
+                if (run.length <= 24) run = run.replace(' ', '\u00A0')
+                "$LRI$run$PDI$tail"
+            }
+        }
+        if (!arabicScript.containsMatchIn(s)) return s
+        return arabicRun.replace(s) { m -> "$RLI${m.value}$PDI" }
+    }
+
     fun unifyApostrophes(s: String): String =
         s.replace('’', '\'').replace('‘', '\'').replace('`', '\'').replace('´', '\'')
 

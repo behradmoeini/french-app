@@ -70,7 +70,7 @@ fun AutoText(
 ) {
     val rtl = TextUtil.isRtl(text)
     Text(
-        text = rich(text),
+        text = rich(TextUtil.isolateRuns(text, rtl)),
         modifier = modifier,
         style = style.copy(textDirection = if (rtl) TextDirection.Rtl else TextDirection.Ltr),
         color = color,

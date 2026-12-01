@@ -261,4 +261,25 @@ class DomainTest {
         assertFalse(p2.canGoBack)
         p2.back(); assertEquals(2, p2.index)
     }
+
+    @Test fun frenchPhrasesInsidePersianStayWhole() {
+        val L = "\u2066"; val P = "\u2069"
+        val out = TextUtil.isolateRuns("دوستانه: Salut، Ça va ?، Et toi ?. رسمی", rtl = true)
+        val n = "\u00A0"
+        assertEquals("دوستانه: ${L}Salut$P، ${L}Ça${n}va${n}?$P، ${L}Et${n}toi${n}?$P. رسمی", out)
+        // a full French sentence with its own comma stays one block
+        assertEquals("می‌گویند ${L}Bonjour madame, tu vas bien ?$P یا", TextUtil.isolateRuns("می‌گویند Bonjour madame, tu vas bien ? یا", true)) // long: may wrap
+        // bold markers stay outside the isolate
+        assertEquals("به **${L}toi$P** تبدیل", TextUtil.isolateRuns("به **toi** تبدیل", true))
+        // guillemets stay Persian punctuation
+        assertEquals("به «${L}Et${n}toi${n}?$P» دقت", TextUtil.isolateRuns("به «Et toi ?» دقت", true))
+        // elision and verb endings keep their apostrophe and hyphen
+        assertEquals("صدادار ${L}m'$P می‌شود: ${L}m'appelle.$P", TextUtil.isolateRuns("صدادار m' می‌شود: m'appelle.", true))
+        assertEquals("فعل‌های ${L}-er$P صرف", TextUtil.isolateRuns("فعل‌های -er صرف", true))
+        // nothing to do
+        assertEquals("فقط فارسی", TextUtil.isolateRuns("فقط فارسی", true))
+        assertEquals("Bonjour !", TextUtil.isolateRuns("Bonjour !", false))
+        // Persian inside a French line
+        assertEquals("Merci (\u2067مرسی$P) !", TextUtil.isolateRuns("Merci (مرسی) !", false))
+    }
 }

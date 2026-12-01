@@ -91,6 +91,13 @@ class ScreenshotTest {
         rule.onRoot().captureRoboImage("build/outputs/roborazzi/lesson-0-back.png")
     }
 
+    @Test fun lessonMixedText() {
+        val c = container()
+        val g = c.content.unit("a1-01")!!.grammar[1]
+        val page = LessonPage(g, LessonPart.Section(g.explain.split("\n\n")[2]), 2, 8)
+        shot("lesson-4-mixed", c) { SessionScreen(SessionSpec(SessionKind.LESSON, "x", listOf(page), "a1-01/l2"), {}) }
+    }
+
     @Test fun lessonTable() { val c = container(); shot("lesson-2-table", c) { SessionScreen(step(c, "a1-01/l1") { it is LessonPage && it.part == LessonPart.Table }, {}) } }
     @Test fun lessonExamples() { val c = container(); shot("lesson-3-examples", c) { SessionScreen(step(c, "a1-01/l1") { it is LessonPage && it.part is LessonPart.Examples }, {}) } }
     @Test fun unitLocked() { val c = container(); c.store.update { it.copy(settings = it.settings.copy(onboarded = true)) }; shot("unit-locked", c) { UnitScreen("a1-01") } }
