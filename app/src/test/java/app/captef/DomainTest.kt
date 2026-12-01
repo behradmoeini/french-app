@@ -243,4 +243,22 @@ class DomainTest {
         assertTrue(b.lessonFor(ContentRepo.vocabId(u.vocab.first())).isEmpty())
         assertTrue(b.lessonFor(null).isEmpty())
     }
+
+    @Test fun backOnlyTowardsReadingCards() {
+        val repo = repo()
+        val b = SessionBuilder(repo, Random(8))
+        val pages = b.build(b.lesson("a1-01/l1")!!, Progress(), 1)
+        val ctl = app.captef.ui.session.SessionController(app.captef.ui.session.SessionSpec(SessionKind.LESSON, "t", pages, "a1-01/l1"), now = { 0L })
+        assertFalse(ctl.canGoBack)
+        ctl.next(); ctl.next()
+        assertTrue(ctl.canGoBack); ctl.back(); assertEquals(1, ctl.index)
+        // A practice session: the recap card can be revisited, an answered exercise cannot.
+        val practice = b.build(b.lesson("a1-01/g1")!!, Progress(), 1)
+        val p2 = app.captef.ui.session.SessionController(app.captef.ui.session.SessionSpec(SessionKind.LESSON, "t", practice, "a1-01/g1"), now = { 0L })
+        p2.next()
+        assertTrue(p2.canGoBack)
+        p2.next()
+        assertFalse(p2.canGoBack)
+        p2.back(); assertEquals(2, p2.index)
+    }
 }

@@ -51,6 +51,11 @@ class SessionController(val spec: SessionSpec, private val now: () -> Long = ::n
 
     fun next() { index += 1 }
 
+    /** Back is offered only towards reading cards; an exercise already answered is not reopened. */
+    val canGoBack: Boolean get() = index > 0 && steps.getOrNull(index - 1).let { it != null && it !is Graded }
+
+    fun back() { if (canGoBack) index -= 1 }
+
     fun result(completed: Boolean) = SessionResult(spec.kind, spec.lessonId, answers.toList(),
         ((now() - startMs) / 1000).toInt().coerceIn(0, 3600), completed)
 }

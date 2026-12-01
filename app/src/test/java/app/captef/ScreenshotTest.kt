@@ -82,6 +82,15 @@ class ScreenshotTest {
     @Test fun say() { val c = container(); shot("step-say", c) { SessionScreen(step(c, "a1-01/p1") { it is Say }, {}) } }
     @Test fun grammar() { val c = container(); shot("step-grammar", c) { SessionScreen(step(c, "a1-01/g1") { it is LessonRecap }, {}) } }
     @Test fun lessonText() { val c = container(); shot("lesson-1-text", c) { SessionScreen(step(c, "a1-01/l1") { it is LessonPage && it.part is LessonPart.Section }, {}) } }
+    @Test fun lessonBack() {
+        val c = container()
+        val pages = SessionBuilder(c.content, Random(7)).let { b -> b.build(b.lesson("a1-01/l1")!!, Progress(), 1) }
+        rule.setContent { CapTefTheme(dark = false) { CompositionLocalProvider(LocalApp provides c, LocalNav provides Nav()) { SessionScreen(SessionSpec(SessionKind.LESSON, "x", pages, "a1-01/l1"), {}) } } }
+        rule.onNodeWithText("ادامه").performClick()
+        rule.waitForIdle()
+        rule.onRoot().captureRoboImage("build/outputs/roborazzi/lesson-0-back.png")
+    }
+
     @Test fun lessonTable() { val c = container(); shot("lesson-2-table", c) { SessionScreen(step(c, "a1-01/l1") { it is LessonPage && it.part == LessonPart.Table }, {}) } }
     @Test fun lessonExamples() { val c = container(); shot("lesson-3-examples", c) { SessionScreen(step(c, "a1-01/l1") { it is LessonPage && it.part is LessonPart.Examples }, {}) } }
     @Test fun unitLocked() { val c = container(); c.store.update { it.copy(settings = it.settings.copy(onboarded = true)) }; shot("unit-locked", c) { UnitScreen("a1-01") } }

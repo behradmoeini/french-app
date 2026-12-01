@@ -98,6 +98,11 @@ fun SessionScreen(spec: SessionSpec, onExit: () -> Unit, onNext: (() -> Unit)? =
 
 @Composable
 private fun StepHost(step: Step, ctl: SessionController) {
+    CompositionLocalProvider(LocalStepBack provides (if (ctl.canGoBack) ({ ctl.back() }) else null)) { StepContent(step, ctl) }
+}
+
+@Composable
+private fun StepContent(step: Step, ctl: SessionController) {
     when (step) {
         is TeachWord -> TeachWordView(step, ctl::next)
         is TeachPhrase -> TeachPhraseView(step, ctl::next)
@@ -122,11 +127,20 @@ private fun StepHost(step: Step, ctl: SessionController) {
 
 @Composable
 fun TeachFrame(button: String = "ادامه", onNext: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
+    val back = LocalStepBack.current
     Column(Modifier.fillMaxSize()) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp), content = content)
-        Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(button, onClick = onNext) }
+        if (back == null) Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(button, onClick = onNext) }
+        else Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            // In the right-to-left layout "previous" sits on the right and "next" on the left.
+            SecondaryButton("→ قبلی", Modifier.weight(1f).heightIn(min = 52.dp), onClick = back)
+            PrimaryButton(button, Modifier.weight(2f), onClick = onNext)
+        }
     }
 }
+
+/** Goes back to the previous reading card of the session, or null when there is none. */
+val LocalStepBack = staticCompositionLocalOf<(() -> Unit)?> { null }
 
 data class Checked(val verdict: Verdict, val answer: String = "", val why: String = "", val note: String = "")
 
