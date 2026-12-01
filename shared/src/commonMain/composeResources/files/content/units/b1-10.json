@@ -3,162 +3,1065 @@
   "level": "B1",
   "order": 10,
   "emoji": "♻️",
-  "title": {"fr": "Consommation et environnement", "fa": "مصرف و محیط زیست", "en": "Consumption and environment"},
+  "title": {
+    "fr": "Consommation et environnement",
+    "fa": "مصرف و محیط زیست",
+    "en": "Consumption and environment"
+  },
   "goals": [
     "علت و نتیجه‌ی یک مشکل را توضیح بدهم (comme، puisque، à cause de، grâce à، c'est pourquoi، par conséquent)",
     "هدف را با pour que + subjonctif بیان کنم",
     "درباره‌ی بازیافت، انرژی و عادت‌های مصرف حرف بزنم و نظر بدهم"
   ],
   "vocab": [
-    {"fr": "l'environnement", "fa": "محیط زیست", "en": "environment", "pos": "n", "g": "m", "ex": {"fr": "Ce produit est mauvais pour l'environnement.", "fa": "این محصول برای محیط زیست بد است."}, "note": "دو مصوت تودماغی دارد (en و ment)، ولی onn وسط کلمه تودماغی نیست."},
-    {"fr": "la consommation", "fa": "مصرف", "en": "consumption", "pos": "n", "g": "f", "ex": {"fr": "Notre consommation d'eau a beaucoup baissé.", "fa": "مصرف آب ما خیلی پایین آمده است."}, "note": "فعل: consommer. مصرف‌کننده: le consommateur."},
-    {"fr": "gaspiller", "fa": "هدر دادن؛ اسراف کردن", "en": "to waste", "pos": "v", "ex": {"fr": "Ne gaspille pas l'eau chaude !", "fa": "آب گرم را هدر نده!"}, "note": "اسم: le gaspillage (اسراف)."},
-    {"fr": "le déchet", "fa": "زباله؛ پسماند", "en": "waste; rubbish", "pos": "n", "g": "m", "ex": {"fr": "Nous produisons trop de déchets.", "fa": "ما زیادی زباله تولید می‌کنیم."}, "note": "معمولاً جمع می‌آید: les déchets. حرف t خوانده نمی‌شود."},
-    {"fr": "le bac", "fa": "سطل (بازیافت)؛ مخزن", "en": "bin", "pos": "n", "g": "m", "ex": {"fr": "Mets les bouteilles dans le bac bleu.", "fa": "بطری‌ها را در سطل آبی بگذار."}, "note": "در کبک: le bac de recyclage (معمولاً آبی) و le bac brun برای کمپوست. حرف c خوانده می‌شود."},
-    {"fr": "recycler", "fa": "بازیافت کردن", "en": "to recycle", "pos": "v", "ex": {"fr": "On peut recycler le papier et le verre.", "fa": "کاغذ و شیشه را می‌شود بازیافت کرد."}, "note": "اسم: le recyclage. تلفظ y مثل «ای»: «رُسیکله»."},
-    {"fr": "trier", "fa": "تفکیک کردن؛ جدا کردن", "en": "to sort", "pos": "v", "ex": {"fr": "Je trie mes déchets chaque soir.", "fa": "هر شب زباله‌هایم را تفکیک می‌کنم."}, "note": "اسم: le tri (تفکیک)."},
-    {"fr": "jetable", "fa": "یک‌بارمصرف", "en": "disposable", "pos": "adj", "ex": {"fr": "J'évite les verres jetables.", "fa": "از لیوان‌های یک‌بارمصرف دوری می‌کنم."}, "note": "از jeter (دور انداختن) + able (قابلِ)."},
-    {"fr": "réutilisable", "fa": "قابل استفاده‌ی دوباره", "en": "reusable", "pos": "adj", "ex": {"fr": "J'apporte toujours un sac réutilisable.", "fa": "همیشه یک کیسه‌ی چندبارمصرف با خودم می‌آورم."}},
-    {"fr": "l'emballage", "fa": "بسته‌بندی", "en": "packaging", "pos": "n", "g": "m", "ex": {"fr": "Ce produit a trop d'emballage.", "fa": "این محصول زیادی بسته‌بندی دارد."}, "note": "کلمه‌های مختوم به age- مذکرند. em اول کلمه تودماغی است."},
-    {"fr": "les changements climatiques", "fa": "تغییرات اقلیمی", "en": "climate change", "pos": "n", "g": "m", "ex": {"fr": "Les changements climatiques touchent tout le Canada.", "fa": "تغییرات اقلیمی بر تمام کانادا اثر می‌گذارد."}, "note": "در کانادا معمولاً جمع می‌گویند؛ در فرانسه بیشتر le réchauffement climatique (گرمایش زمین)."},
-    {"fr": "polluer", "fa": "آلوده کردن", "en": "to pollute", "pos": "v", "ex": {"fr": "Les vieilles voitures polluent beaucoup.", "fa": "ماشین‌های قدیمی خیلی آلوده می‌کنند."}, "note": "اسم: la pollution (آلودگی). صفت: pollué (آلوده)."},
-    {"fr": "réduire", "fa": "کم کردن؛ کاهش دادن", "en": "to reduce", "pos": "v", "ex": {"fr": "Nous devons réduire nos déchets.", "fa": "باید زباله‌هایمان را کم کنیم."}, "note": "مثل conduire صرف می‌شود: je réduis، nous réduisons. اسم مفعول: réduit."},
-    {"fr": "protéger", "fa": "محافظت کردن از", "en": "to protect", "pos": "v", "ex": {"fr": "Ces lois protègent les forêts.", "fa": "این قانون‌ها از جنگل‌ها محافظت می‌کنند."}, "note": "مفعول مستقیم می‌گیرد (بدون de): protéger la nature. اسم: la protection."},
-    {"fr": "la ressource", "fa": "منبع (طبیعی)", "en": "resource", "pos": "n", "g": "f", "ex": {"fr": "L'eau est une ressource précieuse.", "fa": "آب منبع باارزشی است."}, "note": "املا با دو s. les ressources naturelles = منابع طبیعی."},
-    {"fr": "durable", "fa": "پایدار؛ بادوام", "en": "sustainable; long-lasting", "pos": "adj", "ex": {"fr": "J'achète des vêtements durables.", "fa": "لباس‌های بادوام می‌خرم."}, "note": "از فعل durer. le développement durable = توسعه‌ی پایدار."},
-    {"fr": "le compost", "fa": "کمپوست؛ کود گیاهی", "en": "compost", "pos": "n", "g": "m", "ex": {"fr": "Je mets les restes de légumes au compost.", "fa": "باقی‌مانده‌ی سبزی‌ها را در کمپوست می‌ریزم."}, "note": "برخلاف قاعده، s و t آخر خوانده می‌شوند؛ om هم تودماغی است."},
-    {"fr": "usagé", "fa": "دست‌دوم؛ کارکرده", "en": "used; second-hand", "pos": "adj", "ex": {"fr": "J'ai acheté un vélo usagé.", "fa": "یک دوچرخه‌ی دست‌دوم خریدم."}, "note": "در کبک رایج است؛ در فرانسه بیشتر d'occasion می‌گویند."},
-    {"fr": "réparer", "fa": "تعمیر کردن", "en": "to repair", "pos": "v", "ex": {"fr": "Je préfère réparer mon vieux téléphone.", "fa": "ترجیح می‌دهم تلفن قدیمی‌ام را تعمیر کنم."}, "note": "اسم: la réparation."},
-    {"fr": "la conséquence", "fa": "نتیجه؛ پیامد", "en": "consequence", "pos": "n", "g": "f", "ex": {"fr": "La pollution a des conséquences sur la santé.", "fa": "آلودگی برای سلامتی پیامدهایی دارد."}, "note": "متضاد: la cause (علت). با sur می‌آید: des conséquences sur… ."},
-    {"fr": "à cause de", "fa": "به‌خاطرِ؛ به علتِ (منفی یا خنثی)", "en": "because of", "pos": "prep", "ex": {"fr": "Le parc est fermé à cause de la tempête.", "fa": "پارک به‌خاطر توفان بسته است."}, "note": "بعدش اسم می‌آید، نه جمله. ادغام: à cause du bruit، à cause des voitures."},
-    {"fr": "grâce à", "fa": "به لطفِ؛ به کمکِ (مثبت)", "en": "thanks to", "pos": "prep", "ex": {"fr": "Grâce à toi, je recycle mieux.", "fa": "به لطف تو بهتر بازیافت می‌کنم."}, "note": "فقط برای نتیجه‌ی خوب. ادغام: grâce au compost، grâce aux bénévoles."},
-    {"fr": "puisque", "fa": "حالا که؛ چون که (دلیلِ روشن)", "en": "since; seeing that", "pos": "conj", "ex": {"fr": "Puisque tu es là, aide-moi à trier.", "fa": "حالا که این‌جایی، کمکم کن تفکیک کنم."}, "note": "دلیلی را می‌آورد که شنونده خودش می‌داند. جلوی مصوت: puisqu'il."},
-    {"fr": "car", "fa": "زیرا", "en": "for; because", "pos": "conj", "ex": {"fr": "Je marche, car c'est bon pour la santé.", "fa": "پیاده می‌روم، زیرا برای سلامتی خوب است."}, "note": "نوشتاری است و هیچ‌وقت اول جمله نمی‌آید. ربطی به car انگلیسی (ماشین) ندارد!"},
-    {"fr": "c'est pourquoi", "fa": "به همین دلیل", "en": "that's why", "pos": "expr", "ex": {"fr": "L'autobus est gratuit, c'est pourquoi je le prends.", "fa": "اتوبوس رایگان است، به همین دلیل سوارش می‌شوم."}, "note": "در گفتار c'est pour ça que هم زیاد می‌شنوی."},
-    {"fr": "par conséquent", "fa": "در نتیجه", "en": "consequently", "pos": "adv", "ex": {"fr": "Il n'a pas neigé ; par conséquent, la piste est fermée.", "fa": "برف نیامده؛ در نتیجه، پیست بسته است."}, "note": "رسمی‌تر از donc؛ برای نامه و متنِ نظر عالی است."},
-    {"fr": "pour que", "fa": "تا؛ برای این‌که", "en": "so that", "pos": "conj", "ex": {"fr": "Je parle lentement pour que tu comprennes.", "fa": "آهسته حرف می‌زنم تا بفهمی."}, "note": "همیشه با subjonctif، درست مثل «تا + التزامی» در فارسی."},
-    {"fr": "entraîner", "fa": "به دنبال داشتن؛ باعث شدن", "en": "to lead to; to cause", "pos": "v", "ex": {"fr": "Ce choix entraîne des coûts importants.", "fa": "این انتخاب هزینه‌های زیادی به دنبال دارد."}, "note": "معنی دیگرش «تمرین دادن» است: s'entraîner = تمرین کردن."},
-    {"fr": "le geste", "fa": "کار؛ اقدام (کوچک)؛ حرکت", "en": "action; gesture", "pos": "n", "g": "m", "ex": {"fr": "Fermer le robinet est un geste simple.", "fa": "بستن شیر آب یک کار ساده است."}, "note": "les gestes écologiques = کارهای کوچک روزمره برای محیط زیست."},
-    {"fr": "renouvelable", "fa": "تجدیدپذیر", "en": "renewable", "pos": "adj", "ex": {"fr": "Le vent est une énergie renouvelable.", "fa": "باد یک انرژی تجدیدپذیر است."}, "note": "از renouveler (تجدید کردن). مذکر و مؤنثش یکی است."}
+    {
+      "fr": "l'environnement",
+      "fa": "محیط زیست",
+      "en": "environment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce produit est mauvais pour l'environnement.",
+        "fa": "این محصول برای محیط زیست بد است."
+      },
+      "note": "دو مصوت تودماغی دارد (en و ment)، ولی onn وسط کلمه تودماغی نیست."
+    },
+    {
+      "fr": "la consommation",
+      "fa": "مصرف",
+      "en": "consumption",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Notre consommation d'eau a beaucoup baissé.",
+        "fa": "مصرف آب ما خیلی پایین آمده است."
+      },
+      "note": "فعل: consommer. مصرف‌کننده: le consommateur."
+    },
+    {
+      "fr": "gaspiller",
+      "fa": "هدر دادن؛ اسراف کردن",
+      "en": "to waste",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne gaspille pas l'eau chaude !",
+        "fa": "آب گرم را هدر نده!"
+      },
+      "note": "اسم: le gaspillage (اسراف)."
+    },
+    {
+      "fr": "le déchet",
+      "fa": "زباله؛ پسماند",
+      "en": "waste; rubbish",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous produisons trop de déchets.",
+        "fa": "ما زیادی زباله تولید می‌کنیم."
+      },
+      "note": "معمولاً جمع می‌آید: les déchets. حرف t خوانده نمی‌شود."
+    },
+    {
+      "fr": "le bac",
+      "fa": "سطل (بازیافت)؛ مخزن",
+      "en": "bin",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mets les bouteilles dans le bac bleu.",
+        "fa": "بطری‌ها را در سطل آبی بگذار."
+      },
+      "note": "در کبک: le bac de recyclage (معمولاً آبی) و le bac brun برای کمپوست. حرف c خوانده می‌شود."
+    },
+    {
+      "fr": "recycler",
+      "fa": "بازیافت کردن",
+      "en": "to recycle",
+      "pos": "v",
+      "ex": {
+        "fr": "On peut recycler le papier et le verre.",
+        "fa": "کاغذ و شیشه را می‌شود بازیافت کرد."
+      },
+      "note": "اسم: le recyclage. تلفظ y مثل «ای»: «رُسیکله»."
+    },
+    {
+      "fr": "trier",
+      "fa": "تفکیک کردن؛ جدا کردن",
+      "en": "to sort",
+      "pos": "v",
+      "ex": {
+        "fr": "Je trie mes déchets chaque soir.",
+        "fa": "هر شب زباله‌هایم را تفکیک می‌کنم."
+      },
+      "note": "اسم: le tri (تفکیک)."
+    },
+    {
+      "fr": "jetable",
+      "fa": "یک‌بارمصرف",
+      "en": "disposable",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'évite les verres jetables.",
+        "fa": "از لیوان‌های یک‌بارمصرف دوری می‌کنم."
+      },
+      "note": "از jeter (دور انداختن) + able (قابلِ)."
+    },
+    {
+      "fr": "réutilisable",
+      "fa": "قابل استفاده‌ی دوباره",
+      "en": "reusable",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'apporte toujours un sac réutilisable.",
+        "fa": "همیشه یک کیسه‌ی چندبارمصرف با خودم می‌آورم."
+      }
+    },
+    {
+      "fr": "l'emballage",
+      "fa": "بسته‌بندی",
+      "en": "packaging",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce produit a trop d'emballage.",
+        "fa": "این محصول زیادی بسته‌بندی دارد."
+      },
+      "note": "کلمه‌های مختوم به age- مذکرند. em اول کلمه تودماغی است."
+    },
+    {
+      "fr": "les changements climatiques",
+      "fa": "تغییرات اقلیمی",
+      "en": "climate change",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les changements climatiques touchent tout le Canada.",
+        "fa": "تغییرات اقلیمی بر تمام کانادا اثر می‌گذارد."
+      },
+      "note": "در کانادا معمولاً جمع می‌گویند؛ در فرانسه بیشتر le réchauffement climatique (گرمایش زمین)."
+    },
+    {
+      "fr": "polluer",
+      "fa": "آلوده کردن",
+      "en": "to pollute",
+      "pos": "v",
+      "ex": {
+        "fr": "Les vieilles voitures polluent beaucoup.",
+        "fa": "ماشین‌های قدیمی خیلی آلوده می‌کنند."
+      },
+      "note": "اسم: la pollution (آلودگی). صفت: pollué (آلوده)."
+    },
+    {
+      "fr": "réduire",
+      "fa": "کم کردن؛ کاهش دادن",
+      "en": "to reduce",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous devons réduire nos déchets.",
+        "fa": "باید زباله‌هایمان را کم کنیم."
+      },
+      "note": "مثل conduire صرف می‌شود: je réduis، nous réduisons. اسم مفعول: réduit."
+    },
+    {
+      "fr": "protéger",
+      "fa": "محافظت کردن از",
+      "en": "to protect",
+      "pos": "v",
+      "ex": {
+        "fr": "Ces lois protègent les forêts.",
+        "fa": "این قانون‌ها از جنگل‌ها محافظت می‌کنند."
+      },
+      "note": "مفعول مستقیم می‌گیرد (بدون de): protéger la nature. اسم: la protection."
+    },
+    {
+      "fr": "la ressource",
+      "fa": "منبع (طبیعی)",
+      "en": "resource",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'eau est une ressource précieuse.",
+        "fa": "آب منبع باارزشی است."
+      },
+      "note": "املا با دو s. les ressources naturelles = منابع طبیعی."
+    },
+    {
+      "fr": "durable",
+      "fa": "پایدار؛ بادوام",
+      "en": "sustainable; long-lasting",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'achète des vêtements durables.",
+        "fa": "لباس‌های بادوام می‌خرم."
+      },
+      "note": "از فعل durer. le développement durable = توسعه‌ی پایدار."
+    },
+    {
+      "fr": "le compost",
+      "fa": "کمپوست؛ کود گیاهی",
+      "en": "compost",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je mets les restes de légumes au compost.",
+        "fa": "باقی‌مانده‌ی سبزی‌ها را در کمپوست می‌ریزم."
+      },
+      "note": "برخلاف قاعده، s و t آخر خوانده می‌شوند؛ om هم تودماغی است."
+    },
+    {
+      "fr": "usagé",
+      "fa": "دست‌دوم؛ کارکرده",
+      "en": "used; second-hand",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'ai acheté un vélo usagé.",
+        "fa": "یک دوچرخه‌ی دست‌دوم خریدم."
+      },
+      "note": "در کبک رایج است؛ در فرانسه بیشتر d'occasion می‌گویند."
+    },
+    {
+      "fr": "réparer",
+      "fa": "تعمیر کردن",
+      "en": "to repair",
+      "pos": "v",
+      "ex": {
+        "fr": "Je préfère réparer mon vieux téléphone.",
+        "fa": "ترجیح می‌دهم تلفن قدیمی‌ام را تعمیر کنم."
+      },
+      "note": "اسم: la réparation."
+    },
+    {
+      "fr": "la conséquence",
+      "fa": "نتیجه؛ پیامد",
+      "en": "consequence",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La pollution a des conséquences sur la santé.",
+        "fa": "آلودگی برای سلامتی پیامدهایی دارد."
+      },
+      "note": "متضاد: la cause (علت). با sur می‌آید: des conséquences sur… ."
+    },
+    {
+      "fr": "à cause de",
+      "fa": "به‌خاطرِ؛ به علتِ (منفی یا خنثی)",
+      "en": "because of",
+      "pos": "prep",
+      "ex": {
+        "fr": "Le parc est fermé à cause de la tempête.",
+        "fa": "پارک به‌خاطر توفان بسته است."
+      },
+      "note": "بعدش اسم می‌آید، نه جمله. ادغام: à cause du bruit، à cause des voitures."
+    },
+    {
+      "fr": "grâce à",
+      "fa": "به لطفِ؛ به کمکِ (مثبت)",
+      "en": "thanks to",
+      "pos": "prep",
+      "ex": {
+        "fr": "Grâce à toi, je recycle mieux.",
+        "fa": "به لطف تو بهتر بازیافت می‌کنم."
+      },
+      "note": "فقط برای نتیجه‌ی خوب. ادغام: grâce au compost، grâce aux bénévoles."
+    },
+    {
+      "fr": "puisque",
+      "fa": "حالا که؛ چون که (دلیلِ روشن)",
+      "en": "since; seeing that",
+      "pos": "conj",
+      "ex": {
+        "fr": "Puisque tu es là, aide-moi à trier.",
+        "fa": "حالا که این‌جایی، کمکم کن تفکیک کنم."
+      },
+      "note": "دلیلی را می‌آورد که شنونده خودش می‌داند. جلوی مصوت: puisqu'il."
+    },
+    {
+      "fr": "car",
+      "fa": "زیرا",
+      "en": "for; because",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je marche, car c'est bon pour la santé.",
+        "fa": "پیاده می‌روم، زیرا برای سلامتی خوب است."
+      },
+      "note": "نوشتاری است و هیچ‌وقت اول جمله نمی‌آید. ربطی به car انگلیسی (ماشین) ندارد!"
+    },
+    {
+      "fr": "c'est pourquoi",
+      "fa": "به همین دلیل",
+      "en": "that's why",
+      "pos": "expr",
+      "ex": {
+        "fr": "L'autobus est gratuit, c'est pourquoi je le prends.",
+        "fa": "اتوبوس رایگان است، به همین دلیل سوارش می‌شوم."
+      },
+      "note": "در گفتار c'est pour ça que هم زیاد می‌شنوی."
+    },
+    {
+      "fr": "par conséquent",
+      "fa": "در نتیجه",
+      "en": "consequently",
+      "pos": "adv",
+      "ex": {
+        "fr": "Il n'a pas neigé ; par conséquent, la piste est fermée.",
+        "fa": "برف نیامده؛ در نتیجه، پیست بسته است."
+      },
+      "note": "رسمی‌تر از donc؛ برای نامه و متنِ نظر عالی است."
+    },
+    {
+      "fr": "pour que",
+      "fa": "تا؛ برای این‌که",
+      "en": "so that",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je parle lentement pour que tu comprennes.",
+        "fa": "آهسته حرف می‌زنم تا بفهمی."
+      },
+      "note": "همیشه با subjonctif، درست مثل «تا + التزامی» در فارسی."
+    },
+    {
+      "fr": "entraîner",
+      "fa": "به دنبال داشتن؛ باعث شدن",
+      "en": "to lead to; to cause",
+      "pos": "v",
+      "ex": {
+        "fr": "Ce choix entraîne des coûts importants.",
+        "fa": "این انتخاب هزینه‌های زیادی به دنبال دارد."
+      },
+      "note": "معنی دیگرش «تمرین دادن» است: s'entraîner = تمرین کردن."
+    },
+    {
+      "fr": "le geste",
+      "fa": "کار؛ اقدام (کوچک)؛ حرکت",
+      "en": "action; gesture",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Fermer le robinet est un geste simple.",
+        "fa": "بستن شیر آب یک کار ساده است."
+      },
+      "note": "les gestes écologiques = کارهای کوچک روزمره برای محیط زیست."
+    },
+    {
+      "fr": "renouvelable",
+      "fa": "تجدیدپذیر",
+      "en": "renewable",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le vent est une énergie renouvelable.",
+        "fa": "باد یک انرژی تجدیدپذیر است."
+      },
+      "note": "از renouveler (تجدید کردن). مذکر و مؤنثش یکی است."
+    }
   ],
   "phrases": [
-    {"fr": "Je trie mes déchets tous les jours.", "fa": "هر روز زباله‌هایم را تفکیک می‌کنم.", "en": "I sort my waste every day."},
-    {"fr": "Il faut réduire notre consommation d'énergie.", "fa": "باید مصرف انرژی‌مان را کم کنیم.", "en": "We must reduce our energy consumption."},
-    {"fr": "Grâce au recyclage, on gaspille moins.", "fa": "به لطف بازیافت کمتر هدر می‌دهیم.", "en": "Thanks to recycling, we waste less."},
-    {"fr": "À cause du plastique, les rivières sont polluées.", "fa": "به‌خاطر پلاستیک، رودخانه‌ها آلوده‌اند.", "en": "Because of plastic, the rivers are polluted."},
-    {"fr": "Éteins la lumière pour économiser l'électricité.", "fa": "چراغ را خاموش کن تا در مصرف برق صرفه‌جویی شود.", "en": "Turn off the light to save electricity."},
-    {"fr": "J'achète souvent des vêtements usagés.", "fa": "من اغلب لباس دست‌دوم می‌خرم.", "en": "I often buy second-hand clothes."},
-    {"fr": "Apporte ton sac pour qu'on évite le plastique.", "fa": "کیسه‌ات را بیاور تا پلاستیک مصرف نکنیم.", "en": "Bring your bag so that we avoid plastic."},
-    {"fr": "Comme il pleut, je prends l'autobus.", "fa": "چون باران می‌آید، با اتوبوس می‌روم.", "en": "As it's raining, I'm taking the bus."},
-    {"fr": "C'est pourquoi je fais du covoiturage.", "fa": "به همین دلیل اشتراکی با ماشین می‌روم.", "en": "That's why I carpool."},
-    {"fr": "Chaque petit geste compte.", "fa": "هر کار کوچکی مهم است.", "en": "Every little action counts."},
-    {"fr": "Ça entraîne beaucoup de gaspillage.", "fa": "این باعث اسراف زیادی می‌شود.", "en": "That leads to a lot of waste."},
-    {"fr": "Qu'est-ce qu'on peut faire, concrètement ?", "fa": "در عمل چه کاری از دستمان برمی‌آید؟", "en": "What can we do, in practical terms?"}
+    {
+      "fr": "Je trie mes déchets tous les jours.",
+      "fa": "هر روز زباله‌هایم را تفکیک می‌کنم.",
+      "en": "I sort my waste every day."
+    },
+    {
+      "fr": "Il faut réduire notre consommation d'énergie.",
+      "fa": "باید مصرف انرژی‌مان را کم کنیم.",
+      "en": "We must reduce our energy consumption."
+    },
+    {
+      "fr": "Grâce au recyclage, on gaspille moins.",
+      "fa": "به لطف بازیافت کمتر هدر می‌دهیم.",
+      "en": "Thanks to recycling, we waste less."
+    },
+    {
+      "fr": "À cause du plastique, les rivières sont polluées.",
+      "fa": "به‌خاطر پلاستیک، رودخانه‌ها آلوده‌اند.",
+      "en": "Because of plastic, the rivers are polluted."
+    },
+    {
+      "fr": "Éteins la lumière pour économiser l'électricité.",
+      "fa": "چراغ را خاموش کن تا در مصرف برق صرفه‌جویی شود.",
+      "en": "Turn off the light to save electricity."
+    },
+    {
+      "fr": "J'achète souvent des vêtements usagés.",
+      "fa": "من اغلب لباس دست‌دوم می‌خرم.",
+      "en": "I often buy second-hand clothes."
+    },
+    {
+      "fr": "Apporte ton sac pour qu'on évite le plastique.",
+      "fa": "کیسه‌ات را بیاور تا پلاستیک مصرف نکنیم.",
+      "en": "Bring your bag so that we avoid plastic."
+    },
+    {
+      "fr": "Comme il pleut, je prends l'autobus.",
+      "fa": "چون باران می‌آید، با اتوبوس می‌روم.",
+      "en": "As it's raining, I'm taking the bus."
+    },
+    {
+      "fr": "C'est pourquoi je fais du covoiturage.",
+      "fa": "به همین دلیل اشتراکی با ماشین می‌روم.",
+      "en": "That's why I carpool."
+    },
+    {
+      "fr": "Chaque petit geste compte.",
+      "fa": "هر کار کوچکی مهم است.",
+      "en": "Every little action counts."
+    },
+    {
+      "fr": "Ça entraîne beaucoup de gaspillage.",
+      "fa": "این باعث اسراف زیادی می‌شود.",
+      "en": "That leads to a lot of waste."
+    },
+    {
+      "fr": "Qu'est-ce qu'on peut faire, concrètement ?",
+      "fa": "در عمل چه کاری از دستمان برمی‌آید؟",
+      "en": "What can we do, in practical terms?"
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "La cause et la conséquence", "fa": "بیان علت و نتیجه"},
-      "explain": "تا حالا برای علت parce que داشتی و برای نتیجه donc و alors. حالا دقیق‌تر می‌شویم.\n\n**علت**\n• **comme** + جمله، همیشه اولِ جمله: «از آن‌جا که…»\n• **puisque** + جمله: علتی که شنونده خودش می‌داند: «حالا که…»\n• **car** + جمله: همان parce que، ولی نوشتاری و فقط وسط جمله.\n• **à cause de** + اسم: علتِ منفی یا خنثی.\n• **grâce à** + اسم: علتِ مثبت («به لطفِ»).\n\n**نتیجه**\n• **c'est pourquoi** = به همین دلیل\n• **par conséquent** = در نتیجه (رسمی‌تر، مناسب نوشتن)\n\nاشتباه رایج فارسی‌زبان‌ها: بعد از parce que **جمله** می‌آید و بعد از à cause de **اسم**؛ پس «parce que la neige» و «à cause de il neige» هر دو غلط‌اند. یادت باشد de و à با le و les ادغام می‌شوند: à cause **du** bruit، grâce **aux** bénévoles.",
+      "title": {
+        "fr": "La cause et la conséquence",
+        "fa": "بیان علت و نتیجه"
+      },
+      "explain": "**علت و نتیجه در نوشتن و گفتن**\nدر بخش‌های نوشتاری و گفتاری TEF مدام باید بگویی «چرا» و «در نتیجه چه شد». تا حالا parce que (چون) را برای علت داشتی و donc و alors (پس) را برای نتیجه. این درس ابزارهای دقیق‌تر و رسمی‌تر را اضافه می‌کند. اول یک قاعده‌ی پایه: بعضی رابط‌ها **جمله** می‌گیرند (فاعل + فعل) و بعضی فقط **اسم**. parce que، comme، puisque و car جمله می‌خواهند: parce qu'il pleut. ولی à cause de و grâce à فقط اسم می‌گیرند: à cause de la pluie. جلوی il، elle و on حرف e حذف می‌شود: parce qu'il، puisqu'on.\n\n**علت با جمله: comme، puisque، car**\n• **comme** (از آن‌جا که) همیشه **اولِ جمله** و قبل از نتیجه می‌آید: Comme il fait froid, je reste à la maison.\n• **puisque** (حالا که) علتی را می‌آورد که شنونده خودش می‌داند: Puisque tu es là, aide-moi à trier les bouteilles.\n• **car** (زیرا) هم‌معنی parce que است ولی نوشتاری‌تر، و فقط **وسط جمله**، بعد از نتیجه، می‌آید: Je trie mes déchets, car je veux protéger l'environnement. هیچ‌وقت جمله را با car شروع نکن.\n\n**علت با اسم: à cause de و grâce à**\n• **à cause de** + اسم = به‌خاطرِ؛ برای علتی منفی یا خنثی: L'air est mauvais à cause des voitures.\n• **grâce à** + اسم = به لطفِ؛ برای علتی مثبت: Grâce au compost, nous jetons moins de déchets.\nde و à با le و les ادغام می‌شوند: à cause **du** bruit، à cause **des** voitures، grâce **au** recyclage، grâce **aux** bénévoles؛ ولی با la و l' نه: grâce à la Ville، grâce à l'aide de mes voisins. فعل **entraîner** هم یعنی «باعث شدن، به دنبال آوردن»: Le gaspillage entraîne des factures élevées.\n\n**نتیجه: donc، c'est pourquoi، par conséquent**\n• **donc** (پس): ساده و همه‌جایی، معمولاً وسط جمله.\n• **c'est pourquoi** (به همین دلیل) بعد از ویرگول یا اول جمله‌ی بعد می‌آید و خودش ویرگول نمی‌گیرد: Le plastique pollue, c'est pourquoi j'apporte un sac réutilisable.\n• **par conséquent** (در نتیجه) رسمی‌تر است و برای نامه و متن نظر عالی است؛ معمولاً بعد از نقطه یا نقطه‌ویرگول و با یک ویرگول بعدش می‌آید.\nعلت و نتیجه را جابه‌جا نکن: بعد از car و puisque **علت** می‌آید، بعد از c'est pourquoi و par conséquent **نتیجه**.\n\n**دام‌های فارسی‌زبان‌ها**\nدر فارسی «به‌خاطرِ» هم با اسم می‌آید و هم با «این‌که + جمله»؛ برای همین فارسی‌زبان‌ها می‌نویسند «à cause de il neige» یا «parce que la neige». هر دو غلط‌اند: à cause de la neige یا parce qu'il neige. دام دوم: «چون» اولِ جمله‌ی فارسی را با car ترجمه نکن؛ اول جمله comme بگذار. دام سوم: برای اتفاق خوب à cause de نگو؛ «به لطف کمک شما» می‌شود grâce à votre aide.",
       "table": [
-        ["comme + phrase", "Comme il neige, l'école est fermée.", "از آن‌جا که برف می‌آید، مدرسه تعطیل است."],
-        ["puisque + phrase", "Puisque tu as une auto, on peut faire du covoiturage.", "حالا که ماشین داری، می‌توانیم اشتراکی برویم."],
-        ["à cause de + nom", "à cause de la pollution", "به‌خاطر آلودگی (منفی)"],
-        ["grâce à + nom", "grâce au recyclage", "به لطف بازیافت (مثبت)"],
-        ["c'est pourquoi / par conséquent", "Il pleut, c'est pourquoi je reste ici.", "باران می‌آید، به همین دلیل این‌جا می‌مانم."]
+        [
+          "comme + phrase (au début)",
+          "Comme il neige, l'école est fermée.",
+          "از آن‌جا که برف می‌آید، مدرسه تعطیل است."
+        ],
+        [
+          "puisque + phrase",
+          "Puisque tu es là, aide-moi.",
+          "حالا که این‌جایی، کمکم کن."
+        ],
+        [
+          "car + phrase (au milieu)",
+          "Je trie mes déchets, car je veux protéger l'environnement.",
+          "زباله‌هایم را تفکیک می‌کنم، زیرا می‌خواهم از محیط زیست محافظت کنم."
+        ],
+        [
+          "à cause de + nom",
+          "à cause du bruit / à cause des voitures",
+          "به‌خاطر سروصدا / به‌خاطر ماشین‌ها (منفی)"
+        ],
+        [
+          "grâce à + nom",
+          "grâce au recyclage / grâce aux bénévoles",
+          "به لطف بازیافت / به لطف داوطلب‌ها (مثبت)"
+        ],
+        [
+          "donc / c'est pourquoi",
+          "Il pleut, c'est pourquoi je reste ici.",
+          "باران می‌آید، به همین دلیل این‌جا می‌مانم."
+        ],
+        [
+          "par conséquent (écrit)",
+          "Les étés sont plus chauds ; par conséquent, on consomme plus d'électricité.",
+          "تابستان‌ها گرم‌تر شده‌اند؛ در نتیجه برق بیشتری مصرف می‌کنیم."
+        ]
       ],
       "examples": [
-        {"fr": "Comme les emballages coûtent cher, plusieurs magasins encouragent les sacs réutilisables.", "fa": "از آن‌جا که بسته‌بندی گران تمام می‌شود، چند فروشگاه کیسه‌های چندبارمصرف را تشویق می‌کنند."},
-        {"fr": "L'air est mauvais à cause des voitures.", "fa": "هوا به‌خاطر ماشین‌ها بد است."},
-        {"fr": "Grâce au compost, nous jetons deux fois moins de déchets.", "fa": "به لطف کمپوست، نصفِ قبل زباله دور می‌ریزیم."},
-        {"fr": "Les étés sont plus chauds ; par conséquent, on consomme plus d'électricité.", "fa": "تابستان‌ها گرم‌تر شده‌اند؛ در نتیجه برق بیشتری مصرف می‌کنیم."}
+        {
+          "fr": "Comme les emballages coûtent cher, plusieurs magasins encouragent les sacs réutilisables.",
+          "fa": "از آن‌جا که بسته‌بندی گران تمام می‌شود، چند فروشگاه کیسه‌های چندبارمصرف را تشویق می‌کنند."
+        },
+        {
+          "fr": "Puisque tu ne répares plus ce vieux vélo, donne-le à ton voisin.",
+          "fa": "حالا که دیگر این دوچرخه‌ی قدیمی را تعمیر نمی‌کنی، آن را به همسایه‌ات بده."
+        },
+        {
+          "fr": "J'achète des produits locaux, car ils voyagent moins.",
+          "fa": "محصولات محلی می‌خرم، زیرا کمتر جابه‌جا می‌شوند."
+        },
+        {
+          "fr": "L'air est mauvais à cause des voitures.",
+          "fa": "هوا به‌خاطر ماشین‌ها بد است."
+        },
+        {
+          "fr": "Grâce au compost, nous jetons deux fois moins de déchets.",
+          "fa": "به لطف کمپوست، نصفِ قبل زباله دور می‌ریزیم."
+        },
+        {
+          "fr": "Le plastique jetable pollue les rivières, c'est pourquoi j'apporte un sac réutilisable.",
+          "fa": "پلاستیک یک‌بارمصرف رودخانه‌ها را آلوده می‌کند، به همین دلیل کیسه‌ی چندبارمصرف با خودم می‌برم."
+        },
+        {
+          "fr": "Les étés sont plus chauds ; par conséquent, on consomme plus d'électricité.",
+          "fa": "تابستان‌ها گرم‌تر شده‌اند؛ در نتیجه برق بیشتری مصرف می‌کنیم."
+        },
+        {
+          "fr": "Gaspiller l'énergie entraîne des factures élevées.",
+          "fa": "هدر دادن انرژی قبض‌های سنگین به دنبال دارد."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je reste à la maison à cause de il neige.",
+          "right": "Je reste à la maison parce qu'il neige.",
+          "why": "بعد از à cause de فقط اسم می‌آید (à cause de la neige)؛ برای جمله باید parce que بگذاری."
+        },
+        {
+          "wrong": "Car il fait froid, je reste à la maison.",
+          "right": "Comme il fait froid, je reste à la maison.",
+          "why": "car هیچ‌وقت اول جمله نمی‌آید؛ علتی که اول جمله است با comme بیان می‌شود."
+        },
+        {
+          "wrong": "Grâce à le recyclage, on jette moins.",
+          "right": "Grâce au recyclage, on jette moins de déchets.",
+          "why": "à و le با هم ادغام می‌شوند و au می‌سازند."
+        },
+        {
+          "wrong": "J'ai réussi à cause de votre aide.",
+          "right": "J'ai réussi grâce à votre aide.",
+          "why": "برای علتِ مثبت grâce à می‌آید؛ à cause de بار منفی یا خنثی دارد."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "___ il fait très froid, on consomme plus d'énergie.", "answer": "Comme", "options": ["Car", "Comme", "Donc", "À cause de"], "fa": "از آن‌جا که هوا خیلی سرد است، انرژی بیشتری مصرف می‌کنیم.", "why": "علتی که اولِ جمله و قبل از نتیجه می‌آید با comme بیان می‌شود؛ car هیچ‌وقت اول جمله نمی‌آید و بعد از à cause de باید اسم بیاید."},
-        {"type": "cloze", "fr": "___ transport en commun, il y a moins de voitures au centre-ville.", "answer": "Grâce au", "options": ["Grâce à", "Grâce au", "Parce que", "Comme"], "fa": "به لطف حمل‌ونقل عمومی، در مرکز شهر ماشین کمتری هست.", "why": "نتیجه مثبت است و بعدش اسم آمده: grâce à + le transport → grâce au."},
-        {"type": "cloze", "fr": "Les sacs en plastique polluent les rivières ; ___, plusieurs villes les ont interdits.", "answer": "par conséquent", "options": ["parce que", "par conséquent", "puisque", "à cause de"], "fa": "کیسه‌های پلاستیکی رودخانه‌ها را آلوده می‌کنند؛ در نتیجه چند شهر آن‌ها را ممنوع کرده‌اند.", "why": "جمله‌ی دوم نتیجه‌ی جمله‌ی اول است، پس کلمه‌ی نتیجه لازم داریم: par conséquent."},
-        {"type": "cloze", "fr": "Nous prenons le métro pour aller au travail, ___ il est plus rapide que l'auto.", "answer": "car", "options": ["donc", "car", "c'est pourquoi", "à cause de"], "fa": "برای رفتن به سر کار مترو سوار می‌شویم، زیرا از ماشین سریع‌تر است.", "why": "جمله‌ی دوم علتِ جمله‌ی اول است، نه نتیجه‌اش؛ car = زیرا، و بعدش جمله می‌آید."},
-        {"type": "cloze", "fr": "Il y avait trop de déchets dans le parc, ___ les résidents ont organisé une journée de nettoyage.", "answer": "c'est pourquoi", "options": ["parce que", "car", "c'est pourquoi", "puisque"], "fa": "در پارک زیادی زباله بود، به همین دلیل اهالی یک روز پاک‌سازی برگزار کردند.", "why": "پاک‌سازی نتیجه‌ی زباله‌های زیاد است، پس c'est pourquoi؛ سه گزینه‌ی دیگر علت را معرفی می‌کنند."},
-        {"type": "cloze", "fr": "___ tu ne te sers plus de ce vélo, donne-le à quelqu'un !", "answer": "Puisque", "options": ["Car", "Donc", "Puisque", "À cause de"], "fa": "حالا که دیگر از این دوچرخه استفاده نمی‌کنی، آن را به کسی بده!", "why": "علتی که هر دو طرف می‌دانند و اول جمله آمده: puisque (حالا که)."},
-        {"type": "choice", "q": "«به لطف کمک شما» (نتیجه‌ی مثبت) به فرانسه:", "options": ["à cause de votre aide", "grâce à votre aide", "parce que votre aide"], "answer": 1, "why": "برای علتِ مثبت grâce à + اسم می‌آید؛ à cause de بار منفی دارد و بعد از parce que باید جمله بیاید."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je reste à la maison parce que la neige.", "Je reste à la maison à cause de il neige.", "Je reste à la maison à cause de la neige."], "answer": 2, "why": "à cause de + اسم (la neige). اگر بخواهی جمله بیاوری باید بگویی parce qu'il neige."},
-        {"type": "order", "fr": "Comme il pleut, je prends l'autobus.", "fa": "چون باران می‌آید، با اتوبوس می‌روم."},
-        {"type": "order", "fr": "Grâce au recyclage, on jette moins de déchets.", "fa": "به لطف بازیافت، زباله‌ی کمتری دور می‌ریزیم."}
+        {
+          "type": "cloze",
+          "fr": "___ il fait très froid, on consomme plus d'énergie.",
+          "answer": "Comme",
+          "options": [
+            "Car",
+            "Comme",
+            "Donc",
+            "À cause de"
+          ],
+          "fa": "از آن‌جا که هوا خیلی سرد است، انرژی بیشتری مصرف می‌کنیم.",
+          "why": "علتی که اولِ جمله و قبل از نتیجه می‌آید با comme بیان می‌شود؛ car هیچ‌وقت اول جمله نمی‌آید و بعد از à cause de باید اسم بیاید."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ transport en commun, il y a moins de voitures au centre-ville.",
+          "answer": "Grâce au",
+          "options": [
+            "Grâce à",
+            "Grâce au",
+            "Parce que",
+            "Comme"
+          ],
+          "fa": "به لطف حمل‌ونقل عمومی، در مرکز شهر ماشین کمتری هست.",
+          "why": "نتیجه مثبت است و بعدش اسم آمده: grâce à + le transport → grâce au."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les sacs en plastique polluent les rivières ; ___, plusieurs villes les ont interdits.",
+          "answer": "par conséquent",
+          "options": [
+            "parce que",
+            "par conséquent",
+            "puisque",
+            "à cause de"
+          ],
+          "fa": "کیسه‌های پلاستیکی رودخانه‌ها را آلوده می‌کنند؛ در نتیجه چند شهر آن‌ها را ممنوع کرده‌اند.",
+          "why": "جمله‌ی دوم نتیجه‌ی جمله‌ی اول است، پس کلمه‌ی نتیجه لازم داریم: par conséquent."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous prenons le métro pour aller au travail, ___ il est plus rapide que l'auto.",
+          "answer": "car",
+          "options": [
+            "donc",
+            "car",
+            "c'est pourquoi",
+            "à cause de"
+          ],
+          "fa": "برای رفتن به سر کار مترو سوار می‌شویم، زیرا از ماشین سریع‌تر است.",
+          "why": "جمله‌ی دوم علتِ جمله‌ی اول است، نه نتیجه‌اش؛ car = زیرا، و بعدش جمله می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y avait trop de déchets dans le parc, ___ les résidents ont organisé une journée de nettoyage.",
+          "answer": "c'est pourquoi",
+          "options": [
+            "parce que",
+            "car",
+            "c'est pourquoi",
+            "puisque"
+          ],
+          "fa": "در پارک زیادی زباله بود، به همین دلیل اهالی یک روز پاک‌سازی برگزار کردند.",
+          "why": "پاک‌سازی نتیجه‌ی زباله‌های زیاد است، پس c'est pourquoi؛ سه گزینه‌ی دیگر علت را معرفی می‌کنند."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ tu ne te sers plus de ce vélo, donne-le à quelqu'un !",
+          "answer": "Puisque",
+          "options": [
+            "Car",
+            "Donc",
+            "Puisque",
+            "À cause de"
+          ],
+          "fa": "حالا که دیگر از این دوچرخه استفاده نمی‌کنی، آن را به کسی بده!",
+          "why": "علتی که هر دو طرف می‌دانند و اول جمله آمده: puisque (حالا که)."
+        },
+        {
+          "type": "choice",
+          "q": "«به لطف کمک شما» (نتیجه‌ی مثبت) به فرانسه:",
+          "options": [
+            "à cause de votre aide",
+            "grâce à votre aide",
+            "parce que votre aide"
+          ],
+          "answer": 1,
+          "why": "برای علتِ مثبت grâce à + اسم می‌آید؛ à cause de بار منفی دارد و بعد از parce que باید جمله بیاید."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je reste à la maison parce que la neige.",
+            "Je reste à la maison à cause de il neige.",
+            "Je reste à la maison à cause de la neige."
+          ],
+          "answer": 2,
+          "why": "à cause de + اسم (la neige). اگر بخواهی جمله بیاوری باید بگویی parce qu'il neige."
+        },
+        {
+          "type": "order",
+          "fr": "Comme il pleut, je prends l'autobus.",
+          "fa": "چون باران می‌آید، با اتوبوس می‌روم."
+        },
+        {
+          "type": "order",
+          "fr": "Grâce au recyclage, on jette moins de déchets.",
+          "fa": "به لطف بازیافت، زباله‌ی کمتری دور می‌ریزیم."
+        }
       ]
     },
     {
-      "title": {"fr": "Pour que + subjonctif", "fa": "بیان هدف: pour que + subjonctif"},
-      "explain": "برای گفتنِ هدف دو ساختار داریم:\n\n**pour + مصدر** وقتی فاعلِ هر دو فعل یکی است (از A2): Je prends mon vélo **pour polluer** moins.\n**pour que + subjonctif** وقتی فاعل‌ها فرق دارند: Je t'explique **pour que tu comprennes**.\n\nخبر خوب: فارسی دقیقاً همین کار را می‌کند. بعد از «تا» یا «برای این‌که» وجه التزامی می‌آوریم: «توضیح می‌دهم تا **بفهمی**». پس هر جا در فارسی «تا + التزامی» داری، در فرانسه pour que + subjonctif بگذار.\n\nیادآوری subjonctif (درس ۳): ریشه‌ی ils در زمان حال + e، es، e، ions، iez، ent. بی‌قاعده‌های پرکاربرد: être → soit، avoir → ait، faire → fasse، pouvoir → puisse، aller → aille، savoir → sache.\n\nاشتباه رایج: «pour que tu comprends» (وجه اخباری) و «Je travaille pour que je gagne ma vie» (فاعل یکی است، پس باید گفت pour gagner ma vie). در متن‌های رسمی afin que هم همین معنی را دارد.",
+      "title": {
+        "fr": "Pour que + subjonctif",
+        "fa": "بیان هدف: pour que + subjonctif"
+      },
+      "explain": "**هدف: pour + مصدر یا pour que + subjonctif؟**\nبرای گفتن هدف («تا…»، «برای این‌که…») دو ساختار داریم و انتخابشان به **فاعل** بستگی دارد. اگر فاعلِ هر دو فعل یکی باشد، **pour + مصدر** (از A2): Je prends mon vélo **pour moins polluer** (من سوار می‌شوم، من کمتر آلوده می‌کنم). اگر فاعل‌ها فرق کنند، **pour que + subjonctif**: Je t'explique **pour que tu comprennes** (من توضیح می‌دهم، تو بفهمی). در نامه و متن رسمی **afin de** + مصدر و **afin que** + subjonctif هم همین معنی را دارند. جلوی il، elle، on و ils حرف e حذف می‌شود: pour qu'il، pour qu'on.\n\n**ساختن subjonctif (مرور)**\nبرای فعل‌های باقاعده، ریشه‌ی ils در زمان حال را بگیر و پایانه‌های e، es، e، ions، iez، ent را اضافه کن: ils comprennent → qu'il comprenne؛ ils entendent → que tu entendes؛ ils durent → qu'ils durent. چند فعل پرکاربرد بی‌قاعده‌اند:\nêtre → que je sois، qu'il soit، qu'ils soient\navoir → que j'aie، qu'il ait، qu'ils aient\nfaire → que je fasse، que vous fassiez\npouvoir → que je puisse، qu'ils puissent\nsavoir → qu'il sache؛ aller → qu'il aille\n\n**مثل فارسی فکر کن**\nخبر خوب: فارسی دقیقاً همین کار را می‌کند. بعد از «تا» یا «برای این‌که» وجه التزامی می‌آوریم: «توضیح می‌دهم تا **بفهمی**»، «سطل می‌گذارند تا مردم **بتوانند** کمپوست درست کنند». پس هر جا در فارسی «تا + فعل التزامی» با فاعلی دیگر داری، در فرانسه pour que + subjonctif بگذار: pour que les résidents **puissent** composter. منفی هم ساده است و ne … pas دور فعل subjonctif می‌آید: pour que vous ne **fassiez** pas d'erreur. بعد از pour que هرگز futur (pourront) یا مصدر (pouvoir) نمی‌آید.\n\n**دو اشتباه رایج**\nاول: وجه اخباری بعد از pour que، مثل «pour que tu comprends»؛ درستش pour que tu **comprennes** است. دوم: pour que با فاعل یکسان، مثل «Je travaille pour que je gagne ma vie». وقتی کسی که کار می‌کند و کسی که پول درمی‌آورد یکی است، باید گفت Je travaille **pour gagner** ma vie. سؤال طلایی قبل از نوشتن: «فاعل فعل دوم همان فاعل فعل اول است؟» اگر بله، pour + مصدر؛ اگر نه، pour que + subjonctif.",
       "table": [
-        ["même sujet : pour + infinitif", "Je prends mon vélo pour polluer moins.", "دوچرخه سوار می‌شوم تا کمتر آلوده کنم."],
-        ["sujets différents : pour que + subjonctif", "Je t'explique pour que tu comprennes.", "برایت توضیح می‌دهم تا بفهمی."],
-        ["être / avoir", "pour qu'il soit / pour qu'il ait", "تا باشد / تا داشته باشد"],
-        ["faire / pouvoir", "pour qu'on fasse / pour qu'on puisse", "تا انجام بدهیم / تا بتوانیم"]
+        [
+          "même sujet : pour + infinitif",
+          "Je prends mon vélo pour moins polluer.",
+          "دوچرخه سوار می‌شوم تا کمتر آلوده کنم."
+        ],
+        [
+          "sujets différents : pour que + subjonctif",
+          "Je t'explique pour que tu comprennes.",
+          "برایت توضیح می‌دهم تا بفهمی."
+        ],
+        [
+          "être",
+          "pour que je sois / qu'il soit / qu'ils soient",
+          "تا باشم / باشد / باشند"
+        ],
+        [
+          "avoir",
+          "pour que j'aie / qu'il ait / qu'ils aient",
+          "تا داشته باشم / داشته باشد / داشته باشند"
+        ],
+        [
+          "faire",
+          "pour que je fasse / que vous fassiez",
+          "تا انجام بدهم / انجام بدهید"
+        ],
+        [
+          "pouvoir",
+          "pour que je puisse / qu'ils puissent",
+          "تا بتوانم / بتوانند"
+        ],
+        [
+          "verbes réguliers",
+          "qu'il comprenne / qu'il entende / qu'ils durent",
+          "تا بفهمد / بشنود / دوام بیاورند"
+        ],
+        [
+          "à l'écrit",
+          "afin de + infinitif / afin que + subjonctif",
+          "= pour / pour que"
+        ]
       ],
       "examples": [
-        {"fr": "La Ville distribue des bacs pour que les résidents puissent composter.", "fa": "شهرداری سطل توزیع می‌کند تا اهالی بتوانند کمپوست درست کنند."},
-        {"fr": "Parlez plus fort pour que tout le monde vous entende.", "fa": "بلندتر حرف بزنید تا همه صدایتان را بشنوند."},
-        {"fr": "Nous réparons nos appareils pour qu'ils durent plus longtemps.", "fa": "وسایلمان را تعمیر می‌کنیم تا بیشتر عمر کنند."}
+        {
+          "fr": "La Ville distribue des bacs pour que les résidents puissent composter.",
+          "fa": "شهرداری سطل توزیع می‌کند تا اهالی بتوانند کمپوست درست کنند."
+        },
+        {
+          "fr": "Parlez plus fort pour que tout le monde vous entende.",
+          "fa": "بلندتر حرف بزنید تا همه صدایتان را بشنوند."
+        },
+        {
+          "fr": "Nous réparons nos appareils pour qu'ils durent plus longtemps.",
+          "fa": "وسایلمان را تعمیر می‌کنیم تا بیشتر عمر کنند."
+        },
+        {
+          "fr": "Les écoles enseignent le tri pour que les élèves aient de bonnes habitudes.",
+          "fa": "مدرسه‌ها تفکیک زباله را یاد می‌دهند تا دانش‌آموزان عادت‌های خوبی داشته باشند."
+        },
+        {
+          "fr": "Je vous montre le bac brun pour que vous ne fassiez pas d'erreur.",
+          "fa": "سطل قهوه‌ای را نشانتان می‌دهم تا اشتباه نکنید."
+        },
+        {
+          "fr": "La Ville publie un guide afin que tout le monde sache trier ses déchets.",
+          "fa": "شهرداری یک راهنما منتشر می‌کند تا همه بدانند چطور زباله‌هایشان را تفکیک کنند."
+        },
+        {
+          "fr": "Je débranche mes appareils pour consommer moins d'énergie.",
+          "fa": "دوشاخه‌ی وسایلم را می‌کشم تا انرژی کمتری مصرف کنم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je t'explique pour que tu comprends.",
+          "right": "Je t'explique pour que tu comprennes.",
+          "why": "بعد از pour que همیشه subjonctif می‌آید، نه وجه اخباری."
+        },
+        {
+          "wrong": "Je travaille pour que je gagne ma vie.",
+          "right": "Je travaille pour gagner ma vie.",
+          "why": "وقتی فاعل هر دو فعل یکی است، pour + مصدر می‌آید، نه pour que."
+        },
+        {
+          "wrong": "On répare ce vélo pour que les enfants peuvent l'utiliser.",
+          "right": "On répare ce vélo pour que les enfants puissent l'utiliser.",
+          "why": "subjonctif فعل pouvoir بی‌قاعده است: qu'ils puissent."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "La Ville installe des bacs pour que les gens ___ recycler plus facilement.", "answer": "puissent", "options": ["peuvent", "puissent", "pourront", "pouvoir"], "fa": "شهرداری سطل نصب می‌کند تا مردم بتوانند راحت‌تر بازیافت کنند.", "why": "بعد از pour que همیشه subjonctif می‌آید: pouvoir → ils puissent."},
-        {"type": "cloze", "fr": "J'éteins le chauffage la nuit pour que la facture ___ moins élevée.", "answer": "soit", "options": ["est", "sera", "soit", "être"], "fa": "شب‌ها شوفاژ را خاموش می‌کنم تا قبض کمتر شود.", "why": "بعد از pour que وجه subjonctif می‌آید؛ برای être می‌شود elle soit."},
-        {"type": "cloze", "fr": "Il faut agir maintenant pour que nos enfants ___ un avenir.", "answer": "aient", "options": ["aient", "ont", "auront", "avoir"], "fa": "باید همین حالا کاری کرد تا بچه‌هایمان آینده‌ای داشته باشند.", "why": "بعد از pour que وجه subjonctif می‌آید؛ برای avoir می‌شود ils aient."},
-        {"type": "cloze", "fr": "Je prends l'autobus ___ réduire ma consommation d'essence.", "answer": "pour", "options": ["pour que", "pour", "parce que", "grâce à"], "fa": "اتوبوس سوار می‌شوم تا مصرف بنزینم را کم کنم.", "why": "فاعلِ هر دو فعل «من» است و بعدش مصدر آمده؛ پس pour + مصدر، نه pour que."},
-        {"type": "cloze", "fr": "Explique-moi les règles du tri pour que je ne ___ pas d'erreur.", "answer": "fasse", "options": ["fais", "ferai", "faire", "fasse"], "fa": "قانون‌های تفکیک را برایم توضیح بده تا اشتباه نکنم.", "why": "بعد از pour que وجه subjonctif می‌آید؛ برای faire می‌شود je fasse."},
-        {"type": "cloze", "fr": "On affiche les règles en trois langues ___ tout le monde comprenne.", "answer": "pour que", "options": ["pour", "parce que", "pour que", "comme"], "fa": "قانون‌ها را به سه زبان می‌زنند تا همه بفهمند.", "why": "comprenne شکل subjonctif است و فاعل‌ها فرق دارند (on / tout le monde)؛ فقط pour que با subjonctif می‌آید."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je travaille pour que je gagne ma vie.", "Je travaille pour gagner ma vie.", "Je travaille pour que gagner ma vie."], "answer": 1, "why": "وقتی فاعلِ هر دو فعل یکی است، pour + مصدر می‌آید."},
-        {"type": "choice", "q": "«تا بچه‌ها بتوانند بازی کنند» به فرانسه:", "options": ["pour que les enfants peuvent jouer", "pour les enfants pouvoir jouer", "pour que les enfants puissent jouer"], "answer": 2, "why": "pour que + subjonctif: pouvoir → puissent، درست مثل «تا بتوانند» در فارسی."},
-        {"type": "order", "fr": "Parle plus fort pour que je t'entende.", "fa": "بلندتر حرف بزن تا صدایت را بشنوم."},
-        {"type": "order", "fr": "Je recycle pour protéger l'environnement.", "fa": "برای محافظت از محیط زیست بازیافت می‌کنم."}
+        {
+          "type": "cloze",
+          "fr": "La Ville installe des bacs pour que les gens ___ recycler plus facilement.",
+          "answer": "puissent",
+          "options": [
+            "peuvent",
+            "puissent",
+            "pourront",
+            "pouvoir"
+          ],
+          "fa": "شهرداری سطل نصب می‌کند تا مردم بتوانند راحت‌تر بازیافت کنند.",
+          "why": "بعد از pour que همیشه subjonctif می‌آید: pouvoir → ils puissent."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'éteins le chauffage la nuit pour que la facture ___ moins élevée.",
+          "answer": "soit",
+          "options": [
+            "est",
+            "sera",
+            "soit",
+            "être"
+          ],
+          "fa": "شب‌ها شوفاژ را خاموش می‌کنم تا قبض کمتر شود.",
+          "why": "بعد از pour que وجه subjonctif می‌آید؛ برای être می‌شود elle soit."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut agir maintenant pour que nos enfants ___ un avenir.",
+          "answer": "aient",
+          "options": [
+            "aient",
+            "ont",
+            "auront",
+            "avoir"
+          ],
+          "fa": "باید همین حالا کاری کرد تا بچه‌هایمان آینده‌ای داشته باشند.",
+          "why": "بعد از pour que وجه subjonctif می‌آید؛ برای avoir می‌شود ils aient."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je prends l'autobus ___ réduire ma consommation d'essence.",
+          "answer": "pour",
+          "options": [
+            "pour que",
+            "pour",
+            "parce que",
+            "grâce à"
+          ],
+          "fa": "اتوبوس سوار می‌شوم تا مصرف بنزینم را کم کنم.",
+          "why": "فاعلِ هر دو فعل «من» است و بعدش مصدر آمده؛ پس pour + مصدر، نه pour que."
+        },
+        {
+          "type": "cloze",
+          "fr": "Explique-moi les règles du tri pour que je ne ___ pas d'erreur.",
+          "answer": "fasse",
+          "options": [
+            "fais",
+            "ferai",
+            "faire",
+            "fasse"
+          ],
+          "fa": "قانون‌های تفکیک را برایم توضیح بده تا اشتباه نکنم.",
+          "why": "بعد از pour que وجه subjonctif می‌آید؛ برای faire می‌شود je fasse."
+        },
+        {
+          "type": "cloze",
+          "fr": "On affiche les règles en trois langues ___ tout le monde comprenne.",
+          "answer": "pour que",
+          "options": [
+            "pour",
+            "parce que",
+            "pour que",
+            "comme"
+          ],
+          "fa": "قانون‌ها را به سه زبان می‌زنند تا همه بفهمند.",
+          "why": "comprenne شکل subjonctif است و فاعل‌ها فرق دارند (on / tout le monde)؛ فقط pour que با subjonctif می‌آید."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je travaille pour que je gagne ma vie.",
+            "Je travaille pour gagner ma vie.",
+            "Je travaille pour que gagner ma vie."
+          ],
+          "answer": 1,
+          "why": "وقتی فاعلِ هر دو فعل یکی است، pour + مصدر می‌آید."
+        },
+        {
+          "type": "choice",
+          "q": "«تا بچه‌ها بتوانند بازی کنند» به فرانسه:",
+          "options": [
+            "pour que les enfants peuvent jouer",
+            "pour les enfants pouvoir jouer",
+            "pour que les enfants puissent jouer"
+          ],
+          "answer": 2,
+          "why": "pour que + subjonctif: pouvoir → puissent، درست مثل «تا بتوانند» در فارسی."
+        },
+        {
+          "type": "order",
+          "fr": "Parle plus fort pour que je t'entende.",
+          "fa": "بلندتر حرف بزن تا صدایت را بشنوم."
+        },
+        {
+          "type": "order",
+          "fr": "Je recycle pour protéger l'environnement.",
+          "fa": "برای محافظت از محیط زیست بازیافت می‌کنم."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Trois bacs derrière l'immeuble", "fa": "سه سطل پشت ساختمان"},
+    "title": {
+      "fr": "Trois bacs derrière l'immeuble",
+      "fa": "سه سطل پشت ساختمان"
+    },
     "context": "فرید تازه به مونترآل آمده و قانون‌های تفکیک زباله را نمی‌داند. از همسایه‌اش ژولی می‌پرسد. به علت‌ها و نتیجه‌هایی که ژولی می‌گوید دقت کن.",
     "lines": [
-      {"s": "A", "name": "Farid", "fr": "Julie, j'ai une question. Pourquoi est-ce qu'il y a trois bacs derrière l'immeuble ?", "fa": "ژولی، یک سؤال دارم. چرا پشت ساختمان سه تا سطل هست؟"},
-      {"s": "B", "name": "Julie", "fr": "Parce qu'ici, on trie les déchets. Le bac bleu, c'est pour le recyclage : le papier, le verre, le plastique. Le brun, c'est pour le compost, et le dernier, pour le reste.", "fa": "چون این‌جا زباله‌ها را تفکیک می‌کنیم. سطل آبی برای بازیافت است: کاغذ، شیشه، پلاستیک. قهوه‌ای برای کمپوست است و آخری برای بقیه‌ی چیزها."},
-      {"s": "A", "name": "Farid", "fr": "Je ne savais pas ! Comme je viens d'arriver, je mets tout dans le même sac. Est-ce grave ?", "fa": "نمی‌دانستم! چون تازه آمده‌ام، همه‌چیز را در یک کیسه می‌ریزم. خیلی بد است؟"},
-      {"s": "B", "name": "Julie", "fr": "Un peu, oui. À cause des erreurs de tri, une partie du recyclage finit à la poubelle. C'est pourquoi la Ville a envoyé un guide à tous les résidents.", "fa": "یک کم، بله. به‌خاطر اشتباه در تفکیک، بخشی از مواد بازیافتی آخرش سر از سطل زباله درمی‌آورد. به همین دلیل شهرداری برای همه‌ی اهالی یک راهنما فرستاده است."},
-      {"s": "A", "name": "Farid", "fr": "Je ne l'ai pas reçu. Tu peux m'expliquer les règles ?", "fa": "به دست من نرسیده. می‌توانی قانون‌ها را برایم توضیح بدهی؟"},
-      {"s": "B", "name": "Julie", "fr": "Bien sûr. Les restes de nourriture vont dans le bac brun. Grâce au compost, notre immeuble jette deux fois moins de déchets qu'avant.", "fa": "البته. باقی‌مانده‌ی غذا در سطل قهوه‌ای می‌رود. به لطف کمپوست، ساختمان ما نصفِ قبل زباله دور می‌ریزد."},
-      {"s": "A", "name": "Farid", "fr": "Deux fois moins ? C'est impressionnant. Et les sacs en plastique ?", "fa": "نصف؟ چشمگیر است. و کیسه‌های پلاستیکی چه؟"},
-      {"s": "B", "name": "Julie", "fr": "On ne peut pas les recycler facilement, donc j'apporte toujours mes sacs réutilisables à l'épicerie.", "fa": "آن‌ها را نمی‌شود راحت بازیافت کرد، برای همین من همیشه کیسه‌های چندبارمصرفم را به بقالی می‌برم."},
-      {"s": "A", "name": "Farid", "fr": "Bonne idée. Moi, j'achète souvent des produits jetables, parce que c'est pratique.", "fa": "فکر خوبی است. من اغلب چیزهای یک‌بارمصرف می‌خرم، چون راحت است."},
-      {"s": "B", "name": "Julie", "fr": "Je comprends, mais ça coûte cher et ça pollue. Puisque tu aimes le café, je vais te prêter une tasse réutilisable pour que tu n'achètes plus de verres en carton.", "fa": "می‌فهمم، ولی هم گران تمام می‌شود هم آلوده می‌کند. حالا که قهوه دوست داری، یک لیوان چندبارمصرف به تو قرض می‌دهم تا دیگر لیوان کاغذی نخری."},
-      {"s": "A", "name": "Farid", "fr": "Merci ! Je vais aussi demander le guide à la Ville et le coller sur le frigo pour que mes colocataires le voient.", "fa": "ممنون! من هم راهنما را از شهرداری می‌گیرم و روی یخچال می‌چسبانم تا هم‌خانه‌هایم هم ببینند."},
-      {"s": "B", "name": "Julie", "fr": "Parfait. Tu vois, chaque petit geste compte.", "fa": "عالی. می‌بینی، هر کار کوچکی مهم است."}
+      {
+        "s": "A",
+        "name": "Farid",
+        "fr": "Julie, j'ai une question. Pourquoi est-ce qu'il y a trois bacs derrière l'immeuble ?",
+        "fa": "ژولی، یک سؤال دارم. چرا پشت ساختمان سه تا سطل هست؟"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Parce qu'ici, on trie les déchets. Le bac bleu, c'est pour le recyclage : le papier, le verre, le plastique. Le brun, c'est pour le compost, et le dernier, pour le reste.",
+        "fa": "چون این‌جا زباله‌ها را تفکیک می‌کنیم. سطل آبی برای بازیافت است: کاغذ، شیشه، پلاستیک. قهوه‌ای برای کمپوست است و آخری برای بقیه‌ی چیزها."
+      },
+      {
+        "s": "A",
+        "name": "Farid",
+        "fr": "Je ne savais pas ! Comme je viens d'arriver, je mets tout dans le même sac. Est-ce grave ?",
+        "fa": "نمی‌دانستم! چون تازه آمده‌ام، همه‌چیز را در یک کیسه می‌ریزم. خیلی بد است؟"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Un peu, oui. À cause des erreurs de tri, une partie du recyclage finit à la poubelle. C'est pourquoi la Ville a envoyé un guide à tous les résidents.",
+        "fa": "یک کم، بله. به‌خاطر اشتباه در تفکیک، بخشی از مواد بازیافتی آخرش سر از سطل زباله درمی‌آورد. به همین دلیل شهرداری برای همه‌ی اهالی یک راهنما فرستاده است."
+      },
+      {
+        "s": "A",
+        "name": "Farid",
+        "fr": "Je ne l'ai pas reçu. Tu peux m'expliquer les règles ?",
+        "fa": "به دست من نرسیده. می‌توانی قانون‌ها را برایم توضیح بدهی؟"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Bien sûr. Les restes de nourriture vont dans le bac brun. Grâce au compost, notre immeuble jette deux fois moins de déchets qu'avant.",
+        "fa": "البته. باقی‌مانده‌ی غذا در سطل قهوه‌ای می‌رود. به لطف کمپوست، ساختمان ما نصفِ قبل زباله دور می‌ریزد."
+      },
+      {
+        "s": "A",
+        "name": "Farid",
+        "fr": "Deux fois moins ? C'est impressionnant. Et les sacs en plastique ?",
+        "fa": "نصف؟ چشمگیر است. و کیسه‌های پلاستیکی چه؟"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "On ne peut pas les recycler facilement, donc j'apporte toujours mes sacs réutilisables à l'épicerie.",
+        "fa": "آن‌ها را نمی‌شود راحت بازیافت کرد، برای همین من همیشه کیسه‌های چندبارمصرفم را به بقالی می‌برم."
+      },
+      {
+        "s": "A",
+        "name": "Farid",
+        "fr": "Bonne idée. Moi, j'achète souvent des produits jetables, parce que c'est pratique.",
+        "fa": "فکر خوبی است. من اغلب چیزهای یک‌بارمصرف می‌خرم، چون راحت است."
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Je comprends, mais ça coûte cher et ça pollue. Puisque tu aimes le café, je vais te prêter une tasse réutilisable pour que tu n'achètes plus de verres en carton.",
+        "fa": "می‌فهمم، ولی هم گران تمام می‌شود هم آلوده می‌کند. حالا که قهوه دوست داری، یک لیوان چندبارمصرف به تو قرض می‌دهم تا دیگر لیوان کاغذی نخری."
+      },
+      {
+        "s": "A",
+        "name": "Farid",
+        "fr": "Merci ! Je vais aussi demander le guide à la Ville et le coller sur le frigo pour que mes colocataires le voient.",
+        "fa": "ممنون! من هم راهنما را از شهرداری می‌گیرم و روی یخچال می‌چسبانم تا هم‌خانه‌هایم هم ببینند."
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Parfait. Tu vois, chaque petit geste compte.",
+        "fa": "عالی. می‌بینی، هر کار کوچکی مهم است."
+      }
     ],
     "questions": [
-      {"q": "Pourquoi Farid pose-t-il des questions à Julie ?", "options": ["Il veut déménager dans un autre immeuble.", "Il ne connaît pas encore les règles du tri.", "Il a perdu le guide de la Ville.", "Il cherche un bac pour son appartement."], "answer": 1, "why": "می‌پرسد «Pourquoi est-ce qu'il y a trois bacs ?» و بعد می‌گوید «Je ne savais pas ! Comme je viens d'arriver…»."},
-      {"q": "Selon Julie, quelle est la conséquence des erreurs de tri ?", "options": ["Une partie des matières recyclables est jetée.", "La Ville donne des amendes aux résidents.", "Les bacs sont retirés de l'immeuble.", "Le loyer augmente."], "answer": 0, "why": "ژولی می‌گوید: «À cause des erreurs de tri, une partie du recyclage finit à la poubelle»."},
-      {"q": "Quel résultat l'immeuble a-t-il obtenu grâce au compost ?", "options": ["Il paie moins de taxes.", "Il a reçu un prix de la Ville.", "Il jette deux fois moins de déchets.", "Il a obtenu un troisième bac."], "answer": 2, "why": "ژولی می‌گوید: «Grâce au compost, notre immeuble jette deux fois moins de déchets qu'avant»."},
-      {"q": "Pourquoi Julie va-t-elle prêter une tasse à Farid ?", "options": ["Parce qu'il a cassé la sienne.", "Pour qu'il boive moins de café.", "Parce qu'elle en a trop chez elle.", "Pour qu'il arrête d'acheter des verres jetables."], "answer": 3, "why": "«je vais te prêter une tasse réutilisable pour que tu n'achètes plus de verres en carton»؛ هدف بعد از pour que آمده است."},
-      {"q": "Que peut-on dire de l'attitude de Farid à la fin de la conversation ?", "options": ["Il est prêt à changer ses habitudes.", "Il trouve les règles trop compliquées.", "Il se moque des conseils de Julie.", "Il préfère continuer comme avant."], "answer": 0, "why": "تشکر می‌کند و می‌گوید راهنما را می‌گیرد و روی یخچال می‌چسباند «pour que mes colocataires le voient»؛ یعنی می‌خواهد خودش و هم‌خانه‌هایش قانون‌ها را رعایت کنند."}
+      {
+        "q": "Pourquoi Farid pose-t-il des questions à Julie ?",
+        "options": [
+          "Il veut déménager dans un autre immeuble.",
+          "Il ne connaît pas encore les règles du tri.",
+          "Il a perdu le guide de la Ville.",
+          "Il cherche un bac pour son appartement."
+        ],
+        "answer": 1,
+        "why": "می‌پرسد «Pourquoi est-ce qu'il y a trois bacs ?» و بعد می‌گوید «Je ne savais pas ! Comme je viens d'arriver…»."
+      },
+      {
+        "q": "Selon Julie, quelle est la conséquence des erreurs de tri ?",
+        "options": [
+          "Une partie des matières recyclables est jetée.",
+          "La Ville donne des amendes aux résidents.",
+          "Les bacs sont retirés de l'immeuble.",
+          "Le loyer augmente."
+        ],
+        "answer": 0,
+        "why": "ژولی می‌گوید: «À cause des erreurs de tri, une partie du recyclage finit à la poubelle»."
+      },
+      {
+        "q": "Quel résultat l'immeuble a-t-il obtenu grâce au compost ?",
+        "options": [
+          "Il paie moins de taxes.",
+          "Il a reçu un prix de la Ville.",
+          "Il jette deux fois moins de déchets.",
+          "Il a obtenu un troisième bac."
+        ],
+        "answer": 2,
+        "why": "ژولی می‌گوید: «Grâce au compost, notre immeuble jette deux fois moins de déchets qu'avant»."
+      },
+      {
+        "q": "Pourquoi Julie va-t-elle prêter une tasse à Farid ?",
+        "options": [
+          "Parce qu'il a cassé la sienne.",
+          "Pour qu'il boive moins de café.",
+          "Parce qu'elle en a trop chez elle.",
+          "Pour qu'il arrête d'acheter des verres jetables."
+        ],
+        "answer": 3,
+        "why": "«je vais te prêter une tasse réutilisable pour que tu n'achètes plus de verres en carton»؛ هدف بعد از pour que آمده است."
+      },
+      {
+        "q": "Que peut-on dire de l'attitude de Farid à la fin de la conversation ?",
+        "options": [
+          "Il est prêt à changer ses habitudes.",
+          "Il trouve les règles trop compliquées.",
+          "Il se moque des conseils de Julie.",
+          "Il préfère continuer comme avant."
+        ],
+        "answer": 0,
+        "why": "تشکر می‌کند و می‌گوید راهنما را می‌گیرد و روی یخچال می‌چسباند «pour que mes colocataires le voient»؛ یعنی می‌خواهد خودش و هم‌خانه‌هایش قانون‌ها را رعایت کنند."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Réparer plutôt que jeter : le succès des cafés-réparation", "fa": "تعمیر به‌جای دور انداختن: موفقیت «کافه‌های تعمیر»"},
+    "title": {
+      "fr": "Réparer plutôt que jeter : le succès des cafés-réparation",
+      "fa": "تعمیر به‌جای دور انداختن: موفقیت «کافه‌های تعمیر»"
+    },
     "kind": "article",
     "fr": "Réparer plutôt que jeter : le succès des cafés-réparation\n\nUn samedi par mois, le sous-sol de la bibliothèque de Sherbrooke se transforme en atelier. Des bénévoles y réparent gratuitement grille-pains, lampes, vélos et vêtements. L'an dernier, grâce à eux, plus de deux tonnes d'objets ont évité la poubelle.\n\nPourquoi un tel succès ? D'abord, à cause de la hausse des prix, beaucoup de familles ne peuvent plus remplacer un appareil à la première panne. Ensuite, les gens sont de plus en plus conscients de la quantité de déchets qu'ils produisent. Comme les appareils modernes sont difficiles à ouvrir, on a souvent besoin d'aide ; c'est pourquoi ces ateliers attirent autant de monde.\n\nLes organisateurs veulent aller plus loin : ils demandent une loi pour que les fabricants soient obligés de vendre des pièces de rechange.\n\nIls ont raison. Un objet réparé, c'est de l'argent économisé et une ressource protégée. Puisque la solution existe, pourquoi continuer à gaspiller ?",
     "fa": "تعمیر به‌جای دور انداختن: موفقیت «کافه‌های تعمیر»\n\nماهی یک شنبه، زیرزمین کتابخانه‌ی شربروک به کارگاه تبدیل می‌شود. داوطلب‌ها آن‌جا توستر، چراغ، دوچرخه و لباس را رایگان تعمیر می‌کنند. سال گذشته، به لطف آن‌ها، بیش از دو تُن وسیله از سطل زباله نجات پیدا کرد.\n\nچرا چنین موفقیتی؟ اول این‌که به‌خاطر بالا رفتن قیمت‌ها، خیلی از خانواده‌ها دیگر نمی‌توانند با اولین خرابی یک وسیله را عوض کنند. دوم این‌که مردم روزبه‌روز بیشتر متوجه مقدار زباله‌ای می‌شوند که تولید می‌کنند. از آن‌جا که باز کردن وسایل امروزی سخت است، آدم اغلب به کمک احتیاج دارد؛ به همین دلیل این کارگاه‌ها این‌همه آدم را جذب می‌کنند.\n\nبرگزارکنندگان می‌خواهند از این هم جلوتر بروند: آن‌ها قانونی می‌خواهند تا سازندگان مجبور شوند قطعه‌ی یدکی بفروشند.\n\nحق با آن‌هاست. هر وسیله‌ای که تعمیر می‌شود یعنی پولی که پس‌انداز شده و منبعی که حفظ شده است. حالا که راه‌حل وجود دارد، چرا به اسراف ادامه بدهیم؟",
     "questions": [
-      {"q": "Que font les bénévoles à la bibliothèque de Sherbrooke ?", "options": ["Ils vendent des appareils usagés.", "Ils réparent des objets sans faire payer.", "Ils recyclent de vieux livres.", "Ils donnent des cours de bricolage payants."], "answer": 1, "why": "در متن آمده است: «Des bénévoles y réparent gratuitement grille-pains, lampes, vélos et vêtements»؛ gratuitement یعنی رایگان."},
-      {"q": "Quelle est une des causes du succès de ces ateliers ?", "options": ["L'augmentation du coût de la vie.", "La fermeture de plusieurs magasins.", "Une nouvelle loi sur les déchets.", "Une campagne de publicité à la télévision."], "answer": 0, "why": "«à cause de la hausse des prix, beaucoup de familles ne peuvent plus remplacer un appareil»؛ یعنی گرانی یکی از علت‌هاست."},
-      {"q": "Pourquoi a-t-on souvent besoin d'aide pour réparer un appareil moderne ?", "options": ["Parce que les pièces coûtent trop cher.", "Parce que les bénévoles l'exigent.", "Parce qu'il est difficile à ouvrir.", "Parce qu'il tombe rarement en panne."], "answer": 2, "why": "علت بعد از comme آمده است: «Comme les appareils modernes sont difficiles à ouvrir, on a souvent besoin d'aide»."},
-      {"q": "Que peut-on comprendre de la demande des organisateurs ?", "options": ["Les fabricants soutiennent déjà les ateliers.", "La loi interdit de réparer ses appareils soi-même.", "Les ateliers vont bientôt fermer.", "Aujourd'hui, il n'est pas toujours possible d'acheter des pièces de rechange."], "answer": 3, "why": "آن‌ها قانونی می‌خواهند «pour que les fabricants soient obligés de vendre des pièces de rechange»؛ پس در حال حاضر سازندگان همیشه قطعه نمی‌فروشند."},
-      {"q": "Quelle est la position de l'auteur de l'article ?", "options": ["Il reste neutre et ne donne pas son avis.", "Il pense que réparer coûte plus cher qu'acheter.", "Il approuve ces ateliers et critique le gaspillage.", "Il préfère le recyclage à la réparation."], "answer": 2, "why": "نویسنده می‌نویسد «Ils ont raison» و با این سؤال تمام می‌کند: «pourquoi continuer à gaspiller ?»."}
+      {
+        "q": "Que font les bénévoles à la bibliothèque de Sherbrooke ?",
+        "options": [
+          "Ils vendent des appareils usagés.",
+          "Ils réparent des objets sans faire payer.",
+          "Ils recyclent de vieux livres.",
+          "Ils donnent des cours de bricolage payants."
+        ],
+        "answer": 1,
+        "why": "در متن آمده است: «Des bénévoles y réparent gratuitement grille-pains, lampes, vélos et vêtements»؛ gratuitement یعنی رایگان."
+      },
+      {
+        "q": "Quelle est une des causes du succès de ces ateliers ?",
+        "options": [
+          "L'augmentation du coût de la vie.",
+          "La fermeture de plusieurs magasins.",
+          "Une nouvelle loi sur les déchets.",
+          "Une campagne de publicité à la télévision."
+        ],
+        "answer": 0,
+        "why": "«à cause de la hausse des prix, beaucoup de familles ne peuvent plus remplacer un appareil»؛ یعنی گرانی یکی از علت‌هاست."
+      },
+      {
+        "q": "Pourquoi a-t-on souvent besoin d'aide pour réparer un appareil moderne ?",
+        "options": [
+          "Parce que les pièces coûtent trop cher.",
+          "Parce que les bénévoles l'exigent.",
+          "Parce qu'il est difficile à ouvrir.",
+          "Parce qu'il tombe rarement en panne."
+        ],
+        "answer": 2,
+        "why": "علت بعد از comme آمده است: «Comme les appareils modernes sont difficiles à ouvrir, on a souvent besoin d'aide»."
+      },
+      {
+        "q": "Que peut-on comprendre de la demande des organisateurs ?",
+        "options": [
+          "Les fabricants soutiennent déjà les ateliers.",
+          "La loi interdit de réparer ses appareils soi-même.",
+          "Les ateliers vont bientôt fermer.",
+          "Aujourd'hui, il n'est pas toujours possible d'acheter des pièces de rechange."
+        ],
+        "answer": 3,
+        "why": "آن‌ها قانونی می‌خواهند «pour que les fabricants soient obligés de vendre des pièces de rechange»؛ پس در حال حاضر سازندگان همیشه قطعه نمی‌فروشند."
+      },
+      {
+        "q": "Quelle est la position de l'auteur de l'article ?",
+        "options": [
+          "Il reste neutre et ne donne pas son avis.",
+          "Il pense que réparer coûte plus cher qu'acheter.",
+          "Il approuve ces ateliers et critique le gaspillage.",
+          "Il préfère le recyclage à la réparation."
+        ],
+        "answer": 2,
+        "why": "نویسنده می‌نویسد «Ils ont raison» و با این سؤال تمام می‌کند: «pourquoi continuer à gaspiller ?»."
+      }
     ]
   },
   "pron": {
     "title": "مصوت‌های تودماغی در کلمه‌های بلند",
     "explain": "واژه‌های این درس پر از مصوت تودماغی‌اند: environnement، consommation، changement، emballage، conséquence. دو نکته:\n\n۱. در مصوت تودماغی حرف n یا m **خوانده نمی‌شود**؛ فقط هوا از بینی هم بیرون می‌آید. فارسی‌زبان‌ها معمولاً یک «ن» واضح می‌گویند («کُنسُماسیُن»)؛ این کار را نکن.\n\n۲. مصوت + n/m فقط وقتی تودماغی است که بعدش **صامت دیگری** یا آخر کلمه باشد. اگر بعدش مصوت بیاید یا n/m دوتایی باشد، تودماغی نیست: در consommation بخش con تودماغی است ولی somm نه؛ در environnement بخش‌های en و ment تودماغی‌اند ولی ronne نه.\n\nکلمه‌های بلند را هجا به هجا و آهسته تمرین کن، بعد سرعت بده.",
     "examples": [
-      {"fr": "l'environnement", "fa": "en و ment تودماغی؛ وسط کلمه «رُن» معمولی است"},
-      {"fr": "la consommation", "fa": "con و tion تودماغی؛ «سُما» معمولی است"},
-      {"fr": "les changements climatiques", "fa": "chan و ments تودماغی؛ در climatiques هیچ مصوت تودماغی نیست"},
-      {"fr": "un emballage important", "fa": "چهار مصوت تودماغی: un، em، im، ant"}
+      {
+        "fr": "l'environnement",
+        "fa": "en و ment تودماغی؛ وسط کلمه «رُن» معمولی است"
+      },
+      {
+        "fr": "la consommation",
+        "fa": "con و tion تودماغی؛ «سُما» معمولی است"
+      },
+      {
+        "fr": "les changements climatiques",
+        "fa": "chan و ments تودماغی؛ در climatiques هیچ مصوت تودماغی نیست"
+      },
+      {
+        "fr": "un emballage important",
+        "fa": "چهار مصوت تودماغی: un، em، im، ant"
+      }
     ]
   },
   "writing": {

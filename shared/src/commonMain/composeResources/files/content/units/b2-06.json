@@ -3,164 +3,1047 @@
   "level": "B2",
   "order": 6,
   "emoji": "🎯",
-  "title": {"fr": "Convaincre avec méthode", "fa": "قانع کردن روش‌مند (بخش B شفاهی TEF)", "en": "Methodical persuasion (TEF speaking B)"},
+  "title": {
+    "fr": "Convaincre avec méthode",
+    "fa": "قانع کردن روش‌مند (بخش B شفاهی TEF)",
+    "en": "Methodical persuasion (TEF speaking B)"
+  },
   "goals": [
     "یک آگهی را برای دوستی که چیزی از آن نمی‌داند معرفی کنم و مزیت‌هایش را متناسب با خودِ او بگویم",
     "ایرادهای او را اول بپذیرم و بعد با مثال رد کنم (certes… mais)",
     "با à moins que و au cas où شرط و تضمین بدهم و با یک پیشنهاد میانه گفت‌وگو را ببندم"
   ],
   "vocab": [
-    {"fr": "le frein", "fa": "مانع؛ عامل بازدارنده", "en": "obstacle; brake", "pos": "n", "g": "m", "ex": {"fr": "Le prix est souvent le principal frein.", "fa": "قیمت اغلب مانع اصلی است."}, "note": "معنی اصلی‌اش «ترمز» است؛ in آخرش خیشومی خوانده می‌شود."},
-    {"fr": "le bienfait", "fa": "فایده؛ اثر مفید", "en": "benefit", "pos": "n", "g": "m", "ex": {"fr": "Les bienfaits du sport sont bien connus.", "fa": "فایده‌های ورزش کاملاً شناخته‌شده است."}},
-    {"fr": "la réticence", "fa": "تردید؛ بی‌میلی", "en": "reluctance", "pos": "n", "g": "f", "ex": {"fr": "Je comprends ta réticence, mais essaie quand même.", "fa": "تردیدت را می‌فهمم، ولی با این حال امتحان کن."}, "note": "صفتِ آن réticent است: Il est réticent."},
-    {"fr": "l'objection", "fa": "ایراد؛ اعتراض", "en": "objection", "pos": "n", "g": "f", "ex": {"fr": "Tu as encore une objection ?", "fa": "باز هم ایرادی داری؟"}},
-    {"fr": "le compromis", "fa": "راه میانه؛ مصالحه", "en": "compromise", "pos": "n", "g": "m", "ex": {"fr": "On peut sûrement trouver un compromis.", "fa": "حتماً می‌شود یک راه میانه پیدا کرد."}, "note": "حرف s آخر خوانده نمی‌شود."},
-    {"fr": "la contrainte", "fa": "محدودیت؛ قید", "en": "constraint", "pos": "n", "g": "f", "ex": {"fr": "Il n'y a aucune contrainte d'horaire.", "fa": "هیچ محدودیت ساعتی وجود ندارد."}},
-    {"fr": "le prétexte", "fa": "بهانه", "en": "excuse; pretext", "pos": "n", "g": "m", "ex": {"fr": "Le froid, c'est juste un prétexte.", "fa": "سرما فقط یک بهانه است."}},
-    {"fr": "l'engagement", "fa": "تعهد", "en": "commitment", "pos": "n", "g": "m", "ex": {"fr": "La première séance est sans engagement.", "fa": "جلسه‌ی اول بدون تعهد است."}, "note": "عبارت sans engagement در آگهی‌ها یعنی مجبور نیستی ادامه بدهی."},
-    {"fr": "la séance d'essai", "fa": "جلسه‌ی آزمایشی", "en": "trial session", "pos": "n", "g": "f", "ex": {"fr": "Viens au moins à la séance d'essai.", "fa": "دست‌کم به جلسه‌ی آزمایشی بیا."}},
-    {"fr": "le déclic", "fa": "جرقه‌ی تصمیم؛ لحظه‌ای که آدم راه می‌افتد", "en": "trigger; the moment it clicks", "pos": "n", "g": "m", "ex": {"fr": "Cette annonce a été le déclic pour moi.", "fa": "این آگهی برای من همان جرقه بود."}},
-    {"fr": "la crainte", "fa": "ترس؛ نگرانی", "en": "fear; worry", "pos": "n", "g": "f", "ex": {"fr": "Ta crainte est tout à fait normale.", "fa": "نگرانی‌ات کاملاً طبیعی است."}, "note": "از فعل craindre می‌آید و سنجیده‌تر از la peur است."},
-    {"fr": "le bémol", "fa": "نکته‌ی منفیِ کوچک؛ «اما»ی ماجرا", "en": "downside; small drawback", "pos": "n", "g": "m", "ex": {"fr": "Seul bémol : il faut se lever tôt.", "fa": "تنها نکته‌ی منفی این است که باید زود بیدار شد."}, "note": "از موسیقی آمده است (علامت بمل). برای قبول کردنِ یک ایراد کوچک عالی است."},
-    {"fr": "convaincant", "fa": "قانع‌کننده", "en": "convincing", "pos": "adj", "ex": {"fr": "Ton argument n'est pas très convaincant.", "fa": "استدلالت خیلی قانع‌کننده نیست."}, "note": "با convaincu (قانع‌شده) اشتباه نشود: Je suis convaincu."},
-    {"fr": "sceptique", "fa": "دیرباور؛ بدبین", "en": "sceptical", "pos": "adj", "ex": {"fr": "Je vois que tu restes sceptique.", "fa": "می‌بینم که هنوز باورت نشده است."}},
-    {"fr": "rentable", "fa": "به‌صرفه", "en": "cost-effective; worthwhile", "pos": "adj", "ex": {"fr": "À deux, l'inscription devient vraiment rentable.", "fa": "دونفره که باشیم، ثبت‌نام واقعاً به‌صرفه می‌شود."}},
-    {"fr": "accessible", "fa": "در دسترس؛ مناسب همه", "en": "accessible; affordable", "pos": "adj", "ex": {"fr": "Ce cours est accessible à tous les débutants.", "fa": "این کلاس برای همه‌ی مبتدی‌ها مناسب است."}},
-    {"fr": "dissuader", "fa": "منصرف کردن", "en": "to dissuade; to put off", "pos": "v", "ex": {"fr": "Ne te laisse pas dissuader par le froid.", "fa": "نگذار سرما منصرفت کند."}, "note": "ساختارش این است: dissuader quelqu'un de faire quelque chose. متضادش persuader است."},
-    {"fr": "inciter", "fa": "ترغیب کردن", "en": "to encourage; to prompt", "pos": "v", "ex": {"fr": "Ce rabais incite les gens à s'inscrire.", "fa": "این تخفیف مردم را به ثبت‌نام ترغیب می‌کند."}, "note": "ساختارش این است: inciter quelqu'un à faire quelque chose."},
-    {"fr": "bénéficier de", "fa": "بهره‌مند شدن از", "en": "to benefit from; to get", "pos": "v", "ex": {"fr": "Tu bénéficies d'un rabais si tu viens avec moi.", "fa": "اگر با من بیایی، از تخفیف بهره‌مند می‌شوی."}},
-    {"fr": "se passer de", "fa": "بدون … سر کردن", "en": "to do without", "pos": "v", "ex": {"fr": "Elle ne peut plus se passer du ski.", "fa": "او دیگر بدون اسکی نمی‌تواند سر کند."}, "note": "با ضمیر en هم می‌آید: Je ne peux plus m'en passer."},
-    {"fr": "se laisser tenter", "fa": "وسوسه شدن؛ دل را به دریا زدن", "en": "to give in to temptation", "pos": "expr", "ex": {"fr": "Allez, laisse-toi tenter, pour une fois !", "fa": "یالا، این یک بار دل را به دریا بزن!"}},
-    {"fr": "valoir la peine", "fa": "ارزشش را داشتن", "en": "to be worth it", "pos": "expr", "ex": {"fr": "Crois-moi, ça vaut vraiment la peine.", "fa": "باور کن، واقعاً ارزشش را دارد."}, "note": "صرف فعل valoir: ça vaut، ça vaudrait. در محاوره می‌گویند: ça vaut le coup."},
-    {"fr": "avoir beau", "fa": "هرچه هم … (بی‌نتیجه)", "en": "however much one …", "pos": "expr", "ex": {"fr": "J'ai beau insister, il refuse toujours.", "fa": "هرچه هم اصرار می‌کنم، باز قبول نمی‌کند."}, "note": "بعد از avoir beau مصدر می‌آید و هیچ ربطی به «زیبا» ندارد: کاری می‌کنی ولی نتیجه نمی‌دهد."},
-    {"fr": "certes", "fa": "البته؛ درست است که", "en": "admittedly; granted", "pos": "adv", "ex": {"fr": "Certes, c'est loin, mais on ira ensemble.", "fa": "درست است که دور است، اما با هم می‌رویم."}, "note": "حرف s آخر خوانده نمی‌شود و تقریباً همیشه بعدش mais می‌آید."},
-    {"fr": "n'empêche que", "fa": "با این حال؛ ولی خب", "en": "all the same; even so", "pos": "expr", "ex": {"fr": "N'empêche que tu devrais essayer.", "fa": "با این حال بهتر است امتحان کنی."}, "note": "محاوره‌ای و خیلی رایج است؛ بعد از قبول کردنِ حرف طرف می‌آید و بعدش وجه اخباری می‌آید."},
-    {"fr": "à moins que", "fa": "مگر اینکه", "en": "unless", "pos": "conj", "ex": {"fr": "Je viendrai, à moins qu'il pleuve.", "fa": "می‌آیم، مگر اینکه باران بیاید."}, "note": "بعد از à moins que فعل التزامی می‌آید."},
-    {"fr": "au cas où", "fa": "اگر یک وقت؛ در صورتی که", "en": "in case", "pos": "conj", "ex": {"fr": "Prends un foulard au cas où il ferait froid.", "fa": "یک شال بردار، اگر یک وقت هوا سرد شد."}, "note": "بعد از au cas où فعل conditionnel می‌آید، نه التزامی."},
-    {"fr": "quitte à", "fa": "حتی اگر لازم شود که", "en": "even if it means", "pos": "prep", "ex": {"fr": "Essaie une fois, quitte à arrêter ensuite.", "fa": "یک بار امتحان کن، حتی اگر بعدش ول کنی."}, "note": "بعد از quitte à مصدر می‌آید."},
-    {"fr": "après tout", "fa": "هرچه باشد؛ بالاخره", "en": "after all", "pos": "adv", "ex": {"fr": "Après tout, tu n'as rien à perdre.", "fa": "هرچه باشد، چیزی برای از دست دادن نداری."}},
-    {"fr": "au pire", "fa": "در بدترین حالت", "en": "at worst", "pos": "expr", "ex": {"fr": "Au pire, tu auras perdu une matinée.", "fa": "در بدترین حالت، یک صبح را از دست داده‌ای."}}
+    {
+      "fr": "le frein",
+      "fa": "مانع؛ عامل بازدارنده",
+      "en": "obstacle; brake",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le prix est souvent le principal frein.",
+        "fa": "قیمت اغلب مانع اصلی است."
+      },
+      "note": "معنی اصلی‌اش «ترمز» است؛ in آخرش خیشومی خوانده می‌شود."
+    },
+    {
+      "fr": "le bienfait",
+      "fa": "فایده؛ اثر مفید",
+      "en": "benefit",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les bienfaits du sport sont bien connus.",
+        "fa": "فایده‌های ورزش کاملاً شناخته‌شده است."
+      }
+    },
+    {
+      "fr": "la réticence",
+      "fa": "تردید؛ بی‌میلی",
+      "en": "reluctance",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je comprends ta réticence, mais essaie quand même.",
+        "fa": "تردیدت را می‌فهمم، ولی با این حال امتحان کن."
+      },
+      "note": "صفتِ آن réticent است: Il est réticent."
+    },
+    {
+      "fr": "l'objection",
+      "fa": "ایراد؛ اعتراض",
+      "en": "objection",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Tu as encore une objection ?",
+        "fa": "باز هم ایرادی داری؟"
+      }
+    },
+    {
+      "fr": "le compromis",
+      "fa": "راه میانه؛ مصالحه",
+      "en": "compromise",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "On peut sûrement trouver un compromis.",
+        "fa": "حتماً می‌شود یک راه میانه پیدا کرد."
+      },
+      "note": "حرف s آخر خوانده نمی‌شود."
+    },
+    {
+      "fr": "la contrainte",
+      "fa": "محدودیت؛ قید",
+      "en": "constraint",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il n'y a aucune contrainte d'horaire.",
+        "fa": "هیچ محدودیت ساعتی وجود ندارد."
+      }
+    },
+    {
+      "fr": "le prétexte",
+      "fa": "بهانه",
+      "en": "excuse; pretext",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le froid, c'est juste un prétexte.",
+        "fa": "سرما فقط یک بهانه است."
+      }
+    },
+    {
+      "fr": "l'engagement",
+      "fa": "تعهد",
+      "en": "commitment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La première séance est sans engagement.",
+        "fa": "جلسه‌ی اول بدون تعهد است."
+      },
+      "note": "عبارت sans engagement در آگهی‌ها یعنی مجبور نیستی ادامه بدهی."
+    },
+    {
+      "fr": "la séance d'essai",
+      "fa": "جلسه‌ی آزمایشی",
+      "en": "trial session",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Viens au moins à la séance d'essai.",
+        "fa": "دست‌کم به جلسه‌ی آزمایشی بیا."
+      }
+    },
+    {
+      "fr": "le déclic",
+      "fa": "جرقه‌ی تصمیم؛ لحظه‌ای که آدم راه می‌افتد",
+      "en": "trigger; the moment it clicks",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cette annonce a été le déclic pour moi.",
+        "fa": "این آگهی برای من همان جرقه بود."
+      }
+    },
+    {
+      "fr": "la crainte",
+      "fa": "ترس؛ نگرانی",
+      "en": "fear; worry",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ta crainte est tout à fait normale.",
+        "fa": "نگرانی‌ات کاملاً طبیعی است."
+      },
+      "note": "از فعل craindre می‌آید و سنجیده‌تر از la peur است."
+    },
+    {
+      "fr": "le bémol",
+      "fa": "نکته‌ی منفیِ کوچک؛ «اما»ی ماجرا",
+      "en": "downside; small drawback",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Seul bémol : il faut se lever tôt.",
+        "fa": "تنها نکته‌ی منفی این است که باید زود بیدار شد."
+      },
+      "note": "از موسیقی آمده است (علامت بمل). برای قبول کردنِ یک ایراد کوچک عالی است."
+    },
+    {
+      "fr": "convaincant",
+      "fa": "قانع‌کننده",
+      "en": "convincing",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ton argument n'est pas très convaincant.",
+        "fa": "استدلالت خیلی قانع‌کننده نیست."
+      },
+      "note": "با convaincu (قانع‌شده) اشتباه نشود: Je suis convaincu."
+    },
+    {
+      "fr": "sceptique",
+      "fa": "دیرباور؛ بدبین",
+      "en": "sceptical",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je vois que tu restes sceptique.",
+        "fa": "می‌بینم که هنوز باورت نشده است."
+      }
+    },
+    {
+      "fr": "rentable",
+      "fa": "به‌صرفه",
+      "en": "cost-effective; worthwhile",
+      "pos": "adj",
+      "ex": {
+        "fr": "À deux, l'inscription devient vraiment rentable.",
+        "fa": "دونفره که باشیم، ثبت‌نام واقعاً به‌صرفه می‌شود."
+      }
+    },
+    {
+      "fr": "accessible",
+      "fa": "در دسترس؛ مناسب همه",
+      "en": "accessible; affordable",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce cours est accessible à tous les débutants.",
+        "fa": "این کلاس برای همه‌ی مبتدی‌ها مناسب است."
+      }
+    },
+    {
+      "fr": "dissuader",
+      "fa": "منصرف کردن",
+      "en": "to dissuade; to put off",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne te laisse pas dissuader par le froid.",
+        "fa": "نگذار سرما منصرفت کند."
+      },
+      "note": "ساختارش این است: dissuader quelqu'un de faire quelque chose. متضادش persuader است."
+    },
+    {
+      "fr": "inciter",
+      "fa": "ترغیب کردن",
+      "en": "to encourage; to prompt",
+      "pos": "v",
+      "ex": {
+        "fr": "Ce rabais incite les gens à s'inscrire.",
+        "fa": "این تخفیف مردم را به ثبت‌نام ترغیب می‌کند."
+      },
+      "note": "ساختارش این است: inciter quelqu'un à faire quelque chose."
+    },
+    {
+      "fr": "bénéficier de",
+      "fa": "بهره‌مند شدن از",
+      "en": "to benefit from; to get",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu bénéficies d'un rabais si tu viens avec moi.",
+        "fa": "اگر با من بیایی، از تخفیف بهره‌مند می‌شوی."
+      }
+    },
+    {
+      "fr": "se passer de",
+      "fa": "بدون … سر کردن",
+      "en": "to do without",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle ne peut plus se passer du ski.",
+        "fa": "او دیگر بدون اسکی نمی‌تواند سر کند."
+      },
+      "note": "با ضمیر en هم می‌آید: Je ne peux plus m'en passer."
+    },
+    {
+      "fr": "se laisser tenter",
+      "fa": "وسوسه شدن؛ دل را به دریا زدن",
+      "en": "to give in to temptation",
+      "pos": "expr",
+      "ex": {
+        "fr": "Allez, laisse-toi tenter, pour une fois !",
+        "fa": "یالا، این یک بار دل را به دریا بزن!"
+      }
+    },
+    {
+      "fr": "valoir la peine",
+      "fa": "ارزشش را داشتن",
+      "en": "to be worth it",
+      "pos": "expr",
+      "ex": {
+        "fr": "Crois-moi, ça vaut vraiment la peine.",
+        "fa": "باور کن، واقعاً ارزشش را دارد."
+      },
+      "note": "صرف فعل valoir: ça vaut، ça vaudrait. در محاوره می‌گویند: ça vaut le coup."
+    },
+    {
+      "fr": "avoir beau",
+      "fa": "هرچه هم … (بی‌نتیجه)",
+      "en": "however much one …",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai beau insister, il refuse toujours.",
+        "fa": "هرچه هم اصرار می‌کنم، باز قبول نمی‌کند."
+      },
+      "note": "بعد از avoir beau مصدر می‌آید و هیچ ربطی به «زیبا» ندارد: کاری می‌کنی ولی نتیجه نمی‌دهد."
+    },
+    {
+      "fr": "certes",
+      "fa": "البته؛ درست است که",
+      "en": "admittedly; granted",
+      "pos": "adv",
+      "ex": {
+        "fr": "Certes, c'est loin, mais on ira ensemble.",
+        "fa": "درست است که دور است، اما با هم می‌رویم."
+      },
+      "note": "حرف s آخر خوانده نمی‌شود و تقریباً همیشه بعدش mais می‌آید."
+    },
+    {
+      "fr": "n'empêche que",
+      "fa": "با این حال؛ ولی خب",
+      "en": "all the same; even so",
+      "pos": "expr",
+      "ex": {
+        "fr": "N'empêche que tu devrais essayer.",
+        "fa": "با این حال بهتر است امتحان کنی."
+      },
+      "note": "محاوره‌ای و خیلی رایج است؛ بعد از قبول کردنِ حرف طرف می‌آید و بعدش وجه اخباری می‌آید."
+    },
+    {
+      "fr": "à moins que",
+      "fa": "مگر اینکه",
+      "en": "unless",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je viendrai, à moins qu'il pleuve.",
+        "fa": "می‌آیم، مگر اینکه باران بیاید."
+      },
+      "note": "بعد از à moins que فعل التزامی می‌آید."
+    },
+    {
+      "fr": "au cas où",
+      "fa": "اگر یک وقت؛ در صورتی که",
+      "en": "in case",
+      "pos": "conj",
+      "ex": {
+        "fr": "Prends un foulard au cas où il ferait froid.",
+        "fa": "یک شال بردار، اگر یک وقت هوا سرد شد."
+      },
+      "note": "بعد از au cas où فعل conditionnel می‌آید، نه التزامی."
+    },
+    {
+      "fr": "quitte à",
+      "fa": "حتی اگر لازم شود که",
+      "en": "even if it means",
+      "pos": "prep",
+      "ex": {
+        "fr": "Essaie une fois, quitte à arrêter ensuite.",
+        "fa": "یک بار امتحان کن، حتی اگر بعدش ول کنی."
+      },
+      "note": "بعد از quitte à مصدر می‌آید."
+    },
+    {
+      "fr": "après tout",
+      "fa": "هرچه باشد؛ بالاخره",
+      "en": "after all",
+      "pos": "adv",
+      "ex": {
+        "fr": "Après tout, tu n'as rien à perdre.",
+        "fa": "هرچه باشد، چیزی برای از دست دادن نداری."
+      }
+    },
+    {
+      "fr": "au pire",
+      "fa": "در بدترین حالت",
+      "en": "at worst",
+      "pos": "expr",
+      "ex": {
+        "fr": "Au pire, tu auras perdu une matinée.",
+        "fa": "در بدترین حالت، یک صبح را از دست داده‌ای."
+      }
+    }
   ],
   "phrases": [
-    {"fr": "Certes, c'est cher, mais ça vaut la peine.", "fa": "درست است که گران است، اما ارزشش را دارد.", "en": "Granted, it's expensive, but it's worth it."},
-    {"fr": "Je comprends ta réticence, mais écoute-moi.", "fa": "تردیدت را می‌فهمم، ولی به حرفم گوش کن.", "en": "I understand your reluctance, but hear me out."},
-    {"fr": "Tu as raison sur ce point.", "fa": "در این مورد حق با توست.", "en": "You're right on that point."},
-    {"fr": "Justement, c'est fait pour les débutants.", "fa": "اتفاقاً برای مبتدی‌ها ساخته شده است.", "en": "That's just it, it's made for beginners."},
-    {"fr": "Au pire, tu arrêtes après une séance.", "fa": "در بدترین حالت، بعد از یک جلسه ول می‌کنی.", "en": "At worst, you stop after one session."},
-    {"fr": "Qu'est-ce que tu as à perdre ?", "fa": "چه چیزی برای از دست دادن داری؟", "en": "What have you got to lose?"},
-    {"fr": "Je te propose un compromis.", "fa": "یک راه میانه به تو پیشنهاد می‌کنم.", "en": "Let me suggest a compromise."},
-    {"fr": "Et au cas où tu changerais d'avis ?", "fa": "و اگر یک وقت نظرت عوض شد چه؟", "en": "And in case you change your mind?"},
-    {"fr": "À moins que tu aies une meilleure idée.", "fa": "مگر اینکه فکر بهتری داشته باشی.", "en": "Unless you have a better idea."},
-    {"fr": "Fais-moi confiance, tu ne le regretteras pas.", "fa": "به من اعتماد کن، پشیمان نمی‌شوی.", "en": "Trust me, you won't regret it."},
-    {"fr": "Allez, laisse-toi tenter !", "fa": "یالا، دل را به دریا بزن!", "en": "Come on, give in!"},
-    {"fr": "Ça te ferait du bien, je t'assure.", "fa": "مطمئن باش برایت خوب است.", "en": "It would do you good, I promise."}
+    {
+      "fr": "Certes, c'est cher, mais ça vaut la peine.",
+      "fa": "درست است که گران است، اما ارزشش را دارد.",
+      "en": "Granted, it's expensive, but it's worth it."
+    },
+    {
+      "fr": "Je comprends ta réticence, mais écoute-moi.",
+      "fa": "تردیدت را می‌فهمم، ولی به حرفم گوش کن.",
+      "en": "I understand your reluctance, but hear me out."
+    },
+    {
+      "fr": "Tu as raison sur ce point.",
+      "fa": "در این مورد حق با توست.",
+      "en": "You're right on that point."
+    },
+    {
+      "fr": "Justement, c'est fait pour les débutants.",
+      "fa": "اتفاقاً برای مبتدی‌ها ساخته شده است.",
+      "en": "That's just it, it's made for beginners."
+    },
+    {
+      "fr": "Au pire, tu arrêtes après une séance.",
+      "fa": "در بدترین حالت، بعد از یک جلسه ول می‌کنی.",
+      "en": "At worst, you stop after one session."
+    },
+    {
+      "fr": "Qu'est-ce que tu as à perdre ?",
+      "fa": "چه چیزی برای از دست دادن داری؟",
+      "en": "What have you got to lose?"
+    },
+    {
+      "fr": "Je te propose un compromis.",
+      "fa": "یک راه میانه به تو پیشنهاد می‌کنم.",
+      "en": "Let me suggest a compromise."
+    },
+    {
+      "fr": "Et au cas où tu changerais d'avis ?",
+      "fa": "و اگر یک وقت نظرت عوض شد چه؟",
+      "en": "And in case you change your mind?"
+    },
+    {
+      "fr": "À moins que tu aies une meilleure idée.",
+      "fa": "مگر اینکه فکر بهتری داشته باشی.",
+      "en": "Unless you have a better idea."
+    },
+    {
+      "fr": "Fais-moi confiance, tu ne le regretteras pas.",
+      "fa": "به من اعتماد کن، پشیمان نمی‌شوی.",
+      "en": "Trust me, you won't regret it."
+    },
+    {
+      "fr": "Allez, laisse-toi tenter !",
+      "fa": "یالا، دل را به دریا بزن!",
+      "en": "Come on, give in!"
+    },
+    {
+      "fr": "Ça te ferait du bien, je t'assure.",
+      "fa": "مطمئن باش برایت خوب است.",
+      "en": "It would do you good, I promise."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Concéder puis réfuter : certes… mais", "fa": "اول قبول، بعد رد: certes… mais"},
-      "explain": "در بخش B آزمون شفاهی، «دوستت» مدام ایراد می‌گیرد. اگر مستقیم بگویی «نه، اشتباه می‌کنی»، بحث قفل می‌شود. روش حرفه‌ای سه قدم دارد:\n\n۱. **قبول کن** که حرفش تا حدی درست است: Certes, … / C'est vrai que … / Tu as raison, … / J'admets que …\n۲. **بچرخان**: mais / pourtant / cependant / sauf que (دوستانه) / n'empêche que\n۳. **جواب بده**، با یک مثال یا عدد مشخص.\n\nCertes, il fait froid, **mais** le club prête tout l'équipement.\n\n**certes** همان «البته / درست است که…» فارسی است و شنونده بعدش منتظر یک mais می‌ماند. کمی سنجیده‌تر از c'est vrai que است، ولی در گفتار هم طبیعی است.\n\nاشتباه رایج: فقط قدم اول را بگویی و جواب ندهی، یا certes را به معنی «حتماً» (certainement) به کار ببری.",
+      "title": {
+        "fr": "Concéder puis réfuter : certes… mais",
+        "fa": "اول قبول، بعد رد: certes… mais"
+      },
+      "explain": "**کاربرد: اول قبول، بعد رد**\nدر بخش B گفتاریِ TEF باید دوستی را قانع کنی و ممتحن مدام ایراد می‌گیرد: «گران است»، «وقت ندارم». بهترین جواب این نیست که بگویی «نه، اشتباه می‌کنی». اول ایراد را **قبول کن**، بعد **جواب بده**. این کار نشان می‌دهد که منطقی و منصفی و زبانت ظریف است؛ در نامه‌ی استدلالیِ بخش نوشتاری هم همین را می‌خواهند. در فارسی می‌گوییم «درسته که دوره، **ولی** با هم می‌ریم». در فرانسه: **Certes**, c'est loin, **mais** on peut y aller ensemble.\n\n**ساختار، قدم به قدم**\n۱. ایراد را بپذیر: **Certes**، **C'est vrai que** یا **Il est vrai que**، **Tu as raison**، **J'admets que**.\n۲. کلمه‌ی تقابل بیاور: **mais**، **cependant** (با این حال)، **pourtant**، **n'empêche que** (با این حال، محاوره‌ای) یا **sauf que** (فقط اینکه).\n۳. دلیلِ خودت را بگو.\nCertes، il est vrai que و cependant سنجیده‌اند و برای نوشتار مناسب‌اند؛ tu as raison… sauf que و n'empêche que برای گفت‌وگوی دوستانه. بعد از همه‌ی این‌ها، از جمله sauf que و n'empêche que، وجه اخباری می‌آید: Sauf que tout **est** prêté.\n\n**certes، bien que یا malgré؟**\nاین سه شبیه‌اند، ولی دستورشان فرق دارد. **certes** قید است: بعدش جمله‌ی عادی و بعد mais. **bien que** حرف ربط است و همیشه **التزامی** می‌خواهد، و بعدش mais نمی‌آید: **Bien que** tu **aies** des doutes, viens. **malgré** فقط **اسم** می‌گیرد: Malgré le prix, … . یادت باشد که بعد از قبول کردن، کلمه‌ی تقابل لازم است، نه کلمه‌ی نتیجه یا علت: donc، par conséquent و c'est pourquoi نتیجه را می‌رسانند، car و puisque علت را، و en effet توضیح را؛ هیچ‌کدام بعد از Certes یا Il est vrai que جای mais یا cependant نمی‌نشینند.\n\n**دامِ فارسی‌زبان‌ها**\nدر فارسی می‌گوییم «**با اینکه** گران است، **ولی** ارزشش را دارد» و دو کلمه‌ی تقابل را با هم می‌آوریم. در فرانسه یکی کافی است: یا Bien que ce **soit** cher, ça vaut la peine، یا Certes, c'est cher, mais ça vaut la peine؛ هرگز bien que… mais. دومین اشتباه: بعد از bien que وجه اخباری گذاشتن (bien que tu as ✗). سومین: بعد از malgré فعل آوردن (malgré il fait froid ✗ ← malgré le froid ✓).",
       "table": [
-        ["Certes, … mais …", "البته …، اما … (سنجیده)"],
-        ["C'est vrai que … mais …", "درست است که …، ولی …"],
-        ["Tu as raison, … Sauf que …", "حق با توست، … فقط اینکه … (دوستانه)"],
-        ["J'admets que … N'empêche que …", "قبول دارم که … با این حال …"],
-        ["Peut-être, mais …", "شاید، ولی …"]
+        [
+          "Certes, … mais …",
+          "البته…، اما…",
+          "سنجیده"
+        ],
+        [
+          "Il est vrai que … ; cependant, …",
+          "درست است که…؛ با این حال…",
+          "سنجیده، نوشتاری"
+        ],
+        [
+          "C'est vrai que … mais …",
+          "درست است که…، ولی…",
+          "معمولی"
+        ],
+        [
+          "Tu as raison, … Sauf que + indicatif",
+          "حق با توست… فقط اینکه…",
+          "دوستانه"
+        ],
+        [
+          "J'admets que … N'empêche que + indicatif",
+          "قبول دارم که… با این حال…",
+          "محاوره‌ای"
+        ],
+        [
+          "Bien que + subjonctif (sans mais)",
+          "با اینکه…",
+          "حرف ربط"
+        ],
+        [
+          "Malgré + nom",
+          "با وجودِ…",
+          "فقط با اسم"
+        ],
+        [
+          "donc, par conséquent, c'est pourquoi / car, en effet",
+          "نتیجه / علت و توضیح، نه تقابل",
+          "بعد از قبول کردن نمی‌آیند"
+        ]
       ],
       "examples": [
-        {"fr": "Certes, c'est loin, mais on peut y aller ensemble.", "fa": "درست است که دور است، اما می‌توانیم با هم برویم."},
-        {"fr": "C'est vrai que tu es occupé, mais c'est seulement une heure.", "fa": "درست است که سرت شلوغ است، ولی فقط یک ساعت است."},
-        {"fr": "Tu as raison, ça coûte cher. Sauf que le matériel est prêté.", "fa": "حق با توست، گران است. فقط اینکه وسایل را امانت می‌دهند."},
-        {"fr": "J'admets que l'hiver est long. N'empêche qu'on peut en profiter.", "fa": "قبول دارم که زمستان طولانی است. با این حال می‌شود از آن لذت برد."}
+        {
+          "fr": "Certes, c'est loin, mais on peut y aller ensemble.",
+          "fa": "درست است که دور است، اما می‌توانیم با هم برویم."
+        },
+        {
+          "fr": "C'est vrai que tu es occupé, mais c'est seulement une heure.",
+          "fa": "درست است که سرت شلوغ است، ولی فقط یک ساعت است."
+        },
+        {
+          "fr": "Il est vrai que le cours est cher ; cependant, la séance d'essai est gratuite.",
+          "fa": "درست است که کلاس گران است؛ با این حال جلسه‌ی آزمایشی رایگان است."
+        },
+        {
+          "fr": "Tu as raison, ça coûte cher. Sauf que le matériel est prêté.",
+          "fa": "حق با توست، گران است. فقط اینکه وسایل را امانت می‌دهند."
+        },
+        {
+          "fr": "J'admets que l'hiver est long. N'empêche qu'on peut en profiter.",
+          "fa": "قبول دارم که زمستان طولانی است. با این حال می‌شود از آن لذت برد."
+        },
+        {
+          "fr": "Bien que tu aies raison sur le prix, ce cours vaut la peine.",
+          "fa": "با اینکه درباره‌ی قیمت حق با توست، این کلاس ارزشش را دارد."
+        },
+        {
+          "fr": "Malgré le prix, beaucoup de gens se laissent tenter.",
+          "fa": "با وجود قیمت، خیلی‌ها وسوسه می‌شوند."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Bien que c'est cher, mais ça vaut la peine.",
+          "right": "Bien que ce soit cher, ça vaut la peine.",
+          "why": "bien que التزامی می‌خواهد و چون خودش تقابل را می‌رساند، mais بعدش نمی‌آید (برخلاف «با اینکه… ولی» در فارسی)."
+        },
+        {
+          "wrong": "Malgré il fait froid, on sort.",
+          "right": "Malgré le froid, on sort.",
+          "why": "بعد از malgré فقط اسم می‌آید، نه جمله."
+        },
+        {
+          "wrong": "Tu as raison. Sauf que tout soit prêté.",
+          "right": "Tu as raison. Sauf que tout est prêté.",
+          "why": "sauf que یعنی «فقط اینکه» و با وجه اخباری می‌آید، نه التزامی."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "___, le cours coûte cher, mais l'équipement est prêté gratuitement.", "answer": "Certes", "options": ["Certes", "Bien que", "Malgré", "Quoique"], "fa": "درست است که کلاس گران است، اما تجهیزات رایگان امانت داده می‌شود.", "why": "certes یک قید مستقل است و بعدش جمله‌ی عادی و سپس mais می‌آید؛ بعد از bien que و quoique التزامی لازم است و بعد از malgré فقط اسم می‌آید."},
-        {"type": "cloze", "fr": "C'est vrai que l'hiver est long, ___ on peut apprendre à l'aimer.", "answer": "mais", "options": ["mais", "car", "donc", "puisque"], "fa": "درست است که زمستان طولانی است، ولی می‌شود یاد گرفت که دوستش داشت.", "why": "بعد از قبول کردن با c'est vrai que، جوابِ مخالف با mais می‌آید."},
-        {"type": "choice", "q": "دوستت می‌گوید وقت ندارد (Je n'ai pas le temps). کدام جواب «اول قبول، بعد رد» است؟", "options": ["Tu dis toujours la même chose.", "Certes, tu es occupé, mais c'est seulement une heure par semaine.", "Donc tu ne viendras pas."], "answer": 1, "why": "در این جواب اول حرف او پذیرفته می‌شود (Certes, tu es occupé) و بعد با mais یک جواب مشخص می‌آید."},
-        {"type": "cloze", "fr": "Tu as raison, les skis coûtent cher. ___ que là, tout est prêté.", "answer": "Sauf", "options": ["Sauf", "Bien", "Pour", "Afin"], "fa": "حق با توست، چوب اسکی گران است. فقط اینکه اینجا همه‌چیز را امانت می‌دهند.", "why": "sauf que با وجه اخباری می‌آید و یعنی «فقط اینکه»؛ بعد از bien que، pour que و afin que التزامی لازم است."},
-        {"type": "cloze", "fr": "Bien que tu ___ des doutes, viens au moins à la séance d'essai.", "answer": "aies", "options": ["aies", "as", "auras", "aurais"], "fa": "با اینکه تردید داری، دست‌کم به جلسه‌ی آزمایشی بیا.", "why": "بعد از bien que همیشه التزامی می‌آید: tu aies."},
-        {"type": "order", "fr": "Tu as raison, mais laisse-moi t'expliquer.", "fa": "حق با توست، ولی بگذار برایت توضیح بدهم."},
-        {"type": "order", "fr": "C'est vrai, mais ça vaut la peine.", "fa": "درست است، ولی ارزشش را دارد."},
-        {"type": "choice", "q": "در جمله‌ی Certes, c'est loin, mais il y a le métro کلمه‌ی certes چه نقشی دارد؟", "options": ["حرف طرف مقابل را قبول می‌کند تا بعد جواب بدهد.", "نتیجه‌گیری می‌کند.", "مخالفت کامل را نشان می‌دهد."], "answer": 0, "why": "certes یعنی «درست است که…»: گوینده اول ایراد را می‌پذیرد و بعد با mais جواب می‌دهد."},
-        {"type": "cloze", "fr": "Il est vrai que tu n'es pas sportif ; ___, ce cours est conçu pour les débutants.", "answer": "cependant", "options": ["cependant", "c'est pourquoi", "par conséquent", "en effet"], "fa": "درست است که ورزشکار نیستی؛ با این حال این کلاس برای مبتدی‌ها طراحی شده است.", "why": "بعد از il est vrai que باید کلمه‌ای بیاید که تقابل را نشان بدهد: cependant. سه گزینه‌ی دیگر علت یا نتیجه را می‌رسانند."},
-        {"type": "cloze", "fr": "Le prix est élevé, je l'admets. N'___ que tu économiseras sur l'équipement.", "answer": "empêche", "options": ["empêche", "importe", "évite", "oublie"], "fa": "قبول دارم که قیمت بالاست. با این حال در خرج تجهیزات صرفه‌جویی می‌کنی.", "why": "عبارت ثابت n'empêche que یعنی «با این حال» و بعد از قبول کردنِ ایراد می‌آید."}
+        {
+          "type": "cloze",
+          "fr": "___, le cours coûte cher, mais l'équipement est prêté gratuitement.",
+          "answer": "Certes",
+          "options": [
+            "Certes",
+            "Bien que",
+            "Malgré",
+            "Quoique"
+          ],
+          "fa": "درست است که کلاس گران است، اما تجهیزات رایگان امانت داده می‌شود.",
+          "why": "certes قید است و بعدش جمله‌ی عادی و سپس mais می‌آید؛ bien que و quoique التزامی می‌خواهند و بعدشان mais نمی‌آید، و malgré فقط اسم می‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est vrai que l'hiver est long, ___ on peut apprendre à l'aimer.",
+          "answer": "mais",
+          "options": [
+            "mais",
+            "car",
+            "donc",
+            "puisque"
+          ],
+          "fa": "درست است که زمستان طولانی است، ولی می‌شود یاد گرفت که دوستش داشت.",
+          "why": "بعد از قبول کردن با c'est vrai que، جوابِ مخالف با mais می‌آید."
+        },
+        {
+          "type": "choice",
+          "q": "دوستت می‌گوید وقت ندارد (Je n'ai pas le temps). کدام جواب «اول قبول، بعد رد» است؟",
+          "options": [
+            "Tu dis toujours la même chose.",
+            "Certes, tu es occupé, mais c'est seulement une heure par semaine.",
+            "Donc tu ne viendras pas."
+          ],
+          "answer": 1,
+          "why": "در این جواب اول حرف او پذیرفته می‌شود (Certes, tu es occupé) و بعد با mais یک جواب مشخص می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu as raison, les skis coûtent cher. ___ que là, tout est prêté.",
+          "answer": "Sauf",
+          "options": [
+            "Sauf",
+            "Bien",
+            "Pour",
+            "Afin"
+          ],
+          "fa": "حق با توست، چوب اسکی گران است. فقط اینکه اینجا همه‌چیز را امانت می‌دهند.",
+          "why": "sauf que با وجه اخباری می‌آید و یعنی «فقط اینکه»؛ بعد از bien que، pour que و afin que التزامی لازم است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Bien que tu ___ des doutes, viens au moins à la séance d'essai.",
+          "answer": "aies",
+          "options": [
+            "aies",
+            "as",
+            "auras",
+            "aurais"
+          ],
+          "fa": "با اینکه تردید داری، دست‌کم به جلسه‌ی آزمایشی بیا.",
+          "why": "بعد از bien que همیشه التزامی می‌آید: tu aies."
+        },
+        {
+          "type": "order",
+          "fr": "Tu as raison, mais laisse-moi t'expliquer.",
+          "fa": "حق با توست، ولی بگذار برایت توضیح بدهم."
+        },
+        {
+          "type": "order",
+          "fr": "C'est vrai, mais ça vaut la peine.",
+          "fa": "درست است، ولی ارزشش را دارد."
+        },
+        {
+          "type": "choice",
+          "q": "در جمله‌ی Certes, c'est loin, mais il y a le métro کلمه‌ی certes چه نقشی دارد؟",
+          "options": [
+            "حرف طرف مقابل را قبول می‌کند تا بعد جواب بدهد.",
+            "نتیجه‌گیری می‌کند.",
+            "مخالفت کامل را نشان می‌دهد."
+          ],
+          "answer": 0,
+          "why": "certes یعنی «درست است که…»: گوینده اول ایراد را می‌پذیرد و بعد با mais جواب می‌دهد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il est vrai que tu n'es pas sportif ; ___, ce cours est conçu pour les débutants.",
+          "answer": "cependant",
+          "options": [
+            "cependant",
+            "c'est pourquoi",
+            "par conséquent",
+            "en effet"
+          ],
+          "fa": "درست است که ورزشکار نیستی؛ با این حال این کلاس برای مبتدی‌ها طراحی شده است.",
+          "why": "بعد از il est vrai que کلمه‌ی تقابل لازم است: cependant. c'est pourquoi و par conséquent نتیجه را می‌رسانند و en effet توضیح را."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le prix est élevé, je l'admets. N'___ que tu économiseras sur l'équipement.",
+          "answer": "empêche",
+          "options": [
+            "empêche",
+            "importe",
+            "évite",
+            "oublie"
+          ],
+          "fa": "قبول دارم که قیمت بالاست. با این حال در خرج تجهیزات صرفه‌جویی می‌کنی.",
+          "why": "عبارت ثابت n'empêche que یعنی «با این حال» و بعد از قبول کردنِ ایراد می‌آید."
+        }
       ]
     },
     {
-      "title": {"fr": "À moins que, au cas où", "fa": "à moins que (مگر اینکه) و au cas où (اگر یک وقت)"},
-      "explain": "دو ابزار برای اینکه حرفت «شرط» و «تضمین» داشته باشد:\n\n**à moins que + التزامی** = «مگر اینکه». یک استثنا را مطرح می‌کند: Je m'inscris demain, à moins que tu **aies** une meilleure idée. در زبان رسمی یک ne اضافه هم می‌آید که منفی نیست: à moins qu'il **ne** pleuve. اگر فاعل دو جمله یکی باشد: **à moins de + مصدر**.\n\n**au cas où + conditionnel** = «اگر یک وقت…؛ محض احتیاط». برای اطمینان دادن عالی است: Au cas où ça ne te **plairait** pas, tu peux arrêter.\n\nاشتباه رایج فارسی‌زبان‌ها: چون در فارسی بعد از «اگر یک وقت» التزامی می‌آید («اگر باران **بیاید**»)، می‌گویند *au cas où il pleuve*. درستش conditionnel است: au cas où il **pleuvrait**. با اسم: **en cas de** pluie.",
+      "title": {
+        "fr": "À moins que, au cas où",
+        "fa": "à moins que (مگر اینکه) و au cas où (اگر یک وقت)"
+      },
+      "explain": "**کاربرد: استثنا و احتیاط**\nوقتی کسی را قانع می‌کنی یا پیشنهادی می‌دهی، باید ترس‌های طرف مقابل را برطرف کنی و شرط‌ها را روشن بگویی. دو ابزارِ مهم داری: **à moins que** یعنی «مگر اینکه»؛ استثنایی که نقشه را به هم می‌زند: On y va samedi, à moins qu'il **fasse** trop froid. **au cas où** یعنی «اگر یک وقت…» یا «محض احتیاط»؛ برای اتفاقی که ممکن است پیش بیاید: Prends un pull au cas où tu **aurais** froid. این دو در بخش گفتاریِ TEF، وقتی تضمین می‌دهی («اگر خوشت نیامد…»)، خیلی به کار می‌آیند.\n\n**à moins que + التزامی**\nبعد از à moins que همیشه **subjonctif** می‌آید: à moins qu'il **fasse**، à moins que tu **aies** peur. در زبانِ سنجیده گاهی یک **ne** قبل از فعل می‌آید: à moins qu'il **ne** fasse trop froid. این ne **منفی نیست** و معنی را عوض نمی‌کند. اگر استثنا کاری است که قبلاً انجام شده، از التزامیِ گذشته استفاده کن (aie، aies، ait + اسم مفعول): à moins que tu **aies changé** d'avis. اگر فاعلِ دو بخش یکی باشد، **à moins de + مصدر** بهتر است: À moins **d'avoir** une urgence, je serai là.\n\n**au cas où + شرطی، en cas de + اسم**\nبعد از au cas où فقط **conditionnel** می‌آید؛ نه التزامی، نه آینده، نه حال: au cas où tu **aurais** froid، au cas où il **pleuvrait**، au cas où tu **n'aimerais pas** ça. قبل از اسم، **en cas de** می‌آید، بدون حرف تعریف: **en cas de** tempête، **en cas d'**annulation. این همان «در صورتِ…» فارسی است و در قراردادها و اطلاعیه‌ها زیاد دیده می‌شود.\n\n**دامِ فارسی‌زبان‌ها: از روی فعل انتخاب کن**\nفارسی برای همه‌ی این‌ها «اگر» یا «مگر اینکه» با فعلِ ساده دارد، برای همین فارسی‌زبان‌ها می‌گویند au cas où il pleuve یا à moins qu'il fait. قاعده را از روی وجه فعل به خاطر بسپار: فعل التزامی است ← à moins que (و همین‌طور bien que، pour que، à condition que)؛ فعل شرطی است ← au cas où؛ فعل اخباری است ← même si یا parce que. پس اگر جای خالی قبل از serait یا aurais است، جواب au cas où است.",
       "table": [
-        ["à moins que + subjonctif", "Je viendrai, à moins qu'il (ne) neige trop.", "مگر اینکه…"],
-        ["à moins de + infinitif", "À moins d'être malade, je viendrai.", "مگر اینکه… (فاعل یکی)"],
-        ["au cas où + conditionnel", "Appelle-moi au cas où tu te perdrais.", "اگر یک وقت…"],
-        ["en cas de + nom", "Remboursement en cas d'annulation.", "در صورتِ…"]
+        [
+          "à moins que + subjonctif",
+          "Je viendrai, à moins qu'il (ne) fasse trop froid.",
+          "مگر اینکه…"
+        ],
+        [
+          "à moins que + subjonctif passé",
+          "… à moins que tu aies changé d'avis.",
+          "مگر اینکه… (کارِ انجام‌شده)"
+        ],
+        [
+          "à moins de + infinitif",
+          "À moins d'avoir une urgence, je serai là.",
+          "مگر اینکه… (فاعل یکی)"
+        ],
+        [
+          "au cas où + conditionnel",
+          "Prends un pull au cas où tu aurais froid.",
+          "اگر یک وقت…"
+        ],
+        [
+          "en cas de + nom (sans article)",
+          "En cas d'annulation, on te rembourse.",
+          "در صورتِ…"
+        ],
+        [
+          "bien que, pour que, à condition que + subjonctif",
+          "même si, parce que + indicatif",
+          "انتخاب از روی وجه فعل"
+        ]
       ],
       "examples": [
-        {"fr": "On y va samedi, à moins qu'il fasse trop froid.", "fa": "شنبه می‌رویم، مگر اینکه هوا خیلی سرد باشد."},
-        {"fr": "À moins d'être malade, je serai là.", "fa": "مگر اینکه مریض باشم، وگرنه آنجا خواهم بود."},
-        {"fr": "Au cas où tu changerais d'avis, appelle-moi.", "fa": "اگر یک وقت نظرت عوض شد، به من زنگ بزن."},
-        {"fr": "En cas d'annulation, le club rembourse tout.", "fa": "در صورت لغو، باشگاه کل مبلغ را پس می‌دهد."}
+        {
+          "fr": "On y va samedi, à moins qu'il fasse trop froid.",
+          "fa": "شنبه می‌رویم، مگر اینکه هوا خیلی سرد باشد."
+        },
+        {
+          "fr": "La séance aura lieu, à moins qu'il ne neige trop.",
+          "fa": "جلسه برگزار می‌شود، مگر اینکه برف خیلی زیادی ببارد."
+        },
+        {
+          "fr": "Je réserve deux places, à moins que tu aies changé d'avis.",
+          "fa": "دو جا رزرو می‌کنم، مگر اینکه نظرت عوض شده باشد."
+        },
+        {
+          "fr": "À moins d'avoir une urgence, je serai là.",
+          "fa": "مگر اینکه کار فوری پیش بیاید، وگرنه آنجا خواهم بود."
+        },
+        {
+          "fr": "Prends un pull au cas où tu aurais froid.",
+          "fa": "یک پلیور بردار، اگر یک وقت سردت شد."
+        },
+        {
+          "fr": "Au cas où tu changerais d'avis, appelle-moi.",
+          "fa": "اگر یک وقت نظرت عوض شد، به من زنگ بزن."
+        },
+        {
+          "fr": "En cas d'annulation, le club rembourse tout.",
+          "fa": "در صورت لغو، باشگاه کل مبلغ را پس می‌دهد."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Au cas où il pleuve, on reste ici.",
+          "right": "Au cas où il pleuvrait, on reste ici.",
+          "why": "بعد از au cas où فقط conditionnel می‌آید، نه التزامی."
+        },
+        {
+          "wrong": "Je viendrai, à moins qu'il fait trop froid.",
+          "right": "Je viendrai, à moins qu'il fasse trop froid.",
+          "why": "à moins que همیشه التزامی می‌خواهد: il fasse."
+        },
+        {
+          "wrong": "Au cas où d'annulation, on te rembourse.",
+          "right": "En cas d'annulation, on te rembourse.",
+          "why": "قبل از اسم en cas de می‌آید؛ au cas où فقط قبل از جمله با فعلِ شرطی می‌آید."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "On ira skier samedi, à moins qu'il ne ___ trop froid.", "answer": "fasse", "options": ["fasse", "fait", "fera", "ferait"], "fa": "شنبه برای اسکی می‌رویم، مگر اینکه هوا خیلی سرد باشد.", "why": "بعد از à moins que التزامی می‌آید: il fasse. این ne منفی نیست."},
-        {"type": "cloze", "fr": "Prends des gants de rechange au cas où tu ___ froid aux mains.", "answer": "aurais", "options": ["aurais", "aies", "auras", "as"], "fa": "یک جفت دستکش اضافه بردار، اگر یک وقت دست‌هایت یخ کرد.", "why": "بعد از au cas où فعل conditionnel می‌آید: tu aurais."},
-        {"type": "cloze", "fr": "Tu peux être remboursé ___ la saison serait annulée.", "answer": "au cas où", "options": ["au cas où", "à moins que", "pour que", "bien que"], "fa": "اگر یک وقت فصل لغو شد، می‌توانی پولت را پس بگیری.", "why": "فعل serait در conditionnel است و فقط au cas où با conditionnel می‌آید؛ سه گزینه‌ی دیگر التزامی می‌خواهند."},
-        {"type": "cloze", "fr": "Je m'inscris avec toi, ___ tu aies changé d'avis.", "answer": "à moins que", "options": ["à moins que", "au cas où", "parce que", "même si"], "fa": "با تو ثبت‌نام می‌کنم، مگر اینکه نظرت عوض شده باشد.", "why": "فعل tu aies changé التزامی است و از بین این گزینه‌ها فقط à moins que التزامی می‌گیرد."},
-        {"type": "cloze", "fr": "À moins ___ une urgence, je serai là samedi matin.", "answer": "d'avoir", "options": ["d'avoir", "que j'ai", "avoir", "que j'aurais"], "fa": "مگر اینکه کار فوری پیش بیاید، وگرنه شنبه‌صبح آنجا هستم.", "why": "وقتی فاعل دو بخش یکی است، ساختار à moins de + مصدر به کار می‌رود."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Au cas où il pleuve, on annule.", "Au cas où il pleuvrait, on annule.", "Au cas où il pleuvra, on annule."], "answer": 1, "why": "بعد از au cas où نه التزامی می‌آید نه آینده؛ فقط conditionnel درست است: il pleuvrait."},
-        {"type": "cloze", "fr": "___ de tempête, la séance est reportée au samedi suivant.", "answer": "En cas", "options": ["En cas", "Au cas où", "À condition", "Dans le cas"], "fa": "در صورت بوران، جلسه به شنبه‌ی بعد موکول می‌شود.", "why": "قبل از اسمِ بدون حرف تعریف، عبارت en cas de می‌آید: en cas de tempête."},
-        {"type": "order", "fr": "Viens, à moins que tu aies peur.", "fa": "بیا، مگر اینکه بترسی."},
-        {"type": "order", "fr": "Appelle-moi au cas où tu serais en retard.", "fa": "اگر یک وقت دیر کردی، به من زنگ بزن."},
-        {"type": "choice", "q": "دوستت می‌ترسد پولش هدر برود. کدام جمله درست است و به او «تضمین» می‌دهد؟", "options": ["Au cas où tu n'aimerais pas ça, tu peux arrêter après l'essai.", "À moins que tu n'aimes pas ça, tu peux arrêter après l'essai.", "Au cas où tu n'aimes pas ça, tu peux arrêter après l'essai."], "answer": 0, "why": "تضمین با au cas où + conditionnel ساخته می‌شود (tu n'aimerais pas)؛ بعد از au cas où زمان حال نمی‌آید، و à moins que معنی «مگر اینکه» می‌دهد که اینجا بی‌معناست."}
+        {
+          "type": "cloze",
+          "fr": "On ira skier samedi, à moins qu'il ne ___ trop froid.",
+          "answer": "fasse",
+          "options": [
+            "fasse",
+            "fait",
+            "fera",
+            "ferait"
+          ],
+          "fa": "شنبه برای اسکی می‌رویم، مگر اینکه هوا خیلی سرد باشد.",
+          "why": "بعد از à moins que التزامی می‌آید: il fasse. این ne که در زبان سنجیده می‌آید منفی نیست."
+        },
+        {
+          "type": "cloze",
+          "fr": "Prends des gants de rechange au cas où tu ___ froid aux mains.",
+          "answer": "aurais",
+          "options": [
+            "aurais",
+            "aies",
+            "auras",
+            "as"
+          ],
+          "fa": "یک جفت دستکش اضافه بردار، اگر یک وقت دست‌هایت یخ کرد.",
+          "why": "بعد از au cas où فعل conditionnel می‌آید: tu aurais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu peux être remboursé ___ la saison serait annulée.",
+          "answer": "au cas où",
+          "options": [
+            "au cas où",
+            "à moins que",
+            "pour que",
+            "bien que"
+          ],
+          "fa": "اگر یک وقت فصل لغو شد، می‌توانی پولت را پس بگیری.",
+          "why": "فعل serait در conditionnel است و فقط au cas où با conditionnel می‌آید؛ سه گزینه‌ی دیگر التزامی می‌خواهند."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je m'inscris avec toi, ___ tu aies changé d'avis.",
+          "answer": "à moins que",
+          "options": [
+            "à moins que",
+            "au cas où",
+            "parce que",
+            "même si"
+          ],
+          "fa": "با تو ثبت‌نام می‌کنم، مگر اینکه نظرت عوض شده باشد.",
+          "why": "tu aies changé التزامیِ گذشته است و از بین این گزینه‌ها فقط à moins que التزامی می‌گیرد؛ au cas où شرطی و parce que و même si اخباری می‌خواهند."
+        },
+        {
+          "type": "cloze",
+          "fr": "À moins ___ une urgence, je serai là samedi matin.",
+          "answer": "d'avoir",
+          "options": [
+            "d'avoir",
+            "que j'ai",
+            "avoir",
+            "que j'aurais"
+          ],
+          "fa": "مگر اینکه کار فوری پیش بیاید، وگرنه شنبه‌صبح آنجا هستم.",
+          "why": "وقتی فاعل دو بخش یکی است، ساختار à moins de + مصدر به کار می‌رود."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Au cas où il pleuve, on annule.",
+            "Au cas où il pleuvrait, on annule.",
+            "Au cas où il pleuvra, on annule."
+          ],
+          "answer": 1,
+          "why": "بعد از au cas où نه التزامی می‌آید نه آینده؛ فقط conditionnel درست است: il pleuvrait."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ de tempête, la séance est reportée au samedi suivant.",
+          "answer": "En cas",
+          "options": [
+            "En cas",
+            "Au cas où",
+            "À condition",
+            "Dans le cas"
+          ],
+          "fa": "در صورت بوران، جلسه به شنبه‌ی بعد موکول می‌شود.",
+          "why": "قبل از اسمِ بدون حرف تعریف، عبارت en cas de می‌آید: en cas de tempête."
+        },
+        {
+          "type": "order",
+          "fr": "Viens, à moins que tu aies peur.",
+          "fa": "بیا، مگر اینکه بترسی."
+        },
+        {
+          "type": "order",
+          "fr": "Appelle-moi au cas où tu serais en retard.",
+          "fa": "اگر یک وقت دیر کردی، به من زنگ بزن."
+        },
+        {
+          "type": "choice",
+          "q": "دوستت می‌ترسد پولش هدر برود. کدام جمله درست است و به او «تضمین» می‌دهد؟",
+          "options": [
+            "Au cas où tu n'aimerais pas ça, tu peux arrêter après l'essai.",
+            "À moins que tu n'aimes pas ça, tu peux arrêter après l'essai.",
+            "Au cas où tu n'aimes pas ça, tu peux arrêter après l'essai."
+          ],
+          "answer": 0,
+          "why": "تضمین با au cas où + conditionnel ساخته می‌شود (tu n'aimerais pas)؛ بعد از au cas où زمان حال نمی‌آید، و à moins que معنی «مگر اینکه» می‌دهد که اینجا بی‌معناست."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Du ski de fond ? Très peu pour moi !", "fa": "اسکی صحرانوردی؟ من یکی نیستم!"},
+    "title": {
+      "fr": "Du ski de fond ? Très peu pour moi !",
+      "fa": "اسکی صحرانوردی؟ من یکی نیستم!"
+    },
     "context": "نیما آگهی یک کلاس اسکی صحرانوردی برای مبتدی‌ها را در مونترآل دیده و می‌خواهد دوستش ژولین را قانع کند که با هم ثبت‌نام کنند. ژولین، مثل آزمونگرِ بخش B، پشت‌سرهم ایراد می‌گیرد.",
     "lines": [
-      {"s": "A", "name": "Nima", "fr": "Salut Julien ! Écoute, j'ai vu une annonce qui m'a fait penser à toi. Un club de plein air offre des cours de ski de fond pour débutants sur le mont Royal, huit séances en janvier et février.", "fa": "سلام ژولین! گوش کن، یک آگهی دیدم که یاد تو افتادم. یک باشگاه طبیعت‌گردی روی کوه مون‌رویال کلاس اسکی صحرانوردی برای مبتدی‌ها گذاشته؛ هشت جلسه در ژانویه و فوریه."},
-      {"s": "B", "name": "Julien", "fr": "Du ski de fond ? Tu me connais, moi, l'hiver, je le passe sur mon divan.", "fa": "اسکی صحرانوردی؟ تو که من را می‌شناسی؛ من زمستان را روی کاناپه می‌گذرانم."},
-      {"s": "A", "name": "Nima", "fr": "Justement ! Tu te plains chaque année que l'hiver te déprime. Là, tu prendrais l'air et un peu de soleil une fois par semaine.", "fa": "اتفاقاً برای همین! هر سال غر می‌زنی که زمستان افسرده‌ات می‌کند. این‌طوری هفته‌ای یک بار هوای تازه و کمی آفتاب می‌گیری."},
-      {"s": "B", "name": "Julien", "fr": "Peut-être, mais il fait moins vingt dehors. Très peu pour moi.", "fa": "شاید، ولی بیرون منفی بیست درجه است. من یکی نیستم."},
-      {"s": "A", "name": "Nima", "fr": "Certes, il fait froid, mais les moniteurs t'apprennent à bien t'habiller, et on se réchauffe vite en bougeant. Ma collègue Isabelle a commencé l'an dernier, elle ne peut plus s'en passer.", "fa": "درست است که هوا سرد است، اما مربی‌ها یادت می‌دهند چطور درست لباس بپوشی، و آدم با حرکت زود گرم می‌شود. همکارم ایزابل پارسال شروع کرد و حالا دیگر بدون آن نمی‌تواند سر کند."},
-      {"s": "B", "name": "Julien", "fr": "Et puis je n'ai pas d'équipement. Ça coûte une fortune, des skis.", "fa": "تازه، من وسیله هم ندارم. چوب اسکی یک عالمه پول می‌خواهد."},
-      {"s": "A", "name": "Nima", "fr": "Tu as raison, acheter des skis, ça coûte cher. Sauf que là, le club prête tout gratuitement : skis, bottes et bâtons.", "fa": "حق با توست، خریدن چوب اسکی گران است. فقط اینکه اینجا باشگاه همه‌چیز را رایگان امانت می‌دهد: چوب، پوتین و باتوم."},
-      {"s": "B", "name": "Julien", "fr": "D'accord, mais le cours, lui, il n'est sûrement pas gratuit.", "fa": "باشد، ولی خودِ کلاس که حتماً مجانی نیست."},
-      {"s": "A", "name": "Nima", "fr": "C'est cent vingt dollars pour huit séances, et seulement quatre-vingt-quinze chacun si on s'inscrit à deux. Ça revient à moins de douze dollars la sortie, moins cher qu'un billet de cinéma.", "fa": "صد و بیست دلار برای هشت جلسه است، و اگر دونفره ثبت‌نام کنیم نفری فقط نود و پنج دلار. یعنی هر جلسه کمتر از دوازده دلار؛ ارزان‌تر از یک بلیت سینما."},
-      {"s": "B", "name": "Julien", "fr": "Je ne sais pas... Je ne suis vraiment pas sportif. Je vais être le dernier du groupe.", "fa": "نمی‌دانم… من واقعاً ورزشکار نیستم. آخرِ گروه می‌مانم."},
-      {"s": "A", "name": "Nima", "fr": "C'est fait pour les débutants, justement, et chacun avance à son rythme. Écoute, je te propose un compromis : la première séance est à l'essai, sans engagement. Viens samedi, et au cas où ça ne te plairait pas, tu arrêtes et je ne t'en reparle plus.", "fa": "اتفاقاً برای مبتدی‌ها ساخته شده و هر کس با سرعت خودش می‌رود. ببین، یک راه میانه پیشنهاد می‌کنم: جلسه‌ی اول آزمایشی و بدون تعهد است. شنبه بیا، و اگر یک وقت خوشت نیامد، ول می‌کنی و من دیگر حرفش را نمی‌زنم."},
-      {"s": "B", "name": "Julien", "fr": "Bon... À moins qu'il y ait une tempête, je veux bien essayer une fois.", "fa": "خب… مگر اینکه بوران باشد، وگرنه حاضرم یک بار امتحان کنم."},
-      {"s": "A", "name": "Nima", "fr": "Parfait ! Je nous inscris ce soir, les places sont limitées. Et après la séance, c'est moi qui t'offre le chocolat chaud.", "fa": "عالی! همین امشب اسم هر دومان را می‌نویسم؛ ظرفیت محدود است. بعد از جلسه هم شکلات داغ مهمان من."}
+      {
+        "s": "A",
+        "name": "Nima",
+        "fr": "Salut Julien ! Écoute, j'ai vu une annonce qui m'a fait penser à toi. Un club de plein air offre des cours de ski de fond pour débutants sur le mont Royal, huit séances en janvier et février.",
+        "fa": "سلام ژولین! گوش کن، یک آگهی دیدم که یاد تو افتادم. یک باشگاه طبیعت‌گردی روی کوه مون‌رویال کلاس اسکی صحرانوردی برای مبتدی‌ها گذاشته؛ هشت جلسه در ژانویه و فوریه."
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Du ski de fond ? Tu me connais, moi, l'hiver, je le passe sur mon divan.",
+        "fa": "اسکی صحرانوردی؟ تو که من را می‌شناسی؛ من زمستان را روی کاناپه می‌گذرانم."
+      },
+      {
+        "s": "A",
+        "name": "Nima",
+        "fr": "Justement ! Tu te plains chaque année que l'hiver te déprime. Là, tu prendrais l'air et un peu de soleil une fois par semaine.",
+        "fa": "اتفاقاً برای همین! هر سال غر می‌زنی که زمستان افسرده‌ات می‌کند. این‌طوری هفته‌ای یک بار هوای تازه و کمی آفتاب می‌گیری."
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Peut-être, mais il fait moins vingt dehors. Très peu pour moi.",
+        "fa": "شاید، ولی بیرون منفی بیست درجه است. من یکی نیستم."
+      },
+      {
+        "s": "A",
+        "name": "Nima",
+        "fr": "Certes, il fait froid, mais les moniteurs t'apprennent à bien t'habiller, et on se réchauffe vite en bougeant. Ma collègue Isabelle a commencé l'an dernier, elle ne peut plus s'en passer.",
+        "fa": "درست است که هوا سرد است، اما مربی‌ها یادت می‌دهند چطور درست لباس بپوشی، و آدم با حرکت زود گرم می‌شود. همکارم ایزابل پارسال شروع کرد و حالا دیگر بدون آن نمی‌تواند سر کند."
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Et puis je n'ai pas d'équipement. Ça coûte une fortune, des skis.",
+        "fa": "تازه، من وسیله هم ندارم. چوب اسکی یک عالمه پول می‌خواهد."
+      },
+      {
+        "s": "A",
+        "name": "Nima",
+        "fr": "Tu as raison, acheter des skis, ça coûte cher. Sauf que là, le club prête tout gratuitement : skis, bottes et bâtons.",
+        "fa": "حق با توست، خریدن چوب اسکی گران است. فقط اینکه اینجا باشگاه همه‌چیز را رایگان امانت می‌دهد: چوب، پوتین و باتوم."
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "D'accord, mais le cours, lui, il n'est sûrement pas gratuit.",
+        "fa": "باشد، ولی خودِ کلاس که حتماً مجانی نیست."
+      },
+      {
+        "s": "A",
+        "name": "Nima",
+        "fr": "C'est cent vingt dollars pour huit séances, et seulement quatre-vingt-quinze chacun si on s'inscrit à deux. Ça revient à moins de douze dollars la sortie, moins cher qu'un billet de cinéma.",
+        "fa": "صد و بیست دلار برای هشت جلسه است، و اگر دونفره ثبت‌نام کنیم نفری فقط نود و پنج دلار. یعنی هر جلسه کمتر از دوازده دلار؛ ارزان‌تر از یک بلیت سینما."
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Je ne sais pas... Je ne suis vraiment pas sportif. Je vais être le dernier du groupe.",
+        "fa": "نمی‌دانم… من واقعاً ورزشکار نیستم. آخرِ گروه می‌مانم."
+      },
+      {
+        "s": "A",
+        "name": "Nima",
+        "fr": "C'est fait pour les débutants, justement, et chacun avance à son rythme. Écoute, je te propose un compromis : la première séance est à l'essai, sans engagement. Viens samedi, et au cas où ça ne te plairait pas, tu arrêtes et je ne t'en reparle plus.",
+        "fa": "اتفاقاً برای مبتدی‌ها ساخته شده و هر کس با سرعت خودش می‌رود. ببین، یک راه میانه پیشنهاد می‌کنم: جلسه‌ی اول آزمایشی و بدون تعهد است. شنبه بیا، و اگر یک وقت خوشت نیامد، ول می‌کنی و من دیگر حرفش را نمی‌زنم."
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Bon... À moins qu'il y ait une tempête, je veux bien essayer une fois.",
+        "fa": "خب… مگر اینکه بوران باشد، وگرنه حاضرم یک بار امتحان کنم."
+      },
+      {
+        "s": "A",
+        "name": "Nima",
+        "fr": "Parfait ! Je nous inscris ce soir, les places sont limitées. Et après la séance, c'est moi qui t'offre le chocolat chaud.",
+        "fa": "عالی! همین امشب اسم هر دومان را می‌نویسم؛ ظرفیت محدود است. بعد از جلسه هم شکلات داغ مهمان من."
+      }
     ],
     "questions": [
-      {"q": "Pourquoi Nima parle-t-il de cette annonce à Julien ?", "options": ["Parce que Julien cherche un sport pour maigrir", "Parce que sa collègue Isabelle le lui a demandé", "Parce qu'il pense que l'activité l'aiderait à mieux vivre l'hiver", "Parce que Julien veut acheter des skis"], "answer": 2, "why": "نیما می‌گوید: «Tu te plains chaque année que l'hiver te déprime. Là, tu prendrais l'air et un peu de soleil»؛ یعنی مزیت را متناسب با مشکلِ خودِ ژولین انتخاب کرده است."},
-      {"q": "Comment Nima répond-il à l'objection du froid ?", "options": ["Il admet le problème, puis explique qu'on apprend à s'en protéger.", "Il affirme qu'il ne fait jamais vraiment froid sur la montagne.", "Il promet de lui prêter des vêtements chauds.", "Il propose d'attendre le mois de février."], "answer": 0, "why": "اول قبول می‌کند («Certes, il fait froid») و بعد جواب می‌دهد: «mais les moniteurs t'apprennent à bien t'habiller, et on se réchauffe vite en bougeant»."},
-      {"q": "Combien Julien paierait-il s'il s'inscrivait avec Nima ?", "options": ["Cent vingt dollars", "Douze dollars", "Rien, le cours est gratuit", "Quatre-vingt-quinze dollars"], "answer": 3, "why": "«seulement quatre-vingt-quinze chacun si on s'inscrit à deux». صد و بیست دلار قیمتِ ثبت‌نام تک‌نفره است و دوازده دلار تقریباً هزینه‌ی هر جلسه."},
-      {"q": "Quel compromis Nima propose-t-il ?", "options": ["Payer lui-même l'inscription de Julien", "Faire une seule séance, puis laisser Julien libre de continuer ou non", "S'inscrire seulement pour le mois de février", "Reporter l'inscription à l'année suivante"], "answer": 1, "why": "نیما می‌گوید: «la première séance est à l'essai, sans engagement. Viens samedi, et au cas où ça ne te plairait pas, tu arrêtes»؛ یعنی فقط یک جلسه، و بعد ژولین آزاد است."},
-      {"q": "Quelle est l'attitude de Julien à la fin de la conversation ?", "options": ["Il est enthousiaste et s'inscrit lui-même.", "Il refuse poliment à cause de la tempête.", "Il accepte d'essayer, mais du bout des lèvres et sous condition.", "Il demande un délai de réflexion jusqu'à samedi."], "answer": 2, "why": "«Bon... À moins qu'il y ait une tempête, je veux bien essayer une fois»: قبول می‌کند، اما با اکراه (Bon...)، با یک شرط (à moins que) و فقط برای یک بار."}
+      {
+        "q": "Pourquoi Nima parle-t-il de cette annonce à Julien ?",
+        "options": [
+          "Parce que Julien cherche un sport pour maigrir",
+          "Parce que sa collègue Isabelle le lui a demandé",
+          "Parce qu'il pense que l'activité l'aiderait à mieux vivre l'hiver",
+          "Parce que Julien veut acheter des skis"
+        ],
+        "answer": 2,
+        "why": "نیما می‌گوید: «Tu te plains chaque année que l'hiver te déprime. Là, tu prendrais l'air et un peu de soleil»؛ یعنی مزیت را متناسب با مشکلِ خودِ ژولین انتخاب کرده است."
+      },
+      {
+        "q": "Comment Nima répond-il à l'objection du froid ?",
+        "options": [
+          "Il admet le problème, puis explique qu'on apprend à s'en protéger.",
+          "Il affirme qu'il ne fait jamais vraiment froid sur la montagne.",
+          "Il promet de lui prêter des vêtements chauds.",
+          "Il propose d'attendre le mois de février."
+        ],
+        "answer": 0,
+        "why": "اول قبول می‌کند («Certes, il fait froid») و بعد جواب می‌دهد: «mais les moniteurs t'apprennent à bien t'habiller, et on se réchauffe vite en bougeant»."
+      },
+      {
+        "q": "Combien Julien paierait-il s'il s'inscrivait avec Nima ?",
+        "options": [
+          "Cent vingt dollars",
+          "Douze dollars",
+          "Rien, le cours est gratuit",
+          "Quatre-vingt-quinze dollars"
+        ],
+        "answer": 3,
+        "why": "«seulement quatre-vingt-quinze chacun si on s'inscrit à deux». صد و بیست دلار قیمتِ ثبت‌نام تک‌نفره است و دوازده دلار تقریباً هزینه‌ی هر جلسه."
+      },
+      {
+        "q": "Quel compromis Nima propose-t-il ?",
+        "options": [
+          "Payer lui-même l'inscription de Julien",
+          "Faire une seule séance, puis laisser Julien libre de continuer ou non",
+          "S'inscrire seulement pour le mois de février",
+          "Reporter l'inscription à l'année suivante"
+        ],
+        "answer": 1,
+        "why": "نیما می‌گوید: «la première séance est à l'essai, sans engagement. Viens samedi, et au cas où ça ne te plairait pas, tu arrêtes»؛ یعنی فقط یک جلسه، و بعد ژولین آزاد است."
+      },
+      {
+        "q": "Quelle est l'attitude de Julien à la fin de la conversation ?",
+        "options": [
+          "Il est enthousiaste et s'inscrit lui-même.",
+          "Il refuse poliment à cause de la tempête.",
+          "Il accepte d'essayer, mais du bout des lèvres et sous condition.",
+          "Il demande un délai de réflexion jusqu'à samedi."
+        ],
+        "answer": 2,
+        "why": "«Bon... À moins qu'il y ait une tempête, je veux bien essayer une fois»: قبول می‌کند، اما با اکراه (Bon...)، با یک شرط (à moins que) و فقط برای یک بار."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Apprivoisez l'hiver !", "fa": "با زمستان آشتی کنید!"},
+    "title": {
+      "fr": "Apprivoisez l'hiver !",
+      "fa": "با زمستان آشتی کنید!"
+    },
     "kind": "annonce",
     "fr": "APPRIVOISEZ L'HIVER !\nInitiation au ski de fond pour adultes débutants\n\nVous trouvez l'hiver interminable ? Rassurez-vous, vous êtes loin d'être seul dans ce cas. Pourtant, ceux qui osent sortir vous le diront : la saison froide passe beaucoup plus vite sur des skis.\n\nLe club de plein air Les Flocons vous propose huit séances d'initiation au parc du Mont-Royal, le samedi matin ou le mercredi soir, du 10 janvier au 28 février.\n\nCe que nous vous offrons :\n- des groupes de huit personnes au maximum, encadrés par des moniteurs certifiés ;\n- le prêt gratuit de l'équipement complet (skis, bottes et bâtons) ;\n- une première séance d'essai sans engagement ;\n- un chocolat chaud au chalet après chaque sortie.\n\nCertes, il fait froid. Mais nos moniteurs vous apprendront à vous habiller en plusieurs couches, et vous verrez qu'on a vite chaud quand on bouge ! Aucune condition physique particulière n'est exigée : chacun avance à son rythme, et personne ne reste derrière.\n\nTarif : 120 $ pour les huit séances, ou 95 $ par personne si vous vous inscrivez à deux. Remboursement intégral au cas où la saison serait annulée faute de neige.\n\nLes places sont limitées : inscrivez-vous avant le 20 décembre sur notre site ou par téléphone.\n\nBouger, respirer, rencontrer du monde : et si c'était ça, le secret pour aimer l'hiver ?",
     "fa": "با زمستان آشتی کنید!\nآموزش مقدماتی اسکی صحرانوردی برای بزرگسالان مبتدی\n\nزمستان به نظرتان تمام‌نشدنی است؟ خیالتان راحت، در این مورد اصلاً تنها نیستید. با این حال، آن‌هایی که جرئت می‌کنند بیرون بروند به شما خواهند گفت: فصل سرما روی چوب اسکی خیلی زودتر می‌گذرد.\n\nباشگاه طبیعت‌گردی «له فلوکُن» هشت جلسه‌ی آموزش مقدماتی در پارک مون‌رویال به شما پیشنهاد می‌کند؛ شنبه‌صبح‌ها یا چهارشنبه‌شب‌ها، از ۱۰ ژانویه تا ۲۸ فوریه.\n\nآنچه به شما ارائه می‌کنیم:\n- گروه‌های حداکثر هشت‌نفره، زیر نظر مربیان دارای گواهی؛\n- امانت رایگانِ تجهیزات کامل (چوب اسکی، پوتین و باتوم)؛\n- جلسه‌ی اولِ آزمایشی و بدون تعهد؛\n- یک شکلات داغ در کلبه بعد از هر برنامه.\n\nالبته که هوا سرد است. اما مربیان ما یادتان می‌دهند چند لایه لباس بپوشید، و خواهید دید که آدم وقتی حرکت می‌کند زود گرم می‌شود! هیچ آمادگی جسمانی خاصی لازم نیست: هر کس با سرعت خودش پیش می‌رود و کسی جا نمی‌ماند.\n\nهزینه: ۱۲۰ دلار برای هشت جلسه، یا نفری ۹۵ دلار اگر دونفره ثبت‌نام کنید. اگر فصل به علت نبودِ برف لغو شود، کل مبلغ برگردانده می‌شود.\n\nظرفیت محدود است: تا پیش از ۲۰ دسامبر در وب‌سایت ما یا تلفنی ثبت‌نام کنید.\n\nتحرک، هوای تازه، آشنایی با آدم‌های جدید: نکند راز دوست داشتنِ زمستان همین باشد؟",
     "questions": [
-      {"q": "À qui cette annonce s'adresse-t-elle principalement ?", "options": ["À des skieurs qui veulent devenir moniteurs certifiés", "À des adultes qui n'ont jamais fait de ski de fond", "À des familles qui cherchent une activité pour enfants", "À des sportifs qui préparent une compétition"], "answer": 1, "why": "عنوان فرعی می‌گوید «pour adultes débutants» و متن اضافه می‌کند: «Aucune condition physique particulière n'est exigée»."},
-      {"q": "Qu'est-ce qui est compris dans le tarif ?", "options": ["Les vêtements chauds en plusieurs couches", "Le transport jusqu'au parc", "Un repas complet au chalet", "Le matériel nécessaire pour skier"], "answer": 3, "why": "«le prêt gratuit de l'équipement complet (skis, bottes et bâtons)». درباره‌ی لباس فقط راهنمایی می‌کنند و در کلبه فقط شکلات داغ می‌دهند."},
-      {"q": "Dans quel cas le club rembourse-t-il les participants ?", "options": ["Si le manque de neige empêche la tenue des séances", "S'il fait trop froid le jour de la sortie", "Si le groupe compte moins de huit personnes", "Si l'inscription est faite après le 20 décembre"], "answer": 0, "why": "«Remboursement intégral au cas où la saison serait annulée faute de neige»؛ یعنی faute de neige = به علت نبودِ برف."},
-      {"q": "Pourquoi l'annonce reconnaît-elle qu'« il fait froid » ?", "options": ["Pour avertir que l'activité comporte des risques", "Pour justifier le prêt de l'équipement", "Pour devancer une objection fréquente et y répondre aussitôt", "Pour décourager les personnes en mauvaise forme"], "answer": 2, "why": "ساختار «Certes, il fait froid. Mais nos moniteurs vous apprendront…» همان روش «اول قبول، بعد رد» است: نویسنده ایرادِ خواننده را پیش‌بینی می‌کند و فوراً جواب می‌دهد."},
-      {"q": "Quel effet le tarif de 95 $ cherche-t-il à produire ?", "options": ["Récompenser ceux qui s'inscrivent tôt", "Offrir un rabais aux membres du club", "Compenser l'annulation de certaines séances", "Inciter les gens à venir accompagnés"], "answer": 3, "why": "«95 $ par personne si vous vous inscrivez à deux»: تخفیف فقط به ثبت‌نام دونفره بسته است، پس هدف این است که هر نفر یک نفر دیگر را هم بیاورد. تاریخ ۲۰ دسامبر فقط مهلت ثبت‌نام است."}
+      {
+        "q": "À qui cette annonce s'adresse-t-elle principalement ?",
+        "options": [
+          "À des skieurs qui veulent devenir moniteurs certifiés",
+          "À des adultes qui n'ont jamais fait de ski de fond",
+          "À des familles qui cherchent une activité pour enfants",
+          "À des sportifs qui préparent une compétition"
+        ],
+        "answer": 1,
+        "why": "عنوان فرعی می‌گوید «pour adultes débutants» و متن اضافه می‌کند: «Aucune condition physique particulière n'est exigée»."
+      },
+      {
+        "q": "Qu'est-ce qui est compris dans le tarif ?",
+        "options": [
+          "Les vêtements chauds en plusieurs couches",
+          "Le transport jusqu'au parc",
+          "Un repas complet au chalet",
+          "Le matériel nécessaire pour skier"
+        ],
+        "answer": 3,
+        "why": "«le prêt gratuit de l'équipement complet (skis, bottes et bâtons)». درباره‌ی لباس فقط راهنمایی می‌کنند و در کلبه فقط شکلات داغ می‌دهند."
+      },
+      {
+        "q": "Dans quel cas le club rembourse-t-il les participants ?",
+        "options": [
+          "Si le manque de neige empêche la tenue des séances",
+          "S'il fait trop froid le jour de la sortie",
+          "Si le groupe compte moins de huit personnes",
+          "Si l'inscription est faite après le 20 décembre"
+        ],
+        "answer": 0,
+        "why": "«Remboursement intégral au cas où la saison serait annulée faute de neige»؛ یعنی faute de neige = به علت نبودِ برف."
+      },
+      {
+        "q": "Pourquoi l'annonce reconnaît-elle qu'« il fait froid » ?",
+        "options": [
+          "Pour avertir que l'activité comporte des risques",
+          "Pour justifier le prêt de l'équipement",
+          "Pour devancer une objection fréquente et y répondre aussitôt",
+          "Pour décourager les personnes en mauvaise forme"
+        ],
+        "answer": 2,
+        "why": "ساختار «Certes, il fait froid. Mais nos moniteurs vous apprendront…» همان روش «اول قبول، بعد رد» است: نویسنده ایرادِ خواننده را پیش‌بینی می‌کند و فوراً جواب می‌دهد."
+      },
+      {
+        "q": "Quel effet le tarif de 95 $ cherche-t-il à produire ?",
+        "options": [
+          "Récompenser ceux qui s'inscrivent tôt",
+          "Offrir un rabais aux membres du club",
+          "Compenser l'annulation de certaines séances",
+          "Inciter les gens à venir accompagnés"
+        ],
+        "answer": 3,
+        "why": "«95 $ par personne si vous vous inscrivez à deux»: تخفیف فقط به ثبت‌نام دونفره بسته است، پس هدف این است که هر نفر یک نفر دیگر را هم بیاورد. تاریخ ۲۰ دسامبر فقط مهلت ثبت‌نام است."
+      }
     ]
   },
   "pron": {
     "title": "آهنگ صدا در «قبول + رد» و سرعت حرف زدن",
     "explain": "در ساختار «اول قبول، بعد رد»، آهنگ صدا نصف کار را انجام می‌دهد:\n\n۱. روی بخشِ قبول (Certes, c'est cher…) صدا **بالا می‌رود و معلق می‌ماند** ↗؛ یعنی «هنوز حرفم تمام نشده».\n۲. یک **مکث کوتاه** قبل از mais.\n۳. بعد از mais صدا محکم **پایین می‌آید** ↘ و روی کلمه‌ی کلیدیِ جوابت تأکید می‌کنی.\n\nاگر هر دو نیمه را با یک آهنگ بگویی، شنونده نمی‌فهمد کدام حرفِ خودِ توست.\n\nسرعت: وقتی «دوستت» مخالفت می‌کند، تند نشو. فرانسه‌ی خوب یعنی گروه‌های کوتاهِ پشت‌سرهم با مکث‌های روشن، نه سرعت زیاد. روی عدد و مثال آهسته‌تر شو تا در ذهن شنونده بماند.",
     "examples": [
-      {"fr": "Certes, c'est cher, mais c'est un investissement.", "fa": "صدا روی cher بالا می‌ماند ↗، مکث، بعد تأکید روی investissement ↘."},
-      {"fr": "Tu as raison, il fait froid. Sauf que tout est prévu.", "fa": "جمله‌ی اول آرام و کوتاه؛ روی tout تأکید کن."},
-      {"fr": "Peut-être, mais essaie au moins une fois.", "fa": "Peut-être معلق می‌ماند ↗؛ تأکید روی une fois ↘."},
-      {"fr": "C'est vrai que c'est loin, mais on y va ensemble.", "fa": "قبل از mais مکث کن و ensemble را کشیده و محکم بگو."}
+      {
+        "fr": "Certes, c'est cher, mais c'est un investissement.",
+        "fa": "صدا روی cher بالا می‌ماند ↗، مکث، بعد تأکید روی investissement ↘."
+      },
+      {
+        "fr": "Tu as raison, il fait froid. Sauf que tout est prévu.",
+        "fa": "جمله‌ی اول آرام و کوتاه؛ روی tout تأکید کن."
+      },
+      {
+        "fr": "Peut-être, mais essaie au moins une fois.",
+        "fa": "Peut-être معلق می‌ماند ↗؛ تأکید روی une fois ↘."
+      },
+      {
+        "fr": "C'est vrai que c'est loin, mais on y va ensemble.",
+        "fa": "قبل از mais مکث کن و ensemble را کشیده و محکم بگو."
+      }
     ]
   },
   "writing": {

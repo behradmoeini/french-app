@@ -3,162 +3,1100 @@
   "level": "B2",
   "order": 10,
   "emoji": "🏛️",
-  "title": {"fr": "Le Canada et la francophonie", "fa": "نهادهای کانادا و فرانکوفونی", "en": "Canada and la francophonie"},
+  "title": {
+    "fr": "Le Canada et la francophonie",
+    "fa": "نهادهای کانادا و فرانکوفونی",
+    "en": "Canada and la francophonie"
+  },
   "goals": [
     "بتوانم گزارش‌های رادیویی به سبک Radio-Canada درباره‌ی زندگی مدنی (مالیات، مهدکودک، نماینده، خدمات) را دنبال کنم",
     "بتوانم اصطلاح‌های پرکاربرد با en و y را بفهمم و به کار ببرم (s'en sortir، y tenir، en vouloir à …)",
     "بتوانم با ساختارهای برجسته‌سازی (Ce qui…, c'est…) بر حرف اصلی‌ام تأکید کنم و شکل‌های محاوره‌ای کبکی را تشخیص بدهم"
   ],
   "vocab": [
-    {"fr": "le député", "fa": "نماینده‌ی مجلس", "en": "member of Parliament; member of the National Assembly", "pos": "n", "g": "m", "ex": {"fr": "Notre députée tient une rencontre publique ce soir.", "fa": "نماینده‌ی ما امشب یک دیدار عمومی برگزار می‌کند."}, "note": "مؤنث: la députée. هم در پارلمان فدرال و هم در مجلس هر استان نماینده وجود دارد."},
-    {"fr": "siéger", "fa": "عضو مجلس یا شورا بودن؛ کرسی داشتن", "en": "to sit (in parliament, on a council)", "pos": "v", "ex": {"fr": "Elle siège au conseil municipal depuis deux ans.", "fa": "او دو سال است که عضو شورای شهر است."}, "note": "از un siège (کرسی، صندلی) می‌آید؛ در صرف، é گاهی è می‌شود: je siège، nous siégeons."},
-    {"fr": "la circonscription", "fa": "حوزه‌ی انتخابیه", "en": "riding; constituency", "pos": "n", "g": "f", "ex": {"fr": "Chaque circonscription élit un seul député.", "fa": "هر حوزه‌ی انتخابیه فقط یک نماینده انتخاب می‌کند."}},
-    {"fr": "le projet de loi", "fa": "لایحه", "en": "bill", "pos": "n", "g": "m", "ex": {"fr": "Le projet de loi sera étudié cet automne.", "fa": "این لایحه پاییز امسال بررسی خواهد شد."}},
-    {"fr": "adopter", "fa": "تصویب کردن؛ پذیرفتن", "en": "to pass (a law); to adopt", "pos": "v", "ex": {"fr": "Les députés ont adopté la loi hier.", "fa": "نمایندگان دیروز قانون را تصویب کردند."}},
-    {"fr": "le palier de gouvernement", "fa": "سطح حکومت (فدرال، استانی، شهری)", "en": "level of government", "pos": "n", "g": "m", "ex": {"fr": "Chaque palier de gouvernement a ses responsabilités.", "fa": "هر سطح حکومت مسئولیت‌های خودش را دارد."}, "note": "این اصطلاح کانادایی است؛ palier در اصل یعنی «پاگرد پله»."},
-    {"fr": "le ministère", "fa": "وزارت؛ وزارتخانه", "en": "ministry; department", "pos": "n", "g": "m", "ex": {"fr": "Le ministère a publié un nouveau guide.", "fa": "وزارتخانه یک راهنمای جدید منتشر کرده است."}},
-    {"fr": "la municipalité", "fa": "شهرداری؛ شهر (به‌عنوان نهاد)", "en": "municipality; town council", "pos": "n", "g": "f", "ex": {"fr": "La municipalité déneige les rues pendant la nuit.", "fa": "شهرداری شب‌ها برف خیابان‌ها را پاک می‌کند."}, "note": "در کبک به‌جای la mairie یا la ville زیاد شنیده می‌شود."},
-    {"fr": "la subvention", "fa": "یارانه؛ کمک مالی دولتی", "en": "grant; subsidy", "pos": "n", "g": "f", "ex": {"fr": "L'organisme a reçu une subvention de la ville.", "fa": "این سازمان از شهر کمک مالی گرفته است."}},
-    {"fr": "les impôts", "fa": "مالیات (بر درآمد)", "en": "(income) taxes", "pos": "n", "g": "m", "ex": {"fr": "Je fais mes impôts moi-même.", "fa": "من خودم اظهارنامه‌ی مالیاتی‌ام را پر می‌کنم."}, "note": "faire ses impôts یعنی «اظهارنامه‌ی مالیاتی را پر کردن». t آخر خوانده نمی‌شود و im صدای خیشومی دارد."},
-    {"fr": "la déclaration de revenus", "fa": "اظهارنامه‌ی مالیاتی", "en": "tax return", "pos": "n", "g": "f", "ex": {"fr": "J'ai envoyé ma déclaration de revenus en ligne.", "fa": "اظهارنامه‌ی مالیاتی‌ام را اینترنتی فرستادم."}},
-    {"fr": "le contribuable", "fa": "مالیات‌دهنده", "en": "taxpayer", "pos": "n", "g": "mf", "ex": {"fr": "Ce sont les contribuables qui paient.", "fa": "این مالیات‌دهندگان هستند که هزینه را می‌پردازند."}, "note": "برای زن می‌گوییم la contribuable؛ خودِ واژه تغییری نمی‌کند."},
-    {"fr": "le REER", "fa": "حساب پس‌انداز بازنشستگی (در کانادا)", "en": "RRSP (registered retirement savings plan)", "pos": "n", "g": "m", "ex": {"fr": "J'ai ouvert un REER à ma banque.", "fa": "در بانکم یک حساب پس‌انداز بازنشستگی باز کرده‌ام."}, "note": "مخفف régime enregistré d'épargne-retraite است و مثل یک کلمه خوانده می‌شود: «رِ اِر»."},
-    {"fr": "cotiser", "fa": "حق عضویت یا حق بیمه پرداختن؛ پس‌انداز واریز کردن", "en": "to contribute; to pay into", "pos": "v", "ex": {"fr": "Elle cotise à son régime de retraite.", "fa": "او به طرح بازنشستگی‌اش پول واریز می‌کند."}, "note": "همیشه با à می‌آید: cotiser à. اسمش la cotisation است."},
-    {"fr": "l'allocation", "fa": "کمک‌هزینه", "en": "allowance; benefit", "pos": "n", "g": "f", "ex": {"fr": "Cette allocation aide les familles à faible revenu.", "fa": "این کمک‌هزینه به خانواده‌های کم‌درآمد کمک می‌کند."}},
-    {"fr": "la garderie", "fa": "مهدکودک", "en": "daycare", "pos": "n", "g": "f", "ex": {"fr": "Nous cherchons une garderie près du bureau.", "fa": "دنبال یک مهدکودک نزدیک محل کار می‌گردیم."}, "note": "این واژه در کانادا رایج است؛ در فرانسه بیشتر la crèche می‌گویند."},
-    {"fr": "la francisation", "fa": "آموزش زبان فرانسه به تازه‌واردان", "en": "French-language training for newcomers", "pos": "n", "g": "f", "ex": {"fr": "Il suit des cours de francisation le soir.", "fa": "او عصرها در کلاس‌های فرانسه‌آموزی شرکت می‌کند."}, "note": "این واژه مخصوص کبک است و در فرانسه به این معنی به کار نمی‌رود."},
-    {"fr": "l'allophone", "fa": "کسی که زبان مادری‌اش نه فرانسه است نه انگلیسی", "en": "allophone (speaker of neither French nor English as a first language)", "pos": "n", "g": "mf", "ex": {"fr": "Les allophones apprennent souvent deux langues.", "fa": "کسانی که زبان مادری‌شان فرانسه یا انگلیسی نیست اغلب دو زبان یاد می‌گیرند."}, "note": "این اصطلاح کانادایی است و کنار francophone و anglophone به کار می‌رود؛ یک فارسی‌زبان در کانادا «allophone» به حساب می‌آید."},
-    {"fr": "le bilinguisme", "fa": "دوزبانگی", "en": "bilingualism", "pos": "n", "g": "m", "ex": {"fr": "Le bilinguisme est un atout au travail.", "fa": "دوزبانه بودن در محیط کار یک امتیاز است."}, "note": "در اینجا gu مثل «گو» خوانده می‌شود: «بی‌لَن‌گوییسم»."},
-    {"fr": "s'établir", "fa": "ساکن شدن؛ مستقر شدن", "en": "to settle", "pos": "v", "ex": {"fr": "Ils se sont établis à Moncton.", "fa": "آن‌ها در مونکتون ساکن شده‌اند."}},
-    {"fr": "la reconnaissance des diplômes", "fa": "به رسمیت شناختن مدارک تحصیلی", "en": "recognition of credentials", "pos": "n", "g": "f", "ex": {"fr": "La reconnaissance des diplômes prend du temps.", "fa": "به رسمیت شناختن مدارک تحصیلی زمان می‌برد."}},
-    {"fr": "l'organisme communautaire", "fa": "سازمان مردم‌نهاد محلی", "en": "community organization", "pos": "n", "g": "m", "ex": {"fr": "Un organisme communautaire aide les familles du quartier.", "fa": "یک سازمان مردم‌نهاد به خانواده‌های محله کمک می‌کند."}},
-    {"fr": "la francophonie", "fa": "جامعه‌ی فرانسوی‌زبانان؛ دنیای فرانسوی‌زبان", "en": "the French-speaking community; the French-speaking world", "pos": "n", "g": "f", "ex": {"fr": "La francophonie canadienne ne se limite pas au Québec.", "fa": "جامعه‌ی فرانسوی‌زبان کانادا به کبک محدود نمی‌شود."}},
-    {"fr": "minoritaire", "fa": "در اقلیت", "en": "in the minority", "pos": "adj", "ex": {"fr": "Le français est minoritaire dans cette province.", "fa": "زبان فرانسه در این استان در اقلیت است."}, "note": "متضاد آن majoritaire است؛ در خبرها زیاد می‌شنوی: les francophones en situation minoritaire."},
-    {"fr": "le recensement", "fa": "سرشماری", "en": "census", "pos": "n", "g": "m", "ex": {"fr": "Le recensement compte aussi les langues parlées.", "fa": "سرشماری زبان‌هایی را که مردم حرف می‌زنند هم می‌شمارد."}},
-    {"fr": "revendiquer", "fa": "مطالبه کردن؛ خواستار شدن", "en": "to demand; to claim", "pos": "v", "ex": {"fr": "Les parents revendiquent une école française.", "fa": "پدر و مادرها خواستار یک مدرسه‌ی فرانسوی‌زبان هستند."}},
-    {"fr": "tenir à", "fa": "اهمیت دادن به؛ اصرار داشتن بر", "en": "to care about; to insist on", "pos": "v", "ex": {"fr": "Elle tient à garder sa langue.", "fa": "برایش مهم است که زبانش را حفظ کند."}, "note": "برای چیزها می‌گوییم j'y tiens، اما برای آدم‌ها je tiens à lui یا à elle."},
-    {"fr": "en vouloir à", "fa": "از کسی دلخور بودن", "en": "to hold a grudge against", "pos": "expr", "ex": {"fr": "Je ne lui en veux pas.", "fa": "من از او دلخور نیستم."}, "note": "شخص با lui یا leur می‌آید و en ثابت می‌ماند: je lui en veux."},
-    {"fr": "s'en sortir", "fa": "از پسِ کاری برآمدن؛ گلیم خود را از آب کشیدن", "en": "to manage; to pull through", "pos": "expr", "ex": {"fr": "Avec deux salaires, on s'en sort.", "fa": "با دو حقوق، از پس زندگی برمی‌آییم."}},
-    {"fr": "s'y connaître", "fa": "سررشته داشتن؛ وارد بودن", "en": "to know a lot about", "pos": "expr", "ex": {"fr": "Elle s'y connaît en informatique.", "fa": "او از کامپیوتر سررشته دارد."}, "note": "زمینه‌ی تخصص با en می‌آید: s'y connaître en impôts."}
+    {
+      "fr": "le député",
+      "fa": "نماینده‌ی مجلس",
+      "en": "member of Parliament; member of the National Assembly",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Notre députée tient une rencontre publique ce soir.",
+        "fa": "نماینده‌ی ما امشب یک دیدار عمومی برگزار می‌کند."
+      },
+      "note": "مؤنث: la députée. هم در پارلمان فدرال و هم در مجلس هر استان نماینده وجود دارد."
+    },
+    {
+      "fr": "siéger",
+      "fa": "عضو مجلس یا شورا بودن؛ کرسی داشتن",
+      "en": "to sit (in parliament, on a council)",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle siège au conseil municipal depuis deux ans.",
+        "fa": "او دو سال است که عضو شورای شهر است."
+      },
+      "note": "از un siège (کرسی، صندلی) می‌آید؛ در صرف، é گاهی è می‌شود: je siège، nous siégeons."
+    },
+    {
+      "fr": "la circonscription",
+      "fa": "حوزه‌ی انتخابیه",
+      "en": "riding; constituency",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Chaque circonscription élit un seul député.",
+        "fa": "هر حوزه‌ی انتخابیه فقط یک نماینده انتخاب می‌کند."
+      }
+    },
+    {
+      "fr": "le projet de loi",
+      "fa": "لایحه",
+      "en": "bill",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le projet de loi sera étudié cet automne.",
+        "fa": "این لایحه پاییز امسال بررسی خواهد شد."
+      }
+    },
+    {
+      "fr": "adopter",
+      "fa": "تصویب کردن؛ پذیرفتن",
+      "en": "to pass (a law); to adopt",
+      "pos": "v",
+      "ex": {
+        "fr": "Les députés ont adopté la loi hier.",
+        "fa": "نمایندگان دیروز قانون را تصویب کردند."
+      }
+    },
+    {
+      "fr": "le palier de gouvernement",
+      "fa": "سطح حکومت (فدرال، استانی، شهری)",
+      "en": "level of government",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Chaque palier de gouvernement a ses responsabilités.",
+        "fa": "هر سطح حکومت مسئولیت‌های خودش را دارد."
+      },
+      "note": "این اصطلاح کانادایی است؛ palier در اصل یعنی «پاگرد پله»."
+    },
+    {
+      "fr": "le ministère",
+      "fa": "وزارت؛ وزارتخانه",
+      "en": "ministry; department",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le ministère a publié un nouveau guide.",
+        "fa": "وزارتخانه یک راهنمای جدید منتشر کرده است."
+      }
+    },
+    {
+      "fr": "la municipalité",
+      "fa": "شهرداری؛ شهر (به‌عنوان نهاد)",
+      "en": "municipality; town council",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La municipalité déneige les rues pendant la nuit.",
+        "fa": "شهرداری شب‌ها برف خیابان‌ها را پاک می‌کند."
+      },
+      "note": "در کبک به‌جای la mairie یا la ville زیاد شنیده می‌شود."
+    },
+    {
+      "fr": "la subvention",
+      "fa": "یارانه؛ کمک مالی دولتی",
+      "en": "grant; subsidy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'organisme a reçu une subvention de la ville.",
+        "fa": "این سازمان از شهر کمک مالی گرفته است."
+      }
+    },
+    {
+      "fr": "les impôts",
+      "fa": "مالیات (بر درآمد)",
+      "en": "(income) taxes",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je fais mes impôts moi-même.",
+        "fa": "من خودم اظهارنامه‌ی مالیاتی‌ام را پر می‌کنم."
+      },
+      "note": "faire ses impôts یعنی «اظهارنامه‌ی مالیاتی را پر کردن». t آخر خوانده نمی‌شود و im صدای خیشومی دارد."
+    },
+    {
+      "fr": "la déclaration de revenus",
+      "fa": "اظهارنامه‌ی مالیاتی",
+      "en": "tax return",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai envoyé ma déclaration de revenus en ligne.",
+        "fa": "اظهارنامه‌ی مالیاتی‌ام را اینترنتی فرستادم."
+      }
+    },
+    {
+      "fr": "le contribuable",
+      "fa": "مالیات‌دهنده",
+      "en": "taxpayer",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Ce sont les contribuables qui paient.",
+        "fa": "این مالیات‌دهندگان هستند که هزینه را می‌پردازند."
+      },
+      "note": "برای زن می‌گوییم la contribuable؛ خودِ واژه تغییری نمی‌کند."
+    },
+    {
+      "fr": "le REER",
+      "fa": "حساب پس‌انداز بازنشستگی (در کانادا)",
+      "en": "RRSP (registered retirement savings plan)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai ouvert un REER à ma banque.",
+        "fa": "در بانکم یک حساب پس‌انداز بازنشستگی باز کرده‌ام."
+      },
+      "note": "مخفف régime enregistré d'épargne-retraite است و مثل یک کلمه خوانده می‌شود: «رِ اِر»."
+    },
+    {
+      "fr": "cotiser",
+      "fa": "حق عضویت یا حق بیمه پرداختن؛ پس‌انداز واریز کردن",
+      "en": "to contribute; to pay into",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle cotise à son régime de retraite.",
+        "fa": "او به طرح بازنشستگی‌اش پول واریز می‌کند."
+      },
+      "note": "همیشه با à می‌آید: cotiser à. اسمش la cotisation است."
+    },
+    {
+      "fr": "l'allocation",
+      "fa": "کمک‌هزینه",
+      "en": "allowance; benefit",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette allocation aide les familles à faible revenu.",
+        "fa": "این کمک‌هزینه به خانواده‌های کم‌درآمد کمک می‌کند."
+      }
+    },
+    {
+      "fr": "la garderie",
+      "fa": "مهدکودک",
+      "en": "daycare",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Nous cherchons une garderie près du bureau.",
+        "fa": "دنبال یک مهدکودک نزدیک محل کار می‌گردیم."
+      },
+      "note": "این واژه در کانادا رایج است؛ در فرانسه بیشتر la crèche می‌گویند."
+    },
+    {
+      "fr": "la francisation",
+      "fa": "آموزش زبان فرانسه به تازه‌واردان",
+      "en": "French-language training for newcomers",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il suit des cours de francisation le soir.",
+        "fa": "او عصرها در کلاس‌های فرانسه‌آموزی شرکت می‌کند."
+      },
+      "note": "این واژه مخصوص کبک است و در فرانسه به این معنی به کار نمی‌رود."
+    },
+    {
+      "fr": "l'allophone",
+      "fa": "کسی که زبان مادری‌اش نه فرانسه است نه انگلیسی",
+      "en": "allophone (speaker of neither French nor English as a first language)",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Les allophones apprennent souvent deux langues.",
+        "fa": "کسانی که زبان مادری‌شان فرانسه یا انگلیسی نیست اغلب دو زبان یاد می‌گیرند."
+      },
+      "note": "این اصطلاح کانادایی است و کنار francophone و anglophone به کار می‌رود؛ یک فارسی‌زبان در کانادا «allophone» به حساب می‌آید."
+    },
+    {
+      "fr": "le bilinguisme",
+      "fa": "دوزبانگی",
+      "en": "bilingualism",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bilinguisme est un atout au travail.",
+        "fa": "دوزبانه بودن در محیط کار یک امتیاز است."
+      },
+      "note": "در اینجا gu مثل «گو» خوانده می‌شود: «بی‌لَن‌گوییسم»."
+    },
+    {
+      "fr": "s'établir",
+      "fa": "ساکن شدن؛ مستقر شدن",
+      "en": "to settle",
+      "pos": "v",
+      "ex": {
+        "fr": "Ils se sont établis à Moncton.",
+        "fa": "آن‌ها در مونکتون ساکن شده‌اند."
+      }
+    },
+    {
+      "fr": "la reconnaissance des diplômes",
+      "fa": "به رسمیت شناختن مدارک تحصیلی",
+      "en": "recognition of credentials",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La reconnaissance des diplômes prend du temps.",
+        "fa": "به رسمیت شناختن مدارک تحصیلی زمان می‌برد."
+      }
+    },
+    {
+      "fr": "l'organisme communautaire",
+      "fa": "سازمان مردم‌نهاد محلی",
+      "en": "community organization",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un organisme communautaire aide les familles du quartier.",
+        "fa": "یک سازمان مردم‌نهاد به خانواده‌های محله کمک می‌کند."
+      }
+    },
+    {
+      "fr": "la francophonie",
+      "fa": "جامعه‌ی فرانسوی‌زبانان؛ دنیای فرانسوی‌زبان",
+      "en": "the French-speaking community; the French-speaking world",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La francophonie canadienne ne se limite pas au Québec.",
+        "fa": "جامعه‌ی فرانسوی‌زبان کانادا به کبک محدود نمی‌شود."
+      }
+    },
+    {
+      "fr": "minoritaire",
+      "fa": "در اقلیت",
+      "en": "in the minority",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le français est minoritaire dans cette province.",
+        "fa": "زبان فرانسه در این استان در اقلیت است."
+      },
+      "note": "متضاد آن majoritaire است؛ در خبرها زیاد می‌شنوی: les francophones en situation minoritaire."
+    },
+    {
+      "fr": "le recensement",
+      "fa": "سرشماری",
+      "en": "census",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le recensement compte aussi les langues parlées.",
+        "fa": "سرشماری زبان‌هایی را که مردم حرف می‌زنند هم می‌شمارد."
+      }
+    },
+    {
+      "fr": "revendiquer",
+      "fa": "مطالبه کردن؛ خواستار شدن",
+      "en": "to demand; to claim",
+      "pos": "v",
+      "ex": {
+        "fr": "Les parents revendiquent une école française.",
+        "fa": "پدر و مادرها خواستار یک مدرسه‌ی فرانسوی‌زبان هستند."
+      }
+    },
+    {
+      "fr": "tenir à",
+      "fa": "اهمیت دادن به؛ اصرار داشتن بر",
+      "en": "to care about; to insist on",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle tient à garder sa langue.",
+        "fa": "برایش مهم است که زبانش را حفظ کند."
+      },
+      "note": "برای چیزها می‌گوییم j'y tiens، اما برای آدم‌ها je tiens à lui یا à elle."
+    },
+    {
+      "fr": "en vouloir à",
+      "fa": "از کسی دلخور بودن",
+      "en": "to hold a grudge against",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je ne lui en veux pas.",
+        "fa": "من از او دلخور نیستم."
+      },
+      "note": "شخص با lui یا leur می‌آید و en ثابت می‌ماند: je lui en veux."
+    },
+    {
+      "fr": "s'en sortir",
+      "fa": "از پسِ کاری برآمدن؛ گلیم خود را از آب کشیدن",
+      "en": "to manage; to pull through",
+      "pos": "expr",
+      "ex": {
+        "fr": "Avec deux salaires, on s'en sort.",
+        "fa": "با دو حقوق، از پس زندگی برمی‌آییم."
+      }
+    },
+    {
+      "fr": "s'y connaître",
+      "fa": "سررشته داشتن؛ وارد بودن",
+      "en": "to know a lot about",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle s'y connaît en informatique.",
+        "fa": "او از کامپیوتر سررشته دارد."
+      },
+      "note": "زمینه‌ی تخصص با en می‌آید: s'y connaître en impôts."
+    }
   ],
   "phrases": [
-    {"fr": "Je m'en vais, il est tard.", "fa": "من دارم می‌روم، دیر شده.", "en": "I'm off, it's late."},
-    {"fr": "Ne m'en veux pas, s'il te plaît.", "fa": "لطفاً از من دلخور نشو.", "en": "Please don't hold it against me."},
-    {"fr": "J'y tiens beaucoup, tu sais.", "fa": "می‌دانی، برایم خیلی مهم است.", "en": "It matters a lot to me, you know."},
-    {"fr": "Comment tu t'y prends, toi ?", "fa": "تو چطور این کار را می‌کنی؟", "en": "How do you go about it?"},
-    {"fr": "Je n'en reviens pas !", "fa": "باورم نمی‌شود!", "en": "I can't get over it!"},
-    {"fr": "On va s'en sortir, ne t'inquiète pas.", "fa": "از پسش برمی‌آییم، نگران نباش.", "en": "We'll manage, don't worry."},
-    {"fr": "Je m'y connais un peu en impôts.", "fa": "من کمی از مالیات سر در می‌آورم.", "en": "I know a bit about taxes."},
-    {"fr": "On finit toujours par s'y faire.", "fa": "آدم آخرش همیشه عادت می‌کند.", "en": "You always get used to it in the end."},
-    {"fr": "J'en ai assez d'attendre.", "fa": "دیگر از انتظار خسته شده‌ام.", "en": "I've had enough of waiting."},
-    {"fr": "Où en est votre dossier ?", "fa": "پرونده‌تان به کجا رسیده است؟", "en": "Where does your file stand?"},
-    {"fr": "Ce qui compte, c'est de participer.", "fa": "آنچه مهم است، شرکت کردن است.", "en": "What matters is taking part."},
-    {"fr": "C'est là que tout a commencé.", "fa": "همه‌چیز از همان‌جا شروع شد.", "en": "That's where it all began."}
+    {
+      "fr": "Je m'en vais, il est tard.",
+      "fa": "من دارم می‌روم، دیر شده.",
+      "en": "I'm off, it's late."
+    },
+    {
+      "fr": "Ne m'en veux pas, s'il te plaît.",
+      "fa": "لطفاً از من دلخور نشو.",
+      "en": "Please don't hold it against me."
+    },
+    {
+      "fr": "J'y tiens beaucoup, tu sais.",
+      "fa": "می‌دانی، برایم خیلی مهم است.",
+      "en": "It matters a lot to me, you know."
+    },
+    {
+      "fr": "Comment tu t'y prends, toi ?",
+      "fa": "تو چطور این کار را می‌کنی؟",
+      "en": "How do you go about it?"
+    },
+    {
+      "fr": "Je n'en reviens pas !",
+      "fa": "باورم نمی‌شود!",
+      "en": "I can't get over it!"
+    },
+    {
+      "fr": "On va s'en sortir, ne t'inquiète pas.",
+      "fa": "از پسش برمی‌آییم، نگران نباش.",
+      "en": "We'll manage, don't worry."
+    },
+    {
+      "fr": "Je m'y connais un peu en impôts.",
+      "fa": "من کمی از مالیات سر در می‌آورم.",
+      "en": "I know a bit about taxes."
+    },
+    {
+      "fr": "On finit toujours par s'y faire.",
+      "fa": "آدم آخرش همیشه عادت می‌کند.",
+      "en": "You always get used to it in the end."
+    },
+    {
+      "fr": "J'en ai assez d'attendre.",
+      "fa": "دیگر از انتظار خسته شده‌ام.",
+      "en": "I've had enough of waiting."
+    },
+    {
+      "fr": "Où en est votre dossier ?",
+      "fa": "پرونده‌تان به کجا رسیده است؟",
+      "en": "Where does your file stand?"
+    },
+    {
+      "fr": "Ce qui compte, c'est de participer.",
+      "fa": "آنچه مهم است، شرکت کردن است.",
+      "en": "What matters is taking part."
+    },
+    {
+      "fr": "C'est là que tout a commencé.",
+      "fa": "همه‌چیز از همان‌جا شروع شد.",
+      "en": "That's where it all began."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "En et y dans les expressions idiomatiques", "fa": "en و y در اصطلاح‌ها: s'en aller، en vouloir à، y tenir"},
-      "explain": "در بعضی اصطلاح‌ها **en** و **y** دیگر جانشین چیز مشخصی نیستند؛ جزئی از خودِ فعل شده‌اند و باید آن‌ها را مثل یک واژه‌ی کامل حفظ کنی. فارسی هم پر از این فعل‌هاست: «از پسش برآمدن»، «از کوره در رفتن».\n\nجای ضمیرها همان جای همیشگی است، یعنی قبل از فعلِ صرف‌شده یا فعل کمکی: Je **m'en** vais. Il **s'en** est sorti. Tu vas **t'y** faire.\n\nدو نکته‌ی مهم:\n۱) **en vouloir à** quelqu'un: شخص با lui / leur می‌آید: Je **lui en** veux.\n۲) **tenir à**: برای چیز → **j'y tiens**؛ برای شخص → je tiens **à lui**.\n\nدر امری: Va-t'en ! Ne t'en fais pas ! (= نگران نباش).\n\nاین اصطلاح‌ها در مصاحبه‌ها و گزارش‌های رادیویی فراوان‌اند و اگر تحت‌اللفظی ترجمه‌شان کنی، معنی از دستت می‌رود.",
+      "title": {
+        "fr": "En et y dans les expressions idiomatiques",
+        "fa": "en و y در اصطلاح‌ها: s'en aller، en vouloir à، y tenir"
+      },
+      "explain": "**کاربرد: وقتی en و y جزئی از فعل‌اند**\nتا حالا en و y را جانشینِ چیزی می‌دانستی که قبلاً گفته شده. در بعضی اصطلاح‌ها اما en و y دیگر جای چیز مشخصی را نمی‌گیرند؛ **جزئی از خودِ فعل** شده‌اند و باید آن‌ها را مثل یک واژه‌ی کامل حفظ کنی. فارسی هم پر از این فعل‌هاست: «از پسش برآمدن»، «از کوره در رفتن». این اصطلاح‌ها در مصاحبه‌ها و گزارش‌های رادیویی (بخش شنیداری TEF) فراوان‌اند. اگر en یا y را حذف کنی یا جابه‌جا کنی، معنی کاملاً عوض می‌شود: Il **m'en** veut یعنی «از من دلخور است»، ولی Il me veut یعنی «مرا می‌خواهد».\n\n**اصطلاح‌های با en**\n• **s'en aller**: رفتن: Je **m'en** vais. امری: **Va-t'en !**\n• **s'en sortir**: از پسِ مشکلی برآمدن: Tu vas **t'en** sortir.\n• **s'en faire**: نگران بودن: **Ne t'en fais pas !**\n• **en vouloir à** quelqu'un: از کسی دلخور بودن: Elle **lui en** veut.\n• **en avoir assez**: خسته و کلافه شدن: J'en ai assez.\n• **ne pas en revenir**: باورش نشدن: Je n'en reviens pas.\n• **où en être**: به کجا رسیدن: Où **en** êtes-vous ?\n\n**اصطلاح‌های با y**\n• **tenir à** quelque chose: برایت مهم بودن: Ce projet, j'**y** tiens. ولی برای **آدم**، y نمی‌آید: Je tiens **à elle**.\n• **s'y connaître** (en + زمینه): سررشته داشتن: Il **s'y** connaît en fiscalité.\n• **s'y prendre** bien / mal: کاری را به روشِ خوب یا بد انجام دادن: Tu **t'y** prends mal.\n• **s'y faire**: عادت کردن: On finit par **s'y** faire.\nمراقب باش: s'y faire (عادت کردن) با s'en faire (نگران شدن) فرق دارد.\n\n**جای ضمیرها**\nen و y قبل از فعلِ صرف‌شده یا فعل کمکی می‌آیند: Il **s'en** est sorti. Je **m'y** suis faite. با دو فعل، قبل از مصدر: Tu vas **t'en** sortir. در en vouloir à، شخص با ضمیرِ me، te، lui یا leur می‌آید و **همیشه قبل از en**: Il **m'en** veut، Elle **lui en** veut (نه l'en). در منفی، ne… pas دورِ همه‌ی ضمیرها و فعل می‌آید: Elle **ne lui en** veut **plus**.",
       "table": [
-        ["s'en aller", "Je m'en vais.", "دارم می‌روم."],
-        ["en vouloir à", "Il m'en veut.", "از من دلخور است."],
-        ["y tenir", "J'y tiens.", "برایم مهم است."],
-        ["s'en sortir", "On s'en sort.", "از پسش برمی‌آییم."],
-        ["s'y prendre", "Tu t'y prends mal.", "راهش را بلد نیستی."],
-        ["s'y connaître", "Elle s'y connaît.", "سررشته دارد."],
-        ["s'y faire", "On s'y fait.", "آدم عادت می‌کند."],
-        ["ne pas en revenir", "Je n'en reviens pas.", "باورم نمی‌شود."],
-        ["en avoir assez", "J'en ai assez.", "دیگر خسته شده‌ام."],
-        ["où en être", "Où en es-tu ?", "به کجا رسیده‌ای؟"]
+        [
+          "s'en aller",
+          "Je m'en vais. / Va-t'en !",
+          "دارم می‌روم. / برو!"
+        ],
+        [
+          "en vouloir à",
+          "Il m'en veut. / Elle lui en veut.",
+          "از من / از او دلخور است."
+        ],
+        [
+          "y tenir (chose)",
+          "J'y tiens.",
+          "برایم مهم است."
+        ],
+        [
+          "tenir à (personne)",
+          "Je tiens à elle.",
+          "برایم عزیز است."
+        ],
+        [
+          "s'en sortir",
+          "On s'en sort.",
+          "از پسش برمی‌آییم."
+        ],
+        [
+          "s'en faire",
+          "Ne t'en fais pas !",
+          "نگران نباش!"
+        ],
+        [
+          "s'y prendre",
+          "Tu t'y prends mal.",
+          "راهش را بلد نیستی."
+        ],
+        [
+          "s'y connaître",
+          "Elle s'y connaît.",
+          "سررشته دارد."
+        ],
+        [
+          "s'y faire",
+          "On s'y fait.",
+          "آدم عادت می‌کند."
+        ],
+        [
+          "ne pas en revenir",
+          "Je n'en reviens pas.",
+          "باورم نمی‌شود."
+        ],
+        [
+          "en avoir assez",
+          "J'en ai assez.",
+          "دیگر خسته شده‌ام."
+        ],
+        [
+          "où en être",
+          "Où en es-tu ?",
+          "به کجا رسیده‌ای؟"
+        ]
       ],
       "examples": [
-        {"fr": "Il s'en est allé sans dire un mot.", "fa": "بدون اینکه کلمه‌ای بگوید رفت."},
-        {"fr": "Ma mère m'en veut encore d'être partie si loin.", "fa": "مادرم هنوز از من دلخور است که این‌قدر دور رفته‌ام."},
-        {"fr": "Le français, j'y tiens : c'est la langue de mes enfants.", "fa": "زبان فرانسه برایم مهم است: زبان بچه‌هایم است."},
-        {"fr": "Au début, l'hiver me faisait peur, mais je m'y suis faite.", "fa": "اوایل زمستان مرا می‌ترساند، اما به آن عادت کردم."}
+        {
+          "fr": "Il s'en est allé sans dire un mot.",
+          "fa": "بدون اینکه کلمه‌ای بگوید رفت."
+        },
+        {
+          "fr": "Ma mère m'en veut encore d'être partie si loin.",
+          "fa": "مادرم هنوز از من دلخور است که این‌قدر دور رفته‌ام."
+        },
+        {
+          "fr": "Elle lui en veut de ne pas l'avoir appelée.",
+          "fa": "از او دلخور است که به او زنگ نزده."
+        },
+        {
+          "fr": "Le français, j'y tiens : c'est la langue de mes enfants.",
+          "fa": "زبان فرانسه برایم مهم است: زبان بچه‌هایم است."
+        },
+        {
+          "fr": "Au début, l'hiver me faisait peur, mais je m'y suis faite.",
+          "fa": "اوایل زمستان مرا می‌ترساند، اما به آن عادت کردم."
+        },
+        {
+          "fr": "Ne t'inquiète pas, tu vas t'en sortir.",
+          "fa": "نگران نباش، از پسش برمی‌آیی."
+        },
+        {
+          "fr": "Pour les impôts, demande à Sara : elle s'y connaît.",
+          "fa": "برای مالیات از سارا بپرس: او سررشته دارد."
+        },
+        {
+          "fr": "Où en es-tu avec ta demande de résidence permanente ?",
+          "fa": "درخواست اقامت دائمت به کجا رسیده؟"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il me veut encore.",
+          "right": "Il m'en veut encore.",
+          "why": "«دلخور بودن» اصطلاحِ en vouloir à است؛ بدون en معنی می‌شود «مرا می‌خواهد»."
+        },
+        {
+          "wrong": "Elle l'en veut.",
+          "right": "Elle lui en veut.",
+          "why": "en vouloir «à» quelqu'un است، پس شخص با lui می‌آید، نه le یا la."
+        },
+        {
+          "wrong": "Ne t'y fais pas, tout ira bien.",
+          "right": "Ne t'en fais pas, tout ira bien.",
+          "why": "s'en faire یعنی «نگران بودن»؛ s'y faire یعنی «عادت کردن»."
+        },
+        {
+          "wrong": "Je m'y vais.",
+          "right": "Je m'en vais.",
+          "why": "اصطلاحِ «رفتن» s'en aller است و همیشه با en می‌آید."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Il est tard, je ___ vais.", "answer": "m'en", "options": ["m'en", "m'y", "me", "en"], "fa": "دیر شده، من دارم می‌روم.", "why": "اصطلاح s'en aller است؛ با je می‌شود je m'en vais."},
-        {"type": "cloze", "fr": "Elle ___ veut encore de ne pas l'avoir prévenue.", "answer": "lui en", "options": ["lui en", "l'en", "y", "lui y"], "fa": "هنوز از او دلخور است که خبرش نکرده.", "why": "en vouloir «à» quelqu'un: شخص با lui می‌آید و en ثابت است: elle lui en veut."},
-        {"type": "cloze", "fr": "Cette maison, mes parents ___ tiennent énormément.", "answer": "y", "options": ["y", "en", "lui"], "fa": "این خانه برای پدر و مادرم خیلی عزیز است.", "why": "می‌گوییم tenir «à» quelque chose، و جانشینِ «à + چیز» ضمیر y است: ils y tiennent."},
-        {"type": "cloze", "fr": "Ne t'inquiète pas, tu vas t'___ sortir.", "answer": "en", "options": ["en", "y", "le"], "fa": "نگران نباش، از پسش برمی‌آیی.", "why": "اصطلاح s'en sortir (از پس مشکلی برآمدن) همیشه با en است."},
-        {"type": "cloze", "fr": "Demande à Karim : il s'___ connaît en fiscalité.", "answer": "y", "options": ["y", "en", "le"], "fa": "از کریم بپرس: او از امور مالیاتی سررشته دارد.", "why": "اصطلاح s'y connaître (en + زمینه) همیشه با y است."},
-        {"type": "choice", "q": "«On finit par s'y faire.» یعنی چه؟", "options": ["On finit par s'inquiéter.", "On finit par s'habituer.", "On finit par partir."], "answer": 1, "why": "s'y faire یعنی «عادت کردن». مراقب باش: s'en faire یعنی «نگران شدن» و s'en aller یعنی «رفتن»."},
-        {"type": "choice", "q": "«او از من دلخور است.» به فرانسه:", "options": ["Il me veut.", "Il m'y tient.", "Il m'en veut."], "answer": 2, "why": "en vouloir à quelqu'un یعنی «از کسی دلخور بودن»؛ بدون en معنی عوض می‌شود."},
-        {"type": "cloze", "fr": "Tu veux convaincre le propriétaire ? Tu t'___ prends mal.", "answer": "y", "options": ["y", "en", "le"], "fa": "می‌خواهی صاحبخانه را قانع کنی؟ راهش را درست نمی‌روی.", "why": "s'y prendre (bien / mal) یعنی کاری را به شیوه‌ای خوب یا بد انجام دادن؛ همیشه با y."},
-        {"type": "cloze", "fr": "Où ___ êtes-vous dans vos démarches ?", "answer": "en", "options": ["en", "y", "les"], "fa": "کارهای اداری‌تان به کجا رسیده است؟", "why": "اصطلاح où en être یعنی «به کدام مرحله رسیدن»: Où en êtes-vous ?"},
-        {"type": "order", "fr": "Elle ne lui en veut plus du tout.", "fa": "او دیگر اصلاً از او دلخور نیست."}
+        {
+          "type": "cloze",
+          "fr": "Il est tard, je ___ vais.",
+          "answer": "m'en",
+          "options": [
+            "m'en",
+            "m'y",
+            "me",
+            "en"
+          ],
+          "fa": "دیر شده، من دارم می‌روم.",
+          "why": "اصطلاح s'en aller است؛ با je می‌شود je m'en vais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ veut encore de ne pas l'avoir prévenue.",
+          "answer": "lui en",
+          "options": [
+            "lui en",
+            "l'en",
+            "y",
+            "lui y"
+          ],
+          "fa": "هنوز از او دلخور است که خبرش نکرده.",
+          "why": "en vouloir «à» quelqu'un: شخص با lui می‌آید و en ثابت است: elle lui en veut."
+        },
+        {
+          "type": "cloze",
+          "fr": "Cette maison, mes parents ___ tiennent énormément.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "lui"
+          ],
+          "fa": "این خانه برای پدر و مادرم خیلی عزیز است.",
+          "why": "می‌گوییم tenir «à» quelque chose، و جانشینِ «à + چیز» ضمیر y است: ils y tiennent."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ne t'inquiète pas, tu vas t'___ sortir.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "le"
+          ],
+          "fa": "نگران نباش، از پسش برمی‌آیی.",
+          "why": "اصطلاح s'en sortir (از پس مشکلی برآمدن) همیشه با en است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Demande à Karim : il s'___ connaît en fiscalité.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "le"
+          ],
+          "fa": "از کریم بپرس: او از امور مالیاتی سررشته دارد.",
+          "why": "اصطلاح s'y connaître (en + زمینه) همیشه با y است."
+        },
+        {
+          "type": "choice",
+          "q": "«On finit par s'y faire.» یعنی چه؟",
+          "options": [
+            "On finit par s'inquiéter.",
+            "On finit par s'habituer.",
+            "On finit par partir."
+          ],
+          "answer": 1,
+          "why": "s'y faire یعنی «عادت کردن». مراقب باش: s'en faire یعنی «نگران شدن» و s'en aller یعنی «رفتن»."
+        },
+        {
+          "type": "choice",
+          "q": "«او از من دلخور است.» به فرانسه:",
+          "options": [
+            "Il me veut.",
+            "Il m'y tient.",
+            "Il m'en veut."
+          ],
+          "answer": 2,
+          "why": "en vouloir à quelqu'un یعنی «از کسی دلخور بودن»؛ بدون en معنی عوض می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu veux convaincre le propriétaire ? Tu t'___ prends mal.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "le"
+          ],
+          "fa": "می‌خواهی صاحبخانه را قانع کنی؟ راهش را درست نمی‌روی.",
+          "why": "s'y prendre (bien / mal) یعنی کاری را به شیوه‌ای خوب یا بد انجام دادن؛ همیشه با y."
+        },
+        {
+          "type": "cloze",
+          "fr": "Où ___ êtes-vous dans vos démarches ?",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "les"
+          ],
+          "fa": "کارهای اداری‌تان به کجا رسیده است؟",
+          "why": "اصطلاح où en être یعنی «به کدام مرحله رسیدن»: Où en êtes-vous ?"
+        },
+        {
+          "type": "order",
+          "fr": "Elle ne lui en veut plus du tout.",
+          "fa": "او دیگر اصلاً از او دلخور نیست."
+        }
       ]
     },
     {
-      "title": {"fr": "La mise en relief", "fa": "برجسته‌سازی: Ce qui…, c'est… و ساختارهای تأکیدی"},
-      "explain": "برای اینکه بخشی از جمله را **برجسته** کنی، فرانسه چند ابزار دارد که در گفتار رادیویی و در آزمون شفاهی خیلی طبیعی به گوش می‌رسند:\n\n۱) **Ce qui / Ce que / Ce dont / Ce à quoi …, c'est …**\nce qui = فاعل؛ ce que = مفعول؛ ce dont با فعل‌های «de»دار (avoir besoin de, parler de)؛ ce à quoi با فعل‌های «à»دار (tenir à, penser à).\n**Ce dont** j'ai besoin, **c'est** d'un conseil.\n\n۲) **C'est … que / qui** (از B1 می‌شناسی): **C'est** à la province **que** vous devez écrire. بعد از حرف اضافه همیشه que می‌آید، نه où یا qui.\n\n۳) **آوردن واژه به اول جمله + ضمیر**: Les impôts, je m'**en** occupe.\n\n۴) **Si …, c'est pour / parce que …**: Si je suis venu, c'est pour mes enfants.\n\nفارسی همین کار را با «آنچه … این است که» یا فقط با تکیه‌ی صدا می‌کند؛ در فرانسه تکیه‌ی صدا کافی نیست و باید ساختار جمله را عوض کنی.",
+      "title": {
+        "fr": "La mise en relief",
+        "fa": "برجسته‌سازی: Ce qui…, c'est… و ساختارهای تأکیدی"
+      },
+      "explain": "**کاربرد: تأکید با ساختارِ جمله**\nدر فارسی برای تأکید معمولاً فقط صدا را روی یک کلمه بالا می‌بریم، یا می‌گوییم «آنچه… این است که…». در فرانسه **تکیه‌ی صدا کافی نیست**؛ باید ساختارِ جمله را عوض کنی. گزارشگرهای رادیو و مصاحبه‌شونده‌ها مدام از این ساختارها استفاده می‌کنند و در بخش گفتاریِ TEF هم جمله‌ات را طبیعی و سطح‌بالا نشان می‌دهند. چهار ابزار داری: Ce qui / Ce que / Ce dont / Ce à quoi…, c'est…؛ C'est… qui / que؛ آوردنِ کلمه به اولِ جمله و تکرارش با ضمیر؛ و Si…, c'est pour / parce que….\n\n**Ce qui، ce que، ce dont یا ce à quoi؟**\nانتخاب به نقشِ «چیز» در بخشِ اول بستگی دارد:\n• **ce qui** = فاعل؛ بعدش مستقیم فعل می‌آید: **Ce qui** me surprend, c'est…\n• **ce que** = مفعولِ مستقیم؛ بعدش فاعل می‌آید: **Ce que** j'apprécie, c'est…\n• **ce dont** = فعل‌های با de (avoir besoin de، parler de، manquer de)\n• **ce à quoi** = فعل‌های با à (tenir à، penser à)\nبخشِ دوم همیشه با **c'est** شروع می‌شود (نه il est). اگر فعل de یا à دارد، آن را بعد از c'est تکرار کن: Ce dont j'ai besoin, c'est **d'**un conseil. Ce à quoi je tiens, c'est **à** ma liberté.\n\n**C'est… qui / que**\nعنصرِ مهم را بین c'est و qui یا que بگذار. اگر آن عنصر **فاعل** است، qui: C'est le député **qui** a parlé. در همه‌ی حالت‌های دیگر، **que**: مفعول، زمان، مکان، و حتی گروهی که با حرف اضافه شروع می‌شود: C'est **à la province que** vous devez écrire. C'est **ici que** nous voulons nous établir. اینجا هرگز où، dont یا qui به‌جای que نمی‌آید.\n\n**کلمه در اولِ جمله، و Si…, c'est…**\nمی‌توانی کلمه را به اولِ جمله بیاوری، ولی باید آن را با **ضمیرِ مناسب** تکرار کنی: La résidence permanente, elle **l'**a obtenue (مفعول ← le، la، les)؛ Les impôts, je m'**en** occupe (s'occuper de ← en)؛ Le français, j'**y** tiens (tenir à ← y). فارسی‌زبان‌ها اغلب این ضمیر را جا می‌اندازند. برای برجسته کردنِ **دلیل**: **Si** je me suis établi ici, **c'est** pour mes enfants / **c'est** parce que…",
+      "table": [
+        [
+          "ce qui + verbe",
+          "Ce qui me surprend, c'est…",
+          "فاعل"
+        ],
+        [
+          "ce que + sujet + verbe",
+          "Ce que j'apprécie, c'est…",
+          "مفعولِ مستقیم"
+        ],
+        [
+          "ce dont (verbe + de)",
+          "Ce dont j'ai besoin, c'est d'un conseil.",
+          "avoir besoin de، parler de"
+        ],
+        [
+          "ce à quoi (verbe + à)",
+          "Ce à quoi je tiens, c'est à ma liberté.",
+          "tenir à، penser à"
+        ],
+        [
+          "C'est + sujet + qui",
+          "C'est le député qui a parlé.",
+          "فاعل"
+        ],
+        [
+          "C'est + autre élément + que",
+          "C'est à la province que vous devez écrire.",
+          "مفعول، زمان، مکان، حرف اضافه"
+        ],
+        [
+          "Nom, + pronom",
+          "Les impôts, je m'en occupe.",
+          "تکرار با ضمیر (le, la, les, en, y)"
+        ],
+        [
+          "Si …, c'est pour / parce que …",
+          "Si je vote, c'est parce que j'y tiens.",
+          "دلیلِ برجسته"
+        ]
+      ],
       "examples": [
-        {"fr": "Ce qui m'a frappé, c'est le calme des gens.", "fa": "چیزی که مرا شگفت‌زده کرد، آرامش مردم بود."},
-        {"fr": "Ce dont nous manquons, c'est de places en garderie.", "fa": "چیزی که کم داریم، جا در مهدکودک است."},
-        {"fr": "La résidence permanente, elle l'a obtenue l'an dernier.", "fa": "اقامت دائم را، او پارسال گرفت."},
-        {"fr": "Si je vote, c'est parce que j'y tiens.", "fa": "اگر رأی می‌دهم، برای این است که برایم مهم است."}
+        {
+          "fr": "Ce qui m'a frappé, c'est le calme des gens.",
+          "fa": "چیزی که مرا شگفت‌زده کرد، آرامش مردم بود."
+        },
+        {
+          "fr": "Ce que j'aime au Québec, c'est l'hiver.",
+          "fa": "چیزی که در کبک دوست دارم، زمستان است."
+        },
+        {
+          "fr": "Ce dont nous manquons, c'est de places en garderie.",
+          "fa": "چیزی که کم داریم، جا در مهدکودک است."
+        },
+        {
+          "fr": "Ce à quoi je pense, c'est à l'avenir de mes enfants.",
+          "fa": "چیزی که به آن فکر می‌کنم، آینده‌ی بچه‌هایم است."
+        },
+        {
+          "fr": "C'est à la municipalité que vous devez écrire.",
+          "fa": "به شهرداری است که باید نامه بنویسید."
+        },
+        {
+          "fr": "La résidence permanente, elle l'a obtenue l'an dernier.",
+          "fa": "اقامت دائم را، او پارسال گرفت."
+        },
+        {
+          "fr": "Les impôts, mon mari s'en occupe.",
+          "fa": "مالیات را، شوهرم به آن رسیدگی می‌کند."
+        },
+        {
+          "fr": "Si je vote, c'est parce que j'y tiens.",
+          "fa": "اگر رأی می‌دهم، برای این است که برایم مهم است."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ce que me surprend, c'est la gentillesse des gens.",
+          "right": "Ce qui me surprend, c'est la gentillesse des gens.",
+          "why": "بعد از جای خالی مستقیم فعل آمده، پس «چیز» فاعل است و ce qui لازم است."
+        },
+        {
+          "wrong": "Ce que j'ai besoin, c'est un conseil.",
+          "right": "Ce dont j'ai besoin, c'est d'un conseil.",
+          "why": "avoir besoin با de می‌آید، پس ce dont، و de بعد از c'est تکرار می‌شود."
+        },
+        {
+          "wrong": "C'est à la province où vous devez écrire.",
+          "right": "C'est à la province que vous devez écrire.",
+          "why": "در C'est… que، بعد از گروهی که با حرف اضافه شروع می‌شود همیشه que می‌آید، نه où."
+        },
+        {
+          "wrong": "Ce que je trouve difficile, il est de remplir ma déclaration.",
+          "right": "Ce que je trouve difficile, c'est de remplir ma déclaration.",
+          "why": "بخشِ دومِ این ساختار همیشه با c'est شروع می‌شود، نه il est."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "___ me surprend ici, c'est la gentillesse des gens.", "answer": "Ce qui", "options": ["Ce qui", "Ce que", "Ce dont", "Ce à quoi"], "fa": "چیزی که اینجا مرا شگفت‌زده می‌کند، مهربانی مردم است.", "why": "بعد از جای خالی مستقیم فعل آمده (me surprend)، پس فاعل لازم است: ce qui."},
-        {"type": "cloze", "fr": "___ les familles ont besoin, c'est d'information claire.", "answer": "Ce dont", "options": ["Ce dont", "Ce que", "Ce qui", "Ce à quoi"], "fa": "چیزی که خانواده‌ها نیاز دارند، اطلاعات روشن است.", "why": "avoir besoin «de» → ce dont؛ برای همین بعد از c'est هم de تکرار می‌شود."},
-        {"type": "cloze", "fr": "___ je tiens le plus, c'est à ma liberté.", "answer": "Ce à quoi", "options": ["Ce à quoi", "Ce dont", "Ce que", "Ce qui"], "fa": "چیزی که بیشتر از همه برایم مهم است، آزادی‌ام است.", "why": "tenir «à» → ce à quoi؛ بعد از c'est هم à می‌آید."},
-        {"type": "cloze", "fr": "Ce que je trouve difficile, ___ de remplir ma déclaration seul.", "answer": "c'est", "options": ["c'est", "il est", "ça fait", "il y a"], "fa": "چیزی که به نظرم سخت است، این است که اظهارنامه‌ام را تنها پر کنم.", "why": "بعد از Ce que … و ویرگول، جمله با c'est ادامه پیدا می‌کند."},
-        {"type": "cloze", "fr": "C'est à la province ___ vous devez écrire.", "answer": "que", "options": ["que", "qui", "dont", "où"], "fa": "به استان است که باید نامه بنویسید.", "why": "وقتی بخشِ برجسته‌شده با حرف اضافه شروع می‌شود (à la province)، همیشه que می‌آید."},
-        {"type": "choice", "q": "جمله‌ی «J'apprécie surtout la sécurité.» را با تأکید بگو.", "options": ["Ce qui j'apprécie surtout, c'est la sécurité.", "Ce que j'apprécie surtout, c'est la sécurité.", "Ce dont j'apprécie surtout, c'est la sécurité."], "answer": 1, "why": "apprécier مفعول مستقیم می‌گیرد و بعد از جای خالی فاعل (j') آمده، پس ce que."},
-        {"type": "cloze", "fr": "Les impôts, je m'___ occupe toujours en avril.", "answer": "en", "options": ["en", "y", "les"], "fa": "مالیات را، همیشه در آوریل به آن می‌رسم.", "why": "s'occuper «de» quelque chose → en؛ واژه‌ی برجسته‌شده باید با ضمیر تکرار شود."},
-        {"type": "cloze", "fr": "Si je me suis établi ici, ___ pour mes enfants.", "answer": "c'est", "options": ["c'est", "il est", "ça fait", "est"], "fa": "اگر اینجا ساکن شده‌ام، به خاطر بچه‌هایم است.", "why": "ساختار تأکیدی Si …, c'est pour … دلیل را برجسته می‌کند."},
-        {"type": "order", "fr": "Ce qui compte, c'est de se comprendre.", "fa": "آنچه مهم است، این است که همدیگر را بفهمیم."},
-        {"type": "order", "fr": "C'est ici que nous voulons nous établir.", "fa": "همین‌جاست که می‌خواهیم ساکن شویم."}
+        {
+          "type": "cloze",
+          "fr": "___ me surprend ici, c'est la gentillesse des gens.",
+          "answer": "Ce qui",
+          "options": [
+            "Ce qui",
+            "Ce que",
+            "Ce dont",
+            "Ce à quoi"
+          ],
+          "fa": "چیزی که اینجا مرا شگفت‌زده می‌کند، مهربانی مردم است.",
+          "why": "بعد از جای خالی مستقیم فعل آمده (me surprend)، پس فاعل لازم است: ce qui."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ les familles ont besoin, c'est d'information claire.",
+          "answer": "Ce dont",
+          "options": [
+            "Ce dont",
+            "Ce que",
+            "Ce qui",
+            "Ce à quoi"
+          ],
+          "fa": "چیزی که خانواده‌ها نیاز دارند، اطلاعات روشن است.",
+          "why": "avoir besoin «de» → ce dont؛ برای همین بعد از c'est هم de تکرار می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ je tiens le plus, c'est à ma liberté.",
+          "answer": "Ce à quoi",
+          "options": [
+            "Ce à quoi",
+            "Ce dont",
+            "Ce que",
+            "Ce qui"
+          ],
+          "fa": "چیزی که بیشتر از همه برایم مهم است، آزادی‌ام است.",
+          "why": "tenir «à» → ce à quoi؛ بعد از c'est هم à می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce que je trouve difficile, ___ de remplir ma déclaration seul.",
+          "answer": "c'est",
+          "options": [
+            "c'est",
+            "il est",
+            "ça fait",
+            "il y a"
+          ],
+          "fa": "چیزی که به نظرم سخت است، این است که اظهارنامه‌ام را تنها پر کنم.",
+          "why": "بخشِ دومِ ساختارِ Ce que…, c'est… همیشه با c'est شروع می‌شود، نه il est."
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est à la province ___ vous devez écrire.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui",
+            "dont",
+            "où"
+          ],
+          "fa": "به استان است که باید نامه بنویسید.",
+          "why": "در C'est… que، وقتی بخشِ برجسته‌شده با حرف اضافه شروع می‌شود (à la province)، همیشه que می‌آید."
+        },
+        {
+          "type": "choice",
+          "q": "جمله‌ی «J'apprécie surtout la sécurité.» را با تأکید بگو.",
+          "options": [
+            "Ce qui j'apprécie surtout, c'est la sécurité.",
+            "Ce que j'apprécie surtout, c'est la sécurité.",
+            "Ce dont j'apprécie surtout, c'est la sécurité."
+          ],
+          "answer": 1,
+          "why": "apprécier مفعول مستقیم می‌گیرد و بعد از جای خالی فاعل (j') آمده، پس ce que."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les impôts, je m'___ occupe toujours en avril.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "les"
+          ],
+          "fa": "مالیات را، همیشه در آوریل به آن می‌رسم.",
+          "why": "s'occuper «de» quelque chose ← en؛ کلمه‌ای که به اولِ جمله آمده باید با ضمیر تکرار شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Si je me suis établi ici, ___ pour mes enfants.",
+          "answer": "c'est",
+          "options": [
+            "c'est",
+            "il est",
+            "ça fait",
+            "est"
+          ],
+          "fa": "اگر اینجا ساکن شده‌ام، به خاطر بچه‌هایم است.",
+          "why": "ساختار تأکیدی Si …, c'est pour … دلیل را برجسته می‌کند."
+        },
+        {
+          "type": "order",
+          "fr": "Ce qui compte, c'est de se comprendre.",
+          "fa": "آنچه مهم است، این است که همدیگر را بفهمیم."
+        },
+        {
+          "type": "order",
+          "fr": "C'est ici que nous voulons nous établir.",
+          "fa": "همین‌جاست که می‌خواهیم ساکن شویم."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Une clinique d'impôts pour les nouveaux arrivants", "fa": "کلینیک مالیاتی برای تازه‌واردها"},
+    "title": {
+      "fr": "Une clinique d'impôts pour les nouveaux arrivants",
+      "fa": "کلینیک مالیاتی برای تازه‌واردها"
+    },
     "context": "گزارش رادیویی از شهر ریموسکی. خبرنگار از جایی گزارش می‌دهد که داوطلبان به تازه‌واردها کمک می‌کنند اولین اظهارنامه‌ی مالیاتی‌شان را پر کنند. به حرف‌های آقای داوطلب دقت کن: او با فرانسه‌ی محاوره‌ای کبک حرف می‌زند.",
     "lines": [
-      {"s": "A", "name": "Étienne Roy", "fr": "Ici Étienne Roy, à Rimouski. Ce samedi matin, au sous-sol de la bibliothèque, une quinzaine de personnes attendent leur tour, une enveloppe de papiers à la main. Chaque printemps, un organisme communautaire aide ici les nouveaux arrivants à remplir leur première déclaration de revenus. Parisa Rostami est arrivée d'Iran il y a un an et demi. Pourquoi êtes-vous venue, madame Rostami ?", "fa": "اتی‌ین روآ هستم، از ریموسکی. امروز، صبح شنبه، در زیرزمین کتابخانه حدود پانزده نفر با پاکتی از مدارک در دست منتظر نوبتشان هستند. هر بهار یک سازمان مردم‌نهاد اینجا به تازه‌واردها کمک می‌کند اولین اظهارنامه‌ی مالیاتی‌شان را پر کنند. پریسا رستمی یک سال و نیم پیش از ایران آمده است. خانم رستمی، چرا آمده‌اید؟"},
-      {"s": "B", "name": "Parisa Rostami", "fr": "Parce que les impôts, ici, je ne m'y connais pas du tout. Dans mon pays, le système est complètement différent. J'avais peur de faire une erreur et d'avoir des ennuis.", "fa": "چون من اینجا اصلاً از مالیات سر در نمی‌آورم. در کشور من نظام کاملاً فرق دارد. می‌ترسیدم اشتباهی بکنم و به دردسر بیفتم."},
-      {"s": "A", "name": "Étienne Roy", "fr": "Et comment ça se passe ?", "fa": "و چطور پیش می‌رود؟"},
-      {"s": "B", "name": "Parisa Rostami", "fr": "Très bien. Ce qui m'a surprise, c'est la patience des bénévoles. On m'a tout expliqué, ligne par ligne. Je comprends enfin à quoi servent mes impôts.", "fa": "خیلی خوب. چیزی که غافلگیرم کرد، حوصله‌ی داوطلب‌ها بود. همه‌چیز را خط به خط برایم توضیح دادند. بالاخره می‌فهمم مالیاتم صرف چه چیزی می‌شود."},
-      {"s": "A", "name": "Étienne Roy", "fr": "À la table voisine, Réjean Gagnon, comptable à la retraite. Vous donnez de votre temps depuis huit ans, monsieur Gagnon ?", "fa": "سر میز کناری، رژان گانیون، حسابدار بازنشسته. آقای گانیون، شما هشت سال است وقتتان را داوطلبانه اینجا می‌گذارید؟"},
-      {"s": "C", "name": "Réjean Gagnon", "fr": "Oui, chu ici tous les samedis de mars pis d'avril. Les gens arrivent stressés, t'sais, ils pensent qu'ils vont se faire chicaner. Faque on prend le temps, on jase un peu, pis ça finit toujours par s'arranger.", "fa": "بله، من همه‌ی شنبه‌های مارس و آوریل اینجام. مردم با استرس می‌آیند، می‌دانی، فکر می‌کنند قرار است سرزنش بشوند. برای همین وقت می‌گذاریم، کمی گپ می‌زنیم و آخرش همیشه کار درست می‌شود."},
-      {"s": "A", "name": "Étienne Roy", "fr": "Qu'est-ce qui les étonne le plus ?", "fa": "چه چیزی بیشتر از همه متعجبشان می‌کند؟"},
-      {"s": "C", "name": "Réjean Gagnon", "fr": "Le fédéral pis le provincial ! Au Québec, on remplit deux déclarations, pas une. Ils n'en reviennent pas.", "fa": "فدرال و استانی! در کبک دو اظهارنامه پر می‌کنیم، نه یکی. باورشان نمی‌شود."},
-      {"s": "A", "name": "Étienne Roy", "fr": "Et l'organisme, comment s'en sort-il ?", "fa": "و خودِ سازمان چطور از پس کار برمی‌آید؟"},
-      {"s": "C", "name": "Réjean Gagnon", "fr": "On s'en sort grâce aux bénévoles, mais on refuse du monde chaque semaine. Ce qu'il nous faudrait, c'est un financement stable, pas une subvention qu'il faut redemander tous les ans.", "fa": "به لطف داوطلب‌ها از پسش برمی‌آییم، اما هر هفته مجبوریم عده‌ای را رد کنیم. چیزی که لازم داریم یک بودجه‌ی پایدار است، نه کمک‌مالی‌ای که هر سال باید دوباره درخواستش را بدهیم."},
-      {"s": "A", "name": "Étienne Roy", "fr": "Madame Rostami, un dernier mot ?", "fa": "خانم رستمی، حرف آخر؟"},
-      {"s": "B", "name": "Parisa Rostami", "fr": "Oui. L'an prochain, c'est moi qui viendrai aider. J'y tiens : on m'a tendu la main, je veux la tendre à mon tour.", "fa": "بله. سال آینده این منم که برای کمک می‌آیم. برایم مهم است: دستم را گرفتند و حالا می‌خواهم من هم دست دیگران را بگیرم."}
+      {
+        "s": "A",
+        "name": "Étienne Roy",
+        "fr": "Ici Étienne Roy, à Rimouski. Ce samedi matin, au sous-sol de la bibliothèque, une quinzaine de personnes attendent leur tour, une enveloppe de papiers à la main. Chaque printemps, un organisme communautaire aide ici les nouveaux arrivants à remplir leur première déclaration de revenus. Parisa Rostami est arrivée d'Iran il y a un an et demi. Pourquoi êtes-vous venue, madame Rostami ?",
+        "fa": "اتی‌ین روآ هستم، از ریموسکی. امروز، صبح شنبه، در زیرزمین کتابخانه حدود پانزده نفر با پاکتی از مدارک در دست منتظر نوبتشان هستند. هر بهار یک سازمان مردم‌نهاد اینجا به تازه‌واردها کمک می‌کند اولین اظهارنامه‌ی مالیاتی‌شان را پر کنند. پریسا رستمی یک سال و نیم پیش از ایران آمده است. خانم رستمی، چرا آمده‌اید؟"
+      },
+      {
+        "s": "B",
+        "name": "Parisa Rostami",
+        "fr": "Parce que les impôts, ici, je ne m'y connais pas du tout. Dans mon pays, le système est complètement différent. J'avais peur de faire une erreur et d'avoir des ennuis.",
+        "fa": "چون من اینجا اصلاً از مالیات سر در نمی‌آورم. در کشور من نظام کاملاً فرق دارد. می‌ترسیدم اشتباهی بکنم و به دردسر بیفتم."
+      },
+      {
+        "s": "A",
+        "name": "Étienne Roy",
+        "fr": "Et comment ça se passe ?",
+        "fa": "و چطور پیش می‌رود؟"
+      },
+      {
+        "s": "B",
+        "name": "Parisa Rostami",
+        "fr": "Très bien. Ce qui m'a surprise, c'est la patience des bénévoles. On m'a tout expliqué, ligne par ligne. Je comprends enfin à quoi servent mes impôts.",
+        "fa": "خیلی خوب. چیزی که غافلگیرم کرد، حوصله‌ی داوطلب‌ها بود. همه‌چیز را خط به خط برایم توضیح دادند. بالاخره می‌فهمم مالیاتم صرف چه چیزی می‌شود."
+      },
+      {
+        "s": "A",
+        "name": "Étienne Roy",
+        "fr": "À la table voisine, Réjean Gagnon, comptable à la retraite. Vous donnez de votre temps depuis huit ans, monsieur Gagnon ?",
+        "fa": "سر میز کناری، رژان گانیون، حسابدار بازنشسته. آقای گانیون، شما هشت سال است وقتتان را داوطلبانه اینجا می‌گذارید؟"
+      },
+      {
+        "s": "C",
+        "name": "Réjean Gagnon",
+        "fr": "Oui, chu ici tous les samedis de mars pis d'avril. Les gens arrivent stressés, t'sais, ils pensent qu'ils vont se faire chicaner. Faque on prend le temps, on jase un peu, pis ça finit toujours par s'arranger.",
+        "fa": "بله، من همه‌ی شنبه‌های مارس و آوریل اینجام. مردم با استرس می‌آیند، می‌دانی، فکر می‌کنند قرار است سرزنش بشوند. برای همین وقت می‌گذاریم، کمی گپ می‌زنیم و آخرش همیشه کار درست می‌شود."
+      },
+      {
+        "s": "A",
+        "name": "Étienne Roy",
+        "fr": "Qu'est-ce qui les étonne le plus ?",
+        "fa": "چه چیزی بیشتر از همه متعجبشان می‌کند؟"
+      },
+      {
+        "s": "C",
+        "name": "Réjean Gagnon",
+        "fr": "Le fédéral pis le provincial ! Au Québec, on remplit deux déclarations, pas une. Ils n'en reviennent pas.",
+        "fa": "فدرال و استانی! در کبک دو اظهارنامه پر می‌کنیم، نه یکی. باورشان نمی‌شود."
+      },
+      {
+        "s": "A",
+        "name": "Étienne Roy",
+        "fr": "Et l'organisme, comment s'en sort-il ?",
+        "fa": "و خودِ سازمان چطور از پس کار برمی‌آید؟"
+      },
+      {
+        "s": "C",
+        "name": "Réjean Gagnon",
+        "fr": "On s'en sort grâce aux bénévoles, mais on refuse du monde chaque semaine. Ce qu'il nous faudrait, c'est un financement stable, pas une subvention qu'il faut redemander tous les ans.",
+        "fa": "به لطف داوطلب‌ها از پسش برمی‌آییم، اما هر هفته مجبوریم عده‌ای را رد کنیم. چیزی که لازم داریم یک بودجه‌ی پایدار است، نه کمک‌مالی‌ای که هر سال باید دوباره درخواستش را بدهیم."
+      },
+      {
+        "s": "A",
+        "name": "Étienne Roy",
+        "fr": "Madame Rostami, un dernier mot ?",
+        "fa": "خانم رستمی، حرف آخر؟"
+      },
+      {
+        "s": "B",
+        "name": "Parisa Rostami",
+        "fr": "Oui. L'an prochain, c'est moi qui viendrai aider. J'y tiens : on m'a tendu la main, je veux la tendre à mon tour.",
+        "fa": "بله. سال آینده این منم که برای کمک می‌آیم. برایم مهم است: دستم را گرفتند و حالا می‌خواهم من هم دست دیگران را بگیرم."
+      }
     ],
     "questions": [
-      {"q": "Pourquoi Parisa Rostami s'est-elle rendue à cette activité ?", "options": ["Elle voulait devenir bénévole à la bibliothèque.", "Elle craignait de mal remplir un document qu'elle maîtrise mal.", "Elle avait eu des ennuis avec le système de son pays.", "Elle devait remettre une enveloppe à un comptable."], "answer": 1, "why": "می‌گوید «je ne m'y connais pas du tout» (سررشته ندارم) و «J'avais peur de faire une erreur». «ennuis» چیزی است که از آن می‌ترسید، نه اتفاقی که افتاده باشد."},
-      {"q": "Qu'est-ce qui a le plus étonné Parisa sur place ?", "options": ["Le calme et la disponibilité de ceux qui l'ont aidée.", "Le montant de ses impôts.", "Le nombre de lignes à remplir.", "Le fait de devoir attendre son tour."], "answer": 0, "why": "«Ce qui m'a surprise, c'est la patience des bénévoles»: ساختار تأکیدی دقیقاً جواب را برجسته می‌کند."},
-      {"q": "Selon Réjean Gagnon, dans quel état d'esprit les gens arrivent-ils ?", "options": ["Pressés, car ils n'ont pas le temps de discuter.", "Confiants, car tout finit par s'arranger.", "Inquiets, car ils s'attendent à des reproches.", "Fâchés d'avoir attendu si longtemps."], "answer": 2, "why": "«Les gens arrivent stressés… ils pensent qu'ils vont se faire chicaner»: در کبک se faire chicaner یعنی «سرزنش شدن». آرام شدن بعداً اتفاق می‌افتد."},
-      {"q": "D'après le reportage, qu'est-ce qui surprend beaucoup les nouveaux arrivants ?", "options": ["Devoir payer leurs impôts dès le mois de mars.", "Voir des bénévoles travailler le samedi.", "Apprendre que le fédéral remplit la déclaration à leur place.", "Devoir produire une déclaration pour chaque palier de gouvernement."], "answer": 3, "why": "«Le fédéral pis le provincial ! … on remplit deux déclarations, pas une. Ils n'en reviennent pas» (باورشان نمی‌شود). pis همان puis یا et است."},
-      {"q": "Que laisse entendre Réjean Gagnon à propos de l'organisme ?", "options": ["Son action reste fragile, faute de ressources assurées.", "Il n'a plus besoin de nouveaux bénévoles.", "Il reçoit une subvention largement suffisante.", "Il refuse les personnes qui reviennent chaque année."], "answer": 0, "why": "استنباط: «on refuse du monde chaque semaine» و «Ce qu'il nous faudrait, c'est un financement stable»؛ یعنی بودجه‌ی فعلی مطمئن نیست و کار سازمان شکننده است."}
+      {
+        "q": "Pourquoi Parisa Rostami s'est-elle rendue à cette activité ?",
+        "options": [
+          "Elle voulait devenir bénévole à la bibliothèque.",
+          "Elle craignait de mal remplir un document qu'elle maîtrise mal.",
+          "Elle avait eu des ennuis avec le système de son pays.",
+          "Elle devait remettre une enveloppe à un comptable."
+        ],
+        "answer": 1,
+        "why": "می‌گوید «je ne m'y connais pas du tout» (سررشته ندارم) و «J'avais peur de faire une erreur». «ennuis» چیزی است که از آن می‌ترسید، نه اتفاقی که افتاده باشد."
+      },
+      {
+        "q": "Qu'est-ce qui a le plus étonné Parisa sur place ?",
+        "options": [
+          "Le calme et la disponibilité de ceux qui l'ont aidée.",
+          "Le montant de ses impôts.",
+          "Le nombre de lignes à remplir.",
+          "Le fait de devoir attendre son tour."
+        ],
+        "answer": 0,
+        "why": "«Ce qui m'a surprise, c'est la patience des bénévoles»: ساختار تأکیدی دقیقاً جواب را برجسته می‌کند."
+      },
+      {
+        "q": "Selon Réjean Gagnon, dans quel état d'esprit les gens arrivent-ils ?",
+        "options": [
+          "Pressés, car ils n'ont pas le temps de discuter.",
+          "Confiants, car tout finit par s'arranger.",
+          "Inquiets, car ils s'attendent à des reproches.",
+          "Fâchés d'avoir attendu si longtemps."
+        ],
+        "answer": 2,
+        "why": "«Les gens arrivent stressés… ils pensent qu'ils vont se faire chicaner»: در کبک se faire chicaner یعنی «سرزنش شدن». آرام شدن بعداً اتفاق می‌افتد."
+      },
+      {
+        "q": "D'après le reportage, qu'est-ce qui surprend beaucoup les nouveaux arrivants ?",
+        "options": [
+          "Devoir payer leurs impôts dès le mois de mars.",
+          "Voir des bénévoles travailler le samedi.",
+          "Apprendre que le fédéral remplit la déclaration à leur place.",
+          "Devoir produire une déclaration pour chaque palier de gouvernement."
+        ],
+        "answer": 3,
+        "why": "«Le fédéral pis le provincial ! … on remplit deux déclarations, pas une. Ils n'en reviennent pas» (باورشان نمی‌شود). pis همان puis یا et است."
+      },
+      {
+        "q": "Que laisse entendre Réjean Gagnon à propos de l'organisme ?",
+        "options": [
+          "Son action reste fragile, faute de ressources assurées.",
+          "Il n'a plus besoin de nouveaux bénévoles.",
+          "Il reçoit une subvention largement suffisante.",
+          "Il refuse les personnes qui reviennent chaque année."
+        ],
+        "answer": 0,
+        "why": "استنباط: «on refuse du monde chaque semaine» و «Ce qu'il nous faudrait, c'est un financement stable»؛ یعنی بودجه‌ی فعلی مطمئن نیست و کار سازمان شکننده است."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Garderie francophone : victime de son succès", "fa": "مهدکودک فرانسوی‌زبان: قربانی موفقیت خودش"},
+    "title": {
+      "fr": "Garderie francophone : victime de son succès",
+      "fa": "مهدکودک فرانسوی‌زبان: قربانی موفقیت خودش"
+    },
     "kind": "article",
     "fr": "Garderie francophone : victime de son succès\n\nWINNIPEG — Dans le quartier de Saint-Boniface, la garderie Les Petits Voyageurs affiche complet depuis son ouverture, il y a trois ans. Soixante enfants y passent leurs journées en français ; près du double patiente sur une liste d'attente.\n\n« Ce que les parents cherchent, ce n'est pas seulement une place, c'est un milieu où leur enfant vivra en français », explique la directrice, Mariam Diallo. Arrivée du Sénégal il y a dix ans, elle s'y connaît : la moitié des familles inscrites sont, comme elle, issues de l'immigration. « Sans les nouveaux arrivants, je ne sais pas où en serait la francophonie d'ici », ajoute-t-elle.\n\nPour Daniel Fontaine, père de deux filles, l'enjeu dépasse la simple question de la garde. « À la maison, on parle français, mais dès qu'on sort, tout se passe en anglais. Si mes filles ne jouent pas en français avant l'école, elles finiront par s'en détacher. » Inscrit depuis dix-huit mois, il attend toujours. Il n'en veut pas à la garderie, mais il commence à en avoir assez.\n\nLe problème, c'est le personnel. Les éducatrices francophones qualifiées sont rares, et celles qu'on forme ici s'en vont souvent vers les écoles, où les salaires sont meilleurs. La province finance bien de nouvelles places ; encore faut-il trouver quelqu'un pour s'en occuper.\n\nMariam Diallo, elle, refuse de baisser les bras. « On s'en sortira, dit-elle, mais pas tout seuls. »",
     "fa": "مهدکودک فرانسوی‌زبان: قربانی موفقیت خودش\n\nوینیپگ — در محله‌ی سن‌بونیفاس، مهدکودک «مسافران کوچک» از زمان افتتاحش در سه سال پیش همیشه ظرفیتش تکمیل بوده است. شصت کودک روزهایشان را آنجا به زبان فرانسه می‌گذرانند؛ نزدیک به دو برابر این تعداد در فهرست انتظار صبر می‌کنند.\n\nمریم دیالو، مدیر مهدکودک، توضیح می‌دهد: «آنچه پدر و مادرها دنبالش هستند فقط یک جا نیست؛ محیطی است که بچه‌شان در آن به فرانسه زندگی کند.» او که ده سال پیش از سنگال آمده، این موضوع را خوب می‌شناسد: نیمی از خانواده‌های ثبت‌نام‌شده، مثل خود او، مهاجرند. او اضافه می‌کند: «بدون تازه‌واردها، نمی‌دانم جامعه‌ی فرانسوی‌زبان اینجا الان در چه وضعی بود.»\n\nبرای دانیل فونتن، پدر دو دختر، ماجرا از مسئله‌ی ساده‌ی نگهداری بچه فراتر می‌رود. «در خانه فرانسه حرف می‌زنیم، اما همین که بیرون می‌رویم همه‌چیز به انگلیسی است. اگر دخترهایم قبل از مدرسه به فرانسه بازی نکنند، آخرش از این زبان فاصله می‌گیرند.» او که هجده ماه است ثبت‌نام کرده، هنوز منتظر است. از مهدکودک دلخور نیست، اما کم‌کم دارد کلافه می‌شود.\n\nمشکل، نیروی انسانی است. مربی‌های فرانسوی‌زبانِ واجد شرایط کم‌اند و آن‌هایی هم که اینجا آموزش می‌بینند اغلب به مدرسه‌ها می‌روند که حقوق بهتری می‌دهند. استان البته بودجه‌ی جاهای جدید را تأمین می‌کند؛ اما تازه باید کسی را پیدا کرد که از بچه‌ها مراقبت کند.\n\nاما مریم دیالو حاضر نیست تسلیم شود. می‌گوید: «از پسش برمی‌آییم، ولی نه تنهایی.»",
     "questions": [
-      {"q": "Selon la directrice, que veulent avant tout les familles ?", "options": ["Une place, quel que soit le milieu.", "Une garderie dirigée par des nouveaux arrivants.", "Un environnement où le français fait partie du quotidien.", "Un endroit où l'on apprend l'anglais avant l'école."], "answer": 2, "why": "«ce n'est pas seulement une place, c'est un milieu où leur enfant vivra en français»: ساختار ce n'est pas… c'est… خواسته‌ی اصلی را برجسته می‌کند."},
-      {"q": "Que craint Daniel Fontaine pour ses filles ?", "options": ["Qu'elles s'éloignent peu à peu du français.", "Qu'elles ne parlent pas assez bien anglais à l'école.", "Qu'elles refusent de jouer à la maison.", "Qu'elles s'attachent trop à la garderie."], "answer": 0, "why": "«elles finiront par s'en détacher»: en یعنی «از فرانسه»؛ se détacher de یعنی «دور شدن، دل کندن»."},
-      {"q": "Quelle est l'attitude de Daniel Fontaine envers la garderie ?", "options": ["Il lui reproche de l'avoir mal inscrit.", "Il ne la tient pas pour responsable, mais sa patience s'épuise.", "Il est satisfait d'attendre encore dix-huit mois.", "Il a décidé de retirer sa demande."], "answer": 1, "why": "«Il n'en veut pas à la garderie» (از مهدکودک دلخور نیست) «mais il commence à en avoir assez» (کم‌کم خسته می‌شود). هر دو اصطلاحِ همین درس‌اند."},
-      {"q": "D'après l'article, qu'est-ce qui empêche surtout la garderie d'accueillir plus d'enfants ?", "options": ["Le refus de la province de financer des places.", "Le départ des familles vers les écoles.", "Le nombre insuffisant de nouveaux arrivants.", "Le manque d'éducatrices, attirées par de meilleures conditions ailleurs."], "answer": 3, "why": "استنباط از پاراگراف چهارم: «Le problème, c'est le personnel»؛ مربی‌ها «s'en vont… vers les écoles, où les salaires sont meilleurs». استان پول می‌دهد (finance bien)، پس مشکل بودجه نیست."},
-      {"q": "Quelle idée le journaliste cherche-t-il surtout à faire ressortir ?", "options": ["Les garderies francophones n'ont pas d'avenir hors du Québec.", "Les parents devraient se montrer plus patients.", "La vitalité d'une communauté ne suffit pas sans moyens humains.", "L'immigration menace la francophonie locale."], "answer": 2, "why": "تیتر («victime de son succès») و پایان متن («On s'en sortira… mais pas tout seuls») نشان می‌دهند: تقاضا و انرژی هست، اما بدون نیروی کافی جواب نمی‌دهد."}
+      {
+        "q": "Selon la directrice, que veulent avant tout les familles ?",
+        "options": [
+          "Une place, quel que soit le milieu.",
+          "Une garderie dirigée par des nouveaux arrivants.",
+          "Un environnement où le français fait partie du quotidien.",
+          "Un endroit où l'on apprend l'anglais avant l'école."
+        ],
+        "answer": 2,
+        "why": "«ce n'est pas seulement une place, c'est un milieu où leur enfant vivra en français»: ساختار ce n'est pas… c'est… خواسته‌ی اصلی را برجسته می‌کند."
+      },
+      {
+        "q": "Que craint Daniel Fontaine pour ses filles ?",
+        "options": [
+          "Qu'elles s'éloignent peu à peu du français.",
+          "Qu'elles ne parlent pas assez bien anglais à l'école.",
+          "Qu'elles refusent de jouer à la maison.",
+          "Qu'elles s'attachent trop à la garderie."
+        ],
+        "answer": 0,
+        "why": "«elles finiront par s'en détacher»: en یعنی «از فرانسه»؛ se détacher de یعنی «دور شدن، دل کندن»."
+      },
+      {
+        "q": "Quelle est l'attitude de Daniel Fontaine envers la garderie ?",
+        "options": [
+          "Il lui reproche de l'avoir mal inscrit.",
+          "Il ne la tient pas pour responsable, mais sa patience s'épuise.",
+          "Il est satisfait d'attendre encore dix-huit mois.",
+          "Il a décidé de retirer sa demande."
+        ],
+        "answer": 1,
+        "why": "«Il n'en veut pas à la garderie» (از مهدکودک دلخور نیست) «mais il commence à en avoir assez» (کم‌کم خسته می‌شود). هر دو اصطلاحِ همین درس‌اند."
+      },
+      {
+        "q": "D'après l'article, qu'est-ce qui empêche surtout la garderie d'accueillir plus d'enfants ?",
+        "options": [
+          "Le refus de la province de financer des places.",
+          "Le départ des familles vers les écoles.",
+          "Le nombre insuffisant de nouveaux arrivants.",
+          "Le manque d'éducatrices, attirées par de meilleures conditions ailleurs."
+        ],
+        "answer": 3,
+        "why": "استنباط از پاراگراف چهارم: «Le problème, c'est le personnel»؛ مربی‌ها «s'en vont… vers les écoles, où les salaires sont meilleurs». استان پول می‌دهد (finance bien)، پس مشکل بودجه نیست."
+      },
+      {
+        "q": "Quelle idée le journaliste cherche-t-il surtout à faire ressortir ?",
+        "options": [
+          "Les garderies francophones n'ont pas d'avenir hors du Québec.",
+          "Les parents devraient se montrer plus patients.",
+          "La vitalité d'une communauté ne suffit pas sans moyens humains.",
+          "L'immigration menace la francophonie locale."
+        ],
+        "answer": 2,
+        "why": "تیتر («victime de son succès») و پایان متن («On s'en sortira… mais pas tout seuls») نشان می‌دهند: تقاضا و انرژی هست، اما بدون نیروی کافی جواب نمی‌دهد."
+      }
     ]
   },
   "pron": {
     "title": "شکل‌های محاوره‌ای کبکی: chu، t'sais، pis، faque (فقط برای تشخیص)",
     "explain": "خبرنگارهای رادیو فرانسه‌ی معیار حرف می‌زنند، اما مردمی که با آن‌ها مصاحبه می‌شود اغلب محاوره‌ای حرف می‌زنند. چهار شکل را باید با گوش بشناسی:\n\n**chu** = je suis («شو»)\n**t'sais** = tu sais («تسه»)؛ مثل «می‌دونی» وسط جمله می‌آید\n**pis** = puis، یعنی «و / بعد» («پی»)\n**faque** = ça fait que، یعنی «پس / برای همین» («فَک»)\n\nشبیه فارسی که «می‌روم» در گفتار «می‌رم» می‌شود. این شکل‌ها را فقط **تشخیص** بده؛ در نوشتار و گفتارِ آزمون خودت همان شکل معیار را به کار ببر: je suis، tu sais، puis، donc.",
     "examples": [
-      {"fr": "Chu ben content d'être ici.", "fa": "= Je suis bien content d'être ici. — خیلی خوشحالم که اینجام."},
-      {"fr": "T'sais, c'est pas compliqué.", "fa": "= Tu sais, ce n'est pas compliqué. — می‌دونی، پیچیده نیست."},
-      {"fr": "J'ai mangé, pis je suis parti.", "fa": "= J'ai mangé, puis je suis parti. — غذا خوردم و بعد رفتم."},
-      {"fr": "Y'avait plus de place, faque on est revenus.", "fa": "= Il n'y avait plus de place, donc nous sommes revenus. — دیگر جا نبود، برای همین برگشتیم."}
+      {
+        "fr": "Chu ben content d'être ici.",
+        "fa": "= Je suis bien content d'être ici. — خیلی خوشحالم که اینجام."
+      },
+      {
+        "fr": "T'sais, c'est pas compliqué.",
+        "fa": "= Tu sais, ce n'est pas compliqué. — می‌دونی، پیچیده نیست."
+      },
+      {
+        "fr": "J'ai mangé, pis je suis parti.",
+        "fa": "= J'ai mangé, puis je suis parti. — غذا خوردم و بعد رفتم."
+      },
+      {
+        "fr": "Y'avait plus de place, faque on est revenus.",
+        "fa": "= Il n'y avait plus de place, donc nous sommes revenus. — دیگر جا نبود، برای همین برگشتیم."
+      }
     ]
   },
   "writing": {

@@ -3,165 +3,1076 @@
   "level": "B2",
   "order": 11,
   "emoji": "🎭",
-  "title": {"fr": "Registres et implicite", "fa": "لحن، کنایه و سطح زبان", "en": "Registers and implied meaning"},
+  "title": {
+    "fr": "Registres et implicite",
+    "fa": "لحن، کنایه و سطح زبان",
+    "en": "Registers and implied meaning"
+  },
   "goals": [
     "بتوانم لحن، طعنه و منظورِ نگفته‌ی گوینده یا نویسنده را تشخیص بدهم",
     "بتوانم سه سطح زبان (familier، courant، soutenu) را از هم بازشناسم و سطح مناسب هر موقعیت را انتخاب کنم",
     "بتوانم infinitif passé را به کار ببرم و تطابق‌های ظریف participe passé را درست بنویسم"
   ],
   "vocab": [
-    {"fr": "avoir le cœur sur la main", "fa": "دست‌ودل‌باز بودن؛ بخشنده بودن", "en": "to be very generous", "pos": "expr", "ex": {"fr": "Ma voisine a le cœur sur la main.", "fa": "همسایه‌ام خیلی دست‌ودل‌باز است."}},
-    {"fr": "tomber des nues", "fa": "هاج‌وواج ماندن؛ شاخ درآوردن", "en": "to be flabbergasted", "pos": "expr", "ex": {"fr": "En lisant la critique, je suis tombé des nues.", "fa": "وقتی نقد را خواندم، هاج‌وواج ماندم."}, "note": "nue واژه‌ی قدیمیِ «ابر» است: انگار از ابرها پایین افتاده‌ای."},
-    {"fr": "tourner autour du pot", "fa": "طفره رفتن؛ حاشیه رفتن", "en": "to beat around the bush", "pos": "expr", "ex": {"fr": "Arrête de tourner autour du pot !", "fa": "این‌قدر حاشیه نرو!"}},
-    {"fr": "mettre les pieds dans le plat", "fa": "حرف نابجا زدن؛ بی‌ملاحظه سرِ موضوع حساس رفتن", "en": "to put one's foot in it", "pos": "expr", "ex": {"fr": "Il a encore mis les pieds dans le plat.", "fa": "باز هم حرف نابجایی زد."}},
-    {"fr": "ne pas mâcher ses mots", "fa": "رک و بی‌تعارف حرف زدن", "en": "not to mince one's words", "pos": "expr", "ex": {"fr": "Cette journaliste ne mâche pas ses mots.", "fa": "این روزنامه‌نگار رک و بی‌تعارف حرف می‌زند."}, "note": "mâcher یعنی «جویدن»؛ یعنی حرف‌هایش را نمی‌جود و نرم نمی‌کند."},
-    {"fr": "en faire tout un plat", "fa": "شلوغش کردن؛ از کاه کوه ساختن", "en": "to make a big fuss about it", "pos": "expr", "ex": {"fr": "Ce n'est qu'un retard, n'en fais pas tout un plat.", "fa": "فقط یک تأخیر است، این‌قدر شلوغش نکن."}},
-    {"fr": "prendre au pied de la lettre", "fa": "تحت‌اللفظی برداشت کردن", "en": "to take literally", "pos": "expr", "ex": {"fr": "Ne prends pas tout au pied de la lettre.", "fa": "همه‌چیز را تحت‌اللفظی برداشت نکن."}},
-    {"fr": "descendre en flammes", "fa": "به‌شدت کوبیدن (در نقد)", "en": "to tear to pieces; to pan", "pos": "expr", "ex": {"fr": "La presse a descendu le film en flammes.", "fa": "مطبوعات فیلم را به‌شدت کوبیدند."}, "note": "اینجا descendre مفعول دارد و با avoir صرف می‌شود: elle a descendu le film."},
-    {"fr": "l'ironie", "fa": "طعنه؛ کنایه", "en": "irony", "pos": "n", "g": "f", "ex": {"fr": "Il y a de l'ironie dans sa voix.", "fa": "در صدایش طعنه هست."}},
-    {"fr": "le sous-entendu", "fa": "حرفِ نگفته؛ اشاره‌ی ضمنی", "en": "insinuation; implied meaning", "pos": "n", "g": "m", "ex": {"fr": "Son discours était plein de sous-entendus.", "fa": "سخنرانی‌اش پر از حرف‌های نگفته بود."}},
-    {"fr": "insinuer", "fa": "به کنایه گفتن؛ غیرمستقیم فهماندن", "en": "to insinuate; to hint", "pos": "v", "ex": {"fr": "Elle insinue que le critique n'a rien compris.", "fa": "او به کنایه می‌گوید که منتقد هیچ‌چیز نفهمیده است."}},
-    {"fr": "l'euphémisme", "fa": "حُسن تعبیر", "en": "euphemism", "pos": "n", "g": "m", "ex": {"fr": "Dire qu'il est sévère est un euphémisme.", "fa": "اینکه بگوییم او سخت‌گیر است، تازه حُسن تعبیر است."}},
-    {"fr": "au second degré", "fa": "به طعنه؛ نه به معنی ظاهری", "en": "tongue-in-cheek; not literally", "pos": "expr", "ex": {"fr": "C'était une blague, à prendre au second degré.", "fa": "شوخی بود؛ نباید آن را به معنی ظاهری‌اش گرفت."}, "note": "در second حرف c صدای «گ» می‌دهد و d خوانده نمی‌شود: «سُگُن»."},
-    {"fr": "moqueur", "fa": "تمسخرآمیز", "en": "mocking", "pos": "adj", "ex": {"fr": "Il a répondu sur un ton moqueur.", "fa": "با لحنی تمسخرآمیز جواب داد."}, "note": "مؤنث آن moqueuse است."},
-    {"fr": "élogieux", "fa": "ستایش‌آمیز", "en": "full of praise; glowing", "pos": "adj", "ex": {"fr": "Les critiques sont très élogieuses.", "fa": "نقدها بسیار ستایش‌آمیزند."}, "note": "مؤنث آن élogieuse است؛ اسمش un éloge (ستایش) است."},
-    {"fr": "mitigé", "fa": "نه‌چندان مثبت؛ دوپهلو", "en": "mixed; lukewarm", "pos": "adj", "ex": {"fr": "Le public a eu une réaction mitigée.", "fa": "واکنش تماشاگران چندان مثبت نبود."}, "note": "دوست دروغین است: یعنی «نیمه‌راضی، نه خوب نه بد»، نه mitigated انگلیسی."},
-    {"fr": "encenser", "fa": "بسیار ستودن؛ به عرش بردن", "en": "to praise to the skies", "pos": "v", "ex": {"fr": "La presse a encensé son premier roman.", "fa": "مطبوعات رمان اولش را به عرش بردند."}},
-    {"fr": "le chef-d'œuvre", "fa": "شاهکار", "en": "masterpiece", "pos": "n", "g": "m", "ex": {"fr": "Ce tableau est un chef-d'œuvre.", "fa": "این تابلو یک شاهکار است."}, "note": "حرف f خوانده نمی‌شود: «شِ‌دُوْر». جمع آن des chefs-d'œuvre است."},
-    {"fr": "le navet", "fa": "فیلم مزخرف (خودمانی)", "en": "flop; turkey (bad film)", "pos": "n", "g": "m", "ex": {"fr": "Ce film est un vrai navet.", "fa": "این فیلم واقعاً مزخرف است."}, "note": "معنی اصلی‌اش «شلغم» است!"},
-    {"fr": "la mise en scène", "fa": "کارگردانی (تئاتر)؛ صحنه‌پردازی", "en": "staging; direction", "pos": "n", "g": "f", "ex": {"fr": "La mise en scène est très sobre.", "fa": "کارگردانی نمایش خیلی ساده و بی‌پیرایه است."}, "note": "کسی که این کار را می‌کند le metteur en scène یا la metteuse en scène است."},
-    {"fr": "la représentation", "fa": "اجرا (نمایش)", "en": "performance", "pos": "n", "g": "f", "ex": {"fr": "La représentation commence à vingt heures.", "fa": "اجرا ساعت هشت شب شروع می‌شود."}},
-    {"fr": "le vernissage", "fa": "مراسم افتتاح نمایشگاه", "en": "exhibition opening", "pos": "n", "g": "m", "ex": {"fr": "Nous sommes invités au vernissage jeudi.", "fa": "پنجشنبه به افتتاحیه‌ی نمایشگاه دعوت شده‌ایم."}},
-    {"fr": "l'intrigue", "fa": "پیرنگ؛ خط داستانی", "en": "plot", "pos": "n", "g": "f", "ex": {"fr": "L'intrigue du roman est assez mince.", "fa": "خط داستانی رمان نسبتاً کم‌مایه است."}},
-    {"fr": "le dénouement", "fa": "پایان‌بندی؛ گره‌گشایی", "en": "ending; outcome", "pos": "n", "g": "m", "ex": {"fr": "Je n'avais pas deviné le dénouement.", "fa": "پایان داستان را حدس نزده بودم."}, "note": "از dénouer (گره را باز کردن) می‌آید؛ un nœud یعنی «گره»."},
-    {"fr": "bouleversant", "fa": "بسیار تأثیرگذار؛ تکان‌دهنده", "en": "deeply moving", "pos": "adj", "ex": {"fr": "Son témoignage est bouleversant.", "fa": "روایت او بسیار تأثیرگذار است."}},
-    {"fr": "convenu", "fa": "کلیشه‌ای؛ قابل‌پیش‌بینی", "en": "conventional; predictable", "pos": "adj", "ex": {"fr": "Le scénario est trop convenu.", "fa": "فیلم‌نامه بیش از حد کلیشه‌ای است."}},
-    {"fr": "soutenu", "fa": "رسمی و ادبی (درباره‌ی سطح زبان)", "en": "formal (register)", "pos": "adj", "ex": {"fr": "Il écrit dans un style soutenu.", "fa": "او با سبکی رسمی و ادبی می‌نویسد."}},
-    {"fr": "familier", "fa": "خودمانی؛ محاوره‌ای", "en": "informal; colloquial", "pos": "adj", "ex": {"fr": "Ce mot est trop familier pour une lettre.", "fa": "این واژه برای نامه زیادی خودمانی است."}, "note": "مؤنث آن familière است. به معنی «آشنا» هم هست، اما درباره‌ی زبان یعنی «خودمانی»."},
-    {"fr": "le bouquin", "fa": "کتاب (خودمانی)", "en": "book (informal)", "pos": "n", "g": "m", "ex": {"fr": "J'ai dévoré ce bouquin en deux jours.", "fa": "این کتاب را دوروزه بلعیدم."}, "note": "این واژه فقط در گفتار دوستانه به کار می‌رود؛ در نامه و آزمون بنویس le livre."},
-    {"fr": "rigoler", "fa": "خندیدن؛ شوخی کردن (خودمانی)", "en": "to laugh; to joke (informal)", "pos": "v", "ex": {"fr": "On a bien rigolé pendant le spectacle.", "fa": "وسط نمایش حسابی خندیدیم."}, "note": "معادل معیارش rire یا plaisanter است. Tu rigoles ! یعنی «شوخی می‌کنی!»."}
+    {
+      "fr": "avoir le cœur sur la main",
+      "fa": "دست‌ودل‌باز بودن؛ بخشنده بودن",
+      "en": "to be very generous",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ma voisine a le cœur sur la main.",
+        "fa": "همسایه‌ام خیلی دست‌ودل‌باز است."
+      }
+    },
+    {
+      "fr": "tomber des nues",
+      "fa": "هاج‌وواج ماندن؛ شاخ درآوردن",
+      "en": "to be flabbergasted",
+      "pos": "expr",
+      "ex": {
+        "fr": "En lisant la critique, je suis tombé des nues.",
+        "fa": "وقتی نقد را خواندم، هاج‌وواج ماندم."
+      },
+      "note": "nue واژه‌ی قدیمیِ «ابر» است: انگار از ابرها پایین افتاده‌ای."
+    },
+    {
+      "fr": "tourner autour du pot",
+      "fa": "طفره رفتن؛ حاشیه رفتن",
+      "en": "to beat around the bush",
+      "pos": "expr",
+      "ex": {
+        "fr": "Arrête de tourner autour du pot !",
+        "fa": "این‌قدر حاشیه نرو!"
+      }
+    },
+    {
+      "fr": "mettre les pieds dans le plat",
+      "fa": "حرف نابجا زدن؛ بی‌ملاحظه سرِ موضوع حساس رفتن",
+      "en": "to put one's foot in it",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il a encore mis les pieds dans le plat.",
+        "fa": "باز هم حرف نابجایی زد."
+      }
+    },
+    {
+      "fr": "ne pas mâcher ses mots",
+      "fa": "رک و بی‌تعارف حرف زدن",
+      "en": "not to mince one's words",
+      "pos": "expr",
+      "ex": {
+        "fr": "Cette journaliste ne mâche pas ses mots.",
+        "fa": "این روزنامه‌نگار رک و بی‌تعارف حرف می‌زند."
+      },
+      "note": "mâcher یعنی «جویدن»؛ یعنی حرف‌هایش را نمی‌جود و نرم نمی‌کند."
+    },
+    {
+      "fr": "en faire tout un plat",
+      "fa": "شلوغش کردن؛ از کاه کوه ساختن",
+      "en": "to make a big fuss about it",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ce n'est qu'un retard, n'en fais pas tout un plat.",
+        "fa": "فقط یک تأخیر است، این‌قدر شلوغش نکن."
+      }
+    },
+    {
+      "fr": "prendre au pied de la lettre",
+      "fa": "تحت‌اللفظی برداشت کردن",
+      "en": "to take literally",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ne prends pas tout au pied de la lettre.",
+        "fa": "همه‌چیز را تحت‌اللفظی برداشت نکن."
+      }
+    },
+    {
+      "fr": "descendre en flammes",
+      "fa": "به‌شدت کوبیدن (در نقد)",
+      "en": "to tear to pieces; to pan",
+      "pos": "expr",
+      "ex": {
+        "fr": "La presse a descendu le film en flammes.",
+        "fa": "مطبوعات فیلم را به‌شدت کوبیدند."
+      },
+      "note": "اینجا descendre مفعول دارد و با avoir صرف می‌شود: elle a descendu le film."
+    },
+    {
+      "fr": "l'ironie",
+      "fa": "طعنه؛ کنایه",
+      "en": "irony",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a de l'ironie dans sa voix.",
+        "fa": "در صدایش طعنه هست."
+      }
+    },
+    {
+      "fr": "le sous-entendu",
+      "fa": "حرفِ نگفته؛ اشاره‌ی ضمنی",
+      "en": "insinuation; implied meaning",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Son discours était plein de sous-entendus.",
+        "fa": "سخنرانی‌اش پر از حرف‌های نگفته بود."
+      }
+    },
+    {
+      "fr": "insinuer",
+      "fa": "به کنایه گفتن؛ غیرمستقیم فهماندن",
+      "en": "to insinuate; to hint",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle insinue que le critique n'a rien compris.",
+        "fa": "او به کنایه می‌گوید که منتقد هیچ‌چیز نفهمیده است."
+      }
+    },
+    {
+      "fr": "l'euphémisme",
+      "fa": "حُسن تعبیر",
+      "en": "euphemism",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Dire qu'il est sévère est un euphémisme.",
+        "fa": "اینکه بگوییم او سخت‌گیر است، تازه حُسن تعبیر است."
+      }
+    },
+    {
+      "fr": "au second degré",
+      "fa": "به طعنه؛ نه به معنی ظاهری",
+      "en": "tongue-in-cheek; not literally",
+      "pos": "expr",
+      "ex": {
+        "fr": "C'était une blague, à prendre au second degré.",
+        "fa": "شوخی بود؛ نباید آن را به معنی ظاهری‌اش گرفت."
+      },
+      "note": "در second حرف c صدای «گ» می‌دهد و d خوانده نمی‌شود: «سُگُن»."
+    },
+    {
+      "fr": "moqueur",
+      "fa": "تمسخرآمیز",
+      "en": "mocking",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il a répondu sur un ton moqueur.",
+        "fa": "با لحنی تمسخرآمیز جواب داد."
+      },
+      "note": "مؤنث آن moqueuse است."
+    },
+    {
+      "fr": "élogieux",
+      "fa": "ستایش‌آمیز",
+      "en": "full of praise; glowing",
+      "pos": "adj",
+      "ex": {
+        "fr": "Les critiques sont très élogieuses.",
+        "fa": "نقدها بسیار ستایش‌آمیزند."
+      },
+      "note": "مؤنث آن élogieuse است؛ اسمش un éloge (ستایش) است."
+    },
+    {
+      "fr": "mitigé",
+      "fa": "نه‌چندان مثبت؛ دوپهلو",
+      "en": "mixed; lukewarm",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le public a eu une réaction mitigée.",
+        "fa": "واکنش تماشاگران چندان مثبت نبود."
+      },
+      "note": "دوست دروغین است: یعنی «نیمه‌راضی، نه خوب نه بد»، نه mitigated انگلیسی."
+    },
+    {
+      "fr": "encenser",
+      "fa": "بسیار ستودن؛ به عرش بردن",
+      "en": "to praise to the skies",
+      "pos": "v",
+      "ex": {
+        "fr": "La presse a encensé son premier roman.",
+        "fa": "مطبوعات رمان اولش را به عرش بردند."
+      }
+    },
+    {
+      "fr": "le chef-d'œuvre",
+      "fa": "شاهکار",
+      "en": "masterpiece",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce tableau est un chef-d'œuvre.",
+        "fa": "این تابلو یک شاهکار است."
+      },
+      "note": "حرف f خوانده نمی‌شود: «شِ‌دُوْر». جمع آن des chefs-d'œuvre است."
+    },
+    {
+      "fr": "le navet",
+      "fa": "فیلم مزخرف (خودمانی)",
+      "en": "flop; turkey (bad film)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce film est un vrai navet.",
+        "fa": "این فیلم واقعاً مزخرف است."
+      },
+      "note": "معنی اصلی‌اش «شلغم» است!"
+    },
+    {
+      "fr": "la mise en scène",
+      "fa": "کارگردانی (تئاتر)؛ صحنه‌پردازی",
+      "en": "staging; direction",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La mise en scène est très sobre.",
+        "fa": "کارگردانی نمایش خیلی ساده و بی‌پیرایه است."
+      },
+      "note": "کسی که این کار را می‌کند le metteur en scène یا la metteuse en scène است."
+    },
+    {
+      "fr": "la représentation",
+      "fa": "اجرا (نمایش)",
+      "en": "performance",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La représentation commence à vingt heures.",
+        "fa": "اجرا ساعت هشت شب شروع می‌شود."
+      }
+    },
+    {
+      "fr": "le vernissage",
+      "fa": "مراسم افتتاح نمایشگاه",
+      "en": "exhibition opening",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous sommes invités au vernissage jeudi.",
+        "fa": "پنجشنبه به افتتاحیه‌ی نمایشگاه دعوت شده‌ایم."
+      }
+    },
+    {
+      "fr": "l'intrigue",
+      "fa": "پیرنگ؛ خط داستانی",
+      "en": "plot",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'intrigue du roman est assez mince.",
+        "fa": "خط داستانی رمان نسبتاً کم‌مایه است."
+      }
+    },
+    {
+      "fr": "le dénouement",
+      "fa": "پایان‌بندی؛ گره‌گشایی",
+      "en": "ending; outcome",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je n'avais pas deviné le dénouement.",
+        "fa": "پایان داستان را حدس نزده بودم."
+      },
+      "note": "از dénouer (گره را باز کردن) می‌آید؛ un nœud یعنی «گره»."
+    },
+    {
+      "fr": "bouleversant",
+      "fa": "بسیار تأثیرگذار؛ تکان‌دهنده",
+      "en": "deeply moving",
+      "pos": "adj",
+      "ex": {
+        "fr": "Son témoignage est bouleversant.",
+        "fa": "روایت او بسیار تأثیرگذار است."
+      }
+    },
+    {
+      "fr": "convenu",
+      "fa": "کلیشه‌ای؛ قابل‌پیش‌بینی",
+      "en": "conventional; predictable",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le scénario est trop convenu.",
+        "fa": "فیلم‌نامه بیش از حد کلیشه‌ای است."
+      }
+    },
+    {
+      "fr": "soutenu",
+      "fa": "رسمی و ادبی (درباره‌ی سطح زبان)",
+      "en": "formal (register)",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il écrit dans un style soutenu.",
+        "fa": "او با سبکی رسمی و ادبی می‌نویسد."
+      }
+    },
+    {
+      "fr": "familier",
+      "fa": "خودمانی؛ محاوره‌ای",
+      "en": "informal; colloquial",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce mot est trop familier pour une lettre.",
+        "fa": "این واژه برای نامه زیادی خودمانی است."
+      },
+      "note": "مؤنث آن familière است. به معنی «آشنا» هم هست، اما درباره‌ی زبان یعنی «خودمانی»."
+    },
+    {
+      "fr": "le bouquin",
+      "fa": "کتاب (خودمانی)",
+      "en": "book (informal)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai dévoré ce bouquin en deux jours.",
+        "fa": "این کتاب را دوروزه بلعیدم."
+      },
+      "note": "این واژه فقط در گفتار دوستانه به کار می‌رود؛ در نامه و آزمون بنویس le livre."
+    },
+    {
+      "fr": "rigoler",
+      "fa": "خندیدن؛ شوخی کردن (خودمانی)",
+      "en": "to laugh; to joke (informal)",
+      "pos": "v",
+      "ex": {
+        "fr": "On a bien rigolé pendant le spectacle.",
+        "fa": "وسط نمایش حسابی خندیدیم."
+      },
+      "note": "معادل معیارش rire یا plaisanter است. Tu rigoles ! یعنی «شوخی می‌کنی!»."
+    }
   ],
   "phrases": [
-    {"fr": "Ce n'est pas mauvais du tout.", "fa": "اصلاً بد نیست. (یعنی: خیلی هم خوب است)", "en": "It's not bad at all. (= it's quite good)"},
-    {"fr": "C'est le moins qu'on puisse dire.", "fa": "این کمترین چیزی است که می‌شود گفت.", "en": "That's the least one can say."},
-    {"fr": "Je n'irais pas jusque-là.", "fa": "من تا این حد پیش نمی‌روم.", "en": "I wouldn't go that far."},
-    {"fr": "Ça ne casse pas des briques.", "fa": "چنگی به دل نمی‌زند. (خودمانی)", "en": "It's nothing special. (informal)"},
-    {"fr": "Disons que j'ai vu mieux.", "fa": "بگذار این‌طور بگویم: بهترش را هم دیده‌ام.", "en": "Let's say I've seen better."},
-    {"fr": "Tu parles d'une surprise !", "fa": "عجب غافلگیری‌ای! (به طعنه)", "en": "Some surprise! (ironic)"},
-    {"fr": "Il fallait oser, quand même.", "fa": "خب، جرئت می‌خواست.", "en": "That took some nerve."},
-    {"fr": "J'ai pas trop accroché, franchement.", "fa": "راستش خیلی جذبم نکرد. (خودمانی)", "en": "Honestly, I didn't really get into it. (informal)"},
-    {"fr": "Je vous prie de m'excuser.", "fa": "از شما پوزش می‌خواهم. (رسمی)", "en": "I beg your pardon. (formal)"},
-    {"fr": "Merci de m'avoir prévenu.", "fa": "ممنون که خبرم کردی.", "en": "Thanks for letting me know."},
-    {"fr": "Après avoir vu la pièce, j'hésite.", "fa": "بعد از دیدن نمایش، مردّدم.", "en": "After seeing the play, I'm not sure."},
-    {"fr": "Je regrette d'être parti si tôt.", "fa": "پشیمانم که آن‌قدر زود رفتم.", "en": "I regret having left so early."}
+    {
+      "fr": "Ce n'est pas mauvais du tout.",
+      "fa": "اصلاً بد نیست. (یعنی: خیلی هم خوب است)",
+      "en": "It's not bad at all. (= it's quite good)"
+    },
+    {
+      "fr": "C'est le moins qu'on puisse dire.",
+      "fa": "این کمترین چیزی است که می‌شود گفت.",
+      "en": "That's the least one can say."
+    },
+    {
+      "fr": "Je n'irais pas jusque-là.",
+      "fa": "من تا این حد پیش نمی‌روم.",
+      "en": "I wouldn't go that far."
+    },
+    {
+      "fr": "Ça ne casse pas des briques.",
+      "fa": "چنگی به دل نمی‌زند. (خودمانی)",
+      "en": "It's nothing special. (informal)"
+    },
+    {
+      "fr": "Disons que j'ai vu mieux.",
+      "fa": "بگذار این‌طور بگویم: بهترش را هم دیده‌ام.",
+      "en": "Let's say I've seen better."
+    },
+    {
+      "fr": "Tu parles d'une surprise !",
+      "fa": "عجب غافلگیری‌ای! (به طعنه)",
+      "en": "Some surprise! (ironic)"
+    },
+    {
+      "fr": "Il fallait oser, quand même.",
+      "fa": "خب، جرئت می‌خواست.",
+      "en": "That took some nerve."
+    },
+    {
+      "fr": "J'ai pas trop accroché, franchement.",
+      "fa": "راستش خیلی جذبم نکرد. (خودمانی)",
+      "en": "Honestly, I didn't really get into it. (informal)"
+    },
+    {
+      "fr": "Je vous prie de m'excuser.",
+      "fa": "از شما پوزش می‌خواهم. (رسمی)",
+      "en": "I beg your pardon. (formal)"
+    },
+    {
+      "fr": "Merci de m'avoir prévenu.",
+      "fa": "ممنون که خبرم کردی.",
+      "en": "Thanks for letting me know."
+    },
+    {
+      "fr": "Après avoir vu la pièce, j'hésite.",
+      "fa": "بعد از دیدن نمایش، مردّدم.",
+      "en": "After seeing the play, I'm not sure."
+    },
+    {
+      "fr": "Je regrette d'être parti si tôt.",
+      "fa": "پشیمانم که آن‌قدر زود رفتم.",
+      "en": "I regret having left so early."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Infinitif passé et accords délicats", "fa": "infinitif passé و تطابق‌های ظریف participe passé"},
-      "explain": "**infinitif passé** = avoir / être (به شکل مصدر) + participe passé. کاری را نشان می‌دهد که **قبل از** فعل اصلی تمام شده و فاعلش همان فاعلِ جمله است: **Après avoir lu** le roman, j'ai vu le film (بعد از خواندن…). بعد از après فقط همین شکل درست است، نه «après lire». با merci de، regretter de، être désolé de و sans هم می‌آید. نفی جلوتر می‌ایستد: Je regrette de **ne pas avoir vu** la fin.\n\nتطابق‌ها مثل passé composé است: با **être** با فاعل (Après **être arrivées**, elles…)؛ با **avoir** با مفعول مستقیمِ قبل از فعل (Après **les avoir vus**…).\n\nسه تطابق ظریف که در نوشتار نمره می‌برد:\n۱) اگر ضمیرِ فعل دوضمیره معنی «à quelqu'un» بدهد، تطابق نیست: Elles se sont **parlé**، **téléphoné**، **écrit**. اما: Elles se sont **vues**.\n۲) اگر مفعول مستقیم بعد از فعل بیاید، تطابق نیست: Elle s'est **lavé** les mains.\n۳) **fait + مصدر** هیچ‌وقت تغییر نمی‌کند: Je les ai **fait** venir.",
+      "title": {
+        "fr": "Infinitif passé et accords délicats",
+        "fa": "infinitif passé و تطابق‌های ظریف participe passé"
+      },
+      "explain": "**infinitif passé: کاربرد**\ninfinitif passé کاری را نشان می‌دهد که **قبل از** فعلِ اصلی تمام شده و فاعلش همان فاعلِ جمله است: **Après avoir lu** le roman, j'ai vu le film (بعد از خواندنِ رمان…). در فارسی می‌گوییم «بعد از خواندن» و فعل را ساده می‌آوریم، برای همین فارسی‌زبان‌ها می‌گویند après lire ✗. بعد از **après** فقط infinitif passé درست است. این شکل بعد از **sans**، **merci de**، **regretter de** و **être désolé de** هم می‌آید و در نامه‌های TEF خیلی به کار می‌رود: Merci de m'**avoir répondu**.\n\n**ساختن: avoir یا être + اسم مفعول**\nهمان فعل کمکیِ passé composé را به شکل مصدر بیاور و اسم مفعول را بعدش بگذار: lire ← **avoir lu**، dire ← **avoir dit**، conseiller ← **avoir conseillé**؛ arriver ← **être arrivé(e)**، venir ← **être venu(e)**؛ فعل دوضمیره ← **s'être reposé(e)**. ضمیرِ مفعولی قبل از avoir یا être می‌آید: Merci de **m'avoir** conseillé cette exposition. در منفی، ne pas **هر دو** قبل از avoir یا être می‌آیند: Je regrette de **ne pas avoir vu** la fin. Elle est désolée de **ne pas être venue**.\n\n**تطابقِ اسم مفعول**\nقاعده‌ها همان قاعده‌های passé composé است. با **être**، اسم مفعول با **فاعل** مطابقت می‌کند: Après **être arrivées** en retard, les deux actrices se sont excusées. Après **s'être reposée**, elle a repris la lecture. با **avoir**، فقط وقتی مطابقت هست که مفعولِ مستقیم **قبل از** فعل آمده باشد: Ces films ? Après **les avoir vus**, j'ai écrit une critique. اگر مفعول بعد از فعل باشد، اسم مفعول بی‌تغییر است: après avoir vu ces films.\n\n**فعل‌های دوضمیره: سه حالتِ ظریف**\n۱) معمولاً **se مفعولِ مستقیم** است و تطابق با فاعل است: elles se sont **vues**، **assises**، **excusées**، **embrassées**.\n۲) اگر se یعنی «**به** کسی» (parler à، téléphoner à، écrire à، sourire à)، تطابق **نیست**: Elles se sont **parlé**، **téléphoné**، **écrit**، **souri**.\n۳) اگر مفعولِ مستقیم **بعد از** فعل بیاید، تطابق نیست: Elle s'est **lavé** les mains.\n\n**fait + مصدر**\nوقتی بعد از fait مصدر می‌آید («دادن که کسی کاری را بکند»)، fait **هرگز** تطابق نمی‌گیرد، حتی با مفعولِ قبل از فعل: Les décors, il les a **fait** construire. Ces chansons, je les ai **fait** écouter à mes enfants. دامِ فارسی‌زبان‌ها: s و e را مکانیکی اضافه کردن؛ همیشه اول بپرس فعل کمکی چیست و مفعولِ مستقیم کجاست.",
       "table": [
-        ["après avoir lu", "بعد از خواندن"],
-        ["après être sorti(e)", "بعد از بیرون رفتن"],
-        ["après s'être levé(e)", "بعد از بلند شدن"],
-        ["merci de m'avoir aidé(e)", "ممنون که کمکم کردی"],
-        ["sans avoir compris", "بدون اینکه فهمیده باشم"]
+        [
+          "après avoir lu / sans avoir dit",
+          "بعد از خواندن / بدون گفتن",
+          "avoir + اسم مفعول"
+        ],
+        [
+          "merci de m'avoir conseillé",
+          "ممنون که پیشنهاد دادی",
+          "ضمیر قبل از avoir"
+        ],
+        [
+          "après être arrivé(e)(s)",
+          "بعد از رسیدن",
+          "être: تطابق با فاعل"
+        ],
+        [
+          "après s'être reposé(e)",
+          "بعد از استراحت",
+          "فعل دوضمیره: être"
+        ],
+        [
+          "ne pas avoir vu / ne pas être venu(e)",
+          "ندیدن / نیامدن",
+          "ne pas قبل از avoir / être"
+        ],
+        [
+          "elles se sont vues / assises",
+          "همدیگر را دیدند / نشستند",
+          "تطابق (se مفعولِ مستقیم)"
+        ],
+        [
+          "elles se sont parlé / téléphoné / souri",
+          "با هم حرف زدند…",
+          "بدون تطابق (se = à quelqu'un)"
+        ],
+        [
+          "elle s'est lavé les mains",
+          "دست‌هایش را شست",
+          "بدون تطابق (مفعول بعد از فعل)"
+        ],
+        [
+          "il les a fait construire",
+          "داد آن‌ها را بسازند",
+          "fait + مصدر: هرگز تطابق"
+        ]
       ],
       "examples": [
-        {"fr": "Après avoir lu la critique, j'ai annulé ma réservation.", "fa": "بعد از خواندن نقد، رزروم را لغو کردم."},
-        {"fr": "Elle est désolée de ne pas être venue au vernissage.", "fa": "او متأسف است که به افتتاحیه‌ی نمایشگاه نیامده است."},
-        {"fr": "Les deux actrices se sont souri, puis se sont embrassées.", "fa": "دو بازیگر زن به هم لبخند زدند و بعد همدیگر را بوسیدند."},
-        {"fr": "Ces chansons, je les ai fait écouter à mes enfants.", "fa": "این ترانه‌ها را برای بچه‌هایم گذاشتم تا گوش کنند."}
+        {
+          "fr": "Après avoir lu la critique, j'ai annulé ma réservation.",
+          "fa": "بعد از خواندن نقد، رزروم را لغو کردم."
+        },
+        {
+          "fr": "Merci de m'avoir conseillé ce spectacle.",
+          "fa": "ممنون که این نمایش را به من پیشنهاد کردی."
+        },
+        {
+          "fr": "Il est parti sans avoir dit merci.",
+          "fa": "بدون اینکه تشکر کرده باشد رفت."
+        },
+        {
+          "fr": "Elle est désolée de ne pas être venue au vernissage.",
+          "fa": "او متأسف است که به افتتاحیه‌ی نمایشگاه نیامده است."
+        },
+        {
+          "fr": "Après être arrivées au théâtre, elles se sont reposées.",
+          "fa": "بعد از اینکه به تئاتر رسیدند، استراحت کردند."
+        },
+        {
+          "fr": "Les deux sœurs se sont assises près de la scène.",
+          "fa": "دو خواهر نزدیک صحنه نشستند."
+        },
+        {
+          "fr": "Les deux actrices se sont souri, puis se sont embrassées.",
+          "fa": "دو بازیگر زن به هم لبخند زدند و بعد همدیگر را بوسیدند."
+        },
+        {
+          "fr": "Ces chansons, je les ai fait écouter à mes enfants.",
+          "fa": "این ترانه‌ها را برای بچه‌هایم گذاشتم تا گوش کنند."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Après lire la critique, j'ai annulé ma réservation.",
+          "right": "Après avoir lu la critique, j'ai annulé ma réservation.",
+          "why": "بعد از après باید infinitif passé بیاید: avoir + اسم مفعول."
+        },
+        {
+          "wrong": "Elles se sont écrites pendant des années.",
+          "right": "Elles se sont écrit pendant des années.",
+          "why": "écrire à quelqu'un است، پس se غیرمستقیم است و اسم مفعول تطابق نمی‌گیرد."
+        },
+        {
+          "wrong": "Elle s'est lavée les mains.",
+          "right": "Elle s'est lavé les mains.",
+          "why": "مفعولِ مستقیم (les mains) بعد از فعل آمده، پس تطابقی در کار نیست."
+        },
+        {
+          "wrong": "Les décors, il les a faits construire.",
+          "right": "Les décors, il les a fait construire.",
+          "why": "fait وقتی مصدر بعدش می‌آید هیچ‌وقت تطابق نمی‌گیرد."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Après ___ le roman, elle a voulu voir le film.", "answer": "avoir lu", "options": ["avoir lu", "avoir lire", "être lu", "lu"], "fa": "بعد از خواندن رمان، خواست فیلم را هم ببیند.", "why": "بعد از après باید infinitif passé بیاید: avoir + participe passé (lu)."},
-        {"type": "cloze", "fr": "Après ___ en retard, les deux actrices se sont excusées.", "answer": "être arrivées", "options": ["être arrivées", "être arrivé", "avoir arrivé", "arriver"], "fa": "دو بازیگر زن بعد از اینکه دیر رسیدند، عذرخواهی کردند.", "why": "arriver با être می‌آید و participe با فاعل (les deux actrices: مؤنث جمع) تطابق می‌گیرد."},
-        {"type": "cloze", "fr": "Merci de m'___ cette exposition.", "answer": "avoir conseillé", "options": ["avoir conseillé", "être conseillé", "conseillant", "avoir conseiller"], "fa": "ممنون که این نمایشگاه را به من پیشنهاد کردی.", "why": "merci de + infinitif passé، چون پیشنهاد دادن قبلاً انجام شده است."},
-        {"type": "cloze", "fr": "Elle est partie sans ___ au revoir.", "answer": "avoir dit", "options": ["avoir dit", "être dit", "dit", "avoir dire"], "fa": "بدون اینکه خداحافظی کرده باشد رفت.", "why": "بعد از sans مصدر می‌آید؛ اینجا infinitif passé با avoir: sans avoir dit."},
-        {"type": "cloze", "fr": "Les deux critiques se sont ___ pendant une heure.", "answer": "parlé", "options": ["parlé", "parlés", "parlées", "parler"], "fa": "دو منتقد یک ساعت با هم حرف زدند.", "why": "می‌گوییم parler «à» quelqu'un، پس se مفعول غیرمستقیم است و participe تطابق نمی‌گیرد."},
-        {"type": "cloze", "fr": "Elle s'est ___ les mains avant de monter sur scène.", "answer": "lavé", "options": ["lavé", "lavée", "lavées", "laver"], "fa": "قبل از رفتن روی صحنه دست‌هایش را شست.", "why": "مفعول مستقیم (les mains) بعد از فعل آمده، پس تطابقی در کار نیست: lavé."},
-        {"type": "cloze", "fr": "Les décors, le metteur en scène les a ___ construire à Québec.", "answer": "fait", "options": ["fait", "faits", "faites", "faire"], "fa": "دکورها را، کارگردان داد در شهر کبک بسازند.", "why": "وقتی بعد از fait مصدر می‌آید (fait construire)، fait هیچ‌وقت تطابق نمی‌گیرد."},
-        {"type": "cloze", "fr": "Les spectatrices se sont ___ au premier rang.", "answer": "assises", "options": ["assises", "assis", "assise", "asseoir"], "fa": "تماشاگران زن در ردیف اول نشستند.", "why": "اینجا se مفعول مستقیم است (خودشان را نشاندند)، پس تطابق با مؤنث جمع: assises."},
-        {"type": "choice", "q": "کدام جمله درست نوشته شده است؟", "options": ["Ils se sont téléphonés hier soir.", "Ils se sont téléphoné hier soir.", "Ils se sont téléphonées hier soir."], "answer": 1, "why": "می‌گوییم téléphoner «à» quelqu'un، پس se غیرمستقیم است و participe بدون تغییر می‌ماند."},
-        {"type": "order", "fr": "Après s'être reposée, elle a repris la lecture.", "fa": "بعد از اینکه استراحت کرد، خواندن را از سر گرفت."}
+        {
+          "type": "cloze",
+          "fr": "Après ___ le roman, elle a voulu voir le film.",
+          "answer": "avoir lu",
+          "options": [
+            "avoir lu",
+            "avoir lire",
+            "être lu",
+            "lu"
+          ],
+          "fa": "بعد از خواندن رمان، خواست فیلم را هم ببیند.",
+          "why": "بعد از après باید infinitif passé بیاید: avoir + participe passé (lu)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Après ___ en retard, les deux actrices se sont excusées.",
+          "answer": "être arrivées",
+          "options": [
+            "être arrivées",
+            "être arrivé",
+            "avoir arrivé",
+            "arriver"
+          ],
+          "fa": "دو بازیگر زن بعد از اینکه دیر رسیدند، عذرخواهی کردند.",
+          "why": "arriver با être می‌آید و participe با فاعل (les deux actrices: مؤنث جمع) تطابق می‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Merci de m'___ cette exposition.",
+          "answer": "avoir conseillé",
+          "options": [
+            "avoir conseillé",
+            "être conseillé",
+            "conseillant",
+            "avoir conseiller"
+          ],
+          "fa": "ممنون که این نمایشگاه را به من پیشنهاد کردی.",
+          "why": "بعد از merci de، برای کاری که قبلاً انجام شده infinitif passé می‌آید و ضمیر قبل از avoir است: m'avoir conseillé."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle est partie sans ___ au revoir.",
+          "answer": "avoir dit",
+          "options": [
+            "avoir dit",
+            "être dit",
+            "dit",
+            "avoir dire"
+          ],
+          "fa": "بدون اینکه خداحافظی کرده باشد رفت.",
+          "why": "بعد از sans مصدر می‌آید؛ برای کارِ انجام‌نشده در گذشته infinitif passé با avoir: sans avoir dit."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les deux critiques se sont ___ pendant une heure.",
+          "answer": "parlé",
+          "options": [
+            "parlé",
+            "parlés",
+            "parlées",
+            "parler"
+          ],
+          "fa": "دو منتقد یک ساعت با هم حرف زدند.",
+          "why": "می‌گوییم parler «à» quelqu'un، پس se مفعول غیرمستقیم است و participe تطابق نمی‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle s'est ___ les mains avant de monter sur scène.",
+          "answer": "lavé",
+          "options": [
+            "lavé",
+            "lavée",
+            "lavées",
+            "laver"
+          ],
+          "fa": "قبل از رفتن روی صحنه دست‌هایش را شست.",
+          "why": "مفعول مستقیم (les mains) بعد از فعل آمده، پس تطابقی در کار نیست: lavé."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les décors, le metteur en scène les a ___ construire à Québec.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faits",
+            "faites",
+            "faire"
+          ],
+          "fa": "دکورها را، کارگردان داد در شهر کبک بسازند.",
+          "why": "وقتی بعد از fait مصدر می‌آید (fait construire)، fait هیچ‌وقت تطابق نمی‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les spectatrices se sont ___ au premier rang.",
+          "answer": "assises",
+          "options": [
+            "assises",
+            "assis",
+            "assise",
+            "asseoir"
+          ],
+          "fa": "تماشاگران زن در ردیف اول نشستند.",
+          "why": "s'asseoir: اینجا se مفعولِ مستقیم است (خودشان را نشاندند)، پس اسم مفعول با فاعلِ مؤنثِ جمع مطابقت می‌کند: assises."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست نوشته شده است؟",
+          "options": [
+            "Ils se sont téléphonés hier soir.",
+            "Ils se sont téléphoné hier soir.",
+            "Ils se sont téléphonées hier soir."
+          ],
+          "answer": 1,
+          "why": "می‌گوییم téléphoner «à» quelqu'un، پس se غیرمستقیم است و participe بدون تغییر می‌ماند."
+        },
+        {
+          "type": "order",
+          "fr": "Après s'être reposée, elle a repris la lecture.",
+          "fa": "بعد از اینکه استراحت کرد، خواندن را از سر گرفت."
+        }
       ]
     },
     {
-      "title": {"fr": "Les trois registres : familier, courant, soutenu", "fa": "سه سطح زبان: خودمانی، معیار، رسمی"},
-      "explain": "فرانسه سه **سطح زبان** (registre) دارد و انتخاب غلطِ یکی از آن‌ها، حتی با گرامر درست، جمله را ناجور می‌کند.\n\n**familier** (خودمانی، با دوستان): ne می‌افتد (j'sais pas، c'est pas grave)، سؤال فقط با آهنگ صدا ساخته می‌شود (Tu viens ?)، واژه‌هایی مثل bouquin، rigoler و navet می‌آید و on جای nous را می‌گیرد.\n**courant** (معیار): زبانِ درستِ هر روز؛ همانی که در آزمون باید پایه‌ی کارت باشد.\n**soutenu** (رسمی و ادبی): وارونگی فعل و فاعل (Pourriez-vous… ?)، ne کامل، cela به‌جای ça، واژه‌های دقیق‌تر (un ouvrage) و فرمول‌های نامه.\n\nفارسی هم همین‌طور است: «نمی‌دونم» / «نمی‌دانم» / «اطلاعی ندارم».\n\nدر TEF: نامه به روزنامه = courant تا soutenu؛ تماس تلفنی رسمی = courant با vous؛ قانع کردن دوست = courant با tu و کمی familier. اشتباه رایج: قاطی کردن سطح‌ها در یک متن، مثل «Monsieur le Directeur, votre article est super cool».",
+      "title": {
+        "fr": "Les trois registres : familier, courant, soutenu",
+        "fa": "سه سطح زبان: خودمانی، معیار، رسمی"
+      },
+      "explain": "**کاربرد: سه سطحِ زبان**\nفرانسه سه **سطحِ زبان** (registre) دارد و انتخابِ غلطِ یکی از آن‌ها، حتی با دستورِ درست، جمله را ناجور می‌کند. فارسی هم همین‌طور است: «نمی‌دونم» (خودمانی)، «نمی‌دانم» (معیار)، «اطلاعی ندارم» (رسمی). در TEF: نامه به روزنامه = courant تا soutenu؛ تماس تلفنیِ رسمی = courant با vous؛ قانع کردنِ دوست = courant با tu و کمی familier. در بخش شنیداری هم باید زبانِ خودمانی، طعنه و کنایه را بفهمی، حتی اگر خودت در نوشتار از آن‌ها استفاده نکنی.\n\n**familier: زبانِ دوستانه**\n• ne می‌افتد: c'est pas grave، ça casse pas des briques.\n• کلمه‌ها کوتاه می‌شوند: j'sais pas یا chais pas (= je ne sais pas)، t'as (= tu as)، y (= il): Chais pas si y vient.\n• سؤال فقط با آهنگِ صدا: Tu viens ? و on به‌جای nous.\n• واژه‌ها: un bouquin (کتاب)، un navet (فیلمِ مزخرف)، rigoler (خندیدن)، bof (ای، بد نیست)، super.\n• اصطلاح: ça ne casse pas des briques = «چیزِ خاصی نیست».\n• با tu: **Dis donc**, t'as lu ce bouquin ? (Dites و Veuillez مالِ vous هستند.)\n\n**courant و soutenu**\n**courant** زبانِ درستِ هر روز است و در آزمون باید پایه‌ی کارت باشد: ne کامل، est-ce que، Je ne sais pas s'il vient. **soutenu** زبانِ نامه‌ی رسمی و نقدِ ادبی است، همیشه با **vous**: وارونگی (Viendrez-vous ?)، conditionnel برای ادب (Pourriez-vous… ? Auriez-vous l'amabilité de… ?)، فرمول‌های نامه (Je me permets de…، Je vous serais reconnaissant de…، Veuillez…) و واژه‌های دقیق‌تر: j'ignore (= نمی‌دانم)، un ouvrage، cela، ne… guère (چندان… نه)، fort médiocre (بسیار ضعیف).\n\n**طعنه، کنایه و دامِ فارسی‌زبان‌ها**\nدر **طعنه** (l'ironie) گوینده عکسِ منظورش را می‌گوید و موقعیت لوش می‌دهد: زیر باران می‌گوید Quel temps magnifique ! در **کنایه‌ی مؤدبانه** (l'euphémisme) چیزی را کمتر از واقعیت می‌گوید: Ce film ne manque pas d'intérêt یعنی «فیلمِ جالبی است». اشتباهِ رایج: قاطی کردنِ سطح‌ها در یک متن، مثل Monsieur le Directeur, votre article est super cool، یا خطاب با Monsieur و بعد te. در یک متن یک سطح را انتخاب کن و تا آخر نگهش دار.",
       "table": [
-        ["familier", "courant", "soutenu"],
-        ["J'sais pas.", "Je ne sais pas.", "Je l'ignore."],
-        ["un bouquin", "un livre", "un ouvrage"],
-        ["Tu viens ?", "Est-ce que tu viens ?", "Viendrez-vous ?"],
-        ["C'est nul.", "Ce n'est pas bon.", "C'est fort médiocre."],
-        ["ça", "ça / cela", "cela"]
+        [
+          "familier",
+          "courant",
+          "soutenu"
+        ],
+        [
+          "J'sais pas. / Chais pas.",
+          "Je ne sais pas.",
+          "Je l'ignore."
+        ],
+        [
+          "Chais pas si y vient.",
+          "Je ne sais pas s'il vient.",
+          "J'ignore s'il vient."
+        ],
+        [
+          "un bouquin",
+          "un livre",
+          "un ouvrage"
+        ],
+        [
+          "Tu viens ?",
+          "Est-ce que tu viens ?",
+          "Viendrez-vous ?"
+        ],
+        [
+          "C'est un navet.",
+          "Ce n'est pas bon.",
+          "C'est fort médiocre."
+        ],
+        [
+          "Bof, ça casse pas des briques.",
+          "Ce n'est pas extraordinaire.",
+          "Cela ne m'a guère convaincu."
+        ],
+        [
+          "Dis donc… (tu)",
+          "Dites-moi… (vous)",
+          "Veuillez me dire…"
+        ],
+        [
+          "ça",
+          "ça / cela",
+          "cela"
+        ]
       ],
       "examples": [
-        {"fr": "T'as vu ce film ? C'est un vrai navet.", "fa": "این فیلم را دیده‌ای؟ واقعاً مزخرف است. (خودمانی)"},
-        {"fr": "Je n'ai pas beaucoup aimé ce film.", "fa": "این فیلم را زیاد دوست نداشتم. (معیار)"},
-        {"fr": "Cet ouvrage ne m'a guère convaincu.", "fa": "این اثر چندان مرا قانع نکرد. (رسمی)"}
+        {
+          "fr": "T'as vu ce film ? C'est un vrai navet.",
+          "fa": "این فیلم را دیده‌ای؟ واقعاً مزخرف است. (خودمانی)"
+        },
+        {
+          "fr": "Dis donc, t'as lu ce bouquin ? Bof, ça casse pas des briques.",
+          "fa": "راستی، این کتاب را خوانده‌ای؟ ای، چیز خاصی نیست. (خودمانی)"
+        },
+        {
+          "fr": "Je n'ai pas beaucoup aimé ce film.",
+          "fa": "این فیلم را زیاد دوست نداشتم. (معیار)"
+        },
+        {
+          "fr": "Cet ouvrage ne m'a guère convaincu.",
+          "fa": "این اثر چندان مرا قانع نکرد. (رسمی)"
+        },
+        {
+          "fr": "Je vous serais reconnaissant de bien vouloir me répondre.",
+          "fa": "سپاسگزار می‌شوم اگر لطف کنید و به من پاسخ دهید. (رسمی)"
+        },
+        {
+          "fr": "Pourriez-vous me renseigner sur les horaires ?",
+          "fa": "ممکن است درباره‌ی ساعت‌ها به من اطلاعات بدهید؟ (رسمی)"
+        },
+        {
+          "fr": "Il pleut depuis trois jours… Quel temps magnifique !",
+          "fa": "سه روز است باران می‌بارد… چه هوای فوق‌العاده‌ای! (طعنه: یعنی هوا افتضاح است)"
+        },
+        {
+          "fr": "Ce film ne manque pas d'intérêt.",
+          "fa": "این فیلم خالی از جذابیت نیست. (کنایه‌ی مؤدبانه: یعنی جالب است)"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Monsieur, je te serais reconnaissant de me répondre.",
+          "right": "Monsieur, je vous serais reconnaissant de me répondre.",
+          "why": "خطابِ Monsieur و فرمولِ رسمیِ نامه فقط با vous جور است."
+        },
+        {
+          "wrong": "Madame, votre article est super cool.",
+          "right": "Madame, votre article m'a beaucoup intéressé.",
+          "why": "در نامه‌ی رسمی واژه‌های خودمانی مثل super cool نمی‌آید؛ سطح‌ها را قاطی نکن."
+        },
+        {
+          "wrong": "Chais pas si y vient.",
+          "right": "Je ne sais pas s'il vient.",
+          "why": "در نوشتار و گفتارِ آزمون ne و il را کامل بگو؛ chais pas و y فقط مالِ گفتارِ خودمانی است."
+        }
       ],
       "drills": [
-        {"type": "choice", "q": "کدام جمله در سطح soutenu (رسمی) است؟", "options": ["J'sais pas.", "Je ne sais pas.", "Je l'ignore."], "answer": 2, "why": "فعل ignorer به معنی «ندانستن» مالِ سطح رسمی است؛ j'sais pas خودمانی و je ne sais pas معیار است."},
-        {"type": "choice", "q": "در نامه به سردبیر روزنامه کدام جمله مناسب است؟", "options": ["Je me permets de réagir à votre article.", "Je veux réagir à ton article, là.", "Votre article, franchement, bof."], "answer": 0, "why": "در نامه‌ی رسمی vous و فرمول‌هایی مثل je me permets de می‌آید؛ دو جمله‌ی دیگر خودمانی‌اند."},
-        {"type": "cloze", "fr": "Monsieur, je ___ serais reconnaissant de bien vouloir me répondre.", "answer": "vous", "options": ["vous", "te", "tu"], "fa": "آقا، سپاسگزار می‌شوم اگر لطف کنید و به من پاسخ دهید.", "why": "خطاب Monsieur و فرمول رسمی نامه فقط با vous جور است."},
-        {"type": "choice", "q": "«Ça ne casse pas des briques.» یعنی چه؟", "options": ["C'est très solide.", "Ce n'est pas extraordinaire.", "C'est un chef-d'œuvre."], "answer": 1, "why": "این اصطلاحِ خودمانی یعنی «چیز خاصی نیست»؛ ربطی به آجر و محکمی ندارد."},
-        {"type": "choice", "q": "معادل خودمانیِ «Ce film est très mauvais.» کدام است؟", "options": ["Ce film est fort médiocre.", "Ce film ne manque pas d'intérêt.", "Ce film, c'est un vrai navet."], "answer": 2, "why": "navet واژه‌ی خودمانی برای فیلم بد است؛ fort médiocre رسمی است و جمله‌ی دوم اصلاً تعریف است."},
-        {"type": "cloze", "fr": "___ donc, t'as lu ce bouquin ?", "answer": "Dis", "options": ["Dis", "Dites", "Veuillez"], "fa": "راستی بگو ببینم، این کتاب را خوانده‌ای؟", "why": "t'as و bouquin خودمانی‌اند و با tu می‌آیند، پس Dis donc؛ Dites و Veuillez مالِ vous هستند."},
-        {"type": "choice", "q": "زیر باران شدید، دوستت می‌گوید: Quel temps magnifique ! منظورش چیست؟", "options": ["Il trouve vraiment qu'il fait beau.", "Il dit le contraire de ce qu'il pense, pour plaisanter.", "Il n'a pas remarqué qu'il pleuvait."], "answer": 1, "why": "این طعنه (ironie) است: حرف با موقعیت نمی‌خواند، پس معنی برعکس است."},
-        {"type": "choice", "q": "شکل معیار (courant) جمله‌ی «Chais pas si y vient.» کدام است؟", "options": ["Je ne sais pas s'il vient.", "J'ignore s'il vient.", "J'sais pas s'il vient."], "answer": 0, "why": "در سطح معیار ne و il کامل گفته می‌شوند؛ j'ignore رسمی و j'sais pas هنوز خودمانی است."},
-        {"type": "order", "fr": "Auriez-vous l'amabilité de me renseigner ?", "fa": "ممکن است لطف کنید و مرا راهنمایی کنید؟"},
-        {"type": "order", "fr": "Je ne partage pas tout à fait votre avis.", "fa": "من کاملاً با نظر شما موافق نیستم."}
+        {
+          "type": "choice",
+          "q": "کدام جمله در سطح soutenu (رسمی) است؟",
+          "options": [
+            "J'sais pas.",
+            "Je ne sais pas.",
+            "Je l'ignore."
+          ],
+          "answer": 2,
+          "why": "فعل ignorer به معنی «ندانستن» مالِ سطح رسمی است؛ j'sais pas خودمانی و je ne sais pas معیار است."
+        },
+        {
+          "type": "choice",
+          "q": "در نامه به سردبیر روزنامه کدام جمله مناسب است؟",
+          "options": [
+            "Je me permets de réagir à votre article.",
+            "Je veux réagir à ton article, là.",
+            "Votre article, franchement, bof."
+          ],
+          "answer": 0,
+          "why": "در نامه‌ی رسمی vous و فرمول‌هایی مثل je me permets de می‌آید؛ دو جمله‌ی دیگر خودمانی‌اند."
+        },
+        {
+          "type": "cloze",
+          "fr": "Monsieur, je ___ serais reconnaissant de bien vouloir me répondre.",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "te",
+            "tu"
+          ],
+          "fa": "آقا، سپاسگزار می‌شوم اگر لطف کنید و به من پاسخ دهید.",
+          "why": "خطاب Monsieur و فرمول رسمی نامه فقط با vous جور است."
+        },
+        {
+          "type": "choice",
+          "q": "«Ça ne casse pas des briques.» یعنی چه؟",
+          "options": [
+            "C'est très solide.",
+            "Ce n'est pas extraordinaire.",
+            "C'est un chef-d'œuvre."
+          ],
+          "answer": 1,
+          "why": "این اصطلاحِ خودمانی یعنی «چیز خاصی نیست»؛ ربطی به آجر و محکمی ندارد."
+        },
+        {
+          "type": "choice",
+          "q": "معادل خودمانیِ «Ce film est très mauvais.» کدام است؟",
+          "options": [
+            "Ce film est fort médiocre.",
+            "Ce film ne manque pas d'intérêt.",
+            "Ce film, c'est un vrai navet."
+          ],
+          "answer": 2,
+          "why": "navet واژه‌ی خودمانی برای فیلم بد است؛ fort médiocre رسمی است و جمله‌ی دوم اصلاً تعریف است."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ donc, t'as lu ce bouquin ?",
+          "answer": "Dis",
+          "options": [
+            "Dis",
+            "Dites",
+            "Veuillez"
+          ],
+          "fa": "راستی بگو ببینم، این کتاب را خوانده‌ای؟",
+          "why": "t'as و bouquin خودمانی‌اند و با tu می‌آیند، پس Dis donc؛ Dites و Veuillez برای vous هستند."
+        },
+        {
+          "type": "choice",
+          "q": "زیر باران شدید، دوستت می‌گوید: Quel temps magnifique ! منظورش چیست؟",
+          "options": [
+            "Il trouve vraiment qu'il fait beau.",
+            "Il dit le contraire de ce qu'il pense, pour plaisanter.",
+            "Il n'a pas remarqué qu'il pleuvait."
+          ],
+          "answer": 1,
+          "why": "این طعنه (ironie) است: حرف با موقعیت نمی‌خواند، پس معنی برعکس است."
+        },
+        {
+          "type": "choice",
+          "q": "شکل معیار (courant) جمله‌ی «Chais pas si y vient.» کدام است؟",
+          "options": [
+            "Je ne sais pas s'il vient.",
+            "J'ignore s'il vient.",
+            "J'sais pas s'il vient."
+          ],
+          "answer": 0,
+          "why": "در سطح معیار ne و il کامل گفته می‌شوند؛ j'ignore رسمی و j'sais pas هنوز خودمانی است."
+        },
+        {
+          "type": "order",
+          "fr": "Auriez-vous l'amabilité de me renseigner ?",
+          "fa": "ممکن است لطف کنید و مرا راهنمایی کنید؟"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne partage pas tout à fait votre avis.",
+          "fa": "من کاملاً با نظر شما موافق نیستم."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Une pièce qui divise la critique", "fa": "نمایشی که منتقدان را دو دسته کرده است"},
+    "title": {
+      "fr": "Une pièce qui divise la critique",
+      "fa": "نمایشی که منتقدان را دو دسته کرده است"
+    },
     "context": "برنامه‌ی فرهنگی رادیو. مجری و دو منتقد درباره‌ی یک نمایش تازه بحث می‌کنند. یکی رسمی و ستایشگر حرف می‌زند و دیگری خودمانی و با طعنه؛ به تفاوت «حرف» و «منظور» دقت کن.",
     "lines": [
-      {"s": "A", "name": "Catherine", "fr": "Bienvenue à Côté scène. Ce soir, nous parlons de la pièce Les Silences de l'hiver, à l'affiche à Montréal depuis une semaine. Trois heures sans entracte, et presque sans paroles. Marc-André, vous en êtes sorti enchanté ?", "fa": "به برنامه‌ی «کنار صحنه» خوش آمدید. امشب درباره‌ی نمایش «سکوت‌های زمستان» حرف می‌زنیم که یک هفته است در مونترآل روی صحنه است. سه ساعت بدون آنتراکت و تقریباً بدون کلام. مارک‌آندره، شما شیفته‌اش شدید؟"},
-      {"s": "B", "name": "Marc-André", "fr": "Enchanté, le mot est faible. Après avoir vu tant de spectacles convenus cette saison, j'ai enfin assisté à une véritable proposition artistique. La mise en scène est d'une rigueur admirable.", "fa": "«شیفته» کلمه‌ی کمی است. بعد از دیدن این‌همه نمایش کلیشه‌ای در این فصل، بالاخره شاهد یک کار هنری واقعی بودم. کارگردانی دقت تحسین‌برانگیزی دارد."},
-      {"s": "A", "name": "Catherine", "fr": "Joëlle, je vous vois sourire.", "fa": "ژوئل، می‌بینم که لبخند می‌زنید."},
-      {"s": "C", "name": "Joëlle", "fr": "Ah, moi, j'ai adoré. Surtout la deuxième heure, où il se passe absolument rien. J'ai eu tout le temps de réfléchir à ma liste d'épicerie.", "fa": "آه، من که عاشقش شدم. مخصوصاً ساعت دوم که مطلقاً هیچ اتفاقی نمی‌افتد. کلی وقت داشتم به فهرست خریدم فکر کنم."},
-      {"s": "B", "name": "Marc-André", "fr": "Vous plaisantez, mais ce vide est voulu. Le metteur en scène nous oblige à écouter le silence.", "fa": "شوخی می‌کنید، اما این خلأ عمدی است. کارگردان ما را وادار می‌کند به سکوت گوش بدهیم."},
-      {"s": "C", "name": "Joëlle", "fr": "Écouter le silence, on peut le faire chez soi, et c'est gratuit. À soixante dollars le billet, je trouve ça un peu fort, franchement.", "fa": "به سکوت گوش دادن را در خانه هم می‌شود انجام داد، مجانی هم هست. با بلیت شصت دلاری، راستش به نظرم دیگر زیاده‌روی است."},
-      {"s": "A", "name": "Catherine", "fr": "Vous ne sauvez rien, Joëlle ?", "fa": "ژوئل، هیچ نکته‌ی مثبتی نمی‌بینید؟"},
-      {"s": "C", "name": "Joëlle", "fr": "Si, quand même. La comédienne principale est bouleversante dans la dernière scène. Dommage qu'il faille attendre deux heures et demie pour s'en rendre compte.", "fa": "چرا، به هر حال هست. بازیگر زن اصلی در صحنه‌ی آخر فوق‌العاده تأثیرگذار است. حیف که برای فهمیدنش باید دو ساعت و نیم صبر کرد."},
-      {"s": "B", "name": "Marc-André", "fr": "Je vous trouve bien sévère. Après s'être fait descendre en flammes pour sa pièce précédente, jugée trop bavarde, l'auteur a eu le courage de se taire. Reconnaissez-le.", "fa": "به نظرم خیلی سخت‌گیرید. نویسنده بعد از اینکه به خاطر نمایش قبلی‌اش، که آن را زیادی پرحرف دانسته بودند، به‌شدت کوبیده شد، جرئت کرده سکوت کند. این را قبول کنید."},
-      {"s": "C", "name": "Joëlle", "fr": "Je reconnais surtout qu'il aurait pu trouver un juste milieu. Disons que ce n'est pas le spectacle que je conseillerais à quelqu'un qui rentre fatigué du travail.", "fa": "من بیشتر این را قبول دارم که می‌توانست حد وسطی پیدا کند. بگذارید این‌طور بگویم: این نمایشی نیست که به کسی که خسته از سر کار برمی‌گردد پیشنهادش کنم."},
-      {"s": "A", "name": "Catherine", "fr": "Un chef-d'œuvre pour l'un, une épreuve pour l'autre. Le public, lui, semble mitigé : hier soir, plusieurs spectateurs sont partis avant la fin.", "fa": "برای یکی شاهکار، برای دیگری عذاب. تماشاگران هم به نظر دودل‌اند: دیشب چند نفر قبل از پایان سالن را ترک کردند."},
-      {"s": "B", "name": "Marc-André", "fr": "Les grandes œuvres ont rarement fait l'unanimité à leurs débuts.", "fa": "آثار بزرگ در آغاز کارشان کمتر پیش آمده که همه را راضی کنند."},
-      {"s": "A", "name": "Catherine", "fr": "Ce sera le mot de la fin. Merci à vous deux.", "fa": "این هم حرف آخر. از هر دوی شما ممنونم."}
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Bienvenue à Côté scène. Ce soir, nous parlons de la pièce Les Silences de l'hiver, à l'affiche à Montréal depuis une semaine. Trois heures sans entracte, et presque sans paroles. Marc-André, vous en êtes sorti enchanté ?",
+        "fa": "به برنامه‌ی «کنار صحنه» خوش آمدید. امشب درباره‌ی نمایش «سکوت‌های زمستان» حرف می‌زنیم که یک هفته است در مونترآل روی صحنه است. سه ساعت بدون آنتراکت و تقریباً بدون کلام. مارک‌آندره، شما شیفته‌اش شدید؟"
+      },
+      {
+        "s": "B",
+        "name": "Marc-André",
+        "fr": "Enchanté, le mot est faible. Après avoir vu tant de spectacles convenus cette saison, j'ai enfin assisté à une véritable proposition artistique. La mise en scène est d'une rigueur admirable.",
+        "fa": "«شیفته» کلمه‌ی کمی است. بعد از دیدن این‌همه نمایش کلیشه‌ای در این فصل، بالاخره شاهد یک کار هنری واقعی بودم. کارگردانی دقت تحسین‌برانگیزی دارد."
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Joëlle, je vous vois sourire.",
+        "fa": "ژوئل، می‌بینم که لبخند می‌زنید."
+      },
+      {
+        "s": "C",
+        "name": "Joëlle",
+        "fr": "Ah, moi, j'ai adoré. Surtout la deuxième heure, où il se passe absolument rien. J'ai eu tout le temps de réfléchir à ma liste d'épicerie.",
+        "fa": "آه، من که عاشقش شدم. مخصوصاً ساعت دوم که مطلقاً هیچ اتفاقی نمی‌افتد. کلی وقت داشتم به فهرست خریدم فکر کنم."
+      },
+      {
+        "s": "B",
+        "name": "Marc-André",
+        "fr": "Vous plaisantez, mais ce vide est voulu. Le metteur en scène nous oblige à écouter le silence.",
+        "fa": "شوخی می‌کنید، اما این خلأ عمدی است. کارگردان ما را وادار می‌کند به سکوت گوش بدهیم."
+      },
+      {
+        "s": "C",
+        "name": "Joëlle",
+        "fr": "Écouter le silence, on peut le faire chez soi, et c'est gratuit. À soixante dollars le billet, je trouve ça un peu fort, franchement.",
+        "fa": "به سکوت گوش دادن را در خانه هم می‌شود انجام داد، مجانی هم هست. با بلیت شصت دلاری، راستش به نظرم دیگر زیاده‌روی است."
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Vous ne sauvez rien, Joëlle ?",
+        "fa": "ژوئل، هیچ نکته‌ی مثبتی نمی‌بینید؟"
+      },
+      {
+        "s": "C",
+        "name": "Joëlle",
+        "fr": "Si, quand même. La comédienne principale est bouleversante dans la dernière scène. Dommage qu'il faille attendre deux heures et demie pour s'en rendre compte.",
+        "fa": "چرا، به هر حال هست. بازیگر زن اصلی در صحنه‌ی آخر فوق‌العاده تأثیرگذار است. حیف که برای فهمیدنش باید دو ساعت و نیم صبر کرد."
+      },
+      {
+        "s": "B",
+        "name": "Marc-André",
+        "fr": "Je vous trouve bien sévère. Après s'être fait descendre en flammes pour sa pièce précédente, jugée trop bavarde, l'auteur a eu le courage de se taire. Reconnaissez-le.",
+        "fa": "به نظرم خیلی سخت‌گیرید. نویسنده بعد از اینکه به خاطر نمایش قبلی‌اش، که آن را زیادی پرحرف دانسته بودند، به‌شدت کوبیده شد، جرئت کرده سکوت کند. این را قبول کنید."
+      },
+      {
+        "s": "C",
+        "name": "Joëlle",
+        "fr": "Je reconnais surtout qu'il aurait pu trouver un juste milieu. Disons que ce n'est pas le spectacle que je conseillerais à quelqu'un qui rentre fatigué du travail.",
+        "fa": "من بیشتر این را قبول دارم که می‌توانست حد وسطی پیدا کند. بگذارید این‌طور بگویم: این نمایشی نیست که به کسی که خسته از سر کار برمی‌گردد پیشنهادش کنم."
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Un chef-d'œuvre pour l'un, une épreuve pour l'autre. Le public, lui, semble mitigé : hier soir, plusieurs spectateurs sont partis avant la fin.",
+        "fa": "برای یکی شاهکار، برای دیگری عذاب. تماشاگران هم به نظر دودل‌اند: دیشب چند نفر قبل از پایان سالن را ترک کردند."
+      },
+      {
+        "s": "B",
+        "name": "Marc-André",
+        "fr": "Les grandes œuvres ont rarement fait l'unanimité à leurs débuts.",
+        "fa": "آثار بزرگ در آغاز کارشان کمتر پیش آمده که همه را راضی کنند."
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Ce sera le mot de la fin. Merci à vous deux.",
+        "fa": "این هم حرف آخر. از هر دوی شما ممنونم."
+      }
     ],
     "questions": [
-      {"q": "Que pense réellement Joëlle de la pièce ?", "options": ["Elle l'a adorée, surtout la deuxième heure.", "Elle la trouve trop bavarde.", "Elle s'y est ennuyée, malgré ce qu'elle affirme d'abord.", "Elle n'a pas eu le temps de se faire une opinion."], "answer": 2, "why": "«j'ai adoré» طعنه است: بلافاصله می‌گوید در ساعت دوم «il se passe absolument rien» و به فهرست خریدش فکر کرده است؛ یعنی حوصله‌اش سر رفته."},
-      {"q": "Pourquoi Joëlle évoque-t-elle sa « liste d'épicerie » ?", "options": ["Pour se moquer d'un passage qui ne retenait pas son attention.", "Parce que l'action de la pièce se déroule dans une épicerie.", "Pour montrer que le spectacle l'a fait réfléchir à sa vie.", "Parce qu'elle devait faire des courses après la représentation."], "answer": 0, "why": "لحن moqueur دارد: وقتی آدم وسط نمایش به خرید خانه فکر می‌کند، یعنی صحنه هیچ جذابیتی برایش نداشته است."},
-      {"q": "Comment Marc-André interprète-t-il l'absence d'action ?", "options": ["Comme une erreur de mise en scène.", "Comme une conséquence d'un manque de moyens.", "Comme une plaisanterie de l'auteur.", "Comme un choix délibéré de l'artiste."], "answer": 3, "why": "«ce vide est voulu» یعنی این خلأ عمدی است؛ «Le metteur en scène nous oblige à écouter le silence»."},
-      {"q": "Quel élément Joëlle apprécie-t-elle malgré tout ?", "options": ["Le prix du billet.", "Le jeu d'une actrice à la fin du spectacle.", "Le courage de l'auteur.", "La rigueur de la mise en scène."], "answer": 1, "why": "«Si, quand même. La comédienne principale est bouleversante dans la dernière scène»؛ البته بلافاصله با «Dommage que…» دوباره نیش می‌زند."},
-      {"q": "Que laisse entendre l'animatrice en parlant du public ?", "options": ["Que la pièce fait l'unanimité.", "Que les spectateurs partagent l'enthousiasme de Marc-André.", "Que les spectateurs ont trouvé la pièce trop courte.", "Que les spectateurs ne sont pas tous convaincus."], "answer": 3, "why": "«Le public… semble mitigé» و «plusieurs spectateurs sont partis avant la fin»: بدون اینکه مستقیم بگوید، می‌فهماند که همه راضی نیستند."}
+      {
+        "q": "Que pense réellement Joëlle de la pièce ?",
+        "options": [
+          "Elle l'a adorée, surtout la deuxième heure.",
+          "Elle la trouve trop bavarde.",
+          "Elle s'y est ennuyée, malgré ce qu'elle affirme d'abord.",
+          "Elle n'a pas eu le temps de se faire une opinion."
+        ],
+        "answer": 2,
+        "why": "«j'ai adoré» طعنه است: بلافاصله می‌گوید در ساعت دوم «il se passe absolument rien» و به فهرست خریدش فکر کرده است؛ یعنی حوصله‌اش سر رفته."
+      },
+      {
+        "q": "Pourquoi Joëlle évoque-t-elle sa « liste d'épicerie » ?",
+        "options": [
+          "Pour se moquer d'un passage qui ne retenait pas son attention.",
+          "Parce que l'action de la pièce se déroule dans une épicerie.",
+          "Pour montrer que le spectacle l'a fait réfléchir à sa vie.",
+          "Parce qu'elle devait faire des courses après la représentation."
+        ],
+        "answer": 0,
+        "why": "لحن moqueur دارد: وقتی آدم وسط نمایش به خرید خانه فکر می‌کند، یعنی صحنه هیچ جذابیتی برایش نداشته است."
+      },
+      {
+        "q": "Comment Marc-André interprète-t-il l'absence d'action ?",
+        "options": [
+          "Comme une erreur de mise en scène.",
+          "Comme une conséquence d'un manque de moyens.",
+          "Comme une plaisanterie de l'auteur.",
+          "Comme un choix délibéré de l'artiste."
+        ],
+        "answer": 3,
+        "why": "«ce vide est voulu» یعنی این خلأ عمدی است؛ «Le metteur en scène nous oblige à écouter le silence»."
+      },
+      {
+        "q": "Quel élément Joëlle apprécie-t-elle malgré tout ?",
+        "options": [
+          "Le prix du billet.",
+          "Le jeu d'une actrice à la fin du spectacle.",
+          "Le courage de l'auteur.",
+          "La rigueur de la mise en scène."
+        ],
+        "answer": 1,
+        "why": "«Si, quand même. La comédienne principale est bouleversante dans la dernière scène»؛ البته بلافاصله با «Dommage que…» دوباره نیش می‌زند."
+      },
+      {
+        "q": "Que laisse entendre l'animatrice en parlant du public ?",
+        "options": [
+          "Que la pièce fait l'unanimité.",
+          "Que les spectateurs partagent l'enthousiasme de Marc-André.",
+          "Que les spectateurs ont trouvé la pièce trop courte.",
+          "Que les spectateurs ne sont pas tous convaincus."
+        ],
+        "answer": 3,
+        "why": "«Le public… semble mitigé» و «plusieurs spectateurs sont partis avant la fin»: بدون اینکه مستقیم بگوید، می‌فهماند که همه راضی نیستند."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Les Heures lentes, un roman qui porte bien son titre", "fa": "«ساعت‌های کُند»، رمانی که اسمش برازنده‌اش است"},
+    "title": {
+      "fr": "Les Heures lentes, un roman qui porte bien son titre",
+      "fa": "«ساعت‌های کُند»، رمانی که اسمش برازنده‌اش است"
+    },
     "kind": "critique",
     "fr": "Critique — « Les Heures lentes » : un roman qui porte bien son titre\n\nOn nous avait promis l'événement de la rentrée. Après avoir lu les quatre cents pages du nouveau roman de Vincent Malo, on comprend mieux pourquoi l'éditeur a tant investi dans la publicité : il fallait bien que quelqu'un fasse le travail.\n\nL'intrigue tient en une phrase, ce qui est une qualité, et s'étire sur vingt chapitres, ce qui en est moins une. Un architecte montréalais revient dans le village de son enfance, y retrouve une maison, une ancienne amoureuse et, vers la page trois cents, un secret de famille que le lecteur avait deviné dès la page douze. L'auteur, visiblement soucieux de ne brusquer personne, prend tout son temps pour nous y conduire.\n\nSoyons justes : Malo sait écrire. Certaines descriptions du fleuve en hiver sont d'une beauté réelle, et l'on se surprend à relire deux ou trois paragraphes pour le simple plaisir. Mais de belles phrases ne font pas un roman, pas plus que de bons ingrédients ne font un repas.\n\nQuant au dénouement, que la quatrième de couverture qualifie de « bouleversant », je ne voudrais pas le gâcher. Disons seulement qu'il ne risque pas de troubler votre sommeil ; il pourrait même le favoriser.\n\nLes admirateurs de l'auteur y trouveront sans doute leur compte. Les autres attendront la sortie en format de poche, ou le prochain livre.\n\nHélène Bédard",
     "fa": "نقد — «ساعت‌های کُند»: رمانی که اسمش برازنده‌اش است\n\nبه ما وعده داده بودند که این کتاب رویداد بزرگ فصل تازه‌ی نشر خواهد بود. بعد از خواندن چهارصد صفحه‌ی رمان جدید ونسان مالو، بهتر می‌فهمیم چرا ناشر این‌همه خرج تبلیغات کرده است: بالاخره یک نفر باید کار را انجام می‌داد.\n\nپیرنگ در یک جمله خلاصه می‌شود، که حُسن است، و در بیست فصل کش می‌آید، که دیگر چندان حُسن نیست. معماری اهل مونترآل به روستای کودکی‌اش برمی‌گردد و آنجا یک خانه، یک معشوق قدیمی و، حدود صفحه‌ی سیصد، رازی خانوادگی را پیدا می‌کند که خواننده از همان صفحه‌ی دوازده حدسش زده بود. نویسنده، که پیداست نگران است مبادا کسی را هول کند، با حوصله‌ی تمام ما را تا آنجا می‌برد.\n\nمنصف باشیم: مالو نوشتن بلد است. بعضی توصیف‌هایش از رودخانه در زمستان واقعاً زیباست و آدم می‌بیند که دو سه پاراگراف را فقط برای لذتش دوباره می‌خواند. اما جمله‌های زیبا رمان نمی‌سازند، همان‌طور که مواد اولیه‌ی خوب به‌تنهایی غذا نمی‌سازند.\n\nو اما پایان‌بندی، که پشت جلد کتاب آن را «تکان‌دهنده» خوانده است: نمی‌خواهم آن را لو بدهم. فقط بگویم که بعید است خوابتان را آشفته کند؛ حتی شاید به خوابیدنتان کمک کند.\n\nطرفداران نویسنده احتمالاً به خواسته‌شان می‌رسند. بقیه منتظر چاپ جیبی می‌مانند، یا منتظر کتاب بعدی.\n\nالن بدار",
     "questions": [
-      {"q": "Que laisse entendre la critique à propos de la publicité faite au roman ?", "options": ["Qu'elle reflète fidèlement la qualité du livre.", "Qu'elle compense les faiblesses du livre.", "Que l'éditeur n'y a pas assez investi.", "Qu'elle a été rédigée par l'auteur lui-même."], "answer": 1, "why": "طعنه در «il fallait bien que quelqu'un fasse le travail»: یعنی خودِ رمان کارش را نکرده و تبلیغات باید جورش را می‌کشید."},
-      {"q": "Que reproche-t-elle à l'intrigue ?", "options": ["D'être trop compliquée pour tenir en une phrase.", "De brusquer le lecteur.", "De se dérouler trop loin de Montréal.", "D'être prévisible et inutilement étirée."], "answer": 3, "why": "پیرنگ «s'étire sur vingt chapitres» (کش می‌آید) و راز را خواننده «avait deviné dès la page douze» (قابل‌پیش‌بینی). «ne brusquer personne» طعنه به کُندی است."},
-      {"q": "Quelle qualité la critique reconnaît-elle à l'auteur ?", "options": ["Son style, par moments remarquable.", "Son sens du suspense.", "Sa connaissance de l'architecture.", "Son art de construire un récit."], "answer": 0, "why": "«Malo sait écrire» و توصیف‌هایی «d'une beauté réelle»؛ اما «de belles phrases ne font pas un roman»، پس ساختن داستان نقطه‌ی قوتش نیست."},
-      {"q": "Que signifie la remarque selon laquelle le dénouement « pourrait même favoriser » le sommeil ?", "options": ["Que la fin est apaisante et réussie.", "Que la fin est trop troublante pour être lue le soir.", "Que la fin est ennuyeuse plutôt qu'émouvante.", "Que la critique a refusé de lire la fin."], "answer": 2, "why": "در برابر واژه‌ی «bouleversant» پشت جلد، منتقد با طعنه می‌گوید پایان کتاب خواب‌آور است؛ یعنی کسل‌کننده، نه تکان‌دهنده."},
-      {"q": "Quel est le ton général de cette critique ?", "options": ["Enthousiaste et élogieux.", "Ironique, mais nuancé par quelques compliments.", "Neutre et purement informatif.", "Violent et insultant envers l'auteur."], "answer": 1, "why": "تقریباً هر پاراگراف یک نیش غیرمستقیم دارد (طعنه)، اما «Soyons justes» و تعریف از توصیف‌ها نشان می‌دهد منتقد انصاف را هم نگه داشته است."}
+      {
+        "q": "Que laisse entendre la critique à propos de la publicité faite au roman ?",
+        "options": [
+          "Qu'elle reflète fidèlement la qualité du livre.",
+          "Qu'elle compense les faiblesses du livre.",
+          "Que l'éditeur n'y a pas assez investi.",
+          "Qu'elle a été rédigée par l'auteur lui-même."
+        ],
+        "answer": 1,
+        "why": "طعنه در «il fallait bien que quelqu'un fasse le travail»: یعنی خودِ رمان کارش را نکرده و تبلیغات باید جورش را می‌کشید."
+      },
+      {
+        "q": "Que reproche-t-elle à l'intrigue ?",
+        "options": [
+          "D'être trop compliquée pour tenir en une phrase.",
+          "De brusquer le lecteur.",
+          "De se dérouler trop loin de Montréal.",
+          "D'être prévisible et inutilement étirée."
+        ],
+        "answer": 3,
+        "why": "پیرنگ «s'étire sur vingt chapitres» (کش می‌آید) و راز را خواننده «avait deviné dès la page douze» (قابل‌پیش‌بینی). «ne brusquer personne» طعنه به کُندی است."
+      },
+      {
+        "q": "Quelle qualité la critique reconnaît-elle à l'auteur ?",
+        "options": [
+          "Son style, par moments remarquable.",
+          "Son sens du suspense.",
+          "Sa connaissance de l'architecture.",
+          "Son art de construire un récit."
+        ],
+        "answer": 0,
+        "why": "«Malo sait écrire» و توصیف‌هایی «d'une beauté réelle»؛ اما «de belles phrases ne font pas un roman»، پس ساختن داستان نقطه‌ی قوتش نیست."
+      },
+      {
+        "q": "Que signifie la remarque selon laquelle le dénouement « pourrait même favoriser » le sommeil ?",
+        "options": [
+          "Que la fin est apaisante et réussie.",
+          "Que la fin est trop troublante pour être lue le soir.",
+          "Que la fin est ennuyeuse plutôt qu'émouvante.",
+          "Que la critique a refusé de lire la fin."
+        ],
+        "answer": 2,
+        "why": "در برابر واژه‌ی «bouleversant» پشت جلد، منتقد با طعنه می‌گوید پایان کتاب خواب‌آور است؛ یعنی کسل‌کننده، نه تکان‌دهنده."
+      },
+      {
+        "q": "Quel est le ton général de cette critique ?",
+        "options": [
+          "Enthousiaste et élogieux.",
+          "Ironique, mais nuancé par quelques compliments.",
+          "Neutre et purement informatif.",
+          "Violent et insultant envers l'auteur."
+        ],
+        "answer": 1,
+        "why": "تقریباً هر پاراگراف یک نیش غیرمستقیم دارد (طعنه)، اما «Soyons justes» و تعریف از توصیف‌ها نشان می‌دهد منتقد انصاف را هم نگه داشته است."
+      }
     ]
   },
   "pron": {
     "title": "افتادن ne و liaisonهای اختیاری: نشانه‌های سطح زبان",
     "explain": "با گوش هم می‌شود سطح زبان را تشخیص داد.\n\n۱) **افتادن ne**: در گفتار خودمانی ne تقریباً همیشه حذف می‌شود و فقط pas می‌ماند: C'est pas grave. J'ai pas vu. در گفتار رسمی و در نوشتار، ne حتماً می‌آید. فارسی هم همین کار را می‌کند: «نمی‌دانم» → «نمی‌دونم».\n\n۲) **liaison اختیاری**: بعضی liaisonها اجباری‌اند (les‿amis، vous‿avez)، اما بعضی فقط در گفتار رسمی شنیده می‌شوند: je suis‿allé، pas‿encore، ils sont‿arrivés. هر چه liaison بیشتر، سطح رسمی‌تر.\n\nبرای آزمون: این شکل‌ها را بشناس، اما خودت ne را کامل بگو و liaisonهای اجباری را رعایت کن؛ نگفتن liaison اختیاری غلط نیست.",
     "examples": [
-      {"fr": "Je ne sais pas.", "fa": "معیار و رسمی: ne شنیده می‌شود. در گفتار خودمانی همین جمله «J'sais pas» یا «Chais pas» می‌شود."},
-      {"fr": "C'est pas grave, t'inquiète.", "fa": "خودمانی است و یعنی: Ce n'est pas grave, ne t'inquiète pas. — مهم نیست، نگران نباش."},
-      {"fr": "Je suis allé au théâtre.", "fa": "رسمی: «سویی‌زَله» با liaison؛ خودمانی: «سویی اَله» بدون liaison. هر دو درست است."},
-      {"fr": "Ce n'est pas encore fini.", "fa": "رسمی: «پازانکُر» با liaison بعد از pas؛ در گفتار عادی اغلب بدون liaison گفته می‌شود."}
+      {
+        "fr": "Je ne sais pas.",
+        "fa": "معیار و رسمی: ne شنیده می‌شود. در گفتار خودمانی همین جمله «J'sais pas» یا «Chais pas» می‌شود."
+      },
+      {
+        "fr": "C'est pas grave, t'inquiète.",
+        "fa": "خودمانی است و یعنی: Ce n'est pas grave, ne t'inquiète pas. — مهم نیست، نگران نباش."
+      },
+      {
+        "fr": "Je suis allé au théâtre.",
+        "fa": "رسمی: «سویی‌زَله» با liaison؛ خودمانی: «سویی اَله» بدون liaison. هر دو درست است."
+      },
+      {
+        "fr": "Ce n'est pas encore fini.",
+        "fa": "رسمی: «پازانکُر» با liaison بعد از pas؛ در گفتار عادی اغلب بدون liaison گفته می‌شود."
+      }
     ]
   },
   "writing": {
