@@ -3,171 +3,1001 @@
   "level": "A1",
   "order": 13,
   "emoji": "⏪",
-  "title": {"fr": "Hier", "fa": "دیروز چه کردم", "en": "Yesterday"},
+  "title": {
+    "fr": "Hier",
+    "fa": "دیروز چه کردم",
+    "en": "Yesterday"
+  },
   "goals": [
     "بگویم دیروز و آخر هفته چه کارهایی کردم",
     "فعل‌ها را در passé composé با avoir صرف کنم",
     "با hier، la semaine dernière و il y a زمان گذشته را مشخص کنم"
   ],
   "vocab": [
-    {"fr": "hier", "fa": "دیروز", "en": "yesterday", "pos": "adv", "ex": {"fr": "Hier, j'ai travaillé à la maison.", "fa": "دیروز در خانه کار کردم."}, "note": "h بی‌صداست و r خوانده می‌شود: «ایِر». hier soir = دیشب، hier matin = دیروز صبح."},
-    {"fr": "avant-hier", "fa": "پریروز", "en": "the day before yesterday", "pos": "adv", "ex": {"fr": "Avant-hier, nous avons mangé au restaurant.", "fa": "پریروز در رستوران غذا خوردیم."}, "note": "t به hier می‌چسبد: «اَوان‌تیِر»."},
-    {"fr": "la semaine dernière", "fa": "هفته‌ی پیش", "en": "last week", "pos": "expr", "ex": {"fr": "La semaine dernière, j'ai visité Ottawa.", "fa": "هفته‌ی پیش از اتاوا دیدن کردم."}, "note": "متضاد: la semaine prochaine = هفته‌ی آینده."},
-    {"fr": "dernier", "fa": "گذشته؛ آخر", "en": "last", "pos": "adj", "ex": {"fr": "L'été dernier, nous avons voyagé au Mexique.", "fa": "تابستان گذشته به مکزیک سفر کردیم."}, "note": "مؤنث: dernière. بعد از اسمِ زمان یعنی «گذشته»: lundi dernier، le mois dernier، l'année dernière."},
-    {"fr": "la fin de semaine", "fa": "آخر هفته", "en": "weekend", "pos": "n", "g": "f", "ex": {"fr": "J'ai passé la fin de semaine à Québec.", "fa": "آخر هفته را در شهر کبک گذراندم."}, "note": "در کبک می‌گویند la fin de semaine؛ در فرانسه le week-end."},
-    {"fr": "la soirée", "fa": "شب (از غروب تا خواب)؛ مهمانی شبانه", "en": "evening; party", "pos": "n", "g": "f", "ex": {"fr": "Merci pour la soirée, j'ai adoré !", "fa": "ممنون بابت مهمانی، خیلی خوش گذشت!"}, "note": "le soir لحظه را می‌گوید؛ la soirée تمام مدتِ شب یا یک مهمانی شبانه را."},
-    {"fr": "le mois", "fa": "ماه", "en": "month", "pos": "n", "g": "m", "ex": {"fr": "Le mois dernier, il a beaucoup neigé.", "fa": "ماه گذشته خیلی برف بارید."}, "note": "s خوانده نمی‌شود: «موآ». جمعش هم همین است: deux mois. il y a un mois = یک ماه پیش."},
-    {"fr": "le ménage", "fa": "نظافت خانه", "en": "housework", "pos": "n", "g": "m", "ex": {"fr": "Samedi matin, j'ai fait le ménage.", "fa": "شنبه صبح خانه را تمیز کردم."}, "note": "همیشه با faire می‌آید: faire le ménage = خانه را تمیز کردن."},
-    {"fr": "visiter", "fa": "بازدید کردن (از جایی)", "en": "to visit (a place)", "pos": "v", "ex": {"fr": "Nous avons visité le Vieux-Québec.", "fa": "از محله‌ی قدیمی کبک دیدن کردیم."}, "note": "فقط برای مکان! برای دیدن آدم‌ها: aller voir (Je vais voir ma mère)."},
-    {"fr": "rencontrer", "fa": "ملاقات کردن؛ آشنا شدن با", "en": "to meet", "pos": "v", "ex": {"fr": "J'ai rencontré Hugo au cours de français.", "fa": "با هوگو در کلاس فرانسه آشنا شدم."}, "note": "بدون حرف اضافه می‌آید: rencontrer quelqu'un، نه rencontrer avec."},
-    {"fr": "ranger", "fa": "مرتب کردن", "en": "to tidy up", "pos": "v", "ex": {"fr": "Tu as rangé ta chambre ?", "fa": "اتاقت را مرتب کردی؟"}, "note": "با nous یک e اضافه می‌شود: nous rangeons (مثل manger)."},
-    {"fr": "inviter", "fa": "دعوت کردن", "en": "to invite", "pos": "v", "ex": {"fr": "Elle a invité des amis samedi soir.", "fa": "او شنبه شب چند دوست را دعوت کرد."}},
-    {"fr": "passer", "fa": "گذراندن (وقت)", "en": "to spend (time)", "pos": "v", "ex": {"fr": "Nous avons passé la journée au parc.", "fa": "روز را در پارک گذراندیم."}, "note": "مواظب باش: passer un examen یعنی «امتحان دادن»، نه «قبول شدن»."},
-    {"fr": "oublier", "fa": "فراموش کردن؛ جا گذاشتن", "en": "to forget", "pos": "v", "ex": {"fr": "J'ai oublié mon téléphone au café.", "fa": "تلفنم را در کافه جا گذاشتم."}},
-    {"fr": "trouver", "fa": "پیدا کردن", "en": "to find", "pos": "v", "ex": {"fr": "J'ai trouvé un appartement à Laval.", "fa": "در لاوال یک آپارتمان پیدا کردم."}},
-    {"fr": "perdre", "fa": "گم کردن؛ باختن", "en": "to lose", "pos": "v", "ex": {"fr": "Notre équipe a perdu le match hier.", "fa": "تیم ما دیروز بازی را باخت."}, "note": "اسم مفعول: perdu. حال: je perds, tu perds, il perd, nous perdons."},
-    {"fr": "dormir", "fa": "خوابیدن", "en": "to sleep", "pos": "v", "ex": {"fr": "Cette nuit, j'ai très bien dormi.", "fa": "دیشب خیلی خوب خوابیدم."}, "note": "اسم مفعول: dormi. حال: je dors, tu dors, il dort, nous dormons."},
-    {"fr": "écrire", "fa": "نوشتن", "en": "to write", "pos": "v", "ex": {"fr": "J'ai écrit un courriel à ma sœur.", "fa": "به خواهرم یک ایمیل نوشتم."}, "note": "اسم مفعول: écrit. حال: j'écris, tu écris, il écrit, nous écrivons."},
-    {"fr": "voir", "fa": "دیدن", "en": "to see", "pos": "v", "ex": {"fr": "Tu as vu la neige ce matin ?", "fa": "امروز صبح برف را دیدی؟"}, "note": "اسم مفعول: vu. حال: je vois, tu vois, il voit, nous voyons."},
-    {"fr": "finir", "fa": "تمام کردن", "en": "to finish", "pos": "v", "ex": {"fr": "J'ai fini mon travail à six heures.", "fa": "کارم را ساعت شش تمام کردم."}, "note": "اسم مفعول: fini. حال: je finis, tu finis, il finit, nous finissons."},
-    {"fr": "attendre", "fa": "منتظر ماندن", "en": "to wait (for)", "pos": "v", "ex": {"fr": "J'ai attendu Hugo devant le cinéma.", "fa": "جلوی سینما منتظر هوگو ماندم."}, "note": "دوست دروغین! attend انگلیسی نیست؛ یعنی «منتظر بودن» و بدون حرف اضافه می‌آید. اسم مفعول: attendu."},
-    {"fr": "après", "fa": "بعد از؛ بعداً", "en": "after; afterwards", "pos": "prep", "ex": {"fr": "Après le cours, nous avons pris un café.", "fa": "بعد از کلاس یک قهوه خوردیم."}, "note": "s خوانده نمی‌شود: «اَپرِ»."},
-    {"fr": "puis", "fa": "سپس؛ بعد", "en": "then", "pos": "adv", "ex": {"fr": "J'ai mangé, puis j'ai regardé la télé.", "fa": "غذا خوردم، بعد تلویزیون تماشا کردم."}, "note": "s خوانده نمی‌شود: «پوئی». برای چیدن کارها پشت سر هم."},
-    {"fr": "déjà", "fa": "قبلاً", "en": "already", "pos": "adv", "ex": {"fr": "J'ai déjà visité Toronto.", "fa": "قبلاً از تورنتو دیدن کرده‌ام."}, "note": "بین avoir و اسم مفعول می‌آید: j'ai déjà mangé."}
+    {
+      "fr": "hier",
+      "fa": "دیروز",
+      "en": "yesterday",
+      "pos": "adv",
+      "ex": {
+        "fr": "Hier, j'ai travaillé à la maison.",
+        "fa": "دیروز در خانه کار کردم."
+      },
+      "note": "h بی‌صداست و r خوانده می‌شود: «ایِر». hier soir = دیشب، hier matin = دیروز صبح."
+    },
+    {
+      "fr": "avant-hier",
+      "fa": "پریروز",
+      "en": "the day before yesterday",
+      "pos": "adv",
+      "ex": {
+        "fr": "Avant-hier, nous avons mangé au restaurant.",
+        "fa": "پریروز در رستوران غذا خوردیم."
+      },
+      "note": "t به hier می‌چسبد: «اَوان‌تیِر»."
+    },
+    {
+      "fr": "la semaine dernière",
+      "fa": "هفته‌ی پیش",
+      "en": "last week",
+      "pos": "expr",
+      "ex": {
+        "fr": "La semaine dernière, j'ai visité Ottawa.",
+        "fa": "هفته‌ی پیش از اتاوا دیدن کردم."
+      },
+      "note": "متضاد: la semaine prochaine = هفته‌ی آینده."
+    },
+    {
+      "fr": "dernier",
+      "fa": "گذشته؛ آخر",
+      "en": "last",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'été dernier, nous avons voyagé au Mexique.",
+        "fa": "تابستان گذشته به مکزیک سفر کردیم."
+      },
+      "note": "مؤنث: dernière. بعد از اسمِ زمان یعنی «گذشته»: lundi dernier، le mois dernier، l'année dernière."
+    },
+    {
+      "fr": "la fin de semaine",
+      "fa": "آخر هفته",
+      "en": "weekend",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai passé la fin de semaine à Québec.",
+        "fa": "آخر هفته را در شهر کبک گذراندم."
+      },
+      "note": "در کبک می‌گویند la fin de semaine؛ در فرانسه le week-end."
+    },
+    {
+      "fr": "la soirée",
+      "fa": "شب (از غروب تا خواب)؛ مهمانی شبانه",
+      "en": "evening; party",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Merci pour la soirée, j'ai adoré !",
+        "fa": "ممنون بابت مهمانی، خیلی خوش گذشت!"
+      },
+      "note": "le soir لحظه را می‌گوید؛ la soirée تمام مدتِ شب یا یک مهمانی شبانه را."
+    },
+    {
+      "fr": "le mois",
+      "fa": "ماه",
+      "en": "month",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le mois dernier, il a beaucoup neigé.",
+        "fa": "ماه گذشته خیلی برف بارید."
+      },
+      "note": "s خوانده نمی‌شود: «موآ». جمعش هم همین است: deux mois. il y a un mois = یک ماه پیش."
+    },
+    {
+      "fr": "le ménage",
+      "fa": "نظافت خانه",
+      "en": "housework",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Samedi matin, j'ai fait le ménage.",
+        "fa": "شنبه صبح خانه را تمیز کردم."
+      },
+      "note": "همیشه با faire می‌آید: faire le ménage = خانه را تمیز کردن."
+    },
+    {
+      "fr": "visiter",
+      "fa": "بازدید کردن (از جایی)",
+      "en": "to visit (a place)",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous avons visité le Vieux-Québec.",
+        "fa": "از محله‌ی قدیمی کبک دیدن کردیم."
+      },
+      "note": "فقط برای مکان! برای دیدن آدم‌ها: aller voir (Je vais voir ma mère)."
+    },
+    {
+      "fr": "rencontrer",
+      "fa": "ملاقات کردن؛ آشنا شدن با",
+      "en": "to meet",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai rencontré Hugo au cours de français.",
+        "fa": "با هوگو در کلاس فرانسه آشنا شدم."
+      },
+      "note": "بدون حرف اضافه می‌آید: rencontrer quelqu'un، نه rencontrer avec."
+    },
+    {
+      "fr": "ranger",
+      "fa": "مرتب کردن",
+      "en": "to tidy up",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu as rangé ta chambre ?",
+        "fa": "اتاقت را مرتب کردی؟"
+      },
+      "note": "با nous یک e اضافه می‌شود: nous rangeons (مثل manger)."
+    },
+    {
+      "fr": "inviter",
+      "fa": "دعوت کردن",
+      "en": "to invite",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a invité des amis samedi soir.",
+        "fa": "او شنبه شب چند دوست را دعوت کرد."
+      }
+    },
+    {
+      "fr": "passer",
+      "fa": "گذراندن (وقت)",
+      "en": "to spend (time)",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous avons passé la journée au parc.",
+        "fa": "روز را در پارک گذراندیم."
+      },
+      "note": "مواظب باش: passer un examen یعنی «امتحان دادن»، نه «قبول شدن»."
+    },
+    {
+      "fr": "oublier",
+      "fa": "فراموش کردن؛ جا گذاشتن",
+      "en": "to forget",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai oublié mon téléphone au café.",
+        "fa": "تلفنم را در کافه جا گذاشتم."
+      }
+    },
+    {
+      "fr": "trouver",
+      "fa": "پیدا کردن",
+      "en": "to find",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai trouvé un appartement à Laval.",
+        "fa": "در لاوال یک آپارتمان پیدا کردم."
+      }
+    },
+    {
+      "fr": "perdre",
+      "fa": "گم کردن؛ باختن",
+      "en": "to lose",
+      "pos": "v",
+      "ex": {
+        "fr": "Notre équipe a perdu le match hier.",
+        "fa": "تیم ما دیروز بازی را باخت."
+      },
+      "note": "اسم مفعول: perdu. حال: je perds, tu perds, il perd, nous perdons."
+    },
+    {
+      "fr": "dormir",
+      "fa": "خوابیدن",
+      "en": "to sleep",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette nuit, j'ai très bien dormi.",
+        "fa": "دیشب خیلی خوب خوابیدم."
+      },
+      "note": "اسم مفعول: dormi. حال: je dors, tu dors, il dort, nous dormons."
+    },
+    {
+      "fr": "écrire",
+      "fa": "نوشتن",
+      "en": "to write",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai écrit un courriel à ma sœur.",
+        "fa": "به خواهرم یک ایمیل نوشتم."
+      },
+      "note": "اسم مفعول: écrit. حال: j'écris, tu écris, il écrit, nous écrivons."
+    },
+    {
+      "fr": "voir",
+      "fa": "دیدن",
+      "en": "to see",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu as vu la neige ce matin ?",
+        "fa": "امروز صبح برف را دیدی؟"
+      },
+      "note": "اسم مفعول: vu. حال: je vois, tu vois, il voit, nous voyons."
+    },
+    {
+      "fr": "finir",
+      "fa": "تمام کردن",
+      "en": "to finish",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai fini mon travail à six heures.",
+        "fa": "کارم را ساعت شش تمام کردم."
+      },
+      "note": "اسم مفعول: fini. حال: je finis, tu finis, il finit, nous finissons."
+    },
+    {
+      "fr": "attendre",
+      "fa": "منتظر ماندن",
+      "en": "to wait (for)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai attendu Hugo devant le cinéma.",
+        "fa": "جلوی سینما منتظر هوگو ماندم."
+      },
+      "note": "دوست دروغین! attend انگلیسی نیست؛ یعنی «منتظر بودن» و بدون حرف اضافه می‌آید. اسم مفعول: attendu."
+    },
+    {
+      "fr": "après",
+      "fa": "بعد از؛ بعداً",
+      "en": "after; afterwards",
+      "pos": "prep",
+      "ex": {
+        "fr": "Après le cours, nous avons pris un café.",
+        "fa": "بعد از کلاس یک قهوه خوردیم."
+      },
+      "note": "s خوانده نمی‌شود: «اَپرِ»."
+    },
+    {
+      "fr": "puis",
+      "fa": "سپس؛ بعد",
+      "en": "then",
+      "pos": "adv",
+      "ex": {
+        "fr": "J'ai mangé, puis j'ai regardé la télé.",
+        "fa": "غذا خوردم، بعد تلویزیون تماشا کردم."
+      },
+      "note": "s خوانده نمی‌شود: «پوئی». برای چیدن کارها پشت سر هم."
+    },
+    {
+      "fr": "déjà",
+      "fa": "قبلاً",
+      "en": "already",
+      "pos": "adv",
+      "ex": {
+        "fr": "J'ai déjà visité Toronto.",
+        "fa": "قبلاً از تورنتو دیدن کرده‌ام."
+      },
+      "note": "بین avoir و اسم مفعول می‌آید: j'ai déjà mangé."
+    }
   ],
   "phrases": [
-    {"fr": "Qu'est-ce que tu as fait hier ?", "fa": "دیروز چه کار کردی؟", "en": "What did you do yesterday?"},
-    {"fr": "Hier soir, j'ai regardé un film.", "fa": "دیشب یک فیلم تماشا کردم.", "en": "Last night I watched a film."},
-    {"fr": "J'ai passé une bonne fin de semaine.", "fa": "آخر هفته‌ی خوبی داشتم.", "en": "I had a good weekend."},
-    {"fr": "Nous avons mangé au restaurant.", "fa": "در رستوران غذا خوردیم.", "en": "We ate at the restaurant."},
-    {"fr": "Je n'ai pas bien dormi.", "fa": "خوب نخوابیدم.", "en": "I didn't sleep well."},
-    {"fr": "Tu as vu ce film ?", "fa": "این فیلم را دیده‌ای؟", "en": "Have you seen this film?"},
-    {"fr": "Tu as déjà fini ?", "fa": "به همین زودی تمام کردی؟", "en": "Have you finished already?"},
-    {"fr": "J'ai perdu mes clés.", "fa": "کلیدهایم را گم کرده‌ام.", "en": "I've lost my keys."},
-    {"fr": "Il a fait très froid hier.", "fa": "دیروز هوا خیلی سرد بود.", "en": "It was very cold yesterday."},
-    {"fr": "J'ai pris le métro ce matin.", "fa": "امروز صبح با مترو آمدم.", "en": "I took the metro this morning."},
-    {"fr": "Samedi, j'ai fait le ménage.", "fa": "شنبه خانه را تمیز کردم.", "en": "On Saturday I did the housework."},
-    {"fr": "J'ai trouvé du travail il y a un mois.", "fa": "یک ماه پیش کار پیدا کردم.", "en": "I found a job a month ago."}
+    {
+      "fr": "Qu'est-ce que tu as fait hier ?",
+      "fa": "دیروز چه کار کردی؟",
+      "en": "What did you do yesterday?"
+    },
+    {
+      "fr": "Hier soir, j'ai regardé un film.",
+      "fa": "دیشب یک فیلم تماشا کردم.",
+      "en": "Last night I watched a film."
+    },
+    {
+      "fr": "J'ai passé une bonne fin de semaine.",
+      "fa": "آخر هفته‌ی خوبی داشتم.",
+      "en": "I had a good weekend."
+    },
+    {
+      "fr": "Nous avons mangé au restaurant.",
+      "fa": "در رستوران غذا خوردیم.",
+      "en": "We ate at the restaurant."
+    },
+    {
+      "fr": "Je n'ai pas bien dormi.",
+      "fa": "خوب نخوابیدم.",
+      "en": "I didn't sleep well."
+    },
+    {
+      "fr": "Tu as vu ce film ?",
+      "fa": "این فیلم را دیده‌ای؟",
+      "en": "Have you seen this film?"
+    },
+    {
+      "fr": "Tu as déjà fini ?",
+      "fa": "به همین زودی تمام کردی؟",
+      "en": "Have you finished already?"
+    },
+    {
+      "fr": "J'ai perdu mes clés.",
+      "fa": "کلیدهایم را گم کرده‌ام.",
+      "en": "I've lost my keys."
+    },
+    {
+      "fr": "Il a fait très froid hier.",
+      "fa": "دیروز هوا خیلی سرد بود.",
+      "en": "It was very cold yesterday."
+    },
+    {
+      "fr": "J'ai pris le métro ce matin.",
+      "fa": "امروز صبح با مترو آمدم.",
+      "en": "I took the metro this morning."
+    },
+    {
+      "fr": "Samedi, j'ai fait le ménage.",
+      "fa": "شنبه خانه را تمیز کردم.",
+      "en": "On Saturday I did the housework."
+    },
+    {
+      "fr": "J'ai trouvé du travail il y a un mois.",
+      "fa": "یک ماه پیش کار پیدا کردم.",
+      "en": "I found a job a month ago."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le passé composé avec avoir", "fa": "گذشته با avoir: ساختن passé composé"},
-      "explain": "برای گفتن کاری که در گذشته انجام شده و تمام شده (مثل «خوردم»، «دیدم») از **passé composé** استفاده می‌کنیم. مثل اسمش «مرکب» است و دو تکه دارد:\n\n**avoir در زمان حال + اسم مفعول**\n\nبرای فعل‌هایی که به er ختم می‌شوند، er را بردار و **é** بگذار: manger → mang**é**، travailler → travaill**é**.\nJ'**ai mangé** = خوردم.\n\nشکلش شبیه «خورده‌ام» فارسی است، ولی معنی‌اش معمولاً همان گذشته‌ی ساده است: «خوردم».\n\nمنفی: ne و pas فقط دور avoir می‌آیند: Je **n'**ai **pas** mangé.\nسؤال: Tu as mangé ? / Qu'est-ce que tu as fait ?\n\nاشتباه رایج: جا انداختن avoir (Je mangé). همیشه دو تکه!\n\nبا avoir، اسم مفعول با فاعل عوض نمی‌شود: Elle a mang**é**، Ils ont mang**é**.\n\nچند فعل حرکتی (aller، venir، partir ...) با être صرف می‌شوند؛ آن‌ها را در درس بعد می‌بینی.",
+      "title": {
+        "fr": "Le passé composé avec avoir",
+        "fa": "گذشته با avoir: ساختن passé composé"
+      },
+      "explain": "**کاربرد**\nبرای گفتن کاری که در گذشته انجام شده و تمام شده (خوردم، دیدم، پیدا کردم) از **passé composé** استفاده می‌کنیم. این مهم‌ترین زمان گذشته در زندگی روزمره است و در آزمون TEF مدام آن را می‌شنوی. شکلش شبیه «خورده‌ام» فارسی است، چون دو تکه دارد، ولی معنی‌اش معمولاً همان گذشته‌ی ساده است: J'**ai mangé** = خوردم (یا خورده‌ام). معمولاً با کلمه‌هایی مثل hier (دیروز)، samedi، la semaine dernière (هفته‌ی پیش) یا déjà (قبلاً) همراه است.\n\n**ساختن: avoir در زمان حال + اسم مفعول**\n۱) avoir را با فاعل صرف کن: j'**ai**، tu **as**، il / elle / on **a**، nous **avons**، vous **avez**، ils / elles **ont**.\n۲) اسم مفعول بساز: در فعل‌هایی که به **er** ختم می‌شوند، er را بردار و **é** بگذار: manger ← mang**é**، inviter ← invit**é**، passer ← pass**é**، trouver ← trouv**é**.\nبا avoir، اسم مفعول با فاعل عوض نمی‌شود: Elle a mang**é**، Ils ont mang**é** (بدون e و s). تلفظ passé، passer و passez یکی است، ولی بعد از avoir فقط اسم مفعول با é درست است.\n\n**منفی و سؤال**\nدر منفی، ne و pas فقط دور avoir می‌آیند و اسم مفعول بیرون می‌ماند: Je **n'**ai **pas** mangé. Elle **n'**a **pas** regardé la télé. چون همه‌ی شکل‌های avoir با حرف صدادار شروع می‌شوند، ne همیشه **n'** می‌شود.\nدر گفتار، سؤال فقط با بالا بردن لحن ساخته می‌شود: Tu as travaillé ? Vous avez déjà mangé ? یا با کلمه‌ی پرسشی: Qu'est-ce que tu as fait ?\nبیشتر فعل‌ها با avoir صرف می‌شوند؛ فقط چند فعل حرکتی مثل aller، venir و partir با être صرف می‌شوند (درس بعد). visiter، trouver و regarder همیشه avoir می‌گیرند.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nاشتباه اول جا انداختن avoir است: «Je mangé»، چون در فارسی «خوردم» یک کلمه است. در passé composé همیشه دو تکه لازم است: J'**ai** mangé. اشتباه دوم گذاشتن مصدر به‌جای اسم مفعول است: «Elle a inviter». این دو در گفتار یکسان شنیده می‌شوند، ولی در نوشتن غلط حساب می‌شوند. قاعده‌ی ساده: بعد از j'ai، tu as، il a و بقیه‌ی شکل‌های avoir همیشه **é**؛ بعد از je vais، je veux یا je peux همیشه **er** (مصدر). اشتباه سوم گذاشتن être به‌جای avoir است: «Ils sont trouvé».",
       "table": [
-        ["j'ai", "mangé", "خوردم"],
-        ["tu as", "travaillé", "کار کردی"],
-        ["il / elle / on a", "regardé", "تماشا کرد / کردیم"],
-        ["nous avons", "visité", "بازدید کردیم"],
-        ["vous avez", "oublié", "فراموش کردید"],
-        ["ils / elles ont", "trouvé", "پیدا کردند"]
+        [
+          "j'ai",
+          "mangé",
+          "خوردم"
+        ],
+        [
+          "tu as",
+          "travaillé",
+          "کار کردی"
+        ],
+        [
+          "il / elle / on a",
+          "regardé",
+          "تماشا کرد / کردیم"
+        ],
+        [
+          "elle a",
+          "invité",
+          "دعوت کرد"
+        ],
+        [
+          "nous avons",
+          "visité",
+          "بازدید کردیم"
+        ],
+        [
+          "vous avez",
+          "passé",
+          "گذراندید"
+        ],
+        [
+          "ils / elles ont",
+          "trouvé",
+          "پیدا کردند"
+        ],
+        [
+          "vous avez",
+          "oublié",
+          "فراموش کردید"
+        ],
+        [
+          "je n'ai pas",
+          "mangé",
+          "نخوردم"
+        ]
       ],
       "examples": [
-        {"fr": "Hier, j'ai travaillé à la maison.", "fa": "دیروز در خانه کار کردم."},
-        {"fr": "Nous avons visité le musée samedi.", "fa": "شنبه از موزه دیدن کردیم."},
-        {"fr": "Elle n'a pas regardé la télé.", "fa": "او تلویزیون تماشا نکرد."},
-        {"fr": "Vous avez déjà mangé ?", "fa": "غذا خورده‌اید؟"}
+        {
+          "fr": "Hier, j'ai travaillé chez moi.",
+          "fa": "دیروز در خانه کار کردم."
+        },
+        {
+          "fr": "Nous avons visité Québec samedi.",
+          "fa": "شنبه از شهر کبک دیدن کردیم."
+        },
+        {
+          "fr": "Samedi, nous avons invité nos amis.",
+          "fa": "شنبه دوستانمان را دعوت کردیم."
+        },
+        {
+          "fr": "Tu as passé une bonne soirée ?",
+          "fa": "شب خوبی را گذراندی؟"
+        },
+        {
+          "fr": "Ils ont rencontré Hugo au café.",
+          "fa": "آن‌ها هوگو را در کافه دیدند."
+        },
+        {
+          "fr": "Elle n'a pas regardé la télé.",
+          "fa": "او تلویزیون تماشا نکرد."
+        },
+        {
+          "fr": "Vous avez déjà mangé ?",
+          "fa": "غذا خورده‌اید؟"
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Hier, tu ___ travaillé ?", "answer": "as", "options": ["as", "a", "es", "ai"], "fa": "دیروز کار کردی؟", "why": "با tu شکل avoir می‌شود as."},
-        {"type": "cloze", "fr": "Nous ___ visité Ottawa la semaine dernière.", "answer": "avons", "options": ["avons", "avez", "ont", "sommes"], "fa": "هفته‌ی پیش از اتاوا دیدن کردیم.", "why": "visiter با avoir صرف می‌شود و با nous می‌شود avons."},
-        {"type": "cloze", "fr": "Mes amis ___ regardé un film.", "answer": "ont", "options": ["ont", "sont", "a", "avez"], "fa": "دوستانم یک فیلم تماشا کردند.", "why": "mes amis یعنی ils: ils ont regardé."},
-        {"type": "cloze", "fr": "Samedi, elle a ___ ses parents.", "answer": "invité", "options": ["invité", "inviter", "invite", "invitez"], "fa": "شنبه او پدر و مادرش را دعوت کرد.", "why": "بعد از avoir اسم مفعول می‌آید: invité، نه مصدر."},
-        {"type": "cloze", "fr": "Vous avez ___ la fin de semaine à Québec ?", "answer": "passé", "options": ["passé", "passer", "passez", "passe"], "fa": "آخر هفته را در شهر کبک گذراندید؟", "why": "اسم مفعول passer می‌شود passé؛ تلفظش مثل passer و passez است، ولی املایش فرق دارد."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je mangé une pizza.", "J'ai mangé une pizza.", "J'ai manger une pizza."], "answer": 1, "why": "passé composé دو تکه دارد: avoir + اسم مفعول (mangé)."},
-        {"type": "choice", "q": "منفیِ «J'ai regardé la télé» کدام است؟", "options": ["Je n'ai pas regardé la télé.", "Je n'ai regardé pas la télé.", "J'ai ne pas regardé la télé."], "answer": 0, "why": "ne و pas دور avoir می‌آیند، نه دور اسم مفعول."},
-        {"type": "choice", "q": "«آن‌ها یک آپارتمان پیدا کردند» به فرانسه؟", "options": ["Ils sont trouvé un appartement.", "Ils ont trouver un appartement.", "Ils ont trouvé un appartement."], "answer": 2, "why": "trouver با avoir صرف می‌شود و اسم مفعولش trouvé است."},
-        {"type": "order", "fr": "Elle a oublié son manteau au café.", "fa": "او پالتویش را در کافه جا گذاشت."},
-        {"type": "order", "fr": "Je n'ai pas regardé la télé hier.", "fa": "دیروز تلویزیون تماشا نکردم."}
+        {
+          "type": "cloze",
+          "fr": "Hier, tu ___ travaillé ?",
+          "answer": "as",
+          "options": [
+            "as",
+            "a",
+            "es",
+            "ai"
+          ],
+          "fa": "دیروز کار کردی؟",
+          "why": "در passé composé، avoir با tu می‌شود as."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ visité Ottawa la semaine dernière.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "avez",
+            "ont",
+            "sommes"
+          ],
+          "fa": "هفته‌ی پیش از اتاوا دیدن کردیم.",
+          "why": "visiter با avoir صرف می‌شود و avoir با nous می‌شود avons."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes amis ___ regardé un film.",
+          "answer": "ont",
+          "options": [
+            "ont",
+            "sont",
+            "a",
+            "avez"
+          ],
+          "fa": "دوستانم یک فیلم تماشا کردند.",
+          "why": "mes amis یعنی ils و avoir با ils می‌شود ont؛ regarder با être صرف نمی‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Samedi, elle a ___ ses parents.",
+          "answer": "invité",
+          "options": [
+            "invité",
+            "inviter",
+            "invite",
+            "invitez"
+          ],
+          "fa": "شنبه او پدر و مادرش را دعوت کرد.",
+          "why": "بعد از avoir اسم مفعول می‌آید و inviter (فعل er) می‌شود invité، نه مصدر."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous avez ___ la fin de semaine à Québec ?",
+          "answer": "passé",
+          "options": [
+            "passé",
+            "passer",
+            "passez",
+            "passe"
+          ],
+          "fa": "آخر هفته را در شهر کبک گذراندید؟",
+          "why": "بعد از avoir اسم مفعول می‌آید: passé با é؛ تلفظش مثل passer و passez است ولی املایش فرق دارد."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je mangé une pizza.",
+            "J'ai mangé une pizza.",
+            "J'ai manger une pizza."
+          ],
+          "answer": 1,
+          "why": "passé composé دو تکه دارد: avoir + اسم مفعول (mangé)."
+        },
+        {
+          "type": "choice",
+          "q": "منفیِ «J'ai regardé la télé» کدام است؟",
+          "options": [
+            "Je n'ai pas regardé la télé.",
+            "Je n'ai regardé pas la télé.",
+            "J'ai ne pas regardé la télé."
+          ],
+          "answer": 0,
+          "why": "در منفی، ne و pas فقط دور avoir می‌آیند، نه دور اسم مفعول."
+        },
+        {
+          "type": "choice",
+          "q": "«آن‌ها یک آپارتمان پیدا کردند» به فرانسه؟",
+          "options": [
+            "Ils sont trouvé un appartement.",
+            "Ils ont trouver un appartement.",
+            "Ils ont trouvé un appartement."
+          ],
+          "answer": 2,
+          "why": "trouver با avoir صرف می‌شود و اسم مفعولش trouvé است."
+        },
+        {
+          "type": "order",
+          "fr": "Elle a oublié son manteau au café.",
+          "fa": "او پالتویش را در کافه جا گذاشت."
+        },
+        {
+          "type": "order",
+          "fr": "Je n'ai pas regardé la télé hier.",
+          "fa": "دیروز تلویزیون تماشا نکردم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je mangé au restaurant.",
+          "right": "J'ai mangé au restaurant.",
+          "why": "passé composé همیشه دو تکه دارد: avoir + اسم مفعول."
+        },
+        {
+          "wrong": "Elle a inviter ses parents.",
+          "right": "Elle a invité ses parents.",
+          "why": "بعد از avoir اسم مفعول (é) می‌آید، نه مصدر (er)."
+        },
+        {
+          "wrong": "Je n'ai regardé pas la télé.",
+          "right": "Je n'ai pas regardé la télé.",
+          "why": "ne و pas فقط دور avoir می‌آیند و اسم مفعول بعد از pas می‌آید."
+        },
+        {
+          "wrong": "Ils sont trouvé un appartement.",
+          "right": "Ils ont trouvé un appartement.",
+          "why": "trouver مثل بیشتر فعل‌ها با avoir صرف می‌شود، نه être."
+        }
       ]
     },
     {
-      "title": {"fr": "Les participes irréguliers ; hier, il y a", "fa": "اسم مفعول‌های بی‌قاعده و قیدهای زمان گذشته"},
-      "explain": "فعل‌هایی که به er ختم می‌شوند همیشه é می‌گیرند، اما پرکاربردترین فعل‌ها اسم مفعول بی‌قاعده دارند و باید حفظشان کنی:\n\nfaire → **fait** · prendre → **pris** · avoir → **eu** · être → **été** · voir → **vu** · lire → **lu** · écrire → **écrit** · boire → **bu** · attendre → **attendu** · perdre → **perdu** · finir → **fini** · dormir → **dormi**\n\nدقت کن: خودِ avoir و être هم با avoir صرف می‌شوند: J'ai **eu** un rendez-vous. J'ai **été** très occupé. (eu فقط مثل u خوانده می‌شود.)\n\n**قیدهای زمان:** hier (دیروز)، hier soir (دیشب)، avant-hier، lundi dernier، la semaine dernière، le mois dernier، l'année dernière.\n\n**il y a + مدت** یعنی «... پیش»: il y a deux jours = دو روز پیش؛ il y a un an = یک سال پیش. این با il y a به معنی «وجود دارد» فرق دارد و برعکس فارسی، همیشه **قبل** از مدت می‌آید.",
+      "title": {
+        "fr": "Les participes irréguliers ; hier, il y a",
+        "fa": "اسم مفعول‌های بی‌قاعده و قیدهای زمان گذشته"
+      },
+      "explain": "**اسم مفعول‌های بی‌قاعده**\nفعل‌هایی که به er ختم می‌شوند همیشه **é** می‌گیرند، اما پرکاربردترین فعل‌ها اسم مفعول بی‌قاعده دارند و باید حفظشان کنی. خبر خوب این است که بیشترشان به **u**، **i** یا **t / s** ختم می‌شوند:\nبه u: voir ← **vu**، lire ← **lu**، boire ← **bu**، attendre ← **attendu**، perdre ← **perdu**، avoir ← **eu**\nبه i: finir ← **fini**، dormir ← **dormi**\nبه t یا s: faire ← **fait**، écrire ← **écrit**، prendre ← **pris**\nیکی کاملاً خاص: être ← **été**\nفعل‌هایی که به re ختم می‌شوند (attendre، perdre) هرگز é نمی‌گیرند: «attendé» غلط است.\n\n**avoir و être هم با avoir**\nساختار همان است: avoir در زمان حال + اسم مفعول: J'ai **fait** le ménage. Nous avons **pris** le métro. Tu as **vu** ce film ? Elle a **lu** ce livre.\nدقت کن که خودِ avoir و être هم با avoir صرف می‌شوند: J'ai **eu** un rendez-vous (یک قرار داشتم). J'ai **été** très occupé (خیلی گرفتار بودم). eu فقط مثل صدای u در tu خوانده می‌شود.\nمنفی هم مثل قبل است: Je n'ai pas **dormi**. Il n'a pas **fini** son travail. اسم مفعول همیشه بعد از pas می‌آید.\n\n**قیدهای زمان گذشته**\nhier (دیروز)، hier soir (دیشب)، avant-hier (پریروز)، ce matin (امروز صبح).\n**dernier / dernière** به معنی «گذشته، پیش» **بعد** از اسم زمان می‌آید و با آن هماهنگ می‌شود: lundi **dernier**، le mois **dernier**، la semaine **dernière**، l'année **dernière**. اگر dernière را قبل از اسم بگذاری (la dernière semaine)، معنی‌اش «آخرین هفته» می‌شود. عکسِ dernier کلمه‌ی **prochain / prochaine** به معنی «آینده، بعد» است: la semaine **prochaine** یعنی هفته‌ی بعد، پس با passé composé به کار نمی‌رود.\n\n**il y a = «... پیش»**\n**il y a + مدت** یعنی «... پیش»: il y a deux jours (دو روز پیش)، il y a un an (یک سال پیش)، il y a une heure (یک ساعت پیش). این با il y a به معنی «وجود دارد» فرق دارد و از جمله معلوم است کدام است. اشتباه رایج فارسی‌زبان‌ها ترتیب کلمه‌هاست: در فارسی «پیش» بعد از مدت می‌آید، اما il y a همیشه **قبل** از مدت می‌آید: نه «trois jours il y a»، بلکه **il y a trois jours**. قاطی نکن: **dans** trois jours یعنی «سه روز دیگر» و مال آینده است.",
       "table": [
-        ["faire", "fait", "j'ai fait"],
-        ["prendre", "pris", "j'ai pris"],
-        ["avoir", "eu", "j'ai eu"],
-        ["être", "été", "j'ai été"],
-        ["voir", "vu", "j'ai vu"],
-        ["lire", "lu", "j'ai lu"],
-        ["écrire", "écrit", "j'ai écrit"],
-        ["boire", "bu", "j'ai bu"],
-        ["finir", "fini", "j'ai fini"],
-        ["dormir", "dormi", "j'ai dormi"],
-        ["attendre", "attendu", "j'ai attendu"]
+        [
+          "faire",
+          "fait",
+          "j'ai fait"
+        ],
+        [
+          "prendre",
+          "pris",
+          "j'ai pris"
+        ],
+        [
+          "avoir",
+          "eu",
+          "j'ai eu"
+        ],
+        [
+          "être",
+          "été",
+          "j'ai été"
+        ],
+        [
+          "voir",
+          "vu",
+          "j'ai vu"
+        ],
+        [
+          "lire",
+          "lu",
+          "j'ai lu"
+        ],
+        [
+          "écrire",
+          "écrit",
+          "j'ai écrit"
+        ],
+        [
+          "boire",
+          "bu",
+          "j'ai bu"
+        ],
+        [
+          "finir",
+          "fini",
+          "j'ai fini"
+        ],
+        [
+          "dormir",
+          "dormi",
+          "j'ai dormi"
+        ],
+        [
+          "attendre",
+          "attendu",
+          "j'ai attendu"
+        ],
+        [
+          "perdre",
+          "perdu",
+          "j'ai perdu"
+        ],
+        [
+          "dernier / dernière",
+          "la semaine dernière",
+          "هفته‌ی پیش"
+        ],
+        [
+          "il y a + مدت",
+          "il y a trois jours",
+          "سه روز پیش"
+        ]
       ],
       "examples": [
-        {"fr": "Hier, j'ai fait les courses et j'ai pris l'autobus.", "fa": "دیروز خرید کردم و سوار اتوبوس شدم."},
-        {"fr": "Tu as vu Hugo la semaine dernière ?", "fa": "هفته‌ی پیش هوگو را دیدی؟"},
-        {"fr": "J'ai trouvé cet appartement il y a trois mois.", "fa": "این آپارتمان را سه ماه پیش پیدا کردم."},
-        {"fr": "Nous avons eu un rendez-vous lundi dernier.", "fa": "دوشنبه‌ی گذشته یک قرار داشتیم."}
+        {
+          "fr": "Hier, j'ai fait les courses et j'ai pris l'autobus.",
+          "fa": "دیروز خرید کردم و سوار اتوبوس شدم."
+        },
+        {
+          "fr": "Tu as vu Hugo la semaine dernière ?",
+          "fa": "هفته‌ی پیش هوگو را دیدی؟"
+        },
+        {
+          "fr": "Hier soir, j'ai lu et j'ai bien dormi.",
+          "fa": "دیشب کتاب خواندم و خوب خوابیدم."
+        },
+        {
+          "fr": "Il a perdu son téléphone lundi dernier.",
+          "fa": "دوشنبه‌ی گذشته تلفنش را گم کرد."
+        },
+        {
+          "fr": "Elle a écrit un message il y a une heure.",
+          "fa": "او یک ساعت پیش پیامی نوشت."
+        },
+        {
+          "fr": "J'ai trouvé cet appartement il y a trois mois.",
+          "fa": "این آپارتمان را سه ماه پیش پیدا کردم."
+        },
+        {
+          "fr": "Nous avons eu un rendez-vous avant-hier.",
+          "fa": "پریروز یک قرار داشتیم."
+        },
+        {
+          "fr": "J'ai été très occupé le mois dernier.",
+          "fa": "ماه پیش خیلی گرفتار بودم."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Hier, j'ai ___ le ménage.", "answer": "fait", "options": ["fait", "faire", "fais", "font"], "fa": "دیروز خانه را تمیز کردم.", "why": "اسم مفعول faire می‌شود fait."},
-        {"type": "cloze", "fr": "Ce matin, nous avons ___ le métro.", "answer": "pris", "options": ["pris", "prendre", "prend", "prenons"], "fa": "امروز صبح سوار مترو شدیم.", "why": "اسم مفعول prendre می‌شود pris."},
-        {"type": "cloze", "fr": "Tu as ___ ce film ?", "answer": "vu", "options": ["vu", "voir", "vois", "voit"], "fa": "این فیلم را دیده‌ای؟", "why": "اسم مفعول voir می‌شود vu."},
-        {"type": "cloze", "fr": "Elle a ___ ce livre en deux jours.", "answer": "lu", "options": ["lu", "lire", "lit", "lis"], "fa": "او این کتاب را دوروزه خواند.", "why": "اسم مفعول lire می‌شود lu."},
-        {"type": "cloze", "fr": "J'ai ___ l'autobus vingt minutes.", "answer": "attendu", "options": ["attendu", "attendre", "attends", "attendé"], "fa": "بیست دقیقه منتظر اتوبوس ماندم.", "why": "اسم مفعول attendre می‌شود attendu، با u و نه é."},
-        {"type": "cloze", "fr": "J'ai visité Toronto ___ deux ans.", "answer": "il y a", "options": ["il y a", "dernier", "hier", "déjà"], "fa": "دو سال پیش از تورنتو دیدن کردم.", "why": "«... پیش» = il y a + مدت."},
-        {"type": "choice", "q": "«هفته‌ی پیش» به فرانسه؟", "options": ["la semaine prochaine", "la semaine dernière", "la dernière semaine"], "answer": 1, "why": "برای «گذشته»، dernier بعد از اسمِ زمان می‌آید: la semaine dernière. prochaine یعنی «آینده»."},
-        {"type": "choice", "q": "«سه روز پیش» به فرانسه؟", "options": ["trois jours il y a", "dans trois jours", "il y a trois jours"], "answer": 2, "why": "il y a قبل از مدت می‌آید؛ dans trois jours یعنی «سه روز دیگر»."},
-        {"type": "order", "fr": "J'ai fini mon travail il y a une heure.", "fa": "یک ساعت پیش کارم را تمام کردم."},
-        {"type": "order", "fr": "Qu'est-ce que vous avez fait hier soir ?", "fa": "دیشب چه کار کردید؟"}
+        {
+          "type": "cloze",
+          "fr": "Hier, j'ai ___ le ménage.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faire",
+            "fais",
+            "font"
+          ],
+          "fa": "دیروز خانه را تمیز کردم.",
+          "why": "اسم مفعول faire بی‌قاعده است: fait."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce matin, nous avons ___ le métro.",
+          "answer": "pris",
+          "options": [
+            "pris",
+            "prendre",
+            "prend",
+            "prenons"
+          ],
+          "fa": "امروز صبح سوار مترو شدیم.",
+          "why": "اسم مفعول prendre بی‌قاعده است: pris."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu as ___ ce film ?",
+          "answer": "vu",
+          "options": [
+            "vu",
+            "voir",
+            "vois",
+            "voit"
+          ],
+          "fa": "این فیلم را دیده‌ای؟",
+          "why": "اسم مفعول voir بی‌قاعده است و به u ختم می‌شود: vu."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a ___ ce livre en deux jours.",
+          "answer": "lu",
+          "options": [
+            "lu",
+            "lire",
+            "lit",
+            "lis"
+          ],
+          "fa": "او این کتاب را دوروزه خواند.",
+          "why": "اسم مفعول lire بی‌قاعده است و به u ختم می‌شود: lu."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai ___ l'autobus vingt minutes.",
+          "answer": "attendu",
+          "options": [
+            "attendu",
+            "attendre",
+            "attends",
+            "attendé"
+          ],
+          "fa": "بیست دقیقه منتظر اتوبوس ماندم.",
+          "why": "attendre به re ختم می‌شود و اسم مفعولش attendu است، با u و نه é."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai visité Toronto ___ deux ans.",
+          "answer": "il y a",
+          "options": [
+            "il y a",
+            "dernier",
+            "hier",
+            "déjà"
+          ],
+          "fa": "دو سال پیش از تورنتو دیدن کردم.",
+          "why": "«... پیش» = il y a + مدت، و il y a قبل از مدت می‌آید."
+        },
+        {
+          "type": "choice",
+          "q": "«هفته‌ی پیش» به فرانسه؟",
+          "options": [
+            "la semaine prochaine",
+            "la semaine dernière",
+            "la dernière semaine"
+          ],
+          "answer": 1,
+          "why": "برای «گذشته»، dernière بعد از اسم زمان می‌آید: la semaine dernière؛ prochaine یعنی «آینده»."
+        },
+        {
+          "type": "choice",
+          "q": "«سه روز پیش» به فرانسه؟",
+          "options": [
+            "trois jours il y a",
+            "dans trois jours",
+            "il y a trois jours"
+          ],
+          "answer": 2,
+          "why": "il y a قبل از مدت می‌آید؛ dans trois jours یعنی «سه روز دیگر»."
+        },
+        {
+          "type": "order",
+          "fr": "J'ai fini mon travail il y a une heure.",
+          "fa": "یک ساعت پیش کارم را تمام کردم."
+        },
+        {
+          "type": "order",
+          "fr": "Qu'est-ce que vous avez fait hier soir ?",
+          "fa": "دیشب چه کار کردید؟"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai attendé l'autobus.",
+          "right": "J'ai attendu l'autobus.",
+          "why": "attendre به re ختم می‌شود و اسم مفعولش با u است، نه é."
+        },
+        {
+          "wrong": "J'ai prendu le métro.",
+          "right": "J'ai pris le métro.",
+          "why": "اسم مفعول prendre بی‌قاعده است: pris."
+        },
+        {
+          "wrong": "J'ai visité Toronto deux ans il y a.",
+          "right": "J'ai visité Toronto il y a deux ans.",
+          "why": "il y a همیشه قبل از مدت می‌آید."
+        },
+        {
+          "wrong": "J'ai vu Hugo la dernière semaine.",
+          "right": "J'ai vu Hugo la semaine dernière.",
+          "why": "برای «هفته‌ی پیش»، dernière بعد از اسم زمان می‌آید."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Lundi matin au cours de français", "fa": "دوشنبه صبح در کلاس فرانسه"},
+    "title": {
+      "fr": "Lundi matin au cours de français",
+      "fa": "دوشنبه صبح در کلاس فرانسه"
+    },
     "context": "دوشنبه صبح است. سارا و هوگو قبل از شروع کلاس درباره‌ی آخر هفته‌شان حرف می‌زنند.",
     "lines": [
-      {"s": "A", "name": "Hugo", "fr": "Salut Sara ! Tu as passé une bonne fin de semaine ?", "fa": "سلام سارا! آخر هفته خوش گذشت؟"},
-      {"s": "B", "name": "Sara", "fr": "Oui, très bonne ! Samedi, j'ai visité le Vieux-Montréal avec Nadia.", "fa": "آره، خیلی! شنبه با نادیا از مونترآل قدیم دیدن کردم."},
-      {"s": "A", "name": "Hugo", "fr": "Super ! Vous avez mangé au restaurant ?", "fa": "عالی! در رستوران غذا خوردید؟"},
-      {"s": "B", "name": "Sara", "fr": "Non, on a fait un pique-nique au parc. Et toi, qu'est-ce que tu as fait ?", "fa": "نه، در پارک پیک‌نیک کردیم. تو چه کار کردی؟"},
-      {"s": "A", "name": "Hugo", "fr": "Samedi, j'ai fait le ménage. Et dimanche, j'ai dormi jusqu'à midi !", "fa": "شنبه خانه را تمیز کردم. یکشنبه هم تا ظهر خوابیدم!"},
-      {"s": "B", "name": "Sara", "fr": "Et tu as fait les exercices de français ?", "fa": "تمرین‌های فرانسه را هم انجام دادی؟"},
-      {"s": "A", "name": "Hugo", "fr": "Oh non ! J'ai oublié mon livre chez Léa vendredi soir.", "fa": "وای نه! جمعه شب کتابم را خانه‌ی لئا جا گذاشتم."},
-      {"s": "B", "name": "Sara", "fr": "Ce n'est pas grave. Tu peux regarder avec moi.", "fa": "اشکالی ندارد. می‌توانی با من نگاه کنی."}
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Salut Sara ! Tu as passé une bonne fin de semaine ?",
+        "fa": "سلام سارا! آخر هفته خوش گذشت؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Oui, très bonne ! Samedi, j'ai visité le Vieux-Montréal avec Nadia.",
+        "fa": "آره، خیلی! شنبه با نادیا از مونترآل قدیم دیدن کردم."
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Super ! Vous avez mangé au restaurant ?",
+        "fa": "عالی! در رستوران غذا خوردید؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Non, on a fait un pique-nique au parc. Et toi, qu'est-ce que tu as fait ?",
+        "fa": "نه، در پارک پیک‌نیک کردیم. تو چه کار کردی؟"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Samedi, j'ai fait le ménage. Et dimanche, j'ai dormi jusqu'à midi !",
+        "fa": "شنبه خانه را تمیز کردم. یکشنبه هم تا ظهر خوابیدم!"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Et tu as fait les exercices de français ?",
+        "fa": "تمرین‌های فرانسه را هم انجام دادی؟"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Oh non ! J'ai oublié mon livre chez Léa vendredi soir.",
+        "fa": "وای نه! جمعه شب کتابم را خانه‌ی لئا جا گذاشتم."
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Ce n'est pas grave. Tu peux regarder avec moi.",
+        "fa": "اشکالی ندارد. می‌توانی با من نگاه کنی."
+      }
     ],
     "questions": [
-      {"q": "سارا شنبه چه کار کرد؟", "options": ["از مونترآل قدیم دیدن کرد", "خانه را تمیز کرد", "به رستوران رفت"], "answer": 0, "why": "سارا می‌گوید «Samedi, j'ai visité le Vieux-Montréal avec Nadia»."},
-      {"q": "سارا و نادیا کجا غذا خوردند؟", "options": ["در رستوران", "در پارک", "در خانه‌ی لئا"], "answer": 1, "why": "سارا می‌گوید «Non, on a fait un pique-nique au parc»."},
-      {"q": "هوگو یکشنبه چه کار کرد؟", "options": ["خانه را تمیز کرد", "تمرین‌های فرانسه را انجام داد", "تا ظهر خوابید"], "answer": 2, "why": "«dimanche, j'ai dormi jusqu'à midi»؛ نظافت خانه (le ménage) برای شنبه بود."},
-      {"q": "چرا هوگو تمرین‌ها را انجام نداده است؟", "options": ["چون کتابش را خانه‌ی لئا جا گذاشته", "چون تمام آخر هفته کار کرده", "چون کتابش را گم کرده"], "answer": 0, "why": "هوگو می‌گوید «J'ai oublié mon livre chez Léa»: oublié یعنی جا گذاشتم، نه گم کردم (perdu)."}
+      {
+        "q": "سارا شنبه چه کار کرد؟",
+        "options": [
+          "از مونترآل قدیم دیدن کرد",
+          "خانه را تمیز کرد",
+          "به رستوران رفت"
+        ],
+        "answer": 0,
+        "why": "سارا می‌گوید «Samedi, j'ai visité le Vieux-Montréal avec Nadia»."
+      },
+      {
+        "q": "سارا و نادیا کجا غذا خوردند؟",
+        "options": [
+          "در رستوران",
+          "در پارک",
+          "در خانه‌ی لئا"
+        ],
+        "answer": 1,
+        "why": "سارا می‌گوید «Non, on a fait un pique-nique au parc»."
+      },
+      {
+        "q": "هوگو یکشنبه چه کار کرد؟",
+        "options": [
+          "خانه را تمیز کرد",
+          "تمرین‌های فرانسه را انجام داد",
+          "تا ظهر خوابید"
+        ],
+        "answer": 2,
+        "why": "«dimanche, j'ai dormi jusqu'à midi»؛ نظافت خانه (le ménage) برای شنبه بود."
+      },
+      {
+        "q": "چرا هوگو تمرین‌ها را انجام نداده است؟",
+        "options": [
+          "چون کتابش را خانه‌ی لئا جا گذاشته",
+          "چون تمام آخر هفته کار کرده",
+          "چون کتابش را گم کرده"
+        ],
+        "answer": 0,
+        "why": "هوگو می‌گوید «J'ai oublié mon livre chez Léa»: oublié یعنی جا گذاشتم، نه گم کردم (perdu)."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Un courriel à une amie", "fa": "ایمیلی به یک دوست"},
+    "title": {
+      "fr": "Un courriel à une amie",
+      "fa": "ایمیلی به یک دوست"
+    },
     "kind": "courriel",
     "fr": "Bonjour Mina,\nJ'ai passé une très bonne fin de semaine ! Samedi, j'ai fait les courses, puis j'ai rencontré Hugo et Léa au café. Le soir, nous avons regardé un film québécois : j'ai adoré ! Dimanche, il a neigé. J'ai lu, j'ai rangé ma chambre et j'ai téléphoné à mes parents.\nEt toi, qu'est-ce que tu as fait ?\nSara",
     "fa": "سلام مینا،\nآخر هفته‌ی خیلی خوبی داشتم! شنبه خرید کردم، بعد هوگو و لئا را در کافه دیدم. شب یک فیلم کبکی تماشا کردیم: خیلی خوشم آمد! یکشنبه برف بارید. کتاب خواندم، اتاقم را مرتب کردم و به پدر و مادرم تلفن کردم.\nتو چه کار کردی؟\nسارا",
     "questions": [
-      {"q": "سارا شنبه چه کسانی را دید؟", "options": ["هوگو و لئا", "مینا", "پدر و مادرش"], "answer": 0, "why": "در متن آمده: «j'ai rencontré Hugo et Léa au café»."},
-      {"q": "شنبه شب چه کار کردند؟", "options": ["به رستوران رفتند", "فیلم تماشا کردند", "خرید کردند"], "answer": 1, "why": "«Le soir, nous avons regardé un film québécois»؛ خرید برای قبل از آن بود."},
-      {"q": "یکشنبه هوا چطور بود؟", "options": ["آفتابی بود", "باران بارید", "برف بارید"], "answer": 2, "why": "«Dimanche, il a neigé»: گذشته‌ی il neige، یعنی برف بارید."},
-      {"q": "کدام‌یک از این کارها را سارا یکشنبه انجام نداد؟", "options": ["مرتب کردن اتاق", "تماشای فیلم", "تلفن به پدر و مادر"], "answer": 1, "why": "یکشنبه: «J'ai lu, j'ai rangé ma chambre et j'ai téléphoné à mes parents»؛ فیلم برای شنبه شب بود."}
+      {
+        "q": "سارا شنبه چه کسانی را دید؟",
+        "options": [
+          "هوگو و لئا",
+          "مینا",
+          "پدر و مادرش"
+        ],
+        "answer": 0,
+        "why": "در متن آمده: «j'ai rencontré Hugo et Léa au café»."
+      },
+      {
+        "q": "شنبه شب چه کار کردند؟",
+        "options": [
+          "به رستوران رفتند",
+          "فیلم تماشا کردند",
+          "خرید کردند"
+        ],
+        "answer": 1,
+        "why": "«Le soir, nous avons regardé un film québécois»؛ خرید برای قبل از آن بود."
+      },
+      {
+        "q": "یکشنبه هوا چطور بود؟",
+        "options": [
+          "آفتابی بود",
+          "باران بارید",
+          "برف بارید"
+        ],
+        "answer": 2,
+        "why": "«Dimanche, il a neigé»: گذشته‌ی il neige، یعنی برف بارید."
+      },
+      {
+        "q": "کدام‌یک از این کارها را سارا یکشنبه انجام نداد؟",
+        "options": [
+          "مرتب کردن اتاق",
+          "تماشای فیلم",
+          "تلفن به پدر و مادر"
+        ],
+        "answer": 1,
+        "why": "یکشنبه: «J'ai lu, j'ai rangé ma chambre et j'ai téléphoné à mes parents»؛ فیلم برای شنبه شب بود."
+      }
     ]
   },
   "pron": {
     "title": "فرق je mange و j'ai mangé",
     "explain": "در گفتار، فرق حال و گذشته فقط در دو صدای کوچک است و اگر دقت نکنی، شنونده زمان را اشتباه می‌فهمد.\n\n**je mange:** je با e ضعیف و کوتاه (لب‌ها کمی گرد) و فعل بدون صدای آخر.\n**j'ai mangé:** j'ai با «اِ»ی روشن (لب‌ها کشیده) و یک é واضح در آخر فعل.\n\nپس دو نشانه داری: **je ≠ j'ai** و **mange ≠ mangé**. هر دو را واضح بگو.\n\nدر il و elle باید **a** را بشنوی و بگویی: il mange / il **a** mangé.\n\nدر شنیدن هم به همین نشانه‌ها گوش بده؛ کلمه‌هایی مثل hier همیشه در جمله نیستند که کمکت کنند.\n\nتمرین: جفت‌ها را پشت سر هم بگو و اغراق کن: je regarde / j'ai regardé؛ je travaille / j'ai travaillé.",
     "examples": [
-      {"fr": "je mange / j'ai mangé", "fa": "می‌خورم / خوردم"},
-      {"fr": "je travaille / j'ai travaillé", "fa": "کار می‌کنم / کار کردم"},
-      {"fr": "il regarde / il a regardé", "fa": "تماشا می‌کند / تماشا کرد — a را واضح بگو"},
-      {"fr": "je parle français / j'ai parlé français", "fa": "فرانسه حرف می‌زنم / فرانسه حرف زدم"}
+      {
+        "fr": "je mange / j'ai mangé",
+        "fa": "می‌خورم / خوردم"
+      },
+      {
+        "fr": "je travaille / j'ai travaillé",
+        "fa": "کار می‌کنم / کار کردم"
+      },
+      {
+        "fr": "il regarde / il a regardé",
+        "fa": "تماشا می‌کند / تماشا کرد — a را واضح بگو"
+      },
+      {
+        "fr": "je parle français / j'ai parlé français",
+        "fa": "فرانسه حرف می‌زنم / فرانسه حرف زدم"
+      }
     ]
   },
   "writing": {
     "prompt": "در ۴ تا ۵ جمله بنویس آخر هفته‌ی گذشته چه کردی. فقط از فعل‌هایی استفاده کن که با avoir صرف می‌شوند (manger، faire، voir، visiter ...).",
     "minWords": 25,
     "model": "Samedi dernier, j'ai fait le ménage et j'ai fait les courses. L'après-midi, j'ai rencontré une amie et nous avons pris un café. Le soir, j'ai regardé un film. Dimanche, j'ai dormi tard, puis j'ai lu un livre.",
-    "checklist": ["هر فعل دو تکه دارد: avoir + اسم مفعول", "اسم مفعول‌های بی‌قاعده را درست نوشتم (fait، pris، vu، écrit)", "از قید زمان استفاده کردم (hier، samedi dernier، puis)", "دست‌کم چهار کار مختلف نوشتم"]
+    "checklist": [
+      "هر فعل دو تکه دارد: avoir + اسم مفعول",
+      "اسم مفعول‌های بی‌قاعده را درست نوشتم (fait، pris، vu، écrit)",
+      "از قید زمان استفاده کردم (hier، samedi dernier، puis)",
+      "دست‌کم چهار کار مختلف نوشتم"
+    ]
   },
   "speaking": {
     "prompt": "تعریف کن دیروز چه کردی: صبح، بعدازظهر و شب (۳ تا ۴ جمله).",
     "model": "Hier matin, j'ai travaillé. L'après-midi, j'ai fait les courses et j'ai pris l'autobus. Le soir, j'ai mangé avec ma famille, puis j'ai regardé la télé.",
-    "hints": ["Hier matin, j'ai ...", "L'après-midi, j'ai ...", "Le soir, j'ai ..., puis j'ai ..."]
+    "hints": [
+      "Hier matin, j'ai ...",
+      "L'après-midi, j'ai ...",
+      "Le soir, j'ai ..., puis j'ai ..."
+    ]
   },
   "tefTip": "در بخش A نوشتاری TEF Canada باید ادامه‌ی یک خبر را در زمان گذشته بنویسی و passé composé ستون اصلی آن متن است. از همین حالا هر شب سه جمله درباره‌ی روزت با j'ai + اسم مفعول بنویس."
 }

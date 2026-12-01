@@ -3,141 +3,890 @@
   "level": "A2",
   "order": 2,
   "emoji": "😮",
-  "title": {"fr": "Anecdotes", "fa": "تعریف کردن یک ماجرا", "en": "Telling a story"},
+  "title": {
+    "fr": "Anecdotes",
+    "fa": "تعریف کردن یک ماجرا",
+    "en": "Telling a story"
+  },
   "goals": [
     "یک اتفاق کوتاه را از اول تا آخر تعریف کنم",
     "بین passé composé (اتفاق) و imparfait (زمینه) درست انتخاب کنم",
     "ماجرا را با d'abord، ensuite، soudain و enfin مرتب کنم"
   ],
   "vocab": [
-    {"fr": "d'abord", "fa": "اول؛ ابتدا", "en": "first (of all)", "pos": "adv", "ex": {"fr": "D'abord, j'ai pris un café.", "fa": "اول یک قهوه خوردم."}},
-    {"fr": "ensuite", "fa": "بعد؛ سپس", "en": "then; next", "pos": "adv", "ex": {"fr": "Ensuite, je suis allée au travail.", "fa": "بعد سر کار رفتم."}},
-    {"fr": "soudain", "fa": "ناگهان", "en": "suddenly", "pos": "adv", "ex": {"fr": "Soudain, le téléphone a sonné.", "fa": "ناگهان تلفن زنگ زد."}},
-    {"fr": "tout à coup", "fa": "یک‌دفعه؛ یکهو", "en": "all of a sudden", "pos": "expr", "ex": {"fr": "Tout à coup, il a commencé à neiger.", "fa": "یک‌دفعه برف شروع شد."}, "note": "هم‌معنی soudain است و در گفتار رایج‌تر. p آخر coup خوانده نمی‌شود."},
-    {"fr": "enfin", "fa": "بالاخره؛ در آخر", "en": "finally; at last", "pos": "adv", "ex": {"fr": "Enfin, l'autobus est arrivé !", "fa": "بالاخره اتوبوس رسید!"}},
-    {"fr": "heureusement", "fa": "خوشبختانه", "en": "fortunately; luckily", "pos": "adv", "ex": {"fr": "Heureusement, j'avais mon téléphone.", "fa": "خوشبختانه تلفنم همراهم بود."}},
-    {"fr": "malheureusement", "fa": "متأسفانه؛ بدبختانه", "en": "unfortunately", "pos": "adv", "ex": {"fr": "Malheureusement, le magasin était fermé.", "fa": "متأسفانه مغازه بسته بود."}},
-    {"fr": "raconter", "fa": "تعریف کردن", "en": "to tell (a story)", "pos": "v", "ex": {"fr": "Mon grand-père raconte des histoires drôles.", "fa": "پدربزرگم داستان‌های بامزه تعریف می‌کند."}},
-    {"fr": "retrouver", "fa": "دوباره پیدا کردن", "en": "to find (again)", "pos": "v", "ex": {"fr": "J'ai retrouvé mon sac au bureau.", "fa": "کیفم را در دفتر پیدا کردم."}, "note": "trouver = پیدا کردن؛ retrouver = چیزی را که گم کرده بودی دوباره پیدا کردن."},
-    {"fr": "casser", "fa": "شکستن", "en": "to break", "pos": "v", "ex": {"fr": "Mon fils a cassé une fenêtre.", "fa": "پسرم یک پنجره را شکست."}},
-    {"fr": "renverser", "fa": "ریختن؛ واژگون کردن", "en": "to spill; to knock over", "pos": "v", "ex": {"fr": "J'ai renversé mon café sur la table.", "fa": "قهوه‌ام را روی میز ریختم."}},
-    {"fr": "glisser", "fa": "لیز خوردن؛ سُر خوردن", "en": "to slip", "pos": "v", "ex": {"fr": "Attention, tu vas glisser sur la glace !", "fa": "مواظب باش، روی یخ لیز می‌خوری!"}, "note": "صفتش glissant است: Le trottoir est glissant = پیاده‌رو لیز است."},
-    {"fr": "ramasser", "fa": "برداشتن (از روی زمین)؛ جمع کردن", "en": "to pick up", "pos": "v", "ex": {"fr": "Elle a ramassé ses clés dans la neige.", "fa": "کلیدهایش را از توی برف برداشت."}},
-    {"fr": "courir", "fa": "دویدن", "en": "to run", "pos": "v", "ex": {"fr": "J'ai couru jusqu'à l'arrêt d'autobus.", "fa": "تا ایستگاه اتوبوس دویدم."}, "note": "زمان حال: je cours, nous courons. اسم مفعول: couru."},
-    {"fr": "sonner", "fa": "زنگ زدن؛ زنگ خوردن", "en": "to ring", "pos": "v", "ex": {"fr": "Mon réveil sonne à six heures.", "fa": "ساعتم شش صبح زنگ می‌زند."}, "note": "برای تلفن، زنگِ در و ساعت. «به کسی زنگ زدن» می‌شود téléphoner یا appeler."},
-    {"fr": "manquer", "fa": "از دست دادن (اتوبوس، قطار)", "en": "to miss", "pos": "v", "ex": {"fr": "J'ai manqué l'autobus de huit heures.", "fa": "اتوبوس ساعت هشت را از دست دادم."}, "note": "در فرانسه rater هم می‌گویند: J'ai raté le bus."},
-    {"fr": "remarquer", "fa": "متوجه شدن", "en": "to notice", "pos": "v", "ex": {"fr": "Je n'ai pas remarqué la voiture.", "fa": "متوجه ماشین نشدم."}, "note": "معنی اصلی‌اش «دیدن و متوجه شدن» است، مثل notice در انگلیسی."},
-    {"fr": "le portefeuille", "fa": "کیف پول", "en": "wallet", "pos": "n", "g": "m", "ex": {"fr": "Mon portefeuille est dans mon sac.", "fa": "کیف پولم توی کیفم است."}, "note": "تلفظ: «پُرتُفُی»؛ ll آخر مثل «ی» خوانده می‌شود."},
-    {"fr": "la clé", "fa": "کلید", "en": "key", "pos": "n", "g": "f", "ex": {"fr": "J'ai perdu les clés de la maison.", "fa": "کلیدهای خانه را گم کردم."}, "note": "املای قدیمی‌ترش la clef است؛ تلفظ هر دو «کله»."},
-    {"fr": "la poche", "fa": "جیب", "en": "pocket", "pos": "n", "g": "f", "ex": {"fr": "Mes clés étaient dans ma poche.", "fa": "کلیدهایم توی جیبم بود."}},
-    {"fr": "le trottoir", "fa": "پیاده‌رو", "en": "sidewalk", "pos": "n", "g": "m", "ex": {"fr": "Il y a de la glace sur le trottoir.", "fa": "روی پیاده‌رو یخ هست."}},
-    {"fr": "le bruit", "fa": "صدا؛ سروصدا", "en": "noise", "pos": "n", "g": "m", "ex": {"fr": "J'ai entendu un bruit bizarre.", "fa": "صدای عجیبی شنیدم."}, "note": "t آخر خوانده نمی‌شود."},
-    {"fr": "en retard", "fa": "دیر؛ با تأخیر", "en": "late", "pos": "expr", "ex": {"fr": "Je suis arrivée en retard au travail.", "fa": "دیر به سر کار رسیدم."}, "note": "tard = دیروقت (Il est tard)؛ en retard = دیرتر از موعد (Je suis en retard = دیرم شده)."},
-    {"fr": "avoir de la chance", "fa": "شانس آوردن؛ خوش‌شانس بودن", "en": "to be lucky", "pos": "expr", "ex": {"fr": "Tu as de la chance : il fait beau !", "fa": "شانس آوردی: هوا خوب است!"}, "note": "chance همان «شانس» فارسی است."}
+    {
+      "fr": "d'abord",
+      "fa": "اول؛ ابتدا",
+      "en": "first (of all)",
+      "pos": "adv",
+      "ex": {
+        "fr": "D'abord, j'ai pris un café.",
+        "fa": "اول یک قهوه خوردم."
+      }
+    },
+    {
+      "fr": "ensuite",
+      "fa": "بعد؛ سپس",
+      "en": "then; next",
+      "pos": "adv",
+      "ex": {
+        "fr": "Ensuite, je suis allée au travail.",
+        "fa": "بعد سر کار رفتم."
+      }
+    },
+    {
+      "fr": "soudain",
+      "fa": "ناگهان",
+      "en": "suddenly",
+      "pos": "adv",
+      "ex": {
+        "fr": "Soudain, le téléphone a sonné.",
+        "fa": "ناگهان تلفن زنگ زد."
+      }
+    },
+    {
+      "fr": "tout à coup",
+      "fa": "یک‌دفعه؛ یکهو",
+      "en": "all of a sudden",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tout à coup, il a commencé à neiger.",
+        "fa": "یک‌دفعه برف شروع شد."
+      },
+      "note": "هم‌معنی soudain است و در گفتار رایج‌تر. p آخر coup خوانده نمی‌شود."
+    },
+    {
+      "fr": "enfin",
+      "fa": "بالاخره؛ در آخر",
+      "en": "finally; at last",
+      "pos": "adv",
+      "ex": {
+        "fr": "Enfin, l'autobus est arrivé !",
+        "fa": "بالاخره اتوبوس رسید!"
+      }
+    },
+    {
+      "fr": "heureusement",
+      "fa": "خوشبختانه",
+      "en": "fortunately; luckily",
+      "pos": "adv",
+      "ex": {
+        "fr": "Heureusement, j'avais mon téléphone.",
+        "fa": "خوشبختانه تلفنم همراهم بود."
+      }
+    },
+    {
+      "fr": "malheureusement",
+      "fa": "متأسفانه؛ بدبختانه",
+      "en": "unfortunately",
+      "pos": "adv",
+      "ex": {
+        "fr": "Malheureusement, le magasin était fermé.",
+        "fa": "متأسفانه مغازه بسته بود."
+      }
+    },
+    {
+      "fr": "raconter",
+      "fa": "تعریف کردن",
+      "en": "to tell (a story)",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon grand-père raconte des histoires drôles.",
+        "fa": "پدربزرگم داستان‌های بامزه تعریف می‌کند."
+      }
+    },
+    {
+      "fr": "retrouver",
+      "fa": "دوباره پیدا کردن",
+      "en": "to find (again)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai retrouvé mon sac au bureau.",
+        "fa": "کیفم را در دفتر پیدا کردم."
+      },
+      "note": "trouver = پیدا کردن؛ retrouver = چیزی را که گم کرده بودی دوباره پیدا کردن."
+    },
+    {
+      "fr": "casser",
+      "fa": "شکستن",
+      "en": "to break",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon fils a cassé une fenêtre.",
+        "fa": "پسرم یک پنجره را شکست."
+      }
+    },
+    {
+      "fr": "renverser",
+      "fa": "ریختن؛ واژگون کردن",
+      "en": "to spill; to knock over",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai renversé mon café sur la table.",
+        "fa": "قهوه‌ام را روی میز ریختم."
+      }
+    },
+    {
+      "fr": "glisser",
+      "fa": "لیز خوردن؛ سُر خوردن",
+      "en": "to slip",
+      "pos": "v",
+      "ex": {
+        "fr": "Attention, tu vas glisser sur la glace !",
+        "fa": "مواظب باش، روی یخ لیز می‌خوری!"
+      },
+      "note": "صفتش glissant است: Le trottoir est glissant = پیاده‌رو لیز است."
+    },
+    {
+      "fr": "ramasser",
+      "fa": "برداشتن (از روی زمین)؛ جمع کردن",
+      "en": "to pick up",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a ramassé ses clés dans la neige.",
+        "fa": "کلیدهایش را از توی برف برداشت."
+      }
+    },
+    {
+      "fr": "courir",
+      "fa": "دویدن",
+      "en": "to run",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai couru jusqu'à l'arrêt d'autobus.",
+        "fa": "تا ایستگاه اتوبوس دویدم."
+      },
+      "note": "زمان حال: je cours, nous courons. اسم مفعول: couru."
+    },
+    {
+      "fr": "sonner",
+      "fa": "زنگ زدن؛ زنگ خوردن",
+      "en": "to ring",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon réveil sonne à six heures.",
+        "fa": "ساعتم شش صبح زنگ می‌زند."
+      },
+      "note": "برای تلفن، زنگِ در و ساعت. «به کسی زنگ زدن» می‌شود téléphoner یا appeler."
+    },
+    {
+      "fr": "manquer",
+      "fa": "از دست دادن (اتوبوس، قطار)",
+      "en": "to miss",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai manqué l'autobus de huit heures.",
+        "fa": "اتوبوس ساعت هشت را از دست دادم."
+      },
+      "note": "در فرانسه rater هم می‌گویند: J'ai raté le bus."
+    },
+    {
+      "fr": "remarquer",
+      "fa": "متوجه شدن",
+      "en": "to notice",
+      "pos": "v",
+      "ex": {
+        "fr": "Je n'ai pas remarqué la voiture.",
+        "fa": "متوجه ماشین نشدم."
+      },
+      "note": "معنی اصلی‌اش «دیدن و متوجه شدن» است، مثل notice در انگلیسی."
+    },
+    {
+      "fr": "le portefeuille",
+      "fa": "کیف پول",
+      "en": "wallet",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon portefeuille est dans mon sac.",
+        "fa": "کیف پولم توی کیفم است."
+      },
+      "note": "تلفظ: «پُرتُفُی»؛ ll آخر مثل «ی» خوانده می‌شود."
+    },
+    {
+      "fr": "la clé",
+      "fa": "کلید",
+      "en": "key",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai perdu les clés de la maison.",
+        "fa": "کلیدهای خانه را گم کردم."
+      },
+      "note": "املای قدیمی‌ترش la clef است؛ تلفظ هر دو «کله»."
+    },
+    {
+      "fr": "la poche",
+      "fa": "جیب",
+      "en": "pocket",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mes clés étaient dans ma poche.",
+        "fa": "کلیدهایم توی جیبم بود."
+      }
+    },
+    {
+      "fr": "le trottoir",
+      "fa": "پیاده‌رو",
+      "en": "sidewalk",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a de la glace sur le trottoir.",
+        "fa": "روی پیاده‌رو یخ هست."
+      }
+    },
+    {
+      "fr": "le bruit",
+      "fa": "صدا؛ سروصدا",
+      "en": "noise",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai entendu un bruit bizarre.",
+        "fa": "صدای عجیبی شنیدم."
+      },
+      "note": "t آخر خوانده نمی‌شود."
+    },
+    {
+      "fr": "en retard",
+      "fa": "دیر؛ با تأخیر",
+      "en": "late",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je suis arrivée en retard au travail.",
+        "fa": "دیر به سر کار رسیدم."
+      },
+      "note": "tard = دیروقت (Il est tard)؛ en retard = دیرتر از موعد (Je suis en retard = دیرم شده)."
+    },
+    {
+      "fr": "avoir de la chance",
+      "fa": "شانس آوردن؛ خوش‌شانس بودن",
+      "en": "to be lucky",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tu as de la chance : il fait beau !",
+        "fa": "شانس آوردی: هوا خوب است!"
+      },
+      "note": "chance همان «شانس» فارسی است."
+    }
   ],
   "phrases": [
-    {"fr": "Qu'est-ce qui s'est passé ?", "fa": "چه اتفاقی افتاد؟", "en": "What happened?"},
-    {"fr": "Tu ne vas pas croire mon histoire !", "fa": "ماجرایم را باور نمی‌کنی!", "en": "You won't believe my story!"},
-    {"fr": "Il faisait froid et il neigeait.", "fa": "هوا سرد بود و برف می‌آمد.", "en": "It was cold and it was snowing."},
-    {"fr": "J'attendais l'autobus quand j'ai glissé.", "fa": "منتظر اتوبوس بودم که لیز خوردم.", "en": "I was waiting for the bus when I slipped."},
-    {"fr": "Soudain, j'ai entendu un grand bruit.", "fa": "ناگهان صدای بلندی شنیدم.", "en": "Suddenly, I heard a loud noise."},
-    {"fr": "D'abord, j'ai cherché dans mon sac.", "fa": "اول توی کیفم را گشتم.", "en": "First, I looked in my bag."},
-    {"fr": "Ensuite, j'ai appelé ma voisine.", "fa": "بعد به همسایه‌ام زنگ زدم.", "en": "Then I called my neighbour."},
-    {"fr": "Heureusement, ce n'était pas grave.", "fa": "خوشبختانه چیز مهمی نبود.", "en": "Fortunately, it wasn't serious."},
-    {"fr": "Enfin, j'ai retrouvé mon portefeuille.", "fa": "بالاخره کیف پولم را پیدا کردم.", "en": "Finally, I found my wallet."},
-    {"fr": "J'ai eu de la chance !", "fa": "شانس آوردم!", "en": "I was lucky!"},
-    {"fr": "Oh là là, quelle histoire !", "fa": "وای، عجب ماجرایی!", "en": "Oh dear, what a story!"},
-    {"fr": "Et après, qu'est-ce que tu as fait ?", "fa": "و بعدش چه کار کردی؟", "en": "And then, what did you do?"}
+    {
+      "fr": "Qu'est-ce qui s'est passé ?",
+      "fa": "چه اتفاقی افتاد؟",
+      "en": "What happened?"
+    },
+    {
+      "fr": "Tu ne vas pas croire mon histoire !",
+      "fa": "ماجرایم را باور نمی‌کنی!",
+      "en": "You won't believe my story!"
+    },
+    {
+      "fr": "Il faisait froid et il neigeait.",
+      "fa": "هوا سرد بود و برف می‌آمد.",
+      "en": "It was cold and it was snowing."
+    },
+    {
+      "fr": "J'attendais l'autobus quand j'ai glissé.",
+      "fa": "منتظر اتوبوس بودم که لیز خوردم.",
+      "en": "I was waiting for the bus when I slipped."
+    },
+    {
+      "fr": "Soudain, j'ai entendu un grand bruit.",
+      "fa": "ناگهان صدای بلندی شنیدم.",
+      "en": "Suddenly, I heard a loud noise."
+    },
+    {
+      "fr": "D'abord, j'ai cherché dans mon sac.",
+      "fa": "اول توی کیفم را گشتم.",
+      "en": "First, I looked in my bag."
+    },
+    {
+      "fr": "Ensuite, j'ai appelé ma voisine.",
+      "fa": "بعد به همسایه‌ام زنگ زدم.",
+      "en": "Then I called my neighbour."
+    },
+    {
+      "fr": "Heureusement, ce n'était pas grave.",
+      "fa": "خوشبختانه چیز مهمی نبود.",
+      "en": "Fortunately, it wasn't serious."
+    },
+    {
+      "fr": "Enfin, j'ai retrouvé mon portefeuille.",
+      "fa": "بالاخره کیف پولم را پیدا کردم.",
+      "en": "Finally, I found my wallet."
+    },
+    {
+      "fr": "J'ai eu de la chance !",
+      "fa": "شانس آوردم!",
+      "en": "I was lucky!"
+    },
+    {
+      "fr": "Oh là là, quelle histoire !",
+      "fa": "وای، عجب ماجرایی!",
+      "en": "Oh dear, what a story!"
+    },
+    {
+      "fr": "Et après, qu'est-ce que tu as fait ?",
+      "fa": "و بعدش چه کار کردی؟",
+      "en": "And then, what did you do?"
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Passé composé ou imparfait ?", "fa": "passé composé یا imparfait؟"},
-      "explain": "برای تعریف کردن یک ماجرا به هر دو زمان نیاز داری:\n\n**imparfait = زمینه و صحنه.** هوا چطور بود، کجا بودی، چه حسی داشتی، مشغول چه کاری بودی: Il **pleuvait**. J'**étais** fatiguée. Je **regardais** la télé.\n\n**passé composé = اتفاق.** کاری که یک بار رخ داد، تمام شد و داستان را جلو برد: Le téléphone **a sonné**. Je **suis tombée**.\n\nالگوی طلایی: Je **dormais** quand le réveil **a sonné**. (خواب بودم که ساعت زنگ زد.)\n\nخبر خوب: فارسی هم همین فرق را دارد. «می‌رفتم / داشتم می‌رفتم» ≈ imparfait و «رفتم» ≈ passé composé. فقط حواست به «بودم» و «داشتم» باشد که در داستان معمولاً imparfait هستند: j'étais, j'avais.\n\nبعد از soudain و tout à coup همیشه passé composé می‌آید.",
+      "title": {
+        "fr": "Passé composé ou imparfait ?",
+        "fa": "passé composé یا imparfait؟"
+      },
+      "explain": "**دو زمان، دو نقش**\nبرای تعریف کردن یک ماجرا در گذشته به هر دو زمان نیاز داری و هر کدام نقش خودش را دارد. مثل یک فیلم فکر کن: **imparfait دکور و صحنه است** و **passé composé اتفاق‌هایی است که داستان را جلو می‌برند**. خبر خوب این است که فارسی هم همین فرق را دارد: «داشتم می‌رفتم» یا «می‌رفتم» تقریباً همان imparfait است و «رفتم» همان passé composé. پس قبل از هر جمله از خودت بپرس: این جمله صحنه را توصیف می‌کند یا می‌گوید چه اتفاقی افتاد؟\n\n**imparfait: زمینه**\nimparfait را برای این‌ها به کار ببر:\nهوا: Il **pleuvait**. Il **neigeait** très fort.\nحالت و احساس: J'**étais** malade.\nتوصیف جا و چیزها: Mon portefeuille **était** dans ma poche.\nکاری که در جریان بود (داشتم ... می‌کردم): Je **dormais**. Nous **marchions** dans le parc.\nعادت: Avant, nous **prenions** le métro tous les jours.\nاین جمله‌ها جواب سؤال «اوضاع چطور بود؟» هستند، نه «چه شد؟». به همین دلیل داستان را معمولاً با imparfait شروع می‌کنیم تا صحنه آماده شود.\n\n**passé composé: اتفاق**\npassé composé را برای کاری به کار ببر که **یک بار** رخ داد و تمام شد: Le téléphone **a sonné**. Léa **est tombée** sur la glace. Hier, nous **avons pris** un taxi.\nالگوی طلایی وقتی کاری در جریان است و اتفاقی آن را قطع می‌کند: imparfait + **quand** + passé composé:\nJe **dormais** quand le réveil **a sonné**. (خواب بودم که ساعت زنگ زد.)\nبعد از **soudain** و **tout à coup** (ناگهان) تقریباً همیشه passé composé می‌آید. **hier** و **ce jour-là** هم وقتی از یک بارِ مشخص حرف می‌زنند، passé composé می‌خواهند.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nدر فارسی «بودم» و «داشتم» «می‌» نمی‌گیرند، برای همین فارسی‌زبان‌ها در داستان می‌گویند «j'ai été malade» یا «il a été dans ma poche». اما حالت و توصیف در داستان تقریباً همیشه imparfait است: j'**étais** malade، il **était** dans ma poche. اشتباه دوم برعکس است: گفتن اتفاق با imparfait، مثلاً «Soudain, Léa tombait». اتفاق ناگهانی passé composé می‌خواهد: Léa **est tombée**. یک آزمون ساده: اگر در فارسی بتوانی «داشتم ...» بگویی یا جمله توصیف باشد، imparfait؛ اگر کاری یک‌باره است (افتاد، زنگ زد)، passé composé.",
       "table": [
-        ["imparfait", "زمینه، توصیف، کارِ در جریان", "Il neigeait."],
-        ["passé composé", "اتفاق، کار تمام‌شده", "J'ai glissé."]
+        [
+          "imparfait",
+          "زمینه، توصیف، حالت، کارِ در جریان",
+          "Il neigeait. / J'étais malade."
+        ],
+        [
+          "passé composé",
+          "اتفاق، کارِ یک‌باره و تمام‌شده",
+          "Léa est tombée. / Nous avons pris un taxi."
+        ],
+        [
+          "imparfait + quand + passé composé",
+          "کار در جریان که اتفاقی قطعش می‌کند",
+          "Je dormais quand le réveil a sonné."
+        ],
+        [
+          "soudain / tout à coup + passé composé",
+          "اتفاق ناگهانی",
+          "Soudain, le téléphone a sonné."
+        ]
       ],
       "examples": [
-        {"fr": "Je marchais dans la rue quand j'ai vu un accident.", "fa": "داشتم در خیابان راه می‌رفتم که یک تصادف دیدم."},
-        {"fr": "Il faisait beau, mais tout à coup, il a commencé à pleuvoir.", "fa": "هوا خوب بود، ولی یک‌دفعه باران شروع شد."},
-        {"fr": "J'étais en retard : j'ai couru jusqu'au métro.", "fa": "دیرم شده بود: تا مترو دویدم."}
+        {
+          "fr": "Je dormais quand le réveil a sonné.",
+          "fa": "خواب بودم که ساعت زنگ زد."
+        },
+        {
+          "fr": "Il pleuvait quand je suis arrivé.",
+          "fa": "وقتی رسیدم، باران می‌بارید."
+        },
+        {
+          "fr": "Je marchais dans la rue quand j'ai vu mon voisin.",
+          "fa": "داشتم در خیابان راه می‌رفتم که همسایه‌ام را دیدم."
+        },
+        {
+          "fr": "Nous marchions dans le parc quand Léa est tombée.",
+          "fa": "در پارک قدم می‌زدیم که لئا زمین خورد."
+        },
+        {
+          "fr": "Il faisait beau, mais tout à coup, il a commencé à pleuvoir.",
+          "fa": "هوا خوب بود، ولی یک‌دفعه باران شروع شد."
+        },
+        {
+          "fr": "Mon portefeuille était dans ma poche.",
+          "fa": "کیف پولم توی جیبم بود."
+        },
+        {
+          "fr": "J'étais en retard : j'ai couru jusqu'au métro.",
+          "fa": "دیرم شده بود: تا مترو دویدم."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je ___ quand le réveil a sonné.", "answer": "dormais", "options": ["dormais", "ai dormi", "dors"], "fa": "خواب بودم که ساعت زنگ زد.", "why": "خواب بودن زمینه است (کارِ در جریان) → imparfait؛ زنگ زدن اتفاق است."},
-        {"type": "cloze", "fr": "Je regardais un film quand le téléphone ___.", "answer": "a sonné", "options": ["sonnait", "a sonné", "sonne"], "fa": "داشتم فیلم می‌دیدم که تلفن زنگ زد.", "why": "زنگ زدن اتفاقی است که وسط کارِ دیگر رخ می‌دهد → passé composé."},
-        {"type": "cloze", "fr": "Je suis rentrée tôt hier soir : j'___ très fatiguée.", "answer": "étais", "options": ["ai été", "avais", "étais"], "fa": "دیشب زود به خانه برگشتم: خیلی خسته بودم.", "why": "خستگی یک حالت است و دلیلِ اتفاق را توضیح می‌دهد → imparfait: j'étais."},
-        {"type": "cloze", "fr": "Nous marchions dans le parc. Soudain, Léa ___ sur la glace.", "answer": "est tombée", "options": ["tombait", "est tombée", "tombe"], "fa": "در پارک قدم می‌زدیم. ناگهان لئا روی یخ افتاد.", "why": "بعد از soudain یک اتفاق ناگهانی می‌آید → passé composé."},
-        {"type": "cloze", "fr": "Quand je suis sortie de la maison, il ___ très fort.", "answer": "neigeait", "options": ["neigeait", "a neigé", "va neiger"], "fa": "وقتی از خانه بیرون آمدم، برف شدیدی می‌آمد.", "why": "هوا زمینه‌ی ماجراست → imparfait: il neigeait."},
-        {"type": "cloze", "fr": "Avant, nous prenions le métro tous les jours, mais hier, nous ___ un taxi.", "answer": "avons pris", "options": ["prenions", "prenons", "avons pris"], "fa": "قبلاً هر روز مترو سوار می‌شدیم، ولی دیروز تاکسی گرفتیم.", "why": "hier از یک بارِ مشخص حرف می‌زند، نه عادت → passé composé."},
-        {"type": "cloze", "fr": "Hier soir, j'ai perdu mon portefeuille : il ___ dans la poche de mon manteau.", "answer": "était", "options": ["a été", "était", "est"], "fa": "دیشب کیف پولم را گم کردم: توی جیب پالتویم بود.", "why": "جای کیف پول توصیفِ وضعیت است، نه اتفاق → imparfait."},
-        {"type": "choice", "q": "در جمله‌ی «Il pleuvait quand je suis arrivé.» کدام فعل زمینه را می‌سازد؟", "options": ["pleuvait", "suis arrivé"], "answer": 0, "why": "pleuvait (imparfait) صحنه را توصیف می‌کند؛ suis arrivé (passé composé) اتفاق است."},
-        {"type": "choice", "q": "«داشتم قهوه می‌خوردم که همسایه‌ام وارد شد.» به فرانسه:", "options": ["J'ai bu un café quand mon voisin entrait.", "Je buvais un café quand mon voisin entrait.", "Je buvais un café quand mon voisin est entré."], "answer": 2, "why": "کارِ در جریان با imparfait (je buvais) و اتفاقی که آن را قطع می‌کند با passé composé (est entré)."},
-        {"type": "order", "fr": "Il pleuvait quand je suis sortie.", "fa": "وقتی بیرون رفتم، باران می‌بارید."}
+        {
+          "type": "cloze",
+          "fr": "Je ___ quand le réveil a sonné.",
+          "answer": "dormais",
+          "options": [
+            "dormais",
+            "ai dormi",
+            "dors"
+          ],
+          "fa": "خواب بودم که ساعت زنگ زد.",
+          "why": "خواب بودن کارِ در جریان و زمینه است، پس imparfait؛ زنگ زدن اتفاق است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je regardais un film quand le téléphone ___.",
+          "answer": "a sonné",
+          "options": [
+            "sonnait",
+            "a sonné",
+            "sonne"
+          ],
+          "fa": "داشتم فیلم می‌دیدم که تلفن زنگ زد.",
+          "why": "زنگ زدن اتفاقی است که وسط کارِ دیگر رخ می‌دهد، پس passé composé."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis rentrée tôt hier soir : j'___ très fatiguée.",
+          "answer": "étais",
+          "options": [
+            "ai été",
+            "avais",
+            "étais"
+          ],
+          "fa": "دیشب زود به خانه برگشتم: خیلی خسته بودم.",
+          "why": "خستگی حالتی است که دلیل اتفاق را توضیح می‌دهد، پس imparfait: j'étais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous marchions dans le parc. Soudain, Léa ___ sur la glace.",
+          "answer": "est tombée",
+          "options": [
+            "tombait",
+            "est tombée",
+            "tombe"
+          ],
+          "fa": "در پارک قدم می‌زدیم. ناگهان لئا روی یخ افتاد.",
+          "why": "بعد از soudain یک اتفاق ناگهانی می‌آید، پس passé composé؛ tomber با être و با فاعل مؤنث: est tombée."
+        },
+        {
+          "type": "cloze",
+          "fr": "Quand je suis sortie de la maison, il ___ très fort.",
+          "answer": "neigeait",
+          "options": [
+            "neigeait",
+            "a neigé",
+            "va neiger"
+          ],
+          "fa": "وقتی از خانه بیرون آمدم، برف شدیدی می‌آمد.",
+          "why": "هوا زمینه‌ی ماجراست، پس imparfait: il neigeait."
+        },
+        {
+          "type": "cloze",
+          "fr": "Avant, nous prenions le métro tous les jours, mais hier, nous ___ un taxi.",
+          "answer": "avons pris",
+          "options": [
+            "prenions",
+            "prenons",
+            "avons pris"
+          ],
+          "fa": "قبلاً هر روز مترو سوار می‌شدیم، ولی دیروز تاکسی گرفتیم.",
+          "why": "hier از یک بارِ مشخص حرف می‌زند، نه عادت، پس passé composé: avons pris."
+        },
+        {
+          "type": "cloze",
+          "fr": "Hier soir, j'ai perdu mon portefeuille : il ___ dans la poche de mon manteau.",
+          "answer": "était",
+          "options": [
+            "a été",
+            "était",
+            "est"
+          ],
+          "fa": "دیشب کیف پولم را گم کردم: توی جیب پالتویم بود.",
+          "why": "جای کیف پول توصیفِ وضعیت است، نه اتفاق، پس imparfait: était."
+        },
+        {
+          "type": "choice",
+          "q": "در جمله‌ی «Il pleuvait quand je suis arrivé.» کدام فعل زمینه را می‌سازد؟",
+          "options": [
+            "pleuvait",
+            "suis arrivé"
+          ],
+          "answer": 0,
+          "why": "pleuvait (imparfait) صحنه را توصیف می‌کند؛ suis arrivé (passé composé) اتفاق است."
+        },
+        {
+          "type": "choice",
+          "q": "«داشتم قهوه می‌خوردم که همسایه‌ام وارد شد.» به فرانسه:",
+          "options": [
+            "J'ai bu un café quand mon voisin entrait.",
+            "Je buvais un café quand mon voisin entrait.",
+            "Je buvais un café quand mon voisin est entré."
+          ],
+          "answer": 2,
+          "why": "کارِ در جریان با imparfait (je buvais) و اتفاقی که آن را قطع می‌کند با passé composé (est entré)."
+        },
+        {
+          "type": "order",
+          "fr": "Il pleuvait quand je suis sortie.",
+          "fa": "وقتی بیرون رفتم، باران می‌بارید."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis rentrée tôt : j'ai été malade.",
+          "right": "Je suis rentrée tôt : j'étais malade.",
+          "why": "حالتی که دلیل اتفاق را توضیح می‌دهد زمینه است و imparfait می‌خواهد."
+        },
+        {
+          "wrong": "Soudain, Léa tombait.",
+          "right": "Soudain, Léa est tombée.",
+          "why": "بعد از soudain یک اتفاق ناگهانی می‌آید که passé composé می‌خواهد."
+        },
+        {
+          "wrong": "Je dormais quand le réveil sonnait.",
+          "right": "Je dormais quand le réveil a sonné.",
+          "why": "اتفاقی که کارِ در جریان را قطع می‌کند passé composé است."
+        }
       ]
     },
     {
-      "title": {"fr": "Les mots du récit : d'abord, ensuite, soudain, enfin", "fa": "کلمه‌های ترتیب در روایت"},
-      "explain": "یک ماجرای خوب ترتیب دارد. این کلمه‌ها مثل تابلوی راهنما هستند:\n\n**d'abord** (اول) ← شروع ماجرا\n**ensuite / puis / après** (بعد) ← قدم‌های بعدی\n**soudain / tout à coup** (ناگهان) ← اتفاق غیرمنتظره\n**enfin** (بالاخره، در آخر) ← پایان\n\nبرای نظر دادن درباره‌ی ماجرا: **heureusement** (خوشبختانه) و **malheureusement** (متأسفانه).\n\nاین کلمه‌ها معمولاً اول جمله می‌آیند و بعدشان ویرگول می‌گذاریم: **D'abord,** j'ai cherché mes clés.\n\nنقشه‌ی یک ماجرا: اول صحنه را با imparfait بچین (کی، کجا، هوا)؛ بعد اتفاق‌ها را با passé composé و این کلمه‌ها پشت سر هم بگو؛ در آخر یک جمله‌ی نتیجه بیاور: Quelle journée !",
+      "title": {
+        "fr": "Les mots du récit : d'abord, ensuite, soudain, enfin",
+        "fa": "کلمه‌های ترتیب در روایت"
+      },
+      "explain": "**تابلوهای راهنمای ماجرا**\nیک ماجرای خوب ترتیب دارد و شنونده باید بفهمد چه چیزی اول شد و چه چیزی بعد. در بخش گفتاری و نوشتاری TEF، این کلمه‌ها روایت تو را مرتب و روشن می‌کنند:\n**d'abord** (اول) ← شروع ماجرا\n**ensuite / puis / après** (بعد، سپس) ← قدم‌های بعدی\n**soudain / tout à coup** (ناگهان) ← اتفاق غیرمنتظره\n**enfin** (بالاخره، در آخر) ← پایان ماجرا\nsoudain و tout à coup هم‌معنی‌اند و هر دو «ناگهان» معنی می‌دهند. ensuite و puis هم تقریباً یکی‌اند.\n\n**نظر دادن و جای کلمه‌ها**\nبرای اینکه بگویی اتفاقی خوب بود یا بد: **heureusement** (خوشبختانه) برای خبر خوب و **malheureusement** (متأسفانه) برای خبر بد: Heureusement, mon voisin a trouvé mon portefeuille. Malheureusement, j'étais en retard.\nاین کلمه‌ها معمولاً اول جمله می‌آیند و بعدشان ویرگول می‌گذاریم: **D'abord,** j'ai cherché mes clés. **Ensuite,** j'ai appelé ma voisine. وسط جمله هم می‌توانند بیایند و آن‌وقت بین دو ویرگول قرار می‌گیرند: ..., **enfin**, j'ai retrouvé mes clés.\n\n**این کلمه‌ها با کدام زمان؟**\nکلمه‌های ترتیب (d'abord، ensuite، soudain، enfin) اتفاق‌ها را پشت سر هم می‌چینند، پس معمولاً با **passé composé** می‌آیند: D'abord, j'ai pris ma douche. Tout à coup, quelqu'un a crié. اما کلمه‌های عادت مثل **d'habitude**، **chaque soir** و **autrefois** با imparfait می‌آیند و برای اتفاق ناگهانی مناسب نیستند.\nنقشه‌ی یک ماجرا: اول صحنه را با imparfait بچین (کی، کجا، هوا)؛ بعد اتفاق‌ها را با passé composé و این کلمه‌ها پشت سر هم بگو؛ در آخر یک جمله‌ی نتیجه بیاور: Quelle journée !\n\n**اشتباه رایج فارسی‌زبان‌ها**\nدر فارسی گفتاری داستان را اغلب با «بعد ... بعد ... بعد» یا «و ... و ...» تعریف می‌کنیم. در فرانسه، به‌خصوص در آزمون، این تکرار ضعیف به نظر می‌رسد: روایت را با d'abord شروع کن، با ensuite یا puis ادامه بده و با enfin تمام کن. اشتباه دوم قاطی کردن **avant** و **d'abord** است: avant یعنی «قبلاً» و برای عادت‌های گذشته است، اما d'abord یعنی «اول» و قدم اول ماجراست. اشتباه سوم جابه‌جا کردن heureusement و malheureusement است؛ به یاد داشته باش که **mal** یعنی «بد».",
       "examples": [
-        {"fr": "D'abord, j'ai manqué l'autobus. Ensuite, j'ai oublié mon sac.", "fa": "اول اتوبوس را از دست دادم. بعد کیفم را جا گذاشتم."},
-        {"fr": "Tout à coup, j'ai entendu un grand bruit.", "fa": "یک‌دفعه صدای بلندی شنیدم."},
-        {"fr": "Enfin, je suis arrivée au bureau à dix heures.", "fa": "بالاخره ساعت ده به دفتر رسیدم."}
+        {
+          "fr": "D'abord, j'ai manqué l'autobus. Ensuite, j'ai oublié mon sac.",
+          "fa": "اول اتوبوس را از دست دادم. بعد کیفم را جا گذاشتم."
+        },
+        {
+          "fr": "Il pleuvait. Soudain, j'ai glissé sur le trottoir.",
+          "fa": "باران می‌بارید. ناگهان روی پیاده‌رو لیز خوردم."
+        },
+        {
+          "fr": "Tout à coup, j'ai entendu un grand bruit.",
+          "fa": "یک‌دفعه صدای بلندی شنیدم."
+        },
+        {
+          "fr": "Heureusement, mon voisin a trouvé mon portefeuille.",
+          "fa": "خوشبختانه همسایه‌ام کیف پولم را پیدا کرد."
+        },
+        {
+          "fr": "Malheureusement, j'étais en retard.",
+          "fa": "متأسفانه دیرم شده بود."
+        },
+        {
+          "fr": "Enfin, je suis arrivée au bureau à dix heures.",
+          "fa": "بالاخره ساعت ده به دفتر رسیدم."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "___, j'ai pris ma douche. Ensuite, j'ai préparé le café.", "answer": "D'abord", "options": ["Enfin", "D'abord", "Soudain"], "fa": "اول دوش گرفتم. بعد قهوه را آماده کردم.", "why": "اولین کار با d'abord می‌آید؛ جمله‌ی بعد با Ensuite ادامه می‌دهد."},
-        {"type": "cloze", "fr": "D'abord, j'ai cherché dans mon sac, ensuite dans la voiture et, ___, j'ai retrouvé mes clés dans ma poche.", "answer": "enfin", "options": ["enfin", "d'abord", "avant"], "fa": "اول توی کیفم را گشتم، بعد توی ماشین را و بالاخره کلیدهایم را توی جیبم پیدا کردم.", "why": "آخرین مرحله و نتیجه‌ی ماجرا با enfin می‌آید."},
-        {"type": "cloze", "fr": "Nous mangions tranquillement. ___, quelqu'un a crié dans la rue.", "answer": "Tout à coup", "options": ["D'habitude", "Chaque soir", "Tout à coup"], "fa": "آرام غذا می‌خوردیم. یک‌دفعه کسی در خیابان فریاد زد.", "why": "a crié یک اتفاق ناگهانی است (passé composé) → Tout à coup. دو گزینه‌ی دیگر برای عادت‌اند."},
-        {"type": "cloze", "fr": "J'ai oublié mon sac dans l'autobus. ___, le chauffeur a trouvé mon sac.", "answer": "Heureusement", "options": ["Malheureusement", "Heureusement", "Autrefois"], "fa": "کیفم را در اتوبوس جا گذاشتم. خوشبختانه راننده کیفم را پیدا کرد.", "why": "پیدا شدن کیف خبر خوبی است → Heureusement."},
-        {"type": "cloze", "fr": "Je voulais acheter du pain. ___, la boulangerie était fermée.", "answer": "Malheureusement", "options": ["Malheureusement", "Heureusement", "D'abord"], "fa": "می‌خواستم نان بخرم. متأسفانه نانوایی بسته بود.", "why": "بسته بودن نانوایی خبر بدی است → Malheureusement."},
-        {"type": "choice", "q": "ترتیب درست این کلمه‌ها در یک ماجرا کدام است؟", "options": ["enfin → ensuite → d'abord", "d'abord → ensuite → enfin", "ensuite → enfin → d'abord"], "answer": 1, "why": "d'abord شروع، ensuite ادامه و enfin پایان ماجراست."},
-        {"type": "choice", "q": "کدام عبارت هم‌معنی soudain است؟", "options": ["d'habitude", "enfin", "tout à coup"], "answer": 2, "why": "soudain و tout à coup هر دو یعنی «ناگهان»."},
-        {"type": "order", "fr": "Ensuite, j'ai appelé ma voisine.", "fa": "بعد به همسایه‌ام زنگ زدم."},
-        {"type": "order", "fr": "Tout à coup, j'ai entendu un grand bruit.", "fa": "یک‌دفعه صدای بلندی شنیدم."}
+        {
+          "type": "cloze",
+          "fr": "___, j'ai pris ma douche. Ensuite, j'ai préparé le café.",
+          "answer": "D'abord",
+          "options": [
+            "Enfin",
+            "D'abord",
+            "Soudain"
+          ],
+          "fa": "اول دوش گرفتم. بعد قهوه را آماده کردم.",
+          "why": "اولین کار ماجرا با d'abord می‌آید و جمله‌ی بعد با Ensuite ادامه پیدا می‌کند."
+        },
+        {
+          "type": "cloze",
+          "fr": "D'abord, j'ai cherché dans mon sac, ensuite dans la voiture et, ___, j'ai retrouvé mes clés dans ma poche.",
+          "answer": "enfin",
+          "options": [
+            "enfin",
+            "d'abord",
+            "avant"
+          ],
+          "fa": "اول توی کیفم را گشتم، بعد توی ماشین را و بالاخره کلیدهایم را توی جیبم پیدا کردم.",
+          "why": "آخرین مرحله و نتیجه‌ی ماجرا با enfin می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous mangions tranquillement. ___, quelqu'un a crié dans la rue.",
+          "answer": "Tout à coup",
+          "options": [
+            "D'habitude",
+            "Chaque soir",
+            "Tout à coup"
+          ],
+          "fa": "آرام غذا می‌خوردیم. یک‌دفعه کسی در خیابان فریاد زد.",
+          "why": "a crié یک اتفاق ناگهانی است، پس Tout à coup؛ دو گزینه‌ی دیگر برای عادت‌اند."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai oublié mon sac dans l'autobus. ___, le chauffeur a trouvé mon sac.",
+          "answer": "Heureusement",
+          "options": [
+            "Malheureusement",
+            "Heureusement",
+            "Autrefois"
+          ],
+          "fa": "کیفم را در اتوبوس جا گذاشتم. خوشبختانه راننده کیفم را پیدا کرد.",
+          "why": "پیدا شدن کیف خبر خوبی است، پس Heureusement."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je voulais acheter du pain. ___, la boulangerie était fermée.",
+          "answer": "Malheureusement",
+          "options": [
+            "Malheureusement",
+            "Heureusement",
+            "D'abord"
+          ],
+          "fa": "می‌خواستم نان بخرم. متأسفانه نانوایی بسته بود.",
+          "why": "بسته بودن نانوایی خبر بدی است، پس Malheureusement."
+        },
+        {
+          "type": "choice",
+          "q": "ترتیب درست این کلمه‌ها در یک ماجرا کدام است؟",
+          "options": [
+            "enfin → ensuite → d'abord",
+            "d'abord → ensuite → enfin",
+            "ensuite → enfin → d'abord"
+          ],
+          "answer": 1,
+          "why": "d'abord شروع، ensuite ادامه و enfin پایان ماجراست."
+        },
+        {
+          "type": "choice",
+          "q": "کدام عبارت هم‌معنی soudain است؟",
+          "options": [
+            "d'habitude",
+            "enfin",
+            "tout à coup"
+          ],
+          "answer": 2,
+          "why": "soudain و tout à coup هر دو یعنی «ناگهان»."
+        },
+        {
+          "type": "order",
+          "fr": "Ensuite, j'ai appelé ma voisine.",
+          "fa": "بعد به همسایه‌ام زنگ زدم."
+        },
+        {
+          "type": "order",
+          "fr": "Tout à coup, j'ai entendu un grand bruit.",
+          "fa": "یک‌دفعه صدای بلندی شنیدم."
+        }
+      ],
+      "table": [
+        [
+          "d'abord",
+          "اول",
+          "شروع ماجرا"
+        ],
+        [
+          "ensuite / puis / après",
+          "بعد، سپس",
+          "قدم‌های بعدی"
+        ],
+        [
+          "soudain / tout à coup",
+          "ناگهان",
+          "اتفاق غیرمنتظره (passé composé)"
+        ],
+        [
+          "enfin",
+          "بالاخره، در آخر",
+          "پایان ماجرا"
+        ],
+        [
+          "heureusement",
+          "خوشبختانه",
+          "خبر خوب"
+        ],
+        [
+          "malheureusement",
+          "متأسفانه",
+          "خبر بد"
+        ],
+        [
+          "d'habitude / chaque soir / autrefois",
+          "معمولاً / هر شب / قدیم‌ها",
+          "عادت (imparfait)"
+        ]
+      ],
+      "mistakes": [
+        {
+          "wrong": "Avant, j'ai cherché mes clés. Ensuite, j'ai appelé ma voisine.",
+          "right": "D'abord, j'ai cherché mes clés. Ensuite, j'ai appelé ma voisine.",
+          "why": "برای قدم اول ماجرا d'abord می‌آید؛ avant یعنی «قبلاً»."
+        },
+        {
+          "wrong": "J'ai perdu mes clés. Malheureusement, j'ai retrouvé mes clés dans ma poche.",
+          "right": "J'ai perdu mes clés. Heureusement, j'ai retrouvé mes clés dans ma poche.",
+          "why": "پیدا شدن کلیدها خبر خوبی است، پس heureusement."
+        },
+        {
+          "wrong": "D'habitude, quelqu'un a crié dans la rue.",
+          "right": "Tout à coup, quelqu'un a crié dans la rue.",
+          "why": "برای اتفاق ناگهانی tout à coup یا soudain می‌آید؛ d'habitude برای عادت است."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Une mauvaise matinée", "fa": "یک صبحِ بد"},
+    "title": {
+      "fr": "Une mauvaise matinée",
+      "fa": "یک صبحِ بد"
+    },
     "context": "سارا امروز دیر به دفتر رسیده است. همکارش مارک می‌پرسد چه شده و سارا ماجرای صبحش را تعریف می‌کند.",
     "lines": [
-      {"s": "A", "name": "Marc", "fr": "Sara, tu arrives tard ce matin ! Qu'est-ce qui s'est passé ?", "fa": "سارا، امروز صبح دیر رسیدی! چه شده؟"},
-      {"s": "B", "name": "Sara", "fr": "Oh là là, quelle histoire ! Ce matin, il neigeait et il y avait de la glace sur le trottoir.", "fa": "وای، عجب ماجرایی! امروز صبح برف می‌آمد و روی پیاده‌رو یخ بود."},
-      {"s": "A", "name": "Marc", "fr": "Et tu es tombée ?", "fa": "و زمین خوردی؟"},
-      {"s": "B", "name": "Sara", "fr": "Oui ! Je courais vers l'arrêt d'autobus quand j'ai glissé. Mon sac est tombé, et mon téléphone aussi.", "fa": "آره! داشتم به طرف ایستگاه اتوبوس می‌دویدم که لیز خوردم. کیفم افتاد، تلفنم هم همین‌طور."},
-      {"s": "A", "name": "Marc", "fr": "Oh non ! Il est cassé ?", "fa": "ای وای! شکسته؟"},
-      {"s": "B", "name": "Sara", "fr": "Heureusement, non. Un monsieur a ramassé mes affaires. Il était très gentil.", "fa": "خوشبختانه نه. یک آقا وسایلم را از زمین برداشت. خیلی مهربان بود."},
-      {"s": "A", "name": "Marc", "fr": "Et l'autobus ?", "fa": "اتوبوس چی؟"},
-      {"s": "B", "name": "Sara", "fr": "Malheureusement, j'ai manqué l'autobus. J'ai attendu vingt minutes dans le froid !", "fa": "متأسفانه اتوبوس را از دست دادم. بیست دقیقه توی سرما منتظر ماندم!"},
-      {"s": "A", "name": "Marc", "fr": "Pauvre Sara ! Tu veux un café chaud ?", "fa": "طفلکی سارا! یک قهوه‌ی داغ می‌خواهی؟"},
-      {"s": "B", "name": "Sara", "fr": "Oui, merci. Mais attention : hier, j'ai renversé mon café sur mon clavier !", "fa": "آره، ممنون. ولی مواظب باش: دیروز قهوه‌ام را روی کیبوردم ریختم!"}
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Sara, tu arrives tard ce matin ! Qu'est-ce qui s'est passé ?",
+        "fa": "سارا، امروز صبح دیر رسیدی! چه شده؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Oh là là, quelle histoire ! Ce matin, il neigeait et il y avait de la glace sur le trottoir.",
+        "fa": "وای، عجب ماجرایی! امروز صبح برف می‌آمد و روی پیاده‌رو یخ بود."
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Et tu es tombée ?",
+        "fa": "و زمین خوردی؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Oui ! Je courais vers l'arrêt d'autobus quand j'ai glissé. Mon sac est tombé, et mon téléphone aussi.",
+        "fa": "آره! داشتم به طرف ایستگاه اتوبوس می‌دویدم که لیز خوردم. کیفم افتاد، تلفنم هم همین‌طور."
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Oh non ! Il est cassé ?",
+        "fa": "ای وای! شکسته؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Heureusement, non. Un monsieur a ramassé mes affaires. Il était très gentil.",
+        "fa": "خوشبختانه نه. یک آقا وسایلم را از زمین برداشت. خیلی مهربان بود."
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Et l'autobus ?",
+        "fa": "اتوبوس چی؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Malheureusement, j'ai manqué l'autobus. J'ai attendu vingt minutes dans le froid !",
+        "fa": "متأسفانه اتوبوس را از دست دادم. بیست دقیقه توی سرما منتظر ماندم!"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Pauvre Sara ! Tu veux un café chaud ?",
+        "fa": "طفلکی سارا! یک قهوه‌ی داغ می‌خواهی؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Oui, merci. Mais attention : hier, j'ai renversé mon café sur mon clavier !",
+        "fa": "آره، ممنون. ولی مواظب باش: دیروز قهوه‌ام را روی کیبوردم ریختم!"
+      }
     ],
     "questions": [
-      {"q": "چرا سارا زمین خورد؟", "options": ["چون روی پیاده‌رو یخ بود و او می‌دوید", "چون یک آقا به او خورد", "چون کیفش خیلی سنگین بود"], "answer": 0, "why": "می‌گوید: «il y avait de la glace sur le trottoir» و «Je courais … quand j'ai glissé»."},
-      {"q": "چه بر سر تلفن سارا آمد؟", "options": ["شکست", "افتاد، ولی نشکست", "در اتوبوس جا ماند"], "answer": 1, "why": "تلفن افتاد («mon téléphone aussi») و وقتی مارک می‌پرسد «Il est cassé ?»، سارا جواب می‌دهد: «Heureusement, non»."},
-      {"q": "سارا چند دقیقه منتظر اتوبوس بعدی ماند؟", "options": ["ده دقیقه", "دوازده دقیقه", "بیست دقیقه"], "answer": 2, "why": "می‌گوید: «J'ai attendu vingt minutes dans le froid»."},
-      {"q": "دیروز چه اتفاقی برای سارا افتاد؟", "options": ["قهوه‌اش را روی کیبورد ریخت", "اتوبوس را از دست داد", "کیفش را گم کرد"], "answer": 0, "why": "در آخر می‌گوید: «hier, j'ai renversé mon café sur mon clavier»."}
+      {
+        "q": "چرا سارا زمین خورد؟",
+        "options": [
+          "چون روی پیاده‌رو یخ بود و او می‌دوید",
+          "چون یک آقا به او خورد",
+          "چون کیفش خیلی سنگین بود"
+        ],
+        "answer": 0,
+        "why": "می‌گوید: «il y avait de la glace sur le trottoir» و «Je courais … quand j'ai glissé»."
+      },
+      {
+        "q": "چه بر سر تلفن سارا آمد؟",
+        "options": [
+          "شکست",
+          "افتاد، ولی نشکست",
+          "در اتوبوس جا ماند"
+        ],
+        "answer": 1,
+        "why": "تلفن افتاد («mon téléphone aussi») و وقتی مارک می‌پرسد «Il est cassé ?»، سارا جواب می‌دهد: «Heureusement, non»."
+      },
+      {
+        "q": "سارا چند دقیقه منتظر اتوبوس بعدی ماند؟",
+        "options": [
+          "ده دقیقه",
+          "دوازده دقیقه",
+          "بیست دقیقه"
+        ],
+        "answer": 2,
+        "why": "می‌گوید: «J'ai attendu vingt minutes dans le froid»."
+      },
+      {
+        "q": "دیروز چه اتفاقی برای سارا افتاد؟",
+        "options": [
+          "قهوه‌اش را روی کیبورد ریخت",
+          "اتوبوس را از دست داد",
+          "کیفش را گم کرد"
+        ],
+        "answer": 0,
+        "why": "در آخر می‌گوید: «hier, j'ai renversé mon café sur mon clavier»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Une histoire incroyable", "fa": "یک ماجرای باورنکردنی"},
+    "title": {
+      "fr": "Une histoire incroyable",
+      "fa": "یک ماجرای باورنکردنی"
+    },
     "kind": "courriel",
     "fr": "Objet : Une histoire incroyable !\n\nSalut Mina,\nTu ne vas pas croire mon histoire ! Samedi après-midi, je faisais mes courses au marché Jean-Talon. Il faisait froid et il y avait beaucoup de monde. D'abord, j'ai acheté des légumes. Ensuite, j'ai voulu payer un café, mais mon portefeuille n'était pas dans ma poche ! J'ai cherché partout. J'étais très inquiète : mes cartes et mon argent étaient dans ce portefeuille. Soudain, quelqu'un a crié : « Madame ! Madame ! » C'était le vendeur de légumes : il avait mon portefeuille dans la main ! Heureusement, mon argent était toujours là. Enfin, j'ai payé mon café et j'ai offert un café au vendeur. J'ai eu de la chance, non ?\nÀ bientôt,\nSara",
     "fa": "موضوع: یک ماجرای باورنکردنی!\n\nسلام مینا،\nماجرایم را باور نمی‌کنی! شنبه بعدازظهر در بازار ژان‌تالون خرید می‌کردم. هوا سرد بود و خیلی شلوغ بود. اول سبزیجات خریدم. بعد خواستم پول یک قهوه را بدهم، ولی کیف پولم توی جیبم نبود! همه‌جا را گشتم. خیلی نگران بودم: کارت‌ها و پولم توی آن کیف بود. ناگهان کسی فریاد زد: «خانم! خانم!» فروشنده‌ی سبزیجات بود: کیف پولم در دستش بود! خوشبختانه پولم هنوز سر جایش بود. در آخر پول قهوه‌ام را دادم و فروشنده را هم به یک قهوه مهمان کردم. شانس آوردم، نه؟\nبه امید دیدار،\nسارا",
     "questions": [
-      {"q": "سارا شنبه بعدازظهر کجا بود؟", "options": ["در یک کافه نزدیک خانه‌اش", "در بازار ژان‌تالون", "در اتوبوس"], "answer": 1, "why": "می‌نویسد: «je faisais mes courses au marché Jean-Talon»."},
-      {"q": "سارا کی فهمید کیف پولش نیست؟", "options": ["وقتی می‌خواست پول قهوه را بدهد", "وقتی سبزیجات می‌خرید", "وقتی به خانه برگشت"], "answer": 0, "why": "در متن آمده: «j'ai voulu payer un café, mais mon portefeuille n'était pas dans ma poche»."},
-      {"q": "کیف پول دست چه کسی بود؟", "options": ["دوستش مینا", "یک خانم در بازار", "فروشنده‌ی سبزیجات"], "answer": 2, "why": "در متن آمده: «C'était le vendeur de légumes : il avait mon portefeuille dans la main»."},
-      {"q": "سارا در آخر چه کار کرد؟", "options": ["به پلیس زنگ زد", "فروشنده را به یک قهوه مهمان کرد", "بدون قهوه به خانه برگشت"], "answer": 1, "why": "در متن آمده: «j'ai payé mon café et j'ai offert un café au vendeur»."}
+      {
+        "q": "سارا شنبه بعدازظهر کجا بود؟",
+        "options": [
+          "در یک کافه نزدیک خانه‌اش",
+          "در بازار ژان‌تالون",
+          "در اتوبوس"
+        ],
+        "answer": 1,
+        "why": "می‌نویسد: «je faisais mes courses au marché Jean-Talon»."
+      },
+      {
+        "q": "سارا کی فهمید کیف پولش نیست؟",
+        "options": [
+          "وقتی می‌خواست پول قهوه را بدهد",
+          "وقتی سبزیجات می‌خرید",
+          "وقتی به خانه برگشت"
+        ],
+        "answer": 0,
+        "why": "در متن آمده: «j'ai voulu payer un café, mais mon portefeuille n'était pas dans ma poche»."
+      },
+      {
+        "q": "کیف پول دست چه کسی بود؟",
+        "options": [
+          "دوستش مینا",
+          "یک خانم در بازار",
+          "فروشنده‌ی سبزیجات"
+        ],
+        "answer": 2,
+        "why": "در متن آمده: «C'était le vendeur de légumes : il avait mon portefeuille dans la main»."
+      },
+      {
+        "q": "سارا در آخر چه کار کرد؟",
+        "options": [
+          "به پلیس زنگ زد",
+          "فروشنده را به یک قهوه مهمان کرد",
+          "بدون قهوه به خانه برگشت"
+        ],
+        "answer": 1,
+        "why": "در متن آمده: «j'ai payé mon café et j'ai offert un café au vendeur»."
+      }
     ]
   },
   "pron": {
     "title": "آهنگ جمله در روایت: گروه‌های آهنگین",
     "explain": "در فرانسه تکیه روی تک‌تک کلمه‌ها نیست. جمله به چند «گروه» کوچک تقسیم می‌شود و فقط هجای آخر هر گروه کمی کشیده‌تر گفته می‌شود. وسط جمله، صدا در آخر هر گروه بالا می‌رود و در پایان جمله پایین می‌آید. بعد از کلمه‌هایی مثل d'abord و soudain هم یک مکث کوتاه می‌گذاریم.\n\nفارسی‌زبان‌ها عادت دارند روی هر کلمه جداگانه تکیه بگذارند؛ سعی کن هر گروه را مثل یک کلمه‌ی بلند و یک‌نفس بگویی. در مثال‌ها علامت / مرز گروه‌ها را نشان می‌دهد.",
     "examples": [
-      {"fr": "Hier soir, / je regardais un film / quand le téléphone a sonné.", "fa": "سه گروه: صدا روی soir و film بالا می‌رود و روی sonné پایین می‌آید."},
-      {"fr": "D'abord, / j'ai cherché mes clés.", "fa": "بعد از d'abord یک مکث کوتاه."},
-      {"fr": "Soudain, / j'ai entendu un grand bruit.", "fa": "بعد از soudain مکث کوتاه؛ صدا روی bruit پایین می‌آید."},
-      {"fr": "Il faisait froid / et il neigeait.", "fa": "دو گروه؛ صدا روی froid بالا می‌رود و روی neigeait پایین می‌آید."}
+      {
+        "fr": "Hier soir, / je regardais un film / quand le téléphone a sonné.",
+        "fa": "سه گروه: صدا روی soir و film بالا می‌رود و روی sonné پایین می‌آید."
+      },
+      {
+        "fr": "D'abord, / j'ai cherché mes clés.",
+        "fa": "بعد از d'abord یک مکث کوتاه."
+      },
+      {
+        "fr": "Soudain, / j'ai entendu un grand bruit.",
+        "fa": "بعد از soudain مکث کوتاه؛ صدا روی bruit پایین می‌آید."
+      },
+      {
+        "fr": "Il faisait froid / et il neigeait.",
+        "fa": "دو گروه؛ صدا روی froid بالا می‌رود و روی neigeait پایین می‌آید."
+      }
     ]
   },
   "writing": {
@@ -154,7 +903,12 @@
   "speaking": {
     "prompt": "برای یک دوست تعریف کن که یک بار چیزی را جا گذاشتی یا گم کردی: کجا بودی، چه شد و آخرش چه شد.",
     "model": "La semaine dernière, j'étais au café avec une amie. Il y avait beaucoup de monde. Quand je suis partie, j'ai oublié mon téléphone sur la table. Dans le métro, j'ai cherché dans mon sac : pas de téléphone ! Je suis retournée au café. Heureusement, le serveur avait mon téléphone.",
-    "hints": ["La semaine dernière, j'étais ...", "D'abord, ... Ensuite, ...", "Soudain, ...", "Heureusement, ..."]
+    "hints": [
+      "La semaine dernière, j'étais ...",
+      "D'abord, ... Ensuite, ...",
+      "Soudain, ...",
+      "Heureusement, ..."
+    ]
   },
   "tefTip": "در بخش A نوشتاری TEF Canada باید یک خبر حادثه را ادامه بدهی و این دقیقاً همین مهارت است: زمینه با imparfait، اتفاق‌ها با passé composé و ترتیب با d'abord، ensuite، soudain و enfin. هر روز یک ماجرای سه‌جمله‌ای از روز خودت بنویس."
 }

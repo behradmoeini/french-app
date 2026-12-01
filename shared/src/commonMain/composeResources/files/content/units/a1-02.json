@@ -3,7 +3,11 @@
   "level": "A1",
   "order": 2,
   "emoji": "🌍",
-  "title": {"fr": "Qui êtes-vous ?", "fa": "ملیت، شغل و زبان", "en": "Nationality, job, languages"},
+  "title": {
+    "fr": "Qui êtes-vous ?",
+    "fa": "ملیت، شغل و زبان",
+    "en": "Nationality, job, languages"
+  },
   "goals": [
     "ملیتم را بگویم و بگویم اهل کدام شهر هستم",
     "شغلم را بگویم و شغل دیگران را بپرسم",
@@ -11,151 +15,968 @@
     "یک نفر را با c'est و il est / elle est معرفی کنم"
   ],
   "vocab": [
-    {"fr": "être", "fa": "بودن", "en": "to be", "pos": "v", "ex": {"fr": "Nous sommes à Montréal.", "fa": "ما در مونترآل هستیم."}, "note": "مهم‌ترین فعل فرانسه و بی‌قاعده است؛ صرفش را در بخش دستور ببین."},
-    {"fr": "nous", "fa": "ما", "en": "we", "pos": "pron", "ex": {"fr": "Nous sommes étudiants.", "fa": "ما دانشجو هستیم."}, "note": "s آخر خوانده نمی‌شود: «نو»."},
-    {"fr": "ils", "fa": "آن‌ها (مذکر یا مخلوط)", "en": "they (masculine or mixed)", "pos": "pron", "ex": {"fr": "Ils sont canadiens.", "fa": "آن‌ها کانادایی هستند."}, "note": "تلفظش مثل il است. اگر حتی یک مرد در گروه باشد، ils می‌گوییم."},
-    {"fr": "elles", "fa": "آن‌ها (مؤنث)", "en": "they (feminine)", "pos": "pron", "ex": {"fr": "Elles sont infirmières.", "fa": "آن‌ها پرستار هستند."}, "note": "فقط وقتی همه زن باشند. تلفظش مثل elle است."},
-    {"fr": "le pays", "fa": "کشور", "en": "country", "pos": "n", "g": "m", "ex": {"fr": "Mon pays, c'est l'Iran.", "fa": "کشور من ایران است."}, "note": "تلفظ: «پِ‌ای». s آخر خوانده نمی‌شود."},
-    {"fr": "l'Iran", "fa": "ایران", "en": "Iran", "pos": "n", "g": "m", "ex": {"fr": "Téhéran est la capitale de l'Iran.", "fa": "تهران پایتخت ایران است."}, "note": "اسم کشورها در فرانسه حرف تعریف دارد. an آخر تودماغی است و n خوانده نمی‌شود."},
-    {"fr": "le Canada", "fa": "کانادا", "en": "Canada", "pos": "n", "g": "m", "ex": {"fr": "Le Canada est un pays bilingue.", "fa": "کانادا کشوری دوزبانه است."}},
-    {"fr": "la nationalité", "fa": "ملیت", "en": "nationality", "pos": "n", "g": "f", "ex": {"fr": "Il est de nationalité française.", "fa": "او ملیت فرانسوی دارد."}, "note": "اسم‌هایی که به -té ختم می‌شوند مؤنث‌اند. این کلمه را در همه‌ی فرم‌ها می‌بینی."},
-    {"fr": "iranien", "fa": "ایرانی", "en": "Iranian", "pos": "adj", "ex": {"fr": "Je suis iranien, et vous ?", "fa": "من ایرانی هستم، شما چطور؟"}, "note": "مؤنث: iranienne. ملیت در فرانسه با حرف کوچک نوشته می‌شود."},
-    {"fr": "canadien", "fa": "کانادایی", "en": "Canadian", "pos": "adj", "ex": {"fr": "Elle est canadienne.", "fa": "او کانادایی است."}, "note": "مؤنث: canadienne."},
-    {"fr": "français", "fa": "فرانسوی؛ زبان فرانسه", "en": "French", "pos": "adj", "ex": {"fr": "Vous êtes français ?", "fa": "شما فرانسوی هستید؟"}, "note": "مؤنث: française (با صدای «ز» در آخر). اسم زبان هم هست: le français."},
-    {"fr": "québécois", "fa": "کبکی؛ اهل کبک", "en": "Quebecer; from Québec", "pos": "adj", "ex": {"fr": "Hugo est québécois.", "fa": "هوگو کبکی است."}, "note": "مؤنث: québécoise. در مذکر s آخر خوانده نمی‌شود: «کِبِکوا»."},
-    {"fr": "anglais", "fa": "انگلیسی", "en": "English", "pos": "adj", "ex": {"fr": "Tom est anglais, il est de Londres.", "fa": "تام انگلیسی است، اهل لندن است."}, "note": "مؤنث: anglaise. اسم زبان هم هست: l'anglais."},
-    {"fr": "le persan", "fa": "زبان فارسی", "en": "Persian (language)", "pos": "n", "g": "m", "ex": {"fr": "Je parle persan et anglais.", "fa": "من فارسی و انگلیسی حرف می‌زنم."}, "note": "به زبان ما در فرانسه le persan می‌گویند. بعد از parler معمولاً بدون le می‌آید."},
-    {"fr": "la langue", "fa": "زبان", "en": "language", "pos": "n", "g": "f", "ex": {"fr": "Le persan est ma langue maternelle.", "fa": "فارسی زبان مادری من است."}},
-    {"fr": "parler", "fa": "حرف زدن؛ صحبت کردن", "en": "to speak", "pos": "v", "ex": {"fr": "Vous parlez français ?", "fa": "شما فرانسه حرف می‌زنید؟"}, "note": "فعلاً همین شکل‌ها کافی است: je parle، tu parles، il / elle parle، vous parlez. صرف کامل در درس ۵. «کمی» = un peu: Je parle un peu français."},
-    {"fr": "la profession", "fa": "شغل", "en": "profession; occupation", "pos": "n", "g": "f", "ex": {"fr": "Votre profession, s'il vous plaît ?", "fa": "شغل شما، لطفاً؟"}, "note": "اسم‌هایی که به -sion و -tion ختم می‌شوند مؤنث‌اند."},
-    {"fr": "l'étudiant", "fa": "دانشجو", "en": "student", "pos": "n", "g": "m", "ex": {"fr": "Hugo est étudiant à Montréal.", "fa": "هوگو در مونترآل دانشجو است."}, "note": "مؤنث: l'étudiante (با صدای «ت» در آخر)."},
-    {"fr": "le professeur", "fa": "معلم؛ استاد", "en": "teacher; professor", "pos": "n", "g": "m", "ex": {"fr": "Elle est professeure de français.", "fa": "او معلم فرانسه است."}, "note": "مؤنث در کانادا: la professeure. تلفظ هر دو یکی است."},
-    {"fr": "l'ingénieur", "fa": "مهندس", "en": "engineer", "pos": "n", "g": "m", "ex": {"fr": "Je suis ingénieur, et toi ?", "fa": "من مهندسم، تو چطور؟"}, "note": "مؤنث: l'ingénieure. g قبل از é صدای «ژ» می‌دهد: «اَنژِنیُر»."},
-    {"fr": "le médecin", "fa": "پزشک", "en": "doctor", "pos": "n", "g": "m", "ex": {"fr": "Il est médecin à Ottawa.", "fa": "او در اتاوا پزشک است."}, "note": "برای خانم‌ها هم médecin می‌گوییم: Elle est médecin. «دکتر» (docteur) فقط عنوان است."},
-    {"fr": "l'infirmier", "fa": "پرستار", "en": "nurse", "pos": "n", "g": "m", "ex": {"fr": "Nous sommes infirmiers à Québec.", "fa": "ما در شهر کبک پرستار هستیم."}, "note": "مؤنث: l'infirmière."},
-    {"fr": "aussi", "fa": "هم؛ همچنین", "en": "also; too", "pos": "adv", "ex": {"fr": "Je parle aussi anglais.", "fa": "من انگلیسی هم حرف می‌زنم."}, "note": "«من هم» = Moi aussi."},
-    {"fr": "mais", "fa": "ولی؛ اما", "en": "but", "pos": "conj", "ex": {"fr": "Je suis iranienne, mais je parle français.", "fa": "من ایرانی‌ام، ولی فرانسه حرف می‌زنم."}}
+    {
+      "fr": "être",
+      "fa": "بودن",
+      "en": "to be",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous sommes à Montréal.",
+        "fa": "ما در مونترآل هستیم."
+      },
+      "note": "مهم‌ترین فعل فرانسه و بی‌قاعده است؛ صرفش را در بخش دستور ببین."
+    },
+    {
+      "fr": "nous",
+      "fa": "ما",
+      "en": "we",
+      "pos": "pron",
+      "ex": {
+        "fr": "Nous sommes étudiants.",
+        "fa": "ما دانشجو هستیم."
+      },
+      "note": "s آخر خوانده نمی‌شود: «نو»."
+    },
+    {
+      "fr": "ils",
+      "fa": "آن‌ها (مذکر یا مخلوط)",
+      "en": "they (masculine or mixed)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Ils sont canadiens.",
+        "fa": "آن‌ها کانادایی هستند."
+      },
+      "note": "تلفظش مثل il است. اگر حتی یک مرد در گروه باشد، ils می‌گوییم."
+    },
+    {
+      "fr": "elles",
+      "fa": "آن‌ها (مؤنث)",
+      "en": "they (feminine)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Elles sont infirmières.",
+        "fa": "آن‌ها پرستار هستند."
+      },
+      "note": "فقط وقتی همه زن باشند. تلفظش مثل elle است."
+    },
+    {
+      "fr": "le pays",
+      "fa": "کشور",
+      "en": "country",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon pays, c'est l'Iran.",
+        "fa": "کشور من ایران است."
+      },
+      "note": "تلفظ: «پِ‌ای». s آخر خوانده نمی‌شود."
+    },
+    {
+      "fr": "l'Iran",
+      "fa": "ایران",
+      "en": "Iran",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Téhéran est la capitale de l'Iran.",
+        "fa": "تهران پایتخت ایران است."
+      },
+      "note": "اسم کشورها در فرانسه حرف تعریف دارد. an آخر تودماغی است و n خوانده نمی‌شود."
+    },
+    {
+      "fr": "le Canada",
+      "fa": "کانادا",
+      "en": "Canada",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le Canada est un pays bilingue.",
+        "fa": "کانادا کشوری دوزبانه است."
+      }
+    },
+    {
+      "fr": "la nationalité",
+      "fa": "ملیت",
+      "en": "nationality",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il est de nationalité française.",
+        "fa": "او ملیت فرانسوی دارد."
+      },
+      "note": "اسم‌هایی که به -té ختم می‌شوند مؤنث‌اند. این کلمه را در همه‌ی فرم‌ها می‌بینی."
+    },
+    {
+      "fr": "iranien",
+      "fa": "ایرانی",
+      "en": "Iranian",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis iranien, et vous ?",
+        "fa": "من ایرانی هستم، شما چطور؟"
+      },
+      "note": "مؤنث: iranienne. ملیت در فرانسه با حرف کوچک نوشته می‌شود."
+    },
+    {
+      "fr": "canadien",
+      "fa": "کانادایی",
+      "en": "Canadian",
+      "pos": "adj",
+      "ex": {
+        "fr": "Elle est canadienne.",
+        "fa": "او کانادایی است."
+      },
+      "note": "مؤنث: canadienne."
+    },
+    {
+      "fr": "français",
+      "fa": "فرانسوی؛ زبان فرانسه",
+      "en": "French",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous êtes français ?",
+        "fa": "شما فرانسوی هستید؟"
+      },
+      "note": "مؤنث: française (با صدای «ز» در آخر). اسم زبان هم هست: le français."
+    },
+    {
+      "fr": "québécois",
+      "fa": "کبکی؛ اهل کبک",
+      "en": "Quebecer; from Québec",
+      "pos": "adj",
+      "ex": {
+        "fr": "Hugo est québécois.",
+        "fa": "هوگو کبکی است."
+      },
+      "note": "مؤنث: québécoise. در مذکر s آخر خوانده نمی‌شود: «کِبِکوا»."
+    },
+    {
+      "fr": "anglais",
+      "fa": "انگلیسی",
+      "en": "English",
+      "pos": "adj",
+      "ex": {
+        "fr": "Tom est anglais, il est de Londres.",
+        "fa": "تام انگلیسی است، اهل لندن است."
+      },
+      "note": "مؤنث: anglaise. اسم زبان هم هست: l'anglais."
+    },
+    {
+      "fr": "le persan",
+      "fa": "زبان فارسی",
+      "en": "Persian (language)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je parle persan et anglais.",
+        "fa": "من فارسی و انگلیسی حرف می‌زنم."
+      },
+      "note": "به زبان ما در فرانسه le persan می‌گویند. بعد از parler معمولاً بدون le می‌آید."
+    },
+    {
+      "fr": "la langue",
+      "fa": "زبان",
+      "en": "language",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le persan est ma langue maternelle.",
+        "fa": "فارسی زبان مادری من است."
+      }
+    },
+    {
+      "fr": "parler",
+      "fa": "حرف زدن؛ صحبت کردن",
+      "en": "to speak",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous parlez français ?",
+        "fa": "شما فرانسه حرف می‌زنید؟"
+      },
+      "note": "فعلاً همین شکل‌ها کافی است: je parle، tu parles، il / elle parle، vous parlez. صرف کامل در درس ۵. «کمی» = un peu: Je parle un peu français."
+    },
+    {
+      "fr": "la profession",
+      "fa": "شغل",
+      "en": "profession; occupation",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Votre profession, s'il vous plaît ?",
+        "fa": "شغل شما، لطفاً؟"
+      },
+      "note": "اسم‌هایی که به -sion و -tion ختم می‌شوند مؤنث‌اند."
+    },
+    {
+      "fr": "l'étudiant",
+      "fa": "دانشجو",
+      "en": "student",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Hugo est étudiant à Montréal.",
+        "fa": "هوگو در مونترآل دانشجو است."
+      },
+      "note": "مؤنث: l'étudiante (با صدای «ت» در آخر)."
+    },
+    {
+      "fr": "le professeur",
+      "fa": "معلم؛ استاد",
+      "en": "teacher; professor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle est professeure de français.",
+        "fa": "او معلم فرانسه است."
+      },
+      "note": "مؤنث در کانادا: la professeure. تلفظ هر دو یکی است."
+    },
+    {
+      "fr": "l'ingénieur",
+      "fa": "مهندس",
+      "en": "engineer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je suis ingénieur, et toi ?",
+        "fa": "من مهندسم، تو چطور؟"
+      },
+      "note": "مؤنث: l'ingénieure. g قبل از é صدای «ژ» می‌دهد: «اَنژِنیُر»."
+    },
+    {
+      "fr": "le médecin",
+      "fa": "پزشک",
+      "en": "doctor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il est médecin à Ottawa.",
+        "fa": "او در اتاوا پزشک است."
+      },
+      "note": "برای خانم‌ها هم médecin می‌گوییم: Elle est médecin. «دکتر» (docteur) فقط عنوان است."
+    },
+    {
+      "fr": "l'infirmier",
+      "fa": "پرستار",
+      "en": "nurse",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous sommes infirmiers à Québec.",
+        "fa": "ما در شهر کبک پرستار هستیم."
+      },
+      "note": "مؤنث: l'infirmière."
+    },
+    {
+      "fr": "aussi",
+      "fa": "هم؛ همچنین",
+      "en": "also; too",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je parle aussi anglais.",
+        "fa": "من انگلیسی هم حرف می‌زنم."
+      },
+      "note": "«من هم» = Moi aussi."
+    },
+    {
+      "fr": "mais",
+      "fa": "ولی؛ اما",
+      "en": "but",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je suis iranienne, mais je parle français.",
+        "fa": "من ایرانی‌ام، ولی فرانسه حرف می‌زنم."
+      }
+    }
   ],
   "phrases": [
-    {"fr": "Je suis iranienne.", "fa": "من ایرانی هستم. (خانم)", "en": "I am Iranian. (woman)"},
-    {"fr": "Vous êtes d'où ?", "fa": "شما اهل کجا هستید؟", "en": "Where are you from?"},
-    {"fr": "Je suis de Téhéran.", "fa": "من اهل تهران هستم.", "en": "I am from Tehran."},
-    {"fr": "Tu es étudiante ?", "fa": "تو دانشجو هستی؟ (به یک خانم)", "en": "Are you a student? (to a woman)"},
-    {"fr": "Je suis ingénieur.", "fa": "من مهندس هستم.", "en": "I am an engineer."},
-    {"fr": "Vous parlez français ?", "fa": "شما فرانسه حرف می‌زنید؟", "en": "Do you speak French?"},
-    {"fr": "Je parle persan et anglais.", "fa": "من فارسی و انگلیسی حرف می‌زنم.", "en": "I speak Persian and English."},
-    {"fr": "Je parle un peu français.", "fa": "من کمی فرانسه حرف می‌زنم.", "en": "I speak a little French."},
-    {"fr": "Qui est-ce ? C'est mon professeur.", "fa": "این کیست؟ معلم من است.", "en": "Who is it? It's my teacher."},
-    {"fr": "C'est Sara, elle est iranienne.", "fa": "این ساراست، او ایرانی است.", "en": "This is Sara, she is Iranian."},
-    {"fr": "Nous sommes étudiants à Montréal.", "fa": "ما در مونترآل دانشجو هستیم.", "en": "We are students in Montréal."},
-    {"fr": "Elles sont canadiennes.", "fa": "آن‌ها (خانم‌ها) کانادایی هستند.", "en": "They (women) are Canadian."}
+    {
+      "fr": "Je suis iranienne.",
+      "fa": "من ایرانی هستم. (خانم)",
+      "en": "I am Iranian. (woman)"
+    },
+    {
+      "fr": "Vous êtes d'où ?",
+      "fa": "شما اهل کجا هستید؟",
+      "en": "Where are you from?"
+    },
+    {
+      "fr": "Je suis de Téhéran.",
+      "fa": "من اهل تهران هستم.",
+      "en": "I am from Tehran."
+    },
+    {
+      "fr": "Tu es étudiante ?",
+      "fa": "تو دانشجو هستی؟ (به یک خانم)",
+      "en": "Are you a student? (to a woman)"
+    },
+    {
+      "fr": "Je suis ingénieur.",
+      "fa": "من مهندس هستم.",
+      "en": "I am an engineer."
+    },
+    {
+      "fr": "Vous parlez français ?",
+      "fa": "شما فرانسه حرف می‌زنید؟",
+      "en": "Do you speak French?"
+    },
+    {
+      "fr": "Je parle persan et anglais.",
+      "fa": "من فارسی و انگلیسی حرف می‌زنم.",
+      "en": "I speak Persian and English."
+    },
+    {
+      "fr": "Je parle un peu français.",
+      "fa": "من کمی فرانسه حرف می‌زنم.",
+      "en": "I speak a little French."
+    },
+    {
+      "fr": "Qui est-ce ? C'est mon professeur.",
+      "fa": "این کیست؟ معلم من است.",
+      "en": "Who is it? It's my teacher."
+    },
+    {
+      "fr": "C'est Sara, elle est iranienne.",
+      "fa": "این ساراست، او ایرانی است.",
+      "en": "This is Sara, she is Iranian."
+    },
+    {
+      "fr": "Nous sommes étudiants à Montréal.",
+      "fa": "ما در مونترآل دانشجو هستیم.",
+      "en": "We are students in Montréal."
+    },
+    {
+      "fr": "Elles sont canadiennes.",
+      "fa": "آن‌ها (خانم‌ها) کانادایی هستند.",
+      "en": "They (women) are Canadian."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le verbe être et l'accord de l'adjectif", "fa": "فعل être و هماهنگی صفت (مذکر / مؤنث)"},
-      "explain": "فعل **être** یعنی «بودن». بی‌قاعده است و باید حفظش کنی. برخلاف فارسی، ضمیر فاعلی هیچ‌وقت حذف نمی‌شود: «ایرانی‌ام» = **Je suis** iranien.\n\nصفتِ ملیت با فاعل هماهنگ می‌شود (در فارسی چنین چیزی نداریم):\n• مؤنث: معمولاً **e** اضافه می‌شود → français / français**e**، iranien / iranien**ne**\n• جمع: **s** اضافه می‌شود → ils sont iranien**s**، elles sont iranien**nes**\nاگر صفت خودش به s ختم شود، در جمعِ مذکر تغییری نمی‌کند: ils sont français.\n\nدو نکته‌ی مهم: ملیت با حرف کوچک نوشته می‌شود، و برای شغل بعد از être حرف تعریف نمی‌آید: Je suis étudiant (نه «un étudiant»).",
+      "title": {
+        "fr": "Le verbe être et l'accord de l'adjectif",
+        "fa": "فعل être و هماهنگی صفت (مذکر / مؤنث)"
+      },
+      "explain": "**فعل être یعنی «بودن»**\nبا فعل **être** ملیت، شغل و حال کسی را می‌گوییم: Je suis iranien یعنی «من ایرانی هستم». این فعل بی‌قاعده است؛ یعنی از هیچ الگویی پیروی نمی‌کند و شش شکلش را باید حفظ کنی: je suis، tu es، il/elle est، nous sommes، vous êtes، ils/elles sont. برخلاف فارسی، در فرانسه ضمیر فاعلی هیچ‌وقت حذف نمی‌شود. در فارسی می‌گوییم «ایرانی‌ام»، اما در فرانسه باید بگویی Je suis iranien. ils برای گروه مردها یا گروه مختلط است و elles فقط برای گروهی که همه زن هستند.\n\n**ساختن جمله و نکته‌های املایی**\nالگو ساده است: ضمیر یا اسم + شکل درست être + بقیهٔ جمله: Sara est étudiante، Nous sommes à Montréal. برای گفتن شهری که اهلش هستی، بعد از être حرف **de** می‌آید: Tu es de Toronto ? به املای فعل دقت کن: es (برای tu) و est (برای il و elle) یک‌جور خوانده می‌شوند، تقریباً «اِ»، اما املایشان فرق دارد. êtes (برای vous) روی e اول کلاه (^) دارد. نکتهٔ مهم دیگر: برای شغل، بعد از être حرف تعریف un یا une نمی‌آید: Je suis ingénieur.\n\n**هماهنگی صفت: مذکر و مؤنث، مفرد و جمع**\nدر فارسی صفت عوض نمی‌شود، اما در فرانسه صفتِ ملیت و بیشتر شغل‌ها با فاعل جور می‌شوند:\n• مؤنث: معمولاً یک **e** اضافه می‌شود: française، anglaise، québécoise، étudiante.\n• صفت‌هایی که به **ien** ختم می‌شوند، n را دوتا می‌کنند و بعد e می‌گیرند: iranienne، canadienne.\n• جمع: یک **s** اضافه می‌شود: iraniens، iraniennes، françaises.\n• اگر صفت مذکر خودش به **s** ختم شود، در جمعِ مذکر تغییری نمی‌کند: ils sont français، ils sont québécois.\n• گروه مختلط، حتی یک مرد در میان چند زن، مذکرِ جمع حساب می‌شود.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nفارسی‌زبان‌ها معمولاً سه اشتباه می‌کنند. اول، صفت را با فاعل جور نمی‌کنند و می‌گویند Elle est iranien، در حالی که درستش Elle est iranienne است. دوم، از روی انگلیسی (I am an engineer) جلوی شغل un می‌گذارند؛ Je suis un ingénieur غلط است. سوم، ملیت را مثل انگلیسی با حرف بزرگ می‌نویسند. در فرانسه صفت ملیت با حرف کوچک نوشته می‌شود: il est canadien. فقط اسم کشور، مثل l'Iran یا le Canada، با حرف بزرگ شروع می‌شود. قبل از نوشتن صفت از خودت بپرس: فاعل مرد است یا زن؟ یک نفر است یا چند نفر؟",
       "table": [
-        ["je", "suis", "من هستم"],
-        ["tu", "es", "تو هستی"],
-        ["il / elle", "est", "او هست"],
-        ["nous", "sommes", "ما هستیم"],
-        ["vous", "êtes", "شما هستید"],
-        ["ils / elles", "sont", "آن‌ها هستند"]
+        [
+          "je",
+          "suis",
+          "من هستم"
+        ],
+        [
+          "tu",
+          "es",
+          "تو هستی"
+        ],
+        [
+          "il / elle",
+          "est",
+          "او هست"
+        ],
+        [
+          "nous",
+          "sommes",
+          "ما هستیم"
+        ],
+        [
+          "vous",
+          "êtes",
+          "شما هستید"
+        ],
+        [
+          "ils / elles",
+          "sont",
+          "آن‌ها هستند"
+        ],
+        [
+          "مفرد: مذکر → مؤنث",
+          "جمع: مذکر / مؤنث",
+          "معنی"
+        ],
+        [
+          "iranien → iranienne",
+          "iraniens / iraniennes",
+          "ایرانی"
+        ],
+        [
+          "canadien → canadienne",
+          "canadiens / canadiennes",
+          "کانادایی"
+        ],
+        [
+          "français → française",
+          "français / françaises",
+          "فرانسوی"
+        ],
+        [
+          "québécois → québécoise",
+          "québécois / québécoises",
+          "کبکی"
+        ],
+        [
+          "anglais → anglaise",
+          "anglais / anglaises",
+          "انگلیسی"
+        ],
+        [
+          "étudiant → étudiante",
+          "étudiants / étudiantes",
+          "دانشجو"
+        ]
       ],
       "examples": [
-        {"fr": "Je suis iranien.", "fa": "من ایرانی هستم. (آقا)"},
-        {"fr": "Sara est iranienne.", "fa": "سارا ایرانی است."},
-        {"fr": "Nous sommes canadiens.", "fa": "ما کانادایی هستیم."},
-        {"fr": "Elles sont françaises.", "fa": "آن‌ها (خانم‌ها) فرانسوی هستند."}
+        {
+          "fr": "Je suis iranien.",
+          "fa": "من ایرانی هستم. (آقا)"
+        },
+        {
+          "fr": "Sara est iranienne.",
+          "fa": "سارا ایرانی است."
+        },
+        {
+          "fr": "Tu es de Toronto ?",
+          "fa": "تو اهل تورنتو هستی؟"
+        },
+        {
+          "fr": "Nous sommes canadiens.",
+          "fa": "ما کانادایی هستیم."
+        },
+        {
+          "fr": "Ils sont québécois.",
+          "fa": "آن‌ها (آقایان) کبکی هستند."
+        },
+        {
+          "fr": "Elles sont françaises.",
+          "fa": "آن‌ها (خانم‌ها) فرانسوی هستند."
+        },
+        {
+          "fr": "Je suis ingénieur, mais Sara est étudiante.",
+          "fa": "من مهندس هستم، اما سارا دانشجو است."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Elle est iranien.",
+          "right": "Elle est iranienne.",
+          "why": "فاعل مؤنث است، پس صفت هم مؤنث می‌شود؛ صفت‌های ien، n را دوتا می‌کنند و e می‌گیرند."
+        },
+        {
+          "wrong": "Je suis un ingénieur.",
+          "right": "Je suis ingénieur.",
+          "why": "شغل بعد از être بدون un یا une می‌آید؛ این را از انگلیسی ترجمه نکن."
+        },
+        {
+          "wrong": "Il est Canadien.",
+          "right": "Il est canadien.",
+          "why": "صفت ملیت در فرانسه با حرف کوچک نوشته می‌شود."
+        },
+        {
+          "wrong": "Suis étudiant.",
+          "right": "Je suis étudiant.",
+          "why": "ضمیر فاعلی در فرانسه هیچ‌وقت حذف نمی‌شود."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je ___ ingénieur.", "answer": "suis", "options": ["es", "suis", "est", "êtes"], "fa": "من مهندس هستم.", "why": "با je همیشه suis می‌آید."},
-        {"type": "cloze", "fr": "Nous ___ à Montréal.", "answer": "sommes", "options": ["sont", "êtes", "sommes", "suis"], "fa": "ما در مونترآل هستیم.", "why": "با nous → sommes."},
-        {"type": "cloze", "fr": "Vous ___ professeur ?", "answer": "êtes", "options": ["êtes", "es", "sommes", "sont"], "fa": "شما معلم هستید؟", "why": "با vous → êtes (با اکسان روی e اول)."},
-        {"type": "cloze", "fr": "Ils ___ canadiens.", "answer": "sont", "options": ["sommes", "est", "êtes", "sont"], "fa": "آن‌ها کانادایی هستند.", "why": "با ils و elles → sont."},
-        {"type": "cloze", "fr": "Tu ___ de Toronto ?", "answer": "es", "options": ["est", "es", "suis", "êtes"], "fa": "تو اهل تورنتو هستی؟", "why": "با tu → es. تلفظ es و est یکی است، ولی املایشان فرق دارد."},
-        {"type": "cloze", "fr": "Elle est ___.", "answer": "iranienne", "options": ["iranien", "iraniennes", "iranienne"], "fa": "او (خانم) ایرانی است.", "why": "فاعل مؤنث و مفرد است (elle)، پس صفت هم مؤنثِ مفرد می‌شود: iranienne."},
-        {"type": "cloze", "fr": "Hugo et Marc sont ___.", "answer": "québécois", "options": ["québécoise", "québécois", "québécoises"], "fa": "هوگو و مارک کبکی هستند.", "why": "دو مرد = مذکرِ جمع. چون québécois خودش s دارد، s دیگری نمی‌گیرد."},
-        {"type": "cloze", "fr": "Elles sont ___.", "answer": "françaises", "options": ["françaises", "français", "française"], "fa": "آن‌ها (خانم‌ها) فرانسوی هستند.", "why": "elles مؤنثِ جمع است: e برای مؤنث و s برای جمع → françaises."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Nous sommes iranien.", "Nous êtes iraniens.", "Nous sommes iraniens."], "answer": 2, "why": "با nous فعل sommes می‌آید و صفت هم جمع بسته می‌شود: iraniens."},
-        {"type": "order", "fr": "Nous sommes étudiants à Montréal.", "fa": "ما در مونترآل دانشجو هستیم."}
+        {
+          "type": "cloze",
+          "fr": "Je ___ ingénieur.",
+          "answer": "suis",
+          "options": [
+            "es",
+            "suis",
+            "est",
+            "êtes"
+          ],
+          "fa": "من مهندس هستم.",
+          "why": "با je شکل suis می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ à Montréal.",
+          "answer": "sommes",
+          "options": [
+            "sont",
+            "êtes",
+            "sommes",
+            "suis"
+          ],
+          "fa": "ما در مونترآل هستیم.",
+          "why": "با nous شکل sommes می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ professeur ?",
+          "answer": "êtes",
+          "options": [
+            "êtes",
+            "es",
+            "sommes",
+            "sont"
+          ],
+          "fa": "شما معلم هستید؟",
+          "why": "با vous شکل êtes می‌آید (با کلاه روی e اول)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ canadiens.",
+          "answer": "sont",
+          "options": [
+            "sommes",
+            "est",
+            "êtes",
+            "sont"
+          ],
+          "fa": "آن‌ها کانادایی هستند.",
+          "why": "با ils و elles شکل sont می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ de Toronto ?",
+          "answer": "es",
+          "options": [
+            "est",
+            "es",
+            "suis",
+            "êtes"
+          ],
+          "fa": "تو اهل تورنتو هستی؟",
+          "why": "با tu → es. تلفظ es و est یکی است، ولی املایشان فرق دارد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle est ___.",
+          "answer": "iranienne",
+          "options": [
+            "iranien",
+            "iraniennes",
+            "iranienne"
+          ],
+          "fa": "او (خانم) ایرانی است.",
+          "why": "فاعل مؤنث و مفرد است (elle)، پس صفت هم مؤنثِ مفرد می‌شود: iranienne."
+        },
+        {
+          "type": "cloze",
+          "fr": "Hugo et Marc sont ___.",
+          "answer": "québécois",
+          "options": [
+            "québécoise",
+            "québécois",
+            "québécoises"
+          ],
+          "fa": "هوگو و مارک کبکی هستند.",
+          "why": "دو مرد یعنی مذکرِ جمع؛ چون québécois خودش به s ختم می‌شود، s دیگری نمی‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elles sont ___.",
+          "answer": "françaises",
+          "options": [
+            "françaises",
+            "français",
+            "française"
+          ],
+          "fa": "آن‌ها (خانم‌ها) فرانسوی هستند.",
+          "why": "elles مؤنثِ جمع است: e برای مؤنث و s برای جمع → françaises."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Nous sommes iranien.",
+            "Nous êtes iraniens.",
+            "Nous sommes iraniens."
+          ],
+          "answer": 2,
+          "why": "با nous فعل sommes می‌آید و صفت هم جمع بسته می‌شود: iraniens."
+        },
+        {
+          "type": "order",
+          "fr": "Nous sommes étudiants à Montréal.",
+          "fa": "ما در مونترآل دانشجو هستیم."
+        }
       ]
     },
     {
-      "title": {"fr": "C'est ou il est ?", "fa": "c'est یا il est / elle est؟"},
-      "explain": "هر دو یعنی «او … است»، ولی جایشان فرق دارد:\n\n**C'est** + اسم خاص، یا اسمی که un / une / le / la / mon … دارد:\nC'est Sara. — C'est **une** étudiante. — C'est **mon** professeur.\n\n**Il est / Elle est** + صفت، ملیت، یا شغلِ بدون حرف تعریف:\nElle est iranienne. — Il est médecin.\n\nپس «او مهندس است» دو شکل درست دارد: Il est ingénieur **یا** C'est un ingénieur. ولی «Il est un ingénieur» غلط است؛ این اشتباه از ترجمه‌ی کلمه‌به‌کلمه‌ی انگلیسی (He is an engineer) می‌آید.\n\n(un برای اسم مذکر و une برای اسم مؤنث است؛ در درس ۴ کامل می‌بینی.)\n\nبرای پرسیدن «این کیست؟» می‌گوییم **Qui est-ce ?** و جواب همیشه با C'est شروع می‌شود.",
+      "title": {
+        "fr": "C'est ou il est ?",
+        "fa": "c'est یا il est / elle est؟"
+      },
+      "explain": "**دو راه برای گفتن «او ... است»**\nفرانسوی‌ها برای معرفی یک نفر دو ساختار دارند: **c'est** و **il est / elle est**. هر دو را می‌شود «او ... است» یا «این ... است» ترجمه کرد، اما بعد از هرکدام نوع دیگری از کلمه می‌آید. فارسی و انگلیسی این فرق را ندارند و برای همین این مبحث برای ما کمی سخت است. قانون کلی: بعد از **c'est** معمولاً یک «اسم» می‌آید و بعد از **il est / elle est** یک «صفت» یا شغلِ تنها. c'est برای مرد و زن یکی است؛ اما il برای مرد است و elle برای زن.\n\n**چه وقت c'est؟**\n**C'est** را در این موارد به کار ببر:\n• جلوی اسم خاص: C'est Sara.\n• جلوی اسمی که un، une یا mon دارد: C'est un médecin، C'est une étudiante، C'est mon professeur. (un و une یعنی «یک»؛ un برای اسم مذکر است و une برای اسم مؤنث. mon یعنی «مالِ من». این‌ها را در درس ۴ کامل می‌بینی.)\n• در جواب **Qui est-ce ?** یعنی «این کیست؟». اما Qui êtes-vous ? یعنی «شما چه کسی هستید؟».\nپس اگر بعد از جای خالی اسم خاص، un، une یا mon دیدی، جواب c'est است.\n\n**چه وقت il est / elle est؟**\n**Il est / Elle est** را جلوی کلمهٔ بدون un و une به کار ببر:\n• ملیت: Il est québécois. Elle est française.\n• شغلِ تنها: Il est médecin. Elle est professeure de français.\nبرای انتخاب بین il و elle به آدمی که درباره‌اش حرف می‌زنی نگاه کن: Hugo ← il est، Julie ← elle est. پس «او مهندس است» دو شکل درست دارد: Il est ingénieur یا C'est un ingénieur. اما وقتی بعد از شغل صفتی مثل ملیت هم بیاید، c'est un یا c'est une به کار ببر: C'est un médecin canadien.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nرایج‌ترین اشتباه، ترجمهٔ کلمه‌به‌کلمه از انگلیسی است: He is an engineer ← Il est un ingénieur. این جمله در فرانسه غلط است! یا un را بردار (Il est ingénieur) یا il est را به c'est تبدیل کن (C'est un ingénieur). اشتباه دوم برعکس است: C'est professeur، یعنی c'est با شغلی که un ندارد. اشتباه سوم این است که در جواب Qui est-ce ? بگویند Il est Hugo؛ جلوی اسم خاص همیشه c'est می‌آید. خلاصه: اسم با un، une یا mon ← c'est؛ صفت یا شغلِ تنها ← il est / elle est.",
+      "table": [
+        [
+          "C'est + اسم خاص",
+          "C'est Sara.",
+          "این سارا است."
+        ],
+        [
+          "C'est + un / une + اسم",
+          "C'est un médecin.",
+          "او یک پزشک است."
+        ],
+        [
+          "C'est + mon + اسم",
+          "C'est mon professeur.",
+          "این معلم من است."
+        ],
+        [
+          "Il est + ملیت",
+          "Il est québécois.",
+          "او (مرد) کبکی است."
+        ],
+        [
+          "Elle est + شغل بدون un / une",
+          "Elle est médecin.",
+          "او (زن) پزشک است."
+        ],
+        [
+          "Qui est-ce ?",
+          "C'est Hugo.",
+          "این کیست؟ این هوگو است."
+        ]
+      ],
       "examples": [
-        {"fr": "Qui est-ce ? C'est Hugo.", "fa": "این کیست؟ این هوگو است."},
-        {"fr": "Il est québécois. Il est étudiant.", "fa": "او کبکی است. او دانشجو است."},
-        {"fr": "C'est un étudiant québécois.", "fa": "او یک دانشجوی کبکی است."},
-        {"fr": "C'est madame Tremblay. Elle est professeure.", "fa": "این خانم ترامبله است. او معلم است."}
+        {
+          "fr": "Qui est-ce ? C'est Hugo.",
+          "fa": "این کیست؟ این هوگو است."
+        },
+        {
+          "fr": "Il est québécois. Il est étudiant.",
+          "fa": "او کبکی است. او دانشجو است."
+        },
+        {
+          "fr": "C'est un étudiant québécois.",
+          "fa": "او یک دانشجوی کبکی است."
+        },
+        {
+          "fr": "C'est madame Tremblay. Elle est professeure.",
+          "fa": "این خانم ترامبله است. او معلم است."
+        },
+        {
+          "fr": "Il est ingénieur. C'est un ingénieur iranien.",
+          "fa": "او مهندس است. او یک مهندس ایرانی است."
+        },
+        {
+          "fr": "C'est Julie. Elle est canadienne.",
+          "fa": "این ژولی است. او کانادایی است."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il est un ingénieur.",
+          "right": "Il est ingénieur.",
+          "why": "شغل بعد از il est بدون un می‌آید؛ اگر un می‌خواهی، بگو C'est un ingénieur."
+        },
+        {
+          "wrong": "C'est professeur.",
+          "right": "C'est un professeur.",
+          "why": "بعد از c'est اسم با un یا une می‌آید، نه شغلِ تنها."
+        },
+        {
+          "wrong": "Qui est-ce ? Il est Hugo.",
+          "right": "Qui est-ce ? C'est Hugo.",
+          "why": "جلوی اسم خاص و در جواب Qui est-ce ? همیشه c'est می‌آید."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Qui est-ce ? ___ Sara Karimi.", "answer": "C'est", "options": ["Elle est", "C'est", "Il est"], "fa": "این کیست؟ این سارا کریمی است.", "why": "جلوی اسم خاص و در جواب Qui est-ce ? همیشه C'est می‌آید."},
-        {"type": "cloze", "fr": "Julie ? ___ professeure de français.", "answer": "Elle est", "options": ["Elle est", "C'est", "Il est"], "fa": "ژولی؟ او معلم فرانسه است.", "why": "شغلِ بدون حرف تعریف → Elle est. (با C'est باید می‌گفتیم C'est une professeure.)"},
-        {"type": "cloze", "fr": "___ un médecin canadien.", "answer": "C'est", "options": ["Il est", "Elle est", "C'est"], "fa": "او یک پزشک کانادایی است.", "why": "چون اسم با un آمده است، C'est لازم است."},
-        {"type": "cloze", "fr": "Hugo est de Montréal : ___ québécois.", "answer": "il est", "options": ["c'est", "il est", "elle est"], "fa": "هوگو اهل مونترآل است: او کبکی است.", "why": "ملیت صفت است و برای یک آقا با il est می‌آید."},
-        {"type": "cloze", "fr": "C'est Marie. ___ française.", "answer": "Elle est", "options": ["C'est", "Il est", "Elle est"], "fa": "این ماری است. او فرانسوی است.", "why": "française صفتِ مؤنث است → Elle est."},
-        {"type": "cloze", "fr": "___ mon professeur, monsieur Laurent.", "answer": "C'est", "options": ["C'est", "Il est", "Elle est"], "fa": "این معلم من است، آقای لوران.", "why": "جلوی اسمی که mon دارد، C'est می‌آید."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Il est un professeur.", "Il est professeur.", "C'est professeur."], "answer": 1, "why": "شغل بعد از il est بدون un می‌آید. با c'est باید un داشته باشد: C'est un professeur."},
-        {"type": "choice", "q": "«این کیست؟» به فرانسه چه می‌شود؟", "options": ["Qui est-ce ?", "Qui êtes-vous ?", "Comment ça va ?"], "answer": 0, "why": "Qui est-ce ? = این کیست؟ ولی Qui êtes-vous ? یعنی «شما که هستید؟»."},
-        {"type": "order", "fr": "C'est une étudiante iranienne.", "fa": "او یک دانشجوی ایرانی است."},
-        {"type": "order", "fr": "Elle est médecin à Ottawa.", "fa": "او در اتاوا پزشک است."}
+        {
+          "type": "cloze",
+          "fr": "Qui est-ce ? ___ Sara Karimi.",
+          "answer": "C'est",
+          "options": [
+            "Elle est",
+            "C'est",
+            "Il est"
+          ],
+          "fa": "این کیست؟ این سارا کریمی است.",
+          "why": "جلوی اسم خاص و در جواب Qui est-ce ? همیشه C'est می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Julie ? ___ professeure de français.",
+          "answer": "Elle est",
+          "options": [
+            "Elle est",
+            "C'est",
+            "Il est"
+          ],
+          "fa": "ژولی؟ او معلم فرانسه است.",
+          "why": "شغلِ بدون حرف تعریف → Elle est. (با C'est باید می‌گفتیم C'est une professeure.)"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ un médecin canadien.",
+          "answer": "C'est",
+          "options": [
+            "Il est",
+            "Elle est",
+            "C'est"
+          ],
+          "fa": "او یک پزشک کانادایی است.",
+          "why": "چون اسم با un آمده است، C'est لازم است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Hugo est de Montréal : ___ québécois.",
+          "answer": "il est",
+          "options": [
+            "c'est",
+            "il est",
+            "elle est"
+          ],
+          "fa": "هوگو اهل مونترآل است: او کبکی است.",
+          "why": "ملیت صفت است و برای یک آقا با il est می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est Marie. ___ française.",
+          "answer": "Elle est",
+          "options": [
+            "C'est",
+            "Il est",
+            "Elle est"
+          ],
+          "fa": "این ماری است. او فرانسوی است.",
+          "why": "française صفتِ مؤنث است → Elle est."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ mon professeur, monsieur Laurent.",
+          "answer": "C'est",
+          "options": [
+            "C'est",
+            "Il est",
+            "Elle est"
+          ],
+          "fa": "این معلم من است، آقای لوران.",
+          "why": "جلوی اسمی که mon دارد، C'est می‌آید."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Il est un professeur.",
+            "Il est professeur.",
+            "C'est professeur."
+          ],
+          "answer": 1,
+          "why": "شغل بعد از il est بدون un می‌آید. با c'est باید un داشته باشد: C'est un professeur."
+        },
+        {
+          "type": "choice",
+          "q": "«این کیست؟» به فرانسه چه می‌شود؟",
+          "options": [
+            "Qui est-ce ?",
+            "Qui êtes-vous ?",
+            "Comment ça va ?"
+          ],
+          "answer": 0,
+          "why": "Qui est-ce ? یعنی «این کیست؟»، ولی Qui êtes-vous ? یعنی «شما چه کسی هستید؟»."
+        },
+        {
+          "type": "order",
+          "fr": "C'est une étudiante iranienne.",
+          "fa": "او یک دانشجوی ایرانی است."
+        },
+        {
+          "type": "order",
+          "fr": "Elle est médecin à Ottawa.",
+          "fa": "او در اتاوا پزشک است."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "À la soirée d'accueil", "fa": "در مهمانی خوشامدگویی"},
+    "title": {
+      "fr": "À la soirée d'accueil",
+      "fa": "در مهمانی خوشامدگویی"
+    },
     "context": "مرکز محله برای تازه‌واردها یک مهمانی خوشامدگویی گرفته است. سارا آنجا با مارک آشنا می‌شود.",
     "lines": [
-      {"s": "A", "name": "Marc", "fr": "Bonsoir ! Je m'appelle Marc. Et vous ?", "fa": "عصر بخیر! اسم من مارک است. شما؟"},
-      {"s": "B", "name": "Sara", "fr": "Bonsoir, Marc. Je m'appelle Sara. Je suis iranienne.", "fa": "عصر بخیر مارک. اسم من سارا است. من ایرانی هستم."},
-      {"s": "A", "name": "Marc", "fr": "Enchanté, Sara ! Vous êtes étudiante ?", "fa": "خوشوقتم سارا! شما دانشجو هستید؟"},
-      {"s": "B", "name": "Sara", "fr": "Non, je suis ingénieure. Et vous, vous êtes professeur ?", "fa": "نه، من مهندسم. شما چطور، معلم هستید؟"},
-      {"s": "A", "name": "Marc", "fr": "Non, je suis infirmier. Vous parlez très bien français !", "fa": "نه، من پرستارم. شما خیلی خوب فرانسه حرف می‌زنید!"},
-      {"s": "B", "name": "Sara", "fr": "Merci ! Je parle persan, anglais et un peu français. Vous êtes québécois ?", "fa": "ممنون! من فارسی، انگلیسی و کمی فرانسه حرف می‌زنم. شما کبکی هستید؟"},
-      {"s": "A", "name": "Marc", "fr": "Non, je suis français, de Lyon.", "fa": "نه، من فرانسوی‌ام، اهل لیون."},
-      {"s": "B", "name": "Sara", "fr": "Ah, d'accord ! Moi, je suis de Chiraz.", "fa": "آها، که این‌طور! من اهل شیرازم."}
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Bonsoir ! Je m'appelle Marc. Et vous ?",
+        "fa": "عصر بخیر! اسم من مارک است. شما؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Bonsoir, Marc. Je m'appelle Sara. Je suis iranienne.",
+        "fa": "عصر بخیر مارک. اسم من سارا است. من ایرانی هستم."
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Enchanté, Sara ! Vous êtes étudiante ?",
+        "fa": "خوشوقتم سارا! شما دانشجو هستید؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Non, je suis ingénieure. Et vous, vous êtes professeur ?",
+        "fa": "نه، من مهندسم. شما چطور، معلم هستید؟"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Non, je suis infirmier. Vous parlez très bien français !",
+        "fa": "نه، من پرستارم. شما خیلی خوب فرانسه حرف می‌زنید!"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Merci ! Je parle persan, anglais et un peu français. Vous êtes québécois ?",
+        "fa": "ممنون! من فارسی، انگلیسی و کمی فرانسه حرف می‌زنم. شما کبکی هستید؟"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Non, je suis français, de Lyon.",
+        "fa": "نه، من فرانسوی‌ام، اهل لیون."
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Ah, d'accord ! Moi, je suis de Chiraz.",
+        "fa": "آها، که این‌طور! من اهل شیرازم."
+      }
     ],
     "questions": [
-      {"q": "شغل سارا چیست؟", "options": ["دانشجو", "مهندس", "معلم"], "answer": 1, "why": "سارا می‌گوید: «Non, je suis ingénieure»."},
-      {"q": "مارک اهل کدام شهر است؟", "options": ["مونترآل", "شیراز", "لیون"], "answer": 2, "why": "مارک می‌گوید: «je suis français, de Lyon»."},
-      {"q": "سارا به چه زبان‌هایی حرف می‌زند؟", "options": ["فارسی، انگلیسی و کمی فرانسه", "فقط فارسی و انگلیسی", "فقط فرانسه و انگلیسی"], "answer": 0, "why": "می‌گوید: «Je parle persan, anglais et un peu français»."},
-      {"q": "شغل مارک چیست؟", "options": ["معلم", "پرستار", "پزشک"], "answer": 1, "why": "مارک می‌گوید: «je suis infirmier»."}
+      {
+        "q": "شغل سارا چیست؟",
+        "options": [
+          "دانشجو",
+          "مهندس",
+          "معلم"
+        ],
+        "answer": 1,
+        "why": "سارا می‌گوید: «Non, je suis ingénieure»."
+      },
+      {
+        "q": "مارک اهل کدام شهر است؟",
+        "options": [
+          "مونترآل",
+          "شیراز",
+          "لیون"
+        ],
+        "answer": 2,
+        "why": "مارک می‌گوید: «je suis français, de Lyon»."
+      },
+      {
+        "q": "سارا به چه زبان‌هایی حرف می‌زند؟",
+        "options": [
+          "فارسی، انگلیسی و کمی فرانسه",
+          "فقط فارسی و انگلیسی",
+          "فقط فرانسه و انگلیسی"
+        ],
+        "answer": 0,
+        "why": "می‌گوید: «Je parle persan, anglais et un peu français»."
+      },
+      {
+        "q": "شغل مارک چیست؟",
+        "options": [
+          "معلم",
+          "پرستار",
+          "پزشک"
+        ],
+        "answer": 1,
+        "why": "مارک می‌گوید: «je suis infirmier»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Échange de langues", "fa": "تبادل زبان"},
+    "title": {
+      "fr": "Échange de langues",
+      "fa": "تبادل زبان"
+    },
     "kind": "forum",
     "fr": "Échange de langues à Montréal\n\nBonjour ! Je m'appelle Nima Rahimi. Je suis iranien, de Tabriz. Je suis médecin, mais à Montréal, je suis étudiant en français. Je parle persan et anglais, et un peu français.\nLeila est iranienne aussi. Elle est infirmière et elle parle très bien français.\nVous êtes québécois ? Vous parlez français ? Bienvenue dans le groupe !",
     "fa": "تبادل زبان در مونترآل\n\nسلام! اسم من نیما رحیمی است. من ایرانی‌ام، اهل تبریز. پزشک هستم، ولی در مونترآل دانشجوی زبان فرانسه‌ام. فارسی و انگلیسی حرف می‌زنم و کمی هم فرانسه.\nلیلا هم ایرانی است. او پرستار است و خیلی خوب فرانسه حرف می‌زند.\nشما کبکی هستید؟ فرانسه حرف می‌زنید؟ به گروه خوش آمدید!",
     "questions": [
-      {"q": "نیما اهل کجاست؟", "options": ["تهران", "تبریز", "مونترآل"], "answer": 1, "why": "می‌نویسد: «Je suis iranien, de Tabriz»."},
-      {"q": "شغل نیما چیست؟", "options": ["پرستار", "مهندس", "پزشک"], "answer": 2, "why": "می‌نویسد: «Je suis médecin». پرستار (infirmière) لیلا است."},
-      {"q": "چه کسی خیلی خوب فرانسه حرف می‌زند؟", "options": ["لیلا", "نیما", "هیچ‌کدام"], "answer": 0, "why": "«elle parle très bien français» درباره‌ی لیلا است."},
-      {"q": "نیما چقدر فرانسه بلد است؟", "options": ["خیلی خوب", "کمی", "اصلاً بلد نیست"], "answer": 1, "why": "می‌نویسد: «un peu français»؛ un peu یعنی «کمی»."}
+      {
+        "q": "نیما اهل کجاست؟",
+        "options": [
+          "تهران",
+          "تبریز",
+          "مونترآل"
+        ],
+        "answer": 1,
+        "why": "می‌نویسد: «Je suis iranien, de Tabriz»."
+      },
+      {
+        "q": "شغل نیما چیست؟",
+        "options": [
+          "پرستار",
+          "مهندس",
+          "پزشک"
+        ],
+        "answer": 2,
+        "why": "می‌نویسد: «Je suis médecin». پرستار (infirmière) لیلا است."
+      },
+      {
+        "q": "چه کسی خیلی خوب فرانسه حرف می‌زند؟",
+        "options": [
+          "لیلا",
+          "نیما",
+          "هیچ‌کدام"
+        ],
+        "answer": 0,
+        "why": "«elle parle très bien français» درباره‌ی لیلا است."
+      },
+      {
+        "q": "نیما چقدر فرانسه بلد است؟",
+        "options": [
+          "خیلی خوب",
+          "کمی",
+          "اصلاً بلد نیست"
+        ],
+        "answer": 1,
+        "why": "می‌نویسد: «un peu français»؛ un peu یعنی «کمی»."
+      }
     ]
   },
   "pron": {
     "title": "مؤنثی که شنیده می‌شود",
     "explain": "در بسیاری از صفت‌ها و شغل‌ها، حرف بی‌صدای آخرِ شکل مذکر خوانده نمی‌شود، ولی وقتی برای مؤنث e می‌گیرد، همان حرف شنیده می‌شود. خودِ e خوانده نمی‌شود؛ فقط حرف قبلش را «بیدار» می‌کند.\nدر صفت‌هایی مثل iranien، مذکر با صدای تودماغی تمام می‌شود (n تلفظ نمی‌شود)، ولی در مؤنث n کاملاً شنیده می‌شود. با گوش دادن به آخر کلمه می‌فهمی درباره‌ی زن حرف می‌زنند یا مرد.",
     "examples": [
-      {"fr": "français / française", "fa": "«فرانسِه / فرانسِز» — s فقط در مؤنث شنیده می‌شود (با صدای «ز»)"},
-      {"fr": "étudiant / étudiante", "fa": "«اِتودیان / اِتودیانت» — t فقط در مؤنث شنیده می‌شود"},
-      {"fr": "iranien / iranienne", "fa": "«ایرانیَن (تودماغی) / ایرانیِن» — n فقط در مؤنث شنیده می‌شود"},
-      {"fr": "québécois / québécoise", "fa": "«کِبِکوا / کِبِکواز»"}
+      {
+        "fr": "français / française",
+        "fa": "«فرانسِه / فرانسِز» — s فقط در مؤنث شنیده می‌شود (با صدای «ز»)"
+      },
+      {
+        "fr": "étudiant / étudiante",
+        "fa": "«اِتودیان / اِتودیانت» — t فقط در مؤنث شنیده می‌شود"
+      },
+      {
+        "fr": "iranien / iranienne",
+        "fa": "«ایرانیَن (تودماغی) / ایرانیِن» — n فقط در مؤنث شنیده می‌شود"
+      },
+      {
+        "fr": "québécois / québécoise",
+        "fa": "«کِبِکوا / کِبِکواز»"
+      }
     ]
   },
   "writing": {
     "prompt": "در ۳ تا ۴ جمله خودت را معرفی کن: اسم، ملیت و شهر، شغل، و زبان‌هایی که حرف می‌زنی.",
     "minWords": 12,
     "model": "Bonjour ! Je m'appelle Sara. Je suis iranienne, de Chiraz. Je suis ingénieure. Je parle persan, anglais et un peu français.",
-    "checklist": ["ملیتم را با شکل درست (مذکر یا مؤنث) نوشتم", "قبل از شغلم un / une نگذاشتم", "ملیت را با حرف کوچک نوشتم", "از Je parle برای زبان‌ها استفاده کردم"]
+    "checklist": [
+      "ملیتم را با شکل درست (مذکر یا مؤنث) نوشتم",
+      "قبل از شغلم un / une نگذاشتم",
+      "ملیت را با حرف کوچک نوشتم",
+      "از Je parle برای زبان‌ها استفاده کردم"
+    ]
   },
   "speaking": {
     "prompt": "یک دوست یا هم‌کلاسی را معرفی کن: کیست، اهل کجاست، شغلش چیست و به چه زبانی حرف می‌زند.",
     "model": "C'est Marc. Il est français, de Lyon. Il est infirmier. Il parle français et un peu anglais.",
-    "hints": ["C'est ...", "Il est ... / Elle est ...", "Il parle ... / Elle parle ..."]
+    "hints": [
+      "C'est ...",
+      "Il est ... / Elle est ...",
+      "Il parle ... / Elle parle ..."
+    ]
   },
   "tefTip": "در آزمون شفاهی و در همه‌ی فرم‌های اداری کانادا باید ملیت و شغلت را بی‌اشتباه بگویی. از همین حالا عادت کن شغل را بدون un بگویی (Je suis ingénieur) و شکل مذکر یا مؤنث صفت را درست انتخاب کنی؛ این دو اشتباه خیلی زود به گوش آزمونگر می‌رسد."
 }

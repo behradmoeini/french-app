@@ -3,169 +3,995 @@
   "level": "A1",
   "order": 10,
   "emoji": "🏠",
-  "title": {"fr": "Chez moi", "fa": "خانه‌ی من", "en": "My home"},
+  "title": {
+    "fr": "Chez moi",
+    "fa": "خانه‌ی من",
+    "en": "My home"
+  },
   "goals": [
     "خانه یا آپارتمانم را توصیف کنم (اتاق‌ها و وسایل)",
     "بگویم هر چیز کجاست (sur، sous، dans، à côté de ...)",
     "صفت را در جای درست و با شکل درست به کار ببرم"
   ],
   "vocab": [
-    {"fr": "l'appartement", "fa": "آپارتمان", "en": "apartment", "pos": "n", "g": "m", "ex": {"fr": "Mon appartement est près du métro.", "fa": "آپارتمان من نزدیک مترو است."}, "note": "مذکر است: un appartement. t آخر خوانده نمی‌شود و en تودماغی است."},
-    {"fr": "la pièce", "fa": "اتاق (هر فضای خانه)", "en": "room", "pos": "n", "g": "f", "ex": {"fr": "Mon appartement a trois pièces.", "fa": "آپارتمان من سه اتاق دارد."}, "note": "هر فضای خانه یک pièce است؛ la chambre فقط اتاق خواب است."},
-    {"fr": "la chambre", "fa": "اتاق خواب", "en": "bedroom", "pos": "n", "g": "f", "ex": {"fr": "Ma chambre est petite mais claire.", "fa": "اتاق خوابم کوچک ولی روشن است."}, "note": "فقط اتاقی که در آن می‌خوابی؛ برای «اتاق» به‌طور کلی بگو la pièce."},
-    {"fr": "le salon", "fa": "اتاق نشیمن؛ پذیرایی", "en": "living room", "pos": "n", "g": "m", "ex": {"fr": "Nous regardons la télé dans le salon.", "fa": "ما در نشیمن تلویزیون تماشا می‌کنیم."}, "note": "در فارسی «سالن» می‌گوییم؛ در فرانسه on تودماغی است و n خوانده نمی‌شود."},
-    {"fr": "la cuisine", "fa": "آشپزخانه", "en": "kitchen", "pos": "n", "g": "f", "ex": {"fr": "Il y a une grande table dans la cuisine.", "fa": "در آشپزخانه یک میز بزرگ هست."}, "note": "معنی «آشپزی» هم می‌دهد: faire la cuisine = آشپزی کردن."},
-    {"fr": "la salle de bain", "fa": "حمام", "en": "bathroom", "pos": "n", "g": "f", "ex": {"fr": "La salle de bain est à côté de la chambre.", "fa": "حمام کنار اتاق خواب است."}, "note": "دستشویی = les toilettes (همیشه جمع)."},
-    {"fr": "la douche", "fa": "دوش", "en": "shower", "pos": "n", "g": "f", "ex": {"fr": "Il y a une douche, mais pas de bain.", "fa": "دوش هست، ولی وان نیست."}, "note": "همان «دوش» فارسی است. ch در فرانسه همیشه «ش» خوانده می‌شود."},
-    {"fr": "l'étage", "fa": "طبقه", "en": "floor; storey", "pos": "n", "g": "m", "ex": {"fr": "Mon appartement est au deuxième étage.", "fa": "آپارتمان من در طبقه‌ی دوم است."}, "note": "مذکر است. premier، deuxième، troisième = اول، دوم، سوم. در کبک le premier étage معمولاً همان طبقه‌ی همکف است."},
-    {"fr": "l'escalier", "fa": "پله؛ راه‌پله", "en": "stairs; staircase", "pos": "n", "g": "m", "ex": {"fr": "Je prends l'escalier, pas l'ascenseur.", "fa": "من از پله می‌روم، نه با آسانسور."}, "note": "r آخر خوانده نمی‌شود. خانه‌های مونترآل به پله‌های بیرونی‌شان معروف‌اند."},
-    {"fr": "l'ascenseur", "fa": "آسانسور", "en": "elevator", "pos": "n", "g": "m", "ex": {"fr": "Il n'y a pas d'ascenseur ici.", "fa": "اینجا آسانسور نیست."}, "note": "«آسانسور» فارسی از همین کلمه آمده؛ sc اینجا «س» خوانده می‌شود."},
-    {"fr": "le balcon", "fa": "بالکن", "en": "balcony", "pos": "n", "g": "m", "ex": {"fr": "Le dimanche, nous mangeons sur le balcon.", "fa": "یکشنبه‌ها در بالکن غذا می‌خوریم."}, "note": "همان «بالکن»، ولی on تودماغی است و n خوانده نمی‌شود."},
-    {"fr": "la porte", "fa": "در", "en": "door", "pos": "n", "g": "f", "ex": {"fr": "La porte de ma chambre est blanche.", "fa": "درِ اتاق خوابم سفید است."}},
-    {"fr": "la fenêtre", "fa": "پنجره", "en": "window", "pos": "n", "g": "f", "ex": {"fr": "Il y a deux grandes fenêtres dans le salon.", "fa": "نشیمن دو پنجره‌ی بزرگ دارد."}},
-    {"fr": "le meuble", "fa": "وسیله‌ی خانه (میز، تخت، کمد ...)؛ مبلمان", "en": "piece of furniture", "pos": "n", "g": "m", "ex": {"fr": "Je voudrais acheter des meubles.", "fa": "می‌خواستم وسایل خانه بخرم."}, "note": "«مبل» فارسی از همین کلمه است، ولی در فرانسه به هر وسیله‌ای (میز، تخت، کمد) meuble می‌گویند. مبل راحتی = le canapé."},
-    {"fr": "le lit", "fa": "تخت", "en": "bed", "pos": "n", "g": "m", "ex": {"fr": "Mon lit est sous la fenêtre.", "fa": "تخت من زیر پنجره است."}, "note": "t خوانده نمی‌شود: «لی»."},
-    {"fr": "la table", "fa": "میز", "en": "table", "pos": "n", "g": "f", "ex": {"fr": "Le pain est sur la table.", "fa": "نان روی میز است."}},
-    {"fr": "la chaise", "fa": "صندلی", "en": "chair", "pos": "n", "g": "f", "ex": {"fr": "Il y a quatre chaises dans la cuisine.", "fa": "در آشپزخانه چهار صندلی هست."}, "note": "s بین دو حرف صدادار «ز» خوانده می‌شود: «شِز»."},
-    {"fr": "le canapé", "fa": "کاناپه؛ مبل راحتی", "en": "sofa", "pos": "n", "g": "m", "ex": {"fr": "Le chat est sous le canapé.", "fa": "گربه زیر کاناپه است."}, "note": "همان «کاناپه». در کبک le divan و le sofa هم می‌گویند."},
-    {"fr": "le frigo", "fa": "یخچال", "en": "fridge", "pos": "n", "g": "m", "ex": {"fr": "Il y a du lait dans le frigo.", "fa": "در یخچال شیر هست."}, "note": "شکل کوتاه و روزمره‌ی le réfrigérateur."},
-    {"fr": "le chauffage", "fa": "شوفاژ؛ گرمایش", "en": "heating", "pos": "n", "g": "m", "ex": {"fr": "Il n'y a pas de chauffage dans le garage.", "fa": "در گاراژ گرمایش نیست."}, "note": "«شوفاژ» فارسی از همین کلمه است. کلمه‌هایی که به age ختم می‌شوند معمولاً مذکرند."},
-    {"fr": "sur", "fa": "روی", "en": "on", "pos": "prep", "ex": {"fr": "Il y a un livre sur la chaise.", "fa": "روی صندلی یک کتاب هست."}, "note": "با u فرانسوی (لب‌ها غنچه، زبان جلو). با sous (زیر) اشتباه نشود!"},
-    {"fr": "sous", "fa": "زیر", "en": "under", "pos": "prep", "ex": {"fr": "Les chaussures sont sous la chaise.", "fa": "کفش‌ها زیر صندلی‌اند."}, "note": "s آخر خوانده نمی‌شود: «سو» با «او»ی معمولی."},
-    {"fr": "nouveau", "fa": "نو؛ جدید", "en": "new", "pos": "adj", "ex": {"fr": "J'adore mon nouvel appartement.", "fa": "من عاشق آپارتمان جدیدم هستم."}, "note": "قبل از اسم می‌آید. مؤنث: nouvelle. جلوی اسم مذکری که با حرف صدادار شروع می‌شود: nouvel. جمع: nouveaux."},
-    {"fr": "clair", "fa": "روشن؛ پرنور", "en": "bright; light", "pos": "adj", "ex": {"fr": "Le salon est grand et très clair.", "fa": "نشیمن بزرگ و خیلی روشن است."}, "note": "مؤنث: claire. متضاد: sombre (تاریک)."}
+    {
+      "fr": "l'appartement",
+      "fa": "آپارتمان",
+      "en": "apartment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon appartement est près du métro.",
+        "fa": "آپارتمان من نزدیک مترو است."
+      },
+      "note": "مذکر است: un appartement. t آخر خوانده نمی‌شود و en تودماغی است."
+    },
+    {
+      "fr": "la pièce",
+      "fa": "اتاق (هر فضای خانه)",
+      "en": "room",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon appartement a trois pièces.",
+        "fa": "آپارتمان من سه اتاق دارد."
+      },
+      "note": "هر فضای خانه یک pièce است؛ la chambre فقط اتاق خواب است."
+    },
+    {
+      "fr": "la chambre",
+      "fa": "اتاق خواب",
+      "en": "bedroom",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma chambre est petite mais claire.",
+        "fa": "اتاق خوابم کوچک ولی روشن است."
+      },
+      "note": "فقط اتاقی که در آن می‌خوابی؛ برای «اتاق» به‌طور کلی بگو la pièce."
+    },
+    {
+      "fr": "le salon",
+      "fa": "اتاق نشیمن؛ پذیرایی",
+      "en": "living room",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous regardons la télé dans le salon.",
+        "fa": "ما در نشیمن تلویزیون تماشا می‌کنیم."
+      },
+      "note": "در فارسی «سالن» می‌گوییم؛ در فرانسه on تودماغی است و n خوانده نمی‌شود."
+    },
+    {
+      "fr": "la cuisine",
+      "fa": "آشپزخانه",
+      "en": "kitchen",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a une grande table dans la cuisine.",
+        "fa": "در آشپزخانه یک میز بزرگ هست."
+      },
+      "note": "معنی «آشپزی» هم می‌دهد: faire la cuisine = آشپزی کردن."
+    },
+    {
+      "fr": "la salle de bain",
+      "fa": "حمام",
+      "en": "bathroom",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La salle de bain est à côté de la chambre.",
+        "fa": "حمام کنار اتاق خواب است."
+      },
+      "note": "دستشویی = les toilettes (همیشه جمع)."
+    },
+    {
+      "fr": "la douche",
+      "fa": "دوش",
+      "en": "shower",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a une douche, mais pas de bain.",
+        "fa": "دوش هست، ولی وان نیست."
+      },
+      "note": "همان «دوش» فارسی است. ch در فرانسه همیشه «ش» خوانده می‌شود."
+    },
+    {
+      "fr": "l'étage",
+      "fa": "طبقه",
+      "en": "floor; storey",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon appartement est au deuxième étage.",
+        "fa": "آپارتمان من در طبقه‌ی دوم است."
+      },
+      "note": "مذکر است. premier، deuxième، troisième = اول، دوم، سوم. در کبک le premier étage معمولاً همان طبقه‌ی همکف است."
+    },
+    {
+      "fr": "l'escalier",
+      "fa": "پله؛ راه‌پله",
+      "en": "stairs; staircase",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends l'escalier, pas l'ascenseur.",
+        "fa": "من از پله می‌روم، نه با آسانسور."
+      },
+      "note": "r آخر خوانده نمی‌شود. خانه‌های مونترآل به پله‌های بیرونی‌شان معروف‌اند."
+    },
+    {
+      "fr": "l'ascenseur",
+      "fa": "آسانسور",
+      "en": "elevator",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il n'y a pas d'ascenseur ici.",
+        "fa": "اینجا آسانسور نیست."
+      },
+      "note": "«آسانسور» فارسی از همین کلمه آمده؛ sc اینجا «س» خوانده می‌شود."
+    },
+    {
+      "fr": "le balcon",
+      "fa": "بالکن",
+      "en": "balcony",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le dimanche, nous mangeons sur le balcon.",
+        "fa": "یکشنبه‌ها در بالکن غذا می‌خوریم."
+      },
+      "note": "همان «بالکن»، ولی on تودماغی است و n خوانده نمی‌شود."
+    },
+    {
+      "fr": "la porte",
+      "fa": "در",
+      "en": "door",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La porte de ma chambre est blanche.",
+        "fa": "درِ اتاق خوابم سفید است."
+      }
+    },
+    {
+      "fr": "la fenêtre",
+      "fa": "پنجره",
+      "en": "window",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a deux grandes fenêtres dans le salon.",
+        "fa": "نشیمن دو پنجره‌ی بزرگ دارد."
+      }
+    },
+    {
+      "fr": "le meuble",
+      "fa": "وسیله‌ی خانه (میز، تخت، کمد ...)؛ مبلمان",
+      "en": "piece of furniture",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais acheter des meubles.",
+        "fa": "می‌خواستم وسایل خانه بخرم."
+      },
+      "note": "«مبل» فارسی از همین کلمه است، ولی در فرانسه به هر وسیله‌ای (میز، تخت، کمد) meuble می‌گویند. مبل راحتی = le canapé."
+    },
+    {
+      "fr": "le lit",
+      "fa": "تخت",
+      "en": "bed",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon lit est sous la fenêtre.",
+        "fa": "تخت من زیر پنجره است."
+      },
+      "note": "t خوانده نمی‌شود: «لی»."
+    },
+    {
+      "fr": "la table",
+      "fa": "میز",
+      "en": "table",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le pain est sur la table.",
+        "fa": "نان روی میز است."
+      }
+    },
+    {
+      "fr": "la chaise",
+      "fa": "صندلی",
+      "en": "chair",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a quatre chaises dans la cuisine.",
+        "fa": "در آشپزخانه چهار صندلی هست."
+      },
+      "note": "s بین دو حرف صدادار «ز» خوانده می‌شود: «شِز»."
+    },
+    {
+      "fr": "le canapé",
+      "fa": "کاناپه؛ مبل راحتی",
+      "en": "sofa",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le chat est sous le canapé.",
+        "fa": "گربه زیر کاناپه است."
+      },
+      "note": "همان «کاناپه». در کبک le divan و le sofa هم می‌گویند."
+    },
+    {
+      "fr": "le frigo",
+      "fa": "یخچال",
+      "en": "fridge",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a du lait dans le frigo.",
+        "fa": "در یخچال شیر هست."
+      },
+      "note": "شکل کوتاه و روزمره‌ی le réfrigérateur."
+    },
+    {
+      "fr": "le chauffage",
+      "fa": "شوفاژ؛ گرمایش",
+      "en": "heating",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il n'y a pas de chauffage dans le garage.",
+        "fa": "در گاراژ گرمایش نیست."
+      },
+      "note": "«شوفاژ» فارسی از همین کلمه است. کلمه‌هایی که به age ختم می‌شوند معمولاً مذکرند."
+    },
+    {
+      "fr": "sur",
+      "fa": "روی",
+      "en": "on",
+      "pos": "prep",
+      "ex": {
+        "fr": "Il y a un livre sur la chaise.",
+        "fa": "روی صندلی یک کتاب هست."
+      },
+      "note": "با u فرانسوی (لب‌ها غنچه، زبان جلو). با sous (زیر) اشتباه نشود!"
+    },
+    {
+      "fr": "sous",
+      "fa": "زیر",
+      "en": "under",
+      "pos": "prep",
+      "ex": {
+        "fr": "Les chaussures sont sous la chaise.",
+        "fa": "کفش‌ها زیر صندلی‌اند."
+      },
+      "note": "s آخر خوانده نمی‌شود: «سو» با «او»ی معمولی."
+    },
+    {
+      "fr": "nouveau",
+      "fa": "نو؛ جدید",
+      "en": "new",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'adore mon nouvel appartement.",
+        "fa": "من عاشق آپارتمان جدیدم هستم."
+      },
+      "note": "قبل از اسم می‌آید. مؤنث: nouvelle. جلوی اسم مذکری که با حرف صدادار شروع می‌شود: nouvel. جمع: nouveaux."
+    },
+    {
+      "fr": "clair",
+      "fa": "روشن؛ پرنور",
+      "en": "bright; light",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le salon est grand et très clair.",
+        "fa": "نشیمن بزرگ و خیلی روشن است."
+      },
+      "note": "مؤنث: claire. متضاد: sombre (تاریک)."
+    }
   ],
   "phrases": [
-    {"fr": "J'habite dans un petit appartement.", "fa": "من در یک آپارتمان کوچک زندگی می‌کنم.", "en": "I live in a small apartment."},
-    {"fr": "Il y a deux chambres et un salon.", "fa": "دو اتاق خواب و یک نشیمن دارد.", "en": "There are two bedrooms and a living room."},
-    {"fr": "La cuisine est à côté du salon.", "fa": "آشپزخانه کنار نشیمن است.", "en": "The kitchen is next to the living room."},
-    {"fr": "Ma chambre est grande et claire.", "fa": "اتاق خوابم بزرگ و روشن است.", "en": "My bedroom is big and bright."},
-    {"fr": "Où sont les toilettes ?", "fa": "دستشویی کجاست؟", "en": "Where is the toilet?"},
-    {"fr": "Le chat est sous la table.", "fa": "گربه زیر میز است.", "en": "The cat is under the table."},
-    {"fr": "Mon téléphone est sur le lit.", "fa": "تلفنم روی تخت است.", "en": "My phone is on the bed."},
-    {"fr": "C'est au deuxième étage.", "fa": "طبقه‌ی دوم است.", "en": "It's on the second floor."},
-    {"fr": "Il n'y a pas d'ascenseur.", "fa": "آسانسور ندارد.", "en": "There is no elevator."},
-    {"fr": "J'ai un nouveau canapé.", "fa": "یک کاناپه‌ی نو دارم.", "en": "I have a new sofa."},
-    {"fr": "C'est un bel appartement.", "fa": "آپارتمان قشنگی است.", "en": "It's a beautiful apartment."},
-    {"fr": "Bienvenue chez moi !", "fa": "به خانه‌ی من خوش آمدی!", "en": "Welcome to my place!"}
+    {
+      "fr": "J'habite dans un petit appartement.",
+      "fa": "من در یک آپارتمان کوچک زندگی می‌کنم.",
+      "en": "I live in a small apartment."
+    },
+    {
+      "fr": "Il y a deux chambres et un salon.",
+      "fa": "دو اتاق خواب و یک نشیمن دارد.",
+      "en": "There are two bedrooms and a living room."
+    },
+    {
+      "fr": "La cuisine est à côté du salon.",
+      "fa": "آشپزخانه کنار نشیمن است.",
+      "en": "The kitchen is next to the living room."
+    },
+    {
+      "fr": "Ma chambre est grande et claire.",
+      "fa": "اتاق خوابم بزرگ و روشن است.",
+      "en": "My bedroom is big and bright."
+    },
+    {
+      "fr": "Où sont les toilettes ?",
+      "fa": "دستشویی کجاست؟",
+      "en": "Where is the toilet?"
+    },
+    {
+      "fr": "Le chat est sous la table.",
+      "fa": "گربه زیر میز است.",
+      "en": "The cat is under the table."
+    },
+    {
+      "fr": "Mon téléphone est sur le lit.",
+      "fa": "تلفنم روی تخت است.",
+      "en": "My phone is on the bed."
+    },
+    {
+      "fr": "C'est au deuxième étage.",
+      "fa": "طبقه‌ی دوم است.",
+      "en": "It's on the second floor."
+    },
+    {
+      "fr": "Il n'y a pas d'ascenseur.",
+      "fa": "آسانسور ندارد.",
+      "en": "There is no elevator."
+    },
+    {
+      "fr": "J'ai un nouveau canapé.",
+      "fa": "یک کاناپه‌ی نو دارم.",
+      "en": "I have a new sofa."
+    },
+    {
+      "fr": "C'est un bel appartement.",
+      "fa": "آپارتمان قشنگی است.",
+      "en": "It's a beautiful apartment."
+    },
+    {
+      "fr": "Bienvenue chez moi !",
+      "fa": "به خانه‌ی من خوش آمدی!",
+      "en": "Welcome to my place!"
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Les prépositions de lieu", "fa": "حرف‌های اضافه‌ی مکان در خانه"},
-      "explain": "برای گفتن جای چیزها، حرف اضافه **قبل** از اسم می‌آید و اسم حتماً حرف تعریف می‌خواهد: sur **la** table، نه sur table.\n\n**dans** = در، داخلِ · **sur** = روی · **sous** = زیر · **devant** = جلوی · **derrière** = پشتِ · **entre** = بینِ\n\nچند حرف اضافه با **de** ساخته می‌شوند: **à côté de** (کنارِ)، **en face de** (روبه‌روی)، **au-dessus de** (بالای)، **au milieu de** (وسطِ). مواظب ترکیب de با حرف تعریف باش: de + le = **du** و de + les = **des**؛ اما de la و de l' تغییر نمی‌کنند:\nà côté **du** lit · en face **de la** porte · au-dessus **des** chaises\n\nدر فارسی کسره‌ی اضافه داریم (رویِ میز)، اما بعد از sur، sous و dans هیچ de نمی‌آید: sur la table.\n\nبرای پرسیدن: **Où est ... ?** و برای جمع: **Où sont ... ?**",
+      "title": {
+        "fr": "Les prépositions de lieu",
+        "fa": "حرف‌های اضافه‌ی مکان در خانه"
+      },
+      "explain": "**کاربرد**\nبرای گفتن جای آدم‌ها و چیزها در خانه از حرف‌های اضافه‌ی مکان استفاده می‌کنیم؛ مثلاً در جواب **Où est le lit ?** (تخت کجاست؟) یا برای جمع **Où sont les chaises ?** (صندلی‌ها کجا هستند؟). ساختار جمله ساده است: چیز + فعل être + حرف اضافه + حرف تعریف + اسم: Le frigo est **dans** la cuisine. حرف اضافه مثل فارسی **قبل** از اسم می‌آید (رویِ میز). نکته‌ی مهم: در فرانسه بعد از حرف اضافه، اسم تقریباً همیشه حرف تعریف (le، la، l'، les) یا صفت ملکی (mon، ma، mes) می‌خواهد: sur **la** table، نه sur table.\n\n**حرف‌های اضافه‌ی ساده (بدون de)**\nاین شش حرف اضافه مستقیم به حرف تعریف می‌چسبند و هیچ de نمی‌گیرند:\n**dans** = داخلِ، در · **sur** = رویِ · **sous** = زیرِ · **devant** = جلویِ · **derrière** = پشتِ · **entre** = بینِ\nمثال: dans le frigo، sur la table، sous le lit، devant la porte، derrière le canapé. entre دو چیز را به هم وصل می‌کند و بین آن دو et می‌آید: entre le lit **et** la fenêtre. sur و sous را با هم تمرین کن تا جابه‌جا نشوند: sur یعنی «بالا و روی چیزی» و sous یعنی «پایین و زیر چیزی».\n\n**حرف‌های اضافه‌ی چندکلمه‌ای (با de)**\nچهار حرف اضافه به **de** ختم می‌شوند: **à côté de** (کنارِ)، **en face de** (روبه‌رویِ)، **au-dessus de** (بالایِ)، **au milieu de** (وسطِ). این de با حرف تعریفِ بعدی ترکیب می‌شود:\nde + le = **du** ← à côté **du** lit\nde + les = **des** ← à côté **des** chambres\nde + la = **de la** (بدون تغییر) ← en face **de la** fenêtre\nde + l' = **de l'** (بدون تغییر) ← en face **de l'**ascenseur\nهیچ‌وقت «de le» یا «de les» نگو؛ این دو همیشه به du و des تبدیل می‌شوند. پس اول جنس و تعداد اسم را پیدا کن، بعد شکل درست de را انتخاب کن.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nدر فارسی بعد از همه‌ی این کلمه‌ها کسره‌ی اضافه می‌آید (رویِ میز، کنارِ تخت)، برای همین بعضی‌ها بعد از sur یا dans هم de می‌گذارند. «sur de la table» غلط است. قاعده‌ی ساده: فقط آن چهار حرف اضافه‌ی چندکلمه‌ای de دارند؛ dans، sur، sous، devant، derrière و entre هرگز de نمی‌گیرند. اشتباه دوم برعکس است: جا انداختن de بعد از à côté یا en face («à côté la fenêtre»). اشتباه سوم حذف حرف تعریف است («sur table»). پیش از گفتن جمله از خودت بپرس: این حرف اضافه de دارد یا نه؟ اسم مذکر است، مؤنث یا جمع؟",
       "table": [
-        ["dans", "dans le frigo", "در یخچال"],
-        ["sur", "sur la table", "روی میز"],
-        ["sous", "sous le lit", "زیر تخت"],
-        ["devant", "devant la porte", "جلوی در"],
-        ["derrière", "derrière le canapé", "پشت کاناپه"],
-        ["entre", "entre le lit et la fenêtre", "بین تخت و پنجره"],
-        ["à côté de", "à côté du salon", "کنار نشیمن"],
-        ["au-dessus de", "au-dessus du lit", "بالای تخت"]
+        [
+          "dans",
+          "dans le frigo",
+          "در یخچال"
+        ],
+        [
+          "sur",
+          "sur la table",
+          "روی میز"
+        ],
+        [
+          "sous",
+          "sous le lit",
+          "زیر تخت"
+        ],
+        [
+          "devant",
+          "devant la porte",
+          "جلوی در"
+        ],
+        [
+          "derrière",
+          "derrière le canapé",
+          "پشت کاناپه"
+        ],
+        [
+          "entre ... et ...",
+          "entre le lit et la fenêtre",
+          "بین تخت و پنجره"
+        ],
+        [
+          "à côté de + le = du",
+          "à côté du salon",
+          "کنار نشیمن"
+        ],
+        [
+          "à côté de + les = des",
+          "à côté des chambres",
+          "کنار اتاق‌خواب‌ها"
+        ],
+        [
+          "en face de + la",
+          "en face de la fenêtre",
+          "روبه‌روی پنجره"
+        ],
+        [
+          "en face de + l'",
+          "en face de l'ascenseur",
+          "روبه‌روی آسانسور"
+        ],
+        [
+          "au-dessus de",
+          "au-dessus du lit",
+          "بالای تخت"
+        ],
+        [
+          "au milieu de",
+          "au milieu de la pièce",
+          "وسط اتاق"
+        ]
       ],
       "examples": [
-        {"fr": "Le lait est dans le frigo.", "fa": "شیر در یخچال است."},
-        {"fr": "La lampe est au-dessus de la table.", "fa": "چراغ بالای میز است."},
-        {"fr": "La salle de bain est entre la chambre et la cuisine.", "fa": "حمام بین اتاق خواب و آشپزخانه است."},
-        {"fr": "Où sont mes chaussures ? Sous le lit !", "fa": "کفش‌هایم کجاست؟ زیر تخت!"}
+        {
+          "fr": "Le lait est dans le frigo.",
+          "fa": "شیر در یخچال است."
+        },
+        {
+          "fr": "Mon téléphone est sur la table.",
+          "fa": "تلفنم روی میز است."
+        },
+        {
+          "fr": "La salle de bain est entre la chambre et la cuisine.",
+          "fa": "حمام بین اتاق خواب و آشپزخانه است."
+        },
+        {
+          "fr": "La cuisine est à côté du salon.",
+          "fa": "آشپزخانه کنار نشیمن است."
+        },
+        {
+          "fr": "Le canapé est en face de la fenêtre.",
+          "fa": "کاناپه روبه‌روی پنجره است."
+        },
+        {
+          "fr": "Les toilettes sont à côté des chambres.",
+          "fa": "دستشویی کنار اتاق‌خواب‌هاست."
+        },
+        {
+          "fr": "La table est au milieu de la pièce.",
+          "fa": "میز وسط اتاق است."
+        },
+        {
+          "fr": "Où sont mes chaussures ? Sous le lit !",
+          "fa": "کفش‌هایم کجاست؟ زیر تخت!"
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Le lait est ___ le frigo.", "answer": "dans", "options": ["dans", "à côté", "en face", "au-dessus"], "fa": "شیر در یخچال است.", "why": "«داخلِ» = dans؛ سه گزینه‌ی دیگر بدون de کامل نیستند."},
-        {"type": "cloze", "fr": "La cuisine est à côté ___ salon.", "answer": "du", "options": ["du", "de la", "de", "des"], "fa": "آشپزخانه کنار نشیمن است.", "why": "salon مذکر است: de + le = du."},
-        {"type": "cloze", "fr": "Le canapé est en face ___ fenêtre.", "answer": "de la", "options": ["de la", "du", "des", "la"], "fa": "کاناپه روبه‌روی پنجره است.", "why": "fenêtre مؤنث است و de la تغییر نمی‌کند."},
-        {"type": "cloze", "fr": "Les toilettes sont à côté ___ chambres.", "answer": "des", "options": ["des", "du", "de la", "les"], "fa": "دستشویی کنار اتاق خواب‌هاست.", "why": "chambres جمع است: de + les = des."},
-        {"type": "cloze", "fr": "Mon téléphone est ___ la table.", "answer": "sur", "options": ["sur", "en face", "au milieu", "à côté"], "fa": "تلفنم روی میز است.", "why": "«رویِ» = sur و بعدش مستقیم حرف تعریف می‌آید؛ بقیه de لازم دارند."},
-        {"type": "choice", "q": "«گربه زیر تخت است» به فرانسه؟", "options": ["Le chat est sur le lit.", "Le chat est sous le lit.", "Le chat est dans le lit."], "answer": 1, "why": "sous یعنی «زیر»؛ sur یعنی «روی» و dans یعنی «داخل»."},
-        {"type": "choice", "q": "کدام درست است؟", "options": ["sur table", "sur de la table", "sur la table"], "answer": 2, "why": "بعد از sur مستقیم حرف تعریف و اسم می‌آید، بدون de."},
-        {"type": "choice", "q": "کدام درست است؟", "options": ["à côté du lit", "à côté de le lit", "à côté le lit"], "answer": 0, "why": "à côté de + le همیشه می‌شود à côté du."},
-        {"type": "order", "fr": "Les toilettes sont à côté de la cuisine.", "fa": "دستشویی کنار آشپزخانه است."},
-        {"type": "order", "fr": "Mes chaussures sont sous le lit.", "fa": "کفش‌هایم زیر تخت است."}
+        {
+          "type": "cloze",
+          "fr": "Le lait est ___ le frigo.",
+          "answer": "dans",
+          "options": [
+            "dans",
+            "à côté",
+            "en face",
+            "au-dessus"
+          ],
+          "fa": "شیر در یخچال است.",
+          "why": "dans («داخلِ») حرف اضافه‌ی ساده است و مستقیم حرف تعریف می‌گیرد؛ سه گزینه‌ی دیگر بدون de کامل نیستند."
+        },
+        {
+          "type": "cloze",
+          "fr": "La cuisine est à côté ___ salon.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de la",
+            "de",
+            "des"
+          ],
+          "fa": "آشپزخانه کنار نشیمن است.",
+          "why": "salon مذکر است و de + le همیشه du می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le canapé est en face ___ fenêtre.",
+          "answer": "de la",
+          "options": [
+            "de la",
+            "du",
+            "des",
+            "la"
+          ],
+          "fa": "کاناپه روبه‌روی پنجره است.",
+          "why": "fenêtre مؤنث است و de + la بدون تغییر می‌ماند: de la."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les toilettes sont à côté ___ chambres.",
+          "answer": "des",
+          "options": [
+            "des",
+            "du",
+            "de la",
+            "les"
+          ],
+          "fa": "دستشویی کنار اتاق خواب‌هاست.",
+          "why": "chambres جمع است و de + les همیشه des می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mon téléphone est ___ la table.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "en face",
+            "au milieu",
+            "à côté"
+          ],
+          "fa": "تلفنم روی میز است.",
+          "why": "«رویِ» = sur، حرف اضافه‌ی ساده‌ای که مستقیم حرف تعریف می‌گیرد؛ بقیه de لازم دارند."
+        },
+        {
+          "type": "choice",
+          "q": "«کفش‌هایم زیر تخت است» به فرانسه؟",
+          "options": [
+            "Mes chaussures sont sur le lit.",
+            "Mes chaussures sont sous le lit.",
+            "Mes chaussures sont dans le lit."
+          ],
+          "answer": 1,
+          "why": "sous یعنی «زیر»؛ sur یعنی «روی» و dans یعنی «داخل»."
+        },
+        {
+          "type": "choice",
+          "q": "کدام درست است؟",
+          "options": [
+            "sur table",
+            "sur de la table",
+            "sur la table"
+          ],
+          "answer": 2,
+          "why": "بعد از sur مستقیم حرف تعریف و اسم می‌آید: نه de لازم است و نه می‌شود حرف تعریف را حذف کرد."
+        },
+        {
+          "type": "choice",
+          "q": "کدام درست است؟",
+          "options": [
+            "à côté du lit",
+            "à côté de le lit",
+            "à côté le lit"
+          ],
+          "answer": 0,
+          "why": "در حرف‌های اضافه‌ی چندکلمه‌ای، de + le همیشه du می‌شود: à côté du lit."
+        },
+        {
+          "type": "order",
+          "fr": "Les toilettes sont à côté de la cuisine.",
+          "fa": "دستشویی کنار آشپزخانه است."
+        },
+        {
+          "type": "order",
+          "fr": "Mes chaussures sont sous le lit.",
+          "fa": "کفش‌هایم زیر تخت است."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Mon téléphone est sur de la table.",
+          "right": "Mon téléphone est sur la table.",
+          "why": "sur جزو حرف‌های اضافه‌ی ساده است و هیچ‌وقت de نمی‌گیرد؛ کسره‌ی فارسی را ترجمه نکن."
+        },
+        {
+          "wrong": "La cuisine est à côté de le salon.",
+          "right": "La cuisine est à côté du salon.",
+          "why": "de + le همیشه به du تبدیل می‌شود."
+        },
+        {
+          "wrong": "Le lit est à côté la fenêtre.",
+          "right": "Le lit est à côté de la fenêtre.",
+          "why": "à côté بدون de کامل نیست: à côté de + اسم."
+        }
       ]
     },
     {
-      "title": {"fr": "La place et l'accord de l'adjectif", "fa": "جای صفت و هماهنگی آن با اسم"},
-      "explain": "دو چیز را باید به خاطر بسپاری.\n\n**۱. جا:** بیشتر صفت‌ها مثل فارسی **بعد** از اسم می‌آیند (رنگ، ملیت و صفت‌های بلند): un canapé **noir**، une table **blanche**، un appartement **moderne**.\nاما چند صفت کوتاه و پرکاربرد **قبل** از اسم می‌آیند: **petit، grand، bon، mauvais، beau، joli، nouveau، vieux، jeune**: une **grande** cuisine، un **petit** salon.\n\n**۲. هماهنگی:** صفت با اسم هم‌جنس و هم‌تعداد می‌شود. مؤنث معمولاً **e** می‌گیرد و جمع **s**: un lit blanc، une porte blanch**e**، des chaises noire**s**. فارسی این را ندارد، پس همیشه جنس اسم را چک کن.\n\nسه صفت بی‌قاعده: beau / belle، nouveau / nouvelle، vieux / vieille. جلوی اسم مذکری که با حرف صدادار شروع می‌شود: **bel**، **nouvel**، **vieil**: un bel appartement.",
+      "title": {
+        "fr": "La place et l'accord de l'adjectif",
+        "fa": "جای صفت و هماهنگی آن با اسم"
+      },
+      "explain": "**صفت کجا می‌آید؟**\nصفت کلمه‌ای است که اسم را توصیف می‌کند: بزرگ، روشن، نو. در فرانسه بیشتر صفت‌ها مثل فارسی **بعد** از اسم می‌آیند؛ به‌خصوص رنگ‌ها، ملیت‌ها و صفت‌های بلند: un canapé **noir**، une table **blanche**، une cuisine **moderne**. اما چند صفت کوتاه و خیلی پرکاربرد **قبل** از اسم می‌آیند: **petit، grand، bon، mauvais، beau، joli، nouveau، vieux، jeune**. مثلاً un **petit** salon، une **grande** cuisine، un **nouveau** canapé. این فهرست کوتاه را حفظ کن؛ هر صفتی که در آن نیست، بعد از اسم می‌نشیند.\n\n**هماهنگی: جنس و تعداد**\nدر فرانسه صفت با اسمش هم‌جنس و هم‌تعداد می‌شود. قاعده‌ی کلی:\nمذکر مفرد: شکل پایه ← un salon **clair**\nمؤنث: یک **e** اضافه می‌شود ← une chambre **claire**\nجمع: یک **s** اضافه می‌شود ← deux canapés **noirs**\nمؤنث جمع: هر دو ← deux chaises **noires**\nاگر صفت خودش به e ختم شود، در مؤنث تغییری نمی‌کند: un salon **moderne**، une cuisine **moderne**. e مؤنث معمولاً حرف بی‌صدای آخر را به صدا درمی‌آورد: grand (گران) ولی grande (گراند). پس جنس هر اسم را همیشه همراه حرف تعریفش یاد بگیر.\n\n**صفت‌های بی‌قاعده**\nچند صفت پرکاربرد از قاعده‌ی کلی پیروی نمی‌کنند:\nblanc ← **blanche**\nbeau ← **belle** (جمع: beaux، belles)\nnouveau ← **nouvelle** (جمع: nouveaux، nouvelles)\nvieux ← **vieille** (جمع: vieux، vieilles)\nنکته‌ی ویژه: وقتی beau، nouveau و vieux **قبل** از اسم مذکر مفردی بیایند که با حرف صدادار (یا h بی‌صدا) شروع می‌شود، شکل دیگری می‌گیرند تا تلفظ روان شود: **bel**، **nouvel**، **vieil**. مثلاً un **bel** appartement، un **nouvel** ascenseur، un **vieil** escalier. تلفظ bel، nouvel و vieil درست مثل belle، nouvelle و vieille است.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nفارسی جنس دستوری ندارد و صفت هیچ‌وقت عوض نمی‌شود (اتاق بزرگ، اتاق‌های بزرگ). برای همین فارسی‌زبان‌ها صفت را معمولاً همیشه مذکر و مفرد می‌گویند: «deux chaises noir». قبل از گفتن صفت دو سؤال بپرس: اسم مذکر است یا مؤنث؟ مفرد است یا جمع؟ اشتباه دوم جای صفت است: چون در فارسی صفت همیشه بعد از اسم است، می‌گویند «une chambre petite»؛ اما petit جزو صفت‌های کوتاهِ قبل از اسم است: une **petite** chambre. اشتباه سوم «un beau appartement» است که باید un **bel** appartement باشد.",
       "table": [
-        ["petit", "petite", "کوچک"],
-        ["grand", "grande", "بزرگ"],
-        ["clair", "claire", "روشن"],
-        ["blanc", "blanche", "سفید"],
-        ["beau / bel", "belle", "زیبا"],
-        ["nouveau / nouvel", "nouvelle", "نو"],
-        ["vieux / vieil", "vieille", "قدیمی؛ پیر"]
+        [
+          "petit · petits",
+          "petite · petites",
+          "کوچک"
+        ],
+        [
+          "grand · grands",
+          "grande · grandes",
+          "بزرگ"
+        ],
+        [
+          "noir · noirs",
+          "noire · noires",
+          "مشکی"
+        ],
+        [
+          "clair · clairs",
+          "claire · claires",
+          "روشن"
+        ],
+        [
+          "moderne · modernes",
+          "moderne · modernes",
+          "مدرن"
+        ],
+        [
+          "blanc · blancs",
+          "blanche · blanches",
+          "سفید"
+        ],
+        [
+          "beau (bel) · beaux",
+          "belle · belles",
+          "زیبا"
+        ],
+        [
+          "nouveau (nouvel) · nouveaux",
+          "nouvelle · nouvelles",
+          "نو، جدید"
+        ],
+        [
+          "vieux (vieil) · vieux",
+          "vieille · vieilles",
+          "قدیمی، پیر"
+        ]
       ],
       "examples": [
-        {"fr": "J'ai une grande chambre et un petit salon.", "fa": "یک اتاق خواب بزرگ و یک نشیمن کوچک دارم."},
-        {"fr": "C'est une cuisine moderne et claire.", "fa": "آشپزخانه‌ای مدرن و روشن است."},
-        {"fr": "Il y a deux chaises noires sur le balcon.", "fa": "در بالکن دو صندلی مشکی هست."},
-        {"fr": "Nous habitons dans un vieil appartement.", "fa": "ما در یک آپارتمان قدیمی زندگی می‌کنیم."}
+        {
+          "fr": "J'ai une grande chambre et un petit salon.",
+          "fa": "یک اتاق خواب بزرگ و یک نشیمن کوچک دارم."
+        },
+        {
+          "fr": "C'est une cuisine moderne et claire.",
+          "fa": "آشپزخانه‌ای مدرن و روشن است."
+        },
+        {
+          "fr": "Il y a deux chaises noires sur le balcon.",
+          "fa": "در بالکن دو صندلی مشکی هست."
+        },
+        {
+          "fr": "La table blanche est dans la cuisine.",
+          "fa": "میز سفید در آشپزخانه است."
+        },
+        {
+          "fr": "J'adore ma nouvelle table.",
+          "fa": "عاشق میز جدیدم هستم."
+        },
+        {
+          "fr": "C'est un bel appartement.",
+          "fa": "آپارتمان قشنگی است."
+        },
+        {
+          "fr": "Nous habitons dans un vieil appartement.",
+          "fa": "ما در یک آپارتمان قدیمی زندگی می‌کنیم."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "J'ai une ___ cuisine.", "answer": "grande", "options": ["grande", "grand", "grands", "grandes"], "fa": "یک آشپزخانه‌ی بزرگ دارم.", "why": "cuisine مؤنث و مفرد است: grande."},
-        {"type": "cloze", "fr": "Il y a deux chaises ___ dans le salon.", "answer": "noires", "options": ["noires", "noir", "noire", "noirs"], "fa": "در نشیمن دو صندلی مشکی هست.", "why": "chaises مؤنث و جمع است: noires."},
-        {"type": "cloze", "fr": "C'est un ___ appartement.", "answer": "bel", "options": ["bel", "beau", "belle", "beaux"], "fa": "آپارتمان قشنگی است.", "why": "appartement مذکر است و با حرف صدادار شروع می‌شود: bel."},
-        {"type": "cloze", "fr": "Ma chambre est ___.", "answer": "claire", "options": ["claire", "clair", "clairs", "claires"], "fa": "اتاق خوابم روشن است.", "why": "chambre مؤنث و مفرد است: claire."},
-        {"type": "cloze", "fr": "J'adore ma ___ table.", "answer": "nouvelle", "options": ["nouvelle", "nouveau", "nouvel", "nouveaux"], "fa": "من عاشق میز جدیدم هستم.", "why": "table مؤنث است: nouvelle."},
-        {"type": "choice", "q": "کدام درست است؟", "options": ["un noir canapé", "un canapé noire", "un canapé noir"], "answer": 2, "why": "رنگ بعد از اسم می‌آید و canapé مذکر است: noir."},
-        {"type": "choice", "q": "کدام درست است؟", "options": ["une chambre petite", "une petite chambre", "une petit chambre"], "answer": 1, "why": "petit قبل از اسم می‌آید و با chambre مؤنث می‌شود: petite."},
-        {"type": "choice", "q": "کدام درست است؟", "options": ["un vieil escalier", "un vieux escalier", "une vieille escalier"], "answer": 0, "why": "escalier مذکر است و با حرف صدادار شروع می‌شود: vieil."},
-        {"type": "order", "fr": "Il y a un grand lit dans la chambre.", "fa": "در اتاق خواب یک تخت بزرگ هست."},
-        {"type": "order", "fr": "C'est un bel appartement très clair.", "fa": "آپارتمانی قشنگ و خیلی روشن است."}
+        {
+          "type": "cloze",
+          "fr": "J'ai une ___ cuisine.",
+          "answer": "grande",
+          "options": [
+            "grande",
+            "grand",
+            "grands",
+            "grandes"
+          ],
+          "fa": "یک آشپزخانه‌ی بزرگ دارم.",
+          "why": "grand قبل از اسم می‌آید و چون cuisine مؤنث و مفرد است، e می‌گیرد: grande."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a deux chaises ___ dans le salon.",
+          "answer": "noires",
+          "options": [
+            "noires",
+            "noir",
+            "noire",
+            "noirs"
+          ],
+          "fa": "در نشیمن دو صندلی مشکی هست.",
+          "why": "رنگ بعد از اسم می‌آید و چون chaises مؤنث و جمع است، e و s می‌گیرد: noires."
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est un ___ appartement.",
+          "answer": "bel",
+          "options": [
+            "bel",
+            "beau",
+            "belle",
+            "beaux"
+          ],
+          "fa": "آپارتمان قشنگی است.",
+          "why": "appartement مذکر مفرد است و با حرف صدادار شروع می‌شود، پس beau به bel تبدیل می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ma chambre est ___.",
+          "answer": "claire",
+          "options": [
+            "claire",
+            "clair",
+            "clairs",
+            "claires"
+          ],
+          "fa": "اتاق خوابم روشن است.",
+          "why": "chambre مؤنث و مفرد است، پس clair یک e می‌گیرد: claire."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'adore ma ___ table.",
+          "answer": "nouvelle",
+          "options": [
+            "nouvelle",
+            "nouveau",
+            "nouvel",
+            "nouveaux"
+          ],
+          "fa": "من عاشق میز جدیدم هستم.",
+          "why": "table مؤنث است و مؤنثِ بی‌قاعده‌ی nouveau، nouvelle است."
+        },
+        {
+          "type": "choice",
+          "q": "کدام درست است؟",
+          "options": [
+            "un noir canapé",
+            "un canapé noire",
+            "un canapé noir"
+          ],
+          "answer": 2,
+          "why": "رنگ بعد از اسم می‌آید و canapé مذکر است، پس noir بدون e."
+        },
+        {
+          "type": "choice",
+          "q": "کدام درست است؟",
+          "options": [
+            "une chambre petite",
+            "une petite chambre",
+            "une petit chambre"
+          ],
+          "answer": 1,
+          "why": "petit جزو صفت‌های کوتاهِ قبل از اسم است و با chambre مؤنث، petite می‌شود."
+        },
+        {
+          "type": "choice",
+          "q": "کدام درست است؟",
+          "options": [
+            "un vieil escalier",
+            "un vieux escalier",
+            "une vieille escalier"
+          ],
+          "answer": 0,
+          "why": "escalier مذکر مفرد است و با حرف صدادار شروع می‌شود، پس vieux به vieil تبدیل می‌شود."
+        },
+        {
+          "type": "order",
+          "fr": "Il y a un grand lit dans la chambre.",
+          "fa": "در اتاق خواب یک تخت بزرگ هست."
+        },
+        {
+          "type": "order",
+          "fr": "C'est un bel appartement très clair.",
+          "fa": "آپارتمانی قشنگ و خیلی روشن است."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai une chambre petit.",
+          "right": "J'ai une petite chambre.",
+          "why": "petit از صفت‌های کوتاهی است که قبل از اسم می‌آیند و با chambre مؤنث، petite می‌شود."
+        },
+        {
+          "wrong": "Il y a deux chaises noir.",
+          "right": "Il y a deux chaises noires.",
+          "why": "chaises مؤنث و جمع است، پس صفت هم e و هم s می‌گیرد."
+        },
+        {
+          "wrong": "C'est un beau appartement.",
+          "right": "C'est un bel appartement.",
+          "why": "جلوی اسم مذکر مفردی که با حرف صدادار شروع می‌شود، beau به bel تبدیل می‌شود."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Le nouvel appartement de Sara", "fa": "آپارتمان جدید سارا"},
+    "title": {
+      "fr": "Le nouvel appartement de Sara",
+      "fa": "آپارتمان جدید سارا"
+    },
     "context": "سارا تازه یک آپارتمان در مونترآل اجاره کرده است. هوگو برای اولین بار به دیدنش می‌آید و سارا خانه را نشانش می‌دهد.",
     "lines": [
-      {"s": "A", "name": "Hugo", "fr": "Salut Sara ! C'est ton nouvel appartement ?", "fa": "سلام سارا! این آپارتمان جدیدت است؟"},
-      {"s": "B", "name": "Sara", "fr": "Oui ! Entre ! Voici le salon : il est petit, mais très clair.", "fa": "آره! بیا تو! این نشیمن است: کوچک است، ولی خیلی روشن."},
-      {"s": "A", "name": "Hugo", "fr": "J'aime bien ce canapé bleu. Et la cuisine, elle est où ?", "fa": "از این کاناپه‌ی آبی خوشم می‌آید. آشپزخانه کجاست؟"},
-      {"s": "B", "name": "Sara", "fr": "Elle est à côté du salon. Il y a une table et quatre chaises.", "fa": "کنار نشیمن است. یک میز و چهار صندلی دارد."},
-      {"s": "A", "name": "Hugo", "fr": "Il y a combien de chambres ?", "fa": "چند اتاق خواب دارد؟"},
-      {"s": "B", "name": "Sara", "fr": "Une chambre seulement, avec un grand lit sous la fenêtre.", "fa": "فقط یک اتاق خواب، با یک تخت بزرگ زیر پنجره."},
-      {"s": "A", "name": "Hugo", "fr": "Et tu as un balcon ?", "fa": "بالکن هم داری؟"},
-      {"s": "B", "name": "Sara", "fr": "Non, pas de balcon. Et il n'y a pas d'ascenseur : j'habite au troisième étage !", "fa": "نه، بالکن ندارد. آسانسور هم نیست: من طبقه‌ی سوم زندگی می‌کنم!"}
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Salut Sara ! C'est ton nouvel appartement ?",
+        "fa": "سلام سارا! این آپارتمان جدیدت است؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Oui ! Entre ! Voici le salon : il est petit, mais très clair.",
+        "fa": "آره! بیا تو! این نشیمن است: کوچک است، ولی خیلی روشن."
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "J'aime bien ce canapé bleu. Et la cuisine, elle est où ?",
+        "fa": "از این کاناپه‌ی آبی خوشم می‌آید. آشپزخانه کجاست؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Elle est à côté du salon. Il y a une table et quatre chaises.",
+        "fa": "کنار نشیمن است. یک میز و چهار صندلی دارد."
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Il y a combien de chambres ?",
+        "fa": "چند اتاق خواب دارد؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Une chambre seulement, avec un grand lit sous la fenêtre.",
+        "fa": "فقط یک اتاق خواب، با یک تخت بزرگ زیر پنجره."
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Et tu as un balcon ?",
+        "fa": "بالکن هم داری؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Non, pas de balcon. Et il n'y a pas d'ascenseur : j'habite au troisième étage !",
+        "fa": "نه، بالکن ندارد. آسانسور هم نیست: من طبقه‌ی سوم زندگی می‌کنم!"
+      }
     ],
     "questions": [
-      {"q": "نشیمن سارا چطور است؟", "options": ["کوچک ولی روشن", "بزرگ و روشن", "کوچک و تاریک"], "answer": 0, "why": "سارا می‌گوید «il est petit, mais très clair»."},
-      {"q": "آشپزخانه کجاست؟", "options": ["روبه‌روی اتاق خواب", "کنار نشیمن", "کنار حمام"], "answer": 1, "why": "سارا می‌گوید «Elle est à côté du salon»."},
-      {"q": "تخت کجاست؟", "options": ["کنار در", "روبه‌روی پنجره", "زیر پنجره"], "answer": 2, "why": "«un grand lit sous la fenêtre»: sous یعنی زیر."},
-      {"q": "کدام جمله درباره‌ی آپارتمان سارا درست است؟", "options": ["بالکن دارد", "آسانسور ندارد", "در طبقه‌ی اول است"], "answer": 1, "why": "سارا می‌گوید «pas de balcon»، «il n'y a pas d'ascenseur» و «au troisième étage»."}
+      {
+        "q": "نشیمن سارا چطور است؟",
+        "options": [
+          "کوچک ولی روشن",
+          "بزرگ و روشن",
+          "کوچک و تاریک"
+        ],
+        "answer": 0,
+        "why": "سارا می‌گوید «il est petit, mais très clair»."
+      },
+      {
+        "q": "آشپزخانه کجاست؟",
+        "options": [
+          "روبه‌روی اتاق خواب",
+          "کنار نشیمن",
+          "کنار حمام"
+        ],
+        "answer": 1,
+        "why": "سارا می‌گوید «Elle est à côté du salon»."
+      },
+      {
+        "q": "تخت کجاست؟",
+        "options": [
+          "کنار در",
+          "روبه‌روی پنجره",
+          "زیر پنجره"
+        ],
+        "answer": 2,
+        "why": "«un grand lit sous la fenêtre»: sous یعنی زیر."
+      },
+      {
+        "q": "کدام جمله درباره‌ی آپارتمان سارا درست است؟",
+        "options": [
+          "بالکن دارد",
+          "آسانسور ندارد",
+          "در طبقه‌ی اول است"
+        ],
+        "answer": 1,
+        "why": "سارا می‌گوید «pas de balcon»، «il n'y a pas d'ascenseur» و «au troisième étage»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Appartement à louer", "fa": "آپارتمان اجاره‌ای"},
+    "title": {
+      "fr": "Appartement à louer",
+      "fa": "آپارتمان اجاره‌ای"
+    },
     "kind": "annonce",
     "fr": "À louer : bel appartement à Montréal\n\nGrand appartement très clair, au deuxième étage. Il y a deux chambres, un salon, une cuisine moderne avec un frigo et une salle de bain avec douche. Petit balcon. Il n'y a pas d'ascenseur.\nL'appartement est à côté du métro et en face d'un parc.\nPrix : 1 450 $ par mois, avec le chauffage.\nTéléphone : 514 555-0142",
     "fa": "اجاره داده می‌شود: آپارتمان زیبا در مونترآل\n\nآپارتمان بزرگ و خیلی روشن، در طبقه‌ی دوم. دو اتاق خواب، یک نشیمن، یک آشپزخانه‌ی مدرن با یخچال و یک حمام با دوش دارد. بالکن کوچک. آسانسور ندارد.\nآپارتمان کنار مترو و روبه‌روی یک پارک است.\nقیمت: ماهی ۱۴۵۰ دلار، با گرمایش.\nتلفن: ۵۱۴ ۵۵۵-۰۱۴۲",
     "questions": [
-      {"q": "این متن چیست؟", "options": ["آگهی اجاره‌ی آپارتمان", "نامه به صاحب‌خانه", "آگهی فروش وسایل خانه"], "answer": 0, "why": "متن با «À louer» شروع می‌شود، یعنی «اجاره داده می‌شود»."},
-      {"q": "آپارتمان چند اتاق خواب دارد؟", "options": ["یک", "دو", "سه"], "answer": 1, "why": "در متن آمده: «Il y a deux chambres»."},
-      {"q": "آپارتمان چه چیزی ندارد؟", "options": ["بالکن", "دوش", "آسانسور"], "answer": 2, "why": "«Il n'y a pas d'ascenseur»؛ ولی «Petit balcon» و «douche» دارد."},
-      {"q": "آپارتمان کجاست؟", "options": ["کنار مترو و روبه‌روی پارک", "روبه‌روی مترو", "کنار یک مدرسه"], "answer": 0, "why": "«à côté du métro et en face d'un parc»: کنار مترو و روبه‌روی یک پارک."}
+      {
+        "q": "این متن چیست؟",
+        "options": [
+          "آگهی اجاره‌ی آپارتمان",
+          "نامه به صاحب‌خانه",
+          "آگهی فروش وسایل خانه"
+        ],
+        "answer": 0,
+        "why": "متن با «À louer» شروع می‌شود، یعنی «اجاره داده می‌شود»."
+      },
+      {
+        "q": "آپارتمان چند اتاق خواب دارد؟",
+        "options": [
+          "یک",
+          "دو",
+          "سه"
+        ],
+        "answer": 1,
+        "why": "در متن آمده: «Il y a deux chambres»."
+      },
+      {
+        "q": "آپارتمان چه چیزی ندارد؟",
+        "options": [
+          "بالکن",
+          "دوش",
+          "آسانسور"
+        ],
+        "answer": 2,
+        "why": "«Il n'y a pas d'ascenseur»؛ ولی «Petit balcon» و «douche» دارد."
+      },
+      {
+        "q": "آپارتمان کجاست؟",
+        "options": [
+          "کنار مترو و روبه‌روی پارک",
+          "روبه‌روی مترو",
+          "کنار یک مدرسه"
+        ],
+        "answer": 0,
+        "why": "«à côté du métro et en face d'un parc»: کنار مترو و روبه‌روی یک پارک."
+      }
     ]
   },
   "pron": {
     "title": "صدای eu در deux و heure",
     "explain": "فارسی این دو صدا را ندارد و فارسی‌زبان‌ها معمولاً به‌جایش «اُ» یا «اِ» می‌گویند.\n\n**eu بسته /ø/:** زبان را در حالت «اِ» نگه دار و لب‌ها را مثل «او» غنچه کن: deux، bleu، peu، vieux، monsieur. معمولاً آخرِ هجا می‌آید.\n**eu باز /œ/:** همان حرکت، ولی دهان بازتر: heure، sœur، neuf، meuble، ascenseur. معمولاً قبل از یک حرف بی‌صدا که خوانده می‌شود می‌آید.\n\nاملای هر دو **eu** یا **œu** است.\n\nمواظب باش deux (۲) مثل «دو»ی فارسی نشود: douze (۱۲) با «او» است و deux با eu. همین‌طور bleu «بلو» نیست.",
     "examples": [
-      {"fr": "deux / douze", "fa": "۲ / ۱۲ — اولی eu، دومی «او»"},
-      {"fr": "un peu bleu", "fa": "کمی آبی — eu بسته، لب‌ها غنچه"},
-      {"fr": "une heure / ma sœur", "fa": "یک ساعت / خواهرم — eu باز"},
-      {"fr": "un vieux meuble", "fa": "یک وسیله‌ی قدیمی — اول eu بسته، بعد eu باز"}
+      {
+        "fr": "deux / douze",
+        "fa": "۲ / ۱۲ — اولی eu، دومی «او»"
+      },
+      {
+        "fr": "un peu bleu",
+        "fa": "کمی آبی — eu بسته، لب‌ها غنچه"
+      },
+      {
+        "fr": "une heure / ma sœur",
+        "fa": "یک ساعت / خواهرم — eu باز"
+      },
+      {
+        "fr": "un vieux meuble",
+        "fa": "یک وسیله‌ی قدیمی — اول eu بسته، بعد eu باز"
+      }
     ]
   },
   "writing": {
     "prompt": "خانه یا آپارتمانت را در ۴ تا ۵ جمله توصیف کن: چند اتاق دارد، چه وسایلی هست و هر کدام کجاست.",
     "minWords": 25,
     "model": "J'habite dans un petit appartement à Montréal. Il y a une chambre, un salon et une cuisine. Dans le salon, il y a un canapé bleu et une grande fenêtre. Mon lit est à côté de la porte. J'aime mon appartement : il est très clair.",
-    "checklist": ["از il y a استفاده کردم", "دست‌کم دو حرف اضافه‌ی مکان نوشتم (dans، sur، à côté de ...)", "صفت‌ها را با اسم هماهنگ کردم (une grande fenêtre)", "صفت‌های کوتاه مثل petit و grand را قبل از اسم گذاشتم"]
+    "checklist": [
+      "از il y a استفاده کردم",
+      "دست‌کم دو حرف اضافه‌ی مکان نوشتم (dans، sur، à côté de ...)",
+      "صفت‌ها را با اسم هماهنگ کردم (une grande fenêtre)",
+      "صفت‌های کوتاه مثل petit و grand را قبل از اسم گذاشتم"
+    ]
   },
   "speaking": {
     "prompt": "اتاق خودت را توصیف کن: چه وسایلی دارد و هر کدام کجاست؟ (۳ تا ۴ جمله)",
     "model": "Ma chambre est petite mais claire. Il y a un lit, une table et une chaise. La table est devant la fenêtre. Mon téléphone est sur la table.",
-    "hints": ["Dans ma chambre, il y a ...", "... est à côté de ...", "... est sur / sous ..."]
+    "hints": [
+      "Dans ma chambre, il y a ...",
+      "... est à côté de ...",
+      "... est sur / sous ..."
+    ]
   },
   "tefTip": "در بخش A آزمون شفاهی TEF Canada باید درباره‌ی یک آگهی (مثلاً اجاره‌ی آپارتمان) سؤال بپرسی. واژه‌های همین درس به کارت می‌آیند: Il y a un ascenseur ? C'est à quel étage ? Il y a combien de pièces ?"
 }

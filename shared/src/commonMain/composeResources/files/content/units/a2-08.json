@@ -3,152 +3,947 @@
   "level": "A2",
   "order": 8,
   "emoji": "✈️",
-  "title": {"fr": "Voyager", "fa": "سفر و رزرو", "en": "Travelling"},
+  "title": {
+    "fr": "Voyager",
+    "fa": "سفر و رزرو",
+    "en": "Travelling"
+  },
   "goals": [
     "بلیت و اتاق هتل رزرو کنم و درباره‌ی ساعت حرکت و سکو سؤال بپرسم",
     "یک مشکل سفر (تأخیر، لغو، جا ماندن از قطار) را توضیح بدهم و راه‌حل بخواهم",
     "با ضمیر y و قیدهای déjà، jamais و encore از سفرهایم حرف بزنم"
   ],
   "vocab": [
-    {"fr": "le billet", "fa": "بلیت", "en": "ticket", "pos": "n", "g": "m", "ex": {"fr": "J'ai acheté mon billet sur Internet.", "fa": "بلیتم را اینترنتی خریدم."}, "note": "همان «بلیت» فارسی است، ولی t آخر خوانده نمی‌شود: «بی‌یه»."},
-    {"fr": "l'aller-retour", "fa": "بلیت رفت‌وبرگشت", "en": "round trip", "pos": "n", "g": "m", "ex": {"fr": "Un aller-retour pour Québec, s'il vous plaît.", "fa": "یک بلیت رفت‌وبرگشت به کبک، لطفاً."}},
-    {"fr": "l'aller simple", "fa": "بلیت یک‌طرفه", "en": "one-way ticket", "pos": "n", "g": "m", "ex": {"fr": "Je prends un aller simple pour Ottawa.", "fa": "یک بلیت یک‌طرفه به اتاوا می‌گیرم."}},
-    {"fr": "réserver", "fa": "رزرو کردن", "en": "to book", "pos": "v", "ex": {"fr": "Nous avons réservé une chambre à Québec.", "fa": "ما در کبک یک اتاق رزرو کرده‌ایم."}, "note": "اسمش la réservation است (مؤنث، مثل همه‌ی کلمه‌های ‎-tion)."},
-    {"fr": "annuler", "fa": "لغو کردن؛ کنسل کردن", "en": "to cancel", "pos": "v", "ex": {"fr": "Je dois annuler ma réservation.", "fa": "باید رزروم را لغو کنم."}},
-    {"fr": "le vol", "fa": "پرواز", "en": "flight", "pos": "n", "g": "m", "ex": {"fr": "Le vol pour Vancouver est très long.", "fa": "پرواز ونکوور خیلی طولانی است."}, "note": "le vol معنی «دزدی» هم می‌دهد؛ از متن معلوم می‌شود کدام است."},
-    {"fr": "l'aéroport", "fa": "فرودگاه", "en": "airport", "pos": "n", "g": "m", "ex": {"fr": "Je vais à l'aéroport en taxi.", "fa": "با تاکسی به فرودگاه می‌روم."}},
-    {"fr": "la gare", "fa": "ایستگاه قطار", "en": "train station", "pos": "n", "g": "f", "ex": {"fr": "La gare est près du centre-ville.", "fa": "ایستگاه قطار نزدیک مرکز شهر است."}, "note": "برای قطار la gare، برای مترو la station و برای اتوبوس l'arrêt."},
-    {"fr": "le train", "fa": "قطار", "en": "train", "pos": "n", "g": "m", "ex": {"fr": "Le train pour Québec part à midi.", "fa": "قطار کبک ظهر حرکت می‌کند."}, "note": "بین t و r صدای اضافه نگذار: «تْرَن» با صدای تودماغی، نه «تِرَین»."},
-    {"fr": "le quai", "fa": "سکو", "en": "platform", "pos": "n", "g": "m", "ex": {"fr": "Le train part du quai numéro trois.", "fa": "قطار از سکوی شماره‌ی سه حرکت می‌کند."}, "note": "تلفظ: «کِ»."},
-    {"fr": "le départ", "fa": "حرکت؛ عزیمت", "en": "departure", "pos": "n", "g": "m", "ex": {"fr": "Le départ est à sept heures.", "fa": "حرکت ساعت هفت است."}},
-    {"fr": "l'arrivée", "fa": "رسیدن؛ ورود", "en": "arrival", "pos": "n", "g": "f", "ex": {"fr": "À l'arrivée, nous avons pris un taxi.", "fa": "موقع رسیدن، تاکسی گرفتیم."}},
-    {"fr": "le retard", "fa": "تأخیر", "en": "delay", "pos": "n", "g": "m", "ex": {"fr": "Le train a vingt minutes de retard.", "fa": "قطار بیست دقیقه تأخیر دارد."}, "note": "en retard یعنی «دیر» (Je suis en retard)؛ avoir du retard یعنی «تأخیر داشتن»."},
-    {"fr": "à l'heure", "fa": "سر وقت؛ به‌موقع", "en": "on time", "pos": "expr", "ex": {"fr": "L'avion est parti à l'heure.", "fa": "هواپیما سر وقت حرکت کرد."}},
-    {"fr": "la correspondance", "fa": "پرواز یا قطار بعدی (برای عوض کردن)", "en": "connection", "pos": "n", "g": "f", "ex": {"fr": "J'ai une correspondance à Toronto.", "fa": "در تورنتو باید هواپیما عوض کنم."}},
-    {"fr": "les bagages", "fa": "بار؛ چمدان‌ها", "en": "luggage", "pos": "n", "g": "m", "ex": {"fr": "Vous avez combien de bagages, madame ?", "fa": "خانم، چند تا بار دارید؟"}, "note": "کلمه‌های ‎-age معمولاً مذکرند. معمولاً جمع به کار می‌رود."},
-    {"fr": "le passeport", "fa": "گذرنامه؛ پاسپورت", "en": "passport", "pos": "n", "g": "m", "ex": {"fr": "N'oubliez pas votre passeport !", "fa": "گذرنامه‌تان را فراموش نکنید!"}},
-    {"fr": "le guichet", "fa": "باجه؛ گیشه", "en": "ticket counter", "pos": "n", "g": "m", "ex": {"fr": "Le guichet ouvre à six heures.", "fa": "باجه ساعت شش باز می‌شود."}, "note": "«گیشه» در فارسی از همین کلمه آمده است."},
-    {"fr": "l'hôtel", "fa": "هتل", "en": "hotel", "pos": "n", "g": "m", "ex": {"fr": "L'hôtel est en face de la gare.", "fa": "هتل روبه‌روی ایستگاه قطار است."}, "note": "h خوانده نمی‌شود: «اُتِل»."},
-    {"fr": "complet", "fa": "پُر؛ بدون جای خالی", "en": "full; fully booked", "pos": "adj", "ex": {"fr": "Désolé, l'hôtel est complet ce soir.", "fa": "متأسفم، هتل امشب پر است."}, "note": "مؤنث: complète."},
-    {"fr": "le séjour", "fa": "اقامت", "en": "stay", "pos": "n", "g": "m", "ex": {"fr": "Bon séjour à Montréal, madame !", "fa": "اقامت خوبی در مونترآل داشته باشید، خانم!"}},
-    {"fr": "la nuit", "fa": "شب", "en": "night", "pos": "n", "g": "f", "ex": {"fr": "Je voudrais une chambre pour trois nuits.", "fa": "یک اتاق برای سه شب می‌خواهم."}, "note": "le soir سرِ شب است؛ la nuit وقت خواب، و واحد شمردن شب‌های هتل."},
-    {"fr": "l'hébergement", "fa": "محل اقامت؛ اسکان", "en": "accommodation", "pos": "n", "g": "m", "ex": {"fr": "Je cherche un hébergement pas cher à Québec.", "fa": "در شهر کبک دنبال یک جای اقامت ارزان می‌گردم."}, "note": "h خوانده نمی‌شود: «اِبِرژُمان». کلمه‌های ‎-ment مذکرند."},
-    {"fr": "le siège", "fa": "صندلی", "en": "seat", "pos": "n", "g": "m", "ex": {"fr": "Mon siège est à côté de la fenêtre.", "fa": "صندلی من کنار پنجره است."}}
+    {
+      "fr": "le billet",
+      "fa": "بلیت",
+      "en": "ticket",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai acheté mon billet sur Internet.",
+        "fa": "بلیتم را اینترنتی خریدم."
+      },
+      "note": "همان «بلیت» فارسی است، ولی t آخر خوانده نمی‌شود: «بی‌یه»."
+    },
+    {
+      "fr": "l'aller-retour",
+      "fa": "بلیت رفت‌وبرگشت",
+      "en": "round trip",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un aller-retour pour Québec, s'il vous plaît.",
+        "fa": "یک بلیت رفت‌وبرگشت به کبک، لطفاً."
+      }
+    },
+    {
+      "fr": "l'aller simple",
+      "fa": "بلیت یک‌طرفه",
+      "en": "one-way ticket",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends un aller simple pour Ottawa.",
+        "fa": "یک بلیت یک‌طرفه به اتاوا می‌گیرم."
+      }
+    },
+    {
+      "fr": "réserver",
+      "fa": "رزرو کردن",
+      "en": "to book",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous avons réservé une chambre à Québec.",
+        "fa": "ما در کبک یک اتاق رزرو کرده‌ایم."
+      },
+      "note": "اسمش la réservation است (مؤنث، مثل همه‌ی کلمه‌های ‎-tion)."
+    },
+    {
+      "fr": "annuler",
+      "fa": "لغو کردن؛ کنسل کردن",
+      "en": "to cancel",
+      "pos": "v",
+      "ex": {
+        "fr": "Je dois annuler ma réservation.",
+        "fa": "باید رزروم را لغو کنم."
+      }
+    },
+    {
+      "fr": "le vol",
+      "fa": "پرواز",
+      "en": "flight",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vol pour Vancouver est très long.",
+        "fa": "پرواز ونکوور خیلی طولانی است."
+      },
+      "note": "le vol معنی «دزدی» هم می‌دهد؛ از متن معلوم می‌شود کدام است."
+    },
+    {
+      "fr": "l'aéroport",
+      "fa": "فرودگاه",
+      "en": "airport",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je vais à l'aéroport en taxi.",
+        "fa": "با تاکسی به فرودگاه می‌روم."
+      }
+    },
+    {
+      "fr": "la gare",
+      "fa": "ایستگاه قطار",
+      "en": "train station",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La gare est près du centre-ville.",
+        "fa": "ایستگاه قطار نزدیک مرکز شهر است."
+      },
+      "note": "برای قطار la gare، برای مترو la station و برای اتوبوس l'arrêt."
+    },
+    {
+      "fr": "le train",
+      "fa": "قطار",
+      "en": "train",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le train pour Québec part à midi.",
+        "fa": "قطار کبک ظهر حرکت می‌کند."
+      },
+      "note": "بین t و r صدای اضافه نگذار: «تْرَن» با صدای تودماغی، نه «تِرَین»."
+    },
+    {
+      "fr": "le quai",
+      "fa": "سکو",
+      "en": "platform",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le train part du quai numéro trois.",
+        "fa": "قطار از سکوی شماره‌ی سه حرکت می‌کند."
+      },
+      "note": "تلفظ: «کِ»."
+    },
+    {
+      "fr": "le départ",
+      "fa": "حرکت؛ عزیمت",
+      "en": "departure",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le départ est à sept heures.",
+        "fa": "حرکت ساعت هفت است."
+      }
+    },
+    {
+      "fr": "l'arrivée",
+      "fa": "رسیدن؛ ورود",
+      "en": "arrival",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "À l'arrivée, nous avons pris un taxi.",
+        "fa": "موقع رسیدن، تاکسی گرفتیم."
+      }
+    },
+    {
+      "fr": "le retard",
+      "fa": "تأخیر",
+      "en": "delay",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le train a vingt minutes de retard.",
+        "fa": "قطار بیست دقیقه تأخیر دارد."
+      },
+      "note": "en retard یعنی «دیر» (Je suis en retard)؛ avoir du retard یعنی «تأخیر داشتن»."
+    },
+    {
+      "fr": "à l'heure",
+      "fa": "سر وقت؛ به‌موقع",
+      "en": "on time",
+      "pos": "expr",
+      "ex": {
+        "fr": "L'avion est parti à l'heure.",
+        "fa": "هواپیما سر وقت حرکت کرد."
+      }
+    },
+    {
+      "fr": "la correspondance",
+      "fa": "پرواز یا قطار بعدی (برای عوض کردن)",
+      "en": "connection",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai une correspondance à Toronto.",
+        "fa": "در تورنتو باید هواپیما عوض کنم."
+      }
+    },
+    {
+      "fr": "les bagages",
+      "fa": "بار؛ چمدان‌ها",
+      "en": "luggage",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez combien de bagages, madame ?",
+        "fa": "خانم، چند تا بار دارید؟"
+      },
+      "note": "کلمه‌های ‎-age معمولاً مذکرند. معمولاً جمع به کار می‌رود."
+    },
+    {
+      "fr": "le passeport",
+      "fa": "گذرنامه؛ پاسپورت",
+      "en": "passport",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "N'oubliez pas votre passeport !",
+        "fa": "گذرنامه‌تان را فراموش نکنید!"
+      }
+    },
+    {
+      "fr": "le guichet",
+      "fa": "باجه؛ گیشه",
+      "en": "ticket counter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le guichet ouvre à six heures.",
+        "fa": "باجه ساعت شش باز می‌شود."
+      },
+      "note": "«گیشه» در فارسی از همین کلمه آمده است."
+    },
+    {
+      "fr": "l'hôtel",
+      "fa": "هتل",
+      "en": "hotel",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'hôtel est en face de la gare.",
+        "fa": "هتل روبه‌روی ایستگاه قطار است."
+      },
+      "note": "h خوانده نمی‌شود: «اُتِل»."
+    },
+    {
+      "fr": "complet",
+      "fa": "پُر؛ بدون جای خالی",
+      "en": "full; fully booked",
+      "pos": "adj",
+      "ex": {
+        "fr": "Désolé, l'hôtel est complet ce soir.",
+        "fa": "متأسفم، هتل امشب پر است."
+      },
+      "note": "مؤنث: complète."
+    },
+    {
+      "fr": "le séjour",
+      "fa": "اقامت",
+      "en": "stay",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Bon séjour à Montréal, madame !",
+        "fa": "اقامت خوبی در مونترآل داشته باشید، خانم!"
+      }
+    },
+    {
+      "fr": "la nuit",
+      "fa": "شب",
+      "en": "night",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je voudrais une chambre pour trois nuits.",
+        "fa": "یک اتاق برای سه شب می‌خواهم."
+      },
+      "note": "le soir سرِ شب است؛ la nuit وقت خواب، و واحد شمردن شب‌های هتل."
+    },
+    {
+      "fr": "l'hébergement",
+      "fa": "محل اقامت؛ اسکان",
+      "en": "accommodation",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un hébergement pas cher à Québec.",
+        "fa": "در شهر کبک دنبال یک جای اقامت ارزان می‌گردم."
+      },
+      "note": "h خوانده نمی‌شود: «اِبِرژُمان». کلمه‌های ‎-ment مذکرند."
+    },
+    {
+      "fr": "le siège",
+      "fa": "صندلی",
+      "en": "seat",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon siège est à côté de la fenêtre.",
+        "fa": "صندلی من کنار پنجره است."
+      }
+    }
   ],
   "phrases": [
-    {"fr": "Je voudrais réserver une chambre.", "fa": "می‌خواهم یک اتاق رزرو کنم.", "en": "I would like to book a room."},
-    {"fr": "Un aller-retour pour Québec, s'il vous plaît.", "fa": "یک بلیت رفت‌وبرگشت به کبک، لطفاً.", "en": "A round trip to Québec, please."},
-    {"fr": "À quelle heure part le prochain train ?", "fa": "قطار بعدی ساعت چند حرکت می‌کند؟", "en": "What time does the next train leave?"},
-    {"fr": "Le train part de quel quai ?", "fa": "قطار از کدام سکو حرکت می‌کند؟", "en": "Which platform does the train leave from?"},
-    {"fr": "Mon vol est annulé.", "fa": "پروازم لغو شده است.", "en": "My flight is cancelled."},
-    {"fr": "J'ai manqué ma correspondance.", "fa": "به پرواز بعدی‌ام نرسیدم.", "en": "I missed my connection."},
-    {"fr": "Vous y allez comment ?", "fa": "چطور به آنجا می‌روید؟", "en": "How are you getting there?"},
-    {"fr": "J'y vais en train.", "fa": "با قطار به آنجا می‌روم.", "en": "I'm going there by train."},
-    {"fr": "Vous avez déjà visité Québec ?", "fa": "تا حالا کبک را دیده‌اید؟", "en": "Have you ever visited Québec?"},
-    {"fr": "Je n'ai jamais pris le train ici.", "fa": "من هیچ‌وقت اینجا سوار قطار نشده‌ام.", "en": "I have never taken the train here."},
-    {"fr": "Je n'ai pas encore réservé l'hôtel.", "fa": "هنوز هتل را رزرو نکرده‌ام.", "en": "I haven't booked the hotel yet."},
-    {"fr": "Le petit déjeuner est compris ?", "fa": "صبحانه در قیمت هست؟", "en": "Is breakfast included?"}
+    {
+      "fr": "Je voudrais réserver une chambre.",
+      "fa": "می‌خواهم یک اتاق رزرو کنم.",
+      "en": "I would like to book a room."
+    },
+    {
+      "fr": "Un aller-retour pour Québec, s'il vous plaît.",
+      "fa": "یک بلیت رفت‌وبرگشت به کبک، لطفاً.",
+      "en": "A round trip to Québec, please."
+    },
+    {
+      "fr": "À quelle heure part le prochain train ?",
+      "fa": "قطار بعدی ساعت چند حرکت می‌کند؟",
+      "en": "What time does the next train leave?"
+    },
+    {
+      "fr": "Le train part de quel quai ?",
+      "fa": "قطار از کدام سکو حرکت می‌کند؟",
+      "en": "Which platform does the train leave from?"
+    },
+    {
+      "fr": "Mon vol est annulé.",
+      "fa": "پروازم لغو شده است.",
+      "en": "My flight is cancelled."
+    },
+    {
+      "fr": "J'ai manqué ma correspondance.",
+      "fa": "به پرواز بعدی‌ام نرسیدم.",
+      "en": "I missed my connection."
+    },
+    {
+      "fr": "Vous y allez comment ?",
+      "fa": "چطور به آنجا می‌روید؟",
+      "en": "How are you getting there?"
+    },
+    {
+      "fr": "J'y vais en train.",
+      "fa": "با قطار به آنجا می‌روم.",
+      "en": "I'm going there by train."
+    },
+    {
+      "fr": "Vous avez déjà visité Québec ?",
+      "fa": "تا حالا کبک را دیده‌اید؟",
+      "en": "Have you ever visited Québec?"
+    },
+    {
+      "fr": "Je n'ai jamais pris le train ici.",
+      "fa": "من هیچ‌وقت اینجا سوار قطار نشده‌ام.",
+      "en": "I have never taken the train here."
+    },
+    {
+      "fr": "Je n'ai pas encore réservé l'hôtel.",
+      "fa": "هنوز هتل را رزرو نکرده‌ام.",
+      "en": "I haven't booked the hotel yet."
+    },
+    {
+      "fr": "Le petit déjeuner est compris ?",
+      "fa": "صبحانه در قیمت هست؟",
+      "en": "Is breakfast included?"
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le pronom y", "fa": "ضمیر y = «آنجا»"},
-      "explain": "وقتی اسم یک مکان قبلاً گفته شده، آن را تکرار نمی‌کنیم و به‌جایش **y** می‌گذاریم. y جای مکانی می‌نشیند که با à، en، dans، chez یا sur آمده است؛ تقریباً همان «آنجا» در فارسی.\n\nجای y **قبل از فعل** است: J'**y** vais. در passé composé قبل از فعل کمکی می‌آید: J'**y** suis allé. اگر دو فعل داریم، قبل از مصدر: Je vais **y** dormir. در جمله‌ی منفی: Je **n'y** vais **pas**.\n\nje جلوی y کوتاه می‌شود: **j'y**.\n\nاشتباه رایج فارسی‌زبان‌ها: y را آخر جمله می‌گذارند (مثل «آنجا» یا there انگلیسی) یا اصلاً نمی‌گویند. در فرانسه «Je vais» به‌تنهایی ناقص است؛ بگو J'y vais.\n\nبا en قاطی نکن: en برای مقدار است (J'en veux)، y برای مکان.",
+      "title": {
+        "fr": "Le pronom y",
+        "fa": "ضمیر y = «آنجا»"
+      },
+      "explain": "**y = «آنجا»**\nوقتی اسم یک مکان را قبلاً گفته‌ایم، آن را تکرار نمی‌کنیم و به‌جایش **y** می‌گذاریم. y جای مکانی می‌نشیند که با **à، en، dans، chez یا sur** آمده است؛ تقریباً همان «آنجا» یا «به آنجا» در فارسی:\nTu vas **à la gare** ? — Oui, j'**y** vais.\nVous habitez **à Montréal** ? — Oui, nous **y** habitons.\nElle habite **en Iran**. → Elle **y** habite.\ny هم معنی «در آنجا» می‌دهد و هم «به آنجا»؛ فرقی نمی‌کند فعل aller باشد یا habiter یا rester.\n\n**جای y در جمله**\ny مثل ضمیرهای دیگر **قبل از فعل صرف‌شده** می‌آید و je جلوی آن کوتاه می‌شود: **j'y**. J'**y** vais demain. در جمله‌ی منفی، ne قبل از y می‌آید و می‌شود **n'y**: Je **n'y** vais **pas**. با دو فعل (aller، vouloir یا pouvoir + مصدر)، y **قبل از مصدر** می‌نشیند، چون مکانِ همان مصدر است: Nous allons **y** rester une semaine. Je vais **y** dormir. این همان قاعده‌ای است که برای le، la و lui هم دیدی.\n\n**y در passé composé**\nدر passé composé، y **قبل از فعل کمکی** (avoir یا être) می‌نشیند، نه قبل از اسم مفعول:\nJe suis allé à ce restaurant. → J'**y** suis allé hier.\nNous **y** sommes allés l'an dernier.\nدر منفی، ne و y با هم قبل از فعل کمکی می‌آیند و pas یا jamais بعد از آن: Je **n'y** suis **pas** allé. Elle **n'y** est **jamais** allée. (هیچ‌وقت آنجا نرفته است.) ترتیب را این‌طور حفظ کن: ne + y + فعل کمکی + pas یا jamais + اسم مفعول.\n\n**اشتباه رایج و فرق با en**\nفارسی‌زبان‌ها y را یا آخر جمله می‌گذارند، مثل «آنجا» یا there انگلیسی (Je vais y demain ✗)، یا اصلاً نمی‌گویند. در فرانسه «Je vais.» به‌تنهایی ناقص است؛ بگو **J'y vais**. Je y هم ننویس؛ همیشه j'y. y را با **en** قاطی نکن: en جای مقدار را می‌گیرد (du café → J'**en** veux bien)، ولی y جای مکان را (à la gare → J'**y** vais).",
       "table": [
-        ["Je vais à Québec.", "J'y vais.", "به آنجا می‌روم."],
-        ["Elle habite en Iran.", "Elle y habite.", "او آنجا زندگی می‌کند."],
-        ["Nous sommes allés chez Marc.", "Nous y sommes allés.", "ما به آنجا رفتیم."],
-        ["Je vais dormir à l'hôtel.", "Je vais y dormir.", "قرار است آنجا بخوابم."],
-        ["Il ne va pas à la gare.", "Il n'y va pas.", "او به آنجا نمی‌رود."]
+        [
+          "Je vais à Québec.",
+          "J'y vais.",
+          "به آنجا می‌روم."
+        ],
+        [
+          "Elle habite en Iran.",
+          "Elle y habite.",
+          "او آنجا زندگی می‌کند."
+        ],
+        [
+          "Il ne va pas à la gare.",
+          "Il n'y va pas.",
+          "او به آنجا نمی‌رود."
+        ],
+        [
+          "Je vais dormir à l'hôtel.",
+          "Je vais y dormir.",
+          "قرار است آنجا بخوابم."
+        ],
+        [
+          "Nous sommes allés chez Marc.",
+          "Nous y sommes allés.",
+          "ما به آنجا رفتیم."
+        ],
+        [
+          "Elle n'est jamais allée à Québec.",
+          "Elle n'y est jamais allée.",
+          "او هیچ‌وقت آنجا نرفته است."
+        ],
+        [
+          "Je veux du café. (مقدار، نه مکان)",
+          "J'en veux.",
+          "کمی از آن می‌خواهم."
+        ]
       ],
       "examples": [
-        {"fr": "Tu connais Québec ? Oui, j'y vais souvent.", "fa": "کبک را می‌شناسی؟ آره، زیاد به آنجا می‌روم."},
-        {"fr": "L'hôtel est très calme, nous y restons trois nuits.", "fa": "هتل خیلی آرام است، سه شب آنجا می‌مانیم."},
-        {"fr": "Vous allez à l'aéroport ? Oui, on y va en taxi.", "fa": "به فرودگاه می‌روید؟ بله، با تاکسی می‌رویم."}
+        {
+          "fr": "Tu connais Québec ? Oui, j'y vais souvent.",
+          "fa": "کبک را می‌شناسی؟ آره، زیاد به آنجا می‌روم."
+        },
+        {
+          "fr": "L'hôtel est très calme ; nous y restons trois nuits.",
+          "fa": "هتل خیلی آرام است؛ سه شب آنجا می‌مانیم."
+        },
+        {
+          "fr": "Vous allez à l'aéroport ? Oui, on y va en taxi.",
+          "fa": "به فرودگاه می‌روید؟ بله، با تاکسی به آنجا می‌رویم."
+        },
+        {
+          "fr": "La gare ? Je n'y vais pas aujourd'hui.",
+          "fa": "ایستگاه قطار؟ امروز آنجا نمی‌روم."
+        },
+        {
+          "fr": "Cet hôtel est complet ; nous ne pouvons pas y dormir.",
+          "fa": "این هتل پر است؛ نمی‌توانیم آنجا بخوابیم."
+        },
+        {
+          "fr": "Mon frère habite à Toronto ; j'y suis allé l'été dernier.",
+          "fa": "برادرم در تورنتو زندگی می‌کند؛ تابستان گذشته به آنجا رفتم."
+        },
+        {
+          "fr": "Vancouver ? Ma sœur n'y est jamais allée.",
+          "fa": "ونکوور؟ خواهرم هیچ‌وقت آنجا نرفته است."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Tu vas à la gare ? Oui, j'___ vais maintenant.", "answer": "y", "options": ["y", "en", "la", "lui"], "fa": "به ایستگاه قطار می‌روی؟ آره، الان به آنجا می‌روم.", "why": "à la gare یک مکان است، پس y جای آن می‌نشیند."},
-        {"type": "cloze", "fr": "Vous habitez à Montréal ? Oui, nous ___ habitons depuis deux ans.", "answer": "y", "options": ["en", "y", "le", "leur"], "fa": "در مونترآل زندگی می‌کنید؟ بله، دو سال است آنجا زندگی می‌کنیم.", "why": "à Montréal مکان است → y، قبل از فعل."},
-        {"type": "cloze", "fr": "Tu veux du café ? Oui, j'___ veux bien.", "answer": "en", "options": ["y", "le", "en"], "fa": "قهوه می‌خواهی؟ آره، می‌خواهم.", "why": "du café مقدار است نه مکان، پس en می‌آید نه y."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je vais y demain.", "J'y vais demain.", "Je y vais demain."], "answer": 1, "why": "y قبل از فعل می‌آید و je جلوی آن j' می‌شود."},
-        {"type": "choice", "q": "شکل منفی درست کدام است؟", "options": ["Je n'y vais pas.", "Je ne vais y pas.", "Je n'y pas vais."], "answer": 0, "why": "ne قبل از y می‌آید و pas بعد از فعل: n'y vais pas."},
-        {"type": "choice", "q": "«ما پارسال به آنجا رفتیم.»", "options": ["Nous sommes y allés l'an dernier.", "Nous sommes allés y l'an dernier.", "Nous y sommes allés l'an dernier."], "answer": 2, "why": "در passé composé ضمیر y قبل از فعل کمکی (sommes) می‌آید."},
-        {"type": "cloze", "fr": "L'hôtel est bien ? Oui, nous allons ___ rester une semaine.", "answer": "y", "options": ["la", "lui", "y", "leur"], "fa": "هتل خوب است؟ بله، قرار است یک هفته آنجا بمانیم.", "why": "وقتی دو فعل داریم، y قبل از مصدر (rester) می‌آید."},
-        {"type": "cloze", "fr": "Tu connais ce restaurant ? Oui, j'___ suis allé hier.", "answer": "y", "options": ["en", "y", "lui", "le"], "fa": "این رستوران را می‌شناسی؟ آره، دیروز آنجا رفتم.", "why": "«به آن رستوران» مکان است → y قبل از suis."},
-        {"type": "order", "fr": "J'y vais avec ma sœur.", "fa": "با خواهرم به آنجا می‌روم."},
-        {"type": "order", "fr": "Elle n'y est jamais allée.", "fa": "او هیچ‌وقت آنجا نرفته است."}
+        {
+          "type": "cloze",
+          "fr": "Tu vas à la gare ? Oui, j'___ vais maintenant.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "la",
+            "lui"
+          ],
+          "fa": "به ایستگاه قطار می‌روی؟ آره، الان به آنجا می‌روم.",
+          "why": "à la gare یک مکان است، پس y جای آن می‌نشیند."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous habitez à Montréal ? Oui, nous ___ habitons depuis deux ans.",
+          "answer": "y",
+          "options": [
+            "en",
+            "y",
+            "le",
+            "leur"
+          ],
+          "fa": "در مونترآل زندگی می‌کنید؟ بله، دو سال است آنجا زندگی می‌کنیم.",
+          "why": "à Montréal مکان است → y، قبل از فعل."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu veux du café ? Oui, j'___ veux bien.",
+          "answer": "en",
+          "options": [
+            "y",
+            "le",
+            "en"
+          ],
+          "fa": "قهوه می‌خواهی؟ آره، می‌خواهم.",
+          "why": "du café مقدار است، نه مکان؛ پس en می‌آید، نه y."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je vais y demain.",
+            "J'y vais demain.",
+            "Je y vais demain."
+          ],
+          "answer": 1,
+          "why": "y قبل از فعل می‌آید و je جلوی آن j' می‌شود."
+        },
+        {
+          "type": "choice",
+          "q": "شکل منفی درست کدام است؟",
+          "options": [
+            "Je n'y vais pas.",
+            "Je ne vais y pas.",
+            "Je n'y pas vais."
+          ],
+          "answer": 0,
+          "why": "ne قبل از y می‌آید و pas بعد از فعل: n'y vais pas."
+        },
+        {
+          "type": "choice",
+          "q": "«ما پارسال به آنجا رفتیم.»",
+          "options": [
+            "Nous sommes y allés l'an dernier.",
+            "Nous sommes allés y l'an dernier.",
+            "Nous y sommes allés l'an dernier."
+          ],
+          "answer": 2,
+          "why": "در passé composé ضمیر y قبل از فعل کمکی (sommes) می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'hôtel est bien ? Oui, nous allons ___ rester une semaine.",
+          "answer": "y",
+          "options": [
+            "la",
+            "lui",
+            "y",
+            "leur"
+          ],
+          "fa": "هتل خوب است؟ بله، قرار است یک هفته آنجا بمانیم.",
+          "why": "وقتی دو فعل داریم، y قبل از مصدر (rester) می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu connais ce restaurant ? Oui, j'___ suis allé hier.",
+          "answer": "y",
+          "options": [
+            "en",
+            "y",
+            "lui",
+            "le"
+          ],
+          "fa": "این رستوران را می‌شناسی؟ آره، دیروز آنجا رفتم.",
+          "why": "«به آن رستوران» مکان است → y، که در passé composé قبل از فعل کمکی (suis) می‌آید."
+        },
+        {
+          "type": "order",
+          "fr": "J'y vais avec ma sœur.",
+          "fa": "با خواهرم به آنجا می‌روم."
+        },
+        {
+          "type": "order",
+          "fr": "Elle n'y est jamais allée.",
+          "fa": "او هیچ‌وقت آنجا نرفته است."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je vais y demain.",
+          "right": "J'y vais demain.",
+          "why": "y قبل از فعل صرف‌شده می‌آید، نه بعد از آن."
+        },
+        {
+          "wrong": "Je y vais en train.",
+          "right": "J'y vais en train.",
+          "why": "je جلوی y کوتاه می‌شود: j'y."
+        },
+        {
+          "wrong": "Nous sommes y allés l'an dernier.",
+          "right": "Nous y sommes allés l'an dernier.",
+          "why": "در passé composé، y قبل از فعل کمکی می‌آید."
+        },
+        {
+          "wrong": "Tu veux du café ? Oui, j'y veux bien.",
+          "right": "Tu veux du café ? Oui, j'en veux bien.",
+          "why": "برای مقدار en به کار می‌رود؛ y فقط جای مکان را می‌گیرد."
+        }
       ]
     },
     {
-      "title": {"fr": "La place de déjà, jamais, encore", "fa": "جای قیدهای déjà، jamais و encore"},
-      "explain": "سه قید پرکاربرد برای حرف زدن از تجربه‌ها:\n**déjà** = قبلاً / تا حالا\n**ne … jamais** = هرگز / هیچ‌وقت\n**ne … pas encore** = هنوز نه\n(encore در جمله‌ی مثبت یعنی «هنوز» یا «دوباره»: Il dort encore.)\n\nدر زمان‌های ساده، قید **بعد از فعل** می‌آید: Je prends **souvent** le train (souvent = اغلب).\nدر passé composé، این قیدهای کوتاه **بین فعل کمکی و اسم مفعول** می‌نشینند: J'ai **déjà** réservé. Je n'ai **jamais** pris l'avion. Je n'ai **pas encore** payé.\n\nدو اشتباه رایج: ۱) گذاشتن قید در آخر جمله مثل انگلیسی. ۲) گفتن pas و jamais با هم. jamais خودش جای pas را می‌گیرد: Je n'ai jamais …\n\nجواب کوتاه به «Tu as déjà … ?»: Oui, déjà. / Non, jamais. / Non, pas encore.",
+      "title": {
+        "fr": "La place de déjà, jamais, encore",
+        "fa": "جای قیدهای déjà، jamais و encore"
+      },
+      "explain": "**سه قید برای تجربه‌ها**\nبرای پرسیدن و گفتن از تجربه‌ها، مثلاً در سفر، سه قید خیلی پرکاربردند:\n**déjà** = قبلاً، تا حالا: Vous avez **déjà** pris le train ?\n**ne … jamais** = هرگز، هیچ‌وقت: Je **n'**ai **jamais** pris l'avion.\n**ne … pas encore** = هنوز نه: Je **n'**ai **pas encore** réservé.\n**encore** در جمله‌ی مثبت (بدون ne) یعنی «هنوز» یا «دوباره»: Il dort **encore**. (هنوز خواب است.) در فرانسه‌ی درست، jamais و pas encore همیشه با ne می‌آیند.\n\n**جای قید در زمان‌های ساده**\nدر زمان‌های یک‌کلمه‌ای (حال، futur simple) قید **درست بعد از فعل** می‌آید، نه قبل از آن مثل فارسی:\nJe prends **souvent** le train. (souvent = اغلب)\nIl est **encore** à l'aéroport.\nJe **ne** prends **jamais** l'avion.\nدر منفی، ne قبل از فعل است و jamais یا pas encore بعد از فعل: Le vol **n'**est **pas encore** complet. در فارسی می‌گوییم «اغلب با قطار می‌روم»، ولی در فرانسه Je souvent prends غلط است.\n\n**جای قید در passé composé**\nدر passé composé، این قیدهای کوتاه **بین فعل کمکی و اسم مفعول** می‌نشینند:\nJ'ai **déjà** réservé. (قبلاً رزرو کرده‌ام.)\nJe n'ai **jamais** pris le train.\nLe train n'est **pas encore** arrivé.\nترتیب منفی: ne + فعل کمکی + jamais یا pas encore + اسم مفعول. با ضمیر y هم همین است: Elle **n'y** est **jamais** allée. جواب کوتاه به «Tu as déjà … ?» هم این‌هاست: Oui, déjà. / Non, jamais. / Non, pas encore.\n\n**دو اشتباه رایج**\nاول، گذاشتن قید در آخر جمله یا بعد از اسم مفعول، مثل انگلیسی یا فارسی: J'ai visité déjà Toronto ✗ ← J'ai **déjà** visité Toronto ✓. دوم، گفتن pas و jamais با هم، چون در فارسی «هیچ‌وقت نرفته‌ام» دو کلمه‌ی منفی دارد: Je n'ai pas jamais ✗. jamais خودش جای pas را می‌گیرد: Je n'ai **jamais** pris l'avion ✓. اما pas encore با هم می‌آیند، چون encore به‌تنهایی منفی نیست.",
       "table": [
-        ["déjà", "J'ai déjà visité Québec.", "قبلاً کبک را دیده‌ام."],
-        ["ne … jamais", "Je n'ai jamais pris le train.", "هرگز سوار قطار نشده‌ام."],
-        ["ne … pas encore", "Je n'ai pas encore réservé.", "هنوز رزرو نکرده‌ام."],
-        ["encore", "Il est encore à l'aéroport.", "او هنوز در فرودگاه است."]
+        [
+          "déjà",
+          "J'ai déjà visité Québec.",
+          "قبلاً کبک را دیده‌ام."
+        ],
+        [
+          "ne … jamais",
+          "Je n'ai jamais pris le train.",
+          "هرگز سوار قطار نشده‌ام."
+        ],
+        [
+          "ne … pas encore",
+          "Je n'ai pas encore réservé.",
+          "هنوز رزرو نکرده‌ام."
+        ],
+        [
+          "encore (مثبت)",
+          "Il est encore à l'aéroport.",
+          "او هنوز در فرودگاه است."
+        ],
+        [
+          "souvent (زمان ساده)",
+          "Je prends souvent le train.",
+          "اغلب با قطار می‌روم."
+        ],
+        [
+          "ne … jamais (زمان ساده)",
+          "Je ne prends jamais l'avion.",
+          "هیچ‌وقت سوار هواپیما نمی‌شوم."
+        ],
+        [
+          "ne + y + … jamais",
+          "Elle n'y est jamais allée.",
+          "او هیچ‌وقت آنجا نرفته است."
+        ],
+        [
+          "جواب کوتاه",
+          "Oui, déjà. / Non, jamais. / Non, pas encore."
+        ]
       ],
       "examples": [
-        {"fr": "Vous avez déjà pris le train au Canada ?", "fa": "تا حالا در کانادا سوار قطار شده‌اید؟"},
-        {"fr": "Non, je n'ai jamais pris le train ici.", "fa": "نه، هیچ‌وقت اینجا سوار قطار نشده‌ام."},
-        {"fr": "Nous n'avons pas encore acheté les billets.", "fa": "ما هنوز بلیت‌ها را نخریده‌ایم."},
-        {"fr": "Le train n'est pas encore arrivé.", "fa": "قطار هنوز نرسیده است."}
+        {
+          "fr": "Vous avez déjà pris le train au Canada ?",
+          "fa": "تا حالا در کانادا سوار قطار شده‌اید؟"
+        },
+        {
+          "fr": "Non, je n'ai jamais pris le train ici.",
+          "fa": "نه، هیچ‌وقت اینجا سوار قطار نشده‌ام."
+        },
+        {
+          "fr": "Nous n'avons pas encore acheté les billets.",
+          "fa": "ما هنوز بلیت‌ها را نخریده‌ایم."
+        },
+        {
+          "fr": "Le train n'est pas encore arrivé.",
+          "fa": "قطار هنوز نرسیده است."
+        },
+        {
+          "fr": "Je prends souvent le train pour aller à Québec.",
+          "fa": "اغلب برای رفتن به کبک سوار قطار می‌شوم."
+        },
+        {
+          "fr": "Mon vol a du retard : je suis encore à l'aéroport.",
+          "fa": "پروازم تأخیر دارد: هنوز در فرودگاه هستم."
+        },
+        {
+          "fr": "Tu as déjà réservé l'hôtel ? — Non, pas encore.",
+          "fa": "هتل را رزرو کرده‌ای؟ — نه، هنوز نه."
+        }
       ],
       "drills": [
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'ai visité déjà Toronto.", "J'ai déjà visité Toronto.", "Déjà j'ai visité Toronto."], "answer": 1, "why": "در passé composé قید déjà بین ai و visité می‌آید."},
-        {"type": "cloze", "fr": "Tu connais Vancouver ? Non, je n'ai ___ visité cette ville.", "answer": "jamais", "options": ["déjà", "souvent", "jamais"], "fa": "ونکوور را می‌شناسی؟ نه، هیچ‌وقت این شهر را ندیده‌ام.", "why": "با ne فقط jamais جمله‌ی منفی درست می‌سازد: ne … jamais = هرگز."},
-        {"type": "cloze", "fr": "Le train n'est pas ___ arrivé : il a vingt minutes de retard.", "answer": "encore", "options": ["encore", "déjà", "jamais"], "fa": "قطار هنوز نرسیده است: بیست دقیقه تأخیر دارد.", "why": "ne … pas encore = هنوز نه."},
-        {"type": "cloze", "fr": "J'ai ___ acheté mon billet : je pars demain !", "answer": "déjà", "options": ["jamais", "pas encore", "déjà", "pas"], "fa": "بلیتم را قبلاً خریده‌ام: فردا می‌روم!", "why": "جمله ne ندارد، پس منفی نیست؛ فقط déjà (قبلاً) درست است."},
-        {"type": "choice", "q": "«من هنوز بلیت را نخریده‌ام.»", "options": ["Je n'ai pas encore acheté le billet.", "Je n'ai encore acheté pas le billet.", "Je ne pas encore ai acheté le billet."], "answer": 0, "why": "ترتیب درست: ne + فعل کمکی + pas encore + اسم مفعول."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je n'ai pas jamais pris l'avion.", "Je n'ai pris jamais l'avion.", "Je n'ai jamais pris l'avion."], "answer": 2, "why": "jamais جای pas را می‌گیرد و بین ai و pris می‌آید."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je prends souvent le train.", "Je souvent prends le train.", "Je prends le souvent train."], "answer": 0, "why": "در زمان ساده، قید درست بعد از فعل می‌آید."},
-        {"type": "cloze", "fr": "Il est midi et Paul dort ___ !", "answer": "encore", "options": ["jamais", "encore", "pas encore"], "fa": "ظهر است و پل هنوز خواب است!", "why": "جمله مثبت است (ne ندارد)؛ encore یعنی «هنوز»."},
-        {"type": "order", "fr": "Je n'ai jamais pris le train.", "fa": "من هرگز سوار قطار نشده‌ام."},
-        {"type": "order", "fr": "Nous avons déjà réservé la chambre.", "fa": "ما قبلاً اتاق را رزرو کرده‌ایم."}
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "J'ai visité déjà Toronto.",
+            "J'ai déjà visité Toronto.",
+            "Déjà j'ai visité Toronto."
+          ],
+          "answer": 1,
+          "why": "در passé composé قید déjà بین ai و visité می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu connais Vancouver ? Non, je n'ai ___ visité cette ville.",
+          "answer": "jamais",
+          "options": [
+            "déjà",
+            "souvent",
+            "jamais"
+          ],
+          "fa": "ونکوور را می‌شناسی؟ نه، هیچ‌وقت این شهر را ندیده‌ام.",
+          "why": "با ne فقط jamais جمله‌ی منفی درست می‌سازد: ne … jamais = هرگز."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le train n'est pas ___ arrivé : il a vingt minutes de retard.",
+          "answer": "encore",
+          "options": [
+            "encore",
+            "déjà",
+            "jamais"
+          ],
+          "fa": "قطار هنوز نرسیده است: بیست دقیقه تأخیر دارد.",
+          "why": "ne … pas encore = هنوز نه."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai ___ acheté mon billet : je pars demain !",
+          "answer": "déjà",
+          "options": [
+            "jamais",
+            "pas encore",
+            "déjà",
+            "pas"
+          ],
+          "fa": "بلیتم را قبلاً خریده‌ام: فردا می‌روم!",
+          "why": "جمله ne ندارد، پس منفی نیست؛ فقط déjà (قبلاً) درست است."
+        },
+        {
+          "type": "choice",
+          "q": "«من هنوز بلیت را نخریده‌ام.»",
+          "options": [
+            "Je n'ai pas encore acheté le billet.",
+            "Je n'ai encore acheté pas le billet.",
+            "Je ne pas encore ai acheté le billet."
+          ],
+          "answer": 0,
+          "why": "ترتیب درست: ne + فعل کمکی + pas encore + اسم مفعول."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je n'ai pas jamais pris l'avion.",
+            "Je n'ai pris jamais l'avion.",
+            "Je n'ai jamais pris l'avion."
+          ],
+          "answer": 2,
+          "why": "jamais جای pas را می‌گیرد و بین ai و pris می‌آید."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je prends souvent le train.",
+            "Je souvent prends le train.",
+            "Je prends le souvent train."
+          ],
+          "answer": 0,
+          "why": "در زمان ساده، قید درست بعد از فعل می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il est midi et Paul dort ___ !",
+          "answer": "encore",
+          "options": [
+            "jamais",
+            "encore",
+            "pas encore"
+          ],
+          "fa": "ظهر است و پل هنوز خواب است!",
+          "why": "جمله مثبت است (ne ندارد)؛ encore یعنی «هنوز»."
+        },
+        {
+          "type": "order",
+          "fr": "Je n'ai jamais pris le train.",
+          "fa": "من هرگز سوار قطار نشده‌ام."
+        },
+        {
+          "type": "order",
+          "fr": "Nous avons déjà réservé la chambre.",
+          "fa": "ما قبلاً اتاق را رزرو کرده‌ایم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai visité déjà Toronto.",
+          "right": "J'ai déjà visité Toronto.",
+          "why": "در passé composé، déjà بین فعل کمکی و اسم مفعول می‌آید."
+        },
+        {
+          "wrong": "Je n'ai pas jamais pris l'avion.",
+          "right": "Je n'ai jamais pris l'avion.",
+          "why": "jamais خودش جای pas را می‌گیرد؛ این دو با هم نمی‌آیند."
+        },
+        {
+          "wrong": "Je souvent prends le train.",
+          "right": "Je prends souvent le train.",
+          "why": "در زمان ساده، قید بعد از فعل می‌آید."
+        },
+        {
+          "wrong": "Je n'ai encore pas réservé.",
+          "right": "Je n'ai pas encore réservé.",
+          "why": "ترتیب ثابت است: ne … pas encore."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Un train annulé", "fa": "قطاری که لغو شد"},
+    "title": {
+      "fr": "Un train annulé",
+      "fa": "قطاری که لغو شد"
+    },
     "context": "سارا در ایستگاه مرکزی مونترآل است و می‌خواهد به کبک برود، اما قطارش لغو شده است. او با مأمور باجه صحبت می‌کند.",
     "lines": [
-      {"s": "A", "name": "Sara", "fr": "Bonjour monsieur. Mon train pour Québec est annulé. Qu'est-ce que je peux faire ?", "fa": "سلام آقا. قطار من به کبک لغو شده. چه‌کار می‌توانم بکنم؟"},
-      {"s": "B", "name": "L'agent", "fr": "Bonjour madame. Oui, il y a beaucoup de neige ce matin. Le prochain train part à treize heures dix.", "fa": "سلام خانم. بله، امروز صبح برف زیادی آمده. قطار بعدی ساعت سیزده و ده دقیقه حرکت می‌کند."},
-      {"s": "A", "name": "Sara", "fr": "Il y a encore des places ? Je dois y être avant ce soir.", "fa": "هنوز جا دارد؟ باید قبل از امشب آنجا باشم."},
-      {"s": "B", "name": "L'agent", "fr": "Oui, il y a encore des places. Vous avez déjà votre billet ?", "fa": "بله، هنوز جا هست. بلیتتان را دارید؟"},
-      {"s": "A", "name": "Sara", "fr": "Oui, je l'ai acheté hier sur Internet. Je dois payer quelque chose ?", "fa": "بله، دیروز اینترنتی خریدمش. باید چیزی بپردازم؟"},
-      {"s": "B", "name": "L'agent", "fr": "Non, c'est gratuit. Je change votre billet tout de suite. Voilà : voiture quatre, siège douze.", "fa": "نه، رایگان است. همین الان بلیتتان را عوض می‌کنم. بفرمایید: واگن چهار، صندلی دوازده."},
-      {"s": "A", "name": "Sara", "fr": "Merci beaucoup. Le train part de quel quai ?", "fa": "خیلی ممنون. قطار از کدام سکو حرکت می‌کند؟"},
-      {"s": "B", "name": "L'agent", "fr": "Du quai seize. Vous arriverez à Québec à seize heures trente.", "fa": "از سکوی شانزده. ساعت شانزده و سی دقیقه به کبک می‌رسید."},
-      {"s": "A", "name": "Sara", "fr": "Parfait. J'ai réservé une chambre à l'hôtel du Vieux-Port, mais je n'y suis jamais allée. C'est loin de la gare ?", "fa": "عالی. در هتل ویو-پور اتاق رزرو کرده‌ام، ولی هیچ‌وقت آنجا نرفته‌ام. از ایستگاه دور است؟"},
-      {"s": "B", "name": "L'agent", "fr": "Non, vous y serez en dix minutes à pied. Bon voyage, madame !", "fa": "نه، پیاده ده‌دقیقه‌ای آنجا هستید. سفر خوبی داشته باشید، خانم!"}
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Bonjour monsieur. Mon train pour Québec est annulé. Qu'est-ce que je peux faire ?",
+        "fa": "سلام آقا. قطار من به کبک لغو شده. چه‌کار می‌توانم بکنم؟"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Bonjour madame. Oui, il y a beaucoup de neige ce matin. Le prochain train part à treize heures dix.",
+        "fa": "سلام خانم. بله، امروز صبح برف زیادی آمده. قطار بعدی ساعت سیزده و ده دقیقه حرکت می‌کند."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Il y a encore des places ? Je dois y être avant ce soir.",
+        "fa": "هنوز جا دارد؟ باید قبل از امشب آنجا باشم."
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Oui, il y a encore des places. Vous avez déjà votre billet ?",
+        "fa": "بله، هنوز جا هست. بلیتتان را دارید؟"
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Oui, je l'ai acheté hier sur Internet. Je dois payer quelque chose ?",
+        "fa": "بله، دیروز اینترنتی خریدمش. باید چیزی بپردازم؟"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Non, c'est gratuit. Je change votre billet tout de suite. Voilà : voiture quatre, siège douze.",
+        "fa": "نه، رایگان است. همین الان بلیتتان را عوض می‌کنم. بفرمایید: واگن چهار، صندلی دوازده."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Merci beaucoup. Le train part de quel quai ?",
+        "fa": "خیلی ممنون. قطار از کدام سکو حرکت می‌کند؟"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Du quai seize. Vous arriverez à Québec à seize heures trente.",
+        "fa": "از سکوی شانزده. ساعت شانزده و سی دقیقه به کبک می‌رسید."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Parfait. J'ai réservé une chambre à l'hôtel du Vieux-Port, mais je n'y suis jamais allée. C'est loin de la gare ?",
+        "fa": "عالی. در هتل ویو-پور اتاق رزرو کرده‌ام، ولی هیچ‌وقت آنجا نرفته‌ام. از ایستگاه دور است؟"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Non, vous y serez en dix minutes à pied. Bon voyage, madame !",
+        "fa": "نه، پیاده ده‌دقیقه‌ای آنجا هستید. سفر خوبی داشته باشید، خانم!"
+      }
     ],
     "questions": [
-      {"q": "چرا قطار سارا لغو شده است؟", "options": ["به‌خاطر مشکل فنی", "به‌خاطر برف زیاد", "چون قطار پر بود"], "answer": 1, "why": "مأمور می‌گوید: «il y a beaucoup de neige ce matin»."},
-      {"q": "قطار بعدی ساعت چند حرکت می‌کند؟", "options": ["۱۳:۱۰", "۱۳:۱۶", "۱۶:۳۰"], "answer": 0, "why": "«Le prochain train part à treize heures dix». ساعت ۱۶:۳۰ ساعت رسیدن به کبک است و ۱۶ شماره‌ی سکو."},
-      {"q": "سارا برای عوض کردن بلیت چقدر باید بپردازد؟", "options": ["دوازده دلار", "قیمت یک بلیت جدید", "هیچ"], "answer": 2, "why": "مأمور می‌گوید: «Non, c'est gratuit»."},
-      {"q": "هتل سارا از ایستگاه قطار کبک چقدر فاصله دارد؟", "options": ["ده دقیقه با تاکسی", "ده دقیقه پیاده", "شانزده دقیقه پیاده"], "answer": 1, "why": "«vous y serez en dix minutes à pied»: پیاده ده دقیقه."}
+      {
+        "q": "چرا قطار سارا لغو شده است؟",
+        "options": [
+          "به‌خاطر مشکل فنی",
+          "به‌خاطر برف زیاد",
+          "چون قطار پر بود"
+        ],
+        "answer": 1,
+        "why": "مأمور می‌گوید: «il y a beaucoup de neige ce matin»."
+      },
+      {
+        "q": "قطار بعدی ساعت چند حرکت می‌کند؟",
+        "options": [
+          "۱۳:۱۰",
+          "۱۳:۱۶",
+          "۱۶:۳۰"
+        ],
+        "answer": 0,
+        "why": "«Le prochain train part à treize heures dix». ساعت ۱۶:۳۰ ساعت رسیدن به کبک است و ۱۶ شماره‌ی سکو."
+      },
+      {
+        "q": "سارا برای عوض کردن بلیت چقدر باید بپردازد؟",
+        "options": [
+          "دوازده دلار",
+          "قیمت یک بلیت جدید",
+          "هیچ"
+        ],
+        "answer": 2,
+        "why": "مأمور می‌گوید: «Non, c'est gratuit»."
+      },
+      {
+        "q": "هتل سارا از ایستگاه قطار کبک چقدر فاصله دارد؟",
+        "options": [
+          "ده دقیقه با تاکسی",
+          "ده دقیقه پیاده",
+          "شانزده دقیقه پیاده"
+        ],
+        "answer": 1,
+        "why": "«vous y serez en dix minutes à pied»: پیاده ده دقیقه."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Confirmation de réservation", "fa": "تأیید رزرو هتل"},
+    "title": {
+      "fr": "Confirmation de réservation",
+      "fa": "تأیید رزرو هتل"
+    },
     "kind": "courriel",
     "fr": "Objet : Confirmation de votre réservation\n\nBonjour madame Karimi,\nNous avons bien reçu votre réservation à l'hôtel du Vieux-Port, à Québec. Vous avez une chambre pour une personne, du vendredi 14 au dimanche 16 février (deux nuits). Le prix est de 120 $ par nuit. Le petit déjeuner est compris : nous le servons de 7 h à 10 h.\nVous pouvez arriver à partir de 15 h. Le dimanche, il faut quitter la chambre avant 11 h.\nVous pouvez annuler gratuitement jusqu'au mercredi 12 février. Après cette date, nous gardons le prix de la première nuit.\nL'hôtel est à dix minutes à pied de la gare. Il n'y a pas de stationnement.\nBon voyage et à bientôt !\nJulien Roy, réception",
     "fa": "موضوع: تأیید رزرو شما\n\nسلام خانم کریمی،\nرزرو شما در هتل ویو-پور در کبک به دست ما رسید. شما یک اتاق یک‌نفره دارید، از جمعه ۱۴ تا یکشنبه ۱۶ فوریه (دو شب). قیمت هر شب ۱۲۰ دلار است. صبحانه در قیمت هست: آن را از ساعت ۷ تا ۱۰ سرو می‌کنیم.\nاز ساعت ۱۵ به بعد می‌توانید بیایید. روز یکشنبه باید قبل از ساعت ۱۱ اتاق را تحویل بدهید.\nتا چهارشنبه ۱۲ فوریه می‌توانید رایگان لغو کنید. بعد از این تاریخ، ما هزینه‌ی شب اول را نگه می‌داریم.\nهتل تا ایستگاه قطار پیاده ده دقیقه فاصله دارد. پارکینگ نداریم.\nسفر خوبی داشته باشید و به امید دیدار!\nژولین روآ، پذیرش",
     "questions": [
-      {"q": "سارا چند شب در هتل می‌ماند؟", "options": ["یک شب", "دو شب", "سه شب"], "answer": 1, "why": "در متن آمده است: «du vendredi 14 au dimanche 16 février (deux nuits)»."},
-      {"q": "درباره‌ی صبحانه چه می‌دانیم؟", "options": ["در قیمت اتاق حساب شده است", "هتل صبحانه ندارد", "از ساعت ۷ تا ۱۱ سرو می‌شود"], "answer": 0, "why": "«Le petit déjeuner est compris» و ساعتش ۷ تا ۱۰ است، نه ۱۱."},
-      {"q": "اگر سارا پنجشنبه ۱۳ فوریه رزرو را لغو کند، چه می‌شود؟", "options": ["چیزی نمی‌پردازد", "باید پول هر دو شب را بدهد", "باید پول شب اول را بدهد"], "answer": 2, "why": "لغو رایگان فقط تا چهارشنبه ۱۲ فوریه است؛ «Après cette date, nous gardons le prix de la première nuit»."},
-      {"q": "روز یکشنبه سارا تا چه ساعتی باید اتاق را تحویل بدهد؟", "options": ["قبل از ساعت ۱۱", "قبل از ساعت ۱۰", "قبل از ساعت ۱۵"], "answer": 0, "why": "در متن آمده است: «il faut quitter la chambre avant 11 h»."}
+      {
+        "q": "سارا چند شب در هتل می‌ماند؟",
+        "options": [
+          "یک شب",
+          "دو شب",
+          "سه شب"
+        ],
+        "answer": 1,
+        "why": "در متن آمده است: «du vendredi 14 au dimanche 16 février (deux nuits)»."
+      },
+      {
+        "q": "درباره‌ی صبحانه چه می‌دانیم؟",
+        "options": [
+          "در قیمت اتاق حساب شده است",
+          "هتل صبحانه ندارد",
+          "از ساعت ۷ تا ۱۱ سرو می‌شود"
+        ],
+        "answer": 0,
+        "why": "«Le petit déjeuner est compris» و ساعتش ۷ تا ۱۰ است، نه ۱۱."
+      },
+      {
+        "q": "اگر سارا پنجشنبه ۱۳ فوریه رزرو را لغو کند، چه می‌شود؟",
+        "options": [
+          "چیزی نمی‌پردازد",
+          "باید پول هر دو شب را بدهد",
+          "باید پول شب اول را بدهد"
+        ],
+        "answer": 2,
+        "why": "لغو رایگان فقط تا چهارشنبه ۱۲ فوریه است؛ «Après cette date, nous gardons le prix de la première nuit»."
+      },
+      {
+        "q": "روز یکشنبه سارا تا چه ساعتی باید اتاق را تحویل بدهد؟",
+        "options": [
+          "قبل از ساعت ۱۱",
+          "قبل از ساعت ۱۰",
+          "قبل از ساعت ۱۵"
+        ],
+        "answer": 0,
+        "why": "در متن آمده است: «il faut quitter la chambre avant 11 h»."
+      }
     ]
   },
   "pron": {
     "title": "سه شکل سؤال و آهنگ صدا",
     "explain": "در فرانسه یک سؤال بله/نه را سه جور می‌شود پرسید:\n۱) فقط با آهنگ صدا (دوستانه): جمله‌ی خبری است، ولی صدا در آخر **بالا** می‌رود.\n۲) با est-ce que (معمولی، مثل «آیا»): صدا در آخر کمی بالا می‌رود.\n۳) با جابه‌جا کردن فعل و ضمیر (رسمی): صدا در آخر بالا می‌رود.\nاما در سؤال‌هایی که با کلمه‌ی پرسشی شروع می‌شوند (où، quand، à quelle heure، combien)، صدا روی کلمه‌ی پرسشی بالاست و در آخر جمله **پایین** می‌آید.\nاگر در شکل اول صدایت را بالا نبری، شنونده فکر می‌کند داری خبر می‌دهی، نه سؤال می‌پرسی.",
     "examples": [
-      {"fr": "Vous partez demain ?", "fa": "فقط آهنگ صدا — صدا روی demain بالا می‌رود ↗"},
-      {"fr": "Est-ce que vous partez demain ?", "fa": "با est-ce que («اِسکُ») — صدا در آخر کمی بالا می‌رود ↗"},
-      {"fr": "Partez-vous demain ?", "fa": "رسمی، فعل قبل از ضمیر — صدا در آخر بالا می‌رود ↗"},
-      {"fr": "À quelle heure part le train ?", "fa": "با کلمه‌ی پرسشی — صدا در آخر پایین می‌آید ↘"}
+      {
+        "fr": "Vous partez demain ?",
+        "fa": "فقط آهنگ صدا — صدا روی demain بالا می‌رود ↗"
+      },
+      {
+        "fr": "Est-ce que vous partez demain ?",
+        "fa": "با est-ce que («اِسکُ») — صدا در آخر کمی بالا می‌رود ↗"
+      },
+      {
+        "fr": "Partez-vous demain ?",
+        "fa": "رسمی، فعل قبل از ضمیر — صدا در آخر بالا می‌رود ↗"
+      },
+      {
+        "fr": "À quelle heure part le train ?",
+        "fa": "با کلمه‌ی پرسشی — صدا در آخر پایین می‌آید ↘"
+      }
     ]
   },
   "writing": {
@@ -165,7 +960,12 @@
   "speaking": {
     "prompt": "در ایستگاه قطار هستی و از قطارت جا مانده‌ای. به مأمور باجه مشکل را بگو، ساعت قطار بعدی را بپرس و بپرس آیا می‌توانی بلیتت را عوض کنی.",
     "model": "Bonjour monsieur. J'ai manqué mon train pour Ottawa. À quelle heure part le prochain train ? Est-ce que je peux changer mon billet ? Je dois y être avant dix-huit heures. Le train part de quel quai ?",
-    "hints": ["J'ai manqué mon train pour ...", "À quelle heure part ... ?", "Est-ce que je peux changer ... ?", "Je dois y être avant ..."]
+    "hints": [
+      "J'ai manqué mon train pour ...",
+      "À quelle heure part ... ?",
+      "Est-ce que je peux changer ... ?",
+      "Je dois y être avant ..."
+    ]
   },
   "tefTip": "در بخش شنیداری TEF Canada اعلان‌های ایستگاه و فرودگاه زیاد می‌آیند. کلمه‌هایی مثل annulé، en retard، quai و correspondance معمولاً دلیل اعلان را لو می‌دهند؛ هنگام شنیدن، اول دنبال همین کلمه‌ها و بعد دنبال ساعت و شماره باش."
 }

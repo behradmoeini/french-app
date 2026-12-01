@@ -3,7 +3,11 @@
   "level": "A1",
   "order": 3,
   "emoji": "🔢",
-  "title": {"fr": "Mes coordonnées", "fa": "سن، تلفن و نشانی", "en": "Age, phone, address"},
+  "title": {
+    "fr": "Mes coordonnées",
+    "fa": "سن، تلفن و نشانی",
+    "en": "Age, phone, address"
+  },
   "goals": [
     "سنم را بگویم و سن دیگران را بپرسم",
     "شماره تلفن و نشانی‌ام را بدهم و اسمم را هجی کنم",
@@ -11,151 +15,960 @@
     "جمله را با ne … pas منفی کنم"
   ],
   "vocab": [
-    {"fr": "avoir", "fa": "داشتن", "en": "to have", "pos": "v", "ex": {"fr": "Vous avez mon adresse ?", "fa": "شما نشانی من را دارید؟"}, "note": "بی‌قاعده است؛ صرفش را در بخش دستور ببین. je + ai می‌شود j'ai."},
-    {"fr": "l'âge", "fa": "سن", "en": "age", "pos": "n", "g": "m", "ex": {"fr": "Quel âge avez-vous ?", "fa": "شما چند سال دارید؟"}, "note": "اسم‌هایی که به -age ختم می‌شوند معمولاً مذکرند."},
-    {"fr": "l'an", "fa": "سال", "en": "year", "pos": "n", "g": "m", "ex": {"fr": "J'ai vingt-huit ans.", "fa": "من بیست‌وهشت سال دارم."}, "note": "سن = avoir + عدد + ans. کلمه‌ی ans را نباید جا بیندازی. s جمع خوانده نمی‌شود."},
-    {"fr": "le numéro", "fa": "شماره", "en": "number", "pos": "n", "g": "m", "ex": {"fr": "Vous avez mon numéro de téléphone ?", "fa": "شماره تلفن من را دارید؟"}, "note": "در کانادا شماره تلفن را معمولاً رقم‌به‌رقم می‌گویند: cinq, un, quatre …"},
-    {"fr": "l'adresse", "fa": "نشانی؛ آدرس", "en": "address", "pos": "n", "g": "f", "ex": {"fr": "Quelle est votre adresse ?", "fa": "نشانی شما چیست؟"}, "note": "با یک d نوشته می‌شود (برخلاف انگلیسی address)."},
-    {"fr": "la rue", "fa": "خیابان", "en": "street", "pos": "n", "g": "f", "ex": {"fr": "Le café est rue Saint-Denis.", "fa": "کافه در خیابان سن‌دُنی است."}, "note": "در نشانی اول شماره می‌آید، بعد rue: 42, rue Cartier."},
-    {"fr": "le code postal", "fa": "کد پستی", "en": "postal code", "pos": "n", "g": "m", "ex": {"fr": "Mon code postal, c'est H2K 1Y4.", "fa": "کد پستی من H2K 1Y4 است."}, "note": "کد پستی کانادا ترکیبی از حرف و رقم است؛ تمرین خوبی برای الفبا!"},
-    {"fr": "marié", "fa": "متأهل", "en": "married", "pos": "adj", "ex": {"fr": "Vous êtes marié, monsieur ?", "fa": "شما متأهل هستید، آقا؟"}, "note": "مؤنث: mariée؛ تلفظ هر دو یکی است."},
-    {"fr": "célibataire", "fa": "مجرد", "en": "single", "pos": "adj", "ex": {"fr": "Je ne suis pas marié, je suis célibataire.", "fa": "من متأهل نیستم، مجردم."}, "note": "مذکر و مؤنثش یکی است."},
-    {"fr": "quel", "fa": "کدام؛ چه", "en": "which; what", "pos": "det", "ex": {"fr": "Quel est votre numéro de téléphone ?", "fa": "شماره تلفن شما چیست؟"}, "note": "مؤنث: quelle؛ تلفظ هر دو یکی است («کِل»)."},
-    {"fr": "la lettre", "fa": "حرف (الفبا)؛ نامه", "en": "letter", "pos": "n", "g": "f", "ex": {"fr": "Mon prénom a quatre lettres : S, A, R, A.", "fa": "اسم کوچک من چهار حرف دارد: S، A، R، A."}, "note": "اسم چند حرف که با انگلیسی فرق دارد: E «اُ»، I «ای»، U «او»ی نوک‌زبانی، G «ژِ»، J «ژی»، H «اَش»، R «اِغ»، W «دوبلُ وِ»، Y «ای‌گرِک»."},
-    {"fr": "zéro", "fa": "صفر", "en": "zero", "pos": "num", "ex": {"fr": "Le code, c'est zéro, deux, cinq.", "fa": "رمز، صفر، دو، پنج است."}},
-    {"fr": "un", "fa": "یک", "en": "one", "pos": "num", "ex": {"fr": "Léo, le bébé de Julie, a un an.", "fa": "لئو، نوزاد ژولی، یک سال دارد."}, "note": "صدای تودماغی است و n خوانده نمی‌شود. جلوی اسم مؤنث: une."},
-    {"fr": "deux", "fa": "دو", "en": "two", "pos": "num", "ex": {"fr": "J'ai deux numéros de téléphone.", "fa": "من دو شماره تلفن دارم."}, "note": "x خوانده نمی‌شود. برخلاف فارسی، اسمِ بعد از عدد جمع بسته می‌شود: deux numéros."},
-    {"fr": "trois", "fa": "سه", "en": "three", "pos": "num", "ex": {"fr": "Nous sommes trois : Sara, Hugo et moi.", "fa": "ما سه نفریم: سارا، هوگو و من."}, "note": "تلفظ: «تْغوا»؛ s خوانده نمی‌شود."},
-    {"fr": "quatre", "fa": "چهار", "en": "four", "pos": "num", "ex": {"fr": "Nous avons quatre professeurs.", "fa": "ما چهار معلم داریم."}},
-    {"fr": "cinq", "fa": "پنج", "en": "five", "pos": "num", "ex": {"fr": "J'ai cinq minutes.", "fa": "من پنج دقیقه وقت دارم."}, "note": "تلفظ: «سَنک» با صدای تودماغی؛ q آخر خوانده می‌شود."},
-    {"fr": "six", "fa": "شش", "en": "six", "pos": "num", "ex": {"fr": "Elle a six ans.", "fa": "او شش سال دارد."}, "note": "تنها: «سیس». جلوی حرف صدادار: «سیز» (six ans). جلوی حرف بی‌صدا: «سی» (six minutes). عدد dix هم همین‌طور است."},
-    {"fr": "sept", "fa": "هفت", "en": "seven", "pos": "num", "ex": {"fr": "Mon adresse, c'est le sept, rue Cartier.", "fa": "نشانی من خیابان کارتیه، پلاک هفت است."}, "note": "p خوانده نمی‌شود: «سِت»."},
-    {"fr": "huit", "fa": "هشت", "en": "eight", "pos": "num", "ex": {"fr": "C'est l'appartement huit.", "fa": "آپارتمان شماره‌ی هشت است."}, "note": "t آخر خوانده می‌شود: «اوئیت»."},
-    {"fr": "neuf", "fa": "نه (۹)", "en": "nine", "pos": "num", "ex": {"fr": "Elle a neuf ans.", "fa": "او نه سال دارد."}, "note": "جلوی ans، حرف f مثل «و» خوانده می‌شود: «نُوان»."},
-    {"fr": "dix", "fa": "ده", "en": "ten", "pos": "num", "ex": {"fr": "Vous avez dix minutes ?", "fa": "ده دقیقه وقت دارید؟"}, "note": "۱۱ تا ۱۶ را باید حفظ کنی: onze, douze, treize, quatorze, quinze, seize. بعد ساده می‌شود: dix-sept (۱۷)، dix-huit (۱۸)، dix-neuf (۱۹)."},
-    {"fr": "vingt", "fa": "بیست", "en": "twenty", "pos": "num", "ex": {"fr": "Hugo a vingt ans.", "fa": "هوگو بیست سال دارد."}, "note": "g خوانده نمی‌شود. ۲۱ = vingt et un، ۲۲ = vingt-deux، ۲۳ = vingt-trois … از ۲۲ تا ۲۹ حرف t شنیده می‌شود."},
-    {"fr": "trente", "fa": "سی", "en": "thirty", "pos": "num", "ex": {"fr": "Nous sommes trente dans le groupe.", "fa": "ما در گروه سی نفریم."}, "note": "دهگان‌های بعدی: quarante (۴۰)، cinquante (۵۰)، soixante (۶۰). الگو همیشه یکی است: trente et un (۳۱)، quarante-deux (۴۲)، soixante-neuf (۶۹)."}
+    {
+      "fr": "avoir",
+      "fa": "داشتن",
+      "en": "to have",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous avez mon adresse ?",
+        "fa": "شما نشانی من را دارید؟"
+      },
+      "note": "بی‌قاعده است؛ صرفش را در بخش دستور ببین. je + ai می‌شود j'ai."
+    },
+    {
+      "fr": "l'âge",
+      "fa": "سن",
+      "en": "age",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quel âge avez-vous ?",
+        "fa": "شما چند سال دارید؟"
+      },
+      "note": "اسم‌هایی که به -age ختم می‌شوند معمولاً مذکرند."
+    },
+    {
+      "fr": "l'an",
+      "fa": "سال",
+      "en": "year",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai vingt-huit ans.",
+        "fa": "من بیست‌وهشت سال دارم."
+      },
+      "note": "سن = avoir + عدد + ans. کلمه‌ی ans را نباید جا بیندازی. s جمع خوانده نمی‌شود."
+    },
+    {
+      "fr": "le numéro",
+      "fa": "شماره",
+      "en": "number",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez mon numéro de téléphone ?",
+        "fa": "شماره تلفن من را دارید؟"
+      },
+      "note": "در کانادا شماره تلفن را معمولاً رقم‌به‌رقم می‌گویند: cinq, un, quatre …"
+    },
+    {
+      "fr": "l'adresse",
+      "fa": "نشانی؛ آدرس",
+      "en": "address",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est votre adresse ?",
+        "fa": "نشانی شما چیست؟"
+      },
+      "note": "با یک d نوشته می‌شود (برخلاف انگلیسی address)."
+    },
+    {
+      "fr": "la rue",
+      "fa": "خیابان",
+      "en": "street",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le café est rue Saint-Denis.",
+        "fa": "کافه در خیابان سن‌دُنی است."
+      },
+      "note": "در نشانی اول شماره می‌آید، بعد rue: 42, rue Cartier."
+    },
+    {
+      "fr": "le code postal",
+      "fa": "کد پستی",
+      "en": "postal code",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon code postal, c'est H2K 1Y4.",
+        "fa": "کد پستی من H2K 1Y4 است."
+      },
+      "note": "کد پستی کانادا ترکیبی از حرف و رقم است؛ تمرین خوبی برای الفبا!"
+    },
+    {
+      "fr": "marié",
+      "fa": "متأهل",
+      "en": "married",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous êtes marié, monsieur ?",
+        "fa": "شما متأهل هستید، آقا؟"
+      },
+      "note": "مؤنث: mariée؛ تلفظ هر دو یکی است."
+    },
+    {
+      "fr": "célibataire",
+      "fa": "مجرد",
+      "en": "single",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je ne suis pas marié, je suis célibataire.",
+        "fa": "من متأهل نیستم، مجردم."
+      },
+      "note": "مذکر و مؤنثش یکی است."
+    },
+    {
+      "fr": "quel",
+      "fa": "کدام؛ چه",
+      "en": "which; what",
+      "pos": "det",
+      "ex": {
+        "fr": "Quel est votre numéro de téléphone ?",
+        "fa": "شماره تلفن شما چیست؟"
+      },
+      "note": "مؤنث: quelle؛ تلفظ هر دو یکی است («کِل»)."
+    },
+    {
+      "fr": "la lettre",
+      "fa": "حرف (الفبا)؛ نامه",
+      "en": "letter",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon prénom a quatre lettres : S, A, R, A.",
+        "fa": "اسم کوچک من چهار حرف دارد: S، A، R، A."
+      },
+      "note": "اسم چند حرف که با انگلیسی فرق دارد: E «اُ»، I «ای»، U «او»ی نوک‌زبانی، G «ژِ»، J «ژی»، H «اَش»، R «اِغ»، W «دوبلُ وِ»، Y «ای‌گرِک»."
+    },
+    {
+      "fr": "zéro",
+      "fa": "صفر",
+      "en": "zero",
+      "pos": "num",
+      "ex": {
+        "fr": "Le code, c'est zéro, deux, cinq.",
+        "fa": "رمز، صفر، دو، پنج است."
+      }
+    },
+    {
+      "fr": "un",
+      "fa": "یک",
+      "en": "one",
+      "pos": "num",
+      "ex": {
+        "fr": "Léo, le bébé de Julie, a un an.",
+        "fa": "لئو، نوزاد ژولی، یک سال دارد."
+      },
+      "note": "صدای تودماغی است و n خوانده نمی‌شود. جلوی اسم مؤنث: une."
+    },
+    {
+      "fr": "deux",
+      "fa": "دو",
+      "en": "two",
+      "pos": "num",
+      "ex": {
+        "fr": "J'ai deux numéros de téléphone.",
+        "fa": "من دو شماره تلفن دارم."
+      },
+      "note": "x خوانده نمی‌شود. برخلاف فارسی، اسمِ بعد از عدد جمع بسته می‌شود: deux numéros."
+    },
+    {
+      "fr": "trois",
+      "fa": "سه",
+      "en": "three",
+      "pos": "num",
+      "ex": {
+        "fr": "Nous sommes trois : Sara, Hugo et moi.",
+        "fa": "ما سه نفریم: سارا، هوگو و من."
+      },
+      "note": "تلفظ: «تْغوا»؛ s خوانده نمی‌شود."
+    },
+    {
+      "fr": "quatre",
+      "fa": "چهار",
+      "en": "four",
+      "pos": "num",
+      "ex": {
+        "fr": "Nous avons quatre professeurs.",
+        "fa": "ما چهار معلم داریم."
+      }
+    },
+    {
+      "fr": "cinq",
+      "fa": "پنج",
+      "en": "five",
+      "pos": "num",
+      "ex": {
+        "fr": "J'ai cinq minutes.",
+        "fa": "من پنج دقیقه وقت دارم."
+      },
+      "note": "تلفظ: «سَنک» با صدای تودماغی؛ q آخر خوانده می‌شود."
+    },
+    {
+      "fr": "six",
+      "fa": "شش",
+      "en": "six",
+      "pos": "num",
+      "ex": {
+        "fr": "Elle a six ans.",
+        "fa": "او شش سال دارد."
+      },
+      "note": "تنها: «سیس». جلوی حرف صدادار: «سیز» (six ans). جلوی حرف بی‌صدا: «سی» (six minutes). عدد dix هم همین‌طور است."
+    },
+    {
+      "fr": "sept",
+      "fa": "هفت",
+      "en": "seven",
+      "pos": "num",
+      "ex": {
+        "fr": "Mon adresse, c'est le sept, rue Cartier.",
+        "fa": "نشانی من خیابان کارتیه، پلاک هفت است."
+      },
+      "note": "p خوانده نمی‌شود: «سِت»."
+    },
+    {
+      "fr": "huit",
+      "fa": "هشت",
+      "en": "eight",
+      "pos": "num",
+      "ex": {
+        "fr": "C'est l'appartement huit.",
+        "fa": "آپارتمان شماره‌ی هشت است."
+      },
+      "note": "t آخر خوانده می‌شود: «اوئیت»."
+    },
+    {
+      "fr": "neuf",
+      "fa": "نه (۹)",
+      "en": "nine",
+      "pos": "num",
+      "ex": {
+        "fr": "Elle a neuf ans.",
+        "fa": "او نه سال دارد."
+      },
+      "note": "جلوی ans، حرف f مثل «و» خوانده می‌شود: «نُوان»."
+    },
+    {
+      "fr": "dix",
+      "fa": "ده",
+      "en": "ten",
+      "pos": "num",
+      "ex": {
+        "fr": "Vous avez dix minutes ?",
+        "fa": "ده دقیقه وقت دارید؟"
+      },
+      "note": "۱۱ تا ۱۶ را باید حفظ کنی: onze, douze, treize, quatorze, quinze, seize. بعد ساده می‌شود: dix-sept (۱۷)، dix-huit (۱۸)، dix-neuf (۱۹)."
+    },
+    {
+      "fr": "vingt",
+      "fa": "بیست",
+      "en": "twenty",
+      "pos": "num",
+      "ex": {
+        "fr": "Hugo a vingt ans.",
+        "fa": "هوگو بیست سال دارد."
+      },
+      "note": "g خوانده نمی‌شود. ۲۱ = vingt et un، ۲۲ = vingt-deux، ۲۳ = vingt-trois … از ۲۲ تا ۲۹ حرف t شنیده می‌شود."
+    },
+    {
+      "fr": "trente",
+      "fa": "سی",
+      "en": "thirty",
+      "pos": "num",
+      "ex": {
+        "fr": "Nous sommes trente dans le groupe.",
+        "fa": "ما در گروه سی نفریم."
+      },
+      "note": "دهگان‌های بعدی: quarante (۴۰)، cinquante (۵۰)، soixante (۶۰). الگو همیشه یکی است: trente et un (۳۱)، quarante-deux (۴۲)، soixante-neuf (۶۹)."
+    }
   ],
   "phrases": [
-    {"fr": "Quel âge avez-vous ?", "fa": "شما چند سال دارید؟", "en": "How old are you? (formal)"},
-    {"fr": "Tu as quel âge ?", "fa": "چند سالته؟", "en": "How old are you? (informal)"},
-    {"fr": "J'ai trente ans.", "fa": "من سی سال دارم.", "en": "I am thirty years old."},
-    {"fr": "Quel est votre numéro de téléphone ?", "fa": "شماره تلفن شما چیست؟", "en": "What is your phone number?"},
-    {"fr": "Quelle est votre adresse ?", "fa": "نشانی شما چیست؟", "en": "What is your address?"},
-    {"fr": "Vous êtes marié ou célibataire ?", "fa": "شما متأهل هستید یا مجرد؟", "en": "Are you married or single?"},
-    {"fr": "Je ne suis pas marié.", "fa": "من متأهل نیستم.", "en": "I am not married."},
-    {"fr": "Ça s'écrit comment ?", "fa": "چطور نوشته می‌شود؟", "en": "How do you spell it?"},
-    {"fr": "Je n'ai pas votre numéro.", "fa": "من شماره‌ی شما را ندارم.", "en": "I don't have your number."},
-    {"fr": "Ce n'est pas mon numéro.", "fa": "این شماره‌ی من نیست.", "en": "That is not my number."},
-    {"fr": "Nous n'avons pas le code postal.", "fa": "ما کد پستی را نداریم.", "en": "We don't have the postal code."},
-    {"fr": "Elle a vingt-deux ans.", "fa": "او بیست‌ودو سال دارد.", "en": "She is twenty-two years old."}
+    {
+      "fr": "Quel âge avez-vous ?",
+      "fa": "شما چند سال دارید؟",
+      "en": "How old are you? (formal)"
+    },
+    {
+      "fr": "Tu as quel âge ?",
+      "fa": "چند سالته؟",
+      "en": "How old are you? (informal)"
+    },
+    {
+      "fr": "J'ai trente ans.",
+      "fa": "من سی سال دارم.",
+      "en": "I am thirty years old."
+    },
+    {
+      "fr": "Quel est votre numéro de téléphone ?",
+      "fa": "شماره تلفن شما چیست؟",
+      "en": "What is your phone number?"
+    },
+    {
+      "fr": "Quelle est votre adresse ?",
+      "fa": "نشانی شما چیست؟",
+      "en": "What is your address?"
+    },
+    {
+      "fr": "Vous êtes marié ou célibataire ?",
+      "fa": "شما متأهل هستید یا مجرد؟",
+      "en": "Are you married or single?"
+    },
+    {
+      "fr": "Je ne suis pas marié.",
+      "fa": "من متأهل نیستم.",
+      "en": "I am not married."
+    },
+    {
+      "fr": "Ça s'écrit comment ?",
+      "fa": "چطور نوشته می‌شود؟",
+      "en": "How do you spell it?"
+    },
+    {
+      "fr": "Je n'ai pas votre numéro.",
+      "fa": "من شماره‌ی شما را ندارم.",
+      "en": "I don't have your number."
+    },
+    {
+      "fr": "Ce n'est pas mon numéro.",
+      "fa": "این شماره‌ی من نیست.",
+      "en": "That is not my number."
+    },
+    {
+      "fr": "Nous n'avons pas le code postal.",
+      "fa": "ما کد پستی را نداریم.",
+      "en": "We don't have the postal code."
+    },
+    {
+      "fr": "Elle a vingt-deux ans.",
+      "fa": "او بیست‌ودو سال دارد.",
+      "en": "She is twenty-two years old."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le verbe avoir ; quel / quelle", "fa": "فعل avoir (داشتن) و پرسش با quel / quelle"},
-      "explain": "فعل **avoir** یعنی «داشتن». مثل être بی‌قاعده است و باید حفظش کنی. دقت کن: je + ai می‌شود **j'ai**.\n\nدر فرانسه سن را با avoir می‌گوییم، نه با être؛ درست مثل «سی سال **دارم**» در فارسی: J'**ai** trente ans. اشتباه رایجی که از انگلیسی می‌آید: «Je suis trente ans» ✗. کلمه‌ی **ans** هم همیشه لازم است.\n\nعددهای ترکیبی با خط تیره ساخته می‌شوند (vingt-deux، quarante-sept)؛ فقط ۲۱، ۳۱، ۴۱، ۵۱ و ۶۱ با et می‌آیند: vingt **et** un.\n\nبرای پرسیدن از **quel** (کدام / چه) استفاده می‌کنیم. جلوی اسم مذکر quel و جلوی اسم مؤنث **quelle** می‌آید؛ تلفظ هر دو یکی است:\nQuel âge avez-vous ? — Quel est votre numéro ? (مذکر)\nQuelle est votre adresse ? (مؤنث)",
+      "title": {
+        "fr": "Le verbe avoir ; quel / quelle",
+        "fa": "فعل avoir (داشتن) و پرسش با quel / quelle"
+      },
+      "explain": "**فعل avoir یعنی «داشتن»**\nفعل **avoir** مثل être بی‌قاعده است و باید شش شکلش را حفظ کنی: j'ai، tu as، il/elle a، nous avons، vous avez، ils/elles ont. دقت کن که je جلوی ai به **j'** تبدیل می‌شود، چون ai با حرف صدادار شروع می‌شود؛ پس هیچ‌وقت «je ai» ننویس. s آخرِ tu as خوانده نمی‌شود. در nous avons، vous avez و ils ont صدای «ز» شنیده می‌شود: «نوزاوُن»، «وو زاوه»، «ایل زُن». ils ont (دارند) را با ils sont (هستند) اشتباه نگیر؛ در sont صدای «س» است.\n\n**گفتن سن با avoir**\nدر فرانسه سن را با avoir می‌گوییم، درست مثل فارسی که می‌گوییم «سی سال **دارم**»: J'ai trente ans. کلمهٔ **ans** (سال‌ها) همیشه لازم است؛ فقط برای یک سال می‌گوییم un an و از دو به بالا ans با s می‌آید: deux ans، vingt-cinq ans. برای پرسیدن سن سه راه داری: دوستانه Tu as quel âge ? و رسمی Vous avez quel âge ? یا Quel âge avez-vous ? اشتباه رایج از انگلیسی می‌آید (I am thirty): «Je suis trente ans» غلط است. همچنین «J'ai trente» بدون ans کامل نیست.\n\n**عددها تا ۶۹**\nاز ۱۱ تا ۱۶ عددها کلمهٔ جداگانه‌اند: onze، douze، treize، quatorze، quinze، seize. از ۱۷ به بعد با dix ساخته می‌شوند: dix-sept، dix-huit، dix-neuf. دهگان‌ها: vingt (۲۰)، trente (۳۰)، quarante (۴۰)، cinquante (۵۰)، soixante (۶۰). به six (۶)، seize (۱۶) و soixante (۶۰) خوب دقت کن؛ شبیه هم‌اند. عددهای ترکیبی با خط تیره ساخته می‌شوند: vingt-deux، trente-cinq، quarante-sept، cinquante-sept، soixante-sept. فقط ۲۱، ۳۱، ۴۱، ۵۱ و ۶۱ به جای خط تیره et می‌گیرند: vingt et un، trente et un.\n\n**پرسیدن با quel / quelle**\n**quel** یعنی «چه» یا «کدام» و همیشه دربارهٔ یک چیز می‌پرسد. اگر اسم بعدش مذکر باشد quel می‌آید و اگر مؤنث باشد quelle؛ تلفظ هر دو یکی است، «کِل». âge و numéro مذکرند، پس Quel âge ? و Quel est votre numéro ? اما adresse مؤنث است، پس Quelle est votre adresse ? (votre یعنی «مالِ شما».) quel را با **qui** اشتباه نگیر: qui یعنی «چه کسی» و فقط برای آدم‌ها به کار می‌رود.",
       "table": [
-        ["j'", "ai", "من دارم"],
-        ["tu", "as", "تو داری"],
-        ["il / elle", "a", "او دارد"],
-        ["nous", "avons", "ما داریم"],
-        ["vous", "avez", "شما دارید"],
-        ["ils / elles", "ont", "آن‌ها دارند"]
+        [
+          "j'",
+          "ai",
+          "من دارم"
+        ],
+        [
+          "tu",
+          "as",
+          "تو داری"
+        ],
+        [
+          "il / elle",
+          "a",
+          "او دارد"
+        ],
+        [
+          "nous",
+          "avons",
+          "ما داریم"
+        ],
+        [
+          "vous",
+          "avez",
+          "شما دارید"
+        ],
+        [
+          "ils / elles",
+          "ont",
+          "آن‌ها دارند"
+        ],
+        [
+          "quel + اسم مذکر",
+          "Quel âge ? Quel numéro ?",
+          "چند سال؟ چه شماره‌ای؟"
+        ],
+        [
+          "quelle + اسم مؤنث",
+          "Quelle adresse ?",
+          "چه نشانی‌ای؟"
+        ],
+        [
+          "11 – 16",
+          "onze, douze, treize, quatorze, quinze, seize"
+        ],
+        [
+          "17 – 19",
+          "dix-sept, dix-huit, dix-neuf"
+        ],
+        [
+          "20 – 60",
+          "vingt, trente, quarante, cinquante, soixante"
+        ],
+        [
+          "21, 22, 47",
+          "vingt et un, vingt-deux, quarante-sept"
+        ]
       ],
       "examples": [
-        {"fr": "J'ai vingt-huit ans.", "fa": "من بیست‌وهشت سال دارم."},
-        {"fr": "Vous avez quel âge ?", "fa": "شما چند سال دارید؟"},
-        {"fr": "Quelle est votre adresse ?", "fa": "نشانی شما چیست؟"},
-        {"fr": "Ils ont mon numéro.", "fa": "آن‌ها شماره‌ی من را دارند."}
+        {
+          "fr": "J'ai vingt-huit ans.",
+          "fa": "من بیست‌وهشت سال دارم."
+        },
+        {
+          "fr": "Tu as quel âge ?",
+          "fa": "چند سالته؟"
+        },
+        {
+          "fr": "Quel âge avez-vous ?",
+          "fa": "شما چند سال دارید؟"
+        },
+        {
+          "fr": "Elle a un an et il a seize ans.",
+          "fa": "او (دختر) یک سال دارد و او (پسر) شانزده سال."
+        },
+        {
+          "fr": "Quelle est votre adresse ?",
+          "fa": "نشانی شما چیست؟"
+        },
+        {
+          "fr": "Quel est votre numéro de téléphone ?",
+          "fa": "شماره تلفن شما چیست؟"
+        },
+        {
+          "fr": "Nous avons deux numéros et ils ont trois numéros.",
+          "fa": "ما دو شماره داریم و آن‌ها سه شماره دارند."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis trente ans.",
+          "right": "J'ai trente ans.",
+          "why": "سن در فرانسه با avoir (داشتن) گفته می‌شود، نه با être."
+        },
+        {
+          "wrong": "J'ai vingt.",
+          "right": "J'ai vingt ans.",
+          "why": "بعد از عدد، کلمهٔ ans همیشه لازم است."
+        },
+        {
+          "wrong": "Quel est votre adresse ?",
+          "right": "Quelle est votre adresse ?",
+          "why": "adresse مؤنث است، پس quelle با دو l و e در آخر می‌آید."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Tu ___ quel âge ?", "answer": "as", "options": ["a", "as", "ai", "avez"], "fa": "چند سالته؟", "why": "با tu → as (با s در آخر که خوانده نمی‌شود)."},
-        {"type": "cloze", "fr": "Sara ___ trente ans.", "answer": "a", "options": ["est", "as", "a", "ont"], "fa": "سارا سی سال دارد.", "why": "سن با avoir می‌آید، نه être؛ و برای elle (سارا) شکل a درست است."},
-        {"type": "cloze", "fr": "Nous ___ votre adresse.", "answer": "avons", "options": ["avons", "avez", "ont", "sommes"], "fa": "ما نشانی شما را داریم.", "why": "با nous → avons."},
-        {"type": "cloze", "fr": "Ils ___ deux numéros de téléphone.", "answer": "ont", "options": ["sont", "a", "avons", "ont"], "fa": "آن‌ها دو شماره تلفن دارند.", "why": "با ils → ont. آن را با sont (هستند) اشتباه نگیر."},
-        {"type": "cloze", "fr": "J'ai vingt-cinq ___.", "answer": "ans", "options": ["an", "ans", "âge"], "fa": "من بیست‌وپنج سال دارم.", "why": "بعد از عددِ بیشتر از یک، اسم جمع بسته می‌شود: ans."},
-        {"type": "cloze", "fr": "___ est votre adresse ?", "answer": "Quelle", "options": ["Quel", "Qui", "Quelle"], "fa": "نشانی شما چیست؟", "why": "adresse مؤنث است، پس quelle."},
-        {"type": "choice", "q": "«من بیست ساله‌ام» به فرانسه چه می‌شود؟", "options": ["Je suis vingt ans.", "J'ai vingt ans.", "J'ai vingt."], "answer": 1, "why": "سن = avoir + عدد + ans. نه با être می‌آید و نه بدون ans."},
-        {"type": "choice", "q": "کدام عدد «۴۷» است؟", "options": ["cinquante-sept", "soixante-sept", "quarante-sept"], "answer": 2, "why": "quarante = ۴۰، cinquante = ۵۰، soixante = ۶۰."},
-        {"type": "choice", "q": "seize چه عددی است؟", "options": ["۶", "۱۶", "۶۰"], "answer": 1, "why": "six = ۶، seize = ۱۶، soixante = ۶۰."},
-        {"type": "order", "fr": "Quel est votre numéro de téléphone ?", "fa": "شماره تلفن شما چیست؟"}
+        {
+          "type": "cloze",
+          "fr": "Tu ___ quel âge ?",
+          "answer": "as",
+          "options": [
+            "a",
+            "as",
+            "ai",
+            "avez"
+          ],
+          "fa": "چند سالته؟",
+          "why": "با tu شکل as می‌آید (s آخر خوانده نمی‌شود)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Sara ___ trente ans.",
+          "answer": "a",
+          "options": [
+            "est",
+            "as",
+            "a",
+            "ont"
+          ],
+          "fa": "سارا سی سال دارد.",
+          "why": "سن با avoir می‌آید، نه être؛ و برای elle (سارا) شکل a درست است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ votre adresse.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "avez",
+            "ont",
+            "sommes"
+          ],
+          "fa": "ما نشانی شما را داریم.",
+          "why": "با nous شکل avons می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ deux numéros de téléphone.",
+          "answer": "ont",
+          "options": [
+            "sont",
+            "a",
+            "avons",
+            "ont"
+          ],
+          "fa": "آن‌ها دو شماره تلفن دارند.",
+          "why": "با ils شکل ont می‌آید؛ آن را با sont (هستند) اشتباه نگیر."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai vingt-cinq ___.",
+          "answer": "ans",
+          "options": [
+            "an",
+            "ans",
+            "âge"
+          ],
+          "fa": "من بیست‌وپنج سال دارم.",
+          "why": "سن با کلمهٔ ans گفته می‌شود و بعد از عدد بزرگ‌تر از یک، s جمع می‌گیرد: ans."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ est votre adresse ?",
+          "answer": "Quelle",
+          "options": [
+            "Quel",
+            "Qui",
+            "Quelle"
+          ],
+          "fa": "نشانی شما چیست؟",
+          "why": "adresse مؤنث است، پس quelle."
+        },
+        {
+          "type": "choice",
+          "q": "«من بیست ساله‌ام» به فرانسه چه می‌شود؟",
+          "options": [
+            "Je suis vingt ans.",
+            "J'ai vingt ans.",
+            "J'ai vingt."
+          ],
+          "answer": 1,
+          "why": "سن = avoir + عدد + ans؛ نه با être می‌آید و نه بدون ans."
+        },
+        {
+          "type": "choice",
+          "q": "کدام عدد «۴۷» است؟",
+          "options": [
+            "cinquante-sept",
+            "soixante-sept",
+            "quarante-sept"
+          ],
+          "answer": 2,
+          "why": "quarante = ۴۰، cinquante = ۵۰، soixante = ۶۰."
+        },
+        {
+          "type": "choice",
+          "q": "seize چه عددی است؟",
+          "options": [
+            "۶",
+            "۱۶",
+            "۶۰"
+          ],
+          "answer": 1,
+          "why": "six = ۶، seize = ۱۶، soixante = ۶۰."
+        },
+        {
+          "type": "order",
+          "fr": "Quel est votre numéro de téléphone ?",
+          "fa": "شماره تلفن شما چیست؟"
+        }
       ]
     },
     {
-      "title": {"fr": "La négation : ne … pas", "fa": "منفی کردن با ne … pas"},
-      "explain": "برای منفی کردن، فعل را بین **ne** و **pas** می‌گذاریم، مثل ساندویچ:\nJe **ne** suis **pas** marié. (متأهل نیستم.)\n\nجلوی حرف صدادار، ne می‌شود **n'**:\nJe **n'**ai **pas** votre numéro. — Ce **n'**est **pas** mon adresse.\n\nدر فارسی فقط یک «نـ» به فعل می‌چسبد (نیستم، ندارم)، ولی در فرانسه‌ی نوشتاری هر دو تکه لازم است. اشتباه رایج این است که pas را جا می‌اندازند یا آن را قبل از فعل می‌گذارند.\n\nدر گفتار روزمره، مخصوصاً در کبک، ne را اغلب نمی‌گویند («J'ai pas …»). این را فقط بشناس؛ خودت در نوشتن و در آزمون همیشه ne … pas را کامل بیاور.",
+      "title": {
+        "fr": "La négation : ne … pas",
+        "fa": "منفی کردن با ne … pas"
+      },
+      "explain": "**منفی کردن: ساندویچ ne ... pas**\nدر فارسی برای منفی کردن فقط یک «نـ» به فعل می‌چسبانیم: هستم ← نیستم، دارم ← ندارم. در فرانسه منفی دو تکه دارد و فعل مثل ساندویچ بین آن دو قرار می‌گیرد:\n۱. فاعل را بگذار: je.\n۲. **ne** را قبل از فعل بیاور.\n۳. فعلِ صرف‌شده را بگذار: suis.\n۴. **pas** را بلافاصله بعد از فعل بیاور.\n۵. بقیهٔ جمله را اضافه کن: Je ne suis pas marié یعنی «من متأهل نیستم». در فرانسهٔ نوشتاری هر دو تکه لازم است.\n\n**ne جلوی حرف صدادار: n'**\nاگر فعل با حرف صدادار (a، e، é، ê، i، o، u) شروع شود، e از ne می‌افتد و ne به **n'** تبدیل می‌شود. همهٔ شکل‌های avoir همین‌طورند: je n'ai pas، tu n'as pas، il n'a pas، nous n'avons pas، vous n'avez pas، ils n'ont pas. بیشتر شکل‌های être هم همین‌طور: tu n'es pas، elle n'est pas، vous n'êtes pas. اما suis، sommes و sont با حرف بی‌صدا شروع می‌شوند، پس ne کامل می‌ماند: nous ne sommes pas. c'est هم در منفی می‌شود **ce n'est pas**: Ce n'est pas mon numéro (این شمارهٔ من نیست).\n\n**اشتباه رایج فارسی‌زبان‌ها**\nچون در فارسی منفی یک تکه است، فارسی‌زبان‌ها اغلب pas را جا می‌اندازند (Il n'est marié) یا آن را قبل از فعل می‌گذارند (Je ne pas suis). جای pas همیشه بلافاصله بعد از فعل است، حتی قبل از عدد: Il n'a pas vingt ans. اشتباه دیگر نوشتن «ne ai» یا «ne est» است؛ جلوی حرف صدادار همیشه n' بنویس. **non** را هم با pas قاطی نکن: non یعنی «نه» و فقط به تنهایی در جواب می‌آید، اما pas بخشی از جملهٔ منفی است.\n\n**در گفتار روزمره**\nدر گفتار روزمره، مخصوصاً در کبک، فرانسوی‌ها ne را اغلب نمی‌گویند و فقط pas را نگه می‌دارند: «J'ai pas vingt ans». این را بشناس تا در شنیدن گیج نشوی. اما خودت در نوشتن و در آزمون TEF همیشه ne ... pas را کامل بیاور، چون جملهٔ بدون ne در نوشتار غلط یا خیلی خودمانی حساب می‌شود. یک راه ساده برای تمرین: اول جملهٔ مثبت را بگو، بعد ne را قبل و pas را بعد از فعل بگذار.",
+      "table": [
+        [
+          "être (منفی)",
+          "avoir (منفی)",
+          "معنی"
+        ],
+        [
+          "je ne suis pas",
+          "je n'ai pas",
+          "نیستم / ندارم"
+        ],
+        [
+          "tu n'es pas",
+          "tu n'as pas",
+          "نیستی / نداری"
+        ],
+        [
+          "il / elle n'est pas",
+          "il / elle n'a pas",
+          "نیست / ندارد"
+        ],
+        [
+          "nous ne sommes pas",
+          "nous n'avons pas",
+          "نیستیم / نداریم"
+        ],
+        [
+          "vous n'êtes pas",
+          "vous n'avez pas",
+          "نیستید / ندارید"
+        ],
+        [
+          "ils / elles ne sont pas",
+          "ils / elles n'ont pas",
+          "نیستند / ندارند"
+        ],
+        [
+          "c'est → ce n'est pas",
+          "این ... نیست"
+        ]
+      ],
       "examples": [
-        {"fr": "Je ne suis pas canadien.", "fa": "من کانادایی نیستم."},
-        {"fr": "Elle n'a pas trente ans.", "fa": "او سی سال ندارد."},
-        {"fr": "Nous ne sommes pas mariés.", "fa": "ما متأهل نیستیم."},
-        {"fr": "Ce n'est pas mon numéro.", "fa": "این شماره‌ی من نیست."}
+        {
+          "fr": "Je ne suis pas canadien.",
+          "fa": "من کانادایی نیستم."
+        },
+        {
+          "fr": "Elle n'a pas trente ans.",
+          "fa": "او سی سال ندارد."
+        },
+        {
+          "fr": "Nous ne sommes pas mariés.",
+          "fa": "ما متأهل نیستیم."
+        },
+        {
+          "fr": "Ce n'est pas mon numéro.",
+          "fa": "این شماره‌ی من نیست."
+        },
+        {
+          "fr": "Je n'ai pas vingt ans.",
+          "fa": "من بیست سال ندارم."
+        },
+        {
+          "fr": "Vous n'avez pas le code postal ?",
+          "fa": "شما کد پستی را ندارید؟"
+        },
+        {
+          "fr": "Tu n'es pas célibataire ?",
+          "fa": "تو مجرد نیستی؟"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je ne pas suis marié.",
+          "right": "Je ne suis pas marié.",
+          "why": "فعل بین ne و pas می‌آید؛ pas همیشه بعد از فعل است."
+        },
+        {
+          "wrong": "Je ne ai pas votre numéro.",
+          "right": "Je n'ai pas votre numéro.",
+          "why": "جلوی حرف صدادار، ne به n' تبدیل می‌شود."
+        },
+        {
+          "wrong": "Il n'est marié.",
+          "right": "Il n'est pas marié.",
+          "why": "در فرانسهٔ نوشتاری منفی دو تکه دارد و pas را نباید جا انداخت."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je ne suis ___ marié.", "answer": "pas", "options": ["ne", "pas", "non"], "fa": "من متأهل نیستم.", "why": "منفی دو تکه دارد: ne قبل از فعل و pas بعد از آن."},
-        {"type": "cloze", "fr": "Elle ___ pas étudiante.", "answer": "n'est", "options": ["n'est", "ne est", "est ne"], "fa": "او دانشجو نیست.", "why": "جلوی حرف صدادار، ne می‌شود n' → n'est."},
-        {"type": "cloze", "fr": "Je ___ pas votre adresse.", "answer": "n'ai", "options": ["ne ai", "n'a", "n'ai"], "fa": "من نشانی شما را ندارم.", "why": "با je شکل ai می‌آید و ne جلوی حرف صدادار n' می‌شود: je n'ai."},
-        {"type": "cloze", "fr": "Nous ___ sommes pas français.", "answer": "ne", "options": ["n'", "ne", "pas"], "fa": "ما فرانسوی نیستیم.", "why": "sommes با حرف بی‌صدا شروع می‌شود، پس ne کامل می‌آید."},
-        {"type": "cloze", "fr": "Vous ___ pas trente ans ?", "answer": "n'avez", "options": ["n'êtes", "n'avez", "ne avez"], "fa": "شما سی سال ندارید؟", "why": "سن با avoir است و ne جلوی avez می‌شود n'."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je ne pas suis iranien.", "Je suis ne pas iranien.", "Je ne suis pas iranien."], "answer": 2, "why": "ترتیب درست: ne + فعل + pas."},
-        {"type": "choice", "q": "منفیِ «C'est mon numéro.» کدام است؟", "options": ["Ce n'est pas mon numéro.", "Ce ne pas est mon numéro.", "C'est ne pas mon numéro."], "answer": 0, "why": "c'est در منفی می‌شود ce n'est pas."},
-        {"type": "choice", "q": "منفیِ «Il a vingt ans.» کدام است؟", "options": ["Il ne a pas vingt ans.", "Il n'a pas vingt ans.", "Il n'a vingt pas ans."], "answer": 1, "why": "ne جلوی a می‌شود n' و pas بلافاصله بعد از فعل می‌آید."},
-        {"type": "order", "fr": "Je ne suis pas marié.", "fa": "من متأهل نیستم."},
-        {"type": "order", "fr": "Nous n'avons pas le code postal.", "fa": "ما کد پستی را نداریم."}
+        {
+          "type": "cloze",
+          "fr": "Je ne suis ___ marié.",
+          "answer": "pas",
+          "options": [
+            "ne",
+            "pas",
+            "non"
+          ],
+          "fa": "من متأهل نیستم.",
+          "why": "منفی دو تکه دارد: ne قبل از فعل و pas بعد از آن؛ non فقط به تنهایی در جواب می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ pas étudiante.",
+          "answer": "n'est",
+          "options": [
+            "n'est",
+            "ne est",
+            "est ne"
+          ],
+          "fa": "او دانشجو نیست.",
+          "why": "est با حرف صدادار شروع می‌شود، پس ne می‌شود n': n'est."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ pas votre adresse.",
+          "answer": "n'ai",
+          "options": [
+            "ne ai",
+            "n'a",
+            "n'ai"
+          ],
+          "fa": "من نشانی شما را ندارم.",
+          "why": "با je شکل ai می‌آید و ne جلوی حرف صدادار n' می‌شود: je n'ai."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ sommes pas français.",
+          "answer": "ne",
+          "options": [
+            "n'",
+            "ne",
+            "pas"
+          ],
+          "fa": "ما فرانسوی نیستیم.",
+          "why": "sommes با حرف بی‌صدا شروع می‌شود، پس ne کامل می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ pas trente ans ?",
+          "answer": "n'avez",
+          "options": [
+            "n'êtes",
+            "n'avez",
+            "ne avez"
+          ],
+          "fa": "شما سی سال ندارید؟",
+          "why": "سن با avoir گفته می‌شود و ne جلوی avez می‌شود n': n'avez."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je ne pas suis iranien.",
+            "Je suis ne pas iranien.",
+            "Je ne suis pas iranien."
+          ],
+          "answer": 2,
+          "why": "ترتیب درست: ne + فعل + pas."
+        },
+        {
+          "type": "choice",
+          "q": "منفیِ «C'est mon numéro.» کدام است؟",
+          "options": [
+            "Ce n'est pas mon numéro.",
+            "Ce ne pas est mon numéro.",
+            "C'est ne pas mon numéro."
+          ],
+          "answer": 0,
+          "why": "c'est در منفی می‌شود ce n'est pas."
+        },
+        {
+          "type": "choice",
+          "q": "منفیِ «Il a vingt ans.» کدام است؟",
+          "options": [
+            "Il ne a pas vingt ans.",
+            "Il n'a pas vingt ans.",
+            "Il n'a vingt pas ans."
+          ],
+          "answer": 1,
+          "why": "ne جلوی a می‌شود n' و pas بلافاصله بعد از فعل می‌آید."
+        },
+        {
+          "type": "order",
+          "fr": "Je ne suis pas marié.",
+          "fa": "من متأهل نیستم."
+        },
+        {
+          "type": "order",
+          "fr": "Nous n'avons pas le code postal.",
+          "fa": "ما کد پستی را نداریم."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Une inscription au centre communautaire", "fa": "ثبت‌نام در مرکز محله"},
+    "title": {
+      "fr": "Une inscription au centre communautaire",
+      "fa": "ثبت‌نام در مرکز محله"
+    },
     "context": "سارا می‌خواهد در کلاس فرانسه‌ی مرکز محله ثبت‌نام کند. کارمند پذیرش مشخصاتش را می‌پرسد.",
     "lines": [
-      {"s": "A", "name": "Employé", "fr": "Bonjour ! Vous êtes madame Karami ?", "fa": "سلام! شما خانم کَرَمی هستید؟"},
-      {"s": "B", "name": "Sara", "fr": "Non, ce n'est pas Karami. C'est Karimi : K, A, R, I, M, I.", "fa": "نه، کَرَمی نیست. کریمی است: K، A، R، I، M، I."},
-      {"s": "A", "name": "Employé", "fr": "Ah, pardon ! Quel âge avez-vous, madame Karimi ?", "fa": "آه، ببخشید! چند سال دارید، خانم کریمی؟"},
-      {"s": "B", "name": "Sara", "fr": "J'ai trente ans.", "fa": "سی سال دارم."},
-      {"s": "A", "name": "Employé", "fr": "Et quelle est votre adresse ?", "fa": "و نشانی شما چیست؟"},
-      {"s": "B", "name": "Sara", "fr": "C'est le quarante-deux, rue Cartier, à Montréal.", "fa": "خیابان کارتیه، پلاک چهل‌ودو، در مونترآل."},
-      {"s": "A", "name": "Employé", "fr": "Très bien. Vous avez un numéro de téléphone ?", "fa": "بسیار خوب. شماره تلفن دارید؟"},
-      {"s": "B", "name": "Sara", "fr": "Oui, c'est le cinq, un, quatre, cinq, cinq, cinq, zéro, un, trois, deux.", "fa": "بله، پنج، یک، چهار، پنج، پنج، پنج، صفر، یک، سه، دو."}
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Bonjour ! Vous êtes madame Karami ?",
+        "fa": "سلام! شما خانم کَرَمی هستید؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Non, ce n'est pas Karami. C'est Karimi : K, A, R, I, M, I.",
+        "fa": "نه، کَرَمی نیست. کریمی است: K، A، R، I، M، I."
+      },
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Ah, pardon ! Quel âge avez-vous, madame Karimi ?",
+        "fa": "آه، ببخشید! چند سال دارید، خانم کریمی؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "J'ai trente ans.",
+        "fa": "سی سال دارم."
+      },
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Et quelle est votre adresse ?",
+        "fa": "و نشانی شما چیست؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "C'est le quarante-deux, rue Cartier, à Montréal.",
+        "fa": "خیابان کارتیه، پلاک چهل‌ودو، در مونترآل."
+      },
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Très bien. Vous avez un numéro de téléphone ?",
+        "fa": "بسیار خوب. شماره تلفن دارید؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Oui, c'est le cinq, un, quatre, cinq, cinq, cinq, zéro, un, trois, deux.",
+        "fa": "بله، پنج، یک، چهار، پنج، پنج، پنج، صفر، یک، سه، دو."
+      }
     ],
     "questions": [
-      {"q": "نام خانوادگی سارا چطور نوشته می‌شود؟", "options": ["Karami", "Karimi", "Kerimi"], "answer": 1, "why": "سارا می‌گوید «ce n'est pas Karami» و هجی می‌کند: K, A, R, I, M, I."},
-      {"q": "سارا چند سال دارد؟", "options": ["۱۳", "۲۰", "۳۰"], "answer": 2, "why": "می‌گوید «J'ai trente ans»؛ trente = ۳۰ (treize = ۱۳ و vingt = ۲۰)."},
-      {"q": "پلاک خانه‌ی سارا در خیابان کارتیه چند است؟", "options": ["۴۲", "۵۲", "۲۴"], "answer": 0, "why": "می‌گوید «le quarante-deux, rue Cartier»؛ quarante-deux = ۴۲."},
-      {"q": "چهار رقم آخر شماره تلفن سارا کدام است؟", "options": ["۰۱۲۳", "۰۱۳۲", "۱۰۳۲"], "answer": 1, "why": "آخر شماره می‌گوید: «zéro, un, trois, deux»."}
+      {
+        "q": "نام خانوادگی سارا چطور نوشته می‌شود؟",
+        "options": [
+          "Karami",
+          "Karimi",
+          "Kerimi"
+        ],
+        "answer": 1,
+        "why": "سارا می‌گوید «ce n'est pas Karami» و هجی می‌کند: K, A, R, I, M, I."
+      },
+      {
+        "q": "سارا چند سال دارد؟",
+        "options": [
+          "۱۳",
+          "۲۰",
+          "۳۰"
+        ],
+        "answer": 2,
+        "why": "می‌گوید «J'ai trente ans»؛ trente = ۳۰ (treize = ۱۳ و vingt = ۲۰)."
+      },
+      {
+        "q": "پلاک خانه‌ی سارا در خیابان کارتیه چند است؟",
+        "options": [
+          "۴۲",
+          "۵۲",
+          "۲۴"
+        ],
+        "answer": 0,
+        "why": "می‌گوید «le quarante-deux, rue Cartier»؛ quarante-deux = ۴۲."
+      },
+      {
+        "q": "چهار رقم آخر شماره تلفن سارا کدام است؟",
+        "options": [
+          "۰۱۲۳",
+          "۰۱۳۲",
+          "۱۰۳۲"
+        ],
+        "answer": 1,
+        "why": "آخر شماره می‌گوید: «zéro, un, trois, deux»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Une fiche d'inscription", "fa": "یک فرم ثبت‌نام"},
+    "title": {
+      "fr": "Une fiche d'inscription",
+      "fa": "یک فرم ثبت‌نام"
+    },
     "kind": "formulaire",
     "fr": "FICHE D'INSCRIPTION\nCours de français pour adultes\n\nNom : Karimi\nPrénom : Sara\nÂge : 30 ans\nNationalité : iranienne\nÉtat civil : célibataire\nProfession : ingénieure\nAdresse : 42, rue Cartier, Montréal (Québec) H2K 1Y4\nTéléphone : 514 555-0132\n\nMessage : Bonjour ! J'ai une question : quel est le numéro de la salle ? Merci !",
     "fa": "فرم ثبت‌نام\nکلاس فرانسه برای بزرگسالان\n\nنام خانوادگی: کریمی\nنام: سارا\nسن: ۳۰ سال\nملیت: ایرانی\nوضعیت تأهل: مجرد\nشغل: مهندس\nنشانی: خیابان کارتیه، پلاک ۴۲، مونترآل (کبک) H2K 1Y4\nتلفن: 514 555-0132\n\nپیام: سلام! یک سؤال دارم: شماره‌ی کلاس چند است؟ ممنون!",
     "questions": [
-      {"q": "این متن چیست؟", "options": ["یک فرم ثبت‌نام", "یک نامه‌ی دوستانه", "یک آگهی کار"], "answer": 0, "why": "عنوان متن «FICHE D'INSCRIPTION» است، یعنی فرم ثبت‌نام."},
-      {"q": "سارا متأهل است؟", "options": ["بله", "نه، مجرد است", "در متن نیامده است"], "answer": 1, "why": "جلوی «État civil» نوشته است: célibataire (مجرد)."},
-      {"q": "کد پستی سارا کدام است؟", "options": ["42", "514 555-0132", "H2K 1Y4"], "answer": 2, "why": "کد پستی کانادا حرف و رقم دارد و آخرِ نشانی می‌آید: H2K 1Y4. عدد ۴۲ پلاک خانه است."},
-      {"q": "سارا در پیامش چه می‌پرسد؟", "options": ["شماره تلفن معلم را", "شماره‌ی کلاس را", "نشانی مرکز را"], "answer": 1, "why": "می‌پرسد: «quel est le numéro de la salle ?»؛ la salle یعنی سالن یا کلاس."}
+      {
+        "q": "این متن چیست؟",
+        "options": [
+          "یک فرم ثبت‌نام",
+          "یک نامه‌ی دوستانه",
+          "یک آگهی کار"
+        ],
+        "answer": 0,
+        "why": "عنوان متن «FICHE D'INSCRIPTION» است، یعنی فرم ثبت‌نام."
+      },
+      {
+        "q": "سارا متأهل است؟",
+        "options": [
+          "بله",
+          "نه، مجرد است",
+          "در متن نیامده است"
+        ],
+        "answer": 1,
+        "why": "جلوی «État civil» نوشته است: célibataire (مجرد)."
+      },
+      {
+        "q": "کد پستی سارا کدام است؟",
+        "options": [
+          "42",
+          "514 555-0132",
+          "H2K 1Y4"
+        ],
+        "answer": 2,
+        "why": "کد پستی کانادا حرف و رقم دارد و آخرِ نشانی می‌آید: H2K 1Y4. عدد ۴۲ پلاک خانه است."
+      },
+      {
+        "q": "سارا در پیامش چه می‌پرسد؟",
+        "options": [
+          "شماره تلفن معلم را",
+          "شماره‌ی کلاس را",
+          "نشانی مرکز را"
+        ],
+        "answer": 1,
+        "why": "می‌پرسد: «quel est le numéro de la salle ?»؛ la salle یعنی سالن یا کلاس."
+      }
     ]
   },
   "pron": {
     "title": "لیِزون با صدای «ز» و «ن»",
     "explain": "حرف بی‌صدای آخر کلمه معمولاً خوانده نمی‌شود؛ ولی اگر کلمه‌ی بعدی با حرف صدادار (یا h بی‌صدا) شروع شود، آن حرف «بیدار» می‌شود و به کلمه‌ی بعد می‌چسبد. به این کار liaison می‌گویند.\n• s و x صدای «ز» می‌دهند: vous avez، deux ans.\n• n صدای «ن» می‌دهد: un an.\nاین لیِزون بعد از ضمیرها (nous, vous, ils, elles) و بعد از عددها اجباری است. دقت کن: ils ont با «ز» خوانده می‌شود («ایل‌زُن»).",
     "examples": [
-      {"fr": "vous avez", "fa": "«وو‌زَوِه» — s صدای «ز» می‌دهد"},
-      {"fr": "nous avons", "fa": "«نو‌زَوُن»"},
-      {"fr": "un an", "fa": "«اَن‌نان» — n شنیده می‌شود"},
-      {"fr": "deux ans, trois ans, dix ans", "fa": "«دُزان، تْغوازان، دیزان»"}
+      {
+        "fr": "vous avez",
+        "fa": "«وو‌زَوِه» — s صدای «ز» می‌دهد"
+      },
+      {
+        "fr": "nous avons",
+        "fa": "«نو‌زَوُن»"
+      },
+      {
+        "fr": "un an",
+        "fa": "«اَن‌نان» — n شنیده می‌شود"
+      },
+      {
+        "fr": "deux ans, trois ans, dix ans",
+        "fa": "«دُزان، تْغوازان، دیزان»"
+      }
     ]
   },
   "writing": {
     "prompt": "مشخصاتت را در ۳ تا ۴ جمله بنویس: سن، وضعیت تأهل، نشانی و شماره تلفن. (می‌توانی نشانی و شماره‌ی خیالی بنویسی.)",
     "minWords": 15,
     "model": "J'ai trente ans. Je ne suis pas mariée, je suis célibataire. Mon adresse, c'est le 42, rue Cartier, à Montréal. Mon numéro de téléphone, c'est le 514 555-0132.",
-    "checklist": ["سنم را با avoir و کلمه‌ی ans نوشتم", "یک جمله‌ی منفی با ne … pas نوشتم", "در نشانی، شماره را قبل از rue آوردم", "قبل از دونقطه و علامت سؤال فاصله گذاشتم"]
+    "checklist": [
+      "سنم را با avoir و کلمه‌ی ans نوشتم",
+      "یک جمله‌ی منفی با ne … pas نوشتم",
+      "در نشانی، شماره را قبل از rue آوردم",
+      "قبل از دونقطه و علامت سؤال فاصله گذاشتم"
+    ]
   },
   "speaking": {
     "prompt": "برای ثبت‌نام، خودت را معرفی کن: نام خانوادگی‌ات را هجی کن، سن و نشانی‌ات را بگو.",
     "model": "Je m'appelle Sara Karimi. Karimi, ça s'écrit K, A, R, I, M, I. J'ai trente ans. Mon adresse, c'est le quarante-deux, rue Cartier.",
-    "hints": ["Je m'appelle ...", "Ça s'écrit ...", "J'ai ... ans.", "Mon adresse, c'est le ..."]
+    "hints": [
+      "Je m'appelle ...",
+      "Ça s'écrit ...",
+      "J'ai ... ans.",
+      "Mon adresse, c'est le ..."
+    ]
   },
   "tefTip": "در بخش شنیداری آزمون هر فایل صوتی فقط یک بار پخش می‌شود و سن، ساعت، قیمت و شماره تلفن زیاد در آن می‌آید. از همین حالا هر روز چند عدد و یک شماره تلفن را با صدای بلند به فرانسه بگو تا گوش و زبانت به آن‌ها عادت کند؛ مخصوصاً جفت‌های شبیه مثل treize / trente و six / seize / soixante."
 }

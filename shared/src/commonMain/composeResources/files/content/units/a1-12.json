@@ -3,167 +3,996 @@
   "level": "A1",
   "order": 12,
   "emoji": "⛅",
-  "title": {"fr": "Météo et voyages", "fa": "هوا و سفر", "en": "Weather and travel"},
+  "title": {
+    "fr": "Météo et voyages",
+    "fa": "هوا و سفر",
+    "en": "Weather and travel"
+  },
   "goals": [
     "درباره‌ی هوا و فصل‌ها حرف بزنم (il fait froid، il neige)",
     "بگویم به کدام شهر و کشور می‌روم و اهل کجا هستم (à، en، au، aux و venir de)",
     "برنامه‌ی سفر و تعطیلاتم را بگویم"
   ],
   "vocab": [
-    {"fr": "le temps", "fa": "هوا؛ وقت، زمان", "en": "weather; time", "pos": "n", "g": "m", "ex": {"fr": "Quel temps fait-il à Montréal ?", "fa": "هوای مونترآل چطور است؟"}, "note": "دو معنی دارد: «هوا» و «زمان». ps خوانده نمی‌شود و em تودماغی است."},
-    {"fr": "la météo", "fa": "هواشناسی؛ پیش‌بینی هوا", "en": "weather forecast", "pos": "n", "g": "f", "ex": {"fr": "Je regarde la météo le matin.", "fa": "صبح‌ها وضع هوا را نگاه می‌کنم."}},
-    {"fr": "le soleil", "fa": "آفتاب؛ خورشید", "en": "sun", "pos": "n", "g": "m", "ex": {"fr": "Il y a du soleil aujourd'hui.", "fa": "امروز هوا آفتابی است."}, "note": "eil مثل «اِی» خوانده می‌شود: «سُلِی»."},
-    {"fr": "la pluie", "fa": "باران", "en": "rain", "pos": "n", "g": "f", "ex": {"fr": "Je n'aime pas la pluie.", "fa": "من باران را دوست ندارم."}, "note": "فعلش: il pleut = باران می‌بارد."},
-    {"fr": "la neige", "fa": "برف", "en": "snow", "pos": "n", "g": "f", "ex": {"fr": "Il y a beaucoup de neige en janvier.", "fa": "در ژانویه برف زیاد است."}, "note": "فعلش: il neige = برف می‌بارد."},
-    {"fr": "le vent", "fa": "باد", "en": "wind", "pos": "n", "g": "m", "ex": {"fr": "Il y a beaucoup de vent ce matin.", "fa": "امروز صبح باد زیادی می‌آید."}, "note": "en تودماغی است و t خوانده نمی‌شود."},
-    {"fr": "le nuage", "fa": "ابر", "en": "cloud", "pos": "n", "g": "m", "ex": {"fr": "Il y a des nuages, mais il fait chaud.", "fa": "هوا ابری است، ولی گرم است."}},
-    {"fr": "le degré", "fa": "درجه", "en": "degree", "pos": "n", "g": "m", "ex": {"fr": "Il fait moins vingt degrés à Montréal !", "fa": "در مونترآل هوا منفی بیست درجه است!"}, "note": "در کانادا دما به سلسیوس است. moins = منفی (زیر صفر)."},
-    {"fr": "chaud", "fa": "گرم", "en": "hot; warm", "pos": "adj", "ex": {"fr": "Il fait très chaud en juillet.", "fa": "در ژوئیه هوا خیلی گرم است."}, "note": "d خوانده نمی‌شود: «شو». مؤنث: chaude. «گرمم است» = J'ai chaud، با avoir."},
-    {"fr": "froid", "fa": "سرد", "en": "cold", "pos": "adj", "ex": {"fr": "Il fait froid, je prends mon manteau.", "fa": "هوا سرد است، پالتویم را برمی‌دارم."}, "note": "d خوانده نمی‌شود. «سردم است» = J'ai froid، نه Je suis froid."},
-    {"fr": "la saison", "fa": "فصل", "en": "season", "pos": "n", "g": "f", "ex": {"fr": "Il y a quatre saisons au Canada.", "fa": "کانادا چهار فصل دارد."}, "note": "s بین دو حرف صدادار «ز» خوانده می‌شود: «سِزون» (با on تودماغی)."},
-    {"fr": "le printemps", "fa": "بهار", "en": "spring", "pos": "n", "g": "m", "ex": {"fr": "Au printemps, il pleut beaucoup.", "fa": "در بهار زیاد باران می‌بارد."}, "note": "تنها فصلی که با au می‌آید: au printemps. بقیه با en: en été، en automne، en hiver."},
-    {"fr": "l'été", "fa": "تابستان", "en": "summer", "pos": "n", "g": "m", "ex": {"fr": "En été, nous allons à la plage.", "fa": "تابستان‌ها به ساحل می‌رویم."}},
-    {"fr": "l'automne", "fa": "پاییز", "en": "autumn; fall", "pos": "n", "g": "m", "ex": {"fr": "En automne, les arbres sont rouges.", "fa": "در پاییز درخت‌ها قرمزند."}, "note": "m خوانده نمی‌شود: «اُتُن»."},
-    {"fr": "l'hiver", "fa": "زمستان", "en": "winter", "pos": "n", "g": "m", "ex": {"fr": "L'hiver est très froid au Québec.", "fa": "زمستان در کبک خیلی سرد است."}, "note": "h بی‌صداست و r آخر خوانده می‌شود: «ایوِر»."},
-    {"fr": "les vacances", "fa": "تعطیلات", "en": "holidays; vacation", "pos": "n", "g": "f", "ex": {"fr": "Je vais prendre des vacances en août.", "fa": "در ماه اوت به تعطیلات می‌روم."}, "note": "همیشه جمع است. en vacances = در تعطیلات."},
-    {"fr": "le voyage", "fa": "سفر", "en": "trip; journey", "pos": "n", "g": "m", "ex": {"fr": "Nous faisons un voyage au Mexique.", "fa": "ما به مکزیک سفر می‌کنیم."}, "note": "کلمه‌هایی که به age ختم می‌شوند معمولاً مذکرند. Bon voyage ! = سفر به‌خیر!"},
-    {"fr": "voyager", "fa": "سفر کردن", "en": "to travel", "pos": "v", "ex": {"fr": "J'adore voyager en train.", "fa": "من عاشق سفر با قطارم."}, "note": "با nous یک e اضافه می‌شود: nous voyageons (مثل manger)."},
-    {"fr": "partir", "fa": "رفتن؛ حرکت کردن", "en": "to leave", "pos": "v", "ex": {"fr": "Le train part à huit heures.", "fa": "قطار ساعت هشت حرکت می‌کند."}, "note": "بی‌قاعده، مثل sortir: je pars, tu pars, il part, nous partons, vous partez, ils partent."},
-    {"fr": "venir", "fa": "آمدن", "en": "to come", "pos": "v", "ex": {"fr": "Tu viens avec nous au cinéma ?", "fa": "با ما به سینما می‌آیی؟"}, "note": "بی‌قاعده: je viens, tu viens, il vient, nous venons, vous venez, ils viennent."},
-    {"fr": "l'avion", "fa": "هواپیما", "en": "plane", "pos": "n", "g": "m", "ex": {"fr": "L'avion pour Toronto part à midi.", "fa": "هواپیمای تورنتو ظهر حرکت می‌کند."}, "note": "en avion = با هواپیما."},
-    {"fr": "la valise", "fa": "چمدان", "en": "suitcase", "pos": "n", "g": "f", "ex": {"fr": "Je vais faire ma valise ce soir.", "fa": "امشب چمدانم را می‌بندم."}, "note": "faire sa valise = چمدان بستن. s بین دو حرف صدادار «ز» خوانده می‌شود."},
-    {"fr": "les États-Unis", "fa": "ایالات متحده؛ آمریکا", "en": "the United States", "pos": "n", "g": "m", "ex": {"fr": "Mon frère habite aux États-Unis.", "fa": "برادرم در آمریکا زندگی می‌کند."}, "note": "جمع است، پس aux États-Unis و des États-Unis. s هر دو کلمه در liaison «ز» خوانده می‌شود."},
-    {"fr": "le Mexique", "fa": "مکزیک", "en": "Mexico", "pos": "n", "g": "m", "ex": {"fr": "En hiver, ils vont au Mexique.", "fa": "زمستان‌ها به مکزیک می‌روند."}, "note": "با اینکه به e ختم می‌شود مذکر است (استثنا): au Mexique."}
+    {
+      "fr": "le temps",
+      "fa": "هوا؛ وقت، زمان",
+      "en": "weather; time",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quel temps fait-il à Montréal ?",
+        "fa": "هوای مونترآل چطور است؟"
+      },
+      "note": "دو معنی دارد: «هوا» و «زمان». ps خوانده نمی‌شود و em تودماغی است."
+    },
+    {
+      "fr": "la météo",
+      "fa": "هواشناسی؛ پیش‌بینی هوا",
+      "en": "weather forecast",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je regarde la météo le matin.",
+        "fa": "صبح‌ها وضع هوا را نگاه می‌کنم."
+      }
+    },
+    {
+      "fr": "le soleil",
+      "fa": "آفتاب؛ خورشید",
+      "en": "sun",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a du soleil aujourd'hui.",
+        "fa": "امروز هوا آفتابی است."
+      },
+      "note": "eil مثل «اِی» خوانده می‌شود: «سُلِی»."
+    },
+    {
+      "fr": "la pluie",
+      "fa": "باران",
+      "en": "rain",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je n'aime pas la pluie.",
+        "fa": "من باران را دوست ندارم."
+      },
+      "note": "فعلش: il pleut = باران می‌بارد."
+    },
+    {
+      "fr": "la neige",
+      "fa": "برف",
+      "en": "snow",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a beaucoup de neige en janvier.",
+        "fa": "در ژانویه برف زیاد است."
+      },
+      "note": "فعلش: il neige = برف می‌بارد."
+    },
+    {
+      "fr": "le vent",
+      "fa": "باد",
+      "en": "wind",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a beaucoup de vent ce matin.",
+        "fa": "امروز صبح باد زیادی می‌آید."
+      },
+      "note": "en تودماغی است و t خوانده نمی‌شود."
+    },
+    {
+      "fr": "le nuage",
+      "fa": "ابر",
+      "en": "cloud",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a des nuages, mais il fait chaud.",
+        "fa": "هوا ابری است، ولی گرم است."
+      }
+    },
+    {
+      "fr": "le degré",
+      "fa": "درجه",
+      "en": "degree",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il fait moins vingt degrés à Montréal !",
+        "fa": "در مونترآل هوا منفی بیست درجه است!"
+      },
+      "note": "در کانادا دما به سلسیوس است. moins = منفی (زیر صفر)."
+    },
+    {
+      "fr": "chaud",
+      "fa": "گرم",
+      "en": "hot; warm",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il fait très chaud en juillet.",
+        "fa": "در ژوئیه هوا خیلی گرم است."
+      },
+      "note": "d خوانده نمی‌شود: «شو». مؤنث: chaude. «گرمم است» = J'ai chaud، با avoir."
+    },
+    {
+      "fr": "froid",
+      "fa": "سرد",
+      "en": "cold",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il fait froid, je prends mon manteau.",
+        "fa": "هوا سرد است، پالتویم را برمی‌دارم."
+      },
+      "note": "d خوانده نمی‌شود. «سردم است» = J'ai froid، نه Je suis froid."
+    },
+    {
+      "fr": "la saison",
+      "fa": "فصل",
+      "en": "season",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a quatre saisons au Canada.",
+        "fa": "کانادا چهار فصل دارد."
+      },
+      "note": "s بین دو حرف صدادار «ز» خوانده می‌شود: «سِزون» (با on تودماغی)."
+    },
+    {
+      "fr": "le printemps",
+      "fa": "بهار",
+      "en": "spring",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Au printemps, il pleut beaucoup.",
+        "fa": "در بهار زیاد باران می‌بارد."
+      },
+      "note": "تنها فصلی که با au می‌آید: au printemps. بقیه با en: en été، en automne، en hiver."
+    },
+    {
+      "fr": "l'été",
+      "fa": "تابستان",
+      "en": "summer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "En été, nous allons à la plage.",
+        "fa": "تابستان‌ها به ساحل می‌رویم."
+      }
+    },
+    {
+      "fr": "l'automne",
+      "fa": "پاییز",
+      "en": "autumn; fall",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "En automne, les arbres sont rouges.",
+        "fa": "در پاییز درخت‌ها قرمزند."
+      },
+      "note": "m خوانده نمی‌شود: «اُتُن»."
+    },
+    {
+      "fr": "l'hiver",
+      "fa": "زمستان",
+      "en": "winter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'hiver est très froid au Québec.",
+        "fa": "زمستان در کبک خیلی سرد است."
+      },
+      "note": "h بی‌صداست و r آخر خوانده می‌شود: «ایوِر»."
+    },
+    {
+      "fr": "les vacances",
+      "fa": "تعطیلات",
+      "en": "holidays; vacation",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je vais prendre des vacances en août.",
+        "fa": "در ماه اوت به تعطیلات می‌روم."
+      },
+      "note": "همیشه جمع است. en vacances = در تعطیلات."
+    },
+    {
+      "fr": "le voyage",
+      "fa": "سفر",
+      "en": "trip; journey",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous faisons un voyage au Mexique.",
+        "fa": "ما به مکزیک سفر می‌کنیم."
+      },
+      "note": "کلمه‌هایی که به age ختم می‌شوند معمولاً مذکرند. Bon voyage ! = سفر به‌خیر!"
+    },
+    {
+      "fr": "voyager",
+      "fa": "سفر کردن",
+      "en": "to travel",
+      "pos": "v",
+      "ex": {
+        "fr": "J'adore voyager en train.",
+        "fa": "من عاشق سفر با قطارم."
+      },
+      "note": "با nous یک e اضافه می‌شود: nous voyageons (مثل manger)."
+    },
+    {
+      "fr": "partir",
+      "fa": "رفتن؛ حرکت کردن",
+      "en": "to leave",
+      "pos": "v",
+      "ex": {
+        "fr": "Le train part à huit heures.",
+        "fa": "قطار ساعت هشت حرکت می‌کند."
+      },
+      "note": "بی‌قاعده، مثل sortir: je pars, tu pars, il part, nous partons, vous partez, ils partent."
+    },
+    {
+      "fr": "venir",
+      "fa": "آمدن",
+      "en": "to come",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu viens avec nous au cinéma ?",
+        "fa": "با ما به سینما می‌آیی؟"
+      },
+      "note": "بی‌قاعده: je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+    },
+    {
+      "fr": "l'avion",
+      "fa": "هواپیما",
+      "en": "plane",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'avion pour Toronto part à midi.",
+        "fa": "هواپیمای تورنتو ظهر حرکت می‌کند."
+      },
+      "note": "en avion = با هواپیما."
+    },
+    {
+      "fr": "la valise",
+      "fa": "چمدان",
+      "en": "suitcase",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je vais faire ma valise ce soir.",
+        "fa": "امشب چمدانم را می‌بندم."
+      },
+      "note": "faire sa valise = چمدان بستن. s بین دو حرف صدادار «ز» خوانده می‌شود."
+    },
+    {
+      "fr": "les États-Unis",
+      "fa": "ایالات متحده؛ آمریکا",
+      "en": "the United States",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon frère habite aux États-Unis.",
+        "fa": "برادرم در آمریکا زندگی می‌کند."
+      },
+      "note": "جمع است، پس aux États-Unis و des États-Unis. s هر دو کلمه در liaison «ز» خوانده می‌شود."
+    },
+    {
+      "fr": "le Mexique",
+      "fa": "مکزیک",
+      "en": "Mexico",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "En hiver, ils vont au Mexique.",
+        "fa": "زمستان‌ها به مکزیک می‌روند."
+      },
+      "note": "با اینکه به e ختم می‌شود مذکر است (استثنا): au Mexique."
+    }
   ],
   "phrases": [
-    {"fr": "Quel temps fait-il aujourd'hui ?", "fa": "امروز هوا چطور است؟", "en": "What's the weather like today?"},
-    {"fr": "Il fait beau et chaud.", "fa": "هوا خوب و گرم است.", "en": "The weather is nice and warm."},
-    {"fr": "Il fait très froid en hiver.", "fa": "زمستان هوا خیلی سرد است.", "en": "It's very cold in winter."},
-    {"fr": "Il neige beaucoup en janvier.", "fa": "در ژانویه زیاد برف می‌بارد.", "en": "It snows a lot in January."},
-    {"fr": "Il pleut, prends ton parapluie !", "fa": "باران می‌بارد، چترت را بردار!", "en": "It's raining, take your umbrella!"},
-    {"fr": "Je viens d'Iran.", "fa": "من اهل ایران هستم.", "en": "I come from Iran."},
-    {"fr": "Nous allons au Mexique en février.", "fa": "در فوریه به مکزیک می‌رویم.", "en": "We're going to Mexico in February."},
-    {"fr": "Je pars en vacances demain.", "fa": "فردا به تعطیلات می‌روم.", "en": "I'm leaving on holiday tomorrow."},
-    {"fr": "Tu viens de quel pays ?", "fa": "اهل کدام کشوری؟", "en": "Which country do you come from?"},
-    {"fr": "Je vais à Toronto en train.", "fa": "با قطار به تورنتو می‌روم.", "en": "I'm going to Toronto by train."},
-    {"fr": "Bon voyage et bonnes vacances !", "fa": "سفر به‌خیر و تعطیلات خوبی داشته باشید!", "en": "Have a good trip and a nice holiday!"},
-    {"fr": "Il fait moins dix degrés.", "fa": "هوا منفی ده درجه است.", "en": "It's minus ten degrees."}
+    {
+      "fr": "Quel temps fait-il aujourd'hui ?",
+      "fa": "امروز هوا چطور است؟",
+      "en": "What's the weather like today?"
+    },
+    {
+      "fr": "Il fait beau et chaud.",
+      "fa": "هوا خوب و گرم است.",
+      "en": "The weather is nice and warm."
+    },
+    {
+      "fr": "Il fait très froid en hiver.",
+      "fa": "زمستان هوا خیلی سرد است.",
+      "en": "It's very cold in winter."
+    },
+    {
+      "fr": "Il neige beaucoup en janvier.",
+      "fa": "در ژانویه زیاد برف می‌بارد.",
+      "en": "It snows a lot in January."
+    },
+    {
+      "fr": "Il pleut, prends ton parapluie !",
+      "fa": "باران می‌بارد، چترت را بردار!",
+      "en": "It's raining, take your umbrella!"
+    },
+    {
+      "fr": "Je viens d'Iran.",
+      "fa": "من اهل ایران هستم.",
+      "en": "I come from Iran."
+    },
+    {
+      "fr": "Nous allons au Mexique en février.",
+      "fa": "در فوریه به مکزیک می‌رویم.",
+      "en": "We're going to Mexico in February."
+    },
+    {
+      "fr": "Je pars en vacances demain.",
+      "fa": "فردا به تعطیلات می‌روم.",
+      "en": "I'm leaving on holiday tomorrow."
+    },
+    {
+      "fr": "Tu viens de quel pays ?",
+      "fa": "اهل کدام کشوری؟",
+      "en": "Which country do you come from?"
+    },
+    {
+      "fr": "Je vais à Toronto en train.",
+      "fa": "با قطار به تورنتو می‌روم.",
+      "en": "I'm going to Toronto by train."
+    },
+    {
+      "fr": "Bon voyage et bonnes vacances !",
+      "fa": "سفر به‌خیر و تعطیلات خوبی داشته باشید!",
+      "en": "Have a good trip and a nice holiday!"
+    },
+    {
+      "fr": "Il fait moins dix degrés.",
+      "fa": "هوا منفی ده درجه است.",
+      "en": "It's minus ten degrees."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Quel temps fait-il ?", "fa": "گفتن وضع هوا: il fait، il y a، il pleut"},
-      "explain": "برای هوا همیشه از **il** استفاده می‌کنیم. این il به کسی اشاره نمی‌کند (مثل it در انگلیسی) و نمی‌شود حذفش کرد.\n\n**Il fait** + صفت: Il fait beau (هوا خوب است)، Il fait mauvais (هوا بد است)، Il fait chaud، Il fait froid، Il fait vingt degrés.\n**Il y a** + اسم: Il y a du soleil، du vent، des nuages، de la neige.\n**فعل‌های مخصوص:** Il pleut (باران می‌بارد)، Il neige (برف می‌بارد).\n\nاشتباه رایج فارسی‌زبان‌ها ترجمه‌ی کلمه‌به‌کلمه‌ی «هوا سرد است» است: نگو Le temps est froid؛ بگو **Il fait froid**.\n\nفرق مهم: **Il fait froid** = هوا سرد است؛ **J'ai froid** = من سردم است.\n\nبرای فردا با futur proche: Il **va faire** beau، Il **va pleuvoir**، Il **va neiger**.\n\nفصل‌ها: **en** été، **en** automne، **en** hiver، ولی **au** printemps.",
+      "title": {
+        "fr": "Quel temps fait-il ?",
+        "fa": "گفتن وضع هوا: il fait، il y a، il pleut"
+      },
+      "explain": "**il بدون صاحب**\nبرای حرف زدن درباره‌ی هوا، فرانسوی همیشه با **il** شروع می‌کند. این il به هیچ آدم یا چیزی اشاره نمی‌کند (مثل it در It's cold) و نمی‌شود حذفش کرد. در فارسی می‌گوییم «هوا سرد است»، اما ترجمه‌ی کلمه‌به‌کلمه‌ی آن (Le temps est froid) در فرانسه طبیعی نیست. فرانسوی سه ساختار اصلی دارد که در کارت بعدی می‌بینی: **il fait** + صفت، **il y a** + اسم، و دو فعل مخصوص **il pleut** و **il neige**. برای پرسیدن وضع هوا بگو: **Quel temps fait-il ?**\n\n**سه ساختار**\n۱) **Il fait** + صفت یا عدد: Il fait **beau** (هوا خوب است)، Il fait **mauvais** (هوا بد است)، Il fait **chaud**، Il fait **froid**، Il fait vingt degrés، Il fait moins cinq.\n۲) **Il y a** + du / de la / des + اسم: Il y a **du** soleil، **du** vent (مذکر)، **de la** neige (مؤنث)، **des** nuages (جمع)؛ همان قاعده‌ی درس کافه.\n۳) فعل‌های مخصوص هوا: **Il pleut** (باران می‌بارد؛ مصدر: pleuvoir) و **Il neige** (برف می‌بارد؛ مصدر: neiger). این دو فعل فقط با il صرف می‌شوند. la pluie و la neige اسم‌اند، نه فعل.\n\n**منفی، آینده و فصل‌ها**\nمنفی مثل همیشه دور فعل صرف‌شده می‌آید: Il **ne** fait **pas** froid. Il **ne** pleut **pas**.\nبرای پیش‌بینی فردا از futur proche استفاده کن، یعنی il **va** + مصدر: Il va **faire** beau، Il va **pleuvoir**، Il va **neiger**. بعد از va هیچ‌وقت fait یا pleut نگذار؛ فقط مصدر.\nفصل‌ها: **en** été، **en** automne، **en** hiver، ولی **au** printemps. راه به خاطر سپردن: été، automne و hiver با صدای حرف صدادار شروع می‌شوند و en می‌گیرند؛ printemps با حرف بی‌صدا شروع می‌شود و au می‌گیرد.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nدو اشتباه خیلی رایج است. اول، ترجمه‌ی «هوا سرد است» به Le temps est froid یا Il est froid؛ درست آن **Il fait froid** است. دوم، قاطی کردن هوا با احساس خودت. برای هوا: **Il fait froid** (هوا سرد است). برای حس بدن خودت فعل **avoir** می‌آید: **J'ai froid** (من سردم است)، **J'ai chaud** (من گرمم است). پس «Je suis froid» نگو؛ این جمله یعنی «من آدم سردی هستم»! همین‌طور Il a froid یعنی «او سردش است»، نه «هوا سرد است».",
       "table": [
-        ["Il fait beau.", "هوا خوب است."],
-        ["Il fait mauvais.", "هوا بد است."],
-        ["Il fait chaud / froid.", "هوا گرم / سرد است."],
-        ["Il y a du soleil.", "هوا آفتابی است."],
-        ["Il y a du vent.", "باد می‌آید."],
-        ["Il pleut.", "باران می‌بارد."],
-        ["Il neige.", "برف می‌بارد."],
-        ["Il fait moins cinq.", "منفی پنج درجه است."]
+        [
+          "Il fait beau.",
+          "هوا خوب است."
+        ],
+        [
+          "Il fait mauvais.",
+          "هوا بد است."
+        ],
+        [
+          "Il fait chaud / froid.",
+          "هوا گرم / سرد است."
+        ],
+        [
+          "Il fait moins cinq.",
+          "منفی پنج درجه است."
+        ],
+        [
+          "Il y a du soleil.",
+          "هوا آفتابی است."
+        ],
+        [
+          "Il y a du vent.",
+          "باد می‌آید."
+        ],
+        [
+          "Il y a des nuages.",
+          "هوا ابری است."
+        ],
+        [
+          "Il y a de la neige.",
+          "برف هست."
+        ],
+        [
+          "Il pleut.",
+          "باران می‌بارد."
+        ],
+        [
+          "Il neige.",
+          "برف می‌بارد."
+        ],
+        [
+          "Il ne fait pas froid.",
+          "هوا سرد نیست."
+        ],
+        [
+          "Il va faire beau. / Il va pleuvoir.",
+          "هوا خوب می‌شود. / باران خواهد بارید."
+        ],
+        [
+          "en été · en automne · en hiver",
+          "در تابستان · در پاییز · در زمستان"
+        ],
+        [
+          "au printemps",
+          "در بهار"
+        ],
+        [
+          "J'ai froid. / J'ai chaud.",
+          "من سردم است. / من گرمم است."
+        ]
       ],
       "examples": [
-        {"fr": "Aujourd'hui, il fait beau et il y a du soleil.", "fa": "امروز هوا خوب و آفتابی است."},
-        {"fr": "En hiver, il neige et il fait très froid.", "fa": "در زمستان برف می‌بارد و هوا خیلی سرد است."},
-        {"fr": "Demain, il va pleuvoir.", "fa": "فردا باران می‌بارد."},
-        {"fr": "Il fait moins quinze, mais je n'ai pas froid.", "fa": "هوا منفی پانزده درجه است، ولی من سردم نیست."}
+        {
+          "fr": "Aujourd'hui, il fait beau et il y a du soleil.",
+          "fa": "امروز هوا خوب و آفتابی است."
+        },
+        {
+          "fr": "Il y a des nuages et du vent.",
+          "fa": "هوا ابری است و باد می‌آید."
+        },
+        {
+          "fr": "En hiver, il neige et il fait très froid.",
+          "fa": "در زمستان برف می‌بارد و هوا خیلی سرد است."
+        },
+        {
+          "fr": "Au printemps, il fait beau à Montréal.",
+          "fa": "در بهار هوای مونترآل خوب است."
+        },
+        {
+          "fr": "Il ne pleut pas aujourd'hui.",
+          "fa": "امروز باران نمی‌بارد."
+        },
+        {
+          "fr": "Demain, il va pleuvoir.",
+          "fa": "فردا باران می‌بارد."
+        },
+        {
+          "fr": "Il fait moins quinze, mais je n'ai pas froid.",
+          "fa": "هوا منفی پانزده درجه است، ولی من سردم نیست."
+        },
+        {
+          "fr": "Quel temps fait-il à Québec ?",
+          "fa": "هوای شهر کبک چطور است؟"
+        }
       ],
       "drills": [
-        {"type": "choice", "q": "«هوا سرد است» به فرانسه؟", "options": ["Il fait froid.", "Il a froid.", "Il est froid."], "answer": 0, "why": "برای هوا: il fait + صفت. Il a froid یعنی «او سردش است»."},
-        {"type": "choice", "q": "«من سردم است» به فرانسه؟", "options": ["Je suis froid.", "Je fais froid.", "J'ai froid."], "answer": 2, "why": "احساس سرما و گرما با avoir گفته می‌شود: j'ai froid، j'ai chaud."},
-        {"type": "cloze", "fr": "Regarde, il ___ ! Prends ton parapluie.", "answer": "pleut", "options": ["pleut", "pluie", "pleuvoir", "fait"], "fa": "نگاه کن، باران می‌بارد! چترت را بردار.", "why": "«باران می‌بارد» = il pleut؛ la pluie اسم است و pleuvoir مصدر."},
-        {"type": "cloze", "fr": "En hiver, il ___ beaucoup à Québec.", "answer": "neige", "options": ["neige", "neiger", "fait", "froid"], "fa": "زمستان‌ها در شهر کبک زیاد برف می‌بارد.", "why": "«برف می‌بارد» = il neige (فعل صرف‌شده، نه مصدر)."},
-        {"type": "cloze", "fr": "Il y a ___ nuages ce matin.", "answer": "des", "options": ["des", "du", "de la", "un"], "fa": "امروز صبح هوا ابری است.", "why": "nuages جمع است: il y a des nuages."},
-        {"type": "cloze", "fr": "Demain, il va ___ beau.", "answer": "faire", "options": ["faire", "fait", "fais", "font"], "fa": "فردا هوا خوب می‌شود.", "why": "در futur proche بعد از va مصدر می‌آید: il va faire."},
-        {"type": "cloze", "fr": "___ printemps, il pleut beaucoup.", "answer": "Au", "options": ["Au", "En", "À", "Dans"], "fa": "در بهار زیاد باران می‌بارد.", "why": "فقط printemps با au می‌آید؛ سه فصل دیگر با en."},
-        {"type": "choice", "q": "کدام درست است؟", "options": ["au hiver", "dans hiver", "en hiver"], "answer": 2, "why": "été، automne و hiver با en می‌آیند: en hiver."},
-        {"type": "order", "fr": "Il ne fait pas froid aujourd'hui.", "fa": "امروز هوا سرد نیست."},
-        {"type": "order", "fr": "Demain, il va neiger à Montréal.", "fa": "فردا در مونترآل برف می‌بارد."}
+        {
+          "type": "choice",
+          "q": "«هوا سرد است» به فرانسه؟",
+          "options": [
+            "Il fait froid.",
+            "Il a froid.",
+            "Il est froid."
+          ],
+          "answer": 0,
+          "why": "برای هوا il fait + صفت می‌آید؛ Il a froid یعنی «او سردش است»."
+        },
+        {
+          "type": "choice",
+          "q": "«من سردم است» به فرانسه؟",
+          "options": [
+            "Je suis froid.",
+            "Je fais froid.",
+            "J'ai froid."
+          ],
+          "answer": 2,
+          "why": "حس سرما و گرمای بدن با avoir گفته می‌شود: j'ai froid، j'ai chaud."
+        },
+        {
+          "type": "cloze",
+          "fr": "Regarde, il ___ ! Prends ton parapluie.",
+          "answer": "pleut",
+          "options": [
+            "pleut",
+            "pluie",
+            "pleuvoir",
+            "fait"
+          ],
+          "fa": "نگاه کن، باران می‌بارد! چترت را بردار.",
+          "why": "«باران می‌بارد» با فعل مخصوص il pleut گفته می‌شود؛ la pluie اسم است و pleuvoir مصدر."
+        },
+        {
+          "type": "cloze",
+          "fr": "En hiver, il ___ beaucoup à Québec.",
+          "answer": "neige",
+          "options": [
+            "neige",
+            "neiger",
+            "fait",
+            "froid"
+          ],
+          "fa": "زمستان‌ها در شهر کبک زیاد برف می‌بارد.",
+          "why": "«برف می‌بارد» با فعل صرف‌شده‌ی il neige گفته می‌شود، نه مصدر neiger."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a ___ nuages ce matin.",
+          "answer": "des",
+          "options": [
+            "des",
+            "du",
+            "de la",
+            "un"
+          ],
+          "fa": "امروز صبح هوا ابری است.",
+          "why": "بعد از il y a، برای اسم جمع des می‌آید: des nuages."
+        },
+        {
+          "type": "cloze",
+          "fr": "Demain, il va ___ beau.",
+          "answer": "faire",
+          "options": [
+            "faire",
+            "fait",
+            "fais",
+            "font"
+          ],
+          "fa": "فردا هوا خوب می‌شود.",
+          "why": "در futur proche بعد از va مصدر می‌آید: il va faire beau."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ printemps, il pleut beaucoup.",
+          "answer": "Au",
+          "options": [
+            "Au",
+            "En",
+            "À",
+            "Dans"
+          ],
+          "fa": "در بهار زیاد باران می‌بارد.",
+          "why": "printemps تنها فصلی است که au می‌گیرد؛ سه فصل دیگر با en می‌آیند."
+        },
+        {
+          "type": "choice",
+          "q": "کدام درست است؟",
+          "options": [
+            "au hiver",
+            "dans hiver",
+            "en hiver"
+          ],
+          "answer": 2,
+          "why": "été، automne و hiver با en می‌آیند: en hiver."
+        },
+        {
+          "type": "order",
+          "fr": "Il ne fait pas froid aujourd'hui.",
+          "fa": "امروز هوا سرد نیست."
+        },
+        {
+          "type": "order",
+          "fr": "Demain, il va neiger à Montréal.",
+          "fa": "فردا در مونترآل برف می‌بارد."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Le temps est froid.",
+          "right": "Il fait froid.",
+          "why": "برای هوا فرانسوی می‌گوید il fait + صفت، نه ترجمه‌ی کلمه‌به‌کلمه‌ی «هوا سرد است»."
+        },
+        {
+          "wrong": "Je suis froid.",
+          "right": "J'ai froid.",
+          "why": "حس سرما و گرمای بدن با avoir گفته می‌شود."
+        },
+        {
+          "wrong": "Demain, il va pleut.",
+          "right": "Demain, il va pleuvoir.",
+          "why": "در futur proche بعد از va فقط مصدر می‌آید: pleuvoir."
+        },
+        {
+          "wrong": "En printemps, il pleut.",
+          "right": "Au printemps, il pleut.",
+          "why": "printemps تنها فصلی است که au می‌گیرد."
+        }
       ]
     },
     {
-      "title": {"fr": "À, en, au, aux ; venir de", "fa": "شهر و کشور: à، en، au، aux و venir de"},
-      "explain": "در فارسی می‌گوییم «در ایران»، «در کانادا»، «در مونترآل» و حرف اضافه عوض نمی‌شود. در فرانسه حرف اضافه به جنس کشور بستگی دارد:\n\n**à** + شهر: à Montréal، à Téhéran\n**en** + کشور مؤنث (بیشتر کشورهایی که به e ختم می‌شوند): en France، en Chine\n**en** + کشور مذکری که با حرف صدادار شروع می‌شود: en Iran\n**au** + کشور مذکر: au Canada، au Japon، au Mexique\n**aux** + کشور جمع: aux États-Unis\n\nهمین حرف‌ها هم «در» معنی می‌دهند هم «به»: J'habite **au** Canada / Je vais **au** Canada.\n\nبرای مبدأ («از، اهلِ») فعل **venir de** می‌آید:\nشهر: Je viens **de** Tabriz · کشور مؤنث یا با حرف صدادار: **de** France، **d'**Iran · کشور مذکر: **du** Canada · جمع: **des** États-Unis.\n\nاستان‌ها: **au** Québec، **en** Ontario.",
+      "title": {
+        "fr": "À, en, au, aux ; venir de",
+        "fa": "شهر و کشور: à، en، au، aux و venir de"
+      },
+      "explain": "**«در» و «به» در فرانسه**\nدر فارسی می‌گوییم «در ایران»، «در کانادا»، «در مونترآل» و حرف اضافه هیچ‌وقت عوض نمی‌شود. در فرانسه حرف اضافه به نوع مکان بستگی دارد: شهر است یا کشور؟ کشور مذکر است، مؤنث یا جمع؟ خبر خوب این است که همین یک حرف اضافه هم «در» معنی می‌دهد و هم «به»: J'habite **au** Canada (در کانادا زندگی می‌کنم) و Je vais **au** Canada (به کانادا می‌روم). پس با فعل‌هایی مثل habiter، travailler، aller و voyager همیشه همان قاعده را به کار ببر.\n\n**قاعده‌ی کامل**\n**à** + شهر: à Montréal، à Vancouver، à Téhéran\n**en** + کشور مؤنث (بیشتر کشورهایی که به e ختم می‌شوند): en France، en Chine\n**en** + کشور مذکری که با حرف صدادار شروع می‌شود: en Iran\n**au** + کشور مذکر: au Canada، au Japon، au Mexique\n**aux** + کشور جمع: aux États-Unis\nاستان‌های کانادا هم همین منطق را دارند: **au** Québec (مذکر)، **en** Ontario (با حرف صدادار). برای اینکه جنس کشور را بدانی، آن را همیشه با حرف تعریفش یاد بگیر: le Canada، la France، les États-Unis.\n\n**venir de: «اهلِ» و «از»**\nبرای گفتن مبدأ از فعل **venir** (آمدن) + **de** استفاده می‌کنیم. صرف venir: je viens، tu viens، il vient، nous venons، vous venez، ils viennent. de هم مثل à تغییر می‌کند:\nشهر: Je viens **de** Tabriz.\nکشور مؤنث: Je viens **de** France (بدون حرف تعریف).\nکشور با حرف صدادار: de کوتاه می‌شود و **d'** می‌شود: Je viens **d'**Iran.\nکشور مذکر: de + le = **du**: Il vient **du** Canada.\nکشور جمع: de + les = **des**: Il vient **des** États-Unis.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nچون فارسی فقط یک «در» دارد، فارسی‌زبان‌ها معمولاً برای همه‌چیز à یا en می‌گذارند: «J'habite à Canada» یا «en Canada». قبل از گفتن نام کشور، حرف تعریفش را در ذهن بیاور: le Canada ← au، la France ← en، les États-Unis ← aux. اشتباه دوم «Je viens de le Canada» یا «du Iran» است؛ de + le همیشه du می‌شود، ولی جلوی حرف صدادار فقط **d'** می‌آید: d'Iran. اشتباه سوم «Je viens de l'Iran» است؛ با venir برای کشور مؤنث یا کشوری که با حرف صدادار شروع می‌شود، حرف تعریف نمی‌آید.",
       "table": [
-        ["à + شهر", "à Montréal", "de Montréal"],
-        ["en + کشور مؤنث", "en France", "de France"],
-        ["en + حرف صدادار", "en Iran", "d'Iran"],
-        ["au + کشور مذکر", "au Canada", "du Canada"],
-        ["aux + جمع", "aux États-Unis", "des États-Unis"]
+        [
+          "مکان",
+          "در / به",
+          "از (venir de)"
+        ],
+        [
+          "à + شهر",
+          "à Montréal",
+          "de Montréal"
+        ],
+        [
+          "en + کشور مؤنث",
+          "en France",
+          "de France"
+        ],
+        [
+          "en + حرف صدادار",
+          "en Iran",
+          "d'Iran"
+        ],
+        [
+          "au + کشور مذکر",
+          "au Canada",
+          "du Canada"
+        ],
+        [
+          "aux + جمع",
+          "aux États-Unis",
+          "des États-Unis"
+        ],
+        [
+          "au + استان مذکر",
+          "au Québec",
+          "du Québec"
+        ],
+        [
+          "en + استان با حرف صدادار",
+          "en Ontario",
+          "d'Ontario"
+        ]
       ],
       "examples": [
-        {"fr": "Je viens d'Iran et j'habite au Canada.", "fa": "من اهل ایرانم و در کانادا زندگی می‌کنم."},
-        {"fr": "Mes parents habitent à Chiraz, en Iran.", "fa": "پدر و مادرم در شیراز، در ایران، زندگی می‌کنند."},
-        {"fr": "En mars, nous allons aux États-Unis.", "fa": "در ماه مارس به آمریکا می‌رویم."},
-        {"fr": "Elle vient du Mexique, mais elle travaille en France.", "fa": "او اهل مکزیک است، ولی در فرانسه کار می‌کند."}
+        {
+          "fr": "Je viens d'Iran et j'habite au Canada.",
+          "fa": "من اهل ایرانم و در کانادا زندگی می‌کنم."
+        },
+        {
+          "fr": "Mes parents habitent à Chiraz, en Iran.",
+          "fa": "پدر و مادرم در شیراز، در ایران، زندگی می‌کنند."
+        },
+        {
+          "fr": "Nous allons à Vancouver en avion.",
+          "fa": "ما با هواپیما به ونکوور می‌رویم."
+        },
+        {
+          "fr": "En mars, nous allons aux États-Unis.",
+          "fa": "در ماه مارس به آمریکا می‌رویم."
+        },
+        {
+          "fr": "Elle vient du Mexique, mais elle travaille en France.",
+          "fa": "او اهل مکزیک است، ولی در فرانسه کار می‌کند."
+        },
+        {
+          "fr": "Il vient des États-Unis.",
+          "fa": "او اهل آمریکاست."
+        },
+        {
+          "fr": "Vous venez de France ?",
+          "fa": "شما اهل فرانسه هستید؟"
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "J'habite ___ Canada.", "answer": "au", "options": ["au", "en", "à", "aux"], "fa": "من در کانادا زندگی می‌کنم.", "why": "Canada مذکر است: au Canada."},
-        {"type": "cloze", "fr": "Nous allons ___ France en juillet.", "answer": "en", "options": ["en", "au", "à", "aux"], "fa": "در ژوئیه به فرانسه می‌رویم.", "why": "France مؤنث است: en France."},
-        {"type": "cloze", "fr": "Mon frère travaille ___ États-Unis.", "answer": "aux", "options": ["aux", "au", "en", "à"], "fa": "برادرم در آمریکا کار می‌کند.", "why": "États-Unis جمع است: aux États-Unis."},
-        {"type": "cloze", "fr": "Mes parents habitent ___ Iran.", "answer": "en", "options": ["en", "au", "à", "aux"], "fa": "پدر و مادرم در ایران زندگی می‌کنند.", "why": "Iran مذکر است ولی با حرف صدادار شروع می‌شود: en Iran."},
-        {"type": "cloze", "fr": "Elle va ___ Vancouver en avion.", "answer": "à", "options": ["à", "en", "au", "aux"], "fa": "او با هواپیما به ونکوور می‌رود.", "why": "برای شهرها همیشه à می‌آید."},
-        {"type": "cloze", "fr": "Je viens ___ Canada.", "answer": "du", "options": ["du", "de", "des", "de la"], "fa": "من اهل کانادا هستم.", "why": "Canada مذکر است: de + le = du."},
-        {"type": "choice", "q": "«من اهل ایران هستم» به فرانسه؟", "options": ["Je viens de l'Iran.", "Je viens d'Iran.", "Je viens du Iran."], "answer": 1, "why": "برای کشوری که با حرف صدادار شروع می‌شود: venir d' بدون حرف تعریف."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Il vient des États-Unis.", "Il vient du États-Unis.", "Il vient d'États-Unis."], "answer": 0, "why": "États-Unis جمع است: de + les = des."},
-        {"type": "order", "fr": "Je viens d'Iran et j'habite à Montréal.", "fa": "من اهل ایرانم و در مونترآل زندگی می‌کنم."},
-        {"type": "order", "fr": "Ma sœur habite aux États-Unis.", "fa": "خواهرم در آمریکا زندگی می‌کند."}
+        {
+          "type": "cloze",
+          "fr": "J'habite ___ Canada.",
+          "answer": "au",
+          "options": [
+            "au",
+            "en",
+            "à",
+            "aux"
+          ],
+          "fa": "من در کانادا زندگی می‌کنم.",
+          "why": "Canada کشوری مذکر است و au می‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous allons ___ France en juillet.",
+          "answer": "en",
+          "options": [
+            "en",
+            "au",
+            "à",
+            "aux"
+          ],
+          "fa": "در ژوئیه به فرانسه می‌رویم.",
+          "why": "France کشوری مؤنث است و en می‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mon frère travaille ___ États-Unis.",
+          "answer": "aux",
+          "options": [
+            "aux",
+            "au",
+            "en",
+            "à"
+          ],
+          "fa": "برادرم در آمریکا کار می‌کند.",
+          "why": "États-Unis کشوری جمع است و aux می‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes parents habitent ___ Iran.",
+          "answer": "en",
+          "options": [
+            "en",
+            "au",
+            "à",
+            "aux"
+          ],
+          "fa": "پدر و مادرم در ایران زندگی می‌کنند.",
+          "why": "Iran مذکر است ولی با حرف صدادار شروع می‌شود، پس en می‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle va ___ Vancouver en avion.",
+          "answer": "à",
+          "options": [
+            "à",
+            "en",
+            "au",
+            "aux"
+          ],
+          "fa": "او با هواپیما به ونکوور می‌رود.",
+          "why": "برای شهرها همیشه à می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je viens ___ Canada.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de",
+            "des",
+            "de la"
+          ],
+          "fa": "من اهل کانادا هستم.",
+          "why": "با venir، کشور مذکر de + le = du می‌گیرد: du Canada."
+        },
+        {
+          "type": "choice",
+          "q": "«من اهل ایران هستم» به فرانسه؟",
+          "options": [
+            "Je viens de l'Iran.",
+            "Je viens d'Iran.",
+            "Je viens du Iran."
+          ],
+          "answer": 1,
+          "why": "برای کشوری که با حرف صدادار شروع می‌شود، venir فقط d' می‌گیرد و حرف تعریف نمی‌آید."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Il vient des États-Unis.",
+            "Il vient du États-Unis.",
+            "Il vient d'États-Unis."
+          ],
+          "answer": 0,
+          "why": "États-Unis جمع است و با venir، de + les = des می‌شود."
+        },
+        {
+          "type": "order",
+          "fr": "Je viens d'Iran et j'habite à Montréal.",
+          "fa": "من اهل ایرانم و در مونترآل زندگی می‌کنم."
+        },
+        {
+          "type": "order",
+          "fr": "Ma sœur habite aux États-Unis.",
+          "fa": "خواهرم در آمریکا زندگی می‌کند."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'habite à Canada.",
+          "right": "J'habite au Canada.",
+          "why": "Canada کشوری مذکر است و au می‌گیرد؛ à فقط برای شهرهاست."
+        },
+        {
+          "wrong": "Je viens du Iran.",
+          "right": "Je viens d'Iran.",
+          "why": "برای کشوری که با حرف صدادار شروع می‌شود، venir فقط d' می‌گیرد."
+        },
+        {
+          "wrong": "Je vais en États-Unis.",
+          "right": "Je vais aux États-Unis.",
+          "why": "کشورِ جمع با aux می‌آید."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Moins vingt !", "fa": "منفی بیست!"},
+    "title": {
+      "fr": "Moins vingt !",
+      "fa": "منفی بیست!"
+    },
     "context": "یک صبح سرد ژانویه در مونترآل. سارا و همکارش مارک جلوی محل کار درباره‌ی هوا و برنامه‌ی تعطیلاتشان حرف می‌زنند.",
     "lines": [
-      {"s": "A", "name": "Marc", "fr": "Il fait moins vingt aujourd'hui ! Tu as froid, Sara ?", "fa": "امروز هوا منفی بیست درجه است! سردت است، سارا؟"},
-      {"s": "B", "name": "Sara", "fr": "Oui, très froid ! À Chiraz, il ne neige pas beaucoup.", "fa": "آره، خیلی! در شیراز زیاد برف نمی‌بارد."},
-      {"s": "A", "name": "Marc", "fr": "Tu viens de Chiraz ? Quel temps fait-il à Chiraz en hiver ?", "fa": "اهل شیرازی؟ زمستان هوای شیراز چطور است؟"},
-      {"s": "B", "name": "Sara", "fr": "Il fait dix degrés et il y a du soleil. Et toi, tu vas prendre des vacances ?", "fa": "ده درجه است و آفتابی. تو چطور، به تعطیلات می‌روی؟"},
-      {"s": "A", "name": "Marc", "fr": "Oui ! En février, je pars au Mexique avec ma famille. Je veux aller à la plage !", "fa": "آره! در فوریه با خانواده‌ام به مکزیک می‌روم. می‌خواهم بروم ساحل!"},
-      {"s": "B", "name": "Sara", "fr": "Tu as de la chance ! Moi, je ne pars pas : je dois travailler.", "fa": "خوش به حالت! من جایی نمی‌روم: باید کار کنم."},
-      {"s": "A", "name": "Marc", "fr": "Et en été, tu vas voyager ?", "fa": "تابستان چطور، سفر می‌روی؟"},
-      {"s": "B", "name": "Sara", "fr": "Oui ! En juillet, je vais aux États-Unis : je vais visiter New York.", "fa": "آره! در ژوئیه به آمریکا می‌روم: می‌خواهم نیویورک را ببینم."}
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Il fait moins vingt aujourd'hui ! Tu as froid, Sara ?",
+        "fa": "امروز هوا منفی بیست درجه است! سردت است، سارا؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Oui, très froid ! À Chiraz, il ne neige pas beaucoup.",
+        "fa": "آره، خیلی! در شیراز زیاد برف نمی‌بارد."
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Tu viens de Chiraz ? Quel temps fait-il à Chiraz en hiver ?",
+        "fa": "اهل شیرازی؟ زمستان هوای شیراز چطور است؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Il fait dix degrés et il y a du soleil. Et toi, tu vas prendre des vacances ?",
+        "fa": "ده درجه است و آفتابی. تو چطور، به تعطیلات می‌روی؟"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Oui ! En février, je pars au Mexique avec ma famille. Je veux aller à la plage !",
+        "fa": "آره! در فوریه با خانواده‌ام به مکزیک می‌روم. می‌خواهم بروم ساحل!"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Tu as de la chance ! Moi, je ne pars pas : je dois travailler.",
+        "fa": "خوش به حالت! من جایی نمی‌روم: باید کار کنم."
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Et en été, tu vas voyager ?",
+        "fa": "تابستان چطور، سفر می‌روی؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Oui ! En juillet, je vais aux États-Unis : je vais visiter New York.",
+        "fa": "آره! در ژوئیه به آمریکا می‌روم: می‌خواهم نیویورک را ببینم."
+      }
     ],
     "questions": [
-      {"q": "امروز هوای مونترآل چند درجه است؟", "options": ["منفی ۱۰", "منفی ۲۰", "۲۰ درجه بالای صفر"], "answer": 1, "why": "مارک می‌گوید «Il fait moins vingt»: moins یعنی منفی و vingt یعنی ۲۰."},
-      {"q": "زمستان در شیراز هوا چطور است؟", "options": ["ده درجه و آفتابی", "برفی و خیلی سرد", "بارانی"], "answer": 0, "why": "سارا می‌گوید «Il fait dix degrés et il y a du soleil»."},
-      {"q": "مارک در فوریه کجا می‌رود؟", "options": ["آمریکا", "ایران", "مکزیک"], "answer": 2, "why": "مارک می‌گوید «En février, je pars au Mexique avec ma famille»."},
-      {"q": "سارا در ژوئیه چه برنامه‌ای دارد؟", "options": ["در مونترآل کار می‌کند", "به آمریکا سفر می‌کند", "به مکزیک می‌رود"], "answer": 1, "why": "سارا می‌گوید «En juillet, je vais aux États-Unis : je vais visiter New York»."}
+      {
+        "q": "امروز هوای مونترآل چند درجه است؟",
+        "options": [
+          "منفی ۱۰",
+          "منفی ۲۰",
+          "۲۰ درجه بالای صفر"
+        ],
+        "answer": 1,
+        "why": "مارک می‌گوید «Il fait moins vingt»: moins یعنی منفی و vingt یعنی ۲۰."
+      },
+      {
+        "q": "زمستان در شیراز هوا چطور است؟",
+        "options": [
+          "ده درجه و آفتابی",
+          "برفی و خیلی سرد",
+          "بارانی"
+        ],
+        "answer": 0,
+        "why": "سارا می‌گوید «Il fait dix degrés et il y a du soleil»."
+      },
+      {
+        "q": "مارک در فوریه کجا می‌رود؟",
+        "options": [
+          "آمریکا",
+          "ایران",
+          "مکزیک"
+        ],
+        "answer": 2,
+        "why": "مارک می‌گوید «En février, je pars au Mexique avec ma famille»."
+      },
+      {
+        "q": "سارا در ژوئیه چه برنامه‌ای دارد؟",
+        "options": [
+          "در مونترآل کار می‌کند",
+          "به آمریکا سفر می‌کند",
+          "به مکزیک می‌رود"
+        ],
+        "answer": 1,
+        "why": "سارا می‌گوید «En juillet, je vais aux États-Unis : je vais visiter New York»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "La météo de la fin de semaine", "fa": "وضع هوای آخر هفته"},
+    "title": {
+      "fr": "La météo de la fin de semaine",
+      "fa": "وضع هوای آخر هفته"
+    },
     "kind": "bulletin météo",
     "fr": "Météo du samedi 18 janvier\n\nMontréal : il neige ce matin. Cet après-midi, il va faire moins douze degrés, avec beaucoup de vent.\nQuébec : il fait très froid, moins vingt degrés, mais il y a du soleil.\nToronto : il pleut et il fait deux degrés.\nVancouver : il y a des nuages, il fait huit degrés.\n\nDemain, il va neiger à Montréal et à Québec. Prenez un manteau chaud !",
     "fa": "وضع هوای شنبه ۱۸ ژانویه\n\nمونترآل: امروز صبح برف می‌بارد. بعدازظهر هوا منفی دوازده درجه می‌شود، با باد زیاد.\nشهر کبک: هوا خیلی سرد است، منفی بیست درجه، ولی آفتابی است.\nتورنتو: باران می‌بارد و هوا دو درجه است.\nونکوور: هوا ابری است و هشت درجه.\n\nفردا در مونترآل و شهر کبک برف می‌بارد. پالتوی گرم بپوشید!",
     "questions": [
-      {"q": "این متن چیست؟", "options": ["گزارش وضع هوا", "برنامه‌ی یک سفر", "آگهی فروش لباس زمستانی"], "answer": 0, "why": "عنوانش «Météo du samedi 18 janvier» است و هوای چهار شهر را می‌گوید."},
-      {"q": "کدام شهر از همه سردتر است؟", "options": ["مونترآل", "شهر کبک", "تورنتو"], "answer": 1, "why": "در کبک «moins vingt degrés» است؛ در مونترآل «moins douze» و در تورنتو «deux degrés»."},
-      {"q": "در تورنتو هوا چطور است؟", "options": ["برفی", "آفتابی", "بارانی"], "answer": 2, "why": "در متن آمده: «Toronto : il pleut»، یعنی باران می‌بارد."},
-      {"q": "فردا در مونترآل چه می‌شود؟", "options": ["برف می‌بارد", "باران می‌بارد", "هوا آفتابی می‌شود"], "answer": 0, "why": "«Demain, il va neiger à Montréal et à Québec»: il va neiger یعنی برف خواهد بارید."}
+      {
+        "q": "این متن چیست؟",
+        "options": [
+          "گزارش وضع هوا",
+          "برنامه‌ی یک سفر",
+          "آگهی فروش لباس زمستانی"
+        ],
+        "answer": 0,
+        "why": "عنوانش «Météo du samedi 18 janvier» است و هوای چهار شهر را می‌گوید."
+      },
+      {
+        "q": "کدام شهر از همه سردتر است؟",
+        "options": [
+          "مونترآل",
+          "شهر کبک",
+          "تورنتو"
+        ],
+        "answer": 1,
+        "why": "در کبک «moins vingt degrés» است؛ در مونترآل «moins douze» و در تورنتو «deux degrés»."
+      },
+      {
+        "q": "در تورنتو هوا چطور است؟",
+        "options": [
+          "برفی",
+          "آفتابی",
+          "بارانی"
+        ],
+        "answer": 2,
+        "why": "در متن آمده: «Toronto : il pleut»، یعنی باران می‌بارد."
+      },
+      {
+        "q": "فردا در مونترآل چه می‌شود؟",
+        "options": [
+          "برف می‌بارد",
+          "باران می‌بارد",
+          "هوا آفتابی می‌شود"
+        ],
+        "answer": 0,
+        "why": "«Demain, il va neiger à Montréal et à Québec»: il va neiger یعنی برف خواهد بارید."
+      }
     ]
   },
   "pron": {
     "title": "صدای r فرانسوی در همه جای کلمه",
     "explain": "خبر خوب: r فرانسوی /ʁ/ خیلی شبیه «غ» نرم فارسی است (مثل «غ» در «آغاز»)، نه «ر» فارسی که با نوک زبان گفته می‌شود. نوک زبان را پشت دندان‌های پایین نگه دار و صدا را از ته گلو بساز، نرم و بدون لرزش.\n\n**اول کلمه:** rue، rouge، regarder\n**بین دو حرف صدادار:** Paris، arriver، américain\n**بعد از یک حرف بی‌صدا:** train، froid، printemps، quatre. اینجا هیچ صدایی اضافه نکن: نگو «تِرَن»؛ t و r را با هم بگو.\n**آخر کلمه:** hiver، partir، soir، voir. خوانده می‌شود، ولی کوتاه و آرام.\n\nیادت باشد: در مصدرهایی که به er ختم می‌شوند (voyager، neiger) حرف r خوانده نمی‌شود، اما در مصدرهای ir (partir، venir) خوانده می‌شود.",
     "examples": [
-      {"fr": "la rue / rouge", "fa": "اول کلمه — مثل «غ» نرم"},
-      {"fr": "partir en train", "fa": "r در آخر partir و بعد از t در train"},
-      {"fr": "quatre degrés", "fa": "tr و gr بدون صدای اضافه"},
-      {"fr": "En hiver, il fait très froid.", "fa": "سه r در یک جمله: hiver، très، froid"}
+      {
+        "fr": "la rue / rouge",
+        "fa": "اول کلمه — مثل «غ» نرم"
+      },
+      {
+        "fr": "partir en train",
+        "fa": "r در آخر partir و بعد از t در train"
+      },
+      {
+        "fr": "quatre degrés",
+        "fa": "tr و gr بدون صدای اضافه"
+      },
+      {
+        "fr": "En hiver, il fait très froid.",
+        "fa": "سه r در یک جمله: hiver، très، froid"
+      }
     ]
   },
   "writing": {
     "prompt": "برای یک دوست بنویس: امروز هوای شهرت چطور است، اهل کجایی و تعطیلات بعدی کجا می‌روی. (۴ تا ۵ جمله)",
     "minWords": 25,
     "model": "Aujourd'hui, à Montréal, il fait froid et il neige. Je viens d'Iran : à Chiraz, il fait beau en hiver. En juillet, je vais prendre des vacances. Je vais aller aux États-Unis en train. J'adore voyager !",
-    "checklist": ["هوا را با il fait / il y a / il neige گفتم", "برای شهر à و برای کشور en / au / aux نوشتم", "مبدأ را با Je viens de / d' / du گفتم", "برنامه‌ام را با je vais + مصدر نوشتم"]
+    "checklist": [
+      "هوا را با il fait / il y a / il neige گفتم",
+      "برای شهر à و برای کشور en / au / aux نوشتم",
+      "مبدأ را با Je viens de / d' / du گفتم",
+      "برنامه‌ام را با je vais + مصدر نوشتم"
+    ]
   },
   "speaking": {
     "prompt": "بگو اهل کجایی، حالا کجا زندگی می‌کنی، امروز هوا چطور است و کدام فصل را دوست داری.",
     "model": "Je viens d'Iran et j'habite au Canada, à Montréal. Aujourd'hui, il fait froid et il y a du vent. J'adore l'été : il fait chaud et il y a du soleil.",
-    "hints": ["Je viens de / d' ...", "J'habite à ..., au / en ...", "Aujourd'hui, il fait ..."]
+    "hints": [
+      "Je viens de / d' ...",
+      "J'habite à ..., au / en ...",
+      "Aujourd'hui, il fait ..."
+    ]
   },
   "tefTip": "در بخش شنیداری TEF Canada اطلاعیه‌های کوتاه (ایستگاه، فرودگاه، شهر) فقط یک بار پخش می‌شوند. در اطلاعیه‌های سفر و هوا به سه چیز گوش بده: نام شهر، عدد (مخصوصاً moins = زیر صفر) و فعل اصلی (il neige، il part، il arrive)."
 }

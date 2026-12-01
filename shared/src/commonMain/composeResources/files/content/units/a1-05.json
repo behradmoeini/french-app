@@ -3,158 +3,964 @@
   "level": "A1",
   "order": 5,
   "emoji": "🎵",
-  "title": {"fr": "Mes goûts", "fa": "علاقه‌ها و سلیقه‌ها", "en": "Likes and dislikes"},
+  "title": {
+    "fr": "Mes goûts",
+    "fa": "علاقه‌ها و سلیقه‌ها",
+    "en": "Likes and dislikes"
+  },
   "goals": [
     "بگویم چه چیزهایی را دوست دارم، دوست ندارم یا از آن‌ها متنفرم",
     "درباره‌ی سرگرمی‌هایم حرف بزنم و از دیگران بپرسم",
     "فعل‌های -er را در زمان حال صرف کنم"
   ],
   "vocab": [
-    {"fr": "aimer", "fa": "دوست داشتن", "en": "to like; to love", "pos": "v", "ex": {"fr": "J'aime la musique iranienne.", "fa": "من موسیقی ایرانی را دوست دارم."}, "note": "je + aime می‌شود j'aime."},
-    {"fr": "adorer", "fa": "عاشقِ چیزی بودن؛ خیلی دوست داشتن", "en": "to love; to adore", "pos": "v", "ex": {"fr": "Nous adorons Montréal !", "fa": "ما عاشق مونترآل هستیم!"}, "note": "از aimer قوی‌تر است و در گفتار روزمره خیلی به کار می‌رود."},
-    {"fr": "détester", "fa": "متنفر بودن؛ بیزار بودن", "en": "to hate", "pos": "v", "ex": {"fr": "Elle déteste le sport.", "fa": "او از ورزش متنفر است."}},
-    {"fr": "préférer", "fa": "ترجیح دادن", "en": "to prefer", "pos": "v", "ex": {"fr": "Je préfère le cinéma.", "fa": "من سینما را ترجیح می‌دهم."}, "note": "اکسان دوم عوض می‌شود: je préfère، tu préfères، il préfère، ils préfèrent؛ ولی nous préférons، vous préférez."},
-    {"fr": "regarder", "fa": "تماشا کردن؛ نگاه کردن", "en": "to watch; to look at", "pos": "v", "ex": {"fr": "Ils regardent un match de hockey.", "fa": "آن‌ها یک مسابقه‌ی هاکی تماشا می‌کنند."}},
-    {"fr": "écouter", "fa": "گوش دادن", "en": "to listen to", "pos": "v", "ex": {"fr": "J'écoute la radio en français.", "fa": "من به زبان فرانسه رادیو گوش می‌دهم."}, "note": "بدون حرف اضافه می‌آید: écouter la radio (نه «écouter à»). در فارسی «به» و در انگلیسی to دارد، ولی در فرانسه هیچ."},
-    {"fr": "jouer", "fa": "بازی کردن", "en": "to play", "pos": "v", "ex": {"fr": "Les enfants jouent avec leur père.", "fa": "بچه‌ها با پدرشان بازی می‌کنند."}},
-    {"fr": "danser", "fa": "رقصیدن", "en": "to dance", "pos": "v", "ex": {"fr": "Vous dansez très bien !", "fa": "شما خیلی خوب می‌رقصید!"}},
-    {"fr": "chanter", "fa": "آواز خواندن", "en": "to sing", "pos": "v", "ex": {"fr": "Ma mère chante très bien.", "fa": "مادرم خیلی خوب آواز می‌خواند."}},
-    {"fr": "cuisiner", "fa": "آشپزی کردن", "en": "to cook", "pos": "v", "ex": {"fr": "J'aime cuisiner pour mes amis.", "fa": "دوست دارم برای دوستانم آشپزی کنم."}},
-    {"fr": "habiter", "fa": "زندگی کردن؛ ساکن بودن", "en": "to live (somewhere)", "pos": "v", "ex": {"fr": "J'habite à Montréal.", "fa": "من در مونترآل زندگی می‌کنم."}, "note": "h خوانده نمی‌شود، پس j'habite و با لیِزون: vous habitez «وو‌زَبیته»."},
-    {"fr": "lire", "fa": "خواندن (کتاب و متن)", "en": "to read", "pos": "v", "ex": {"fr": "J'adore lire en français.", "fa": "من عاشق مطالعه به زبان فرانسه‌ام."}, "note": "فعل -er نیست و بی‌قاعده صرف می‌شود. فعلاً فقط مصدرش را بعد از aimer / adorer / détester به کار ببر."},
-    {"fr": "la musique", "fa": "موسیقی", "en": "music", "pos": "n", "g": "f", "ex": {"fr": "Tu écoutes quelle musique ?", "fa": "چه موسیقی‌ای گوش می‌دهی؟"}, "note": "u را «او» نگو؛ همان صدای tu است."},
-    {"fr": "le sport", "fa": "ورزش", "en": "sport", "pos": "n", "g": "m", "ex": {"fr": "Je n'aime pas beaucoup le sport.", "fa": "من ورزش را زیاد دوست ندارم."}, "note": "«اِسپورت» نگو: s و p بدون مصوتِ اضافه پشت سر هم می‌آیند و t خوانده نمی‌شود."},
-    {"fr": "le hockey", "fa": "هاکی", "en": "hockey", "pos": "n", "g": "m", "ex": {"fr": "Les Canadiens adorent le hockey.", "fa": "کانادایی‌ها عاشق هاکی هستند."}, "note": "ورزش ملی زمستانی کانادا. استثنا: با اینکه h خوانده نمی‌شود، می‌گوییم le hockey (نه l'hockey)."},
-    {"fr": "le football", "fa": "فوتبال", "en": "soccer; football", "pos": "n", "g": "m", "ex": {"fr": "Mon frère aime le football.", "fa": "برادرم فوتبال دوست دارد."}, "note": "در کبک به آن le soccer می‌گویند؛ آنجا football یعنی فوتبال آمریکایی."},
-    {"fr": "le cinéma", "fa": "سینما", "en": "cinema; movies", "pos": "n", "g": "m", "ex": {"fr": "Elle adore le cinéma québécois.", "fa": "او عاشق سینمای کبک است."}},
-    {"fr": "la télévision", "fa": "تلویزیون", "en": "television", "pos": "n", "g": "f", "ex": {"fr": "Nous regardons la télévision en français.", "fa": "ما به زبان فرانسه تلویزیون تماشا می‌کنیم."}, "note": "در گفتار: la télé."},
-    {"fr": "le film", "fa": "فیلم", "en": "film; movie", "pos": "n", "g": "m", "ex": {"fr": "Tu aimes les films québécois ?", "fa": "فیلم‌های کبکی را دوست داری؟"}},
-    {"fr": "le chocolat", "fa": "شکلات", "en": "chocolate", "pos": "n", "g": "m", "ex": {"fr": "Les enfants adorent le chocolat.", "fa": "بچه‌ها عاشق شکلات هستند."}, "note": "تلفظ: «شُکُلا»؛ t آخر خوانده نمی‌شود."},
-    {"fr": "les légumes", "fa": "سبزیجات", "en": "vegetables", "pos": "n", "g": "m", "ex": {"fr": "Mon fils déteste les légumes.", "fa": "پسرم از سبزیجات متنفر است."}, "note": "مفرد: un légume."},
-    {"fr": "la natation", "fa": "شنا", "en": "swimming", "pos": "n", "g": "f", "ex": {"fr": "Ma fille aime beaucoup la natation.", "fa": "دخترم شنا را خیلی دوست دارد."}, "note": "اسم‌هایی که به -tion ختم می‌شوند مؤنث‌اند؛ اینجا t صدای «س» می‌دهد."},
-    {"fr": "le loisir", "fa": "سرگرمی؛ تفریح", "en": "leisure activity; hobby", "pos": "n", "g": "m", "ex": {"fr": "Quels sont vos loisirs ?", "fa": "سرگرمی‌های شما چیست؟"}, "note": "معمولاً جمع می‌آید: les loisirs."},
-    {"fr": "beaucoup", "fa": "خیلی؛ زیاد", "en": "a lot; very much", "pos": "adv", "ex": {"fr": "Elle parle beaucoup !", "fa": "او خیلی حرف می‌زند!"}, "note": "بعد از فعل می‌آید: J'aime beaucoup le cinéma. حرف p خوانده نمی‌شود: «بُکو»."}
+    {
+      "fr": "aimer",
+      "fa": "دوست داشتن",
+      "en": "to like; to love",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aime la musique iranienne.",
+        "fa": "من موسیقی ایرانی را دوست دارم."
+      },
+      "note": "je + aime می‌شود j'aime."
+    },
+    {
+      "fr": "adorer",
+      "fa": "عاشقِ چیزی بودن؛ خیلی دوست داشتن",
+      "en": "to love; to adore",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous adorons Montréal !",
+        "fa": "ما عاشق مونترآل هستیم!"
+      },
+      "note": "از aimer قوی‌تر است و در گفتار روزمره خیلی به کار می‌رود."
+    },
+    {
+      "fr": "détester",
+      "fa": "متنفر بودن؛ بیزار بودن",
+      "en": "to hate",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle déteste le sport.",
+        "fa": "او از ورزش متنفر است."
+      }
+    },
+    {
+      "fr": "préférer",
+      "fa": "ترجیح دادن",
+      "en": "to prefer",
+      "pos": "v",
+      "ex": {
+        "fr": "Je préfère le cinéma.",
+        "fa": "من سینما را ترجیح می‌دهم."
+      },
+      "note": "اکسان دوم عوض می‌شود: je préfère، tu préfères، il préfère، ils préfèrent؛ ولی nous préférons، vous préférez."
+    },
+    {
+      "fr": "regarder",
+      "fa": "تماشا کردن؛ نگاه کردن",
+      "en": "to watch; to look at",
+      "pos": "v",
+      "ex": {
+        "fr": "Ils regardent un match de hockey.",
+        "fa": "آن‌ها یک مسابقه‌ی هاکی تماشا می‌کنند."
+      }
+    },
+    {
+      "fr": "écouter",
+      "fa": "گوش دادن",
+      "en": "to listen to",
+      "pos": "v",
+      "ex": {
+        "fr": "J'écoute la radio en français.",
+        "fa": "من به زبان فرانسه رادیو گوش می‌دهم."
+      },
+      "note": "بدون حرف اضافه می‌آید: écouter la radio (نه «écouter à»). در فارسی «به» و در انگلیسی to دارد، ولی در فرانسه هیچ."
+    },
+    {
+      "fr": "jouer",
+      "fa": "بازی کردن",
+      "en": "to play",
+      "pos": "v",
+      "ex": {
+        "fr": "Les enfants jouent avec leur père.",
+        "fa": "بچه‌ها با پدرشان بازی می‌کنند."
+      }
+    },
+    {
+      "fr": "danser",
+      "fa": "رقصیدن",
+      "en": "to dance",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous dansez très bien !",
+        "fa": "شما خیلی خوب می‌رقصید!"
+      }
+    },
+    {
+      "fr": "chanter",
+      "fa": "آواز خواندن",
+      "en": "to sing",
+      "pos": "v",
+      "ex": {
+        "fr": "Ma mère chante très bien.",
+        "fa": "مادرم خیلی خوب آواز می‌خواند."
+      }
+    },
+    {
+      "fr": "cuisiner",
+      "fa": "آشپزی کردن",
+      "en": "to cook",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aime cuisiner pour mes amis.",
+        "fa": "دوست دارم برای دوستانم آشپزی کنم."
+      }
+    },
+    {
+      "fr": "habiter",
+      "fa": "زندگی کردن؛ ساکن بودن",
+      "en": "to live (somewhere)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'habite à Montréal.",
+        "fa": "من در مونترآل زندگی می‌کنم."
+      },
+      "note": "h خوانده نمی‌شود، پس j'habite و با لیِزون: vous habitez «وو‌زَبیته»."
+    },
+    {
+      "fr": "lire",
+      "fa": "خواندن (کتاب و متن)",
+      "en": "to read",
+      "pos": "v",
+      "ex": {
+        "fr": "J'adore lire en français.",
+        "fa": "من عاشق مطالعه به زبان فرانسه‌ام."
+      },
+      "note": "فعل -er نیست و بی‌قاعده صرف می‌شود. فعلاً فقط مصدرش را بعد از aimer / adorer / détester به کار ببر."
+    },
+    {
+      "fr": "la musique",
+      "fa": "موسیقی",
+      "en": "music",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Tu écoutes quelle musique ?",
+        "fa": "چه موسیقی‌ای گوش می‌دهی؟"
+      },
+      "note": "u را «او» نگو؛ همان صدای tu است."
+    },
+    {
+      "fr": "le sport",
+      "fa": "ورزش",
+      "en": "sport",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je n'aime pas beaucoup le sport.",
+        "fa": "من ورزش را زیاد دوست ندارم."
+      },
+      "note": "«اِسپورت» نگو: s و p بدون مصوتِ اضافه پشت سر هم می‌آیند و t خوانده نمی‌شود."
+    },
+    {
+      "fr": "le hockey",
+      "fa": "هاکی",
+      "en": "hockey",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les Canadiens adorent le hockey.",
+        "fa": "کانادایی‌ها عاشق هاکی هستند."
+      },
+      "note": "ورزش ملی زمستانی کانادا. استثنا: با اینکه h خوانده نمی‌شود، می‌گوییم le hockey (نه l'hockey)."
+    },
+    {
+      "fr": "le football",
+      "fa": "فوتبال",
+      "en": "soccer; football",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon frère aime le football.",
+        "fa": "برادرم فوتبال دوست دارد."
+      },
+      "note": "در کبک به آن le soccer می‌گویند؛ آنجا football یعنی فوتبال آمریکایی."
+    },
+    {
+      "fr": "le cinéma",
+      "fa": "سینما",
+      "en": "cinema; movies",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle adore le cinéma québécois.",
+        "fa": "او عاشق سینمای کبک است."
+      }
+    },
+    {
+      "fr": "la télévision",
+      "fa": "تلویزیون",
+      "en": "television",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Nous regardons la télévision en français.",
+        "fa": "ما به زبان فرانسه تلویزیون تماشا می‌کنیم."
+      },
+      "note": "در گفتار: la télé."
+    },
+    {
+      "fr": "le film",
+      "fa": "فیلم",
+      "en": "film; movie",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Tu aimes les films québécois ?",
+        "fa": "فیلم‌های کبکی را دوست داری؟"
+      }
+    },
+    {
+      "fr": "le chocolat",
+      "fa": "شکلات",
+      "en": "chocolate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les enfants adorent le chocolat.",
+        "fa": "بچه‌ها عاشق شکلات هستند."
+      },
+      "note": "تلفظ: «شُکُلا»؛ t آخر خوانده نمی‌شود."
+    },
+    {
+      "fr": "les légumes",
+      "fa": "سبزیجات",
+      "en": "vegetables",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon fils déteste les légumes.",
+        "fa": "پسرم از سبزیجات متنفر است."
+      },
+      "note": "مفرد: un légume."
+    },
+    {
+      "fr": "la natation",
+      "fa": "شنا",
+      "en": "swimming",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma fille aime beaucoup la natation.",
+        "fa": "دخترم شنا را خیلی دوست دارد."
+      },
+      "note": "اسم‌هایی که به -tion ختم می‌شوند مؤنث‌اند؛ اینجا t صدای «س» می‌دهد."
+    },
+    {
+      "fr": "le loisir",
+      "fa": "سرگرمی؛ تفریح",
+      "en": "leisure activity; hobby",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quels sont vos loisirs ?",
+        "fa": "سرگرمی‌های شما چیست؟"
+      },
+      "note": "معمولاً جمع می‌آید: les loisirs."
+    },
+    {
+      "fr": "beaucoup",
+      "fa": "خیلی؛ زیاد",
+      "en": "a lot; very much",
+      "pos": "adv",
+      "ex": {
+        "fr": "Elle parle beaucoup !",
+        "fa": "او خیلی حرف می‌زند!"
+      },
+      "note": "بعد از فعل می‌آید: J'aime beaucoup le cinéma. حرف p خوانده نمی‌شود: «بُکو»."
+    }
   ],
   "phrases": [
-    {"fr": "J'aime beaucoup la musique.", "fa": "من موسیقی را خیلی دوست دارم.", "en": "I like music very much."},
-    {"fr": "Je n'aime pas le sport.", "fa": "من ورزش را دوست ندارم.", "en": "I don't like sport."},
-    {"fr": "J'adore cuisiner pour mes amis.", "fa": "من عاشق آشپزی برای دوستانم هستم.", "en": "I love cooking for my friends."},
-    {"fr": "Je déteste danser.", "fa": "من از رقصیدن متنفرم.", "en": "I hate dancing."},
-    {"fr": "Tu aimes le hockey ?", "fa": "هاکی دوست داری؟", "en": "Do you like hockey?"},
-    {"fr": "Quels sont vos loisirs ?", "fa": "سرگرمی‌های شما چیست؟", "en": "What are your hobbies?"},
-    {"fr": "Je préfère le cinéma.", "fa": "من سینما را ترجیح می‌دهم.", "en": "I prefer the cinema."},
-    {"fr": "Nous regardons un film.", "fa": "ما داریم فیلم تماشا می‌کنیم.", "en": "We are watching a film."},
-    {"fr": "Elle écoute la radio.", "fa": "او به رادیو گوش می‌دهد.", "en": "She listens to the radio."},
-    {"fr": "J'habite à Montréal.", "fa": "من در مونترآل زندگی می‌کنم.", "en": "I live in Montréal."},
-    {"fr": "Vous aimez lire ?", "fa": "شما مطالعه را دوست دارید؟", "en": "Do you like reading?"},
-    {"fr": "Moi aussi, j'adore le chocolat.", "fa": "من هم عاشق شکلاتم.", "en": "Me too, I love chocolate."}
+    {
+      "fr": "J'aime beaucoup la musique.",
+      "fa": "من موسیقی را خیلی دوست دارم.",
+      "en": "I like music very much."
+    },
+    {
+      "fr": "Je n'aime pas le sport.",
+      "fa": "من ورزش را دوست ندارم.",
+      "en": "I don't like sport."
+    },
+    {
+      "fr": "J'adore cuisiner pour mes amis.",
+      "fa": "من عاشق آشپزی برای دوستانم هستم.",
+      "en": "I love cooking for my friends."
+    },
+    {
+      "fr": "Je déteste danser.",
+      "fa": "من از رقصیدن متنفرم.",
+      "en": "I hate dancing."
+    },
+    {
+      "fr": "Tu aimes le hockey ?",
+      "fa": "هاکی دوست داری؟",
+      "en": "Do you like hockey?"
+    },
+    {
+      "fr": "Quels sont vos loisirs ?",
+      "fa": "سرگرمی‌های شما چیست؟",
+      "en": "What are your hobbies?"
+    },
+    {
+      "fr": "Je préfère le cinéma.",
+      "fa": "من سینما را ترجیح می‌دهم.",
+      "en": "I prefer the cinema."
+    },
+    {
+      "fr": "Nous regardons un film.",
+      "fa": "ما داریم فیلم تماشا می‌کنیم.",
+      "en": "We are watching a film."
+    },
+    {
+      "fr": "Elle écoute la radio.",
+      "fa": "او به رادیو گوش می‌دهد.",
+      "en": "She listens to the radio."
+    },
+    {
+      "fr": "J'habite à Montréal.",
+      "fa": "من در مونترآل زندگی می‌کنم.",
+      "en": "I live in Montréal."
+    },
+    {
+      "fr": "Vous aimez lire ?",
+      "fa": "شما مطالعه را دوست دارید؟",
+      "en": "Do you like reading?"
+    },
+    {
+      "fr": "Moi aussi, j'adore le chocolat.",
+      "fa": "من هم عاشق شکلاتم.",
+      "en": "Me too, I love chocolate."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le présent des verbes en -er", "fa": "زمان حالِ فعل‌های -er"},
-      "explain": "بیشتر فعل‌های فرانسه به **-er** ختم می‌شوند و همه مثل هم صرف می‌شوند: er را بردار و این پایان‌ها را بگذار: **-e, -es, -e, -ons, -ez, -ent**.\n\nخبر خوب: پایان‌های -e، -es و -ent **خوانده نمی‌شوند**؛ پس parle، parles و parlent هر سه «پارل» تلفظ می‌شوند. فقط nous parl**ons** و vous parl**ez** فرق دارند.\n\nجلوی حرف صدادار یا h، je می‌شود **j'**: j'aime، j'écoute، j'habite.\n\nحالِ فرانسه هم «حرف می‌زنم» است و هم «دارم حرف می‌زنم»؛ شکل جداگانه‌ای برای حال استمراری نداریم.\n\nمنفی مثل قبل ساخته می‌شود: Je **ne** parle **pas** anglais. — Je **n'**aime **pas** le sport.",
+      "title": {
+        "fr": "Le présent des verbes en -er",
+        "fa": "زمان حالِ فعل‌های -er"
+      },
+      "explain": "**فعل‌های -er: بزرگ‌ترین خانواده**\nبیشتر فعل‌های فرانسه به **-er** ختم می‌شوند: parler، aimer، habiter، regarder، écouter، jouer، danser، chanter، cuisiner. خبر خوب این است که همهٔ آن‌ها مثل هم صرف می‌شوند؛ پس اگر یکی را یاد بگیری، صدها فعل را بلدی. زمان حالِ فرانسه دو معنی فارسی دارد: Je parle هم یعنی «حرف می‌زنم» و هم «دارم حرف می‌زنم». یعنی برای حال استمراری شکل جداگانه‌ای لازم نیست و هیچ فعل دیگری اضافه نمی‌شود.\n\n**ساختن، قدم به قدم**\n۱. مصدر را بنویس: parler.\n۲. -er را بردار تا ریشه بماند: parl.\n۳. پایانِ مخصوص هر شخص را اضافه کن: je **-e**، tu **-es**، il/elle **-e**، nous **-ons**، vous **-ez**، ils/elles **-ent**.\nبا فعل‌های دیگر هم همین‌طور: je cuisine، tu écoutes، elle joue، nous regardons، vous habitez، ils jouent، elles dansent. اسم یا گروهی از آدم‌ها هم مثل il یا ils صرف می‌شود: Mes parents regardent un film.\n\n**تلفظ و حالت‌های خاص**\nپایان‌های -e، -es و -ent **خوانده نمی‌شوند**؛ پس parle، parles و parlent هر سه «پارل» تلفظ می‌شوند. فقط nous parlons «پارلُن» و vous parlez «پارله» صدای پایانی دارند. جلوی حرف صدادار یا h بی‌صدا، je به **j'** تبدیل می‌شود: j'aime، j'écoute، j'habite. در nous habitons، vous aimez و ils écoutent صدای «ز» بین دو کلمه شنیده می‌شود. منفی هم مثل قبل ساخته می‌شود: Je ne parle pas anglais، Je n'aime pas، Elles ne dansent pas.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nاز روی «دارم تماشا می‌کنم» یا انگلیسی (I am watching)، فارسی‌زبان‌ها گاهی être اضافه می‌کنند: Je suis regarde. این غلط است؛ فقط بگو Je regarde. اشتباه دوم: چون پایان‌ها خوانده نمی‌شوند، در نوشتن آن‌ها را جا می‌اندازند: Tu parle به جای Tu parles. هر وقت می‌نویسی، به فاعل نگاه کن و پایانش را چک کن. اشتباه سوم برعکس است: خواندن پایان -ent، مثلاً «پارلِنت». این سه حرف در فعل همیشه بی‌صدا هستند.",
       "table": [
-        ["je", "parle", "حرف می‌زنم"],
-        ["tu", "parles", "حرف می‌زنی"],
-        ["il / elle", "parle", "حرف می‌زند"],
-        ["nous", "parlons", "حرف می‌زنیم"],
-        ["vous", "parlez", "حرف می‌زنید"],
-        ["ils / elles", "parlent", "حرف می‌زنند"]
+        [
+          "je",
+          "parle",
+          "حرف می‌زنم"
+        ],
+        [
+          "tu",
+          "parles",
+          "حرف می‌زنی"
+        ],
+        [
+          "il / elle",
+          "parle",
+          "حرف می‌زند"
+        ],
+        [
+          "nous",
+          "parlons",
+          "حرف می‌زنیم"
+        ],
+        [
+          "vous",
+          "parlez",
+          "حرف می‌زنید"
+        ],
+        [
+          "ils / elles",
+          "parlent",
+          "حرف می‌زنند"
+        ],
+        [
+          "j' + حرف صدادار یا h",
+          "j'aime, j'écoute, j'habite",
+          "دوست دارم، گوش می‌دهم، زندگی می‌کنم"
+        ],
+        [
+          "منفی",
+          "je ne parle pas, je n'aime pas",
+          "حرف نمی‌زنم، دوست ندارم"
+        ]
       ],
       "examples": [
-        {"fr": "J'habite à Montréal.", "fa": "من در مونترآل زندگی می‌کنم."},
-        {"fr": "Nous regardons un film.", "fa": "ما داریم فیلم تماشا می‌کنیم."},
-        {"fr": "Ils écoutent la radio.", "fa": "آن‌ها به رادیو گوش می‌دهند."},
-        {"fr": "Tu ne danses pas ?", "fa": "تو نمی‌رقصی؟"}
+        {
+          "fr": "J'habite à Montréal.",
+          "fa": "من در مونترآل زندگی می‌کنم."
+        },
+        {
+          "fr": "Vous habitez à Toronto ?",
+          "fa": "شما در تورنتو زندگی می‌کنید؟"
+        },
+        {
+          "fr": "Tu écoutes le professeur ?",
+          "fa": "تو به معلم گوش می‌دهی؟"
+        },
+        {
+          "fr": "Nous regardons un film.",
+          "fa": "ما داریم فیلم تماشا می‌کنیم."
+        },
+        {
+          "fr": "Les enfants jouent avec leur père.",
+          "fa": "بچه‌ها با پدرشان بازی می‌کنند."
+        },
+        {
+          "fr": "Elles dansent bien.",
+          "fa": "آن‌ها (خانم‌ها) خوب می‌رقصند."
+        },
+        {
+          "fr": "Je cuisine avec mon frère.",
+          "fa": "من با برادرم آشپزی می‌کنم."
+        },
+        {
+          "fr": "Tu ne danses pas ?",
+          "fa": "تو نمی‌رقصی؟"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis regarde la télévision.",
+          "right": "Je regarde la télévision.",
+          "why": "زمان حالِ فرانسه خودش معنی «دارم ... می‌کنم» را دارد؛ être اضافه نکن."
+        },
+        {
+          "wrong": "Je habite à Montréal.",
+          "right": "J'habite à Montréal.",
+          "why": "جلوی حرف صدادار یا h بی‌صدا، je به j' تبدیل می‌شود."
+        },
+        {
+          "wrong": "Tu parle anglais ?",
+          "right": "Tu parles anglais ?",
+          "why": "با tu پایان -es است؛ s خوانده نمی‌شود ولی باید نوشته شود."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Nous ___ la télévision.", "answer": "regardons", "options": ["regardez", "regardons", "regardent", "regarde"], "fa": "ما تلویزیون تماشا می‌کنیم.", "why": "با nous پایان -ons می‌آید."},
-        {"type": "cloze", "fr": "Vous ___ à Québec ?", "answer": "habitez", "options": ["habitez", "habitons", "habites", "habitent"], "fa": "شما در شهر کبک زندگی می‌کنید؟", "why": "با vous پایان -ez می‌آید."},
-        {"type": "cloze", "fr": "Tu ___ la radio ?", "answer": "écoutes", "options": ["écoute", "écoutez", "écoutes", "écoutent"], "fa": "تو به رادیو گوش می‌دهی؟", "why": "با tu پایان -es می‌آید؛ s خوانده نمی‌شود ولی نوشته می‌شود."},
-        {"type": "cloze", "fr": "Ils ___ avec leurs amis.", "answer": "jouent", "options": ["joue", "jouons", "jouez", "jouent"], "fa": "آن‌ها با دوستانشان بازی می‌کنند.", "why": "با ils پایان -ent می‌آید که خوانده نمی‌شود."},
-        {"type": "cloze", "fr": "Elles ne ___ pas.", "answer": "dansent", "options": ["dansent", "danse", "dansons", "dansez"], "fa": "آن‌ها (خانم‌ها) نمی‌رقصند.", "why": "با elles پایان -ent می‌آید؛ ne … pas دور فعل قرار می‌گیرد."},
-        {"type": "cloze", "fr": "Je ___ avec ma mère.", "answer": "cuisine", "options": ["cuisines", "cuisinez", "cuisine", "cuisinent"], "fa": "من با مادرم آشپزی می‌کنم.", "why": "با je پایان -e می‌آید."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je habite à Toronto.", "J'habite à Toronto.", "J'habites à Toronto."], "answer": 1, "why": "جلوی h بی‌صدا، je می‌شود j' و پایان فعل برای je فقط -e است."},
-        {"type": "choice", "q": "کدام شکل دقیقاً مثل parle تلفظ می‌شود؟", "options": ["parlons", "parlez", "parlent"], "answer": 2, "why": "پایان -ent در فعل خوانده نمی‌شود: parlent = «پارل»."},
-        {"type": "order", "fr": "Mes parents regardent un film iranien.", "fa": "پدر و مادرم یک فیلم ایرانی تماشا می‌کنند."},
-        {"type": "order", "fr": "Je ne parle pas anglais.", "fa": "من انگلیسی حرف نمی‌زنم."}
+        {
+          "type": "cloze",
+          "fr": "Nous ___ la télévision.",
+          "answer": "regardons",
+          "options": [
+            "regardez",
+            "regardons",
+            "regardent",
+            "regarde"
+          ],
+          "fa": "ما تلویزیون تماشا می‌کنیم.",
+          "why": "با nous پایان -ons می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ à Québec ?",
+          "answer": "habitez",
+          "options": [
+            "habitez",
+            "habitons",
+            "habites",
+            "habitent"
+          ],
+          "fa": "شما در شهر کبک زندگی می‌کنید؟",
+          "why": "با vous پایان -ez می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ la radio ?",
+          "answer": "écoutes",
+          "options": [
+            "écoute",
+            "écoutez",
+            "écoutes",
+            "écoutent"
+          ],
+          "fa": "تو به رادیو گوش می‌دهی؟",
+          "why": "با tu پایان -es می‌آید؛ s خوانده نمی‌شود ولی نوشته می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ avec leurs amis.",
+          "answer": "jouent",
+          "options": [
+            "joue",
+            "jouons",
+            "jouez",
+            "jouent"
+          ],
+          "fa": "آن‌ها با دوستانشان بازی می‌کنند.",
+          "why": "با ils پایان -ent می‌آید که خوانده نمی‌شود: jouent."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elles ne ___ pas.",
+          "answer": "dansent",
+          "options": [
+            "dansent",
+            "danse",
+            "dansons",
+            "dansez"
+          ],
+          "fa": "آن‌ها (خانم‌ها) نمی‌رقصند.",
+          "why": "با elles پایان -ent می‌آید و ne ... pas دور فعل قرار می‌گیرد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ avec ma mère.",
+          "answer": "cuisine",
+          "options": [
+            "cuisines",
+            "cuisinez",
+            "cuisine",
+            "cuisinent"
+          ],
+          "fa": "من با مادرم آشپزی می‌کنم.",
+          "why": "با je پایان -e می‌آید: je cuisine."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je habite à Toronto.",
+            "J'habite à Toronto.",
+            "J'habites à Toronto."
+          ],
+          "answer": 1,
+          "why": "جلوی h بی‌صدا، je می‌شود j' و پایان فعل برای je فقط -e است."
+        },
+        {
+          "type": "choice",
+          "q": "کدام شکل دقیقاً مثل parle تلفظ می‌شود؟",
+          "options": [
+            "parlons",
+            "parlez",
+            "parlent"
+          ],
+          "answer": 2,
+          "why": "پایان -ent در فعل خوانده نمی‌شود: parlent = «پارل»."
+        },
+        {
+          "type": "order",
+          "fr": "Mes parents regardent un film iranien.",
+          "fa": "پدر و مادرم یک فیلم ایرانی تماشا می‌کنند."
+        },
+        {
+          "type": "order",
+          "fr": "Je ne parle pas anglais.",
+          "fa": "من انگلیسی حرف نمی‌زنم."
+        }
       ]
     },
     {
-      "title": {"fr": "Aimer, adorer, détester + nom ou infinitif", "fa": "aimer / adorer / détester با اسم یا مصدر"},
-      "explain": "برای گفتن علاقه این پله‌ها را داریم: **adorer** (عاشق بودن) ← **aimer beaucoup** ← **aimer** ← **ne pas aimer** ← **détester** (متنفر بودن).\n\nبعد از این فعل‌ها دو چیز می‌تواند بیاید:\n\n۱) **اسم با le / la / l' / les**؛ چون درباره‌ی کلِ آن چیز حرف می‌زنی: J'aime **le** sport. Je déteste **les** légumes.\nدر فارسی و انگلیسی اینجا حرف تعریف نداریم («ورزش دوست دارم»، I like sport)، برای همین فارسی‌زبان‌ها آن را جا می‌اندازند: «J'aime sport» ✗.\nدر جمله‌ی منفی هم le / la / les عوض نمی‌شود: Je n'aime pas **le** sport.\n\n۲) **مصدرِ فعل** (مثل «دوست دارم برقصم»): J'aime **danser**. Elle déteste **cuisiner**. فقط فعل اول صرف می‌شود.",
+      "title": {
+        "fr": "Aimer, adorer, détester + nom ou infinitif",
+        "fa": "aimer / adorer / détester با اسم یا مصدر"
+      },
+      "explain": "**پله‌های علاقه**\nبرای گفتن اینکه چیزی را چقدر دوست داری، این پله‌ها را داری: **adorer** (عاشق بودن) ← **aimer beaucoup** (خیلی دوست داشتن) ← **aimer** (دوست داشتن) ← **ne pas aimer** (دوست نداشتن) ← **détester** (متنفر بودن). هر سه فعل -er هستند و مثل parler صرف می‌شوند: j'adore، tu aimes، nous détestons. دقت کن: j'aime و j'adore با آپاستروف‌اند، اما je déteste نه، چون déteste با حرف بی‌صدا شروع می‌شود. beaucoup بعد از فعل می‌آید: J'aime beaucoup le sport.\n\n**فعل + le / la / les + اسم**\nوقتی دربارهٔ چیزی به طور کلی حرف می‌زنی، بعد از این فعل‌ها اسم با حرف تعریف معیّن می‌آید: le (مذکر)، la (مؤنث)، l' (جلوی حرف صدادار) یا les (جمع): J'aime la musique، Elle adore le chocolat، Nous détestons les légumes. در فارسی و انگلیسی اینجا حرف تعریف نداریم («ورزش دوست دارم»، I like sport)، اما در فرانسه لازم است. در جملهٔ منفی هم le، la و les عوض نمی‌شوند: Je n'aime pas le sport. hockey با h شروع می‌شود ولی le می‌گیرد: le hockey.\n\n**فعل + مصدر**\nاگر بخواهی بگویی انجام دادن کاری را دوست داری، بعد از aimer، adorer یا détester فعل دوم را به شکل **مصدر** (با -er) بیاور: J'aime danser، Elle aime chanter، Tu détestes cuisiner ? فقط فعل اول صرف می‌شود و فعل دوم همیشه مصدر می‌ماند: Ils aiment regarder la télévision. در فارسی هر دو فعل صرف می‌شوند («دوست دارند تماشا کنند»)، اما در فرانسه نه. در منفی، ne و pas دور فعل اول می‌آیند: Je n'aime pas cuisiner.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nدو اشتباه خیلی رایج است. اول، جا انداختن حرف تعریف: J'aime sport غلط است؛ درستش J'aime le sport است. پس همیشه بپرس: اسم مذکر است، مؤنث است یا جمع؟ دوم، صرف کردن فعل دوم از روی فارسی: Ils aiment regardent یا Elle déteste cuisine غلط است. بعد از فعل علاقه، فعل دوم مصدر است: Elle déteste cuisiner. یک راه ساده: اگر بعد از aimer یک کار آمده، پایانش -er است؛ اگر یک چیز آمده، le، la یا les می‌خواهد.",
+      "table": [
+        [
+          "adorer + le / la / les + اسم",
+          "J'adore le chocolat.",
+          "عاشق شکلاتم."
+        ],
+        [
+          "aimer beaucoup + اسم",
+          "J'aime beaucoup la musique.",
+          "موسیقی را خیلی دوست دارم."
+        ],
+        [
+          "aimer + مصدر",
+          "J'aime danser.",
+          "دوست دارم برقصم."
+        ],
+        [
+          "ne pas aimer + اسم",
+          "Je n'aime pas le sport.",
+          "ورزش را دوست ندارم."
+        ],
+        [
+          "détester + مصدر",
+          "Je déteste cuisiner.",
+          "از آشپزی متنفرم."
+        ],
+        [
+          "détester + les + اسم جمع",
+          "Je déteste les légumes.",
+          "از سبزیجات متنفرم."
+        ]
+      ],
       "examples": [
-        {"fr": "J'adore la musique iranienne.", "fa": "من عاشق موسیقی ایرانی‌ام."},
-        {"fr": "Il n'aime pas le hockey.", "fa": "او هاکی را دوست ندارد."},
-        {"fr": "Nous aimons regarder des films.", "fa": "ما دوست داریم فیلم تماشا کنیم."},
-        {"fr": "Tu détestes cuisiner ?", "fa": "تو از آشپزی متنفری؟"}
+        {
+          "fr": "J'adore la musique iranienne.",
+          "fa": "من عاشق موسیقی ایرانی‌ام."
+        },
+        {
+          "fr": "Il n'aime pas le hockey.",
+          "fa": "او هاکی را دوست ندارد."
+        },
+        {
+          "fr": "Nous aimons regarder des films.",
+          "fa": "ما دوست داریم فیلم تماشا کنیم."
+        },
+        {
+          "fr": "Tu détestes cuisiner ?",
+          "fa": "تو از آشپزی متنفری؟"
+        },
+        {
+          "fr": "Elle aime chanter.",
+          "fa": "او آواز خواندن را دوست دارد."
+        },
+        {
+          "fr": "J'aime beaucoup la natation.",
+          "fa": "من شنا را خیلی دوست دارم."
+        },
+        {
+          "fr": "Je n'aime pas beaucoup le football.",
+          "fa": "من فوتبال را زیاد دوست ندارم."
+        },
+        {
+          "fr": "Elle aime chanter.",
+          "fa": "او آواز خواندن را دوست دارد."
+        },
+        {
+          "fr": "J'aime beaucoup la natation.",
+          "fa": "من شنا را خیلی دوست دارم."
+        },
+        {
+          "fr": "Je n'aime pas beaucoup le football.",
+          "fa": "من فوتبال را زیاد دوست ندارم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'aime sport.",
+          "right": "J'aime le sport.",
+          "why": "بعد از aimer، adorer و détester اسم با le، la یا les می‌آید."
+        },
+        {
+          "wrong": "Nous aimons dansons.",
+          "right": "Nous aimons danser.",
+          "why": "فقط فعل اول صرف می‌شود؛ فعل دوم مصدر می‌ماند."
+        },
+        {
+          "wrong": "Elle déteste cuisine.",
+          "right": "Elle déteste cuisiner.",
+          "why": "بعد از détester کار به شکل مصدر (با -er) می‌آید."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "J'aime ___ musique.", "answer": "la", "options": ["le", "la", "les"], "fa": "من موسیقی را دوست دارم.", "why": "بعد از aimer حرف تعریف معیّن لازم است و musique مؤنث است → la."},
-        {"type": "cloze", "fr": "Elle adore ___ chocolat.", "answer": "le", "options": ["le", "la", "les"], "fa": "او عاشق شکلات است.", "why": "chocolat مذکر و مفرد است → le."},
-        {"type": "cloze", "fr": "Nous détestons ___ légumes.", "answer": "les", "options": ["le", "la", "les"], "fa": "ما از سبزیجات متنفریم.", "why": "légumes جمع است → les."},
-        {"type": "cloze", "fr": "Je n'aime pas ___ sport.", "answer": "le", "options": ["la", "les", "le"], "fa": "من ورزش را دوست ندارم.", "why": "در جمله‌ی منفی هم بعد از aimer همان le می‌ماند."},
-        {"type": "cloze", "fr": "J'adore ___ en français.", "answer": "chanter", "options": ["chante", "chanter", "chantez"], "fa": "من عاشق آواز خواندن به فرانسه‌ام.", "why": "بعد از adorer فعل دوم به شکل مصدر می‌آید."},
-        {"type": "cloze", "fr": "Ils aiment ___ la télévision.", "answer": "regarder", "options": ["regardent", "regardez", "regarder"], "fa": "آن‌ها دوست دارند تلویزیون تماشا کنند.", "why": "فقط فعل اول (aiment) صرف می‌شود؛ فعل دوم مصدر می‌ماند."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'aime cinéma.", "J'aime le cinéma.", "J'aime au cinéma."], "answer": 1, "why": "بعد از aimer اسم با le / la / les می‌آید: le cinéma."},
-        {"type": "choice", "q": "«عاشق هاکی‌ام» به فرانسه چه می‌شود؟", "options": ["J'adore le hockey.", "Je n'aime pas le hockey.", "Je déteste le hockey."], "answer": 0, "why": "adorer = عاشق بودن؛ détester = متنفر بودن."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Elle déteste cuisinez.", "Elle déteste cuisine.", "Elle déteste cuisiner."], "answer": 2, "why": "بعد از détester فعل به شکل مصدر می‌آید: cuisiner."},
-        {"type": "order", "fr": "Je n'aime pas beaucoup le sport.", "fa": "من ورزش را زیاد دوست ندارم."}
+        {
+          "type": "cloze",
+          "fr": "J'aime ___ musique.",
+          "answer": "la",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "من موسیقی را دوست دارم.",
+          "why": "بعد از aimer حرف تعریف معیّن لازم است و musique مؤنث است، پس la."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle adore ___ chocolat.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "او عاشق شکلات است.",
+          "why": "بعد از adorer حرف تعریف معیّن لازم است و chocolat مذکر و مفرد است، پس le."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous détestons ___ légumes.",
+          "answer": "les",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "ما از سبزیجات متنفریم.",
+          "why": "بعد از détester حرف تعریف معیّن لازم است و légumes جمع است، پس les."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je n'aime pas ___ sport.",
+          "answer": "le",
+          "options": [
+            "la",
+            "les",
+            "le"
+          ],
+          "fa": "من ورزش را دوست ندارم.",
+          "why": "در جملهٔ منفی هم بعد از aimer همان le می‌ماند."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'adore ___ en français.",
+          "answer": "chanter",
+          "options": [
+            "chante",
+            "chanter",
+            "chantez"
+          ],
+          "fa": "من عاشق آواز خواندن به فرانسه‌ام.",
+          "why": "بعد از adorer فعل دوم به شکل مصدر می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils aiment ___ la télévision.",
+          "answer": "regarder",
+          "options": [
+            "regardent",
+            "regardez",
+            "regarder"
+          ],
+          "fa": "آن‌ها دوست دارند تلویزیون تماشا کنند.",
+          "why": "فقط فعل اول (aiment) صرف می‌شود؛ فعل دوم مصدر می‌ماند."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "J'aime cinéma.",
+            "J'aime le cinéma.",
+            "J'aime au cinéma."
+          ],
+          "answer": 1,
+          "why": "بعد از aimer اسم با le / la / les می‌آید: le cinéma."
+        },
+        {
+          "type": "choice",
+          "q": "«عاشق هاکی‌ام» به فرانسه چه می‌شود؟",
+          "options": [
+            "J'adore le hockey.",
+            "Je n'aime pas le hockey.",
+            "Je déteste le hockey."
+          ],
+          "answer": 0,
+          "why": "adorer یعنی «عاشق بودن» و détester یعنی «متنفر بودن»."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Elle déteste cuisinez.",
+            "Elle déteste cuisine.",
+            "Elle déteste cuisiner."
+          ],
+          "answer": 2,
+          "why": "بعد از détester فعل به شکل مصدر می‌آید: cuisiner."
+        },
+        {
+          "type": "order",
+          "fr": "Je n'aime pas beaucoup le sport.",
+          "fa": "من ورزش را زیاد دوست ندارم."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Tu aimes le sport ?", "fa": "ورزش دوست داری؟"},
+    "title": {
+      "fr": "Tu aimes le sport ?",
+      "fa": "ورزش دوست داری؟"
+    },
     "context": "سارا و هوگو در زنگ تفریح کلاس درباره‌ی سرگرمی‌هایشان حرف می‌زنند.",
     "lines": [
-      {"s": "A", "name": "Hugo", "fr": "Sara, tu aimes le sport ?", "fa": "سارا، ورزش دوست داری؟"},
-      {"s": "B", "name": "Sara", "fr": "Non, pas beaucoup. Je préfère la musique et le cinéma. Et toi ?", "fa": "نه، نه خیلی. موسیقی و سینما را ترجیح می‌دهم. تو چطور؟"},
-      {"s": "A", "name": "Hugo", "fr": "Moi, j'adore le hockey ! Je regarde les matchs avec mes amis.", "fa": "من عاشق هاکی‌ام! مسابقه‌ها را با دوستانم تماشا می‌کنم."},
-      {"s": "B", "name": "Sara", "fr": "Et tu aimes cuisiner ?", "fa": "آشپزی دوست داری؟"},
-      {"s": "A", "name": "Hugo", "fr": "Ah non, je déteste cuisiner ! Et toi ?", "fa": "وای نه، از آشپزی متنفرم! تو چطور؟"},
-      {"s": "B", "name": "Sara", "fr": "Moi, j'adore ça ! Je cuisine souvent pour mes amis.", "fa": "من عاشقش هستم! اغلب برای دوستانم آشپزی می‌کنم."},
-      {"s": "A", "name": "Hugo", "fr": "Super ! J'aime beaucoup la cuisine iranienne.", "fa": "عالی! من غذای ایرانی را خیلی دوست دارم."},
-      {"s": "B", "name": "Sara", "fr": "C'est vrai ? Alors, je cuisine pour toi !", "fa": "جدی؟ پس برایت آشپزی می‌کنم!"}
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Sara, tu aimes le sport ?",
+        "fa": "سارا، ورزش دوست داری؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Non, pas beaucoup. Je préfère la musique et le cinéma. Et toi ?",
+        "fa": "نه، نه خیلی. موسیقی و سینما را ترجیح می‌دهم. تو چطور؟"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Moi, j'adore le hockey ! Je regarde les matchs avec mes amis.",
+        "fa": "من عاشق هاکی‌ام! مسابقه‌ها را با دوستانم تماشا می‌کنم."
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Et tu aimes cuisiner ?",
+        "fa": "آشپزی دوست داری؟"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Ah non, je déteste cuisiner ! Et toi ?",
+        "fa": "وای نه، از آشپزی متنفرم! تو چطور؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Moi, j'adore ça ! Je cuisine souvent pour mes amis.",
+        "fa": "من عاشقش هستم! اغلب برای دوستانم آشپزی می‌کنم."
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Super ! J'aime beaucoup la cuisine iranienne.",
+        "fa": "عالی! من غذای ایرانی را خیلی دوست دارم."
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "C'est vrai ? Alors, je cuisine pour toi !",
+        "fa": "جدی؟ پس برایت آشپزی می‌کنم!"
+      }
     ],
     "questions": [
-      {"q": "سارا چه چیزی را ترجیح می‌دهد؟", "options": ["ورزش", "موسیقی و سینما", "هاکی"], "answer": 1, "why": "می‌گوید: «Je préfère la musique et le cinéma»."},
-      {"q": "هوگو مسابقه‌های هاکی را با چه کسانی تماشا می‌کند؟", "options": ["با خانواده‌اش", "با سارا", "با دوستانش"], "answer": 2, "why": "می‌گوید: «Je regarde les matchs avec mes amis»."},
-      {"q": "چه کسی از آشپزی متنفر است؟", "options": ["هوگو", "سارا", "هر دو"], "answer": 0, "why": "هوگو می‌گوید «je déteste cuisiner»، ولی سارا می‌گوید «j'adore ça»."},
-      {"q": "هوگو درباره‌ی غذای ایرانی چه می‌گوید؟", "options": ["دوستش ندارد", "خیلی دوستش دارد", "آن را نمی‌شناسد"], "answer": 1, "why": "می‌گوید: «J'aime beaucoup la cuisine iranienne»."}
+      {
+        "q": "سارا چه چیزی را ترجیح می‌دهد؟",
+        "options": [
+          "ورزش",
+          "موسیقی و سینما",
+          "هاکی"
+        ],
+        "answer": 1,
+        "why": "می‌گوید: «Je préfère la musique et le cinéma»."
+      },
+      {
+        "q": "هوگو مسابقه‌های هاکی را با چه کسانی تماشا می‌کند؟",
+        "options": [
+          "با خانواده‌اش",
+          "با سارا",
+          "با دوستانش"
+        ],
+        "answer": 2,
+        "why": "می‌گوید: «Je regarde les matchs avec mes amis»."
+      },
+      {
+        "q": "چه کسی از آشپزی متنفر است؟",
+        "options": [
+          "هوگو",
+          "سارا",
+          "هر دو"
+        ],
+        "answer": 0,
+        "why": "هوگو می‌گوید «je déteste cuisiner»، ولی سارا می‌گوید «j'adore ça»."
+      },
+      {
+        "q": "هوگو درباره‌ی غذای ایرانی چه می‌گوید؟",
+        "options": [
+          "دوستش ندارد",
+          "خیلی دوستش دارد",
+          "آن را نمی‌شناسد"
+        ],
+        "answer": 1,
+        "why": "می‌گوید: «J'aime beaucoup la cuisine iranienne»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Club de loisirs", "fa": "باشگاه تفریحات"},
+    "title": {
+      "fr": "Club de loisirs",
+      "fa": "باشگاه تفریحات"
+    },
     "kind": "annonce",
     "fr": "Club de loisirs : nouveaux membres\n\nBonjour ! Je m'appelle Leila, j'ai trente-deux ans et j'habite à Montréal. J'adore la natation et la musique iranienne. J'aime aussi cuisiner et danser. Je n'aime pas beaucoup le hockey et je déteste regarder la télévision !\nVous aimez le cinéma ? Moi aussi ! Je cherche des amis québécois.",
     "fa": "باشگاه تفریحات: اعضای جدید\n\nسلام! اسم من لیلا است، سی‌ودو سال دارم و در مونترآل زندگی می‌کنم. عاشق شنا و موسیقی ایرانی‌ام. آشپزی و رقص را هم دوست دارم. هاکی را زیاد دوست ندارم و از تماشای تلویزیون متنفرم!\nشما سینما دوست دارید؟ من هم همین‌طور! دنبال دوستان کبکی می‌گردم.",
     "questions": [
-      {"q": "لیلا عاشق چیست؟", "options": ["هاکی و تلویزیون", "شنا و موسیقی ایرانی", "سینما و فوتبال"], "answer": 1, "why": "می‌نویسد: «J'adore la natation et la musique iranienne»."},
-      {"q": "لیلا از چه کاری متنفر است؟", "options": ["تماشای تلویزیون", "آشپزی", "رقصیدن"], "answer": 0, "why": "«je déteste regarder la télévision». آشپزی و رقص را دوست دارد (J'aime aussi cuisiner et danser)."},
-      {"q": "نظر لیلا درباره‌ی هاکی چیست؟", "options": ["عاشقش است", "زیاد دوستش ندارد", "از آن متنفر است"], "answer": 1, "why": "«Je n'aime pas beaucoup le hockey»: یعنی زیاد دوست ندارد؛ این از détester ملایم‌تر است."},
-      {"q": "لیلا دنبال چیست؟", "options": ["معلم فرانسه", "خانه در مونترآل", "دوستان کبکی"], "answer": 2, "why": "آخر متن می‌نویسد: «Je cherche des amis québécois»."}
+      {
+        "q": "لیلا عاشق چیست؟",
+        "options": [
+          "هاکی و تلویزیون",
+          "شنا و موسیقی ایرانی",
+          "سینما و فوتبال"
+        ],
+        "answer": 1,
+        "why": "می‌نویسد: «J'adore la natation et la musique iranienne»."
+      },
+      {
+        "q": "لیلا از چه کاری متنفر است؟",
+        "options": [
+          "تماشای تلویزیون",
+          "آشپزی",
+          "رقصیدن"
+        ],
+        "answer": 0,
+        "why": "«je déteste regarder la télévision». آشپزی و رقص را دوست دارد (J'aime aussi cuisiner et danser)."
+      },
+      {
+        "q": "نظر لیلا درباره‌ی هاکی چیست؟",
+        "options": [
+          "عاشقش است",
+          "زیاد دوستش ندارد",
+          "از آن متنفر است"
+        ],
+        "answer": 1,
+        "why": "«Je n'aime pas beaucoup le hockey»: یعنی زیاد دوست ندارد؛ این از détester ملایم‌تر است."
+      },
+      {
+        "q": "لیلا دنبال چیست؟",
+        "options": [
+          "معلم فرانسه",
+          "خانه در مونترآل",
+          "دوستان کبکی"
+        ],
+        "answer": 2,
+        "why": "آخر متن می‌نویسد: «Je cherche des amis québécois»."
+      }
     ]
   },
   "pron": {
     "title": "پایان‌های بی‌صدا: -e، -es، -ent",
     "explain": "در فعل‌های -er، پایان‌های -e، -es و -ent اصلاً خوانده نمی‌شوند. فارسی‌زبان‌ها عادت دارند هر حرفی را که می‌بینند بخوانند، ولی اگر بگویی «پارلِنت» یا «پارلِس»، شنونده نمی‌فهمد.\nپس je parle، tu parles، il parle و ils parlent هر چهار تا یک‌جور شنیده می‌شوند و فقط از ضمیر می‌فهمی فاعل کیست. تنها پایان‌هایی که شنیده می‌شوند -ons («اُن» تودماغی) و -ez («اِ») هستند.\nنکته: اگر فعل با حرف صدادار شروع شود، جمع را از لیِزون می‌شنوی: ils aiment با صدای «ز».",
     "examples": [
-      {"fr": "je parle, tu parles, ils parlent", "fa": "هر سه: «پارل»"},
-      {"fr": "elle danse, elles dansent", "fa": "هر دو: «دانس»"},
-      {"fr": "il aime, ils aiment", "fa": "«ایلِم / ایل‌زِم» — فقط لیِزون فرق می‌کند"},
-      {"fr": "vous parlez, nous parlons", "fa": "«پارلِه / پارلُن» — این دو پایان شنیده می‌شوند"}
+      {
+        "fr": "je parle, tu parles, ils parlent",
+        "fa": "هر سه: «پارل»"
+      },
+      {
+        "fr": "elle danse, elles dansent",
+        "fa": "هر دو: «دانس»"
+      },
+      {
+        "fr": "il aime, ils aiment",
+        "fa": "«ایلِم / ایل‌زِم» — فقط لیِزون فرق می‌کند"
+      },
+      {
+        "fr": "vous parlez, nous parlons",
+        "fa": "«پارلِه / پارلُن» — این دو پایان شنیده می‌شوند"
+      }
     ]
   },
   "writing": {
     "prompt": "در ۴ تا ۵ جمله از علاقه‌هایت بنویس: دو چیز که دوست داری، یک چیز که زیاد دوست نداری و یک چیز که از آن متنفری.",
     "minWords": 20,
     "model": "J'adore la musique et le cinéma. J'aime aussi cuisiner pour mes amis. Je n'aime pas beaucoup le sport, mais je regarde le hockey avec mon mari. Je déteste danser !",
-    "checklist": ["بعد از aimer / adorer / détester حرف تعریف le / la / les گذاشتم", "دست‌کم یک بار از مصدر استفاده کردم (J'aime cuisiner)", "یک جمله‌ی منفی با ne … pas نوشتم", "پایان فعل‌ها را با فاعل هماهنگ کردم"]
+    "checklist": [
+      "بعد از aimer / adorer / détester حرف تعریف le / la / les گذاشتم",
+      "دست‌کم یک بار از مصدر استفاده کردم (J'aime cuisiner)",
+      "یک جمله‌ی منفی با ne … pas نوشتم",
+      "پایان فعل‌ها را با فاعل هماهنگ کردم"
+    ]
   },
   "speaking": {
     "prompt": "درباره‌ی سرگرمی‌هایت حرف بزن: چه چیزهایی را دوست داری، چه چیزهایی را نه؛ و آخرش از طرف مقابل هم بپرس.",
     "model": "J'aime beaucoup la natation et j'adore lire. Je n'aime pas le football et je déteste cuisiner. Et vous, quels sont vos loisirs ?",
-    "hints": ["J'adore ...", "J'aime beaucoup ...", "Je n'aime pas ...", "Je déteste ...", "Et vous, quels sont vos loisirs ?"]
+    "hints": [
+      "J'adore ...",
+      "J'aime beaucoup ...",
+      "Je n'aime pas ...",
+      "Je déteste ...",
+      "Et vous, quels sont vos loisirs ?"
+    ]
   },
   "tefTip": "حرف زدن درباره‌ی علاقه‌ها و سرگرمی‌ها پایه‌ی هر گفت‌وگوی دوستانه در آزمون شفاهی است. به‌جای تکرار j'aime، از همین حالا پله‌ها را تمرین کن (j'adore، j'aime beaucoup، je n'aime pas beaucoup، je déteste) تا حرف‌زدنت متنوع‌تر به نظر برسد."
 }

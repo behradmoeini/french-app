@@ -3,167 +3,954 @@
   "level": "A1",
   "order": 11,
   "emoji": "📅",
-  "title": {"fr": "Rendez-vous", "fa": "قرار گذاشتن و دعوت", "en": "Making plans"},
+  "title": {
+    "fr": "Rendez-vous",
+    "fa": "قرار گذاشتن و دعوت",
+    "en": "Making plans"
+  },
   "goals": [
     "کسی را دعوت کنم و دعوتی را قبول یا رد کنم",
     "روز، تاریخ و ساعت قرار را تعیین کنم",
     "از برنامه‌های آینده‌ی نزدیک حرف بزنم (je vais + مصدر)"
   ],
   "vocab": [
-    {"fr": "le rendez-vous", "fa": "قرار (ملاقات)؛ وقت دکتر", "en": "appointment; meeting", "pos": "n", "g": "m", "ex": {"fr": "J'ai un rendez-vous à trois heures.", "fa": "ساعت سه یک قرار دارم."}, "note": "هم برای قرار دوستانه، هم برای وقت دکتر و اداره. جمعش هم همین است: des rendez-vous."},
-    {"fr": "sortir", "fa": "بیرون رفتن", "en": "to go out", "pos": "v", "ex": {"fr": "Tu veux sortir samedi soir ?", "fa": "می‌خواهی شنبه شب بیرون برویم؟"}, "note": "بی‌قاعده: je sors, tu sors, il sort, nous sortons, vous sortez, ils sortent."},
-    {"fr": "libre", "fa": "آزاد (وقت داشتن)؛ خالی", "en": "free; available", "pos": "adj", "ex": {"fr": "Tu es libre demain soir ?", "fa": "فردا شب وقتت آزاد است؟"}, "note": "یعنی «وقت دارم» یا «جا خالی است». «مجانی» می‌شود gratuit."},
-    {"fr": "occupé", "fa": "مشغول؛ گرفتار", "en": "busy", "pos": "adj", "ex": {"fr": "Je suis très occupé cette semaine.", "fa": "این هفته خیلی گرفتارم."}, "note": "مؤنث: occupée؛ تلفظ یکی است."},
-    {"fr": "demain", "fa": "فردا", "en": "tomorrow", "pos": "adv", "ex": {"fr": "Demain, on va au cinéma.", "fa": "فردا می‌رویم سینما."}, "note": "ain تودماغی است؛ n خوانده نمی‌شود."},
-    {"fr": "aujourd'hui", "fa": "امروز", "en": "today", "pos": "adv", "ex": {"fr": "Aujourd'hui, je suis libre à midi.", "fa": "امروز ظهر وقتم آزاد است."}, "note": "یک کلمه است، با آپاستروف. h بی‌صداست: «اُژوردویی». la date = تاریخ: Quelle est la date aujourd'hui ?"},
-    {"fr": "d'accord", "fa": "باشه؛ موافقم", "en": "OK; agreed", "pos": "expr", "ex": {"fr": "D'accord, on va au restaurant.", "fa": "باشه، می‌رویم رستوران."}, "note": "d آخر خوانده نمی‌شود: «داکُر»."},
-    {"fr": "désolé", "fa": "متأسفم؛ شرمنده", "en": "sorry", "pos": "adj", "ex": {"fr": "Désolée, je ne peux pas venir.", "fa": "متأسفم، نمی‌توانم بیایم."}, "note": "خانم‌ها می‌نویسند désolée؛ تلفظ یکی است."},
-    {"fr": "pouvoir", "fa": "توانستن", "en": "can; to be able to", "pos": "v", "ex": {"fr": "Je peux venir à huit heures.", "fa": "می‌توانم ساعت هشت بیایم."}, "note": "بی‌قاعده: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."},
-    {"fr": "vouloir", "fa": "خواستن", "en": "to want", "pos": "v", "ex": {"fr": "Vous voulez aller au cinéma ?", "fa": "می‌خواهید به سینما بروید؟"}, "note": "بی‌قاعده: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. در مغازه و اداره به‌جای je veux بگو je voudrais."},
-    {"fr": "devoir", "fa": "مجبور بودن؛ باید", "en": "must; to have to", "pos": "v", "ex": {"fr": "Je dois travailler demain matin.", "fa": "فردا صبح باید کار کنم."}, "note": "مثل «باید» فارسی است، ولی صرف می‌شود: je dois, tu dois, il doit, nous devons, vous devez, ils doivent."},
-    {"fr": "l'anniversaire", "fa": "تولد؛ سالگرد", "en": "birthday", "pos": "n", "g": "m", "ex": {"fr": "Samedi, c'est l'anniversaire de Sara.", "fa": "شنبه تولد سارا است."}, "note": "معنی اصلی‌اش «تولد» است. تبریک: Bon anniversaire ! (در کبک: Bonne fête !)"},
-    {"fr": "janvier", "fa": "ژانویه", "en": "January", "pos": "expr", "ex": {"fr": "Mon anniversaire est en janvier.", "fa": "تولد من در ژانویه است."}, "note": "ماه‌ها با حرف کوچک نوشته می‌شوند و حرف تعریف نمی‌گیرند: en janvier = در ژانویه."},
-    {"fr": "février", "fa": "فوریه", "en": "February", "pos": "expr", "ex": {"fr": "Nous allons à Québec en février.", "fa": "در فوریه به شهر کبک می‌رویم."}, "note": "r آخر خوانده نمی‌شود: «فِوریه»."},
-    {"fr": "mars", "fa": "مارس", "en": "March", "pos": "expr", "ex": {"fr": "La fête de Norouz est en mars.", "fa": "جشن نوروز در ماه مارس است."}, "note": "s آخر خوانده می‌شود: «مارس»."},
-    {"fr": "avril", "fa": "آوریل", "en": "April", "pos": "expr", "ex": {"fr": "Le rendez-vous est le deux avril.", "fa": "قرار دوم آوریل است."}, "note": "تاریخ: le + عدد + ماه (le deux avril). فقط روز اول فرق دارد: le premier avril."},
-    {"fr": "mai", "fa": "مه", "en": "May", "pos": "expr", "ex": {"fr": "Elle va avoir trente ans en mai.", "fa": "او در ماه مه سی‌ساله می‌شود."}, "note": "مثل «مِ» خوانده می‌شود."},
-    {"fr": "juin", "fa": "ژوئن", "en": "June", "pos": "expr", "ex": {"fr": "Le festival de jazz est en juin.", "fa": "جشنواره‌ی جاز در ژوئن است."}, "note": "in آخرش تودماغی است و n خوانده نمی‌شود. با juillet اشتباه نشود."},
-    {"fr": "juillet", "fa": "ژوئیه", "en": "July", "pos": "expr", "ex": {"fr": "La fête du Canada est le premier juillet.", "fa": "روز کانادا اول ژوئیه است."}, "note": "ill مثل «ی» خوانده می‌شود و t آخر خوانده نمی‌شود: «ژوئیه»."},
-    {"fr": "août", "fa": "اوت", "en": "August", "pos": "expr", "ex": {"fr": "En août, je ne vais pas travailler.", "fa": "در ماه اوت کار نمی‌کنم."}, "note": "a خوانده نمی‌شود: «او» یا «اوت»."},
-    {"fr": "septembre", "fa": "سپتامبر", "en": "September", "pos": "expr", "ex": {"fr": "L'école commence en septembre.", "fa": "مدرسه در سپتامبر شروع می‌شود."}, "note": "p خوانده می‌شود و em تودماغی است."},
-    {"fr": "octobre", "fa": "اکتبر", "en": "October", "pos": "expr", "ex": {"fr": "Mon rendez-vous est le dix octobre.", "fa": "قرار من دهم اکتبر است."}},
-    {"fr": "novembre", "fa": "نوامبر", "en": "November", "pos": "expr", "ex": {"fr": "En novembre, on va chercher un appartement.", "fa": "در نوامبر دنبال آپارتمان می‌گردیم."}},
-    {"fr": "décembre", "fa": "دسامبر", "en": "December", "pos": "expr", "ex": {"fr": "Noël, c'est le vingt-cinq décembre.", "fa": "کریسمس بیست و پنجم دسامبر است."}, "note": "c قبل از e مثل «س» خوانده می‌شود."}
+    {
+      "fr": "le rendez-vous",
+      "fa": "قرار (ملاقات)؛ وقت دکتر",
+      "en": "appointment; meeting",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai un rendez-vous à trois heures.",
+        "fa": "ساعت سه یک قرار دارم."
+      },
+      "note": "هم برای قرار دوستانه، هم برای وقت دکتر و اداره. جمعش هم همین است: des rendez-vous."
+    },
+    {
+      "fr": "sortir",
+      "fa": "بیرون رفتن",
+      "en": "to go out",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu veux sortir samedi soir ?",
+        "fa": "می‌خواهی شنبه شب بیرون برویم؟"
+      },
+      "note": "بی‌قاعده: je sors, tu sors, il sort, nous sortons, vous sortez, ils sortent."
+    },
+    {
+      "fr": "libre",
+      "fa": "آزاد (وقت داشتن)؛ خالی",
+      "en": "free; available",
+      "pos": "adj",
+      "ex": {
+        "fr": "Tu es libre demain soir ?",
+        "fa": "فردا شب وقتت آزاد است؟"
+      },
+      "note": "یعنی «وقت دارم» یا «جا خالی است». «مجانی» می‌شود gratuit."
+    },
+    {
+      "fr": "occupé",
+      "fa": "مشغول؛ گرفتار",
+      "en": "busy",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis très occupé cette semaine.",
+        "fa": "این هفته خیلی گرفتارم."
+      },
+      "note": "مؤنث: occupée؛ تلفظ یکی است."
+    },
+    {
+      "fr": "demain",
+      "fa": "فردا",
+      "en": "tomorrow",
+      "pos": "adv",
+      "ex": {
+        "fr": "Demain, on va au cinéma.",
+        "fa": "فردا می‌رویم سینما."
+      },
+      "note": "ain تودماغی است؛ n خوانده نمی‌شود."
+    },
+    {
+      "fr": "aujourd'hui",
+      "fa": "امروز",
+      "en": "today",
+      "pos": "adv",
+      "ex": {
+        "fr": "Aujourd'hui, je suis libre à midi.",
+        "fa": "امروز ظهر وقتم آزاد است."
+      },
+      "note": "یک کلمه است، با آپاستروف. h بی‌صداست: «اُژوردویی». la date = تاریخ: Quelle est la date aujourd'hui ?"
+    },
+    {
+      "fr": "d'accord",
+      "fa": "باشه؛ موافقم",
+      "en": "OK; agreed",
+      "pos": "expr",
+      "ex": {
+        "fr": "D'accord, on va au restaurant.",
+        "fa": "باشه، می‌رویم رستوران."
+      },
+      "note": "d آخر خوانده نمی‌شود: «داکُر»."
+    },
+    {
+      "fr": "désolé",
+      "fa": "متأسفم؛ شرمنده",
+      "en": "sorry",
+      "pos": "adj",
+      "ex": {
+        "fr": "Désolée, je ne peux pas venir.",
+        "fa": "متأسفم، نمی‌توانم بیایم."
+      },
+      "note": "خانم‌ها می‌نویسند désolée؛ تلفظ یکی است."
+    },
+    {
+      "fr": "pouvoir",
+      "fa": "توانستن",
+      "en": "can; to be able to",
+      "pos": "v",
+      "ex": {
+        "fr": "Je peux venir à huit heures.",
+        "fa": "می‌توانم ساعت هشت بیایم."
+      },
+      "note": "بی‌قاعده: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."
+    },
+    {
+      "fr": "vouloir",
+      "fa": "خواستن",
+      "en": "to want",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous voulez aller au cinéma ?",
+        "fa": "می‌خواهید به سینما بروید؟"
+      },
+      "note": "بی‌قاعده: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. در مغازه و اداره به‌جای je veux بگو je voudrais."
+    },
+    {
+      "fr": "devoir",
+      "fa": "مجبور بودن؛ باید",
+      "en": "must; to have to",
+      "pos": "v",
+      "ex": {
+        "fr": "Je dois travailler demain matin.",
+        "fa": "فردا صبح باید کار کنم."
+      },
+      "note": "مثل «باید» فارسی است، ولی صرف می‌شود: je dois, tu dois, il doit, nous devons, vous devez, ils doivent."
+    },
+    {
+      "fr": "l'anniversaire",
+      "fa": "تولد؛ سالگرد",
+      "en": "birthday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Samedi, c'est l'anniversaire de Sara.",
+        "fa": "شنبه تولد سارا است."
+      },
+      "note": "معنی اصلی‌اش «تولد» است. تبریک: Bon anniversaire ! (در کبک: Bonne fête !)"
+    },
+    {
+      "fr": "janvier",
+      "fa": "ژانویه",
+      "en": "January",
+      "pos": "expr",
+      "ex": {
+        "fr": "Mon anniversaire est en janvier.",
+        "fa": "تولد من در ژانویه است."
+      },
+      "note": "ماه‌ها با حرف کوچک نوشته می‌شوند و حرف تعریف نمی‌گیرند: en janvier = در ژانویه."
+    },
+    {
+      "fr": "février",
+      "fa": "فوریه",
+      "en": "February",
+      "pos": "expr",
+      "ex": {
+        "fr": "Nous allons à Québec en février.",
+        "fa": "در فوریه به شهر کبک می‌رویم."
+      },
+      "note": "r آخر خوانده نمی‌شود: «فِوریه»."
+    },
+    {
+      "fr": "mars",
+      "fa": "مارس",
+      "en": "March",
+      "pos": "expr",
+      "ex": {
+        "fr": "La fête de Norouz est en mars.",
+        "fa": "جشن نوروز در ماه مارس است."
+      },
+      "note": "s آخر خوانده می‌شود: «مارس»."
+    },
+    {
+      "fr": "avril",
+      "fa": "آوریل",
+      "en": "April",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le rendez-vous est le deux avril.",
+        "fa": "قرار دوم آوریل است."
+      },
+      "note": "تاریخ: le + عدد + ماه (le deux avril). فقط روز اول فرق دارد: le premier avril."
+    },
+    {
+      "fr": "mai",
+      "fa": "مه",
+      "en": "May",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle va avoir trente ans en mai.",
+        "fa": "او در ماه مه سی‌ساله می‌شود."
+      },
+      "note": "مثل «مِ» خوانده می‌شود."
+    },
+    {
+      "fr": "juin",
+      "fa": "ژوئن",
+      "en": "June",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le festival de jazz est en juin.",
+        "fa": "جشنواره‌ی جاز در ژوئن است."
+      },
+      "note": "in آخرش تودماغی است و n خوانده نمی‌شود. با juillet اشتباه نشود."
+    },
+    {
+      "fr": "juillet",
+      "fa": "ژوئیه",
+      "en": "July",
+      "pos": "expr",
+      "ex": {
+        "fr": "La fête du Canada est le premier juillet.",
+        "fa": "روز کانادا اول ژوئیه است."
+      },
+      "note": "ill مثل «ی» خوانده می‌شود و t آخر خوانده نمی‌شود: «ژوئیه»."
+    },
+    {
+      "fr": "août",
+      "fa": "اوت",
+      "en": "August",
+      "pos": "expr",
+      "ex": {
+        "fr": "En août, je ne vais pas travailler.",
+        "fa": "در ماه اوت کار نمی‌کنم."
+      },
+      "note": "a خوانده نمی‌شود: «او» یا «اوت»."
+    },
+    {
+      "fr": "septembre",
+      "fa": "سپتامبر",
+      "en": "September",
+      "pos": "expr",
+      "ex": {
+        "fr": "L'école commence en septembre.",
+        "fa": "مدرسه در سپتامبر شروع می‌شود."
+      },
+      "note": "p خوانده می‌شود و em تودماغی است."
+    },
+    {
+      "fr": "octobre",
+      "fa": "اکتبر",
+      "en": "October",
+      "pos": "expr",
+      "ex": {
+        "fr": "Mon rendez-vous est le dix octobre.",
+        "fa": "قرار من دهم اکتبر است."
+      }
+    },
+    {
+      "fr": "novembre",
+      "fa": "نوامبر",
+      "en": "November",
+      "pos": "expr",
+      "ex": {
+        "fr": "En novembre, on va chercher un appartement.",
+        "fa": "در نوامبر دنبال آپارتمان می‌گردیم."
+      }
+    },
+    {
+      "fr": "décembre",
+      "fa": "دسامبر",
+      "en": "December",
+      "pos": "expr",
+      "ex": {
+        "fr": "Noël, c'est le vingt-cinq décembre.",
+        "fa": "کریسمس بیست و پنجم دسامبر است."
+      },
+      "note": "c قبل از e مثل «س» خوانده می‌شود."
+    }
   ],
   "phrases": [
-    {"fr": "Tu es libre samedi soir ?", "fa": "شنبه شب وقتت آزاد است؟", "en": "Are you free on Saturday evening?"},
-    {"fr": "On va au cinéma ce soir ?", "fa": "امشب برویم سینما؟", "en": "Shall we go to the cinema tonight?"},
-    {"fr": "Tu veux venir avec nous ?", "fa": "می‌خواهی با ما بیایی؟", "en": "Do you want to come with us?"},
-    {"fr": "Oui, avec plaisir !", "fa": "بله، با کمال میل!", "en": "Yes, with pleasure!"},
-    {"fr": "Désolé, je ne peux pas.", "fa": "متأسفم، نمی‌توانم.", "en": "Sorry, I can't."},
-    {"fr": "Je dois travailler demain.", "fa": "فردا باید کار کنم.", "en": "I have to work tomorrow."},
-    {"fr": "On se retrouve à quelle heure ?", "fa": "ساعت چند همدیگر را ببینیم؟", "en": "What time shall we meet?"},
-    {"fr": "Rendez-vous à sept heures devant le cinéma.", "fa": "قرارمان ساعت هفت جلوی سینما.", "en": "Let's meet at seven in front of the cinema."},
-    {"fr": "Quelle est la date aujourd'hui ?", "fa": "امروز چندم است؟", "en": "What is the date today?"},
-    {"fr": "On est le quinze mars.", "fa": "امروز پانزدهم مارس است.", "en": "It's the fifteenth of March."},
-    {"fr": "D'accord, à demain !", "fa": "باشه، تا فردا!", "en": "OK, see you tomorrow!"},
-    {"fr": "Je vais réserver une table.", "fa": "می‌خواهم یک میز رزرو کنم.", "en": "I'm going to book a table."}
+    {
+      "fr": "Tu es libre samedi soir ?",
+      "fa": "شنبه شب وقتت آزاد است؟",
+      "en": "Are you free on Saturday evening?"
+    },
+    {
+      "fr": "On va au cinéma ce soir ?",
+      "fa": "امشب برویم سینما؟",
+      "en": "Shall we go to the cinema tonight?"
+    },
+    {
+      "fr": "Tu veux venir avec nous ?",
+      "fa": "می‌خواهی با ما بیایی؟",
+      "en": "Do you want to come with us?"
+    },
+    {
+      "fr": "Oui, avec plaisir !",
+      "fa": "بله، با کمال میل!",
+      "en": "Yes, with pleasure!"
+    },
+    {
+      "fr": "Désolé, je ne peux pas.",
+      "fa": "متأسفم، نمی‌توانم.",
+      "en": "Sorry, I can't."
+    },
+    {
+      "fr": "Je dois travailler demain.",
+      "fa": "فردا باید کار کنم.",
+      "en": "I have to work tomorrow."
+    },
+    {
+      "fr": "On se retrouve à quelle heure ?",
+      "fa": "ساعت چند همدیگر را ببینیم؟",
+      "en": "What time shall we meet?"
+    },
+    {
+      "fr": "Rendez-vous à sept heures devant le cinéma.",
+      "fa": "قرارمان ساعت هفت جلوی سینما.",
+      "en": "Let's meet at seven in front of the cinema."
+    },
+    {
+      "fr": "Quelle est la date aujourd'hui ?",
+      "fa": "امروز چندم است؟",
+      "en": "What is the date today?"
+    },
+    {
+      "fr": "On est le quinze mars.",
+      "fa": "امروز پانزدهم مارس است.",
+      "en": "It's the fifteenth of March."
+    },
+    {
+      "fr": "D'accord, à demain !",
+      "fa": "باشه، تا فردا!",
+      "en": "OK, see you tomorrow!"
+    },
+    {
+      "fr": "Je vais réserver une table.",
+      "fa": "می‌خواهم یک میز رزرو کنم.",
+      "en": "I'm going to book a table."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le futur proche", "fa": "آینده‌ی نزدیک: aller + مصدر"},
-      "explain": "برای حرف زدن از برنامه‌ها و کارهایی که قرار است بکنی، ساده‌ترین راه **futur proche** است: فعل **aller** در زمان حال + **مصدر** فعل اصلی.\n\nJe **vais manger** = می‌خواهم بخورم / قرار است بخورم.\n\nفقط aller صرف می‌شود؛ فعل دوم همیشه مصدر می‌ماند: Elle va **sortir**، نه Elle va sort.\n\nمنفی: ne و pas دور aller می‌آیند، نه دور مصدر: Je **ne** vais **pas** sortir.\n\nدر فعل‌های دوضمیره، ضمیر قبل از مصدر می‌آید و با فاعل هماهنگ است: Je vais **me** lever tôt.\n\nدر گفتار، به‌جای nous خیلی وقت‌ها **on** می‌گویند که فعلش مثل il صرف می‌شود: **On va** sortir = Nous allons sortir.\n\nکلمه‌های همراه: demain، ce soir، samedi، en juillet.",
+      "title": {
+        "fr": "Le futur proche",
+        "fa": "آینده‌ی نزدیک: aller + مصدر"
+      },
+      "explain": "**کاربرد: برنامه‌های نزدیک**\nبرای حرف زدن از برنامه‌ها و کارهایی که قرار است به‌زودی انجام شوند، ساده‌ترین زمان آینده **futur proche** (آینده‌ی نزدیک) است. در فارسی می‌گوییم «قرار است بروم» یا «می‌خواهم بروم» و در انگلیسی I'm going to. فرانسه همین منطق را دارد: فعل **aller** (رفتن) در زمان حال + **مصدر** فعل اصلی. Je **vais manger** یعنی «قرار است غذا بخورم». این زمان معمولاً با کلمه‌های زمان می‌آید: demain (فردا)، ce soir (امشب)، samedi (شنبه)، en juillet (در ژوئیه).\n\n**ساختن در دو مرحله**\n۱) aller را با فاعل صرف کن: je **vais**، tu **vas**، il / elle / on **va**، nous **allons**، vous **allez**، ils / elles **vont**.\n۲) فعل اصلی را بدون تغییر و به شکل **مصدر** بعدش بگذار: sortir، travailler، regarder، faire.\nفقط aller صرف می‌شود؛ فعل دوم همیشه مصدر می‌ماند: Elle va **regarder** un film، نه Elle va regarde. بین aller و مصدر هیچ حرف اضافه‌ای نمی‌آید: On va **faire** les courses. **on** در گفتار به‌جای nous می‌آید، ولی فعلش مثل il صرف می‌شود: **On va** sortir = Nous allons sortir.\n\n**منفی و فعل‌های دوضمیره**\nدر جمله‌ی منفی، ne و pas دور فعل صرف‌شده یعنی aller می‌آیند، نه دور مصدر: Je **ne** vais **pas** sortir. جلوی حرف صدادار، ne به **n'** تبدیل می‌شود: Nous **n'allons pas** travailler.\nدر فعل‌های دوضمیره مثل se lever، ضمیر درست قبل از مصدر می‌آید و با فاعل هماهنگ می‌شود: je vais **me** lever، tu vas **te** lever، il va **se** lever، nous allons **nous** lever، vous allez **vous** lever. پس با tu نگو «se lever»؛ ضمیرِ tu همیشه te است.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nدر فارسی فعل دوم هم صرف می‌شود: «قرار است **بخوریم**». برای همین فارسی‌زبان‌ها گاهی فعل دوم را هم صرف می‌کنند: «Je vais mange» یا «On va fait». در futur proche فقط یک فعل صرف می‌شود: aller. اشتباه دوم جای pas است: «Je vais ne pas sortir» و «Je ne vais sortir pas» هر دو غلط‌اند؛ ne ... pas فقط دور vais می‌آید. اشتباه سوم جا انداختن مصدر است: «On va les courses» ناقص است، چون فعل faire جا افتاده: On va **faire** les courses.",
       "table": [
-        ["je vais", "sortir", "می‌خواهم بیرون بروم"],
-        ["tu vas", "travailler", "قرار است کار کنی"],
-        ["il / elle / on va", "manger", "قرار است بخورد / بخوریم"],
-        ["nous allons", "regarder un film", "قرار است فیلم ببینیم"],
-        ["vous allez", "prendre le métro", "قرار است با مترو بروید"],
-        ["ils / elles vont", "faire les courses", "قرار است خرید کنند"]
+        [
+          "je vais",
+          "sortir",
+          "قرار است بیرون بروم"
+        ],
+        [
+          "tu vas",
+          "travailler",
+          "قرار است کار کنی"
+        ],
+        [
+          "il / elle / on va",
+          "manger",
+          "قرار است بخورد / بخوریم"
+        ],
+        [
+          "nous allons",
+          "regarder un film",
+          "قرار است فیلم ببینیم"
+        ],
+        [
+          "vous allez",
+          "prendre le métro",
+          "قرار است با مترو بروید"
+        ],
+        [
+          "ils / elles vont",
+          "faire les courses",
+          "قرار است خرید کنند"
+        ],
+        [
+          "je ne vais pas",
+          "sortir",
+          "قرار نیست بیرون بروم"
+        ],
+        [
+          "nous n'allons pas",
+          "travailler",
+          "قرار نیست کار کنیم"
+        ],
+        [
+          "tu vas",
+          "te lever tôt",
+          "قرار است زود بیدار شوی"
+        ]
       ],
       "examples": [
-        {"fr": "Demain, je vais travailler à la maison.", "fa": "فردا در خانه کار می‌کنم."},
-        {"fr": "On va manger au restaurant samedi soir.", "fa": "شنبه شب می‌رویم رستوران غذا بخوریم."},
-        {"fr": "Elle ne va pas sortir ce soir.", "fa": "او امشب بیرون نمی‌رود."},
-        {"fr": "Qu'est-ce que tu vas faire en juillet ?", "fa": "در ژوئیه می‌خواهی چه کار کنی؟"}
+        {
+          "fr": "Demain, je vais travailler chez moi.",
+          "fa": "فردا قرار است در خانه کار کنم."
+        },
+        {
+          "fr": "On va manger au restaurant samedi soir.",
+          "fa": "شنبه شب قرار است رستوران غذا بخوریم."
+        },
+        {
+          "fr": "Ils vont regarder un film ce soir.",
+          "fa": "آن‌ها امشب قرار است فیلم ببینند."
+        },
+        {
+          "fr": "Elle ne va pas sortir ce soir.",
+          "fa": "او امشب بیرون نمی‌رود."
+        },
+        {
+          "fr": "Nous n'allons pas sortir dimanche.",
+          "fa": "ما یکشنبه بیرون نمی‌رویم."
+        },
+        {
+          "fr": "Demain, je vais me lever tôt.",
+          "fa": "فردا قرار است زود بیدار شوم."
+        },
+        {
+          "fr": "Qu'est-ce que tu vas faire en juillet ?",
+          "fa": "در ژوئیه می‌خواهی چه کار کنی؟"
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Demain, je ___ travailler.", "answer": "vais", "options": ["vais", "vas", "va", "allons"], "fa": "فردا کار می‌کنم.", "why": "با je شکل aller می‌شود vais."},
-        {"type": "cloze", "fr": "On ___ manger au restaurant ce soir.", "answer": "va", "options": ["va", "vont", "allons", "vas"], "fa": "امشب می‌رویم رستوران غذا بخوریم.", "why": "on مثل il صرف می‌شود: on va."},
-        {"type": "cloze", "fr": "Nous ___ visiter Québec en août.", "answer": "allons", "options": ["allons", "allez", "vont", "va"], "fa": "در ماه اوت از شهر کبک دیدن می‌کنیم.", "why": "با nous شکل aller می‌شود allons."},
-        {"type": "cloze", "fr": "Mes amis ___ arriver à huit heures.", "answer": "vont", "options": ["vont", "va", "allez", "vais"], "fa": "دوستانم ساعت هشت می‌رسند.", "why": "mes amis یعنی ils، پس vont."},
-        {"type": "cloze", "fr": "Ce soir, elle va ___ un film.", "answer": "regarder", "options": ["regarder", "regarde", "regardes", "regardent"], "fa": "امشب او یک فیلم تماشا می‌کند.", "why": "بعد از aller فعل دوم مصدر می‌ماند: regarder."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je vais ne pas sortir.", "Je ne vais sortir pas.", "Je ne vais pas sortir."], "answer": 2, "why": "ne و pas دور فعل صرف‌شده (vais) می‌آیند."},
-        {"type": "choice", "q": "«قرار است فردا خرید کنیم» به فرانسه؟", "options": ["On va les courses demain.", "On va faire les courses demain.", "On va fait les courses demain."], "answer": 1, "why": "aller + مصدر: on va faire."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Tu vas te lever à six heures ?", "Tu vas se lever à six heures ?", "Tu te vas lever à six heures ?"], "answer": 0, "why": "ضمیر قبل از مصدر می‌آید و با فاعل هماهنگ است: tu vas te lever."},
-        {"type": "order", "fr": "Qu'est-ce que tu vas faire samedi ?", "fa": "شنبه می‌خواهی چه کار کنی؟"},
-        {"type": "order", "fr": "Nous n'allons pas travailler demain.", "fa": "ما فردا کار نمی‌کنیم."}
+        {
+          "type": "cloze",
+          "fr": "Demain, je ___ travailler.",
+          "answer": "vais",
+          "options": [
+            "vais",
+            "vas",
+            "va",
+            "allons"
+          ],
+          "fa": "فردا کار می‌کنم.",
+          "why": "در futur proche، aller با فاعل صرف می‌شود و با je می‌شود vais."
+        },
+        {
+          "type": "cloze",
+          "fr": "On ___ manger au restaurant ce soir.",
+          "answer": "va",
+          "options": [
+            "va",
+            "vont",
+            "allons",
+            "vas"
+          ],
+          "fa": "امشب می‌رویم رستوران غذا بخوریم.",
+          "why": "on به معنی «ما» است ولی مثل il صرف می‌شود: on va."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ visiter Québec en août.",
+          "answer": "allons",
+          "options": [
+            "allons",
+            "allez",
+            "vont",
+            "va"
+          ],
+          "fa": "در ماه اوت از شهر کبک دیدن می‌کنیم.",
+          "why": "در futur proche، aller با nous می‌شود allons."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes amis ___ arriver à huit heures.",
+          "answer": "vont",
+          "options": [
+            "vont",
+            "va",
+            "allez",
+            "vais"
+          ],
+          "fa": "دوستانم ساعت هشت می‌رسند.",
+          "why": "mes amis یعنی ils، پس aller می‌شود vont."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce soir, elle va ___ un film.",
+          "answer": "regarder",
+          "options": [
+            "regarder",
+            "regarde",
+            "regardes",
+            "regardent"
+          ],
+          "fa": "امشب او یک فیلم تماشا می‌کند.",
+          "why": "بعد از aller فعل دوم همیشه مصدر می‌ماند: regarder."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je vais ne pas sortir.",
+            "Je ne vais sortir pas.",
+            "Je ne vais pas sortir."
+          ],
+          "answer": 2,
+          "why": "در منفی، ne و pas دور فعل صرف‌شده (vais) می‌آیند، نه دور مصدر."
+        },
+        {
+          "type": "choice",
+          "q": "«قرار است فردا خرید کنیم» به فرانسه؟",
+          "options": [
+            "On va les courses demain.",
+            "On va faire les courses demain.",
+            "On va fait les courses demain."
+          ],
+          "answer": 1,
+          "why": "futur proche یعنی aller + مصدر، پس فعل faire نباید جا بیفتد و صرف هم نمی‌شود: on va faire."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Tu vas te lever à six heures ?",
+            "Tu vas se lever à six heures ?",
+            "Tu te vas lever à six heures ?"
+          ],
+          "answer": 0,
+          "why": "در فعل دوضمیره ضمیر قبل از مصدر می‌آید و با فاعل هماهنگ است: tu vas te lever."
+        },
+        {
+          "type": "order",
+          "fr": "Qu'est-ce que tu vas faire samedi ?",
+          "fa": "شنبه می‌خواهی چه کار کنی؟"
+        },
+        {
+          "type": "order",
+          "fr": "Nous n'allons pas travailler demain.",
+          "fa": "ما فردا کار نمی‌کنیم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Elle va regarde un film.",
+          "right": "Elle va regarder un film.",
+          "why": "در futur proche فقط aller صرف می‌شود و فعل دوم همیشه مصدر می‌ماند."
+        },
+        {
+          "wrong": "Je vais ne pas sortir.",
+          "right": "Je ne vais pas sortir.",
+          "why": "ne و pas دور فعل صرف‌شده یعنی aller می‌آیند، نه دور مصدر."
+        },
+        {
+          "wrong": "Tu vas se lever à six heures ?",
+          "right": "Tu vas te lever à six heures ?",
+          "why": "ضمیر فعل دوضمیره با فاعل هماهنگ می‌شود: با tu همیشه te."
+        }
       ]
     },
     {
-      "title": {"fr": "Pouvoir, vouloir, devoir", "fa": "سه فعل کلیدی: توانستن، خواستن، باید"},
-      "explain": "با این سه فعل دعوت می‌کنی، قبول یا رد می‌کنی و دلیل می‌آوری. بعد از هر سه **مصدر** می‌آید:\n\n**vouloir** (خواستن): Tu **veux** sortir ?\n**pouvoir** (توانستن): Je ne **peux** pas venir.\n**devoir** (مجبور بودن): Je **dois** travailler.\n\nدر فارسی بعد از «می‌خواهم»، «می‌توانم» و «باید» فعل دوم صرف می‌شود (می‌خواهم **بروم**)؛ در فرانسه فعل دوم همیشه مصدر است: Je veux **aller**، نه Je veux vais.\n\nهر سه بی‌قاعده‌اند: ریشه در nous و vous عوض می‌شود و در ils دوباره برمی‌گردد (peuvent، veulent، doivent).\n\nمنفی دور فعل اول می‌آید: Je **ne** peux **pas** sortir.\n\nبا **on** فعل مثل il صرف می‌شود: On **peut** sortir ?\n\nبرای خواهش مؤدبانه از غریبه‌ها همان **je voudrais** را بگو، نه je veux.",
+      "title": {
+        "fr": "Pouvoir, vouloir, devoir",
+        "fa": "سه فعل کلیدی: توانستن، خواستن، باید"
+      },
+      "explain": "**کاربرد: دعوت، قبول، رد**\nسه فعل **vouloir** (خواستن)، **pouvoir** (توانستن) و **devoir** (مجبور بودن، باید) برای قرار گذاشتن ضروری‌اند. با vouloir دعوت می‌کنی: Tu **veux** sortir ? با pouvoir پیشنهاد می‌دهی یا رد می‌کنی: On **peut** aller au cinéma ? با devoir دلیل می‌آوری: Je **dois** travailler. برای قبول کردن دعوت بگو **D'accord !** یا **Oui, avec plaisir !** و برای رد مؤدبانه **Désolé, je ne peux pas.** (زن می‌نویسد Désolée). برای خواهش مؤدبانه از غریبه‌ها، مثلاً در کافه، همان **je voudrais** را بگو؛ je veux کمی رک است.\n\n**ساختار: فعل صرف‌شده + مصدر**\nبعد از هر سه فعل، فعل دوم به شکل **مصدر** می‌آید، درست مثل futur proche: Je veux **aller** au cinéma. Tu peux **venir** ? Elle doit **travailler**.\nمنفی دور فعل اول، یعنی فعل صرف‌شده، می‌آید: Je **ne** peux **pas** sortir. Il **ne** veut **pas** venir.\nبا **on** (به معنی «ما» در گفتار) فعل مثل il صرف می‌شود: On **peut** sortir dimanche ? On **doit** travailler.\nبرای سؤال کافی است آخر جمله لحن صدا را بالا ببری: Tu veux sortir ?\n\n**صرف بی‌قاعده**\nهر سه فعل بی‌قاعده‌اند ولی الگوی مشابهی دارند:\nبا je و tu به **x** یا **s** ختم می‌شوند: je **peux**، tu **veux**، je **dois**.\nبا il / elle / on به **t** ختم می‌شوند: il **peut**، elle **veut**، elle **doit**.\nبا nous و vous ریشه عوض می‌شود: nous **pouvons**، vous **pouvez**، vous **voulez**، vous **devez**.\nبا ils / elles ریشه‌ی اول برمی‌گردد و **-ent** می‌گیرد: ils **peuvent**، ils **veulent**، ils **doivent**.\nحرف‌های آخر x، s، t و ent تلفظ نمی‌شوند؛ پس je peux و il peut یکسان شنیده می‌شوند، اما در نوشتن باید شکل درست را انتخاب کنی.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nدر فارسی بعد از «می‌خواهم»، «می‌توانم» و «باید» فعل دوم صرف می‌شود: «می‌خواهم **بروم**». فارسی‌زبان‌ها همین را ترجمه می‌کنند و می‌گویند «Je veux vais» یا «Je peux viens». در فرانسه فعل دوم هیچ‌وقت صرف نمی‌شود: Je veux **aller**، Je peux **venir**. اشتباه دوم: «باید» در فارسی صرف نمی‌شود، اما devoir صرف می‌شود: نه «elle dois»، بلکه elle **doit**. اشتباه سوم صرف کردن فعلِ on مثل nous است: «On pouvons» غلط است؛ درست: On **peut**.",
       "table": [
-        ["فاعل", "pouvoir / vouloir", "devoir"],
-        ["je", "peux / veux", "dois"],
-        ["tu", "peux / veux", "dois"],
-        ["il / elle / on", "peut / veut", "doit"],
-        ["nous", "pouvons / voulons", "devons"],
-        ["vous", "pouvez / voulez", "devez"],
-        ["ils / elles", "peuvent / veulent", "doivent"]
+        [
+          "فاعل",
+          "pouvoir / vouloir",
+          "devoir"
+        ],
+        [
+          "je",
+          "peux / veux",
+          "dois"
+        ],
+        [
+          "tu",
+          "peux / veux",
+          "dois"
+        ],
+        [
+          "il / elle / on",
+          "peut / veut",
+          "doit"
+        ],
+        [
+          "nous",
+          "pouvons / voulons",
+          "devons"
+        ],
+        [
+          "vous",
+          "pouvez / voulez",
+          "devez"
+        ],
+        [
+          "ils / elles",
+          "peuvent / veulent",
+          "doivent"
+        ]
       ],
       "examples": [
-        {"fr": "Tu veux aller au cinéma samedi ?", "fa": "می‌خواهی شنبه به سینما برویم؟"},
-        {"fr": "Désolé, je ne peux pas : je dois travailler.", "fa": "متأسفم، نمی‌توانم: باید کار کنم."},
-        {"fr": "On peut sortir dimanche ?", "fa": "می‌توانیم یکشنبه بیرون برویم؟"},
-        {"fr": "Vous devez prendre un rendez-vous.", "fa": "شما باید وقت بگیرید."}
+        {
+          "fr": "Tu veux aller au cinéma samedi ?",
+          "fa": "می‌خواهی شنبه به سینما برویم؟"
+        },
+        {
+          "fr": "Désolé, je ne peux pas : je dois travailler.",
+          "fa": "متأسفم، نمی‌توانم: باید کار کنم."
+        },
+        {
+          "fr": "On peut sortir dimanche ?",
+          "fa": "می‌توانیم یکشنبه بیرون برویم؟"
+        },
+        {
+          "fr": "Vous devez prendre un rendez-vous.",
+          "fa": "شما باید وقت بگیرید."
+        },
+        {
+          "fr": "Elle ne veut pas sortir ce soir.",
+          "fa": "او امشب نمی‌خواهد بیرون برود."
+        },
+        {
+          "fr": "Mes amis veulent venir samedi.",
+          "fa": "دوستانم می‌خواهند شنبه بیایند."
+        },
+        {
+          "fr": "Nous pouvons venir à huit heures.",
+          "fa": "ما می‌توانیم ساعت هشت بیاییم."
+        },
+        {
+          "fr": "Oui, avec plaisir ! D'accord pour samedi.",
+          "fa": "بله، با کمال میل! برای شنبه قبول."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Tu ___ venir avec nous samedi ?", "answer": "veux", "options": ["veux", "veut", "voulez", "veulent"], "fa": "می‌خواهی شنبه با ما بیایی؟", "why": "با tu شکل vouloir می‌شود veux."},
-        {"type": "cloze", "fr": "Je ne ___ pas sortir ce soir, je suis occupé.", "answer": "peux", "options": ["peux", "peut", "pouvez", "peuvent"], "fa": "امشب نمی‌توانم بیرون بروم، گرفتارم.", "why": "با je شکل pouvoir می‌شود peux."},
-        {"type": "cloze", "fr": "Elle ___ travailler dimanche.", "answer": "doit", "options": ["doit", "dois", "devez", "doivent"], "fa": "او یکشنبه باید کار کند.", "why": "با elle شکل devoir می‌شود doit."},
-        {"type": "cloze", "fr": "Vous ___ prendre l'autobus ou le métro.", "answer": "pouvez", "options": ["pouvez", "pouvons", "peuvent", "peux"], "fa": "می‌توانید با اتوبوس یا مترو بروید.", "why": "با vous شکل pouvoir می‌شود pouvez."},
-        {"type": "cloze", "fr": "Ils ___ visiter Ottawa en mai.", "answer": "veulent", "options": ["veulent", "veut", "voulons", "voulez"], "fa": "آن‌ها می‌خواهند در ماه مه از اتاوا دیدن کنند.", "why": "با ils شکل vouloir می‌شود veulent."},
-        {"type": "cloze", "fr": "On ___ aller au restaurant demain ?", "answer": "peut", "options": ["peut", "peux", "pouvons", "peuvent"], "fa": "می‌توانیم فردا به رستوران برویم؟", "why": "on مثل il صرف می‌شود: on peut."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je veux vais au cinéma.", "Je veux aller au cinéma.", "Je veux allé au cinéma."], "answer": 1, "why": "بعد از vouloir فعل دوم مصدر است: aller."},
-        {"type": "choice", "q": "دوستت دعوتت کرده، ولی نمی‌توانی بروی. چه می‌گویی؟", "options": ["Oui, avec plaisir !", "D'accord, à samedi !", "Désolé, je ne peux pas."], "answer": 2, "why": "برای رد کردن مؤدبانه: Désolé, je ne peux pas. دو گزینه‌ی دیگر قبول کردن دعوت‌اند."},
-        {"type": "order", "fr": "Je ne peux pas venir demain.", "fa": "فردا نمی‌توانم بیایم."},
-        {"type": "order", "fr": "Tu veux sortir avec nous ?", "fa": "می‌خواهی با ما بیرون بیایی؟"}
+        {
+          "type": "cloze",
+          "fr": "Tu ___ venir avec nous samedi ?",
+          "answer": "veux",
+          "options": [
+            "veux",
+            "veut",
+            "voulez",
+            "veulent"
+          ],
+          "fa": "می‌خواهی شنبه با ما بیایی؟",
+          "why": "vouloir بی‌قاعده است و با tu می‌شود veux."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne ___ pas sortir ce soir, je suis occupé.",
+          "answer": "peux",
+          "options": [
+            "peux",
+            "peut",
+            "pouvez",
+            "peuvent"
+          ],
+          "fa": "امشب نمی‌توانم بیرون بروم، گرفتارم.",
+          "why": "pouvoir بی‌قاعده است و با je می‌شود peux؛ ne ... pas دورش می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ travailler dimanche.",
+          "answer": "doit",
+          "options": [
+            "doit",
+            "dois",
+            "devez",
+            "doivent"
+          ],
+          "fa": "او یکشنبه باید کار کند.",
+          "why": "devoir با il / elle به t ختم می‌شود: doit."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ prendre l'autobus ou le métro.",
+          "answer": "pouvez",
+          "options": [
+            "pouvez",
+            "pouvons",
+            "peuvent",
+            "peux"
+          ],
+          "fa": "می‌توانید با اتوبوس یا مترو بروید.",
+          "why": "با vous ریشه‌ی pouvoir عوض می‌شود: pouvez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ visiter Ottawa en mai.",
+          "answer": "veulent",
+          "options": [
+            "veulent",
+            "veut",
+            "voulons",
+            "voulez"
+          ],
+          "fa": "آن‌ها می‌خواهند در ماه مه از اتاوا دیدن کنند.",
+          "why": "با ils، vouloir ریشه‌ی اول را برمی‌گرداند و -ent می‌گیرد: veulent."
+        },
+        {
+          "type": "cloze",
+          "fr": "On ___ aller au restaurant demain ?",
+          "answer": "peut",
+          "options": [
+            "peut",
+            "peux",
+            "pouvons",
+            "peuvent"
+          ],
+          "fa": "می‌توانیم فردا به رستوران برویم؟",
+          "why": "on به معنی «ما» است ولی مثل il صرف می‌شود: on peut."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je veux vais au cinéma.",
+            "Je veux aller au cinéma.",
+            "Je veux allé au cinéma."
+          ],
+          "answer": 1,
+          "why": "بعد از vouloir فعل دوم همیشه مصدر است: aller."
+        },
+        {
+          "type": "choice",
+          "q": "دوستت دعوتت کرده، ولی نمی‌توانی بروی. چه می‌گویی؟",
+          "options": [
+            "Oui, avec plaisir !",
+            "D'accord, à samedi !",
+            "Désolé, je ne peux pas."
+          ],
+          "answer": 2,
+          "why": "برای رد مؤدبانه‌ی دعوت می‌گوییم Désolé, je ne peux pas؛ دو گزینه‌ی دیگر قبول کردن دعوت‌اند."
+        },
+        {
+          "type": "order",
+          "fr": "Je ne peux pas venir demain.",
+          "fa": "فردا نمی‌توانم بیایم."
+        },
+        {
+          "type": "order",
+          "fr": "Tu veux sortir avec nous ?",
+          "fa": "می‌خواهی با ما بیرون بیایی؟"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je veux vais au cinéma.",
+          "right": "Je veux aller au cinéma.",
+          "why": "بعد از vouloir، pouvoir و devoir فعل دوم همیشه مصدر است."
+        },
+        {
+          "wrong": "Elle dois travailler dimanche.",
+          "right": "Elle doit travailler dimanche.",
+          "why": "با il / elle / on، فعل devoir به t ختم می‌شود: doit."
+        },
+        {
+          "wrong": "On pouvons sortir ?",
+          "right": "On peut sortir ?",
+          "why": "on حتی وقتی معنی «ما» دارد، مثل il صرف می‌شود."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Une invitation", "fa": "یک دعوت"},
+    "title": {
+      "fr": "Une invitation",
+      "fa": "یک دعوت"
+    },
     "context": "هوگو به سارا زنگ می‌زند تا او را برای شنبه شب دعوت کند.",
     "lines": [
-      {"s": "A", "name": "Hugo", "fr": "Salut Sara ! Tu es libre samedi soir ?", "fa": "سلام سارا! شنبه شب وقتت آزاد است؟"},
-      {"s": "B", "name": "Sara", "fr": "Samedi ? Je dois travailler le matin, mais le soir, je suis libre. Pourquoi ?", "fa": "شنبه؟ صبح باید کار کنم، ولی شب آزادم. چطور؟"},
-      {"s": "A", "name": "Hugo", "fr": "C'est l'anniversaire de Léa. On va manger au restaurant, et après on va danser.", "fa": "تولد لئا است. می‌رویم رستوران غذا بخوریم و بعد می‌رویم برقصیم."},
-      {"s": "B", "name": "Sara", "fr": "Super ! Je veux bien venir. On se retrouve à quelle heure ?", "fa": "عالی! با کمال میل می‌آیم. ساعت چند همدیگر را ببینیم؟"},
-      {"s": "A", "name": "Hugo", "fr": "À sept heures et demie, devant le métro Mont-Royal.", "fa": "ساعت هفت و نیم، جلوی متروی مون‌رویال."},
-      {"s": "B", "name": "Sara", "fr": "D'accord. Je peux inviter mon amie Nadia ?", "fa": "باشه. می‌توانم دوستم نادیا را دعوت کنم؟"},
-      {"s": "A", "name": "Hugo", "fr": "Bien sûr ! Elle peut venir avec nous.", "fa": "البته! می‌تواند با ما بیاید."},
-      {"s": "B", "name": "Sara", "fr": "Parfait. À samedi, Hugo !", "fa": "عالی. تا شنبه، هوگو!"}
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Salut Sara ! Tu es libre samedi soir ?",
+        "fa": "سلام سارا! شنبه شب وقتت آزاد است؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Samedi ? Je dois travailler le matin, mais le soir, je suis libre. Pourquoi ?",
+        "fa": "شنبه؟ صبح باید کار کنم، ولی شب آزادم. چطور؟"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "C'est l'anniversaire de Léa. On va manger au restaurant, et après on va danser.",
+        "fa": "تولد لئا است. می‌رویم رستوران غذا بخوریم و بعد می‌رویم برقصیم."
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Super ! Je veux bien venir. On se retrouve à quelle heure ?",
+        "fa": "عالی! با کمال میل می‌آیم. ساعت چند همدیگر را ببینیم؟"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "À sept heures et demie, devant le métro Mont-Royal.",
+        "fa": "ساعت هفت و نیم، جلوی متروی مون‌رویال."
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "D'accord. Je peux inviter mon amie Nadia ?",
+        "fa": "باشه. می‌توانم دوستم نادیا را دعوت کنم؟"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Bien sûr ! Elle peut venir avec nous.",
+        "fa": "البته! می‌تواند با ما بیاید."
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Parfait. À samedi, Hugo !",
+        "fa": "عالی. تا شنبه، هوگو!"
+      }
     ],
     "questions": [
-      {"q": "چرا هوگو به سارا زنگ می‌زند؟", "options": ["تا او را به تولد لئا دعوت کند", "تا درباره‌ی کار حرف بزند", "تا وقت دکتر را به او بگوید"], "answer": 0, "why": "هوگو می‌گوید «C'est l'anniversaire de Léa. On va manger au restaurant»."},
-      {"q": "سارا شنبه چه وقت کار می‌کند؟", "options": ["شب", "صبح", "تمام روز"], "answer": 1, "why": "سارا می‌گوید «Je dois travailler le matin, mais le soir, je suis libre»."},
-      {"q": "ساعت چند قرار می‌گذارند؟", "options": ["۷:۰۰", "۷:۱۵", "۷:۳۰"], "answer": 2, "why": "«À sept heures et demie»: et demie یعنی «و نیم»."},
-      {"q": "سارا می‌خواهد چه کسی را با خودش بیاورد؟", "options": ["خواهرش", "دوستش نادیا", "همکارش"], "answer": 1, "why": "سارا می‌پرسد «Je peux inviter mon amie Nadia ?»."}
+      {
+        "q": "چرا هوگو به سارا زنگ می‌زند؟",
+        "options": [
+          "تا او را به تولد لئا دعوت کند",
+          "تا درباره‌ی کار حرف بزند",
+          "تا وقت دکتر را به او بگوید"
+        ],
+        "answer": 0,
+        "why": "هوگو می‌گوید «C'est l'anniversaire de Léa. On va manger au restaurant»."
+      },
+      {
+        "q": "سارا شنبه چه وقت کار می‌کند؟",
+        "options": [
+          "شب",
+          "صبح",
+          "تمام روز"
+        ],
+        "answer": 1,
+        "why": "سارا می‌گوید «Je dois travailler le matin, mais le soir, je suis libre»."
+      },
+      {
+        "q": "ساعت چند قرار می‌گذارند؟",
+        "options": [
+          "۷:۰۰",
+          "۷:۱۵",
+          "۷:۳۰"
+        ],
+        "answer": 2,
+        "why": "«À sept heures et demie»: et demie یعنی «و نیم»."
+      },
+      {
+        "q": "سارا می‌خواهد چه کسی را با خودش بیاورد؟",
+        "options": [
+          "خواهرش",
+          "دوستش نادیا",
+          "همکارش"
+        ],
+        "answer": 1,
+        "why": "سارا می‌پرسد «Je peux inviter mon amie Nadia ?»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "L'invitation de Léa", "fa": "دعوت‌نامه‌ی لئا"},
+    "title": {
+      "fr": "L'invitation de Léa",
+      "fa": "دعوت‌نامه‌ی لئا"
+    },
     "kind": "message",
     "fr": "Salut tout le monde !\nSamedi 14 juin, c'est mon anniversaire : je vais avoir trente ans ! Je veux fêter ça avec vous.\nOn va faire un pique-nique au parc La Fontaine à midi. Le soir, on va danser au centre-ville.\nVous pouvez venir ? Vous devez répondre avant jeudi, s'il vous plaît.\nÀ bientôt,\nLéa",
     "fa": "سلام به همه!\nشنبه ۱۴ ژوئن تولد من است: سی‌ساله می‌شوم! می‌خواهم آن را با شما جشن بگیرم.\nظهر در پارک لافونتن پیک‌نیک می‌کنیم. شب هم در مرکز شهر می‌رویم برقصیم.\nمی‌توانید بیایید؟ لطفاً تا قبل از پنجشنبه جواب بدهید.\nبه امید دیدار،\nلئا",
     "questions": [
-      {"q": "لئا چرا این پیام را نوشته است؟", "options": ["برای دعوت دوستانش به تولدش", "برای لغو یک قرار", "برای تشکر از دوستانش"], "answer": 0, "why": "می‌نویسد «c'est mon anniversaire» و «Je veux fêter ça avec vous»."},
-      {"q": "لئا چندساله می‌شود؟", "options": ["۱۳ ساله", "۳۰ ساله", "۴۰ ساله"], "answer": 1, "why": "«je vais avoir trente ans»: trente یعنی ۳۰."},
-      {"q": "ظهر چه برنامه‌ای دارند؟", "options": ["رقص در مرکز شهر", "شام در رستوران", "پیک‌نیک در پارک"], "answer": 2, "why": "«On va faire un pique-nique au parc La Fontaine à midi»؛ رقص برای شب است."},
-      {"q": "دوستان لئا تا کِی باید جواب بدهند؟", "options": ["تا قبل از پنجشنبه", "تا شنبه", "تا ۱۴ ژوئن"], "answer": 0, "why": "«Vous devez répondre avant jeudi»: avant jeudi یعنی قبل از پنجشنبه."}
+      {
+        "q": "لئا چرا این پیام را نوشته است؟",
+        "options": [
+          "برای دعوت دوستانش به تولدش",
+          "برای لغو یک قرار",
+          "برای تشکر از دوستانش"
+        ],
+        "answer": 0,
+        "why": "می‌نویسد «c'est mon anniversaire» و «Je veux fêter ça avec vous»."
+      },
+      {
+        "q": "لئا چندساله می‌شود؟",
+        "options": [
+          "۱۳ ساله",
+          "۳۰ ساله",
+          "۴۰ ساله"
+        ],
+        "answer": 1,
+        "why": "«je vais avoir trente ans»: trente یعنی ۳۰."
+      },
+      {
+        "q": "ظهر چه برنامه‌ای دارند؟",
+        "options": [
+          "رقص در مرکز شهر",
+          "شام در رستوران",
+          "پیک‌نیک در پارک"
+        ],
+        "answer": 2,
+        "why": "«On va faire un pique-nique au parc La Fontaine à midi»؛ رقص برای شب است."
+      },
+      {
+        "q": "دوستان لئا تا کِی باید جواب بدهند؟",
+        "options": [
+          "تا قبل از پنجشنبه",
+          "تا شنبه",
+          "تا ۱۴ ژوئن"
+        ],
+        "answer": 0,
+        "why": "«Vous devez répondre avant jeudi»: avant jeudi یعنی قبل از پنجشنبه."
+      }
     ]
   },
   "pron": {
     "title": "وصل کردن کلمه‌ها و تکیه‌ی آخر گروه",
     "explain": "فرانسه کلمه‌به‌کلمه گفته نمی‌شود؛ کلمه‌های یک گروه معنایی مثل یک کلمه‌ی بلند به هم می‌چسبند.\n\n**۱. وصل (enchaînement):** اگر کلمه‌ای به یک حرف بی‌صدای تلفظ‌شونده ختم شود و کلمه‌ی بعد با حرف صدادار شروع شود، آن حرف به هجای بعد می‌رود: il arrive مثل «ای‌لَ‌ریو»، elle habite مثل «اِ‌لَ‌بیت»، sept heures مثل «سِ‌تُر».\nفرقش با liaison این است که اینجا آن حرف همیشه تلفظ می‌شد؛ فقط به کلمه‌ی بعد می‌چسبد.\n\n**۲. تکیه:** در فارسی و انگلیسی هر کلمه تکیه‌ی خودش را دارد. در فرانسه فقط **هجای آخرِ هر گروه** کمی کشیده‌تر می‌شود: Tu veux sortir sa-me-**di** ? / On va au ci-né-**ma**.\nپس روی اول کلمه‌ها فشار نیاور و هجاها را یکنواخت بگو تا به آخر گروه برسی.",
     "examples": [
-      {"fr": "Il arrive à sept heures.", "fa": "l به arrive می‌چسبد و t به heures؛ تکیه فقط روی heures"},
-      {"fr": "Elle habite à Ottawa.", "fa": "همه مثل یک کلمه‌ی بلند، بدون مکث بین کلمه‌ها"},
-      {"fr": "On va au cinéma.", "fa": "تکیه فقط روی هجای آخر: ci-né-ma"},
-      {"fr": "Tu veux sortir samedi ?", "fa": "یک گروه، یک تکیه: sa-me-di"}
+      {
+        "fr": "Il arrive à sept heures.",
+        "fa": "l به arrive می‌چسبد و t به heures؛ تکیه فقط روی heures"
+      },
+      {
+        "fr": "Elle habite à Ottawa.",
+        "fa": "همه مثل یک کلمه‌ی بلند، بدون مکث بین کلمه‌ها"
+      },
+      {
+        "fr": "On va au cinéma.",
+        "fa": "تکیه فقط روی هجای آخر: ci-né-ma"
+      },
+      {
+        "fr": "Tu veux sortir samedi ?",
+        "fa": "یک گروه، یک تکیه: sa-me-di"
+      }
     ]
   },
   "writing": {
     "prompt": "برای یک دوست پیام بنویس و او را برای آخر هفته دعوت کن: بگو چه برنامه‌ای دارید، کجا و ساعت چند.",
     "minWords": 20,
     "model": "Salut Nadia ! Tu es libre samedi soir ? On va manger au restaurant avec Hugo et Léa. Tu veux venir avec nous ? Rendez-vous à sept heures devant le métro. À samedi !",
-    "checklist": ["با on va + مصدر برنامه را گفتم", "با Tu veux ... ? یا Tu es libre ... ? دعوت کردم", "روز، ساعت و جای قرار را نوشتم"]
+    "checklist": [
+      "با on va + مصدر برنامه را گفتم",
+      "با Tu veux ... ? یا Tu es libre ... ? دعوت کردم",
+      "روز، ساعت و جای قرار را نوشتم"
+    ]
   },
   "speaking": {
     "prompt": "دوستت تو را برای جمعه شب به سینما دعوت کرده، ولی نمی‌توانی بروی. مؤدبانه رد کن، دلیل بیاور و یک روز دیگر پیشنهاد بده.",
     "model": "Désolé, je ne peux pas vendredi soir : je dois travailler. Mais je suis libre samedi. On peut aller au cinéma samedi soir ?",
-    "hints": ["Désolé(e), je ne peux pas ...", "Je dois ...", "On peut ... samedi ?"]
+    "hints": [
+      "Désolé(e), je ne peux pas ...",
+      "Je dois ...",
+      "On peut ... samedi ?"
+    ]
   },
   "tefTip": "در بخش B آزمون شفاهی TEF Canada باید یک دوست را (با tu) به کاری دعوت و قانع کنی. ساختارهای همین درس پایه‌ی آن‌اند: Tu veux venir ? On peut ... On va ... از همین حالا عادت کن دعوتت را با روز، ساعت و مکان کامل کنی."
 }

@@ -3,150 +3,973 @@
   "level": "A2",
   "order": 7,
   "emoji": "🎓",
-  "title": {"fr": "Les études", "fa": "تحصیل و آینده", "en": "Studies and the future"},
+  "title": {
+    "fr": "Les études",
+    "fa": "تحصیل و آینده",
+    "en": "Studies and the future"
+  },
   "goals": [
     "مسیر تحصیلی‌ام را توضیح بدهم و درباره‌ی ثبت‌نام سؤال کنم",
     "از برنامه‌های آینده‌ام با futur simple حرف بزنم",
     "فرق cégep و baccalauréat را در کبک و فرانسه بدانم"
   ],
   "vocab": [
-    {"fr": "les études", "fa": "تحصیلات؛ درس (دانشگاهی)", "en": "studies", "pos": "n", "g": "f", "ex": {"fr": "Je fais mes études à Montréal.", "fa": "در مونترآل درس می‌خوانم."}, "note": "به این معنی همیشه جمع است: faire des études."},
-    {"fr": "l'école secondaire", "fa": "دبیرستان", "en": "high school; secondary school", "pos": "n", "g": "f", "ex": {"fr": "Ma fille est à l'école secondaire.", "fa": "دخترم دبیرستان می‌رود."}, "note": "در کبک پنج سال است. در فرانسه: اول le collège و بعد le lycée. دوست دروغین: collège در فرانسه مدرسه‌ی راهنمایی است، نه کالج!"},
-    {"fr": "le cégep", "fa": "سِژِپ (کالج کبک)", "en": "CEGEP (Québec college)", "pos": "n", "g": "m", "ex": {"fr": "Après le secondaire, il va aller au cégep.", "fa": "بعد از دبیرستان به سژپ می‌رود."}, "note": "فقط در کبک: بین دبیرستان و دانشگاه. دوره‌ی پیش‌دانشگاهی دو سال و دوره‌های فنی سه سال است."},
-    {"fr": "le baccalauréat", "fa": "لیسانس (کبک)؛ دیپلم پایان دبیرستان (فرانسه)", "en": "bachelor's degree (Québec); high-school diploma (France)", "pos": "n", "g": "m", "ex": {"fr": "Elle a un baccalauréat en biologie.", "fa": "او لیسانس زیست‌شناسی دارد."}, "note": "در کبک مدرک دانشگاهی است (در گفتار: le bac). در فرانسه le bac امتحان پایان دبیرستان است و لیسانس را la licence می‌گویند."},
-    {"fr": "la maîtrise", "fa": "فوق‌لیسانس؛ کارشناسی ارشد", "en": "master's degree", "pos": "n", "g": "f", "ex": {"fr": "Je fais une maîtrise en informatique.", "fa": "فوق‌لیسانس کامپیوتر می‌خوانم."}, "note": "در کبک؛ در فرانسه می‌گویند le master."},
-    {"fr": "le doctorat", "fa": "دکترا", "en": "doctorate; PhD", "pos": "n", "g": "m", "ex": {"fr": "Son frère fait un doctorat à Québec.", "fa": "برادرش در شهر کبک دکترا می‌خواند."}},
-    {"fr": "le diplôme", "fa": "مدرک تحصیلی", "en": "diploma; degree", "pos": "n", "g": "m", "ex": {"fr": "J'ai un diplôme en comptabilité.", "fa": "مدرک حسابداری دارم."}, "note": "«دیپلم» فارسی از همین کلمه است، ولی در فرانسه به هر مدرک تحصیلی (حتی دانشگاهی) می‌گویند."},
-    {"fr": "le programme", "fa": "رشته؛ برنامه‌ی تحصیلی", "en": "program (of study)", "pos": "n", "g": "m", "ex": {"fr": "Ce programme dure trois ans.", "fa": "این رشته سه سال طول می‌کشد."}},
-    {"fr": "la session", "fa": "ترم", "en": "term; semester", "pos": "n", "g": "f", "ex": {"fr": "La session d'hiver commence en janvier.", "fa": "ترم زمستان در ژانویه شروع می‌شود."}, "note": "در کبک؛ در فرانسه می‌گویند le semestre."},
-    {"fr": "la formation", "fa": "دوره‌ی آموزشی؛ آموزش", "en": "training; course", "pos": "n", "g": "f", "ex": {"fr": "Cette formation dure six mois.", "fa": "این دوره شش ماه طول می‌کشد."}},
-    {"fr": "le domaine", "fa": "حوزه؛ زمینه", "en": "field; area", "pos": "n", "g": "m", "ex": {"fr": "Je veux travailler dans le domaine de la santé.", "fa": "می‌خواهم در حوزه‌ی سلامت کار کنم."}},
-    {"fr": "s'inscrire", "fa": "ثبت‌نام کردن", "en": "to enrol; to register", "pos": "v", "ex": {"fr": "Je vais m'inscrire à un cours de français.", "fa": "می‌خواهم در یک کلاس فرانسه ثبت‌نام کنم."}, "note": "صرف: je m'inscris, nous nous inscrivons. آینده: je m'inscrirai."},
-    {"fr": "l'inscription", "fa": "ثبت‌نام", "en": "enrolment; registration", "pos": "n", "g": "f", "ex": {"fr": "L'inscription au cégep commence lundi.", "fa": "ثبت‌نام سژپ از دوشنبه شروع می‌شود."}},
-    {"fr": "la demande d'admission", "fa": "درخواست پذیرش", "en": "application for admission", "pos": "n", "g": "f", "ex": {"fr": "J'ai envoyé ma demande d'admission hier.", "fa": "دیروز درخواست پذیرشم را فرستادم."}},
-    {"fr": "la date limite", "fa": "مهلت؛ آخرین تاریخ", "en": "deadline", "pos": "n", "g": "f", "ex": {"fr": "La date limite est le premier mars.", "fa": "مهلت تا اول مارس است."}},
-    {"fr": "les frais de scolarité", "fa": "شهریه", "en": "tuition fees", "pos": "n", "g": "m", "ex": {"fr": "Je paie mes frais de scolarité en septembre.", "fa": "شهریه‌ام را در سپتامبر می‌پردازم."}, "note": "همیشه جمع است."},
-    {"fr": "la bourse", "fa": "بورس تحصیلی؛ کمک‌هزینه", "en": "scholarship; grant", "pos": "n", "g": "f", "ex": {"fr": "Elle a une bourse pour ses études.", "fa": "او برای تحصیلش بورس دارد."}},
-    {"fr": "le relevé de notes", "fa": "ریزنمرات", "en": "transcript", "pos": "n", "g": "m", "ex": {"fr": "Il faut envoyer votre relevé de notes.", "fa": "باید ریزنمراتتان را بفرستید."}},
-    {"fr": "passer un examen", "fa": "امتحان دادن", "en": "to take an exam", "pos": "expr", "ex": {"fr": "Je passe un examen de français demain.", "fa": "فردا امتحان فرانسه می‌دهم."}, "note": "دوست دروغین: یعنی «امتحان دادن»، نه «قبول شدن» (pass انگلیسی). قبول شدن = réussir."},
-    {"fr": "réussir", "fa": "قبول شدن؛ موفق شدن", "en": "to pass; to succeed", "pos": "v", "ex": {"fr": "Elle a réussi son examen de français.", "fa": "او در امتحان فرانسه‌اش قبول شد."}, "note": "مثل finir صرف می‌شود."},
-    {"fr": "échouer", "fa": "رد شدن؛ مردود شدن", "en": "to fail", "pos": "v", "ex": {"fr": "Il a échoué à l'examen de conduite.", "fa": "او در امتحان رانندگی رد شد."}, "note": "با à می‌آید: échouer à un examen."},
-    {"fr": "obtenir", "fa": "گرفتن؛ به دست آوردن", "en": "to get; to obtain", "pos": "v", "ex": {"fr": "J'ai obtenu mon diplôme en 2018.", "fa": "مدرکم را در سال ۲۰۱۸ گرفتم."}, "note": "مثل venir صرف می‌شود: j'obtiens. آینده: j'obtiendrai."},
-    {"fr": "suivre", "fa": "گذراندن (درس)؛ دنبال کردن", "en": "to take (a course); to follow", "pos": "v", "ex": {"fr": "Nous suivons un cours du soir.", "fa": "ما یک کلاس شبانه می‌رویم."}, "note": "je suis هم «هستم» است، هم «می‌گذرانم»! Je suis un cours de français = کلاس فرانسه می‌روم."},
-    {"fr": "l'avenir", "fa": "آینده", "en": "future", "pos": "n", "g": "m", "ex": {"fr": "Je pense à l'avenir de mes enfants.", "fa": "به آینده‌ی بچه‌هایم فکر می‌کنم."}}
+    {
+      "fr": "les études",
+      "fa": "تحصیلات؛ درس (دانشگاهی)",
+      "en": "studies",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je fais mes études à Montréal.",
+        "fa": "در مونترآل درس می‌خوانم."
+      },
+      "note": "به این معنی همیشه جمع است: faire des études."
+    },
+    {
+      "fr": "l'école secondaire",
+      "fa": "دبیرستان",
+      "en": "high school; secondary school",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma fille est à l'école secondaire.",
+        "fa": "دخترم دبیرستان می‌رود."
+      },
+      "note": "در کبک پنج سال است. در فرانسه: اول le collège و بعد le lycée. دوست دروغین: collège در فرانسه مدرسه‌ی راهنمایی است، نه کالج!"
+    },
+    {
+      "fr": "le cégep",
+      "fa": "سِژِپ (کالج کبک)",
+      "en": "CEGEP (Québec college)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Après le secondaire, il va aller au cégep.",
+        "fa": "بعد از دبیرستان به سژپ می‌رود."
+      },
+      "note": "فقط در کبک: بین دبیرستان و دانشگاه. دوره‌ی پیش‌دانشگاهی دو سال و دوره‌های فنی سه سال است."
+    },
+    {
+      "fr": "le baccalauréat",
+      "fa": "لیسانس (کبک)؛ دیپلم پایان دبیرستان (فرانسه)",
+      "en": "bachelor's degree (Québec); high-school diploma (France)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle a un baccalauréat en biologie.",
+        "fa": "او لیسانس زیست‌شناسی دارد."
+      },
+      "note": "در کبک مدرک دانشگاهی است (در گفتار: le bac). در فرانسه le bac امتحان پایان دبیرستان است و لیسانس را la licence می‌گویند."
+    },
+    {
+      "fr": "la maîtrise",
+      "fa": "فوق‌لیسانس؛ کارشناسی ارشد",
+      "en": "master's degree",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je fais une maîtrise en informatique.",
+        "fa": "فوق‌لیسانس کامپیوتر می‌خوانم."
+      },
+      "note": "در کبک؛ در فرانسه می‌گویند le master."
+    },
+    {
+      "fr": "le doctorat",
+      "fa": "دکترا",
+      "en": "doctorate; PhD",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Son frère fait un doctorat à Québec.",
+        "fa": "برادرش در شهر کبک دکترا می‌خواند."
+      }
+    },
+    {
+      "fr": "le diplôme",
+      "fa": "مدرک تحصیلی",
+      "en": "diploma; degree",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai un diplôme en comptabilité.",
+        "fa": "مدرک حسابداری دارم."
+      },
+      "note": "«دیپلم» فارسی از همین کلمه است، ولی در فرانسه به هر مدرک تحصیلی (حتی دانشگاهی) می‌گویند."
+    },
+    {
+      "fr": "le programme",
+      "fa": "رشته؛ برنامه‌ی تحصیلی",
+      "en": "program (of study)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce programme dure trois ans.",
+        "fa": "این رشته سه سال طول می‌کشد."
+      }
+    },
+    {
+      "fr": "la session",
+      "fa": "ترم",
+      "en": "term; semester",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La session d'hiver commence en janvier.",
+        "fa": "ترم زمستان در ژانویه شروع می‌شود."
+      },
+      "note": "در کبک؛ در فرانسه می‌گویند le semestre."
+    },
+    {
+      "fr": "la formation",
+      "fa": "دوره‌ی آموزشی؛ آموزش",
+      "en": "training; course",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette formation dure six mois.",
+        "fa": "این دوره شش ماه طول می‌کشد."
+      }
+    },
+    {
+      "fr": "le domaine",
+      "fa": "حوزه؛ زمینه",
+      "en": "field; area",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je veux travailler dans le domaine de la santé.",
+        "fa": "می‌خواهم در حوزه‌ی سلامت کار کنم."
+      }
+    },
+    {
+      "fr": "s'inscrire",
+      "fa": "ثبت‌نام کردن",
+      "en": "to enrol; to register",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais m'inscrire à un cours de français.",
+        "fa": "می‌خواهم در یک کلاس فرانسه ثبت‌نام کنم."
+      },
+      "note": "صرف: je m'inscris, nous nous inscrivons. آینده: je m'inscrirai."
+    },
+    {
+      "fr": "l'inscription",
+      "fa": "ثبت‌نام",
+      "en": "enrolment; registration",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'inscription au cégep commence lundi.",
+        "fa": "ثبت‌نام سژپ از دوشنبه شروع می‌شود."
+      }
+    },
+    {
+      "fr": "la demande d'admission",
+      "fa": "درخواست پذیرش",
+      "en": "application for admission",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai envoyé ma demande d'admission hier.",
+        "fa": "دیروز درخواست پذیرشم را فرستادم."
+      }
+    },
+    {
+      "fr": "la date limite",
+      "fa": "مهلت؛ آخرین تاریخ",
+      "en": "deadline",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La date limite est le premier mars.",
+        "fa": "مهلت تا اول مارس است."
+      }
+    },
+    {
+      "fr": "les frais de scolarité",
+      "fa": "شهریه",
+      "en": "tuition fees",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je paie mes frais de scolarité en septembre.",
+        "fa": "شهریه‌ام را در سپتامبر می‌پردازم."
+      },
+      "note": "همیشه جمع است."
+    },
+    {
+      "fr": "la bourse",
+      "fa": "بورس تحصیلی؛ کمک‌هزینه",
+      "en": "scholarship; grant",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle a une bourse pour ses études.",
+        "fa": "او برای تحصیلش بورس دارد."
+      }
+    },
+    {
+      "fr": "le relevé de notes",
+      "fa": "ریزنمرات",
+      "en": "transcript",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il faut envoyer votre relevé de notes.",
+        "fa": "باید ریزنمراتتان را بفرستید."
+      }
+    },
+    {
+      "fr": "passer un examen",
+      "fa": "امتحان دادن",
+      "en": "to take an exam",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je passe un examen de français demain.",
+        "fa": "فردا امتحان فرانسه می‌دهم."
+      },
+      "note": "دوست دروغین: یعنی «امتحان دادن»، نه «قبول شدن» (pass انگلیسی). قبول شدن = réussir."
+    },
+    {
+      "fr": "réussir",
+      "fa": "قبول شدن؛ موفق شدن",
+      "en": "to pass; to succeed",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a réussi son examen de français.",
+        "fa": "او در امتحان فرانسه‌اش قبول شد."
+      },
+      "note": "مثل finir صرف می‌شود."
+    },
+    {
+      "fr": "échouer",
+      "fa": "رد شدن؛ مردود شدن",
+      "en": "to fail",
+      "pos": "v",
+      "ex": {
+        "fr": "Il a échoué à l'examen de conduite.",
+        "fa": "او در امتحان رانندگی رد شد."
+      },
+      "note": "با à می‌آید: échouer à un examen."
+    },
+    {
+      "fr": "obtenir",
+      "fa": "گرفتن؛ به دست آوردن",
+      "en": "to get; to obtain",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai obtenu mon diplôme en 2018.",
+        "fa": "مدرکم را در سال ۲۰۱۸ گرفتم."
+      },
+      "note": "مثل venir صرف می‌شود: j'obtiens. آینده: j'obtiendrai."
+    },
+    {
+      "fr": "suivre",
+      "fa": "گذراندن (درس)؛ دنبال کردن",
+      "en": "to take (a course); to follow",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous suivons un cours du soir.",
+        "fa": "ما یک کلاس شبانه می‌رویم."
+      },
+      "note": "je suis هم «هستم» است، هم «می‌گذرانم»! Je suis un cours de français = کلاس فرانسه می‌روم."
+    },
+    {
+      "fr": "l'avenir",
+      "fa": "آینده",
+      "en": "future",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je pense à l'avenir de mes enfants.",
+        "fa": "به آینده‌ی بچه‌هایم فکر می‌کنم."
+      }
+    }
   ],
   "phrases": [
-    {"fr": "Je voudrais m'inscrire à ce programme.", "fa": "می‌خواهم در این رشته ثبت‌نام کنم.", "en": "I'd like to enrol in this program."},
-    {"fr": "Quelle est la date limite ?", "fa": "مهلتش تا کی است؟", "en": "What is the deadline?"},
-    {"fr": "J'ai un diplôme en comptabilité.", "fa": "مدرک حسابداری دارم.", "en": "I have a diploma in accounting."},
-    {"fr": "Je commencerai le cégep en août.", "fa": "در ماه اوت سژپ را شروع خواهم کرد.", "en": "I'll start CEGEP in August."},
-    {"fr": "Quand j'aurai mon diplôme, je chercherai un emploi.", "fa": "وقتی مدرکم را بگیرم، دنبال کار می‌گردم.", "en": "When I have my diploma, I'll look for a job."},
-    {"fr": "Un jour, je parlerai très bien français.", "fa": "یک روز فرانسه را خیلی خوب حرف خواهم زد.", "en": "One day, I'll speak French very well."},
-    {"fr": "Les cours commenceront dans deux semaines.", "fa": "کلاس‌ها دو هفته‌ی دیگر شروع می‌شوند.", "en": "Classes will start in two weeks."},
-    {"fr": "Je passerai l'examen en juin.", "fa": "در ژوئن امتحان خواهم داد.", "en": "I'll take the exam in June."},
-    {"fr": "Qu'est-ce que tu feras l'année prochaine ?", "fa": "سال آینده چه کار خواهی کرد؟", "en": "What will you do next year?"},
-    {"fr": "Vous aurez une réponse en avril.", "fa": "در آوریل جواب خواهید گرفت.", "en": "You'll have an answer in April."},
-    {"fr": "Je dois envoyer mon relevé de notes ?", "fa": "باید ریزنمراتم را بفرستم؟", "en": "Do I have to send my transcript?"},
-    {"fr": "Bonne chance pour tes examens !", "fa": "در امتحان‌هایت موفق باشی!", "en": "Good luck with your exams!"}
+    {
+      "fr": "Je voudrais m'inscrire à ce programme.",
+      "fa": "می‌خواهم در این رشته ثبت‌نام کنم.",
+      "en": "I'd like to enrol in this program."
+    },
+    {
+      "fr": "Quelle est la date limite ?",
+      "fa": "مهلتش تا کی است؟",
+      "en": "What is the deadline?"
+    },
+    {
+      "fr": "J'ai un diplôme en comptabilité.",
+      "fa": "مدرک حسابداری دارم.",
+      "en": "I have a diploma in accounting."
+    },
+    {
+      "fr": "Je commencerai le cégep en août.",
+      "fa": "در ماه اوت سژپ را شروع خواهم کرد.",
+      "en": "I'll start CEGEP in August."
+    },
+    {
+      "fr": "Quand j'aurai mon diplôme, je chercherai un emploi.",
+      "fa": "وقتی مدرکم را بگیرم، دنبال کار می‌گردم.",
+      "en": "When I have my diploma, I'll look for a job."
+    },
+    {
+      "fr": "Un jour, je parlerai très bien français.",
+      "fa": "یک روز فرانسه را خیلی خوب حرف خواهم زد.",
+      "en": "One day, I'll speak French very well."
+    },
+    {
+      "fr": "Les cours commenceront dans deux semaines.",
+      "fa": "کلاس‌ها دو هفته‌ی دیگر شروع می‌شوند.",
+      "en": "Classes will start in two weeks."
+    },
+    {
+      "fr": "Je passerai l'examen en juin.",
+      "fa": "در ژوئن امتحان خواهم داد.",
+      "en": "I'll take the exam in June."
+    },
+    {
+      "fr": "Qu'est-ce que tu feras l'année prochaine ?",
+      "fa": "سال آینده چه کار خواهی کرد؟",
+      "en": "What will you do next year?"
+    },
+    {
+      "fr": "Vous aurez une réponse en avril.",
+      "fa": "در آوریل جواب خواهید گرفت.",
+      "en": "You'll have an answer in April."
+    },
+    {
+      "fr": "Je dois envoyer mon relevé de notes ?",
+      "fa": "باید ریزنمراتم را بفرستم؟",
+      "en": "Do I have to send my transcript?"
+    },
+    {
+      "fr": "Bonne chance pour tes examens !",
+      "fa": "در امتحان‌هایت موفق باشی!",
+      "en": "Good luck with your exams!"
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le futur simple : la formation", "fa": "ساختن زمان futur simple"},
-      "explain": "تا حالا آینده را با **futur proche** می‌گفتی: je vais étudier. حالا **futur simple** را یاد می‌گیری: یک کلمه، برای برنامه‌ها، پیش‌بینی‌ها و قول‌ها؛ در نوشتن و موقعیت‌های رسمی خیلی رایج است.\n\nساختنش: **مصدر** + پایانه‌های **-ai, -as, -a, -ons, -ez, -ont** (تقریباً همان صرف avoir!).\nparler → je parler**ai**\nfinir → je finir**ai**\nفعل‌هایی که به re ختم می‌شوند e آخر را می‌اندازند: prendre → je prendr**ai**.\n\nچند فعل پرکاربرد ریشه‌ی بی‌قاعده دارند، ولی پایانه‌ها همان است: être → **ser-**، avoir → **aur-**، aller → **ir-**، faire → **fer-**، pouvoir → **pourr-**، vouloir → **voudr-**، devoir → **devr-**، venir → **viendr-**، voir → **verr-**.\n\nنشانه‌ی futur همیشه یک **r** قبل از پایانه است. «خواهم رفت» در فارسی رسمی است، ولی futur simple در فرانسه هم در نوشتار و هم در گفتار عادی به کار می‌رود.",
+      "title": {
+        "fr": "Le futur simple : la formation",
+        "fa": "ساختن زمان futur simple"
+      },
+      "explain": "**futur simple برای چیست؟**\nتا حالا آینده را با **futur proche** می‌گفتی: Je vais étudier. حالا **futur simple** را یاد می‌گیری: آینده در یک کلمه، مثل «خواهم خواند» در فارسی. از آن برای برنامه‌های دورتر، پیش‌بینی‌ها و قول‌ها استفاده می‌کنیم: L'année prochaine, j'étudierai au cégep. فرقش با فارسی این است که «خواهم خواند» بیشتر رسمی و نوشتاری است، ولی futur simple در فرانسه هم در نوشتار و هم در گفتار روزمره کاملاً عادی است؛ در نامه‌های اداری، اعلان‌ها و آزمون TEF هم زیاد می‌بینی‌اش.\n\n**ساختن futur: مصدر + پایانه**\nقاعده ساده است: **مصدر کامل** + پایانه‌های **-ai، -as، -a، -ons، -ez، -ont**. این پایانه‌ها تقریباً همان صرف avoir در زمان حال‌اند.\nparler → je parler**ai**، tu parler**as**\ncommencer → je **commencerai**\nfinir → nous **finirons**\nفعل‌هایی که به **-re** ختم می‌شوند، e آخر را می‌اندازند: prendre → je **prendrai**؛ s'inscrire → il **s'inscrira**. در فعلی مثل étudier کل مصدر می‌ماند: j'**étudierai** (این e نوشته می‌شود، ولی تقریباً خوانده نمی‌شود). نشانه‌ی futur همیشه یک **r** درست قبل از پایانه است.\n\n**ریشه‌های بی‌قاعده**\nچند فعل پرکاربرد ریشه‌ی خاص دارند، ولی پایانه‌ها همان است:\nêtre → **ser-**: je serai، tu **seras**، elle **sera**\navoir → **aur-**: j'aurai، tu **auras**، vous **aurez**\naller → **ir-**: j'irai، nous **irons**، ils **iront**\nfaire → **fer-**: je ferai، elle **fera**\npouvoir → **pourr-**: vous **pourrez** (با دو r)\nvenir → **viendr-**، voir → **verr-**، vouloir → **voudr-**، devoir → **devr-**\nاین ریشه‌ها را مثل کلمه‌ی تازه حفظ کن؛ خیلی پرکاربردند.\n\n**اشتباه‌های رایج**\nاول، پایانه را با فاعل جور کن: je ← -ai، nous ← -ons، ils ← -ont؛ پس Mes enfants **iront**، نه Mes enfants ira. دوم، مصدر را کوتاه نکن: j'étudirai ✗ ← j'**étudierai** ✓. سوم، فعل بی‌قاعده را با قاعده‌ی عادی نساز: vous pouvrez ✗ ← vous **pourrez** ✓؛ j'allerai ✗ ← j'**irai** ✓. چهارم، در شنیدن و تلفظ دقت کن: je parlerai (آینده، با صدای r قبل از پایانه) با je parlais (گذشته) فرق دارد.",
       "table": [
-        ["je", "parlerai", "حرف خواهم زد"],
-        ["tu", "parleras", "حرف خواهی زد"],
-        ["il / elle / on", "parlera", "حرف خواهد زد"],
-        ["nous", "parlerons", "حرف خواهیم زد"],
-        ["vous", "parlerez", "حرف خواهید زد"],
-        ["ils / elles", "parleront", "حرف خواهند زد"],
-        ["être / avoir", "je serai / j'aurai", "خواهم بود / خواهم داشت"],
-        ["aller / faire", "j'irai / je ferai", "خواهم رفت / خواهم کرد"],
-        ["pouvoir / venir", "je pourrai / je viendrai", "خواهم توانست / خواهم آمد"]
+        [
+          "je",
+          "parlerai",
+          "حرف خواهم زد"
+        ],
+        [
+          "tu",
+          "parleras",
+          "حرف خواهی زد"
+        ],
+        [
+          "il / elle / on",
+          "parlera",
+          "حرف خواهد زد"
+        ],
+        [
+          "nous",
+          "parlerons",
+          "حرف خواهیم زد"
+        ],
+        [
+          "vous",
+          "parlerez",
+          "حرف خواهید زد"
+        ],
+        [
+          "ils / elles",
+          "parleront",
+          "حرف خواهند زد"
+        ],
+        [
+          "-er / -ir: مصدر کامل",
+          "je commencerai, j'étudierai, nous finirons"
+        ],
+        [
+          "-re: بدون e آخر",
+          "je prendrai, il s'inscrira"
+        ],
+        [
+          "être → ser-",
+          "je serai, tu seras, elle sera"
+        ],
+        [
+          "avoir → aur-",
+          "j'aurai, tu auras, vous aurez"
+        ],
+        [
+          "aller → ir-",
+          "j'irai, nous irons, ils iront"
+        ],
+        [
+          "faire → fer-",
+          "je ferai, elle fera"
+        ],
+        [
+          "pouvoir → pourr-",
+          "je pourrai, vous pourrez"
+        ],
+        [
+          "venir / voir / vouloir / devoir",
+          "je viendrai, je verrai, je voudrai, je devrai"
+        ]
       ],
       "examples": [
-        {"fr": "L'année prochaine, j'étudierai au cégep.", "fa": "سال آینده در سژپ درس خواهم خواند."},
-        {"fr": "Nous finirons nos études en juin.", "fa": "در ژوئن تحصیلمان را تمام خواهیم کرد."},
-        {"fr": "Tu seras un excellent infirmier.", "fa": "تو پرستار خیلی خوبی خواهی شد."},
-        {"fr": "Demain, il fera froid : prends ton manteau !", "fa": "فردا هوا سرد خواهد بود: پالتویت را بردار!"}
+        {
+          "fr": "L'année prochaine, j'étudierai au cégep.",
+          "fa": "سال آینده در سژپ درس خواهم خواند."
+        },
+        {
+          "fr": "Je commencerai ma formation en septembre.",
+          "fa": "دوره‌ی آموزشی‌ام را در سپتامبر شروع خواهم کرد."
+        },
+        {
+          "fr": "Nous finirons nos études en juin.",
+          "fa": "در ژوئن تحصیلمان را تمام خواهیم کرد."
+        },
+        {
+          "fr": "Je prendrai un cours de français le soir.",
+          "fa": "عصرها یک کلاس فرانسه خواهم گرفت."
+        },
+        {
+          "fr": "Tu seras un excellent infirmier.",
+          "fa": "تو پرستار خیلی خوبی خواهی شد."
+        },
+        {
+          "fr": "Vous aurez votre relevé de notes en juillet.",
+          "fa": "کارنامه‌تان را در ژوئیه خواهید گرفت."
+        },
+        {
+          "fr": "Mes amis iront à Québec en mai.",
+          "fa": "دوستانم در ماه مه به شهر کبک خواهند رفت."
+        },
+        {
+          "fr": "Demain, il fera froid : prends ton manteau !",
+          "fa": "فردا هوا سرد خواهد بود: پالتویت را بردار!"
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "L'année prochaine, je ___ le cégep.", "answer": "commencerai", "options": ["commenceras", "commencerai", "commencera", "commencerez"], "fa": "سال آینده سژپ را شروع خواهم کرد.", "why": "با je پایانه‌ی -ai می‌آید: مصدر + ai → je commencerai."},
-        {"type": "cloze", "fr": "Nous ___ nos études en juin.", "answer": "finirons", "options": ["finirons", "finirez", "finiront", "finirai"], "fa": "در ژوئن تحصیلمان را تمام خواهیم کرد.", "why": "با nous پایانه‌ی -ons می‌آید: nous finirons."},
-        {"type": "cloze", "fr": "Tu ___ à l'université en septembre ?", "answer": "seras", "options": ["sera", "serai", "seras", "serez"], "fa": "سپتامبر در دانشگاه خواهی بود؟", "why": "ریشه‌ی être در futur می‌شود ser- و با tu پایانه‌ی -as: tu seras."},
-        {"type": "cloze", "fr": "Mes enfants ___ à l'école secondaire dans deux ans.", "answer": "iront", "options": ["ira", "irons", "irez", "iront"], "fa": "بچه‌هایم دو سال دیگر به دبیرستان خواهند رفت.", "why": "ریشه‌ی aller می‌شود ir- و mes enfants = ils → ils iront."},
-        {"type": "cloze", "fr": "Vous ___ une réponse dans trois semaines.", "answer": "aurez", "options": ["aurez", "aurai", "auront", "aura"], "fa": "سه هفته‌ی دیگر جواب خواهید گرفت.", "why": "ریشه‌ی avoir می‌شود aur- و با vous پایانه‌ی -ez: vous aurez."},
-        {"type": "cloze", "fr": "Elle ___ un stage après ses études.", "answer": "fera", "options": ["ferai", "fera", "feront", "feras"], "fa": "او بعد از تحصیلش کارآموزی خواهد کرد.", "why": "ریشه‌ی faire می‌شود fer- و با elle پایانه‌ی -a: elle fera."},
-        {"type": "cloze", "fr": "Je ___ le cours de français du soir.", "answer": "prendrai", "options": ["prendra", "prendrez", "prendrai", "prendront"], "fa": "کلاس فرانسه‌ی شبانه را برمی‌دارم.", "why": "prendre حرف e را می‌اندازد: prendr- + ai → je prendrai."},
-        {"type": "choice", "q": "شکل futur simple فعل pouvoir برای vous کدام است؟", "options": ["vous pouvrez", "vous pourrez", "vous pouverez"], "answer": 1, "why": "ریشه‌ی بی‌قاعده‌ی pouvoir می‌شود pourr- (با دو r): vous pourrez."},
-        {"type": "choice", "q": "کدام املا درست است؟", "options": ["j'étudirai", "j'étuderai", "j'étudierai"], "answer": 2, "why": "مصدر کامل را نگه می‌داریم: étudier + ai. این e نوشته می‌شود، ولی تقریباً خوانده نمی‌شود."},
-        {"type": "order", "fr": "Je passerai mon examen en décembre.", "fa": "در دسامبر امتحانم را خواهم داد."}
+        {
+          "type": "cloze",
+          "fr": "L'année prochaine, je ___ le cégep.",
+          "answer": "commencerai",
+          "options": [
+            "commenceras",
+            "commencerai",
+            "commencera",
+            "commencerez"
+          ],
+          "fa": "سال آینده سژپ را شروع خواهم کرد.",
+          "why": "با je پایانه‌ی -ai می‌آید: مصدر + ai → je commencerai."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ nos études en juin.",
+          "answer": "finirons",
+          "options": [
+            "finirons",
+            "finirez",
+            "finiront",
+            "finirai"
+          ],
+          "fa": "در ژوئن تحصیلمان را تمام خواهیم کرد.",
+          "why": "با nous پایانه‌ی -ons می‌آید: nous finirons."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ à l'université en septembre ?",
+          "answer": "seras",
+          "options": [
+            "sera",
+            "serai",
+            "seras",
+            "serez"
+          ],
+          "fa": "سپتامبر در دانشگاه خواهی بود؟",
+          "why": "ریشه‌ی être در futur می‌شود ser- و با tu پایانه‌ی -as: tu seras."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes enfants ___ à l'école secondaire dans deux ans.",
+          "answer": "iront",
+          "options": [
+            "ira",
+            "irons",
+            "irez",
+            "iront"
+          ],
+          "fa": "بچه‌هایم دو سال دیگر به دبیرستان خواهند رفت.",
+          "why": "ریشه‌ی aller می‌شود ir- و mes enfants = ils → ils iront."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ une réponse dans trois semaines.",
+          "answer": "aurez",
+          "options": [
+            "aurez",
+            "aurai",
+            "auront",
+            "aura"
+          ],
+          "fa": "سه هفته‌ی دیگر جواب خواهید گرفت.",
+          "why": "ریشه‌ی avoir می‌شود aur- و با vous پایانه‌ی -ez: vous aurez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ un stage après ses études.",
+          "answer": "fera",
+          "options": [
+            "ferai",
+            "fera",
+            "feront",
+            "feras"
+          ],
+          "fa": "او بعد از تحصیلش کارآموزی خواهد کرد.",
+          "why": "ریشه‌ی faire می‌شود fer- و با elle پایانه‌ی -a: elle fera."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ le cours de français du soir.",
+          "answer": "prendrai",
+          "options": [
+            "prendra",
+            "prendrez",
+            "prendrai",
+            "prendront"
+          ],
+          "fa": "کلاس فرانسه‌ی شبانه را خواهم گرفت.",
+          "why": "prendre حرف e را می‌اندازد: prendr- + ai → je prendrai."
+        },
+        {
+          "type": "choice",
+          "q": "شکل futur simple فعل pouvoir برای vous کدام است؟",
+          "options": [
+            "vous pouvrez",
+            "vous pourrez",
+            "vous pouverez"
+          ],
+          "answer": 1,
+          "why": "ریشه‌ی بی‌قاعده‌ی pouvoir می‌شود pourr- (با دو r): vous pourrez."
+        },
+        {
+          "type": "choice",
+          "q": "کدام املا درست است؟",
+          "options": [
+            "j'étudirai",
+            "j'étuderai",
+            "j'étudierai"
+          ],
+          "answer": 2,
+          "why": "مصدر کامل را نگه می‌داریم: étudier + ai. این e نوشته می‌شود، ولی تقریباً خوانده نمی‌شود."
+        },
+        {
+          "type": "order",
+          "fr": "Je passerai mon examen en décembre.",
+          "fa": "در دسامبر امتحانم را خواهم داد."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'étudirai au cégep.",
+          "right": "J'étudierai au cégep.",
+          "why": "در futur مصدر کامل می‌ماند: étudier + ai."
+        },
+        {
+          "wrong": "Vous pouvrez vous inscrire en mai.",
+          "right": "Vous pourrez vous inscrire en mai.",
+          "why": "ریشه‌ی futur فعل pouvoir بی‌قاعده است: pourr-."
+        },
+        {
+          "wrong": "Mes enfants ira à l'école secondaire.",
+          "right": "Mes enfants iront à l'école secondaire.",
+          "why": "فاعل جمع (ils) پایانه‌ی -ont می‌خواهد."
+        },
+        {
+          "wrong": "J'allerai au cégep l'année prochaine.",
+          "right": "J'irai au cégep l'année prochaine.",
+          "why": "ریشه‌ی futur فعل aller بی‌قاعده است: ir-."
+        }
       ]
     },
     {
-      "title": {"fr": "Quand + futur", "fa": "quand با زمان آینده"},
-      "explain": "وقتی از آینده حرف می‌زنیم، بعد از **quand** هم فعل **futur** می‌آید؛ هر دو طرف جمله در آینده‌اند:\n\n**Quand j'aurai** mon diplôme, **je chercherai** un emploi.\n(وقتی مدرکم را بگیرم، دنبال کار می‌گردم.)\n\nاینجا هم فارسی و هم انگلیسی گمراهت می‌کنند: در فارسی می‌گوییم «وقتی بگیرم» و در انگلیسی when I get (زمان حال). در فرانسه: Quand j'ai mon diplôme, je chercherai ✗ → Quand j'**aurai** ✓.\n\nنشانه‌های زمانی futur: demain, bientôt, plus tard, un jour, la semaine prochaine, l'année prochaine, en 2030 و **dans** + مدت (dans deux ans = دو سال دیگر).\n\nfutur proche یا futur simple؟ برای چیزی که نزدیک و قطعی است بیشتر futur proche می‌گوییم (Je vais m'inscrire demain)؛ برای برنامه‌های دورتر، پیش‌بینی، قول و بعد از quand، از futur simple استفاده کن.",
+      "title": {
+        "fr": "Quand + futur",
+        "fa": "quand با زمان آینده"
+      },
+      "explain": "**quand + futur: هر دو طرف در آینده**\nوقتی درباره‌ی آینده حرف می‌زنیم، بعد از **quand** (وقتی که) هم فعل در **futur** می‌آید؛ یعنی هر دو بخش جمله در آینده‌اند:\n**Quand j'aurai** mon diplôme, **je chercherai** un emploi.\n(وقتی مدرکم را بگیرم، دنبال کار خواهم گشت.)\n**Quand nous serons** en vacances, **nous irons** à la campagne.\nمنطق فرانسوی ساده است: گرفتن مدرک هنوز اتفاق نیفتاده و در آینده است، پس فعلش هم آینده است. ترتیب دو بخش آزاد است: Je te téléphonerai **quand j'aurai** les résultats.\n\n**دام فارسی و انگلیسی**\nدر فارسی می‌گوییم «وقتی **بگیرم**» و در انگلیسی when I **get** (زمان حال). برای همین فارسی‌زبان‌ها معمولاً بعد از quand زمان حال می‌گذارند:\nQuand j'ai mon diplôme, je chercherai un emploi ✗\nQuand j'**aurai** mon diplôme, je chercherai un emploi ✓\nQuand elle **habitera** à Québec, elle s'inscrira à l'université ✓\nآزمون ساده: اگر quand درباره‌ی آینده است، فعل بعد از آن futur است. quand + زمان حال فقط برای عادت‌ها درست است: Quand il fait froid, je reste à la maison.\n\n**نشانه‌های زمان آینده**\nاین کلمه‌ها می‌گویند جمله درباره‌ی آینده است: demain، bientôt، plus tard، **un jour** (یک روز)، **la semaine prochaine**، l'année prochaine و **dans + مدت**:\n**Dans** deux ans, je finirai ma maîtrise. (دو سال **دیگر**)\nمراقب باش: dans + مدت = «… دیگر» (آینده)؛ il y a + مدت = «… پیش» (گذشته)؛ depuis + مدت = «… است که» (هنوز ادامه دارد). la semaine dernière (هفته‌ی گذشته) هم با گذشته می‌آید، نه با futur.\n\n**futur proche یا futur simple؟**\nهر دو برای آینده‌اند. برای چیزی که نزدیک و تقریباً قطعی است، در گفتار بیشتر futur proche می‌گوییم: Je vais m'inscrire demain. برای برنامه‌های دورتر، پیش‌بینی و قول، futur simple طبیعی‌تر است: Un jour, mon frère **sera** médecin. و بعد از quand که درباره‌ی آینده است، همیشه futur simple بگذار: Quand je **serai** grande, je **serai** médecin. در نامه‌ها و فرم‌ها هم futur simple رایج‌تر است: Vous aurez une réponse bientôt.",
       "examples": [
-        {"fr": "Quand je serai grande, je serai médecin.", "fa": "وقتی بزرگ شوم، دکتر می‌شوم."},
-        {"fr": "Je te téléphonerai quand j'aurai les résultats.", "fa": "وقتی نتیجه‌ها را بگیرم، به تو زنگ می‌زنم."},
-        {"fr": "Dans deux ans, elle finira sa maîtrise.", "fa": "دو سال دیگر فوق‌لیسانسش را تمام می‌کند."}
+        {
+          "fr": "Quand je serai grande, je serai médecin.",
+          "fa": "وقتی بزرگ شوم، پزشک خواهم شد."
+        },
+        {
+          "fr": "Je te téléphonerai quand j'aurai les résultats.",
+          "fa": "وقتی نتیجه‌ها را بگیرم، به تو زنگ خواهم زد."
+        },
+        {
+          "fr": "Quand tu auras ton diplôme, tu pourras travailler ici.",
+          "fa": "وقتی مدرکت را بگیری، می‌توانی اینجا کار کنی."
+        },
+        {
+          "fr": "Quand mes parents arriveront, nous irons au restaurant.",
+          "fa": "وقتی پدر و مادرم برسند، به رستوران خواهیم رفت."
+        },
+        {
+          "fr": "Dans deux ans, elle finira sa maîtrise.",
+          "fa": "دو سال دیگر فوق‌لیسانسش را تمام خواهد کرد."
+        },
+        {
+          "fr": "Un jour, mon frère sera médecin.",
+          "fa": "یک روز برادرم پزشک خواهد شد."
+        },
+        {
+          "fr": "Je passerai mon examen la semaine prochaine.",
+          "fa": "هفته‌ی آینده امتحانم را خواهم داد."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Quand tu ___ ton diplôme, tu chercheras un emploi ?", "answer": "auras", "options": ["as", "auras", "avais"], "fa": "وقتی مدرکت را بگیری، دنبال کار می‌گردی؟", "why": "بعد از quand برای آینده، futur می‌آید: quand tu auras."},
-        {"type": "cloze", "fr": "Quand elle ___ à Québec, elle s'inscrira à l'université.", "answer": "habitera", "options": ["habitera", "habite", "habitait"], "fa": "وقتی در شهر کبک زندگی کند، در دانشگاه ثبت‌نام می‌کند.", "why": "جمله‌ی اصلی در futur است (s'inscrira)، پس بعد از quand هم futur: habitera."},
-        {"type": "cloze", "fr": "Quand nous serons en vacances, nous ___ à la campagne.", "answer": "irons", "options": ["allons", "allions", "irons"], "fa": "وقتی تعطیلات برسد، به ییلاق می‌رویم.", "why": "هر دو طرف جمله در آینده‌اند: quand nous serons … nous irons."},
-        {"type": "cloze", "fr": "Je te téléphonerai quand j'___ les résultats.", "answer": "aurai", "options": ["ai", "aurai", "avais"], "fa": "وقتی نتیجه‌ها را بگیرم، به تو زنگ می‌زنم.", "why": "quand + آینده → futur: quand j'aurai (نه j'ai)."},
-        {"type": "cloze", "fr": "___ deux ans, je finirai ma maîtrise.", "answer": "Dans", "options": ["Il y a", "Depuis", "Dans"], "fa": "دو سال دیگر فوق‌لیسانسم را تمام می‌کنم.", "why": "«… دیگر» (در آینده) = dans + مدت. il y a برای گذشته و depuis برای کاری است که ادامه دارد."},
-        {"type": "cloze", "fr": "Je passerai l'examen ___.", "answer": "la semaine prochaine", "options": ["la semaine dernière", "la semaine prochaine", "hier"], "fa": "هفته‌ی آینده امتحان خواهم داد.", "why": "passerai در futur است، پس نشانه‌ی زمان آینده لازم داریم: la semaine prochaine."},
-        {"type": "cloze", "fr": "Un jour, mon fils ___ médecin.", "answer": "sera", "options": ["sera", "était", "a été"], "fa": "یک روز پسرم دکتر خواهد شد.", "why": "Un jour اینجا به آینده اشاره می‌کند → futur: il sera."},
-        {"type": "choice", "q": "«وقتی به کانادا برسم، در کلاس فرانسه ثبت‌نام می‌کنم.» به فرانسه:", "options": ["Quand j'arrive au Canada, je m'inscrirai à un cours de français.", "Quand j'arriverai au Canada, je m'inscrirai à un cours de français.", "Quand j'arriverai au Canada, je m'inscris à un cours de français."], "answer": 1, "why": "در فرانسه هر دو فعل در futur می‌آیند: Quand j'arriverai …, je m'inscrirai …"},
-        {"type": "order", "fr": "Quand je serai grande, je serai professeure.", "fa": "وقتی بزرگ شوم، معلم می‌شوم."},
-        {"type": "order", "fr": "Dans un an, nous parlerons bien français.", "fa": "یک سال دیگر فرانسه را خوب حرف خواهیم زد."}
+        {
+          "type": "cloze",
+          "fr": "Quand tu ___ ton diplôme, tu chercheras un emploi ?",
+          "answer": "auras",
+          "options": [
+            "as",
+            "auras",
+            "avais"
+          ],
+          "fa": "وقتی مدرکت را بگیری، دنبال کار می‌گردی؟",
+          "why": "بعد از quand برای آینده، futur می‌آید: quand tu auras."
+        },
+        {
+          "type": "cloze",
+          "fr": "Quand elle ___ à Québec, elle s'inscrira à l'université.",
+          "answer": "habitera",
+          "options": [
+            "habitera",
+            "habite",
+            "habitait"
+          ],
+          "fa": "وقتی در شهر کبک زندگی کند، در دانشگاه ثبت‌نام می‌کند.",
+          "why": "جمله‌ی اصلی در futur است (s'inscrira)، پس بعد از quand هم futur: habitera."
+        },
+        {
+          "type": "cloze",
+          "fr": "Quand nous serons en vacances, nous ___ à la campagne.",
+          "answer": "irons",
+          "options": [
+            "allons",
+            "allions",
+            "irons"
+          ],
+          "fa": "وقتی در تعطیلات باشیم، به ییلاق خواهیم رفت.",
+          "why": "هر دو طرف جمله در آینده‌اند: quand nous serons … nous irons."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je te téléphonerai quand j'___ les résultats.",
+          "answer": "aurai",
+          "options": [
+            "ai",
+            "aurai",
+            "avais"
+          ],
+          "fa": "وقتی نتیجه‌ها را بگیرم، به تو زنگ می‌زنم.",
+          "why": "quand + آینده → futur: quand j'aurai (نه j'ai)."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ deux ans, je finirai ma maîtrise.",
+          "answer": "Dans",
+          "options": [
+            "Il y a",
+            "Depuis",
+            "Dans"
+          ],
+          "fa": "دو سال دیگر فوق‌لیسانسم را تمام می‌کنم.",
+          "why": "«… دیگر» (در آینده) = dans + مدت. il y a برای گذشته و depuis برای کاری است که ادامه دارد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je passerai l'examen ___.",
+          "answer": "la semaine prochaine",
+          "options": [
+            "la semaine dernière",
+            "la semaine prochaine",
+            "hier"
+          ],
+          "fa": "هفته‌ی آینده امتحان خواهم داد.",
+          "why": "passerai در futur است، پس نشانه‌ی زمان آینده لازم داریم: la semaine prochaine."
+        },
+        {
+          "type": "cloze",
+          "fr": "Un jour, mon fils ___ médecin.",
+          "answer": "sera",
+          "options": [
+            "sera",
+            "était",
+            "a été"
+          ],
+          "fa": "یک روز پسرم دکتر خواهد شد.",
+          "why": "Un jour اینجا به آینده اشاره می‌کند → futur: il sera."
+        },
+        {
+          "type": "choice",
+          "q": "«وقتی به کانادا برسم، در کلاس فرانسه ثبت‌نام می‌کنم.» به فرانسه:",
+          "options": [
+            "Quand j'arrive au Canada, je m'inscrirai à un cours de français.",
+            "Quand j'arriverai au Canada, je m'inscrirai à un cours de français.",
+            "Quand j'arriverai au Canada, je m'inscris à un cours de français."
+          ],
+          "answer": 1,
+          "why": "در فرانسه هر دو فعل در futur می‌آیند: Quand j'arriverai …, je m'inscrirai …"
+        },
+        {
+          "type": "order",
+          "fr": "Quand je serai grande, je serai professeure.",
+          "fa": "وقتی بزرگ شوم، معلم می‌شوم."
+        },
+        {
+          "type": "order",
+          "fr": "Dans un an, nous parlerons bien français.",
+          "fa": "یک سال دیگر فرانسه را خوب حرف خواهیم زد."
+        }
+      ],
+      "table": [
+        [
+          "Quand + futur, futur",
+          "Quand j'aurai mon diplôme, je chercherai un emploi."
+        ],
+        [
+          "futur + quand + futur",
+          "Je te téléphonerai quand j'aurai les résultats."
+        ],
+        [
+          "dans + مدت",
+          "… دیگر (آینده)",
+          "Dans deux ans, je finirai ma maîtrise."
+        ],
+        [
+          "il y a + مدت",
+          "… پیش (گذشته)",
+          "J'ai fini le cégep il y a deux ans."
+        ],
+        [
+          "نشانه‌های آینده",
+          "demain, bientôt, plus tard, un jour, la semaine prochaine, l'année prochaine"
+        ],
+        [
+          "عادت (نه آینده)",
+          "quand + زمان حال",
+          "Quand il fait froid, je reste à la maison."
+        ]
+      ],
+      "mistakes": [
+        {
+          "wrong": "Quand j'ai mon diplôme, je chercherai un emploi.",
+          "right": "Quand j'aurai mon diplôme, je chercherai un emploi.",
+          "why": "بعد از quand برای آینده futur لازم است، نه زمان حال."
+        },
+        {
+          "wrong": "Quand j'arriverai au Canada, je m'inscris à un cours de français.",
+          "right": "Quand j'arriverai au Canada, je m'inscrirai à un cours de français.",
+          "why": "هر دو بخش جمله در آینده‌اند، پس هر دو فعل futur می‌گیرند."
+        },
+        {
+          "wrong": "Il y a deux ans, je finirai ma maîtrise.",
+          "right": "Dans deux ans, je finirai ma maîtrise.",
+          "why": "«… دیگر» در آینده dans + مدت است؛ il y a یعنی «… پیش»."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Au bureau des admissions", "fa": "در دفتر پذیرش"},
+    "title": {
+      "fr": "Au bureau des admissions",
+      "fa": "در دفتر پذیرش"
+    },
     "context": "سارا می‌خواهد در کبک دوباره درس بخواند. به دفتر پذیرش یک سژپ در مونترآل رفته و با مشاور حرف می‌زند.",
     "lines": [
-      {"s": "A", "name": "Sara", "fr": "Bonjour madame. Je voudrais m'inscrire au programme de comptabilité. Qu'est-ce que je dois faire ?", "fa": "سلام خانم. می‌خواهم در رشته‌ی حسابداری ثبت‌نام کنم. چه کار باید بکنم؟"},
-      {"s": "B", "name": "Conseillère", "fr": "Bonjour. Est-ce que vous avez un diplôme de votre pays ?", "fa": "سلام. از کشور خودتان مدرکی دارید؟"},
-      {"s": "A", "name": "Sara", "fr": "Oui, j'ai un baccalauréat en gestion de l'Université de Téhéran.", "fa": "بله، لیسانس مدیریت از دانشگاه تهران دارم."},
-      {"s": "B", "name": "Conseillère", "fr": "Très bien. Vous remplirez la demande d'admission en ligne et vous ajouterez votre relevé de notes.", "fa": "بسیار خوب. درخواست پذیرش را آنلاین پر می‌کنید و ریزنمراتتان را هم اضافه می‌کنید."},
-      {"s": "A", "name": "Sara", "fr": "D'accord. Quelle est la date limite ?", "fa": "چشم. مهلتش تا کی است؟"},
-      {"s": "B", "name": "Conseillère", "fr": "Le premier mars. Vous aurez une réponse en avril.", "fa": "اول مارس. در آوریل جواب می‌گیرید."},
-      {"s": "A", "name": "Sara", "fr": "Et quand est-ce que les cours commenceront ?", "fa": "و کلاس‌ها کی شروع می‌شوند؟"},
-      {"s": "B", "name": "Conseillère", "fr": "La session d'automne commencera à la fin du mois d'août. Quand vous aurez votre réponse, vous choisirez vos cours.", "fa": "ترم پاییز آخر ماه اوت شروع می‌شود. وقتی جوابتان را بگیرید، درس‌هایتان را انتخاب می‌کنید."},
-      {"s": "A", "name": "Sara", "fr": "Parfait. Est-ce que je pourrai suivre des cours du soir ?", "fa": "عالی. می‌توانم کلاس‌های شبانه بگذرانم؟"},
-      {"s": "B", "name": "Conseillère", "fr": "Oui, ce programme existe aussi le soir. Bonne chance, madame !", "fa": "بله، این رشته شب‌ها هم برگزار می‌شود. موفق باشید خانم!"}
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Bonjour madame. Je voudrais m'inscrire au programme de comptabilité. Qu'est-ce que je dois faire ?",
+        "fa": "سلام خانم. می‌خواهم در رشته‌ی حسابداری ثبت‌نام کنم. چه کار باید بکنم؟"
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "Bonjour. Est-ce que vous avez un diplôme de votre pays ?",
+        "fa": "سلام. از کشور خودتان مدرکی دارید؟"
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Oui, j'ai un baccalauréat en gestion de l'Université de Téhéran.",
+        "fa": "بله، لیسانس مدیریت از دانشگاه تهران دارم."
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "Très bien. Vous remplirez la demande d'admission en ligne et vous ajouterez votre relevé de notes.",
+        "fa": "بسیار خوب. درخواست پذیرش را آنلاین پر می‌کنید و ریزنمراتتان را هم اضافه می‌کنید."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "D'accord. Quelle est la date limite ?",
+        "fa": "چشم. مهلتش تا کی است؟"
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "Le premier mars. Vous aurez une réponse en avril.",
+        "fa": "اول مارس. در آوریل جواب می‌گیرید."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Et quand est-ce que les cours commenceront ?",
+        "fa": "و کلاس‌ها کی شروع می‌شوند؟"
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "La session d'automne commencera à la fin du mois d'août. Quand vous aurez votre réponse, vous choisirez vos cours.",
+        "fa": "ترم پاییز آخر ماه اوت شروع می‌شود. وقتی جوابتان را بگیرید، درس‌هایتان را انتخاب می‌کنید."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Parfait. Est-ce que je pourrai suivre des cours du soir ?",
+        "fa": "عالی. می‌توانم کلاس‌های شبانه بگذرانم؟"
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "Oui, ce programme existe aussi le soir. Bonne chance, madame !",
+        "fa": "بله، این رشته شب‌ها هم برگزار می‌شود. موفق باشید خانم!"
+      }
     ],
     "questions": [
-      {"q": "سارا می‌خواهد در چه رشته‌ای ثبت‌نام کند؟", "options": ["حسابداری", "مدیریت", "زبان فرانسه"], "answer": 0, "why": "می‌گوید: «Je voudrais m'inscrire au programme de comptabilité». مدیریت (gestion) رشته‌ی لیسانس قبلی اوست."},
-      {"q": "سارا همراه درخواست پذیرش چه چیزی باید اضافه کند؟", "options": ["عکس گذرنامه‌اش", "نامه‌ای از کارفرمایش", "ریزنمراتش"], "answer": 2, "why": "مشاور می‌گوید: «vous ajouterez votre relevé de notes»."},
-      {"q": "جواب درخواست چه زمانی می‌آید؟", "options": ["اول مارس", "در ماه آوریل", "آخر ماه اوت"], "answer": 1, "why": "«Vous aurez une réponse en avril». اول مارس مهلت درخواست است و آخر اوت شروع ترم."},
-      {"q": "سارا در آخر چه می‌پرسد؟", "options": ["آیا می‌تواند کلاس‌های شبانه بگذراند", "شهریه چقدر است", "آیا می‌تواند بورس بگیرد"], "answer": 0, "why": "می‌پرسد: «Est-ce que je pourrai suivre des cours du soir ?»."}
+      {
+        "q": "سارا می‌خواهد در چه رشته‌ای ثبت‌نام کند؟",
+        "options": [
+          "حسابداری",
+          "مدیریت",
+          "زبان فرانسه"
+        ],
+        "answer": 0,
+        "why": "می‌گوید: «Je voudrais m'inscrire au programme de comptabilité». مدیریت (gestion) رشته‌ی لیسانس قبلی اوست."
+      },
+      {
+        "q": "سارا همراه درخواست پذیرش چه چیزی باید اضافه کند؟",
+        "options": [
+          "عکس گذرنامه‌اش",
+          "نامه‌ای از کارفرمایش",
+          "ریزنمراتش"
+        ],
+        "answer": 2,
+        "why": "مشاور می‌گوید: «vous ajouterez votre relevé de notes»."
+      },
+      {
+        "q": "جواب درخواست چه زمانی می‌آید؟",
+        "options": [
+          "اول مارس",
+          "در ماه آوریل",
+          "آخر ماه اوت"
+        ],
+        "answer": 1,
+        "why": "«Vous aurez une réponse en avril». اول مارس مهلت درخواست است و آخر اوت شروع ترم."
+      },
+      {
+        "q": "سارا در آخر چه می‌پرسد؟",
+        "options": [
+          "آیا می‌تواند کلاس‌های شبانه بگذراند",
+          "شهریه چقدر است",
+          "آیا می‌تواند بورس بگیرد"
+        ],
+        "answer": 0,
+        "why": "می‌پرسد: «Est-ce que je pourrai suivre des cours du soir ?»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Portes ouvertes au cégep", "fa": "روز درهای باز در سژپ"},
+    "title": {
+      "fr": "Portes ouvertes au cégep",
+      "fa": "روز درهای باز در سژپ"
+    },
     "kind": "affiche",
     "fr": "PORTES OUVERTES AU CÉGEP DES ÉRABLES\nSamedi 14 novembre, de 10 h à 15 h\n\nVous finirez bientôt l'école secondaire ? Vous voulez reprendre vos études ? Venez découvrir nos 25 programmes !\n\nPendant la journée, vous pourrez :\n- visiter les classes et les laboratoires ;\n- rencontrer les enseignants et les étudiants ;\n- assister à un cours d'essai à 11 h ou à 13 h.\n\nNos conseillers vous expliqueront la demande d'admission et les bourses. La date limite pour la session d'automne sera le 1er mars.\n\nVous êtes un nouvel arrivant ? Une conseillère vous aidera pour l'équivalence de vos diplômes.\n\nL'entrée est gratuite. Quand vous arriverez, présentez-vous à l'accueil. Nous vous attendrons !",
     "fa": "روز درهای باز در سژپ اِرابل\nشنبه ۱۴ نوامبر، از ساعت ۱۰ تا ۱۵\n\nبه‌زودی دبیرستان را تمام می‌کنید؟ می‌خواهید دوباره درس بخوانید؟ بیایید و با ۲۵ رشته‌ی ما آشنا شوید!\n\nدر طول روز می‌توانید:\n- از کلاس‌ها و آزمایشگاه‌ها بازدید کنید؛\n- با استادها و دانشجوها دیدار کنید؛\n- ساعت ۱۱ یا ۱۳ در یک کلاس آزمایشی شرکت کنید.\n\nمشاوران ما درباره‌ی درخواست پذیرش و بورس‌ها برایتان توضیح خواهند داد. مهلت ترم پاییز اول مارس خواهد بود.\n\nتازه به کانادا آمده‌اید؟ یک مشاور برای معادل‌سازی مدرک‌هایتان کمکتان خواهد کرد.\n\nورود رایگان است. وقتی رسیدید، به پذیرش مراجعه کنید. منتظرتان خواهیم بود!",
     "questions": [
-      {"q": "این برنامه چه روز و ساعتی برگزار می‌شود؟", "options": ["شنبه، از ۱۰ تا ۱۵", "یکشنبه، از ۱۱ تا ۱۳", "اول مارس، از ۱۰ تا ۱۵"], "answer": 0, "why": "«Samedi 14 novembre, de 10 h à 15 h». اول مارس مهلت درخواست پذیرش است."},
-      {"q": "کلاس آزمایشی چه ساعتی برگزار می‌شود؟", "options": ["ساعت ۱۰ و ۱۵", "ساعت ۱۱ یا ۱۳", "فقط ساعت ۱۴"], "answer": 1, "why": "«assister à un cours d'essai à 11 h ou à 13 h»؛ assister à یعنی «شرکت کردن در»."},
-      {"q": "مشاورها چه چیزی را توضیح خواهند داد؟", "options": ["برنامه‌ی کلاس‌های شبانه", "قیمت بلیت ورودی", "درخواست پذیرش و بورس‌ها"], "answer": 2, "why": "در متن آمده: «Nos conseillers vous expliqueront la demande d'admission et les bourses»."},
-      {"q": "برای تازه‌واردها چه کمکی در نظر گرفته شده است؟", "options": ["کلاس رایگان فرانسه", "کمک برای معادل‌سازی مدرک‌ها", "کمک برای پیدا کردن کار"], "answer": 1, "why": "در متن آمده: «Une conseillère vous aidera pour l'équivalence de vos diplômes»."}
+      {
+        "q": "این برنامه چه روز و ساعتی برگزار می‌شود؟",
+        "options": [
+          "شنبه، از ۱۰ تا ۱۵",
+          "یکشنبه، از ۱۱ تا ۱۳",
+          "اول مارس، از ۱۰ تا ۱۵"
+        ],
+        "answer": 0,
+        "why": "«Samedi 14 novembre, de 10 h à 15 h». اول مارس مهلت درخواست پذیرش است."
+      },
+      {
+        "q": "کلاس آزمایشی چه ساعتی برگزار می‌شود؟",
+        "options": [
+          "ساعت ۱۰ و ۱۵",
+          "ساعت ۱۱ یا ۱۳",
+          "فقط ساعت ۱۴"
+        ],
+        "answer": 1,
+        "why": "«assister à un cours d'essai à 11 h ou à 13 h»؛ assister à یعنی «شرکت کردن در»."
+      },
+      {
+        "q": "مشاورها چه چیزی را توضیح خواهند داد؟",
+        "options": [
+          "برنامه‌ی کلاس‌های شبانه",
+          "قیمت بلیت ورودی",
+          "درخواست پذیرش و بورس‌ها"
+        ],
+        "answer": 2,
+        "why": "در متن آمده: «Nos conseillers vous expliqueront la demande d'admission et les bourses»."
+      },
+      {
+        "q": "برای تازه‌واردها چه کمکی در نظر گرفته شده است؟",
+        "options": [
+          "کلاس رایگان فرانسه",
+          "کمک برای معادل‌سازی مدرک‌ها",
+          "کمک برای پیدا کردن کار"
+        ],
+        "answer": 1,
+        "why": "در متن آمده: «Une conseillère vous aidera pour l'équivalence de vos diplômes»."
+      }
     ]
   },
   "pron": {
     "title": "je parlerai یا je parlais؟ به r گوش بده",
     "explain": "futur simple و imparfait در گوش شبیه هم‌اند، چون پایانه‌هایشان نزدیک است: je parlerai / je parlais. کلید تشخیص، صدای **r** (همان «غ» نرم فرانسوی) قبل از پایانه است:\nje parlais = «پارلِه»\nje parlerai = «پارلُغه» (یک r اضافه قبل از پایانه)\n\nدر فعل‌های گروه -er آن e قبل از r خیلی کوتاه است یا اصلاً گفته نمی‌شود: je parlerai تقریباً «پارلغه».\n\nدر فعل‌های بی‌قاعده کار راحت‌تر است، چون ریشه هم عوض می‌شود: j'étais / je serai، j'avais / j'aurai، j'allais / j'irai.\n\nاگر r را نشنوی، «می‌رفتم» و «خواهم رفت» را با هم قاطی می‌کنی!",
     "examples": [
-      {"fr": "je parlais / je parlerai", "fa": "حرف می‌زدم / حرف خواهم زد"},
-      {"fr": "il mangeait / il mangera", "fa": "می‌خورد / خواهد خورد"},
-      {"fr": "nous habitions / nous habiterons", "fa": "زندگی می‌کردیم / زندگی خواهیم کرد"},
-      {"fr": "J'étais étudiant. / Je serai étudiant.", "fa": "دانشجو بودم. / دانشجو خواهم بود."}
+      {
+        "fr": "je parlais / je parlerai",
+        "fa": "حرف می‌زدم / حرف خواهم زد"
+      },
+      {
+        "fr": "il mangeait / il mangera",
+        "fa": "می‌خورد / خواهد خورد"
+      },
+      {
+        "fr": "nous habitions / nous habiterons",
+        "fa": "زندگی می‌کردیم / زندگی خواهیم کرد"
+      },
+      {
+        "fr": "J'étais étudiant. / Je serai étudiant.",
+        "fa": "دانشجو بودم. / دانشجو خواهم بود."
+      }
     ]
   },
   "writing": {
@@ -163,7 +986,12 @@
   "speaking": {
     "prompt": "به دفتر پذیرش یک کالج رفته‌ای. بگو چه مدرکی داری و در چه رشته‌ای می‌خواهی ثبت‌نام کنی، و دو سه سؤال درباره‌ی مهلت و شروع کلاس‌ها بپرس.",
     "model": "Bonjour madame. J'ai un diplôme en comptabilité de mon pays et je voudrais m'inscrire au programme de gestion. Quelle est la date limite pour la demande d'admission ? Quand est-ce que les cours commenceront ? Est-ce que je pourrai suivre des cours du soir ? Merci beaucoup.",
-    "hints": ["J'ai un diplôme en ...", "Je voudrais m'inscrire à ...", "Quelle est la date limite ?", "Quand est-ce que ... commenceront ?"]
+    "hints": [
+      "J'ai un diplôme en ...",
+      "Je voudrais m'inscrire à ...",
+      "Quelle est la date limite ?",
+      "Quand est-ce que ... commenceront ?"
+    ]
   },
   "tefTip": "در بخش A شفاهی TEF Canada درباره‌ی یک آگهی (مثلاً یک دوره‌ی آموزشی) سؤال می‌پرسی. سؤال‌هایی که futur simple دارند طبیعی و سطح‌بالا به گوش می‌آیند: Quand est-ce que les cours commenceront ? یا Est-ce que je pourrai payer en ligne ? چند تا از این‌ها را آماده داشته باش."
 }

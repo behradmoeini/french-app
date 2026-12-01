@@ -3,7 +3,11 @@
   "level": "A1",
   "order": 6,
   "emoji": "⏰",
-  "title": {"fr": "Ma journée", "fa": "روز من و ساعت", "en": "My day and the time"},
+  "title": {
+    "fr": "Ma journée",
+    "fa": "روز من و ساعت",
+    "en": "My day and the time"
+  },
   "goals": [
     "برنامه‌ی روزانه‌ام را تعریف کنم",
     "ساعت را بپرسم و بگویم",
@@ -11,156 +15,957 @@
     "فعل‌های دوضمیره و faire، aller و prendre را به کار ببرم"
   ],
   "vocab": [
-    {"fr": "se lever", "fa": "بلند شدن (از خواب)", "en": "to get up", "pos": "v", "ex": {"fr": "Je me lève à six heures.", "fa": "من ساعت شش بلند می‌شوم."}, "note": "اکسان می‌گیرد: je me lève، tu te lèves، il se lève، ils se lèvent؛ ولی nous nous levons، vous vous levez."},
-    {"fr": "se doucher", "fa": "دوش گرفتن", "en": "to take a shower", "pos": "v", "ex": {"fr": "Il se douche le matin.", "fa": "او صبح‌ها دوش می‌گیرد."}, "note": "«دوش» فارسی از la douche فرانسه آمده است. می‌توانی بگویی prendre une douche هم."},
-    {"fr": "s'habiller", "fa": "لباس پوشیدن", "en": "to get dressed", "pos": "v", "ex": {"fr": "Je m'habille et je prends le métro.", "fa": "لباس می‌پوشم و سوار مترو می‌شوم."}, "note": "h خوانده نمی‌شود، پس je m'habille. تلفظ: «مَبی‌ی»."},
-    {"fr": "se coucher", "fa": "به رختخواب رفتن؛ خوابیدن", "en": "to go to bed", "pos": "v", "ex": {"fr": "Tu te couches à quelle heure ?", "fa": "ساعت چند می‌خوابی؟"}},
-    {"fr": "travailler", "fa": "کار کردن", "en": "to work", "pos": "v", "ex": {"fr": "Vous travaillez le samedi ?", "fa": "شما شنبه‌ها کار می‌کنید؟"}, "note": "تلفظ: «تْغَوایه». شبیه travel انگلیسی است، ولی معنی‌اش «سفر کردن» نیست."},
-    {"fr": "faire", "fa": "کردن؛ انجام دادن", "en": "to do; to make", "pos": "v", "ex": {"fr": "Je fais la cuisine le soir.", "fa": "من شب‌ها آشپزی می‌کنم."}, "note": "سؤال پرکاربرد: Qu'est-ce que tu fais ? (چه‌کار می‌کنی؟). فعلاً این ساختار را یک‌جا حفظ کن."},
-    {"fr": "aller", "fa": "رفتن", "en": "to go", "pos": "v", "ex": {"fr": "Je vais à l'université à huit heures.", "fa": "من ساعت هشت به دانشگاه می‌روم."}, "note": "تنها فعل -er که کاملاً بی‌قاعده است: je vais، tu vas، il va …"},
-    {"fr": "prendre", "fa": "گرفتن؛ برداشتن؛ سوار شدن", "en": "to take", "pos": "v", "ex": {"fr": "Nous prenons le métro le matin.", "fa": "ما صبح‌ها سوار مترو می‌شویم."}, "note": "برای وسیله‌ی نقلیه، غذا و دوش: prendre le métro، le petit déjeuner، une douche."},
-    {"fr": "le petit déjeuner", "fa": "صبحانه", "en": "breakfast", "pos": "n", "g": "m", "ex": {"fr": "Je prends le petit déjeuner à sept heures.", "fa": "من ساعت هفت صبحانه می‌خورم."}, "note": "با prendre می‌آید. در کبک به صبحانه le déjeuner می‌گویند."},
-    {"fr": "l'heure", "fa": "ساعت (زمان)", "en": "hour; time", "pos": "n", "g": "f", "ex": {"fr": "Il est quelle heure, s'il vous plaît ?", "fa": "ببخشید، ساعت چند است؟"}, "note": "Il est sept heures (۷:۰۰)، sept heures et quart (۷:۱۵)، sept heures et demie (۷:۳۰)، huit heures moins le quart (۷:۴۵). midi = ۱۲ ظهر، minuit = ۱۲ شب. در نوشتن: 7 h 30."},
-    {"fr": "le matin", "fa": "صبح", "en": "morning", "pos": "n", "g": "m", "ex": {"fr": "Le matin, je me lève tôt.", "fa": "صبح‌ها زود بلند می‌شوم."}, "note": "le matin بدون هیچ حرف اضافه‌ای یعنی «صبح‌ها». in آخر تودماغی است."},
-    {"fr": "l'après-midi", "fa": "بعدازظهر", "en": "afternoon", "pos": "n", "g": "m", "ex": {"fr": "L'après-midi, j'ai un cours de français.", "fa": "بعدازظهرها کلاس فرانسه دارم."}},
-    {"fr": "le soir", "fa": "عصر؛ شب (سرِ شب)", "en": "evening", "pos": "n", "g": "m", "ex": {"fr": "Le soir, nous regardons un film.", "fa": "شب‌ها فیلم تماشا می‌کنیم."}, "note": "از غروب تا وقت خواب. بعد از آن la nuit (شب، نیمه‌شب) است."},
-    {"fr": "la journée", "fa": "روز (از صبح تا شب)", "en": "day; daytime", "pos": "n", "g": "f", "ex": {"fr": "Ma journée commence à six heures.", "fa": "روز من ساعت شش شروع می‌شود."}, "note": "دوستِ دروغین: journée یعنی «روز»، نه journey انگلیسی (سفر = le voyage)."},
-    {"fr": "le lundi", "fa": "دوشنبه", "en": "Monday", "pos": "n", "g": "m", "ex": {"fr": "Le lundi, je travaille à Laval.", "fa": "دوشنبه‌ها در لاوال کار می‌کنم."}, "note": "le lundi = دوشنبه‌ها (هر هفته)؛ lundi بدون le = همین دوشنبه. اسم روزها با حرف کوچک نوشته می‌شود و هفته از دوشنبه شروع می‌شود."},
-    {"fr": "le mardi", "fa": "سه‌شنبه", "en": "Tuesday", "pos": "n", "g": "m", "ex": {"fr": "Mardi, je vais à Québec.", "fa": "سه‌شنبه (همین هفته) به شهر کبک می‌روم."}},
-    {"fr": "le mercredi", "fa": "چهارشنبه", "en": "Wednesday", "pos": "n", "g": "m", "ex": {"fr": "Le cours de français est le mercredi.", "fa": "کلاس فرانسه چهارشنبه‌هاست."}},
-    {"fr": "le jeudi", "fa": "پنجشنبه", "en": "Thursday", "pos": "n", "g": "m", "ex": {"fr": "Le jeudi, je me lève tôt.", "fa": "پنجشنبه‌ها زود بلند می‌شوم."}},
-    {"fr": "le vendredi", "fa": "جمعه", "en": "Friday", "pos": "n", "g": "m", "ex": {"fr": "Le vendredi soir, je me couche tard.", "fa": "جمعه‌شب‌ها دیر می‌خوابم."}, "note": "در کانادا جمعه روز کاری است؛ تعطیلی آخر هفته شنبه و یکشنبه است."},
-    {"fr": "le samedi", "fa": "شنبه", "en": "Saturday", "pos": "n", "g": "m", "ex": {"fr": "Le samedi, je fais les courses.", "fa": "شنبه‌ها خرید می‌کنم."}},
-    {"fr": "le dimanche", "fa": "یکشنبه", "en": "Sunday", "pos": "n", "g": "m", "ex": {"fr": "Le dimanche, je ne travaille pas.", "fa": "یکشنبه‌ها کار نمی‌کنم."}},
-    {"fr": "la semaine", "fa": "هفته", "en": "week", "pos": "n", "g": "f", "ex": {"fr": "Je travaille cinq jours par semaine.", "fa": "من هفته‌ای پنج روز کار می‌کنم."}, "note": "par semaine = در هفته، هفته‌ای."},
-    {"fr": "tôt", "fa": "زود", "en": "early", "pos": "adv", "ex": {"fr": "Je me couche tôt le dimanche.", "fa": "یکشنبه‌ها زود می‌خوابم."}, "note": "t آخر خوانده نمی‌شود: «تُ»."},
-    {"fr": "tard", "fa": "دیر", "en": "late", "pos": "adv", "ex": {"fr": "Le samedi, je me lève tard.", "fa": "شنبه‌ها دیر بلند می‌شوم."}, "note": "d آخر خوانده نمی‌شود: «تار»."}
+    {
+      "fr": "se lever",
+      "fa": "بلند شدن (از خواب)",
+      "en": "to get up",
+      "pos": "v",
+      "ex": {
+        "fr": "Je me lève à six heures.",
+        "fa": "من ساعت شش بلند می‌شوم."
+      },
+      "note": "اکسان می‌گیرد: je me lève، tu te lèves، il se lève، ils se lèvent؛ ولی nous nous levons، vous vous levez."
+    },
+    {
+      "fr": "se doucher",
+      "fa": "دوش گرفتن",
+      "en": "to take a shower",
+      "pos": "v",
+      "ex": {
+        "fr": "Il se douche le matin.",
+        "fa": "او صبح‌ها دوش می‌گیرد."
+      },
+      "note": "«دوش» فارسی از la douche فرانسه آمده است. می‌توانی بگویی prendre une douche هم."
+    },
+    {
+      "fr": "s'habiller",
+      "fa": "لباس پوشیدن",
+      "en": "to get dressed",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'habille et je prends le métro.",
+        "fa": "لباس می‌پوشم و سوار مترو می‌شوم."
+      },
+      "note": "h خوانده نمی‌شود، پس je m'habille. تلفظ: «مَبی‌ی»."
+    },
+    {
+      "fr": "se coucher",
+      "fa": "به رختخواب رفتن؛ خوابیدن",
+      "en": "to go to bed",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu te couches à quelle heure ?",
+        "fa": "ساعت چند می‌خوابی؟"
+      }
+    },
+    {
+      "fr": "travailler",
+      "fa": "کار کردن",
+      "en": "to work",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous travaillez le samedi ?",
+        "fa": "شما شنبه‌ها کار می‌کنید؟"
+      },
+      "note": "تلفظ: «تْغَوایه». شبیه travel انگلیسی است، ولی معنی‌اش «سفر کردن» نیست."
+    },
+    {
+      "fr": "faire",
+      "fa": "کردن؛ انجام دادن",
+      "en": "to do; to make",
+      "pos": "v",
+      "ex": {
+        "fr": "Je fais la cuisine le soir.",
+        "fa": "من شب‌ها آشپزی می‌کنم."
+      },
+      "note": "سؤال پرکاربرد: Qu'est-ce que tu fais ? (چه‌کار می‌کنی؟). فعلاً این ساختار را یک‌جا حفظ کن."
+    },
+    {
+      "fr": "aller",
+      "fa": "رفتن",
+      "en": "to go",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais à l'université à huit heures.",
+        "fa": "من ساعت هشت به دانشگاه می‌روم."
+      },
+      "note": "تنها فعل -er که کاملاً بی‌قاعده است: je vais، tu vas، il va …"
+    },
+    {
+      "fr": "prendre",
+      "fa": "گرفتن؛ برداشتن؛ سوار شدن",
+      "en": "to take",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous prenons le métro le matin.",
+        "fa": "ما صبح‌ها سوار مترو می‌شویم."
+      },
+      "note": "برای وسیله‌ی نقلیه، غذا و دوش: prendre le métro، le petit déjeuner، une douche."
+    },
+    {
+      "fr": "le petit déjeuner",
+      "fa": "صبحانه",
+      "en": "breakfast",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends le petit déjeuner à sept heures.",
+        "fa": "من ساعت هفت صبحانه می‌خورم."
+      },
+      "note": "با prendre می‌آید. در کبک به صبحانه le déjeuner می‌گویند."
+    },
+    {
+      "fr": "l'heure",
+      "fa": "ساعت (زمان)",
+      "en": "hour; time",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il est quelle heure, s'il vous plaît ?",
+        "fa": "ببخشید، ساعت چند است؟"
+      },
+      "note": "Il est sept heures (۷:۰۰)، sept heures et quart (۷:۱۵)، sept heures et demie (۷:۳۰)، huit heures moins le quart (۷:۴۵). midi = ۱۲ ظهر، minuit = ۱۲ شب. در نوشتن: 7 h 30."
+    },
+    {
+      "fr": "le matin",
+      "fa": "صبح",
+      "en": "morning",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le matin, je me lève tôt.",
+        "fa": "صبح‌ها زود بلند می‌شوم."
+      },
+      "note": "le matin بدون هیچ حرف اضافه‌ای یعنی «صبح‌ها». in آخر تودماغی است."
+    },
+    {
+      "fr": "l'après-midi",
+      "fa": "بعدازظهر",
+      "en": "afternoon",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'après-midi, j'ai un cours de français.",
+        "fa": "بعدازظهرها کلاس فرانسه دارم."
+      }
+    },
+    {
+      "fr": "le soir",
+      "fa": "عصر؛ شب (سرِ شب)",
+      "en": "evening",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le soir, nous regardons un film.",
+        "fa": "شب‌ها فیلم تماشا می‌کنیم."
+      },
+      "note": "از غروب تا وقت خواب. بعد از آن la nuit (شب، نیمه‌شب) است."
+    },
+    {
+      "fr": "la journée",
+      "fa": "روز (از صبح تا شب)",
+      "en": "day; daytime",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma journée commence à six heures.",
+        "fa": "روز من ساعت شش شروع می‌شود."
+      },
+      "note": "دوستِ دروغین: journée یعنی «روز»، نه journey انگلیسی (سفر = le voyage)."
+    },
+    {
+      "fr": "le lundi",
+      "fa": "دوشنبه",
+      "en": "Monday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le lundi, je travaille à Laval.",
+        "fa": "دوشنبه‌ها در لاوال کار می‌کنم."
+      },
+      "note": "le lundi = دوشنبه‌ها (هر هفته)؛ lundi بدون le = همین دوشنبه. اسم روزها با حرف کوچک نوشته می‌شود و هفته از دوشنبه شروع می‌شود."
+    },
+    {
+      "fr": "le mardi",
+      "fa": "سه‌شنبه",
+      "en": "Tuesday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mardi, je vais à Québec.",
+        "fa": "سه‌شنبه (همین هفته) به شهر کبک می‌روم."
+      }
+    },
+    {
+      "fr": "le mercredi",
+      "fa": "چهارشنبه",
+      "en": "Wednesday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le cours de français est le mercredi.",
+        "fa": "کلاس فرانسه چهارشنبه‌هاست."
+      }
+    },
+    {
+      "fr": "le jeudi",
+      "fa": "پنجشنبه",
+      "en": "Thursday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le jeudi, je me lève tôt.",
+        "fa": "پنجشنبه‌ها زود بلند می‌شوم."
+      }
+    },
+    {
+      "fr": "le vendredi",
+      "fa": "جمعه",
+      "en": "Friday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vendredi soir, je me couche tard.",
+        "fa": "جمعه‌شب‌ها دیر می‌خوابم."
+      },
+      "note": "در کانادا جمعه روز کاری است؛ تعطیلی آخر هفته شنبه و یکشنبه است."
+    },
+    {
+      "fr": "le samedi",
+      "fa": "شنبه",
+      "en": "Saturday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le samedi, je fais les courses.",
+        "fa": "شنبه‌ها خرید می‌کنم."
+      }
+    },
+    {
+      "fr": "le dimanche",
+      "fa": "یکشنبه",
+      "en": "Sunday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le dimanche, je ne travaille pas.",
+        "fa": "یکشنبه‌ها کار نمی‌کنم."
+      }
+    },
+    {
+      "fr": "la semaine",
+      "fa": "هفته",
+      "en": "week",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je travaille cinq jours par semaine.",
+        "fa": "من هفته‌ای پنج روز کار می‌کنم."
+      },
+      "note": "par semaine = در هفته، هفته‌ای."
+    },
+    {
+      "fr": "tôt",
+      "fa": "زود",
+      "en": "early",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je me couche tôt le dimanche.",
+        "fa": "یکشنبه‌ها زود می‌خوابم."
+      },
+      "note": "t آخر خوانده نمی‌شود: «تُ»."
+    },
+    {
+      "fr": "tard",
+      "fa": "دیر",
+      "en": "late",
+      "pos": "adv",
+      "ex": {
+        "fr": "Le samedi, je me lève tard.",
+        "fa": "شنبه‌ها دیر بلند می‌شوم."
+      },
+      "note": "d آخر خوانده نمی‌شود: «تار»."
+    }
   ],
   "phrases": [
-    {"fr": "Il est quelle heure ?", "fa": "ساعت چند است؟", "en": "What time is it?"},
-    {"fr": "Il est sept heures et demie.", "fa": "ساعت هفت و نیم است.", "en": "It is half past seven."},
-    {"fr": "Il est midi et quart.", "fa": "ساعت دوازده و ربع (ظهر) است.", "en": "It is quarter past twelve (noon)."},
-    {"fr": "Je me lève à six heures.", "fa": "من ساعت شش بلند می‌شوم.", "en": "I get up at six o'clock."},
-    {"fr": "Tu te couches à quelle heure ?", "fa": "ساعت چند می‌خوابی؟", "en": "What time do you go to bed?"},
-    {"fr": "Je prends le métro le matin.", "fa": "من صبح‌ها سوار مترو می‌شوم.", "en": "I take the metro in the morning."},
-    {"fr": "Qu'est-ce que tu fais le samedi ?", "fa": "شنبه‌ها چه‌کار می‌کنی؟", "en": "What do you do on Saturdays?"},
-    {"fr": "Je vais à l'université.", "fa": "من به دانشگاه می‌روم.", "en": "I am going to the university."},
-    {"fr": "Le dimanche, je ne travaille pas.", "fa": "یکشنبه‌ها کار نمی‌کنم.", "en": "On Sundays I don't work."},
-    {"fr": "Elle se couche très tard.", "fa": "او خیلی دیر می‌خوابد.", "en": "She goes to bed very late."},
-    {"fr": "Nous faisons la cuisine ensemble.", "fa": "ما با هم آشپزی می‌کنیم.", "en": "We cook together."},
-    {"fr": "Je travaille de neuf heures à cinq heures.", "fa": "من از ساعت نه تا پنج کار می‌کنم.", "en": "I work from nine to five."}
+    {
+      "fr": "Il est quelle heure ?",
+      "fa": "ساعت چند است؟",
+      "en": "What time is it?"
+    },
+    {
+      "fr": "Il est sept heures et demie.",
+      "fa": "ساعت هفت و نیم است.",
+      "en": "It is half past seven."
+    },
+    {
+      "fr": "Il est midi et quart.",
+      "fa": "ساعت دوازده و ربع (ظهر) است.",
+      "en": "It is quarter past twelve (noon)."
+    },
+    {
+      "fr": "Je me lève à six heures.",
+      "fa": "من ساعت شش بلند می‌شوم.",
+      "en": "I get up at six o'clock."
+    },
+    {
+      "fr": "Tu te couches à quelle heure ?",
+      "fa": "ساعت چند می‌خوابی؟",
+      "en": "What time do you go to bed?"
+    },
+    {
+      "fr": "Je prends le métro le matin.",
+      "fa": "من صبح‌ها سوار مترو می‌شوم.",
+      "en": "I take the metro in the morning."
+    },
+    {
+      "fr": "Qu'est-ce que tu fais le samedi ?",
+      "fa": "شنبه‌ها چه‌کار می‌کنی؟",
+      "en": "What do you do on Saturdays?"
+    },
+    {
+      "fr": "Je vais à l'université.",
+      "fa": "من به دانشگاه می‌روم.",
+      "en": "I am going to the university."
+    },
+    {
+      "fr": "Le dimanche, je ne travaille pas.",
+      "fa": "یکشنبه‌ها کار نمی‌کنم.",
+      "en": "On Sundays I don't work."
+    },
+    {
+      "fr": "Elle se couche très tard.",
+      "fa": "او خیلی دیر می‌خوابد.",
+      "en": "She goes to bed very late."
+    },
+    {
+      "fr": "Nous faisons la cuisine ensemble.",
+      "fa": "ما با هم آشپزی می‌کنیم.",
+      "en": "We cook together."
+    },
+    {
+      "fr": "Je travaille de neuf heures à cinq heures.",
+      "fa": "من از ساعت نه تا پنج کار می‌کنم.",
+      "en": "I work from nine to five."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Les verbes pronominaux", "fa": "فعل‌های دوضمیره (se lever، se coucher و …)"},
-      "explain": "فعل‌هایی مثل **se lever** (بلند شدن)، **se doucher** و **se coucher** یک ضمیر اضافه دارند که به خودِ فاعل برمی‌گردد. این را قبلاً در **je m'appelle** دیده‌ای!\n\nضمیر با فاعل عوض می‌شود و **قبل از فعل** می‌آید: je **me**، tu **te**، il / elle **se**، nous **nous**، vous **vous**، ils / elles **se**. خودِ فعل مثل بقیه‌ی فعل‌های -er صرف می‌شود. جلوی حرف صدادار یا h: m'، t'، s' (je **m'**habille).\n\nدر فارسی «بلند می‌شوم» ضمیر ندارد، برای همین فارسی‌زبان‌ها آن را جا می‌اندازند: «Je lève à six heures» ✗.\n\nدر منفی، ne قبل از ضمیر می‌آید: Je **ne** me couche **pas** tard.",
+      "title": {
+        "fr": "Les verbes pronominaux",
+        "fa": "فعل‌های دوضمیره (se lever، se coucher و …)"
+      },
+      "explain": "**فعل‌های دوضمیره چیستند؟**\nبرای گفتن کارهای روزانه، مثل بیدار شدن و لباس پوشیدن، فرانسه فعل‌هایی دارد که یک ضمیر اضافه می‌گیرند: **se lever** (بلند شدن)، **se doucher** (دوش گرفتن)، **s'habiller** (لباس پوشیدن)، **se coucher** (به رختخواب رفتن). این ضمیر به خودِ فاعل برمی‌گردد، مثل «خود» در «خودم را آماده می‌کنم». این ساختار را قبلاً در **je m'appelle** دیده‌ای. در فرهنگ لغت، این فعل‌ها همیشه با se نوشته می‌شوند.\n\n**ساختن، قدم به قدم**\n۱. فاعل را بگذار.\n۲. ضمیرِ جور با فاعل را **قبل از فعل** بیاور: je **me**، tu **te**، il/elle **se**، nous **nous**، vous **vous**، ils/elles **se**.\n۳. فعل را مثل بقیهٔ فعل‌های -er صرف کن: je me couche، tu te couches، elle se douche.\nجلوی حرف صدادار یا h بی‌صدا، me، te و se به **m'، t'، s'** تبدیل می‌شوند: je m'habille، ils s'habillent. با nous و vous ضمیر دوم همان nous و vous است: nous nous couchons، vous vous levez. این تکرار درست است.\n\n**تغییر املایی se lever و منفی**\nدر se lever، وقتی پایان فعل خوانده نمی‌شود (با je، tu، il/elle و ils/elles)، e به **è** تبدیل می‌شود: je me lève، tu te lèves، il se lève، ils se lèvent. اما با nous و vous که پایانشان خوانده می‌شود، e ساده می‌ماند: nous nous levons، vous vous levez. برای منفی، ne قبل از ضمیر می‌آید و pas بعد از فعل؛ ضمیر و فعل از هم جدا نمی‌شوند: Je ne me couche pas tard. Elle ne se douche pas le soir.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nدر فارسی «بلند می‌شوم» ضمیر ندارد، برای همین فارسی‌زبان‌ها ضمیر را جا می‌اندازند: Je lève à six heures. این جمله یعنی «من (چیزی را) بلند می‌کنم»، نه «بیدار می‌شوم»! اشتباه دوم انتخاب ضمیر غلط است، مثل Je se lève؛ ضمیر باید با فاعل جور باشد. اشتباه سوم گذاشتن ne بین ضمیر و فعل است: Je me ne couche pas. یادت باشد که ne اول می‌آید، بعد ضمیر، بعد فعل، و در آخر pas.",
       "table": [
-        ["je", "me couche", "می‌خوابم"],
-        ["tu", "te couches", "می‌خوابی"],
-        ["il / elle", "se couche", "می‌خوابد"],
-        ["nous", "nous couchons", "می‌خوابیم"],
-        ["vous", "vous couchez", "می‌خوابید"],
-        ["ils / elles", "se couchent", "می‌خوابند"]
+        [
+          "je me lève",
+          "je me couche",
+          "بلند می‌شوم / می‌خوابم"
+        ],
+        [
+          "tu te lèves",
+          "tu te couches",
+          "بلند می‌شوی / می‌خوابی"
+        ],
+        [
+          "il / elle se lève",
+          "il / elle se couche",
+          "بلند می‌شود / می‌خوابد"
+        ],
+        [
+          "nous nous levons",
+          "nous nous couchons",
+          "بلند می‌شویم / می‌خوابیم"
+        ],
+        [
+          "vous vous levez",
+          "vous vous couchez",
+          "بلند می‌شوید / می‌خوابید"
+        ],
+        [
+          "ils / elles se lèvent",
+          "ils / elles se couchent",
+          "بلند می‌شوند / می‌خوابند"
+        ],
+        [
+          "je m'habille",
+          "ils s'habillent",
+          "لباس می‌پوشم / لباس می‌پوشند"
+        ],
+        [
+          "je ne me lève pas",
+          "je ne m'habille pas",
+          "بلند نمی‌شوم / لباس نمی‌پوشم"
+        ]
       ],
       "examples": [
-        {"fr": "Je me lève à six heures.", "fa": "من ساعت شش بلند می‌شوم."},
-        {"fr": "Elle se douche le matin.", "fa": "او صبح‌ها دوش می‌گیرد."},
-        {"fr": "Nous nous couchons tard.", "fa": "ما دیر می‌خوابیم."},
-        {"fr": "Tu ne t'habilles pas ?", "fa": "لباس نمی‌پوشی؟"}
+        {
+          "fr": "Je me lève à six heures.",
+          "fa": "من ساعت شش بلند می‌شوم."
+        },
+        {
+          "fr": "Tu te lèves tôt ?",
+          "fa": "تو زود بلند می‌شوی؟"
+        },
+        {
+          "fr": "Elle se douche le matin.",
+          "fa": "او صبح‌ها دوش می‌گیرد."
+        },
+        {
+          "fr": "Nous nous couchons tard.",
+          "fa": "ما دیر می‌خوابیم."
+        },
+        {
+          "fr": "Vous vous levez tôt le lundi ?",
+          "fa": "شما دوشنبه‌ها زود بلند می‌شوید؟"
+        },
+        {
+          "fr": "Mes enfants s'habillent le matin.",
+          "fa": "بچه‌هایم صبح لباس می‌پوشند."
+        },
+        {
+          "fr": "Tu ne t'habilles pas ?",
+          "fa": "لباس نمی‌پوشی؟"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je lève à six heures.",
+          "right": "Je me lève à six heures.",
+          "why": "se lever فعل دوضمیره است و بدون ضمیر me معنی دیگری پیدا می‌کند."
+        },
+        {
+          "wrong": "Je me habille.",
+          "right": "Je m'habille.",
+          "why": "جلوی h بی‌صدا، me به m' تبدیل می‌شود."
+        },
+        {
+          "wrong": "Je me ne couche pas tard.",
+          "right": "Je ne me couche pas tard.",
+          "why": "ne قبل از ضمیر می‌آید و pas بعد از فعل."
+        },
+        {
+          "wrong": "Tu te leves tôt ?",
+          "right": "Tu te lèves tôt ?",
+          "why": "در se lever، وقتی پایان فعل خوانده نمی‌شود، e به è تبدیل می‌شود."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je ___ à sept heures.", "answer": "me lève", "options": ["te lèves", "me lève", "se lève", "nous levons"], "fa": "من ساعت هفت بلند می‌شوم.", "why": "با je ضمیر me و پایان -e می‌آید: je me lève."},
-        {"type": "cloze", "fr": "Tu ___ tard le samedi ?", "answer": "te couches", "options": ["te couches", "nous couchons", "se couche", "vous couchez"], "fa": "شنبه‌ها دیر می‌خوابی؟", "why": "با tu ضمیر te و پایان -es می‌آید."},
-        {"type": "cloze", "fr": "Elle ___ le matin.", "answer": "se douche", "options": ["te douches", "nous douchons", "se douche"], "fa": "او صبح‌ها دوش می‌گیرد.", "why": "با il / elle ضمیر se می‌آید."},
-        {"type": "cloze", "fr": "Nous ___ à onze heures.", "answer": "nous couchons", "options": ["vous couchez", "nous couchons", "se couchent"], "fa": "ما ساعت یازده می‌خوابیم.", "why": "با nous ضمیر هم nous است؛ دو nous پشت سر هم می‌آید و درست است."},
-        {"type": "cloze", "fr": "Vous ___ à quelle heure ?", "answer": "vous levez", "options": ["nous levons", "se lèvent", "te lèves", "vous levez"], "fa": "شما ساعت چند بلند می‌شوید؟", "why": "با vous ضمیر هم vous است: vous vous levez."},
-        {"type": "cloze", "fr": "Les enfants ___ pour l'école.", "answer": "s'habillent", "options": ["s'habillent", "s'habille", "nous habillons"], "fa": "بچه‌ها برای مدرسه لباس می‌پوشند.", "why": "les enfants = ils، پس se (جلوی h بی‌صدا: s') و پایان -ent."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je me habille.", "Je m'habille.", "Je s'habille."], "answer": 1, "why": "با je ضمیر me می‌آید که جلوی h بی‌صدا m' می‌شود."},
-        {"type": "choice", "q": "منفیِ «Je me couche tard.» کدام است؟", "options": ["Je me ne couche pas tard.", "Je ne couche me pas tard.", "Je ne me couche pas tard."], "answer": 2, "why": "ne قبل از ضمیر و pas بعد از فعل می‌آید: ne me couche pas."},
-        {"type": "choice", "q": "«من ساعت شش بلند می‌شوم» کدام است؟", "options": ["Je lève à six heures.", "Je me lève à six heures.", "Je suis lève à six heures."], "answer": 1, "why": "se lever فعل دوضمیره است و بدون me ناقص می‌ماند."},
-        {"type": "order", "fr": "Elle ne se douche pas le soir.", "fa": "او شب‌ها دوش نمی‌گیرد."}
+        {
+          "type": "cloze",
+          "fr": "Je ___ à sept heures.",
+          "answer": "me lève",
+          "options": [
+            "te lèves",
+            "me lève",
+            "se lève",
+            "nous levons"
+          ],
+          "fa": "من ساعت هفت بلند می‌شوم.",
+          "why": "با je ضمیر me می‌آید و چون پایان خوانده نمی‌شود، e به è تبدیل می‌شود: je me lève."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ tard le samedi ?",
+          "answer": "te couches",
+          "options": [
+            "te couches",
+            "nous couchons",
+            "se couche",
+            "vous couchez"
+          ],
+          "fa": "شنبه‌ها دیر می‌خوابی؟",
+          "why": "با tu ضمیر te و پایان -es می‌آید: tu te couches."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ le matin.",
+          "answer": "se douche",
+          "options": [
+            "te douches",
+            "nous douchons",
+            "se douche"
+          ],
+          "fa": "او صبح‌ها دوش می‌گیرد.",
+          "why": "با il و elle ضمیر se می‌آید: elle se douche."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ à onze heures.",
+          "answer": "nous couchons",
+          "options": [
+            "vous couchez",
+            "nous couchons",
+            "se couchent"
+          ],
+          "fa": "ما ساعت یازده می‌خوابیم.",
+          "why": "با nous ضمیر هم nous است؛ دو nous پشت سر هم می‌آید و درست است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ à quelle heure ?",
+          "answer": "vous levez",
+          "options": [
+            "nous levons",
+            "se lèvent",
+            "te lèves",
+            "vous levez"
+          ],
+          "fa": "شما ساعت چند بلند می‌شوید؟",
+          "why": "با vous ضمیر هم vous است و چون پایان -ez خوانده می‌شود، e ساده می‌ماند: vous vous levez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les enfants ___ pour l'école.",
+          "answer": "s'habillent",
+          "options": [
+            "s'habillent",
+            "s'habille",
+            "nous habillons"
+          ],
+          "fa": "بچه‌ها برای مدرسه لباس می‌پوشند.",
+          "why": "les enfants یعنی ils، پس ضمیر se که جلوی h بی‌صدا s' می‌شود، و پایان -ent."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je me habille.",
+            "Je m'habille.",
+            "Je s'habille."
+          ],
+          "answer": 1,
+          "why": "با je ضمیر me می‌آید که جلوی h بی‌صدا m' می‌شود."
+        },
+        {
+          "type": "choice",
+          "q": "منفیِ «Je me couche tard.» کدام است؟",
+          "options": [
+            "Je me ne couche pas tard.",
+            "Je ne couche me pas tard.",
+            "Je ne me couche pas tard."
+          ],
+          "answer": 2,
+          "why": "ne قبل از ضمیر و pas بعد از فعل می‌آید: ne me couche pas."
+        },
+        {
+          "type": "choice",
+          "q": "«من ساعت شش بلند می‌شوم» کدام است؟",
+          "options": [
+            "Je lève à six heures.",
+            "Je me lève à six heures.",
+            "Je suis lève à six heures."
+          ],
+          "answer": 1,
+          "why": "se lever فعل دوضمیره است و بدون me معنی «بلند شدن» را نمی‌دهد."
+        },
+        {
+          "type": "order",
+          "fr": "Elle ne se douche pas le soir.",
+          "fa": "او شب‌ها دوش نمی‌گیرد."
+        }
       ]
     },
     {
-      "title": {"fr": "Faire, aller, prendre", "fa": "سه فعل بی‌قاعده: faire، aller، prendre"},
-      "explain": "سه فعل بی‌قاعده و بسیار پرکاربرد:\n\n**faire** (کردن) مثل «کردن» در فارسی با اسم ترکیب می‌شود: faire la cuisine (آشپزی کردن)، faire le ménage (نظافت کردن)، faire les courses (خرید کردن). مراقب vous **faites** باش (نه «faisez»). تلفظ nous faisons: «فُزُن».\n\n**aller** (رفتن) با à می‌آید: Je vais **à** l'université، **à** Québec. این همان فعلِ Comment allez-vous ? است.\n\n**prendre** (گرفتن) برای وسیله‌ی نقلیه و غذا هم به کار می‌رود: prendre le métro، le petit déjeuner. در جمع d می‌افتد: nous prenons، ils prennent.\n\nساعت را هم با à می‌گوییم: **à** huit heures (ساعت هشت).",
+      "title": {
+        "fr": "Faire, aller, prendre",
+        "fa": "سه فعل بی‌قاعده: faire، aller، prendre"
+      },
+      "explain": "**سه فعل پرکاربرد و بی‌قاعده**\nبرای تعریف کردن کارهای روزانه، سه فعل خیلی مهم داریم: **faire** (کردن، انجام دادن)، **aller** (رفتن) و **prendre** (گرفتن، برداشتن). این سه فعل از الگوی -er پیروی نمی‌کنند؛ حتی aller که به -er ختم می‌شود، بی‌قاعده است. پس شکل‌هایشان را باید جداگانه حفظ کنی. هر سه را در جدول این درس می‌بینی. با faire و prendre خیلی از کارهای روزمره ساخته می‌شوند، درست مثل «کردن» و «گرفتن» در فارسی.\n\n**faire: کردن**\nشکل‌ها: je fais، tu fais، il/elle fait، nous faisons، vous faites، ils/elles font. دقت کن که vous **faites** است، نه «faisez». nous faisons «فُزُن» تلفظ می‌شود. faire مثل «کردن» در فارسی با اسم ترکیب می‌شود: faire la cuisine (آشپزی کردن)، faire le ménage (نظافت کردن)، faire les courses (خرید کردن). پس برای «خرید می‌کنیم» بگو Nous faisons les courses. ils font (انجام می‌دهند) را با ils vont (می‌روند) اشتباه نگیر.\n\n**aller: رفتن**\nشکل‌ها: je vais، tu vas، il/elle va، nous allons، vous allez، ils/elles vont. این همان فعلِ Comment allez-vous ? است. برای گفتن مقصد، بعد از aller حرف **à** می‌آید: Je vais à Québec، Elle va à l'université. ساعت را هم با à می‌گوییم: à huit heures یعنی «ساعت هشت». le قبل از روز هفته یعنی «هر هفته در آن روز»: le samedi یعنی «شنبه‌ها».\n\n**prendre: گرفتن، سوار شدن، خوردن**\nشکل‌ها: je prends، tu prends، il/elle prend، nous prenons، vous prenez، ils/elles prennent. با il و elle آخرش d است، نه s. در nous و vous حرف d می‌افتد و در ils/elles n دوتا می‌شود: prennent. prendre برای وسیلهٔ نقلیه و وعدهٔ غذا هم به کار می‌رود: prendre le métro (سوار مترو شدن)، prendre le petit déjeuner (صبحانه خوردن). فارسی‌زبان‌ها اینجا فعل را کلمه‌به‌کلمه ترجمه می‌کنند؛ یادت باشد: خرید با faire، مترو و صبحانه با prendre.",
       "table": [
-        ["faire", "je fais, tu fais, il fait", "nous faisons, vous faites, ils font"],
-        ["aller", "je vais, tu vas, il va", "nous allons, vous allez, ils vont"],
-        ["prendre", "je prends, tu prends, il prend", "nous prenons, vous prenez, ils prennent"]
+        [
+          "faire",
+          "je fais, tu fais, il fait",
+          "nous faisons, vous faites, ils font"
+        ],
+        [
+          "aller",
+          "je vais, tu vas, il va",
+          "nous allons, vous allez, ils vont"
+        ],
+        [
+          "prendre",
+          "je prends, tu prends, il prend",
+          "nous prenons, vous prenez, ils prennent"
+        ],
+        [
+          "faire la cuisine / le ménage / les courses",
+          "آشپزی / نظافت / خرید کردن"
+        ],
+        [
+          "aller à Québec / à l'université",
+          "به کبک / به دانشگاه رفتن"
+        ],
+        [
+          "prendre le métro / le petit déjeuner",
+          "سوار مترو شدن / صبحانه خوردن"
+        ],
+        [
+          "à huit heures",
+          "ساعت هشت"
+        ]
       ],
       "examples": [
-        {"fr": "Je fais la cuisine le soir.", "fa": "من شب‌ها آشپزی می‌کنم."},
-        {"fr": "Le samedi, nous faisons les courses.", "fa": "شنبه‌ها خرید می‌کنیم."},
-        {"fr": "Elle va à l'université à huit heures.", "fa": "او ساعت هشت به دانشگاه می‌رود."},
-        {"fr": "Ils prennent le métro le matin.", "fa": "آن‌ها صبح‌ها سوار مترو می‌شوند."}
+        {
+          "fr": "Je fais la cuisine le soir.",
+          "fa": "من شب‌ها آشپزی می‌کنم."
+        },
+        {
+          "fr": "Le samedi, nous faisons les courses.",
+          "fa": "شنبه‌ها خرید می‌کنیم."
+        },
+        {
+          "fr": "Vous faites le ménage le dimanche ?",
+          "fa": "شما یکشنبه‌ها نظافت می‌کنید؟"
+        },
+        {
+          "fr": "Elle va à l'université à huit heures.",
+          "fa": "او ساعت هشت به دانشگاه می‌رود."
+        },
+        {
+          "fr": "Mes parents vont à Québec le vendredi.",
+          "fa": "پدر و مادرم جمعه‌ها به شهر کبک می‌روند."
+        },
+        {
+          "fr": "Il prend le petit déjeuner tôt.",
+          "fa": "او زود صبحانه می‌خورد."
+        },
+        {
+          "fr": "Ils prennent le métro le matin.",
+          "fa": "آن‌ها صبح‌ها سوار مترو می‌شوند."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Vous faisez la cuisine ?",
+          "right": "Vous faites la cuisine ?",
+          "why": "شکل vous از faire بی‌قاعده است: faites."
+        },
+        {
+          "wrong": "Ils prenent le métro.",
+          "right": "Ils prennent le métro.",
+          "why": "شکل ils از prendre با دو n نوشته می‌شود و d ندارد."
+        },
+        {
+          "wrong": "Je vais l'université.",
+          "right": "Je vais à l'université.",
+          "why": "بعد از aller برای گفتن مقصد حرف à لازم است."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je ___ à l'université à huit heures.", "answer": "vais", "options": ["vas", "vais", "va", "allez"], "fa": "من ساعت هشت به دانشگاه می‌روم.", "why": "aller با je می‌شود vais."},
-        {"type": "cloze", "fr": "Vous ___ la cuisine le soir ?", "answer": "faites", "options": ["faisez", "font", "fais", "faites"], "fa": "شما شب‌ها آشپزی می‌کنید؟", "why": "شکل vous بی‌قاعده است: faites (شکل «faisez» وجود ندارد)."},
-        {"type": "cloze", "fr": "Nous ___ le métro.", "answer": "prenons", "options": ["prenons", "prenez", "prennent", "prends"], "fa": "ما سوار مترو می‌شویم.", "why": "با nous → prenons (بدون d)."},
-        {"type": "cloze", "fr": "Ils ___ à Québec le samedi.", "answer": "vont", "options": ["va", "allons", "vont", "font"], "fa": "آن‌ها شنبه‌ها به شهر کبک می‌روند.", "why": "aller با ils می‌شود vont. شکل font از فعل faire است."},
-        {"type": "cloze", "fr": "Elle ___ le petit déjeuner à sept heures.", "answer": "prend", "options": ["prends", "prend", "prenez", "va"], "fa": "او ساعت هفت صبحانه می‌خورد.", "why": "صبحانه با prendre می‌آید و شکل il / elle آن prend است (بدون s)."},
-        {"type": "cloze", "fr": "Tu ___ les courses le samedi ?", "answer": "fais", "options": ["fait", "fais", "faites", "vas"], "fa": "شنبه‌ها خرید می‌کنی؟", "why": "faire les courses = خرید کردن؛ با tu → fais."},
-        {"type": "cloze", "fr": "Mes parents ___ le ménage le dimanche.", "answer": "font", "options": ["fait", "faisons", "vont", "font"], "fa": "پدر و مادرم یکشنبه‌ها نظافت می‌کنند.", "why": "mes parents = ils، و faire با ils می‌شود font."},
-        {"type": "choice", "q": "«ما خرید می‌کنیم» به فرانسه چه می‌شود؟", "options": ["Nous prenons les courses.", "Nous faisons les courses.", "Nous allons les courses."], "answer": 1, "why": "«خرید کردن» همیشه با faire ساخته می‌شود: faire les courses."},
-        {"type": "choice", "q": "«آن‌ها سوار مترو می‌شوند» کدام است؟", "options": ["Ils prennent le métro.", "Ils prenent le métro.", "Ils prendent le métro."], "answer": 0, "why": "شکل ils از prendre با دو n نوشته می‌شود و d ندارد: prennent."},
-        {"type": "order", "fr": "Je prends le métro à huit heures.", "fa": "من ساعت هشت سوار مترو می‌شوم."}
+        {
+          "type": "cloze",
+          "fr": "Je ___ à l'université à huit heures.",
+          "answer": "vais",
+          "options": [
+            "vas",
+            "vais",
+            "va",
+            "allez"
+          ],
+          "fa": "من ساعت هشت به دانشگاه می‌روم.",
+          "why": "aller با je می‌شود vais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ la cuisine le soir ?",
+          "answer": "faites",
+          "options": [
+            "faisez",
+            "font",
+            "fais",
+            "faites"
+          ],
+          "fa": "شما شب‌ها آشپزی می‌کنید؟",
+          "why": "شکل vous بی‌قاعده است: faites (شکل «faisez» وجود ندارد)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ le métro.",
+          "answer": "prenons",
+          "options": [
+            "prenons",
+            "prenez",
+            "prennent",
+            "prends"
+          ],
+          "fa": "ما سوار مترو می‌شویم.",
+          "why": "prendre با nous می‌شود prenons (بدون d)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ à Québec le samedi.",
+          "answer": "vont",
+          "options": [
+            "va",
+            "allons",
+            "vont",
+            "font"
+          ],
+          "fa": "آن‌ها شنبه‌ها به شهر کبک می‌روند.",
+          "why": "aller با ils می‌شود vont؛ font از فعل faire است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ le petit déjeuner à sept heures.",
+          "answer": "prend",
+          "options": [
+            "prends",
+            "prend",
+            "prenez",
+            "va"
+          ],
+          "fa": "او ساعت هفت صبحانه می‌خورد.",
+          "why": "صبحانه با prendre می‌آید و شکل il/elle آن prend است (با d، بدون s)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ les courses le samedi ?",
+          "answer": "fais",
+          "options": [
+            "fait",
+            "fais",
+            "faites",
+            "vas"
+          ],
+          "fa": "شنبه‌ها خرید می‌کنی؟",
+          "why": "خرید کردن با faire ساخته می‌شود (faire les courses) و faire با tu می‌شود fais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes parents ___ le ménage le dimanche.",
+          "answer": "font",
+          "options": [
+            "fait",
+            "faisons",
+            "vont",
+            "font"
+          ],
+          "fa": "پدر و مادرم یکشنبه‌ها نظافت می‌کنند.",
+          "why": "mes parents یعنی ils، و faire با ils می‌شود font."
+        },
+        {
+          "type": "choice",
+          "q": "«ما خرید می‌کنیم» به فرانسه چه می‌شود؟",
+          "options": [
+            "Nous prenons les courses.",
+            "Nous faisons les courses.",
+            "Nous allons les courses."
+          ],
+          "answer": 1,
+          "why": "«خرید کردن» با faire ساخته می‌شود: faire les courses."
+        },
+        {
+          "type": "choice",
+          "q": "«آن‌ها سوار مترو می‌شوند» کدام است؟",
+          "options": [
+            "Ils prennent le métro.",
+            "Ils prenent le métro.",
+            "Ils prendent le métro."
+          ],
+          "answer": 0,
+          "why": "شکل ils از prendre با دو n نوشته می‌شود و d ندارد: prennent."
+        },
+        {
+          "type": "order",
+          "fr": "Je prends le métro à huit heures.",
+          "fa": "من ساعت هشت سوار مترو می‌شوم."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Une infirmière de nuit", "fa": "پرستار شیفت شب"},
+    "title": {
+      "fr": "Une infirmière de nuit",
+      "fa": "پرستار شیفت شب"
+    },
     "context": "سارا با کلوئه، خواهر هوگو، آشنا شده است. کلوئه پرستار است و برنامه‌ی روزانه‌اش با بقیه فرق دارد.",
     "lines": [
-      {"s": "A", "name": "Sara", "fr": "Chloé, tu te lèves à quelle heure le matin ?", "fa": "کلوئه، صبح‌ها ساعت چند بلند می‌شوی؟"},
-      {"s": "B", "name": "Chloé", "fr": "Le matin ? Je me couche à huit heures ! Je travaille la nuit.", "fa": "صبح؟ من ساعت هشت می‌خوابم! شب‌ها کار می‌کنم."},
-      {"s": "A", "name": "Sara", "fr": "Ah oui, tu es infirmière ! Tu travailles le samedi et le dimanche aussi ?", "fa": "آها، تو پرستاری! شنبه‌ها و یکشنبه‌ها هم کار می‌کنی؟"},
-      {"s": "B", "name": "Chloé", "fr": "Non, je travaille quatre nuits par semaine.", "fa": "نه، من هفته‌ای چهار شب کار می‌کنم."},
-      {"s": "A", "name": "Sara", "fr": "Et qu'est-ce que tu fais le vendredi ?", "fa": "جمعه‌ها چه‌کار می‌کنی؟"},
-      {"s": "B", "name": "Chloé", "fr": "Le vendredi, je fais les courses et je vais à la piscine.", "fa": "جمعه‌ها خرید می‌کنم و به استخر می‌روم."},
-      {"s": "A", "name": "Sara", "fr": "Moi, je me lève à six heures et je prends le métro à sept heures.", "fa": "من ساعت شش بلند می‌شوم و ساعت هفت سوار مترو می‌شوم."},
-      {"s": "B", "name": "Chloé", "fr": "Six heures ? C'est très tôt !", "fa": "ساعت شش؟ خیلی زود است!"}
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Chloé, tu te lèves à quelle heure le matin ?",
+        "fa": "کلوئه، صبح‌ها ساعت چند بلند می‌شوی؟"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Le matin ? Je me couche à huit heures ! Je travaille la nuit.",
+        "fa": "صبح؟ من ساعت هشت می‌خوابم! شب‌ها کار می‌کنم."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Ah oui, tu es infirmière ! Tu travailles le samedi et le dimanche aussi ?",
+        "fa": "آها، تو پرستاری! شنبه‌ها و یکشنبه‌ها هم کار می‌کنی؟"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Non, je travaille quatre nuits par semaine.",
+        "fa": "نه، من هفته‌ای چهار شب کار می‌کنم."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Et qu'est-ce que tu fais le vendredi ?",
+        "fa": "جمعه‌ها چه‌کار می‌کنی؟"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Le vendredi, je fais les courses et je vais à la piscine.",
+        "fa": "جمعه‌ها خرید می‌کنم و به استخر می‌روم."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Moi, je me lève à six heures et je prends le métro à sept heures.",
+        "fa": "من ساعت شش بلند می‌شوم و ساعت هفت سوار مترو می‌شوم."
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Six heures ? C'est très tôt !",
+        "fa": "ساعت شش؟ خیلی زود است!"
+      }
     ],
     "questions": [
-      {"q": "کلوئه چه ساعتی می‌خوابد؟", "options": ["هشت صبح", "هشت شب", "شش صبح"], "answer": 0, "why": "در جواب «le matin» می‌گوید: «Je me couche à huit heures ! Je travaille la nuit»."},
-      {"q": "کلوئه هفته‌ای چند شب کار می‌کند؟", "options": ["سه شب", "چهار شب", "پنج شب"], "answer": 1, "why": "می‌گوید: «je travaille quatre nuits par semaine»."},
-      {"q": "کلوئه جمعه‌ها چه می‌کند؟", "options": ["کار می‌کند", "به دانشگاه می‌رود", "خرید می‌کند و به استخر می‌رود"], "answer": 2, "why": "کلوئه می‌گوید: «je fais les courses et je vais à la piscine»."},
-      {"q": "سارا ساعت چند سوار مترو می‌شود؟", "options": ["شش", "هفت", "هشت"], "answer": 1, "why": "«je me lève à six heures et je prends le métro à sept heures»: ساعت شش فقط بلند می‌شود."}
+      {
+        "q": "کلوئه چه ساعتی می‌خوابد؟",
+        "options": [
+          "هشت صبح",
+          "هشت شب",
+          "شش صبح"
+        ],
+        "answer": 0,
+        "why": "در جواب «le matin» می‌گوید: «Je me couche à huit heures ! Je travaille la nuit»."
+      },
+      {
+        "q": "کلوئه هفته‌ای چند شب کار می‌کند؟",
+        "options": [
+          "سه شب",
+          "چهار شب",
+          "پنج شب"
+        ],
+        "answer": 1,
+        "why": "می‌گوید: «je travaille quatre nuits par semaine»."
+      },
+      {
+        "q": "کلوئه جمعه‌ها چه می‌کند؟",
+        "options": [
+          "کار می‌کند",
+          "به دانشگاه می‌رود",
+          "خرید می‌کند و به استخر می‌رود"
+        ],
+        "answer": 2,
+        "why": "کلوئه می‌گوید: «je fais les courses et je vais à la piscine»."
+      },
+      {
+        "q": "سارا ساعت چند سوار مترو می‌شود؟",
+        "options": [
+          "شش",
+          "هفت",
+          "هشت"
+        ],
+        "answer": 1,
+        "why": "«je me lève à six heures et je prends le métro à sept heures»: ساعت شش فقط بلند می‌شود."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "La semaine de Sara", "fa": "هفته‌ی سارا"},
+    "title": {
+      "fr": "La semaine de Sara",
+      "fa": "هفته‌ی سارا"
+    },
     "kind": "courriel",
     "fr": "Bonjour Julie,\nVoici ma semaine. Le lundi, le mardi et le jeudi, je travaille de 9 h à 17 h. Le mercredi, je vais à l'université le matin et je fais les courses l'après-midi. Le soir, je fais la cuisine et je me couche tôt. Le vendredi, je ne travaille pas : je me lève tard !\nUn cours le vendredi après-midi, c'est parfait pour moi.\nÀ bientôt,\nSara",
     "fa": "سلام ژولی،\nاین برنامه‌ی هفته‌ی من است. دوشنبه‌ها، سه‌شنبه‌ها و پنجشنبه‌ها از ساعت ۹ تا ۱۷ کار می‌کنم. چهارشنبه‌ها صبح به دانشگاه می‌روم و بعدازظهر خرید می‌کنم. شب‌ها آشپزی می‌کنم و زود می‌خوابم. جمعه‌ها کار نمی‌کنم: دیر بلند می‌شوم!\nکلاسِ جمعه بعدازظهر برای من عالی است.\nبه امید دیدار،\nسارا",
     "questions": [
-      {"q": "سارا چه روزهایی کار می‌کند؟", "options": ["دوشنبه تا جمعه", "چهارشنبه و جمعه", "دوشنبه، سه‌شنبه و پنجشنبه"], "answer": 2, "why": "سارا می‌نویسد: «Le lundi, le mardi et le jeudi, je travaille de 9 h à 17 h»."},
-      {"q": "سارا چهارشنبه صبح کجا می‌رود؟", "options": ["دانشگاه", "سر کار", "خرید"], "answer": 0, "why": "«Le mercredi, je vais à l'université le matin»؛ خرید (les courses) بعدازظهر است."},
-      {"q": "سارا جمعه‌ها …", "options": ["کار می‌کند", "زود بلند می‌شود", "دیر بلند می‌شود"], "answer": 2, "why": "«Le vendredi, je ne travaille pas : je me lève tard»؛ tard یعنی دیر."},
-      {"q": "چه زمانی برای کلاس مناسبِ ساراست؟", "options": ["چهارشنبه صبح", "جمعه بعدازظهر", "دوشنبه شب"], "answer": 1, "why": "آخر پیام می‌نویسد: «Un cours le vendredi après-midi, c'est parfait pour moi»."}
+      {
+        "q": "سارا چه روزهایی کار می‌کند؟",
+        "options": [
+          "دوشنبه تا جمعه",
+          "چهارشنبه و جمعه",
+          "دوشنبه، سه‌شنبه و پنجشنبه"
+        ],
+        "answer": 2,
+        "why": "سارا می‌نویسد: «Le lundi, le mardi et le jeudi, je travaille de 9 h à 17 h»."
+      },
+      {
+        "q": "سارا چهارشنبه صبح کجا می‌رود؟",
+        "options": [
+          "دانشگاه",
+          "سر کار",
+          "خرید"
+        ],
+        "answer": 0,
+        "why": "«Le mercredi, je vais à l'université le matin»؛ خرید (les courses) بعدازظهر است."
+      },
+      {
+        "q": "سارا جمعه‌ها …",
+        "options": [
+          "کار می‌کند",
+          "زود بلند می‌شود",
+          "دیر بلند می‌شود"
+        ],
+        "answer": 2,
+        "why": "«Le vendredi, je ne travaille pas : je me lève tard»؛ tard یعنی دیر."
+      },
+      {
+        "q": "چه زمانی برای کلاس مناسبِ ساراست؟",
+        "options": [
+          "چهارشنبه صبح",
+          "جمعه بعدازظهر",
+          "دوشنبه شب"
+        ],
+        "answer": 1,
+        "why": "آخر پیام می‌نویسد: «Un cours le vendredi après-midi, c'est parfait pour moi»."
+      }
     ]
   },
   "pron": {
     "title": "e در je و le در برابر é در j'ai و les",
     "explain": "دو صدای نزدیک که فارسی‌زبان‌ها هر دو را «اِ» می‌گویند:\n• **e** بدون اکسان در کلمه‌های کوتاه (je، le، me، te، se، de): صدایی کوتاه و خنثی با لب‌های کمی گرد، نزدیک به «اُ»ی خیلی کوتاه.\n• **é / ai / es** (j'ai، les، mes، tes، des): همان «اِ»ی فارسی، با لب‌های کشیده مثل لبخند.\nاین فرق خیلی مهم است، چون مفرد و جمع فقط با همین صدا از هم جدا می‌شوند: le lundi (یک دوشنبه) / les lundis (دوشنبه‌ها). je و j'ai هم همین‌طور: «من» / «من دارم».",
     "examples": [
-      {"fr": "je / j'ai", "fa": "«ژُ» (کوتاه) / «ژِ»"},
-      {"fr": "le lundi / les lundis", "fa": "«لُ» / «لِه» — فقط همین صدا مفرد و جمع را جدا می‌کند"},
-      {"fr": "me / mes", "fa": "«مُ» / «مِه»"},
-      {"fr": "Je me lève et j'ai un cours.", "fa": "بلند می‌شوم و کلاس دارم. — je و me با لب گرد، j'ai با لب کشیده"}
+      {
+        "fr": "je / j'ai",
+        "fa": "«ژُ» (کوتاه) / «ژِ»"
+      },
+      {
+        "fr": "le lundi / les lundis",
+        "fa": "«لُ» / «لِه» — فقط همین صدا مفرد و جمع را جدا می‌کند"
+      },
+      {
+        "fr": "me / mes",
+        "fa": "«مُ» / «مِه»"
+      },
+      {
+        "fr": "Je me lève et j'ai un cours.",
+        "fa": "بلند می‌شوم و کلاس دارم. — je و me با لب گرد، j'ai با لب کشیده"
+      }
     ]
   },
   "writing": {
     "prompt": "یک روز معمولی‌ات را در ۵ جمله بنویس: ساعت بلند شدن، صبحانه، کار یا کلاس، و شب.",
     "minWords": 25,
     "model": "Je me lève à six heures et demie. Je me douche et je prends le petit déjeuner. Je prends le métro à sept heures et demie. Je travaille de neuf heures à cinq heures. Le soir, je fais la cuisine et je me couche à onze heures.",
-    "checklist": ["ضمیرِ me را قبل از فعل‌های دوضمیره گذاشتم (je me lève)", "ساعت را با à نوشتم (à six heures)", "از faire، aller یا prendre استفاده کردم", "قبل از le matin / le soir حرف اضافه نگذاشتم"]
+    "checklist": [
+      "ضمیرِ me را قبل از فعل‌های دوضمیره گذاشتم (je me lève)",
+      "ساعت را با à نوشتم (à six heures)",
+      "از faire، aller یا prendre استفاده کردم",
+      "قبل از le matin / le soir حرف اضافه نگذاشتم"
+    ]
   },
   "speaking": {
     "prompt": "بگو شنبه‌ها معمولاً چه‌کار می‌کنی: کِی بلند می‌شوی، صبح و بعدازظهر و شب چه می‌کنی.",
     "model": "Le samedi, je me lève tard. Le matin, je fais les courses. L'après-midi, je vais à la piscine. Le soir, je regarde un film avec mes amis.",
-    "hints": ["Le samedi, je me lève ...", "Le matin, je ...", "L'après-midi, je vais ...", "Le soir, je ..."]
+    "hints": [
+      "Le samedi, je me lève ...",
+      "Le matin, je ...",
+      "L'après-midi, je vais ...",
+      "Le soir, je ..."
+    ]
   },
   "tefTip": "اطلاعیه‌های عمومی (ایستگاه، فروشگاه، مدرسه) یکی از انواع سندهای بخش شنیداری آزمون‌اند و در آن‌ها ساعت معمولاً ۲۴ ساعته گفته می‌شود: 17 h 30 یعنی dix-sept heures trente. به شنیدن عددهای ۱۳ تا ۲۴ همراه با heures عادت کن و موقع گوش دادن، روز و ساعت را فوراً یادداشت کن."
 }

@@ -3,153 +3,927 @@
   "level": "A2",
   "order": 9,
   "emoji": "🏦",
-  "title": {"fr": "Les services", "fa": "بانک، پست و خدمات", "en": "Services"},
+  "title": {
+    "fr": "Les services",
+    "fa": "بانک، پست و خدمات",
+    "en": "Services"
+  },
   "goals": [
     "در بانک، اداره‌ی پست و فروشگاه کارم را راه بیندازم",
     "یک جنس را عوض کنم و مؤدبانه از یک مشکل شکایت کنم",
     "با lequel و celui بین چند چیز انتخاب کنم و با je voudrais و pourriez-vous مؤدبانه درخواست کنم"
   ],
   "vocab": [
-    {"fr": "le compte", "fa": "حساب (بانکی)", "en": "account", "pos": "n", "g": "m", "ex": {"fr": "Je voudrais ouvrir un compte, s'il vous plaît.", "fa": "می‌خواهم یک حساب باز کنم، لطفاً."}, "note": "p خوانده نمی‌شود: «کُنت» با صدای تودماغی."},
-    {"fr": "la carte de débit", "fa": "کارت بانکی (کارت دبیت)", "en": "debit card", "pos": "n", "g": "f", "ex": {"fr": "Je paie avec ma carte de débit.", "fa": "با کارت بانکی‌ام پرداخت می‌کنم."}},
-    {"fr": "retirer", "fa": "برداشت کردن (پول)", "en": "to withdraw", "pos": "v", "ex": {"fr": "Je vais retirer cent dollars.", "fa": "می‌خواهم صد دلار برداشت کنم."}},
-    {"fr": "déposer", "fa": "واریز کردن؛ گذاشتن", "en": "to deposit", "pos": "v", "ex": {"fr": "J'ai déposé mon chèque à la banque.", "fa": "چکم را به بانک واریز کردم."}},
-    {"fr": "le guichet automatique", "fa": "دستگاه خودپرداز", "en": "ATM", "pos": "n", "g": "m", "ex": {"fr": "Il y a un guichet automatique au dépanneur.", "fa": "در سوپرمارکت محله یک خودپرداز هست."}, "note": "در کانادا این را می‌گویند؛ در فرانسه le distributeur."},
-    {"fr": "les frais", "fa": "هزینه؛ کارمزد", "en": "fees", "pos": "n", "g": "m", "ex": {"fr": "Il y a des frais de deux dollars.", "fa": "دو دلار کارمزد دارد."}, "note": "همیشه جمع است. با frais به معنی «تازه؛ خنک» اشتباه نگیر."},
-    {"fr": "le bureau de poste", "fa": "اداره‌ی پست", "en": "post office", "pos": "n", "g": "m", "ex": {"fr": "Le bureau de poste ferme à dix-sept heures.", "fa": "اداره‌ی پست ساعت هفده می‌بندد."}},
-    {"fr": "le colis", "fa": "بسته‌ی پستی", "en": "parcel", "pos": "n", "g": "m", "ex": {"fr": "J'ai reçu un colis de ma mère.", "fa": "یک بسته از مادرم به دستم رسید."}, "note": "s آخر خوانده نمی‌شود: «کُلی»."},
-    {"fr": "le timbre", "fa": "تمبر", "en": "stamp", "pos": "n", "g": "m", "ex": {"fr": "Je voudrais dix timbres pour le Canada.", "fa": "ده تا تمبر برای داخل کانادا می‌خواهم."}, "note": "«تمبر» فارسی از همین کلمه است؛ im اینجا صدای تودماغی دارد."},
-    {"fr": "envoyer", "fa": "فرستادن", "en": "to send", "pos": "v", "ex": {"fr": "J'envoie une lettre à mes parents.", "fa": "برای پدر و مادرم نامه می‌فرستم."}, "note": "آینده‌اش بی‌قاعده است: j'enverrai."},
-    {"fr": "recevoir", "fa": "دریافت کردن؛ گرفتن", "en": "to receive", "pos": "v", "ex": {"fr": "Vous recevrez votre carte dans cinq jours.", "fa": "کارتتان را پنج روز دیگر دریافت می‌کنید."}, "note": "اسم مفعول: reçu (j'ai reçu)."},
-    {"fr": "le forfait", "fa": "طرح؛ بسته (تلفن، اینترنت)", "en": "plan (phone)", "pos": "n", "g": "m", "ex": {"fr": "Mon forfait coûte quarante dollars par mois.", "fa": "طرح تلفن من ماهی چهل دلار است."}},
-    {"fr": "la facture", "fa": "قبض؛ صورت‌حساب", "en": "bill; invoice", "pos": "n", "g": "f", "ex": {"fr": "Je n'ai pas encore payé ma facture.", "fa": "هنوز قبضم را پرداخت نکرده‌ام."}, "note": "همان «فاکتور» فارسی است، ولی در کانادا به قبض برق و تلفن هم می‌گویند."},
-    {"fr": "échanger", "fa": "عوض کردن؛ تعویض کردن", "en": "to exchange", "pos": "v", "ex": {"fr": "Je voudrais échanger ce pantalon.", "fa": "می‌خواهم این شلوار را عوض کنم."}},
-    {"fr": "essayer", "fa": "امتحان کردن؛ پرو کردن", "en": "to try (on)", "pos": "v", "ex": {"fr": "Est-ce que je peux essayer cette robe ?", "fa": "می‌توانم این پیراهن را پرو کنم؟"}},
-    {"fr": "la cabine d'essayage", "fa": "اتاق پرو", "en": "fitting room", "pos": "n", "g": "f", "ex": {"fr": "Les cabines d'essayage sont à gauche.", "fa": "اتاق‌های پرو سمت چپ هستند."}},
-    {"fr": "serré", "fa": "تنگ", "en": "tight", "pos": "adj", "ex": {"fr": "Ce pantalon est trop serré pour moi.", "fa": "این شلوار برای من زیادی تنگ است."}},
-    {"fr": "large", "fa": "گشاد؛ پهن", "en": "loose; wide", "pos": "adj", "ex": {"fr": "Ce manteau est un peu trop large.", "fa": "این پالتو کمی زیادی گشاد است."}, "note": "دوست دروغین: large یعنی «گشاد / پهن»، نه «بزرگ» (grand)."},
-    {"fr": "la pointure", "fa": "شماره‌ی پا؛ سایز کفش", "en": "shoe size", "pos": "n", "g": "f", "ex": {"fr": "Quelle est votre pointure, madame ?", "fa": "خانم، شماره‌ی پایتان چند است؟"}, "note": "برای لباس la taille، برای کفش la pointure."},
-    {"fr": "le rabais", "fa": "تخفیف", "en": "discount", "pos": "n", "g": "m", "ex": {"fr": "Il y a un rabais de vingt pour cent.", "fa": "بیست درصد تخفیف دارد."}},
-    {"fr": "le reçu", "fa": "رسید", "en": "receipt", "pos": "n", "g": "m", "ex": {"fr": "Gardez votre reçu, s'il vous plaît.", "fa": "لطفاً رسیدتان را نگه دارید."}},
-    {"fr": "le modèle", "fa": "مدل", "en": "model", "pos": "n", "g": "m", "ex": {"fr": "Ce modèle existe aussi en bleu.", "fa": "این مدل رنگ آبی هم دارد."}},
-    {"fr": "le vendeur", "fa": "فروشنده", "en": "salesperson", "pos": "n", "g": "m", "ex": {"fr": "Le vendeur m'a montré trois modèles.", "fa": "فروشنده سه مدل به من نشان داد."}, "note": "مؤنث: la vendeuse."},
-    {"fr": "fonctionner", "fa": "کار کردن (دستگاه)", "en": "to work (device)", "pos": "v", "ex": {"fr": "Mon téléphone ne fonctionne pas bien.", "fa": "تلفنم خوب کار نمی‌کند."}, "note": "برای دستگاه fonctionner یا marcher می‌گوییم، نه travailler."}
+    {
+      "fr": "le compte",
+      "fa": "حساب (بانکی)",
+      "en": "account",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais ouvrir un compte, s'il vous plaît.",
+        "fa": "می‌خواهم یک حساب باز کنم، لطفاً."
+      },
+      "note": "p خوانده نمی‌شود: «کُنت» با صدای تودماغی."
+    },
+    {
+      "fr": "la carte de débit",
+      "fa": "کارت بانکی (کارت دبیت)",
+      "en": "debit card",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je paie avec ma carte de débit.",
+        "fa": "با کارت بانکی‌ام پرداخت می‌کنم."
+      }
+    },
+    {
+      "fr": "retirer",
+      "fa": "برداشت کردن (پول)",
+      "en": "to withdraw",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais retirer cent dollars.",
+        "fa": "می‌خواهم صد دلار برداشت کنم."
+      }
+    },
+    {
+      "fr": "déposer",
+      "fa": "واریز کردن؛ گذاشتن",
+      "en": "to deposit",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai déposé mon chèque à la banque.",
+        "fa": "چکم را به بانک واریز کردم."
+      }
+    },
+    {
+      "fr": "le guichet automatique",
+      "fa": "دستگاه خودپرداز",
+      "en": "ATM",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a un guichet automatique au dépanneur.",
+        "fa": "در سوپرمارکت محله یک خودپرداز هست."
+      },
+      "note": "در کانادا این را می‌گویند؛ در فرانسه le distributeur."
+    },
+    {
+      "fr": "les frais",
+      "fa": "هزینه؛ کارمزد",
+      "en": "fees",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a des frais de deux dollars.",
+        "fa": "دو دلار کارمزد دارد."
+      },
+      "note": "همیشه جمع است. با frais به معنی «تازه؛ خنک» اشتباه نگیر."
+    },
+    {
+      "fr": "le bureau de poste",
+      "fa": "اداره‌ی پست",
+      "en": "post office",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bureau de poste ferme à dix-sept heures.",
+        "fa": "اداره‌ی پست ساعت هفده می‌بندد."
+      }
+    },
+    {
+      "fr": "le colis",
+      "fa": "بسته‌ی پستی",
+      "en": "parcel",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai reçu un colis de ma mère.",
+        "fa": "یک بسته از مادرم به دستم رسید."
+      },
+      "note": "s آخر خوانده نمی‌شود: «کُلی»."
+    },
+    {
+      "fr": "le timbre",
+      "fa": "تمبر",
+      "en": "stamp",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais dix timbres pour le Canada.",
+        "fa": "ده تا تمبر برای داخل کانادا می‌خواهم."
+      },
+      "note": "«تمبر» فارسی از همین کلمه است؛ im اینجا صدای تودماغی دارد."
+    },
+    {
+      "fr": "envoyer",
+      "fa": "فرستادن",
+      "en": "to send",
+      "pos": "v",
+      "ex": {
+        "fr": "J'envoie une lettre à mes parents.",
+        "fa": "برای پدر و مادرم نامه می‌فرستم."
+      },
+      "note": "آینده‌اش بی‌قاعده است: j'enverrai."
+    },
+    {
+      "fr": "recevoir",
+      "fa": "دریافت کردن؛ گرفتن",
+      "en": "to receive",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous recevrez votre carte dans cinq jours.",
+        "fa": "کارتتان را پنج روز دیگر دریافت می‌کنید."
+      },
+      "note": "اسم مفعول: reçu (j'ai reçu)."
+    },
+    {
+      "fr": "le forfait",
+      "fa": "طرح؛ بسته (تلفن، اینترنت)",
+      "en": "plan (phone)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon forfait coûte quarante dollars par mois.",
+        "fa": "طرح تلفن من ماهی چهل دلار است."
+      }
+    },
+    {
+      "fr": "la facture",
+      "fa": "قبض؛ صورت‌حساب",
+      "en": "bill; invoice",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je n'ai pas encore payé ma facture.",
+        "fa": "هنوز قبضم را پرداخت نکرده‌ام."
+      },
+      "note": "همان «فاکتور» فارسی است، ولی در کانادا به قبض برق و تلفن هم می‌گویند."
+    },
+    {
+      "fr": "échanger",
+      "fa": "عوض کردن؛ تعویض کردن",
+      "en": "to exchange",
+      "pos": "v",
+      "ex": {
+        "fr": "Je voudrais échanger ce pantalon.",
+        "fa": "می‌خواهم این شلوار را عوض کنم."
+      }
+    },
+    {
+      "fr": "essayer",
+      "fa": "امتحان کردن؛ پرو کردن",
+      "en": "to try (on)",
+      "pos": "v",
+      "ex": {
+        "fr": "Est-ce que je peux essayer cette robe ?",
+        "fa": "می‌توانم این پیراهن را پرو کنم؟"
+      }
+    },
+    {
+      "fr": "la cabine d'essayage",
+      "fa": "اتاق پرو",
+      "en": "fitting room",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les cabines d'essayage sont à gauche.",
+        "fa": "اتاق‌های پرو سمت چپ هستند."
+      }
+    },
+    {
+      "fr": "serré",
+      "fa": "تنگ",
+      "en": "tight",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce pantalon est trop serré pour moi.",
+        "fa": "این شلوار برای من زیادی تنگ است."
+      }
+    },
+    {
+      "fr": "large",
+      "fa": "گشاد؛ پهن",
+      "en": "loose; wide",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce manteau est un peu trop large.",
+        "fa": "این پالتو کمی زیادی گشاد است."
+      },
+      "note": "دوست دروغین: large یعنی «گشاد / پهن»، نه «بزرگ» (grand)."
+    },
+    {
+      "fr": "la pointure",
+      "fa": "شماره‌ی پا؛ سایز کفش",
+      "en": "shoe size",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est votre pointure, madame ?",
+        "fa": "خانم، شماره‌ی پایتان چند است؟"
+      },
+      "note": "برای لباس la taille، برای کفش la pointure."
+    },
+    {
+      "fr": "le rabais",
+      "fa": "تخفیف",
+      "en": "discount",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a un rabais de vingt pour cent.",
+        "fa": "بیست درصد تخفیف دارد."
+      }
+    },
+    {
+      "fr": "le reçu",
+      "fa": "رسید",
+      "en": "receipt",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Gardez votre reçu, s'il vous plaît.",
+        "fa": "لطفاً رسیدتان را نگه دارید."
+      }
+    },
+    {
+      "fr": "le modèle",
+      "fa": "مدل",
+      "en": "model",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce modèle existe aussi en bleu.",
+        "fa": "این مدل رنگ آبی هم دارد."
+      }
+    },
+    {
+      "fr": "le vendeur",
+      "fa": "فروشنده",
+      "en": "salesperson",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vendeur m'a montré trois modèles.",
+        "fa": "فروشنده سه مدل به من نشان داد."
+      },
+      "note": "مؤنث: la vendeuse."
+    },
+    {
+      "fr": "fonctionner",
+      "fa": "کار کردن (دستگاه)",
+      "en": "to work (device)",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon téléphone ne fonctionne pas bien.",
+        "fa": "تلفنم خوب کار نمی‌کند."
+      },
+      "note": "برای دستگاه fonctionner یا marcher می‌گوییم، نه travailler."
+    }
   ],
   "phrases": [
-    {"fr": "Je voudrais ouvrir un compte.", "fa": "می‌خواهم یک حساب باز کنم.", "en": "I would like to open an account."},
-    {"fr": "Pourriez-vous m'aider, s'il vous plaît ?", "fa": "ممکن است کمکم کنید، لطفاً؟", "en": "Could you help me, please?"},
-    {"fr": "J'aimerais envoyer ce colis en Iran.", "fa": "می‌خواهم این بسته را به ایران بفرستم.", "en": "I would like to send this parcel to Iran."},
-    {"fr": "Est-ce que je peux essayer celui-ci ?", "fa": "می‌توانم این یکی را امتحان کنم؟", "en": "Can I try this one on?"},
-    {"fr": "Lequel préférez-vous, madame ?", "fa": "خانم، کدام‌یکی را ترجیح می‌دهید؟", "en": "Which one do you prefer, madam?"},
-    {"fr": "Je préfère celui de gauche.", "fa": "آن سمت‌چپی را ترجیح می‌دهم.", "en": "I prefer the one on the left."},
-    {"fr": "Auriez-vous une taille plus grande ?", "fa": "سایز بزرگ‌تر دارید؟", "en": "Would you have a bigger size?"},
-    {"fr": "Je voudrais échanger ces chaussures.", "fa": "می‌خواهم این کفش‌ها را عوض کنم.", "en": "I would like to exchange these shoes."},
-    {"fr": "Est-ce que vous pouvez me rembourser ?", "fa": "می‌توانید پولم را پس بدهید؟", "en": "Can you give me a refund?"},
-    {"fr": "Voici mon reçu.", "fa": "این هم رسید من.", "en": "Here is my receipt."},
-    {"fr": "Il y a une erreur sur ma facture.", "fa": "در قبض من یک اشتباه هست.", "en": "There is a mistake on my bill."},
-    {"fr": "Mon téléphone ne fonctionne pas.", "fa": "تلفنم کار نمی‌کند.", "en": "My phone isn't working."}
+    {
+      "fr": "Je voudrais ouvrir un compte.",
+      "fa": "می‌خواهم یک حساب باز کنم.",
+      "en": "I would like to open an account."
+    },
+    {
+      "fr": "Pourriez-vous m'aider, s'il vous plaît ?",
+      "fa": "ممکن است کمکم کنید، لطفاً؟",
+      "en": "Could you help me, please?"
+    },
+    {
+      "fr": "J'aimerais envoyer ce colis en Iran.",
+      "fa": "می‌خواهم این بسته را به ایران بفرستم.",
+      "en": "I would like to send this parcel to Iran."
+    },
+    {
+      "fr": "Est-ce que je peux essayer celui-ci ?",
+      "fa": "می‌توانم این یکی را امتحان کنم؟",
+      "en": "Can I try this one on?"
+    },
+    {
+      "fr": "Lequel préférez-vous, madame ?",
+      "fa": "خانم، کدام‌یکی را ترجیح می‌دهید؟",
+      "en": "Which one do you prefer, madam?"
+    },
+    {
+      "fr": "Je préfère celui de gauche.",
+      "fa": "آن سمت‌چپی را ترجیح می‌دهم.",
+      "en": "I prefer the one on the left."
+    },
+    {
+      "fr": "Auriez-vous une taille plus grande ?",
+      "fa": "سایز بزرگ‌تر دارید؟",
+      "en": "Would you have a bigger size?"
+    },
+    {
+      "fr": "Je voudrais échanger ces chaussures.",
+      "fa": "می‌خواهم این کفش‌ها را عوض کنم.",
+      "en": "I would like to exchange these shoes."
+    },
+    {
+      "fr": "Est-ce que vous pouvez me rembourser ?",
+      "fa": "می‌توانید پولم را پس بدهید؟",
+      "en": "Can you give me a refund?"
+    },
+    {
+      "fr": "Voici mon reçu.",
+      "fa": "این هم رسید من.",
+      "en": "Here is my receipt."
+    },
+    {
+      "fr": "Il y a une erreur sur ma facture.",
+      "fa": "در قبض من یک اشتباه هست.",
+      "en": "There is a mistake on my bill."
+    },
+    {
+      "fr": "Mon téléphone ne fonctionne pas.",
+      "fa": "تلفنم کار نمی‌کند.",
+      "en": "My phone isn't working."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Lequel ? Celui-ci !", "fa": "«کدام‌یکی؟» و «این یکی»: lequel و celui"},
-      "explain": "وقتی اسم چیزی معلوم است و نمی‌خواهیم تکرارش کنیم:\n\n**lequel** = «کدام‌یکی؟». به‌جای quel + اسم می‌آید و با اسم مطابقت می‌کند: Quel forfait ? → **Lequel** ? / Quelle carte ? → **Laquelle** ?\n\n**celui / celle / ceux / celles** = «آن یکی؛ آنی که؛ مالِ …». این کلمه هیچ‌وقت تنها نمی‌آید و همیشه یکی از این سه چیز را دنبالش دارد:\n۱) **-ci / -là**: celui-ci (این یکی)، celui-là (آن یکی)\n۲) **de** + اسم: celui de Sara (مالِ سارا)، celui de gauche (سمت‌چپی)\n۳) **qui / que**: celle qui est en solde (آنی که حراج است)\n\nاشتباه رایج: ترجمه‌ی کلمه‌به‌کلمه‌ی this one انگلیسی (مثل ce un) یا گفتن celui به‌تنهایی. چون فارسی جنس ندارد، قبل از انتخاب بین celui و celle اول جنس اسم را به یاد بیاور.",
+      "title": {
+        "fr": "Lequel ? Celui-ci !",
+        "fa": "«کدام‌یکی؟» و «این یکی»: lequel و celui"
+      },
+      "explain": "**lequel: «کدام‌یکی؟»**\nوقتی چند چیز جلوی ماست و اسمشان معلوم است، برای پرسیدن «کدام‌یکی؟» به‌جای quel + اسم فقط **lequel** می‌گوییم. lequel از le + quel ساخته شده و مثل quel با جنس و تعداد اسم جور می‌شود:\nQuel forfait ? → **Lequel** ? (مذکر مفرد)\nQuelle robe ? → **Laquelle** ? (مؤنث مفرد)\nQuels timbres ? → **Lesquels** ? (مذکر جمع)\nQuelles chaussures ? → **Lesquelles** ? (مؤنث جمع)\nمی‌تواند اول سؤال بیاید (**Laquelle** préférez-vous ?) یا آخر آن (Vous voulez **lequel** ?). اگر فعل بعدش مفرد است (est، coûte)، شکل مفرد لازم است.\n\n**celui، celle، ceux، celles: «آن یکی»**\nبرای جواب دادن، به‌جای تکرار اسم از **celui** (مذکر مفرد)، **celle** (مؤنث مفرد)، **ceux** (مذکر جمع) و **celles** (مؤنث جمع) استفاده می‌کنیم؛ یعنی «این یکی، آن یکی، آنی که، مالِ …». این کلمه هیچ‌وقت تنها نمی‌آید و همیشه یکی از این سه چیز دنبالش است:\n۱) **-ci / -là**: celui-ci (این یکی)، celui-là (آن یکی)، celles-ci (این‌ها)\n۲) **de** + اسم: celle de mon mari (مالِ شوهرم)، celui de gauche (سمت‌چپی)\n۳) **qui / que**: celle qui parle anglais (آنی که انگلیسی حرف می‌زند)\n\n**انتخاب شکل درست**\nشکل را از روی اسمی انتخاب کن که جایش نشسته است: ce manteau ← **celui-là**؛ ma facture ← **celle** de mon mari؛ les timbres ← **ceux-ci**؛ ces chaussures ← **celles-ci**. وقتی بعدش de یا qui / que می‌آید، دیگر -ci یا -là نمی‌گیرد: c'est **celle** de mon mari، نه celle-ci de mon mari. فعل بعد از qui هم با همان اسم جور می‌شود: **celle** qui parle، **celles** qui parlent. یادت باشد که -ci یعنی «این» (نزدیک) و -là یعنی «آن» (دورتر)، هرچند در گفتار روزمره -là برای هر دو زیاد شنیده می‌شود.\n\n**اشتباه‌های رایج**\nاول، ترجمه‌ی کلمه‌به‌کلمه‌ی this one انگلیسی یا «این یکی» فارسی: ce un ✗ ← **celui-ci** ✓. دوم، گفتن celui به‌تنهایی: Je prends celui ✗ ← Je prends **celui-ci** ✓. سوم، فراموش کردن جنس: چون فارسی جنس دستوری ندارد، قبل از انتخاب بین celui و celle، یا بین lequel و laquelle، اول جنس اسم را به یاد بیاور: la robe ← laquelle، celle-ci؛ le modèle ← lequel، celui-ci.",
       "table": [
-        ["le forfait", "lequel ?", "celui-ci / celui-là"],
-        ["la carte", "laquelle ?", "celle-ci / celle-là"],
-        ["les timbres", "lesquels ?", "ceux-ci / ceux-là"],
-        ["les chaussures", "lesquelles ?", "celles-ci / celles-là"]
+        [
+          "le forfait",
+          "lequel ?",
+          "celui-ci / celui-là"
+        ],
+        [
+          "la carte",
+          "laquelle ?",
+          "celle-ci / celle-là"
+        ],
+        [
+          "les timbres",
+          "lesquels ?",
+          "ceux-ci / ceux-là"
+        ],
+        [
+          "les chaussures",
+          "lesquelles ?",
+          "celles-ci / celles-là"
+        ],
+        [
+          "+ de + اسم",
+          "مالِ … / …ِ",
+          "celui de gauche, celle de mon mari"
+        ],
+        [
+          "+ qui / que",
+          "آنی که …",
+          "celle qui parle anglais, ceux que je préfère"
+        ]
       ],
       "examples": [
-        {"fr": "Il y a deux forfaits. Lequel voulez-vous ?", "fa": "دو تا طرح هست. کدام‌یکی را می‌خواهید؟"},
-        {"fr": "Je prends celui à quarante dollars.", "fa": "آن چهل‌دلاری را برمی‌دارم."},
-        {"fr": "Cette robe est jolie, mais je préfère celle-là.", "fa": "این پیراهن قشنگ است، ولی من آن یکی را ترجیح می‌دهم."},
-        {"fr": "Ce n'est pas mon colis, c'est celui de mon frère.", "fa": "این بسته‌ی من نیست، مالِ برادرم است."}
+        {
+          "fr": "Il y a deux forfaits. Lequel voulez-vous ?",
+          "fa": "دو تا طرح هست. کدام‌یکی را می‌خواهید؟"
+        },
+        {
+          "fr": "Je prends celui qui coûte quarante dollars.",
+          "fa": "آنی را برمی‌دارم که چهل دلار است."
+        },
+        {
+          "fr": "Cette robe est jolie, mais je préfère celle-là.",
+          "fa": "این پیراهن قشنگ است، ولی من آن یکی را ترجیح می‌دهم."
+        },
+        {
+          "fr": "Ce n'est pas mon colis, c'est celui de mon frère.",
+          "fa": "این بسته‌ی من نیست، مالِ برادرم است."
+        },
+        {
+          "fr": "Vous voulez quels timbres ? — Ceux-ci, s'il vous plaît.",
+          "fa": "کدام تمبرها را می‌خواهید؟ — این‌ها را، لطفاً."
+        },
+        {
+          "fr": "Ces chaussures sont serrées ; je vais essayer celles-là.",
+          "fa": "این کفش‌ها تنگ‌اند؛ آن‌ها را پرو می‌کنم."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Il y a trois forfaits. ___ est le moins cher ?", "answer": "Lequel", "options": ["Lequel", "Laquelle", "Lesquels", "Lesquelles"], "fa": "سه تا طرح هست. کدام‌یکی ارزان‌تر از همه است؟", "why": "forfait مذکر است و فعل est مفرد، پس lequel."},
-        {"type": "cloze", "fr": "Ces deux robes sont jolies. ___ préférez-vous ?", "answer": "Laquelle", "options": ["Lequel", "Lesquels", "Laquelle"], "fa": "این دو پیراهن قشنگ‌اند. کدام‌یکی را ترجیح می‌دهید؟", "why": "robe مؤنث است → laquelle."},
-        {"type": "cloze", "fr": "Tu veux quelles chaussures ? ___ : les noires.", "answer": "Celles-ci", "options": ["Celui-ci", "Celle-ci", "Ceux-ci", "Celles-ci"], "fa": "کدام کفش‌ها را می‌خواهی؟ این‌ها: مشکی‌ها.", "why": "chaussures مؤنث و جمع است → celles-ci."},
-        {"type": "cloze", "fr": "Ce manteau est trop petit. Est-ce que je peux essayer ___ ?", "answer": "celui-là", "options": ["celle-là", "celui-là", "ceux-là", "celui"], "fa": "این پالتو زیادی کوچک است. می‌توانم آن یکی را پرو کنم؟", "why": "manteau مذکر مفرد است و celui هیچ‌وقت تنها نمی‌آید → celui-là."},
-        {"type": "cloze", "fr": "Ce n'est pas ma facture, c'est ___ de mon mari.", "answer": "celle", "options": ["celui", "celle-ci", "celle", "laquelle"], "fa": "این قبض من نیست، مالِ شوهرم است.", "why": "facture مؤنث است و قبل از de فقط celle می‌آید (بدون ‎-ci)."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je prends celui.", "Je prends ce un.", "Je prends celui-ci."], "answer": 2, "why": "celui تنها نمی‌آید؛ باید ‎-ci، ‎-là، de یا qui/que بعدش باشد."},
-        {"type": "cloze", "fr": "Il y a deux vendeuses. Je cherche ___ qui parle anglais.", "answer": "celle", "options": ["celle", "celui", "celles", "laquelle"], "fa": "دو فروشنده هستند. دنبال آنی می‌گردم که انگلیسی حرف می‌زند.", "why": "vendeuse مؤنث است و فعل parle مفرد → celle qui."},
-        {"type": "choice", "q": "دوستت می‌گوید «Tu as vu mes timbres ?». چطور می‌پرسی «کدام‌ها؟»", "options": ["Lesquelles ?", "Lesquels ?", "Lequel ?"], "answer": 1, "why": "timbres مذکر و جمع است → lesquels."},
-        {"type": "order", "fr": "Je préfère celui de gauche.", "fa": "آن سمت‌چپی را ترجیح می‌دهم."},
-        {"type": "order", "fr": "Laquelle est la moins chère ?", "fa": "کدام‌یکی از همه ارزان‌تر است؟"}
+        {
+          "type": "cloze",
+          "fr": "Il y a trois forfaits. ___ est le moins cher ?",
+          "answer": "Lequel",
+          "options": [
+            "Lequel",
+            "Laquelle",
+            "Lesquels",
+            "Lesquelles"
+          ],
+          "fa": "سه تا طرح هست. کدام‌یکی ارزان‌تر از همه است؟",
+          "why": "forfait مذکر است و فعل est مفرد، پس lequel."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ces deux robes sont jolies. ___ préférez-vous ?",
+          "answer": "Laquelle",
+          "options": [
+            "Lequel",
+            "Lesquels",
+            "Laquelle"
+          ],
+          "fa": "این دو پیراهن قشنگ‌اند. کدام‌یکی را ترجیح می‌دهید؟",
+          "why": "robe مؤنث است → laquelle."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu veux quelles chaussures ? ___ : les noires.",
+          "answer": "Celles-ci",
+          "options": [
+            "Celui-ci",
+            "Celle-ci",
+            "Ceux-ci",
+            "Celles-ci"
+          ],
+          "fa": "کدام کفش‌ها را می‌خواهی؟ این‌ها: مشکی‌ها.",
+          "why": "chaussures مؤنث و جمع است → celles-ci."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce manteau est trop petit. Est-ce que je peux essayer ___ ?",
+          "answer": "celui-là",
+          "options": [
+            "celle-là",
+            "celui-là",
+            "ceux-là",
+            "celui"
+          ],
+          "fa": "این پالتو زیادی کوچک است. می‌توانم آن یکی را پرو کنم؟",
+          "why": "manteau مذکر مفرد است و celui هیچ‌وقت تنها نمی‌آید → celui-là."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce n'est pas ma facture, c'est ___ de mon mari.",
+          "answer": "celle",
+          "options": [
+            "celui",
+            "celle-ci",
+            "celle",
+            "laquelle"
+          ],
+          "fa": "این قبض من نیست، مالِ شوهرم است.",
+          "why": "facture مؤنث است و قبل از de فقط celle می‌آید (بدون -ci)."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je prends celui.",
+            "Je prends ce un.",
+            "Je prends celui-ci."
+          ],
+          "answer": 2,
+          "why": "celui تنها نمی‌آید؛ باید -ci، -là، de یا qui / que بعدش باشد."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a deux vendeuses. Je cherche ___ qui parle anglais.",
+          "answer": "celle",
+          "options": [
+            "celle",
+            "celui",
+            "celles",
+            "laquelle"
+          ],
+          "fa": "دو فروشنده هستند. دنبال آنی می‌گردم که انگلیسی حرف می‌زند.",
+          "why": "vendeuse مؤنث است و فعل parle مفرد → celle qui."
+        },
+        {
+          "type": "choice",
+          "q": "دوستت می‌گوید «Tu as vu mes timbres ?». چطور می‌پرسی «کدام‌ها؟»",
+          "options": [
+            "Lesquelles ?",
+            "Lesquels ?",
+            "Lequel ?"
+          ],
+          "answer": 1,
+          "why": "timbres مذکر و جمع است → lesquels."
+        },
+        {
+          "type": "order",
+          "fr": "Je préfère celui de gauche.",
+          "fa": "آن سمت‌چپی را ترجیح می‌دهم."
+        },
+        {
+          "type": "order",
+          "fr": "Laquelle est la moins chère ?",
+          "fa": "کدام‌یکی از همه ارزان‌تر است؟"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je prends ce un.",
+          "right": "Je prends celui-ci.",
+          "why": "«این یکی» در فرانسه celui-ci یا celle-ci است، نه ترجمه‌ی کلمه‌به‌کلمه."
+        },
+        {
+          "wrong": "Je prends celui.",
+          "right": "Je prends celui-là.",
+          "why": "celui هیچ‌وقت تنها نمی‌آید؛ بعدش -ci، -là، de یا qui / que لازم است."
+        },
+        {
+          "wrong": "C'est celle-ci de mon mari.",
+          "right": "C'est celle de mon mari.",
+          "why": "قبل از de فقط celle می‌آید، بدون -ci یا -là."
+        },
+        {
+          "wrong": "Cette robe ? Lequel ?",
+          "right": "Cette robe ? Laquelle ?",
+          "why": "robe مؤنث است، پس laquelle."
+        }
       ]
     },
     {
-      "title": {"fr": "Le conditionnel de politesse", "fa": "درخواست مؤدبانه: je voudrais، pourriez-vous"},
-      "explain": "در بانک، اداره و فروشگاه، «Je veux» خشک و دستوری به گوش می‌رسد. فرانسوی‌ها فعل را به شکل **conditionnel** می‌برند؛ مثل فارسی که به‌جای «می‌خواهم» می‌گوییم «می‌خواستم بپرسم…» یا «ممکنه…؟».\n\nساختش برایت آشناست: **ریشه‌ی آینده + پایانه‌های imparfait** (‎-ais، ‎-ait، ‎-iez): je voudr**ais**، vous pourr**iez**.\n\nفعلاً فقط همین چند شکل پرکاربرد را حفظ کن (بقیه‌ی کاربردهای conditionnel در B1 می‌آید):\nJe voudrais … / J'aimerais … = می‌خواستم …\nPourriez-vous … ? = ممکن است …؟\nAuriez-vous … ? = احیاناً … دارید؟\nCe serait possible ? = امکانش هست؟\n\nتلفظ: voudrais مثل «وودرِ» با صدای باز /ɛ/. یک s'il vous plaît هم آخر جمله اضافه کن.",
+      "title": {
+        "fr": "Le conditionnel de politesse",
+        "fa": "درخواست مؤدبانه: je voudrais، pourriez-vous"
+      },
+      "explain": "**چرا conditionnel؟**\nدر بانک، اداره‌ی پست و فروشگاه، «Je veux …» خشک و حتی دستوری به گوش می‌رسد. فرانسوی‌ها برای مؤدب بودن فعل را به شکل **conditionnel** می‌برند؛ مثل فارسی که به‌جای «می‌خواهم» می‌گوییم «می‌خواستم …» و به‌جای «می‌توانید؟» می‌پرسیم «ممکن است …؟». Je voudrais را از قبل می‌شناسی؛ حالا می‌بینی از کجا می‌آید و چطور فعل‌های دیگر را هم همین‌طور مؤدب کنی. برای هر درخواستی از یک غریبه، این شکل‌ها بهترین انتخاب‌اند.\n\n**ساختن: ریشه‌ی futur + پایانه‌ی imparfait**\nساختش از دو چیز آشنا است: **ریشه‌ی futur simple** + **پایانه‌های imparfait**: je -ais، tu -ais، il / elle / ce -ait، vous -iez.\nvouloir (voudr-) → je **voudrais**\naimer (aimer-) → j'**aimerais**\npouvoir (pourr-) → tu **pourrais**، vous **pourriez**\navoir (aur-) → vous **auriez**\nêtre (ser-) → ce **serait**\nتلفظ je voudrais و il voudrait یکی است؛ پس در نوشتن، پایانه را از روی فاعل انتخاب کن: je و tu ← -ais؛ il، elle و ce ← -ait؛ vous ← -iez.\n\n**فرمول‌های آماده**\nفعلاً همین چند فرمول پرکاربرد را حفظ کن:\n**Je voudrais** + مصدر یا اسم = می‌خواستم …\n**J'aimerais** + مصدر = مایلم …\n**Pourriez-vous** + مصدر … ? = ممکن است …؟\n**Auriez-vous** + اسم … ? = احیاناً … دارید؟\n**Ce serait possible** de … ? = امکانش هست …؟\nبعد از pourriez-vous فعل دوم مصدر است: Pourriez-vous **répéter** ? ولی بعد از auriez-vous یک اسم می‌آید: Auriez-vous **ce modèle** en noir ? این فرمول‌ها را در ایمیل‌ها و نامه‌های رسمی هم زیاد می‌بینی.\n\n**اشتباه‌های رایج**\nاول، قاطی کردن pourriez و auriez: برای «ممکن است کاری بکنید؟» pourriez-vous + مصدر، برای «… دارید؟» auriez-vous + اسم. دوم، پایانه‌ی اشتباه: tu pourriez ✗ ← tu **pourrais** ✓؛ je voudrait ✗ ← je **voudrais** ✓. سوم، فراموش کردن ادب با غریبه‌ها: با فروشنده و کارمند بانک vous بگو و آخر جمله s'il vous plaît اضافه کن. با دوست می‌توانی بگویی: Tu pourrais m'aider ? این شکل دوستانه ولی مؤدب است؛ pourriez-vous رسمی‌تر است.",
       "table": [
-        ["Je veux …", "Je voudrais …", "می‌خواستم …"],
-        ["J'aime …", "J'aimerais …", "دوست دارم / مایلم …"],
-        ["Vous pouvez … ?", "Pourriez-vous … ?", "ممکن است …؟"],
-        ["Vous avez … ?", "Auriez-vous … ?", "احیاناً … دارید؟"],
-        ["C'est possible ?", "Ce serait possible ?", "امکانش هست؟"]
+        [
+          "Je veux …",
+          "Je voudrais …",
+          "می‌خواستم …"
+        ],
+        [
+          "J'aime …",
+          "J'aimerais …",
+          "مایلم …"
+        ],
+        [
+          "Tu peux … ?",
+          "Tu pourrais … ?",
+          "می‌شود …؟ (با دوست)"
+        ],
+        [
+          "Vous pouvez … ?",
+          "Pourriez-vous … ?",
+          "ممکن است …؟"
+        ],
+        [
+          "Vous avez … ?",
+          "Auriez-vous … ?",
+          "احیاناً … دارید؟"
+        ],
+        [
+          "C'est possible ?",
+          "Ce serait possible ?",
+          "امکانش هست؟"
+        ],
+        [
+          "پایانه‌ها",
+          "je / tu -ais, il / elle / ce -ait, vous -iez"
+        ]
       ],
       "examples": [
-        {"fr": "Je voudrais retirer deux cents dollars.", "fa": "می‌خواستم دویست دلار برداشت کنم."},
-        {"fr": "Pourriez-vous répéter, s'il vous plaît ?", "fa": "ممکن است تکرار کنید، لطفاً؟"},
-        {"fr": "Auriez-vous ce modèle en noir ?", "fa": "این مدل را مشکی دارید؟"},
-        {"fr": "J'aimerais changer de forfait.", "fa": "مایلم طرح تلفنم را عوض کنم."}
+        {
+          "fr": "Je voudrais retirer deux cents dollars.",
+          "fa": "می‌خواستم دویست دلار برداشت کنم."
+        },
+        {
+          "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+          "fa": "ممکن است تکرار کنید، لطفاً؟"
+        },
+        {
+          "fr": "Auriez-vous ce modèle en noir ?",
+          "fa": "احیاناً این مدل را مشکی دارید؟"
+        },
+        {
+          "fr": "J'aimerais changer de forfait.",
+          "fa": "مایلم طرح تلفنم را عوض کنم."
+        },
+        {
+          "fr": "Ce serait possible d'échanger ce pantalon ?",
+          "fa": "امکانش هست این شلوار را عوض کنم؟"
+        },
+        {
+          "fr": "Tu pourrais m'aider avec ce colis ?",
+          "fa": "می‌شود با این بسته کمکم کنی؟"
+        }
       ],
       "drills": [
-        {"type": "choice", "q": "در بانک کدام جمله مؤدبانه‌تر است؟", "options": ["Je veux ouvrir un compte.", "Je voudrais ouvrir un compte."], "answer": 1, "why": "je voudrais شکل مؤدبانه‌ی je veux است."},
-        {"type": "cloze", "fr": "Bonjour madame, je ___ envoyer ce colis à Téhéran.", "answer": "voudrais", "options": ["voudrait", "voudrais", "voudriez"], "fa": "سلام خانم، می‌خواستم این بسته را به تهران بفرستم.", "why": "با je پایانه‌ی ‎-ais می‌آید: je voudrais."},
-        {"type": "cloze", "fr": "___-vous me montrer celui-là, s'il vous plaît ?", "answer": "Pourriez", "options": ["Pourriez", "Pourrais", "Pourrait", "Auriez"], "fa": "ممکن است آن یکی را به من نشان بدهید، لطفاً؟", "why": "با vous → pourriez؛ بعدش مصدر (montrer) می‌آید."},
-        {"type": "cloze", "fr": "___-vous cette robe en bleu ?", "answer": "Auriez", "options": ["Pourriez", "Seriez", "Auriez", "Aurais"], "fa": "این پیراهن را آبی دارید؟", "why": "برای پرسیدن «دارید؟» به شکل مؤدبانه: auriez-vous + اسم."},
-        {"type": "cloze", "fr": "J'___ changer de forfait, c'est possible ?", "answer": "aimerais", "options": ["aimerais", "aimerait", "aimeriez"], "fa": "مایلم طرحم را عوض کنم، امکانش هست؟", "why": "با je (j') → aimerais."},
-        {"type": "choice", "q": "می‌خواهی فروشنده قیمت را تکرار کند. کدام مناسب‌تر است؟", "options": ["Répétez le prix.", "Tu peux répéter le prix ?", "Pourriez-vous répéter le prix, s'il vous plaît ?"], "answer": 2, "why": "با غریبه vous و شکل مؤدبانه‌ی pourriez-vous به کار می‌رود."},
-        {"type": "cloze", "fr": "Ce ___ possible d'échanger ces chaussures ?", "answer": "serait", "options": ["serais", "serait", "seriez", "aurait"], "fa": "امکانش هست این کفش‌ها را عوض کنم؟", "why": "با ce (سوم‌شخص مفرد) → serait."},
-        {"type": "choice", "q": "شکل مؤدبانه‌ی «Tu peux m'aider ?» کدام است؟", "options": ["Tu pourrais m'aider ?", "Tu pourriez m'aider ?", "Tu pourrait m'aider ?"], "answer": 0, "why": "با tu پایانه‌ی ‎-ais می‌آید: tu pourrais."},
-        {"type": "order", "fr": "Pourriez-vous m'aider, s'il vous plaît ?", "fa": "ممکن است کمکم کنید، لطفاً؟"},
-        {"type": "order", "fr": "Je voudrais échanger ce pantalon.", "fa": "می‌خواهم این شلوار را عوض کنم."}
+        {
+          "type": "choice",
+          "q": "در بانک کدام جمله مؤدبانه‌تر است؟",
+          "options": [
+            "Je veux ouvrir un compte.",
+            "Je voudrais ouvrir un compte."
+          ],
+          "answer": 1,
+          "why": "je voudrais شکل مؤدبانه‌ی je veux است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Bonjour madame, je ___ envoyer ce colis à Téhéran.",
+          "answer": "voudrais",
+          "options": [
+            "voudrait",
+            "voudrais",
+            "voudriez"
+          ],
+          "fa": "سلام خانم، می‌خواستم این بسته را به تهران بفرستم.",
+          "why": "با je پایانه‌ی -ais می‌آید: je voudrais."
+        },
+        {
+          "type": "cloze",
+          "fr": "___-vous me montrer celui-là, s'il vous plaît ?",
+          "answer": "Pourriez",
+          "options": [
+            "Pourriez",
+            "Pourrais",
+            "Pourrait",
+            "Auriez"
+          ],
+          "fa": "ممکن است آن یکی را به من نشان بدهید، لطفاً؟",
+          "why": "با vous → pourriez؛ بعدش مصدر (montrer) می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "___-vous cette robe en bleu ?",
+          "answer": "Auriez",
+          "options": [
+            "Pourriez",
+            "Seriez",
+            "Auriez",
+            "Aurais"
+          ],
+          "fa": "این پیراهن را آبی دارید؟",
+          "why": "برای پرسیدن مؤدبانه‌ی «… دارید؟»: auriez-vous + اسم."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'___ changer de forfait, c'est possible ?",
+          "answer": "aimerais",
+          "options": [
+            "aimerais",
+            "aimerait",
+            "aimeriez"
+          ],
+          "fa": "مایلم طرحم را عوض کنم، امکانش هست؟",
+          "why": "با je (j') → aimerais."
+        },
+        {
+          "type": "choice",
+          "q": "می‌خواهی فروشنده قیمت را تکرار کند. کدام مناسب‌تر است؟",
+          "options": [
+            "Répétez le prix.",
+            "Tu peux répéter le prix ?",
+            "Pourriez-vous répéter le prix, s'il vous plaît ?"
+          ],
+          "answer": 2,
+          "why": "با غریبه vous و شکل مؤدبانه‌ی pourriez-vous به کار می‌رود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce ___ possible d'échanger ces chaussures ?",
+          "answer": "serait",
+          "options": [
+            "serais",
+            "serait",
+            "seriez",
+            "aurait"
+          ],
+          "fa": "امکانش هست این کفش‌ها را عوض کنم؟",
+          "why": "با ce (سوم‌شخص مفرد) → serait."
+        },
+        {
+          "type": "choice",
+          "q": "شکل مؤدبانه‌ی «Tu peux m'aider ?» کدام است؟",
+          "options": [
+            "Tu pourrais m'aider ?",
+            "Tu pourriez m'aider ?",
+            "Tu pourrait m'aider ?"
+          ],
+          "answer": 0,
+          "why": "با tu پایانه‌ی -ais می‌آید: tu pourrais."
+        },
+        {
+          "type": "order",
+          "fr": "Pourriez-vous m'aider, s'il vous plaît ?",
+          "fa": "ممکن است کمکم کنید، لطفاً؟"
+        },
+        {
+          "type": "order",
+          "fr": "Je voudrais échanger ce pantalon.",
+          "fa": "می‌خواهم این شلوار را عوض کنم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je veux ouvrir un compte.",
+          "right": "Je voudrais ouvrir un compte.",
+          "why": "در بانک و فروشگاه je veux خشک و دستوری است؛ je voudrais مؤدبانه است."
+        },
+        {
+          "wrong": "Tu pourriez m'aider ?",
+          "right": "Tu pourrais m'aider ?",
+          "why": "با tu پایانه‌ی -ais می‌آید؛ -iez فقط برای vous است."
+        },
+        {
+          "wrong": "Pourriez-vous ce modèle en noir ?",
+          "right": "Auriez-vous ce modèle en noir ?",
+          "why": "برای «… دارید؟» auriez-vous + اسم لازم است؛ pourriez-vous مصدر می‌خواهد."
+        },
+        {
+          "wrong": "Je voudrait envoyer ce colis.",
+          "right": "Je voudrais envoyer ce colis.",
+          "why": "با je پایانه‌ی -ais می‌آید، نه -ait."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Un échange au magasin", "fa": "تعویض در فروشگاه"},
+    "title": {
+      "fr": "Un échange au magasin",
+      "fa": "تعویض در فروشگاه"
+    },
     "context": "سارا هفته‌ی پیش یک جفت چکمه (des bottes) خریده، ولی برایش تنگ است. او با رسید به فروشگاه برمی‌گردد.",
     "lines": [
-      {"s": "A", "name": "Sara", "fr": "Bonjour monsieur. J'ai acheté ces bottes samedi, mais elles sont trop serrées. Je voudrais les échanger.", "fa": "سلام آقا. این چکمه‌ها را شنبه خریدم، ولی زیادی تنگ‌اند. می‌خواهم عوضشان کنم."},
-      {"s": "B", "name": "Le vendeur", "fr": "Bien sûr, madame. Auriez-vous votre reçu ?", "fa": "حتماً خانم. رسیدتان را دارید؟"},
-      {"s": "A", "name": "Sara", "fr": "Oui, le voici. Est-ce que vous avez la pointure trente-neuf ?", "fa": "بله، بفرمایید. شماره‌ی سی‌ونه دارید؟"},
-      {"s": "B", "name": "Le vendeur", "fr": "Dans ce modèle, non, désolé. Mais j'ai deux autres modèles en trente-neuf. Lequel préférez-vous : celui-ci ou celui-là ?", "fa": "از این مدل نه، متأسفم. ولی دو مدل دیگر شماره‌ی سی‌ونه دارم. کدام را ترجیح می‌دهید: این یکی یا آن یکی؟"},
-      {"s": "A", "name": "Sara", "fr": "Celui de droite est très joli. Pourriez-vous me dire le prix ?", "fa": "آن سمت‌راستی خیلی قشنگ است. ممکن است قیمتش را بگویید؟"},
-      {"s": "B", "name": "Le vendeur", "fr": "Cent dix dollars. Vos bottes ont coûté quatre-vingt-dix dollars. Il faut payer vingt dollars de plus.", "fa": "صد و ده دلار. چکمه‌های شما نود دلار بود. باید بیست دلار اضافه بپردازید."},
-      {"s": "A", "name": "Sara", "fr": "D'accord. J'aimerais les essayer.", "fa": "باشد. می‌خواهم امتحانشان کنم."},
-      {"s": "B", "name": "Le vendeur", "fr": "Voilà, madame. La pointure, ça va ?", "fa": "بفرمایید خانم. شماره‌اش خوب است؟"},
-      {"s": "A", "name": "Sara", "fr": "Oui, celles-ci sont parfaites. Je les prends. Je peux payer par carte de débit ?", "fa": "بله، این‌ها عالی‌اند. برمی‌دارمشان. می‌توانم با کارت بانکی پرداخت کنم؟"},
-      {"s": "B", "name": "Le vendeur", "fr": "Oui, bien sûr. Et gardez bien votre nouveau reçu !", "fa": "بله، حتماً. و رسید جدیدتان را خوب نگه دارید!"}
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Bonjour monsieur. J'ai acheté ces bottes samedi, mais elles sont trop serrées. Je voudrais les échanger.",
+        "fa": "سلام آقا. این چکمه‌ها را شنبه خریدم، ولی زیادی تنگ‌اند. می‌خواهم عوضشان کنم."
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Bien sûr, madame. Auriez-vous votre reçu ?",
+        "fa": "حتماً خانم. رسیدتان را دارید؟"
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Oui, le voici. Est-ce que vous avez la pointure trente-neuf ?",
+        "fa": "بله، بفرمایید. شماره‌ی سی‌ونه دارید؟"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Dans ce modèle, non, désolé. Mais j'ai deux autres modèles en trente-neuf. Lequel préférez-vous : celui-ci ou celui-là ?",
+        "fa": "از این مدل نه، متأسفم. ولی دو مدل دیگر شماره‌ی سی‌ونه دارم. کدام را ترجیح می‌دهید: این یکی یا آن یکی؟"
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Celui de droite est très joli. Pourriez-vous me dire le prix ?",
+        "fa": "آن سمت‌راستی خیلی قشنگ است. ممکن است قیمتش را بگویید؟"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Cent dix dollars. Vos bottes ont coûté quatre-vingt-dix dollars. Il faut payer vingt dollars de plus.",
+        "fa": "صد و ده دلار. چکمه‌های شما نود دلار بود. باید بیست دلار اضافه بپردازید."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "D'accord. J'aimerais les essayer.",
+        "fa": "باشد. می‌خواهم امتحانشان کنم."
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Voilà, madame. La pointure, ça va ?",
+        "fa": "بفرمایید خانم. شماره‌اش خوب است؟"
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "fr": "Oui, celles-ci sont parfaites. Je les prends. Je peux payer par carte de débit ?",
+        "fa": "بله، این‌ها عالی‌اند. برمی‌دارمشان. می‌توانم با کارت بانکی پرداخت کنم؟"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Oui, bien sûr. Et gardez bien votre nouveau reçu !",
+        "fa": "بله، حتماً. و رسید جدیدتان را خوب نگه دارید!"
+      }
     ],
     "questions": [
-      {"q": "چرا سارا به فروشگاه برگشته است؟", "options": ["چکمه‌ها برایش تنگ‌اند", "چکمه‌ها خراب شده‌اند", "رنگ چکمه‌ها را دوست ندارد"], "answer": 0, "why": "می‌گوید: «elles sont trop serrées. Je voudrais les échanger»."},
-      {"q": "فروشنده اول از سارا چه می‌خواهد؟", "options": ["کارت بانکی", "شماره‌ی تلفن", "رسید خرید"], "answer": 2, "why": "می‌پرسد: «Auriez-vous votre reçu ?»."},
-      {"q": "سارا برای چکمه‌های جدید چقدر باید اضافه بپردازد؟", "options": ["نود دلار", "بیست دلار", "صد و ده دلار"], "answer": 1, "why": "«Il faut payer vingt dollars de plus». ۱۱۰ دلار قیمت مدل جدید و ۹۰ دلار قیمت چکمه‌های قبلی است."},
-      {"q": "سارا چطور پرداخت می‌کند؟", "options": ["نقد", "با کارت بانکی", "با چک"], "answer": 1, "why": "می‌پرسد «Je peux payer par carte de débit ?» و فروشنده می‌گوید «Oui, bien sûr»."}
+      {
+        "q": "چرا سارا به فروشگاه برگشته است؟",
+        "options": [
+          "چکمه‌ها برایش تنگ‌اند",
+          "چکمه‌ها خراب شده‌اند",
+          "رنگ چکمه‌ها را دوست ندارد"
+        ],
+        "answer": 0,
+        "why": "می‌گوید: «elles sont trop serrées. Je voudrais les échanger»."
+      },
+      {
+        "q": "فروشنده اول از سارا چه می‌خواهد؟",
+        "options": [
+          "کارت بانکی",
+          "شماره‌ی تلفن",
+          "رسید خرید"
+        ],
+        "answer": 2,
+        "why": "می‌پرسد: «Auriez-vous votre reçu ?»."
+      },
+      {
+        "q": "سارا برای چکمه‌های جدید چقدر باید اضافه بپردازد؟",
+        "options": [
+          "نود دلار",
+          "بیست دلار",
+          "صد و ده دلار"
+        ],
+        "answer": 1,
+        "why": "«Il faut payer vingt dollars de plus». ۱۱۰ دلار قیمت مدل جدید و ۹۰ دلار قیمت چکمه‌های قبلی است."
+      },
+      {
+        "q": "سارا چطور پرداخت می‌کند؟",
+        "options": [
+          "نقد",
+          "با کارت بانکی",
+          "با چک"
+        ],
+        "answer": 1,
+        "why": "می‌پرسد «Je peux payer par carte de débit ?» و فروشنده می‌گوید «Oui, bien sûr»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Deux forfaits de téléphone", "fa": "دو طرح تلفن همراه"},
+    "title": {
+      "fr": "Deux forfaits de téléphone",
+      "fa": "دو طرح تلفن همراه"
+    },
     "kind": "annonce",
     "fr": "MOBILE BORÉAL : nos forfaits de l'automne\n\nForfait Essentiel : 35 $ par mois. Appels illimités au Canada et 10 Go de données.\nForfait Plus : 50 $ par mois. Appels illimités au Canada et aux États-Unis, 40 Go de données et 100 minutes d'appels vers les autres pays.\n\nLequel choisir ? Celui à 35 $ est parfait pour les petits budgets. Celui à 50 $ est idéal pour les personnes qui appellent souvent leur famille à l'étranger.\n\nNouveau client ? Le premier mois est gratuit ! Apportez une pièce d'identité avec photo.\n\nDes questions ? Passez nous voir en boutique : nos conseillers vous aideront avec plaisir.",
     "fa": "موبایل بورئال: طرح‌های پاییزی ما\n\nطرح Essentiel: ماهی ۳۵ دلار. تماس نامحدود در کانادا و ۱۰ گیگ اینترنت.\nطرح Plus: ماهی ۵۰ دلار. تماس نامحدود در کانادا و آمریکا، ۴۰ گیگ اینترنت و ۱۰۰ دقیقه تماس با کشورهای دیگر.\n\nکدام را انتخاب کنیم؟ طرح ۳۵ دلاری برای بودجه‌های کم عالی است. طرح ۵۰ دلاری برای کسانی ایدئال است که زیاد به خانواده‌شان در خارج زنگ می‌زنند.\n\nمشتری جدید هستید؟ ماه اول رایگان است! یک مدرک شناسایی عکس‌دار همراه بیاورید.\n\nسؤالی دارید؟ به فروشگاه ما سر بزنید: مشاوران ما با کمال میل کمکتان می‌کنند.",
     "questions": [
-      {"q": "سارا می‌خواهد مرتب به مادرش در ایران زنگ بزند. کدام طرح دقیقه‌ی تماس با کشورهای دیگر دارد؟", "options": ["طرح Essentiel", "طرح Plus", "هر دو طرح"], "answer": 1, "why": "فقط Forfait Plus «100 minutes d'appels vers les autres pays» دارد."},
-      {"q": "طرح ۳۵ دلاری برای چه کسانی پیشنهاد شده است؟", "options": ["کسانی که بودجه‌ی کمی دارند", "کسانی که زیاد به خارج زنگ می‌زنند", "کسانی که زیاد به آمریکا سفر می‌کنند"], "answer": 0, "why": "در متن آمده است: «Celui à 35 $ est parfait pour les petits budgets»."},
-      {"q": "مشتری جدید چه امتیازی دارد؟", "options": ["۱۰ گیگ اینترنت اضافه", "یک گوشی رایگان", "ماه اول رایگان"], "answer": 2, "why": "در متن آمده است: «Nouveau client ? Le premier mois est gratuit !»."},
-      {"q": "برای ثبت‌نام چه چیزی باید همراه داشته باشی؟", "options": ["آخرین قبض تلفن", "مدرک شناسایی عکس‌دار", "کارت بانکی"], "answer": 1, "why": "در متن آمده است: «Apportez une pièce d'identité avec photo»."}
+      {
+        "q": "سارا می‌خواهد مرتب به مادرش در ایران زنگ بزند. کدام طرح دقیقه‌ی تماس با کشورهای دیگر دارد؟",
+        "options": [
+          "طرح Essentiel",
+          "طرح Plus",
+          "هر دو طرح"
+        ],
+        "answer": 1,
+        "why": "فقط Forfait Plus «100 minutes d'appels vers les autres pays» دارد."
+      },
+      {
+        "q": "طرح ۳۵ دلاری برای چه کسانی پیشنهاد شده است؟",
+        "options": [
+          "کسانی که بودجه‌ی کمی دارند",
+          "کسانی که زیاد به خارج زنگ می‌زنند",
+          "کسانی که زیاد به آمریکا سفر می‌کنند"
+        ],
+        "answer": 0,
+        "why": "در متن آمده است: «Celui à 35 $ est parfait pour les petits budgets»."
+      },
+      {
+        "q": "مشتری جدید چه امتیازی دارد؟",
+        "options": [
+          "۱۰ گیگ اینترنت اضافه",
+          "یک گوشی رایگان",
+          "ماه اول رایگان"
+        ],
+        "answer": 2,
+        "why": "در متن آمده است: «Nouveau client ? Le premier mois est gratuit !»."
+      },
+      {
+        "q": "برای ثبت‌نام چه چیزی باید همراه داشته باشی؟",
+        "options": [
+          "آخرین قبض تلفن",
+          "مدرک شناسایی عکس‌دار",
+          "کارت بانکی"
+        ],
+        "answer": 1,
+        "why": "در متن آمده است: «Apportez une pièce d'identité avec photo»."
+      }
     ]
   },
   "pron": {
     "title": "صداهای ش، ژ، س، ز و آهنگ مؤدبانه",
     "explain": "این چهار صدا در فارسی هم هست؛ مشکل فقط در خواندن املاست:\n**ch** = «ش» (نه «چ»): chaussures، chèque.\n**j** و **g** قبل از e و i = «ژ» (نه «ج»): je، changer، échange.\n**s** اول کلمه، **ss**، **ç** و **c** قبل از e و i = «س»: service، reçu، adresse.\n**z** و **s** بین دو حرف صدادار = «ز»: zéro، cuisine، je voudrais essayer.\n\nآهنگ مؤدبانه: در درخواست، صدا نرم و کمی کشیده است و در آخر جمله کمی **بالا** می‌رود. اگر جمله را محکم و با صدای پایین تمام کنی، حتی je voudrais هم مثل دستور شنیده می‌شود.",
     "examples": [
-      {"fr": "Je cherche des chaussures.", "fa": "«ژُ شِرش دِ شوسور» — ch همیشه «ش»"},
-      {"fr": "J'ai changé de forfait.", "fa": "«ژِ شانژه» — j و g(e) هر دو «ژ»"},
-      {"fr": "Voici mon reçu et mon adresse.", "fa": "ç و ss هر دو «س»: «رُسو»، «اَدرِس»"},
-      {"fr": "Excusez-moi, pourriez-vous m'aider ?", "fa": "s بین دو حرف صدادار در excusez = «ز»؛ صدا در آخر نرم بالا می‌رود ↗"}
+      {
+        "fr": "Je cherche des chaussures.",
+        "fa": "«ژُ شِرش دِ شوسور» — ch همیشه «ش»"
+      },
+      {
+        "fr": "J'ai changé de forfait.",
+        "fa": "«ژِ شانژه» — j و g(e) هر دو «ژ»"
+      },
+      {
+        "fr": "Voici mon reçu et mon adresse.",
+        "fa": "ç و ss هر دو «س»: «رُسو»، «اَدرِس»"
+      },
+      {
+        "fr": "Excusez-moi, pourriez-vous m'aider ?",
+        "fa": "s بین دو حرف صدادار در excusez = «ز»؛ صدا در آخر نرم بالا می‌رود ↗"
+      }
     ]
   },
   "writing": {
@@ -166,7 +940,12 @@
   "speaking": {
     "prompt": "در اداره‌ی پست هستی. مؤدبانه بگو می‌خواهی یک بسته به ایران بفرستی، قیمت را بپرس، بپرس چند روزه می‌رسد و چند تمبر هم بخواه.",
     "model": "Bonjour madame. Je voudrais envoyer ce colis en Iran. Pourriez-vous me dire le prix, s'il vous plaît ? Il arrivera dans combien de jours ? J'aimerais aussi acheter cinq timbres.",
-    "hints": ["Je voudrais envoyer ...", "Pourriez-vous me dire ... ?", "Il arrivera dans combien de jours ?", "J'aimerais aussi ..."]
+    "hints": [
+      "Je voudrais envoyer ...",
+      "Pourriez-vous me dire ... ?",
+      "Il arrivera dans combien de jours ?",
+      "J'aimerais aussi ..."
+    ]
   },
   "tefTip": "در بخش A آزمون شفاهی TEF Canada با یک غریبه و به شکل رسمی حرف می‌زنی. اگر به‌جای Je veux و Vous pouvez بگویی Je voudrais و Pourriez-vous، از همان جمله‌ی اول نشان می‌دهی که لحن رسمی را بلدی."
 }

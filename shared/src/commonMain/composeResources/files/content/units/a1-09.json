@@ -3,165 +3,978 @@
   "level": "A1",
   "order": 9,
   "emoji": "🛒",
-  "title": {"fr": "Les courses", "fa": "خرید کردن", "en": "Shopping"},
+  "title": {
+    "fr": "Les courses",
+    "fa": "خرید کردن",
+    "en": "Shopping"
+  },
   "goals": [
     "در بقالی و بازار خرید کنم و مقدار را بگویم (یک کیلو، یک بطری، کمی، خیلی)",
     "با ce، cet، cette و ces به چیزها اشاره کنم",
     "قیمت، رنگ و سایز لباس را بپرسم"
   ],
   "vocab": [
-    {"fr": "l'épicerie", "fa": "بقالی؛ خواربارفروشی", "en": "grocery store", "pos": "n", "g": "f", "ex": {"fr": "Je fais les courses à l'épicerie.", "fa": "من از بقالی خرید می‌کنم."}, "note": "در کبک به سوپرمارکت هم l'épicerie می‌گویند. مغازه‌ی کوچک محله که تا دیروقت باز است le dépanneur نام دارد."},
-    {"fr": "le marché", "fa": "بازار (میوه و تره‌بار)", "en": "market", "pos": "n", "g": "m", "ex": {"fr": "Le samedi, nous allons au marché.", "fa": "شنبه‌ها به بازار می‌رویم."}, "note": "معروف‌ترین بازار مونترآل le marché Jean-Talon است. bon marché یعنی «ارزان»."},
-    {"fr": "le prix", "fa": "قیمت", "en": "price", "pos": "n", "g": "m", "ex": {"fr": "Quel est le prix de ce manteau ?", "fa": "قیمت این پالتو چند است؟"}, "note": "x خوانده نمی‌شود: «پری». جمعش هم همین است: les prix."},
-    {"fr": "la caisse", "fa": "صندوق (مغازه)", "en": "checkout; cash register", "pos": "n", "g": "f", "ex": {"fr": "Vous payez à la caisse, madame.", "fa": "خانم، پای صندوق پرداخت می‌کنید."}},
-    {"fr": "cher", "fa": "گران", "en": "expensive", "pos": "adj", "ex": {"fr": "Cette robe est trop chère pour moi.", "fa": "این پیراهن برای من خیلی گران است."}, "note": "مؤنث: chère (تلفظ یکی است). «ارزان» = pas cher یا bon marché."},
-    {"fr": "combien", "fa": "چقدر؛ چند", "en": "how much; how many", "pos": "adv", "ex": {"fr": "Ça coûte combien, s'il vous plaît ?", "fa": "ببخشید، قیمتش چند است؟"}, "note": "برای قیمت تنها می‌آید؛ برای تعداد و مقدار: combien de + اسم."},
-    {"fr": "acheter", "fa": "خریدن", "en": "to buy", "pos": "v", "ex": {"fr": "J'achète du pain et du lait.", "fa": "نان و شیر می‌خرم."}, "note": "در صرف، e اکسان می‌گیرد: j'achète, tu achètes, il achète, ils achètent؛ ولی nous achetons, vous achetez."},
-    {"fr": "coûter", "fa": "قیمت داشتن؛ ارزیدن", "en": "to cost", "pos": "v", "ex": {"fr": "Ces chaussures coûtent cent dollars.", "fa": "این کفش‌ها صد دلار قیمت دارند."}, "note": "معمولاً فقط با il / elle / ça و ils / elles می‌آید: ça coûte، ils coûtent."},
-    {"fr": "le kilo", "fa": "کیلو", "en": "kilo", "pos": "n", "g": "m", "ex": {"fr": "Un kilo de tomates, s'il vous plaît.", "fa": "یک کیلو گوجه‌فرنگی، لطفاً."}, "note": "در کانادا روی برچسب قیمت‌ها la livre (پوند، حدود ۴۵۰ گرم) را هم می‌بینی."},
-    {"fr": "le litre", "fa": "لیتر", "en": "litre", "pos": "n", "g": "m", "ex": {"fr": "J'achète deux litres de lait.", "fa": "دو لیتر شیر می‌خرم."}},
-    {"fr": "la bouteille", "fa": "بطری", "en": "bottle", "pos": "n", "g": "f", "ex": {"fr": "Une bouteille d'eau, s'il vous plaît.", "fa": "یک بطری آب، لطفاً."}, "note": "ill بعد از ei مثل «ی» خوانده می‌شود: «بوتِی»."},
-    {"fr": "le paquet", "fa": "بسته", "en": "packet; pack", "pos": "n", "g": "m", "ex": {"fr": "Elle achète un paquet de riz.", "fa": "او یک بسته برنج می‌خرد."}, "note": "t خوانده نمی‌شود: «پاکه»."},
-    {"fr": "beaucoup de", "fa": "خیلی (+ اسم)؛ مقدار زیادی", "en": "a lot of; many", "pos": "expr", "ex": {"fr": "Il y a beaucoup de clients au marché.", "fa": "در بازار مشتری زیاد است."}, "note": "همیشه de، حتی با اسم جمع: beaucoup de fruits، نه beaucoup des fruits."},
-    {"fr": "un peu de", "fa": "کمی (+ اسم)؛ یک‌کم", "en": "a little (of)", "pos": "expr", "ex": {"fr": "Je prends un peu de lait dans mon thé.", "fa": "در چایم کمی شیر می‌ریزم."}, "note": "فقط برای چیزهای نشمردنی: un peu de sucre. برای شمردنی‌ها: quelques pommes (چند سیب)."},
-    {"fr": "le vêtement", "fa": "لباس", "en": "garment; clothes", "pos": "n", "g": "m", "ex": {"fr": "J'achète des vêtements pour l'hiver.", "fa": "برای زمستان لباس می‌خرم."}, "note": "معمولاً جمع می‌آید: les vêtements = لباس‌ها."},
-    {"fr": "le manteau", "fa": "پالتو؛ کاپشن", "en": "coat", "pos": "n", "g": "m", "ex": {"fr": "Ce manteau noir est très beau.", "fa": "این پالتوی مشکی خیلی قشنگ است."}, "note": "«مانتو»ی فارسی از همین کلمه آمده، ولی در فرانسه یعنی پالتو یا کاپشن زمستانی. جمع: les manteaux."},
-    {"fr": "le pantalon", "fa": "شلوار", "en": "trousers; pants", "pos": "n", "g": "m", "ex": {"fr": "Ce pantalon est trop petit pour moi.", "fa": "این شلوار برای من خیلی کوچک است."}, "note": "مفرد است: un pantalon = یک شلوار."},
-    {"fr": "la robe", "fa": "پیراهن زنانه", "en": "dress", "pos": "n", "g": "f", "ex": {"fr": "Elle achète cette robe rouge.", "fa": "او این پیراهن قرمز را می‌خرد."}},
-    {"fr": "les chaussures", "fa": "کفش", "en": "shoes", "pos": "n", "g": "f", "ex": {"fr": "Ces chaussures sont trop petites.", "fa": "این کفش‌ها خیلی کوچک‌اند."}, "note": "مفرد: une chaussure (یک لنگه کفش). برای زمستان: les bottes (چکمه، پوتین)."},
-    {"fr": "la taille", "fa": "سایز؛ اندازه‌ی لباس", "en": "size", "pos": "n", "g": "f", "ex": {"fr": "Ce n'est pas ma taille.", "fa": "این سایز من نیست."}, "note": "تلفظ: «تای». برای کفش می‌گویند la pointure."},
-    {"fr": "rouge", "fa": "قرمز", "en": "red", "pos": "adj", "ex": {"fr": "J'adore les pommes rouges.", "fa": "من عاشق سیب قرمزم."}, "note": "مذکر و مؤنث یکی است. رنگ همیشه بعد از اسم می‌آید، مثل فارسی: une robe rouge = پیراهنِ قرمز."},
-    {"fr": "bleu", "fa": "آبی", "en": "blue", "pos": "adj", "ex": {"fr": "Il achète un pantalon bleu.", "fa": "او یک شلوار آبی می‌خرد."}, "note": "مؤنث: bleue؛ تلفظ یکی است."},
-    {"fr": "noir", "fa": "سیاه؛ مشکی", "en": "black", "pos": "adj", "ex": {"fr": "Vous avez ces chaussures en noir ?", "fa": "مشکیِ این کفش‌ها را دارید؟"}, "note": "مؤنث: noire؛ تلفظ یکی است."},
-    {"fr": "blanc", "fa": "سفید", "en": "white", "pos": "adj", "ex": {"fr": "Je voudrais du pain blanc, s'il vous plaît.", "fa": "نان سفید می‌خواستم، لطفاً."}, "note": "c آخر خوانده نمی‌شود. مؤنث بی‌قاعده: blanche («بلانش»)."}
+    {
+      "fr": "l'épicerie",
+      "fa": "بقالی؛ خواربارفروشی",
+      "en": "grocery store",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je fais les courses à l'épicerie.",
+        "fa": "من از بقالی خرید می‌کنم."
+      },
+      "note": "در کبک به سوپرمارکت هم l'épicerie می‌گویند. مغازه‌ی کوچک محله که تا دیروقت باز است le dépanneur نام دارد."
+    },
+    {
+      "fr": "le marché",
+      "fa": "بازار (میوه و تره‌بار)",
+      "en": "market",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le samedi, nous allons au marché.",
+        "fa": "شنبه‌ها به بازار می‌رویم."
+      },
+      "note": "معروف‌ترین بازار مونترآل le marché Jean-Talon است. bon marché یعنی «ارزان»."
+    },
+    {
+      "fr": "le prix",
+      "fa": "قیمت",
+      "en": "price",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quel est le prix de ce manteau ?",
+        "fa": "قیمت این پالتو چند است؟"
+      },
+      "note": "x خوانده نمی‌شود: «پری». جمعش هم همین است: les prix."
+    },
+    {
+      "fr": "la caisse",
+      "fa": "صندوق (مغازه)",
+      "en": "checkout; cash register",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Vous payez à la caisse, madame.",
+        "fa": "خانم، پای صندوق پرداخت می‌کنید."
+      }
+    },
+    {
+      "fr": "cher",
+      "fa": "گران",
+      "en": "expensive",
+      "pos": "adj",
+      "ex": {
+        "fr": "Cette robe est trop chère pour moi.",
+        "fa": "این پیراهن برای من خیلی گران است."
+      },
+      "note": "مؤنث: chère (تلفظ یکی است). «ارزان» = pas cher یا bon marché."
+    },
+    {
+      "fr": "combien",
+      "fa": "چقدر؛ چند",
+      "en": "how much; how many",
+      "pos": "adv",
+      "ex": {
+        "fr": "Ça coûte combien, s'il vous plaît ?",
+        "fa": "ببخشید، قیمتش چند است؟"
+      },
+      "note": "برای قیمت تنها می‌آید؛ برای تعداد و مقدار: combien de + اسم."
+    },
+    {
+      "fr": "acheter",
+      "fa": "خریدن",
+      "en": "to buy",
+      "pos": "v",
+      "ex": {
+        "fr": "J'achète du pain et du lait.",
+        "fa": "نان و شیر می‌خرم."
+      },
+      "note": "در صرف، e اکسان می‌گیرد: j'achète, tu achètes, il achète, ils achètent؛ ولی nous achetons, vous achetez."
+    },
+    {
+      "fr": "coûter",
+      "fa": "قیمت داشتن؛ ارزیدن",
+      "en": "to cost",
+      "pos": "v",
+      "ex": {
+        "fr": "Ces chaussures coûtent cent dollars.",
+        "fa": "این کفش‌ها صد دلار قیمت دارند."
+      },
+      "note": "معمولاً فقط با il / elle / ça و ils / elles می‌آید: ça coûte، ils coûtent."
+    },
+    {
+      "fr": "le kilo",
+      "fa": "کیلو",
+      "en": "kilo",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un kilo de tomates, s'il vous plaît.",
+        "fa": "یک کیلو گوجه‌فرنگی، لطفاً."
+      },
+      "note": "در کانادا روی برچسب قیمت‌ها la livre (پوند، حدود ۴۵۰ گرم) را هم می‌بینی."
+    },
+    {
+      "fr": "le litre",
+      "fa": "لیتر",
+      "en": "litre",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'achète deux litres de lait.",
+        "fa": "دو لیتر شیر می‌خرم."
+      }
+    },
+    {
+      "fr": "la bouteille",
+      "fa": "بطری",
+      "en": "bottle",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Une bouteille d'eau, s'il vous plaît.",
+        "fa": "یک بطری آب، لطفاً."
+      },
+      "note": "ill بعد از ei مثل «ی» خوانده می‌شود: «بوتِی»."
+    },
+    {
+      "fr": "le paquet",
+      "fa": "بسته",
+      "en": "packet; pack",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle achète un paquet de riz.",
+        "fa": "او یک بسته برنج می‌خرد."
+      },
+      "note": "t خوانده نمی‌شود: «پاکه»."
+    },
+    {
+      "fr": "beaucoup de",
+      "fa": "خیلی (+ اسم)؛ مقدار زیادی",
+      "en": "a lot of; many",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il y a beaucoup de clients au marché.",
+        "fa": "در بازار مشتری زیاد است."
+      },
+      "note": "همیشه de، حتی با اسم جمع: beaucoup de fruits، نه beaucoup des fruits."
+    },
+    {
+      "fr": "un peu de",
+      "fa": "کمی (+ اسم)؛ یک‌کم",
+      "en": "a little (of)",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je prends un peu de lait dans mon thé.",
+        "fa": "در چایم کمی شیر می‌ریزم."
+      },
+      "note": "فقط برای چیزهای نشمردنی: un peu de sucre. برای شمردنی‌ها: quelques pommes (چند سیب)."
+    },
+    {
+      "fr": "le vêtement",
+      "fa": "لباس",
+      "en": "garment; clothes",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'achète des vêtements pour l'hiver.",
+        "fa": "برای زمستان لباس می‌خرم."
+      },
+      "note": "معمولاً جمع می‌آید: les vêtements = لباس‌ها."
+    },
+    {
+      "fr": "le manteau",
+      "fa": "پالتو؛ کاپشن",
+      "en": "coat",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce manteau noir est très beau.",
+        "fa": "این پالتوی مشکی خیلی قشنگ است."
+      },
+      "note": "«مانتو»ی فارسی از همین کلمه آمده، ولی در فرانسه یعنی پالتو یا کاپشن زمستانی. جمع: les manteaux."
+    },
+    {
+      "fr": "le pantalon",
+      "fa": "شلوار",
+      "en": "trousers; pants",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce pantalon est trop petit pour moi.",
+        "fa": "این شلوار برای من خیلی کوچک است."
+      },
+      "note": "مفرد است: un pantalon = یک شلوار."
+    },
+    {
+      "fr": "la robe",
+      "fa": "پیراهن زنانه",
+      "en": "dress",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle achète cette robe rouge.",
+        "fa": "او این پیراهن قرمز را می‌خرد."
+      }
+    },
+    {
+      "fr": "les chaussures",
+      "fa": "کفش",
+      "en": "shoes",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ces chaussures sont trop petites.",
+        "fa": "این کفش‌ها خیلی کوچک‌اند."
+      },
+      "note": "مفرد: une chaussure (یک لنگه کفش). برای زمستان: les bottes (چکمه، پوتین)."
+    },
+    {
+      "fr": "la taille",
+      "fa": "سایز؛ اندازه‌ی لباس",
+      "en": "size",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ce n'est pas ma taille.",
+        "fa": "این سایز من نیست."
+      },
+      "note": "تلفظ: «تای». برای کفش می‌گویند la pointure."
+    },
+    {
+      "fr": "rouge",
+      "fa": "قرمز",
+      "en": "red",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'adore les pommes rouges.",
+        "fa": "من عاشق سیب قرمزم."
+      },
+      "note": "مذکر و مؤنث یکی است. رنگ همیشه بعد از اسم می‌آید، مثل فارسی: une robe rouge = پیراهنِ قرمز."
+    },
+    {
+      "fr": "bleu",
+      "fa": "آبی",
+      "en": "blue",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il achète un pantalon bleu.",
+        "fa": "او یک شلوار آبی می‌خرد."
+      },
+      "note": "مؤنث: bleue؛ تلفظ یکی است."
+    },
+    {
+      "fr": "noir",
+      "fa": "سیاه؛ مشکی",
+      "en": "black",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous avez ces chaussures en noir ?",
+        "fa": "مشکیِ این کفش‌ها را دارید؟"
+      },
+      "note": "مؤنث: noire؛ تلفظ یکی است."
+    },
+    {
+      "fr": "blanc",
+      "fa": "سفید",
+      "en": "white",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je voudrais du pain blanc, s'il vous plaît.",
+        "fa": "نان سفید می‌خواستم، لطفاً."
+      },
+      "note": "c آخر خوانده نمی‌شود. مؤنث بی‌قاعده: blanche («بلانش»)."
+    }
   ],
   "phrases": [
-    {"fr": "Ça coûte combien ?", "fa": "قیمتش چند است؟", "en": "How much does it cost?"},
-    {"fr": "Combien coûte ce manteau ?", "fa": "این پالتو چند است؟", "en": "How much is this coat?"},
-    {"fr": "Je voudrais un kilo de pommes.", "fa": "یک کیلو سیب می‌خواستم.", "en": "I would like a kilo of apples."},
-    {"fr": "C'est trop cher pour moi.", "fa": "برای من خیلی گران است.", "en": "It's too expensive for me."},
-    {"fr": "Je cherche un pantalon noir.", "fa": "دنبال یک شلوار مشکی می‌گردم.", "en": "I'm looking for black trousers."},
-    {"fr": "Vous avez cette robe en bleu ?", "fa": "آبیِ این پیراهن را دارید؟", "en": "Do you have this dress in blue?"},
-    {"fr": "Quelle est votre taille ?", "fa": "سایز شما چند است؟", "en": "What is your size?"},
-    {"fr": "Je prends ces chaussures.", "fa": "این کفش‌ها را برمی‌دارم.", "en": "I'll take these shoes."},
-    {"fr": "Et avec ça ?", "fa": "چیز دیگری هم می‌خواهید؟", "en": "Anything else?"},
-    {"fr": "C'est tout, merci.", "fa": "همین، ممنون.", "en": "That's all, thank you."},
-    {"fr": "Vous payez comment ?", "fa": "چطور پرداخت می‌کنید؟", "en": "How are you paying?"},
-    {"fr": "Par carte, s'il vous plaît.", "fa": "با کارت، لطفاً.", "en": "By card, please."}
+    {
+      "fr": "Ça coûte combien ?",
+      "fa": "قیمتش چند است؟",
+      "en": "How much does it cost?"
+    },
+    {
+      "fr": "Combien coûte ce manteau ?",
+      "fa": "این پالتو چند است؟",
+      "en": "How much is this coat?"
+    },
+    {
+      "fr": "Je voudrais un kilo de pommes.",
+      "fa": "یک کیلو سیب می‌خواستم.",
+      "en": "I would like a kilo of apples."
+    },
+    {
+      "fr": "C'est trop cher pour moi.",
+      "fa": "برای من خیلی گران است.",
+      "en": "It's too expensive for me."
+    },
+    {
+      "fr": "Je cherche un pantalon noir.",
+      "fa": "دنبال یک شلوار مشکی می‌گردم.",
+      "en": "I'm looking for black trousers."
+    },
+    {
+      "fr": "Vous avez cette robe en bleu ?",
+      "fa": "آبیِ این پیراهن را دارید؟",
+      "en": "Do you have this dress in blue?"
+    },
+    {
+      "fr": "Quelle est votre taille ?",
+      "fa": "سایز شما چند است؟",
+      "en": "What is your size?"
+    },
+    {
+      "fr": "Je prends ces chaussures.",
+      "fa": "این کفش‌ها را برمی‌دارم.",
+      "en": "I'll take these shoes."
+    },
+    {
+      "fr": "Et avec ça ?",
+      "fa": "چیز دیگری هم می‌خواهید؟",
+      "en": "Anything else?"
+    },
+    {
+      "fr": "C'est tout, merci.",
+      "fa": "همین، ممنون.",
+      "en": "That's all, thank you."
+    },
+    {
+      "fr": "Vous payez comment ?",
+      "fa": "چطور پرداخت می‌کنید؟",
+      "en": "How are you paying?"
+    },
+    {
+      "fr": "Par carte, s'il vous plaît.",
+      "fa": "با کارت، لطفاً.",
+      "en": "By card, please."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "La quantité : un kilo de, beaucoup de, combien de", "fa": "گفتن مقدار: بعد از مقدار فقط de"},
-      "explain": "بعد از هر کلمه‌ای که «مقدار» را نشان می‌دهد فقط **de** می‌آید (جلوی حرف صدادار **d'**)، نه du، de la یا des:\n\nun kilo **de** tomates · une bouteille **d'**eau · beaucoup **de** fruits · un peu **de** lait · trop **de** sucre · assez **de** pain\n\nدر فارسی بعد از عدد و مقدار اسم را جمع نمی‌بندیم (یک کیلو سیب)؛ در فرانسه اسمِ شمردنی جمع می‌ماند: un kilo de pomme**s**، beaucoup d'ami**s**.\n\nبرای پرسیدن تعداد و مقدار: **combien de** + اسم: Combien de pommes ? Combien d'eau ?\nبرای قیمت، combien تنها می‌آید: Ça coûte combien ? / Combien coûte ce pantalon ?\n\nاشتباه رایج: beaucoup des fruits. درستش beaucoup **de** fruits است.",
+      "title": {
+        "fr": "La quantité : un kilo de, beaucoup de, combien de",
+        "fa": "گفتن مقدار: بعد از مقدار فقط de"
+      },
+      "explain": "**گفتن مقدار در خرید**\nدر مغازه و بازار باید بگویی چقدر از چیزی می‌خواهی. برای این کار کلمه‌های مقدار را داری: **un kilo de** (یک کیلو)، **un litre de** (یک لیتر)، **une bouteille de** (یک بطری)، **un paquet de** (یک بسته)، **beaucoup de** (زیاد)، **un peu de** (کمی)، **trop de** (بیش از حد) و **assez de** (به اندازهٔ کافی). چند کلمهٔ تازه هم در مثال‌ها می‌بینی: les tomates (گوجه‌فرنگی)، les pommes (سیب)، les fruits (میوه)، les biscuits (بیسکویت).\n\n**قانون طلایی: بعد از مقدار فقط de**\nبعد از هر کلمه‌ای که مقدار را نشان می‌دهد، فقط **de** می‌آید و جلوی حرف صدادار **d'**؛ هیچ‌وقت du، de la، des یا les نمی‌آید: un kilo de tomates، une bouteille d'eau، beaucoup de fruits، un peu de lait، un paquet de biscuits، assez de pain. نکتهٔ دوم: در فارسی می‌گوییم «یک کیلو سیب» و اسم را جمع نمی‌بندیم، اما در فرانسه اسمِ شمردنی جمع می‌ماند: un kilo de pommes، beaucoup d'amis. اسم‌های شمرده‌نشدنی مثل lait و eau مفرد می‌مانند.\n\n**پرسیدن با combien**\nبرای پرسیدن تعداد یا مقدار بگو **combien de** + اسم: Combien de pommes ? Vous achetez combien de bouteilles ? Combien d'eau ? برای پرسیدن قیمت، combien تنها و با فعل coûter می‌آید: Ça coûte combien ? Combien coûte ce manteau ? برای جمع: Combien coûtent ces chaussures ? acheter مثل se lever است: j'achète، elle achète، ils achètent، اما nous achetons و vous achetez. très (خیلی) فقط قبل از صفت می‌آید (très cher)؛ trop هم قبل از صفت می‌آید (trop cher) و هم با de قبل از اسم (trop de sucre).\n\n**اشتباه رایج فارسی‌زبان‌ها**\nچون در درس قبل du و des را یاد گرفتی، ممکن است بعد از مقدار هم آن‌ها را بیاوری: beaucoup des fruits یا une bouteille de l'eau. هر دو غلط است؛ بعد از مقدار فقط de یا d' بگو. اشتباه دوم، مفرد آوردن اسم شمردنی از روی فارسی است: un kilo de pomme. اشتباه سوم قاطی کردن combien (چقدر، چند) با comment (چطور) است: Comment coûte ce manteau ? غلط است. یادت باشد: قیمت و تعداد همیشه با combien پرسیده می‌شود.",
       "table": [
-        ["un kilo de", "un kilo de pommes", "یک کیلو سیب"],
-        ["une bouteille de", "une bouteille d'eau", "یک بطری آب"],
-        ["un peu de", "un peu de lait", "کمی شیر"],
-        ["beaucoup de", "beaucoup de fruits", "میوه‌ی زیاد"],
-        ["trop de", "trop de sucre", "شکرِ بیش از حد"],
-        ["assez de", "assez de pain", "نان به اندازه‌ی کافی"],
-        ["combien de", "Combien de pommes ?", "چند تا سیب؟"]
+        [
+          "un kilo de",
+          "un kilo de pommes",
+          "یک کیلو سیب"
+        ],
+        [
+          "un litre de",
+          "un litre de lait",
+          "یک لیتر شیر"
+        ],
+        [
+          "une bouteille de",
+          "une bouteille d'eau",
+          "یک بطری آب"
+        ],
+        [
+          "un paquet de",
+          "un paquet de biscuits",
+          "یک بسته بیسکویت"
+        ],
+        [
+          "un peu de",
+          "un peu de lait",
+          "کمی شیر"
+        ],
+        [
+          "beaucoup de",
+          "beaucoup de fruits",
+          "میوهٔ زیاد"
+        ],
+        [
+          "trop de",
+          "trop de sucre",
+          "شکرِ بیش از حد"
+        ],
+        [
+          "assez de",
+          "assez de pain",
+          "نان به اندازهٔ کافی"
+        ],
+        [
+          "combien de",
+          "Combien de pommes ?",
+          "چند تا سیب؟"
+        ],
+        [
+          "combien (قیمت)",
+          "Combien coûte ce manteau ?",
+          "این پالتو چند است؟"
+        ]
       ],
       "examples": [
-        {"fr": "Je voudrais un kilo de tomates et un litre de lait.", "fa": "یک کیلو گوجه‌فرنگی و یک لیتر شیر می‌خواستم."},
-        {"fr": "Elle mange beaucoup de fruits.", "fa": "او میوه زیاد می‌خورد."},
-        {"fr": "Vous prenez combien de bouteilles ?", "fa": "چند بطری برمی‌دارید؟"},
-        {"fr": "Nous n'avons pas assez de pain.", "fa": "به اندازه‌ی کافی نان نداریم."}
+        {
+          "fr": "Je voudrais un kilo de tomates et un litre de lait.",
+          "fa": "یک کیلو گوجه‌فرنگی و یک لیتر شیر می‌خواستم."
+        },
+        {
+          "fr": "J'achète un paquet de biscuits et une bouteille d'eau.",
+          "fa": "یک بسته بیسکویت و یک بطری آب می‌خرم."
+        },
+        {
+          "fr": "Elle mange beaucoup de fruits.",
+          "fa": "او میوه زیاد می‌خورد."
+        },
+        {
+          "fr": "Un peu de sucre, s'il vous plaît.",
+          "fa": "کمی شکر، لطفاً."
+        },
+        {
+          "fr": "Tu prends trop de sucre !",
+          "fa": "تو بیش از حد شکر می‌خوری!"
+        },
+        {
+          "fr": "Nous n'avons pas assez de pain.",
+          "fa": "به اندازهٔ کافی نان نداریم."
+        },
+        {
+          "fr": "Vous achetez combien de bouteilles ?",
+          "fa": "چند بطری می‌خرید؟"
+        },
+        {
+          "fr": "Ça coûte combien ?",
+          "fa": "قیمتش چند است؟"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai beaucoup des amis.",
+          "right": "J'ai beaucoup d'amis.",
+          "why": "بعد از beaucoup فقط de می‌آید که جلوی حرف صدادار d' می‌شود."
+        },
+        {
+          "wrong": "une bouteille de l'eau",
+          "right": "une bouteille d'eau",
+          "why": "بعد از مقدار، de l' نمی‌آید؛ فقط d'."
+        },
+        {
+          "wrong": "un kilo de pomme",
+          "right": "un kilo de pommes",
+          "why": "اسمِ شمردنی بعد از مقدار جمع می‌ماند."
+        },
+        {
+          "wrong": "Comment coûte ce manteau ?",
+          "right": "Combien coûte ce manteau ?",
+          "why": "قیمت با combien پرسیده می‌شود؛ comment یعنی «چطور»."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je voudrais un kilo ___ tomates.", "answer": "de", "options": ["de", "des", "du", "les"], "fa": "یک کیلو گوجه‌فرنگی می‌خواستم.", "why": "بعد از مقدار (un kilo) فقط de می‌آید."},
-        {"type": "cloze", "fr": "Elle achète beaucoup ___ fruits.", "answer": "de", "options": ["de", "des", "du", "de la"], "fa": "او میوه‌ی زیادی می‌خرد.", "why": "بعد از beaucoup همیشه de می‌آید، حتی با اسم جمع."},
-        {"type": "choice", "q": "کدام درست است؟", "options": ["une bouteille de eau", "une bouteille d'eau", "une bouteille de l'eau"], "answer": 1, "why": "بعد از مقدار de می‌آید و جلوی حرف صدادار d' می‌شود."},
-        {"type": "cloze", "fr": "Vous achetez ___ de pommes ?", "answer": "combien", "options": ["combien", "comment", "quel", "cher"], "fa": "چند تا سیب می‌خرید؟", "why": "برای پرسیدن تعداد: combien de + اسم."},
-        {"type": "cloze", "fr": "Il y a ___ de sucre dans ce café !", "answer": "trop", "options": ["trop", "très", "cher"], "fa": "در این قهوه شکر خیلی زیاد است!", "why": "trop de + اسم یعنی «بیش از حد»؛ très قبل از اسم نمی‌آید."},
-        {"type": "cloze", "fr": "Je prends un ___ de biscuits.", "answer": "paquet", "options": ["paquet", "bouteille", "litre", "taille"], "fa": "یک بسته بیسکویت برمی‌دارم.", "why": "بیسکویت را بسته‌ای می‌خریم: un paquet de biscuits."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'ai beaucoup des amis.", "J'ai beaucoup d'amis.", "J'ai beaucoup amis."], "answer": 1, "why": "beaucoup de جلوی حرف صدادار می‌شود beaucoup d'."},
-        {"type": "choice", "q": "قیمت را چطور می‌پرسی؟", "options": ["Comment coûte ce manteau ?", "Combien de ce manteau ?", "Combien coûte ce manteau ?"], "answer": 2, "why": "برای قیمت: Combien coûte + اسم؛ comment یعنی «چطور»."},
-        {"type": "order", "fr": "Je voudrais un peu de fromage.", "fa": "کمی پنیر می‌خواستم."},
-        {"type": "order", "fr": "Vous prenez combien de bouteilles ?", "fa": "چند بطری برمی‌دارید؟"}
+        {
+          "type": "cloze",
+          "fr": "Je voudrais un kilo ___ tomates.",
+          "answer": "de",
+          "options": [
+            "de",
+            "des",
+            "du",
+            "les"
+          ],
+          "fa": "یک کیلو گوجه‌فرنگی می‌خواستم.",
+          "why": "بعد از مقدار (un kilo) فقط de می‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle achète beaucoup ___ fruits.",
+          "answer": "de",
+          "options": [
+            "de",
+            "des",
+            "du",
+            "de la"
+          ],
+          "fa": "او میوه‌ی زیادی می‌خرد.",
+          "why": "بعد از beaucoup همیشه de می‌آید، حتی با اسم جمع."
+        },
+        {
+          "type": "choice",
+          "q": "کدام درست است؟",
+          "options": [
+            "une bouteille de eau",
+            "une bouteille d'eau",
+            "une bouteille de l'eau"
+          ],
+          "answer": 1,
+          "why": "بعد از مقدار de می‌آید و جلوی حرف صدادار d' می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous achetez ___ de pommes ?",
+          "answer": "combien",
+          "options": [
+            "combien",
+            "comment",
+            "quel",
+            "cher"
+          ],
+          "fa": "چند تا سیب می‌خرید؟",
+          "why": "برای پرسیدن تعداد از combien de + اسم استفاده می‌کنیم."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a ___ de sucre dans ce café !",
+          "answer": "trop",
+          "options": [
+            "trop",
+            "très",
+            "cher"
+          ],
+          "fa": "در این قهوه شکر خیلی زیاد است!",
+          "why": "trop de + اسم یعنی «بیش از حد»؛ très فقط قبل از صفت می‌آید، نه قبل از de و اسم."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je prends un ___ de biscuits.",
+          "answer": "paquet",
+          "options": [
+            "paquet",
+            "bouteille",
+            "litre",
+            "taille"
+          ],
+          "fa": "یک بسته بیسکویت برمی‌دارم.",
+          "why": "بیسکویت را بسته‌ای می‌خریم: un paquet de biscuits."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "J'ai beaucoup des amis.",
+            "J'ai beaucoup d'amis.",
+            "J'ai beaucoup amis."
+          ],
+          "answer": 1,
+          "why": "beaucoup de جلوی حرف صدادار می‌شود beaucoup d'."
+        },
+        {
+          "type": "choice",
+          "q": "قیمت را چطور می‌پرسی؟",
+          "options": [
+            "Comment coûte ce manteau ?",
+            "Combien de ce manteau ?",
+            "Combien coûte ce manteau ?"
+          ],
+          "answer": 2,
+          "why": "قیمت با Combien coûte + اسم پرسیده می‌شود؛ comment یعنی «چطور»."
+        },
+        {
+          "type": "order",
+          "fr": "Je voudrais un peu de fromage.",
+          "fa": "کمی پنیر می‌خواستم."
+        },
+        {
+          "type": "order",
+          "fr": "Vous prenez combien de bouteilles ?",
+          "fa": "چند بطری برمی‌دارید؟"
+        }
       ]
     },
     {
-      "title": {"fr": "Ce, cet, cette, ces", "fa": "صفت اشاره: این / آن"},
-      "explain": "برای اشاره به چیزی که جلوی چشم است از صفت اشاره استفاده می‌کنیم. در فارسی فقط «این» و «این‌ها» داریم، اما در فرانسه شکلش با جنس و تعداد اسم عوض می‌شود:\n\n**ce** + اسم مذکر: ce pantalon\n**cet** + اسم مذکری که با حرف صدادار یا h بی‌صدا شروع می‌شود: cet hôtel، cet ordinateur\n**cette** + اسم مؤنث: cette robe\n**ces** + هر اسم جمع: ces chaussures\n\nتلفظ cet و cette یکی است و t به کلمه‌ی بعد می‌چسبد. ces مثل «سِ» خوانده می‌شود.\n\nفرانسه بین «این» و «آن» فرق نمی‌گذارد: ce manteau هم «این پالتو» است هم «آن پالتو».\n\nاین کلمه‌ها در عبارت‌های زمان هم می‌آیند: ce matin (امروز صبح)، ce soir (امشب)، cette semaine (این هفته).",
+      "title": {
+        "fr": "Ce, cet, cette, ces",
+        "fa": "صفت اشاره: این / آن"
+      },
+      "explain": "**صفت اشاره: «این» و «آن»**\nدر مغازه برای اشاره به چیزی که جلوی چشمت است، از صفت اشاره استفاده می‌کنی: Je prends ce manteau (این پالتو را برمی‌دارم). در فارسی فقط «این» و «این‌ها» داریم، اما در فرانسه شکل صفت اشاره با جنس و تعداد اسم عوض می‌شود. در عوض، فرانسه در حرف زدن روزمره بین «این» و «آن» فرقی نمی‌گذارد: ce manteau هم «این پالتو» است و هم «آن پالتو». صفت اشاره، مثل حرف تعریف، همیشه قبل از اسم می‌آید.\n\n**چهار شکل، قدم به قدم**\n۱. جنس و تعداد اسم را پیدا کن (le pantalon، la robe، les chaussures).\n۲. اسم مذکری که با حرف بی‌صدا شروع می‌شود ← **ce**: ce pantalon، ce manteau.\n۳. اسم مذکری که با حرف صدادار یا h بی‌صدا شروع می‌شود ← **cet**: cet hôtel (این هتل)، cet ordinateur (این کامپیوتر).\n۴. هر اسم مؤنث ← **cette**: cette robe، cette bouteille، حتی جلوی حرف صدادار.\n۵. هر اسم جمع، مذکر یا مؤنث ← **ces**: ces chaussures، ces robes.\n\n**تلفظ و عبارت‌های زمان**\ncet و cette یک‌جور خوانده می‌شوند، تقریباً «سِت»، و t به کلمهٔ بعد می‌چسبد: cet hôtel «سِتُتل». ces «سه» خوانده می‌شود و جلوی حرف صدادار صدای «ز» می‌دهد. این کلمه‌ها در عبارت‌های زمان هم خیلی پرکاربردند: ce matin (امروز صبح)، cet après-midi (امروز بعدازظهر)، ce soir (امشب)، cette semaine (این هفته). در پرسیدن قیمت هم می‌آیند: Combien coûte ce manteau ? و برای جمع، فعل هم جمع می‌شود: Combien coûtent ces chaussures ?\n\n**اشتباه رایج فارسی‌زبان‌ها**\nچون فارسی جنس دستوری ندارد، فارسی‌زبان‌ها اغلب یک شکل را برای همه به کار می‌برند. سه اشتباه رایج: ce hôtel یا ce ordinateur به جای cet؛ cette soir به جای ce soir (soir مذکر است)؛ و ساختن شکلی که وجود ندارد، مثل cettes robes. برای جمع فقط ces داریم. راه حل همیشگی: هر اسم را با le یا la حفظ کن. اگر le دارد و با حرف بی‌صدا شروع می‌شود ce، اگر l' دارد و مذکر است cet، اگر la دارد cette، و اگر جمع است ces.",
       "table": [
-        ["ce", "ce manteau", "این پالتو"],
-        ["cet", "cet hôtel", "این هتل"],
-        ["cette", "cette robe", "این پیراهن"],
-        ["ces", "ces chaussures", "این کفش‌ها"]
+        [
+          "ce",
+          "ce manteau",
+          "این پالتو"
+        ],
+        [
+          "cet",
+          "cet hôtel",
+          "این هتل"
+        ],
+        [
+          "cette",
+          "cette robe",
+          "این پیراهن"
+        ],
+        [
+          "ces",
+          "ces chaussures",
+          "این کفش‌ها"
+        ],
+        [
+          "ce",
+          "ce soir",
+          "امشب"
+        ],
+        [
+          "cet",
+          "cet après-midi",
+          "امروز بعدازظهر"
+        ],
+        [
+          "cette",
+          "cette semaine",
+          "این هفته"
+        ],
+        [
+          "ces",
+          "ces robes",
+          "این پیراهن‌ها"
+        ]
       ],
       "examples": [
-        {"fr": "Ce pantalon coûte soixante-dix dollars.", "fa": "این شلوار هفتاد دلار است."},
-        {"fr": "Cette robe est trop chère.", "fa": "این پیراهن خیلی گران است."},
-        {"fr": "Cet hôtel est très grand.", "fa": "این هتل خیلی بزرگ است."},
-        {"fr": "J'aime bien ces chaussures noires.", "fa": "از این کفش‌های مشکی خوشم می‌آید."}
+        {
+          "fr": "Ce pantalon coûte soixante-dix dollars.",
+          "fa": "این شلوار هفتاد دلار است."
+        },
+        {
+          "fr": "Cette robe est trop chère.",
+          "fa": "این پیراهن زیادی گران است."
+        },
+        {
+          "fr": "Cet hôtel est très grand.",
+          "fa": "این هتل خیلی بزرگ است."
+        },
+        {
+          "fr": "J'aime bien ces chaussures noires.",
+          "fa": "از این کفش‌های مشکی خوشم می‌آید."
+        },
+        {
+          "fr": "Ces chaussures coûtent cent dollars.",
+          "fa": "این کفش‌ها صد دلار است."
+        },
+        {
+          "fr": "Cet après-midi, je vais au marché.",
+          "fa": "امروز بعدازظهر به بازار می‌روم."
+        },
+        {
+          "fr": "Je prends ce manteau noir.",
+          "fa": "این پالتوی مشکی را برمی‌دارم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "ce hôtel",
+          "right": "cet hôtel",
+          "why": "جلوی اسم مذکری که با حرف صدادار یا h بی‌صدا شروع می‌شود، cet می‌آید."
+        },
+        {
+          "wrong": "cettes robes",
+          "right": "ces robes",
+          "why": "برای همهٔ اسم‌های جمع فقط ces داریم؛ cettes وجود ندارد."
+        },
+        {
+          "wrong": "cette soir",
+          "right": "ce soir",
+          "why": "soir مذکر است و با حرف بی‌صدا شروع می‌شود، پس ce."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je prends ___ pantalon.", "answer": "ce", "options": ["ce", "cet", "cette", "ces"], "fa": "این شلوار را برمی‌دارم.", "why": "pantalon مذکر است و با حرف بی‌صدا شروع می‌شود: ce."},
-        {"type": "cloze", "fr": "___ robe est très chère.", "answer": "Cette", "options": ["Cette", "Ce", "Cet", "Ces"], "fa": "این پیراهن خیلی گران است.", "why": "robe مؤنث است: cette robe."},
-        {"type": "cloze", "fr": "Combien coûtent ___ chaussures ?", "answer": "ces", "options": ["ces", "ce", "cette", "cet"], "fa": "این کفش‌ها چند است؟", "why": "chaussures جمع است: ces."},
-        {"type": "cloze", "fr": "___ hôtel est à côté du marché.", "answer": "Cet", "options": ["Cet", "Ce", "Cette", "Ces"], "fa": "این هتل کنار بازار است.", "why": "hôtel مذکر است و با h بی‌صدا شروع می‌شود: cet hôtel."},
-        {"type": "cloze", "fr": "Je ne prends pas ___ bouteille.", "answer": "cette", "options": ["cette", "ce", "cet", "ces"], "fa": "این بطری را برنمی‌دارم.", "why": "bouteille مؤنث است: cette bouteille."},
-        {"type": "choice", "q": "کدام درست است؟", "options": ["ce ordinateur", "cet ordinateur", "cette ordinateur"], "answer": 1, "why": "ordinateur مذکر است و با حرف صدادار شروع می‌شود: cet."},
-        {"type": "choice", "q": "«این پیراهن‌ها» به فرانسه؟", "options": ["ces robes", "cette robes", "cettes robes"], "answer": 0, "why": "برای همه‌ی اسم‌های جمع، مذکر یا مؤنث، فقط ces داریم."},
-        {"type": "choice", "q": "«امشب» به فرانسه؟", "options": ["cette soir", "cet soir", "ce soir"], "answer": 2, "why": "soir مذکر است و با حرف بی‌صدا شروع می‌شود: ce soir."},
-        {"type": "order", "fr": "Cette robe rouge est trop chère.", "fa": "این پیراهن قرمز خیلی گران است."},
-        {"type": "order", "fr": "Combien coûte ce manteau bleu ?", "fa": "این پالتوی آبی چند است؟"}
+        {
+          "type": "cloze",
+          "fr": "Je prends ___ pantalon.",
+          "answer": "ce",
+          "options": [
+            "ce",
+            "cet",
+            "cette",
+            "ces"
+          ],
+          "fa": "این شلوار را برمی‌دارم.",
+          "why": "pantalon مذکر است و با حرف بی‌صدا شروع می‌شود: ce."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ robe est très chère.",
+          "answer": "Cette",
+          "options": [
+            "Cette",
+            "Ce",
+            "Cet",
+            "Ces"
+          ],
+          "fa": "این پیراهن خیلی گران است.",
+          "why": "robe مؤنث است: cette robe."
+        },
+        {
+          "type": "cloze",
+          "fr": "Combien coûtent ___ chaussures ?",
+          "answer": "ces",
+          "options": [
+            "ces",
+            "ce",
+            "cette",
+            "cet"
+          ],
+          "fa": "این کفش‌ها چند است؟",
+          "why": "chaussures جمع است، پس ces."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ hôtel est à côté du marché.",
+          "answer": "Cet",
+          "options": [
+            "Cet",
+            "Ce",
+            "Cette",
+            "Ces"
+          ],
+          "fa": "این هتل کنار بازار است.",
+          "why": "hôtel مذکر است و با h بی‌صدا شروع می‌شود: cet hôtel."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne prends pas ___ bouteille.",
+          "answer": "cette",
+          "options": [
+            "cette",
+            "ce",
+            "cet",
+            "ces"
+          ],
+          "fa": "این بطری را برنمی‌دارم.",
+          "why": "bouteille مؤنث است، پس cette bouteille."
+        },
+        {
+          "type": "choice",
+          "q": "کدام درست است؟",
+          "options": [
+            "ce ordinateur",
+            "cet ordinateur",
+            "cette ordinateur"
+          ],
+          "answer": 1,
+          "why": "ordinateur مذکر است و با حرف صدادار شروع می‌شود: cet."
+        },
+        {
+          "type": "choice",
+          "q": "«این پیراهن‌ها» به فرانسه؟",
+          "options": [
+            "ces robes",
+            "cette robes",
+            "cettes robes"
+          ],
+          "answer": 0,
+          "why": "برای همهٔ اسم‌های جمع، مذکر یا مؤنث، فقط ces داریم."
+        },
+        {
+          "type": "choice",
+          "q": "«امشب» به فرانسه؟",
+          "options": [
+            "cette soir",
+            "cet soir",
+            "ce soir"
+          ],
+          "answer": 2,
+          "why": "soir مذکر است و با حرف بی‌صدا شروع می‌شود: ce soir."
+        },
+        {
+          "type": "order",
+          "fr": "Cette robe rouge est trop chère.",
+          "fa": "این پیراهن قرمز زیادی گران است."
+        },
+        {
+          "type": "order",
+          "fr": "Combien coûte ce manteau bleu ?",
+          "fa": "این پالتوی آبی چند است؟"
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Un manteau pour l'hiver", "fa": "یک پالتو برای زمستان"},
+    "title": {
+      "fr": "Un manteau pour l'hiver",
+      "fa": "یک پالتو برای زمستان"
+    },
     "context": "زمستان مونترآل نزدیک است. سارا به یک مغازه‌ی لباس می‌رود و با فروشنده حرف می‌زند.",
     "lines": [
-      {"s": "A", "name": "Vendeuse", "fr": "Bonjour madame ! Qu'est-ce que vous cherchez ?", "fa": "سلام خانم! دنبال چه می‌گردید؟"},
-      {"s": "B", "name": "Sara", "fr": "Bonjour. Je cherche un manteau pour l'hiver.", "fa": "سلام. دنبال یک پالتو برای زمستان می‌گردم."},
-      {"s": "A", "name": "Vendeuse", "fr": "Nous avons ce manteau noir et ce manteau rouge. Quelle est votre taille ?", "fa": "این پالتوی مشکی و این پالتوی قرمز را داریم. سایزتان چند است؟"},
-      {"s": "B", "name": "Sara", "fr": "Médium. J'aime bien le rouge. Il coûte combien ?", "fa": "مدیوم. از قرمزه خوشم می‌آید. قیمتش چند است؟"},
-      {"s": "A", "name": "Vendeuse", "fr": "Cent quatre-vingt-dix dollars.", "fa": "صد و نود دلار."},
-      {"s": "B", "name": "Sara", "fr": "C'est un peu cher. Et le noir ?", "fa": "کمی گران است. مشکی چطور؟"},
-      {"s": "A", "name": "Vendeuse", "fr": "Le noir coûte cent vingt dollars.", "fa": "مشکی صد و بیست دلار است."},
-      {"s": "B", "name": "Sara", "fr": "Parfait ! Je prends le noir. Je paie par carte.", "fa": "عالی! مشکی را برمی‌دارم. با کارت پرداخت می‌کنم."}
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Bonjour madame ! Qu'est-ce que vous cherchez ?",
+        "fa": "سلام خانم! دنبال چه می‌گردید؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Bonjour. Je cherche un manteau pour l'hiver.",
+        "fa": "سلام. دنبال یک پالتو برای زمستان می‌گردم."
+      },
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Nous avons ce manteau noir et ce manteau rouge. Quelle est votre taille ?",
+        "fa": "این پالتوی مشکی و این پالتوی قرمز را داریم. سایزتان چند است؟"
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Médium. J'aime bien le rouge. Il coûte combien ?",
+        "fa": "مدیوم. از قرمزه خوشم می‌آید. قیمتش چند است؟"
+      },
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Cent quatre-vingt-dix dollars.",
+        "fa": "صد و نود دلار."
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "C'est un peu cher. Et le noir ?",
+        "fa": "کمی گران است. مشکی چطور؟"
+      },
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Le noir coûte cent vingt dollars.",
+        "fa": "مشکی صد و بیست دلار است."
+      },
+      {
+        "s": "B",
+        "name": "Sara",
+        "fr": "Parfait ! Je prends le noir. Je paie par carte.",
+        "fa": "عالی! مشکی را برمی‌دارم. با کارت پرداخت می‌کنم."
+      }
     ],
     "questions": [
-      {"q": "سارا دنبال چه می‌گردد؟", "options": ["یک پالتوی زمستانی", "یک پیراهن", "یک جفت کفش"], "answer": 0, "why": "می‌گوید «Je cherche un manteau pour l'hiver»."},
-      {"q": "پالتوی قرمز چند است؟", "options": ["۱۲۰ دلار", "۱۸۰ دلار", "۱۹۰ دلار"], "answer": 2, "why": "فروشنده می‌گوید «Cent quatre-vingt-dix dollars»: quatre-vingt-dix یعنی ۹۰."},
-      {"q": "نظر سارا درباره‌ی پالتوی قرمز چیست؟", "options": ["رنگش را دوست ندارد", "کمی گران است", "خیلی کوچک است"], "answer": 1, "why": "رنگش را دوست دارد («J'aime bien le rouge») ولی می‌گوید «C'est un peu cher»."},
-      {"q": "سارا در آخر کدام را می‌خرد و چطور پول می‌دهد؟", "options": ["پالتوی مشکی، با کارت", "پالتوی قرمز، با کارت", "پالتوی مشکی، نقد"], "answer": 0, "why": "می‌گوید «Je prends le noir. Je paie par carte»."}
+      {
+        "q": "سارا دنبال چه می‌گردد؟",
+        "options": [
+          "یک پالتوی زمستانی",
+          "یک پیراهن",
+          "یک جفت کفش"
+        ],
+        "answer": 0,
+        "why": "می‌گوید «Je cherche un manteau pour l'hiver»."
+      },
+      {
+        "q": "پالتوی قرمز چند است؟",
+        "options": [
+          "۱۲۰ دلار",
+          "۱۸۰ دلار",
+          "۱۹۰ دلار"
+        ],
+        "answer": 2,
+        "why": "فروشنده می‌گوید «Cent quatre-vingt-dix dollars»: quatre-vingt-dix یعنی ۹۰."
+      },
+      {
+        "q": "نظر سارا درباره‌ی پالتوی قرمز چیست؟",
+        "options": [
+          "رنگش را دوست ندارد",
+          "کمی گران است",
+          "خیلی کوچک است"
+        ],
+        "answer": 1,
+        "why": "رنگش را دوست دارد («J'aime bien le rouge») ولی می‌گوید «C'est un peu cher»."
+      },
+      {
+        "q": "سارا در آخر کدام را می‌خرد و چطور پول می‌دهد؟",
+        "options": [
+          "پالتوی مشکی، با کارت",
+          "پالتوی قرمز، با کارت",
+          "پالتوی مشکی، نقد"
+        ],
+        "answer": 0,
+        "why": "می‌گوید «Je prends le noir. Je paie par carte»."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Les prix de la semaine", "fa": "قیمت‌های این هفته"},
+    "title": {
+      "fr": "Les prix de la semaine",
+      "fa": "قیمت‌های این هفته"
+    },
     "kind": "annonce",
     "fr": "Épicerie Chez Marco\nLes prix de cette semaine\n\nPommes du Québec : 4 $ le kilo\nLait : 5 $ les deux litres\nFromage : 7 $ le paquet\nEau : 1 $ la bouteille\n\nCe samedi, il y a beaucoup de fruits à 2 $ le kilo !\nL'épicerie est ouverte tous les jours, de 8 h à 21 h.",
     "fa": "بقالی شه مارکو\nقیمت‌های این هفته\n\nسیب کبک: کیلویی ۴ دلار\nشیر: دو لیتر ۵ دلار\nپنیر: بسته‌ای ۷ دلار\nآب: هر بطری ۱ دلار\n\nاین شنبه میوه‌های زیادی کیلویی ۲ دلار است!\nبقالی هر روز از ۸ صبح تا ۹ شب باز است.",
     "questions": [
-      {"q": "این متن چیست؟", "options": ["آگهی قیمت‌های یک بقالی", "منوی یک رستوران", "پیام یک دوست"], "answer": 0, "why": "اسم مغازه «Épicerie Chez Marco» است و زیرش «Les prix de cette semaine» آمده."},
-      {"q": "یک کیلو سیب چند است؟", "options": ["۲ دلار", "۴ دلار", "۷ دلار"], "answer": 1, "why": "در متن آمده: «Pommes du Québec : 4 $ le kilo»."},
-      {"q": "شنبه چه چیزی ارزان است؟", "options": ["پنیر", "شیر", "میوه"], "answer": 2, "why": "«Ce samedi, il y a beaucoup de fruits à 2 $ le kilo» یعنی شنبه میوه کیلویی ۲ دلار است."},
-      {"q": "بقالی چه روزهایی باز است؟", "options": ["هر روز", "فقط شنبه‌ها", "از دوشنبه تا جمعه"], "answer": 0, "why": "«ouverte tous les jours» یعنی هر روز باز است."}
+      {
+        "q": "این متن چیست؟",
+        "options": [
+          "آگهی قیمت‌های یک بقالی",
+          "منوی یک رستوران",
+          "پیام یک دوست"
+        ],
+        "answer": 0,
+        "why": "اسم مغازه «Épicerie Chez Marco» است و زیرش «Les prix de cette semaine» آمده."
+      },
+      {
+        "q": "یک کیلو سیب چند است؟",
+        "options": [
+          "۲ دلار",
+          "۴ دلار",
+          "۷ دلار"
+        ],
+        "answer": 1,
+        "why": "در متن آمده: «Pommes du Québec : 4 $ le kilo»."
+      },
+      {
+        "q": "شنبه چه چیزی ارزان است؟",
+        "options": [
+          "پنیر",
+          "شیر",
+          "میوه"
+        ],
+        "answer": 2,
+        "why": "«Ce samedi, il y a beaucoup de fruits à 2 $ le kilo» یعنی شنبه میوه کیلویی ۲ دلار است."
+      },
+      {
+        "q": "بقالی چه روزهایی باز است؟",
+        "options": [
+          "هر روز",
+          "فقط شنبه‌ها",
+          "از دوشنبه تا جمعه"
+        ],
+        "answer": 0,
+        "why": "«ouverte tous les jours» یعنی هر روز باز است."
+      }
     ]
   },
   "pron": {
     "title": "واکه‌ی تودماغی in / ain و مرور سه واکه‌ی تودماغی",
     "explain": "سومین واکه‌ی تودماغی /ɛ̃/ است که با **in، im، ain، ein** نوشته می‌شود: vin، pain، matin، cinq، vingt، plein. لب‌ها کشیده، مثل «اَ» در «سَر» که از بینی بیاید؛ **n خوانده نمی‌شود**.\n\nحالا هر سه را کنار هم بگذار:\n/ɛ̃/ لب‌های کشیده: vin (شراب)\n/ɑ̃/ دهان باز: vent (باد)\n/ɔ̃/ لب‌های گرد: vont (می‌روند)\n\nجمله‌ی معروف برای تمرین: **un bon vin blanc**. در فرانسه un را هم معمولاً مثل in می‌گویند؛ در کبک صدای جداگانه‌ای دارد.\n\nیادت باشد: اگر بعد از n یا m یک حرف صدادار بیاید، دیگر تودماغی نیست و n خوانده می‌شود: le vin ولی le vinaigre؛ américain ولی américaine.",
     "examples": [
-      {"fr": "le pain / le vin", "fa": "نان / شراب — ain و in یک صدا دارند"},
-      {"fr": "cinq / vingt", "fa": "۵ / ۲۰ — در vingt نه g خوانده می‌شود نه t"},
-      {"fr": "vin / vent / vont", "fa": "لب کشیده / دهان باز / لب گرد"},
-      {"fr": "un bon vin blanc", "fa": "یک شراب سفید خوب — همه‌ی واکه‌های تودماغی در یک عبارت"}
+      {
+        "fr": "le pain / le vin",
+        "fa": "نان / شراب — ain و in یک صدا دارند"
+      },
+      {
+        "fr": "cinq / vingt",
+        "fa": "۵ / ۲۰ — در vingt نه g خوانده می‌شود نه t"
+      },
+      {
+        "fr": "vin / vent / vont",
+        "fa": "لب کشیده / دهان باز / لب گرد"
+      },
+      {
+        "fr": "un bon vin blanc",
+        "fa": "یک شراب سفید خوب — همه‌ی واکه‌های تودماغی در یک عبارت"
+      }
     ]
   },
   "writing": {
     "prompt": "فهرست خریدت را برای آخر هفته بنویس: بگو از کجا خرید می‌کنی و دست‌کم چهار چیز را با مقدارشان بنویس (یک کیلو، یک بطری، کمی ...).",
     "minWords": 15,
     "model": "Samedi, je fais les courses au marché. J'achète un kilo de pommes, deux litres de lait, un paquet de biscuits et un peu de fromage. Je voudrais aussi une bouteille d'eau.",
-    "checklist": ["بعد از هر مقدار de یا d' نوشتم", "اسم‌های شمردنی را جمع بستم (un kilo de pommes)", "دست‌کم چهار خوراکی نوشتم", "گفتم از کجا خرید می‌کنم"]
+    "checklist": [
+      "بعد از هر مقدار de یا d' نوشتم",
+      "اسم‌های شمردنی را جمع بستم (un kilo de pommes)",
+      "دست‌کم چهار خوراکی نوشتم",
+      "گفتم از کجا خرید می‌کنم"
+    ]
   },
   "speaking": {
     "prompt": "در مغازه‌ی لباس هستی: بگو دنبال چه می‌گردی (با رنگ)، قیمت را بپرس و بگو آن را می‌خری.",
     "model": "Bonjour madame. Je cherche un pantalon noir. Combien coûte ce pantalon ? Très bien, je prends ce pantalon.",
-    "hints": ["Je cherche ...", "Combien coûte ce / cette ... ?", "Je prends ..."]
+    "hints": [
+      "Je cherche ...",
+      "Combien coûte ce / cette ... ?",
+      "Je prends ..."
+    ]
   },
   "tefTip": "اولین سؤال‌های درک مطلب TEF Canada سندهای روزمره‌اند: آگهی، تابلو و پیام کوتاه. در آگهی‌های خرید اول دنبال عدد، واحد (le kilo، la bouteille) و روز بگرد؛ جواب معمولاً همان‌جاست."
 }
