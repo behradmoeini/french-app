@@ -169,4 +169,37 @@ class DomainTest {
         assertEquals(7, repo.tefGuide.scoreTable.size)
         assertTrue(repo.resources.groups.isNotEmpty())
     }
+
+    @Test fun reminderPlanSkipsTodayOnceTheGoalIsMet() {
+        val offset = 3_600_000L // UTC+1
+        val day = 20_000L
+        val now = day * 86_400_000L - offset + 10 * 3_600_000L // 10:00 local
+        val base = Progress(settings = app.captef.data.Settings(onboarded = true, dailyGoalXp = 50))
+        val open = ReminderPlan.plan(base, now, offset, dueCards = 4)
+        assertEquals(6, open.size) // 13:00 and 19:30, today and the next two days
+        assertEquals(3 * 3600L, open.first().inSeconds)
+        assertTrue(open.first().text.contains("4"))
+        val met = base.copy(days = mapOf(day to app.captef.data.DayLog(day, xp = 60)))
+        assertEquals(4, ReminderPlan.plan(met, now, offset, 0).size)
+        val evening = now + 10 * 3_600_000L // 20:00 local: today's slots are past
+        assertEquals(4, ReminderPlan.plan(base, evening, offset, 0).size)
+        assertTrue(ReminderPlan.plan(base.copy(settings = base.settings.copy(reminders = false)), now, offset, 0).isEmpty())
+    }
+
+    @Test fun urlEncoding() {
+        assertEquals("https%3A%2F%2Fx.io%2Fa%20b.ipa", urlEncode("https://x.io/a b.ipa"))
+        assertEquals("abc-._~", urlEncode("abc-._~"))
+    }
+
+    @Test fun accentStripping() {
+        assertEquals("eleve a l'ecole, ca", TextUtil.stripAccents("élève à l'école, ça"))
+        assertEquals("NOEL", TextUtil.stripAccents("NOËL"))
+    }
+
+    @Test fun todayUsesTheLocalOffset() {
+        val utcMidnight = 20_000L * 86_400_000L
+        assertEquals(19_999L, TextUtil.today(utcMidnight - 1, 0))
+        assertEquals(20_000L, TextUtil.today(utcMidnight - 1, 3_600_000L)) // already 00:59 in UTC+1
+        assertEquals(19_999L, TextUtil.today(utcMidnight + 1, -3_600_000L)) // still 23:00 in UTC-1
+    }
 }
