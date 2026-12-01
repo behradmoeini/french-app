@@ -2,8 +2,8 @@ name: Build and release
 
 # Every push builds the Android and iOS apps in parallel. A push to the default branch also
 # publishes them as a GitHub release (v1.0.<run number>); the apps check that release on every
-# launch. The iOS build is published only if it also started cleanly in the simulator; an iOS
-# failure never holds back the Android release.
+# launch. Android is released as soon as it is built; the iOS build is added once it is built and
+# has started cleanly in the simulator. An iOS failure never holds back the Android release.
 on:
   push:
   pull_request:
@@ -63,6 +63,17 @@ jobs:
         with:
           name: cap-tef-android-${{ env.VERSION_NAME }}
           path: cap-tef-*.apk
+
+      # Android is published as soon as it is built; the iOS job adds its build to the same release.
+      - name: Publish release
+        if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$VERSION_NAME" "cap-tef-$VERSION_NAME.apk" \
+            --title "Cap TEF $VERSION_NAME" \
+            --notes-file release-notes.md \
+            --target "$GITHUB_SHA"
 
   ios-device:
     runs-on: macos-15
@@ -173,33 +184,22 @@ jobs:
           name: ios-simulator-screens
           path: ios-screens
 
-  publish:
+  publish-ios:
     needs: [android, ios-device, ios-simulator]
-    if: always() && needs.android.result == 'success' && github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/download-artifact@v4
         with:
-          pattern: cap-tef-*
-          merge-multiple: true
+          name: cap-tef-ios-${{ env.VERSION_NAME }}
 
-      - name: Publish release
+      - name: Add the iOS build to the release
         env:
           GH_TOKEN: ${{ github.token }}
-          IOS_OK: ${{ needs.ios-device.result == 'success' && needs.ios-simulator.result == 'success' }}
         run: |
-          FILES=("cap-tef-$VERSION_NAME.apk")
           IPA="cap-tef-$VERSION_NAME.ipa"
-          if [ "$IOS_OK" = "true" ] && [ -f "$IPA" ]; then
-            URL="https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION_NAME/$IPA"
-            python3 tools/altstore_source.py "$VERSION_NAME" "$VERSION_CODE" "$URL" "$(stat -c%s "$IPA")" "$GITHUB_REPOSITORY" > altstore-source.json
-            FILES+=("$IPA" altstore-source.json)
-          else
-            echo "::warning::The iOS build is not in this release (device build or simulator check failed)."
-          fi
-          gh release create "v$VERSION_NAME" "${FILES[@]}" \
-            --title "Cap TEF $VERSION_NAME" \
-            --notes-file release-notes.md \
-            --target "$GITHUB_SHA"
+          URL="https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION_NAME/$IPA"
+          python3 tools/altstore_source.py "$VERSION_NAME" "$VERSION_CODE" "$URL" "$(stat -c%s "$IPA")" "$GITHUB_REPOSITORY" > altstore-source.json
+          gh release upload "v$VERSION_NAME" "$IPA" altstore-source.json --clobber
