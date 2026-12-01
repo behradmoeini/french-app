@@ -3,165 +3,1073 @@
   "level": "B1",
   "order": 4,
   "emoji": "❤️",
-  "title": {"fr": "Sentiments", "fa": "احساسات و تردید", "en": "Feelings and doubt"},
+  "title": {
+    "fr": "Sentiments",
+    "fa": "احساسات و تردید",
+    "en": "Feelings and doubt"
+  },
   "goals": [
     "احساساتم را دقیق بیان کنم و به خبرهای خوب و بد واکنش نشان بدهم",
     "تردید، امید و اطمینانم را با ساختار درست بگویم",
     "بدانم کجا subjonctif لازم است و کجا indicatif (je pense que، je ne pense pas que، j'espère que)"
   ],
   "vocab": [
-    {"fr": "le sentiment", "fa": "احساس", "en": "feeling", "pos": "n", "g": "m", "ex": {"fr": "Elle ne montre jamais ses sentiments.", "fa": "او هیچ‌وقت احساساتش را نشان نمی‌دهد."}},
-    {"fr": "la joie", "fa": "شادی", "en": "joy", "pos": "n", "g": "f", "ex": {"fr": "Les enfants ont crié de joie.", "fa": "بچه‌ها از شادی فریاد زدند."}, "note": "تلفظ: «ژوآ»."},
-    {"fr": "la tristesse", "fa": "غم؛ اندوه", "en": "sadness", "pos": "n", "g": "f", "ex": {"fr": "J'ai ressenti une grande tristesse à son départ.", "fa": "هنگام رفتنش غم بزرگی حس کردم."}, "note": "از صفت triste؛ پسوند -esse مؤنث است."},
-    {"fr": "le bonheur", "fa": "خوشبختی؛ سعادت", "en": "happiness", "pos": "n", "g": "m", "ex": {"fr": "L'argent ne fait pas le bonheur.", "fa": "پول خوشبختی نمی‌آورد."}, "note": "برعکسش: le malheur (بدبختی)."},
-    {"fr": "la honte", "fa": "شرم؛ خجالت", "en": "shame", "pos": "n", "g": "f", "ex": {"fr": "J'ai honte de mon erreur.", "fa": "از اشتباهم خجالت می‌کشم."}, "note": "avoir honte de = خجالت کشیدن از. h آن aspiré است: la honte (نه l'honte)."},
-    {"fr": "la fierté", "fa": "افتخار؛ غرور", "en": "pride", "pos": "n", "g": "f", "ex": {"fr": "Elle parle de ses enfants avec fierté.", "fa": "او با افتخار از بچه‌هایش حرف می‌زند."}, "note": "اسمِ صفت fier / fière که می‌شناسی. مثل بیشتر اسم‌های مختوم به -té مؤنث است."},
-    {"fr": "soulagé", "fa": "آسوده‌خاطر", "en": "relieved", "pos": "adj", "ex": {"fr": "Je suis soulagé que tout aille bien.", "fa": "خیالم راحت شد که همه‌چیز خوب است."}, "note": "اسم: le soulagement. Quel soulagement ! = چه خیال راحتی!"},
-    {"fr": "la déception", "fa": "ناامیدی؛ دلخوری", "en": "disappointment", "pos": "n", "g": "f", "ex": {"fr": "Quelle déception ! Le concert est annulé.", "fa": "چه ضدحالی! کنسرت لغو شده است."}, "note": "دوست دروغین! به معنی «فریب» (deception انگلیسی) نیست. صفتش را می‌شناسی: déçu."},
-    {"fr": "étonné", "fa": "متعجب", "en": "surprised; astonished", "pos": "adj", "ex": {"fr": "Je suis étonné qu'il ne soit pas là.", "fa": "تعجب می‌کنم که او این‌جا نیست."}, "note": "Ça m'étonne = تعجب می‌کنم. صفتِ چیز: étonnant (عجیب)."},
-    {"fr": "ravi", "fa": "خیلی خوشحال", "en": "delighted", "pos": "adj", "ex": {"fr": "Je suis ravie de vous rencontrer.", "fa": "از آشنایی با شما خیلی خوشحالم."}, "note": "قوی‌تر و رسمی‌تر از content."},
-    {"fr": "ému", "fa": "متأثر؛ احساساتی‌شده", "en": "moved; touched", "pos": "adj", "ex": {"fr": "Elle était très émue pendant le mariage.", "fa": "او در طول عروسی خیلی احساساتی شده بود."}, "note": "صفتِ چیزی که آدم را متأثر می‌کند: émouvant (un film émouvant)."},
-    {"fr": "bouleversé", "fa": "منقلب؛ به‌شدت متأثر", "en": "deeply shaken; overwhelmed", "pos": "adj", "ex": {"fr": "Toute la famille est bouleversée par cette nouvelle.", "fa": "همه‌ی خانواده از این خبر منقلب شده‌اند."}, "note": "خیلی قوی‌تر از ému؛ برای خبرهای خیلی بد یا خیلی خوب."},
-    {"fr": "s'énerver", "fa": "عصبانی شدن؛ از کوره در رفتن", "en": "to get annoyed; to lose one's temper", "pos": "v", "ex": {"fr": "Ne t'énerve pas, ce n'est pas grave.", "fa": "عصبانی نشو، مهم نیست."}, "note": "صفت: énervé (عصبانی، کلافه)."},
-    {"fr": "l'angoisse", "fa": "دلهره؛ اضطراب شدید", "en": "anguish; anxiety", "pos": "n", "g": "f", "ex": {"fr": "L'angoisse le réveille souvent la nuit.", "fa": "دلهره اغلب شب‌ها او را از خواب بیدار می‌کند."}, "note": "صفت: angoissé (مضطرب)."},
-    {"fr": "s'inquiéter", "fa": "نگران شدن", "en": "to worry", "pos": "v", "ex": {"fr": "Ne vous inquiétez pas, tout va bien.", "fa": "نگران نباشید، همه‌چیز خوب است."}, "note": "s'inquiéter pour quelqu'un / de quelque chose. صفت: inquiet, inquiète."},
-    {"fr": "rassurer", "fa": "خاطرجمع کردن", "en": "to reassure", "pos": "v", "ex": {"fr": "Le médecin a rassuré toute la famille.", "fa": "دکتر خیال همه‌ی خانواده را راحت کرد."}, "note": "Ça me rassure = خیالم راحت شد."},
-    {"fr": "ressentir", "fa": "حس کردن (یک احساس)", "en": "to feel (an emotion)", "pos": "v", "ex": {"fr": "Qu'as-tu ressenti à ce moment-là ?", "fa": "در آن لحظه چه حسی داشتی؟"}, "note": "مثل sentir صرف می‌شود: je ressens, nous ressentons."},
-    {"fr": "supporter", "fa": "تحمل کردن", "en": "to stand; to bear", "pos": "v", "ex": {"fr": "Je ne supporte plus ce bruit.", "fa": "دیگر این سروصدا را تحمل نمی‌کنم."}, "note": "دوست دروغین! به معنی «حمایت کردن» نیست (to support = soutenir)."},
-    {"fr": "regretter", "fa": "متأسف بودن؛ پشیمان بودن", "en": "to regret; to be sorry", "pos": "v", "ex": {"fr": "Je regrette que vous partiez si tôt.", "fa": "متأسفم که این‌قدر زود می‌روید."}, "note": "regretter que + subjonctif؛ regretter de + مصدر."},
-    {"fr": "espérer", "fa": "امیدوار بودن", "en": "to hope", "pos": "v", "ex": {"fr": "J'espère que tu viendras samedi.", "fa": "امیدوارم شنبه بیایی."}, "note": "استثنای مهم: بعد از espérer que، indicatif (اغلب futur) می‌آید، نه subjonctif. j'espère، ولی nous espérons."},
-    {"fr": "douter", "fa": "شک داشتن", "en": "to doubt", "pos": "v", "ex": {"fr": "Je doute que ce soit une bonne idée.", "fa": "شک دارم که این فکر خوبی باشد."}, "note": "douter que + subjonctif. مراقب باش: sans doute یعنی «احتمالاً»، نه «بدون شک»."},
-    {"fr": "croire", "fa": "باور کردن؛ فکر کردن", "en": "to believe; to think", "pos": "v", "ex": {"fr": "Je crois qu'elle a raison.", "fa": "فکر می‌کنم حق با اوست."}, "note": "je crois, nous croyons, ils croient؛ اسم مفعول: cru."},
-    {"fr": "certain", "fa": "مطمئن؛ قطعی", "en": "certain; sure", "pos": "adj", "ex": {"fr": "Je suis certain qu'il dit la vérité.", "fa": "مطمئنم که راست می‌گوید."}, "note": "مؤنث: certaine. بعد از être certain que، indicatif می‌آید."},
-    {"fr": "l'humeur", "fa": "حال‌وحوصله؛ خُلق", "en": "mood", "pos": "n", "g": "f", "ex": {"fr": "Ce matin, il est de bonne humeur.", "fa": "امروز صبح سرحال است."}, "note": "با l'humour (شوخ‌طبعی، مذکر) اشتباه نشود. être de bonne / mauvaise humeur."},
-    {"fr": "avoir hâte", "fa": "بی‌صبرانه منتظر بودن", "en": "to look forward to; can't wait", "pos": "expr", "ex": {"fr": "J'ai hâte de te revoir.", "fa": "بی‌صبرانه منتظرم دوباره ببینمت."}, "note": "avoir hâte de + مصدر؛ در کبک خیلی رایج است."},
-    {"fr": "en avoir assez", "fa": "به ستوه آمدن؛ خسته شدن از", "en": "to be fed up", "pos": "expr", "ex": {"fr": "J'en ai assez de ce froid.", "fa": "دیگر از این سرما خسته شده‌ام."}, "note": "دوستانه‌تر: j'en ai marre."},
-    {"fr": "dommage", "fa": "حیف", "en": "a pity; a shame", "pos": "expr", "ex": {"fr": "C'est dommage que tu ne puisses pas venir.", "fa": "حیف که نمی‌توانی بیایی."}, "note": "c'est dommage que + subjonctif. تنها هم می‌آید: Dommage !"},
-    {"fr": "tant mieux", "fa": "چه بهتر", "en": "so much the better; good", "pos": "expr", "ex": {"fr": "Tu as trouvé un emploi ? Tant mieux !", "fa": "کار پیدا کردی؟ چه بهتر!"}},
-    {"fr": "tant pis", "fa": "چاره‌ای نیست؛ عیبی ندارد", "en": "too bad; never mind", "pos": "expr", "ex": {"fr": "Il n'y a plus de billets ? Tant pis.", "fa": "دیگر بلیت نیست؟ چاره‌ای نیست."}, "note": "s آخر خوانده نمی‌شود: «تان پی»."},
-    {"fr": "faire plaisir", "fa": "خوشحال کردن", "en": "to please; to make happy", "pos": "expr", "ex": {"fr": "Ta visite me fait vraiment plaisir.", "fa": "آمدنت واقعاً خوشحالم می‌کند."}, "note": "با à می‌آید: faire plaisir à quelqu'un. Avec plaisir ! = با کمال میل!"}
+    {
+      "fr": "le sentiment",
+      "fa": "احساس",
+      "en": "feeling",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle ne montre jamais ses sentiments.",
+        "fa": "او هیچ‌وقت احساساتش را نشان نمی‌دهد."
+      }
+    },
+    {
+      "fr": "la joie",
+      "fa": "شادی",
+      "en": "joy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les enfants ont crié de joie.",
+        "fa": "بچه‌ها از شادی فریاد زدند."
+      },
+      "note": "تلفظ: «ژوآ»."
+    },
+    {
+      "fr": "la tristesse",
+      "fa": "غم؛ اندوه",
+      "en": "sadness",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai ressenti une grande tristesse à son départ.",
+        "fa": "هنگام رفتنش غم بزرگی حس کردم."
+      },
+      "note": "از صفت triste؛ پسوند -esse مؤنث است."
+    },
+    {
+      "fr": "le bonheur",
+      "fa": "خوشبختی؛ سعادت",
+      "en": "happiness",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'argent ne fait pas le bonheur.",
+        "fa": "پول خوشبختی نمی‌آورد."
+      },
+      "note": "برعکسش: le malheur (بدبختی)."
+    },
+    {
+      "fr": "la honte",
+      "fa": "شرم؛ خجالت",
+      "en": "shame",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai honte de mon erreur.",
+        "fa": "از اشتباهم خجالت می‌کشم."
+      },
+      "note": "avoir honte de = خجالت کشیدن از. h آن aspiré است: la honte (نه l'honte)."
+    },
+    {
+      "fr": "la fierté",
+      "fa": "افتخار؛ غرور",
+      "en": "pride",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle parle de ses enfants avec fierté.",
+        "fa": "او با افتخار از بچه‌هایش حرف می‌زند."
+      },
+      "note": "اسمِ صفت fier / fière که می‌شناسی. مثل بیشتر اسم‌های مختوم به -té مؤنث است."
+    },
+    {
+      "fr": "soulagé",
+      "fa": "آسوده‌خاطر",
+      "en": "relieved",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis soulagé que tout aille bien.",
+        "fa": "خیالم راحت شد که همه‌چیز خوب است."
+      },
+      "note": "اسم: le soulagement. Quel soulagement ! = چه خیال راحتی!"
+    },
+    {
+      "fr": "la déception",
+      "fa": "ناامیدی؛ دلخوری",
+      "en": "disappointment",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle déception ! Le concert est annulé.",
+        "fa": "چه ضدحالی! کنسرت لغو شده است."
+      },
+      "note": "دوست دروغین! به معنی «فریب» (deception انگلیسی) نیست. صفتش را می‌شناسی: déçu."
+    },
+    {
+      "fr": "étonné",
+      "fa": "متعجب",
+      "en": "surprised; astonished",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis étonné qu'il ne soit pas là.",
+        "fa": "تعجب می‌کنم که او این‌جا نیست."
+      },
+      "note": "Ça m'étonne = تعجب می‌کنم. صفتِ چیز: étonnant (عجیب)."
+    },
+    {
+      "fr": "ravi",
+      "fa": "خیلی خوشحال",
+      "en": "delighted",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis ravie de vous rencontrer.",
+        "fa": "از آشنایی با شما خیلی خوشحالم."
+      },
+      "note": "قوی‌تر و رسمی‌تر از content."
+    },
+    {
+      "fr": "ému",
+      "fa": "متأثر؛ احساساتی‌شده",
+      "en": "moved; touched",
+      "pos": "adj",
+      "ex": {
+        "fr": "Elle était très émue pendant le mariage.",
+        "fa": "او در طول عروسی خیلی احساساتی شده بود."
+      },
+      "note": "صفتِ چیزی که آدم را متأثر می‌کند: émouvant (un film émouvant)."
+    },
+    {
+      "fr": "bouleversé",
+      "fa": "منقلب؛ به‌شدت متأثر",
+      "en": "deeply shaken; overwhelmed",
+      "pos": "adj",
+      "ex": {
+        "fr": "Toute la famille est bouleversée par cette nouvelle.",
+        "fa": "همه‌ی خانواده از این خبر منقلب شده‌اند."
+      },
+      "note": "خیلی قوی‌تر از ému؛ برای خبرهای خیلی بد یا خیلی خوب."
+    },
+    {
+      "fr": "s'énerver",
+      "fa": "عصبانی شدن؛ از کوره در رفتن",
+      "en": "to get annoyed; to lose one's temper",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne t'énerve pas, ce n'est pas grave.",
+        "fa": "عصبانی نشو، مهم نیست."
+      },
+      "note": "صفت: énervé (عصبانی، کلافه)."
+    },
+    {
+      "fr": "l'angoisse",
+      "fa": "دلهره؛ اضطراب شدید",
+      "en": "anguish; anxiety",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'angoisse le réveille souvent la nuit.",
+        "fa": "دلهره اغلب شب‌ها او را از خواب بیدار می‌کند."
+      },
+      "note": "صفت: angoissé (مضطرب)."
+    },
+    {
+      "fr": "s'inquiéter",
+      "fa": "نگران شدن",
+      "en": "to worry",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne vous inquiétez pas, tout va bien.",
+        "fa": "نگران نباشید، همه‌چیز خوب است."
+      },
+      "note": "s'inquiéter pour quelqu'un / de quelque chose. صفت: inquiet, inquiète."
+    },
+    {
+      "fr": "rassurer",
+      "fa": "خاطرجمع کردن",
+      "en": "to reassure",
+      "pos": "v",
+      "ex": {
+        "fr": "Le médecin a rassuré toute la famille.",
+        "fa": "دکتر خیال همه‌ی خانواده را راحت کرد."
+      },
+      "note": "Ça me rassure = خیالم راحت شد."
+    },
+    {
+      "fr": "ressentir",
+      "fa": "حس کردن (یک احساس)",
+      "en": "to feel (an emotion)",
+      "pos": "v",
+      "ex": {
+        "fr": "Qu'as-tu ressenti à ce moment-là ?",
+        "fa": "در آن لحظه چه حسی داشتی؟"
+      },
+      "note": "مثل sentir صرف می‌شود: je ressens, nous ressentons."
+    },
+    {
+      "fr": "supporter",
+      "fa": "تحمل کردن",
+      "en": "to stand; to bear",
+      "pos": "v",
+      "ex": {
+        "fr": "Je ne supporte plus ce bruit.",
+        "fa": "دیگر این سروصدا را تحمل نمی‌کنم."
+      },
+      "note": "دوست دروغین! به معنی «حمایت کردن» نیست (to support = soutenir)."
+    },
+    {
+      "fr": "regretter",
+      "fa": "متأسف بودن؛ پشیمان بودن",
+      "en": "to regret; to be sorry",
+      "pos": "v",
+      "ex": {
+        "fr": "Je regrette que vous partiez si tôt.",
+        "fa": "متأسفم که این‌قدر زود می‌روید."
+      },
+      "note": "regretter que + subjonctif؛ regretter de + مصدر."
+    },
+    {
+      "fr": "espérer",
+      "fa": "امیدوار بودن",
+      "en": "to hope",
+      "pos": "v",
+      "ex": {
+        "fr": "J'espère que tu viendras samedi.",
+        "fa": "امیدوارم شنبه بیایی."
+      },
+      "note": "استثنای مهم: بعد از espérer que، indicatif (اغلب futur) می‌آید، نه subjonctif. j'espère، ولی nous espérons."
+    },
+    {
+      "fr": "douter",
+      "fa": "شک داشتن",
+      "en": "to doubt",
+      "pos": "v",
+      "ex": {
+        "fr": "Je doute que ce soit une bonne idée.",
+        "fa": "شک دارم که این فکر خوبی باشد."
+      },
+      "note": "douter que + subjonctif. مراقب باش: sans doute یعنی «احتمالاً»، نه «بدون شک»."
+    },
+    {
+      "fr": "croire",
+      "fa": "باور کردن؛ فکر کردن",
+      "en": "to believe; to think",
+      "pos": "v",
+      "ex": {
+        "fr": "Je crois qu'elle a raison.",
+        "fa": "فکر می‌کنم حق با اوست."
+      },
+      "note": "je crois, nous croyons, ils croient؛ اسم مفعول: cru."
+    },
+    {
+      "fr": "certain",
+      "fa": "مطمئن؛ قطعی",
+      "en": "certain; sure",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis certain qu'il dit la vérité.",
+        "fa": "مطمئنم که راست می‌گوید."
+      },
+      "note": "مؤنث: certaine. بعد از être certain que، indicatif می‌آید."
+    },
+    {
+      "fr": "l'humeur",
+      "fa": "حال‌وحوصله؛ خُلق",
+      "en": "mood",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ce matin, il est de bonne humeur.",
+        "fa": "امروز صبح سرحال است."
+      },
+      "note": "با l'humour (شوخ‌طبعی، مذکر) اشتباه نشود. être de bonne / mauvaise humeur."
+    },
+    {
+      "fr": "avoir hâte",
+      "fa": "بی‌صبرانه منتظر بودن",
+      "en": "to look forward to; can't wait",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai hâte de te revoir.",
+        "fa": "بی‌صبرانه منتظرم دوباره ببینمت."
+      },
+      "note": "avoir hâte de + مصدر؛ در کبک خیلی رایج است."
+    },
+    {
+      "fr": "en avoir assez",
+      "fa": "به ستوه آمدن؛ خسته شدن از",
+      "en": "to be fed up",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'en ai assez de ce froid.",
+        "fa": "دیگر از این سرما خسته شده‌ام."
+      },
+      "note": "دوستانه‌تر: j'en ai marre."
+    },
+    {
+      "fr": "dommage",
+      "fa": "حیف",
+      "en": "a pity; a shame",
+      "pos": "expr",
+      "ex": {
+        "fr": "C'est dommage que tu ne puisses pas venir.",
+        "fa": "حیف که نمی‌توانی بیایی."
+      },
+      "note": "c'est dommage que + subjonctif. تنها هم می‌آید: Dommage !"
+    },
+    {
+      "fr": "tant mieux",
+      "fa": "چه بهتر",
+      "en": "so much the better; good",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tu as trouvé un emploi ? Tant mieux !",
+        "fa": "کار پیدا کردی؟ چه بهتر!"
+      }
+    },
+    {
+      "fr": "tant pis",
+      "fa": "چاره‌ای نیست؛ عیبی ندارد",
+      "en": "too bad; never mind",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il n'y a plus de billets ? Tant pis.",
+        "fa": "دیگر بلیت نیست؟ چاره‌ای نیست."
+      },
+      "note": "s آخر خوانده نمی‌شود: «تان پی»."
+    },
+    {
+      "fr": "faire plaisir",
+      "fa": "خوشحال کردن",
+      "en": "to please; to make happy",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ta visite me fait vraiment plaisir.",
+        "fa": "آمدنت واقعاً خوشحالم می‌کند."
+      },
+      "note": "با à می‌آید: faire plaisir à quelqu'un. Avec plaisir ! = با کمال میل!"
+    }
   ],
   "phrases": [
-    {"fr": "Je suis content que tu sois là.", "fa": "خوشحالم که این‌جایی.", "en": "I'm glad you're here."},
-    {"fr": "J'espère que tout ira bien.", "fa": "امیدوارم همه‌چیز خوب پیش برود.", "en": "I hope everything will go well."},
-    {"fr": "Je ne pense pas que ce soit vrai.", "fa": "فکر نمی‌کنم درست باشد.", "en": "I don't think it's true."},
-    {"fr": "C'est dommage que tu partes déjà.", "fa": "حیف که به این زودی می‌روی.", "en": "It's a pity you're leaving already."},
-    {"fr": "Ça me fait vraiment plaisir.", "fa": "واقعاً خوشحالم می‌کند.", "en": "That really makes me happy."},
-    {"fr": "Je n'en reviens pas !", "fa": "باورم نمی‌شود!", "en": "I can't believe it!"},
-    {"fr": "J'ai peur qu'il soit trop tard.", "fa": "می‌ترسم خیلی دیر شده باشد.", "en": "I'm afraid it's too late."},
-    {"fr": "Ne t'inquiète pas, ça va aller.", "fa": "نگران نباش، درست می‌شود.", "en": "Don't worry, it'll be fine."},
-    {"fr": "Je doute qu'elle vienne ce soir.", "fa": "شک دارم امشب بیاید.", "en": "I doubt she'll come tonight."},
-    {"fr": "Je suis sûr que tu vas réussir.", "fa": "مطمئنم که موفق می‌شوی.", "en": "I'm sure you're going to succeed."},
-    {"fr": "Ça m'étonne qu'il ne réponde pas.", "fa": "تعجب می‌کنم که جواب نمی‌دهد.", "en": "I'm surprised he isn't answering."},
-    {"fr": "C'est incroyable, je suis ravi pour toi !", "fa": "باورنکردنی است، برایت خیلی خوشحالم!", "en": "That's incredible, I'm delighted for you!"}
+    {
+      "fr": "Je suis content que tu sois là.",
+      "fa": "خوشحالم که این‌جایی.",
+      "en": "I'm glad you're here."
+    },
+    {
+      "fr": "J'espère que tout ira bien.",
+      "fa": "امیدوارم همه‌چیز خوب پیش برود.",
+      "en": "I hope everything will go well."
+    },
+    {
+      "fr": "Je ne pense pas que ce soit vrai.",
+      "fa": "فکر نمی‌کنم درست باشد.",
+      "en": "I don't think it's true."
+    },
+    {
+      "fr": "C'est dommage que tu partes déjà.",
+      "fa": "حیف که به این زودی می‌روی.",
+      "en": "It's a pity you're leaving already."
+    },
+    {
+      "fr": "Ça me fait vraiment plaisir.",
+      "fa": "واقعاً خوشحالم می‌کند.",
+      "en": "That really makes me happy."
+    },
+    {
+      "fr": "Je n'en reviens pas !",
+      "fa": "باورم نمی‌شود!",
+      "en": "I can't believe it!"
+    },
+    {
+      "fr": "J'ai peur qu'il soit trop tard.",
+      "fa": "می‌ترسم خیلی دیر شده باشد.",
+      "en": "I'm afraid it's too late."
+    },
+    {
+      "fr": "Ne t'inquiète pas, ça va aller.",
+      "fa": "نگران نباش، درست می‌شود.",
+      "en": "Don't worry, it'll be fine."
+    },
+    {
+      "fr": "Je doute qu'elle vienne ce soir.",
+      "fa": "شک دارم امشب بیاید.",
+      "en": "I doubt she'll come tonight."
+    },
+    {
+      "fr": "Je suis sûr que tu vas réussir.",
+      "fa": "مطمئنم که موفق می‌شوی.",
+      "en": "I'm sure you're going to succeed."
+    },
+    {
+      "fr": "Ça m'étonne qu'il ne réponde pas.",
+      "fa": "تعجب می‌کنم که جواب نمی‌دهد.",
+      "en": "I'm surprised he isn't answering."
+    },
+    {
+      "fr": "C'est incroyable, je suis ravi pour toi !",
+      "fa": "باورنکردنی است، برایت خیلی خوشحالم!",
+      "en": "That's incredible, I'm delighted for you!"
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le subjonctif après les sentiments", "fa": "subjonctif بعد از بیان احساس"},
-      "explain": "در درس قبل دیدی که بعد از «باید» و «خواستن» subjonctif می‌آید. قانون دوم: بعد از **بیان احساس + que** هم subjonctif لازم است، چون خبر تازه‌ای نمی‌دهی؛ داری **واکنش** خودت را به چیزی نشان می‌دهی.\n\nêtre content / ravi / triste / déçu / étonné / soulagé **que**، avoir peur **que**، regretter **que**، c'est dommage **que**، ça m'étonne **que**:\nJe suis content que tu **sois** là. (خوشحالم که این‌جایی.)\n\nدقت کن: فارسی این‌جا وجه اخباری می‌آورد («خوشحالم که **هستی**»)، پس ترجمه‌ی مستقیم تو را به اشتباه می‌اندازد. «Je suis content que tu es là» غلط است.\n\nاگر فاعل هر دو قسمت **یک نفر** باشد، به‌جای que از **de + مصدر** استفاده کن: Je suis content **d'être** ici (نه «que je sois ici»).",
+      "title": {
+        "fr": "Le subjonctif après les sentiments",
+        "fa": "subjonctif بعد از بیان احساس"
+      },
+      "explain": "**احساس + que = subjonctif**\nدر درس قبل دیدی که بعد از «باید» و «خواستن» subjonctif می‌آید. قانون بعدی: بعد از **بیان احساس + que** هم subjonctif لازم است. دلیلش این است که این‌جا خبر تازه‌ای نمی‌دهی؛ داری **واکنش** خودت را به چیزی نشان می‌دهی: خوشحالی، ناراحتی، ترس، تعجب یا تأسف. در TEF، مخصوصاً وقتی به یک پیام یا خبر جواب می‌دهی یا نظرت را درباره‌ی اتفاقی می‌گویی، این جمله‌ها خیلی به کار می‌آیند: Je suis ravie que vous **veniez** à mon mariage.\n\n**عبارت‌های احساس**\nاین عبارت‌ها را مثل یک خانواده حفظ کن؛ بعد از همه‌شان que + subjonctif می‌آید:\n**être** content / heureux / ravi / triste / déçu / étonné / soulagé **que**\n**avoir peur que** (ترسیدن)، **regretter que** (متأسف بودن)\n**c'est dommage que** (حیف که)، **ça m'étonne que** (تعجب می‌کنم که)\nمثال: Je suis content que tu **sois** là. C'est dommage qu'il **fasse** si froid. J'ai peur que les enfants **aient** froid. Je suis déçu que mes amis ne **viennent** pas. Ça m'étonne qu'elle ne **sache** pas la nouvelle.\nجلوی حرف صدادار، que به qu' تبدیل می‌شود.\n\n**وقتی فاعل یکی است: de + مصدر**\nاگر کسی که احساس دارد همان کسی است که کار را انجام می‌دهد، que نمی‌آید. به‌جایش **de + مصدر** بگذار: Je suis ravi **de** vous rencontrer (خوشحالم که با شما آشنا می‌شوم). Je suis content **d'**être ici. Il est triste **de** quitter ses amis. پس «Je suis heureux que je sois ici» غلط است؛ دو بار je نشانه‌ی آن است که باید مصدر بگذاری.\nیادآوری subjonctifهای بی‌قاعده: être → que tu sois، avoir → que j'aie / qu'ils aient، faire → qu'il fasse، pouvoir → que vous puissiez، savoir → qu'elle sache، venir → qu'ils viennent.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nاین‌جا فارسی گمراهت می‌کند: ما می‌گوییم «خوشحالم که **هستی**» با فعل اخباری، نه «که باشی». برای همین فارسی‌زبان‌ها می‌گویند «Je suis content que tu es là» که غلط است؛ درستش que tu **sois** là است. آینده هم جای subjonctif را نمی‌گیرد: «Je suis triste que tu partiras» غلط است؛ بگو que tu **partes**. قاعده‌ی ساده: هر وقت قبل از que یک احساس دیدی، فعل بعدی را subjonctif کن، حتی اگر معنی‌اش حال یا آینده باشد.",
       "table": [
-        ["Je suis content que", "tu viennes.", "خوشحالم که می‌آیی."],
-        ["J'ai peur que", "le train soit en retard.", "می‌ترسم قطار تأخیر داشته باشد."],
-        ["C'est dommage que", "vous ne puissiez pas rester.", "حیف که نمی‌توانید بمانید."],
-        ["Je suis content de", "venir.", "خوشحالم که می‌آیم. (یک فاعل)"]
+        [
+          "Je suis content que",
+          "tu sois là.",
+          "خوشحالم که این‌جایی."
+        ],
+        [
+          "Nous sommes ravis que",
+          "vous veniez.",
+          "خیلی خوشحالیم که می‌آیید."
+        ],
+        [
+          "J'ai peur que",
+          "vous ayez froid.",
+          "می‌ترسم سردتان بشود."
+        ],
+        [
+          "C'est dommage qu'",
+          "il fasse mauvais.",
+          "حیف که هوا بد است."
+        ],
+        [
+          "Je regrette que",
+          "tu ne puisses pas venir.",
+          "متأسفم که نمی‌توانی بیایی."
+        ],
+        [
+          "Ça m'étonne qu'",
+          "il ne sache pas.",
+          "تعجب می‌کنم که نمی‌داند."
+        ],
+        [
+          "Je suis triste que",
+          "tu partes.",
+          "ناراحتم که می‌روی."
+        ],
+        [
+          "Je suis ravi de",
+          "vous rencontrer.",
+          "خوشحالم که با شما آشنا می‌شوم. (یک فاعل)"
+        ]
       ],
       "examples": [
-        {"fr": "Je suis ravie que vous veniez à mon mariage.", "fa": "خیلی خوشحالم که به عروسی‌ام می‌آیید."},
-        {"fr": "Nous regrettons que tu ne sois pas avec nous.", "fa": "متأسفیم که با ما نیستی."},
-        {"fr": "Ça m'étonne qu'elle ne sache pas la nouvelle.", "fa": "تعجب می‌کنم که او خبر را نمی‌داند."},
-        {"fr": "Il est triste de quitter ses amis.", "fa": "او از اینکه دوستانش را ترک می‌کند ناراحت است."}
+        {
+          "fr": "Je suis ravie que vous veniez à mon mariage.",
+          "fa": "خیلی خوشحالم که به عروسی‌ام می‌آیید."
+        },
+        {
+          "fr": "Nous regrettons que tu ne sois pas avec nous.",
+          "fa": "متأسفیم که با ما نیستی."
+        },
+        {
+          "fr": "Ça m'étonne qu'elle ne sache pas la nouvelle.",
+          "fa": "تعجب می‌کنم که او خبر را نمی‌داند."
+        },
+        {
+          "fr": "J'ai peur que mes parents aient froid à Montréal.",
+          "fa": "می‌ترسم پدر و مادرم در مونترآل سردشان بشود."
+        },
+        {
+          "fr": "C'est dommage que vous ne puissiez pas rester.",
+          "fa": "حیف که نمی‌توانید بمانید."
+        },
+        {
+          "fr": "Je suis soulagée que tu sois là.",
+          "fa": "خیالم راحت شد که این‌جایی."
+        },
+        {
+          "fr": "Il est triste de quitter ses amis.",
+          "fa": "او از اینکه دوستانش را ترک می‌کند ناراحت است."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis content que tu es là.",
+          "right": "Je suis content que tu sois là.",
+          "why": "بعد از بیان احساس + que، subjonctif می‌آید، حتی اگر فارسی فعل اخباری بیاورد."
+        },
+        {
+          "wrong": "Nous sommes déçus que tu ne viendras pas.",
+          "right": "Nous sommes déçus que tu ne viennes pas.",
+          "why": "بعد از احساس، آینده نمی‌آید؛ subjonctif لازم است: que tu viennes."
+        },
+        {
+          "wrong": "Je suis ravie que je vous rencontre.",
+          "right": "Je suis ravie de vous rencontrer.",
+          "why": "وقتی فاعل هر دو قسمت یکی است، de + مصدر می‌آید، نه que."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je suis content que tu ___ avec nous ce soir.", "answer": "sois", "options": ["sois", "es", "seras", "être"], "fa": "خوشحالم که امشب با ما هستی.", "why": "بعد از être content que، subjonctif می‌آید: que tu sois."},
-        {"type": "cloze", "fr": "C'est dommage qu'il ___ si froid aujourd'hui.", "answer": "fasse", "options": ["fait", "fasse", "fera", "faire"], "fa": "حیف که امروز این‌قدر سرد است.", "why": "c'est dommage que احساس را بیان می‌کند، پس subjonctif: qu'il fasse."},
-        {"type": "cloze", "fr": "Ma mère a peur que je ___ froid en hiver.", "answer": "aie", "options": ["ai", "aurai", "aie", "avoir"], "fa": "مادرم می‌ترسد که زمستان سردم بشود.", "why": "avoir peur que + subjonctif؛ subjonctifِ avoir برای je می‌شود que j'aie."},
-        {"type": "cloze", "fr": "Nous regrettons que vous ne ___ pas rester plus longtemps.", "answer": "puissiez", "options": ["pouvez", "pourrez", "pouvoir", "puissiez"], "fa": "متأسفیم که نمی‌توانید بیشتر بمانید.", "why": "regretter que + subjonctif؛ pouvoir → que vous puissiez."},
-        {"type": "cloze", "fr": "Ça m'étonne que Léa ne ___ pas encore la nouvelle.", "answer": "sache", "options": ["sache", "sait", "saura", "savoir"], "fa": "تعجب می‌کنم که لئا هنوز خبر را نمی‌داند.", "why": "ça m'étonne que تعجب را نشان می‌دهد، پس subjonctif: qu'elle sache."},
-        {"type": "cloze", "fr": "Je suis déçu que mes amis ne ___ pas à la fête.", "answer": "viennent", "options": ["viendront", "viennent", "venir", "venus"], "fa": "ناراحتم که دوستانم به جشن نمی‌آیند.", "why": "بعد از être déçu que، subjonctif می‌آید، نه futur: qu'ils viennent."},
-        {"type": "cloze", "fr": "Je suis ravi ___ vous rencontrer enfin.", "answer": "de", "options": ["que", "à", "de", "pour"], "fa": "خیلی خوشحالم که بالاخره با شما آشنا می‌شوم.", "why": "فاعل هر دو فعل یکی است (je)، پس de + مصدر می‌آید، نه que."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je suis triste que tu pars.", "Je suis triste que tu partes.", "Je suis triste que tu partiras."], "answer": 1, "why": "بعد از بیان احساس (être triste que)، subjonctif لازم است: que tu partes."},
-        {"type": "choice", "q": "«خوشحالم که این‌جا هستم» (فاعل هر دو فعل: من):", "options": ["Je suis heureux que je sois ici.", "Je suis heureux que je suis ici.", "Je suis heureux d'être ici."], "answer": 2, "why": "وقتی فاعل یکی است، de + مصدر می‌آید: heureux d'être ici."},
-        {"type": "order", "fr": "Elle est ravie que nous venions.", "fa": "او خیلی خوشحال است که ما می‌آییم."},
-        {"type": "order", "fr": "C'est dommage qu'il pleuve aujourd'hui.", "fa": "حیف که امروز باران می‌بارد."}
+        {
+          "type": "cloze",
+          "fr": "Je suis content que tu ___ avec nous ce soir.",
+          "answer": "sois",
+          "options": [
+            "sois",
+            "es",
+            "seras",
+            "être"
+          ],
+          "fa": "خوشحالم که امشب با ما هستی.",
+          "why": "بعد از être content que، subjonctif می‌آید: que tu sois."
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est dommage qu'il ___ si froid aujourd'hui.",
+          "answer": "fasse",
+          "options": [
+            "fait",
+            "fasse",
+            "fera",
+            "faire"
+          ],
+          "fa": "حیف که امروز این‌قدر سرد است.",
+          "why": "c'est dommage que احساس را بیان می‌کند، پس subjonctif: qu'il fasse."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ma mère a peur que les enfants ___ froid en hiver.",
+          "answer": "aient",
+          "options": [
+            "ont",
+            "auront",
+            "aient",
+            "avoir"
+          ],
+          "fa": "مادرم می‌ترسد که بچه‌ها زمستان سردشان بشود.",
+          "why": "avoir peur que + subjonctif؛ subjonctifِ avoir برای ils می‌شود qu'ils aient."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous regrettons que vous ne ___ pas rester plus longtemps.",
+          "answer": "puissiez",
+          "options": [
+            "pouvez",
+            "pourrez",
+            "pouvoir",
+            "puissiez"
+          ],
+          "fa": "متأسفیم که نمی‌توانید بیشتر بمانید.",
+          "why": "regretter que + subjonctif؛ pouvoir → que vous puissiez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ça m'étonne que Léa ne ___ pas encore la nouvelle.",
+          "answer": "sache",
+          "options": [
+            "sache",
+            "sait",
+            "saura",
+            "savoir"
+          ],
+          "fa": "تعجب می‌کنم که لئا هنوز خبر را نمی‌داند.",
+          "why": "ça m'étonne que تعجب را نشان می‌دهد، پس subjonctif: qu'elle sache."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis déçu que mes amis ne ___ pas à la fête.",
+          "answer": "viennent",
+          "options": [
+            "viendront",
+            "viennent",
+            "venir",
+            "venus"
+          ],
+          "fa": "ناراحتم که دوستانم به جشن نمی‌آیند.",
+          "why": "بعد از être déçu que، subjonctif می‌آید، نه futur: qu'ils viennent."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis ravi ___ vous rencontrer enfin.",
+          "answer": "de",
+          "options": [
+            "que",
+            "à",
+            "de",
+            "pour"
+          ],
+          "fa": "خیلی خوشحالم که بالاخره با شما آشنا می‌شوم.",
+          "why": "فاعل هر دو فعل یکی است (je)، پس de + مصدر می‌آید، نه que."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je suis triste que tu pars.",
+            "Je suis triste que tu partes.",
+            "Je suis triste que tu partiras."
+          ],
+          "answer": 1,
+          "why": "بعد از بیان احساس (être triste que)، subjonctif لازم است: que tu partes."
+        },
+        {
+          "type": "choice",
+          "q": "«خوشحالم که این‌جا هستم» (فاعل هر دو فعل: من):",
+          "options": [
+            "Je suis heureux que je sois ici.",
+            "Je suis heureux que je suis ici.",
+            "Je suis heureux d'être ici."
+          ],
+          "answer": 2,
+          "why": "وقتی فاعل یکی است، de + مصدر می‌آید: heureux d'être ici."
+        },
+        {
+          "type": "order",
+          "fr": "Elle est ravie que nous venions.",
+          "fa": "او خیلی خوشحال است که ما می‌آییم."
+        },
+        {
+          "type": "order",
+          "fr": "C'est dommage qu'il pleuve aujourd'hui.",
+          "fa": "حیف که امروز باران می‌بارد."
+        }
       ]
     },
     {
-      "title": {"fr": "Indicatif ou subjonctif ? L'opinion, le doute et l'espoir", "fa": "indicatif یا subjonctif؟ نظر، تردید و امید"},
-      "explain": "قاعده‌ی کلی: اگر چیزی را **واقعی یا محتمل** می‌دانی، **indicatif** می‌آید. اگر در آن **شک** داری یا آن را رد می‌کنی، **subjonctif**.\n\n**indicatif:** je pense que، je crois que، je trouve que، je suis sûr / certain que، و مهم‌تر از همه **j'espère que** (معمولاً با futur):\nJe pense qu'il **est** malade. J'espère qu'il **viendra**.\n\n**subjonctif:** همان فعل‌های نظر در حالت **منفی** (je ne pense pas que، je ne crois pas que، je ne suis pas sûr que) و فعل‌های تردید و احتمالِ کم (je doute que، il est possible que):\nJe ne pense pas qu'il **soit** malade. Je doute qu'il **vienne**.\n\nدو دام معروف:\n۱. **espérer que** با اینکه معنی «آرزو» دارد، indicatif می‌گیرد؛ ولی souhaiter que و vouloir que، subjonctif.\n۲. **il est probable que** با indicatif می‌آید و **il est possible que** با subjonctif.",
+      "title": {
+        "fr": "Indicatif ou subjonctif ? L'opinion, le doute et l'espoir",
+        "fa": "indicatif یا subjonctif؟ نظر، تردید و امید"
+      },
+      "explain": "**قاعده‌ی کلی: یقین یا تردید؟**\nدر TEF مدام باید نظر بدهی، موافقت کنی یا شک کنی. قاعده‌ی کلی ساده است: اگر چیزی را **واقعی، مطمئن یا محتمل** می‌دانی، فعل بعد از que در **indicatif** می‌آید، یعنی همان زمان‌های معمولی (حال، گذشته، آینده). اگر در آن **شک** داری، آن را رد می‌کنی یا فقط «ممکن» می‌دانی، **subjonctif** می‌آید. مقایسه کن: Je crois que Sara **a** raison. Je ne crois pas que Sara **ait** raison. فارسی هم شبیه است: «فکر می‌کنم حق با اوست» / «فکر نمی‌کنم حق با او **باشد**».\n\n**indicatif: نظر مثبت و اطمینان**\nبعد از این عبارت‌ها indicatif می‌آید: je pense que، je crois que، je trouve que، je suis sûr(e) que، je suis certain(e) que، il est probable que، و **j'espère que**.\nJe pense que ce film **est** émouvant. Je suis certaine qu'elle **dit** la vérité. Il est probable que le vol **sera** annulé.\nespérer que معمولاً با **futur** می‌آید، چون امید به آینده است: J'espère que tu **viendras** bientôt nous voir. J'espère que tu **seras** heureux. J'espère qu'il **fera** beau demain.\n\n**subjonctif: نظر منفی، تردید و احتمال کم**\nهمان فعل‌های نظر وقتی **منفی** می‌شوند، تردید نشان می‌دهند و subjonctif می‌گیرند: je ne pense pas que، je ne crois pas que، je ne suis pas sûr(e) que. فعل‌های تردید و احتمال کم هم همین‌طور: **je doute que** (شک دارم)، **il est possible que** (ممکن است).\nJe ne pense pas que ce **soit** possible. Je doute qu'il **ait** le temps. Il est possible que nous **soyons** en retard.\nیادآوری: être → qu'il soit، que nous soyons؛ avoir → qu'il ait؛ venir → qu'il vienne.\n\n**دو دام معروف**\n۱. **espérer que** با اینکه معنی آرزو دارد، indicatif می‌گیرد: J'espère que tu seras heureux، نه que tu sois. ولی souhaiter que و vouloir que، subjonctif می‌خواهند.\n۲. **il est probable que** (احتمالش زیاد است) با indicatif می‌آید، ولی **il est possible que** (ممکن است) با subjonctif.\nاشتباه رایج فارسی‌زبان‌ها: چون فارسی می‌گوید «امیدوارم خوشحال **باشی**»، بعد از espérer subjonctif می‌گذارند. برعکس، بعد از je pense que (مثبت) هم گاهی subjonctif می‌گذارند. هر دو غلط است.",
       "table": [
-        ["Je pense que / Je crois que", "c'est vrai.", "indicatif"],
-        ["Je suis sûr(e) que", "il viendra.", "indicatif"],
-        ["J'espère que", "tu réussiras.", "indicatif"],
-        ["Je ne pense pas que", "ce soit vrai.", "subjonctif"],
-        ["Je doute", "qu'il vienne.", "subjonctif"],
-        ["Il est possible", "qu'elle ait raison.", "subjonctif"]
+        [
+          "Je pense que / Je crois que",
+          "c'est vrai.",
+          "indicatif"
+        ],
+        [
+          "Je suis sûr(e) / certain(e) que",
+          "elle dit la vérité.",
+          "indicatif"
+        ],
+        [
+          "Il est probable que",
+          "le vol sera annulé.",
+          "indicatif"
+        ],
+        [
+          "J'espère que",
+          "tu viendras.",
+          "indicatif (معمولاً futur)"
+        ],
+        [
+          "Je ne pense pas que",
+          "ce soit vrai.",
+          "subjonctif"
+        ],
+        [
+          "Je ne crois pas que",
+          "Sara ait raison.",
+          "subjonctif"
+        ],
+        [
+          "Je doute",
+          "qu'il vienne.",
+          "subjonctif"
+        ],
+        [
+          "Il est possible que",
+          "nous soyons en retard.",
+          "subjonctif"
+        ]
       ],
       "examples": [
-        {"fr": "Je crois que Sara a raison.", "fa": "فکر می‌کنم حق با ساراست."},
-        {"fr": "Je ne crois pas que Sara ait raison.", "fa": "فکر نمی‌کنم حق با سارا باشد."},
-        {"fr": "J'espère que vous passerez de bonnes vacances.", "fa": "امیدوارم تعطیلات خوبی داشته باشید."},
-        {"fr": "Il est possible que le vol soit annulé.", "fa": "ممکن است پرواز لغو شود."}
+        {
+          "fr": "Je crois que Sara a raison.",
+          "fa": "فکر می‌کنم حق با ساراست."
+        },
+        {
+          "fr": "Je ne crois pas que Sara ait raison.",
+          "fa": "فکر نمی‌کنم حق با سارا باشد."
+        },
+        {
+          "fr": "Je suis sûre que mon frère dit la vérité.",
+          "fa": "مطمئنم که برادرم راست می‌گوید."
+        },
+        {
+          "fr": "J'espère que vous passerez de bonnes vacances.",
+          "fa": "امیدوارم تعطیلات خوبی داشته باشید."
+        },
+        {
+          "fr": "Je doute que nous ayons le temps de tout visiter.",
+          "fa": "شک دارم که وقت کنیم همه‌جا را ببینیم."
+        },
+        {
+          "fr": "Il est possible que le vol soit annulé.",
+          "fa": "ممکن است پرواز لغو شود."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'espère qu'il fasse beau demain.",
+          "right": "J'espère qu'il fera beau demain.",
+          "why": "espérer que با indicatif می‌آید، معمولاً futur، نه subjonctif."
+        },
+        {
+          "wrong": "Je ne pense pas que c'est vrai.",
+          "right": "Je ne pense pas que ce soit vrai.",
+          "why": "فعل نظر در حالت منفی تردید نشان می‌دهد و subjonctif می‌خواهد."
+        },
+        {
+          "wrong": "Je pense qu'il soit malade.",
+          "right": "Je pense qu'il est malade.",
+          "why": "je pense que در حالت مثبت با indicatif می‌آید."
+        },
+        {
+          "wrong": "Il est possible que le vol est annulé.",
+          "right": "Il est possible que le vol soit annulé.",
+          "why": "il est possible que احتمال کم را نشان می‌دهد و subjonctif می‌خواهد."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je pense que ce film ___ très émouvant.", "answer": "est", "options": ["soit", "être", "sois", "est"], "fa": "فکر می‌کنم این فیلم خیلی تأثیرگذار است.", "why": "je pense que در حالت مثبت با indicatif می‌آید: est."},
-        {"type": "cloze", "fr": "Je ne pense pas que ce restaurant ___ ouvert le lundi.", "answer": "soit", "options": ["soit", "est", "être", "sois"], "fa": "فکر نمی‌کنم این رستوران دوشنبه‌ها باز باشد.", "why": "je ne pense pas que تردید را نشان می‌دهد، پس subjonctif: soit. فارسی هم می‌گوید «باز باشد»."},
-        {"type": "cloze", "fr": "J'espère que tu ___ bientôt nous voir.", "answer": "viendras", "options": ["viennes", "viendras", "venir", "venu"], "fa": "امیدوارم به‌زودی به دیدن ما بیایی.", "why": "بعد از espérer que، indicatif می‌آید (این‌جا futur)، نه subjonctif."},
-        {"type": "cloze", "fr": "Je doute qu'il ___ le temps de nous aider.", "answer": "ait", "options": ["a", "aura", "ait", "avoir"], "fa": "شک دارم که وقت داشته باشد به ما کمک کند.", "why": "بعد از douter que، subjonctif می‌آید: qu'il ait."},
-        {"type": "cloze", "fr": "Je suis certaine qu'elle ___ la vérité.", "answer": "dit", "options": ["dise", "dire", "dites", "dit"], "fa": "مطمئنم که او راست می‌گوید.", "why": "اطمینان (être certain que) با indicatif می‌آید: elle dit."},
-        {"type": "cloze", "fr": "Il est possible que nous ___ en retard.", "answer": "soyons", "options": ["soyons", "sommes", "serons", "être"], "fa": "ممکن است دیر برسیم.", "why": "بعد از il est possible que، subjonctif می‌آید: que nous soyons."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["J'espère que tu sois heureux.", "J'espère que tu seras heureux.", "J'espère que tu être heureux."], "answer": 1, "why": "espérer que همیشه با indicatif می‌آید؛ این‌جا futur: tu seras."},
-        {"type": "choice", "q": "جمله‌ی «Je crois qu'il a raison.» را منفی کن:", "options": ["Je ne crois pas qu'il a raison.", "Je ne crois pas qu'il aura raison.", "Je ne crois pas qu'il ait raison."], "answer": 2, "why": "فعل نظر در حالت منفی تردید را نشان می‌دهد و subjonctif می‌خواهد: qu'il ait."},
-        {"type": "order", "fr": "Je ne pense pas que ce soit possible.", "fa": "فکر نمی‌کنم ممکن باشد."},
-        {"type": "order", "fr": "Je doute qu'elle ait le temps.", "fa": "شک دارم که او وقت داشته باشد."}
+        {
+          "type": "cloze",
+          "fr": "Je pense que ce film ___ très émouvant.",
+          "answer": "est",
+          "options": [
+            "soit",
+            "être",
+            "sois",
+            "est"
+          ],
+          "fa": "فکر می‌کنم این فیلم خیلی تأثیرگذار است.",
+          "why": "je pense que در حالت مثبت با indicatif می‌آید: est."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne pense pas que ce restaurant ___ ouvert le lundi.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "être",
+            "sois"
+          ],
+          "fa": "فکر نمی‌کنم این رستوران دوشنبه‌ها باز باشد.",
+          "why": "je ne pense pas que تردید را نشان می‌دهد، پس subjonctif: soit. فارسی هم می‌گوید «باز باشد»."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'espère que tu ___ bientôt nous voir.",
+          "answer": "viendras",
+          "options": [
+            "viennes",
+            "viendras",
+            "venir",
+            "venu"
+          ],
+          "fa": "امیدوارم به‌زودی به دیدن ما بیایی.",
+          "why": "بعد از espérer que، indicatif می‌آید (این‌جا futur)، نه subjonctif."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je doute qu'il ___ le temps de nous aider.",
+          "answer": "ait",
+          "options": [
+            "a",
+            "aura",
+            "ait",
+            "avoir"
+          ],
+          "fa": "شک دارم که وقت داشته باشد به ما کمک کند.",
+          "why": "بعد از douter que، subjonctif می‌آید: qu'il ait."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis certaine qu'elle ___ la vérité.",
+          "answer": "dit",
+          "options": [
+            "dise",
+            "dire",
+            "dites",
+            "dit"
+          ],
+          "fa": "مطمئنم که او راست می‌گوید.",
+          "why": "اطمینان (être certain que) با indicatif می‌آید: elle dit."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il est possible que nous ___ en retard.",
+          "answer": "soyons",
+          "options": [
+            "soyons",
+            "sommes",
+            "serons",
+            "être"
+          ],
+          "fa": "ممکن است دیر برسیم.",
+          "why": "بعد از il est possible que، subjonctif می‌آید: que nous soyons."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "J'espère que tu sois heureux.",
+            "J'espère que tu seras heureux.",
+            "J'espère que tu être heureux."
+          ],
+          "answer": 1,
+          "why": "espérer que همیشه با indicatif می‌آید؛ این‌جا futur: tu seras."
+        },
+        {
+          "type": "choice",
+          "q": "جمله‌ی «Je crois qu'il a raison.» را منفی کن:",
+          "options": [
+            "Je ne crois pas qu'il a raison.",
+            "Je ne crois pas qu'il aura raison.",
+            "Je ne crois pas qu'il ait raison."
+          ],
+          "answer": 2,
+          "why": "فعل نظر در حالت منفی تردید را نشان می‌دهد و subjonctif می‌خواهد: qu'il ait."
+        },
+        {
+          "type": "order",
+          "fr": "Je ne pense pas que ce soit possible.",
+          "fa": "فکر نمی‌کنم ممکن باشد."
+        },
+        {
+          "type": "order",
+          "fr": "Je doute qu'elle ait le temps.",
+          "fa": "شک دارم که او وقت داشته باشد."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Une grande nouvelle", "fa": "یک خبر بزرگ"},
+    "title": {
+      "fr": "Une grande nouvelle",
+      "fa": "یک خبر بزرگ"
+    },
     "context": "آرش در مونترآل زندگی می‌کند و همین حالا ایمیل مهمی دریافت کرده است. دوستش ملانی متوجه حالش می‌شود و با او حرف می‌زند.",
     "lines": [
-      {"s": "A", "name": "Mélanie", "fr": "Arash, tu as l'air bizarre. Qu'est-ce qui se passe ?", "fa": "آرش، حالت عجیب به نظر می‌رسد. چه شده؟"},
-      {"s": "B", "name": "Arash", "fr": "Je viens de recevoir un courriel. On m'offre le poste d'ingénieur à Vancouver !", "fa": "همین حالا یک ایمیل گرفتم. شغل مهندسی در ونکوور را به من پیشنهاد داده‌اند!"},
-      {"s": "A", "name": "Mélanie", "fr": "Ce n'est pas vrai ! Je suis tellement contente pour toi ! Tu attendais cette réponse depuis des mois.", "fa": "باورم نمی‌شود! خیلی برایت خوشحالم! ماه‌ها بود منتظر این جواب بودی."},
-      {"s": "B", "name": "Arash", "fr": "Oui, je suis soulagé. Mais je suis aussi un peu angoissé. Il faut que je donne ma réponse avant vendredi.", "fa": "آره، خیالم راحت شد. ولی کمی هم دلهره دارم. باید قبل از جمعه جواب بدهم."},
-      {"s": "A", "name": "Mélanie", "fr": "Et Camille, qu'est-ce qu'elle en pense ?", "fa": "و کامی، او چه فکر می‌کند؟"},
-      {"s": "B", "name": "Arash", "fr": "Elle est fière de moi, mais j'ai peur qu'elle refuse de quitter Montréal. Toute sa famille est ici.", "fa": "به من افتخار می‌کند، ولی می‌ترسم قبول نکند از مونترآل برود. همه‌ی خانواده‌اش این‌جا هستند."},
-      {"s": "A", "name": "Mélanie", "fr": "Tu crois qu'elle peut trouver du travail là-bas ?", "fa": "فکر می‌کنی آنجا می‌تواند کار پیدا کند؟"},
-      {"s": "B", "name": "Arash", "fr": "Je pense que oui, elle est infirmière. Mais je doute qu'elle soit heureuse loin de ses parents.", "fa": "فکر می‌کنم بله، او پرستار است. ولی شک دارم که دور از پدر و مادرش خوشحال باشد."},
-      {"s": "A", "name": "Mélanie", "fr": "Je comprends. En tout cas, je ne pense pas que tu puisses refuser une chance pareille.", "fa": "می‌فهمم. به هر حال، فکر نمی‌کنم بتوانی چنین فرصتی را رد کنی."},
-      {"s": "B", "name": "Arash", "fr": "Tu as raison. C'est dommage que Vancouver soit si loin. Vous allez tous me manquer.", "fa": "حق با توست. حیف که ونکوور این‌قدر دور است. دلم برای همه‌تان تنگ می‌شود."},
-      {"s": "A", "name": "Mélanie", "fr": "Arrête, tu vas me faire pleurer ! J'espère que vous viendrez nous voir à Noël.", "fa": "بس کن، الان گریه‌ام می‌گیرد! امیدوارم کریسمس به دیدن ما بیایید."},
-      {"s": "B", "name": "Arash", "fr": "Promis. Et si nous partons, je veux que tu viennes nous voir l'été prochain !", "fa": "قول می‌دهم. و اگر رفتیم، می‌خواهم تابستان آینده به دیدن ما بیایی!"}
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Arash, tu as l'air bizarre. Qu'est-ce qui se passe ?",
+        "fa": "آرش، حالت عجیب به نظر می‌رسد. چه شده؟"
+      },
+      {
+        "s": "B",
+        "name": "Arash",
+        "fr": "Je viens de recevoir un courriel. On m'offre le poste d'ingénieur à Vancouver !",
+        "fa": "همین حالا یک ایمیل گرفتم. شغل مهندسی در ونکوور را به من پیشنهاد داده‌اند!"
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Ce n'est pas vrai ! Je suis tellement contente pour toi ! Tu attendais cette réponse depuis des mois.",
+        "fa": "باورم نمی‌شود! خیلی برایت خوشحالم! ماه‌ها بود منتظر این جواب بودی."
+      },
+      {
+        "s": "B",
+        "name": "Arash",
+        "fr": "Oui, je suis soulagé. Mais je suis aussi un peu angoissé. Il faut que je donne ma réponse avant vendredi.",
+        "fa": "آره، خیالم راحت شد. ولی کمی هم دلهره دارم. باید قبل از جمعه جواب بدهم."
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Et Camille, qu'est-ce qu'elle en pense ?",
+        "fa": "و کامی، او چه فکر می‌کند؟"
+      },
+      {
+        "s": "B",
+        "name": "Arash",
+        "fr": "Elle est fière de moi, mais j'ai peur qu'elle refuse de quitter Montréal. Toute sa famille est ici.",
+        "fa": "به من افتخار می‌کند، ولی می‌ترسم قبول نکند از مونترآل برود. همه‌ی خانواده‌اش این‌جا هستند."
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Tu crois qu'elle peut trouver du travail là-bas ?",
+        "fa": "فکر می‌کنی آنجا می‌تواند کار پیدا کند؟"
+      },
+      {
+        "s": "B",
+        "name": "Arash",
+        "fr": "Je pense que oui, elle est infirmière. Mais je doute qu'elle soit heureuse loin de ses parents.",
+        "fa": "فکر می‌کنم بله، او پرستار است. ولی شک دارم که دور از پدر و مادرش خوشحال باشد."
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Je comprends. En tout cas, je ne pense pas que tu puisses refuser une chance pareille.",
+        "fa": "می‌فهمم. به هر حال، فکر نمی‌کنم بتوانی چنین فرصتی را رد کنی."
+      },
+      {
+        "s": "B",
+        "name": "Arash",
+        "fr": "Tu as raison. C'est dommage que Vancouver soit si loin. Vous allez tous me manquer.",
+        "fa": "حق با توست. حیف که ونکوور این‌قدر دور است. دلم برای همه‌تان تنگ می‌شود."
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Arrête, tu vas me faire pleurer ! J'espère que vous viendrez nous voir à Noël.",
+        "fa": "بس کن، الان گریه‌ام می‌گیرد! امیدوارم کریسمس به دیدن ما بیایید."
+      },
+      {
+        "s": "B",
+        "name": "Arash",
+        "fr": "Promis. Et si nous partons, je veux que tu viennes nous voir l'été prochain !",
+        "fa": "قول می‌دهم. و اگر رفتیم، می‌خواهم تابستان آینده به دیدن ما بیایی!"
+      }
     ],
     "questions": [
-      {"q": "Quelle nouvelle Arash vient-il de recevoir ?", "options": ["Il a perdu son emploi.", "On lui propose un poste à Vancouver.", "Camille a trouvé un travail d'infirmière.", "Il a réussi un examen."], "answer": 1, "why": "آرش می‌گوید: «On m'offre le poste d'ingénieur à Vancouver !»"},
-      {"q": "Comment Arash se sent-il ?", "options": ["À la fois soulagé et angoissé", "Seulement heureux", "Déçu et en colère", "Complètement indifférent"], "answer": 0, "why": "«je suis soulagé. Mais je suis aussi un peu angoissé»: دو احساس را با هم دارد."},
-      {"q": "De quoi Arash a-t-il peur ?", "options": ["Que le salaire soit trop bas", "Que Mélanie soit fâchée contre lui", "Que l'entreprise annule son offre", "Que Camille refuse de quitter Montréal"], "answer": 3, "why": "آرش می‌گوید: «j'ai peur qu'elle refuse de quitter Montréal. Toute sa famille est ici»."},
-      {"q": "Que pense Mélanie de cette offre d'emploi ?", "options": ["Arash doit la refuser pour rester près de ses amis.", "Il faut attendre une meilleure offre.", "C'est une chance qu'il faut accepter.", "Elle n'est pas très intéressante."], "answer": 2, "why": "ملانی می‌گوید: «je ne pense pas que tu puisses refuser une chance pareille»؛ یعنی به نظرش باید قبول کند."},
-      {"q": "Que comprend-on à la fin de la conversation ?", "options": ["Arash a déjà refusé le poste.", "Arash va probablement accepter le poste.", "Mélanie va déménager à Vancouver, elle aussi.", "Camille a déjà trouvé un emploi à Vancouver."], "answer": 1, "why": "استنباط: آرش می‌گوید «Tu as raison»، «Vous allez tous me manquer» و از دیدار تابستان آینده حرف می‌زند؛ پس به رفتن تمایل دارد، هرچند هنوز جواب نداده است."}
+      {
+        "q": "Quelle nouvelle Arash vient-il de recevoir ?",
+        "options": [
+          "Il a perdu son emploi.",
+          "On lui propose un poste à Vancouver.",
+          "Camille a trouvé un travail d'infirmière.",
+          "Il a réussi un examen."
+        ],
+        "answer": 1,
+        "why": "آرش می‌گوید: «On m'offre le poste d'ingénieur à Vancouver !»"
+      },
+      {
+        "q": "Comment Arash se sent-il ?",
+        "options": [
+          "À la fois soulagé et angoissé",
+          "Seulement heureux",
+          "Déçu et en colère",
+          "Complètement indifférent"
+        ],
+        "answer": 0,
+        "why": "«je suis soulagé. Mais je suis aussi un peu angoissé»: دو احساس را با هم دارد."
+      },
+      {
+        "q": "De quoi Arash a-t-il peur ?",
+        "options": [
+          "Que le salaire soit trop bas",
+          "Que Mélanie soit fâchée contre lui",
+          "Que l'entreprise annule son offre",
+          "Que Camille refuse de quitter Montréal"
+        ],
+        "answer": 3,
+        "why": "آرش می‌گوید: «j'ai peur qu'elle refuse de quitter Montréal. Toute sa famille est ici»."
+      },
+      {
+        "q": "Que pense Mélanie de cette offre d'emploi ?",
+        "options": [
+          "Arash doit la refuser pour rester près de ses amis.",
+          "Il faut attendre une meilleure offre.",
+          "C'est une chance qu'il faut accepter.",
+          "Elle n'est pas très intéressante."
+        ],
+        "answer": 2,
+        "why": "ملانی می‌گوید: «je ne pense pas que tu puisses refuser une chance pareille»؛ یعنی به نظرش باید قبول کند."
+      },
+      {
+        "q": "Que comprend-on à la fin de la conversation ?",
+        "options": [
+          "Arash a déjà refusé le poste.",
+          "Arash va probablement accepter le poste.",
+          "Mélanie va déménager à Vancouver, elle aussi.",
+          "Camille a déjà trouvé un emploi à Vancouver."
+        ],
+        "answer": 1,
+        "why": "استنباط: آرش می‌گوید «Tu as raison»، «Vous allez tous me manquer» و از دیدار تابستان آینده حرف می‌زند؛ پس به رفتن تمایل دارد، هرچند هنوز جواب نداده است."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Six mois au Québec : entre joie et doute", "fa": "شش ماه در کبک: میان شادی و تردید"},
+    "title": {
+      "fr": "Six mois au Québec : entre joie et doute",
+      "fa": "شش ماه در کبک: میان شادی و تردید"
+    },
     "kind": "forum",
     "fr": "Forum des nouveaux arrivants\nSujet : Six mois au Québec, et mon cœur fait des montagnes russes\n\nBonjour à tous,\n\nJe suis arrivée à Québec en septembre avec mon mari. Au début, j'étais ravie : la ville est magnifique et les gens sont accueillants. Mais depuis quelques semaines, mon humeur change tous les jours.\n\nLe matin, je suis fière de moi quand je comprends les nouvelles à la radio. Le soir, je suis déçue parce que je n'ai pas osé parler à mes collègues. J'ai peur qu'ils me trouvent froide, et je doute que mon français soit assez bon pour plaisanter avec eux.\n\nMon mari, lui, est sûr que tout ira bien. Ça l'étonne que je sois triste « sans raison ». Ma mère me manque, et j'ai honte de pleurer au téléphone avec elle.\n\nJe ne regrette pas notre décision, et je crois que nous avons fait le bon choix. Mais je ne pense pas que ce sentiment soit normal après six mois. Est-ce que d'autres personnes ont vécu la même chose ? J'espère que vous pourrez me rassurer.\n\nMerci d'avance pour vos réponses !\nParisa",
     "fa": "انجمن تازه‌واردها\nموضوع: شش ماه در کبک، و دلم مثل ترن هوایی بالا و پایین می‌رود\n\nسلام به همه،\n\nمن در ماه سپتامبر با شوهرم به شهر کبک آمدم. اوایل خیلی خوشحال بودم: شهر فوق‌العاده است و مردم خونگرم‌اند. ولی از چند هفته پیش، حال‌وحوصله‌ام هر روز عوض می‌شود.\n\nصبح‌ها وقتی خبرهای رادیو را می‌فهمم، به خودم افتخار می‌کنم. شب‌ها ناامیدم چون جرئت نکرده‌ام با همکارهایم حرف بزنم. می‌ترسم فکر کنند آدم سردی هستم، و شک دارم که فرانسه‌ام آن‌قدر خوب باشد که با آن‌ها شوخی کنم.\n\nشوهرم اما مطمئن است که همه‌چیز خوب پیش می‌رود. تعجب می‌کند که من «بی‌دلیل» غمگینم. دلم برای مادرم تنگ شده، و خجالت می‌کشم که پای تلفن با او گریه می‌کنم.\n\nاز تصمیممان پشیمان نیستم و فکر می‌کنم انتخاب درستی کرده‌ایم. ولی فکر نمی‌کنم این حس بعد از شش ماه طبیعی باشد. آیا کسان دیگری هم همین تجربه را داشته‌اند؟ امیدوارم بتوانید خیالم را راحت کنید.\n\nپیشاپیش از پاسخ‌هایتان ممنونم!\nپریسا",
     "questions": [
-      {"q": "Pourquoi Parisa écrit-elle ce message ?", "options": ["Pour donner des conseils aux nouveaux arrivants", "Pour savoir si d'autres ont vécu la même chose et être rassurée", "Pour annoncer son retour en Iran", "Pour critiquer ses collègues"], "answer": 1, "why": "هدف نویسنده در پایان متن است: «Est-ce que d'autres personnes ont vécu la même chose ? J'espère que vous pourrez me rassurer»."},
-      {"q": "Qu'est-ce qui rend Parisa fière ?", "options": ["Comprendre les nouvelles à la radio", "Plaisanter avec ses collègues", "Avoir trouvé un bon emploi", "Parler au téléphone avec sa mère"], "answer": 0, "why": "خودش می‌نویسد: «je suis fière de moi quand je comprends les nouvelles à la radio»."},
-      {"q": "De quoi Parisa doute-t-elle ?", "options": ["De l'amour de son mari", "De la gentillesse des Québécois", "De la décision de quitter son pays", "De son niveau de français"], "answer": 3, "why": "«je doute que mon français soit assez bon»؛ درباره‌ی تصمیم مهاجرت می‌گوید: «Je ne regrette pas notre décision»."},
-      {"q": "Comment son mari réagit-il ?", "options": ["Il est aussi triste qu'elle.", "Il veut rentrer au pays.", "Il est optimiste et il s'étonne de sa tristesse.", "Il est en colère contre elle."], "answer": 2, "why": "«est sûr que tout ira bien» (خوش‌بین است) و «Ça l'étonne que je sois triste» (از غم او تعجب می‌کند)."},
-      {"q": "Que peut-on comprendre de la relation de Parisa avec ses collègues ?", "options": ["Ses collègues refusent de lui parler.", "Elle plaisante souvent avec eux.", "Elle reste silencieuse par timidité, pas par froideur.", "Elle ne les voit presque jamais."], "answer": 2, "why": "استنباط: او «n'a pas osé parler» و می‌ترسد «qu'ils me trouvent froide»؛ یعنی سکوتش از کم‌رویی و نگرانی درباره‌ی زبان است، نه از سردی."}
+      {
+        "q": "Pourquoi Parisa écrit-elle ce message ?",
+        "options": [
+          "Pour donner des conseils aux nouveaux arrivants",
+          "Pour savoir si d'autres ont vécu la même chose et être rassurée",
+          "Pour annoncer son retour en Iran",
+          "Pour critiquer ses collègues"
+        ],
+        "answer": 1,
+        "why": "هدف نویسنده در پایان متن است: «Est-ce que d'autres personnes ont vécu la même chose ? J'espère que vous pourrez me rassurer»."
+      },
+      {
+        "q": "Qu'est-ce qui rend Parisa fière ?",
+        "options": [
+          "Comprendre les nouvelles à la radio",
+          "Plaisanter avec ses collègues",
+          "Avoir trouvé un bon emploi",
+          "Parler au téléphone avec sa mère"
+        ],
+        "answer": 0,
+        "why": "خودش می‌نویسد: «je suis fière de moi quand je comprends les nouvelles à la radio»."
+      },
+      {
+        "q": "De quoi Parisa doute-t-elle ?",
+        "options": [
+          "De l'amour de son mari",
+          "De la gentillesse des Québécois",
+          "De la décision de quitter son pays",
+          "De son niveau de français"
+        ],
+        "answer": 3,
+        "why": "«je doute que mon français soit assez bon»؛ درباره‌ی تصمیم مهاجرت می‌گوید: «Je ne regrette pas notre décision»."
+      },
+      {
+        "q": "Comment son mari réagit-il ?",
+        "options": [
+          "Il est aussi triste qu'elle.",
+          "Il veut rentrer au pays.",
+          "Il est optimiste et il s'étonne de sa tristesse.",
+          "Il est en colère contre elle."
+        ],
+        "answer": 2,
+        "why": "«est sûr que tout ira bien» (خوش‌بین است) و «Ça l'étonne que je sois triste» (از غم او تعجب می‌کند)."
+      },
+      {
+        "q": "Que peut-on comprendre de la relation de Parisa avec ses collègues ?",
+        "options": [
+          "Ses collègues refusent de lui parler.",
+          "Elle plaisante souvent avec eux.",
+          "Elle reste silencieuse par timidité, pas par froideur.",
+          "Elle ne les voit presque jamais."
+        ],
+        "answer": 2,
+        "why": "استنباط: او «n'a pas osé parler» و می‌ترسد «qu'ils me trouvent froide»؛ یعنی سکوتش از کم‌رویی و نگرانی درباره‌ی زبان است، نه از سردی."
+      }
     ]
   },
   "pron": {
     "title": "آهنگ جمله برای تعجب و تردید",
     "explain": "در فرانسه احساس را بیشتر **آهنگ جمله** منتقل می‌کند تا تکیه روی یک کلمه.\n\n**تعجب و ناباوری:** صدا در پایان جمله تند بالا می‌رود و هجای آخر کشیده می‌شود: Ah bon ? Ce n'est pas vrai !\n\n**تردید:** جمله آهسته‌تر گفته می‌شود، صدا یکنواخت می‌ماند یا در پایان فقط کمی بالا می‌رود، و اغلب با مکث یا «Euh» شروع می‌شود: Tu crois ? Je ne suis pas sûr.\n\nفارسی‌زبان‌ها معمولاً جمله‌ی فرانسه را صاف و یکنواخت می‌گویند و ممکن است بی‌تفاوت به نظر برسند. در آزمون شفاهی واکنش‌هایت را با آهنگ درست بگو؛ در شنیداری هم همین آهنگ نشان می‌دهد که گوینده موافق است، مطمئن نیست یا تعجب کرده است.",
     "examples": [
-      {"fr": "Ah bon ?", "fa": "تعجب: صدا روی bon تند بالا می‌رود."},
-      {"fr": "Ce n'est pas vrai !", "fa": "ناباوری: هجای آخر (vrai) بلند و کشیده است."},
-      {"fr": "Tu crois ?", "fa": "تردید: آهسته، با بالا رفتنِ ملایم و کشیده‌ی صدا."},
-      {"fr": "Je ne suis pas sûr.", "fa": "تردید: یکنواخت و آرام؛ صدا در پایان خیلی پایین نمی‌آید."}
+      {
+        "fr": "Ah bon ?",
+        "fa": "تعجب: صدا روی bon تند بالا می‌رود."
+      },
+      {
+        "fr": "Ce n'est pas vrai !",
+        "fa": "ناباوری: هجای آخر (vrai) بلند و کشیده است."
+      },
+      {
+        "fr": "Tu crois ?",
+        "fa": "تردید: آهسته، با بالا رفتنِ ملایم و کشیده‌ی صدا."
+      },
+      {
+        "fr": "Je ne suis pas sûr.",
+        "fa": "تردید: یکنواخت و آرام؛ صدا در پایان خیلی پایین نمی‌آید."
+      }
     ]
   },
   "writing": {
@@ -178,7 +1086,13 @@
   "speaking": {
     "prompt": "دوستت تلفنی خبر می‌دهد که در آزمون فرانسه نمره‌ی خوبی گرفته، ولی خواهرش قبول نشده است. واکنش نشان بده: خوشحالی، تأسف و امیدت را بگو (با tu).",
     "model": "Ce n'est pas vrai ! Tu as réussi ? Je suis tellement content pour toi ! Je savais que tu étais prêt, mais ça me fait vraiment plaisir. Tu dois être soulagé, non ? Mais c'est dommage que ta sœur ne puisse pas fêter ça avec toi. Elle doit être très déçue. Dis-lui de ne pas s'inquiéter : je suis sûr qu'elle réussira la prochaine fois. Je ne pense pas que son niveau soit le problème, c'était seulement le stress. J'espère que vous allez quand même sortir ce soir !",
-    "hints": ["Ce n'est pas vrai !", "Je suis content(e) pour toi !", "C'est dommage que ...", "Je suis sûr(e) que ...", "J'espère que ..."]
+    "hints": [
+      "Ce n'est pas vrai !",
+      "Je suis content(e) pour toi !",
+      "C'est dommage que ...",
+      "Je suis sûr(e) que ...",
+      "J'espère que ..."
+    ]
   },
   "tefTip": "در بخش شنیداری TEF Canada (مثلاً در مصاحبه‌های خیابانی) باید بفهمی گوینده موافق است، مخالف است یا تردید دارد. به عبارت‌هایی مثل je doute que، je ne pense pas que و je suis sûr que و به آهنگ صدا گوش بده. در نوشتاری و شفاهی هم یک «je ne pense pas que + subjonctif» درست، نشان می‌دهد که بر وجه‌های فعل مسلط هستی."
 }

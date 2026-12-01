@@ -3,160 +3,1046 @@
   "level": "B1",
   "order": 9,
   "emoji": "📻",
-  "title": {"fr": "Les médias", "fa": "رسانه‌ها و نقل قول", "en": "Media and reported speech"},
+  "title": {
+    "fr": "Les médias",
+    "fa": "رسانه‌ها و نقل قول",
+    "en": "Media and reported speech"
+  },
   "goals": [
     "یک خبر یا مصاحبه‌ی رادیویی را دنبال کنم و ایده‌ی اصلی و نظر گوینده را بفهمم",
     "حرف دیگران را نقل کنم (Il dit que… / Elle a demandé si… / Il a dit qu'il viendrait)",
     "آمار و درصدها را بفهمم و بگویم (la moitié، un tiers، sept sur dix)"
   ],
   "vocab": [
-    {"fr": "l'émission", "fa": "برنامه (ی رادیو یا تلویزیون)", "en": "programme; show", "pos": "n", "g": "f", "ex": {"fr": "J'écoute cette émission tous les matins.", "fa": "هر روز صبح این برنامه را گوش می‌دهم."}, "note": "با programme اشتباه نشود: le programme یعنی جدول برنامه‌ها یا برنامه‌ی درسی."},
-    {"fr": "la chaîne", "fa": "شبکه؛ کانال", "en": "channel", "pos": "n", "g": "f", "ex": {"fr": "Cette chaîne présente des films en français.", "fa": "این شبکه فیلم‌های فرانسوی‌زبان نشان می‌دهد."}, "note": "معنی اصلی‌اش «زنجیر» است. changer de chaîne = کانال عوض کردن."},
-    {"fr": "le quotidien", "fa": "روزنامه (ی هرروزه)", "en": "daily newspaper", "pos": "n", "g": "m", "ex": {"fr": "Je lis ce quotidien dans le métro.", "fa": "این روزنامه را در مترو می‌خوانم."}, "note": "صفت هم هست: quotidien = روزانه. نشریه‌ی هفتگی = un hebdomadaire."},
-    {"fr": "la chronique", "fa": "ستون؛ برنامه‌ی کوتاه تحلیلی", "en": "column; radio segment", "pos": "n", "g": "f", "ex": {"fr": "Sa chronique sur l'économie passe le lundi.", "fa": "برنامه‌ی کوتاهش درباره‌ی اقتصاد دوشنبه‌ها پخش می‌شود."}, "note": "قطعه‌ای کوتاه که در آن یک نفر درباره‌ی یک موضوع توضیح یا نظر می‌دهد؛ در شنیداری TEF زیاد می‌آید."},
-    {"fr": "les actualités", "fa": "اخبار", "en": "the news", "pos": "n", "g": "f", "ex": {"fr": "Je regarde les actualités à dix-huit heures.", "fa": "ساعت شش عصر اخبار نگاه می‌کنم."}, "note": "در کبک بیشتر les nouvelles می‌گویند. دقت کن: actuel یعنی «فعلی»، نه actual انگلیسی."},
-    {"fr": "le bulletin de nouvelles", "fa": "بخش خبری؛ خلاصه‌ی اخبار", "en": "news bulletin", "pos": "n", "g": "m", "ex": {"fr": "Le bulletin de nouvelles commence à midi.", "fa": "بخش خبری ظهر شروع می‌شود."}, "note": "در فرانسه بیشتر le journal (télévisé) می‌گویند."},
-    {"fr": "le reportage", "fa": "گزارش (خبری)", "en": "report", "pos": "n", "g": "m", "ex": {"fr": "J'ai vu un reportage sur le Grand Nord.", "fa": "یک گزارش درباره‌ی شمال دوردست کانادا دیدم."}, "note": "کلمه‌های مختوم به age- مذکرند. همان «رپرتاژ» فارسی است."},
-    {"fr": "le sondage", "fa": "نظرسنجی", "en": "poll; survey", "pos": "n", "g": "m", "ex": {"fr": "Selon un sondage, les jeunes lisent moins.", "fa": "طبق یک نظرسنجی، جوان‌ها کمتر مطالعه می‌کنند."}},
-    {"fr": "pour cent", "fa": "درصد", "en": "percent", "pos": "expr", "ex": {"fr": "Vingt pour cent des gens ont répondu non.", "fa": "بیست درصد مردم جواب منفی داده‌اند."}, "note": "حرف t در cent خوانده نمی‌شود: «پور سان». اسمش: le pourcentage."},
-    {"fr": "le taux", "fa": "نرخ؛ میزان", "en": "rate", "pos": "n", "g": "m", "ex": {"fr": "Le taux de participation a été très élevé.", "fa": "میزان مشارکت خیلی بالا بوده است."}, "note": "حرف x خوانده نمی‌شود: «تو». مفرد و جمعش یک شکل است."},
-    {"fr": "la moitié", "fa": "نیم؛ نصف", "en": "half", "pos": "n", "g": "f", "ex": {"fr": "La moitié des élèves ont un téléphone.", "fa": "نیمی از دانش‌آموزان تلفن همراه دارند."}},
-    {"fr": "le tiers", "fa": "یک‌سوم", "en": "third", "pos": "n", "g": "m", "ex": {"fr": "Un tiers des répondants n'ont pas d'opinion.", "fa": "یک‌سوم پاسخ‌دهندگان نظری ندارند."}, "note": "حرف s خوانده نمی‌شود. یک‌چهارم = un quart؛ دوسوم = deux tiers؛ سه‌چهارم = trois quarts."},
-    {"fr": "la majorité", "fa": "اکثریت", "en": "majority", "pos": "n", "g": "f", "ex": {"fr": "La majorité des citoyens est d'accord.", "fa": "اکثریت شهروندان موافق‌اند."}, "note": "متضاد: la minorité (اقلیت)."},
-    {"fr": "augmenter", "fa": "افزایش یافتن؛ بالا رفتن", "en": "to increase", "pos": "v", "ex": {"fr": "Le prix du loyer a augmenté de cinq pour cent.", "fa": "قیمت اجاره پنج درصد بالا رفته است."}, "note": "مقدار تغییر با de می‌آید: augmenter de 5 %."},
-    {"fr": "diminuer", "fa": "کاهش یافتن؛ کم شدن", "en": "to decrease", "pos": "v", "ex": {"fr": "Le nombre de lecteurs diminue chaque année.", "fa": "تعداد خواننده‌ها هر سال کم می‌شود."}},
-    {"fr": "la hausse", "fa": "افزایش", "en": "rise; increase", "pos": "n", "g": "f", "ex": {"fr": "On annonce une hausse des prix.", "fa": "افزایش قیمت‌ها را اعلام می‌کنند."}, "note": "h آن «دمیده» است: la hausse (نه l'hausse) و بدون پیوند. en hausse = رو به افزایش."},
-    {"fr": "la baisse", "fa": "کاهش", "en": "drop; decrease", "pos": "n", "g": "f", "ex": {"fr": "Les ventes de journaux sont en baisse.", "fa": "فروش روزنامه‌ها رو به کاهش است."}, "note": "از فعل baisser (پایین آمدن)."},
-    {"fr": "le chiffre", "fa": "رقم؛ عدد", "en": "figure; number", "pos": "n", "g": "m", "ex": {"fr": "Ces chiffres viennent d'un sondage récent.", "fa": "این رقم‌ها از یک نظرسنجی تازه آمده‌اند."}, "note": "در خبرها les chiffres یعنی «آمار و ارقام». le chiffre d'affaires = گردش مالی."},
-    {"fr": "déclarer", "fa": "اعلام کردن؛ اظهار داشتن", "en": "to state; to declare", "pos": "v", "ex": {"fr": "Le maire a déclaré qu'il était satisfait.", "fa": "شهردار اعلام کرد که راضی است."}, "note": "فعلِ معرفی رایج در خبرها، رسمی‌تر از dire."},
-    {"fr": "en moyenne", "fa": "به‌طور میانگین", "en": "on average", "pos": "expr", "ex": {"fr": "Je regarde la télévision une heure par jour en moyenne.", "fa": "من به‌طور میانگین روزی یک ساعت تلویزیون نگاه می‌کنم."}, "note": "la moyenne = میانگین؛ معدل."},
-    {"fr": "la source", "fa": "منبع", "en": "source", "pos": "n", "g": "f", "ex": {"fr": "Quelle est la source de ce chiffre ?", "fa": "منبع این رقم چیست؟"}, "note": "معنی اصلی‌اش «چشمه» است."},
-    {"fr": "vérifier", "fa": "بررسی کردن؛ درستیِ چیزی را سنجیدن", "en": "to check; to verify", "pos": "v", "ex": {"fr": "Il faut toujours vérifier une information.", "fa": "همیشه باید درستیِ یک خبر را بررسی کرد."}},
-    {"fr": "la fausse nouvelle", "fa": "خبر جعلی", "en": "fake news item", "pos": "n", "g": "f", "ex": {"fr": "Cette fausse nouvelle circule depuis hier.", "fa": "این خبر جعلی از دیروز دست‌به‌دست می‌شود."}, "note": "fausse مؤنثِ faux (نادرست) است."},
-    {"fr": "s'informer", "fa": "از اخبار باخبر شدن؛ خبر گرفتن", "en": "to keep informed", "pos": "v", "ex": {"fr": "Je m'informe surtout à la radio.", "fa": "من بیشتر از رادیو خبر می‌گیرم."}},
-    {"fr": "les réseaux sociaux", "fa": "شبکه‌های اجتماعی", "en": "social media", "pos": "n", "g": "m", "ex": {"fr": "Elle passe trop de temps sur les réseaux sociaux.", "fa": "او زیادی در شبکه‌های اجتماعی وقت می‌گذراند."}, "note": "حرف اضافه‌اش sur است: sur les réseaux sociaux."},
-    {"fr": "en direct", "fa": "زنده؛ پخش مستقیم", "en": "live", "pos": "expr", "ex": {"fr": "Le débat est présenté en direct à la télévision.", "fa": "مناظره به‌طور زنده از تلویزیون پخش می‌شود."}, "note": "متضاد: en différé (ضبط‌شده)."},
-    {"fr": "diffuser", "fa": "پخش کردن", "en": "to broadcast", "pos": "v", "ex": {"fr": "La radio diffuse ce concert samedi soir.", "fa": "رادیو این کنسرت را شنبه‌شب پخش می‌کند."}, "note": "اسم: la diffusion."},
-    {"fr": "le micro-trottoir", "fa": "مصاحبه‌ی خیابانی", "en": "street interview; vox pop", "pos": "n", "g": "m", "ex": {"fr": "Le micro-trottoir donne la parole aux passants.", "fa": "مصاحبه‌ی خیابانی به رهگذران فرصت حرف زدن می‌دهد."}, "note": "micro (میکروفون) + trottoir (پیاده‌رو). در این مصاحبه‌ها مردم عادی تند و خودمانی حرف می‌زنند."},
-    {"fr": "le balado", "fa": "پادکست", "en": "podcast", "pos": "n", "g": "m", "ex": {"fr": "J'écoute un balado dans le métro.", "fa": "در مترو پادکست گوش می‌دهم."}, "note": "واژه‌ی کبکی (از baladodiffusion)؛ در فرانسه le podcast می‌گویند."},
-    {"fr": "résumer", "fa": "خلاصه کردن", "en": "to summarize", "pos": "v", "ex": {"fr": "Pouvez-vous résumer cet article en deux phrases ?", "fa": "می‌توانید این مقاله را در دو جمله خلاصه کنید؟"}, "note": "دام: résumer یعنی «خلاصه کردن»، نه resume انگلیسی (از سر گرفتن = reprendre)."}
+    {
+      "fr": "l'émission",
+      "fa": "برنامه (ی رادیو یا تلویزیون)",
+      "en": "programme; show",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'écoute cette émission tous les matins.",
+        "fa": "هر روز صبح این برنامه را گوش می‌دهم."
+      },
+      "note": "با programme اشتباه نشود: le programme یعنی جدول برنامه‌ها یا برنامه‌ی درسی."
+    },
+    {
+      "fr": "la chaîne",
+      "fa": "شبکه؛ کانال",
+      "en": "channel",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette chaîne présente des films en français.",
+        "fa": "این شبکه فیلم‌های فرانسوی‌زبان نشان می‌دهد."
+      },
+      "note": "معنی اصلی‌اش «زنجیر» است. changer de chaîne = کانال عوض کردن."
+    },
+    {
+      "fr": "le quotidien",
+      "fa": "روزنامه (ی هرروزه)",
+      "en": "daily newspaper",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je lis ce quotidien dans le métro.",
+        "fa": "این روزنامه را در مترو می‌خوانم."
+      },
+      "note": "صفت هم هست: quotidien = روزانه. نشریه‌ی هفتگی = un hebdomadaire."
+    },
+    {
+      "fr": "la chronique",
+      "fa": "ستون؛ برنامه‌ی کوتاه تحلیلی",
+      "en": "column; radio segment",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Sa chronique sur l'économie passe le lundi.",
+        "fa": "برنامه‌ی کوتاهش درباره‌ی اقتصاد دوشنبه‌ها پخش می‌شود."
+      },
+      "note": "قطعه‌ای کوتاه که در آن یک نفر درباره‌ی یک موضوع توضیح یا نظر می‌دهد؛ در شنیداری TEF زیاد می‌آید."
+    },
+    {
+      "fr": "les actualités",
+      "fa": "اخبار",
+      "en": "the news",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je regarde les actualités à dix-huit heures.",
+        "fa": "ساعت شش عصر اخبار نگاه می‌کنم."
+      },
+      "note": "در کبک بیشتر les nouvelles می‌گویند. دقت کن: actuel یعنی «فعلی»، نه actual انگلیسی."
+    },
+    {
+      "fr": "le bulletin de nouvelles",
+      "fa": "بخش خبری؛ خلاصه‌ی اخبار",
+      "en": "news bulletin",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bulletin de nouvelles commence à midi.",
+        "fa": "بخش خبری ظهر شروع می‌شود."
+      },
+      "note": "در فرانسه بیشتر le journal (télévisé) می‌گویند."
+    },
+    {
+      "fr": "le reportage",
+      "fa": "گزارش (خبری)",
+      "en": "report",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai vu un reportage sur le Grand Nord.",
+        "fa": "یک گزارش درباره‌ی شمال دوردست کانادا دیدم."
+      },
+      "note": "کلمه‌های مختوم به age- مذکرند. همان «رپرتاژ» فارسی است."
+    },
+    {
+      "fr": "le sondage",
+      "fa": "نظرسنجی",
+      "en": "poll; survey",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Selon un sondage, les jeunes lisent moins.",
+        "fa": "طبق یک نظرسنجی، جوان‌ها کمتر مطالعه می‌کنند."
+      }
+    },
+    {
+      "fr": "pour cent",
+      "fa": "درصد",
+      "en": "percent",
+      "pos": "expr",
+      "ex": {
+        "fr": "Vingt pour cent des gens ont répondu non.",
+        "fa": "بیست درصد مردم جواب منفی داده‌اند."
+      },
+      "note": "حرف t در cent خوانده نمی‌شود: «پور سان». اسمش: le pourcentage."
+    },
+    {
+      "fr": "le taux",
+      "fa": "نرخ؛ میزان",
+      "en": "rate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le taux de participation a été très élevé.",
+        "fa": "میزان مشارکت خیلی بالا بوده است."
+      },
+      "note": "حرف x خوانده نمی‌شود: «تو». مفرد و جمعش یک شکل است."
+    },
+    {
+      "fr": "la moitié",
+      "fa": "نیم؛ نصف",
+      "en": "half",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La moitié des élèves ont un téléphone.",
+        "fa": "نیمی از دانش‌آموزان تلفن همراه دارند."
+      }
+    },
+    {
+      "fr": "le tiers",
+      "fa": "یک‌سوم",
+      "en": "third",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un tiers des répondants n'ont pas d'opinion.",
+        "fa": "یک‌سوم پاسخ‌دهندگان نظری ندارند."
+      },
+      "note": "حرف s خوانده نمی‌شود. یک‌چهارم = un quart؛ دوسوم = deux tiers؛ سه‌چهارم = trois quarts."
+    },
+    {
+      "fr": "la majorité",
+      "fa": "اکثریت",
+      "en": "majority",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La majorité des citoyens est d'accord.",
+        "fa": "اکثریت شهروندان موافق‌اند."
+      },
+      "note": "متضاد: la minorité (اقلیت)."
+    },
+    {
+      "fr": "augmenter",
+      "fa": "افزایش یافتن؛ بالا رفتن",
+      "en": "to increase",
+      "pos": "v",
+      "ex": {
+        "fr": "Le prix du loyer a augmenté de cinq pour cent.",
+        "fa": "قیمت اجاره پنج درصد بالا رفته است."
+      },
+      "note": "مقدار تغییر با de می‌آید: augmenter de 5 %."
+    },
+    {
+      "fr": "diminuer",
+      "fa": "کاهش یافتن؛ کم شدن",
+      "en": "to decrease",
+      "pos": "v",
+      "ex": {
+        "fr": "Le nombre de lecteurs diminue chaque année.",
+        "fa": "تعداد خواننده‌ها هر سال کم می‌شود."
+      }
+    },
+    {
+      "fr": "la hausse",
+      "fa": "افزایش",
+      "en": "rise; increase",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "On annonce une hausse des prix.",
+        "fa": "افزایش قیمت‌ها را اعلام می‌کنند."
+      },
+      "note": "h آن «دمیده» است: la hausse (نه l'hausse) و بدون پیوند. en hausse = رو به افزایش."
+    },
+    {
+      "fr": "la baisse",
+      "fa": "کاهش",
+      "en": "drop; decrease",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les ventes de journaux sont en baisse.",
+        "fa": "فروش روزنامه‌ها رو به کاهش است."
+      },
+      "note": "از فعل baisser (پایین آمدن)."
+    },
+    {
+      "fr": "le chiffre",
+      "fa": "رقم؛ عدد",
+      "en": "figure; number",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ces chiffres viennent d'un sondage récent.",
+        "fa": "این رقم‌ها از یک نظرسنجی تازه آمده‌اند."
+      },
+      "note": "در خبرها les chiffres یعنی «آمار و ارقام». le chiffre d'affaires = گردش مالی."
+    },
+    {
+      "fr": "déclarer",
+      "fa": "اعلام کردن؛ اظهار داشتن",
+      "en": "to state; to declare",
+      "pos": "v",
+      "ex": {
+        "fr": "Le maire a déclaré qu'il était satisfait.",
+        "fa": "شهردار اعلام کرد که راضی است."
+      },
+      "note": "فعلِ معرفی رایج در خبرها، رسمی‌تر از dire."
+    },
+    {
+      "fr": "en moyenne",
+      "fa": "به‌طور میانگین",
+      "en": "on average",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je regarde la télévision une heure par jour en moyenne.",
+        "fa": "من به‌طور میانگین روزی یک ساعت تلویزیون نگاه می‌کنم."
+      },
+      "note": "la moyenne = میانگین؛ معدل."
+    },
+    {
+      "fr": "la source",
+      "fa": "منبع",
+      "en": "source",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est la source de ce chiffre ?",
+        "fa": "منبع این رقم چیست؟"
+      },
+      "note": "معنی اصلی‌اش «چشمه» است."
+    },
+    {
+      "fr": "vérifier",
+      "fa": "بررسی کردن؛ درستیِ چیزی را سنجیدن",
+      "en": "to check; to verify",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut toujours vérifier une information.",
+        "fa": "همیشه باید درستیِ یک خبر را بررسی کرد."
+      }
+    },
+    {
+      "fr": "la fausse nouvelle",
+      "fa": "خبر جعلی",
+      "en": "fake news item",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette fausse nouvelle circule depuis hier.",
+        "fa": "این خبر جعلی از دیروز دست‌به‌دست می‌شود."
+      },
+      "note": "fausse مؤنثِ faux (نادرست) است."
+    },
+    {
+      "fr": "s'informer",
+      "fa": "از اخبار باخبر شدن؛ خبر گرفتن",
+      "en": "to keep informed",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'informe surtout à la radio.",
+        "fa": "من بیشتر از رادیو خبر می‌گیرم."
+      }
+    },
+    {
+      "fr": "les réseaux sociaux",
+      "fa": "شبکه‌های اجتماعی",
+      "en": "social media",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle passe trop de temps sur les réseaux sociaux.",
+        "fa": "او زیادی در شبکه‌های اجتماعی وقت می‌گذراند."
+      },
+      "note": "حرف اضافه‌اش sur است: sur les réseaux sociaux."
+    },
+    {
+      "fr": "en direct",
+      "fa": "زنده؛ پخش مستقیم",
+      "en": "live",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le débat est présenté en direct à la télévision.",
+        "fa": "مناظره به‌طور زنده از تلویزیون پخش می‌شود."
+      },
+      "note": "متضاد: en différé (ضبط‌شده)."
+    },
+    {
+      "fr": "diffuser",
+      "fa": "پخش کردن",
+      "en": "to broadcast",
+      "pos": "v",
+      "ex": {
+        "fr": "La radio diffuse ce concert samedi soir.",
+        "fa": "رادیو این کنسرت را شنبه‌شب پخش می‌کند."
+      },
+      "note": "اسم: la diffusion."
+    },
+    {
+      "fr": "le micro-trottoir",
+      "fa": "مصاحبه‌ی خیابانی",
+      "en": "street interview; vox pop",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le micro-trottoir donne la parole aux passants.",
+        "fa": "مصاحبه‌ی خیابانی به رهگذران فرصت حرف زدن می‌دهد."
+      },
+      "note": "micro (میکروفون) + trottoir (پیاده‌رو). در این مصاحبه‌ها مردم عادی تند و خودمانی حرف می‌زنند."
+    },
+    {
+      "fr": "le balado",
+      "fa": "پادکست",
+      "en": "podcast",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'écoute un balado dans le métro.",
+        "fa": "در مترو پادکست گوش می‌دهم."
+      },
+      "note": "واژه‌ی کبکی (از baladodiffusion)؛ در فرانسه le podcast می‌گویند."
+    },
+    {
+      "fr": "résumer",
+      "fa": "خلاصه کردن",
+      "en": "to summarize",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous résumer cet article en deux phrases ?",
+        "fa": "می‌توانید این مقاله را در دو جمله خلاصه کنید؟"
+      },
+      "note": "دام: résumer یعنی «خلاصه کردن»، نه resume انگلیسی (از سر گرفتن = reprendre)."
+    }
   ],
   "phrases": [
-    {"fr": "Tu as écouté les nouvelles ce matin ?", "fa": "امروز صبح اخبار را گوش دادی؟", "en": "Did you listen to the news this morning?"},
-    {"fr": "Je l'ai entendu à la radio.", "fa": "این را از رادیو شنیدم.", "en": "I heard it on the radio."},
-    {"fr": "Qu'est-ce qu'il a dit exactement ?", "fa": "دقیقاً چه گفت؟", "en": "What exactly did he say?"},
-    {"fr": "Il a dit qu'il viendrait demain.", "fa": "گفت که فردا می‌آید.", "en": "He said he would come tomorrow."},
-    {"fr": "Elle m'a demandé si j'étais d'accord.", "fa": "از من پرسید موافقم یا نه.", "en": "She asked me whether I agreed."},
-    {"fr": "Selon un sondage, la majorité est pour.", "fa": "طبق یک نظرسنجی، اکثریت موافق‌اند.", "en": "According to a poll, the majority is in favour."},
-    {"fr": "Les prix ont augmenté de trois pour cent.", "fa": "قیمت‌ها سه درصد بالا رفته است.", "en": "Prices have gone up by three percent."},
-    {"fr": "D'où vient cette information ?", "fa": "این خبر از کجا آمده است؟", "en": "Where does this information come from?"},
-    {"fr": "Cette source n'est pas fiable.", "fa": "این منبع قابل‌اعتماد نیست.", "en": "This source is not reliable."},
-    {"fr": "On en parle sur les réseaux sociaux.", "fa": "در شبکه‌های اجتماعی درباره‌اش حرف می‌زنند.", "en": "People are talking about it on social media."},
-    {"fr": "Une personne sur deux s'informe en ligne.", "fa": "از هر دو نفر، یک نفر آنلاین خبر می‌گیرد.", "en": "One person in two gets the news online."},
-    {"fr": "Restez avec nous après la pause.", "fa": "بعد از وقفه با ما باشید.", "en": "Stay with us after the break."}
+    {
+      "fr": "Tu as écouté les nouvelles ce matin ?",
+      "fa": "امروز صبح اخبار را گوش دادی؟",
+      "en": "Did you listen to the news this morning?"
+    },
+    {
+      "fr": "Je l'ai entendu à la radio.",
+      "fa": "این را از رادیو شنیدم.",
+      "en": "I heard it on the radio."
+    },
+    {
+      "fr": "Qu'est-ce qu'il a dit exactement ?",
+      "fa": "دقیقاً چه گفت؟",
+      "en": "What exactly did he say?"
+    },
+    {
+      "fr": "Il a dit qu'il viendrait demain.",
+      "fa": "گفت که فردا می‌آید.",
+      "en": "He said he would come tomorrow."
+    },
+    {
+      "fr": "Elle m'a demandé si j'étais d'accord.",
+      "fa": "از من پرسید موافقم یا نه.",
+      "en": "She asked me whether I agreed."
+    },
+    {
+      "fr": "Selon un sondage, la majorité est pour.",
+      "fa": "طبق یک نظرسنجی، اکثریت موافق‌اند.",
+      "en": "According to a poll, the majority is in favour."
+    },
+    {
+      "fr": "Les prix ont augmenté de trois pour cent.",
+      "fa": "قیمت‌ها سه درصد بالا رفته است.",
+      "en": "Prices have gone up by three percent."
+    },
+    {
+      "fr": "D'où vient cette information ?",
+      "fa": "این خبر از کجا آمده است؟",
+      "en": "Where does this information come from?"
+    },
+    {
+      "fr": "Cette source n'est pas fiable.",
+      "fa": "این منبع قابل‌اعتماد نیست.",
+      "en": "This source is not reliable."
+    },
+    {
+      "fr": "On en parle sur les réseaux sociaux.",
+      "fa": "در شبکه‌های اجتماعی درباره‌اش حرف می‌زنند.",
+      "en": "People are talking about it on social media."
+    },
+    {
+      "fr": "Une personne sur deux s'informe en ligne.",
+      "fa": "از هر دو نفر، یک نفر آنلاین خبر می‌گیرد.",
+      "en": "One person in two gets the news online."
+    },
+    {
+      "fr": "Restez avec nous après la pause.",
+      "fa": "بعد از وقفه با ما باشید.",
+      "en": "Stay with us after the break."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le discours rapporté au présent", "fa": "نقل قول غیرمستقیم (فعلِ معرفی در زمان حال)"},
-      "explain": "در A2 دیدی: Il dit **que**… . حالا همه‌ی حالت‌ها را کامل می‌کنیم (وقتی فعلِ معرفی در زمان حال است):\n\n**جمله‌ی خبری → que**: Il dit **qu'**il est prêt.\n**سؤال بله/نه → si**: Elle demande **si** je viens.\n**سؤال با qu'est-ce que → ce que**؛ با بقیه‌ی کلمه‌های پرسشی → همان کلمه: Il demande **ce que** je fais / **où** j'habite.\n**امر → de + مصدر**: Elle nous dit **d'**écouter. (منفی: de ne pas écouter)\n\nمثل فارسی، ضمیرها و صفت‌های ملکی عوض می‌شوند: «می‌گوید: دوستت دارم» → «می‌گوید دوستم دارد». پس je → il/elle، mon → son، vous → nous.\n\nاشتباه رایج: نگه داشتنِ est-ce que یا وارونگی («Il demande où habitez-vous») و گذاشتنِ que جلوی فعل امر («Il dit que venez»). بعد از que، si و کلمه‌ی پرسشی همیشه ترتیب عادیِ فاعل + فعل می‌آید.",
+      "title": {
+        "fr": "Le discours rapporté au présent",
+        "fa": "نقل قول غیرمستقیم (فعلِ معرفی در زمان حال)"
+      },
+      "explain": "**نقل قول در رسانه‌ها**\nدر رادیو، تلویزیون و روزنامه مدام حرف دیگران را غیرمستقیم نقل می‌کنند: La ministre dit que… / Le journaliste demande si… . در بخش شنیداری TEF هم باید بفهمی چه کسی چه گفته یا چه پرسیده. وقتی فعلِ معرفی (dire، demander، expliquer، vouloir savoir) در **زمان حال** است، زمان فعل‌ها عوض نمی‌شود؛ فقط باید کلمه‌ی ربط درست را انتخاب کنی، ترتیب جمله را عادی کنی و ضمیرها را تغییر بدهی. چهار نوع جمله داریم که در کارت بعدی می‌بینی.\n\n**چهار نوع جمله**\n**جمله‌ی خبری → que**: « Je suis prêt. » → Il dit **qu'il** est prêt.\n**سؤال بله/نه → si**: « Tu viens ? » → Elle demande **si** je viens. جلوی il و ils: **s'il**، s'ils.\n**سؤال با کلمه‌ی پرسشی**: où، quand، comment و pourquoi همان می‌مانند: Il demande **où** j'habite. ولی qu'est-ce que → **ce que** (Il lui demande **ce qu'elle** pense) و qu'est-ce qui → **ce qui** (Il veut savoir **ce qui** se passe).\n**امر → de + مصدر**: « Écoutez ! » → Elle nous dit **d'**écouter. منفی: de **ne pas** s'inquiéter.\n\n**ضمیرها و ملکی‌ها عوض می‌شوند**\nمثل فارسی، وقتی حرف کس دیگری را نقل می‌کنی، ضمیرها از دید گوینده‌ی تازه تغییر می‌کنند: «می‌گوید: دوستت دارم» → «می‌گوید دوستم دارد».\nSara me dit : « Je t'appelle ce soir. » → Sara me dit **qu'elle m'**appelle ce soir.\nLe professeur : « Ouvrez **vos** livres ! » → Le professeur nous dit d'ouvrir **nos** livres.\nپس je به il یا elle تبدیل می‌شود، tu به je، mon به son، و vous و vos به nous و nos؛ بسته به اینکه چه کسی حرف زده و چه کسی آن را نقل می‌کند.\n\n**اشتباه رایج فارسی‌زبان‌ها**\n۱. نگه داشتنِ est-ce que یا وارونگی: «Elle demande où est-ce que nous habitons» و «Il demande où habitez-vous» غلط‌اند؛ درستش Elle demande où nous habitons است.\n۲. گذاشتن que جلوی جمله‌ی امری: «Il nous dit que ouvrez» غلط است؛ امر همیشه de + مصدر می‌شود.\n۳. نوشتن «que il» یا «si il»: جلوی il، que می‌شود qu' و si می‌شود s'.\nبعد از que، si، ce que، ce qui و کلمه‌ی پرسشی همیشه ترتیب عادی می‌آید: فاعل + فعل.",
       "table": [
-        ["« Je suis prêt. »", "Il dit qu'il est prêt.", "می‌گوید آماده است."],
-        ["« Tu viens ? »", "Elle demande si je viens.", "می‌پرسد می‌آیم یا نه."],
-        ["« Qu'est-ce que tu fais ? »", "Il demande ce que je fais.", "می‌پرسد چه‌کار می‌کنم."],
-        ["« Écoutez ! »", "Elle nous dit d'écouter.", "به ما می‌گوید گوش کنیم."]
+        [
+          "« Je suis prêt. »",
+          "Il dit qu'il est prêt.",
+          "می‌گوید آماده است."
+        ],
+        [
+          "« Tu viens ? »",
+          "Elle demande si je viens.",
+          "می‌پرسد می‌آیم یا نه."
+        ],
+        [
+          "« Vous êtes satisfait ? »",
+          "Elle lui demande s'il est satisfait.",
+          "از او می‌پرسد راضی است یا نه."
+        ],
+        [
+          "« Où habitez-vous ? »",
+          "Elle demande où nous habitons.",
+          "می‌پرسد کجا زندگی می‌کنیم."
+        ],
+        [
+          "« Qu'est-ce que tu fais ? »",
+          "Il demande ce que je fais.",
+          "می‌پرسد چه‌کار می‌کنم."
+        ],
+        [
+          "« Qu'est-ce qui se passe ? »",
+          "Il veut savoir ce qui se passe.",
+          "می‌خواهد بداند چه خبر است."
+        ],
+        [
+          "« Écoutez ! »",
+          "Elle nous dit d'écouter.",
+          "به ما می‌گوید گوش کنیم."
+        ],
+        [
+          "« Ne vous inquiétez pas ! »",
+          "Il nous dit de ne pas nous inquiéter.",
+          "به ما می‌گوید نگران نباشیم."
+        ]
       ],
       "examples": [
-        {"fr": "La ministre dit que les résultats sont encourageants.", "fa": "وزیر می‌گوید نتایج امیدوارکننده است."},
-        {"fr": "Le journaliste demande aux passants s'ils lisent encore le journal.", "fa": "خبرنگار از رهگذران می‌پرسد هنوز روزنامه می‌خوانند یا نه."},
-        {"fr": "L'animatrice veut savoir ce que les jeunes pensent de la radio.", "fa": "مجری می‌خواهد بداند جوان‌ها درباره‌ی رادیو چه فکر می‌کنند."},
-        {"fr": "Le médecin dit aux auditeurs de ne pas s'inquiéter.", "fa": "پزشک به شنونده‌ها می‌گوید نگران نباشند."}
+        {
+          "fr": "La ministre dit que les résultats sont encourageants.",
+          "fa": "وزیر می‌گوید نتایج امیدوارکننده است."
+        },
+        {
+          "fr": "Le journaliste demande aux passants s'ils lisent encore le journal.",
+          "fa": "خبرنگار از رهگذران می‌پرسد هنوز روزنامه می‌خوانند یا نه."
+        },
+        {
+          "fr": "L'animatrice veut savoir ce que les jeunes pensent de la radio.",
+          "fa": "مجری می‌خواهد بداند جوان‌ها درباره‌ی رادیو چه فکر می‌کنند."
+        },
+        {
+          "fr": "Les auditeurs veulent savoir ce qui a changé dans le quartier.",
+          "fa": "شنونده‌ها می‌خواهند بدانند در محله چه چیزی عوض شده است."
+        },
+        {
+          "fr": "Le journaliste demande à la ministre ce qu'elle pense du sondage.",
+          "fa": "خبرنگار از وزیر می‌پرسد درباره‌ی نظرسنجی چه فکر می‌کند."
+        },
+        {
+          "fr": "Le médecin dit aux auditeurs de ne pas s'inquiéter.",
+          "fa": "پزشک به شنونده‌ها می‌گوید نگران نباشند."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il demande où habitez-vous.",
+          "right": "Il demande où vous habitez.",
+          "why": "در نقل قول غیرمستقیم وارونگی نمی‌آید؛ بعد از کلمه‌ی پرسشی، فاعل + فعل."
+        },
+        {
+          "wrong": "Elle nous dit que écoutez la radio.",
+          "right": "Elle nous dit d'écouter la radio.",
+          "why": "جمله‌ی امری در نقل قول به de + مصدر تبدیل می‌شود."
+        },
+        {
+          "wrong": "Le journaliste demande si il peut entrer.",
+          "right": "Le journaliste demande s'il peut entrer.",
+          "why": "si جلوی il همیشه به s' تبدیل می‌شود."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "La journaliste demande au maire ___ est satisfait des résultats.", "answer": "s'il", "options": ["qu'il", "s'il", "est-ce qu'il", "ce qu'il"], "fa": "خبرنگار از شهردار می‌پرسد از نتایج راضی است یا نه.", "why": "سؤال بله/نه در نقل قول با si می‌آید (جلوی il می‌شود s'il)، نه با est-ce que."},
-        {"type": "cloze", "fr": "L'animateur demande à l'invitée ___ pense du projet.", "answer": "ce qu'elle", "options": ["qu'est-ce qu'elle", "quoi elle", "ce qu'elle", "ce qui elle"], "fa": "مجری از مهمان می‌پرسد درباره‌ی این طرح چه فکر می‌کند.", "why": "سؤالِ اصلی «Qu'est-ce que vous pensez… ?» است و qu'est-ce que در نقل قول به ce que تبدیل می‌شود."},
-        {"type": "cloze", "fr": "Le médecin dit aux gens ___ rester à la maison.", "answer": "de", "options": ["que", "à", "de", "si"], "fa": "پزشک به مردم می‌گوید در خانه بمانند.", "why": "جمله‌ی امری (Restez à la maison !) در نقل قول می‌شود de + مصدر."},
-        {"type": "cloze", "fr": "Mon voisin dit ___ ne regarde plus les nouvelles à la télévision.", "answer": "qu'il", "options": ["est-ce qu'il", "ce qu'il", "de", "qu'il"], "fa": "همسایه‌ام می‌گوید دیگر اخبار تلویزیون را نگاه نمی‌کند.", "why": "جمله‌ی خبری با que نقل می‌شود؛ جلوی il می‌شود qu'il."},
-        {"type": "cloze", "fr": "Le reporter veut savoir ___ se passe au centre-ville.", "answer": "ce qui", "options": ["ce qui", "ce que", "qu'est-ce qui", "si"], "fa": "گزارشگر می‌خواهد بداند در مرکز شهر چه خبر است.", "why": "«Qu'est-ce qui se passe ?» در نقل قول می‌شود ce qui se passe؛ چون بلافاصله بعدش فعل آمده است."},
-        {"type": "choice", "q": "Sara me dit : Je t'appelle ce soir. نقل غیرمستقیمِ درست کدام است؟", "options": ["Sara me dit qu'elle m'appelle ce soir.", "Sara me dit que je t'appelle ce soir.", "Sara me dit qu'elle t'appelle ce soir."], "answer": 0, "why": "ضمیرها عوض می‌شوند: je (سارا) → elle و te (من) → me."},
-        {"type": "choice", "q": "Le professeur : Ouvrez vos livres ! نقل غیرمستقیمِ درست کدام است؟", "options": ["Le professeur nous dit que ouvrez vos livres.", "Le professeur nous dit d'ouvrir nos livres.", "Le professeur nous dit d'ouvrir vos livres."], "answer": 1, "why": "امر → de + مصدر، و vos (مالِ ما) به nos تبدیل می‌شود."},
-        {"type": "choice", "q": "Elle demande : Où est-ce que vous habitez ? نقل غیرمستقیمِ درست کدام است؟", "options": ["Elle demande où est-ce que nous habitons.", "Elle demande si où nous habitons.", "Elle demande où nous habitons."], "answer": 2, "why": "کلمه‌ی پرسشی (où) می‌ماند، est-ce que حذف می‌شود و ترتیب عادی می‌آید."},
-        {"type": "order", "fr": "Il demande si nous écoutons la radio.", "fa": "می‌پرسد رادیو گوش می‌دهیم یا نه."},
-        {"type": "order", "fr": "Elle nous dit de vérifier nos sources.", "fa": "به ما می‌گوید منابعمان را بررسی کنیم."}
+        {
+          "type": "cloze",
+          "fr": "La journaliste demande au maire ___ est satisfait des résultats.",
+          "answer": "s'il",
+          "options": [
+            "qu'il",
+            "s'il",
+            "est-ce qu'il",
+            "ce qu'il"
+          ],
+          "fa": "خبرنگار از شهردار می‌پرسد از نتایج راضی است یا نه.",
+          "why": "سؤال بله/نه در نقل قول با si می‌آید (جلوی il می‌شود s'il)، نه با est-ce que."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'animateur demande à l'invitée ___ pense du projet.",
+          "answer": "ce qu'elle",
+          "options": [
+            "qu'est-ce qu'elle",
+            "quoi elle",
+            "ce qu'elle",
+            "ce qui elle"
+          ],
+          "fa": "مجری از مهمان می‌پرسد درباره‌ی این طرح چه فکر می‌کند.",
+          "why": "سؤالِ اصلی «Qu'est-ce que vous pensez… ?» است و qu'est-ce que در نقل قول به ce que تبدیل می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le médecin dit aux gens ___ rester à la maison.",
+          "answer": "de",
+          "options": [
+            "que",
+            "à",
+            "de",
+            "si"
+          ],
+          "fa": "پزشک به مردم می‌گوید در خانه بمانند.",
+          "why": "جمله‌ی امری (Restez à la maison !) در نقل قول می‌شود de + مصدر."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mon voisin dit ___ ne regarde plus les nouvelles à la télévision.",
+          "answer": "qu'il",
+          "options": [
+            "est-ce qu'il",
+            "ce qu'il",
+            "de",
+            "qu'il"
+          ],
+          "fa": "همسایه‌ام می‌گوید دیگر اخبار تلویزیون را نگاه نمی‌کند.",
+          "why": "جمله‌ی خبری با que نقل می‌شود؛ جلوی il می‌شود qu'il."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le reporter veut savoir ___ se passe au centre-ville.",
+          "answer": "ce qui",
+          "options": [
+            "ce qui",
+            "ce que",
+            "qu'est-ce qui",
+            "si"
+          ],
+          "fa": "گزارشگر می‌خواهد بداند در مرکز شهر چه خبر است.",
+          "why": "«Qu'est-ce qui se passe ?» در نقل قول می‌شود ce qui se passe؛ چون بلافاصله بعدش فعل آمده است."
+        },
+        {
+          "type": "choice",
+          "q": "Sara me dit : Je t'appelle ce soir. نقل غیرمستقیمِ درست کدام است؟",
+          "options": [
+            "Sara me dit qu'elle m'appelle ce soir.",
+            "Sara me dit que je t'appelle ce soir.",
+            "Sara me dit qu'elle t'appelle ce soir."
+          ],
+          "answer": 0,
+          "why": "ضمیرها عوض می‌شوند: je (سارا) → elle و te (من) → me."
+        },
+        {
+          "type": "choice",
+          "q": "Le professeur : Ouvrez vos livres ! نقل غیرمستقیمِ درست کدام است؟",
+          "options": [
+            "Le professeur nous dit que ouvrez vos livres.",
+            "Le professeur nous dit d'ouvrir nos livres.",
+            "Le professeur nous dit d'ouvrir vos livres."
+          ],
+          "answer": 1,
+          "why": "امر → de + مصدر، و vos (مالِ ما) به nos تبدیل می‌شود."
+        },
+        {
+          "type": "choice",
+          "q": "Elle demande : Où est-ce que vous habitez ? نقل غیرمستقیمِ درست کدام است؟",
+          "options": [
+            "Elle demande où est-ce que nous habitons.",
+            "Elle demande si où nous habitons.",
+            "Elle demande où nous habitons."
+          ],
+          "answer": 2,
+          "why": "کلمه‌ی پرسشی (où) می‌ماند، est-ce que حذف می‌شود و ترتیب عادی می‌آید."
+        },
+        {
+          "type": "order",
+          "fr": "Il demande si nous écoutons la radio.",
+          "fa": "می‌پرسد رادیو گوش می‌دهیم یا نه."
+        },
+        {
+          "type": "order",
+          "fr": "Elle nous dit de vérifier nos sources.",
+          "fa": "به ما می‌گوید منابعمان را بررسی کنیم."
+        }
       ]
     },
     {
-      "title": {"fr": "Le discours rapporté au passé", "fa": "نقل قول وقتی فعلِ معرفی گذشته است"},
-      "explain": "وقتی فعلِ معرفی در **گذشته** است (il a dit que، elle a expliqué que، il a demandé si)، زمانِ فعلِ بعدی یک پله عقب می‌رود:\n\nprésent → **imparfait**\npassé composé → **plus-que-parfait**\nfutur → **conditionnel**\n(imparfait و conditionnel عوض نمی‌شوند.)\n\nاین‌جا فارسی کمکت نمی‌کند: ما می‌گوییم «گفت که **می‌آید**» و زمان را عوض نمی‌کنیم؛ برای همین فارسی‌زبان‌ها می‌گویند «Il a dit qu'il vient». انگلیسی اما مثل فرانسه است: He said he **was** ready / he **would** come. از انگلیسی‌ات کمک بگیر!\n\nکلمه‌های زمان هم عوض می‌شوند: demain → le lendemain، hier → la veille، aujourd'hui → ce jour-là.\n\nاین ساختار در خبرها همه‌جا هست: Le ministre a déclaré que…، La police a annoncé que… .",
+      "title": {
+        "fr": "Le discours rapporté au passé",
+        "fa": "نقل قول وقتی فعلِ معرفی گذشته است"
+      },
+      "explain": "**وقتی فعلِ معرفی گذشته است**\nدر اخبار، بیشتر حرف‌ها در گذشته نقل می‌شوند: Le ministre **a déclaré que**…، La police **a annoncé que**…، Elle **a expliqué que**…، Il **a demandé si**… . در این حالت فرانسه کاری می‌کند که فارسی نمی‌کند: زمانِ فعلِ بعدی **یک پله به عقب** می‌رود، چون از دید امروز، آن حرف در گذشته زده شده است. همین قاعده بعد از فعل‌های فکر و قول در گذشته هم هست: les experts pensaient que…، le maire a promis que… .\n\n**جابه‌جایی زمان‌ها**\nprésent → **imparfait**: « Je suis malade. » → Il a dit qu'il **était** malade.\npassé composé → **plus-que-parfait**: « J'ai perdu mon emploi. » → Elle a expliqué qu'elle **avait perdu** son emploi.\nfutur → **conditionnel**: « Le pont sera prêt. » → Il a promis que le pont **serait** prêt. « L'émission reprendra. » → Elle a annoncé que l'émission **reprendrait**. « Les prix augmenteront. » → Ils pensaient que les prix **augmenteraient**.\nimparfait، plus-que-parfait و conditionnel عوض نمی‌شوند. سؤال بله/نه در گذشته هم با **si** می‌آید: Il a demandé **si** elle était satisfaite.\n\n**کلمه‌های زمان هم عوض می‌شوند**\nوقتی آن «امروز» و «فردا» دیگر گذشته‌اند، کلمه‌های زمان از دید روزِ گفتن عوض می‌شوند:\ndemain → **le lendemain**\nhier → **la veille**\naujourd'hui → **ce jour-là**\nla semaine prochaine → **la semaine suivante**\nle mois dernier → **le mois précédent**\nمثال: « Je viendrai demain. » → Il a dit qu'il **viendrait le lendemain**. « J'ai perdu mon emploi le mois dernier. » → Elle a dit qu'elle avait perdu son emploi **le mois précédent**.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nاین‌جا فارسی کمکت نمی‌کند: ما می‌گوییم «گفت که **می‌آید**» و زمان را عوض نمی‌کنیم؛ برای همین فارسی‌زبان‌ها می‌گویند «Il a dit qu'il viendra» یا «Elle a dit qu'elle a voté». انگلیسی اما مثل فرانسه است: He said he **was** ready / he **would** come. از انگلیسی‌ات کمک بگیر. نکته‌ی دیگر: conditionnel این‌جا معنی «اگر» ندارد و فقط «آینده از دید گذشته» است. پس Il a dit qu'il viendrait یعنی «گفت که می‌آید».",
       "table": [
-        ["« Je suis en retard. »", "Il a dit qu'il était en retard.", "présent → imparfait"],
-        ["« J'ai voté. »", "Elle a dit qu'elle avait voté.", "passé composé → plus-que-parfait"],
-        ["« Je viendrai. »", "Il a dit qu'il viendrait.", "futur → conditionnel"]
+        [
+          "« Je suis en retard. »",
+          "Il a dit qu'il était en retard.",
+          "présent → imparfait"
+        ],
+        [
+          "« J'ai voté. »",
+          "Elle a dit qu'elle avait voté.",
+          "passé composé → plus-que-parfait"
+        ],
+        [
+          "« Je viendrai. »",
+          "Il a dit qu'il viendrait.",
+          "futur → conditionnel"
+        ],
+        [
+          "« Le pont sera prêt. »",
+          "Il a promis que le pont serait prêt.",
+          "futur → conditionnel"
+        ],
+        [
+          "« Êtes-vous satisfaite ? »",
+          "Il lui a demandé si elle était satisfaite.",
+          "سؤال بله/نه → si"
+        ],
+        [
+          "demain / hier / aujourd'hui",
+          "le lendemain / la veille / ce jour-là",
+          "کلمه‌های زمان"
+        ],
+        [
+          "la semaine prochaine / le mois dernier",
+          "la semaine suivante / le mois précédent",
+          "کلمه‌های زمان"
+        ]
       ],
       "examples": [
-        {"fr": "Le maire a annoncé que la ville avait ouvert un nouveau centre.", "fa": "شهردار اعلام کرد که شهر یک مرکز تازه باز کرده است."},
-        {"fr": "Les experts ont expliqué que la situation s'améliorerait bientôt.", "fa": "کارشناسان توضیح دادند که وضعیت به‌زودی بهتر می‌شود."},
-        {"fr": "Le journaliste lui a demandé si elle était inquiète.", "fa": "خبرنگار از او پرسید نگران است یا نه."},
-        {"fr": "Elle a répondu qu'elle ne lisait plus les journaux.", "fa": "جواب داد که دیگر روزنامه نمی‌خواند."}
+        {
+          "fr": "Le maire a annoncé que la ville avait ouvert un nouveau centre.",
+          "fa": "شهردار اعلام کرد که شهر یک مرکز تازه باز کرده است."
+        },
+        {
+          "fr": "Les experts ont expliqué que la situation s'améliorerait bientôt.",
+          "fa": "کارشناسان توضیح دادند که وضعیت به‌زودی بهتر می‌شود."
+        },
+        {
+          "fr": "Le journaliste lui a demandé si elle était inquiète.",
+          "fa": "خبرنگار از او پرسید نگران است یا نه."
+        },
+        {
+          "fr": "Elle a répondu qu'elle ne lisait plus les journaux.",
+          "fa": "جواب داد که دیگر روزنامه نمی‌خواند."
+        },
+        {
+          "fr": "Le ministre a déclaré que les impôts n'augmenteraient pas.",
+          "fa": "وزیر اعلام کرد که مالیات‌ها افزایش پیدا نمی‌کند."
+        },
+        {
+          "fr": "Elle m'a dit qu'elle reviendrait le lendemain.",
+          "fa": "به من گفت که روز بعد برمی‌گردد."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il a dit qu'il viendra demain.",
+          "right": "Il a dit qu'il viendrait le lendemain.",
+          "why": "بعد از فعل معرفیِ گذشته، futur به conditionnel تبدیل می‌شود و demain به le lendemain."
+        },
+        {
+          "wrong": "Elle a dit qu'elle a voté.",
+          "right": "Elle a dit qu'elle avait voté.",
+          "why": "passé composé بعد از فعل معرفیِ گذشته به plus-que-parfait تبدیل می‌شود."
+        },
+        {
+          "wrong": "Le journaliste a demandé qu'est-ce qu'elle pensait.",
+          "right": "Le journaliste a demandé ce qu'elle pensait.",
+          "why": "در نقل قول، qu'est-ce que به ce que تبدیل می‌شود، چه در حال چه در گذشته."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Hier, Paul m'a dit qu'il ___ malade, mais ce matin, il allait très bien.", "answer": "était", "options": ["est", "était", "sera", "soit"], "fa": "دیروز پل به من گفت که مریض است، ولی امروز صبح حالش خیلی خوب بود.", "why": "فعلِ معرفی گذشته است (a dit)، پس «Je suis malade» می‌شود imparfait: était."},
-        {"type": "cloze", "fr": "En 2010, le maire a promis que le nouveau pont ___ prêt deux ans plus tard.", "answer": "serait", "options": ["sera", "est", "serait", "soit"], "fa": "در سال ۲۰۱۰ شهردار قول داد که پل جدید دو سال بعد آماده می‌شود.", "why": "آینده از دیدِ گذشته: futur (sera) بعد از a promis que می‌شود conditionnel (serait)."},
-        {"type": "cloze", "fr": "La semaine dernière, elle m'a expliqué qu'elle ___ son emploi le mois précédent.", "answer": "avait perdu", "options": ["avait perdu", "a perdu", "perdra", "perdrait"], "fa": "هفته‌ی پیش برایم توضیح داد که ماهِ قبلش کارش را از دست داده بود.", "why": "«J'ai perdu mon emploi» بعد از فعلِ معرفیِ گذشته می‌شود plus-que-parfait: avait perdu."},
-        {"type": "cloze", "fr": "Le journaliste a demandé à la ministre ___ elle était satisfaite du sondage.", "answer": "si", "options": ["que", "est-ce que", "ce que", "si"], "fa": "خبرنگار از وزیر پرسید از نظرسنجی راضی است یا نه.", "why": "سؤال بله/نه در نقل قول همیشه با si می‌آید، چه در حال چه در گذشته."},
-        {"type": "cloze", "fr": "L'animatrice a annoncé que l'émission ___ après la pause, et elle a repris dix minutes plus tard.", "answer": "reprendrait", "options": ["reprendra", "reprendrait", "reprend", "a repris"], "fa": "مجری اعلام کرد که برنامه بعد از وقفه ادامه پیدا می‌کند، و ده دقیقه بعد ادامه پیدا کرد.", "why": "«L'émission reprendra» (futur) بعد از a annoncé que می‌شود conditionnel: reprendrait."},
-        {"type": "cloze", "fr": "Il y a un an, les experts pensaient que les prix ___ ; finalement, ils ont baissé.", "answer": "augmenteraient", "options": ["augmenteront", "augmentent", "augmenteraient", "ont augmenté"], "fa": "یک سال پیش کارشناسان فکر می‌کردند قیمت‌ها بالا می‌رود؛ آخرش پایین آمد.", "why": "پیش‌بینی‌ای که در گذشته شده با conditionnel بیان می‌شود (آینده در گذشته)."},
-        {"type": "choice", "q": "دو هفته پیش گفت: Je viendrai demain. نقل غیرمستقیمِ درست کدام است؟", "options": ["Il a dit qu'il viendra demain.", "Il a dit qu'il viendrait le lendemain.", "Il a dit qu'il venait hier."], "answer": 1, "why": "futur → conditionnel (viendrait) و demain → le lendemain، چون آن «فردا» دیگر گذشته است."},
-        {"type": "choice", "q": "Elle a dit : J'ai déjà voté. نقل غیرمستقیمِ درست کدام است؟", "options": ["Elle a dit qu'elle votait déjà.", "Elle a dit qu'elle voterait déjà.", "Elle a dit qu'elle avait déjà voté."], "answer": 2, "why": "passé composé (j'ai voté) بعد از a dit que می‌شود plus-que-parfait (avait voté)."},
-        {"type": "order", "fr": "Il a dit qu'il était en retard.", "fa": "گفت که دیر کرده است."},
-        {"type": "order", "fr": "Elle a répondu qu'elle ne savait pas.", "fa": "جواب داد که نمی‌داند."}
+        {
+          "type": "cloze",
+          "fr": "Hier, Paul m'a dit qu'il ___ malade, mais ce matin, il allait très bien.",
+          "answer": "était",
+          "options": [
+            "est",
+            "était",
+            "sera",
+            "soit"
+          ],
+          "fa": "دیروز پل به من گفت که مریض است، ولی امروز صبح حالش خیلی خوب بود.",
+          "why": "فعلِ معرفی گذشته است (a dit)، پس «Je suis malade» می‌شود imparfait: était."
+        },
+        {
+          "type": "cloze",
+          "fr": "En 2010, le maire a promis que le nouveau pont ___ prêt deux ans plus tard.",
+          "answer": "serait",
+          "options": [
+            "sera",
+            "est",
+            "serait",
+            "soit"
+          ],
+          "fa": "در سال ۲۰۱۰ شهردار قول داد که پل جدید دو سال بعد آماده می‌شود.",
+          "why": "آینده از دیدِ گذشته: futur (sera) بعد از a promis que می‌شود conditionnel (serait)."
+        },
+        {
+          "type": "cloze",
+          "fr": "La semaine dernière, elle m'a expliqué qu'elle ___ son emploi le mois précédent.",
+          "answer": "avait perdu",
+          "options": [
+            "avait perdu",
+            "a perdu",
+            "perdra",
+            "perdrait"
+          ],
+          "fa": "هفته‌ی پیش برایم توضیح داد که ماهِ قبلش کارش را از دست داده بود.",
+          "why": "«J'ai perdu mon emploi» بعد از فعلِ معرفیِ گذشته می‌شود plus-que-parfait: avait perdu."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le journaliste a demandé à la ministre ___ elle était satisfaite du sondage.",
+          "answer": "si",
+          "options": [
+            "que",
+            "est-ce que",
+            "ce que",
+            "si"
+          ],
+          "fa": "خبرنگار از وزیر پرسید از نظرسنجی راضی است یا نه.",
+          "why": "سؤال بله/نه در نقل قول همیشه با si می‌آید، چه در حال چه در گذشته."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'animatrice a annoncé que l'émission ___ après la pause, et elle a repris dix minutes plus tard.",
+          "answer": "reprendrait",
+          "options": [
+            "reprendra",
+            "reprendrait",
+            "reprend",
+            "a repris"
+          ],
+          "fa": "مجری اعلام کرد که برنامه بعد از وقفه ادامه پیدا می‌کند، و ده دقیقه بعد ادامه پیدا کرد.",
+          "why": "«L'émission reprendra» (futur) بعد از a annoncé que می‌شود conditionnel: reprendrait."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a un an, les experts pensaient que les prix ___ ; finalement, ils ont baissé.",
+          "answer": "augmenteraient",
+          "options": [
+            "augmenteront",
+            "augmentent",
+            "augmenteraient",
+            "ont augmenté"
+          ],
+          "fa": "یک سال پیش کارشناسان فکر می‌کردند قیمت‌ها بالا می‌رود؛ آخرش پایین آمد.",
+          "why": "پیش‌بینی‌ای که در گذشته شده با conditionnel بیان می‌شود (آینده در گذشته)."
+        },
+        {
+          "type": "choice",
+          "q": "دو هفته پیش گفت: Je viendrai demain. نقل غیرمستقیمِ درست کدام است؟",
+          "options": [
+            "Il a dit qu'il viendra demain.",
+            "Il a dit qu'il viendrait le lendemain.",
+            "Il a dit qu'il venait hier."
+          ],
+          "answer": 1,
+          "why": "futur → conditionnel (viendrait) و demain → le lendemain، چون آن «فردا» دیگر گذشته است."
+        },
+        {
+          "type": "choice",
+          "q": "Elle a dit : J'ai déjà voté. نقل غیرمستقیمِ درست کدام است؟",
+          "options": [
+            "Elle a dit qu'elle votait déjà.",
+            "Elle a dit qu'elle voterait déjà.",
+            "Elle a dit qu'elle avait déjà voté."
+          ],
+          "answer": 2,
+          "why": "passé composé (j'ai voté) بعد از a dit que می‌شود plus-que-parfait (avait voté)."
+        },
+        {
+          "type": "order",
+          "fr": "Il a dit qu'il était en retard.",
+          "fa": "گفت که دیر کرده است."
+        },
+        {
+          "type": "order",
+          "fr": "Elle a répondu qu'elle ne savait pas.",
+          "fa": "جواب داد که نمی‌داند."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Midi-Info : comment s'informe-t-on aujourd'hui ?", "fa": "برنامه‌ی «میدی‌اَنفو»: امروز چطور خبر می‌گیریم؟"},
+    "title": {
+      "fr": "Midi-Info : comment s'informe-t-on aujourd'hui ?",
+      "fa": "برنامه‌ی «میدی‌اَنفو»: امروز چطور خبر می‌گیریم؟"
+    },
     "context": "یک مصاحبه‌ی رادیویی، مثل سندهای بخش شنیداری TEF. مجری برنامه درباره‌ی نتایج یک نظرسنجی با ژولی روآ، پژوهشگر رسانه، گفت‌وگو می‌کند. به عددها و به نظر مهمان دقت کن.",
     "lines": [
-      {"s": "A", "name": "L'animateur", "fr": "Bonjour et bienvenue à Midi-Info. Aujourd'hui, on parle de nos habitudes d'information. Selon un sondage réalisé pour notre émission, soixante pour cent des Québécois s'informent d'abord sur leur téléphone. J'en discute avec la chercheuse Julie Roy. Madame Roy, ce résultat vous a-t-il surprise ?", "fa": "سلام و به «میدی‌اَنفو» خوش آمدید. امروز درباره‌ی عادت‌های خبرگرفتنِ ما حرف می‌زنیم. طبق نظرسنجی‌ای که برای برنامه‌ی ما انجام شده، شصت درصد مردم کبک اول از همه با تلفنشان خبر می‌گیرند. درباره‌ی این موضوع با ژولی روآ، پژوهشگر، گفت‌وگو می‌کنم. خانم روآ، این نتیجه شما را غافلگیر کرد؟"},
-      {"s": "B", "name": "Julie Roy", "fr": "Pas vraiment. Il y a cinq ans, la moitié des gens nous disaient déjà qu'ils regardaient moins la télévision. La tendance continue, tout simplement.", "fa": "نه چندان. پنج سال پیش هم نیمی از مردم به ما می‌گفتند که کمتر تلویزیون نگاه می‌کنند. این روند خیلی ساده ادامه دارد."},
-      {"s": "A", "name": "L'animateur", "fr": "Et la radio, dans tout ça ?", "fa": "و رادیو در این میان چه؟"},
-      {"s": "B", "name": "Julie Roy", "fr": "Bonne nouvelle pour vous : elle résiste bien. Un tiers des personnes interrogées ont déclaré qu'elles écoutaient la radio tous les jours, surtout en auto.", "fa": "خبر خوب برای شما: رادیو خوب دوام آورده است. یک‌سومِ کسانی که از آن‌ها سؤال شد گفتند هر روز رادیو گوش می‌دهند، مخصوصاً در ماشین."},
-      {"s": "A", "name": "L'animateur", "fr": "On entend souvent que les jeunes ne s'informent plus. Est-ce vrai ?", "fa": "زیاد می‌شنویم که جوان‌ها دیگر پیگیر اخبار نیستند. درست است؟"},
-      {"s": "B", "name": "Julie Roy", "fr": "Non, c'est faux. Ils s'informent autrement : sur les réseaux sociaux et en écoutant des balados. Par contre, beaucoup nous ont dit qu'ils ne vérifiaient pas toujours la source.", "fa": "نه، درست نیست. آن‌ها جور دیگری خبر می‌گیرند: در شبکه‌های اجتماعی و با گوش دادن به پادکست. ولی خیلی‌هایشان به ما گفتند که همیشه منبع را بررسی نمی‌کنند."},
-      {"s": "A", "name": "L'animateur", "fr": "Justement, les fausses nouvelles vous inquiètent-elles ?", "fa": "اتفاقاً همین؛ خبرهای جعلی شما را نگران می‌کند؟"},
-      {"s": "B", "name": "Julie Roy", "fr": "Oui, un peu. Mais sept personnes sur dix ont répondu qu'elles faisaient davantage confiance aux médias traditionnels qu'aux réseaux sociaux. C'est plutôt rassurant.", "fa": "بله، کمی. ولی از هر ده نفر هفت نفر جواب دادند که به رسانه‌های سنتی بیشتر از شبکه‌های اجتماعی اعتماد دارند. این نسبتاً دلگرم‌کننده است."},
-      {"s": "A", "name": "L'animateur", "fr": "Un conseil pour nos auditeurs ?", "fa": "توصیه‌ای برای شنونده‌های ما دارید؟"},
-      {"s": "B", "name": "Julie Roy", "fr": "Avant de partager une nouvelle, demandez-vous toujours qui l'a écrite et pourquoi.", "fa": "قبل از این‌که خبری را به اشتراک بگذارید، همیشه از خودتان بپرسید چه کسی آن را نوشته و چرا."},
-      {"s": "A", "name": "L'animateur", "fr": "Merci, Julie Roy. Tout de suite, le bulletin de nouvelles.", "fa": "ممنون، ژولی روآ. و حالا، بخش خبری."}
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Bonjour et bienvenue à Midi-Info. Aujourd'hui, on parle de nos habitudes d'information. Selon un sondage réalisé pour notre émission, soixante pour cent des Québécois s'informent d'abord sur leur téléphone. J'en discute avec la chercheuse Julie Roy. Madame Roy, ce résultat vous a-t-il surprise ?",
+        "fa": "سلام و به «میدی‌اَنفو» خوش آمدید. امروز درباره‌ی عادت‌های خبرگرفتنِ ما حرف می‌زنیم. طبق نظرسنجی‌ای که برای برنامه‌ی ما انجام شده، شصت درصد مردم کبک اول از همه با تلفنشان خبر می‌گیرند. درباره‌ی این موضوع با ژولی روآ، پژوهشگر، گفت‌وگو می‌کنم. خانم روآ، این نتیجه شما را غافلگیر کرد؟"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Pas vraiment. Il y a cinq ans, la moitié des gens nous disaient déjà qu'ils regardaient moins la télévision. La tendance continue, tout simplement.",
+        "fa": "نه چندان. پنج سال پیش هم نیمی از مردم به ما می‌گفتند که کمتر تلویزیون نگاه می‌کنند. این روند خیلی ساده ادامه دارد."
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Et la radio, dans tout ça ?",
+        "fa": "و رادیو در این میان چه؟"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Bonne nouvelle pour vous : elle résiste bien. Un tiers des personnes interrogées ont déclaré qu'elles écoutaient la radio tous les jours, surtout en auto.",
+        "fa": "خبر خوب برای شما: رادیو خوب دوام آورده است. یک‌سومِ کسانی که از آن‌ها سؤال شد گفتند هر روز رادیو گوش می‌دهند، مخصوصاً در ماشین."
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "On entend souvent que les jeunes ne s'informent plus. Est-ce vrai ?",
+        "fa": "زیاد می‌شنویم که جوان‌ها دیگر پیگیر اخبار نیستند. درست است؟"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Non, c'est faux. Ils s'informent autrement : sur les réseaux sociaux et en écoutant des balados. Par contre, beaucoup nous ont dit qu'ils ne vérifiaient pas toujours la source.",
+        "fa": "نه، درست نیست. آن‌ها جور دیگری خبر می‌گیرند: در شبکه‌های اجتماعی و با گوش دادن به پادکست. ولی خیلی‌هایشان به ما گفتند که همیشه منبع را بررسی نمی‌کنند."
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Justement, les fausses nouvelles vous inquiètent-elles ?",
+        "fa": "اتفاقاً همین؛ خبرهای جعلی شما را نگران می‌کند؟"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Oui, un peu. Mais sept personnes sur dix ont répondu qu'elles faisaient davantage confiance aux médias traditionnels qu'aux réseaux sociaux. C'est plutôt rassurant.",
+        "fa": "بله، کمی. ولی از هر ده نفر هفت نفر جواب دادند که به رسانه‌های سنتی بیشتر از شبکه‌های اجتماعی اعتماد دارند. این نسبتاً دلگرم‌کننده است."
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Un conseil pour nos auditeurs ?",
+        "fa": "توصیه‌ای برای شنونده‌های ما دارید؟"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Avant de partager une nouvelle, demandez-vous toujours qui l'a écrite et pourquoi.",
+        "fa": "قبل از این‌که خبری را به اشتراک بگذارید، همیشه از خودتان بپرسید چه کسی آن را نوشته و چرا."
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Merci, Julie Roy. Tout de suite, le bulletin de nouvelles.",
+        "fa": "ممنون، ژولی روآ. و حالا، بخش خبری."
+      }
     ],
     "questions": [
-      {"q": "Quel est le sujet principal de cette émission ?", "options": ["La façon dont les Québécois s'informent.", "Les résultats d'une élection.", "La vente de téléphones au Québec.", "La fermeture d'une chaîne de télévision."], "answer": 0, "why": "مجری در شروع می‌گوید: «on parle de nos habitudes d'information» و تمام گفت‌وگو درباره‌ی تلفن، تلویزیون، رادیو و شبکه‌های اجتماعی به‌عنوان منبع خبر است."},
-      {"q": "Selon le sondage, quelle proportion des Québécois s'informe d'abord sur son téléphone ?", "options": ["La moitié", "Un tiers", "Soixante pour cent", "Sept sur dix"], "answer": 2, "why": "«soixante pour cent des Québécois s'informent d'abord sur leur téléphone». la moitié مربوط به تلویزیون در پنج سال پیش، un tiers مربوط به رادیو و sept sur dix مربوط به اعتماد به رسانه‌های سنتی است."},
-      {"q": "Pourquoi madame Roy dit-elle à l'animateur « Bonne nouvelle pour vous » ?", "options": ["Parce qu'il vient de gagner un prix.", "Parce qu'il travaille à la radio et que la radio garde son public.", "Parce que son émission passera bientôt à la télévision.", "Parce que les jeunes adorent son émission."], "answer": 1, "why": "بعدش می‌گوید «elle résiste bien» (رادیو خوب دوام آورده)؛ مجری خودش در رادیو کار می‌کند، پس این برای او خبر خوبی است."},
-      {"q": "Quelle est l'opinion de madame Roy sur les jeunes ?", "options": ["Ils ne s'intéressent plus à l'actualité.", "Ils vérifient toujours leurs sources.", "Ils préfèrent la télévision.", "Ils s'informent, mais d'une manière différente."], "answer": 3, "why": "می‌گوید: «Non, c'est faux. Ils s'informent autrement»؛ ولی اضافه می‌کند که همیشه منبع را بررسی نمی‌کنند."},
-      {"q": "Que conseille madame Roy aux auditeurs ?", "options": ["De quitter les réseaux sociaux.", "D'écouter seulement la radio.", "De se demander d'où vient une nouvelle avant de la partager.", "De lire un quotidien chaque matin."], "answer": 2, "why": "توصیه‌اش این است: «Avant de partager une nouvelle, demandez-vous toujours qui l'a écrite et pourquoi»؛ یعنی اول ببینید خبر از کجا آمده است."}
+      {
+        "q": "Quel est le sujet principal de cette émission ?",
+        "options": [
+          "La façon dont les Québécois s'informent.",
+          "Les résultats d'une élection.",
+          "La vente de téléphones au Québec.",
+          "La fermeture d'une chaîne de télévision."
+        ],
+        "answer": 0,
+        "why": "مجری در شروع می‌گوید: «on parle de nos habitudes d'information» و تمام گفت‌وگو درباره‌ی تلفن، تلویزیون، رادیو و شبکه‌های اجتماعی به‌عنوان منبع خبر است."
+      },
+      {
+        "q": "Selon le sondage, quelle proportion des Québécois s'informe d'abord sur son téléphone ?",
+        "options": [
+          "La moitié",
+          "Un tiers",
+          "Soixante pour cent",
+          "Sept sur dix"
+        ],
+        "answer": 2,
+        "why": "«soixante pour cent des Québécois s'informent d'abord sur leur téléphone». la moitié مربوط به تلویزیون در پنج سال پیش، un tiers مربوط به رادیو و sept sur dix مربوط به اعتماد به رسانه‌های سنتی است."
+      },
+      {
+        "q": "Pourquoi madame Roy dit-elle à l'animateur « Bonne nouvelle pour vous » ?",
+        "options": [
+          "Parce qu'il vient de gagner un prix.",
+          "Parce qu'il travaille à la radio et que la radio garde son public.",
+          "Parce que son émission passera bientôt à la télévision.",
+          "Parce que les jeunes adorent son émission."
+        ],
+        "answer": 1,
+        "why": "بعدش می‌گوید «elle résiste bien» (رادیو خوب دوام آورده)؛ مجری خودش در رادیو کار می‌کند، پس این برای او خبر خوبی است."
+      },
+      {
+        "q": "Quelle est l'opinion de madame Roy sur les jeunes ?",
+        "options": [
+          "Ils ne s'intéressent plus à l'actualité.",
+          "Ils vérifient toujours leurs sources.",
+          "Ils préfèrent la télévision.",
+          "Ils s'informent, mais d'une manière différente."
+        ],
+        "answer": 3,
+        "why": "می‌گوید: «Non, c'est faux. Ils s'informent autrement»؛ ولی اضافه می‌کند که همیشه منبع را بررسی نمی‌کنند."
+      },
+      {
+        "q": "Que conseille madame Roy aux auditeurs ?",
+        "options": [
+          "De quitter les réseaux sociaux.",
+          "D'écouter seulement la radio.",
+          "De se demander d'où vient une nouvelle avant de la partager.",
+          "De lire un quotidien chaque matin."
+        ],
+        "answer": 2,
+        "why": "توصیه‌اش این است: «Avant de partager une nouvelle, demandez-vous toujours qui l'a écrite et pourquoi»؛ یعنی اول ببینید خبر از کجا آمده است."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Des élèves apprennent à reconnaître les fausses nouvelles", "fa": "دانش‌آموزان یاد می‌گیرند خبر جعلی را تشخیص دهند"},
+    "title": {
+      "fr": "Des élèves apprennent à reconnaître les fausses nouvelles",
+      "fa": "دانش‌آموزان یاد می‌گیرند خبر جعلی را تشخیص دهند"
+    },
     "kind": "article",
     "fr": "À Trois-Rivières, des élèves apprennent à reconnaître les fausses nouvelles\n\nDepuis septembre, les élèves d'une école secondaire de Trois-Rivières suivent un atelier d'éducation aux médias. Une fois par semaine, une journaliste du quotidien local vient en classe.\n\n« Les jeunes passent en moyenne trois heures par jour sur les réseaux sociaux », a rappelé la directrice. Elle a expliqué que l'école avait décidé d'agir après un incident : l'an dernier, une fausse nouvelle au sujet d'un enseignant avait circulé pendant plusieurs jours.\n\nPendant l'atelier, les élèves comparent des titres, cherchent la source d'une image et vérifient des chiffres. Samuel, quinze ans, a raconté qu'il partageait autrefois des articles sans les lire. Il a ajouté qu'il ne recommencerait plus.\n\nSelon un sondage mené dans l'école, 80 % des participants disent aujourd'hui qu'ils vérifient une information avant de la partager ; ils étaient seulement 35 % avant l'atelier.\n\nUne expérience simple et peu coûteuse, que d'autres écoles devraient imiter.",
     "fa": "در تروآ-ریویِر، دانش‌آموزان یاد می‌گیرند خبر جعلی را تشخیص دهند\n\nاز ماه سپتامبر، دانش‌آموزان یک دبیرستان در تروآ-ریویِر در یک کارگاه سواد رسانه‌ای شرکت می‌کنند. هفته‌ای یک بار، یک خبرنگار از روزنامه‌ی محلی به کلاس می‌آید.\n\nمدیر مدرسه یادآوری کرد: «جوان‌ها به‌طور میانگین روزی سه ساعت در شبکه‌های اجتماعی می‌گذرانند.» او توضیح داد که مدرسه بعد از یک اتفاق تصمیم گرفته بود کاری بکند: سال گذشته یک خبر جعلی درباره‌ی یکی از معلم‌ها چند روز دست‌به‌دست شده بود.\n\nدر کارگاه، دانش‌آموزان تیترها را مقایسه می‌کنند، منبع یک عکس را پیدا می‌کنند و رقم‌ها را بررسی می‌کنند. ساموئل، پانزده‌ساله، تعریف کرد که قبلاً مقاله‌ها را بدون خواندن به اشتراک می‌گذاشت. او اضافه کرد که دیگر این کار را تکرار نمی‌کند.\n\nطبق یک نظرسنجی در مدرسه، امروز ۸۰ درصد شرکت‌کنندگان می‌گویند که قبل از به اشتراک گذاشتن یک خبر آن را بررسی می‌کنند؛ قبل از کارگاه فقط ۳۵ درصد بودند.\n\nتجربه‌ای ساده و کم‌هزینه که مدرسه‌های دیگر هم باید از آن الگو بگیرند.",
     "questions": [
-      {"q": "Pourquoi l'école a-t-elle créé cet atelier ?", "options": ["Parce que le quotidien local cherchait de nouveaux lecteurs.", "Parce que les élèves l'avaient demandé.", "À cause d'une fausse nouvelle qui avait visé un enseignant.", "Parce que les élèves n'utilisaient pas assez Internet."], "answer": 2, "why": "مدیر توضیح داد که مدرسه «avait décidé d'agir après un incident»: خبر جعلی‌ای «au sujet d'un enseignant» چند روز پخش شده بود."},
-      {"q": "Qui vient à l'école chaque semaine pour l'atelier ?", "options": ["Une journaliste du quotidien local.", "La directrice d'une autre école.", "Un enseignant d'informatique.", "Un chercheur de l'université."], "answer": 0, "why": "در پاراگراف اول آمده است: «Une fois par semaine, une journaliste du quotidien local vient en classe»."},
-      {"q": "Que faisait Samuel avant l'atelier ?", "options": ["Il écrivait de fausses nouvelles.", "Il partageait des articles sans les lire.", "Il n'allait jamais sur les réseaux sociaux.", "Il vérifiait toujours ses sources."], "answer": 1, "why": "او تعریف کرد «qu'il partageait autrefois des articles sans les lire»."},
-      {"q": "Que montrent les chiffres du sondage ?", "options": ["Que les élèves passent moins de temps en ligne.", "Que la majorité des élèves ne vérifie toujours rien.", "Que 35 % des élèves ont quitté l'atelier.", "Que l'atelier a changé les habitudes de beaucoup d'élèves."], "answer": 3, "why": "از ۳۵ درصد قبل از کارگاه به ۸۰ درصد رسیده‌اند که خبر را قبل از اشتراک‌گذاری بررسی می‌کنند؛ پس کارگاه اثر داشته است."},
-      {"q": "Quelle est l'opinion de l'auteur de l'article sur cet atelier ?", "options": ["Il y est favorable et pense que d'autres écoles devraient faire la même chose.", "Il trouve qu'il coûte trop cher.", "Il doute des résultats du sondage.", "Il ne donne pas son opinion."], "answer": 0, "why": "جمله‌ی آخر نظر نویسنده است: «Une expérience simple et peu coûteuse, que d'autres écoles devraient imiter»."}
+      {
+        "q": "Pourquoi l'école a-t-elle créé cet atelier ?",
+        "options": [
+          "Parce que le quotidien local cherchait de nouveaux lecteurs.",
+          "Parce que les élèves l'avaient demandé.",
+          "À cause d'une fausse nouvelle qui avait visé un enseignant.",
+          "Parce que les élèves n'utilisaient pas assez Internet."
+        ],
+        "answer": 2,
+        "why": "مدیر توضیح داد که مدرسه «avait décidé d'agir après un incident»: خبر جعلی‌ای «au sujet d'un enseignant» چند روز پخش شده بود."
+      },
+      {
+        "q": "Qui vient à l'école chaque semaine pour l'atelier ?",
+        "options": [
+          "Une journaliste du quotidien local.",
+          "La directrice d'une autre école.",
+          "Un enseignant d'informatique.",
+          "Un chercheur de l'université."
+        ],
+        "answer": 0,
+        "why": "در پاراگراف اول آمده است: «Une fois par semaine, une journaliste du quotidien local vient en classe»."
+      },
+      {
+        "q": "Que faisait Samuel avant l'atelier ?",
+        "options": [
+          "Il écrivait de fausses nouvelles.",
+          "Il partageait des articles sans les lire.",
+          "Il n'allait jamais sur les réseaux sociaux.",
+          "Il vérifiait toujours ses sources."
+        ],
+        "answer": 1,
+        "why": "او تعریف کرد «qu'il partageait autrefois des articles sans les lire»."
+      },
+      {
+        "q": "Que montrent les chiffres du sondage ?",
+        "options": [
+          "Que les élèves passent moins de temps en ligne.",
+          "Que la majorité des élèves ne vérifie toujours rien.",
+          "Que 35 % des élèves ont quitté l'atelier.",
+          "Que l'atelier a changé les habitudes de beaucoup d'élèves."
+        ],
+        "answer": 3,
+        "why": "از ۳۵ درصد قبل از کارگاه به ۸۰ درصد رسیده‌اند که خبر را قبل از اشتراک‌گذاری بررسی می‌کنند؛ پس کارگاه اثر داشته است."
+      },
+      {
+        "q": "Quelle est l'opinion de l'auteur de l'article sur cet atelier ?",
+        "options": [
+          "Il y est favorable et pense que d'autres écoles devraient faire la même chose.",
+          "Il trouve qu'il coûte trop cher.",
+          "Il doute des résultats du sondage.",
+          "Il ne donne pas son opinion."
+        ],
+        "answer": 0,
+        "why": "جمله‌ی آخر نظر نویسنده است: «Une expérience simple et peu coûteuse, que d'autres écoles devraient imiter»."
+      }
     ]
   },
   "pron": {
     "title": "فرانسه‌ی تندِ خیابان: chais pas، y'a، i'm'dit (فقط برای شنیدن)",
     "explain": "در مصاحبه‌های خیابانی و گفت‌وگوهای خودمانی، مردم خیلی از صداها را می‌خورند. لازم نیست خودت این‌طور حرف بزنی، ولی باید **بشناسی‌شان**:\n• **ne** می‌افتد: je sais pas، c'est pas vrai.\n• je + s مثل «ش» می‌شود: je sais pas → **chais pas**؛ je suis → **chuis**.\n• il y a → **y'a**؛ il n'y a pas → **y'a pas**.\n• il جلوی صامت → **i'**: il me dit → **i'm'dit**؛ ils sont → **i'sont**.\n• e کوتاه می‌افتد: je peux → **j'peux**.\nدر نوشتن و در آزمون شفاهی همیشه شکل کامل را به کار ببر.",
     "examples": [
-      {"fr": "Chais pas.", "fa": "= Je ne sais pas. (نمی‌دانم)"},
-      {"fr": "Y'a pas de problème.", "fa": "= Il n'y a pas de problème. (مشکلی نیست)"},
-      {"fr": "I'm'dit qu'il vient.", "fa": "= Il me dit qu'il vient. (به من می‌گوید که می‌آید)"},
-      {"fr": "J'peux pas vous dire.", "fa": "= Je ne peux pas vous dire. (نمی‌توانم به شما بگویم)"}
+      {
+        "fr": "Chais pas.",
+        "fa": "= Je ne sais pas. (نمی‌دانم)"
+      },
+      {
+        "fr": "Y'a pas de problème.",
+        "fa": "= Il n'y a pas de problème. (مشکلی نیست)"
+      },
+      {
+        "fr": "I'm'dit qu'il vient.",
+        "fa": "= Il me dit qu'il vient. (به من می‌گوید که می‌آید)"
+      },
+      {
+        "fr": "J'peux pas vous dire.",
+        "fa": "= Je ne peux pas vous dire. (نمی‌توانم به شما بگویم)"
+      }
     ]
   },
   "writing": {

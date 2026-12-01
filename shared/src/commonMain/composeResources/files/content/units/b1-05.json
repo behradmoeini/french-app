@@ -3,166 +3,1096 @@
   "level": "B1",
   "order": 5,
   "emoji": "💡",
-  "title": {"fr": "Conseils et hypothèses", "fa": "توصیه و فرض", "en": "Advice and hypotheses"},
+  "title": {
+    "fr": "Conseils et hypothèses",
+    "fa": "توصیه و فرض",
+    "en": "Advice and hypotheses"
+  },
   "goals": [
     "با conditionnel مؤدبانه توصیه کنم و پیشنهاد بدهم (tu devrais، à ta place ...)",
     "درباره‌ی موقعیت‌های فرضی حرف بزنم (si + imparfait و conditionnel)",
     "یک مشکل شخصی را توضیح بدهم و برای مشکل دیگران راه‌حل پیشنهاد کنم"
   ],
   "vocab": [
-    {"fr": "le conseil", "fa": "توصیه؛ نصیحت", "en": "(piece of) advice", "pos": "n", "g": "m", "ex": {"fr": "Merci pour tes conseils, ils m'ont aidé.", "fa": "ممنون از توصیه‌هایت، کمکم کردند."}, "note": "قابل‌شمارش است: un conseil, des conseils (برخلاف advice انگلیسی)."},
-    {"fr": "conseiller", "fa": "توصیه کردن", "en": "to advise", "pos": "v", "ex": {"fr": "Je te conseille de parler à ton patron.", "fa": "توصیه می‌کنم با رئیست حرف بزنی."}, "note": "conseiller à quelqu'un de + مصدر."},
-    {"fr": "le souci", "fa": "نگرانی؛ گرفتاری", "en": "worry; problem", "pos": "n", "g": "m", "ex": {"fr": "Elle a des soucis d'argent en ce moment.", "fa": "او این روزها گرفتاری مالی دارد."}, "note": "Pas de souci ! = مشکلی نیست!"},
-    {"fr": "la dette", "fa": "بدهی", "en": "debt", "pos": "n", "g": "f", "ex": {"fr": "Il a encore beaucoup de dettes.", "fa": "او هنوز بدهی زیادی دارد."}, "note": "avoir des dettes = بدهکار بودن."},
-    {"fr": "économiser", "fa": "پس‌انداز کردن؛ صرفه‌جویی کردن", "en": "to save (money)", "pos": "v", "ex": {"fr": "J'économise pour acheter une voiture.", "fa": "برای خریدن ماشین پس‌انداز می‌کنم."}, "note": "les économies = پس‌انداز."},
-    {"fr": "le budget", "fa": "بودجه", "en": "budget", "pos": "n", "g": "m", "ex": {"fr": "Tu devrais faire un budget chaque mois.", "fa": "بهتر است هر ماه بودجه‌بندی کنی."}, "note": "همان «بودجه»ی فارسی است؛ t آخر خوانده نمی‌شود و u مثل tu تلفظ می‌شود."},
-    {"fr": "les moyens", "fa": "توان مالی؛ وسع", "en": "means (financial)", "pos": "n", "g": "m", "ex": {"fr": "Nous n'avons pas les moyens de déménager.", "fa": "وسعمان نمی‌رسد که خانه عوض کنیم."}, "note": "avoir les moyens de + مصدر = وسعِ کاری را داشتن."},
-    {"fr": "avoir du mal à", "fa": "به‌سختی توانستن", "en": "to have trouble (doing)", "pos": "expr", "ex": {"fr": "J'ai du mal à dormir en ce moment.", "fa": "این روزها به‌سختی خوابم می‌برد."}, "note": "+ مصدر. با avoir mal à (درد داشتن) اشتباه نشود."},
-    {"fr": "épuisé", "fa": "خیلی خسته؛ ازپاافتاده", "en": "exhausted", "pos": "adj", "ex": {"fr": "Après sa semaine de travail, elle est épuisée.", "fa": "بعد از یک هفته کار، از پا افتاده است."}, "note": "قوی‌تر از fatigué."},
-    {"fr": "débordé", "fa": "غرق کار؛ خیلی گرفتار", "en": "swamped; overloaded", "pos": "adj", "ex": {"fr": "Je suis débordé de travail cette semaine.", "fa": "این هفته غرق کارم."}},
-    {"fr": "déprimé", "fa": "افسرده؛ دل‌گرفته", "en": "depressed; down", "pos": "adj", "ex": {"fr": "Il est un peu déprimé depuis l'hiver.", "fa": "او از زمستان کمی دل‌گرفته است."}, "note": "la déprime (محاوره‌ای) = حالِ گرفته."},
-    {"fr": "la pression", "fa": "فشار", "en": "pressure", "pos": "n", "g": "f", "ex": {"fr": "Mon patron me met trop de pression.", "fa": "رئیسم زیادی به من فشار می‌آورد."}, "note": "mettre de la pression à quelqu'un؛ être sous pression = زیر فشار بودن."},
-    {"fr": "hésiter", "fa": "مردد بودن؛ دودل بودن", "en": "to hesitate", "pos": "v", "ex": {"fr": "J'hésite entre deux offres d'emploi.", "fa": "بین دو پیشنهاد کار مردد هستم."}, "note": "hésiter à + مصدر: N'hésite pas à m'appeler."},
-    {"fr": "réfléchir", "fa": "فکر کردن؛ سبک‌سنگین کردن", "en": "to think (it over)", "pos": "v", "ex": {"fr": "Je dois réfléchir avant de répondre.", "fa": "قبل از جواب دادن باید فکر کنم."}, "note": "مثل finir صرف می‌شود. réfléchir à quelque chose."},
-    {"fr": "à ta place", "fa": "اگر جای تو بودم", "en": "if I were you; in your place", "pos": "expr", "ex": {"fr": "À ta place, j'accepterais cette offre.", "fa": "اگر جای تو بودم، این پیشنهاد را قبول می‌کردم."}, "note": "رسمی: à votre place. بعدش همیشه conditionnel می‌آید."},
-    {"fr": "il vaut mieux", "fa": "بهتر است", "en": "it is better (to)", "pos": "expr", "ex": {"fr": "Il vaut mieux attendre quelques jours.", "fa": "بهتر است چند روز صبر کنیم."}, "note": "+ مصدر. با conditionnel نرم‌تر می‌شود: il vaudrait mieux."},
-    {"fr": "éviter", "fa": "پرهیز کردن؛ دوری کردن", "en": "to avoid", "pos": "v", "ex": {"fr": "Tu devrais éviter le café le soir.", "fa": "بهتر است شب‌ها قهوه نخوری."}, "note": "éviter de + مصدر."},
-    {"fr": "se confier", "fa": "درد دل کردن", "en": "to confide", "pos": "v", "ex": {"fr": "Elle se confie souvent à sa sœur.", "fa": "او اغلب با خواهرش درد دل می‌کند."}, "note": "با à می‌آید: se confier à quelqu'un."},
-    {"fr": "soutenir", "fa": "حمایت کردن؛ پشتیبانی کردن", "en": "to support", "pos": "v", "ex": {"fr": "Mes amis m'ont beaucoup soutenu.", "fa": "دوستانم خیلی از من حمایت کردند."}, "note": "این همان to support انگلیسی است (supporter یعنی «تحمل کردن»). مثل tenir صرف می‌شود. اسم: le soutien."},
-    {"fr": "encourager", "fa": "تشویق کردن؛ دلگرمی دادن", "en": "to encourage", "pos": "v", "ex": {"fr": "Ses parents l'encouragent à continuer ses études.", "fa": "پدر و مادرش او را تشویق می‌کنند که درسش را ادامه بدهد."}, "note": "encourager quelqu'un à + مصدر."},
-    {"fr": "résoudre", "fa": "حل کردن", "en": "to solve", "pos": "v", "ex": {"fr": "On peut résoudre ce problème ensemble.", "fa": "می‌توانیم این مشکل را با هم حل کنیم."}, "note": "اسم مفعول: résolu. اسم: la solution."},
-    {"fr": "améliorer", "fa": "بهتر کردن", "en": "to improve", "pos": "v", "ex": {"fr": "Je veux améliorer mon français.", "fa": "می‌خواهم فرانسه‌ام را بهتر کنم."}, "note": "s'améliorer = بهتر شدن: Ton français s'améliore."},
-    {"fr": "faire confiance", "fa": "اعتماد کردن", "en": "to trust", "pos": "expr", "ex": {"fr": "Tu peux me faire confiance.", "fa": "می‌توانی به من اعتماد کنی."}, "note": "با à می‌آید: faire confiance à quelqu'un. اسم: la confiance (اعتماد)."},
-    {"fr": "pardonner", "fa": "بخشیدن", "en": "to forgive", "pos": "v", "ex": {"fr": "Je lui ai pardonné son erreur.", "fa": "اشتباهش را بخشیدم."}, "note": "ساختار: pardonner quelque chose à quelqu'un (چیزی را بر کسی بخشیدن)."},
-    {"fr": "mentir", "fa": "دروغ گفتن", "en": "to lie", "pos": "v", "ex": {"fr": "Il ne faut jamais mentir à ses amis.", "fa": "هیچ‌وقت نباید به دوستان دروغ گفت."}, "note": "مثل partir صرف می‌شود: je mens, nous mentons. اسم: le mensonge."},
-    {"fr": "changer d'avis", "fa": "نظر عوض کردن", "en": "to change one's mind", "pos": "expr", "ex": {"fr": "Elle a changé d'avis à la dernière minute.", "fa": "او در آخرین لحظه نظرش را عوض کرد."}},
-    {"fr": "le coup de main", "fa": "کمک (دوستانه)", "en": "a helping hand", "pos": "n", "g": "m", "ex": {"fr": "Tu peux me donner un coup de main ?", "fa": "می‌توانی کمکم کنی؟"}, "note": "donner un coup de main = کمک کردن (محاوره‌ای)."},
-    {"fr": "sinon", "fa": "وگرنه؛ در غیر این صورت", "en": "otherwise", "pos": "conj", "ex": {"fr": "Dépêche-toi, sinon tu vas rater le bus.", "fa": "عجله کن، وگرنه از اتوبوس جا می‌مانی."}},
-    {"fr": "plutôt", "fa": "به‌جایش؛ ترجیحاً", "en": "rather; instead", "pos": "adv", "ex": {"fr": "Prends plutôt le métro, c'est plus rapide.", "fa": "به‌جایش مترو بگیر، سریع‌تر است."}, "note": "plus tôt (جدا) یعنی «زودتر»؛ تلفظ هر دو یکی است."},
-    {"fr": "gérer", "fa": "مدیریت کردن؛ از پس چیزی برآمدن", "en": "to manage; to handle", "pos": "v", "ex": {"fr": "Elle gère très bien son stress.", "fa": "او استرسش را خیلی خوب مدیریت می‌کند."}, "note": "je gère، ولی nous gérons."}
+    {
+      "fr": "le conseil",
+      "fa": "توصیه؛ نصیحت",
+      "en": "(piece of) advice",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Merci pour tes conseils, ils m'ont aidé.",
+        "fa": "ممنون از توصیه‌هایت، کمکم کردند."
+      },
+      "note": "قابل‌شمارش است: un conseil, des conseils (برخلاف advice انگلیسی)."
+    },
+    {
+      "fr": "conseiller",
+      "fa": "توصیه کردن",
+      "en": "to advise",
+      "pos": "v",
+      "ex": {
+        "fr": "Je te conseille de parler à ton patron.",
+        "fa": "توصیه می‌کنم با رئیست حرف بزنی."
+      },
+      "note": "conseiller à quelqu'un de + مصدر."
+    },
+    {
+      "fr": "le souci",
+      "fa": "نگرانی؛ گرفتاری",
+      "en": "worry; problem",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle a des soucis d'argent en ce moment.",
+        "fa": "او این روزها گرفتاری مالی دارد."
+      },
+      "note": "Pas de souci ! = مشکلی نیست!"
+    },
+    {
+      "fr": "la dette",
+      "fa": "بدهی",
+      "en": "debt",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il a encore beaucoup de dettes.",
+        "fa": "او هنوز بدهی زیادی دارد."
+      },
+      "note": "avoir des dettes = بدهکار بودن."
+    },
+    {
+      "fr": "économiser",
+      "fa": "پس‌انداز کردن؛ صرفه‌جویی کردن",
+      "en": "to save (money)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'économise pour acheter une voiture.",
+        "fa": "برای خریدن ماشین پس‌انداز می‌کنم."
+      },
+      "note": "les économies = پس‌انداز."
+    },
+    {
+      "fr": "le budget",
+      "fa": "بودجه",
+      "en": "budget",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Tu devrais faire un budget chaque mois.",
+        "fa": "بهتر است هر ماه بودجه‌بندی کنی."
+      },
+      "note": "همان «بودجه»ی فارسی است؛ t آخر خوانده نمی‌شود و u مثل tu تلفظ می‌شود."
+    },
+    {
+      "fr": "les moyens",
+      "fa": "توان مالی؛ وسع",
+      "en": "means (financial)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous n'avons pas les moyens de déménager.",
+        "fa": "وسعمان نمی‌رسد که خانه عوض کنیم."
+      },
+      "note": "avoir les moyens de + مصدر = وسعِ کاری را داشتن."
+    },
+    {
+      "fr": "avoir du mal à",
+      "fa": "به‌سختی توانستن",
+      "en": "to have trouble (doing)",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai du mal à dormir en ce moment.",
+        "fa": "این روزها به‌سختی خوابم می‌برد."
+      },
+      "note": "+ مصدر. با avoir mal à (درد داشتن) اشتباه نشود."
+    },
+    {
+      "fr": "épuisé",
+      "fa": "خیلی خسته؛ ازپاافتاده",
+      "en": "exhausted",
+      "pos": "adj",
+      "ex": {
+        "fr": "Après sa semaine de travail, elle est épuisée.",
+        "fa": "بعد از یک هفته کار، از پا افتاده است."
+      },
+      "note": "قوی‌تر از fatigué."
+    },
+    {
+      "fr": "débordé",
+      "fa": "غرق کار؛ خیلی گرفتار",
+      "en": "swamped; overloaded",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis débordé de travail cette semaine.",
+        "fa": "این هفته غرق کارم."
+      }
+    },
+    {
+      "fr": "déprimé",
+      "fa": "افسرده؛ دل‌گرفته",
+      "en": "depressed; down",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il est un peu déprimé depuis l'hiver.",
+        "fa": "او از زمستان کمی دل‌گرفته است."
+      },
+      "note": "la déprime (محاوره‌ای) = حالِ گرفته."
+    },
+    {
+      "fr": "la pression",
+      "fa": "فشار",
+      "en": "pressure",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon patron me met trop de pression.",
+        "fa": "رئیسم زیادی به من فشار می‌آورد."
+      },
+      "note": "mettre de la pression à quelqu'un؛ être sous pression = زیر فشار بودن."
+    },
+    {
+      "fr": "hésiter",
+      "fa": "مردد بودن؛ دودل بودن",
+      "en": "to hesitate",
+      "pos": "v",
+      "ex": {
+        "fr": "J'hésite entre deux offres d'emploi.",
+        "fa": "بین دو پیشنهاد کار مردد هستم."
+      },
+      "note": "hésiter à + مصدر: N'hésite pas à m'appeler."
+    },
+    {
+      "fr": "réfléchir",
+      "fa": "فکر کردن؛ سبک‌سنگین کردن",
+      "en": "to think (it over)",
+      "pos": "v",
+      "ex": {
+        "fr": "Je dois réfléchir avant de répondre.",
+        "fa": "قبل از جواب دادن باید فکر کنم."
+      },
+      "note": "مثل finir صرف می‌شود. réfléchir à quelque chose."
+    },
+    {
+      "fr": "à ta place",
+      "fa": "اگر جای تو بودم",
+      "en": "if I were you; in your place",
+      "pos": "expr",
+      "ex": {
+        "fr": "À ta place, j'accepterais cette offre.",
+        "fa": "اگر جای تو بودم، این پیشنهاد را قبول می‌کردم."
+      },
+      "note": "رسمی: à votre place. بعدش همیشه conditionnel می‌آید."
+    },
+    {
+      "fr": "il vaut mieux",
+      "fa": "بهتر است",
+      "en": "it is better (to)",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il vaut mieux attendre quelques jours.",
+        "fa": "بهتر است چند روز صبر کنیم."
+      },
+      "note": "+ مصدر. با conditionnel نرم‌تر می‌شود: il vaudrait mieux."
+    },
+    {
+      "fr": "éviter",
+      "fa": "پرهیز کردن؛ دوری کردن",
+      "en": "to avoid",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu devrais éviter le café le soir.",
+        "fa": "بهتر است شب‌ها قهوه نخوری."
+      },
+      "note": "éviter de + مصدر."
+    },
+    {
+      "fr": "se confier",
+      "fa": "درد دل کردن",
+      "en": "to confide",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle se confie souvent à sa sœur.",
+        "fa": "او اغلب با خواهرش درد دل می‌کند."
+      },
+      "note": "با à می‌آید: se confier à quelqu'un."
+    },
+    {
+      "fr": "soutenir",
+      "fa": "حمایت کردن؛ پشتیبانی کردن",
+      "en": "to support",
+      "pos": "v",
+      "ex": {
+        "fr": "Mes amis m'ont beaucoup soutenu.",
+        "fa": "دوستانم خیلی از من حمایت کردند."
+      },
+      "note": "این همان to support انگلیسی است (supporter یعنی «تحمل کردن»). مثل tenir صرف می‌شود. اسم: le soutien."
+    },
+    {
+      "fr": "encourager",
+      "fa": "تشویق کردن؛ دلگرمی دادن",
+      "en": "to encourage",
+      "pos": "v",
+      "ex": {
+        "fr": "Ses parents l'encouragent à continuer ses études.",
+        "fa": "پدر و مادرش او را تشویق می‌کنند که درسش را ادامه بدهد."
+      },
+      "note": "encourager quelqu'un à + مصدر."
+    },
+    {
+      "fr": "résoudre",
+      "fa": "حل کردن",
+      "en": "to solve",
+      "pos": "v",
+      "ex": {
+        "fr": "On peut résoudre ce problème ensemble.",
+        "fa": "می‌توانیم این مشکل را با هم حل کنیم."
+      },
+      "note": "اسم مفعول: résolu. اسم: la solution."
+    },
+    {
+      "fr": "améliorer",
+      "fa": "بهتر کردن",
+      "en": "to improve",
+      "pos": "v",
+      "ex": {
+        "fr": "Je veux améliorer mon français.",
+        "fa": "می‌خواهم فرانسه‌ام را بهتر کنم."
+      },
+      "note": "s'améliorer = بهتر شدن: Ton français s'améliore."
+    },
+    {
+      "fr": "faire confiance",
+      "fa": "اعتماد کردن",
+      "en": "to trust",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tu peux me faire confiance.",
+        "fa": "می‌توانی به من اعتماد کنی."
+      },
+      "note": "با à می‌آید: faire confiance à quelqu'un. اسم: la confiance (اعتماد)."
+    },
+    {
+      "fr": "pardonner",
+      "fa": "بخشیدن",
+      "en": "to forgive",
+      "pos": "v",
+      "ex": {
+        "fr": "Je lui ai pardonné son erreur.",
+        "fa": "اشتباهش را بخشیدم."
+      },
+      "note": "ساختار: pardonner quelque chose à quelqu'un (چیزی را بر کسی بخشیدن)."
+    },
+    {
+      "fr": "mentir",
+      "fa": "دروغ گفتن",
+      "en": "to lie",
+      "pos": "v",
+      "ex": {
+        "fr": "Il ne faut jamais mentir à ses amis.",
+        "fa": "هیچ‌وقت نباید به دوستان دروغ گفت."
+      },
+      "note": "مثل partir صرف می‌شود: je mens, nous mentons. اسم: le mensonge."
+    },
+    {
+      "fr": "changer d'avis",
+      "fa": "نظر عوض کردن",
+      "en": "to change one's mind",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle a changé d'avis à la dernière minute.",
+        "fa": "او در آخرین لحظه نظرش را عوض کرد."
+      }
+    },
+    {
+      "fr": "le coup de main",
+      "fa": "کمک (دوستانه)",
+      "en": "a helping hand",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Tu peux me donner un coup de main ?",
+        "fa": "می‌توانی کمکم کنی؟"
+      },
+      "note": "donner un coup de main = کمک کردن (محاوره‌ای)."
+    },
+    {
+      "fr": "sinon",
+      "fa": "وگرنه؛ در غیر این صورت",
+      "en": "otherwise",
+      "pos": "conj",
+      "ex": {
+        "fr": "Dépêche-toi, sinon tu vas rater le bus.",
+        "fa": "عجله کن، وگرنه از اتوبوس جا می‌مانی."
+      }
+    },
+    {
+      "fr": "plutôt",
+      "fa": "به‌جایش؛ ترجیحاً",
+      "en": "rather; instead",
+      "pos": "adv",
+      "ex": {
+        "fr": "Prends plutôt le métro, c'est plus rapide.",
+        "fa": "به‌جایش مترو بگیر، سریع‌تر است."
+      },
+      "note": "plus tôt (جدا) یعنی «زودتر»؛ تلفظ هر دو یکی است."
+    },
+    {
+      "fr": "gérer",
+      "fa": "مدیریت کردن؛ از پس چیزی برآمدن",
+      "en": "to manage; to handle",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle gère très bien son stress.",
+        "fa": "او استرسش را خیلی خوب مدیریت می‌کند."
+      },
+      "note": "je gère، ولی nous gérons."
+    }
   ],
   "phrases": [
-    {"fr": "À ta place, je lui parlerais.", "fa": "اگر جای تو بودم، با او حرف می‌زدم.", "en": "If I were you, I'd talk to him."},
-    {"fr": "Tu devrais te reposer un peu.", "fa": "بهتر است کمی استراحت کنی.", "en": "You should rest a little."},
-    {"fr": "Qu'est-ce que tu ferais à ma place ?", "fa": "اگر جای من بودی چه می‌کردی؟", "en": "What would you do in my place?"},
-    {"fr": "Si j'étais toi, j'accepterais.", "fa": "اگر جای تو بودم، قبول می‌کردم.", "en": "If I were you, I would accept."},
-    {"fr": "Il vaudrait mieux attendre un peu.", "fa": "بهتر است کمی صبر کنیم.", "en": "It would be better to wait a bit."},
-    {"fr": "Tu pourrais en parler à un ami.", "fa": "می‌توانی با یک دوست درباره‌اش حرف بزنی.", "en": "You could talk to a friend about it."},
-    {"fr": "Je ne sais pas quoi faire.", "fa": "نمی‌دانم چه کار کنم.", "en": "I don't know what to do."},
-    {"fr": "Si j'avais le temps, je voyagerais.", "fa": "اگر وقت داشتم، سفر می‌کردم.", "en": "If I had time, I would travel."},
-    {"fr": "Pourquoi ne pas demander de l'aide ?", "fa": "چرا کمک نخواهی؟", "en": "Why not ask for help?"},
-    {"fr": "J'ai besoin d'un conseil.", "fa": "به یک توصیه احتیاج دارم.", "en": "I need some advice."},
-    {"fr": "Ce serait une bonne idée.", "fa": "فکر خوبی می‌شود.", "en": "That would be a good idea."},
-    {"fr": "Ne t'en fais pas, ça va s'arranger.", "fa": "نگران نباش، درست می‌شود.", "en": "Don't worry, it'll work out."}
+    {
+      "fr": "À ta place, je lui parlerais.",
+      "fa": "اگر جای تو بودم، با او حرف می‌زدم.",
+      "en": "If I were you, I'd talk to him."
+    },
+    {
+      "fr": "Tu devrais te reposer un peu.",
+      "fa": "بهتر است کمی استراحت کنی.",
+      "en": "You should rest a little."
+    },
+    {
+      "fr": "Qu'est-ce que tu ferais à ma place ?",
+      "fa": "اگر جای من بودی چه می‌کردی؟",
+      "en": "What would you do in my place?"
+    },
+    {
+      "fr": "Si j'étais toi, j'accepterais.",
+      "fa": "اگر جای تو بودم، قبول می‌کردم.",
+      "en": "If I were you, I would accept."
+    },
+    {
+      "fr": "Il vaudrait mieux attendre un peu.",
+      "fa": "بهتر است کمی صبر کنیم.",
+      "en": "It would be better to wait a bit."
+    },
+    {
+      "fr": "Tu pourrais en parler à un ami.",
+      "fa": "می‌توانی با یک دوست درباره‌اش حرف بزنی.",
+      "en": "You could talk to a friend about it."
+    },
+    {
+      "fr": "Je ne sais pas quoi faire.",
+      "fa": "نمی‌دانم چه کار کنم.",
+      "en": "I don't know what to do."
+    },
+    {
+      "fr": "Si j'avais le temps, je voyagerais.",
+      "fa": "اگر وقت داشتم، سفر می‌کردم.",
+      "en": "If I had time, I would travel."
+    },
+    {
+      "fr": "Pourquoi ne pas demander de l'aide ?",
+      "fa": "چرا کمک نخواهی؟",
+      "en": "Why not ask for help?"
+    },
+    {
+      "fr": "J'ai besoin d'un conseil.",
+      "fa": "به یک توصیه احتیاج دارم.",
+      "en": "I need some advice."
+    },
+    {
+      "fr": "Ce serait une bonne idée.",
+      "fa": "فکر خوبی می‌شود.",
+      "en": "That would be a good idea."
+    },
+    {
+      "fr": "Ne t'en fais pas, ça va s'arranger.",
+      "fa": "نگران نباش، درست می‌شود.",
+      "en": "Don't worry, it'll work out."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le conditionnel présent : conseiller et suggérer", "fa": "conditionnel حال: توصیه و پیشنهاد"},
-      "explain": "conditionnel را از جمله‌های مؤدبانه می‌شناسی: je voudrais، pourriez-vous. حالا ساختش را کامل یاد می‌گیری.\n\n**ساخت:** ریشه‌ی **futur** + پایانه‌های **imparfait** (-ais, -ais, -ait, -ions, -iez, -aient):\nje parlerai (آینده) → je parler**ais** / je finir**ais** / je prendr**ais**.\nریشه‌های بی‌قاعده همان ریشه‌های futur هستند: être → je **ser**ais، avoir → j'**aur**ais، aller → j'**ir**ais، faire → je **fer**ais، pouvoir → je **pourr**ais، devoir → je **devr**ais، falloir → il **faudr**ait، valoir → il **vaudr**ait.\n\n**کاربرد در توصیه:** conditionnel جمله را نرم و مؤدبانه می‌کند، مثل «بهتر است ...» یا «می‌توانی ...» در فارسی:\nTu **devrais** dormir plus. (بهتر است بیشتر بخوابی.)\nTu **pourrais** lui écrire. (می‌توانی برایش بنویسی.)\nÀ ta place, je **refuserais**. (اگر جای تو بودم، قبول نمی‌کردم.)\n\nمقایسه کن: «Tu dois partir» دستور است؛ «Tu devrais partir» توصیه.",
+      "title": {
+        "fr": "Le conditionnel présent : conseiller et suggérer",
+        "fa": "conditionnel حال: توصیه و پیشنهاد"
+      },
+      "explain": "**conditionnel برای توصیه**\nconditionnel را از جمله‌های مؤدبانه می‌شناسی: je voudrais، pourriez-vous. کاربرد مهم دیگرش **توصیه و پیشنهاد** است. conditionnel جمله را نرم می‌کند، مثل «بهتر است...» یا «می‌توانی...» در فارسی:\nTu **devrais** dormir plus. (بهتر است بیشتر بخوابی.)\nVous **pourriez** prendre quelques jours de congé.\nIl **vaudrait** mieux attendre. / Il **faudrait** parler à ton patron.\nÀ ta place, je **refuserais**. (اگر جای تو بودم، قبول نمی‌کردم.)\nدر TEF، وقتی به دوستی مشورت می‌دهی یا راه‌حل پیشنهاد می‌کنی، این جمله‌ها لحنت را طبیعی و مؤدب می‌کنند.\n\n**ساختن، قدم به قدم**\n۱. ریشه‌ی **futur** را بگیر. در فعل‌های منظم، این ریشه همان مصدر است: parler-، accepter-، arrêter-؛ مصدرهای ‎-re حرف e آخرشان را از دست می‌دهند: prendre → prendr-.\n۲. پایانه‌های **imparfait** را اضافه کن: je **-ais**، tu **-ais**، il **-ait**، nous **-ions**، vous **-iez**، ils **-aient**.\nنتیجه: je parlerais، tu arrêterais، elle accepterait، nous devrions، vous pourriez، ils devraient، je prendrais.\nپایانه‌های -ais و -ait یکسان خوانده می‌شوند، پس در نوشتن به فاعل دقت کن: با je و tu حرف s، با il، elle و on حرف t.\n\n**ریشه‌های بی‌قاعده**\nریشه‌ی بی‌قاعده‌ی conditionnel دقیقاً همان ریشه‌ی futur است:\nêtre → je **serais** / avoir → j'**aurais** / aller → j'**irais** / faire → je **ferais** / pouvoir → je **pourrais** / devoir → je **devrais** / vouloir → je **voudrais** / venir → je **viendrais**.\nدو فعل فقط با il صرف می‌شوند: falloir (il faut → il **faudrait**) و valoir در عبارت il vaut mieux (بهتر است) → il **vaudrait** mieux.\nیک مقایسه‌ی مهم: «Tu dois partir» دستور یا اجبار است؛ «Tu devrais partir» توصیه‌ی دوستانه.\n\n**اشتباه رایج: futur یا conditionnel؟**\nje prendrai (آینده: «می‌گیرم») و je prendrais (conditionnel: «می‌گرفتم») تقریباً یک‌جور تلفظ می‌شوند و فقط یک s فرقشان است. بعد از **à ta place** یا **à sa place** (اگر جای تو / او بودم) همیشه conditionnel لازم است، نه futur: À ta place, je **prendrais** des vacances. همچنین je serais (conditionnel) را با je serai (آینده) و j'étais (imparfait) قاطی نکن. اشتباه دیگر فارسی‌زبان‌ها ساختن ریشه از روی مصدرِ بی‌قاعده است: «vous pouveriez» غلط است؛ درستش vous pourriez است.",
       "table": [
-        ["je", "parlerais", "devrais"],
-        ["tu", "parlerais", "devrais"],
-        ["il / elle / on", "parlerait", "devrait"],
-        ["nous", "parlerions", "devrions"],
-        ["vous", "parleriez", "devriez"],
-        ["ils / elles", "parleraient", "devraient"]
+        [
+          "je",
+          "parlerais",
+          "devrais"
+        ],
+        [
+          "tu",
+          "parlerais",
+          "devrais"
+        ],
+        [
+          "il / elle / on",
+          "parlerait",
+          "devrait"
+        ],
+        [
+          "nous",
+          "parlerions",
+          "devrions"
+        ],
+        [
+          "vous",
+          "parleriez",
+          "devriez"
+        ],
+        [
+          "ils / elles",
+          "parleraient",
+          "devraient"
+        ],
+        [
+          "être → ser- / avoir → aur-",
+          "je serais / j'aurais",
+          "می‌بودم / می‌داشتم"
+        ],
+        [
+          "aller → ir- / faire → fer-",
+          "j'irais / je ferais",
+          "می‌رفتم / می‌کردم"
+        ],
+        [
+          "pouvoir → pourr-",
+          "vous pourriez",
+          "می‌توانستید"
+        ],
+        [
+          "prendre → prendr-",
+          "je prendrais",
+          "می‌گرفتم"
+        ],
+        [
+          "falloir / valoir",
+          "il faudrait / il vaudrait mieux",
+          "لازم بود / بهتر است"
+        ]
       ],
       "examples": [
-        {"fr": "Tu devrais consulter un médecin.", "fa": "بهتر است پیش دکتر بروی."},
-        {"fr": "Vous pourriez prendre quelques jours de congé.", "fa": "می‌توانید چند روز مرخصی بگیرید."},
-        {"fr": "À ta place, je chercherais un autre appartement.", "fa": "اگر جای تو بودم، دنبال آپارتمان دیگری می‌گشتم."},
-        {"fr": "Il faudrait parler de ce problème à ton patron.", "fa": "بهتر است این مشکل را با رئیست در میان بگذاری."}
+        {
+          "fr": "Tu devrais consulter un médecin.",
+          "fa": "بهتر است پیش دکتر بروی."
+        },
+        {
+          "fr": "Vous pourriez prendre quelques jours de congé.",
+          "fa": "می‌توانید چند روز مرخصی بگیرید."
+        },
+        {
+          "fr": "À ta place, je chercherais un autre appartement.",
+          "fa": "اگر جای تو بودم، دنبال آپارتمان دیگری می‌گشتم."
+        },
+        {
+          "fr": "Il faudrait parler de ce problème à ton patron.",
+          "fa": "بهتر است این مشکل را با رئیست در میان بگذاری."
+        },
+        {
+          "fr": "Nous devrions faire un budget.",
+          "fa": "بهتر است یک بودجه‌بندی بکنیم."
+        },
+        {
+          "fr": "Ils devraient demander conseil à un ami.",
+          "fa": "بهتر است از یک دوست مشورت بگیرند."
+        },
+        {
+          "fr": "Il vaudrait mieux réfléchir avant de répondre.",
+          "fa": "بهتر است قبل از جواب دادن فکر کنیم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "À ta place, je prendrai un taxi.",
+          "right": "À ta place, je prendrais un taxi.",
+          "why": "بعد از à ta place، conditionnel می‌آید (با s)، نه futur."
+        },
+        {
+          "wrong": "Tu devrait dormir plus.",
+          "right": "Tu devrais dormir plus.",
+          "why": "پایانه‌ی conditionnel برای tu با s است: tu devrais."
+        },
+        {
+          "wrong": "Vous pouveriez demander de l'aide.",
+          "right": "Vous pourriez demander de l'aide.",
+          "why": "pouvoir ریشه‌ی بی‌قاعده‌ی pourr- دارد، همان ریشه‌ی futur."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Tu ___ parler à ta sœur, elle peut t'aider.", "answer": "devrais", "options": ["devrais", "devrait", "devriez", "devoir"], "fa": "بهتر است با خواهرت حرف بزنی، او می‌تواند کمکت کند.", "why": "conditionnelِ devoir برای tu می‌شود tu devrais (با s)."},
-        {"type": "cloze", "fr": "À ta place, je ___ quelques jours de vacances.", "answer": "prendrais", "options": ["prendrai", "prendrais", "prendrait", "prendre"], "fa": "اگر جای تو بودم، چند روز مرخصی می‌گرفتم.", "why": "بعد از à ta place، conditionnel می‌آید: je prendrais (با s)، نه futur (je prendrai)."},
-        {"type": "cloze", "fr": "Vous ___ essayer le yoga pour mieux dormir.", "answer": "pourriez", "options": ["pourrais", "pourrait", "pourriez", "pouvoir"], "fa": "می‌توانید برای بهتر خوابیدن یوگا را امتحان کنید.", "why": "conditionnelِ pouvoir برای vous: vous pourriez (ریشه‌ی pourr- + -iez)."},
-        {"type": "cloze", "fr": "Il ___ mieux attendre avant de décider.", "answer": "vaudrait", "options": ["vaudrais", "vaudraient", "valoir", "vaudrait"], "fa": "بهتر است قبل از تصمیم گرفتن صبر کنیم.", "why": "il vaut mieux در conditionnel می‌شود il vaudrait mieux (سوم‌شخص مفرد با t)."},
-        {"type": "cloze", "fr": "Nous ___ économiser un peu plus chaque mois.", "answer": "devrions", "options": ["devrions", "devraient", "devriez", "devoir"], "fa": "بهتر است هر ماه کمی بیشتر پس‌انداز کنیم.", "why": "conditionnel برای nous پایانه‌ی -ions دارد: nous devrions."},
-        {"type": "cloze", "fr": "À sa place, Marie ___ tout de suite cette offre.", "answer": "accepterait", "options": ["accepterais", "accepterait", "accepteraient", "accepter"], "fa": "ماری اگر جای او بود، فوراً این پیشنهاد را قبول می‌کرد.", "why": "فاعل Marie است (سوم‌شخص مفرد)، پس accepterait با t."},
-        {"type": "cloze", "fr": "Ils ___ faire plus de sport, ce serait bon pour eux.", "answer": "devraient", "options": ["devrait", "devrais", "devraient", "devriez"], "fa": "بهتر است بیشتر ورزش کنند، برایشان خوب است.", "why": "با ils پایانه‌ی -aient می‌آید: ils devraient."},
-        {"type": "choice", "q": "کدام جمله توصیه‌ی مؤدبانه است؟", "options": ["Tu dois arrêter de fumer.", "Tu devrais arrêter de fumer.", "Arrête de fumer !"], "answer": 1, "why": "conditionnel (tu devrais) جمله را از دستور به توصیه‌ی نرم تبدیل می‌کند."},
-        {"type": "choice", "q": "conditionnelِ درست فعل être برای je کدام است؟", "options": ["je serai", "j'étais", "je serais"], "answer": 2, "why": "ریشه‌ی futur (ser-) + پایانه‌ی imparfait (-ais) = je serais. je serai آینده است و j'étais ماضی."},
-        {"type": "order", "fr": "Vous devriez en parler à un ami.", "fa": "بهتر است با یک دوست درباره‌اش حرف بزنید."},
-        {"type": "order", "fr": "À ta place, je refuserais cette offre.", "fa": "اگر جای تو بودم، این پیشنهاد را رد می‌کردم."}
+        {
+          "type": "cloze",
+          "fr": "Tu ___ parler à ta sœur, elle peut t'aider.",
+          "answer": "devrais",
+          "options": [
+            "devrais",
+            "devrait",
+            "devriez",
+            "devoir"
+          ],
+          "fa": "بهتر است با خواهرت حرف بزنی، او می‌تواند کمکت کند.",
+          "why": "conditionnelِ devoir برای tu می‌شود tu devrais (با s)."
+        },
+        {
+          "type": "cloze",
+          "fr": "À ta place, je ___ quelques jours de vacances.",
+          "answer": "prendrais",
+          "options": [
+            "prendrai",
+            "prendrais",
+            "prendrait",
+            "prendre"
+          ],
+          "fa": "اگر جای تو بودم، چند روز مرخصی می‌گرفتم.",
+          "why": "بعد از à ta place، conditionnel می‌آید: je prendrais (با s)، نه futur (je prendrai)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ essayer le yoga pour mieux dormir.",
+          "answer": "pourriez",
+          "options": [
+            "pourrais",
+            "pourrait",
+            "pourriez",
+            "pouvoir"
+          ],
+          "fa": "می‌توانید برای بهتر خوابیدن یوگا را امتحان کنید.",
+          "why": "conditionnelِ pouvoir برای vous: vous pourriez (ریشه‌ی pourr- + -iez)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il ___ mieux attendre avant de décider.",
+          "answer": "vaudrait",
+          "options": [
+            "vaudrais",
+            "vaudraient",
+            "valoir",
+            "vaudrait"
+          ],
+          "fa": "بهتر است قبل از تصمیم گرفتن صبر کنیم.",
+          "why": "il vaut mieux در conditionnel می‌شود il vaudrait mieux (سوم‌شخص مفرد با t)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ économiser un peu plus chaque mois.",
+          "answer": "devrions",
+          "options": [
+            "devrions",
+            "devraient",
+            "devriez",
+            "devoir"
+          ],
+          "fa": "بهتر است هر ماه کمی بیشتر پس‌انداز کنیم.",
+          "why": "conditionnel برای nous پایانه‌ی -ions دارد: nous devrions."
+        },
+        {
+          "type": "cloze",
+          "fr": "À sa place, Marie ___ tout de suite cette offre.",
+          "answer": "accepterait",
+          "options": [
+            "accepterais",
+            "accepterait",
+            "accepteraient",
+            "accepter"
+          ],
+          "fa": "ماری اگر جای او بود، فوراً این پیشنهاد را قبول می‌کرد.",
+          "why": "فاعل Marie است (سوم‌شخص مفرد)، پس accepterait با t."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ faire plus de sport, ce serait bon pour eux.",
+          "answer": "devraient",
+          "options": [
+            "devrait",
+            "devrais",
+            "devraient",
+            "devriez"
+          ],
+          "fa": "بهتر است بیشتر ورزش کنند، برایشان خوب است.",
+          "why": "با ils پایانه‌ی -aient می‌آید: ils devraient."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله توصیه‌ی مؤدبانه است؟",
+          "options": [
+            "Tu dois arrêter de fumer.",
+            "Tu devrais arrêter de fumer.",
+            "Arrête de fumer !"
+          ],
+          "answer": 1,
+          "why": "conditionnel (tu devrais) جمله را از دستور به توصیه‌ی نرم تبدیل می‌کند."
+        },
+        {
+          "type": "choice",
+          "q": "conditionnelِ درست فعل être برای je کدام است؟",
+          "options": [
+            "je serai",
+            "j'étais",
+            "je serais"
+          ],
+          "answer": 2,
+          "why": "ریشه‌ی futur (ser-) + پایانه‌ی imparfait (-ais) = je serais. je serai آینده است و j'étais ماضی."
+        },
+        {
+          "type": "order",
+          "fr": "Vous devriez en parler à un ami.",
+          "fa": "بهتر است با یک دوست درباره‌اش حرف بزنید."
+        },
+        {
+          "type": "order",
+          "fr": "À ta place, je refuserais cette offre.",
+          "fa": "اگر جای تو بودم، این پیشنهاد را رد می‌کردم."
+        }
       ]
     },
     {
-      "title": {"fr": "L'hypothèse : si + imparfait, conditionnel présent", "fa": "فرض خیالی: si + imparfait و conditionnel"},
-      "explain": "در A2 شرط واقعی را دیدی: **si + présent → futur** (Si j'ai le temps, je viendrai = اگر وقت داشته باشم، می‌آیم). حالا شرط **خیالی یا بعید**: چیزی که الان واقعیت ندارد.\n\n**si + imparfait → conditionnel présent**\nSi j'**avais** le temps, je **viendrais**. (اگر وقت داشتم، می‌آمدم؛ ولی ندارم.)\n\nفارسی برای هر دو قسمت ماضی استمراری می‌آورد (داشتم ... می‌آمدم)؛ فرانسه دو شکل متفاوت می‌خواهد. قانون طلایی: **بعد از si هیچ‌وقت conditionnel یا futur نمی‌آید.** «Si j'aurais» غلط معروفی است.\n\nترتیب دو قسمت آزاد است: Je viendrais si j'avais le temps.\nجلوی il و ils، si به **s'** تبدیل می‌شود (s'il pleuvait)، ولی جلوی elle و on نه (si elle).\n\nبا همین ساختار پیشنهاد هم می‌دهیم: **Et si on allait** au cinéma ? (چطور است برویم سینما؟)",
+      "title": {
+        "fr": "L'hypothèse : si + imparfait, conditionnel présent",
+        "fa": "فرض خیالی: si + imparfait و conditionnel"
+      },
+      "explain": "**شرط واقعی و شرط خیالی**\nدر A2 شرط واقعی را دیدی: **si + présent → futur**: Si j'ai le temps, je viendrai (اگر وقت داشته باشم، می‌آیم؛ ممکن است). حالا شرط **خیالی یا بعید**، یعنی چیزی که الان واقعیت ندارد:\n**si + imparfait → conditionnel présent**\nSi j'**avais** le temps, je **viendrais**. (اگر وقت داشتم، می‌آمدم؛ ولی ندارم.)\nSi nous avions une voiture, nous **irions** au chalet. (ماشین نداریم.)\nدر TEF با این ساختار درباره‌ی رؤیاها حرف می‌زنی، موقعیت‌های فرضی را تصور می‌کنی و به دوستت راه پیشنهاد می‌دهی.\n\n**کدام فعل کجا؟**\nبعد از **si** فعل imparfait می‌آید: si j'étais، si tu gagnais، si elle parlait، s'il faisait، si on allait. فعل دوضمیره هم همین‌طور: si tu **te couchais** plus tôt.\nدر قسمت دیگر جمله، conditionnel: je serais، tu **arrêterais**، elle trouverait، nous sortirions، nous irions.\nترتیب دو قسمت آزاد است: Je t'aiderais si j'**étais** libre = Si j'étais libre, je t'aiderais.\nیادآوری imparfait: ریشه‌ی nous در زمان حال + ‎-ais، ‎-ait، ‎-ions و...: nous faisons → il **faisait**؛ nous parlons → elle **parlait**؛ être → j'**étais**.\n\n**قانون طلایی و حالت‌های خاص**\n**بعد از si هیچ‌وقت conditionnel یا futur نمی‌آید.** «Si j'aurais» و «Si elle parlerait» غلط‌های معروفی‌اند؛ conditionnel همیشه در قسمت دیگر جمله است.\nجلوی il و ils، si به **s'** تبدیل می‌شود: s'il faisait moins froid، s'ils venaient؛ ولی جلوی elle و on نه: si elle، si on.\nپیشنهاد دوستانه هم با si + imparfait ساخته می‌شود، بدون قسمت دوم: **Et si on allait** au restaurant ce soir ? (چطور است امشب برویم رستوران؟) Et si on demandait un coup de main à Karim ?\n\n**اشتباه رایج فارسی‌زبان‌ها**\nفارسی در هر دو طرف جمله ماضی استمراری می‌آورد: «اگر وقت **داشتم**، **می‌آمدم**». برای همین فارسی‌زبان‌ها یا دو بار imparfait می‌گذارند («Si j'avais une voiture, je partais») یا دو بار conditionnel («Si j'aurais le temps, je viendrais»). هر دو غلط‌اند. فرمول را حفظ کن: **si + imparfait، بعد conditionnel**. معنی را هم دقیق ببین: Si j'ai de l'argent, j'achèterai یعنی شاید پول داشته باشم؛ Si j'avais de l'argent, j'achèterais یعنی الان پول ندارم.",
       "table": [
-        ["Si j'ai le temps,", "je viendrai.", "شرط واقعی (ممکن است)"],
-        ["Si j'avais le temps,", "je viendrais.", "شرط خیالی (وقت ندارم)"],
-        ["Si tu étais riche,", "que ferais-tu ?", "اگر پولدار بودی، چه می‌کردی؟"],
-        ["Et si on partait ?", "si + imparfait", "پیشنهاد: چطور است برویم؟"]
+        [
+          "Si j'ai le temps,",
+          "je viendrai.",
+          "شرط واقعی (ممکن است)"
+        ],
+        [
+          "Si j'avais le temps,",
+          "je viendrais.",
+          "شرط خیالی (وقت ندارم)"
+        ],
+        [
+          "Si nous avions une voiture,",
+          "nous irions au chalet.",
+          "اگر ماشین داشتیم، به کلبه می‌رفتیم."
+        ],
+        [
+          "Si tu te couchais plus tôt,",
+          "tu serais moins fatigué.",
+          "فعل دوضمیره بعد از si"
+        ],
+        [
+          "S'il faisait moins froid,",
+          "nous sortirions.",
+          "si + il → s'il"
+        ],
+        [
+          "Je t'aiderais",
+          "si j'étais libre.",
+          "ترتیب آزاد است."
+        ],
+        [
+          "Si tu étais riche,",
+          "que ferais-tu ?",
+          "اگر پولدار بودی، چه می‌کردی؟"
+        ],
+        [
+          "Et si on allait au restaurant ?",
+          "Et si + imparfait",
+          "پیشنهاد: چطور است برویم؟"
+        ]
       ],
       "examples": [
-        {"fr": "Si je gagnais plus, je pourrais économiser.", "fa": "اگر بیشتر درآمد داشتم، می‌توانستم پس‌انداز کنم."},
-        {"fr": "Si tu dormais mieux, tu serais moins stressé.", "fa": "اگر بهتر می‌خوابیدی، کمتر استرس داشتی."},
-        {"fr": "Que feriez-vous si vous perdiez votre emploi ?", "fa": "اگر کارتان را از دست می‌دادید، چه می‌کردید؟"},
-        {"fr": "Et si on demandait un coup de main à Karim ?", "fa": "چطور است از کریم کمک بخواهیم؟"}
+        {
+          "fr": "Si je gagnais plus, je pourrais économiser.",
+          "fa": "اگر بیشتر درآمد داشتم، می‌توانستم پس‌انداز کنم."
+        },
+        {
+          "fr": "Si tu dormais mieux, tu serais moins stressé.",
+          "fa": "اگر بهتر می‌خوابیدی، کمتر استرس داشتی."
+        },
+        {
+          "fr": "Si Ali parlait mieux français, il serait moins stressé au travail.",
+          "fa": "اگر علی بهتر فرانسه حرف می‌زد، سر کار کمتر استرس داشت."
+        },
+        {
+          "fr": "S'il faisait beau, on irait au parc.",
+          "fa": "اگر هوا خوب بود، به پارک می‌رفتیم."
+        },
+        {
+          "fr": "Que feriez-vous si vous perdiez votre emploi ?",
+          "fa": "اگر کارتان را از دست می‌دادید، چه می‌کردید؟"
+        },
+        {
+          "fr": "Je t'aiderais si j'avais plus de temps.",
+          "fa": "اگر وقت بیشتری داشتم، کمکت می‌کردم."
+        },
+        {
+          "fr": "Et si on demandait un coup de main à Karim ?",
+          "fa": "چطور است از کریم کمک بخواهیم؟"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Si j'aurais de l'argent, j'aiderais mes parents.",
+          "right": "Si j'avais de l'argent, j'aiderais mes parents.",
+          "why": "بعد از si هیچ‌وقت conditionnel نمی‌آید؛ imparfait لازم است."
+        },
+        {
+          "wrong": "Si j'avais une voiture, je partais plus souvent.",
+          "right": "Si j'avais une voiture, je partirais plus souvent.",
+          "why": "در شرط خیالی، قسمت دوم conditionnel است، نه imparfait."
+        },
+        {
+          "wrong": "Si il faisait beau, on sortirait.",
+          "right": "S'il faisait beau, on sortirait.",
+          "why": "si جلوی il به s' تبدیل می‌شود."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Si nous avions une voiture, nous ___ au chalet chaque fin de semaine.", "answer": "irions", "options": ["irons", "allons", "aller", "irions"], "fa": "اگر ماشین داشتیم، هر آخر هفته به کلبه می‌رفتیم.", "why": "si + imparfait (avions) → در قسمت دوم conditionnel: nous irions."},
-        {"type": "cloze", "fr": "Si tu ___ moins tard, tu serais moins fatigué.", "answer": "te couchais", "options": ["te couchais", "te coucherais", "te coucheras", "te couches"], "fa": "اگر زودتر می‌خوابیدی، کمتر خسته بودی.", "why": "قسمت دوم conditionnel است (tu serais)، پس بعد از si باید imparfait بیاید: te couchais."},
-        {"type": "cloze", "fr": "Si elle ___ français, elle trouverait un emploi plus vite.", "answer": "parlait", "options": ["parlerait", "parlait", "parlera", "parle"], "fa": "اگر فرانسه حرف می‌زد، زودتر کار پیدا می‌کرد.", "why": "بعد از si هیچ‌وقت conditionnel نمی‌آید؛ با trouverait باید imparfait بیاید: parlait."},
-        {"type": "cloze", "fr": "Si tu gagnais un million de dollars, tu ___ de travailler ?", "answer": "arrêterais", "options": ["arrêteras", "arrêterait", "arrêterais", "arrêter"], "fa": "اگر یک میلیون دلار برنده می‌شدی، کار کردن را کنار می‌گذاشتی؟", "why": "si + imparfait (gagnais) → conditionnel برای tu: tu arrêterais."},
-        {"type": "cloze", "fr": "S'il ___ moins froid, nous sortirions plus souvent.", "answer": "faisait", "options": ["ferait", "fera", "fait", "faisait"], "fa": "اگر هوا کمتر سرد بود، بیشتر بیرون می‌رفتیم.", "why": "بعد از si، imparfait می‌آید: s'il faisait؛ conditionnel فقط در قسمت دیگر جمله است."},
-        {"type": "cloze", "fr": "Je t'aiderais avec plaisir si je ___ libre demain.", "answer": "étais", "options": ["étais", "serais", "serai", "suis"], "fa": "اگر فردا وقتم آزاد بود، با کمال میل کمکت می‌کردم.", "why": "ترتیب فرقی نمی‌کند: بعد از si همیشه imparfait می‌آید: si j'étais."},
-        {"type": "cloze", "fr": "Et si on ___ au restaurant ce soir ?", "answer": "allait", "options": ["irait", "allait", "ira", "aller"], "fa": "چطور است امشب به رستوران برویم؟", "why": "پیشنهاد با Et si + imparfait ساخته می‌شود: Et si on allait ... ?"},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Si j'aurais le temps, je voyagerais.", "Si j'avais le temps, je voyagerais.", "Si j'avais le temps, je voyagerai."], "answer": 1, "why": "si + imparfait (avais) و در قسمت دوم conditionnel (voyagerais با s)."},
-        {"type": "choice", "q": "کدام جمله نشان می‌دهد که گوینده الان پول ندارد؟", "options": ["Si j'ai de l'argent, j'achèterai cette maison.", "Si j'avais de l'argent, j'achèterais cette maison."], "answer": 1, "why": "si + imparfait و conditionnel یعنی شرط خیالی: الان پول ندارم. جمله‌ی اول شرط واقعی و ممکن است."},
-        {"type": "order", "fr": "Si j'étais toi, je lui pardonnerais.", "fa": "اگر جای تو بودم، او را می‌بخشیدم."},
-        {"type": "order", "fr": "Que ferais-tu à ma place ?", "fa": "اگر جای من بودی چه می‌کردی؟"}
+        {
+          "type": "cloze",
+          "fr": "Si nous avions une voiture, nous ___ au chalet chaque fin de semaine.",
+          "answer": "irions",
+          "options": [
+            "irons",
+            "allons",
+            "aller",
+            "irions"
+          ],
+          "fa": "اگر ماشین داشتیم، هر آخر هفته به کلبه می‌رفتیم.",
+          "why": "si + imparfait (avions) → در قسمت دوم conditionnel: nous irions."
+        },
+        {
+          "type": "cloze",
+          "fr": "Si tu ___ moins tard, tu serais moins fatigué.",
+          "answer": "te couchais",
+          "options": [
+            "te couchais",
+            "te coucherais",
+            "te coucheras",
+            "te couches"
+          ],
+          "fa": "اگر زودتر می‌خوابیدی، کمتر خسته بودی.",
+          "why": "قسمت دوم conditionnel است (tu serais)، پس بعد از si باید imparfait بیاید: te couchais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Si elle ___ français, elle trouverait un emploi plus vite.",
+          "answer": "parlait",
+          "options": [
+            "parlerait",
+            "parlait",
+            "parlera",
+            "parle"
+          ],
+          "fa": "اگر فرانسه حرف می‌زد، زودتر کار پیدا می‌کرد.",
+          "why": "بعد از si هیچ‌وقت conditionnel نمی‌آید؛ با trouverait باید imparfait بیاید: parlait."
+        },
+        {
+          "type": "cloze",
+          "fr": "Si tu gagnais un million de dollars, tu ___ de travailler ?",
+          "answer": "arrêterais",
+          "options": [
+            "arrêteras",
+            "arrêterait",
+            "arrêterais",
+            "arrêter"
+          ],
+          "fa": "اگر یک میلیون دلار برنده می‌شدی، کار کردن را کنار می‌گذاشتی؟",
+          "why": "si + imparfait (gagnais) → conditionnel برای tu: tu arrêterais."
+        },
+        {
+          "type": "cloze",
+          "fr": "S'il ___ moins froid, nous sortirions plus souvent.",
+          "answer": "faisait",
+          "options": [
+            "ferait",
+            "fera",
+            "fait",
+            "faisait"
+          ],
+          "fa": "اگر هوا کمتر سرد بود، بیشتر بیرون می‌رفتیم.",
+          "why": "بعد از si، imparfait می‌آید: s'il faisait؛ conditionnel فقط در قسمت دیگر جمله است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je t'aiderais avec plaisir si je ___ libre demain.",
+          "answer": "étais",
+          "options": [
+            "étais",
+            "serais",
+            "serai",
+            "suis"
+          ],
+          "fa": "اگر فردا وقتم آزاد بود، با کمال میل کمکت می‌کردم.",
+          "why": "ترتیب فرقی نمی‌کند: بعد از si همیشه imparfait می‌آید: si j'étais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Et si on ___ au restaurant ce soir ?",
+          "answer": "allait",
+          "options": [
+            "irait",
+            "allait",
+            "ira",
+            "aller"
+          ],
+          "fa": "چطور است امشب به رستوران برویم؟",
+          "why": "پیشنهاد با Et si + imparfait ساخته می‌شود: Et si on allait ... ?"
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Si j'aurais le temps, je voyagerais.",
+            "Si j'avais le temps, je voyagerais.",
+            "Si j'avais le temps, je voyagerai."
+          ],
+          "answer": 1,
+          "why": "si + imparfait (avais) و در قسمت دوم conditionnel (voyagerais با s)."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله نشان می‌دهد که گوینده الان پول ندارد؟",
+          "options": [
+            "Si j'ai de l'argent, j'achèterai cette maison.",
+            "Si j'avais de l'argent, j'achèterais cette maison."
+          ],
+          "answer": 1,
+          "why": "si + imparfait و conditionnel یعنی شرط خیالی: الان پول ندارم. جمله‌ی اول شرط واقعی و ممکن است."
+        },
+        {
+          "type": "order",
+          "fr": "Si j'étais toi, je lui pardonnerais.",
+          "fa": "اگر جای تو بودم، او را می‌بخشیدم."
+        },
+        {
+          "type": "order",
+          "fr": "Que ferais-tu à ma place ?",
+          "fa": "اگر جای من بودی چه می‌کردی؟"
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Une émission de conseils à la radio", "fa": "یک برنامه‌ی مشاوره در رادیو"},
+    "title": {
+      "fr": "Une émission de conseils à la radio",
+      "fa": "یک برنامه‌ی مشاوره در رادیو"
+    },
     "context": "یک برنامه‌ی شبانه‌ی رادیویی که شنونده‌ها زنگ می‌زنند و از مجری راهنمایی می‌خواهند. حمید، کارگر یک انبار، روی خط است.",
     "lines": [
-      {"s": "A", "name": "L'animatrice", "fr": "Vous écoutez Parlons-en, l'émission qui répond à vos questions. Nous avons Hamid en ligne. Bonsoir, Hamid. Quel est votre souci ?", "fa": "شما به برنامه‌ی «بیایید حرف بزنیم» گوش می‌دهید، برنامه‌ای که به سؤال‌های شما جواب می‌دهد. حمید روی خط است. شب بخیر حمید. مشکل شما چیست؟"},
-      {"s": "B", "name": "Hamid", "fr": "Bonsoir, madame. Je travaille à temps plein dans un entrepôt et, le soir, je suis des cours de français. Je suis épuisé et j'ai du mal à me concentrer.", "fa": "شب بخیر خانم. من تمام‌وقت در یک انبار کار می‌کنم و شب‌ها به کلاس فرانسه می‌روم. از پا افتاده‌ام و به‌سختی می‌توانم تمرکز کنم."},
-      {"s": "A", "name": "L'animatrice", "fr": "Depuis combien de temps vivez-vous à ce rythme ?", "fa": "چند وقت است که با این ریتم زندگی می‌کنید؟"},
-      {"s": "B", "name": "Hamid", "fr": "Depuis huit mois. Je dors cinq heures par nuit. Mon patron me met de la pression, et j'hésite à abandonner mes cours.", "fa": "هشت ماه. شبی پنج ساعت می‌خوابم. رئیسم به من فشار می‌آورد و مرددم که کلاس‌هایم را رها کنم یا نه."},
-      {"s": "A", "name": "L'animatrice", "fr": "Surtout pas ! À votre place, je n'abandonnerais pas. Mais vous devriez changer votre horaire. Avez-vous parlé à votre patron ?", "fa": "اصلاً! اگر جای شما بودم، رها نمی‌کردم. ولی بهتر است برنامه‌ی زمانی‌تان را عوض کنید. با رئیستان حرف زده‌اید؟"},
-      {"s": "B", "name": "Hamid", "fr": "Non. J'ai peur de perdre mon emploi.", "fa": "نه. می‌ترسم کارم را از دست بدهم."},
-      {"s": "A", "name": "L'animatrice", "fr": "Je comprends. Mais si vous lui expliquiez la situation, il pourrait peut-être vous proposer un autre horaire. Beaucoup d'entreprises encouragent leurs employés à apprendre le français.", "fa": "می‌فهمم. ولی اگر وضعیت را برایش توضیح می‌دادید، شاید می‌توانست ساعت کاری دیگری به شما پیشنهاد کند. خیلی از شرکت‌ها کارمندانشان را به یادگیری فرانسه تشویق می‌کنند."},
-      {"s": "B", "name": "Hamid", "fr": "Et s'il refusait ?", "fa": "و اگر قبول نکرد؟"},
-      {"s": "A", "name": "L'animatrice", "fr": "Dans ce cas, vous pourriez suivre des cours en ligne la fin de semaine. Ce serait moins fatigant que quatre soirs par semaine.", "fa": "در آن صورت می‌توانید آخر هفته‌ها کلاس آنلاین بگذرانید. از چهار شب در هفته کمتر خسته‌کننده است."},
-      {"s": "B", "name": "Hamid", "fr": "C'est vrai. Je n'y avais pas pensé.", "fa": "درست است. به این فکر نکرده بودم."},
-      {"s": "A", "name": "L'animatrice", "fr": "Et il faudrait aussi dormir plus, Hamid. Si vous étiez moins fatigué, vous apprendriez plus vite.", "fa": "و باید بیشتر هم بخوابید حمید. اگر کمتر خسته بودید، سریع‌تر یاد می‌گرفتید."},
-      {"s": "B", "name": "Hamid", "fr": "Vous avez raison. Je vais parler à mon patron dès demain. Merci pour vos conseils.", "fa": "حق با شماست. از همین فردا با رئیسم حرف می‌زنم. ممنون از راهنمایی‌هایتان."}
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Vous écoutez Parlons-en, l'émission qui répond à vos questions. Nous avons Hamid en ligne. Bonsoir, Hamid. Quel est votre souci ?",
+        "fa": "شما به برنامه‌ی «بیایید حرف بزنیم» گوش می‌دهید، برنامه‌ای که به سؤال‌های شما جواب می‌دهد. حمید روی خط است. شب بخیر حمید. مشکل شما چیست؟"
+      },
+      {
+        "s": "B",
+        "name": "Hamid",
+        "fr": "Bonsoir, madame. Je travaille à temps plein dans un entrepôt et, le soir, je suis des cours de français. Je suis épuisé et j'ai du mal à me concentrer.",
+        "fa": "شب بخیر خانم. من تمام‌وقت در یک انبار کار می‌کنم و شب‌ها به کلاس فرانسه می‌روم. از پا افتاده‌ام و به‌سختی می‌توانم تمرکز کنم."
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Depuis combien de temps vivez-vous à ce rythme ?",
+        "fa": "چند وقت است که با این ریتم زندگی می‌کنید؟"
+      },
+      {
+        "s": "B",
+        "name": "Hamid",
+        "fr": "Depuis huit mois. Je dors cinq heures par nuit. Mon patron me met de la pression, et j'hésite à abandonner mes cours.",
+        "fa": "هشت ماه. شبی پنج ساعت می‌خوابم. رئیسم به من فشار می‌آورد و مرددم که کلاس‌هایم را رها کنم یا نه."
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Surtout pas ! À votre place, je n'abandonnerais pas. Mais vous devriez changer votre horaire. Avez-vous parlé à votre patron ?",
+        "fa": "اصلاً! اگر جای شما بودم، رها نمی‌کردم. ولی بهتر است برنامه‌ی زمانی‌تان را عوض کنید. با رئیستان حرف زده‌اید؟"
+      },
+      {
+        "s": "B",
+        "name": "Hamid",
+        "fr": "Non. J'ai peur de perdre mon emploi.",
+        "fa": "نه. می‌ترسم کارم را از دست بدهم."
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Je comprends. Mais si vous lui expliquiez la situation, il pourrait peut-être vous proposer un autre horaire. Beaucoup d'entreprises encouragent leurs employés à apprendre le français.",
+        "fa": "می‌فهمم. ولی اگر وضعیت را برایش توضیح می‌دادید، شاید می‌توانست ساعت کاری دیگری به شما پیشنهاد کند. خیلی از شرکت‌ها کارمندانشان را به یادگیری فرانسه تشویق می‌کنند."
+      },
+      {
+        "s": "B",
+        "name": "Hamid",
+        "fr": "Et s'il refusait ?",
+        "fa": "و اگر قبول نکرد؟"
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Dans ce cas, vous pourriez suivre des cours en ligne la fin de semaine. Ce serait moins fatigant que quatre soirs par semaine.",
+        "fa": "در آن صورت می‌توانید آخر هفته‌ها کلاس آنلاین بگذرانید. از چهار شب در هفته کمتر خسته‌کننده است."
+      },
+      {
+        "s": "B",
+        "name": "Hamid",
+        "fr": "C'est vrai. Je n'y avais pas pensé.",
+        "fa": "درست است. به این فکر نکرده بودم."
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Et il faudrait aussi dormir plus, Hamid. Si vous étiez moins fatigué, vous apprendriez plus vite.",
+        "fa": "و باید بیشتر هم بخوابید حمید. اگر کمتر خسته بودید، سریع‌تر یاد می‌گرفتید."
+      },
+      {
+        "s": "B",
+        "name": "Hamid",
+        "fr": "Vous avez raison. Je vais parler à mon patron dès demain. Merci pour vos conseils.",
+        "fa": "حق با شماست. از همین فردا با رئیسم حرف می‌زنم. ممنون از راهنمایی‌هایتان."
+      }
     ],
     "questions": [
-      {"q": "Pourquoi Hamid appelle-t-il l'émission ?", "options": ["Il cherche un nouvel emploi.", "Il est épuisé par son travail et ses cours.", "Il veut s'inscrire à un cours de français.", "Il a un conflit avec un collègue."], "answer": 1, "why": "می‌گوید تمام‌وقت کار می‌کند، شب‌ها کلاس می‌رود و «Je suis épuisé et j'ai du mal à me concentrer»."},
-      {"q": "Que pense l'animatrice des cours de français d'Hamid ?", "options": ["Il devrait les abandonner pour se reposer.", "Ils sont inutiles pour son travail.", "Il devrait en suivre davantage.", "Il devrait les continuer, mais avec un autre horaire."], "answer": 3, "why": "مجری می‌گوید: «À votre place, je n'abandonnerais pas. Mais vous devriez changer votre horaire»."},
-      {"q": "Pourquoi Hamid n'a-t-il pas parlé à son patron ?", "options": ["Il a peur de perdre son emploi.", "Son patron est en vacances.", "Il ne parle pas assez bien français.", "Il pense que ce n'est pas nécessaire."], "answer": 0, "why": "خودش می‌گوید: «J'ai peur de perdre mon emploi»."},
-      {"q": "Quelle solution l'animatrice propose-t-elle si le patron refuse ?", "options": ["Chercher un autre emploi", "Travailler à temps partiel", "Suivre des cours en ligne la fin de semaine", "Arrêter les cours pendant un an"], "answer": 2, "why": "پیشنهاد مجری: «Dans ce cas, vous pourriez suivre des cours en ligne la fin de semaine»."},
-      {"q": "Que va probablement faire Hamid après cet appel ?", "options": ["Abandonner ses cours de français", "Demander un changement d'horaire à son patron", "Quitter son emploi à l'entrepôt", "S'inscrire tout de suite à des cours en ligne"], "answer": 1, "why": "استنباط: او می‌گوید «Je vais parler à mon patron dès demain»؛ یعنی اول توصیه‌ی مجری را امتحان می‌کند و درباره‌ی ساعت کاری‌اش حرف می‌زند. کلاس آنلاین فقط راهِ دوم است."}
+      {
+        "q": "Pourquoi Hamid appelle-t-il l'émission ?",
+        "options": [
+          "Il cherche un nouvel emploi.",
+          "Il est épuisé par son travail et ses cours.",
+          "Il veut s'inscrire à un cours de français.",
+          "Il a un conflit avec un collègue."
+        ],
+        "answer": 1,
+        "why": "می‌گوید تمام‌وقت کار می‌کند، شب‌ها کلاس می‌رود و «Je suis épuisé et j'ai du mal à me concentrer»."
+      },
+      {
+        "q": "Que pense l'animatrice des cours de français d'Hamid ?",
+        "options": [
+          "Il devrait les abandonner pour se reposer.",
+          "Ils sont inutiles pour son travail.",
+          "Il devrait en suivre davantage.",
+          "Il devrait les continuer, mais avec un autre horaire."
+        ],
+        "answer": 3,
+        "why": "مجری می‌گوید: «À votre place, je n'abandonnerais pas. Mais vous devriez changer votre horaire»."
+      },
+      {
+        "q": "Pourquoi Hamid n'a-t-il pas parlé à son patron ?",
+        "options": [
+          "Il a peur de perdre son emploi.",
+          "Son patron est en vacances.",
+          "Il ne parle pas assez bien français.",
+          "Il pense que ce n'est pas nécessaire."
+        ],
+        "answer": 0,
+        "why": "خودش می‌گوید: «J'ai peur de perdre mon emploi»."
+      },
+      {
+        "q": "Quelle solution l'animatrice propose-t-elle si le patron refuse ?",
+        "options": [
+          "Chercher un autre emploi",
+          "Travailler à temps partiel",
+          "Suivre des cours en ligne la fin de semaine",
+          "Arrêter les cours pendant un an"
+        ],
+        "answer": 2,
+        "why": "پیشنهاد مجری: «Dans ce cas, vous pourriez suivre des cours en ligne la fin de semaine»."
+      },
+      {
+        "q": "Que va probablement faire Hamid après cet appel ?",
+        "options": [
+          "Abandonner ses cours de français",
+          "Demander un changement d'horaire à son patron",
+          "Quitter son emploi à l'entrepôt",
+          "S'inscrire tout de suite à des cours en ligne"
+        ],
+        "answer": 1,
+        "why": "استنباط: او می‌گوید «Je vais parler à mon patron dès demain»؛ یعنی اول توصیه‌ی مجری را امتحان می‌کند و درباره‌ی ساعت کاری‌اش حرف می‌زند. کلاس آنلاین فقط راهِ دوم است."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Chère Louise : mon colocataire ne paie plus sa part", "fa": "لوئیز عزیز: هم‌خانه‌ام دیگر سهمش را نمی‌پردازد"},
+    "title": {
+      "fr": "Chère Louise : mon colocataire ne paie plus sa part",
+      "fa": "لوئیز عزیز: هم‌خانه‌ام دیگر سهمش را نمی‌پردازد"
+    },
     "kind": "courrier des lecteurs",
     "fr": "Chère Louise,\n\nJe partage un appartement à Gatineau avec Julien, un ami d'enfance. Depuis qu'il a perdu son emploi, il ne paie plus sa part du loyer et il me doit déjà 1200 dollars. Je n'ose pas parler de ce problème avec lui : j'ai peur de perdre un ami. Mais je n'ai pas les moyens de payer pour deux. Que feriez-vous à ma place ?\n\nSamira\n\nChère Samira,\n\nÀ votre place, je ne garderais pas le silence plus longtemps. Si vous ne disiez rien, votre colère grandirait et votre amitié serait vraiment en danger.\n\nVous devriez choisir un moment calme et lui parler franchement, sans l'accuser. Vous pourriez lui proposer un plan : par exemple, il vous rendrait cent dollars par mois à partir de son prochain emploi. Entre-temps, il pourrait faire plus de tâches à la maison.\n\nUn véritable ami comprendrait. Et s'il refusait toute discussion, il vaudrait mieux chercher un autre colocataire.\n\nLouise",
     "fa": "لوئیز عزیز،\n\nمن در گاتینو با ژولین، دوست دوران کودکی‌ام، هم‌خانه هستم. از وقتی کارش را از دست داده، دیگر سهمش از اجاره را نمی‌پردازد و تا حالا ۱۲۰۰ دلار به من بدهکار است. جرئت نمی‌کنم درباره‌ی این مشکل با او حرف بزنم: می‌ترسم یک دوست را از دست بدهم. ولی وسعم نمی‌رسد که به جای دو نفر پول بدهم. اگر شما جای من بودید چه می‌کردید؟\n\nسمیرا\n\nسمیرای عزیز،\n\nاگر جای شما بودم، بیشتر از این سکوت نمی‌کردم. اگر چیزی نمی‌گفتید، عصبانیتتان بیشتر می‌شد و دوستی‌تان واقعاً به خطر می‌افتاد.\n\nبهتر است یک زمان آرام را انتخاب کنید و رک و راست، بدون متهم کردنش، با او حرف بزنید. می‌توانید برنامه‌ای به او پیشنهاد کنید: مثلاً از وقتی کار بعدی‌اش را پیدا کرد، ماهی صد دلار به شما برگرداند. در این فاصله هم می‌تواند کارهای بیشتری در خانه انجام بدهد.\n\nیک دوست واقعی درک می‌کند. و اگر حاضر به هیچ گفت‌وگویی نشد، بهتر است دنبال هم‌خانه‌ی دیگری بگردید.\n\nلوئیز",
     "questions": [
-      {"q": "Quel est le problème de Samira ?", "options": ["Son colocataire fait trop de bruit.", "Son colocataire ne paie plus sa part du loyer.", "Elle a perdu son emploi.", "Elle veut quitter Gatineau."], "answer": 1, "why": "سمیرا می‌نویسد: «il ne paie plus sa part du loyer et il me doit déjà 1200 dollars»."},
-      {"q": "Pourquoi Samira n'a-t-elle encore rien dit à Julien ?", "options": ["Elle ne le voit jamais.", "Elle pense qu'il va payer bientôt.", "Elle a honte de sa propre situation.", "Elle a peur de perdre son amitié."], "answer": 3, "why": "دلیلش را خودش می‌گوید: «Je n'ose pas parler de ce problème avec lui : j'ai peur de perdre un ami»."},
-      {"q": "Que conseille Louise en premier ?", "options": ["De parler franchement à Julien, sans l'accuser", "De chercher tout de suite un autre colocataire", "D'attendre que Julien trouve un emploi", "De demander de l'aide au propriétaire"], "answer": 0, "why": "«Vous devriez choisir un moment calme et lui parler franchement, sans l'accuser»؛ هم‌خانه‌ی دیگر فقط راهِ آخر است."},
-      {"q": "Selon Louise, que se passerait-il si Samira ne disait rien ?", "options": ["Julien finirait par payer.", "Le problème disparaîtrait avec le temps.", "Leur amitié serait encore plus menacée.", "Le propriétaire les mettrait dehors."], "answer": 2, "why": "نظر لوئیز: «Si vous ne disiez rien, votre colère grandirait et votre amitié serait vraiment en danger»."},
-      {"q": "Que peut-on comprendre de la dernière phrase de Louise ?", "options": ["L'amitié doit toujours passer avant l'argent.", "Samira doit aussi se protéger si Julien ne fait aucun effort.", "Julien est certainement malhonnête.", "Samira devrait déménager seule."], "answer": 1, "why": "استنباط: «s'il refusait toute discussion, il vaudrait mieux chercher un autre colocataire»؛ یعنی دوستی مهم است، ولی اگر ژولین هیچ تلاشی نکند، سمیرا باید به فکر خودش هم باشد."}
+      {
+        "q": "Quel est le problème de Samira ?",
+        "options": [
+          "Son colocataire fait trop de bruit.",
+          "Son colocataire ne paie plus sa part du loyer.",
+          "Elle a perdu son emploi.",
+          "Elle veut quitter Gatineau."
+        ],
+        "answer": 1,
+        "why": "سمیرا می‌نویسد: «il ne paie plus sa part du loyer et il me doit déjà 1200 dollars»."
+      },
+      {
+        "q": "Pourquoi Samira n'a-t-elle encore rien dit à Julien ?",
+        "options": [
+          "Elle ne le voit jamais.",
+          "Elle pense qu'il va payer bientôt.",
+          "Elle a honte de sa propre situation.",
+          "Elle a peur de perdre son amitié."
+        ],
+        "answer": 3,
+        "why": "دلیلش را خودش می‌گوید: «Je n'ose pas parler de ce problème avec lui : j'ai peur de perdre un ami»."
+      },
+      {
+        "q": "Que conseille Louise en premier ?",
+        "options": [
+          "De parler franchement à Julien, sans l'accuser",
+          "De chercher tout de suite un autre colocataire",
+          "D'attendre que Julien trouve un emploi",
+          "De demander de l'aide au propriétaire"
+        ],
+        "answer": 0,
+        "why": "«Vous devriez choisir un moment calme et lui parler franchement, sans l'accuser»؛ هم‌خانه‌ی دیگر فقط راهِ آخر است."
+      },
+      {
+        "q": "Selon Louise, que se passerait-il si Samira ne disait rien ?",
+        "options": [
+          "Julien finirait par payer.",
+          "Le problème disparaîtrait avec le temps.",
+          "Leur amitié serait encore plus menacée.",
+          "Le propriétaire les mettrait dehors."
+        ],
+        "answer": 2,
+        "why": "نظر لوئیز: «Si vous ne disiez rien, votre colère grandirait et votre amitié serait vraiment en danger»."
+      },
+      {
+        "q": "Que peut-on comprendre de la dernière phrase de Louise ?",
+        "options": [
+          "L'amitié doit toujours passer avant l'argent.",
+          "Samira doit aussi se protéger si Julien ne fait aucun effort.",
+          "Julien est certainement malhonnête.",
+          "Samira devrait déménager seule."
+        ],
+        "answer": 1,
+        "why": "استنباط: «s'il refusait toute discussion, il vaudrait mieux chercher un autre colocataire»؛ یعنی دوستی مهم است، ولی اگر ژولین هیچ تلاشی نکند، سمیرا باید به فکر خودش هم باشد."
+      }
     ]
   },
   "pron": {
     "title": "je parlerai یا je parlerais؟ تفاوت -rai و -rais",
     "explain": "در تلفظ معیار، پایانه‌ی آینده **-rai** با «اِ»ی بسته گفته می‌شود (مثل é در été) و پایانه‌ی conditionnel **-rais** با «اِ»ی باز (مثل è در mère). در کبک این تفاوت معمولاً خوب شنیده می‌شود؛ در گفتار روزمره‌ی خیلی از فرانسوی‌ها هر دو تقریباً یکی‌اند.\n\nپس در شنیدن و دیکته به **بافت جمله** هم تکیه کن: با si + imparfait یا à ta place حتماً -rais (conditionnel)؛ با demain و quand حتماً -rai (futur).\n\nیک ترفند برای نوشتن: فاعل را به nous تغییر بده. اگر می‌شود nous parler**ons**، آینده است (je parlerai)؛ اگر می‌شود nous parler**ions**، conditionnel است (je parlerais).\n\nبرای بقیه‌ی شخص‌ها تفاوت واضح است: tu parleras / tu parlerais، il parlera / il parlerait.",
     "examples": [
-      {"fr": "Demain, je partirai tôt.", "fa": "آینده: -rai با «اِ»ی بسته، مثل é."},
-      {"fr": "À ta place, je partirais tôt.", "fa": "conditionnel: -rais با «اِ»ی باز، مثل è."},
-      {"fr": "Je pourrai venir samedi.", "fa": "آینده و قطعی: شنبه می‌توانم بیایم."},
-      {"fr": "Je pourrais venir samedi, si tu veux.", "fa": "conditionnel و مؤدبانه: اگر بخواهی، می‌توانم شنبه بیایم."}
+      {
+        "fr": "Demain, je partirai tôt.",
+        "fa": "آینده: -rai با «اِ»ی بسته، مثل é."
+      },
+      {
+        "fr": "À ta place, je partirais tôt.",
+        "fa": "conditionnel: -rais با «اِ»ی باز، مثل è."
+      },
+      {
+        "fr": "Je pourrai venir samedi.",
+        "fa": "آینده و قطعی: شنبه می‌توانم بیایم."
+      },
+      {
+        "fr": "Je pourrais venir samedi, si tu veux.",
+        "fa": "conditionnel و مؤدبانه: اگر بخواهی، می‌توانم شنبه بیایم."
+      }
     ]
   },
   "writing": {
@@ -179,7 +1109,13 @@
   "speaking": {
     "prompt": "دوستت می‌گوید می‌خواهد کلاس فرانسه را رها کند چون فکر می‌کند پیشرفت نمی‌کند. دوستانه (با tu) به او توصیه کن و بگو اگر جای او بودی چه می‌کردی.",
     "model": "Écoute, je sais que c'est difficile, mais à ta place, je n'arrêterais pas maintenant. Tu as déjà fait beaucoup de progrès ! Tu devrais plutôt changer de méthode. Par exemple, tu pourrais regarder des séries québécoises ou écouter la radio vingt minutes par jour. Si tu parlais français avec tes collègues, tu apprendrais plus vite. Et si on étudiait ensemble le samedi ? Ce serait plus motivant à deux. Il vaudrait mieux continuer encore trois mois, et après, tu décideras. Fais-moi confiance : tu vas y arriver !",
-    "hints": ["À ta place, je ...", "Tu devrais ...", "Tu pourrais ...", "Si tu ..., tu ...", "Et si on ... ?"]
+    "hints": [
+      "À ta place, je ...",
+      "Tu devrais ...",
+      "Tu pourrais ...",
+      "Si tu ..., tu ...",
+      "Et si on ... ?"
+    ]
   },
   "tefTip": "در بخش B شفاهی TEF Canada باید یک دوست را قانع کنی. به‌جای دستور دادن (Tu dois ...)، با conditionnel پیشنهاد بده: Tu devrais ...، Tu pourrais ...، À ta place, je ...، Si tu venais, tu verrais .... این ساختارها هم دوستانه‌ترند و هم نشان می‌دهند که بر زمان‌ها و وجه‌ها مسلطی. فقط یادت باشد: بعد از si هیچ‌وقت -rais نمی‌آید."
 }

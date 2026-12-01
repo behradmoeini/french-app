@@ -3,160 +3,1050 @@
   "level": "B1",
   "order": 8,
   "emoji": "🧑‍💼",
-  "title": {"fr": "L'emploi", "fa": "کاریابی و مصاحبه", "en": "Jobs and interviews"},
+  "title": {
+    "fr": "L'emploi",
+    "fa": "کاریابی و مصاحبه",
+    "en": "Jobs and interviews"
+  },
   "goals": [
     "در مصاحبه‌ی کاری از مسیر شغلی، توانایی‌ها و انگیزه‌ام حرف بزنم",
     "با ce qui / ce que / ce dont روی نکته‌ی مهم تأکید کنم (Ce qui m'intéresse, c'est…)",
     "با gérondif (en travaillant) بگویم کاری را چطور یا هم‌زمان با چه کاری انجام داده‌ام"
   ],
   "vocab": [
-    {"fr": "l'offre d'emploi", "fa": "آگهی استخدام", "en": "job posting", "pos": "n", "g": "f", "ex": {"fr": "J'ai vu votre offre d'emploi en ligne.", "fa": "آگهی استخدامتان را در اینترنت دیدم."}, "note": "offre مؤنث است: une offre intéressante."},
-    {"fr": "postuler", "fa": "درخواست کار دادن", "en": "to apply (for a job)", "pos": "v", "ex": {"fr": "J'ai postulé à trois postes cette semaine.", "fa": "این هفته برای سه موقعیت شغلی درخواست دادم."}, "note": "postuler à un poste یا postuler pour un emploi. با appliquer (اعمال کردن) اشتباه نشود."},
-    {"fr": "la candidature", "fa": "درخواست شغلی", "en": "application", "pos": "n", "g": "f", "ex": {"fr": "J'ai envoyé ma candidature hier soir.", "fa": "دیشب درخواستم را فرستادم."}, "note": "poser sa candidature = درخواست دادن. کلمه‌های مختوم به ure- مؤنث‌اند."},
-    {"fr": "le candidat", "fa": "متقاضی؛ داوطلب", "en": "candidate; applicant", "pos": "n", "g": "m", "ex": {"fr": "Nous avons rencontré dix candidats ce matin.", "fa": "امروز صبح با ده متقاضی دیدار کردیم."}, "note": "مؤنث: la candidate. در آزمون TEF هم به تو می‌گویند le candidat."},
-    {"fr": "l'employeur", "fa": "کارفرما", "en": "employer", "pos": "n", "g": "m", "ex": {"fr": "Mon ancien employeur peut vous parler de moi.", "fa": "کارفرمای قبلی‌ام می‌تواند درباره‌ی من با شما صحبت کند."}, "note": "employeur = کارفرما؛ employé = کارمند. مؤنث: l'employeuse."},
-    {"fr": "la lettre de présentation", "fa": "نامه‌ی معرفی (همراه رزومه)", "en": "cover letter", "pos": "n", "g": "f", "ex": {"fr": "Envoyez votre CV avec une lettre de présentation.", "fa": "رزومه‌تان را با یک نامه‌ی معرفی بفرستید."}, "note": "در کبک چنین می‌گویند؛ در فرانسه la lettre de motivation."},
-    {"fr": "la compétence", "fa": "مهارت؛ توانایی", "en": "skill", "pos": "n", "g": "f", "ex": {"fr": "Quelles sont vos principales compétences ?", "fa": "مهارت‌های اصلی شما چیست؟"}, "note": "کلمه‌های مختوم به ence- مؤنث‌اند."},
-    {"fr": "la réalisation", "fa": "دستاورد", "en": "achievement", "pos": "n", "g": "f", "ex": {"fr": "Décrivez vos réalisations dans votre CV.", "fa": "دستاوردهایتان را در رزومه شرح بدهید."}, "note": "از réaliser (به انجام رساندن). در رزومه‌ی کانادایی دستاوردها مهم‌تر از فهرست وظایف‌اند."},
-    {"fr": "le parcours", "fa": "مسیر (تحصیلی و شغلی)؛ سابقه", "en": "background; career path", "pos": "n", "g": "m", "ex": {"fr": "Parlez-moi de votre parcours professionnel.", "fa": "از مسیر شغلی‌تان برایم بگویید."}, "note": "حرف s آخر خوانده نمی‌شود. جمله‌ی مثال معمولاً اولین سؤال مصاحبه است."},
-    {"fr": "à temps partiel", "fa": "پاره‌وقت", "en": "part-time", "pos": "expr", "ex": {"fr": "Elle travaille à temps partiel dans une pharmacie.", "fa": "او پاره‌وقت در یک داروخانه کار می‌کند."}, "note": "متضاد: à temps plein (تمام‌وقت). تلفظ partiel: «پارسیِل»."},
-    {"fr": "permanent", "fa": "دائمی", "en": "permanent", "pos": "adj", "ex": {"fr": "Je cherche un poste permanent.", "fa": "دنبال یک شغل دائمی هستم."}, "note": "مؤنث: permanente. متضاد: temporaire (موقت)."},
-    {"fr": "le quart de travail", "fa": "شیفت کاری", "en": "work shift", "pos": "n", "g": "m", "ex": {"fr": "Mon quart de travail finit à minuit.", "fa": "شیفت کاری‌ام نیمه‌شب تمام می‌شود."}, "note": "واژه‌ی کبکی: quart de jour، de soir، de nuit. حرف t در quart خوانده نمی‌شود."},
-    {"fr": "les avantages sociaux", "fa": "مزایای شغلی", "en": "employee benefits", "pos": "n", "g": "m", "ex": {"fr": "Ce poste offre de bons avantages sociaux.", "fa": "این شغل مزایای خوبی دارد."}, "note": "چیزهایی که کارفرما علاوه بر حقوق می‌دهد، مثل بیمه‌ی تکمیلی و مرخصی."},
-    {"fr": "la période d'essai", "fa": "دوره‌ی آزمایشی", "en": "probation period", "pos": "n", "g": "f", "ex": {"fr": "La période d'essai dure trois mois.", "fa": "دوره‌ی آزمایشی سه ماه طول می‌کشد."}},
-    {"fr": "la référence", "fa": "معرف؛ توصیه‌نامه", "en": "reference", "pos": "n", "g": "f", "ex": {"fr": "Pouvez-vous nous donner deux références ?", "fa": "می‌توانید دو معرف به ما معرفی کنید؟"}, "note": "معرف کسی است (معمولاً رئیس قبلی) که کارفرما برای پرس‌وجو با او تماس می‌گیرد."},
-    {"fr": "la responsabilité", "fa": "مسئولیت", "en": "responsibility", "pos": "n", "g": "f", "ex": {"fr": "J'aimerais avoir plus de responsabilités.", "fa": "دوست دارم مسئولیت‌های بیشتری داشته باشم."}, "note": "کلمه‌های مختوم به té- مؤنث‌اند. املا: با a، نه مثل انگلیسی با i."},
-    {"fr": "motivé", "fa": "باانگیزه", "en": "motivated", "pos": "adj", "ex": {"fr": "Je suis très motivé par ce poste.", "fa": "برای این شغل انگیزه‌ی زیادی دارم."}, "note": "مؤنث: motivée. اسم: la motivation (انگیزه)."},
-    {"fr": "acquérir", "fa": "کسب کردن؛ به دست آوردن", "en": "to acquire; to gain", "pos": "v", "ex": {"fr": "J'ai acquis de l'expérience en gestion.", "fa": "در مدیریت تجربه کسب کرده‌ام."}, "note": "بی‌قاعده: j'acquiers، nous acquérons. اسم مفعول: acquis."},
-    {"fr": "s'adapter", "fa": "خود را وفق دادن؛ سازگار شدن", "en": "to adapt", "pos": "v", "ex": {"fr": "Je m'adapte vite à un nouveau milieu.", "fa": "زود با محیط تازه سازگار می‌شوم."}, "note": "با à می‌آید: s'adapter à quelque chose."},
-    {"fr": "correspondre", "fa": "مطابقت داشتن؛ جور بودن", "en": "to match", "pos": "v", "ex": {"fr": "Mon profil correspond à ce poste.", "fa": "مشخصات من با این شغل جور است."}, "note": "correspondre à… . مثل répondre صرف می‌شود: correspondu."},
-    {"fr": "polyvalent", "fa": "چندمهارته؛ همه‌فن‌حریف", "en": "versatile", "pos": "adj", "ex": {"fr": "Nous cherchons une personne polyvalente.", "fa": "دنبال یک آدم چندمهارته می‌گردیم."}, "note": "مؤنث: polyvalente. در آگهی‌های استخدام خیلی می‌آید."},
-    {"fr": "autonome", "fa": "مستقل (در کار)", "en": "self-reliant; autonomous", "pos": "adj", "ex": {"fr": "Je suis autonome dans mon travail.", "fa": "در کارم مستقل‌ام."}, "note": "یعنی بدون نظارت دائمی از پس کارت برمی‌آیی."},
-    {"fr": "ponctuel", "fa": "وقت‌شناس", "en": "punctual", "pos": "adj", "ex": {"fr": "Je suis ponctuel et organisé.", "fa": "من وقت‌شناس و منظم‌ام."}, "note": "مؤنث: ponctuelle."},
-    {"fr": "bilingue", "fa": "دوزبانه", "en": "bilingual", "pos": "adj", "ex": {"fr": "Ce poste demande une personne bilingue.", "fa": "این شغل یک آدم دوزبانه می‌خواهد."}, "note": "در کانادا معمولاً یعنی فرانسه + انگلیسی. تلفظ: «بیلَنگ» با in تودماغی."},
-    {"fr": "le point fort", "fa": "نقطه‌ی قوت", "en": "strength", "pos": "n", "g": "m", "ex": {"fr": "Mon point fort, c'est l'organisation.", "fa": "نقطه‌ی قوت من نظم است."}, "note": "متضاد: le point faible (نقطه‌ی ضعف)."},
-    {"fr": "l'atout", "fa": "امتیاز؛ برگ برنده", "en": "asset", "pos": "n", "g": "m", "ex": {"fr": "Parler trois langues est un atout.", "fa": "حرف زدن به سه زبان یک امتیاز است."}, "note": "در آگهی‌ها: «Le bilinguisme est un atout» یعنی لازم نیست ولی امتیاز دارد."},
-    {"fr": "le défi", "fa": "چالش", "en": "challenge", "pos": "n", "g": "m", "ex": {"fr": "J'aime relever de nouveaux défis.", "fa": "دوست دارم با چالش‌های تازه روبه‌رو شوم."}, "note": "relever un défi = از پس چالشی برآمدن."},
-    {"fr": "le travail d'équipe", "fa": "کار گروهی", "en": "teamwork", "pos": "n", "g": "m", "ex": {"fr": "J'aime beaucoup le travail d'équipe.", "fa": "کار گروهی را خیلی دوست دارم."}},
-    {"fr": "le marché du travail", "fa": "بازار کار", "en": "job market", "pos": "n", "g": "m", "ex": {"fr": "Le marché du travail change rapidement.", "fa": "بازار کار به‌سرعت تغییر می‌کند."}},
-    {"fr": "le réseau", "fa": "شبکه (ی آشنایان)", "en": "network", "pos": "n", "g": "m", "ex": {"fr": "Mon réseau m'a aidé à trouver cet emploi.", "fa": "شبکه‌ی آشنایانم کمکم کرد این کار را پیدا کنم."}, "note": "جمع: les réseaux. در کبک le réseautage = شبکه‌سازی و آشنا شدن با اهل یک حرفه."}
+    {
+      "fr": "l'offre d'emploi",
+      "fa": "آگهی استخدام",
+      "en": "job posting",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai vu votre offre d'emploi en ligne.",
+        "fa": "آگهی استخدامتان را در اینترنت دیدم."
+      },
+      "note": "offre مؤنث است: une offre intéressante."
+    },
+    {
+      "fr": "postuler",
+      "fa": "درخواست کار دادن",
+      "en": "to apply (for a job)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai postulé à trois postes cette semaine.",
+        "fa": "این هفته برای سه موقعیت شغلی درخواست دادم."
+      },
+      "note": "postuler à un poste یا postuler pour un emploi. با appliquer (اعمال کردن) اشتباه نشود."
+    },
+    {
+      "fr": "la candidature",
+      "fa": "درخواست شغلی",
+      "en": "application",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai envoyé ma candidature hier soir.",
+        "fa": "دیشب درخواستم را فرستادم."
+      },
+      "note": "poser sa candidature = درخواست دادن. کلمه‌های مختوم به ure- مؤنث‌اند."
+    },
+    {
+      "fr": "le candidat",
+      "fa": "متقاضی؛ داوطلب",
+      "en": "candidate; applicant",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous avons rencontré dix candidats ce matin.",
+        "fa": "امروز صبح با ده متقاضی دیدار کردیم."
+      },
+      "note": "مؤنث: la candidate. در آزمون TEF هم به تو می‌گویند le candidat."
+    },
+    {
+      "fr": "l'employeur",
+      "fa": "کارفرما",
+      "en": "employer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon ancien employeur peut vous parler de moi.",
+        "fa": "کارفرمای قبلی‌ام می‌تواند درباره‌ی من با شما صحبت کند."
+      },
+      "note": "employeur = کارفرما؛ employé = کارمند. مؤنث: l'employeuse."
+    },
+    {
+      "fr": "la lettre de présentation",
+      "fa": "نامه‌ی معرفی (همراه رزومه)",
+      "en": "cover letter",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Envoyez votre CV avec une lettre de présentation.",
+        "fa": "رزومه‌تان را با یک نامه‌ی معرفی بفرستید."
+      },
+      "note": "در کبک چنین می‌گویند؛ در فرانسه la lettre de motivation."
+    },
+    {
+      "fr": "la compétence",
+      "fa": "مهارت؛ توانایی",
+      "en": "skill",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelles sont vos principales compétences ?",
+        "fa": "مهارت‌های اصلی شما چیست؟"
+      },
+      "note": "کلمه‌های مختوم به ence- مؤنث‌اند."
+    },
+    {
+      "fr": "la réalisation",
+      "fa": "دستاورد",
+      "en": "achievement",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Décrivez vos réalisations dans votre CV.",
+        "fa": "دستاوردهایتان را در رزومه شرح بدهید."
+      },
+      "note": "از réaliser (به انجام رساندن). در رزومه‌ی کانادایی دستاوردها مهم‌تر از فهرست وظایف‌اند."
+    },
+    {
+      "fr": "le parcours",
+      "fa": "مسیر (تحصیلی و شغلی)؛ سابقه",
+      "en": "background; career path",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Parlez-moi de votre parcours professionnel.",
+        "fa": "از مسیر شغلی‌تان برایم بگویید."
+      },
+      "note": "حرف s آخر خوانده نمی‌شود. جمله‌ی مثال معمولاً اولین سؤال مصاحبه است."
+    },
+    {
+      "fr": "à temps partiel",
+      "fa": "پاره‌وقت",
+      "en": "part-time",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle travaille à temps partiel dans une pharmacie.",
+        "fa": "او پاره‌وقت در یک داروخانه کار می‌کند."
+      },
+      "note": "متضاد: à temps plein (تمام‌وقت). تلفظ partiel: «پارسیِل»."
+    },
+    {
+      "fr": "permanent",
+      "fa": "دائمی",
+      "en": "permanent",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je cherche un poste permanent.",
+        "fa": "دنبال یک شغل دائمی هستم."
+      },
+      "note": "مؤنث: permanente. متضاد: temporaire (موقت)."
+    },
+    {
+      "fr": "le quart de travail",
+      "fa": "شیفت کاری",
+      "en": "work shift",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon quart de travail finit à minuit.",
+        "fa": "شیفت کاری‌ام نیمه‌شب تمام می‌شود."
+      },
+      "note": "واژه‌ی کبکی: quart de jour، de soir، de nuit. حرف t در quart خوانده نمی‌شود."
+    },
+    {
+      "fr": "les avantages sociaux",
+      "fa": "مزایای شغلی",
+      "en": "employee benefits",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce poste offre de bons avantages sociaux.",
+        "fa": "این شغل مزایای خوبی دارد."
+      },
+      "note": "چیزهایی که کارفرما علاوه بر حقوق می‌دهد، مثل بیمه‌ی تکمیلی و مرخصی."
+    },
+    {
+      "fr": "la période d'essai",
+      "fa": "دوره‌ی آزمایشی",
+      "en": "probation period",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La période d'essai dure trois mois.",
+        "fa": "دوره‌ی آزمایشی سه ماه طول می‌کشد."
+      }
+    },
+    {
+      "fr": "la référence",
+      "fa": "معرف؛ توصیه‌نامه",
+      "en": "reference",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Pouvez-vous nous donner deux références ?",
+        "fa": "می‌توانید دو معرف به ما معرفی کنید؟"
+      },
+      "note": "معرف کسی است (معمولاً رئیس قبلی) که کارفرما برای پرس‌وجو با او تماس می‌گیرد."
+    },
+    {
+      "fr": "la responsabilité",
+      "fa": "مسئولیت",
+      "en": "responsibility",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'aimerais avoir plus de responsabilités.",
+        "fa": "دوست دارم مسئولیت‌های بیشتری داشته باشم."
+      },
+      "note": "کلمه‌های مختوم به té- مؤنث‌اند. املا: با a، نه مثل انگلیسی با i."
+    },
+    {
+      "fr": "motivé",
+      "fa": "باانگیزه",
+      "en": "motivated",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis très motivé par ce poste.",
+        "fa": "برای این شغل انگیزه‌ی زیادی دارم."
+      },
+      "note": "مؤنث: motivée. اسم: la motivation (انگیزه)."
+    },
+    {
+      "fr": "acquérir",
+      "fa": "کسب کردن؛ به دست آوردن",
+      "en": "to acquire; to gain",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai acquis de l'expérience en gestion.",
+        "fa": "در مدیریت تجربه کسب کرده‌ام."
+      },
+      "note": "بی‌قاعده: j'acquiers، nous acquérons. اسم مفعول: acquis."
+    },
+    {
+      "fr": "s'adapter",
+      "fa": "خود را وفق دادن؛ سازگار شدن",
+      "en": "to adapt",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'adapte vite à un nouveau milieu.",
+        "fa": "زود با محیط تازه سازگار می‌شوم."
+      },
+      "note": "با à می‌آید: s'adapter à quelque chose."
+    },
+    {
+      "fr": "correspondre",
+      "fa": "مطابقت داشتن؛ جور بودن",
+      "en": "to match",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon profil correspond à ce poste.",
+        "fa": "مشخصات من با این شغل جور است."
+      },
+      "note": "correspondre à… . مثل répondre صرف می‌شود: correspondu."
+    },
+    {
+      "fr": "polyvalent",
+      "fa": "چندمهارته؛ همه‌فن‌حریف",
+      "en": "versatile",
+      "pos": "adj",
+      "ex": {
+        "fr": "Nous cherchons une personne polyvalente.",
+        "fa": "دنبال یک آدم چندمهارته می‌گردیم."
+      },
+      "note": "مؤنث: polyvalente. در آگهی‌های استخدام خیلی می‌آید."
+    },
+    {
+      "fr": "autonome",
+      "fa": "مستقل (در کار)",
+      "en": "self-reliant; autonomous",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis autonome dans mon travail.",
+        "fa": "در کارم مستقل‌ام."
+      },
+      "note": "یعنی بدون نظارت دائمی از پس کارت برمی‌آیی."
+    },
+    {
+      "fr": "ponctuel",
+      "fa": "وقت‌شناس",
+      "en": "punctual",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis ponctuel et organisé.",
+        "fa": "من وقت‌شناس و منظم‌ام."
+      },
+      "note": "مؤنث: ponctuelle."
+    },
+    {
+      "fr": "bilingue",
+      "fa": "دوزبانه",
+      "en": "bilingual",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce poste demande une personne bilingue.",
+        "fa": "این شغل یک آدم دوزبانه می‌خواهد."
+      },
+      "note": "در کانادا معمولاً یعنی فرانسه + انگلیسی. تلفظ: «بیلَنگ» با in تودماغی."
+    },
+    {
+      "fr": "le point fort",
+      "fa": "نقطه‌ی قوت",
+      "en": "strength",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon point fort, c'est l'organisation.",
+        "fa": "نقطه‌ی قوت من نظم است."
+      },
+      "note": "متضاد: le point faible (نقطه‌ی ضعف)."
+    },
+    {
+      "fr": "l'atout",
+      "fa": "امتیاز؛ برگ برنده",
+      "en": "asset",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Parler trois langues est un atout.",
+        "fa": "حرف زدن به سه زبان یک امتیاز است."
+      },
+      "note": "در آگهی‌ها: «Le bilinguisme est un atout» یعنی لازم نیست ولی امتیاز دارد."
+    },
+    {
+      "fr": "le défi",
+      "fa": "چالش",
+      "en": "challenge",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'aime relever de nouveaux défis.",
+        "fa": "دوست دارم با چالش‌های تازه روبه‌رو شوم."
+      },
+      "note": "relever un défi = از پس چالشی برآمدن."
+    },
+    {
+      "fr": "le travail d'équipe",
+      "fa": "کار گروهی",
+      "en": "teamwork",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'aime beaucoup le travail d'équipe.",
+        "fa": "کار گروهی را خیلی دوست دارم."
+      }
+    },
+    {
+      "fr": "le marché du travail",
+      "fa": "بازار کار",
+      "en": "job market",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le marché du travail change rapidement.",
+        "fa": "بازار کار به‌سرعت تغییر می‌کند."
+      }
+    },
+    {
+      "fr": "le réseau",
+      "fa": "شبکه (ی آشنایان)",
+      "en": "network",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon réseau m'a aidé à trouver cet emploi.",
+        "fa": "شبکه‌ی آشنایانم کمکم کرد این کار را پیدا کنم."
+      },
+      "note": "جمع: les réseaux. در کبک le réseautage = شبکه‌سازی و آشنا شدن با اهل یک حرفه."
+    }
   ],
   "phrases": [
-    {"fr": "Parlez-moi de votre parcours.", "fa": "از سابقه و مسیرتان برایم بگویید.", "en": "Tell me about your background."},
-    {"fr": "Pourquoi avez-vous postulé à ce poste ?", "fa": "چرا برای این شغل درخواست داده‌اید؟", "en": "Why did you apply for this position?"},
-    {"fr": "Quels sont vos points forts ?", "fa": "نقاط قوت شما چیست؟", "en": "What are your strengths?"},
-    {"fr": "J'ai trois ans d'expérience dans ce domaine.", "fa": "در این زمینه سه سال تجربه دارم.", "en": "I have three years of experience in this field."},
-    {"fr": "Ce qui m'intéresse, c'est le travail d'équipe.", "fa": "چیزی که برایم جالب است کار گروهی است.", "en": "What interests me is teamwork."},
-    {"fr": "J'apprends vite et je suis autonome.", "fa": "زود یاد می‌گیرم و مستقل‌ام.", "en": "I learn fast and I'm self-reliant."},
-    {"fr": "J'ai appris le métier en travaillant.", "fa": "این حرفه را با کار کردن یاد گرفتم.", "en": "I learned the trade on the job."},
-    {"fr": "Je suis disponible dès maintenant.", "fa": "از همین حالا آماده‌ی کارم.", "en": "I'm available right away."},
-    {"fr": "Quand pourriez-vous commencer ?", "fa": "کِی می‌توانید شروع کنید؟", "en": "When could you start?"},
-    {"fr": "Avez-vous des questions pour nous ?", "fa": "سؤالی از ما دارید؟", "en": "Do you have any questions for us?"},
-    {"fr": "Nous vous donnerons une réponse bientôt.", "fa": "به‌زودی به شما جواب می‌دهیم.", "en": "We'll give you an answer soon."},
-    {"fr": "Je vous remercie pour cette entrevue.", "fa": "بابت این مصاحبه از شما ممنونم.", "en": "Thank you for this interview."}
+    {
+      "fr": "Parlez-moi de votre parcours.",
+      "fa": "از سابقه و مسیرتان برایم بگویید.",
+      "en": "Tell me about your background."
+    },
+    {
+      "fr": "Pourquoi avez-vous postulé à ce poste ?",
+      "fa": "چرا برای این شغل درخواست داده‌اید؟",
+      "en": "Why did you apply for this position?"
+    },
+    {
+      "fr": "Quels sont vos points forts ?",
+      "fa": "نقاط قوت شما چیست؟",
+      "en": "What are your strengths?"
+    },
+    {
+      "fr": "J'ai trois ans d'expérience dans ce domaine.",
+      "fa": "در این زمینه سه سال تجربه دارم.",
+      "en": "I have three years of experience in this field."
+    },
+    {
+      "fr": "Ce qui m'intéresse, c'est le travail d'équipe.",
+      "fa": "چیزی که برایم جالب است کار گروهی است.",
+      "en": "What interests me is teamwork."
+    },
+    {
+      "fr": "J'apprends vite et je suis autonome.",
+      "fa": "زود یاد می‌گیرم و مستقل‌ام.",
+      "en": "I learn fast and I'm self-reliant."
+    },
+    {
+      "fr": "J'ai appris le métier en travaillant.",
+      "fa": "این حرفه را با کار کردن یاد گرفتم.",
+      "en": "I learned the trade on the job."
+    },
+    {
+      "fr": "Je suis disponible dès maintenant.",
+      "fa": "از همین حالا آماده‌ی کارم.",
+      "en": "I'm available right away."
+    },
+    {
+      "fr": "Quand pourriez-vous commencer ?",
+      "fa": "کِی می‌توانید شروع کنید؟",
+      "en": "When could you start?"
+    },
+    {
+      "fr": "Avez-vous des questions pour nous ?",
+      "fa": "سؤالی از ما دارید؟",
+      "en": "Do you have any questions for us?"
+    },
+    {
+      "fr": "Nous vous donnerons une réponse bientôt.",
+      "fa": "به‌زودی به شما جواب می‌دهیم.",
+      "en": "We'll give you an answer soon."
+    },
+    {
+      "fr": "Je vous remercie pour cette entrevue.",
+      "fa": "بابت این مصاحبه از شما ممنونم.",
+      "en": "Thank you for this interview."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Ce qui, ce que, ce dont", "fa": "«چیزی که…»: ce qui، ce que، ce dont"},
-      "explain": "**ce** یعنی «آن چیز». وقتی اسم مشخصی قبلش نیست و در فارسی می‌گوییم «چیزی که…» یا «آنچه…»، در فرانسه یکی از این سه می‌آید:\n\n**ce qui** + فعل (نقش فاعل دارد): Ce qui me plaît…\n**ce que** + فاعل + فعل (نقش مفعول دارد): Ce que je cherche…\n**ce dont** + فاعل + فعلی که با de می‌آید (avoir besoin de، parler de، être fier de): Ce dont j'ai besoin…\n\nدو کاربرد مهم:\n۱. تأکید، مخصوصاً در مصاحبه: **Ce qui** m'intéresse, **c'est** le travail d'équipe.\n۲. سؤال غیرمستقیم: «Qu'est-ce que vous faites ?» می‌شود Dites-moi **ce que** vous faites؛ و «Qu'est-ce qui se passe ?» می‌شود Je ne sais pas **ce qui** se passe.\n\nاشتباه رایج: «Je ne sais pas qu'est-ce que vous voulez» غلط است؛ وسط جمله qu'est-ce que نمی‌آید. راه تشخیص: اگر بلافاصله بعدش فعل است → ce qui؛ اگر فاعل است → ce que.",
+      "title": {
+        "fr": "Ce qui, ce que, ce dont",
+        "fa": "«چیزی که…»: ce qui، ce que، ce dont"
+      },
+      "explain": "**«چیزی که…» بدون اسم**\n**ce** یعنی «آن چیز». وقتی اسم مشخصی قبل از ضمیر موصولی نیست و در فارسی می‌گوییم «چیزی که…» یا «آنچه…»، در فرانسه ce را جلوی qui، que یا dont می‌گذاری. در مصاحبه‌ی کاری و در TEF این ساختار خیلی به کار می‌آید، چون با آن روی نکته‌ی اصلی تأکید می‌کنی:\n**Ce qui** m'intéresse dans ce poste, **c'est** le contact avec les clients.\n**Ce que** je cherche, **c'est** un emploi permanent.\nالگو: Ce qui / Ce que / Ce dont … , c'est + اسم.\n\n**کدام یکی؟ قدم به قدم**\nبه کلمه‌ی **بعد از** جای خالی نگاه کن:\n۱. اگر بلافاصله **فعل** می‌آید (یعنی ce فاعل آن فعل است) → **ce qui**: ce qui me plaît، ce qui se passe، ce qui compte.\n۲. اگر **فاعل + فعل** می‌آید و فعل مفعول مستقیم می‌گیرد (chercher، faire، savoir، attendre quelque chose) → **ce que**: ce que je cherche، ce que vous savez faire. جلوی حرف صدادار: ce qu'il، ce qu'elle.\n۳. اگر فاعل + فعلی می‌آید که با **de** ساخته می‌شود (avoir besoin de، parler de، avoir peur de، être fier de) → **ce dont**: ce dont j'ai besoin، ce dont nous avons parlé، ce dont j'ai peur.\n\n**در سؤال غیرمستقیم**\nوقتی سؤال را داخل جمله‌ی دیگری می‌گذاری (Dites-moi…، Je ne sais pas…، Expliquez-moi…)، کلمه‌های پرسشی عوض می‌شوند:\nQu'est-ce que vous savez faire ? → Dites-moi **ce que** vous savez faire.\nQu'est-ce qui se passe ? → Je ne comprends pas **ce qui** se passe.\nQu'est-ce que vous attendez de moi ? → Expliquez-moi **ce que** vous attendez de moi.\nیعنی qu'est-ce que → ce que و qu'est-ce qui → ce qui. بعدش هم ترتیب عادی می‌آید: فاعل + فعل.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nچون فارسی برای همه «چه» یا «چیزی که» دارد، فارسی‌زبان‌ها وسط جمله qu'est-ce que یا quoi می‌گذارند: «Je ne sais pas qu'est-ce que vous voulez» یا «Je ne sais pas quoi vous voulez». هر دو غلط‌اند؛ درستش Je ne sais pas **ce que** vous voulez است. اشتباه دوم: انداختن ce («Dont j'ai besoin, c'est…»)؛ وقتی اسمی قبلش نیست، ce لازم است. اشتباه سوم: ce qui جلوی فاعل («ce qui vous cherchez»)؛ با فاعل، ce que.",
       "table": [
-        ["ce qui + verbe", "Ce qui me motive, c'est le contact avec les clients.", "چیزی که به من انگیزه می‌دهد ارتباط با مشتری‌هاست."],
-        ["ce que + sujet + verbe", "Ce que je cherche, c'est un poste permanent.", "چیزی که دنبالش هستم یک شغل دائمی است."],
-        ["ce dont + sujet + verbe (de)", "Ce dont je suis fier, c'est mon dernier projet.", "چیزی که به آن افتخار می‌کنم آخرین پروژه‌ام است."]
+        [
+          "ce qui + verbe",
+          "Ce qui me motive, c'est le contact avec les clients.",
+          "چیزی که به من انگیزه می‌دهد ارتباط با مشتری‌هاست."
+        ],
+        [
+          "ce que + sujet + verbe",
+          "Ce que je cherche, c'est un poste permanent.",
+          "چیزی که دنبالش هستم یک شغل دائمی است."
+        ],
+        [
+          "ce dont + sujet + verbe (de)",
+          "Ce dont je suis fier, c'est mon dernier projet.",
+          "چیزی که به آن افتخار می‌کنم آخرین پروژه‌ام است."
+        ],
+        [
+          "qu'est-ce que → ce que",
+          "Dites-moi ce que vous savez faire.",
+          "بگویید چه کارهایی بلدید."
+        ],
+        [
+          "qu'est-ce qui → ce qui",
+          "Je ne sais pas ce qui se passe.",
+          "نمی‌دانم چه خبر است."
+        ]
       ],
       "examples": [
-        {"fr": "Ce qui compte pour moi, c'est l'ambiance de travail.", "fa": "چیزی که برای من مهم است جو محیط کار است."},
-        {"fr": "Expliquez-moi ce que vous faisiez dans votre dernier emploi.", "fa": "برایم توضیح بدهید در شغل قبلی‌تان چه می‌کردید."},
-        {"fr": "Voilà ce dont nous avons besoin : une personne bilingue.", "fa": "این همان چیزی است که لازم داریم: یک آدم دوزبانه."}
+        {
+          "fr": "Ce qui compte pour moi, c'est l'ambiance de travail.",
+          "fa": "چیزی که برای من مهم است جوّ محیط کار است."
+        },
+        {
+          "fr": "Expliquez-moi ce que vous faisiez dans votre dernier emploi.",
+          "fa": "برایم توضیح بدهید در شغل قبلی‌تان چه می‌کردید."
+        },
+        {
+          "fr": "Voilà ce dont nous avons besoin : une personne bilingue.",
+          "fa": "این همان چیزی است که لازم داریم: یک آدم دوزبانه."
+        },
+        {
+          "fr": "Je ne comprends pas ce qui se passe.",
+          "fa": "نمی‌فهمم چه خبر است."
+        },
+        {
+          "fr": "Dites-moi ce que vous attendez de ce poste.",
+          "fa": "به من بگویید از این شغل چه انتظاری دارید."
+        },
+        {
+          "fr": "Le travail d'équipe, c'est ce dont je suis le plus fier.",
+          "fa": "کار گروهی چیزی است که بیشتر از همه به آن افتخار می‌کنم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je ne sais pas qu'est-ce que vous voulez.",
+          "right": "Je ne sais pas ce que vous voulez.",
+          "why": "وسط جمله qu'est-ce que نمی‌آید؛ در سؤال غیرمستقیم به ce que تبدیل می‌شود."
+        },
+        {
+          "wrong": "Ce que m'intéresse, c'est le salaire.",
+          "right": "Ce qui m'intéresse, c'est le salaire.",
+          "why": "بلافاصله بعدش فعل آمده و ce فاعل است، پس ce qui."
+        },
+        {
+          "wrong": "Voilà ce que j'ai besoin.",
+          "right": "Voilà ce dont j'ai besoin.",
+          "why": "avoir besoin de با de می‌آید، پس ce dont لازم است."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "___ m'intéresse dans ce poste, c'est le contact avec les clients.", "answer": "Ce qui", "options": ["Ce que", "Ce qui", "Ce dont", "Qu'est-ce qui"], "fa": "چیزی که در این شغل برایم جالب است ارتباط با مشتری‌هاست.", "why": "بلافاصله بعدش فعل (m'intéresse) آمده و فاعل دیگری نیست؛ پس ce qui."},
-        {"type": "cloze", "fr": "___ je cherche, c'est un emploi à temps plein.", "answer": "Ce que", "options": ["Ce que", "Ce qui", "Ce dont", "Quoi"], "fa": "چیزی که دنبالش هستم یک کار تمام‌وقت است.", "why": "بعدش فاعل (je) آمده و chercher مفعول مستقیم می‌گیرد؛ پس ce que."},
-        {"type": "cloze", "fr": "___ j'ai besoin, c'est une formation en informatique.", "answer": "Ce dont", "options": ["Ce que", "Ce qui", "Dont", "Ce dont"], "fa": "چیزی که لازم دارم یک دوره‌ی کامپیوتر است.", "why": "avoir besoin de → چون فعل با de می‌آید، ce dont لازم است."},
-        {"type": "cloze", "fr": "Dites-moi ___ vous savez faire.", "answer": "ce que", "options": ["ce qui", "qu'est-ce que", "ce que", "ce dont"], "fa": "به من بگویید چه کارهایی بلدید.", "why": "در سؤال غیرمستقیم، qu'est-ce que به ce que تبدیل می‌شود."},
-        {"type": "cloze", "fr": "Je ne comprends pas ___ se passe avec ma candidature.", "answer": "ce qui", "options": ["ce que", "ce dont", "qu'est-ce qui", "ce qui"], "fa": "نمی‌فهمم چه بر سر درخواستم آمده است.", "why": "بعدش مستقیم فعل (se passe) آمده؛ در سؤال غیرمستقیم qu'est-ce qui می‌شود ce qui."},
-        {"type": "cloze", "fr": "Voici ___ nous avons parlé pendant l'entrevue.", "answer": "ce dont", "options": ["ce que", "ce qui", "ce dont", "quoi"], "fa": "این همان چیزی است که در مصاحبه درباره‌اش حرف زدیم.", "why": "فعل parler با de می‌آید (parler de quelque chose)، پس ce dont."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Je ne sais pas qu'est-ce que vous cherchez.", "Je ne sais pas ce que vous cherchez.", "Je ne sais pas ce qui vous cherchez."], "answer": 1, "why": "وسط جمله qu'est-ce que نمی‌آید؛ چون بعدش فاعل (vous) هست، ce que درست است."},
-        {"type": "choice", "q": "«چیزی که از آن می‌ترسم» (avoir peur de) به فرانسه:", "options": ["ce que j'ai peur", "ce qui j'ai peur", "ce dont j'ai peur"], "answer": 2, "why": "avoir peur de → فعل با de می‌آید، پس ce dont."},
-        {"type": "order", "fr": "Ce qui me plaît, c'est le travail d'équipe.", "fa": "چیزی که دوست دارم کار گروهی است."},
-        {"type": "order", "fr": "Expliquez-moi ce que vous attendez de moi.", "fa": "برایم توضیح بدهید از من چه انتظاری دارید."}
+        {
+          "type": "cloze",
+          "fr": "___ m'intéresse dans ce poste, c'est le contact avec les clients.",
+          "answer": "Ce qui",
+          "options": [
+            "Ce que",
+            "Ce qui",
+            "Ce dont",
+            "Qu'est-ce qui"
+          ],
+          "fa": "چیزی که در این شغل برایم جالب است ارتباط با مشتری‌هاست.",
+          "why": "بلافاصله بعدش فعل (m'intéresse) آمده و فاعل دیگری نیست؛ پس ce qui."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ je cherche, c'est un emploi à temps plein.",
+          "answer": "Ce que",
+          "options": [
+            "Ce que",
+            "Ce qui",
+            "Ce dont",
+            "Quoi"
+          ],
+          "fa": "چیزی که دنبالش هستم یک کار تمام‌وقت است.",
+          "why": "بعدش فاعل (je) آمده و chercher مفعول مستقیم می‌گیرد؛ پس ce que."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ j'ai besoin, c'est une formation en informatique.",
+          "answer": "Ce dont",
+          "options": [
+            "Ce que",
+            "Ce qui",
+            "Dont",
+            "Ce dont"
+          ],
+          "fa": "چیزی که لازم دارم یک دوره‌ی کامپیوتر است.",
+          "why": "avoir besoin de → چون فعل با de می‌آید، ce dont لازم است."
+        },
+        {
+          "type": "cloze",
+          "fr": "Dites-moi ___ vous savez faire.",
+          "answer": "ce que",
+          "options": [
+            "ce qui",
+            "qu'est-ce que",
+            "ce que",
+            "ce dont"
+          ],
+          "fa": "به من بگویید چه کارهایی بلدید.",
+          "why": "در سؤال غیرمستقیم، qu'est-ce que به ce que تبدیل می‌شود."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne comprends pas ___ se passe avec ma candidature.",
+          "answer": "ce qui",
+          "options": [
+            "ce que",
+            "ce dont",
+            "qu'est-ce qui",
+            "ce qui"
+          ],
+          "fa": "نمی‌فهمم چه بر سر درخواستم آمده است.",
+          "why": "بعدش مستقیم فعل (se passe) آمده؛ در سؤال غیرمستقیم qu'est-ce qui می‌شود ce qui."
+        },
+        {
+          "type": "cloze",
+          "fr": "Voici ___ nous avons parlé pendant l'entrevue.",
+          "answer": "ce dont",
+          "options": [
+            "ce que",
+            "ce qui",
+            "ce dont",
+            "quoi"
+          ],
+          "fa": "این همان چیزی است که در مصاحبه درباره‌اش حرف زدیم.",
+          "why": "فعل parler با de می‌آید (parler de quelque chose)، پس ce dont."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Je ne sais pas qu'est-ce que vous cherchez.",
+            "Je ne sais pas ce que vous cherchez.",
+            "Je ne sais pas ce qui vous cherchez."
+          ],
+          "answer": 1,
+          "why": "وسط جمله qu'est-ce que نمی‌آید؛ چون بعدش فاعل (vous) هست، ce que درست است."
+        },
+        {
+          "type": "choice",
+          "q": "«چیزی که از آن می‌ترسم» (avoir peur de) به فرانسه:",
+          "options": [
+            "ce que j'ai peur",
+            "ce qui j'ai peur",
+            "ce dont j'ai peur"
+          ],
+          "answer": 2,
+          "why": "avoir peur de → فعل با de می‌آید، پس ce dont."
+        },
+        {
+          "type": "order",
+          "fr": "Ce qui me plaît, c'est le travail d'équipe.",
+          "fa": "چیزی که دوست دارم کار گروهی است."
+        },
+        {
+          "type": "order",
+          "fr": "Expliquez-moi ce que vous attendez de moi.",
+          "fa": "برایم توضیح بدهید از من چه انتظاری دارید."
+        }
       ]
     },
     {
-      "title": {"fr": "Le gérondif", "fa": "gérondif: «با …ـکردن / در حالِ…»"},
-      "explain": "gérondif یعنی **en + فعل با پسوند ant**. برای ساختنش شکل nous در زمان حال را بگیر، ons را بردار و ant بگذار: nous travaill**ons** → en travaill**ant**؛ nous finiss**ons** → en finiss**ant**؛ nous pren**ons** → en pren**ant**. سه استثنا: en étant، en ayant، en sachant.\n\nدو کاربرد اصلی:\n۱. **هم‌زمانی**: Je travaille en écoutant la radio. (در حالی که رادیو گوش می‌دهم)\n۲. **چطور؟ از چه راهی؟**: J'ai trouvé ce poste en consultant un site. (با سر زدن به یک سایت)\n\nدر فارسی می‌گوییم «در حالِ…»، «ضمنِ…» یا «با …ـکردن». شرط مهم: فاعلِ هر دو کار باید **یکی** باشد.\n\nاشتباه رایج: «avec travailler» و «par travailler» غلط است، و بعد از en مصدر نمی‌آید («en travailler» غلط است). ضمیرها بین en و فعل می‌نشینند: en **me** levant، en **vous** écoutant.",
+      "title": {
+        "fr": "Le gérondif",
+        "fa": "gérondif: «با …ـکردن / در حالِ…»"
+      },
+      "explain": "**gérondif چیست؟**\ngérondif یعنی **en + فعل با پسوند ‎-ant**: en travaillant، en parlant. در فارسی معادلش «با …ـکردن»، «در حالِ…» یا «ضمنِ…» است. در مصاحبه‌ی کاری و در TEF با آن خیلی کوتاه توضیح می‌دهی که چطور به نتیجه‌ای رسیده‌ای: J'ai trouvé ce poste **en consultant** un site d'emploi. J'ai amélioré mon français **en parlant** avec les clients. یک جمله به‌جای دو جمله، و لحنی حرفه‌ای‌تر. این شکل هیچ‌وقت با فاعل تغییر نمی‌کند: elles ont réussi en travaillant.\n\n**ساختن، قدم به قدم**\n۱. شکل **nous** را در زمان حال بگیر: nous parlons، nous faisons، nous prenons، nous lisons، nous finissons.\n۲. ‎-ons را بردار: parl-، fais-، pren-، lis-، finiss-.\n۳. ‎-ant را اضافه کن و en را جلویش بگذار: en **parlant**، en **faisant**، en **prenant**، en **lisant**، en finissant، en **regardant**، en **acceptant**، en envoyant.\nفقط سه استثنا داری: être → en **étant**، avoir → en **ayant**، savoir → en **sachant**.\nریشه را از nous بگیر، نه از مصدر: prendre → en prenant (نه prendant)، lire → en lisant (نه lirant).\n\n**دو کاربرد اصلی**\n۱. **هم‌زمانی** (در حالِ): Je travaille en écoutant la radio. Elle étudie en travaillant à temps partiel.\n۲. **روش یا وسیله** (چطور؟ با چه کاری؟): Il a acquis de l'expérience en faisant un stage. On devient meilleur en acceptant de nouveaux défis. J'ai appris ce logiciel en regardant des vidéos.\nشرط مهم: فاعلِ هر دو کار باید **یکی** باشد. gérondif اول جمله هم می‌آید: En étant bilingue, vous avez un atout important. ضمیرها بین en و فعل می‌نشینند: en **me** levant، en **vous** écoutant.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nچون در فارسی می‌گوییم «**با** کار کردن»، خیلی‌ها حرف اضافه‌ی avec یا par می‌گذارند: «avec travailler»، «par travaillant». هر دو غلط‌اند؛ gérondif **فقط با en** ساخته می‌شود. اشتباه دوم: گذاشتن مصدر یا اسم مفعول بعد از en: «en travailler» و «en travaillé» به معنی «با کار کردن» نیستند. بعد از en در gérondif همیشه شکل ‎-ant می‌آید. اشتباه سوم: ساختن ریشه از ils (regardent) یا از مصدر؛ ریشه همیشه از nous می‌آید.",
       "table": [
-        ["travailler → nous travaillons", "en travaillant", "با کار کردن؛ در حال کار"],
-        ["finir → nous finissons", "en finissant", "با تمام کردن"],
-        ["prendre → nous prenons", "en prenant", "با گرفتن"],
-        ["faire → nous faisons", "en faisant", "با انجام دادن"],
-        ["être / avoir / savoir", "en étant / en ayant / en sachant", "استثناها"]
+        [
+          "travailler → nous travaillons",
+          "en travaillant",
+          "با کار کردن؛ در حال کار"
+        ],
+        [
+          "parler → nous parlons",
+          "en parlant",
+          "با حرف زدن"
+        ],
+        [
+          "regarder → nous regardons",
+          "en regardant",
+          "با تماشا کردن"
+        ],
+        [
+          "accepter → nous acceptons",
+          "en acceptant",
+          "با پذیرفتن"
+        ],
+        [
+          "finir → nous finissons",
+          "en finissant",
+          "با تمام کردن"
+        ],
+        [
+          "prendre → nous prenons",
+          "en prenant",
+          "با گرفتن"
+        ],
+        [
+          "faire → nous faisons",
+          "en faisant",
+          "با انجام دادن"
+        ],
+        [
+          "lire → nous lisons",
+          "en lisant",
+          "با خواندن"
+        ],
+        [
+          "être / avoir / savoir",
+          "en étant / en ayant / en sachant",
+          "استثناها"
+        ]
       ],
       "examples": [
-        {"fr": "J'ai trouvé ce poste en consultant un site d'emploi.", "fa": "این شغل را با سر زدن به یک سایت کاریابی پیدا کردم."},
-        {"fr": "Elle a payé ses études en travaillant à temps partiel.", "fa": "او با کار پاره‌وقت خرج تحصیلش را داد."},
-        {"fr": "On apprend beaucoup en faisant un stage.", "fa": "آدم با گذراندن کارآموزی خیلی چیزها یاد می‌گیرد."}
+        {
+          "fr": "J'ai trouvé ce poste en consultant un site d'emploi.",
+          "fa": "این شغل را با سر زدن به یک سایت کاریابی پیدا کردم."
+        },
+        {
+          "fr": "Elle a payé ses études en travaillant à temps partiel.",
+          "fa": "او با کار پاره‌وقت خرج تحصیلش را داد."
+        },
+        {
+          "fr": "On apprend beaucoup en faisant un stage.",
+          "fa": "آدم با گذراندن کارآموزی خیلی چیزها یاد می‌گیرد."
+        },
+        {
+          "fr": "Je prépare le dîner en écoutant la radio.",
+          "fa": "در حالی که رادیو گوش می‌دهم شام درست می‌کنم."
+        },
+        {
+          "fr": "Il a appris le français en regardant des films.",
+          "fa": "او با تماشای فیلم فرانسه یاد گرفت."
+        },
+        {
+          "fr": "En étant ponctuel, vous faites une bonne impression.",
+          "fa": "با وقت‌شناس بودن، تأثیر خوبی می‌گذارید."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai trouvé un emploi avec envoyer des CV.",
+          "right": "J'ai trouvé un emploi en envoyant des CV.",
+          "why": "gérondif فقط با en + شکل -ant ساخته می‌شود، نه با avec + مصدر."
+        },
+        {
+          "wrong": "Il apprend en prendant des notes.",
+          "right": "Il apprend en prenant des notes.",
+          "why": "ریشه از nous prenons گرفته می‌شود: en prenant."
+        },
+        {
+          "wrong": "On progresse en parler tous les jours.",
+          "right": "On progresse en parlant tous les jours.",
+          "why": "بعد از en در gérondif مصدر نمی‌آید؛ شکل -ant لازم است."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "J'ai amélioré mon français en ___ avec les clients.", "answer": "parlant", "options": ["parler", "parlant", "parlé", "parle"], "fa": "با حرف زدن با مشتری‌ها فرانسه‌ام را بهتر کردم.", "why": "بعد از en شکل ant می‌آید: nous parlons → parlant."},
-        {"type": "cloze", "fr": "Il a acquis de l'expérience en ___ un stage de six mois.", "answer": "faisant", "options": ["faire", "fait", "faisons", "faisant"], "fa": "او با گذراندن یک کارآموزی شش‌ماهه تجربه کسب کرد.", "why": "از شکل nous ساخته می‌شود: nous faisons → en faisant."},
-        {"type": "cloze", "fr": "On devient meilleur en ___ de nouveaux défis.", "answer": "acceptant", "options": ["acceptant", "accepter", "accepté", "accepte"], "fa": "آدم با پذیرفتن چالش‌های تازه بهتر می‌شود.", "why": "راه و روش («چطور؟») با en + ant بیان می‌شود: en acceptant."},
-        {"type": "cloze", "fr": "Elle a trouvé un emploi ___ envoyant vingt candidatures.", "answer": "en", "options": ["par", "avec", "en", "à"], "fa": "او با فرستادن بیست درخواست یک کار پیدا کرد.", "why": "gérondif فقط با en ساخته می‌شود، نه با par یا avec."},
-        {"type": "cloze", "fr": "En ___ bilingue, vous avez un atout important.", "answer": "étant", "options": ["êtes", "étant", "été", "être"], "fa": "با دوزبانه بودن، امتیاز مهمی دارید.", "why": "être یکی از سه استثناست: en étant."},
-        {"type": "cloze", "fr": "J'ai appris à utiliser ce logiciel en ___ des vidéos.", "answer": "regardant", "options": ["regardé", "regarder", "regardant", "regardent"], "fa": "کار با این نرم‌افزار را با تماشای ویدئو یاد گرفتم.", "why": "nous regardons → en regardant؛ regardent شکل ils است، نه gérondif."},
-        {"type": "choice", "q": "«با خواندن آگهی‌ها» به فرانسه:", "options": ["en lisant les offres", "en lirant les offres", "avec lire les offres"], "answer": 0, "why": "از شکل nous ساخته می‌شود: nous lisons → en lisant."},
-        {"type": "choice", "q": "gérondifِ فعل prendre کدام است؟", "options": ["en prendant", "en prennant", "en prenant"], "answer": 2, "why": "nous prenons → en prenant (یک n و بدون d)."},
-        {"type": "order", "fr": "J'ai trouvé ce poste en consultant un site.", "fa": "این شغل را با سر زدن به یک سایت پیدا کردم."},
-        {"type": "order", "fr": "Elle étudie en travaillant à temps partiel.", "fa": "او ضمن کار پاره‌وقت درس می‌خواند."}
+        {
+          "type": "cloze",
+          "fr": "J'ai amélioré mon français en ___ avec les clients.",
+          "answer": "parlant",
+          "options": [
+            "parler",
+            "parlant",
+            "parlé",
+            "parle"
+          ],
+          "fa": "با حرف زدن با مشتری‌ها فرانسه‌ام را بهتر کردم.",
+          "why": "بعد از en شکل ant می‌آید: nous parlons → parlant."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il a acquis de l'expérience en ___ un stage de six mois.",
+          "answer": "faisant",
+          "options": [
+            "faire",
+            "fait",
+            "faisons",
+            "faisant"
+          ],
+          "fa": "او با گذراندن یک کارآموزی شش‌ماهه تجربه کسب کرد.",
+          "why": "از شکل nous ساخته می‌شود: nous faisons → en faisant."
+        },
+        {
+          "type": "cloze",
+          "fr": "On devient meilleur en ___ de nouveaux défis.",
+          "answer": "acceptant",
+          "options": [
+            "acceptant",
+            "accepter",
+            "accepté",
+            "accepte"
+          ],
+          "fa": "آدم با پذیرفتن چالش‌های تازه بهتر می‌شود.",
+          "why": "راه و روش («چطور؟») با en + ant بیان می‌شود: en acceptant."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a trouvé un emploi ___ envoyant vingt candidatures.",
+          "answer": "en",
+          "options": [
+            "par",
+            "avec",
+            "en",
+            "à"
+          ],
+          "fa": "او با فرستادن بیست درخواست یک کار پیدا کرد.",
+          "why": "gérondif فقط با en ساخته می‌شود، نه با par یا avec."
+        },
+        {
+          "type": "cloze",
+          "fr": "En ___ bilingue, vous avez un atout important.",
+          "answer": "étant",
+          "options": [
+            "êtes",
+            "étant",
+            "été",
+            "être"
+          ],
+          "fa": "با دوزبانه بودن، امتیاز مهمی دارید.",
+          "why": "être یکی از سه استثناست: en étant."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai appris à utiliser ce logiciel en ___ des vidéos.",
+          "answer": "regardant",
+          "options": [
+            "regardé",
+            "regarder",
+            "regardant",
+            "regardent"
+          ],
+          "fa": "کار با این نرم‌افزار را با تماشای ویدئو یاد گرفتم.",
+          "why": "nous regardons → en regardant؛ regardent شکل ils است، نه gérondif."
+        },
+        {
+          "type": "choice",
+          "q": "«با خواندن آگهی‌ها» به فرانسه:",
+          "options": [
+            "en lisant les offres",
+            "en lirant les offres",
+            "avec lire les offres"
+          ],
+          "answer": 0,
+          "why": "از شکل nous ساخته می‌شود: nous lisons → en lisant."
+        },
+        {
+          "type": "choice",
+          "q": "gérondifِ فعل prendre کدام است؟",
+          "options": [
+            "en prendant",
+            "en prennant",
+            "en prenant"
+          ],
+          "answer": 2,
+          "why": "nous prenons → en prenant (یک n و بدون d)."
+        },
+        {
+          "type": "order",
+          "fr": "J'ai trouvé ce poste en consultant un site.",
+          "fa": "این شغل را با سر زدن به یک سایت پیدا کردم."
+        },
+        {
+          "type": "order",
+          "fr": "Elle étudie en travaillant à temps partiel.",
+          "fa": "او ضمن کار پاره‌وقت درس می‌خواند."
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Une entrevue à l'hôtel", "fa": "مصاحبه در هتل"},
+    "title": {
+      "fr": "Une entrevue à l'hôtel",
+      "fa": "مصاحبه در هتل"
+    },
     "context": "امید رحیمی برای شغل پذیرش در هتلی در شهر کبک درخواست داده است. خانم لاووآ، مدیر هتل، با او مصاحبه می‌کند.",
     "lines": [
-      {"s": "A", "name": "Mme Lavoie", "fr": "Bonjour, monsieur Rahimi, asseyez-vous. Pour commencer, parlez-moi de votre parcours.", "fa": "سلام آقای رحیمی، بفرمایید بنشینید. برای شروع، از سابقه و مسیرتان برایم بگویید."},
-      {"s": "B", "name": "Omid", "fr": "Bonjour, madame. J'ai une formation en gestion hôtelière et j'ai travaillé quatre ans à la réception d'un hôtel à Téhéran. Depuis mon arrivée au Québec, l'année dernière, j'ai acquis une première expérience ici en faisant un stage de trois mois dans une auberge.", "fa": "سلام خانم. من در رشته‌ی مدیریت هتل تحصیل کرده‌ام و چهار سال در پذیرش هتلی در تهران کار کرده‌ام. از وقتی پارسال به کبک آمدم، با گذراندن یک کارآموزی سه‌ماهه در یک مهمان‌سرا اولین تجربه‌ام را این‌جا کسب کرده‌ام."},
-      {"s": "A", "name": "Mme Lavoie", "fr": "Pourquoi avez-vous postulé chez nous ?", "fa": "چرا برای کار پیش ما درخواست داده‌اید؟"},
-      {"s": "B", "name": "Omid", "fr": "Ce qui m'attire dans votre hôtel, c'est la clientèle internationale. Je parle persan, anglais et français, et je pense que c'est un atout à la réception.", "fa": "چیزی که در هتل شما برایم جذاب است مشتری‌های بین‌المللی است. من فارسی، انگلیسی و فرانسه حرف می‌زنم و فکر می‌کنم این در پذیرش یک امتیاز است."},
-      {"s": "A", "name": "Mme Lavoie", "fr": "En effet. Quels sont vos points forts, d'après vous ?", "fa": "همین‌طور است. به نظر خودتان نقاط قوتتان چیست؟"},
-      {"s": "B", "name": "Omid", "fr": "Je suis polyvalent et je reste calme quand il y a beaucoup de monde. Ce que mes anciens employeurs appréciaient, c'était ma patience avec les clients difficiles.", "fa": "من چندمهارته‌ام و وقتی شلوغ است آرام می‌مانم. چیزی که کارفرماهای قبلی‌ام می‌پسندیدند صبرم با مشتری‌های سخت‌گیر بود."},
-      {"s": "A", "name": "Mme Lavoie", "fr": "Le poste est à temps plein. Il faut travailler le soir et parfois le samedi. Est-ce un problème pour vous ?", "fa": "این شغل تمام‌وقت است. باید عصرها و گاهی شنبه‌ها کار کرد. برای شما مشکلی است؟"},
-      {"s": "B", "name": "Omid", "fr": "Pas du tout. Je suis disponible pour tous les quarts de travail.", "fa": "اصلاً. برای همه‌ی شیفت‌ها آماده‌ام."},
-      {"s": "A", "name": "Mme Lavoie", "fr": "Très bien. Avez-vous des questions ?", "fa": "بسیار خوب. سؤالی دارید؟"},
-      {"s": "B", "name": "Omid", "fr": "Oui. J'aimerais savoir ce que vous offrez comme avantages sociaux et quand le poste commence.", "fa": "بله. مایلم بدانم چه مزایایی می‌دهید و کار از کِی شروع می‌شود."},
-      {"s": "A", "name": "Mme Lavoie", "fr": "Le poste commence le premier juin. Les assurances sont offertes après la période d'essai de trois mois. Nous vous donnerons une réponse vendredi.", "fa": "کار از اول ژوئن شروع می‌شود. بیمه بعد از دوره‌ی آزمایشیِ سه‌ماهه داده می‌شود. جمعه به شما جواب می‌دهیم."},
-      {"s": "B", "name": "Omid", "fr": "Je vous remercie, madame. J'attends votre appel avec impatience.", "fa": "از شما ممنونم خانم. بی‌صبرانه منتظر تماستان هستم."}
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Bonjour, monsieur Rahimi, asseyez-vous. Pour commencer, parlez-moi de votre parcours.",
+        "fa": "سلام آقای رحیمی، بفرمایید بنشینید. برای شروع، از سابقه و مسیرتان برایم بگویید."
+      },
+      {
+        "s": "B",
+        "name": "Omid",
+        "fr": "Bonjour, madame. J'ai une formation en gestion hôtelière et j'ai travaillé quatre ans à la réception d'un hôtel à Téhéran. Depuis mon arrivée au Québec, l'année dernière, j'ai acquis une première expérience ici en faisant un stage de trois mois dans une auberge.",
+        "fa": "سلام خانم. من در رشته‌ی مدیریت هتل تحصیل کرده‌ام و چهار سال در پذیرش هتلی در تهران کار کرده‌ام. از وقتی پارسال به کبک آمدم، با گذراندن یک کارآموزی سه‌ماهه در یک مهمان‌سرا اولین تجربه‌ام را این‌جا کسب کرده‌ام."
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Pourquoi avez-vous postulé chez nous ?",
+        "fa": "چرا برای کار پیش ما درخواست داده‌اید؟"
+      },
+      {
+        "s": "B",
+        "name": "Omid",
+        "fr": "Ce qui m'attire dans votre hôtel, c'est la clientèle internationale. Je parle persan, anglais et français, et je pense que c'est un atout à la réception.",
+        "fa": "چیزی که در هتل شما برایم جذاب است مشتری‌های بین‌المللی است. من فارسی، انگلیسی و فرانسه حرف می‌زنم و فکر می‌کنم این در پذیرش یک امتیاز است."
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "En effet. Quels sont vos points forts, d'après vous ?",
+        "fa": "همین‌طور است. به نظر خودتان نقاط قوتتان چیست؟"
+      },
+      {
+        "s": "B",
+        "name": "Omid",
+        "fr": "Je suis polyvalent et je reste calme quand il y a beaucoup de monde. Ce que mes anciens employeurs appréciaient, c'était ma patience avec les clients difficiles.",
+        "fa": "من چندمهارته‌ام و وقتی شلوغ است آرام می‌مانم. چیزی که کارفرماهای قبلی‌ام می‌پسندیدند صبرم با مشتری‌های سخت‌گیر بود."
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Le poste est à temps plein. Il faut travailler le soir et parfois le samedi. Est-ce un problème pour vous ?",
+        "fa": "این شغل تمام‌وقت است. باید عصرها و گاهی شنبه‌ها کار کرد. برای شما مشکلی است؟"
+      },
+      {
+        "s": "B",
+        "name": "Omid",
+        "fr": "Pas du tout. Je suis disponible pour tous les quarts de travail.",
+        "fa": "اصلاً. برای همه‌ی شیفت‌ها آماده‌ام."
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Très bien. Avez-vous des questions ?",
+        "fa": "بسیار خوب. سؤالی دارید؟"
+      },
+      {
+        "s": "B",
+        "name": "Omid",
+        "fr": "Oui. J'aimerais savoir ce que vous offrez comme avantages sociaux et quand le poste commence.",
+        "fa": "بله. مایلم بدانم چه مزایایی می‌دهید و کار از کِی شروع می‌شود."
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Le poste commence le premier juin. Les assurances sont offertes après la période d'essai de trois mois. Nous vous donnerons une réponse vendredi.",
+        "fa": "کار از اول ژوئن شروع می‌شود. بیمه بعد از دوره‌ی آزمایشیِ سه‌ماهه داده می‌شود. جمعه به شما جواب می‌دهیم."
+      },
+      {
+        "s": "B",
+        "name": "Omid",
+        "fr": "Je vous remercie, madame. J'attends votre appel avec impatience.",
+        "fa": "از شما ممنونم خانم. بی‌صبرانه منتظر تماستان هستم."
+      }
     ],
     "questions": [
-      {"q": "Quelle expérience Omid a-t-il acquise au Québec ?", "options": ["Quatre ans à la réception d'un hôtel.", "Un emploi à temps partiel dans un restaurant.", "Un stage de trois mois dans une auberge.", "Aucune expérience pour le moment."], "answer": 2, "why": "«j'ai acquis une première expérience ici en faisant un stage de trois mois dans une auberge»؛ چهار سالِ پذیرش مربوط به تهران است."},
-      {"q": "Pourquoi Omid veut-il travailler dans cet hôtel ?", "options": ["Il est attiré par la clientèle internationale.", "L'hôtel est près de chez lui.", "Le salaire y est plus élevé.", "Un ami y travaille déjà."], "answer": 0, "why": "می‌گوید: «Ce qui m'attire dans votre hôtel, c'est la clientèle internationale»."},
-      {"q": "D'après Omid, qu'est-ce que ses anciens employeurs appréciaient chez lui ?", "options": ["Sa rapidité.", "Sa patience avec les clients difficiles.", "Ses compétences en informatique.", "Sa connaissance de la ville."], "answer": 1, "why": "امید می‌گوید: «Ce que mes anciens employeurs appréciaient, c'était ma patience avec les clients difficiles»."},
-      {"q": "Que sait-on de l'horaire du poste ?", "options": ["Il est seulement de jour, du lundi au vendredi.", "Il est à temps partiel.", "Il change chaque semaine.", "Il comprend des soirs et certains samedis."], "answer": 3, "why": "مدیر می‌گوید: «Il faut travailler le soir et parfois le samedi» و شغل «à temps plein» است."},
-      {"q": "Quelle impression Omid veut-il donner à la fin de l'entrevue ?", "options": ["Qu'il hésite encore.", "Qu'il a reçu d'autres offres.", "Qu'il est très intéressé par le poste.", "Qu'il veut négocier le salaire."], "answer": 2, "why": "درباره‌ی مزایا و تاریخ شروع سؤال می‌پرسد و می‌گوید «J'attends votre appel avec impatience»؛ یعنی واقعاً این شغل را می‌خواهد."}
+      {
+        "q": "Quelle expérience Omid a-t-il acquise au Québec ?",
+        "options": [
+          "Quatre ans à la réception d'un hôtel.",
+          "Un emploi à temps partiel dans un restaurant.",
+          "Un stage de trois mois dans une auberge.",
+          "Aucune expérience pour le moment."
+        ],
+        "answer": 2,
+        "why": "«j'ai acquis une première expérience ici en faisant un stage de trois mois dans une auberge»؛ چهار سالِ پذیرش مربوط به تهران است."
+      },
+      {
+        "q": "Pourquoi Omid veut-il travailler dans cet hôtel ?",
+        "options": [
+          "Il est attiré par la clientèle internationale.",
+          "L'hôtel est près de chez lui.",
+          "Le salaire y est plus élevé.",
+          "Un ami y travaille déjà."
+        ],
+        "answer": 0,
+        "why": "می‌گوید: «Ce qui m'attire dans votre hôtel, c'est la clientèle internationale»."
+      },
+      {
+        "q": "D'après Omid, qu'est-ce que ses anciens employeurs appréciaient chez lui ?",
+        "options": [
+          "Sa rapidité.",
+          "Sa patience avec les clients difficiles.",
+          "Ses compétences en informatique.",
+          "Sa connaissance de la ville."
+        ],
+        "answer": 1,
+        "why": "امید می‌گوید: «Ce que mes anciens employeurs appréciaient, c'était ma patience avec les clients difficiles»."
+      },
+      {
+        "q": "Que sait-on de l'horaire du poste ?",
+        "options": [
+          "Il est seulement de jour, du lundi au vendredi.",
+          "Il est à temps partiel.",
+          "Il change chaque semaine.",
+          "Il comprend des soirs et certains samedis."
+        ],
+        "answer": 3,
+        "why": "مدیر می‌گوید: «Il faut travailler le soir et parfois le samedi» و شغل «à temps plein» است."
+      },
+      {
+        "q": "Quelle impression Omid veut-il donner à la fin de l'entrevue ?",
+        "options": [
+          "Qu'il hésite encore.",
+          "Qu'il a reçu d'autres offres.",
+          "Qu'il est très intéressé par le poste.",
+          "Qu'il veut négocier le salaire."
+        ],
+        "answer": 2,
+        "why": "درباره‌ی مزایا و تاریخ شروع سؤال می‌پرسد و می‌گوید «J'attends votre appel avec impatience»؛ یعنی واقعاً این شغل را می‌خواهد."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Chercher un emploi au Québec : les conseils d'une professionnelle", "fa": "کاریابی در کبک: توصیه‌های یک متخصص"},
+    "title": {
+      "fr": "Chercher un emploi au Québec : les conseils d'une professionnelle",
+      "fa": "کاریابی در کبک: توصیه‌های یک متخصص"
+    },
     "kind": "article",
     "fr": "Chercher un emploi au Québec : les conseils d'une professionnelle\n\nNadia Tremblay est conseillère en emploi à Laval. Chaque semaine, elle aide les nouveaux arrivants à entrer sur le marché du travail. Selon elle, beaucoup de candidats font la même erreur : ils envoient le même CV à cinquante employeurs. « Ce qui compte, ce n'est pas la quantité, explique-t-elle. Il faut adapter chaque candidature au poste. »\n\nElle rappelle aussi qu'ici, le CV est court : deux pages au maximum, sans photo ni date de naissance. Ce que l'employeur veut voir, ce sont vos compétences et vos réalisations.\n\nAutre conseil : ne restez pas seul devant votre écran. De nombreux postes ne sont jamais affichés. On les trouve en parlant à ses voisins, en faisant du bénévolat ou en participant à des activités de réseautage.\n\nEnfin, madame Tremblay encourage les candidats à accepter un premier emploi, même modeste. « En travaillant, on se construit un réseau et on acquiert l'expérience locale que les employeurs recherchent », dit-elle.",
     "fa": "کاریابی در کبک: توصیه‌های یک متخصص\n\nنادیا ترامبله در لاوال مشاور کاریابی است. او هر هفته به تازه‌واردها کمک می‌کند وارد بازار کار شوند. به گفته‌ی او، خیلی از متقاضیان یک اشتباه مشترک دارند: یک رزومه را برای پنجاه کارفرما می‌فرستند. او توضیح می‌دهد: «چیزی که مهم است تعداد نیست. باید هر درخواست را با همان شغل هماهنگ کرد.»\n\nاو همچنین یادآوری می‌کند که این‌جا رزومه کوتاه است: حداکثر دو صفحه، بدون عکس و بدون تاریخ تولد. چیزی که کارفرما می‌خواهد ببیند مهارت‌ها و دستاوردهای شماست.\n\nتوصیه‌ی دیگر: تنها جلوی صفحه‌ی کامپیوتر نمانید. خیلی از موقعیت‌های شغلی هیچ‌وقت آگهی نمی‌شوند. آن‌ها را با حرف زدن با همسایه‌ها، با کار داوطلبانه یا با شرکت در برنامه‌های شبکه‌سازی پیدا می‌کنیم.\n\nدر آخر، خانم ترامبله متقاضیان را تشویق می‌کند که اولین کار را، حتی اگر ساده باشد، قبول کنند. او می‌گوید: «آدم با کار کردن برای خودش شبکه‌ای از آشنایان می‌سازد و همان تجربه‌ی محلی‌ای را به دست می‌آورد که کارفرماها دنبالش هستند.»",
     "questions": [
-      {"q": "Quel est le but de cet article ?", "options": ["Présenter une offre d'emploi à Laval.", "Donner des conseils pratiques aux personnes qui cherchent un emploi.", "Critiquer les employeurs québécois.", "Raconter la vie de Nadia Tremblay."], "answer": 1, "why": "عنوان متن «les conseils d'une professionnelle» است و هر پاراگراف یک توصیه دارد: رزومه، شبکه‌ی آشنایان، اولین کار."},
-      {"q": "Selon la conseillère, quelle erreur font beaucoup de candidats ?", "options": ["Ils envoient partout le même CV.", "Ils écrivent un CV trop court.", "Ils n'envoient pas assez de candidatures.", "Ils refusent de faire du bénévolat."], "answer": 0, "why": "«ils envoient le même CV à cinquante employeurs»؛ به گفته‌ی او باید «adapter chaque candidature au poste»."},
-      {"q": "Que faut-il éviter de mettre dans un CV au Québec ?", "options": ["Ses compétences.", "Ses réalisations.", "Ses anciens emplois.", "Sa photo."], "answer": 3, "why": "متن می‌گوید رزومه باید «sans photo ni date de naissance» باشد؛ مهارت‌ها و دستاوردها برعکس، همان چیزی‌اند که کارفرما می‌خواهد ببیند."},
-      {"q": "Pourquoi la conseillère recommande-t-elle de parler aux gens autour de soi ?", "options": ["Parce que c'est la meilleure façon d'améliorer son français.", "Parce que les employeurs demandent toujours des références.", "Parce que beaucoup d'emplois se trouvent par les contacts et non dans les annonces.", "Parce que les voisins connaissent bien les conseillers en emploi."], "answer": 2, "why": "«De nombreux postes ne sont jamais affichés. On les trouve en parlant à ses voisins…»؛ یعنی این شغل‌ها فقط از راه آشنایان پیدا می‌شوند."},
-      {"q": "Que pense madame Tremblay d'un premier emploi modeste ?", "options": ["C'est une bonne façon de commencer.", "C'est une perte de temps.", "Il vaut mieux attendre un meilleur poste.", "C'est réservé aux étudiants."], "answer": 0, "why": "او متقاضیان را تشویق می‌کند «à accepter un premier emploi, même modeste»، چون با کار کردن شبکه و تجربه‌ی محلی به دست می‌آید."}
+      {
+        "q": "Quel est le but de cet article ?",
+        "options": [
+          "Présenter une offre d'emploi à Laval.",
+          "Donner des conseils pratiques aux personnes qui cherchent un emploi.",
+          "Critiquer les employeurs québécois.",
+          "Raconter la vie de Nadia Tremblay."
+        ],
+        "answer": 1,
+        "why": "عنوان متن «les conseils d'une professionnelle» است و هر پاراگراف یک توصیه دارد: رزومه، شبکه‌ی آشنایان، اولین کار."
+      },
+      {
+        "q": "Selon la conseillère, quelle erreur font beaucoup de candidats ?",
+        "options": [
+          "Ils envoient partout le même CV.",
+          "Ils écrivent un CV trop court.",
+          "Ils n'envoient pas assez de candidatures.",
+          "Ils refusent de faire du bénévolat."
+        ],
+        "answer": 0,
+        "why": "«ils envoient le même CV à cinquante employeurs»؛ به گفته‌ی او باید «adapter chaque candidature au poste»."
+      },
+      {
+        "q": "Que faut-il éviter de mettre dans un CV au Québec ?",
+        "options": [
+          "Ses compétences.",
+          "Ses réalisations.",
+          "Ses anciens emplois.",
+          "Sa photo."
+        ],
+        "answer": 3,
+        "why": "متن می‌گوید رزومه باید «sans photo ni date de naissance» باشد؛ مهارت‌ها و دستاوردها برعکس، همان چیزی‌اند که کارفرما می‌خواهد ببیند."
+      },
+      {
+        "q": "Pourquoi la conseillère recommande-t-elle de parler aux gens autour de soi ?",
+        "options": [
+          "Parce que c'est la meilleure façon d'améliorer son français.",
+          "Parce que les employeurs demandent toujours des références.",
+          "Parce que beaucoup d'emplois se trouvent par les contacts et non dans les annonces.",
+          "Parce que les voisins connaissent bien les conseillers en emploi."
+        ],
+        "answer": 2,
+        "why": "«De nombreux postes ne sont jamais affichés. On les trouve en parlant à ses voisins…»؛ یعنی این شغل‌ها فقط از راه آشنایان پیدا می‌شوند."
+      },
+      {
+        "q": "Que pense madame Tremblay d'un premier emploi modeste ?",
+        "options": [
+          "C'est une bonne façon de commencer.",
+          "C'est une perte de temps.",
+          "Il vaut mieux attendre un meilleur poste.",
+          "C'est réservé aux étudiants."
+        ],
+        "answer": 0,
+        "why": "او متقاضیان را تشویق می‌کند «à accepter un premier emploi, même modeste»، چون با کار کردن شبکه و تجربه‌ی محلی به دست می‌آید."
+      }
     ]
   },
   "pron": {
     "title": "وصل کردن مصوت به مصوت",
     "explain": "در فرانسه وقتی یک کلمه به مصوت ختم می‌شود و کلمه‌ی بعدی با مصوت شروع می‌شود، صدا **قطع نمی‌شود**: دو مصوت نرم و پشت‌سرهم گفته می‌شوند، بدون مکث و بدون همزه. فارسی‌زبان‌ها معمولاً بین دو مصوت یک وقفه‌ی کوچک (مثل همزه‌ی «سؤال») می‌گذارند و جمله بریده‌بریده می‌شود.\nتمرین: j'ai‿eu را مثل یک کلمه بگو: «ژِاو». در مصاحبه این الگو مدام تکرار می‌شود: j'ai‿été، j'ai‿étudié، il a‿acquis، à‿Ottawa.\nدقت کن: این با liaison فرق دارد؛ این‌جا هیچ صامتی اضافه نمی‌شود، فقط نباید بین مصوت‌ها مکث کنی.",
     "examples": [
-      {"fr": "J'ai eu une entrevue.", "fa": "ai‿eu‿une: سه مصوت پشت‌سرهم، بدون مکث"},
-      {"fr": "Il a été embauché à Ottawa.", "fa": "a‿été‿embauché‿à‿Ottawa: یک‌نفس بگو"},
-      {"fr": "Elle a acquis de l'expérience.", "fa": "a‿acquis: دو «آ» بدون همزه در میانشان"},
-      {"fr": "J'ai étudié à Edmonton.", "fa": "ai‿étudié‿à‿Edmonton: صدا قطع نمی‌شود"}
+      {
+        "fr": "J'ai eu une entrevue.",
+        "fa": "ai‿eu‿une: سه مصوت پشت‌سرهم، بدون مکث"
+      },
+      {
+        "fr": "Il a été embauché à Ottawa.",
+        "fa": "a‿été‿embauché‿à‿Ottawa: یک‌نفس بگو"
+      },
+      {
+        "fr": "Elle a acquis de l'expérience.",
+        "fa": "a‿acquis: دو «آ» بدون همزه در میانشان"
+      },
+      {
+        "fr": "J'ai étudié à Edmonton.",
+        "fa": "ai‿étudié‿à‿Edmonton: صدا قطع نمی‌شود"
+      }
     ]
   },
   "writing": {

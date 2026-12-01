@@ -3,166 +3,1093 @@
   "level": "B1",
   "order": 3,
   "emoji": "⚖️",
-  "title": {"fr": "Règles et souhaits", "fa": "باید و خواسته‌ها", "en": "Rules and wishes"},
+  "title": {
+    "fr": "Règles et souhaits",
+    "fa": "باید و خواسته‌ها",
+    "en": "Rules and wishes"
+  },
   "goals": [
     "قانون‌ها، حق‌ها و وظیفه‌ها را بفهمم و برای دیگران توضیح بدهم",
     "با il faut que و vouloir que بگویم چه کاری لازم است و از دیگران چه می‌خواهم",
     "subjonctif حالِ فعل‌های باقاعده و مهم‌ترین فعل‌های بی‌قاعده را بسازم"
   ],
   "vocab": [
-    {"fr": "le droit", "fa": "حق", "en": "right", "pos": "n", "g": "m", "ex": {"fr": "Les locataires ont le droit de recevoir des invités.", "fa": "مستأجرها حق دارند مهمان داشته باشند."}, "note": "avoir le droit de + مصدر = حق داشتن؛ اجازه داشتن. le droit همچنین یعنی «رشته‌ی حقوق»."},
-    {"fr": "le devoir", "fa": "وظیفه", "en": "duty", "pos": "n", "g": "m", "ex": {"fr": "Voter est un droit, mais aussi un devoir.", "fa": "رأی دادن یک حق است، ولی وظیفه هم هست."}, "note": "les devoirs (جمع) = تکلیف مدرسه."},
-    {"fr": "la loi", "fa": "قانون", "en": "law", "pos": "n", "g": "f", "ex": {"fr": "La loi interdit de fumer dans les restaurants.", "fa": "قانون سیگار کشیدن در رستوران‌ها را ممنوع می‌کند."}, "note": "تلفظ: «لوآ»."},
-    {"fr": "la règle", "fa": "قاعده؛ قانون (بازی، مدرسه)", "en": "rule", "pos": "n", "g": "f", "ex": {"fr": "Il faut que tu connaisses les règles.", "fa": "باید قاعده‌ها را بدانی."}, "note": "معنی دیگر: خط‌کش."},
-    {"fr": "le règlement", "fa": "آیین‌نامه؛ مقررات", "en": "regulations; rules", "pos": "n", "g": "m", "ex": {"fr": "Le règlement de l'immeuble est affiché à l'entrée.", "fa": "آیین‌نامه‌ی ساختمان در ورودی نصب شده است."}, "note": "مجموعه‌ی نوشته‌شده‌ی قاعده‌های یک جا (ساختمان، مدرسه، استخر)."},
-    {"fr": "respecter", "fa": "رعایت کردن؛ احترام گذاشتن", "en": "to respect; to comply with", "pos": "v", "ex": {"fr": "Il faut que tout le monde respecte la loi.", "fa": "همه باید قانون را رعایت کنند."}},
-    {"fr": "interdire", "fa": "ممنوع کردن", "en": "to forbid; to ban", "pos": "v", "ex": {"fr": "Le propriétaire interdit les animaux dans l'immeuble.", "fa": "صاحب‌خانه نگه داشتن حیوان در ساختمان را ممنوع کرده است."}, "note": "interdire à quelqu'un de + مصدر. اسم مفعول و صفت: interdit → Il est interdit de fumer."},
-    {"fr": "l'interdiction", "fa": "ممنوعیت", "en": "ban; prohibition", "pos": "n", "g": "f", "ex": {"fr": "Cette interdiction ne concerne pas les résidents.", "fa": "این ممنوعیت شامل ساکنان نمی‌شود."}, "note": "اسم‌های مختوم به -tion مؤنث‌اند."},
-    {"fr": "autoriser", "fa": "مجاز کردن؛ اجازه دادن", "en": "to authorise; to allow", "pos": "v", "ex": {"fr": "La ville autorise les chiens dans ce parc.", "fa": "شهرداری ورود سگ به این پارک را مجاز کرده است."}, "note": "رسمی‌تر از permettre."},
-    {"fr": "l'autorisation", "fa": "اجازه؛ مجوز", "en": "permission; authorisation", "pos": "n", "g": "f", "ex": {"fr": "Il faut une autorisation pour faire des travaux.", "fa": "برای تعمیرات مجوز لازم است."}},
-    {"fr": "permettre", "fa": "اجازه دادن", "en": "to allow; to permit", "pos": "v", "ex": {"fr": "Mon bail ne permet pas d'avoir un chien.", "fa": "اجاره‌نامه‌ام اجازه‌ی نگه داشتن سگ را نمی‌دهد."}, "note": "permettre à quelqu'un de + مصدر. مثل mettre صرف می‌شود؛ اسم مفعول: permis."},
-    {"fr": "le panneau", "fa": "تابلو؛ علامت (راهنمایی)", "en": "sign", "pos": "n", "g": "m", "ex": {"fr": "Regarde le panneau : il est interdit de tourner ici.", "fa": "تابلو را نگاه کن: این‌جا پیچیدن ممنوع است."}, "note": "جمع: les panneaux. اسم‌های مختوم به -eau مذکرند."},
-    {"fr": "être obligé de", "fa": "مجبور بودن", "en": "to have to; to be obliged to", "pos": "expr", "ex": {"fr": "Je suis obligé de travailler samedi.", "fa": "مجبورم شنبه کار کنم."}, "note": "مؤنث: obligée. بعدش مصدر می‌آید."},
-    {"fr": "exiger", "fa": "خواستن (با قاطعیت)؛ الزام کردن", "en": "to demand; to require", "pos": "v", "ex": {"fr": "Le propriétaire exige que je paie le premier du mois.", "fa": "صاحب‌خانه می‌خواهد که اول هر ماه پرداخت کنم."}, "note": "قوی‌تر از vouloir؛ بعد از exiger que هم subjonctif می‌آید."},
-    {"fr": "souhaiter", "fa": "آرزو کردن؛ خواستن (مؤدبانه)", "en": "to wish", "pos": "v", "ex": {"fr": "Je souhaite que vous trouviez un bon emploi.", "fa": "آرزو می‌کنم کار خوبی پیدا کنید."}, "note": "souhaiter que + subjonctif. مؤدبانه‌تر و رسمی‌تر از vouloir."},
-    {"fr": "l'amende", "fa": "جریمه", "en": "fine", "pos": "n", "g": "f", "ex": {"fr": "J'ai reçu une amende de cent dollars.", "fa": "صد دلار جریمه شدم."}, "note": "مؤنث است: une amende. با l'amande (بادام) هم‌آواست."},
-    {"fr": "le citoyen", "fa": "شهروند", "en": "citizen", "pos": "n", "g": "m", "ex": {"fr": "Tous les citoyens sont égaux devant la loi.", "fa": "همه‌ی شهروندان در برابر قانون برابرند."}, "note": "مؤنث: la citoyenne. la citoyenneté = تابعیت."},
-    {"fr": "l'égalité", "fa": "برابری", "en": "equality", "pos": "n", "g": "f", "ex": {"fr": "L'égalité entre les femmes et les hommes est essentielle.", "fa": "برابری زن و مرد یک اصل اساسی است."}, "note": "اسم‌های مختوم به -té مؤنث‌اند: l'égalité, la liberté, la sécurité."},
-    {"fr": "la liberté", "fa": "آزادی", "en": "freedom", "pos": "n", "g": "f", "ex": {"fr": "La liberté d'expression est un droit important.", "fa": "آزادی بیان حق مهمی است."}},
-    {"fr": "voter", "fa": "رأی دادن", "en": "to vote", "pos": "v", "ex": {"fr": "Je vais voter pour la première fois cette année.", "fa": "امسال برای اولین بار رأی می‌دهم."}, "note": "le vote = رأی؛ les élections = انتخابات."},
-    {"fr": "la consigne", "fa": "دستورالعمل", "en": "instruction", "pos": "n", "g": "f", "ex": {"fr": "Lisez bien les consignes avant l'examen.", "fa": "قبل از آزمون دستورالعمل‌ها را با دقت بخوانید."}, "note": "در آزمون، la consigne همان «صورت سؤال» است؛ les consignes de sécurité = نکات ایمنی."},
-    {"fr": "stationner", "fa": "پارک کردن؛ توقف کردن", "en": "to park", "pos": "v", "ex": {"fr": "Il est interdit de stationner devant l'école.", "fa": "پارک کردن جلوی مدرسه ممنوع است."}, "note": "فعلِ le stationnement که می‌شناسی؛ روی تابلوها و در متن‌های رسمی می‌آید. در گفت‌وگو بیشتر می‌گویند se garer."},
-    {"fr": "la limite de vitesse", "fa": "محدودیت سرعت", "en": "speed limit", "pos": "n", "g": "f", "ex": {"fr": "Il n'a pas respecté la limite de vitesse.", "fa": "او محدودیت سرعت را رعایت نکرد."}},
-    {"fr": "la ceinture de sécurité", "fa": "کمربند ایمنی", "en": "seat belt", "pos": "n", "g": "f", "ex": {"fr": "Il faut que tu mettes ta ceinture de sécurité.", "fa": "باید کمربند ایمنی‌ات را ببندی."}, "note": "mettre / attacher sa ceinture = کمربند بستن."},
-    {"fr": "le comportement", "fa": "رفتار", "en": "behaviour", "pos": "n", "g": "m", "ex": {"fr": "Ce comportement n'est pas acceptable au travail.", "fa": "این رفتار در محیط کار پذیرفتنی نیست."}},
-    {"fr": "responsable", "fa": "مسئول", "en": "responsible", "pos": "adj", "ex": {"fr": "Les parents sont responsables de leurs enfants.", "fa": "پدر و مادر مسئول فرزندانشان هستند."}, "note": "املا با a (نه مثل انگلیسی responsible). le / la responsable = مسئول (اسم)."},
-    {"fr": "le délai", "fa": "مهلت", "en": "deadline; time limit", "pos": "n", "g": "m", "ex": {"fr": "Vous avez un délai de trente jours pour payer.", "fa": "برای پرداخت سی روز مهلت دارید."}, "note": "دوست دروغین! به معنی «تأخیر» نیست (delay = le retard)."},
-    {"fr": "déranger", "fa": "مزاحم شدن؛ اذیت کردن", "en": "to disturb; to bother", "pos": "v", "ex": {"fr": "La musique dérange les voisins après vingt-trois heures.", "fa": "بعد از ساعت یازده شب موسیقی مزاحم همسایه‌ها می‌شود."}, "note": "مؤدبانه: Excusez-moi de vous déranger."},
-    {"fr": "prévenir", "fa": "خبر دادن؛ از قبل اطلاع دادن", "en": "to let know; to warn", "pos": "v", "ex": {"fr": "Il faut que vous préveniez le propriétaire.", "fa": "باید به صاحب‌خانه خبر بدهید."}, "note": "مثل venir صرف می‌شود ولی با avoir: j'ai prévenu. مفعول مستقیم می‌گیرد: prévenir quelqu'un."},
-    {"fr": "l'avertissement", "fa": "اخطار؛ هشدار", "en": "warning", "pos": "n", "g": "m", "ex": {"fr": "C'est un simple avertissement, pas une amende.", "fa": "این فقط یک اخطار است، نه جریمه."}, "note": "دوست دروغین! «آگهی تبلیغاتی» نیست (advertisement = la publicité)."}
+    {
+      "fr": "le droit",
+      "fa": "حق",
+      "en": "right",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les locataires ont le droit de recevoir des invités.",
+        "fa": "مستأجرها حق دارند مهمان داشته باشند."
+      },
+      "note": "avoir le droit de + مصدر = حق داشتن؛ اجازه داشتن. le droit همچنین یعنی «رشته‌ی حقوق»."
+    },
+    {
+      "fr": "le devoir",
+      "fa": "وظیفه",
+      "en": "duty",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Voter est un droit, mais aussi un devoir.",
+        "fa": "رأی دادن یک حق است، ولی وظیفه هم هست."
+      },
+      "note": "les devoirs (جمع) = تکلیف مدرسه."
+    },
+    {
+      "fr": "la loi",
+      "fa": "قانون",
+      "en": "law",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La loi interdit de fumer dans les restaurants.",
+        "fa": "قانون سیگار کشیدن در رستوران‌ها را ممنوع می‌کند."
+      },
+      "note": "تلفظ: «لوآ»."
+    },
+    {
+      "fr": "la règle",
+      "fa": "قاعده؛ قانون (بازی، مدرسه)",
+      "en": "rule",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il faut que tu connaisses les règles.",
+        "fa": "باید قاعده‌ها را بدانی."
+      },
+      "note": "معنی دیگر: خط‌کش."
+    },
+    {
+      "fr": "le règlement",
+      "fa": "آیین‌نامه؛ مقررات",
+      "en": "regulations; rules",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le règlement de l'immeuble est affiché à l'entrée.",
+        "fa": "آیین‌نامه‌ی ساختمان در ورودی نصب شده است."
+      },
+      "note": "مجموعه‌ی نوشته‌شده‌ی قاعده‌های یک جا (ساختمان، مدرسه، استخر)."
+    },
+    {
+      "fr": "respecter",
+      "fa": "رعایت کردن؛ احترام گذاشتن",
+      "en": "to respect; to comply with",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut que tout le monde respecte la loi.",
+        "fa": "همه باید قانون را رعایت کنند."
+      }
+    },
+    {
+      "fr": "interdire",
+      "fa": "ممنوع کردن",
+      "en": "to forbid; to ban",
+      "pos": "v",
+      "ex": {
+        "fr": "Le propriétaire interdit les animaux dans l'immeuble.",
+        "fa": "صاحب‌خانه نگه داشتن حیوان در ساختمان را ممنوع کرده است."
+      },
+      "note": "interdire à quelqu'un de + مصدر. اسم مفعول و صفت: interdit → Il est interdit de fumer."
+    },
+    {
+      "fr": "l'interdiction",
+      "fa": "ممنوعیت",
+      "en": "ban; prohibition",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette interdiction ne concerne pas les résidents.",
+        "fa": "این ممنوعیت شامل ساکنان نمی‌شود."
+      },
+      "note": "اسم‌های مختوم به -tion مؤنث‌اند."
+    },
+    {
+      "fr": "autoriser",
+      "fa": "مجاز کردن؛ اجازه دادن",
+      "en": "to authorise; to allow",
+      "pos": "v",
+      "ex": {
+        "fr": "La ville autorise les chiens dans ce parc.",
+        "fa": "شهرداری ورود سگ به این پارک را مجاز کرده است."
+      },
+      "note": "رسمی‌تر از permettre."
+    },
+    {
+      "fr": "l'autorisation",
+      "fa": "اجازه؛ مجوز",
+      "en": "permission; authorisation",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il faut une autorisation pour faire des travaux.",
+        "fa": "برای تعمیرات مجوز لازم است."
+      }
+    },
+    {
+      "fr": "permettre",
+      "fa": "اجازه دادن",
+      "en": "to allow; to permit",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon bail ne permet pas d'avoir un chien.",
+        "fa": "اجاره‌نامه‌ام اجازه‌ی نگه داشتن سگ را نمی‌دهد."
+      },
+      "note": "permettre à quelqu'un de + مصدر. مثل mettre صرف می‌شود؛ اسم مفعول: permis."
+    },
+    {
+      "fr": "le panneau",
+      "fa": "تابلو؛ علامت (راهنمایی)",
+      "en": "sign",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Regarde le panneau : il est interdit de tourner ici.",
+        "fa": "تابلو را نگاه کن: این‌جا پیچیدن ممنوع است."
+      },
+      "note": "جمع: les panneaux. اسم‌های مختوم به -eau مذکرند."
+    },
+    {
+      "fr": "être obligé de",
+      "fa": "مجبور بودن",
+      "en": "to have to; to be obliged to",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je suis obligé de travailler samedi.",
+        "fa": "مجبورم شنبه کار کنم."
+      },
+      "note": "مؤنث: obligée. بعدش مصدر می‌آید."
+    },
+    {
+      "fr": "exiger",
+      "fa": "خواستن (با قاطعیت)؛ الزام کردن",
+      "en": "to demand; to require",
+      "pos": "v",
+      "ex": {
+        "fr": "Le propriétaire exige que je paie le premier du mois.",
+        "fa": "صاحب‌خانه می‌خواهد که اول هر ماه پرداخت کنم."
+      },
+      "note": "قوی‌تر از vouloir؛ بعد از exiger que هم subjonctif می‌آید."
+    },
+    {
+      "fr": "souhaiter",
+      "fa": "آرزو کردن؛ خواستن (مؤدبانه)",
+      "en": "to wish",
+      "pos": "v",
+      "ex": {
+        "fr": "Je souhaite que vous trouviez un bon emploi.",
+        "fa": "آرزو می‌کنم کار خوبی پیدا کنید."
+      },
+      "note": "souhaiter que + subjonctif. مؤدبانه‌تر و رسمی‌تر از vouloir."
+    },
+    {
+      "fr": "l'amende",
+      "fa": "جریمه",
+      "en": "fine",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai reçu une amende de cent dollars.",
+        "fa": "صد دلار جریمه شدم."
+      },
+      "note": "مؤنث است: une amende. با l'amande (بادام) هم‌آواست."
+    },
+    {
+      "fr": "le citoyen",
+      "fa": "شهروند",
+      "en": "citizen",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Tous les citoyens sont égaux devant la loi.",
+        "fa": "همه‌ی شهروندان در برابر قانون برابرند."
+      },
+      "note": "مؤنث: la citoyenne. la citoyenneté = تابعیت."
+    },
+    {
+      "fr": "l'égalité",
+      "fa": "برابری",
+      "en": "equality",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'égalité entre les femmes et les hommes est essentielle.",
+        "fa": "برابری زن و مرد یک اصل اساسی است."
+      },
+      "note": "اسم‌های مختوم به -té مؤنث‌اند: l'égalité, la liberté, la sécurité."
+    },
+    {
+      "fr": "la liberté",
+      "fa": "آزادی",
+      "en": "freedom",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La liberté d'expression est un droit important.",
+        "fa": "آزادی بیان حق مهمی است."
+      }
+    },
+    {
+      "fr": "voter",
+      "fa": "رأی دادن",
+      "en": "to vote",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais voter pour la première fois cette année.",
+        "fa": "امسال برای اولین بار رأی می‌دهم."
+      },
+      "note": "le vote = رأی؛ les élections = انتخابات."
+    },
+    {
+      "fr": "la consigne",
+      "fa": "دستورالعمل",
+      "en": "instruction",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Lisez bien les consignes avant l'examen.",
+        "fa": "قبل از آزمون دستورالعمل‌ها را با دقت بخوانید."
+      },
+      "note": "در آزمون، la consigne همان «صورت سؤال» است؛ les consignes de sécurité = نکات ایمنی."
+    },
+    {
+      "fr": "stationner",
+      "fa": "پارک کردن؛ توقف کردن",
+      "en": "to park",
+      "pos": "v",
+      "ex": {
+        "fr": "Il est interdit de stationner devant l'école.",
+        "fa": "پارک کردن جلوی مدرسه ممنوع است."
+      },
+      "note": "فعلِ le stationnement که می‌شناسی؛ روی تابلوها و در متن‌های رسمی می‌آید. در گفت‌وگو بیشتر می‌گویند se garer."
+    },
+    {
+      "fr": "la limite de vitesse",
+      "fa": "محدودیت سرعت",
+      "en": "speed limit",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il n'a pas respecté la limite de vitesse.",
+        "fa": "او محدودیت سرعت را رعایت نکرد."
+      }
+    },
+    {
+      "fr": "la ceinture de sécurité",
+      "fa": "کمربند ایمنی",
+      "en": "seat belt",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il faut que tu mettes ta ceinture de sécurité.",
+        "fa": "باید کمربند ایمنی‌ات را ببندی."
+      },
+      "note": "mettre / attacher sa ceinture = کمربند بستن."
+    },
+    {
+      "fr": "le comportement",
+      "fa": "رفتار",
+      "en": "behaviour",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce comportement n'est pas acceptable au travail.",
+        "fa": "این رفتار در محیط کار پذیرفتنی نیست."
+      }
+    },
+    {
+      "fr": "responsable",
+      "fa": "مسئول",
+      "en": "responsible",
+      "pos": "adj",
+      "ex": {
+        "fr": "Les parents sont responsables de leurs enfants.",
+        "fa": "پدر و مادر مسئول فرزندانشان هستند."
+      },
+      "note": "املا با a (نه مثل انگلیسی responsible). le / la responsable = مسئول (اسم)."
+    },
+    {
+      "fr": "le délai",
+      "fa": "مهلت",
+      "en": "deadline; time limit",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez un délai de trente jours pour payer.",
+        "fa": "برای پرداخت سی روز مهلت دارید."
+      },
+      "note": "دوست دروغین! به معنی «تأخیر» نیست (delay = le retard)."
+    },
+    {
+      "fr": "déranger",
+      "fa": "مزاحم شدن؛ اذیت کردن",
+      "en": "to disturb; to bother",
+      "pos": "v",
+      "ex": {
+        "fr": "La musique dérange les voisins après vingt-trois heures.",
+        "fa": "بعد از ساعت یازده شب موسیقی مزاحم همسایه‌ها می‌شود."
+      },
+      "note": "مؤدبانه: Excusez-moi de vous déranger."
+    },
+    {
+      "fr": "prévenir",
+      "fa": "خبر دادن؛ از قبل اطلاع دادن",
+      "en": "to let know; to warn",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut que vous préveniez le propriétaire.",
+        "fa": "باید به صاحب‌خانه خبر بدهید."
+      },
+      "note": "مثل venir صرف می‌شود ولی با avoir: j'ai prévenu. مفعول مستقیم می‌گیرد: prévenir quelqu'un."
+    },
+    {
+      "fr": "l'avertissement",
+      "fa": "اخطار؛ هشدار",
+      "en": "warning",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "C'est un simple avertissement, pas une amende.",
+        "fa": "این فقط یک اخطار است، نه جریمه."
+      },
+      "note": "دوست دروغین! «آگهی تبلیغاتی» نیست (advertisement = la publicité)."
+    }
   ],
   "phrases": [
-    {"fr": "Il faut que je parte tôt.", "fa": "باید زود بروم.", "en": "I have to leave early."},
-    {"fr": "Il faut que tu sois à l'heure.", "fa": "باید سر وقت باشی.", "en": "You have to be on time."},
-    {"fr": "Je veux que tu viennes avec moi.", "fa": "می‌خواهم با من بیایی.", "en": "I want you to come with me."},
-    {"fr": "Il est interdit de fumer ici.", "fa": "سیگار کشیدن در این‌جا ممنوع است.", "en": "Smoking is forbidden here."},
-    {"fr": "Est-ce que j'ai le droit de stationner ici ?", "fa": "اجازه دارم این‌جا پارک کنم؟", "en": "Am I allowed to park here?"},
-    {"fr": "La ceinture de sécurité est obligatoire.", "fa": "بستن کمربند ایمنی اجباری است.", "en": "Seat belts are compulsory."},
-    {"fr": "Vous devez respecter le règlement.", "fa": "شما باید مقررات را رعایت کنید.", "en": "You must follow the rules."},
-    {"fr": "Mes parents veulent que je fasse des études.", "fa": "پدر و مادرم می‌خواهند درس بخوانم.", "en": "My parents want me to study."},
-    {"fr": "Il faut que vous ayez une autorisation.", "fa": "باید مجوز داشته باشید.", "en": "You need to have a permit."},
-    {"fr": "Je ne veux pas que tu sois en retard.", "fa": "نمی‌خواهم دیر کنی.", "en": "I don't want you to be late."},
-    {"fr": "Vous allez recevoir une amende.", "fa": "جریمه خواهید شد.", "en": "You are going to get a fine."},
-    {"fr": "Je souhaite que tout se passe bien.", "fa": "آرزو می‌کنم همه‌چیز خوب پیش برود.", "en": "I hope everything goes well."}
+    {
+      "fr": "Il faut que je parte tôt.",
+      "fa": "باید زود بروم.",
+      "en": "I have to leave early."
+    },
+    {
+      "fr": "Il faut que tu sois à l'heure.",
+      "fa": "باید سر وقت باشی.",
+      "en": "You have to be on time."
+    },
+    {
+      "fr": "Je veux que tu viennes avec moi.",
+      "fa": "می‌خواهم با من بیایی.",
+      "en": "I want you to come with me."
+    },
+    {
+      "fr": "Il est interdit de fumer ici.",
+      "fa": "سیگار کشیدن در این‌جا ممنوع است.",
+      "en": "Smoking is forbidden here."
+    },
+    {
+      "fr": "Est-ce que j'ai le droit de stationner ici ?",
+      "fa": "اجازه دارم این‌جا پارک کنم؟",
+      "en": "Am I allowed to park here?"
+    },
+    {
+      "fr": "La ceinture de sécurité est obligatoire.",
+      "fa": "بستن کمربند ایمنی اجباری است.",
+      "en": "Seat belts are compulsory."
+    },
+    {
+      "fr": "Vous devez respecter le règlement.",
+      "fa": "شما باید مقررات را رعایت کنید.",
+      "en": "You must follow the rules."
+    },
+    {
+      "fr": "Mes parents veulent que je fasse des études.",
+      "fa": "پدر و مادرم می‌خواهند درس بخوانم.",
+      "en": "My parents want me to study."
+    },
+    {
+      "fr": "Il faut que vous ayez une autorisation.",
+      "fa": "باید مجوز داشته باشید.",
+      "en": "You need to have a permit."
+    },
+    {
+      "fr": "Je ne veux pas que tu sois en retard.",
+      "fa": "نمی‌خواهم دیر کنی.",
+      "en": "I don't want you to be late."
+    },
+    {
+      "fr": "Vous allez recevoir une amende.",
+      "fa": "جریمه خواهید شد.",
+      "en": "You are going to get a fine."
+    },
+    {
+      "fr": "Je souhaite que tout se passe bien.",
+      "fa": "آرزو می‌کنم همه‌چیز خوب پیش برود.",
+      "en": "I hope everything goes well."
+    }
   ],
   "grammar": [
     {
-      "title": {"fr": "Le subjonctif présent après il faut que", "fa": "ساختن subjonctif و کاربرد آن بعد از il faut que"},
-      "explain": "خبر خوب: فارسی هم subjonctif دارد! در «باید **بروم**» نمی‌گویی «می‌روم»؛ این دقیقاً همان است: Il faut que je **parte**. بعد از **il faut que** فعل همیشه subjonctif است.\n\n**ساخت:** صیغه‌ی ils را در زمان حال بگیر، -ent را بردار و این پایانه‌ها را بگذار: **-e, -es, -e, -ions, -iez, -ent**.\nils finissent → que je finiss**e**\nils prennent → que je prenn**e**\nils viennent → que je vienn**e**\nبرای nous و vous شکل فعل مثل imparfait است: que nous prenions, que vous veniez.\n\nفعل‌های -er در je, tu, il, ils با زمان حال یکی‌اند (que je parle)؛ تفاوت در فعل‌های دیگر شنیده می‌شود: il prend → qu'il prenne.\n\nاگر مهم نیست **چه کسی** باید کاری بکند، مصدر کافی است: Il faut partir. ولی برای یک فاعل مشخص، que + subjonctif لازم است. اشتباه رایج: «Il faut que je pars» غلط است.",
+      "title": {
+        "fr": "Le subjonctif présent après il faut que",
+        "fa": "ساختن subjonctif و کاربرد آن بعد از il faut que"
+      },
+      "explain": "**التزامیِ فرانسه**\nخبر خوب: فارسی هم subjonctif دارد! در «باید **بروم**» نمی‌گویی «باید می‌روم»؛ فعل التزامی می‌آید. فرانسه هم دقیقاً همین کار را می‌کند: Il faut que je **parte**. بعد از **il faut que** (باید) فعل همیشه subjonctif است، چون از کاری لازم حرف می‌زنی، نه از یک واقعیت. شکل منفی‌اش il ne faut pas que است، یعنی «نباید»: Il ne faut pas que les enfants sortent seuls. در TEF برای قانون‌ها، مقررات و توصیه‌ها مدام به این ساختار احتیاج داری.\n\n**ساختن، قدم به قدم**\n۱. صیغه‌ی ils را در زمان حال بگیر: ils finissent، ils prennent، ils remplissent.\n۲. ‎-ent را بردار تا ریشه بماند: finiss-، prenn-، rempliss-.\n۳. این پایانه‌ها را بگذار: je **-e**، tu **-es**، il **-e**، ils **-ent**، و برای nous و vous ‏**-ions** و **-iez**.\nنتیجه: que je finisse، que tu prennes، qu'il mette، que vous remplissiez.\nبرای ils، شکل subjonctif با زمان حال یکی است: ils sortent → qu'ils sortent. برای nous و vous، شکل فعل مثل imparfait است: que nous partions، que vous lisiez.\n\n**حالت‌های خاص**\n• در فعل‌های ‎-er، شکل‌های je، tu، il و ils مثل زمان حال است: que je parle، que tu travailles.\n• payer: ils paient → que je paie، que tu **paies**، qu'il paie؛ ولی در nous و vous حرف y برمی‌گردد: que nous payions، que vous payiez.\n• prendre و venir در nous و vous ریشه‌ی دیگری دارند: que je prenne ولی que nous **prenions**؛ que tu viennes ولی que vous **veniez**.\n• اگر کار برای همه است و فاعل مشخصی نداری، que نمی‌آید و بعد از il faut **مصدر** می‌گذاری: Il faut **présenter** une pièce d'identité. Il faut partir.\n\n**اشتباه رایج فارسی‌زبان‌ها**\nچون در فعل‌های ‎-er تفاوت شنیده نمی‌شود، خیلی‌ها فکر می‌کنند بعد از il faut que همان زمان حال کافی است و می‌گویند «Il faut que je pars» یا «Il faut que tu viens». این غلط است: que je parte، que tu viennes، que je mette. آینده هم بعد از il faut que نمی‌آید («que je prendrai» غلط است). اشتباه دوم: گذاشتن مصدر بعد از que («Il faut que je mettre»). اشتباه سوم: گذاشتن de بعد از il faut («Il faut de respecter»). فرمول: Il faut + مصدر، یا Il faut que + فاعل + subjonctif.",
       "table": [
-        ["parler (ils parlent)", "que je parle, que nous parlions", "حرف بزنم"],
-        ["finir (ils finissent)", "que je finisse, que nous finissions", "تمام کنم"],
-        ["prendre (ils prennent)", "que je prenne, que nous prenions", "بگیرم"],
-        ["venir (ils viennent)", "que je vienne, que nous venions", "بیایم"],
-        ["partir (ils partent)", "que je parte, que nous partions", "بروم"],
-        ["mettre (ils mettent)", "que je mette, que nous mettions", "بگذارم"]
+        [
+          "parler (ils parlent)",
+          "que je parle, que nous parlions",
+          "حرف بزنم"
+        ],
+        [
+          "payer (ils paient)",
+          "que je paie, que tu paies, que nous payions",
+          "بپردازم"
+        ],
+        [
+          "finir (ils finissent)",
+          "que je finisse, que nous finissions",
+          "تمام کنم"
+        ],
+        [
+          "remplir (ils remplissent)",
+          "que je remplisse, que vous remplissiez",
+          "پر کنم"
+        ],
+        [
+          "prendre (ils prennent)",
+          "que je prenne, que nous prenions",
+          "بگیرم"
+        ],
+        [
+          "venir (ils viennent)",
+          "que je vienne, que vous veniez",
+          "بیایم"
+        ],
+        [
+          "partir (ils partent)",
+          "que je parte, que nous partions",
+          "بروم"
+        ],
+        [
+          "sortir (ils sortent)",
+          "que je sorte, qu'ils sortent",
+          "بیرون بروم"
+        ],
+        [
+          "mettre (ils mettent)",
+          "que je mette, que nous mettions",
+          "بگذارم"
+        ],
+        [
+          "lire (ils lisent)",
+          "que je lise, que vous lisiez",
+          "بخوانم"
+        ],
+        [
+          "il faut + مصدر",
+          "Il faut présenter une pièce d'identité.",
+          "باید (برای همه، بدون فاعل مشخص)"
+        ]
       ],
       "examples": [
-        {"fr": "Il faut que je finisse ce formulaire avant midi.", "fa": "باید این فرم را قبل از ظهر تمام کنم."},
-        {"fr": "Il faut que tu prennes un rendez-vous.", "fa": "باید وقت بگیری."},
-        {"fr": "Il faut que nous partions maintenant.", "fa": "باید همین حالا برویم."},
-        {"fr": "Il ne faut pas que les enfants sortent seuls.", "fa": "بچه‌ها نباید تنها بیرون بروند."}
+        {
+          "fr": "Il faut que je finisse ce formulaire avant midi.",
+          "fa": "باید این فرم را قبل از ظهر تمام کنم."
+        },
+        {
+          "fr": "Il faut que tu prennes un rendez-vous.",
+          "fa": "باید وقت بگیری."
+        },
+        {
+          "fr": "Il faut que tu paies l'amende avant la fin du mois.",
+          "fa": "باید جریمه را قبل از آخر ماه بپردازی."
+        },
+        {
+          "fr": "Il faut que nous partions maintenant.",
+          "fa": "باید همین حالا برویم."
+        },
+        {
+          "fr": "Il faut que vous remplissiez ce formulaire à l'accueil.",
+          "fa": "باید این فرم را در پذیرش پر کنید."
+        },
+        {
+          "fr": "Il ne faut pas que les enfants sortent seuls.",
+          "fa": "بچه‌ها نباید تنها بیرون بروند."
+        },
+        {
+          "fr": "Il faut respecter la limite de vitesse.",
+          "fa": "باید سرعت مجاز را رعایت کرد."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il faut que je pars maintenant.",
+          "right": "Il faut que je parte maintenant.",
+          "why": "بعد از il faut que، subjonctif می‌آید: ils partent → que je parte."
+        },
+        {
+          "wrong": "Il faut que nous prenons le bus.",
+          "right": "Il faut que nous prenions le bus.",
+          "why": "subjonctif برای nous پایانه‌ی -ions دارد: que nous prenions."
+        },
+        {
+          "wrong": "Il faut de respecter la loi.",
+          "right": "Il faut respecter la loi.",
+          "why": "بعد از il faut مصدر مستقیم می‌آید، بدون de."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Il faut que tu ___ ton loyer avant le premier du mois.", "answer": "paies", "options": ["paies", "payer", "paieras", "payé"], "fa": "باید اجاره‌ات را قبل از اول ماه بپردازی.", "why": "بعد از il faut que، subjonctif می‌آید: que tu paies (برای فعل‌های -er شبیه زمان حال است)."},
-        {"type": "cloze", "fr": "Il faut que je ___ le bus de sept heures.", "answer": "prenne", "options": ["prends", "prenne", "prendrai", "prendre"], "fa": "باید اتوبوس ساعت هفت را بگیرم.", "why": "ils prennent → que je prenne؛ بعد از il faut que زمان حال یا آینده نمی‌آید."},
-        {"type": "cloze", "fr": "Il faut que nous ___ avant la nuit.", "answer": "partions", "options": ["partons", "partirons", "partions", "partir"], "fa": "باید قبل از شب راه بیفتیم.", "why": "subjonctif برای nous پایانه‌ی -ions دارد (مثل imparfait): que nous partions."},
-        {"type": "cloze", "fr": "Il faut que vous ___ ce document aujourd'hui.", "answer": "remplissiez", "options": ["remplissez", "remplirez", "remplir", "remplissiez"], "fa": "باید این مدرک را امروز پر کنید.", "why": "ils remplissent → que vous remplissiez (پایانه‌ی -iez)."},
-        {"type": "cloze", "fr": "Il faut que les locataires ___ les poubelles le mardi.", "answer": "sortent", "options": ["sortent", "sortir", "sortiront", "sortis"], "fa": "مستأجرها باید سه‌شنبه‌ها سطل‌های زباله را بیرون بگذارند.", "why": "subjonctif برای ils همان شکل زمان حال است: qu'ils sortent."},
-        {"type": "cloze", "fr": "Il faut ___ une pièce d'identité pour entrer.", "answer": "présenter", "options": ["présente", "présenter", "présentiez", "présentes"], "fa": "برای ورود باید مدرک شناسایی نشان داد.", "why": "این‌جا que و فاعل مشخص نداریم، پس بعد از il faut مصدر می‌آید."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Il faut que je mets ma ceinture.", "Il faut que je mette ma ceinture.", "Il faut que je mettre ma ceinture."], "answer": 1, "why": "ils mettent → que je mette. در subjonctif حرف t شنیده می‌شود."},
-        {"type": "choice", "q": "«باید ساعت هشت بیایی» به فرانسه:", "options": ["Il faut que tu viens à huit heures.", "Il faut que tu viendras à huit heures.", "Il faut que tu viennes à huit heures."], "answer": 2, "why": "ils viennent → que tu viennes؛ فارسی هم این‌جا التزامی می‌آورد (بیایی)."},
-        {"type": "order", "fr": "Il faut que je parte maintenant.", "fa": "باید همین حالا بروم."},
-        {"type": "order", "fr": "Il faut que vous lisiez les consignes.", "fa": "باید دستورالعمل‌ها را بخوانید."}
+        {
+          "type": "cloze",
+          "fr": "Il faut que tu ___ ton loyer avant le premier du mois.",
+          "answer": "paies",
+          "options": [
+            "paies",
+            "payer",
+            "paieras",
+            "payé"
+          ],
+          "fa": "باید اجاره‌ات را قبل از اول ماه بپردازی.",
+          "why": "بعد از il faut que، subjonctif می‌آید: que tu paies (برای فعل‌های -er شبیه زمان حال است)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut que je ___ le bus de sept heures.",
+          "answer": "prenne",
+          "options": [
+            "prends",
+            "prenne",
+            "prendrai",
+            "prendre"
+          ],
+          "fa": "باید اتوبوس ساعت هفت را بگیرم.",
+          "why": "ils prennent → que je prenne؛ بعد از il faut que زمان حال یا آینده نمی‌آید."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut que nous ___ avant la nuit.",
+          "answer": "partions",
+          "options": [
+            "partons",
+            "partirons",
+            "partions",
+            "partir"
+          ],
+          "fa": "باید قبل از شب راه بیفتیم.",
+          "why": "subjonctif برای nous پایانه‌ی -ions دارد (مثل imparfait): que nous partions."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut que vous ___ ce document aujourd'hui.",
+          "answer": "remplissiez",
+          "options": [
+            "remplissez",
+            "remplirez",
+            "remplir",
+            "remplissiez"
+          ],
+          "fa": "باید این مدرک را امروز پر کنید.",
+          "why": "ils remplissent → que vous remplissiez (پایانه‌ی -iez)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut que les locataires ___ les poubelles le mardi.",
+          "answer": "sortent",
+          "options": [
+            "sortent",
+            "sortir",
+            "sortiront",
+            "sortis"
+          ],
+          "fa": "مستأجرها باید سه‌شنبه‌ها سطل‌های زباله را بیرون بگذارند.",
+          "why": "subjonctif برای ils همان شکل زمان حال است: qu'ils sortent."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut ___ une pièce d'identité pour entrer.",
+          "answer": "présenter",
+          "options": [
+            "présente",
+            "présenter",
+            "présentiez",
+            "présentes"
+          ],
+          "fa": "برای ورود باید مدرک شناسایی نشان داد.",
+          "why": "این‌جا que و فاعل مشخص نداریم، پس بعد از il faut مصدر می‌آید."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Il faut que je mets ma ceinture.",
+            "Il faut que je mette ma ceinture.",
+            "Il faut que je mettre ma ceinture."
+          ],
+          "answer": 1,
+          "why": "ils mettent → que je mette. در subjonctif حرف t شنیده می‌شود."
+        },
+        {
+          "type": "choice",
+          "q": "«باید ساعت هشت بیایی» به فرانسه:",
+          "options": [
+            "Il faut que tu viens à huit heures.",
+            "Il faut que tu viendras à huit heures.",
+            "Il faut que tu viennes à huit heures."
+          ],
+          "answer": 2,
+          "why": "ils viennent → que tu viennes؛ فارسی هم این‌جا التزامی می‌آورد (بیایی)."
+        },
+        {
+          "type": "order",
+          "fr": "Il faut que je parte maintenant.",
+          "fa": "باید همین حالا بروم."
+        },
+        {
+          "type": "order",
+          "fr": "Il faut que vous lisiez les consignes.",
+          "fa": "باید دستورالعمل‌ها را بخوانید."
+        }
       ]
     },
     {
-      "title": {"fr": "Vouloir que + subjonctif et les subjonctifs irréguliers", "fa": "vouloir que و فعل‌های بی‌قاعده در subjonctif"},
-      "explain": "وقتی **من** می‌خواهم که **خودم** کاری بکنم، مصدر می‌آید: Je veux partir. اما وقتی می‌خواهم **کس دیگری** کاری بکند، **que + subjonctif** لازم است: Je veux **que tu partes** (می‌خواهم بروی).\n\nانگلیسی می‌گوید I want you to go، ولی ترجمه‌ی کلمه‌به‌کلمه‌ی آن در فرانسه غلط است. این‌جا فارسی کمکت می‌کند: «می‌خواهم که **بروی**».\n\nهمین ساختار بعد از همه‌ی فعل‌های خواستن و آرزو می‌آید: **vouloir que, aimer que (j'aimerais que), souhaiter que, exiger que**.\n\nچند فعل پرکاربرد ریشه‌ی بی‌قاعده دارند و باید حفظ شوند:\nêtre → que je **sois** / avoir → que j'**aie** / aller → que j'**aille** / faire → que je **fasse** / pouvoir → que je **puisse** / savoir → que je **sache**.",
+      "title": {
+        "fr": "Vouloir que + subjonctif et les subjonctifs irréguliers",
+        "fa": "vouloir que و فعل‌های بی‌قاعده در subjonctif"
+      },
+      "explain": "**خواستن برای خود یا برای دیگری**\nوقتی **خودم** می‌خواهم کاری بکنم، فاعل هر دو فعل یکی است و مصدر می‌آید: Je veux partir. Elle veut **partir** au Canada. اما وقتی می‌خواهم **کس دیگری** کاری بکند، فاعل‌ها فرق دارند و **que + subjonctif** لازم است: Je veux **que tu partes** (می‌خواهم تو بروی). همین ساختار بعد از همه‌ی فعل‌های خواستن، الزام و آرزو می‌آید: **vouloir que**، **aimer que** (بیشتر به شکل j'aimerais que)، **souhaiter que** (آرزو داشتن، امیدوار بودن) و **exiger que** (الزام کردن). در TEF با این فعل‌ها درخواست و انتظارت را مؤدبانه بیان می‌کنی.\n\n**ترجمه‌ی انگلیسی را کنار بگذار**\nانگلیسی می‌گوید I want you to come، ولی ترجمه‌ی کلمه‌به‌کلمه‌اش («Je te veux venir») در فرانسه غلط است. این‌جا فارسی بهترین راهنمای توست: «می‌خواهم **که** تو **بیایی**» → Je veux **que** tu **viennes**. فعل التزامی فارسی تقریباً همیشه با subjonctif فرانسه جور است. زمان حال و آینده بعد از vouloir que نمی‌آیند: «Mes parents veulent que je suis médecin» غلط است؛ درستش que je **sois** médecin است. اگر فاعل یکی است، que نگذار: «Je veux que je parte» غلط است؛ بگو Je veux partir.\n\n**subjonctifهای بی‌قاعده**\nچند فعل بسیار پرکاربرد از قاعده‌ی ils پیروی نمی‌کنند و باید حفظ شوند:\n**être**: que je sois، tu sois، il soit، nous soyons، vous soyez، ils soient\n**avoir**: que j'aie، tu aies، il ait، nous ayons، vous ayez، ils aient\n**aller**: que j'aille، tu ailles، il aille، nous allions، vous alliez، ils aillent\n**faire**: que je fasse، nous fassions، vous fassiez\n**pouvoir**: que je puisse، nous puissions، vous **puissiez**\n**savoir**: que je sache، nous sachions، vous **sachiez**\n\n**نکته‌های تلفظ و نوشتن**\naie، aies، ait و aient هر چهار مثل ai خوانده می‌شوند؛ پس فقط از روی فاعل می‌فهمی کدام را بنویسی. جلوی حرف صدادار، que به **qu'** تبدیل می‌شود: qu'il aille، qu'elle soit، qu'ils aient. در nous و vous شکل subjonctif را با زمان حال قاطی نکن: que nous ayons (نه avons)، que vous soyez (نه êtes)، que vous fassiez (نه faites)، que vous puissiez (نه pouvez). فعل aller در nous و vous مثل imparfait است: que nous allions، que vous alliez.",
       "table": [
-        ["être", "que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient", "باشم"],
-        ["avoir", "que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient", "داشته باشم"],
-        ["aller", "que j'aille, que nous allions, qu'ils aillent", "بروم"],
-        ["faire", "que je fasse, que nous fassions", "بکنم"],
-        ["pouvoir", "que je puisse, que nous puissions", "بتوانم"],
-        ["savoir", "que je sache, que nous sachions", "بدانم"]
+        [
+          "être",
+          "que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient",
+          "باشم"
+        ],
+        [
+          "avoir",
+          "que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient",
+          "داشته باشم"
+        ],
+        [
+          "aller",
+          "que j'aille, que tu ailles, qu'il aille, que nous allions, que vous alliez, qu'ils aillent",
+          "بروم"
+        ],
+        [
+          "faire",
+          "que je fasse, que tu fasses, qu'il fasse, que nous fassions, que vous fassiez, qu'ils fassent",
+          "بکنم"
+        ],
+        [
+          "pouvoir",
+          "que je puisse, que tu puisses, qu'il puisse, que nous puissions, que vous puissiez, qu'ils puissent",
+          "بتوانم"
+        ],
+        [
+          "savoir",
+          "que je sache, que tu saches, qu'il sache, que nous sachions, que vous sachiez, qu'ils sachent",
+          "بدانم"
+        ],
+        [
+          "یک فاعل: vouloir + مصدر",
+          "Elle veut partir.",
+          "می‌خواهد برود."
+        ],
+        [
+          "دو فاعل: vouloir que + subjonctif",
+          "Je veux que tu partes.",
+          "می‌خواهم (تو) بروی."
+        ]
       ],
       "examples": [
-        {"fr": "Je veux que tu sois prudent sur la route.", "fa": "می‌خواهم در جاده مراقب باشی."},
-        {"fr": "Mon patron veut que je fasse des heures supplémentaires.", "fa": "رئیسم می‌خواهد اضافه‌کاری کنم."},
-        {"fr": "Nous aimerions que vous veniez à la réunion.", "fa": "دوست داریم شما به جلسه بیایید."},
-        {"fr": "Voulez-vous que j'aille chercher le formulaire ?", "fa": "می‌خواهید بروم فرم را بیاورم؟"}
+        {
+          "fr": "Je veux que tu sois prudent sur la route.",
+          "fa": "می‌خواهم در جاده مراقب باشی."
+        },
+        {
+          "fr": "Mon patron veut que je fasse des heures supplémentaires.",
+          "fa": "رئیسم می‌خواهد اضافه‌کاری کنم."
+        },
+        {
+          "fr": "Nous aimerions que vous veniez à la réunion.",
+          "fa": "دوست داریم شما به جلسه بیایید."
+        },
+        {
+          "fr": "Voulez-vous que j'aille chercher le formulaire ?",
+          "fa": "می‌خواهید بروم فرم را بیاورم؟"
+        },
+        {
+          "fr": "Le règlement exige que tous les passagers aient un billet.",
+          "fa": "مقررات الزام می‌کند که همه‌ی مسافران بلیت داشته باشند."
+        },
+        {
+          "fr": "Je souhaite que vous puissiez voter aux prochaines élections.",
+          "fa": "امیدوارم بتوانید در انتخابات بعدی رأی بدهید."
+        },
+        {
+          "fr": "Je voudrais que vous sachiez une chose : nous respectons la loi.",
+          "fa": "می‌خواهم یک چیز را بدانید: ما قانون را رعایت می‌کنیم."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je te veux venir.",
+          "right": "Je veux que tu viennes.",
+          "why": "وقتی فاعل‌ها فرق دارند، vouloir que + subjonctif لازم است؛ ساختار انگلیسی را ترجمه نکن."
+        },
+        {
+          "wrong": "Mes parents veulent que je suis heureux.",
+          "right": "Mes parents veulent que je sois heureux.",
+          "why": "بعد از vouloir que، subjonctif می‌آید و être بی‌قاعده است: que je sois."
+        },
+        {
+          "wrong": "Je veux que je parte tôt.",
+          "right": "Je veux partir tôt.",
+          "why": "وقتی فاعل هر دو فعل یکی است، مصدر می‌آید، نه que + subjonctif."
+        },
+        {
+          "wrong": "Je souhaite que vous pouvez venir.",
+          "right": "Je souhaite que vous puissiez venir.",
+          "why": "souhaiter que هم subjonctif می‌خواهد و pouvoir بی‌قاعده است: que vous puissiez."
+        }
       ],
       "drills": [
-        {"type": "cloze", "fr": "Je veux que tu ___ à l'heure demain.", "answer": "sois", "options": ["es", "seras", "sois", "être"], "fa": "می‌خواهم فردا سر وقت باشی.", "why": "بعد از vouloir que، subjonctif می‌آید؛ être بی‌قاعده است: que tu sois."},
-        {"type": "cloze", "fr": "Le propriétaire veut que nous ___ une assurance.", "answer": "ayons", "options": ["avons", "aurons", "avoir", "ayons"], "fa": "صاحب‌خانه می‌خواهد که ما بیمه داشته باشیم.", "why": "subjonctifِ avoir برای nous می‌شود que nous ayons."},
-        {"type": "cloze", "fr": "Voulez-vous que je ___ le ménage ce soir ?", "answer": "fasse", "options": ["fasse", "fais", "ferai", "faire"], "fa": "می‌خواهید امشب من خانه را تمیز کنم؟", "why": "faire در subjonctif ریشه‌ی fass- دارد: que je fasse."},
-        {"type": "cloze", "fr": "Ma mère veut que mon frère ___ chez le médecin.", "answer": "aille", "options": ["va", "aille", "ira", "aller"], "fa": "مادرم می‌خواهد برادرم پیش دکتر برود.", "why": "aller در subjonctif بی‌قاعده است: qu'il aille."},
-        {"type": "cloze", "fr": "Je souhaite que vous ___ venir à la réunion.", "answer": "puissiez", "options": ["pouvez", "pourrez", "puissiez", "pouvoir"], "fa": "امیدوارم بتوانید به جلسه بیایید.", "why": "souhaiter que هم subjonctif می‌خواهد؛ pouvoir → que vous puissiez."},
-        {"type": "cloze", "fr": "Elle veut ___ au Canada pour étudier.", "answer": "partir", "options": ["parte", "partes", "partent", "partir"], "fa": "او می‌خواهد برای تحصیل به کانادا برود.", "why": "فاعل هر دو فعل یکی است (elle)، پس مصدر می‌آید، نه que + subjonctif."},
-        {"type": "cloze", "fr": "Je veux que vous ___ la vérité.", "answer": "sachiez", "options": ["sachiez", "savez", "saurez", "savoir"], "fa": "می‌خواهم حقیقت را بدانید.", "why": "savoir در subjonctif ریشه‌ی sach- دارد: que vous sachiez."},
-        {"type": "choice", "q": "«می‌خواهم (تو) بیایی» به فرانسه:", "options": ["Je veux que tu viennes.", "Je te veux venir.", "Je veux que tu viens."], "answer": 0, "why": "وقتی فاعل دو فعل فرق دارد: vouloir que + subjonctif (que tu viennes)."},
-        {"type": "choice", "q": "کدام جمله درست است؟", "options": ["Mes parents veulent que je suis médecin.", "Mes parents veulent que je sois médecin.", "Mes parents veulent que je serai médecin."], "answer": 1, "why": "بعد از veulent que، subjonctifِ être می‌آید: que je sois."},
-        {"type": "order", "fr": "Voulez-vous que je fasse une copie ?", "fa": "می‌خواهید یک کپی بگیرم؟"}
+        {
+          "type": "cloze",
+          "fr": "Je veux que tu ___ à l'heure demain.",
+          "answer": "sois",
+          "options": [
+            "es",
+            "seras",
+            "sois",
+            "être"
+          ],
+          "fa": "می‌خواهم فردا سر وقت باشی.",
+          "why": "بعد از vouloir que، subjonctif می‌آید؛ être بی‌قاعده است: que tu sois."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le propriétaire veut que nous ___ une assurance.",
+          "answer": "ayons",
+          "options": [
+            "avons",
+            "aurons",
+            "avoir",
+            "ayons"
+          ],
+          "fa": "صاحب‌خانه می‌خواهد که ما بیمه داشته باشیم.",
+          "why": "subjonctifِ avoir برای nous می‌شود que nous ayons."
+        },
+        {
+          "type": "cloze",
+          "fr": "Voulez-vous que je ___ le ménage ce soir ?",
+          "answer": "fasse",
+          "options": [
+            "fasse",
+            "fais",
+            "ferai",
+            "faire"
+          ],
+          "fa": "می‌خواهید امشب من خانه را تمیز کنم؟",
+          "why": "faire در subjonctif ریشه‌ی fass- دارد: que je fasse."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ma mère veut que mon frère ___ chez le médecin.",
+          "answer": "aille",
+          "options": [
+            "va",
+            "aille",
+            "ira",
+            "aller"
+          ],
+          "fa": "مادرم می‌خواهد برادرم پیش دکتر برود.",
+          "why": "aller در subjonctif بی‌قاعده است: qu'il aille."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je souhaite que vous ___ venir à la réunion.",
+          "answer": "puissiez",
+          "options": [
+            "pouvez",
+            "pourrez",
+            "puissiez",
+            "pouvoir"
+          ],
+          "fa": "امیدوارم بتوانید به جلسه بیایید.",
+          "why": "souhaiter que هم subjonctif می‌خواهد؛ pouvoir → que vous puissiez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle veut ___ au Canada pour étudier.",
+          "answer": "partir",
+          "options": [
+            "parte",
+            "partes",
+            "partent",
+            "partir"
+          ],
+          "fa": "او می‌خواهد برای تحصیل به کانادا برود.",
+          "why": "فاعل هر دو فعل یکی است (elle)، پس مصدر می‌آید، نه que + subjonctif."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je veux que vous ___ la vérité.",
+          "answer": "sachiez",
+          "options": [
+            "sachiez",
+            "savez",
+            "saurez",
+            "savoir"
+          ],
+          "fa": "می‌خواهم حقیقت را بدانید.",
+          "why": "savoir در subjonctif ریشه‌ی sach- دارد: que vous sachiez."
+        },
+        {
+          "type": "choice",
+          "q": "«می‌خواهم (تو) بیایی» به فرانسه:",
+          "options": [
+            "Je veux que tu viennes.",
+            "Je te veux venir.",
+            "Je veux que tu viens."
+          ],
+          "answer": 0,
+          "why": "وقتی فاعل دو فعل فرق دارد: vouloir que + subjonctif (que tu viennes)."
+        },
+        {
+          "type": "choice",
+          "q": "کدام جمله درست است؟",
+          "options": [
+            "Mes parents veulent que je suis médecin.",
+            "Mes parents veulent que je sois médecin.",
+            "Mes parents veulent que je serai médecin."
+          ],
+          "answer": 1,
+          "why": "بعد از veulent que، subjonctifِ être می‌آید: que je sois."
+        },
+        {
+          "type": "order",
+          "fr": "Voulez-vous que je fasse une copie ?",
+          "fa": "می‌خواهید یک کپی بگیرم؟"
+        }
       ]
     }
   ],
   "dialogue": {
-    "title": {"fr": "Les règles de l'immeuble", "fa": "قانون‌های ساختمان"},
+    "title": {
+      "fr": "Les règles de l'immeuble",
+      "fa": "قانون‌های ساختمان"
+    },
     "context": "کیان تازه آپارتمانی در مونترآل اجاره کرده است. صاحب‌خانه، خانم لاووآ، کلیدها را به او می‌دهد و قانون‌های ساختمان را توضیح می‌دهد.",
     "lines": [
-      {"s": "A", "name": "Madame Lavoie", "fr": "Bonjour Kian, voici vos clés. Avant de partir, il faut que je vous explique quelques règles de l'immeuble.", "fa": "سلام کیان، این هم کلیدهایتان. قبل از اینکه بروم، باید چند قانون ساختمان را برایتان توضیح بدهم."},
-      {"s": "B", "name": "Kian", "fr": "Bien sûr, madame Lavoie. Je vous écoute.", "fa": "حتماً خانم لاووآ. گوش می‌کنم."},
-      {"s": "A", "name": "Madame Lavoie", "fr": "D'abord, le bruit. Il est interdit de faire du bruit après vingt-trois heures. Je veux que tous les locataires puissent dormir tranquilles.", "fa": "اول، سروصدا. بعد از ساعت یازده شب سروصدا ممنوع است. می‌خواهم همه‌ی مستأجرها بتوانند راحت بخوابند."},
-      {"s": "B", "name": "Kian", "fr": "Pas de problème. Et pour les poubelles ?", "fa": "مشکلی نیست. و زباله‌ها چطور؟"},
-      {"s": "A", "name": "Madame Lavoie", "fr": "Il faut que vous sortiez les ordures le lundi soir et le recyclage le jeudi soir. Pas avant, parce que la ville donne des amendes.", "fa": "باید زباله را دوشنبه شب‌ها و بازیافت را پنجشنبه شب‌ها بیرون بگذارید. زودتر نه، چون شهرداری جریمه می‌کند."},
-      {"s": "B", "name": "Kian", "fr": "D'accord. Est-ce que j'ai le droit de garer ma voiture dans la cour ?", "fa": "باشد. اجازه دارم ماشینم را در حیاط پارک کنم؟"},
-      {"s": "A", "name": "Madame Lavoie", "fr": "Non, la cour est réservée aux vélos. Pour le stationnement dans la rue, il faut que vous demandiez une vignette à la ville.", "fa": "نه، حیاط مخصوص دوچرخه‌هاست. برای پارک در خیابان باید از شهرداری برچسب پارک بگیرید."},
-      {"s": "B", "name": "Kian", "fr": "Je vois. Autre chose : ma sœur veut que je garde son chat pendant ses vacances. C'est permis ?", "fa": "متوجه شدم. یک چیز دیگر: خواهرم می‌خواهد در تعطیلاتش گربه‌اش را نگه دارم. مجاز است؟"},
-      {"s": "A", "name": "Madame Lavoie", "fr": "Normalement, les animaux ne sont pas autorisés. Mais pour deux semaines, je veux bien faire une exception. Il faut seulement que vous me préveniez avant.", "fa": "معمولاً حیوانات مجاز نیستند. ولی برای دو هفته حاضرم استثنا قائل شوم. فقط باید از قبل به من خبر بدهید."},
-      {"s": "B", "name": "Kian", "fr": "Merci, c'est gentil. Une dernière question : est-ce que je peux repeindre la chambre ?", "fa": "ممنون، لطف دارید. یک سؤال آخر: می‌توانم اتاق خواب را دوباره رنگ کنم؟"},
-      {"s": "A", "name": "Madame Lavoie", "fr": "Oui, mais je veux que vous choisissiez une couleur claire. Pas de rouge ni de noir, s'il vous plaît !", "fa": "بله، ولی می‌خواهم رنگ روشن انتخاب کنید. لطفاً نه قرمز و نه سیاه!"},
-      {"s": "B", "name": "Kian", "fr": "Promis. Je vais lire le règlement ce soir pour ne rien oublier.", "fa": "قول می‌دهم. امشب آیین‌نامه را می‌خوانم تا چیزی را فراموش نکنم."}
+      {
+        "s": "A",
+        "name": "Madame Lavoie",
+        "fr": "Bonjour Kian, voici vos clés. Avant de partir, il faut que je vous explique quelques règles de l'immeuble.",
+        "fa": "سلام کیان، این هم کلیدهایتان. قبل از اینکه بروم، باید چند قانون ساختمان را برایتان توضیح بدهم."
+      },
+      {
+        "s": "B",
+        "name": "Kian",
+        "fr": "Bien sûr, madame Lavoie. Je vous écoute.",
+        "fa": "حتماً خانم لاووآ. گوش می‌کنم."
+      },
+      {
+        "s": "A",
+        "name": "Madame Lavoie",
+        "fr": "D'abord, le bruit. Il est interdit de faire du bruit après vingt-trois heures. Je veux que tous les locataires puissent dormir tranquilles.",
+        "fa": "اول، سروصدا. بعد از ساعت یازده شب سروصدا ممنوع است. می‌خواهم همه‌ی مستأجرها بتوانند راحت بخوابند."
+      },
+      {
+        "s": "B",
+        "name": "Kian",
+        "fr": "Pas de problème. Et pour les poubelles ?",
+        "fa": "مشکلی نیست. و زباله‌ها چطور؟"
+      },
+      {
+        "s": "A",
+        "name": "Madame Lavoie",
+        "fr": "Il faut que vous sortiez les ordures le lundi soir et le recyclage le jeudi soir. Pas avant, parce que la ville donne des amendes.",
+        "fa": "باید زباله را دوشنبه شب‌ها و بازیافت را پنجشنبه شب‌ها بیرون بگذارید. زودتر نه، چون شهرداری جریمه می‌کند."
+      },
+      {
+        "s": "B",
+        "name": "Kian",
+        "fr": "D'accord. Est-ce que j'ai le droit de garer ma voiture dans la cour ?",
+        "fa": "باشد. اجازه دارم ماشینم را در حیاط پارک کنم؟"
+      },
+      {
+        "s": "A",
+        "name": "Madame Lavoie",
+        "fr": "Non, la cour est réservée aux vélos. Pour le stationnement dans la rue, il faut que vous demandiez une vignette à la ville.",
+        "fa": "نه، حیاط مخصوص دوچرخه‌هاست. برای پارک در خیابان باید از شهرداری برچسب پارک بگیرید."
+      },
+      {
+        "s": "B",
+        "name": "Kian",
+        "fr": "Je vois. Autre chose : ma sœur veut que je garde son chat pendant ses vacances. C'est permis ?",
+        "fa": "متوجه شدم. یک چیز دیگر: خواهرم می‌خواهد در تعطیلاتش گربه‌اش را نگه دارم. مجاز است؟"
+      },
+      {
+        "s": "A",
+        "name": "Madame Lavoie",
+        "fr": "Normalement, les animaux ne sont pas autorisés. Mais pour deux semaines, je veux bien faire une exception. Il faut seulement que vous me préveniez avant.",
+        "fa": "معمولاً حیوانات مجاز نیستند. ولی برای دو هفته حاضرم استثنا قائل شوم. فقط باید از قبل به من خبر بدهید."
+      },
+      {
+        "s": "B",
+        "name": "Kian",
+        "fr": "Merci, c'est gentil. Une dernière question : est-ce que je peux repeindre la chambre ?",
+        "fa": "ممنون، لطف دارید. یک سؤال آخر: می‌توانم اتاق خواب را دوباره رنگ کنم؟"
+      },
+      {
+        "s": "A",
+        "name": "Madame Lavoie",
+        "fr": "Oui, mais je veux que vous choisissiez une couleur claire. Pas de rouge ni de noir, s'il vous plaît !",
+        "fa": "بله، ولی می‌خواهم رنگ روشن انتخاب کنید. لطفاً نه قرمز و نه سیاه!"
+      },
+      {
+        "s": "B",
+        "name": "Kian",
+        "fr": "Promis. Je vais lire le règlement ce soir pour ne rien oublier.",
+        "fa": "قول می‌دهم. امشب آیین‌نامه را می‌خوانم تا چیزی را فراموش نکنم."
+      }
     ],
     "questions": [
-      {"q": "Qui sont les deux personnes ?", "options": ["Deux voisins", "Une propriétaire et son nouveau locataire", "Une policière et un automobiliste", "Deux colocataires"], "answer": 1, "why": "خانم لاووآ کلیدها را می‌دهد («voici vos clés») و قانون‌های ساختمانش را برای مستأجر تازه توضیح می‌دهد."},
-      {"q": "Quand faut-il sortir le recyclage ?", "options": ["Le lundi soir", "Le mardi matin", "Tous les soirs", "Le jeudi soir"], "answer": 3, "why": "«les ordures le lundi soir et le recyclage le jeudi soir»: دوشنبه برای زباله است، پنجشنبه برای بازیافت."},
-      {"q": "Où Kian peut-il garer sa voiture ?", "options": ["Dans la rue, avec une vignette", "Dans la cour de l'immeuble", "Dans le garage de madame Lavoie", "Devant l'entrée de l'immeuble"], "answer": 0, "why": "حیاط «est réservée aux vélos»؛ برای خیابان «il faut que vous demandiez une vignette à la ville»."},
-      {"q": "Que décide madame Lavoie au sujet du chat ?", "options": ["Elle refuse, parce que les animaux sont interdits.", "Elle accepte si Kian paie un supplément.", "Elle accepte pour une courte période, si Kian la prévient.", "Elle demande à voir le chat d'abord."], "answer": 2, "why": "استثنا قائل می‌شود، ولی با یک شرط: «pour deux semaines, je veux bien faire une exception. Il faut seulement que vous me préveniez avant»."},
-      {"q": "Que peut-on dire de madame Lavoie ?", "options": ["Elle ne s'intéresse pas à son immeuble.", "Elle est stricte, mais elle sait être souple.", "Elle veut que Kian déménage rapidement.", "Elle est en conflit avec la ville."], "answer": 1, "why": "استنباط: قانون‌ها را دقیق و جدی توضیح می‌دهد، ولی برای گربه استثنا قائل می‌شود و رنگ کردن اتاق را هم با یک شرط می‌پذیرد."}
+      {
+        "q": "Qui sont les deux personnes ?",
+        "options": [
+          "Deux voisins",
+          "Une propriétaire et son nouveau locataire",
+          "Une policière et un automobiliste",
+          "Deux colocataires"
+        ],
+        "answer": 1,
+        "why": "خانم لاووآ کلیدها را می‌دهد («voici vos clés») و قانون‌های ساختمانش را برای مستأجر تازه توضیح می‌دهد."
+      },
+      {
+        "q": "Quand faut-il sortir le recyclage ?",
+        "options": [
+          "Le lundi soir",
+          "Le mardi matin",
+          "Tous les soirs",
+          "Le jeudi soir"
+        ],
+        "answer": 3,
+        "why": "«les ordures le lundi soir et le recyclage le jeudi soir»: دوشنبه برای زباله است، پنجشنبه برای بازیافت."
+      },
+      {
+        "q": "Où Kian peut-il garer sa voiture ?",
+        "options": [
+          "Dans la rue, avec une vignette",
+          "Dans la cour de l'immeuble",
+          "Dans le garage de madame Lavoie",
+          "Devant l'entrée de l'immeuble"
+        ],
+        "answer": 0,
+        "why": "حیاط «est réservée aux vélos»؛ برای خیابان «il faut que vous demandiez une vignette à la ville»."
+      },
+      {
+        "q": "Que décide madame Lavoie au sujet du chat ?",
+        "options": [
+          "Elle refuse, parce que les animaux sont interdits.",
+          "Elle accepte si Kian paie un supplément.",
+          "Elle accepte pour une courte période, si Kian la prévient.",
+          "Elle demande à voir le chat d'abord."
+        ],
+        "answer": 2,
+        "why": "استثنا قائل می‌شود، ولی با یک شرط: «pour deux semaines, je veux bien faire une exception. Il faut seulement que vous me préveniez avant»."
+      },
+      {
+        "q": "Que peut-on dire de madame Lavoie ?",
+        "options": [
+          "Elle ne s'intéresse pas à son immeuble.",
+          "Elle est stricte, mais elle sait être souple.",
+          "Elle veut que Kian déménage rapidement.",
+          "Elle est en conflit avec la ville."
+        ],
+        "answer": 1,
+        "why": "استنباط: قانون‌ها را دقیق و جدی توضیح می‌دهد، ولی برای گربه استثنا قائل می‌شود و رنگ کردن اتاق را هم با یک شرط می‌پذیرد."
+      }
     ]
   },
   "reading": {
-    "title": {"fr": "Avis aux résidents : stationnement en hiver", "fa": "اطلاعیه برای ساکنان: پارک خودرو در زمستان"},
+    "title": {
+      "fr": "Avis aux résidents : stationnement en hiver",
+      "fa": "اطلاعیه برای ساکنان: پارک خودرو در زمستان"
+    },
     "kind": "avis",
     "fr": "VILLE DE BEAURIVAGE\nAVIS AUX RÉSIDENTS : STATIONNEMENT EN HIVER\n\nChers résidents,\n\nL'hiver arrive, et nos équipes devront bientôt déneiger les rues.\n\nDu 1er décembre au 1er avril, le stationnement dans la rue est interdit entre minuit et sept heures quand une opération de déneigement est annoncée. Il faut donc que vous consultiez le site de la Ville chaque soir avant de garer votre véhicule. Si votre voiture gêne le passage des camions, elle sera remorquée et vous devrez payer une amende.\n\nLes résidents sans stationnement privé peuvent utiliser gratuitement les stationnements des parcs et des écoles pendant la nuit. Les véhicules doivent être déplacés avant sept heures.\n\nIl faut aussi que chaque propriétaire enlève la neige devant son entrée dans les vingt-quatre heures qui suivent une tempête : les piétons ont le droit de circuler sans danger. Il est interdit de pousser la neige dans la rue.\n\nNous voulons que nos rues soient sûres pour tous et nous souhaitons que cet hiver se passe bien. Merci de votre collaboration.\n\nLe Service des travaux publics",
     "fa": "شهرداری بوریواژ\nاطلاعیه برای ساکنان: پارک خودرو در زمستان\n\nساکنان گرامی،\n\nزمستان در راه است و گروه‌های ما به‌زودی باید خیابان‌ها را برف‌روبی کنند.\n\nاز اول دسامبر تا اول آوریل، هر وقت عملیات برف‌روبی اعلام شود، پارک کردن در خیابان از نیمه‌شب تا ساعت هفت صبح ممنوع است. بنابراین باید هر شب قبل از پارک کردن خودرو، سایت شهرداری را نگاه کنید. اگر ماشین شما مانع عبور کامیون‌ها شود، با جرثقیل برده می‌شود و باید جریمه بپردازید.\n\nساکنانی که پارکینگ خصوصی ندارند می‌توانند شب‌ها رایگان از پارکینگ پارک‌ها و مدرسه‌ها استفاده کنند. خودروها باید قبل از ساعت هفت جابه‌جا شوند.\n\nهمچنین هر مالک باید ظرف بیست‌وچهار ساعت پس از کولاک، برفِ جلوی ورودی خانه‌اش را پاک کند: عابران حق دارند بدون خطر رفت‌وآمد کنند. ریختن برف به داخل خیابان ممنوع است.\n\nما می‌خواهیم خیابان‌هایمان برای همه ایمن باشد و آرزو می‌کنیم این زمستان به‌خوبی بگذرد. از همکاری شما سپاسگزاریم.\n\nاداره‌ی خدمات شهری",
     "questions": [
-      {"q": "À qui s'adresse ce document ?", "options": ["Aux employés de la Ville", "Aux touristes", "Aux habitants de la ville", "Aux chauffeurs de camion"], "answer": 2, "why": "عنوان و شروع متن روشن است: «AVIS AUX RÉSIDENTS» و «Chers résidents»."},
-      {"q": "Quand est-il interdit de stationner dans la rue la nuit ?", "options": ["Toutes les nuits d'hiver", "Quand un déneigement est annoncé", "Seulement pendant les tempêtes", "Du 1er avril au 1er décembre"], "answer": 1, "why": "ممنوعیت فقط «quand une opération de déneigement est annoncée» اجرا می‌شود، نه هر شب."},
-      {"q": "Que se passe-t-il si une voiture gêne les camions ?", "options": ["Elle est déplacée gratuitement dans un parc.", "Le propriétaire reçoit un simple avertissement.", "Les camions ne déneigent pas la rue.", "Elle est remorquée et le propriétaire paie une amende."], "answer": 3, "why": "در متن آمده: «elle sera remorquée et vous devrez payer une amende» (با جرثقیل برده می‌شود و جریمه دارد)."},
-      {"q": "Mardi soir, la Ville n'annonce pas de déneigement. Que peut faire un résident ?", "options": ["Il peut laisser sa voiture dans la rue toute la nuit.", "Il doit quand même utiliser le stationnement d'une école.", "Il doit déplacer sa voiture avant minuit.", "Il doit demander une autorisation à la Ville."], "answer": 0, "why": "استنباط: پارک شبانه فقط وقتی ممنوع است که برف‌روبی اعلام شده باشد؛ پس شبی که اعلامی نیست، پارک در خیابان آزاد است."},
-      {"q": "Quel est le but principal de cet avis ?", "options": ["Annoncer une augmentation des amendes", "Présenter le nouveau site de la Ville", "Expliquer les règles d'hiver et demander la collaboration des résidents", "S'excuser pour le bruit des camions"], "answer": 2, "why": "متن قانون‌های پارک و برف‌روبی را توضیح می‌دهد و با «Merci de votre collaboration» تمام می‌شود؛ هدفش این است که ساکنان همکاری کنند."}
+      {
+        "q": "À qui s'adresse ce document ?",
+        "options": [
+          "Aux employés de la Ville",
+          "Aux touristes",
+          "Aux habitants de la ville",
+          "Aux chauffeurs de camion"
+        ],
+        "answer": 2,
+        "why": "عنوان و شروع متن روشن است: «AVIS AUX RÉSIDENTS» و «Chers résidents»."
+      },
+      {
+        "q": "Quand est-il interdit de stationner dans la rue la nuit ?",
+        "options": [
+          "Toutes les nuits d'hiver",
+          "Quand un déneigement est annoncé",
+          "Seulement pendant les tempêtes",
+          "Du 1er avril au 1er décembre"
+        ],
+        "answer": 1,
+        "why": "ممنوعیت فقط «quand une opération de déneigement est annoncée» اجرا می‌شود، نه هر شب."
+      },
+      {
+        "q": "Que se passe-t-il si une voiture gêne les camions ?",
+        "options": [
+          "Elle est déplacée gratuitement dans un parc.",
+          "Le propriétaire reçoit un simple avertissement.",
+          "Les camions ne déneigent pas la rue.",
+          "Elle est remorquée et le propriétaire paie une amende."
+        ],
+        "answer": 3,
+        "why": "در متن آمده: «elle sera remorquée et vous devrez payer une amende» (با جرثقیل برده می‌شود و جریمه دارد)."
+      },
+      {
+        "q": "Mardi soir, la Ville n'annonce pas de déneigement. Que peut faire un résident ?",
+        "options": [
+          "Il peut laisser sa voiture dans la rue toute la nuit.",
+          "Il doit quand même utiliser le stationnement d'une école.",
+          "Il doit déplacer sa voiture avant minuit.",
+          "Il doit demander une autorisation à la Ville."
+        ],
+        "answer": 0,
+        "why": "استنباط: پارک شبانه فقط وقتی ممنوع است که برف‌روبی اعلام شده باشد؛ پس شبی که اعلامی نیست، پارک در خیابان آزاد است."
+      },
+      {
+        "q": "Quel est le but principal de cet avis ?",
+        "options": [
+          "Annoncer une augmentation des amendes",
+          "Présenter le nouveau site de la Ville",
+          "Expliquer les règles d'hiver et demander la collaboration des résidents",
+          "S'excuser pour le bruit des camions"
+        ],
+        "answer": 2,
+        "why": "متن قانون‌های پارک و برف‌روبی را توضیح می‌دهد و با «Merci de votre collaboration» تمام می‌شود؛ هدفش این است که ساکنان همکاری کنند."
+      }
     ]
   },
   "pron": {
     "title": "شنیدن subjonctif: prend / prenne، vient / vienne",
     "explain": "در خیلی از فعل‌ها تفاوت indicatif و subjonctif فقط با **یک صامتِ آخر** شنیده می‌شود.\n\nدر il prend و il vient حرف آخر خوانده نمی‌شود و واکه **خیشومی** است (بدون صدای n). در qu'il prenne و qu'il vienne واکه دیگر خیشومی نیست و **n واضح** شنیده می‌شود: «پرِن»، «ویِن».\n\nهمین‌طور: il part / qu'il parte (صدای t)، il finit / qu'il finisse (صدای s)، il met / qu'il mette (صدای t)، il dit / qu'il dise (صدای z).\n\nدام فارسی‌زبان‌ها: اگر در prend و vient یک n تلفظ کنی، دو شکل یکی می‌شوند و شنونده نمی‌فهمد کدام را گفتی. واکه‌ی خیشومی را بدون n بگو و در subjonctif صامت آخر را محکم ادا کن.",
     "examples": [
-      {"fr": "Il prend le métro. Il faut qu'il prenne le métro.", "fa": "prend: «پران» با واکه‌ی خیشومی و بدون n؛ prenne: «پرِن» با n واضح."},
-      {"fr": "Elle vient demain. Je veux qu'elle vienne demain.", "fa": "vient: «ویَن» خیشومی؛ vienne: «ویِن» با n واضح."},
-      {"fr": "Il part à midi. Il faut qu'il parte à midi.", "fa": "part: «پار»؛ parte: «پارت»، t شنیده می‌شود."},
-      {"fr": "Tu finis ton travail. Je veux que tu finisses ton travail.", "fa": "finis: «فینی»؛ finisses: «فینیس»، s شنیده می‌شود."}
+      {
+        "fr": "Il prend le métro. Il faut qu'il prenne le métro.",
+        "fa": "prend: «پران» با واکه‌ی خیشومی و بدون n؛ prenne: «پرِن» با n واضح."
+      },
+      {
+        "fr": "Elle vient demain. Je veux qu'elle vienne demain.",
+        "fa": "vient: «ویَن» خیشومی؛ vienne: «ویِن» با n واضح."
+      },
+      {
+        "fr": "Il part à midi. Il faut qu'il parte à midi.",
+        "fa": "part: «پار»؛ parte: «پارت»، t شنیده می‌شود."
+      },
+      {
+        "fr": "Tu finis ton travail. Je veux que tu finisses ton travail.",
+        "fa": "finis: «فینی»؛ finisses: «فینیس»، s شنیده می‌شود."
+      }
     ]
   },
   "writing": {
@@ -180,7 +1107,13 @@
   "speaking": {
     "prompt": "دوستت تازه به کانادا آمده و می‌خواهد رانندگی کند. با او دوستانه (با tu) حرف بزن و بگو چه کارهایی باید بکند و چه چیزهایی ممنوع است. از il faut que و je veux que استفاده کن.",
     "model": "Écoute, ici, il y a des règles importantes sur la route. D'abord, il faut que tu mettes toujours ta ceinture de sécurité, et tes passagers aussi. Ensuite, il faut que tu respectes les limites de vitesse, surtout près des écoles. Il est interdit d'utiliser ton téléphone quand tu conduis : tu peux recevoir une grosse amende. En hiver, il faut que ta voiture ait des pneus d'hiver. Et moi, je veux que tu sois très prudent quand il neige. Je veux aussi que tu m'appelles si tu as un problème, d'accord ?",
-    "hints": ["Il faut que tu ...", "Il est interdit de ...", "Tu as le droit de ...", "Je veux que tu ...", "... est obligatoire."]
+    "hints": [
+      "Il faut que tu ...",
+      "Il est interdit de ...",
+      "Tu as le droit de ...",
+      "Je veux que tu ...",
+      "... est obligatoire."
+    ]
   },
   "tefTip": "در بخش B نوشتاری و شفاهی TEF Canada باید نظر بدهی و طرف مقابل را قانع کنی. جمله‌هایی مثل «il faut que les écoles aient ...» یا «je veux que tu viennes ...» نشان می‌دهند که از جمله‌های ساده فراتر رفته‌ای. چند subjonctif پرکاربرد (soit, ait, fasse, puisse, aille, prenne, vienne) را آن‌قدر تمرین کن که بدون فکر به زبانت بیایند."
 }
