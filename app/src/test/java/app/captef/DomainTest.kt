@@ -5,6 +5,8 @@ import app.captef.data.Progress
 import app.captef.data.ProgressStore
 import app.captef.domain.*
 import app.captef.update.Updater
+import kotlinx.coroutines.runBlocking
+import okio.Path.Companion.toPath
 import org.junit.Assert.*
 import org.junit.Test
 import java.io.File
@@ -13,8 +15,8 @@ import kotlin.random.Random
 class DomainTest {
     private fun repo(): ContentRepo {
         // Unit tests run with the module directory as working directory.
-        val root = File("src/main/assets")
-        return ContentRepo { File(root, it).inputStream() }.also { it.load() }
+        val root = File("../shared/src/commonMain/composeResources/files")
+        return ContentRepo { File(root, it).readText() }.also { runBlocking { it.load() } }
     }
 
     @Test fun normalizeAndGrade() {
@@ -98,21 +100,21 @@ class DomainTest {
         assertFalse(Updater.isNewer("1.0.8", "1.0.9"))
         assertTrue(Updater.isNewer("1.1", "1.0.99"))
         val rel = Updater.parseRelease("""{"tag_name":"v1.0.7","body":"notes","assets":[{"name":"x.txt","browser_download_url":"u1"},{"name":"cap-tef-1.0.7.apk","browser_download_url":"https://e/x.apk","size":123}]}""")
-        assertEquals("1.0.7", rel!!.version); assertEquals("https://e/x.apk", rel.apkUrl); assertEquals(123L, rel.size)
+        assertEquals("1.0.7", rel!!.version); assertEquals("https://e/x.apk", rel.assetUrl); assertEquals(123L, rel.size)
         assertNull(Updater.parseRelease("""{"tag_name":"v1","assets":[]}"""))
         assertNull(Updater.parseRelease("not json"))
     }
 
     @Test fun progressStoreRoundTrip() {
         val f = File.createTempFile("progress", ".json").also { it.delete() }
-        val s = ProgressStore(f, null)
+        val s = ProgressStore(f.absolutePath.toPath(), null)
         s.update { Game.apply(it, done(), 5).first }
         s.update { it.copy(freezes = 1) } // second save creates the backup copy
-        val again = ProgressStore(f, null)
+        val again = ProgressStore(f.absolutePath.toPath(), null)
         assertEquals(s.value.xp, again.value.xp)
         assertEquals(10, again.value.cards.size)
         f.writeText("{broken")
-        assertEquals(s.value.xp, ProgressStore(f, null).value.xp) // falls back to the .bak copy
+        assertEquals(s.value.xp, ProgressStore(f.absolutePath.toPath(), null).value.xp) // falls back to the .bak copy
         assertFalse(again.importJson("nope"))
         assertTrue(again.importJson(s.exportJson()))
     }

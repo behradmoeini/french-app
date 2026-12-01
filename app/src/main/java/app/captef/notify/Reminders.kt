@@ -19,6 +19,7 @@ import androidx.work.WorkerParameters
 import app.captef.data.ProgressStore
 import app.captef.domain.Srs
 import java.io.File
+import okio.Path.Companion.toPath
 import app.captef.MainActivity
 import app.captef.R
 import app.captef.domain.Game
@@ -31,7 +32,7 @@ class ReminderWorker(context: Context, params: WorkerParameters) : CoroutineWork
     override suspend fun doWork(): Result {
         // Reads the progress file directly so that a background wake-up does not start the
         // whole app container (text-to-speech engine, HTTP client).
-        val p = ProgressStore(File(applicationContext.filesDir, "progress.json"), null).value
+        val p = ProgressStore(File(applicationContext.filesDir, "progress.json").absolutePath.toPath(), null).value
         if (!p.settings.reminders || !p.settings.onboarded) return Result.success()
         val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
         if (hour < 9 || hour >= 22) return Result.success()

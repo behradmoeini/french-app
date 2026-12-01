@@ -13,14 +13,16 @@ import java.nio.ByteOrder
 import kotlin.concurrent.thread
 
 /** Records 16 kHz mono PCM into a WAV file (the format speech models accept) and plays it back. */
-class WavRecorder {
+class WavRecorder : app.captef.Recorder {
     @Volatile private var recording = false
     private var worker: Thread? = null
     private var player: MediaPlayer? = null
 
-    val isRecording: Boolean get() = recording
+    override val isRecording: Boolean get() = recording
 
     @SuppressLint("MissingPermission")
+    override fun start(path: String, maxSeconds: Int): Boolean = start(File(path), maxSeconds)
+
     fun start(file: File, maxSeconds: Int = 120, onStopped: () -> Unit = {}): Boolean {
         if (recording) return false
         val min = AudioRecord.getMinBufferSize(RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT)
@@ -55,11 +57,13 @@ class WavRecorder {
     }
 
     /** Stops and waits until the file is written. */
-    fun stop() {
+    override fun stop() {
         recording = false
         try { worker?.join(2000) } catch (_: Exception) {}
         worker = null
     }
+
+    override fun play(path: String) = play(File(path))
 
     fun play(file: File, onDone: () -> Unit = {}) {
         stopPlayback()
@@ -76,7 +80,7 @@ class WavRecorder {
         }
     }
 
-    fun stopPlayback() {
+    override fun stopPlayback() {
         try { player?.release() } catch (_: Exception) {}
         player = null
     }

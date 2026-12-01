@@ -6,8 +6,6 @@ import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
-import app.captef.audio.NoStt
-import app.captef.audio.NoTts
 import app.captef.data.ContentRepo
 import app.captef.data.Progress
 import app.captef.data.ProgressStore
@@ -20,7 +18,8 @@ import app.captef.ui.session.SessionScreen
 import app.captef.ui.session.SessionSpec
 import app.captef.ui.theme.CapTefTheme
 import com.github.takahirom.roborazzi.captureRoboImage
-import okhttp3.OkHttpClient
+import kotlinx.coroutines.runBlocking
+import okio.Path.Companion.toPath
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -39,8 +38,9 @@ class ScreenshotTest {
 
     private fun container(progress: (AppContainer) -> Progress = { Progress() }): AppContainer {
         val dir = File(System.getProperty("java.io.tmpdir"), "captef-test-" + System.nanoTime()).apply { mkdirs() }
-        val c = AppContainer(ContentRepo { File("src/main/assets", it).inputStream() }.also { it.load() },
-            ProgressStore(File(dir, "p.json"), null), NoTts(), NoStt(), SecretStore(File(dir, "k")), OkHttpClient(), dir, "1.0.0", "o/r")
+        val content = ContentRepo { File("../shared/src/commonMain/composeResources/files", it).readText() }.also { runBlocking { it.load() } }
+        val c = AppContainer(TestPlatform(dir.absolutePath), content, ProgressStore(File(dir, "p.json").absolutePath.toPath(), null),
+            SecretStore(File(dir, "k").absolutePath.toPath()), AppContainer.httpClient())
         c.store.update { progress(c) }
         return c
     }

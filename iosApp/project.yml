@@ -1,0 +1,49 @@
+# Xcode project definition. Generate the project with:  cd iosApp && xcodegen generate
+name: CapTef
+options:
+  bundleIdPrefix: app.captef
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    MARKETING_VERSION: "0.0.0-dev"
+    CURRENT_PROJECT_VERSION: "1"
+    CAPTEF_REPO: behradmoeini/french-app
+targets:
+  CapTef:
+    type: application
+    platform: iOS
+    sources:
+      - path: iosApp
+    info:
+      path: iosApp/Info.plist
+      properties:
+        CFBundleDisplayName: Cap TEF
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CapTefRepo: $(CAPTEF_REPO)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown]
+        CADisableMinimumFrameDurationOnPhone: true
+        ITSAppUsesNonExemptEncryption: false
+        NSMicrophoneUsageDescription: برای تمرین تلفظ و گفت‌وگو، صدای تو ضبط و تحلیل می‌شود.
+        NSSpeechRecognitionUsageDescription: برای اینکه بفهمیم چه گفتی و تلفظت را بسنجیم، گفتار تو به متن تبدیل می‌شود.
+        LSApplicationQueriesSchemes: [altstore, sidestore]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.captef
+        PRODUCT_NAME: CapTef
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        ENABLE_BITCODE: NO
+        FRAMEWORK_SEARCH_PATHS: "$(inherited) $(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)"
+        OTHER_LDFLAGS: "$(inherited) -framework Shared"
+    preBuildScripts:
+      - name: Compile Kotlin
+        basedOnDependencyAnalysis: false
+        script: |
+          set -e
+          cd "$SRCROOT/.."
+          ./gradlew :shared:embedAndSignAppleFrameworkForXcode --console=plain

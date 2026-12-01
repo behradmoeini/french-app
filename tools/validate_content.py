@@ -9,7 +9,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent / "app/src/main/assets/content"
+ROOT = Path(__file__).resolve().parent.parent / "shared/src/commonMain/composeResources/files/content"
 PERSIAN = re.compile(r"[؀-ۿ]")
 LATIN = re.compile(r"[A-Za-zÀ-ÿœŒ]")
 BAD_CHARS = {"’": "typographic apostrophe", " ": "non-breaking space",

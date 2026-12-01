@@ -4,7 +4,7 @@ import android.app.Application
 import app.captef.notify.ReminderWorker
 
 class CapTefApp : Application() {
-    val container: AppContainer by lazy { AppContainer.create(this) }
+    val container: AppContainer by lazy { AppContainer.create(AndroidPlatform(this)) }
 
     override fun onCreate() {
         super.onCreate()

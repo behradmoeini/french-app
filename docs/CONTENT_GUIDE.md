@@ -1,6 +1,6 @@
 # Content authoring guide
 
-All course content lives in `app/src/main/assets/content/` as JSON. The app generates every
+All course content lives in `shared/src/commonMain/composeResources/files/content/` as JSON. The app generates every
 exercise from this data, so the data has to be exact. Run `python3 tools/validate_content.py`
 after every change; CI fails if it reports an error.
 

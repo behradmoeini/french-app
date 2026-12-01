@@ -6,7 +6,7 @@ B1 onward toward what TEF Canada tests (faits divers, opinion letters, asking fo
 persuading, radio-style listening, Canadian context).
 
 Each row: unit id · theme · communicative goal · grammar · lexical field · pronunciation point.
-Unit titles (fr/fa/en) and emojis are fixed in `app/src/main/assets/content/course.json`.
+Unit titles (fr/fa/en) and emojis are fixed in `shared/src/commonMain/composeResources/files/content/course.json`.
 
 ## A1 (reading 40–70 words, 24 vocabulary items per unit)
 

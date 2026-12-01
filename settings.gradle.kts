@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "cap-tef"
-include(":app")
+include(":app", ":shared")
