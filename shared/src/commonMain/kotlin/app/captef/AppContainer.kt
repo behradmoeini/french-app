@@ -4,6 +4,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.staticCompositionLocalOf
 import app.captef.ai.AiClient
+import app.captef.ai.AzurePronunciation
 import app.captef.ai.Tutor
 import app.captef.data.ContentRepo
 import app.captef.data.ProgressStore
@@ -44,6 +45,7 @@ class AppContainer(
     val content: ContentRepo,
     val store: ProgressStore,
     val secrets: SecretStore,
+    val speechSecrets: SecretStore,
     val http: HttpClient,
 ) {
     val tts get() = platform.tts
@@ -55,6 +57,7 @@ class AppContainer(
     val builder = SessionBuilder(content)
     val ai = AiClient(http, { secrets.apiKey }, { store.value.settings.aiModel })
     val tutor = Tutor(ai)
+    val pronunciation = AzurePronunciation(http, { speechSecrets.apiKey }, { store.value.settings.speechRegion })
     val updater = Updater(http, platform.githubRepo, platform.versionName, platform.updateAsset)
 
     companion object {
@@ -76,6 +79,7 @@ class AppContainer(
                 content = ContentRepo { path -> Res.readBytes("files/$path").decodeToString() },
                 store = ProgressStore("${platform.dataDir}/progress.json".toPath(), scope),
                 secrets = SecretStore("${platform.secretsDir}/anthropic.key".toPath()),
+                speechSecrets = SecretStore("${platform.secretsDir}/azure-speech.key".toPath()),
                 http = httpClient(),
             )
         }

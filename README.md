@@ -20,8 +20,10 @@ microphone, notifications, file sharing and updates have a per-platform implemen
   recognition for speaking exercises.
 - **AI (optional)**: Claude (Anthropic API), with an API key from platform.claude.com entered in
   the app's settings: writing correction against the published TEF criteria, an examiner for the
-  speaking role-plays, pronunciation feedback (inferred from the speech recognizer's transcript,
-  since Claude takes no audio), a conversation partner, and fresh reading/listening passages.
+  speaking role-plays, a conversation partner, and fresh reading/listening passages.
+- **Pronunciation (optional)**: Azure AI Speech pronunciation assessment (fr-FR / fr-CA) scores the
+  actual recording per word and per sound; Claude explains the weak sounds in Persian. Without an
+  Azure key, Claude infers likely problems from the speech recognizer's transcript (no audio input).
   Opus 5.5 by default; Sonnet 5.5 and Haiku 5.5 selectable. Requests opt into server-side
   fallbacks (`fallbacks: "default"`) so a safety decline is retried on another model.
 - **Updates**: every push to the default branch builds a signed APK and an iOS IPA in GitHub

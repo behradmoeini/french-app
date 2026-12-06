@@ -869,7 +869,7 @@ private fun SayView(step: Say, ctl: SessionController) {
                     Spacer(Modifier.height(8.dp))
                     SecondaryButton("هنوز سخت است", Modifier.fillMaxWidth()) { finish(Verdict.WRONG) }
                 }
-                if (app.tutor.configured && app.stt.available) { Spacer(Modifier.height(12.dp)); PronunciationCoach(step.target, alternatives) }
+                if (app.pronunciation.configured || (app.tutor.configured && app.stt.available)) { Spacer(Modifier.height(12.dp)); PronunciationCoach(step.target, alternatives) }
                 Spacer(Modifier.height(8.dp))
                 TextButton(onClick = { finish(null) }) { Text("الان نمی‌توانم صحبت کنم") }
             }

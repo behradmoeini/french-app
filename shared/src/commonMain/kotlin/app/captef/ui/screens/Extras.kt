@@ -45,6 +45,8 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
     var key by remember { mutableStateOf(app.secrets.apiKey) }
     var showKey by remember { mutableStateOf(false) }
     var test by remember { mutableStateOf("") }
+    var speechKey by remember { mutableStateOf(app.speechSecrets.apiKey) }
+    var speechTest by remember { mutableStateOf("") }
     var io by remember { mutableStateOf("") }
     val notif = app.platform.rememberPermission(Permission.NOTIFICATIONS)
     val export = app.platform.rememberExport { io = it }
@@ -107,6 +109,24 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
             }
         }
         if (test.isNotBlank()) AutoText(test, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodySmall)
+
+        Text("ارزیابی تلفظ (Azure Speech)", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
+        AutoText("صدای ضبط‌شده‌ات را واقعاً می‌شنود و به هر کلمه و هر صدا نمره می‌دهد (فرانسه و کانادا). در portal.azure.com یک منبع Speech بساز (پلن Free F0: ماهی ۵ ساعت رایگان)، بعد از صفحه‌ی Keys and Endpoint، Key 1 و Location/Region را اینجا بگذار.",
+            Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        OutlinedTextField(value = speechKey, onValueChange = { speechKey = it.trim(); app.speechSecrets.apiKey = speechKey; speechTest = "" }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+            singleLine = true, label = { Text("کلید Azure Speech") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
+            visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false))
+        OutlinedTextField(value = s.speechRegion, onValueChange = { v -> set { it.copy(speechRegion = v.trim().lowercase()) }; speechTest = "" }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+            singleLine = true, label = { Text("منطقه (مثل canadacentral)") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
+            keyboardOptions = KeyboardOptions(autoCorrectEnabled = false))
+        Row(Modifier.padding(top = 6.dp)) {
+            SecondaryButton("آزمایش اتصال", enabled = speechKey.isNotBlank() && s.speechRegion.isNotBlank()) {
+                speechTest = "در حال آزمایش…"
+                scope.launch { speechTest = app.pronunciation.test().fold({ "✓ وصل شد." }, { it.message ?: "خطا" }) }
+            }
+        }
+        if (speechTest.isNotBlank()) AutoText(speechTest, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodySmall)
 
         Text("به‌روزرسانی", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
         Text("نسخه‌ی نصب‌شده: ${app.version}", style = MaterialTheme.typography.bodyMedium)

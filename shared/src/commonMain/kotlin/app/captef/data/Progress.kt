@@ -42,6 +42,8 @@ data class Settings(
     val accent: String = "fr-FR",
     /** Claude model id. Older versions stored an OpenRouter id under "model"; that key is now ignored. */
     val aiModel: String = "claude-opus-5-5",
+    /** Azure Speech region (e.g. canadacentral) for pronunciation assessment; the key lives in SecretStore. */
+    val speechRegion: String = "",
     val reminders: Boolean = true,
     val showEnglish: Boolean = true,
     val autoPlayAudio: Boolean = true,

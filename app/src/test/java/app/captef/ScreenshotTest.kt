@@ -40,7 +40,7 @@ class ScreenshotTest {
         val dir = File(System.getProperty("java.io.tmpdir"), "captef-test-" + System.nanoTime()).apply { mkdirs() }
         val content = ContentRepo { File("../shared/src/commonMain/composeResources/files", it).readText() }.also { runBlocking { it.load() } }
         val c = AppContainer(TestPlatform(dir.absolutePath), content, ProgressStore(File(dir, "p.json").absolutePath.toPath(), null),
-            SecretStore(File(dir, "k").absolutePath.toPath()), AppContainer.httpClient())
+            SecretStore(File(dir, "k").absolutePath.toPath()), SecretStore(File(dir, "s").absolutePath.toPath()), AppContainer.httpClient())
         c.store.update { progress(c) }
         return c
     }

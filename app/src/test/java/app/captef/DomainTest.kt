@@ -2,6 +2,7 @@ package app.captef
 
 import app.captef.ai.AiClient
 import app.captef.ai.AiException
+import app.captef.ai.AzurePronunciation
 import app.captef.ai.Effort
 import app.captef.ai.Msg
 import app.captef.data.ContentRepo
@@ -307,5 +308,23 @@ class DomainTest {
         val bad = """{"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"}}"""
         val e = assertThrows(AiException::class.java) { AiClient.parseResponse(401, bad) }
         assertTrue(e.message!!.contains("کلید Claude"))
+    }
+
+    @Test fun azurePronunciationParsing() {
+        val header = String(java.util.Base64.getDecoder().decode(AzurePronunciation.assessmentHeader("Tu as vu ?")))
+        assertTrue(header.contains("\"ReferenceText\":\"Tu as vu ?\"") && header.contains("\"Granularity\":\"Phoneme\"") && header.contains("\"EnableMiscue\":\"True\""))
+        assertEquals("canadacentral.stt.speech.microsoft.com", AzurePronunciation.host(" CanadaCentral "))
+        // Flat shape (REST docs sample)
+        val flat = """{"RecognitionStatus":"Success","DisplayText":"Tu as vu ?","NBest":[{"Display":"Tu as vu ?","AccuracyScore":80,"FluencyScore":90,"CompletenessScore":100,"PronScore":84.5,
+            "Words":[{"Word":"tu","AccuracyScore":95,"ErrorType":"None"},{"Word":"vu","AccuracyScore":40,"ErrorType":"Mispronunciation"}]}]}"""
+        val a = AzurePronunciation.parse(200, flat)
+        assertEquals(84.5, a.pron, 0.01); assertEquals(2, a.words.size); assertEquals("Mispronunciation", a.words[1].errorType)
+        // Nested shape (SDK JSON)
+        val nested = """{"RecognitionStatus":"Success","NBest":[{"Display":"vu","PronunciationAssessment":{"AccuracyScore":50,"FluencyScore":70,"CompletenessScore":100,"PronScore":60},
+            "Words":[{"Word":"vu","PronunciationAssessment":{"AccuracyScore":45,"ErrorType":"Mispronunciation"},"Phonemes":[{"Phoneme":"","PronunciationAssessment":{"AccuracyScore":98}},{"Phoneme":"","PronunciationAssessment":{"AccuracyScore":20}}]}]}]}"""
+        val b = AzurePronunciation.parse(200, nested)
+        assertEquals(60.0, b.pron, 0.01); assertEquals(45.0, b.words[0].accuracy, 0.01); assertEquals(20.0, b.words[0].phonemes[1].accuracy, 0.01)
+        assertThrows(AiException::class.java) { AzurePronunciation.parse(200, """{"RecognitionStatus":"NoMatch"}""") }
+        assertThrows(AiException::class.java) { AzurePronunciation.parse(401, "") }
     }
 }

@@ -102,6 +102,24 @@ Maximum 8 erreurs, les plus importantes d'abord. Les notes 0-5 suivent les crit�
         return json(system, Msg("user", user), maxTokens = 6000, effort = Effort.LOW)
     }
 
+    /** Turns Azure's measured scores into Persian articulation advice. The score stays Azure's, not the model's. */
+    suspend fun explainAssessment(a: PronAssessment, target: String): Result<PronFeedback> {
+        val system = "$persona\nUn moteur d'évaluation de la prononciation (Azure) a écouté l'élève lire une phrase française et a mesuré chaque mot et chaque phonème (0-100). " +
+            "Tu ne réévalues pas : tu expliques ces mesures. Pour chaque mot faible (< 70) ou omis, déduis le son raté à partir de la position du phonème faible dans le mot " +
+            "et donne un conseil articulatoire concret en persan (position de la langue, des lèvres, nasalité, liaison, e muet, lettres muettes, r français, u/ou, eu). " +
+            "Réponds uniquement en JSON : {\"heard\":\"\",\"score\":-1,\"summary\":\"1-2 phrases en persan\"," +
+            "\"issues\":[{\"wrong\":\"mot\",\"right\":\"son à produire, ex. [y] comme dans « tu »\",\"why\":\"conseil en persan\"}]}. Maximum 4 problèmes, les plus graves d'abord. " +
+            "Si tout est au-dessus de 80, félicite brièvement et donne un seul conseil de fluidité."
+        fun n(v: Double) = if (v < 0) "?" else v.toInt().toString()
+        val words = a.words.joinToString("\n") { w ->
+            "- « ${w.word} » : ${n(w.accuracy)}" + (if (w.errorType != "None") " (${w.errorType})" else "") +
+                (if (w.phonemes.isNotEmpty()) " ; phonèmes dans l'ordre : " + w.phonemes.joinToString(", ") { p -> (p.phoneme.ifBlank { "·" }) + " " + n(p.accuracy) } else "")
+        }
+        val user = "Phrase cible : « $target »\nTexte reconnu : « ${a.recognized} »\n" +
+            "Scores : prononciation ${n(a.pron)}, précision ${n(a.accuracy)}, fluidité ${n(a.fluency)}, complétude ${n(a.completeness)}\nMots :\n$words"
+        return json<PronFeedback>(system, Msg("user", user), maxTokens = 6000, effort = Effort.LOW)
+    }
+
     suspend fun explain(question: String, chosen: String, correct: String, why: String): Result<String> {
         val user = "Question ou phrase : $question\nRéponse de l'élève : $chosen\nBonne réponse : $correct\n" +
             (if (why.isNotBlank()) "Explication du manuel : $why\n" else "") +
