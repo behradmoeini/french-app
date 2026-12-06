@@ -447,7 +447,7 @@ fun TefSpeakingScreen(pr: TefSpeakingPrompt) {
                 else "دوستانه حرف بزن (tu). اول آگهی را معرفی کن، بعد قانعش کن؛ دوستت مدام مخالفت می‌کند.", MaterialTheme.colorScheme.tertiaryContainer, MaterialTheme.colorScheme.onTertiaryContainer)
                 Spacer(Modifier.height(12.dp))
                 PrimaryButton(if (ai) "شروع مکالمه با آزمونگر هوشمند" else "شروع تمرین (بدون هوش مصنوعی)") { stage = 1 }
-                if (!ai) Text("با کلید هوش مصنوعی (OpenRouter یا Claude)، هوش مصنوعی نقش آزمونگر را بازی می‌کند و در پایان ارزیابی می‌دهد.", Modifier.padding(top = 6.dp), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (!ai) Text("با کلید هوش مصنوعی (Gemini، OpenRouter یا Claude)، هوش مصنوعی نقش آزمونگر را بازی می‌کند و در پایان ارزیابی می‌دهد.", Modifier.padding(top = 6.dp), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             if (stage >= 1 && ai) {
                 Spacer(Modifier.height(10.dp))

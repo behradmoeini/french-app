@@ -46,6 +46,7 @@ class AppContainer(
     val store: ProgressStore,
     val secrets: SecretStore,
     val openRouterSecrets: SecretStore,
+    val geminiSecrets: SecretStore,
     val http: HttpClient,
 ) {
     val tts get() = platform.tts
@@ -59,10 +60,14 @@ class AppContainer(
         http,
         claudeKey = { secrets.apiKey },
         openRouterKey = { openRouterSecrets.apiKey },
-        provider = { if (store.value.settings.aiProvider == "claude") Provider.CLAUDE else Provider.OPENROUTER },
+        geminiKey = { geminiSecrets.apiKey },
+        provider = {
+            when (store.value.settings.aiProvider) { "claude" -> Provider.CLAUDE; "gemini" -> Provider.GEMINI; else -> Provider.OPENROUTER }
+        },
         claudeModel = { store.value.settings.aiModel },
         openRouterModel = { store.value.settings.orModel },
         audioModel = { store.value.settings.audioModel },
+        geminiModel = { store.value.settings.geminiModel },
     )
     val tutor = Tutor(ai)
     val updater = Updater(http, platform.githubRepo, platform.versionName, platform.updateAsset)
@@ -87,6 +92,7 @@ class AppContainer(
                 store = ProgressStore("${platform.dataDir}/progress.json".toPath(), scope),
                 secrets = SecretStore("${platform.secretsDir}/anthropic.key".toPath()),
                 openRouterSecrets = SecretStore("${platform.secretsDir}/openrouter.key".toPath()),
+                geminiSecrets = SecretStore("${platform.secretsDir}/gemini.key".toPath()),
                 http = httpClient(),
             )
         }

@@ -150,7 +150,7 @@ fun WritingWorkspace(
                 }
             }
         } else {
-            Banner("برای تصحیح خودکار، کلید هوش مصنوعی (OpenRouter رایگان یا Claude) را در تنظیمات وارد کن. فعلاً با نمونه‌ی پاسخ مقایسه کن.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
+            Banner("برای تصحیح خودکار، کلید هوش مصنوعی (Gemini یا OpenRouter رایگان، یا Claude) را در تنظیمات وارد کن. فعلاً با نمونه‌ی پاسخ مقایسه کن.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
         }
         if (error.isNotBlank()) AutoText(error, Modifier.fillMaxWidth().padding(top = 6.dp), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
     }
@@ -237,7 +237,7 @@ fun SpeakTaskView(step: SpeakTask, onNext: () -> Unit) {
 }
 
 /**
- * Pronunciation feedback. With an OpenRouter key, a (free) audio model listens to the recording itself.
+ * Pronunciation feedback. With a Gemini or OpenRouter key, a free audio model listens to the recording itself.
  * Otherwise the text AI infers likely problems from what the speech recognizer in [SayView] understood.
  */
 @Composable
@@ -261,7 +261,7 @@ fun PronunciationCoach(target: String, heard: List<String>) {
         if (!recording) error = "ضبط صدا شروع نشد."
     }
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).padding(12.dp)) {
-        Text(if (audio) "🎧 تحلیل تلفظ از روی صدای خودت" else "🤖 تحلیل تلفظ", style = MaterialTheme.typography.titleSmall)
+        Text(if (audio) "🎧 تحلیل تلفظ از روی صدای خودت (${app.ai.audioService})" else "🤖 تحلیل تلفظ", style = MaterialTheme.typography.titleSmall)
         Spacer(Modifier.height(6.dp))
         when {
             loading -> Loading(if (audio) "مدل دارد به صدایت گوش می‌دهد…" else "در حال تحلیل…")

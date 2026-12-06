@@ -43,33 +43,41 @@ class AiException(message: String) : Exception(message)
 /** How much Claude thinks before answering. Low for quick replies, medium for grading. Ignored on OpenRouter. */
 enum class Effort(val wire: String) { LOW("low"), MEDIUM("medium"), HIGH("high") }
 
-enum class Provider { OPENROUTER, CLAUDE }
+enum class Provider { OPENROUTER, GEMINI, CLAUDE }
 
 /**
- * Text AI goes to OpenRouter (free models by default) or to the Claude API, as chosen in settings.
- * Listening to a recording always goes to an OpenRouter audio model, since Claude takes no audio.
+ * Text AI goes to OpenRouter or Gemini (both free) or to the Claude API, as chosen in settings.
+ * Listening to a recording goes to Gemini when a Gemini key is set (free, hears audio natively),
+ * otherwise to a free OpenRouter audio model. Claude takes no audio.
  */
 class AiClient(
     private val http: HttpClient,
     private val claudeKey: () -> String,
     private val openRouterKey: () -> String,
+    private val geminiKey: () -> String,
     private val provider: () -> Provider,
     private val claudeModel: () -> String,
     private val openRouterModel: () -> String,
     private val audioModel: () -> String,
+    private val geminiModel: () -> String,
 ) {
     val configured: Boolean
         get() = when (provider()) {
             Provider.CLAUDE -> claudeKey().isNotBlank()
             Provider.OPENROUTER -> openRouterKey().isNotBlank()
+            Provider.GEMINI -> geminiKey().isNotBlank()
         }
 
-    /** A recording can be analysed only through OpenRouter. */
-    val audioConfigured: Boolean get() = openRouterKey().isNotBlank()
+    /** A recording can be analysed through Gemini or OpenRouter. */
+    val audioConfigured: Boolean get() = geminiKey().isNotBlank() || openRouterKey().isNotBlank()
+
+    /** Which service will listen to recordings, for labels in the UI. */
+    val audioService: String get() = if (geminiKey().isNotBlank()) "Gemini" else "OpenRouter"
 
     suspend fun chat(messages: List<Msg>, maxTokens: Int = 8000, effort: Effort = Effort.LOW): Result<String> =
         when (provider()) {
             Provider.CLAUDE -> claudeChat(messages, maxTokens, effort)
+            Provider.GEMINI -> geminiWithFallback(messages, maxTokens)
             Provider.OPENROUTER -> {
                 val model = openRouterModel().trim().ifBlank { OR_DEFAULT_MODEL }
                 openRouterChat(model, messages, maxTokens).recoverCatching { e ->
@@ -86,6 +94,7 @@ class AiClient(
 
     /** Sends a recording with instructions to an audio-capable OpenRouter model (free one by default). */
     suspend fun chatAudio(messages: List<Msg>, maxTokens: Int = 6000): Result<String> {
+        if (geminiKey().isNotBlank()) return geminiWithFallback(messages, maxTokens)
         val chosen = audioModel().trim()
         val first = chosen.ifBlank { freeAudioModels().firstOrNull() ?: OR_AUDIO_FALLBACK }
         return openRouterChat(first, messages, maxTokens).recoverCatching { e ->
@@ -139,6 +148,41 @@ class AiClient(
             .sortedByDescending { it.id in OR_AUDIO_PREFERRED }
             .map { it.id }
 
+    // ---------------- Gemini ----------------
+
+    /** Tries the chosen model, then other free models when it is missing, busy or out of daily quota. */
+    private suspend fun geminiWithFallback(messages: List<Msg>, maxTokens: Int): Result<String> {
+        val chosen = geminiModel().trim().ifBlank { GEMINI_MODELS.first() }
+        var last: Result<String> = Result.failure(AiException("Gemini پاسخی نداد."))
+        for (m in (listOf(chosen) + GEMINI_MODELS).distinct()) {
+            last = geminiChat(m, messages, maxTokens)
+            if (last.exceptionOrNull() !is RetryableException) break
+        }
+        return last.asAiResult()
+    }
+
+    private suspend fun geminiChat(model: String, messages: List<Msg>, maxTokens: Int): Result<String> =
+        withContext(Dispatchers.Default) {
+            runCatching {
+                val apiKey = geminiKey().trim()
+                if (apiKey.isEmpty()) throw AiException("کلید Gemini در تنظیمات وارد نشده است.")
+                val resp = http.post("$GEMINI_BASE/models/$model:generateContent") {
+                    header("x-goog-api-key", apiKey)
+                    contentType(ContentType.Application.Json)
+                    setBody(geminiBody(messages, maxTokens).toString())
+                }
+                val code = resp.status.value
+                val text = resp.bodyAsText()
+                if (code == 404 || code == 429 || code >= 500) throw RetryableException(geminiError(code, text))
+                parseGemini(code, text)
+            }.recoverCatching { e ->
+                throw when (e) {
+                    is AiException, is RetryableException -> e
+                    else -> AiException("اتصال به Gemini برقرار نشد: ${e.message ?: e::class.simpleName}")
+                }
+            }
+        }
+
     // ---------------- Claude ----------------
 
     private suspend fun claudeChat(messages: List<Msg>, maxTokens: Int, effort: Effort): Result<String> =
@@ -173,6 +217,67 @@ class AiClient(
         const val OR_DEFAULT_MODEL = "google/gemma-4-31b-it:free"
         const val OR_AUDIO_FALLBACK = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
         private val OR_AUDIO_PREFERRED = setOf(OR_AUDIO_FALLBACK)
+
+        const val GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
+        /** Free-tier models that accept audio, best first; the first one is the default. */
+        val GEMINI_MODELS = listOf("gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.1-flash-lite", "gemini-flash-latest")
+
+        fun geminiBody(messages: List<Msg>, maxTokens: Int): JsonObject {
+            val system = messages.filter { it.role == "system" }.joinToString("\n\n") { it.text }
+            val turns = messages.filter { it.role != "system" && (it.text.isNotBlank() || it.wavBase64 != null) }.toMutableList()
+            if (turns.firstOrNull()?.role != "user") turns.add(0, Msg("user", "(Début de la conversation.)"))
+            return buildJsonObject {
+                if (system.isNotBlank()) putJsonObject("systemInstruction") {
+                    put("parts", buildJsonArray { add(buildJsonObject { put("text", system) }) })
+                }
+                put("contents", buildJsonArray {
+                    for (m in turns) add(buildJsonObject {
+                        put("role", if (m.role == "assistant") "model" else "user")
+                        put("parts", buildJsonArray {
+                            if (m.text.isNotBlank()) add(buildJsonObject { put("text", m.text) })
+                            m.wavBase64?.let { b64 ->
+                                add(buildJsonObject { putJsonObject("inlineData") { put("mimeType", "audio/wav"); put("data", b64) } })
+                            }
+                        })
+                    })
+                })
+                putJsonObject("generationConfig") { put("maxOutputTokens", maxTokens) }
+            }
+        }
+
+        fun parseGemini(code: Int, body: String): String {
+            if (code !in 200..299) throw AiException(geminiError(code, body))
+            val root = try { AppJson.parseToJsonElement(body).jsonObject } catch (_: Exception) { throw AiException("پاسخ Gemini قابل خواندن نبود.") }
+            val cand = (root["candidates"] as? JsonArray)?.firstOrNull() as? JsonObject
+            val parts = ((cand?.get("content") as? JsonObject)?.get("parts") as? JsonArray).orEmpty()
+            // Skip thought summaries; keep the answer text.
+            val out = parts.joinToString("") { p ->
+                val o = p as? JsonObject
+                if (o == null || (o["thought"] as? JsonPrimitive)?.content == "true") "" else (o["text"] as? JsonPrimitive)?.content.orEmpty()
+            }.let(::stripThinking)
+            if (out.isBlank()) {
+                val reason = (cand?.get("finishReason") as? JsonPrimitive)?.content
+                    ?: ((root["promptFeedback"] as? JsonObject)?.get("blockReason") as? JsonPrimitive)?.content
+                throw AiException(if (reason == "MAX_TOKENS") "پاسخ Gemini نیمه‌کاره ماند. دوباره امتحان کن." else "Gemini پاسخی نداد${if (reason != null) " ($reason)" else ""}. دوباره امتحان کن.")
+            }
+            return out
+        }
+
+        fun geminiError(code: Int, body: String): String {
+            val err = try { AppJson.parseToJsonElement(body).let { (it as? JsonArray)?.firstOrNull() ?: it }.jsonObject["error"] as? JsonObject } catch (_: Exception) { null }
+            val msg = (err?.get("message") as? JsonPrimitive)?.content
+            val status = (err?.get("status") as? JsonPrimitive)?.content
+            val base = when {
+                msg?.contains("API key", ignoreCase = true) == true || code == 401 -> "کلید Gemini معتبر نیست. کلید را دوباره از aistudio.google.com/apikey کپی کن."
+                code == 403 -> "Gemini این درخواست را نپذیرفت؛ ممکن است این سرویس در کشور فعلی‌ات در دسترس نباشد."
+                code == 400 && status == "FAILED_PRECONDITION" -> "Gemini در این کشور در دسترس نیست."
+                code == 404 -> "این مدل Gemini پیدا نشد؛ در تنظیمات مدل دیگری بنویس."
+                code == 429 -> "سهمیه‌ی رایگان Gemini فعلاً پر است؛ کمی بعد یا فردا دوباره امتحان کن."
+                code >= 500 -> "سرور Gemini موقتاً جواب نداد ($code)."
+                else -> "خطای Gemini ($code)."
+            }
+            return if (msg.isNullOrBlank() || base.contains(msg)) base else "$base\n$msg"
+        }
 
         const val CLAUDE_BASE = "https://api.anthropic.com/v1"
         const val CLAUDE_API_VERSION = "2026-10-21"

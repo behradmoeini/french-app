@@ -339,7 +339,7 @@ fun PracticeTab() {
         }
         PracticeCard("⚡", "بازی جفت‌یابی سرعتی", "۶۰ ثانیه؛ هرچه بیشتر جفت پیدا کن. رکورد: ${faNum(p.bestMatchScore)}", true) { nav.push(Screen.MatchGame) }
         Text("با هوش مصنوعی", Modifier.padding(top = 8.dp), style = MaterialTheme.typography.titleMedium)
-        if (!app.tutor.configured) Banner("برای این بخش کلید هوش مصنوعی لازم است (OpenRouter رایگان یا Claude).", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant, action = "تنظیمات") { nav.push(Screen.Settings) }
+        if (!app.tutor.configured) Banner("برای این بخش کلید هوش مصنوعی لازم است (Gemini یا OpenRouter رایگان، یا Claude).", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant, action = "تنظیمات") { nav.push(Screen.Settings) }
         PracticeCard("💬", "گفت‌وگو با شریک زبانی", "مکالمه‌ی صوتی یا متنی در سطح خودت، با اصلاح ملایم", app.tutor.configured) { nav.push(Screen.AiChat) }
         PracticeCard("📰", "متن تازه در سطح من", "یک متن کوتاه با چهار سؤال، هر بار جدید", app.tutor.configured && busy.isBlank()) { generate(false) }
         PracticeCard("📻", "شنیداری تازه در سطح من", "یک فایل صوتی کوتاه با چهار سؤال، هر بار جدید", app.tutor.configured && busy.isBlank()) { generate(true) }

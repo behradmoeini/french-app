@@ -50,6 +50,7 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
     var showKey by remember { mutableStateOf(false) }
     var test by remember { mutableStateOf("") }
     var orKey by remember { mutableStateOf(app.openRouterSecrets.apiKey) }
+    var gemKey by remember { mutableStateOf(app.geminiSecrets.apiKey) }
     var picker by remember { mutableStateOf<String?>(null) }
     var io by remember { mutableStateOf("") }
     val notif = app.platform.rememberPermission(Permission.NOTIFICATIONS)
@@ -88,19 +89,32 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
         AutoText("برای تصحیح نوشته، مکالمه با آزمونگر، تحلیل تلفظ و ساخت تمرین تازه. کلیدها فقط روی همین گوشی ذخیره می‌شوند.",
             Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(selected = s.aiProvider != "claude", onClick = { set { it.copy(aiProvider = "openrouter") }; test = "" }, label = { Text("OpenRouter (رایگان)") })
-            FilterChip(selected = s.aiProvider == "claude", onClick = { set { it.copy(aiProvider = "claude") }; test = "" }, label = { Text("Claude API") })
+            FilterChip(selected = s.aiProvider == "gemini", onClick = { set { it.copy(aiProvider = "gemini") }; test = "" }, label = { Text("Gemini") })
+            FilterChip(selected = s.aiProvider != "claude" && s.aiProvider != "gemini", onClick = { set { it.copy(aiProvider = "openrouter") }; test = "" }, label = { Text("OpenRouter") })
+            FilterChip(selected = s.aiProvider == "claude", onClick = { set { it.copy(aiProvider = "claude") }; test = "" }, label = { Text("Claude") })
         }
+        AutoText("Gemini و OpenRouter رایگان‌اند (با سقف روزانه). Claude پولی است.", Modifier.fillMaxWidth(),
+            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+
+        Text("Gemini (Google) — رایگان، صدا را مستقیم می‌شنود", Modifier.padding(top = 10.dp), style = MaterialTheme.typography.titleSmall)
+        AutoText("کلید رایگان را از aistudio.google.com/apikey بگیر (فقط حساب گوگل لازم است، کارت بانکی نه). اگر کلید Gemini باشد، تحلیل تلفظ با Gemini انجام می‌شود: خودِ صدایت را می‌شنود، نه متن را. در نسخه‌ی رایگان، گوگل ممکن است از داده‌ها برای بهبود محصولش استفاده کند.",
+            Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        OutlinedTextField(value = gemKey, onValueChange = { gemKey = it.trim(); app.geminiSecrets.apiKey = gemKey; test = "" }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+            singleLine = true, label = { Text("کلید Gemini (AIza…)") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
+            visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false))
+        OutlinedTextField(value = s.geminiModel, onValueChange = { v -> set { it.copy(geminiModel = v.trim()) } }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+            singleLine = true, label = { Text("مدل Gemini (خالی = ${AiClient.GEMINI_MODELS.first()})") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr))
 
         Text("OpenRouter", Modifier.padding(top = 10.dp), style = MaterialTheme.typography.titleSmall)
-        AutoText("کلید را از openrouter.ai/keys بگیر. مدل‌هایی که آخرشان :free است رایگان‌اند (تعداد درخواست روزانه محدود است). تحلیل تلفظ از روی صدای ضبط‌شده همیشه با OpenRouter است، حتی اگر متن را Claude جواب بدهد.",
+        AutoText("کلید را از openrouter.ai/keys بگیر. مدل‌هایی که آخرشان :free است رایگان‌اند (تعداد درخواست روزانه محدود است). اگر کلید Gemini نباشد، تحلیل تلفظ با مدل صوتی رایگان OpenRouter انجام می‌شود.",
             Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         OutlinedTextField(value = orKey, onValueChange = { orKey = it.trim(); app.openRouterSecrets.apiKey = orKey; test = "" }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
             singleLine = true, label = { Text("کلید OpenRouter (sk-or-…)") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
             visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false),
             trailingIcon = { TextButton(onClick = { showKey = !showKey }) { Text(if (showKey) "پنهان" else "نمایش") } })
-        if (s.aiProvider != "claude") {
+        if (s.aiProvider != "claude" && s.aiProvider != "gemini") {
             OutlinedTextField(value = s.orModel, onValueChange = { v -> set { it.copy(orModel = v.trim()) } }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
                 singleLine = true, label = { Text("مدل متن") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
                 trailingIcon = { TextButton(onClick = { picker = "text" }) { Text("فهرست") } })
@@ -132,7 +146,7 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
             }
         }
         Row(Modifier.padding(top = 6.dp)) {
-            SecondaryButton("آزمایش اتصال", enabled = if (s.aiProvider == "claude") key.isNotBlank() else orKey.isNotBlank()) {
+            SecondaryButton("آزمایش اتصال", enabled = when (s.aiProvider) { "claude" -> key.isNotBlank(); "gemini" -> gemKey.isNotBlank(); else -> orKey.isNotBlank() }) {
                 test = "در حال آزمایش…"
                 scope.launch { test = app.ai.chat(listOf(Msg("user", "Réponds uniquement : OK")), maxTokens = 2000).fold({ "✓ وصل شد." }, { it.message ?: "خطا" }) }
             }

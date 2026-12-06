@@ -324,4 +324,18 @@ class DomainTest {
         assertEquals(listOf("nvidia/x-omni:free", "paid/y"), models.map { it.id })
         assertTrue(models[0].audio && models[0].free); assertFalse(models[1].free); assertEquals(2.0, models[1].inPrice, 1e-9)
     }
+
+    @Test fun geminiRequestAndResponse() {
+        val body = AiClient.geminiBody(listOf(Msg("system", "sys"), Msg("assistant", "Allô ?"), Msg("user", "lis", "UklGRg==")), 4000).toString()
+        assertTrue(body.contains("\"systemInstruction\":{\"parts\":[{\"text\":\"sys\"}]}"))
+        assertTrue(body.contains("\"inlineData\":{\"mimeType\":\"audio/wav\",\"data\":\"UklGRg==\"}"))
+        assertTrue(body.contains("\"role\":\"model\""))
+        assertTrue(body.indexOf("\"role\":\"user\"") < body.indexOf("\"role\":\"model\""))
+        val ok = """{"candidates":[{"content":{"role":"model","parts":[{"text":"thinking...","thought":true},{"text":"{\"score\":72}"}]},"finishReason":"STOP"}]}"""
+        assertEquals("{\"score\":72}", AiClient.parseGemini(200, ok))
+        val bad = """{"error":{"code":400,"message":"API key not valid. Please pass a valid API key.","status":"INVALID_ARGUMENT"}}"""
+        val e = assertThrows(AiException::class.java) { AiClient.parseGemini(400, bad) }
+        assertTrue(e.message!!.contains("کلید Gemini"))
+        assertTrue(AiClient.geminiError(429, """{"error":{"code":429,"status":"RESOURCE_EXHAUSTED","message":"Quota exceeded"}}""").contains("سهمیه"))
+    }
 }
