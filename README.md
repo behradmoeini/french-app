@@ -18,13 +18,14 @@ microphone, notifications, file sharing and updates have a per-platform implemen
   role-plays (sections A and B).
 - **Audio**: Android text-to-speech (France or Canada accent) for listening; Android speech
   recognition for speaking exercises.
-- **AI (optional)**: Gemini (Google AI Studio free tier) or OpenRouter (free `:free` models, with
-  the free router as fallback) or the Claude API (Opus 5.5 / Sonnet 5.5 / Haiku 5.5, server-side fallbacks on), chosen in
-  settings: writing correction against the published TEF criteria, an examiner for the speaking
-  role-plays, a conversation partner, and fresh reading/listening passages.
-- **Pronunciation (optional)**: with a Gemini key (preferred) or an OpenRouter key, a free
-  audio model listens to the recording itself; otherwise the text AI infers likely problems from the speech recognizer's
-  transcript.
+- **AI (optional)**: connect any of Gemini (free tier), OpenRouter (free `:free` models), Claude or
+  OpenAI in settings and pick which one answers. OpenRouter connects with one tap (OAuth PKCE,
+  callback `captef://auth/openrouter`); for the others the app opens the key page and picks the
+  new key up from the clipboard when the learner comes back. Used for writing correction against
+  the TEF criteria, the speaking examiner, a conversation partner and fresh passages.
+- **Pronunciation (optional)**: a model that hears audio (Gemini, an OpenRouter audio model or
+  OpenAI gpt-audio) listens to the recording itself; with none connected, the text AI infers
+  likely problems from the speech recognizer's transcript.
 - **Updates**: every push to the default branch builds a signed APK and an iOS IPA in GitHub
   Actions and publishes them as a release. Both apps check the latest release each time they
   come to the foreground. Android downloads and installs the update itself; iOS hands it to

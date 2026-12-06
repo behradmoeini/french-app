@@ -7,6 +7,8 @@ struct iOSApp: App {
         WindowGroup {
             // Compose draws edge to edge and handles the safe area and the keyboard itself.
             ComposeView().ignoresSafeArea(.all)
+                // OAuth callbacks such as captef://auth/openrouter
+                .onOpenURL { url in DeepLinks.shared.handle(url: url.absoluteString) }
         }
     }
 }

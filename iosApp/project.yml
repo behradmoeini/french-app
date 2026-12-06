@@ -30,6 +30,9 @@ targets:
         NSMicrophoneUsageDescription: برای تمرین تلفظ و گفت‌وگو، صدای تو ضبط و تحلیل می‌شود.
         NSSpeechRecognitionUsageDescription: برای اینکه بفهمیم چه گفتی و تلفظت را بسنجیم، گفتار تو به متن تبدیل می‌شود.
         LSApplicationQueriesSchemes: [altstore, sidestore]
+        CFBundleURLTypes:
+          - CFBundleURLName: app.captef.auth
+            CFBundleURLSchemes: [captef]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.captef

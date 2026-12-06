@@ -43,43 +43,48 @@ class AiException(message: String) : Exception(message)
 /** How much Claude thinks before answering. Low for quick replies, medium for grading. Ignored on OpenRouter. */
 enum class Effort(val wire: String) { LOW("low"), MEDIUM("medium"), HIGH("high") }
 
-enum class Provider { OPENROUTER, GEMINI, CLAUDE }
+
+/** Model choices the client needs, read from settings on every call. */
+data class AiPrefs(
+    val text: ProviderId = ProviderId.OPENROUTER,
+    /** null = pick automatically, free services first. */
+    val listener: ProviderId? = null,
+    val claudeModel: String = "",
+    val openRouterModel: String = "",
+    val openRouterAudioModel: String = "",
+    val geminiModel: String = "",
+    val openAiModel: String = "",
+    val openAiAudioModel: String = "",
+)
 
 /**
- * Text AI goes to OpenRouter or Gemini (both free) or to the Claude API, as chosen in settings.
- * Listening to a recording goes to Gemini when a Gemini key is set (free, hears audio natively),
- * otherwise to a free OpenRouter audio model. Claude takes no audio.
+ * Text AI goes to the provider chosen in settings (Gemini, OpenRouter, Claude or OpenAI).
+ * A recording goes to a provider that hears audio: the chosen one, or automatically Gemini, then OpenRouter, then OpenAI.
  */
 class AiClient(
     private val http: HttpClient,
-    private val claudeKey: () -> String,
-    private val openRouterKey: () -> String,
-    private val geminiKey: () -> String,
-    private val provider: () -> Provider,
-    private val claudeModel: () -> String,
-    private val openRouterModel: () -> String,
-    private val audioModel: () -> String,
-    private val geminiModel: () -> String,
+    private val keys: KeyStore,
+    private val prefs: () -> AiPrefs,
 ) {
-    val configured: Boolean
-        get() = when (provider()) {
-            Provider.CLAUDE -> claudeKey().isNotBlank()
-            Provider.OPENROUTER -> openRouterKey().isNotBlank()
-            Provider.GEMINI -> geminiKey().isNotBlank()
-        }
+    private fun key(p: ProviderId) = keys[p]
 
-    /** A recording can be analysed through Gemini or OpenRouter. */
-    val audioConfigured: Boolean get() = geminiKey().isNotBlank() || openRouterKey().isNotBlank()
+    val configured: Boolean get() = key(prefs().text).isNotBlank()
 
-    /** Which service will listen to recordings, for labels in the UI. */
-    val audioService: String get() = if (geminiKey().isNotBlank()) "Gemini" else "OpenRouter"
+    /** The provider that will listen to recordings, or null when none is connected. */
+    val listener: ProviderId?
+        get() = prefs().listener?.takeIf { it.hearsAudio && key(it).isNotBlank() }
+            ?: listOf(ProviderId.GEMINI, ProviderId.OPENROUTER, ProviderId.OPENAI).firstOrNull { key(it).isNotBlank() }
 
-    suspend fun chat(messages: List<Msg>, maxTokens: Int = 8000, effort: Effort = Effort.LOW): Result<String> =
-        when (provider()) {
-            Provider.CLAUDE -> claudeChat(messages, maxTokens, effort)
-            Provider.GEMINI -> geminiWithFallback(messages, maxTokens)
-            Provider.OPENROUTER -> {
-                val model = openRouterModel().trim().ifBlank { OR_DEFAULT_MODEL }
+    val audioConfigured: Boolean get() = listener != null
+
+    suspend fun chat(messages: List<Msg>, maxTokens: Int = 8000, effort: Effort = Effort.LOW): Result<String> {
+        val pr = prefs()
+        return when (pr.text) {
+            ProviderId.CLAUDE -> claudeChat(messages, maxTokens, effort)
+            ProviderId.GEMINI -> geminiWithFallback(pr.geminiModel, messages, maxTokens)
+            ProviderId.OPENAI -> openAiChat(pr.openAiModel.ifBlank { OPENAI_TEXT_MODEL }, messages, maxTokens).asAiResult()
+            ProviderId.OPENROUTER -> {
+                val model = pr.openRouterModel.trim().ifBlank { OR_DEFAULT_MODEL }
                 openRouterChat(model, messages, maxTokens).recoverCatching { e ->
                     // Free models come and go and hit rate limits; the free router picks another one.
                     if (model != OR_FREE_ROUTER && e is RetryableException) openRouterChat(OR_FREE_ROUTER, messages, maxTokens).getOrThrow()
@@ -87,31 +92,73 @@ class AiClient(
                 }.asAiResult()
             }
         }
+    }
 
     /** Callers outside this class only ever see [AiException]. */
     private fun Result<String>.asAiResult(): Result<String> =
         recoverCatching { e -> throw if (e is RetryableException) AiException(e.message ?: "خطا") else e }
 
-    /** Sends a recording with instructions to an audio-capable OpenRouter model (free one by default). */
+    /** Sends a recording with instructions to a model that hears audio. */
     suspend fun chatAudio(messages: List<Msg>, maxTokens: Int = 6000): Result<String> {
-        if (geminiKey().isNotBlank()) return geminiWithFallback(messages, maxTokens)
-        val chosen = audioModel().trim()
-        val first = chosen.ifBlank { freeAudioModels().firstOrNull() ?: OR_AUDIO_FALLBACK }
-        return openRouterChat(first, messages, maxTokens).recoverCatching { e ->
-            if (e !is RetryableException) throw e
-            val other = freeAudioModels().firstOrNull { it != first } ?: throw e
-            openRouterChat(other, messages, maxTokens).getOrThrow()
-        }.asAiResult()
+        val pr = prefs()
+        return when (listener) {
+            null -> Result.failure(AiException("برای تحلیل صدا، Gemini یا OpenRouter یا OpenAI را در تنظیمات وصل کن."))
+            ProviderId.GEMINI -> geminiWithFallback(pr.geminiModel, messages, maxTokens)
+            ProviderId.OPENAI -> {
+                val first = pr.openAiAudioModel.ifBlank { OPENAI_AUDIO_MODELS.first() }
+                var r = openAiChat(first, messages, maxTokens)
+                for (m in OPENAI_AUDIO_MODELS) {
+                    if (r.isSuccess || r.exceptionOrNull() !is RetryableException || m == first) continue
+                    r = openAiChat(m, messages, maxTokens)
+                }
+                r.asAiResult()
+            }
+            else -> {
+                val chosen = pr.openRouterAudioModel.trim()
+                val first = chosen.ifBlank { freeAudioModels().firstOrNull() ?: OR_AUDIO_FALLBACK }
+                openRouterChat(first, messages, maxTokens).recoverCatching { e ->
+                    if (e !is RetryableException) throw e
+                    val other = freeAudioModels().firstOrNull { it != first } ?: throw e
+                    openRouterChat(other, messages, maxTokens).getOrThrow()
+                }.asAiResult()
+            }
+        }
     }
 
     private class RetryableException(message: String) : Exception(message)
+
+    // ---------------- OpenAI ----------------
+
+    private suspend fun openAiChat(model: String, messages: List<Msg>, maxTokens: Int): Result<String> =
+        withContext(Dispatchers.Default) {
+            runCatching {
+                val apiKey = key(ProviderId.OPENAI).trim()
+                if (apiKey.isEmpty()) throw AiException("کلید OpenAI در تنظیمات وارد نشده است.")
+                val resp = http.post("$OPENAI_BASE/chat/completions") {
+                    header("Authorization", "Bearer $apiKey")
+                    contentType(ContentType.Application.Json)
+                    setBody(openAiBody(model, messages, maxTokens).toString())
+                }
+                val code = resp.status.value
+                val text = resp.bodyAsText()
+                // 400 too: an audio model that does not take this input; the next one may.
+                if (code == 404 || code == 400 || code >= 500) throw RetryableException(openAiError(code, text))
+                if (code !in 200..299) throw AiException(openAiError(code, text))
+                parseOpenRouter(code, text)
+            }.recoverCatching { e ->
+                throw when (e) {
+                    is AiException, is RetryableException -> e
+                    else -> AiException("اتصال به OpenAI برقرار نشد: ${e.message ?: e::class.simpleName}")
+                }
+            }
+        }
 
     // ---------------- OpenRouter ----------------
 
     private suspend fun openRouterChat(model: String, messages: List<Msg>, maxTokens: Int): Result<String> =
         withContext(Dispatchers.Default) {
             runCatching {
-                val apiKey = openRouterKey().trim()
+                val apiKey = key(ProviderId.OPENROUTER).trim()
                 if (apiKey.isEmpty()) throw AiException("کلید OpenRouter در تنظیمات وارد نشده است.")
                 val resp = http.post("$OR_BASE/chat/completions") {
                     header("Authorization", "Bearer $apiKey")
@@ -151,8 +198,8 @@ class AiClient(
     // ---------------- Gemini ----------------
 
     /** Tries the chosen model, then other free models when it is missing, busy or out of daily quota. */
-    private suspend fun geminiWithFallback(messages: List<Msg>, maxTokens: Int): Result<String> {
-        val chosen = geminiModel().trim().ifBlank { GEMINI_MODELS.first() }
+    private suspend fun geminiWithFallback(chosenModel: String, messages: List<Msg>, maxTokens: Int): Result<String> {
+        val chosen = chosenModel.trim().ifBlank { GEMINI_MODELS.first() }
         var last: Result<String> = Result.failure(AiException("Gemini پاسخی نداد."))
         for (m in (listOf(chosen) + GEMINI_MODELS).distinct()) {
             last = geminiChat(m, messages, maxTokens)
@@ -164,7 +211,7 @@ class AiClient(
     private suspend fun geminiChat(model: String, messages: List<Msg>, maxTokens: Int): Result<String> =
         withContext(Dispatchers.Default) {
             runCatching {
-                val apiKey = geminiKey().trim()
+                val apiKey = key(ProviderId.GEMINI).trim()
                 if (apiKey.isEmpty()) throw AiException("کلید Gemini در تنظیمات وارد نشده است.")
                 val resp = http.post("$GEMINI_BASE/models/$model:generateContent") {
                     header("x-goog-api-key", apiKey)
@@ -188,9 +235,9 @@ class AiClient(
     private suspend fun claudeChat(messages: List<Msg>, maxTokens: Int, effort: Effort): Result<String> =
         withContext(Dispatchers.Default) {
             runCatching {
-                val apiKey = claudeKey().trim()
+                val apiKey = key(ProviderId.CLAUDE).trim()
                 if (apiKey.isEmpty()) throw AiException("کلید Claude در تنظیمات وارد نشده است.")
-                val modelId = resolveClaudeModel(claudeModel())
+                val modelId = resolveClaudeModel(prefs().claudeModel)
                 val body = claudeBody(modelId, messages, maxTokens, effort).toString()
                 suspend fun send(): Pair<Int, String> {
                     val resp = http.post("$CLAUDE_BASE/messages") {
@@ -217,6 +264,31 @@ class AiClient(
         const val OR_DEFAULT_MODEL = "google/gemma-4-31b-it:free"
         const val OR_AUDIO_FALLBACK = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
         private val OR_AUDIO_PREFERRED = setOf(OR_AUDIO_FALLBACK)
+
+        const val OPENAI_BASE = "https://api.openai.com/v1"
+        const val OPENAI_TEXT_MODEL = "gpt-6-luna"
+        /** Cheapest first. */
+        val OPENAI_AUDIO_MODELS = listOf("gpt-audio-mini", "gpt-audio-1.5")
+
+        /** OpenAI's newer models take max_completion_tokens instead of max_tokens. */
+        fun openAiBody(model: String, messages: List<Msg>, maxTokens: Int): JsonObject {
+            val base = openRouterBody(model, messages, maxTokens)
+            return JsonObject(base.filterKeys { it != "max_tokens" } + ("max_completion_tokens" to JsonPrimitive(maxTokens)))
+        }
+
+        fun openAiError(code: Int, body: String): String {
+            val detail = try {
+                AppJson.parseToJsonElement(body).jsonObject["error"]?.jsonObject?.get("message")?.jsonPrimitive?.content
+            } catch (_: Exception) { null }
+            val base = when (code) {
+                401 -> "کلید OpenAI معتبر نیست."
+                403 -> "این کلید OpenAI به این مدل دسترسی ندارد."
+                404 -> "این مدل OpenAI پیدا نشد."
+                429 -> "اعتبار یا سقف درخواست OpenAI پر شده است (platform.openai.com ← Billing)."
+                else -> "خطای OpenAI ($code)."
+            }
+            return if (detail.isNullOrBlank()) base else "$base\n$detail"
+        }
 
         const val GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
         /** Free-tier models that accept audio, best first; the first one is the default. */

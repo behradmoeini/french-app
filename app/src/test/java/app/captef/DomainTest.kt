@@ -338,4 +338,26 @@ class DomainTest {
         assertTrue(e.message!!.contains("کلید Gemini"))
         assertTrue(AiClient.geminiError(429, """{"error":{"code":429,"status":"RESOURCE_EXHAUSTED","message":"Quota exceeded"}}""").contains("سهمیه"))
     }
+
+    @Test fun keyDetectionAndOpenRouterPkce() {
+        assertEquals("AIzaSyA1234567890abcdefghijklmnopqrstu", app.captef.ai.ProviderId.GEMINI.findKey("key: AIzaSyA1234567890abcdefghijklmnopqrstu\n"))
+        assertEquals("sk-ant-api03-abcdefghijklmnopqrstuvwxyz", app.captef.ai.ProviderId.CLAUDE.findKey(" sk-ant-api03-abcdefghijklmnopqrstuvwxyz "))
+        assertNull(app.captef.ai.ProviderId.OPENAI.findKey("sk-ant-api03-abcdefghijklmnopqrstuvwxyz"))
+        assertEquals("sk-proj-abcdefghijklmnopqrstuvwxyz", app.captef.ai.ProviderId.OPENAI.findKey("sk-proj-abcdefghijklmnopqrstuvwxyz"))
+        assertEquals("sk-or-v1-0123456789abcdef0123456789", app.captef.ai.ProviderId.OPENROUTER.findKey("sk-or-v1-0123456789abcdef0123456789"))
+        assertNull(app.captef.ai.ProviderId.GEMINI.findKey("hello"))
+
+        assertEquals("PyN0f1fd-lbU6kr2XWla1rLW-iu2Ty0w-q_zQM2pLxE", app.captef.ai.OpenRouterAuth.challenge("dBjftJeZ4CVP-mJ92K-ITnHyKtSqbhnbcYEEXBAI"))
+        val auth = app.captef.ai.OpenRouterAuth(AppContainer.httpClient())
+        val url = auth.start()
+        assertTrue(url.startsWith("https://openrouter.ai/auth?callback_url=captef%3A%2F%2Fauth%2Fopenrouter&code_challenge="))
+        assertTrue(url.contains("code_challenge_method=S256") && auth.pending)
+        runBlocking {
+            assertNull(auth.complete("https://example.com/?code=x"))
+            assertTrue(auth.complete("captef://auth/openrouter?code=abc&state=wrong")!!.isFailure)
+            assertTrue(auth.complete("captef://auth/openrouter?error=access_denied")!!.isFailure)
+        }
+        val body = AiClient.openAiBody("gpt-audio-mini", listOf(Msg("user", "x")), 500).toString()
+        assertTrue(body.contains("\"max_completion_tokens\":500") && !body.contains("\"max_tokens\""))
+    }
 }

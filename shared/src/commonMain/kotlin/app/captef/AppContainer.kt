@@ -4,7 +4,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.staticCompositionLocalOf
 import app.captef.ai.AiClient
-import app.captef.ai.Provider
+import app.captef.ai.AiPrefs
+import app.captef.ai.KeyStore
+import app.captef.ai.OpenRouterAuth
+import app.captef.ai.ProviderId
 import app.captef.ai.Tutor
 import app.captef.data.ContentRepo
 import app.captef.data.ProgressStore
@@ -23,30 +26,12 @@ import okio.Path
 import okio.Path.Companion.toPath
 import org.jetbrains.compose.resources.ExperimentalResourceApi
 
-/** The API key lives outside the progress file, in a directory that is never backed up. */
-class SecretStore(private val file: Path, private val fs: FileSystem = SystemFileSystem) {
-    private var cached: String? = null
-
-    var apiKey: String
-        get() = cached ?: (try { if (fs.exists(file)) fs.read(file) { readUtf8() }.trim() else "" } catch (_: Exception) { "" }).also { cached = it }
-        set(value) {
-            cached = value.trim()
-            try {
-                file.parent?.let { fs.createDirectories(it) }
-                fs.write(file) { writeUtf8(value.trim()) }
-            } catch (_: Exception) {
-            }
-        }
-}
-
 /** Everything screens need, created once per process (and replaceable in tests). */
 class AppContainer(
     val platform: Platform,
     val content: ContentRepo,
     val store: ProgressStore,
-    val secrets: SecretStore,
-    val openRouterSecrets: SecretStore,
-    val geminiSecrets: SecretStore,
+    val keys: KeyStore,
     val http: HttpClient,
 ) {
     val tts get() = platform.tts
@@ -56,19 +41,20 @@ class AppContainer(
     val version: String get() = platform.versionName
 
     val builder = SessionBuilder(content)
-    val ai = AiClient(
-        http,
-        claudeKey = { secrets.apiKey },
-        openRouterKey = { openRouterSecrets.apiKey },
-        geminiKey = { geminiSecrets.apiKey },
-        provider = {
-            when (store.value.settings.aiProvider) { "claude" -> Provider.CLAUDE; "gemini" -> Provider.GEMINI; else -> Provider.OPENROUTER }
-        },
-        claudeModel = { store.value.settings.aiModel },
-        openRouterModel = { store.value.settings.orModel },
-        audioModel = { store.value.settings.audioModel },
-        geminiModel = { store.value.settings.geminiModel },
-    )
+    val ai = AiClient(http, keys) {
+        val st = store.value.settings
+        AiPrefs(
+            text = ProviderId.of(st.aiProvider) ?: ProviderId.OPENROUTER,
+            listener = ProviderId.of(st.audioProvider),
+            claudeModel = st.aiModel,
+            openRouterModel = st.orModel,
+            openRouterAudioModel = st.audioModel,
+            geminiModel = st.geminiModel,
+            openAiModel = st.openaiModel,
+            openAiAudioModel = st.openaiAudioModel,
+        )
+    }
+    val openRouterAuth = OpenRouterAuth(http)
     val tutor = Tutor(ai)
     val updater = Updater(http, platform.githubRepo, platform.versionName, platform.updateAsset)
 
@@ -90,9 +76,7 @@ class AppContainer(
                 platform = platform,
                 content = ContentRepo { path -> Res.readBytes("files/$path").decodeToString() },
                 store = ProgressStore("${platform.dataDir}/progress.json".toPath(), scope),
-                secrets = SecretStore("${platform.secretsDir}/anthropic.key".toPath()),
-                openRouterSecrets = SecretStore("${platform.secretsDir}/openrouter.key".toPath()),
-                geminiSecrets = SecretStore("${platform.secretsDir}/gemini.key".toPath()),
+                keys = KeyStore.at(platform.secretsDir),
                 http = httpClient(),
             )
         }

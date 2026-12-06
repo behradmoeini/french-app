@@ -261,7 +261,7 @@ fun PronunciationCoach(target: String, heard: List<String>) {
         if (!recording) error = "ضبط صدا شروع نشد."
     }
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).padding(12.dp)) {
-        Text(if (audio) "🎧 تحلیل تلفظ از روی صدای خودت (${app.ai.audioService})" else "🤖 تحلیل تلفظ", style = MaterialTheme.typography.titleSmall)
+        Text(if (audio) "🎧 تحلیل تلفظ از روی صدای خودت (${app.ai.listener?.title.orEmpty()})" else "🤖 تحلیل تلفظ", style = MaterialTheme.typography.titleSmall)
         Spacer(Modifier.height(6.dp))
         when {
             loading -> Loading(if (audio) "مدل دارد به صدایت گوش می‌دهد…" else "در حال تحلیل…")

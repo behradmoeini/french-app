@@ -1,5 +1,6 @@
 package app.captef
 
+import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.test.junit4.createComposeRule
@@ -40,7 +41,7 @@ class ScreenshotTest {
         val dir = File(System.getProperty("java.io.tmpdir"), "captef-test-" + System.nanoTime()).apply { mkdirs() }
         val content = ContentRepo { File("../shared/src/commonMain/composeResources/files", it).readText() }.also { runBlocking { it.load() } }
         val c = AppContainer(TestPlatform(dir.absolutePath), content, ProgressStore(File(dir, "p.json").absolutePath.toPath(), null),
-            SecretStore(File(dir, "k").absolutePath.toPath()), SecretStore(File(dir, "o").absolutePath.toPath()), SecretStore(File(dir, "g").absolutePath.toPath()), AppContainer.httpClient())
+            app.captef.ai.KeyStore(File(dir, "keys").absolutePath.toPath()), AppContainer.httpClient())
         c.store.update { progress(c) }
         return c
     }
@@ -72,6 +73,15 @@ class ScreenshotTest {
     @Test fun tef() { val c = container(); shot("tef", c) { TefTab() } }
     @Test fun tefScores() { val c = container(); shot("tef-scores", c) { TefScoresScreen() } }
     @Test fun profile() { val c = container(); c.store.update { played(c) }; shot("profile", c) { ProfileTab() } }
+    @Config(qualifiers = "w411dp-h2400dp-xxhdpi")
+    @Test fun aiSettings() {
+        val c = container()
+        c.keys[app.captef.ai.ProviderId.GEMINI] = "AIzaSyA1234567890abcdefghijklmnopqrstu"
+        c.store.update { it.copy(settings = it.settings.copy(aiProvider = "gemini")) }
+        shot("ai-settings", c) {
+            androidx.compose.foundation.layout.Column(androidx.compose.ui.Modifier.padding(androidx.compose.ui.unit.Dp(16f))) { app.captef.ui.screens.AiSettingsSection() }
+        }
+    }
     @Test fun settings() { val c = container(); shot("settings", c) { SettingsScreen({}, "") } }
     @Test fun onboarding() { val c = container(); shot("onboarding", c) { Onboarding {} } }
     @Test fun teachWord() { val c = container(); shot("step-word", c) { SessionScreen(step(c, "a1-01/v1") { it is TeachWord }, {}) } }

@@ -40,7 +40,7 @@ data class Settings(
     val ttsRate: Float = 0.9f,
     /** "fr-FR" or "fr-CA". */
     val accent: String = "fr-FR",
-    /** "openrouter" or "gemini" (both free) or "claude". */
+    /** Text AI: "gemini", "openrouter", "claude" or "openai". */
     val aiProvider: String = "openrouter",
     /** Claude model id, used when aiProvider is "claude". */
     val aiModel: String = "claude-opus-5-5",
@@ -50,6 +50,10 @@ data class Settings(
     val audioModel: String = "",
     /** Gemini model; empty uses the first free audio-capable model in AiClient.GEMINI_MODELS. */
     val geminiModel: String = "",
+    /** Who listens to recordings: "" = automatic (free first), or "gemini", "openrouter", "openai". */
+    val audioProvider: String = "",
+    val openaiModel: String = "",
+    val openaiAudioModel: String = "",
     val reminders: Boolean = true,
     val showEnglish: Boolean = true,
     val autoPlayAudio: Boolean = true,
