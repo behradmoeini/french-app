@@ -2,7 +2,6 @@ package app.captef
 
 import app.captef.ai.AiClient
 import app.captef.ai.AiException
-import app.captef.ai.AzurePronunciation
 import app.captef.ai.Effort
 import app.captef.ai.Msg
 import app.captef.data.ContentRepo
@@ -289,7 +288,7 @@ class DomainTest {
     }
 
     @Test fun claudeRequestAndResponse() {
-        val body = AiClient.requestBody("claude-opus-5-5",
+        val body = AiClient.claudeBody("claude-opus-5-5",
             listOf(Msg("system", "persona"), Msg("assistant", "Allô, bonjour ?"), Msg("user", "Bonjour")), 4000, Effort.LOW).toString()
         assertTrue(body.contains("\"system\":\"persona\""))
         assertTrue(body.contains("\"fallbacks\":\"default\""))
@@ -297,34 +296,32 @@ class DomainTest {
         assertFalse(body.contains("temperature"))
         // The conversation must start with a user turn.
         assertTrue(body.indexOf("\"role\":\"user\"") < body.indexOf("\"role\":\"assistant\""))
-        assertFalse(AiClient.requestBody("claude-haiku-5-5", listOf(Msg("user", "x")), 100, Effort.LOW).toString().contains("fallbacks"))
-        assertEquals("claude-opus-5-5", AiClient.resolveModel("~google/gemini-flash-latest"))
-        assertEquals("claude-haiku-5-5", AiClient.resolveModel("claude-haiku-5-5"))
+        assertFalse(AiClient.claudeBody("claude-haiku-5-5", listOf(Msg("user", "x")), 100, Effort.LOW).toString().contains("fallbacks"))
+        assertEquals("claude-opus-5-5", AiClient.resolveClaudeModel("~google/gemini-flash-latest"))
+        assertEquals("claude-haiku-5-5", AiClient.resolveClaudeModel("claude-haiku-5-5"))
 
         val ok = """{"type":"message","content":[{"type":"thinking","thinking":"","signature":"x"},{"type":"text","text":"Salut"},{"type":"text","text":" !"}],"stop_reason":"end_turn"}"""
-        assertEquals("Salut !", AiClient.parseResponse(200, ok))
+        assertEquals("Salut !", AiClient.parseClaude(200, ok))
         val refused = """{"type":"message","content":[],"stop_reason":"refusal"}"""
-        assertThrows(AiException::class.java) { AiClient.parseResponse(200, refused) }
+        assertThrows(AiException::class.java) { AiClient.parseClaude(200, refused) }
         val bad = """{"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"}}"""
-        val e = assertThrows(AiException::class.java) { AiClient.parseResponse(401, bad) }
+        val e = assertThrows(AiException::class.java) { AiClient.parseClaude(401, bad) }
         assertTrue(e.message!!.contains("کلید Claude"))
     }
 
-    @Test fun azurePronunciationParsing() {
-        val header = String(java.util.Base64.getDecoder().decode(AzurePronunciation.assessmentHeader("Tu as vu ?")))
-        assertTrue(header.contains("\"ReferenceText\":\"Tu as vu ?\"") && header.contains("\"Granularity\":\"Phoneme\"") && header.contains("\"EnableMiscue\":\"True\""))
-        assertEquals("canadacentral.stt.speech.microsoft.com", AzurePronunciation.host(" CanadaCentral "))
-        // Flat shape (REST docs sample)
-        val flat = """{"RecognitionStatus":"Success","DisplayText":"Tu as vu ?","NBest":[{"Display":"Tu as vu ?","AccuracyScore":80,"FluencyScore":90,"CompletenessScore":100,"PronScore":84.5,
-            "Words":[{"Word":"tu","AccuracyScore":95,"ErrorType":"None"},{"Word":"vu","AccuracyScore":40,"ErrorType":"Mispronunciation"}]}]}"""
-        val a = AzurePronunciation.parse(200, flat)
-        assertEquals(84.5, a.pron, 0.01); assertEquals(2, a.words.size); assertEquals("Mispronunciation", a.words[1].errorType)
-        // Nested shape (SDK JSON)
-        val nested = """{"RecognitionStatus":"Success","NBest":[{"Display":"vu","PronunciationAssessment":{"AccuracyScore":50,"FluencyScore":70,"CompletenessScore":100,"PronScore":60},
-            "Words":[{"Word":"vu","PronunciationAssessment":{"AccuracyScore":45,"ErrorType":"Mispronunciation"},"Phonemes":[{"Phoneme":"","PronunciationAssessment":{"AccuracyScore":98}},{"Phoneme":"","PronunciationAssessment":{"AccuracyScore":20}}]}]}]}"""
-        val b = AzurePronunciation.parse(200, nested)
-        assertEquals(60.0, b.pron, 0.01); assertEquals(45.0, b.words[0].accuracy, 0.01); assertEquals(20.0, b.words[0].phonemes[1].accuracy, 0.01)
-        assertThrows(AiException::class.java) { AzurePronunciation.parse(200, """{"RecognitionStatus":"NoMatch"}""") }
-        assertThrows(AiException::class.java) { AzurePronunciation.parse(401, "") }
+    @Test fun openRouterRequestAndResponse() {
+        val body = AiClient.openRouterBody("google/gemma-4-31b-it:free", listOf(Msg("system", "s"), Msg("user", "lis", "UklGRg==")), 3000).toString()
+        assertTrue(body.contains("\"input_audio\":{\"data\":\"UklGRg==\",\"format\":\"wav\"}"))
+        assertTrue(body.contains("\"max_tokens\":3000"))
+        val ok = """{"choices":[{"message":{"role":"assistant","content":"<think>hmm</think>{\"score\":80}"}}]}"""
+        assertEquals("{\"score\":80}", AiClient.parseOpenRouter(200, ok))
+        val e = assertThrows(AiException::class.java) { AiClient.parseOpenRouter(402, """{"error":{"message":"Insufficient credits"}}""") }
+        assertTrue(e.message!!.contains(":free"))
+        val models = AiClient.parseModels("""{"data":[
+            {"id":"nvidia/x-omni:free","name":"X","architecture":{"input_modalities":["text","audio"],"output_modalities":["text"]},"pricing":{"prompt":"0","completion":"0"}},
+            {"id":"paid/y","name":"Y","architecture":{"input_modalities":["text"],"output_modalities":["text"]},"pricing":{"prompt":"0.000002","completion":"0.00001"}},
+            {"id":"img/z","name":"Z","architecture":{"input_modalities":["text"],"output_modalities":["image"]},"pricing":{"prompt":"0","completion":"0"}}]}""")
+        assertEquals(listOf("nvidia/x-omni:free", "paid/y"), models.map { it.id })
+        assertTrue(models[0].audio && models[0].free); assertFalse(models[1].free); assertEquals(2.0, models[1].inPrice, 1e-9)
     }
 }

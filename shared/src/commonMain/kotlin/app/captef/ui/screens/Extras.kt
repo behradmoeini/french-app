@@ -23,6 +23,10 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.captef.LocalApp
 import app.captef.Permission
 import app.captef.ai.AiClient
+import app.captef.ai.ModelInfo
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.ui.window.Dialog
 import app.captef.ai.Msg
 import app.captef.data.Settings
 import app.captef.domain.*
@@ -45,8 +49,8 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
     var key by remember { mutableStateOf(app.secrets.apiKey) }
     var showKey by remember { mutableStateOf(false) }
     var test by remember { mutableStateOf("") }
-    var speechKey by remember { mutableStateOf(app.speechSecrets.apiKey) }
-    var speechTest by remember { mutableStateOf("") }
+    var orKey by remember { mutableStateOf(app.openRouterSecrets.apiKey) }
+    var picker by remember { mutableStateOf<String?>(null) }
     var io by remember { mutableStateOf("") }
     val notif = app.platform.rememberPermission(Permission.NOTIFICATIONS)
     val export = app.platform.rememberExport { io = it }
@@ -80,53 +84,60 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
             if (v) notif { granted -> app.platform.setReminders(granted) } else app.platform.setReminders(false)
         }
 
-        Text("هوش مصنوعی (Claude)", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
-        AutoText("برای تصحیح نوشته، مکالمه با آزمونگر، تحلیل تلفظ و ساخت تمرین تازه. کلید را از platform.claude.com ← API Keys بگیر. اشتراک Claude.ai یا Claude Code اینجا کار نمی‌کند؛ API جدا و به‌ازای مصرف پرداخت می‌شود. کلید فقط روی همین گوشی ذخیره می‌شود.",
+        Text("هوش مصنوعی", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
+        AutoText("برای تصحیح نوشته، مکالمه با آزمونگر، تحلیل تلفظ و ساخت تمرین تازه. کلیدها فقط روی همین گوشی ذخیره می‌شوند.",
             Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        OutlinedTextField(value = key, onValueChange = { key = it.trim(); app.secrets.apiKey = key; test = "" }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
-            singleLine = true, label = { Text("کلید API Claude (sk-ant-…)") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
+        Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FilterChip(selected = s.aiProvider != "claude", onClick = { set { it.copy(aiProvider = "openrouter") }; test = "" }, label = { Text("OpenRouter (رایگان)") })
+            FilterChip(selected = s.aiProvider == "claude", onClick = { set { it.copy(aiProvider = "claude") }; test = "" }, label = { Text("Claude API") })
+        }
+
+        Text("OpenRouter", Modifier.padding(top = 10.dp), style = MaterialTheme.typography.titleSmall)
+        AutoText("کلید را از openrouter.ai/keys بگیر. مدل‌هایی که آخرشان :free است رایگان‌اند (تعداد درخواست روزانه محدود است). تحلیل تلفظ از روی صدای ضبط‌شده همیشه با OpenRouter است، حتی اگر متن را Claude جواب بدهد.",
+            Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        OutlinedTextField(value = orKey, onValueChange = { orKey = it.trim(); app.openRouterSecrets.apiKey = orKey; test = "" }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+            singleLine = true, label = { Text("کلید OpenRouter (sk-or-…)") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
             visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false),
             trailingIcon = { TextButton(onClick = { showKey = !showKey }) { Text(if (showKey) "پنهان" else "نمایش") } })
-        Text("مدل", Modifier.padding(top = 10.dp), style = MaterialTheme.typography.titleSmall)
-        val current = AiClient.resolveModel(s.aiModel)
-        AiClient.MODELS.forEach { m ->
-            Row(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.medium).clickable { set { it.copy(aiModel = m.id) } }.padding(vertical = 4.dp),
-                verticalAlignment = Alignment.CenterVertically) {
-                RadioButton(selected = current == m.id, onClick = { set { it.copy(aiModel = m.id) } })
-                Column(Modifier.weight(1f)) {
-                    Fr(m.name, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
-                    AutoText(m.note, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    Fr("$" + dollars(m.inPrice) + " in / $" + dollars(m.outPrice) + " out · 1M tokens", Modifier.fillMaxWidth(),
-                        style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (s.aiProvider != "claude") {
+            OutlinedTextField(value = s.orModel, onValueChange = { v -> set { it.copy(orModel = v.trim()) } }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+                singleLine = true, label = { Text("مدل متن") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
+                trailingIcon = { TextButton(onClick = { picker = "text" }) { Text("فهرست") } })
+        }
+        OutlinedTextField(value = s.audioModel, onValueChange = { v -> set { it.copy(audioModel = v.trim()) } }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+            singleLine = true, label = { Text("مدل صوتی (خالی = رایگانِ خودکار)") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
+            trailingIcon = { TextButton(onClick = { picker = "audio" }) { Text("فهرست") } })
+
+        if (s.aiProvider == "claude") {
+            Text("Claude API", Modifier.padding(top = 10.dp), style = MaterialTheme.typography.titleSmall)
+            AutoText("کلید را از platform.claude.com ← API Keys بگیر. اشتراک Claude.ai یا Claude Code اینجا کار نمی‌کند؛ API جدا و به‌ازای مصرف پرداخت می‌شود.",
+                Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            OutlinedTextField(value = key, onValueChange = { key = it.trim(); app.secrets.apiKey = key; test = "" }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+                singleLine = true, label = { Text("کلید API Claude (sk-ant-…)") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
+                visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false))
+            val current = AiClient.resolveClaudeModel(s.aiModel)
+            AiClient.CLAUDE_MODELS.forEach { m ->
+                Row(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.medium).clickable { set { it.copy(aiModel = m.id) } }.padding(vertical = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically) {
+                    RadioButton(selected = current == m.id, onClick = { set { it.copy(aiModel = m.id) } })
+                    Column(Modifier.weight(1f)) {
+                        Fr(m.name, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
+                        AutoText(m.note, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Fr("$" + dollars(m.inPrice) + " in / $" + dollars(m.outPrice) + " out · 1M tokens", Modifier.fillMaxWidth(),
+                            style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
                 }
             }
         }
-        Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            SecondaryButton("آزمایش اتصال", enabled = key.isNotBlank()) {
+        Row(Modifier.padding(top = 6.dp)) {
+            SecondaryButton("آزمایش اتصال", enabled = if (s.aiProvider == "claude") key.isNotBlank() else orKey.isNotBlank()) {
                 test = "در حال آزمایش…"
                 scope.launch { test = app.ai.chat(listOf(Msg("user", "Réponds uniquement : OK")), maxTokens = 2000).fold({ "✓ وصل شد." }, { it.message ?: "خطا" }) }
             }
         }
         if (test.isNotBlank()) AutoText(test, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodySmall)
-
-        Text("ارزیابی تلفظ (Azure Speech)", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
-        AutoText("صدای ضبط‌شده‌ات را واقعاً می‌شنود و به هر کلمه و هر صدا نمره می‌دهد (فرانسه و کانادا). در portal.azure.com یک منبع Speech بساز (پلن Free F0: ماهی ۵ ساعت رایگان)، بعد از صفحه‌ی Keys and Endpoint، Key 1 و Location/Region را اینجا بگذار.",
-            Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        OutlinedTextField(value = speechKey, onValueChange = { speechKey = it.trim(); app.speechSecrets.apiKey = speechKey; speechTest = "" }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
-            singleLine = true, label = { Text("کلید Azure Speech") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
-            visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
-            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false))
-        OutlinedTextField(value = s.speechRegion, onValueChange = { v -> set { it.copy(speechRegion = v.trim().lowercase()) }; speechTest = "" }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
-            singleLine = true, label = { Text("منطقه (مثل canadacentral)") }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
-            keyboardOptions = KeyboardOptions(autoCorrectEnabled = false))
-        Row(Modifier.padding(top = 6.dp)) {
-            SecondaryButton("آزمایش اتصال", enabled = speechKey.isNotBlank() && s.speechRegion.isNotBlank()) {
-                speechTest = "در حال آزمایش…"
-                scope.launch { speechTest = app.pronunciation.test().fold({ "✓ وصل شد." }, { it.message ?: "خطا" }) }
-            }
-        }
-        if (speechTest.isNotBlank()) AutoText(speechTest, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodySmall)
 
         Text("به‌روزرسانی", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
         Text("نسخه‌ی نصب‌شده: ${app.version}", style = MaterialTheme.typography.bodyMedium)
@@ -143,6 +154,9 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
         }
         if (io.isNotBlank()) Text(io, Modifier.padding(top = 4.dp), style = MaterialTheme.typography.bodySmall)
     }
+    picker?.let { kind ->
+        ModelPicker(audio = kind == "audio", onPick = { m -> set { if (kind == "audio") it.copy(audioModel = m) else it.copy(orModel = m) }; picker = null }, onDismiss = { picker = null })
+    }
 }
 
 @Composable
@@ -157,6 +171,43 @@ private fun Toggle(text: String, value: Boolean, onChange: (Boolean) -> Unit) {
 private fun dollars(v: Double): String {
     val cents = kotlin.math.round(v * 100).toLong()
     return "${cents / 100}.${(cents % 100).toString().padStart(2, '0')}"
+}
+
+@Composable
+private fun ModelPicker(audio: Boolean, onPick: (String) -> Unit, onDismiss: () -> Unit) {
+    val app = LocalApp.current
+    var models by remember { mutableStateOf<List<ModelInfo>?>(null) }
+    var error by remember { mutableStateOf("") }
+    var query by remember { mutableStateOf("") }
+    var freeOnly by remember { mutableStateOf(true) }
+    LaunchedEffect(Unit) { app.ai.models().onSuccess { models = it }.onFailure { error = it.message ?: "خطا" } }
+    Dialog(onDismissRequest = onDismiss) {
+        Surface(shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.surface, modifier = Modifier.fillMaxWidth().fillMaxHeight(0.85f)) {
+            Column(Modifier.padding(16.dp)) {
+                Text(if (audio) "انتخاب مدل صوتی" else "انتخاب مدل متن", style = MaterialTheme.typography.titleLarge)
+                OutlinedTextField(query, { query = it }, Modifier.fillMaxWidth().padding(vertical = 6.dp), singleLine = true, label = { Text("جست‌وجو") },
+                    textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr))
+                Row(verticalAlignment = Alignment.CenterVertically) { Checkbox(freeOnly, { freeOnly = it }); Text("فقط مدل‌های رایگان") }
+                if (audio) TextButton(onClick = { onPick("") }) { Text("انتخاب خودکار مدل صوتی رایگان") }
+                val list = models
+                when {
+                    error.isNotBlank() -> Text(error, color = MaterialTheme.colorScheme.error)
+                    list == null -> Loading("در حال دریافت فهرست…")
+                    else -> LazyColumn(Modifier.weight(1f)) {
+                        items(list.filter { (!audio || it.audio) && (!freeOnly || it.free) && it.id.contains(query, ignoreCase = true) }.take(200), key = { it.id }) { m ->
+                            Column(Modifier.fillMaxWidth().clickable { onPick(m.id) }.padding(vertical = 8.dp)) {
+                                Fr((if (m.audio) "🎧 " else "") + m.id, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Medium)
+                                Fr(if (m.free) "free" else if (m.inPrice >= 0) "$" + dollars(m.inPrice) + " / 1M input tokens" else "", Modifier.fillMaxWidth(),
+                                    style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                        }
+                    }
+                }
+                TextButton(onClick = onDismiss, modifier = Modifier.align(Alignment.End)) { Text("بستن") }
+            }
+        }
+    }
 }
 
 // ---------- Resources ----------

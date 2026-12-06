@@ -2,15 +2,18 @@ package app.captef.ai
 
 import app.captef.data.AppJson
 import io.ktor.client.HttpClient
+import io.ktor.client.request.get
 import io.ktor.client.request.header
 import io.ktor.client.request.post
 import io.ktor.client.request.setBody
 import io.ktor.client.statement.bodyAsText
 import io.ktor.http.ContentType
 import io.ktor.http.contentType
+import io.ktor.http.isSuccess
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonArray
@@ -21,37 +24,135 @@ import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.put
 import kotlinx.serialization.json.putJsonObject
 
-/** One chat turn. Role is "system", "user" or "assistant"; system turns become the request's system prompt. */
-data class Msg(val role: String, val text: String)
+/** One chat turn. Role is "system", "user" or "assistant". [wavBase64] attaches a recording (OpenRouter audio models only). */
+data class Msg(val role: String, val text: String, val wavBase64: String? = null)
 
-data class ModelInfo(val id: String, val name: String, val note: String, val inPrice: Double, val outPrice: Double)
+data class ModelInfo(
+    val id: String,
+    val name: String,
+    val note: String = "",
+    val inPrice: Double = -1.0,
+    val outPrice: Double = -1.0,
+    val audio: Boolean = false,
+) {
+    val free: Boolean get() = id.endsWith(":free") || (inPrice == 0.0 && outPrice == 0.0)
+}
 
 class AiException(message: String) : Exception(message)
 
-/** How much the model thinks before answering. Low for quick replies, medium for grading. */
+/** How much Claude thinks before answering. Low for quick replies, medium for grading. Ignored on OpenRouter. */
 enum class Effort(val wire: String) { LOW("low"), MEDIUM("medium"), HIGH("high") }
 
-/** Minimal client for the Claude Messages API (no official Kotlin Multiplatform SDK exists, so this is raw HTTP). */
+enum class Provider { OPENROUTER, CLAUDE }
+
+/**
+ * Text AI goes to OpenRouter (free models by default) or to the Claude API, as chosen in settings.
+ * Listening to a recording always goes to an OpenRouter audio model, since Claude takes no audio.
+ */
 class AiClient(
     private val http: HttpClient,
-    private val key: () -> String,
-    private val model: () -> String,
-    private val baseUrl: String = "https://api.anthropic.com/v1",
+    private val claudeKey: () -> String,
+    private val openRouterKey: () -> String,
+    private val provider: () -> Provider,
+    private val claudeModel: () -> String,
+    private val openRouterModel: () -> String,
+    private val audioModel: () -> String,
 ) {
-    val configured: Boolean get() = key().isNotBlank()
+    val configured: Boolean
+        get() = when (provider()) {
+            Provider.CLAUDE -> claudeKey().isNotBlank()
+            Provider.OPENROUTER -> openRouterKey().isNotBlank()
+        }
+
+    /** A recording can be analysed only through OpenRouter. */
+    val audioConfigured: Boolean get() = openRouterKey().isNotBlank()
 
     suspend fun chat(messages: List<Msg>, maxTokens: Int = 8000, effort: Effort = Effort.LOW): Result<String> =
+        when (provider()) {
+            Provider.CLAUDE -> claudeChat(messages, maxTokens, effort)
+            Provider.OPENROUTER -> {
+                val model = openRouterModel().trim().ifBlank { OR_DEFAULT_MODEL }
+                openRouterChat(model, messages, maxTokens).recoverCatching { e ->
+                    // Free models come and go and hit rate limits; the free router picks another one.
+                    if (model != OR_FREE_ROUTER && e is RetryableException) openRouterChat(OR_FREE_ROUTER, messages, maxTokens).getOrThrow()
+                    else throw e
+                }.asAiResult()
+            }
+        }
+
+    /** Callers outside this class only ever see [AiException]. */
+    private fun Result<String>.asAiResult(): Result<String> =
+        recoverCatching { e -> throw if (e is RetryableException) AiException(e.message ?: "خطا") else e }
+
+    /** Sends a recording with instructions to an audio-capable OpenRouter model (free one by default). */
+    suspend fun chatAudio(messages: List<Msg>, maxTokens: Int = 6000): Result<String> {
+        val chosen = audioModel().trim()
+        val first = chosen.ifBlank { freeAudioModels().firstOrNull() ?: OR_AUDIO_FALLBACK }
+        return openRouterChat(first, messages, maxTokens).recoverCatching { e ->
+            if (e !is RetryableException) throw e
+            val other = freeAudioModels().firstOrNull { it != first } ?: throw e
+            openRouterChat(other, messages, maxTokens).getOrThrow()
+        }.asAiResult()
+    }
+
+    private class RetryableException(message: String) : Exception(message)
+
+    // ---------------- OpenRouter ----------------
+
+    private suspend fun openRouterChat(model: String, messages: List<Msg>, maxTokens: Int): Result<String> =
         withContext(Dispatchers.Default) {
             runCatching {
-                val apiKey = key().trim()
+                val apiKey = openRouterKey().trim()
+                if (apiKey.isEmpty()) throw AiException("کلید OpenRouter در تنظیمات وارد نشده است.")
+                val resp = http.post("$OR_BASE/chat/completions") {
+                    header("Authorization", "Bearer $apiKey")
+                    header("X-Title", "Cap TEF")
+                    contentType(ContentType.Application.Json)
+                    setBody(openRouterBody(model, messages, maxTokens).toString())
+                }
+                val code = resp.status.value
+                val text = resp.bodyAsText()
+                if (code == 404 || code == 429 || code >= 500) throw RetryableException(openRouterError(code, text))
+                parseOpenRouter(code, text)
+            }.recoverCatching { e ->
+                throw when (e) {
+                    is AiException, is RetryableException -> e
+                    else -> AiException("اتصال به OpenRouter برقرار نشد: ${e.message ?: e::class.simpleName}")
+                }
+            }
+        }
+
+    private var modelCache: List<ModelInfo>? = null
+
+    /** Public model list; no key needed. */
+    suspend fun models(): Result<List<ModelInfo>> = withContext(Dispatchers.Default) {
+        modelCache?.let { return@withContext Result.success(it) }
+        runCatching {
+            val resp = http.get("$OR_BASE/models")
+            if (!resp.status.isSuccess()) throw AiException("فهرست مدل‌ها دریافت نشد (${resp.status.value}).")
+            parseModels(resp.bodyAsText()).also { modelCache = it }
+        }.recoverCatching { e -> throw if (e is AiException) e else AiException("فهرست مدل‌ها دریافت نشد.") }
+    }
+
+    private suspend fun freeAudioModels(): List<String> =
+        models().getOrNull().orEmpty().filter { it.audio && it.free && !it.id.startsWith("openrouter/") }
+            .sortedByDescending { it.id in OR_AUDIO_PREFERRED }
+            .map { it.id }
+
+    // ---------------- Claude ----------------
+
+    private suspend fun claudeChat(messages: List<Msg>, maxTokens: Int, effort: Effort): Result<String> =
+        withContext(Dispatchers.Default) {
+            runCatching {
+                val apiKey = claudeKey().trim()
                 if (apiKey.isEmpty()) throw AiException("کلید Claude در تنظیمات وارد نشده است.")
-                val modelId = resolveModel(model())
-                val body = requestBody(modelId, messages, maxTokens, effort).toString()
+                val modelId = resolveClaudeModel(claudeModel())
+                val body = claudeBody(modelId, messages, maxTokens, effort).toString()
                 suspend fun send(): Pair<Int, String> {
-                    val resp = http.post("$baseUrl/messages") {
+                    val resp = http.post("$CLAUDE_BASE/messages") {
                         header("x-api-key", apiKey)
-                        header("anthropic-version", API_VERSION)
-                        if (supportsFallback(modelId)) header("anthropic-beta", FALLBACK_BETA)
+                        header("anthropic-version", CLAUDE_API_VERSION)
+                        if (claudeSupportsFallback(modelId)) header("anthropic-beta", CLAUDE_FALLBACK_BETA)
                         contentType(ContentType.Application.Json)
                         setBody(body)
                     }
@@ -60,30 +161,100 @@ class AiClient(
                 var (code, text) = send()
                 // Overloaded or a transient server error: one quiet retry before telling the learner.
                 if (code == 529 || code == 500 || code == 503) { delay(2500); send().let { code = it.first; text = it.second } }
-                parseResponse(code, text)
+                parseClaude(code, text)
             }.recoverCatching { e ->
                 throw if (e is AiException) e else AiException("اتصال به Claude برقرار نشد: ${e.message ?: e::class.simpleName}")
             }
         }
 
     companion object {
-        const val API_VERSION = "2026-10-21"
-        const val FALLBACK_BETA = "server-side-fallback-2026-07-01"
-        const val DEFAULT_MODEL = "claude-opus-5-5"
+        const val OR_BASE = "https://openrouter.ai/api/v1"
+        const val OR_FREE_ROUTER = "openrouter/free"
+        const val OR_DEFAULT_MODEL = "google/gemma-4-31b-it:free"
+        const val OR_AUDIO_FALLBACK = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+        private val OR_AUDIO_PREFERRED = setOf(OR_AUDIO_FALLBACK)
 
-        val MODELS = listOf(
-            ModelInfo("claude-opus-5-5", "Claude Opus 5.5", "دقیق‌ترین تصحیح و ارزیابی؛ پیشنهادی", 4.0, 20.0),
+        const val CLAUDE_BASE = "https://api.anthropic.com/v1"
+        const val CLAUDE_API_VERSION = "2026-10-21"
+        const val CLAUDE_FALLBACK_BETA = "server-side-fallback-2026-07-01"
+        const val CLAUDE_DEFAULT_MODEL = "claude-opus-5-5"
+
+        val CLAUDE_MODELS = listOf(
+            ModelInfo("claude-opus-5-5", "Claude Opus 5.5", "دقیق‌ترین تصحیح و ارزیابی", 4.0, 20.0),
             ModelInfo("claude-sonnet-5-5", "Claude Sonnet 5.5", "سریع‌تر و ارزان‌تر، کیفیت بالا", 2.0, 10.0),
-            ModelInfo("claude-haiku-5-5", "Claude Haiku 5.5", "خیلی ارزان و سریع؛ برای مکالمه‌ی روزمره", 0.10, 0.50),
+            ModelInfo("claude-haiku-5-5", "Claude Haiku 5.5", "خیلی ارزان و سریع", 0.10, 0.50),
         )
 
-        /** Settings from older versions may still hold a non-Claude model id. */
-        fun resolveModel(stored: String): String = stored.trim().takeIf { it.startsWith("claude-") } ?: DEFAULT_MODEL
+        fun resolveClaudeModel(stored: String): String = stored.trim().takeIf { it.startsWith("claude-") } ?: CLAUDE_DEFAULT_MODEL
 
         /** Haiku 5.5 has no server-side fallback; sending the parameter there is pointless or an error. */
-        fun supportsFallback(modelId: String): Boolean = !modelId.startsWith("claude-haiku")
+        fun claudeSupportsFallback(modelId: String): Boolean = !modelId.startsWith("claude-haiku")
 
-        fun requestBody(modelId: String, messages: List<Msg>, maxTokens: Int, effort: Effort): JsonObject {
+        fun openRouterBody(model: String, messages: List<Msg>, maxTokens: Int): JsonObject = buildJsonObject {
+            put("model", model)
+            put("max_tokens", maxTokens)
+            put("messages", buildJsonArray {
+                for (m in messages) add(buildJsonObject {
+                    put("role", m.role)
+                    if (m.wavBase64 == null) put("content", m.text)
+                    else put("content", buildJsonArray {
+                        add(buildJsonObject { put("type", "text"); put("text", m.text) })
+                        add(buildJsonObject {
+                            put("type", "input_audio")
+                            putJsonObject("input_audio") { put("data", m.wavBase64); put("format", "wav") }
+                        })
+                    })
+                })
+            })
+        }
+
+        fun parseOpenRouter(code: Int, body: String): String {
+            if (code !in 200..299) throw AiException(openRouterError(code, body))
+            val root = try { AppJson.parseToJsonElement(body).jsonObject } catch (_: Exception) { throw AiException("پاسخ OpenRouter قابل خواندن نبود.") }
+            root["error"]?.let { throw AiException(openRouterError(code, body)) }
+            val content = root["choices"]?.jsonArray?.firstOrNull()?.jsonObject?.get("message")?.jsonObject?.get("content")
+            val out = when (content) {
+                is JsonPrimitive -> content.content
+                is JsonArray -> content.joinToString("") { (it as? JsonObject)?.get("text")?.jsonPrimitive?.content.orEmpty() }
+                else -> ""
+            }.let(::stripThinking)
+            if (out.isBlank()) throw AiException("مدل پاسخی نداد. دوباره امتحان کن یا در تنظیمات مدل دیگری انتخاب کن.")
+            return out
+        }
+
+        /** Some open reasoning models put their reasoning inline. */
+        fun stripThinking(s: String): String = s.replace(Regex("(?s)<think>.*?</think>"), "").trim()
+
+        fun openRouterError(code: Int, body: String): String {
+            val detail = try {
+                AppJson.parseToJsonElement(body).jsonObject["error"]?.jsonObject?.get("message")?.jsonPrimitive?.content
+            } catch (_: Exception) { null }
+            val base = when (code) {
+                401 -> "کلید OpenRouter معتبر نیست."
+                402 -> "این مدل رایگان نیست و اعتبار حساب کافی نیست؛ در تنظیمات یک مدل رایگان (:free) انتخاب کن."
+                404 -> "این مدل در OpenRouter پیدا نشد؛ در تنظیمات مدل دیگری انتخاب کن."
+                429 -> "سهمیه‌ی مدل‌های رایگان OpenRouter فعلاً پر است؛ کمی بعد یا فردا دوباره امتحان کن."
+                else -> "خطای OpenRouter ($code)."
+            }
+            return if (detail.isNullOrBlank()) base else "$base\n$detail"
+        }
+
+        fun parseModels(body: String): List<ModelInfo> {
+            val data = AppJson.parseToJsonElement(body).jsonObject["data"]?.jsonArray ?: JsonArray(emptyList())
+            return data.mapNotNull { el ->
+                val o = el as? JsonObject ?: return@mapNotNull null
+                val id = o["id"]?.jsonPrimitive?.content ?: return@mapNotNull null
+                val arch = o["architecture"] as? JsonObject
+                val inputs = (arch?.get("input_modalities") as? JsonArray)?.map { it.jsonPrimitive.content }.orEmpty()
+                val outputs = (arch?.get("output_modalities") as? JsonArray)?.map { it.jsonPrimitive.content }.orEmpty()
+                if ("text" !in outputs) return@mapNotNull null
+                val pricing = o["pricing"] as? JsonObject
+                fun price(k: String) = pricing?.get(k)?.jsonPrimitive?.content?.toDoubleOrNull()?.let { if (it < 0) -1.0 else it * 1_000_000 } ?: -1.0
+                ModelInfo(id, o["name"]?.jsonPrimitive?.content ?: id, "", price("prompt"), price("completion"), "audio" in inputs)
+            }
+        }
+
+        fun claudeBody(modelId: String, messages: List<Msg>, maxTokens: Int, effort: Effort): JsonObject {
             val system = messages.filter { it.role == "system" }.joinToString("\n\n") { it.text }
             val turns = messages.filter { it.role != "system" && it.text.isNotBlank() }.toMutableList()
             // The conversation must open with the learner; role-plays open with the examiner's line.
@@ -93,7 +264,7 @@ class AiClient(
                 put("max_tokens", maxTokens)
                 if (system.isNotBlank()) put("system", system)
                 putJsonObject("output_config") { put("effort", effort.wire) }
-                if (supportsFallback(modelId)) put("fallbacks", "default")
+                if (claudeSupportsFallback(modelId)) put("fallbacks", "default")
                 put("messages", buildJsonArray {
                     for (m in turns) add(buildJsonObject {
                         put("role", if (m.role == "assistant") "assistant" else "user")
@@ -104,10 +275,10 @@ class AiClient(
         }
 
         /** Returns the answer text, or throws [AiException] with a Persian message. */
-        fun parseResponse(code: Int, body: String): String {
+        fun parseClaude(code: Int, body: String): String {
             val root = try { AppJson.parseToJsonElement(body).jsonObject } catch (_: Exception) { null }
             if (code !in 200..299 || root == null || root["type"]?.jsonPrimitive?.content == "error") {
-                throw AiException(errorMessage(code, root))
+                throw AiException(claudeError(code, root))
             }
             val stop = (root["stop_reason"] as? JsonPrimitive)?.content
             if (stop == "refusal") throw AiException("Claude به این درخواست پاسخ نداد. متن را کمی تغییر بده و دوباره امتحان کن.")
@@ -122,7 +293,7 @@ class AiClient(
             return text
         }
 
-        private fun errorMessage(code: Int, root: JsonObject?): String {
+        private fun claudeError(code: Int, root: JsonObject?): String {
             val err = root?.get("error") as? JsonObject
             val type = (err?.get("type") as? JsonPrimitive)?.content
             val detail = (err?.get("message") as? JsonPrimitive)?.content

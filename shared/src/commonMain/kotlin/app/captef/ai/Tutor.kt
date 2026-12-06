@@ -85,7 +85,7 @@ Maximum 8 erreurs, les plus importantes d'abord. Les notes 0-5 suivent les crit�
     }
 
     /**
-     * Claude takes no audio, so this works from what the phone's French speech recognizer understood.
+     * Without an audio model, this works from what the phone's French speech recognizer understood.
      * Words it misheard point at the sounds the learner most likely got wrong.
      */
     suspend fun pronunciation(heard: List<String>, target: String): Result<PronFeedback> {
@@ -102,22 +102,17 @@ Maximum 8 erreurs, les plus importantes d'abord. Les notes 0-5 suivent les crit�
         return json(system, Msg("user", user), maxTokens = 6000, effort = Effort.LOW)
     }
 
-    /** Turns Azure's measured scores into Persian articulation advice. The score stays Azure's, not the model's. */
-    suspend fun explainAssessment(a: PronAssessment, target: String): Result<PronFeedback> {
-        val system = "$persona\nUn moteur d'évaluation de la prononciation (Azure) a écouté l'élève lire une phrase française et a mesuré chaque mot et chaque phonème (0-100). " +
-            "Tu ne réévalues pas : tu expliques ces mesures. Pour chaque mot faible (< 70) ou omis, déduis le son raté à partir de la position du phonème faible dans le mot " +
-            "et donne un conseil articulatoire concret en persan (position de la langue, des lèvres, nasalité, liaison, e muet, lettres muettes, r français, u/ou, eu). " +
-            "Réponds uniquement en JSON : {\"heard\":\"\",\"score\":-1,\"summary\":\"1-2 phrases en persan\"," +
-            "\"issues\":[{\"wrong\":\"mot\",\"right\":\"son à produire, ex. [y] comme dans « tu »\",\"why\":\"conseil en persan\"}]}. Maximum 4 problèmes, les plus graves d'abord. " +
-            "Si tout est au-dessus de 80, félicite brièvement et donne un seul conseil de fluidité."
-        fun n(v: Double) = if (v < 0) "?" else v.toInt().toString()
-        val words = a.words.joinToString("\n") { w ->
-            "- « ${w.word} » : ${n(w.accuracy)}" + (if (w.errorType != "None") " (${w.errorType})" else "") +
-                (if (w.phonemes.isNotEmpty()) " ; phonèmes dans l'ordre : " + w.phonemes.joinToString(", ") { p -> (p.phoneme.ifBlank { "·" }) + " " + n(p.accuracy) } else "")
+    /** A free OpenRouter audio model listens to the recording itself. */
+    suspend fun pronunciationAudio(wavBase64: String, target: String): Result<PronFeedback> {
+        val system = "$persona\nTu reçois un enregistrement audio de l'élève qui lit une phrase française. Écoute attentivement le son réel, pas le texte attendu. " +
+            "Réponds uniquement en JSON : {\"heard\":\"ce que tu entends réellement, en français\",\"score\":0-100," +
+            "\"summary\":\"1-2 phrases en persan\",\"issues\":[{\"wrong\":\"mot ou son mal prononcé\",\"right\":\"prononciation attendue (description simple)\",\"why\":\"conseil articulatoire en persan\"}]}. " +
+            "Concentre-toi sur les difficultés des persanophones : voyelles nasales, u/ou, eu, e muet, liaisons, lettres finales muettes, r français. Maximum 4 problèmes. " +
+            "Si l'audio est vide ou inaudible, score 0 et dis-le. Ne mets rien avant ni après le JSON."
+        return ai.chatAudio(listOf(Msg("system", system), Msg("user", "Phrase à lire : « $target »", wavBase64))).mapCatching { raw ->
+            try { AppJson.decodeFromString<PronFeedback>(AiClient.extractJson(raw)) }
+            catch (_: Exception) { throw AiException("پاسخ مدل صوتی قابل خواندن نبود. دوباره امتحان کن یا در تنظیمات مدل صوتی دیگری انتخاب کن.") }
         }
-        val user = "Phrase cible : « $target »\nTexte reconnu : « ${a.recognized} »\n" +
-            "Scores : prononciation ${n(a.pron)}, précision ${n(a.accuracy)}, fluidité ${n(a.fluency)}, complétude ${n(a.completeness)}\nMots :\n$words"
-        return json<PronFeedback>(system, Msg("user", user), maxTokens = 6000, effort = Effort.LOW)
     }
 
     suspend fun explain(question: String, chosen: String, correct: String, why: String): Result<String> {

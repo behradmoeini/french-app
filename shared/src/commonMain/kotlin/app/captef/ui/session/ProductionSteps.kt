@@ -14,14 +14,12 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.captef.LocalApp
 import app.captef.ai.Feedback
-import app.captef.ai.PronAssessment
+import kotlin.io.encoding.Base64
 import app.captef.ai.PronFeedback
 import app.captef.SystemFileSystem
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import okio.Path.Companion.toPath
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import app.captef.domain.SpeakTask
 import app.captef.domain.TextUtil
 import app.captef.domain.WriteTask
@@ -152,7 +150,7 @@ fun WritingWorkspace(
                 }
             }
         } else {
-            Banner("برای تصحیح خودکار، کلید Claude را در تنظیمات وارد کن. فعلاً با نمونه‌ی پاسخ مقایسه کن.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
+            Banner("برای تصحیح خودکار، کلید هوش مصنوعی (OpenRouter رایگان یا Claude) را در تنظیمات وارد کن. فعلاً با نمونه‌ی پاسخ مقایسه کن.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
         }
         if (error.isNotBlank()) AutoText(error, Modifier.fillMaxWidth().padding(top = 6.dp), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
     }
@@ -238,60 +236,52 @@ fun SpeakTaskView(step: SpeakTask, onNext: () -> Unit) {
     }
 }
 
-/** Records the learner reading [target] and asks an audio-capable model for pronunciation feedback. */
 /**
- * Pronunciation feedback. With an Azure Speech key the recording itself is scored word by word and sound by sound,
- * and Claude (if set up) turns the scores into Persian advice. Without it, Claude infers likely problems from what
- * the speech recognizer in [SayView] understood, since Claude takes no audio.
+ * Pronunciation feedback. With an OpenRouter key, a (free) audio model listens to the recording itself.
+ * Otherwise the text AI infers likely problems from what the speech recognizer in [SayView] understood.
  */
 @Composable
 fun PronunciationCoach(target: String, heard: List<String>) {
     val app = LocalApp.current
-    val p by app.store.state.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
     val extra = LocalExtra.current
-    val azure = app.pronunciation.configured
+    val audio = app.ai.audioConfigured
     var recording by remember { mutableStateOf(false) }
     var loading by remember { mutableStateOf(false) }
-    var measured by remember { mutableStateOf<PronAssessment?>(null) }
     var result by remember { mutableStateOf<PronFeedback?>(null) }
     var analysed by remember { mutableStateOf<List<String>?>(null) }
     var error by remember { mutableStateOf("") }
     val file = remember { "${app.cacheDir}/audio/pron.wav" }
     fun size(): Long = try { SystemFileSystem.metadataOrNull(file.toPath())?.size ?: 0L } catch (_: Exception) { 0L }
-    DisposableEffect(Unit) { onDispose { if (azure) { app.recorder.stop(); app.recorder.stopPlayback() } } }
+    DisposableEffect(Unit) { onDispose { if (audio) { app.recorder.stop(); app.recorder.stopPlayback() } } }
 
     val startRecording = rememberMic(onDenied = { error = "اجازه‌ی میکروفون لازم است." }) {
-        app.tts.stop(); app.stt.stop(); error = ""; result = null; measured = null
-        recording = app.recorder.start(file, maxSeconds = 25)
+        app.tts.stop(); app.stt.stop(); error = ""; result = null
+        recording = app.recorder.start(file, maxSeconds = 20)
         if (!recording) error = "ضبط صدا شروع نشد."
     }
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).padding(12.dp)) {
-        Text(if (azure) "🎧 ارزیابی دقیق تلفظ" else "🤖 تحلیل تلفظ با Claude", style = MaterialTheme.typography.titleSmall)
+        Text(if (audio) "🎧 تحلیل تلفظ از روی صدای خودت" else "🤖 تحلیل تلفظ", style = MaterialTheme.typography.titleSmall)
         Spacer(Modifier.height(6.dp))
         when {
-            loading -> Loading(if (azure) "در حال گوش دادن به صدایت…" else "در حال تحلیل…")
-            azure && recording -> PrimaryButton("⏹ پایان ضبط و ارزیابی", color = MaterialTheme.colorScheme.secondary) {
+            loading -> Loading(if (audio) "مدل دارد به صدایت گوش می‌دهد…" else "در حال تحلیل…")
+            audio && recording -> PrimaryButton("⏹ پایان ضبط و تحلیل", color = MaterialTheme.colorScheme.secondary) {
                 recording = false; loading = true
                 scope.launch {
-                    val wav = withContext(Dispatchers.Default) {
+                    val b64 = withContext(Dispatchers.Default) {
                         app.recorder.stop()
-                        if (size() > 4000) SystemFileSystem.read(file.toPath()) { readByteArray() } else null
+                        if (size() > 4000) Base64.encode(SystemFileSystem.read(file.toPath()) { readByteArray() }) else null
                     }
-                    if (wav == null) error = "صدایی ضبط نشد."
-                    else app.pronunciation.assess(wav, target, p.settings.accent).onSuccess { a ->
-                        measured = a
-                        if (app.tutor.configured) app.tutor.explainAssessment(a, target)
-                            .onSuccess { result = it }.onFailure { error = it.message ?: "خطا" }
-                    }.onFailure { error = it.message ?: "خطا" }
+                    if (b64 == null) error = "صدایی ضبط نشد."
+                    else app.tutor.pronunciationAudio(b64, target).onSuccess { result = it }.onFailure { error = it.message ?: "خطا" }
                     loading = false
                 }
             }
-            azure -> Row {
-                SecondaryButton(if (measured == null) "⏺ ضبط کن" else "⏺ دوباره", Modifier.weight(1f), onClick = startRecording)
-                if (measured != null && size() > 0) { Spacer(Modifier.width(8.dp)); SecondaryButton("▶ صدای خودم", Modifier.weight(1f)) { app.recorder.play(file) } }
+            audio -> Row {
+                SecondaryButton(if (result == null) "⏺ ضبط کن" else "⏺ دوباره", Modifier.weight(1f), onClick = startRecording)
+                if (result != null && size() > 0) { Spacer(Modifier.width(8.dp)); SecondaryButton("▶ صدای خودم", Modifier.weight(1f)) { app.recorder.play(file) } }
             }
-            heard.isEmpty() -> AutoText("اول میکروفون را بزن و جمله را بگو؛ بعد Claude از روی آنچه گوشی شنیده، اشکال‌های احتمالی را می‌گوید. برای ارزیابی واقعیِ صدا، کلید Azure Speech را در تنظیمات وارد کن.",
+            heard.isEmpty() -> AutoText("اول میکروفون را بزن و جمله را بگو؛ بعد هوش مصنوعی از روی آنچه گوشی شنیده، اشکال‌های احتمالی را می‌گوید.",
                 Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             analysed != heard -> SecondaryButton("تحلیل آخرین تلاش", Modifier.fillMaxWidth()) {
                 loading = true; error = ""
@@ -305,36 +295,10 @@ fun PronunciationCoach(target: String, heard: List<String>) {
             }
         }
         if (error.isNotBlank()) AutoText(error, Modifier.fillMaxWidth().padding(top = 6.dp), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
-        measured?.let { a ->
-            Spacer(Modifier.height(8.dp))
-            fun pct(v: Double) = if (v < 0) "–" else faNum(v.toInt())
-            Text("امتیاز تلفظ: ${pct(a.pron)} از ۱۰۰", style = MaterialTheme.typography.titleMedium, color = if (a.pron >= 75) extra.success else extra.warn)
-            Text("دقت ${pct(a.accuracy)} · روانی ${pct(a.fluency)} · کامل بودن ${pct(a.completeness)}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Spacer(Modifier.height(6.dp))
-            Ltr {
-                @OptIn(ExperimentalLayoutApi::class)
-                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    a.words.forEach { w ->
-                        val color = when {
-                            w.errorType == "Omission" -> MaterialTheme.colorScheme.outline
-                            w.accuracy >= 80 -> extra.success
-                            w.accuracy >= 60 -> extra.warn
-                            else -> MaterialTheme.colorScheme.error
-                        }
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Fr(w.word, style = MaterialTheme.typography.titleMedium, color = color)
-                            Text(if (w.errorType == "Omission") "جا افتاد" else faNum(w.accuracy.coerceAtLeast(0.0).toInt()), style = MaterialTheme.typography.labelSmall, color = color)
-                        }
-                    }
-                }
-            }
-            if (!app.tutor.configured) AutoText("برای توضیح فارسیِ اشکال‌ها، کلید Claude را هم در تنظیمات وارد کن.", Modifier.fillMaxWidth().padding(top = 6.dp),
-                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
         result?.let { r ->
             Spacer(Modifier.height(8.dp))
-            if (measured == null && r.score >= 0) Text("امتیاز تلفظ (تخمینی): ${faNum(r.score)} از ۱۰۰", style = MaterialTheme.typography.titleMedium, color = if (r.score >= 70) extra.success else extra.warn)
-            if (measured == null && r.heard.isNotBlank()) Fr("« ${r.heard} »", Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (r.score >= 0) Text("امتیاز تلفظ${if (audio) "" else " (تخمینی)"}: ${faNum(r.score)} از ۱۰۰", style = MaterialTheme.typography.titleMedium, color = if (r.score >= 70) extra.success else extra.warn)
+            if (r.heard.isNotBlank()) Fr("« ${r.heard} »", Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             if (r.summary.isNotBlank()) AutoText(r.summary, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodyMedium)
             r.issues.forEach { i ->
                 Column(Modifier.fillMaxWidth().padding(top = 6.dp)) {

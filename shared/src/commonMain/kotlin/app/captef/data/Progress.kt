@@ -40,10 +40,14 @@ data class Settings(
     val ttsRate: Float = 0.9f,
     /** "fr-FR" or "fr-CA". */
     val accent: String = "fr-FR",
-    /** Claude model id. Older versions stored an OpenRouter id under "model"; that key is now ignored. */
+    /** "openrouter" (free models by default) or "claude". */
+    val aiProvider: String = "openrouter",
+    /** Claude model id, used when aiProvider is "claude". */
     val aiModel: String = "claude-opus-5-5",
-    /** Azure Speech region (e.g. canadacentral) for pronunciation assessment; the key lives in SecretStore. */
-    val speechRegion: String = "",
+    /** OpenRouter model for text. Older versions kept a paid default under "model"; that key is now ignored. */
+    val orModel: String = "google/gemma-4-31b-it:free",
+    /** OpenRouter model that listens to recordings; empty picks a free audio model automatically. */
+    val audioModel: String = "",
     val reminders: Boolean = true,
     val showEnglish: Boolean = true,
     val autoPlayAudio: Boolean = true,
