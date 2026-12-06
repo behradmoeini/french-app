@@ -13,6 +13,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
@@ -30,6 +31,7 @@ import app.captef.ai.ProviderId
 import app.captef.data.Settings
 import app.captef.ui.components.*
 import app.captef.ui.theme.LocalExtra
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 /**
@@ -71,22 +73,41 @@ fun AiSettingsSection() {
         }
     }
     // Back from a key page: look for the new key on the clipboard.
+    var returned by remember { mutableIntStateOf(0) }
+    var handled by remember { mutableIntStateOf(0) }
     LifecycleResumeEffect(awaiting) {
+        if (awaiting != null && wentAway) { wentAway = false; returned++ }
         val current = awaiting
-        if (current != null && wentAway) current.let { id ->
-            if (id == ProviderId.OPENROUTER && app.openRouterAuth.pending) {
-                messages[id] = "اگر بعد از تأیید به اپ برنگشتی، دوباره «اتصال» را بزن یا کلید را از openrouter.ai/keys کپی کن و برگرد."
-            }
-            val found = id.findKey(try { clipboard.getText()?.text } catch (_: Exception) { null })
-            if (found != null) {
-                save(id, found, "✓ کلید از حافظه‌ی کپی برداشته و ذخیره شد.")
-                try { clipboard.setText(androidx.compose.ui.text.AnnotatedString("")) } catch (_: Exception) {}
-                awaiting = null
-            } else if (id != ProviderId.OPENROUTER) {
-                messages[id] = "کلیدی در حافظه‌ی کپی پیدا نشد. در صفحه‌ی باز‌شده کلید بساز، دکمه‌ی Copy را بزن و برگرد."
-            }
-        }
         onPauseOrDispose { if (current != null) wentAway = true }
+    }
+    fun pickUp(id: ProviderId, text: String?): Boolean {
+        val found = id.findKey(text) ?: return false
+        save(id, found, "✓ کلید از حافظه‌ی کپی برداشته و ذخیره شد.")
+        try { clipboard.setText(androidx.compose.ui.text.AnnotatedString("")) } catch (_: Exception) {}
+        awaiting = null
+        return true
+    }
+    fun readClip(): String? = try { clipboard.getText()?.text } catch (_: Exception) { null }
+    // Android lets an app read the clipboard only once its window has focus, which comes a moment after
+    // resume; asking at resume returns nothing. Wait for focus, then for the clipboard to report text
+    // (hasText does not trigger iOS's paste prompt, so the prompt appears once).
+    val focused = LocalWindowInfo.current.isWindowFocused
+    LaunchedEffect(returned, focused) {
+        val id = awaiting ?: return@LaunchedEffect
+        if (returned == handled || !focused) return@LaunchedEffect
+        handled = returned
+        var text: String? = null
+        for (i in 0 until 8) {
+            if (try { clipboard.hasText() } catch (_: Exception) { false }) { text = readClip(); break }
+            delay(250)
+        }
+        if (pickUp(id, text)) return@LaunchedEffect
+        messages[id] = when {
+            id == ProviderId.OPENROUTER && app.openRouterAuth.pending ->
+                "اگر بعد از تأیید به اپ برنگشتی، دوباره «اتصال» را بزن یا کلید را از openrouter.ai/keys کپی کن و برگرد."
+            id == ProviderId.OPENROUTER -> ""
+            else -> "کلیدی در حافظه‌ی کپی پیدا نشد. کلید را کپی کن و «چسباندن کلید کپی‌شده» را بزن."
+        }
     }
 
     Text("هوش مصنوعی", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
@@ -106,6 +127,9 @@ fun AiSettingsSection() {
                 else app.platform.openUrl(id.keyPage)
             },
             onManual = { k -> save(id, k, "✓ ذخیره شد.") },
+            onPaste = {
+                if (!pickUp(id, readClip())) messages[id] = "در حافظه‌ی کپی کلید ${id.title} نیست. اول کلید را در صفحه‌ی سرویس کپی کن."
+            },
             onDisconnect = { app.keys[id] = ""; revision++; messages[id] = "قطع شد." },
         ) {
             when (id) {
@@ -180,6 +204,7 @@ private fun ProviderCard(
     message: String,
     onConnect: () -> Unit,
     onManual: (String) -> Unit,
+    onPaste: () -> Unit,
     onDisconnect: () -> Unit,
     options: @Composable () -> Unit,
 ) {
@@ -206,7 +231,10 @@ private fun ProviderCard(
             PrimaryButton(if (id == ProviderId.OPENROUTER) "اتصال با یک دکمه" else "ساخت کلید و برگشت", onClick = onConnect)
             if (id != ProviderId.OPENROUTER) AutoText("صفحه‌ی ساخت کلید باز می‌شود؛ کلید بساز، Copy را بزن و به اپ برگرد. بقیه‌اش خودکار است.",
                 Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            TextButton(onClick = { manual = !manual }) { Text(if (manual) "بستن" else "کلید را خودم وارد می‌کنم") }
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                TextButton(onClick = onPaste) { Text("چسباندن کلید کپی‌شده") }
+                TextButton(onClick = { manual = !manual }) { Text(if (manual) "بستن" else "وارد کردن دستی") }
+            }
             if (manual) {
                 OutlinedTextField(typed, { typed = it.trim() }, Modifier.fillMaxWidth(), singleLine = true, label = { Text("کلید") },
                     textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),

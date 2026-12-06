@@ -346,6 +346,12 @@ class DomainTest {
         assertEquals("sk-proj-abcdefghijklmnopqrstuvwxyz", app.captef.ai.ProviderId.OPENAI.findKey("sk-proj-abcdefghijklmnopqrstuvwxyz"))
         assertEquals("sk-or-v1-0123456789abcdef0123456789", app.captef.ai.ProviderId.OPENROUTER.findKey("sk-or-v1-0123456789abcdef0123456789"))
         assertNull(app.captef.ai.ProviderId.GEMINI.findKey("hello"))
+        // AI Studio "auth keys" (since May 2026) and unknown single-token formats.
+        assertEquals("AQ.Ab8RN6Lx_fake-key.0123456789abcdefXYZ", app.captef.ai.ProviderId.GEMINI.findKey("AQ.Ab8RN6Lx_fake-key.0123456789abcdefXYZ"))
+        assertEquals("AQ.Ab8RN6Lx_fake0123456789abcdef", app.captef.ai.ProviderId.GEMINI.findKey("Your key: AQ.Ab8RN6Lx_fake0123456789abcdef"))
+        assertEquals("Zz0123456789abcdefghijklmnopqrstuv", app.captef.ai.ProviderId.GEMINI.findKey(" Zz0123456789abcdefghijklmnopqrstuv\n"))
+        assertNull(app.captef.ai.ProviderId.GEMINI.findKey("sk-ant-api03-abcdefghijklmnopqrstuvwxyz0123"))
+        assertNull(app.captef.ai.ProviderId.GEMINI.findKey("https://aistudio.google.com/apikey?x=0123456789abcdefghijklmnop"))
 
         assertEquals("PyN0f1fd-lbU6kr2XWla1rLW-iu2Ty0w-q_zQM2pLxE", app.captef.ai.OpenRouterAuth.challenge("dBjftJeZ4CVP-mJ92K-ITnHyKtSqbhnbcYEEXBAI"))
         val auth = app.captef.ai.OpenRouterAuth(AppContainer.httpClient())

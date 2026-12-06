@@ -24,7 +24,8 @@ enum class ProviderId(
 ) {
     GEMINI(
         "gemini", "Gemini (Google)", free = true, hearsAudio = true, keyFile = "gemini.key",
-        keyPage = "https://aistudio.google.com/apikey", keyPattern = Regex("AIza[0-9A-Za-z_\\-]{30,}"),
+        keyPage = "https://aistudio.google.com/apikey", // Keys made in AI Studio since 28 May 2026 are "auth keys" (AQ.…); older ones start with AIza.
+        keyPattern = Regex("AQ\\.[A-Za-z0-9_.\\-]{20,}|AIza[0-9A-Za-z_\\-]{30,}"),
         note = "رایگان با حساب گوگل؛ صدا را مستقیم می‌شنود. در ایران بدون VPN در دسترس نیست.",
     ),
     OPENROUTER(
@@ -44,7 +45,13 @@ enum class ProviderId(
     );
 
     /** Finds this provider's key inside copied text, or null. */
-    fun findKey(text: String?): String? = text?.let { keyPattern.find(it)?.value }
+    fun findKey(text: String?): String? {
+        val t = text?.trim().orEmpty()
+        keyPattern.find(t)?.let { return it.value }
+        // The service may change its key format again: a copied single token that is no other service's key is taken as is.
+        val token = Regex("[A-Za-z0-9_.\\-]{30,300}")
+        return t.takeIf { token.matches(it) && ProviderId.entries.none { p -> p != this && p.keyPattern.containsMatchIn(it) } }
+    }
 
     companion object {
         fun of(id: String): ProviderId? = entries.firstOrNull { it.id == id }
