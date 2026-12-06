@@ -18,9 +18,12 @@ microphone, notifications, file sharing and updates have a per-platform implemen
   role-plays (sections A and B).
 - **Audio**: Android text-to-speech (France or Canada accent) for listening; Android speech
   recognition for speaking exercises.
-- **AI (optional)**: with an OpenRouter key entered in the app's settings: writing correction
-  against the published TEF criteria, an examiner for the speaking role-plays, pronunciation
-  analysis from a recording, a conversation partner, and fresh reading/listening passages.
+- **AI (optional)**: Claude (Anthropic API), with an API key from platform.claude.com entered in
+  the app's settings: writing correction against the published TEF criteria, an examiner for the
+  speaking role-plays, pronunciation feedback (inferred from the speech recognizer's transcript,
+  since Claude takes no audio), a conversation partner, and fresh reading/listening passages.
+  Opus 5.5 by default; Sonnet 5.5 and Haiku 5.5 selectable. Requests opt into server-side
+  fallbacks (`fallbacks: "default"`) so a safety decline is retried on another model.
 - **Updates**: every push to the default branch builds a signed APK and an iOS IPA in GitHub
   Actions and publishes them as a release. Both apps check the latest release each time they
   come to the foreground. Android downloads and installs the update itself; iOS hands it to

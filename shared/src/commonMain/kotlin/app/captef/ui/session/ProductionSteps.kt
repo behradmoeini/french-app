@@ -1,6 +1,5 @@
 package app.captef.ui.session
 
-import kotlin.io.encoding.Base64
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -21,11 +20,7 @@ import app.captef.domain.TextUtil
 import app.captef.domain.WriteTask
 import app.captef.ui.components.*
 import app.captef.ui.theme.LocalExtra
-import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
-import app.captef.SystemFileSystem
-import okio.Path.Companion.toPath
 
 /** Renders an AI evaluation (writing or speaking). */
 @Composable
@@ -150,7 +145,7 @@ fun WritingWorkspace(
                 }
             }
         } else {
-            Banner("برای تصحیح خودکار، کلید OpenRouter را در تنظیمات وارد کن. فعلاً با نمونه‌ی پاسخ مقایسه کن.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
+            Banner("برای تصحیح خودکار، کلید Claude را در تنظیمات وارد کن. فعلاً با نمونه‌ی پاسخ مقایسه کن.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
         }
         if (error.isNotBlank()) AutoText(error, Modifier.fillMaxWidth().padding(top = 6.dp), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
     }
@@ -237,51 +232,41 @@ fun SpeakTaskView(step: SpeakTask, onNext: () -> Unit) {
 }
 
 /** Records the learner reading [target] and asks an audio-capable model for pronunciation feedback. */
+/**
+ * Pronunciation feedback from Claude, built on what the speech recognizer understood in [SayView]
+ * (Claude takes no audio input). Shown once the learner has spoken at least once.
+ */
 @Composable
-fun PronunciationCoach(target: String) {
+fun PronunciationCoach(target: String, heard: List<String>) {
     val app = LocalApp.current
     val scope = rememberCoroutineScope()
     val extra = LocalExtra.current
-    var recording by remember { mutableStateOf(false) }
     var loading by remember { mutableStateOf(false) }
     var result by remember { mutableStateOf<PronFeedback?>(null) }
+    var analysed by remember { mutableStateOf<List<String>?>(null) }
     var error by remember { mutableStateOf("") }
-    val file = remember { "${app.cacheDir}/audio/pron.wav" }
-    val fs = SystemFileSystem
-    fun size(): Long = try { fs.metadataOrNull(file.toPath())?.size ?: 0L } catch (_: Exception) { 0L }
-    DisposableEffect(Unit) { onDispose { app.recorder.stop(); app.recorder.stopPlayback() } }
-
-    val start = rememberMic(onDenied = { error = "اجازه‌ی میکروفون لازم است." }) {
-        app.tts.stop(); app.stt.stop(); error = ""; result = null
-        recording = app.recorder.start(file, maxSeconds = 20)
-        if (!recording) error = "ضبط صدا شروع نشد."
-    }
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).padding(12.dp)) {
-        Text("🤖 تحلیل دقیق تلفظ", style = MaterialTheme.typography.titleSmall)
+        Text("🤖 تحلیل تلفظ با Claude", style = MaterialTheme.typography.titleSmall)
         Spacer(Modifier.height(6.dp))
         when {
-            loading -> Loading("در حال تحلیل صدا…")
-            recording -> PrimaryButton("⏹ پایان ضبط و تحلیل", color = MaterialTheme.colorScheme.secondary) {
-                recording = false; loading = true
+            loading -> Loading("در حال تحلیل…")
+            heard.isEmpty() -> AutoText("اول میکروفون را بزن و جمله را بگو؛ بعد Claude از روی آنچه گوشی شنیده، اشکال‌های احتمالی تلفظ را می‌گوید.",
+                Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            analysed != heard -> SecondaryButton("تحلیل آخرین تلاش", Modifier.fillMaxWidth()) {
+                loading = true; error = ""
+                val attempt = heard
                 scope.launch {
-                    val b64 = withContext(Dispatchers.Default) {
-                        app.recorder.stop()
-                        if (size() > 2000) Base64.encode(fs.read(file.toPath()) { readByteArray() }) else null
-                    }
-                    if (b64 == null) error = "صدایی ضبط نشد."
-                    else app.tutor.pronunciation(b64, target).onSuccess { result = it }.onFailure { error = it.message ?: "خطا" }
+                    app.tutor.pronunciation(attempt, target)
+                        .onSuccess { result = it; analysed = attempt }
+                        .onFailure { error = it.message ?: "خطا" }
                     loading = false
                 }
-            }
-            else -> Row {
-                SecondaryButton("⏺ ضبط کن", Modifier.weight(1f), onClick = start)
-                if (size() > 0 && result != null) { Spacer(Modifier.width(8.dp)); SecondaryButton("▶ صدای خودم", Modifier.weight(1f)) { app.recorder.play(file) } }
             }
         }
         if (error.isNotBlank()) AutoText(error, Modifier.fillMaxWidth().padding(top = 6.dp), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
         result?.let { r ->
             Spacer(Modifier.height(8.dp))
-            if (r.score >= 0) Text("امتیاز تلفظ: ${faNum(r.score)} از ۱۰۰", style = MaterialTheme.typography.titleMedium, color = if (r.score >= 70) extra.success else extra.warn)
+            if (r.score >= 0) Text("امتیاز تلفظ (تخمینی): ${faNum(r.score)} از ۱۰۰", style = MaterialTheme.typography.titleMedium, color = if (r.score >= 70) extra.success else extra.warn)
             if (r.heard.isNotBlank()) Fr("« ${r.heard} »", Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             if (r.summary.isNotBlank()) AutoText(r.summary, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodyMedium)
             r.issues.forEach { i ->

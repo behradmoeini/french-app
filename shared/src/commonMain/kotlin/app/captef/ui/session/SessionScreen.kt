@@ -800,6 +800,7 @@ private fun SayView(step: Say, ctl: SessionController) {
     var listening by remember { mutableStateOf(false) }
     var partial by remember { mutableStateOf("") }
     var heard by remember { mutableStateOf<String?>(null) }
+    var alternatives by remember { mutableStateOf<List<String>>(emptyList()) }
     var best by remember { mutableFloatStateOf(-1f) }
     var error by remember { mutableStateOf("") }
     var checked by remember { mutableStateOf<Checked?>(null) }
@@ -809,6 +810,7 @@ private fun SayView(step: Say, ctl: SessionController) {
         app.tts.stop(); error = ""; partial = ""; listening = true
         app.stt.listen(p.settings.accent, { partial = it }, { alts ->
             listening = false
+            alternatives = alts.filter { it.isNotBlank() }
             val scored = alts.map { it to TextUtil.speechMatch(it, step.target) }.maxByOrNull { it.second }
             heard = scored?.first ?: ""
             best = maxOf(best, scored?.second ?: 0f)
@@ -867,7 +869,7 @@ private fun SayView(step: Say, ctl: SessionController) {
                     Spacer(Modifier.height(8.dp))
                     SecondaryButton("هنوز سخت است", Modifier.fillMaxWidth()) { finish(Verdict.WRONG) }
                 }
-                if (app.tutor.configured) { Spacer(Modifier.height(12.dp)); PronunciationCoach(step.target) }
+                if (app.tutor.configured && app.stt.available) { Spacer(Modifier.height(12.dp)); PronunciationCoach(step.target, alternatives) }
                 Spacer(Modifier.height(8.dp))
                 TextButton(onClick = { finish(null) }) { Text("الان نمی‌توانم صحبت کنم") }
             }

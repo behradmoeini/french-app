@@ -49,8 +49,8 @@ class Tutor(private val ai: AiClient) {
         "Ton élève est persanophone. Toutes tes explications sont en persan (farsi) clair et bienveillant ; " +
         "les exemples et corrections restent en français. Sois précis, concret et honnête : ne surestime pas le niveau."
 
-    private suspend inline fun <reified T> json(system: String, user: Msg, maxTokens: Int = 1800): Result<T> =
-        ai.chat(listOf(Msg("system", system), user), json = true, maxTokens = maxTokens, temperature = 0.2).mapCatching { raw ->
+    private suspend inline fun <reified T> json(system: String, user: Msg, maxTokens: Int = 16000, effort: Effort = Effort.MEDIUM): Result<T> =
+        ai.chat(listOf(Msg("system", "$system\nNe mets rien avant ni après le JSON."), user), maxTokens = maxTokens, effort = effort).mapCatching { raw ->
             try {
                 AppJson.decodeFromString<T>(AiClient.extractJson(raw))
             } catch (_: Exception) {
@@ -84,24 +84,34 @@ Maximum 8 erreurs, les plus importantes d'abord. Les notes 0-5 suivent les crit�
         return json("$persona\n$feedbackShape", Msg("user", user))
     }
 
-    suspend fun pronunciation(wavBase64: String, target: String): Result<PronFeedback> {
-        val system = "$persona\nTu reçois un enregistrement audio de l'élève qui lit une phrase française. " +
-            "Réponds uniquement en JSON : {\"heard\":\"ce que tu entends réellement, en français\",\"score\":0-100," +
-            "\"summary\":\"1-2 phrases en persan\",\"issues\":[{\"wrong\":\"mot ou son mal prononcé\",\"right\":\"prononciation attendue (description simple)\",\"why\":\"conseil articulatoire en persan\"}]}. " +
-            "Concentre-toi sur les difficultés des persanophones : voyelles nasales, u/ou, eu, e muet, liaisons, lettres finales muettes. Maximum 4 problèmes. Si l'audio est vide ou inaudible, score 0 et dis-le."
-        return json(system, Msg("user", "Phrase à lire : « $target »", wavBase64), maxTokens = 700)
+    /**
+     * Claude takes no audio, so this works from what the phone's French speech recognizer understood.
+     * Words it misheard point at the sounds the learner most likely got wrong.
+     */
+    suspend fun pronunciation(heard: List<String>, target: String): Result<PronFeedback> {
+        val system = "$persona\nL'élève a lu une phrase française à voix haute. Tu n'entends pas l'audio : tu reçois seulement ce que " +
+            "la reconnaissance vocale française du téléphone a compris (plusieurs hypothèses, la plus probable d'abord). " +
+            "Compare avec la phrase cible et déduis les erreurs de prononciation les plus probables : un mot remplacé par un mot proche révèle souvent le son raté " +
+            "(ex. « vu » compris « vous » → u/ou ; « vin » compris « vie » → voyelle nasale). Ne reproche pas l'orthographe ni la ponctuation de la transcription. " +
+            "Pense aux difficultés des persanophones : voyelles nasales, u/ou, eu, e muet, liaisons, lettres finales muettes, r français. " +
+            "Réponds uniquement en JSON : {\"heard\":\"la meilleure hypothèse\",\"score\":0-100,\"summary\":\"1-2 phrases en persan, en précisant que c'est une estimation d'après la transcription\"," +
+            "\"issues\":[{\"wrong\":\"mot tel que compris\",\"right\":\"mot attendu et son à produire\",\"why\":\"conseil articulatoire concret en persan\"}]}. " +
+            "Maximum 4 problèmes. Si tout correspond, score élevé et aucun problème. Si la transcription est vide, score 0 et dis-le."
+        val user = "Phrase à lire : « $target »\nCe que la reconnaissance vocale a compris :\n" +
+            heard.take(5).mapIndexed { i, h -> "${i + 1}. « $h »" }.joinToString("\n").ifBlank { "(rien)" }
+        return json(system, Msg("user", user), maxTokens = 6000, effort = Effort.LOW)
     }
 
     suspend fun explain(question: String, chosen: String, correct: String, why: String): Result<String> {
         val user = "Question ou phrase : $question\nRéponse de l'élève : $chosen\nBonne réponse : $correct\n" +
             (if (why.isNotBlank()) "Explication du manuel : $why\n" else "") +
             "Explique en persan, en 3 à 5 phrases simples, pourquoi la bonne réponse est correcte et pourquoi celle de l'élève ne l'est pas. Donne un autre exemple en français avec sa traduction."
-        return ai.chat(listOf(Msg("system", persona), Msg("user", user)), maxTokens = 500)
+        return ai.chat(listOf(Msg("system", persona), Msg("user", user)), maxTokens = 6000, effort = Effort.LOW)
     }
 
     /** One reply of the examiner in a TEF role-play or of a conversation partner. */
     suspend fun reply(system: String, history: List<Msg>): Result<String> =
-        ai.chat(listOf(Msg("system", system)) + history, maxTokens = 220, temperature = 0.7)
+        ai.chat(listOf(Msg("system", system)) + history, maxTokens = 4000, effort = Effort.LOW)
 
     fun examinerSystem(section: String, document: String, prompt: String): String = if (section == "A")
         "Tu es examinateur du TEF Canada, Section A de l'expression orale. Tu joues la personne qui a publié cette annonce et tu réponds au téléphone :\n$document\n\n" +
@@ -129,7 +139,7 @@ Maximum 8 erreurs, les plus importantes d'abord. Les notes 0-5 suivent les crit�
             "Puis 4 questions à choix multiple ($qLang, 4 options, une seule bonne réponse, position variable). " +
             "Réponds uniquement en JSON : {\"title\":\"titre en français\",\"fr\":\"le texte\",\"fa\":\"traduction persane complète\"," +
             "\"questions\":[{\"q\":\"...\",\"options\":[\"...\",\"...\",\"...\",\"...\"],\"answer\":0,\"why\":\"justification en persan citant le texte\"}]}"
-        return json<GeneratedPassage>(persona, Msg("user", user), maxTokens = 2200).mapCatching { p ->
+        return json<GeneratedPassage>(persona, Msg("user", user)).mapCatching { p ->
             val qs = p.questions.filter { it.options.size in 2..4 && it.answer in it.options.indices && it.q.isNotBlank() }
             if (p.fr.isBlank() || qs.isEmpty()) throw AiException("متن ساخته‌شده کامل نبود. دوباره امتحان کن.")
             p.copy(questions = qs)

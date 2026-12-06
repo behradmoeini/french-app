@@ -53,7 +53,7 @@ class AppContainer(
     val version: String get() = platform.versionName
 
     val builder = SessionBuilder(content)
-    val ai = AiClient(http, { secrets.apiKey }, { store.value.settings.model })
+    val ai = AiClient(http, { secrets.apiKey }, { store.value.settings.aiModel })
     val tutor = Tutor(ai)
     val updater = Updater(http, platform.githubRepo, platform.versionName, platform.updateAsset)
 
@@ -61,8 +61,9 @@ class AppContainer(
         fun httpClient() = platformHttpClient {
             install(HttpTimeout) {
                 connectTimeoutMillis = 20_000
-                requestTimeoutMillis = 120_000
-                socketTimeoutMillis = 90_000
+                // Grading with Claude thinks before answering; give it room.
+                requestTimeoutMillis = 300_000
+                socketTimeoutMillis = 240_000
             }
             expectSuccess = false
         }
@@ -74,7 +75,7 @@ class AppContainer(
                 platform = platform,
                 content = ContentRepo { path -> Res.readBytes("files/$path").decodeToString() },
                 store = ProgressStore("${platform.dataDir}/progress.json".toPath(), scope),
-                secrets = SecretStore("${platform.secretsDir}/openrouter.key".toPath()),
+                secrets = SecretStore("${platform.secretsDir}/anthropic.key".toPath()),
                 http = httpClient(),
             )
         }

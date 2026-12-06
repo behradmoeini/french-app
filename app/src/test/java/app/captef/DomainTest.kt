@@ -1,5 +1,9 @@
 package app.captef
 
+import app.captef.ai.AiClient
+import app.captef.ai.AiException
+import app.captef.ai.Effort
+import app.captef.ai.Msg
 import app.captef.data.ContentRepo
 import app.captef.data.Progress
 import app.captef.data.ProgressStore
@@ -281,5 +285,27 @@ class DomainTest {
         assertEquals("Bonjour !", TextUtil.isolateRuns("Bonjour !", false))
         // Persian inside a French line
         assertEquals("Merci (\u2067مرسی$P) !", TextUtil.isolateRuns("Merci (مرسی) !", false))
+    }
+
+    @Test fun claudeRequestAndResponse() {
+        val body = AiClient.requestBody("claude-opus-5-5",
+            listOf(Msg("system", "persona"), Msg("assistant", "Allô, bonjour ?"), Msg("user", "Bonjour")), 4000, Effort.LOW).toString()
+        assertTrue(body.contains("\"system\":\"persona\""))
+        assertTrue(body.contains("\"fallbacks\":\"default\""))
+        assertTrue(body.contains("\"effort\":\"low\""))
+        assertFalse(body.contains("temperature"))
+        // The conversation must start with a user turn.
+        assertTrue(body.indexOf("\"role\":\"user\"") < body.indexOf("\"role\":\"assistant\""))
+        assertFalse(AiClient.requestBody("claude-haiku-5-5", listOf(Msg("user", "x")), 100, Effort.LOW).toString().contains("fallbacks"))
+        assertEquals("claude-opus-5-5", AiClient.resolveModel("~google/gemini-flash-latest"))
+        assertEquals("claude-haiku-5-5", AiClient.resolveModel("claude-haiku-5-5"))
+
+        val ok = """{"type":"message","content":[{"type":"thinking","thinking":"","signature":"x"},{"type":"text","text":"Salut"},{"type":"text","text":" !"}],"stop_reason":"end_turn"}"""
+        assertEquals("Salut !", AiClient.parseResponse(200, ok))
+        val refused = """{"type":"message","content":[],"stop_reason":"refusal"}"""
+        assertThrows(AiException::class.java) { AiClient.parseResponse(200, refused) }
+        val bad = """{"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"}}"""
+        val e = assertThrows(AiException::class.java) { AiClient.parseResponse(401, bad) }
+        assertTrue(e.message!!.contains("کلید Claude"))
     }
 }

@@ -40,7 +40,8 @@ data class Settings(
     val ttsRate: Float = 0.9f,
     /** "fr-FR" or "fr-CA". */
     val accent: String = "fr-FR",
-    val model: String = "~google/gemini-flash-latest",
+    /** Claude model id. Older versions stored an OpenRouter id under "model"; that key is now ignored. */
+    val aiModel: String = "claude-opus-5-5",
     val reminders: Boolean = true,
     val showEnglish: Boolean = true,
     val autoPlayAudio: Boolean = true,
