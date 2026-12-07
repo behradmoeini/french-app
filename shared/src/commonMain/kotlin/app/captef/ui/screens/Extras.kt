@@ -1,5 +1,7 @@
 package app.captef.ui.screens
 
+import app.captef.i18n.AppLang
+import app.captef.i18n.I18n
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -55,7 +57,13 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
     LaunchedEffect(s.ttsRate, s.accent) { app.tts.configure(s.ttsRate, s.accent) }
 
     Page("تنظیمات", onBack = nav::pop) {
-        Text("هدف روزانه", style = MaterialTheme.typography.titleMedium)
+        Text("زبان · Language · 语言", style = MaterialTheme.typography.titleMedium)
+        Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            AppLang.choices.forEach { l ->
+                FilterChip(selected = I18n.lang == l, onClick = { set { it.copy(lang = l.code) } }, label = { Text(l.label) })
+            }
+        }
+        Text("هدف روزانه", Modifier.padding(top = 12.dp), style = MaterialTheme.typography.titleMedium)
         Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             listOf(30 to "سبک", 50 to "معمولی", 80 to "جدی", 120 to "فشرده").forEach { (xp, label) ->
                 FilterChip(selected = s.dailyGoalXp == xp, onClick = { set { it.copy(dailyGoalXp = xp) } }, label = { Text("$label · ${faNum(xp)}") })
@@ -280,6 +288,25 @@ fun Onboarding(onDone: () -> Unit) {
                     app.store.update { it.copy(settings = it.settings.copy(onboarded = true, dailyGoalXp = goal, name = name.trim())) }
                     notif { granted -> app.platform.setReminders(granted) }
                     onDone()
+                }
+            }
+        }
+    }
+}
+
+/** First screen of a fresh install: which language the learner wants explanations in. */
+@Composable
+fun LanguagePicker(onPick: (AppLang) -> Unit) {
+    Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+        Column(Modifier.fillMaxSize().safeDrawingPadding().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+            Text("🧭", fontSize = 72.sp)
+            Text("Cap TEF", Modifier.padding(top = 8.dp), style = MaterialTheme.typography.headlineMedium)
+            // Shown before any language is chosen, so the question is asked in every language at once.
+            Text("زبان خودت را انتخاب کن\nChoose your language\n选择你的语言", Modifier.padding(top = 16.dp, bottom = 20.dp),
+                style = MaterialTheme.typography.bodyLarge, textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            AppLang.choices.forEach { l ->
+                SectionCard(Modifier.fillMaxWidth().padding(vertical = 5.dp), padding = 16.dp, onClick = { onPick(l) }) {
+                    Text(l.label, Modifier.fillMaxWidth(), style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Center)
                 }
             }
         }

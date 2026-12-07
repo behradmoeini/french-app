@@ -1,0 +1,523 @@
+{
+ "version": 1,
+ "levels": [
+  {
+   "id": "A1",
+   "title": "Beginner",
+   "subtitle": "From zero to simple everyday sentences",
+   "nclc": "NCLC 1-2",
+   "units": [
+    {
+     "id": "a1-01",
+     "emoji": "👋",
+     "title": {
+      "fr": "Bonjour !",
+      "fa": "Hello & introductions",
+      "en": "Hello & introductions"
+     }
+    },
+    {
+     "id": "a1-02",
+     "emoji": "🌍",
+     "title": {
+      "fr": "Qui êtes-vous ?",
+      "fa": "Nationality, job, languages",
+      "en": "Nationality, job, languages"
+     }
+    },
+    {
+     "id": "a1-03",
+     "emoji": "🔢",
+     "title": {
+      "fr": "Mes coordonnées",
+      "fa": "Age, phone, address",
+      "en": "Age, phone, address"
+     }
+    },
+    {
+     "id": "a1-04",
+     "emoji": "👨‍👩‍👧",
+     "title": {
+      "fr": "Ma famille",
+      "fa": "My family",
+      "en": "My family"
+     }
+    },
+    {
+     "id": "a1-05",
+     "emoji": "🎵",
+     "title": {
+      "fr": "Mes goûts",
+      "fa": "Likes and dislikes",
+      "en": "Likes and dislikes"
+     }
+    },
+    {
+     "id": "a1-06",
+     "emoji": "⏰",
+     "title": {
+      "fr": "Ma journée",
+      "fa": "My day and the time",
+      "en": "My day and the time"
+     }
+    },
+    {
+     "id": "a1-07",
+     "emoji": "🏙️",
+     "title": {
+      "fr": "En ville",
+      "fa": "In town, directions",
+      "en": "In town, directions"
+     }
+    },
+    {
+     "id": "a1-08",
+     "emoji": "☕",
+     "title": {
+      "fr": "Au café",
+      "fa": "At the café",
+      "en": "At the café"
+     }
+    },
+    {
+     "id": "a1-09",
+     "emoji": "🛒",
+     "title": {
+      "fr": "Les courses",
+      "fa": "Shopping",
+      "en": "Shopping"
+     }
+    },
+    {
+     "id": "a1-10",
+     "emoji": "🏠",
+     "title": {
+      "fr": "Chez moi",
+      "fa": "My home",
+      "en": "My home"
+     }
+    },
+    {
+     "id": "a1-11",
+     "emoji": "📅",
+     "title": {
+      "fr": "Rendez-vous",
+      "fa": "Making plans",
+      "en": "Making plans"
+     }
+    },
+    {
+     "id": "a1-12",
+     "emoji": "⛅",
+     "title": {
+      "fr": "Météo et voyages",
+      "fa": "Weather and travel",
+      "en": "Weather and travel"
+     }
+    },
+    {
+     "id": "a1-13",
+     "emoji": "⏪",
+     "title": {
+      "fr": "Hier",
+      "fa": "Yesterday",
+      "en": "Yesterday"
+     }
+    },
+    {
+     "id": "a1-14",
+     "emoji": "📖",
+     "title": {
+      "fr": "Mon histoire",
+      "fa": "My story, health",
+      "en": "My story, health"
+     }
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "title": "Elementary",
+   "subtitle": "Past, future and everyday situations",
+   "nclc": "NCLC 3-4",
+   "units": [
+    {
+     "id": "a2-01",
+     "emoji": "🧒",
+     "title": {
+      "fr": "Souvenirs",
+      "fa": "Memories",
+      "en": "Memories"
+     }
+    },
+    {
+     "id": "a2-02",
+     "emoji": "😮",
+     "title": {
+      "fr": "Anecdotes",
+      "fa": "Telling a story",
+      "en": "Telling a story"
+     }
+    },
+    {
+     "id": "a2-03",
+     "emoji": "🏢",
+     "title": {
+      "fr": "Se loger",
+      "fa": "Finding housing",
+      "en": "Finding housing"
+     }
+    },
+    {
+     "id": "a2-04",
+     "emoji": "🍳",
+     "title": {
+      "fr": "À table",
+      "fa": "Cooking and meals",
+      "en": "Cooking and meals"
+     }
+    },
+    {
+     "id": "a2-05",
+     "emoji": "🩺",
+     "title": {
+      "fr": "La santé",
+      "fa": "Health",
+      "en": "Health"
+     }
+    },
+    {
+     "id": "a2-06",
+     "emoji": "💼",
+     "title": {
+      "fr": "Au travail",
+      "fa": "At work",
+      "en": "At work"
+     }
+    },
+    {
+     "id": "a2-07",
+     "emoji": "🎓",
+     "title": {
+      "fr": "Les études",
+      "fa": "Studies and the future",
+      "en": "Studies and the future"
+     }
+    },
+    {
+     "id": "a2-08",
+     "emoji": "✈️",
+     "title": {
+      "fr": "Voyager",
+      "fa": "Travelling",
+      "en": "Travelling"
+     }
+    },
+    {
+     "id": "a2-09",
+     "emoji": "🏦",
+     "title": {
+      "fr": "Les services",
+      "fa": "Services",
+      "en": "Services"
+     }
+    },
+    {
+     "id": "a2-10",
+     "emoji": "📞",
+     "title": {
+      "fr": "Au téléphone",
+      "fa": "Phone and e-mail",
+      "en": "Phone and e-mail"
+     }
+    },
+    {
+     "id": "a2-11",
+     "emoji": "🎬",
+     "title": {
+      "fr": "Les sorties",
+      "fa": "Going out, opinions",
+      "en": "Going out, opinions"
+     }
+    },
+    {
+     "id": "a2-12",
+     "emoji": "📝",
+     "title": {
+      "fr": "Les démarches",
+      "fa": "Paperwork, asking for information",
+      "en": "Paperwork, asking for information"
+     }
+    },
+    {
+     "id": "a2-13",
+     "emoji": "💬",
+     "title": {
+      "fr": "Les relations",
+      "fa": "Character and feelings",
+      "en": "Character and feelings"
+     }
+    },
+    {
+     "id": "a2-14",
+     "emoji": "🧭",
+     "title": {
+      "fr": "Mes projets",
+      "fa": "Plans and immigration",
+      "en": "Plans and immigration"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "title": "Intermediate",
+   "subtitle": "Telling stories, giving opinions and TEF formats",
+   "nclc": "NCLC 5-6",
+   "units": [
+    {
+     "id": "b1-01",
+     "emoji": "📚",
+     "title": {
+      "fr": "Récits de vie",
+      "fa": "Life stories",
+      "en": "Life stories"
+     }
+    },
+    {
+     "id": "b1-02",
+     "emoji": "📰",
+     "title": {
+      "fr": "Faits divers",
+      "fa": "News stories (TEF writing A)",
+      "en": "News stories (TEF writing A)"
+     }
+    },
+    {
+     "id": "b1-03",
+     "emoji": "⚖️",
+     "title": {
+      "fr": "Règles et souhaits",
+      "fa": "Rules and wishes",
+      "en": "Rules and wishes"
+     }
+    },
+    {
+     "id": "b1-04",
+     "emoji": "❤️",
+     "title": {
+      "fr": "Sentiments",
+      "fa": "Feelings and doubt",
+      "en": "Feelings and doubt"
+     }
+    },
+    {
+     "id": "b1-05",
+     "emoji": "💡",
+     "title": {
+      "fr": "Conseils et hypothèses",
+      "fa": "Advice and hypotheses",
+      "en": "Advice and hypotheses"
+     }
+    },
+    {
+     "id": "b1-06",
+     "emoji": "🤝",
+     "title": {
+      "fr": "Convaincre un ami",
+      "fa": "Persuading a friend (TEF speaking B)",
+      "en": "Persuading a friend (TEF speaking B)"
+     }
+    },
+    {
+     "id": "b1-07",
+     "emoji": "❓",
+     "title": {
+      "fr": "Se renseigner",
+      "fa": "Asking for information (TEF speaking A)",
+      "en": "Asking for information (TEF speaking A)"
+     }
+    },
+    {
+     "id": "b1-08",
+     "emoji": "🧑‍💼",
+     "title": {
+      "fr": "L'emploi",
+      "fa": "Jobs and interviews",
+      "en": "Jobs and interviews"
+     }
+    },
+    {
+     "id": "b1-09",
+     "emoji": "📻",
+     "title": {
+      "fr": "Les médias",
+      "fa": "Media and reported speech",
+      "en": "Media and reported speech"
+     }
+    },
+    {
+     "id": "b1-10",
+     "emoji": "♻️",
+     "title": {
+      "fr": "Consommation et environnement",
+      "fa": "Consumption and environment",
+      "en": "Consumption and environment"
+     }
+    },
+    {
+     "id": "b1-11",
+     "emoji": "✉️",
+     "title": {
+      "fr": "La lettre formelle",
+      "fa": "Formal letters",
+      "en": "Formal letters"
+     }
+    },
+    {
+     "id": "b1-12",
+     "emoji": "🥗",
+     "title": {
+      "fr": "Santé et modes de vie",
+      "fa": "Lifestyles, concession",
+      "en": "Lifestyles, concession"
+     }
+    },
+    {
+     "id": "b1-13",
+     "emoji": "🍁",
+     "title": {
+      "fr": "Vivre au Canada",
+      "fa": "Living in Canada",
+      "en": "Living in Canada"
+     }
+    },
+    {
+     "id": "b1-14",
+     "emoji": "🗣️",
+     "title": {
+      "fr": "Mon point de vue",
+      "fa": "My opinion (TEF writing B)",
+      "en": "My opinion (TEF writing B)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "title": "Upper intermediate",
+   "subtitle": "Arguing your case, the final goal: NCLC 7 and above",
+   "nclc": "NCLC 7-8",
+   "units": [
+    {
+     "id": "b2-01",
+     "emoji": "⚔️",
+     "title": {
+      "fr": "Débats de société",
+      "fa": "Social debates",
+      "en": "Social debates"
+     }
+    },
+    {
+     "id": "b2-02",
+     "emoji": "🗞️",
+     "title": {
+      "fr": "Courrier des lecteurs",
+      "fa": "Letters to the editor (TEF writing B)",
+      "en": "Letters to the editor (TEF writing B)"
+     }
+    },
+    {
+     "id": "b2-03",
+     "emoji": "🚨",
+     "title": {
+      "fr": "Récit de presse",
+      "fa": "Press narrative (TEF writing A)",
+      "en": "Press narrative (TEF writing A)"
+     }
+    },
+    {
+     "id": "b2-04",
+     "emoji": "😔",
+     "title": {
+      "fr": "Regrets et reproches",
+      "fa": "Regrets and reproaches",
+      "en": "Regrets and reproaches"
+     }
+    },
+    {
+     "id": "b2-05",
+     "emoji": "🎙️",
+     "title": {
+      "fr": "Rapporter et synthétiser",
+      "fa": "Reporting and summarising",
+      "en": "Reporting and summarising"
+     }
+    },
+    {
+     "id": "b2-06",
+     "emoji": "🎯",
+     "title": {
+      "fr": "Convaincre avec méthode",
+      "fa": "Methodical persuasion (TEF speaking B)",
+      "en": "Methodical persuasion (TEF speaking B)"
+     }
+    },
+    {
+     "id": "b2-07",
+     "emoji": "🔎",
+     "title": {
+      "fr": "Négocier et se renseigner",
+      "fa": "Negotiating, probing (TEF speaking A)",
+      "en": "Negotiating, probing (TEF speaking A)"
+     }
+    },
+    {
+     "id": "b2-08",
+     "emoji": "📈",
+     "title": {
+      "fr": "Travail et économie",
+      "fa": "Work and the economy",
+      "en": "Work and the economy"
+     }
+    },
+    {
+     "id": "b2-09",
+     "emoji": "🌡️",
+     "title": {
+      "fr": "Climat, science et numérique",
+      "fa": "Climate, science, digital",
+      "en": "Climate, science, digital"
+     }
+    },
+    {
+     "id": "b2-10",
+     "emoji": "🏛️",
+     "title": {
+      "fr": "Le Canada et la francophonie",
+      "fa": "Canada and la francophonie",
+      "en": "Canada and la francophonie"
+     }
+    },
+    {
+     "id": "b2-11",
+     "emoji": "🎭",
+     "title": {
+      "fr": "Registres et implicite",
+      "fa": "Registers and implied meaning",
+      "en": "Registers and implied meaning"
+     }
+    },
+    {
+     "id": "b2-12",
+     "emoji": "🏁",
+     "title": {
+      "fr": "Objectif TEF Canada",
+      "fa": "Final TEF preparation",
+      "en": "Final TEF preparation"
+     }
+    }
+   ]
+  }
+ ]
+}

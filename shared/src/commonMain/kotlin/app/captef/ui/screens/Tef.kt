@@ -236,7 +236,7 @@ fun TefExamScreen(listening: Boolean, full: Boolean, kind: String?) {
 
     Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).safeDrawingPadding()) {
         TopBar(label, onBack = { confirm = true }) {
-            if (totalSeconds > 0) Pill("${faNum(left / 60)}:${faNum(left % 60).padStart(2, '۰')}", Modifier.padding(end = 12.dp),
+            if (totalSeconds > 0) Pill("${faNum(left / 60)}:${faNum2(left % 60)}", Modifier.padding(end = 12.dp),
                 color = if (left < 120) MaterialTheme.colorScheme.errorContainer else MaterialTheme.colorScheme.surfaceVariant)
         }
         Bar((index + 1f) / flat.size, Modifier.padding(horizontal = 16.dp))
@@ -289,7 +289,7 @@ fun TefWritingListScreen(section: String) {
 fun Countdown(seconds: Int, running: Boolean, modifier: Modifier = Modifier): Int {
     var left by remember { mutableIntStateOf(seconds) }
     LaunchedEffect(running) { while (running && left > 0) { delay(1000); left -= 1 } }
-    Pill("⏱ ${faNum(left / 60)}:${faNum(left % 60).padStart(2, '۰')}", modifier,
+    Pill("⏱ ${faNum(left / 60)}:${faNum2(left % 60)}", modifier,
         color = if (left == 0) MaterialTheme.colorScheme.errorContainer else MaterialTheme.colorScheme.surfaceVariant)
     return left
 }

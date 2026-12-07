@@ -35,6 +35,8 @@ data class TefAttempt(
 @Serializable
 data class Settings(
     val onboarded: Boolean = false,
+    /** Interface and explanation language: "fa", "en" or "zh". Empty until the learner picks one. */
+    val lang: String = "",
     val name: String = "",
     val dailyGoalXp: Int = 50,
     val ttsRate: Float = 0.9f,

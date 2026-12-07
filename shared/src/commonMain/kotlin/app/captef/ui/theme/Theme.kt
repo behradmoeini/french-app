@@ -131,12 +131,12 @@ private val AppShapes = Shapes(
     extraLarge = RoundedCornerShape(28.dp),
 )
 
-/** The whole interface is Persian, so the layout is right-to-left; French blocks opt back into LTR. */
+/** A Persian interface is laid out right-to-left (French blocks opt back into LTR); English and Chinese are left-to-right. */
 @Composable
 fun CapTefTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
     val extra = if (dark) ExtraColors(Color(0xFF69DB7C), Color(0xFF1B4D26), Color(0xFFFFA94D), Color(0xFF5C2E00), Color(0xFF74C0FC), Color(0xFFF783AC), Color(0xFFFFD43B))
     else ExtraColors(Color(0xFF2F9E44), Color(0xFFD3F9D8), Color(0xFFE8590C), Color(0xFFFFE8CC), Color(0xFF1C7ED6), Color(0xFFE64980), Color(0xFFF59F00))
     MaterialTheme(colorScheme = if (dark) Dark else Light, typography = type(vazirmatn()), shapes = AppShapes) {
-        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl, LocalExtra provides extra, content = content)
+        CompositionLocalProvider(LocalLayoutDirection provides if (app.captef.i18n.I18n.lang.rtl) LayoutDirection.Rtl else LayoutDirection.Ltr, LocalExtra provides extra, content = content)
     }
 }

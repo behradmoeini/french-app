@@ -9,8 +9,14 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent / "shared/src/commonMain/composeResources/files/content"
+# --lang en / --lang zh validates the course written for English / Chinese speakers
+# (content-en/, content-zh/). Their "fa" fields hold the learner's own language.
+LANG = sys.argv[sys.argv.index("--lang") + 1] if "--lang" in sys.argv else "fa"
+_BASE = Path(__file__).resolve().parent.parent / "shared/src/commonMain/composeResources/files"
+ROOT = _BASE / ("content" if LANG == "fa" else f"content-{LANG}")
 PERSIAN = re.compile(r"[؀-ۿ]")
+# The learner's own language: what explanations, glosses and A1/A2 questions are written in.
+NATIVE = {"fa": PERSIAN, "en": re.compile(r"[A-Za-z]"), "zh": re.compile(r"[一-鿿]")}[LANG]
 LATIN = re.compile(r"[A-Za-zÀ-ÿœŒ]")
 BAD_CHARS = {"’": "typographic apostrophe", " ": "non-breaking space",
              " ": "narrow no-break space", "\t": "tab", "‘": "typographic quote"}
@@ -66,8 +72,10 @@ def check_fa(where, s, required=True):
         if required:
             err(where, "empty Persian string")
         return
-    if not PERSIAN.search(s):
-        err(where, f"no Persian characters: {s!r}")
+    if not NATIVE.search(s):
+        err(where, f"no {LANG} text: {s!r}")
+    if LANG != "fa" and PERSIAN.search(s):
+        err(where, f"Persian characters left in {LANG} text: {s!r}")
     if "’" in s or " " in s:
         err(where, f"bad apostrophe/nbsp inside Persian text (French fragments must use '): {s!r}")
 
@@ -91,9 +99,9 @@ def check_question(where, q, level, lang_free=False):
         err(where, f"answer index {a!r} out of range")
     if not lang_free:
         check_fa(where + ".why", q.get("why", ""))
-        if level in ("B1", "B2") and PERSIAN.search(q.get("q", "")):
+        if LANG == "fa" and level in ("B1", "B2") and PERSIAN.search(q.get("q", "")):
             warn(where, "B1/B2 comprehension questions should be in French")
-        if level in ("A1", "A2") and not PERSIAN.search(q.get("q", "")):
+        if LANG == "fa" and level in ("A1", "A2") and not PERSIAN.search(q.get("q", "")):
             warn(where, "A1/A2 comprehension questions should be in Persian")
 
 
@@ -443,7 +451,7 @@ def main():
             warn(p.name, "unit file not listed in course.json")
     check_tef()
 
-    only = [a for a in sys.argv[1:] if not a.startswith("--")]
+    only = [a for a in sys.argv[1:] if not a.startswith("--") and a != LANG]
     if only:
         # Restrict the report to the given unit ids / tef files (e.g. a1-02 a1-03 tef/ce.json).
         def keep(m):

@@ -72,10 +72,13 @@ class AppContainer(
         @OptIn(ExperimentalResourceApi::class)
         fun create(platform: Platform): AppContainer {
             val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+            val store = ProgressStore("${platform.dataDir}/progress.json".toPath(), scope)
+            // Set the interface language before the first frame, so an English learner never sees an RTL flash.
+            app.captef.i18n.AppLang.of(store.value.settings.lang)?.let { app.captef.i18n.I18n.lang = it }
             return AppContainer(
                 platform = platform,
                 content = ContentRepo { path -> Res.readBytes("files/$path").decodeToString() },
-                store = ProgressStore("${platform.dataDir}/progress.json".toPath(), scope),
+                store = store,
                 keys = KeyStore.at(platform.secretsDir),
                 http = httpClient(),
             )

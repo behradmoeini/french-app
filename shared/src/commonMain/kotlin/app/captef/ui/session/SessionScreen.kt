@@ -893,7 +893,7 @@ private fun ResultView(spec: SessionSpec, r: SessionResult, rw: SessionReward, o
             Row(Modifier.fillMaxWidth()) {
                 Stat("⭐", "+${faNum(rw.xp)}", "امتیاز")
                 Stat("🎯", if (r.total > 0) "${faNum(r.accuracy)}٪" else "—", "دقت")
-                Stat("⏱", "${faNum(r.seconds / 60)}:${faNum(r.seconds % 60).padStart(2, '۰')}", "زمان")
+                Stat("⏱", "${faNum(r.seconds / 60)}:${faNum2(r.seconds % 60)}", "زمان")
             }
         }
         if (rw.streakExtended) {

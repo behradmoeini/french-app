@@ -258,3 +258,6 @@ fun RowScope.Stat(emoji: String, value: String, label: String) {
 }
 
 fun faNum(n: Int): String = app.captef.domain.SessionBuilder.fa(n)
+
+/** Two-digit number for clocks (minutes:seconds), in the interface's digits. */
+fun faNum2(n: Int): String = app.captef.i18n.localDigits(n.toString().padStart(2, '0'))

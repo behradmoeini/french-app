@@ -19,6 +19,8 @@ import app.captef.ui.components.*
 import app.captef.ui.screens.*
 import app.captef.ui.session.SessionScreen
 import app.captef.ui.theme.LocalExtra
+import app.captef.i18n.AppLang
+import app.captef.i18n.I18n
 import app.captef.update.ReleaseInfo
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -40,11 +42,19 @@ fun Root() {
     val nav = remember { Nav() }
     val holder = rememberSaveableStateHolder()
     val p by app.store.state.collectAsStateWithLifecycle()
-    var ready by remember { mutableStateOf(app.content.loaded) }
+    // Learners from before the language choice existed were all on the Persian course.
+    val lang = AppLang.of(p.settings.lang)?.takeIf { it.available } ?: if (p.settings.onboarded) AppLang.FA else null
+    SideEffect { if (lang != null) I18n.lang = lang }
+    var ready by remember { mutableStateOf(lang != null && app.content.loaded && app.content.dir == lang.contentDir) }
     val upd = remember { UpdateState() }
 
-    LaunchedEffect(Unit) {
-        if (!ready) { withContext(Dispatchers.Default) { runCatching { app.content.load() } }; ready = app.content.loaded }
+    LaunchedEffect(lang) {
+        if (lang == null) return@LaunchedEffect
+        if (!(app.content.loaded && app.content.dir == lang.contentDir)) {
+            ready = false
+            withContext(Dispatchers.Default) { runCatching { app.content.load(lang.contentDir) } }
+        }
+        ready = app.content.loaded && app.content.dir == lang.contentDir
     }
     LaunchedEffect(p.settings.ttsRate, p.settings.accent) { app.tts.configure(p.settings.ttsRate, p.settings.accent) }
 
@@ -92,6 +102,7 @@ fun Root() {
     CompositionLocalProvider(LocalNav provides nav) {
         Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
             when {
+                lang == null -> LanguagePicker { chosen -> app.store.update { it.copy(settings = it.settings.copy(lang = chosen.code)) } }
                 !ready -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) { Text("🧭", fontSize = 64.sp); Text("Cap TEF", style = MaterialTheme.typography.headlineMedium); Loading() }
                 }

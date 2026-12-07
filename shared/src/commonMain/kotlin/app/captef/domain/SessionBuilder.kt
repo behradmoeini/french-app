@@ -362,9 +362,8 @@ class SessionBuilder(private val repo: ContentRepo, private val rng: Random = Ra
         }
 
         private val FILLERS = listOf("le", "la", "les", "un", "une", "de", "à", "et", "est", "pas", "je", "tu", "il", "nous", "vous", "en", "du", "que", "ne", "au")
-        private val FA_DIGITS = "۰۱۲۳۴۵۶۷۸۹"
-
-        fun fa(n: Int): String = n.toString().map { if (it.isDigit()) FA_DIGITS[it - '0'] else it }.joinToString("")
+        /** A number in the interface's digits (Persian digits only for the Persian interface). */
+        fun fa(n: Int): String = app.captef.i18n.localDigits(n.toString())
 
         /** The first meaning only, for options and matching tiles. */
         fun shortFa(fa: String): String = fa.split('؛', ';').first().trim()

@@ -29,14 +29,23 @@ class ContentRepo(private val read: suspend (String) -> String) {
 
     val loaded: Boolean get() = this::course.isInitialized
 
+    /** The folder the course was loaded from: "content" (Persian) or "content-en", "content-zh". */
+    var dir: String = ""
+        private set
+
     private suspend inline fun <T> optional(default: T, block: () -> T): T = try { block() } catch (_: Exception) { default }
 
-    suspend fun load() = lock.withLock {
-        if (loaded) return@withLock
-        val c = AppJson.decodeFromString(CourseIndex.serializer(), read("content/course.json"))
+    /**
+     * Loads the course written for one language. Calling it again with another folder replaces
+     * everything; card ids are built from the French text, so progress carries over.
+     */
+    suspend fun load(dir: String = "content") = lock.withLock {
+        if (loaded && this.dir == dir) return@withLock
+        unitMap.clear(); vocabIndex.clear(); phraseIndex.clear(); drillIndex.clear()
+        val c = AppJson.decodeFromString(CourseIndex.serializer(), read("$dir/course.json"))
         for (level in c.levels) for (ref in level.units) {
             val u = optional<UnitContent?>(null) {
-                AppJson.decodeFromString(UnitContent.serializer(), read("content/units/${ref.id}.json"))
+                AppJson.decodeFromString(UnitContent.serializer(), read("$dir/units/${ref.id}.json"))
             } ?: continue
             unitMap[u.id] = u
             for (v in u.vocab) vocabIndex.getOrPut(vocabId(v)) { u to v }
@@ -45,13 +54,14 @@ class ContentRepo(private val read: suspend (String) -> String) {
                 g.drills.forEachIndexed { di, d -> drillIndex[drillId(u, gi, di)] = Triple(u, g, d) }
             }
         }
-        tefGuide = optional(TefGuide()) { AppJson.decodeFromString(TefGuide.serializer(), read("content/tef/guide.json")) }
-        tefCe = optional(TefBank()) { AppJson.decodeFromString(TefBank.serializer(), read("content/tef/ce.json")) }
-        tefCo = optional(TefBank()) { AppJson.decodeFromString(TefBank.serializer(), read("content/tef/co.json")) }
-        tefEe = optional(TefWritingBank()) { AppJson.decodeFromString(TefWritingBank.serializer(), read("content/tef/ee.json")) }
-        tefEo = optional(TefSpeakingBank()) { AppJson.decodeFromString(TefSpeakingBank.serializer(), read("content/tef/eo.json")) }
-        resources = optional(ResourceIndex()) { AppJson.decodeFromString(ResourceIndex.serializer(), read("content/resources.json")) }
+        tefGuide = optional(TefGuide()) { AppJson.decodeFromString(TefGuide.serializer(), read("$dir/tef/guide.json")) }
+        tefCe = optional(TefBank()) { AppJson.decodeFromString(TefBank.serializer(), read("$dir/tef/ce.json")) }
+        tefCo = optional(TefBank()) { AppJson.decodeFromString(TefBank.serializer(), read("$dir/tef/co.json")) }
+        tefEe = optional(TefWritingBank()) { AppJson.decodeFromString(TefWritingBank.serializer(), read("$dir/tef/ee.json")) }
+        tefEo = optional(TefSpeakingBank()) { AppJson.decodeFromString(TefSpeakingBank.serializer(), read("$dir/tef/eo.json")) }
+        resources = optional(ResourceIndex()) { AppJson.decodeFromString(ResourceIndex.serializer(), read("$dir/resources.json")) }
         // Only keep units that actually exist, so a partially shipped course still works.
+        this.dir = dir
         course = c.copy(levels = c.levels.map { l -> l.copy(units = l.units.filter { it.id in unitMap }) }
             .filter { it.units.isNotEmpty() })
     }
