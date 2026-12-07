@@ -4,6 +4,8 @@ import app.captef.data.DayLog
 import app.captef.data.LessonState
 import app.captef.data.Progress
 import app.captef.data.SkillStat
+import app.captef.i18n.localDigits
+import app.captef.i18n.tr
 import kotlin.math.min
 
 data class Achievement(val id: String, val emoji: String, val title: String, val desc: String, val earned: (Progress) -> Boolean)
@@ -14,25 +16,26 @@ data class SessionReward(val xp: Int, val stars: Int, val newAchievements: List<
 object Game {
     const val MAX_FREEZES = 2
 
-    val achievements: List<Achievement> = listOf(
-        Achievement("first", "🌱", "اولین قدم", "اولین جلسه را تمام کردی") { it.lessons.isNotEmpty() || it.xp > 0 },
-        Achievement("streak3", "🔥", "سه روز پیاپی", "۳ روز پشت سر هم تمرین") { it.bestStreak >= 3 },
-        Achievement("streak7", "🔥", "یک هفته‌ی کامل", "۷ روز پشت سر هم تمرین") { it.bestStreak >= 7 },
-        Achievement("streak30", "🏆", "یک ماه بی‌وقفه", "۳۰ روز پشت سر هم تمرین") { it.bestStreak >= 30 },
-        Achievement("streak100", "💎", "صد روز", "۱۰۰ روز پشت سر هم تمرین") { it.bestStreak >= 100 },
-        Achievement("words50", "📗", "۵۰ واژه", "۵۰ واژه را شروع کردی") { p -> p.cards.keys.count { it.startsWith("v|") } >= 50 },
-        Achievement("words300", "📘", "۳۰۰ واژه", "۳۰۰ واژه را شروع کردی") { p -> p.cards.keys.count { it.startsWith("v|") } >= 300 },
-        Achievement("words1000", "📚", "هزار واژه", "۱۰۰۰ واژه را شروع کردی") { p -> p.cards.keys.count { it.startsWith("v|") } >= 1000 },
-        Achievement("mature100", "🧠", "حافظه‌ی بلندمدت", "۱۰۰ کارت به فاصله‌ی سه‌هفته‌ای رسید") { p -> p.cards.values.count { Srs.isMature(it) } >= 100 },
-        Achievement("xp1000", "⭐", "هزار امتیاز", "۱۰۰۰ XP جمع کردی") { it.xp >= 1000 },
-        Achievement("xp10000", "🌟", "ده هزار امتیاز", "۱۰٬۰۰۰ XP جمع کردی") { it.xp >= 10000 },
-        Achievement("perfect", "🎯", "بی‌نقص", "یک درس را سه‌ستاره تمام کردی") { p -> p.lessons.values.any { it.stars >= 3 } },
-        Achievement("a1", "🥉", "پایان A1", "همه‌ی جمع‌بندی‌های سطح A1") { p -> levelDone(p, "a1", 14) },
-        Achievement("a2", "🥈", "پایان A2", "همه‌ی جمع‌بندی‌های سطح A2") { p -> levelDone(p, "a2", 14) },
-        Achievement("b1", "🥇", "پایان B1", "همه‌ی جمع‌بندی‌های سطح B1") { p -> levelDone(p, "b1", 14) },
-        Achievement("b2", "🏅", "پایان B2", "همه‌ی جمع‌بندی‌های سطح B2") { p -> levelDone(p, "b2", 12) },
-        Achievement("tef1", "📝", "اولین شبیه‌ساز", "اولین تمرین آزمونی TEF") { it.tef.isNotEmpty() },
-        Achievement("tef10", "🎓", "ده شبیه‌ساز", "۱۰ تمرین آزمونی TEF") { it.tef.size >= 10 },
+    /** Built on each read so titles follow the interface language. */
+    val achievements: List<Achievement> get() = listOf(
+        Achievement("first", "🌱", tr("اولین قدم", "First step", "第一步"), tr("اولین جلسه را تمام کردی", "You finished your first session", "完成了第一次学习")) { it.lessons.isNotEmpty() || it.xp > 0 },
+        Achievement("streak3", "🔥", tr("سه روز پیاپی", "Three days in a row", "连续三天"), tr("۳ روز پشت سر هم تمرین", "Practised 3 days in a row", "连续练习 3 天")) { it.bestStreak >= 3 },
+        Achievement("streak7", "🔥", tr("یک هفته‌ی کامل", "A full week", "整整一周"), tr("۷ روز پشت سر هم تمرین", "Practised 7 days in a row", "连续练习 7 天")) { it.bestStreak >= 7 },
+        Achievement("streak30", "🏆", tr("یک ماه بی‌وقفه", "A month non-stop", "坚持一个月"), tr("۳۰ روز پشت سر هم تمرین", "Practised 30 days in a row", "连续练习 30 天")) { it.bestStreak >= 30 },
+        Achievement("streak100", "💎", tr("صد روز", "100 days", "一百天"), tr("۱۰۰ روز پشت سر هم تمرین", "Practised 100 days in a row", "连续练习 100 天")) { it.bestStreak >= 100 },
+        Achievement("words50", "📗", tr("۵۰ واژه", "50 words", "50 个单词"), tr("۵۰ واژه را شروع کردی", "You started 50 words", "已开始学习 50 个单词")) { p -> p.cards.keys.count { it.startsWith("v|") } >= 50 },
+        Achievement("words300", "📘", tr("۳۰۰ واژه", "300 words", "300 个单词"), tr("۳۰۰ واژه را شروع کردی", "You started 300 words", "已开始学习 300 个单词")) { p -> p.cards.keys.count { it.startsWith("v|") } >= 300 },
+        Achievement("words1000", "📚", tr("هزار واژه", "1,000 words", "1000 个单词"), tr("۱۰۰۰ واژه را شروع کردی", "You started 1,000 words", "已开始学习 1000 个单词")) { p -> p.cards.keys.count { it.startsWith("v|") } >= 1000 },
+        Achievement("mature100", "🧠", tr("حافظه‌ی بلندمدت", "Long-term memory", "长期记忆"), tr("۱۰۰ کارت به فاصله‌ی سه‌هفته‌ای رسید", "100 cards reached a 3-week interval", "100 张卡片达到三周间隔")) { p -> p.cards.values.count { Srs.isMature(it) } >= 100 },
+        Achievement("xp1000", "⭐", tr("هزار امتیاز", "1,000 points", "一千积分"), tr("۱۰۰۰ XP جمع کردی", "You earned 1,000 XP", "累计获得 1000 XP")) { it.xp >= 1000 },
+        Achievement("xp10000", "🌟", tr("ده هزار امتیاز", "10,000 points", "一万积分"), tr("۱۰٬۰۰۰ XP جمع کردی", "You earned 10,000 XP", "累计获得 10000 XP")) { it.xp >= 10000 },
+        Achievement("perfect", "🎯", tr("بی‌نقص", "Flawless", "完美"), tr("یک درس را سه‌ستاره تمام کردی", "You finished a lesson with three stars", "以三星完成一节课")) { p -> p.lessons.values.any { it.stars >= 3 } },
+        Achievement("a1", "🥉", tr("پایان A1", "A1 complete", "完成 A1"), tr("همه‌ی جمع‌بندی‌های سطح A1", "All A1 unit reviews", "A1 全部单元复习")) { p -> levelDone(p, "a1", 14) },
+        Achievement("a2", "🥈", tr("پایان A2", "A2 complete", "完成 A2"), tr("همه‌ی جمع‌بندی‌های سطح A2", "All A2 unit reviews", "A2 全部单元复习")) { p -> levelDone(p, "a2", 14) },
+        Achievement("b1", "🥇", tr("پایان B1", "B1 complete", "完成 B1"), tr("همه‌ی جمع‌بندی‌های سطح B1", "All B1 unit reviews", "B1 全部单元复习")) { p -> levelDone(p, "b1", 14) },
+        Achievement("b2", "🏅", tr("پایان B2", "B2 complete", "完成 B2"), tr("همه‌ی جمع‌بندی‌های سطح B2", "All B2 unit reviews", "B2 全部单元复习")) { p -> levelDone(p, "b2", 12) },
+        Achievement("tef1", "📝", tr("اولین شبیه‌ساز", "First mock exam", "第一次模拟考"), tr("اولین تمرین آزمونی TEF", "Your first TEF practice test", "第一次 TEF 模拟练习")) { it.tef.isNotEmpty() },
+        Achievement("tef10", "🎓", tr("ده شبیه‌ساز", "Ten mock exams", "十次模拟考"), tr("۱۰ تمرین آزمونی TEF", "10 TEF practice tests", "10 次 TEF 模拟练习")) { it.tef.size >= 10 },
     )
 
     private fun levelDone(p: Progress, prefix: String, units: Int): Boolean =
@@ -154,12 +157,12 @@ object Game {
         if (!found) current = "B2"
         val fraction = done / order.size
         val (nclc, label) = when {
-            fraction < 0.05f -> "—" to "شروع مسیر"
-            fraction < 0.25f -> "۱–۲" to "مبتدی (A1)"
-            fraction < 0.5f -> "۳–۴" to "پایه (A2)"
-            fraction < 0.75f -> "۵–۶" to "متوسط (B1)"
-            fraction < 1f -> "۶–۷" to "پیشرفته (B2)"
-            else -> "۷+" to "آماده‌ی آزمون"
+            fraction < 0.05f -> "—" to tr("شروع مسیر", "Just starting", "刚刚起步")
+            fraction < 0.25f -> localDigits("1–2") to tr("مبتدی (A1)", "Beginner (A1)", "入门 (A1)")
+            fraction < 0.5f -> localDigits("3–4") to tr("پایه (A2)", "Elementary (A2)", "初级 (A2)")
+            fraction < 0.75f -> localDigits("5–6") to tr("متوسط (B1)", "Intermediate (B1)", "中级 (B1)")
+            fraction < 1f -> localDigits("6–7") to tr("پیشرفته (B2)", "Upper intermediate (B2)", "中高级 (B2)")
+            else -> localDigits("7+") to tr("آماده‌ی آزمون", "Ready for the exam", "可以应考")
         }
         return Standing(current, nclc, fraction, label)
     }

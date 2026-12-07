@@ -1,5 +1,6 @@
 package app.captef
 
+import app.captef.i18n.tr
 import android.app.Application
 import android.content.Intent
 import android.net.Uri
@@ -22,7 +23,7 @@ object Flavor {
                     .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
             } catch (_: Exception) {
             }
-            return "اول اجازه‌ی «نصب برنامه از این منبع» را به Cap TEF بده، بعد دوباره «به‌روزرسانی» را بزن."
+            return tr("اول اجازه‌ی «نصب برنامه از این منبع» را به Cap TEF بده، بعد دوباره «به‌روزرسانی» را بزن.", "First allow Cap TEF to “Install unknown apps”, then tap “Update” again.", "请先允许 Cap TEF“安装未知应用”，然后再次点击“更新”。")
         }
         val dest = File(app.cacheDir, "updates/cap-tef-${release.version}.apk")
         return updater.download(release, dest.absolutePath.toPath(), onProgress).fold(
@@ -31,12 +32,12 @@ object Flavor {
                     val uri = FileProvider.getUriForFile(app, app.packageName + ".files", dest)
                     app.startActivity(Intent(Intent.ACTION_VIEW).setDataAndType(uri, "application/vnd.android.package-archive")
                         .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK))
-                    "دانلود شد؛ نصب را تأیید کن."
+                    tr("دانلود شد؛ نصب را تأیید کن.", "Downloaded. Confirm the install.", "已下载，请确认安装。")
                 } catch (_: Exception) {
-                    "باز کردن نصب‌کننده ناموفق بود."
+                    tr("باز کردن نصب‌کننده ناموفق بود.", "Couldn't open the installer.", "无法打开安装程序。")
                 }
             },
-            onFailure = { "دانلود ناموفق بود: ${it.message}" },
+            onFailure = { tr("دانلود ناموفق بود: ${it.message}", "Download failed: ${it.message}", "下载失败：${it.message}") },
         )
     }
 }

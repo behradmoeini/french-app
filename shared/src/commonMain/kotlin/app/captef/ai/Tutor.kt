@@ -1,5 +1,7 @@
 package app.captef.ai
 
+import app.captef.i18n.learnerLanguageName
+import app.captef.i18n.tr
 import app.captef.data.AppJson
 import app.captef.data.Question
 import kotlinx.serialization.Serializable
@@ -41,27 +43,31 @@ data class GeneratedPassage(
     val questions: List<Question> = emptyList(),
 )
 
-/** All prompts live here. Explanations come back in Persian, examples in French. */
+/** All prompts live here. Explanations come back in the learner's language ([learnerLanguageName]), examples in French. */
 class Tutor(private val ai: AiClient) {
     val configured: Boolean get() = ai.configured
 
-    private val persona = "Tu es un professeur de FLE expérimenté et examinateur du TEF Canada. " +
-        "Ton élève est persanophone. Toutes tes explications sont en persan (farsi) clair et bienveillant ; " +
-        "les exemples et corrections restent en français. Sois précis, concret et honnête : ne surestime pas le niveau."
+    private val persona get() = "Tu es un professeur de FLE expérimenté et examinateur du TEF Canada. " +
+        "La langue de ton élève est : $learnerLanguageName. Toutes tes explications sont dans cette langue, claires et bienveillantes ; " +
+        "les exemples et corrections restent en français. Sois précis, concret et honnête : ne surestime pas le niveau. " +
+        "Write every explanation, summary, strength, tip and \"why\" field in $learnerLanguageName."
+
+    /** "in the learner's language", for the JSON shapes below. */
+    private val inL get() = "dans la langue de l'élève ($learnerLanguageName)"
 
     private suspend inline fun <reified T> json(system: String, user: Msg, maxTokens: Int = 16000, effort: Effort = Effort.MEDIUM): Result<T> =
         ai.chat(listOf(Msg("system", "$system\nNe mets rien avant ni après le JSON."), user), maxTokens = maxTokens, effort = effort).mapCatching { raw ->
             try {
                 AppJson.decodeFromString<T>(AiClient.extractJson(raw))
             } catch (_: Exception) {
-                throw AiException("پاسخ مدل قابل خواندن نبود. دوباره امتحان کن یا مدل دیگری انتخاب کن.")
+                throw AiException(tr("پاسخ مدل قابل خواندن نبود. دوباره امتحان کن یا مدل دیگری انتخاب کن.", "Couldn't read the model's reply. Try again or pick another model.", "无法读取模型的回复。请重试或换一个模型。"))
             }
         }
 
-    private val feedbackShape = """Réponds uniquement en JSON avec exactement ces clés :
-{"level":"A1|A2|B1|B2|C1","nclc":"fourchette NCLC estimée, ex. 5-6","summary":"2-3 phrases en persan","task":0-5,"organisation":0-5,"lexis":0-5,"grammar":0-5,
-"strengths":["en persan"],"errors":[{"wrong":"extrait fautif en français","right":"correction en français","why":"explication courte en persan"}],
-"improved":"version améliorée en français, au niveau juste au-dessus de celui de l'élève","tips":["conseil concret en persan"]}
+    private val feedbackShape get() = """Réponds uniquement en JSON avec exactement ces clés :
+{"level":"A1|A2|B1|B2|C1","nclc":"fourchette NCLC estimée, ex. 5-6","summary":"2-3 phrases $inL","task":0-5,"organisation":0-5,"lexis":0-5,"grammar":0-5,
+"strengths":["$inL"],"errors":[{"wrong":"extrait fautif en français","right":"correction en français","why":"explication courte $inL"}],
+"improved":"version améliorée en français, au niveau juste au-dessus de celui de l'élève","tips":["conseil concret $inL"]}
 Maximum 8 erreurs, les plus importantes d'abord. Les notes 0-5 suivent les critères publiés du TEF : respect de la consigne (task), organisation et clarté, lexique, syntaxe/grammaire (et orthographe à l'écrit, prononciation non évaluable à partir d'un texte)."""
 
     suspend fun evaluateWriting(task: String, text: String, targetLevel: String, tefSection: String?): Result<Feedback> {
@@ -93,9 +99,9 @@ Maximum 8 erreurs, les plus importantes d'abord. Les notes 0-5 suivent les crit�
             "la reconnaissance vocale française du téléphone a compris (plusieurs hypothèses, la plus probable d'abord). " +
             "Compare avec la phrase cible et déduis les erreurs de prononciation les plus probables : un mot remplacé par un mot proche révèle souvent le son raté " +
             "(ex. « vu » compris « vous » → u/ou ; « vin » compris « vie » → voyelle nasale). Ne reproche pas l'orthographe ni la ponctuation de la transcription. " +
-            "Pense aux difficultés des persanophones : voyelles nasales, u/ou, eu, e muet, liaisons, lettres finales muettes, r français. " +
-            "Réponds uniquement en JSON : {\"heard\":\"la meilleure hypothèse\",\"score\":0-100,\"summary\":\"1-2 phrases en persan, en précisant que c'est une estimation d'après la transcription\"," +
-            "\"issues\":[{\"wrong\":\"mot tel que compris\",\"right\":\"mot attendu et son à produire\",\"why\":\"conseil articulatoire concret en persan\"}]}. " +
+            "Pense aux difficultés des apprenants dont la langue est $learnerLanguageName : voyelles nasales, u/ou, eu, e muet, liaisons, lettres finales muettes, r français. " +
+            "Réponds uniquement en JSON : {\"heard\":\"la meilleure hypothèse\",\"score\":0-100,\"summary\":\"1-2 phrases $inL, en précisant que c'est une estimation d'après la transcription\"," +
+            "\"issues\":[{\"wrong\":\"mot tel que compris\",\"right\":\"mot attendu et son à produire\",\"why\":\"conseil articulatoire concret $inL\"}]}. " +
             "Maximum 4 problèmes. Si tout correspond, score élevé et aucun problème. Si la transcription est vide, score 0 et dis-le."
         val user = "Phrase à lire : « $target »\nCe que la reconnaissance vocale a compris :\n" +
             heard.take(5).mapIndexed { i, h -> "${i + 1}. « $h »" }.joinToString("\n").ifBlank { "(rien)" }
@@ -106,19 +112,19 @@ Maximum 8 erreurs, les plus importantes d'abord. Les notes 0-5 suivent les crit�
     suspend fun pronunciationAudio(wavBase64: String, target: String): Result<PronFeedback> {
         val system = "$persona\nTu reçois un enregistrement audio de l'élève qui lit une phrase française. Écoute attentivement le son réel, pas le texte attendu. " +
             "Réponds uniquement en JSON : {\"heard\":\"ce que tu entends réellement, en français\",\"score\":0-100," +
-            "\"summary\":\"1-2 phrases en persan\",\"issues\":[{\"wrong\":\"mot ou son mal prononcé\",\"right\":\"prononciation attendue (description simple)\",\"why\":\"conseil articulatoire en persan\"}]}. " +
-            "Concentre-toi sur les difficultés des persanophones : voyelles nasales, u/ou, eu, e muet, liaisons, lettres finales muettes, r français. Maximum 4 problèmes. " +
+            "\"summary\":\"1-2 phrases $inL\",\"issues\":[{\"wrong\":\"mot ou son mal prononcé\",\"right\":\"prononciation attendue (description simple)\",\"why\":\"conseil articulatoire $inL\"}]}. " +
+            "Concentre-toi sur les difficultés des apprenants dont la langue est $learnerLanguageName : voyelles nasales, u/ou, eu, e muet, liaisons, lettres finales muettes, r français. Maximum 4 problèmes. " +
             "Si l'audio est vide ou inaudible, score 0 et dis-le. Ne mets rien avant ni après le JSON."
         return ai.chatAudio(listOf(Msg("system", system), Msg("user", "Phrase à lire : « $target »", wavBase64))).mapCatching { raw ->
             try { AppJson.decodeFromString<PronFeedback>(AiClient.extractJson(raw)) }
-            catch (_: Exception) { throw AiException("پاسخ مدل صوتی قابل خواندن نبود. دوباره امتحان کن یا در تنظیمات مدل صوتی دیگری انتخاب کن.") }
+            catch (_: Exception) { throw AiException(tr("پاسخ مدل صوتی قابل خواندن نبود. دوباره امتحان کن یا در تنظیمات مدل صوتی دیگری انتخاب کن.", "Couldn't read the audio model's reply. Try again or pick another audio model in Settings.", "无法读取语音模型的回复。请重试，或在设置中换一个语音模型。")) }
         }
     }
 
     suspend fun explain(question: String, chosen: String, correct: String, why: String): Result<String> {
         val user = "Question ou phrase : $question\nRéponse de l'élève : $chosen\nBonne réponse : $correct\n" +
             (if (why.isNotBlank()) "Explication du manuel : $why\n" else "") +
-            "Explique en persan, en 3 à 5 phrases simples, pourquoi la bonne réponse est correcte et pourquoi celle de l'élève ne l'est pas. Donne un autre exemple en français avec sa traduction."
+            "Explique $inL, en 3 à 5 phrases simples, pourquoi la bonne réponse est correcte et pourquoi celle de l'élève ne l'est pas. Donne un autre exemple en français avec sa traduction ($learnerLanguageName)."
         return ai.chat(listOf(Msg("system", persona), Msg("user", user)), maxTokens = 6000, effort = Effort.LOW)
     }
 
@@ -140,21 +146,21 @@ Maximum 8 erreurs, les plus importantes d'abord. Les notes 0-5 suivent les crit�
     fun partnerSystem(level: String): String =
         "Tu es un partenaire de conversation francophone, sympathique et curieux. Ton interlocuteur apprend le français (niveau $level). " +
             "Parle en français adapté à ce niveau, en 1 à 3 phrases, et termine par une question pour relancer. " +
-            "Si sa phrase contient une faute importante, reformule-la correctement en une courte ligne commençant par « ✔ » avant de répondre. Ne passe jamais au persan ni à l'anglais."
+            "Si sa phrase contient une faute importante, reformule-la correctement en une courte ligne commençant par « ✔ » avant de répondre. Ne passe jamais à une autre langue que le français."
 
     suspend fun generatePassage(level: String, listening: Boolean, knownWords: List<String>): Result<GeneratedPassage> {
         val length = when (level) { "A1" -> "50 à 70"; "A2" -> "90 à 120"; "B1" -> "140 à 180"; else -> "200 à 250" }
         val kind = if (listening) "un document oral (annonce, message vocal, chronique radio ou témoignage) écrit pour être lu à voix haute, sans abréviations"
         else "un document écrit du type de ceux du TEF Canada (annonce, courriel, avis, article de presse ou fait divers)"
-        val qLang = if (level == "A1" || level == "A2") "en persan" else "en français"
+        val qLang = if (level == "A1" || level == "A2") inL else "en français"
         val user = "Écris $kind original, de niveau $level, de $length mots, dans un contexte canadien quand c'est naturel. " +
             (if (knownWords.isNotEmpty()) "Réutilise si possible quelques-uns de ces mots déjà étudiés : ${knownWords.joinToString(", ")}. " else "") +
             "Puis 4 questions à choix multiple ($qLang, 4 options, une seule bonne réponse, position variable). " +
-            "Réponds uniquement en JSON : {\"title\":\"titre en français\",\"fr\":\"le texte\",\"fa\":\"traduction persane complète\"," +
-            "\"questions\":[{\"q\":\"...\",\"options\":[\"...\",\"...\",\"...\",\"...\"],\"answer\":0,\"why\":\"justification en persan citant le texte\"}]}"
+            "Réponds uniquement en JSON : {\"title\":\"titre en français\",\"fr\":\"le texte\",\"fa\":\"traduction complète $inL\"," +
+            "\"questions\":[{\"q\":\"...\",\"options\":[\"...\",\"...\",\"...\",\"...\"],\"answer\":0,\"why\":\"justification $inL citant le texte\"}]}"
         return json<GeneratedPassage>(persona, Msg("user", user)).mapCatching { p ->
             val qs = p.questions.filter { it.options.size in 2..4 && it.answer in it.options.indices && it.q.isNotBlank() }
-            if (p.fr.isBlank() || qs.isEmpty()) throw AiException("متن ساخته‌شده کامل نبود. دوباره امتحان کن.")
+            if (p.fr.isBlank() || qs.isEmpty()) throw AiException(tr("متن ساخته‌شده کامل نبود. دوباره امتحان کن.", "The generated text was incomplete. Try again.", "生成的文本不完整。请重试。"))
             p.copy(questions = qs)
         }
     }

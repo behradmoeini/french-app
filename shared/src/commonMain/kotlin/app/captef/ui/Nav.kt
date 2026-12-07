@@ -9,6 +9,7 @@ import app.captef.data.TefWritingPrompt
 import app.captef.domain.LessonRef
 import app.captef.domain.SessionKind
 import app.captef.domain.TextUtil
+import app.captef.i18n.tr
 import app.captef.ui.session.SessionSpec
 
 private var stampCounter = 0L
@@ -51,4 +52,4 @@ fun lessonSpec(app: AppContainer, lesson: LessonRef): SessionSpec {
 }
 
 fun reviewSpec(app: AppContainer): SessionSpec =
-    SessionSpec(SessionKind.REVIEW, "مرور", app.builder.review(app.store.value, TextUtil.today()))
+    SessionSpec(SessionKind.REVIEW, tr("مرور", "Review", "复习"), app.builder.review(app.store.value, TextUtil.today()))

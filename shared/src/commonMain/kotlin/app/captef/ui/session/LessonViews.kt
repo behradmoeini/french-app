@@ -22,6 +22,8 @@ import app.captef.domain.LessonPage
 import app.captef.domain.LessonRecap
 import app.captef.domain.SessionBuilder
 import app.captef.domain.TextUtil
+import app.captef.i18n.I18n
+import app.captef.i18n.tr
 import app.captef.ui.components.*
 import app.captef.ui.theme.LocalExtra
 
@@ -30,9 +32,9 @@ private val lessonText @Composable get() = MaterialTheme.typography.bodyLarge.co
 @Composable
 private fun LessonHeader(g: GrammarPoint, page: Int? = null, pages: Int? = null) {
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Text("📖 درس", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+        Text(tr("📖 درس", "📖 Lesson", "📖 课程"), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
         Spacer(Modifier.weight(1f))
-        if (page != null && pages != null) Pill("${faNum(page + 1)} از ${faNum(pages)}")
+        if (page != null && pages != null) Pill(tr("${faNum(page + 1)} از ${faNum(pages)}", "${page + 1} of $pages", "${page + 1} / $pages"))
     }
     AutoText(g.title.fa, Modifier.fillMaxWidth().padding(top = 6.dp), style = MaterialTheme.typography.headlineSmall)
     if (g.title.fr.isNotBlank()) Fr(g.title.fr, Modifier.fillMaxWidth(), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -58,7 +60,7 @@ fun LessonTable(g: GrammarPoint) {
                         val w = if (row.size == 3) (if (ci == 2) 1.3f else 1f) else 1f
                         AutoText(cell, Modifier.weight(w), style = MaterialTheme.typography.bodyLarge.copy(fontSize = 17.sp),
                             fontWeight = if (ci == 1 || (row.size == 2 && ci == 0)) FontWeight.Bold else null,
-                            color = if (ci == row.size - 1 && TextUtil.isRtl(cell)) MaterialTheme.colorScheme.onSurfaceVariant else Color.Unspecified)
+                            color = if (ci == row.size - 1 && (if (I18n.lang.rtl) TextUtil.isRtl(cell) else row.size >= 3)) MaterialTheme.colorScheme.onSurfaceVariant else Color.Unspecified)
                     }
                 }
             }
@@ -84,29 +86,29 @@ fun LessonMistakes(g: GrammarPoint) {
 @Composable
 fun LessonPageView(step: LessonPage, onNext: () -> Unit) {
     val last = step.page == step.pages - 1
-    TeachFrame(button = if (last) "درس را خواندم ✓" else "ادامه", onNext = onNext) {
+    TeachFrame(button = if (last) tr("درس را خواندم ✓", "I read the lesson ✓", "我读完了 ✓") else tr("ادامه", "Continue", "继续"), onNext = onNext) {
         LessonHeader(step.g, step.page, step.pages)
         when (val part = step.part) {
             is LessonPart.Section -> LessonSectionBody(part.text)
             LessonPart.Table -> {
-                Text("جدول", style = MaterialTheme.typography.titleMedium)
+                Text(tr("جدول", "Table", "表格"), style = MaterialTheme.typography.titleMedium)
                 Spacer(Modifier.height(8.dp))
                 LessonTable(step.g)
             }
             is LessonPart.Examples -> {
-                Text("مثال‌ها؛ هر کدام را بشنو و بلند تکرار کن", style = MaterialTheme.typography.titleMedium)
+                Text(tr("مثال‌ها؛ هر کدام را بشنو و بلند تکرار کن", "Examples: listen to each one and repeat it aloud", "例句：逐句听，并大声跟读"), style = MaterialTheme.typography.titleMedium)
                 Spacer(Modifier.height(8.dp))
                 SectionCard { part.items.forEach { ExampleRow(it.fr, it.fa) } }
             }
             LessonPart.Mistakes -> {
-                Text("اشتباه‌های رایج", style = MaterialTheme.typography.titleMedium)
+                Text(tr("اشتباه‌های رایج", "Common mistakes", "常见错误"), style = MaterialTheme.typography.titleMedium)
                 Spacer(Modifier.height(4.dp))
                 LessonMistakes(step.g)
             }
         }
         if (last) {
             Spacer(Modifier.height(12.dp))
-            Banner("بعد از واژه‌های این درس، تمرین همین نکته‌ها می‌آید. هر وقت لازم شد، دکمه‌ی «📖 درس» داخل تمرین‌ها همین درس را دوباره باز می‌کند.",
+            Banner(tr("بعد از واژه‌های این درس، تمرین همین نکته‌ها می‌آید. هر وقت لازم شد، دکمه‌ی «📖 درس» داخل تمرین‌ها همین درس را دوباره باز می‌کند.", "Practice on these points comes after this unit's words. Whenever you need it, the \"📖 Lesson\" button inside the exercises opens this lesson again.", "学完本单元的单词后，会练习这些要点。需要时，练习中的“📖 课程”按钮可以再次打开本课。"),
                 MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
         }
     }
@@ -125,7 +127,7 @@ fun LessonSheet(points: List<GrammarPoint>, modifier: Modifier = Modifier) {
                     LessonPart.Table -> { LessonTable(g); Spacer(Modifier.height(12.dp)) }
                     is LessonPart.Examples -> { SectionCard { part.items.forEach { ExampleRow(it.fr, it.fa) } }; Spacer(Modifier.height(12.dp)) }
                     LessonPart.Mistakes -> {
-                        Text("اشتباه‌های رایج", style = MaterialTheme.typography.titleMedium)
+                        Text(tr("اشتباه‌های رایج", "Common mistakes", "常见错误"), style = MaterialTheme.typography.titleMedium)
                         LessonMistakes(g)
                     }
                 }
@@ -141,10 +143,10 @@ fun LessonDialog(points: List<GrammarPoint>, onClose: () -> Unit) {
             Column(Modifier.fillMaxSize()) {
                 Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                     IconButton(onClick = onClose) { Text("✕", fontSize = 22.sp) }
-                    Text("درس", style = MaterialTheme.typography.titleLarge)
+                    Text(tr("درس", "Lesson", "课程"), style = MaterialTheme.typography.titleLarge)
                 }
                 LessonSheet(points, Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp))
-                Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton("برگشت به تمرین", onClick = onClose) }
+                Box(Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) { PrimaryButton(tr("برگشت به تمرین", "Back to practice", "返回练习"), onClick = onClose) }
             }
         }
     }
@@ -154,15 +156,15 @@ fun LessonDialog(points: List<GrammarPoint>, onClose: () -> Unit) {
 @Composable
 fun LessonRecapView(step: LessonRecap, onNext: () -> Unit) {
     var full by remember { mutableStateOf(false) }
-    TeachFrame(button = "شروع تمرین", onNext = onNext) {
-        Text("🧩 مرور سریع پیش از تمرین", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+    TeachFrame(button = tr("شروع تمرین", "Start practice", "开始练习"), onNext = onNext) {
+        Text(tr("🧩 مرور سریع پیش از تمرین", "🧩 Quick review before practice", "🧩 练习前快速回顾"), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
         AutoText(step.g.title.fa, Modifier.fillMaxWidth().padding(top = 6.dp), style = MaterialTheme.typography.headlineSmall)
         Fr(step.g.title.fr, Modifier.fillMaxWidth(), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(12.dp))
         if (step.g.table.isNotEmpty()) { LessonTable(step.g); Spacer(Modifier.height(12.dp)) }
         SectionCard { step.g.examples.take(3).forEach { ExampleRow(it.fr, it.fa) } }
         Spacer(Modifier.height(12.dp))
-        SecondaryButton("📖 خواندن دوباره‌ی کل درس", Modifier.fillMaxWidth()) { full = true }
+        SecondaryButton(tr("📖 خواندن دوباره‌ی کل درس", "📖 Read the whole lesson again", "📖 重新阅读整课"), Modifier.fillMaxWidth()) { full = true }
     }
     if (full) LessonDialog(listOf(step.g)) { full = false }
 }

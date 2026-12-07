@@ -2,6 +2,7 @@ package app.captef.domain
 
 import app.captef.data.TefBank
 import app.captef.data.TefItem
+import app.captef.i18n.tr
 import kotlin.random.Random
 
 /** Assembles exam-shaped question sets from the TEF bank, in the order of the real test. */
@@ -38,28 +39,28 @@ object TefExam {
         val p2 = pct(b2)
         val p1 = pct(b1)
         return when {
-            p2 >= 75 && (b2?.second ?: 0) >= 4 -> "در سؤال‌های سطح B2 قوی بودی؛ این همان محدوده‌ای است که برای NCLC 7 لازم است. (تخمین تقریبی)"
-            p2 >= 50 -> "در سؤال‌های B2 حدود نصف را درست زدی؛ به محدوده‌ی NCLC 5–6 نزدیکی و برای ۷ باید B2 را محکم کنی. (تخمین تقریبی)"
-            p1 >= 70 -> "سطح B1 را خوب جواب می‌دهی؛ قدم بعدی تمرین متن‌ها و صداهای B2 است. (تخمین تقریبی)"
-            p1 >= 0 || p2 >= 0 -> "هنوز برای قالب آزمون زود است؛ درس‌های مسیر را ادامه بده و هر چند هفته یک بار دوباره امتحان کن."
+            p2 >= 75 && (b2?.second ?: 0) >= 4 -> tr("در سؤال‌های سطح B2 قوی بودی؛ این همان محدوده‌ای است که برای NCLC 7 لازم است. (تخمین تقریبی)", "You were strong on the B2 questions, which is the range NCLC 7 needs. (Rough estimate)", "你在 B2 级题目上表现很好，这正是 NCLC 7 所需的水平。（粗略估计）")
+            p2 >= 50 -> tr("در سؤال‌های B2 حدود نصف را درست زدی؛ به محدوده‌ی NCLC 5–6 نزدیکی و برای ۷ باید B2 را محکم کنی. (تخمین تقریبی)", "You got about half of the B2 questions right. You're close to NCLC 5–6; for 7, firm up your B2. (Rough estimate)", "B2 级题目你答对了约一半，接近 NCLC 5–6；要达到 7，还需巩固 B2。（粗略估计）")
+            p1 >= 70 -> tr("سطح B1 را خوب جواب می‌دهی؛ قدم بعدی تمرین متن‌ها و صداهای B2 است. (تخمین تقریبی)", "You handle B1 well. Next step: practise B2 texts and recordings. (Rough estimate)", "B1 级你掌握得不错，下一步练习 B2 级的文章和音频。（粗略估计）")
+            p1 >= 0 || p2 >= 0 -> tr("هنوز برای قالب آزمون زود است؛ درس‌های مسیر را ادامه بده و هر چند هفته یک بار دوباره امتحان کن.", "It's still early for the exam format. Keep going with the path lessons and try again every few weeks.", "现在做考试题型还有点早。继续学习路线课程，每隔几周再试一次。")
             else -> ""
         }
     }
 
     fun kindFa(kind: String): String = when (kind) {
-        "quotidien" -> "اسناد روزمره"
-        "lacunaire" -> "جای خالی"
-        "rapide" -> "خواندن سریع"
-        "administratif" -> "اسناد اداری و کاری"
-        "presse" -> "مقاله‌ی مطبوعاتی"
-        "conversation" -> "گفت‌وگوی کوتاه"
-        "annonce" -> "اعلان عمومی"
-        "repondeur" -> "پیام صوتی"
-        "micro-trottoir" -> "نظرسنجی خیابانی"
-        "chronique" -> "یادداشت رادیویی"
-        "interview" -> "مصاحبه‌ی رادیویی"
-        "reportage" -> "گزارش رادیویی"
-        "divers" -> "اسناد صوتی گوناگون"
+        "quotidien" -> tr("اسناد روزمره", "Everyday documents", "日常文件")
+        "lacunaire" -> tr("جای خالی", "Fill in the blank", "填空")
+        "rapide" -> tr("خواندن سریع", "Speed reading", "快速阅读")
+        "administratif" -> tr("اسناد اداری و کاری", "Official and work documents", "行政与工作文件")
+        "presse" -> tr("مقاله‌ی مطبوعاتی", "Press article", "报刊文章")
+        "conversation" -> tr("گفت‌وگوی کوتاه", "Short conversation", "简短对话")
+        "annonce" -> tr("اعلان عمومی", "Public announcement", "公共广播")
+        "repondeur" -> tr("پیام صوتی", "Voicemail", "语音留言")
+        "micro-trottoir" -> tr("نظرسنجی خیابانی", "Street interviews", "街头采访")
+        "chronique" -> tr("یادداشت رادیویی", "Radio column", "电台专栏")
+        "interview" -> tr("مصاحبه‌ی رادیویی", "Radio interview", "电台访谈")
+        "reportage" -> tr("گزارش رادیویی", "Radio report", "电台报道")
+        "divers" -> tr("اسناد صوتی گوناگون", "Assorted audio", "各类音频")
         else -> kind
     }
 }

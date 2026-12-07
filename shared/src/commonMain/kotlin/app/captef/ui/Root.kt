@@ -21,6 +21,7 @@ import app.captef.ui.session.SessionScreen
 import app.captef.ui.theme.LocalExtra
 import app.captef.i18n.AppLang
 import app.captef.i18n.I18n
+import app.captef.i18n.tr
 import app.captef.update.ReleaseInfo
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -63,13 +64,13 @@ fun Root() {
         val now = nowMillis()
         if (!manual && now - upd.lastCheck < 30 * 60_000L) return
         upd.lastCheck = now
-        if (manual) upd.status = "در حال بررسی…"
+        if (manual) upd.status = tr("در حال بررسی…", "Checking…", "正在检查…")
         scope.launch {
             app.updater.check().onSuccess { r ->
                 upd.release = r
-                upd.status = if (r == null) "آخرین نسخه نصب است." else "نسخه‌ی ${r.version} آماده است."
+                upd.status = if (r == null) tr("آخرین نسخه نصب است.", "You have the latest version.", "已是最新版本。") else tr("نسخه‌ی ${r.version} آماده است.", "Version ${r.version} is ready.", "${r.version} 版本已就绪。")
                 if (r != null) upd.dialog = true
-            }.onFailure { if (manual) upd.status = "بررسی ناموفق بود (اینترنت؟)." }
+            }.onFailure { if (manual) upd.status = tr("بررسی ناموفق بود (اینترنت؟).", "Check failed (internet?).", "检查失败（网络问题？）。") }
         }
     }
     // Every time the app comes to the foreground it looks at the repository's latest release.
@@ -137,17 +138,17 @@ fun Root() {
         if (upd.dialog && r != null) {
             AlertDialog(
                 onDismissRequest = { if (upd.progress < 0f) upd.dialog = false },
-                title = { Text("نسخه‌ی جدید ${r.version}") },
+                title = { Text(tr("نسخه‌ی جدید ${r.version}", "New version ${r.version}", "新版本 ${r.version}")) },
                 text = {
                     Column {
-                        Text("نسخه‌ی فعلی: ${app.version}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(tr("نسخه‌ی فعلی: ${app.version}", "Current version: ${app.version}", "当前版本：${app.version}"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         if (r.notes.isNotBlank()) AutoText(r.notes.take(600), Modifier.fillMaxWidth().padding(top = 8.dp), style = MaterialTheme.typography.bodyMedium)
                         if (upd.progress >= 0f) { Spacer(Modifier.height(10.dp)); Bar(upd.progress) }
                         if (upd.status.isNotBlank()) Text(upd.status, Modifier.padding(top = 8.dp), style = MaterialTheme.typography.bodySmall)
                     }
                 },
-                confirmButton = { TextButton(enabled = upd.progress < 0f, onClick = ::install) { Text("به‌روزرسانی") } },
-                dismissButton = { TextButton(enabled = upd.progress < 0f, onClick = { upd.dialog = false }) { Text("بعداً") } },
+                confirmButton = { TextButton(enabled = upd.progress < 0f, onClick = ::install) { Text(tr("به‌روزرسانی", "Update", "更新")) } },
+                dismissButton = { TextButton(enabled = upd.progress < 0f, onClick = { upd.dialog = false }) { Text(tr("بعداً", "Later", "稍后")) } },
             )
         }
     }
@@ -163,13 +164,13 @@ private fun Screen.isActivity(): Boolean = when (this) {
 private fun MainScaffold(upd: UpdateState, install: () -> Unit) {
     var tab by remember { mutableIntStateOf(0) }
     val extra = LocalExtra.current
-    val tabs = listOf("🏠" to "خانه", "🗺️" to "مسیر", "🎮" to "تمرین", "🎯" to "TEF", "📈" to "من")
+    val tabs = listOf("🏠" to tr("خانه", "Home", "首页"), "🗺️" to tr("مسیر", "Path", "路线"), "🎮" to tr("تمرین", "Practice", "练习"), "🎯" to "TEF", "📈" to tr("من", "Me", "我"))
     Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         Box(Modifier.weight(1f).statusBarsPadding()) {
             when (tab) {
                 0 -> HomeTab(updateBanner = {
                     upd.release?.let { r ->
-                        Banner("نسخه‌ی جدید ${r.version} آماده است.", extra.successContainer, extra.success, action = "به‌روزرسانی") { upd.dialog = true }
+                        Banner(tr("نسخه‌ی جدید ${r.version} آماده است.", "Version ${r.version} is ready.", "新版本 ${r.version} 已就绪。"), extra.successContainer, extra.success, action = tr("به‌روزرسانی", "Update", "更新")) { upd.dialog = true }
                         Spacer(Modifier.height(12.dp))
                     }
                 })

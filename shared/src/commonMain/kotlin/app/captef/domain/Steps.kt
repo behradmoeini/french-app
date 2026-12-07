@@ -9,14 +9,18 @@ import app.captef.data.SpeakingTask
 import app.captef.data.Tri
 import app.captef.data.Vocab
 import app.captef.data.WritingTask
+import app.captef.i18n.tr
 
-enum class Skill(val key: String, val fa: String, val emoji: String) {
-    VOCAB("vocab", "واژگان", "🔤"),
-    GRAMMAR("grammar", "دستور زبان", "🧩"),
-    CO("co", "شنیداری", "🎧"),
-    CE("ce", "خواندن", "📖"),
-    EE("ee", "نوشتن", "✍️"),
-    EO("eo", "گفتاری", "🗣️"),
+enum class Skill(val key: String, private val faName: String, private val enName: String, private val zhName: String, val emoji: String) {
+    VOCAB("vocab", "واژگان", "Vocabulary", "词汇", "🔤"),
+    GRAMMAR("grammar", "دستور زبان", "Grammar", "语法", "🧩"),
+    CO("co", "شنیداری", "Listening", "听力", "🎧"),
+    CE("ce", "خواندن", "Reading", "阅读", "📖"),
+    EE("ee", "نوشتن", "Writing", "写作", "✍️"),
+    EO("eo", "گفتاری", "Speaking", "口语", "🗣️");
+
+    /** Display name in the interface language. */
+    val fa: String get() = tr(faName, enName, zhName)
 }
 
 /** A document a question refers to: shown (text) or playable (audio) above the question. */
@@ -117,15 +121,18 @@ data class Say(
 data class WriteTask(val task: WritingTask, val level: String) : Step
 data class SpeakTask(val task: SpeakingTask, val level: String) : Step
 
-enum class LessonKind(val fa: String, val emoji: String) {
-    LEARN("درس", "📖"),
-    VOCAB("واژه‌ها", "🔤"),
-    PHRASES("جمله‌های کاربردی", "💬"),
-    GRAMMAR("تمرین دستور", "🧩"),
-    LISTENING("شنیداری", "🎧"),
-    READING("خواندن", "📖"),
-    PRODUCTION("گفتن و نوشتن", "🗣️"),
-    CHECKPOINT("جمع‌بندی درس", "🏁"),
+enum class LessonKind(private val faName: String, private val enName: String, private val zhName: String, val emoji: String) {
+    LEARN("درس", "Lesson", "课程", "📖"),
+    VOCAB("واژه‌ها", "Words", "单词", "🔤"),
+    PHRASES("جمله‌های کاربردی", "Useful phrases", "常用句子", "💬"),
+    GRAMMAR("تمرین دستور", "Grammar practice", "语法练习", "🧩"),
+    LISTENING("شنیداری", "Listening", "听力", "🎧"),
+    READING("خواندن", "Reading", "阅读", "📖"),
+    PRODUCTION("گفتن و نوشتن", "Speaking & writing", "口语与写作", "🗣️"),
+    CHECKPOINT("جمع‌بندی درس", "Unit review", "单元复习", "🏁");
+
+    /** Display name in the interface language. */
+    val fa: String get() = tr(faName, enName, zhName)
 }
 
 data class LessonRef(

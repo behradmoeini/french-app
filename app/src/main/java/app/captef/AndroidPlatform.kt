@@ -1,5 +1,6 @@
 package app.captef
 
+import app.captef.i18n.tr
 import android.Manifest
 import android.app.Application
 import android.content.Context
@@ -79,9 +80,9 @@ class AndroidPlatform(context: Context) : Platform {
         val launcher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
             if (uri != null) done(try {
                 context.contentResolver.openOutputStream(uri)?.use { it.write(text[0].toByteArray()) }
-                "پشتیبان ذخیره شد."
+                tr("پشتیبان ذخیره شد.", "Backup saved.", "备份已保存。")
             } catch (_: Exception) {
-                "ذخیره نشد."
+                tr("ذخیره نشد.", "Couldn't save.", "保存失败。")
             })
         }
         return { fileName, content -> text[0] = content; launcher.launch(fileName) }

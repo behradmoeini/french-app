@@ -1,5 +1,6 @@
 package app.captef.domain
 
+import app.captef.i18n.tr
 import app.captef.data.Progress
 
 /** One local notification: [inSeconds] from now, with its text. */
@@ -26,9 +27,9 @@ object ReminderPlan {
                 val at = midnightUtc + day * 86_400_000L + minute * 60_000L
                 if (at <= nowMs + 60_000L) continue
                 val text = when {
-                    day == 0 && streak > 0 -> "زنجیره‌ی $streak روزه‌ات منتظر است؛ فقط ۵ دقیقه!"
-                    day == 0 && dueCards > 0 -> "$dueCards کارت آماده‌ی مرور است. ۵ دقیقه وقت داری؟"
-                    else -> "یک درس کوتاه فرانسه؟ ۵ دقیقه کافی است."
+                    day == 0 && streak > 0 -> tr("زنجیره‌ی $streak روزه‌ات منتظر است؛ فقط ۵ دقیقه!", "Your ${if (streak == 1) "1-day" else "$streak-day"} streak is waiting. Just 5 minutes!", "你连续 $streak 天的记录在等你，只要 5 分钟！")
+                    day == 0 && dueCards > 0 -> tr("$dueCards کارت آماده‌ی مرور است. ۵ دقیقه وقت داری؟", "$dueCards ${if (dueCards == 1) "card is" else "cards are"} ready for review. Got 5 minutes?", "$dueCards 张卡片可以复习了。有 5 分钟吗？")
+                    else -> tr("یک درس کوتاه فرانسه؟ ۵ دقیقه کافی است.", "A short French lesson? 5 minutes is enough.", "来一节简短的法语课？5 分钟就够。")
                 }
                 out += PlannedReminder((at - nowMs) / 1000, text)
             }

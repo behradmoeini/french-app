@@ -1,5 +1,6 @@
 package app.captef.ai
 
+import app.captef.i18n.tr
 import app.captef.data.AppJson
 import app.captef.secureRandomBytes
 import io.ktor.client.HttpClient
@@ -45,9 +46,9 @@ class OpenRouterAuth(private val http: HttpClient) {
         val params = url.substringAfter('?', "").split('&').mapNotNull {
             val i = it.indexOf('='); if (i <= 0) null else it.substring(0, i) to decode(it.substring(i + 1))
         }.toMap()
-        val v = verifier ?: return Result.failure(AiException("درخواست اتصال پیدا نشد؛ دوباره «اتصال» را بزن."))
-        if (params["state"] != null && params["state"] != state) return Result.failure(AiException("پاسخ اتصال معتبر نبود؛ دوباره امتحان کن."))
-        val code = params["code"] ?: return Result.failure(AiException("اتصال لغو شد."))
+        val v = verifier ?: return Result.failure(AiException(tr("درخواست اتصال پیدا نشد؛ دوباره «اتصال» را بزن.", "No connection request found. Tap “Connect” again.", "未找到连接请求。请再次点击“连接”。")))
+        if (params["state"] != null && params["state"] != state) return Result.failure(AiException(tr("پاسخ اتصال معتبر نبود؛ دوباره امتحان کن.", "The connection reply was not valid. Try again.", "连接回复无效。请重试。")))
+        val code = params["code"] ?: return Result.failure(AiException(tr("اتصال لغو شد.", "Connection cancelled.", "连接已取消。")))
         return exchange(code, v).also { if (it.isSuccess) cancel() }
     }
 
@@ -62,11 +63,11 @@ class OpenRouterAuth(private val http: HttpClient) {
             val text = resp.bodyAsText()
             when (resp.status.value) {
                 in 200..299 -> (AppJson.parseToJsonElement(text).jsonObject["key"] as? JsonPrimitive)?.content
-                    ?.takeIf { it.isNotBlank() } ?: throw AiException("OpenRouter کلیدی برنگرداند.")
-                403 -> throw AiException("کد اتصال منقضی یا نامعتبر است؛ دوباره «اتصال» را بزن.")
-                else -> throw AiException("اتصال OpenRouter انجام نشد (${resp.status.value}).")
+                    ?.takeIf { it.isNotBlank() } ?: throw AiException(tr("OpenRouter کلیدی برنگرداند.", "OpenRouter didn't return a key.", "OpenRouter 没有返回密钥。"))
+                403 -> throw AiException(tr("کد اتصال منقضی یا نامعتبر است؛ دوباره «اتصال» را بزن.", "The connection code expired or is invalid. Tap “Connect” again.", "连接码已过期或无效。请再次点击“连接”。"))
+                else -> throw AiException(tr("اتصال OpenRouter انجام نشد (${resp.status.value}).", "Couldn't connect to OpenRouter (${resp.status.value}).", "无法连接 OpenRouter（${resp.status.value}）。"))
             }
-        }.recoverCatching { e -> throw if (e is AiException) e else AiException("اتصال به OpenRouter برقرار نشد.") }
+        }.recoverCatching { e -> throw if (e is AiException) e else AiException(tr("اتصال به OpenRouter برقرار نشد.", "Couldn't reach OpenRouter.", "无法连接到 OpenRouter。")) }
     }
 
     companion object {

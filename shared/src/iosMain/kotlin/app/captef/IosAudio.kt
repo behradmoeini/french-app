@@ -1,5 +1,6 @@
 package app.captef
 
+import app.captef.i18n.tr
 import app.captef.audio.Stt
 import app.captef.audio.Tts
 import app.captef.audio.TtsState
@@ -180,7 +181,7 @@ class IosStt : Stt {
         finish()
         val recognizer = SFSpeechRecognizer(locale = NSLocale(localeIdentifier = accent))
         if (!recognizer.available) {
-            onError("تشخیص گفتار فرانسه الان در دسترس نیست (اینترنت؟).")
+            onError(tr("تشخیص گفتار فرانسه الان در دسترس نیست (اینترنت؟).", "French speech recognition isn't available right now (internet?).", "法语语音识别暂时不可用（网络问题？）。"))
             return
         }
         AudioSession.ensure()
@@ -194,7 +195,7 @@ class IosStt : Stt {
         eng.prepare()
         if (!eng.startAndReturnError(null)) {
             input.removeTapOnBus(0u)
-            onError("میکروفون شروع نشد.")
+            onError(tr("میکروفون شروع نشد.", "The microphone didn't start.", "麦克风无法启动。"))
             return
         }
         engine = eng

@@ -1,5 +1,6 @@
 package app.captef
 
+import app.captef.i18n.tr
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -104,10 +105,10 @@ class IosPlatform : Platform {
      */
     override suspend fun applyUpdate(release: ReleaseInfo, updater: Updater, onProgress: (Float) -> Unit): String {
         for (scheme in listOf("altstore", "sidestore")) {
-            if (openUrl("$scheme://install?url=${urlEncode(release.assetUrl)}")) return "نسخه‌ی جدید به ${if (scheme == "altstore") "AltStore" else "SideStore"} فرستاده شد؛ نصب را آنجا تأیید کن."
+            if (openUrl("$scheme://install?url=${urlEncode(release.assetUrl)}")) return tr("نسخه‌ی جدید به ${if (scheme == "altstore") "AltStore" else "SideStore"} فرستاده شد؛ نصب را آنجا تأیید کن.", "The new version was sent to ${if (scheme == "altstore") "AltStore" else "SideStore"}. Confirm the install there.", "新版本已发送到 ${if (scheme == "altstore") "AltStore" else "SideStore"}，请在那里确认安装。")
         }
         openUrl(release.pageUrl.ifBlank { release.assetUrl })
-        return "صفحه‌ی نسخه‌ی جدید باز شد؛ فایل IPA را با AltStore یا Sideloadly نصب کن."
+        return tr("صفحه‌ی نسخه‌ی جدید باز شد؛ فایل IPA را با AltStore یا Sideloadly نصب کن.", "The new version's page is open. Install the IPA file with AltStore or Sideloadly.", "新版本页面已打开。请用 AltStore 或 Sideloadly 安装 IPA 文件。")
     }
 
     @Composable
@@ -135,14 +136,14 @@ class IosPlatform : Platform {
                 try {
                     SystemFileSystem.write(path.toPath()) { writeUtf8(text) }
                     val top = topViewController()
-                    if (top == null) done("ذخیره نشد.") else {
+                    if (top == null) done(tr("ذخیره نشد.", "Couldn't save.", "保存失败。")) else {
                         val sheet = UIActivityViewController(activityItems = listOf(NSURL.fileURLWithPath(path)), applicationActivities = null)
                         sheet.popoverPresentationController?.sourceView = top.view
                         top.presentViewController(sheet, animated = true, completion = null)
-                        done("فایل پشتیبان آماده است؛ «Save to Files» را بزن یا برای خودت بفرست.")
+                        done(tr("فایل پشتیبان آماده است؛ «Save to Files» را بزن یا برای خودت بفرست.", "Your backup file is ready. Tap “Save to Files” or send it to yourself.", "备份文件已准备好。点击“Save to Files”或发送给自己。"))
                     }
                 } catch (_: Exception) {
-                    done("ذخیره نشد.")
+                    done(tr("ذخیره نشد.", "Couldn't save.", "保存失败。"))
                 }
             }
         }

@@ -1,5 +1,6 @@
 package app.captef.ai
 
+import app.captef.i18n.tr
 import app.captef.data.AppJson
 import io.ktor.client.HttpClient
 import io.ktor.client.request.get
@@ -96,13 +97,13 @@ class AiClient(
 
     /** Callers outside this class only ever see [AiException]. */
     private fun Result<String>.asAiResult(): Result<String> =
-        recoverCatching { e -> throw if (e is RetryableException) AiException(e.message ?: "خطا") else e }
+        recoverCatching { e -> throw if (e is RetryableException) AiException(e.message ?: tr("خطا", "Error", "出错了")) else e }
 
     /** Sends a recording with instructions to a model that hears audio. */
     suspend fun chatAudio(messages: List<Msg>, maxTokens: Int = 6000): Result<String> {
         val pr = prefs()
         return when (listener) {
-            null -> Result.failure(AiException("برای تحلیل صدا، Gemini یا OpenRouter یا OpenAI را در تنظیمات وصل کن."))
+            null -> Result.failure(AiException(tr("برای تحلیل صدا، Gemini یا OpenRouter یا OpenAI را در تنظیمات وصل کن.", "To analyse audio, connect Gemini, OpenRouter or OpenAI in Settings.", "要分析语音，请在设置中连接 Gemini、OpenRouter 或 OpenAI。")))
             ProviderId.GEMINI -> geminiWithFallback(pr.geminiModel, messages, maxTokens)
             ProviderId.OPENAI -> {
                 val first = pr.openAiAudioModel.ifBlank { OPENAI_AUDIO_MODELS.first() }
@@ -133,7 +134,7 @@ class AiClient(
         withContext(Dispatchers.Default) {
             runCatching {
                 val apiKey = key(ProviderId.OPENAI).trim()
-                if (apiKey.isEmpty()) throw AiException("کلید OpenAI در تنظیمات وارد نشده است.")
+                if (apiKey.isEmpty()) throw AiException(tr("کلید OpenAI در تنظیمات وارد نشده است.", "No OpenAI key in Settings.", "设置中没有 OpenAI 密钥。"))
                 val resp = http.post("$OPENAI_BASE/chat/completions") {
                     header("Authorization", "Bearer $apiKey")
                     contentType(ContentType.Application.Json)
@@ -148,7 +149,7 @@ class AiClient(
             }.recoverCatching { e ->
                 throw when (e) {
                     is AiException, is RetryableException -> e
-                    else -> AiException("اتصال به OpenAI برقرار نشد: ${e.message ?: e::class.simpleName}")
+                    else -> AiException(tr("اتصال به OpenAI برقرار نشد: ${e.message ?: e::class.simpleName}", "Couldn't connect to OpenAI: ${e.message ?: e::class.simpleName}", "无法连接 OpenAI：${e.message ?: e::class.simpleName}"))
                 }
             }
         }
@@ -159,7 +160,7 @@ class AiClient(
         withContext(Dispatchers.Default) {
             runCatching {
                 val apiKey = key(ProviderId.OPENROUTER).trim()
-                if (apiKey.isEmpty()) throw AiException("کلید OpenRouter در تنظیمات وارد نشده است.")
+                if (apiKey.isEmpty()) throw AiException(tr("کلید OpenRouter در تنظیمات وارد نشده است.", "No OpenRouter key in Settings.", "设置中没有 OpenRouter 密钥。"))
                 val resp = http.post("$OR_BASE/chat/completions") {
                     header("Authorization", "Bearer $apiKey")
                     header("X-Title", "Cap TEF")
@@ -173,7 +174,7 @@ class AiClient(
             }.recoverCatching { e ->
                 throw when (e) {
                     is AiException, is RetryableException -> e
-                    else -> AiException("اتصال به OpenRouter برقرار نشد: ${e.message ?: e::class.simpleName}")
+                    else -> AiException(tr("اتصال به OpenRouter برقرار نشد: ${e.message ?: e::class.simpleName}", "Couldn't connect to OpenRouter: ${e.message ?: e::class.simpleName}", "无法连接 OpenRouter：${e.message ?: e::class.simpleName}"))
                 }
             }
         }
@@ -185,9 +186,9 @@ class AiClient(
         modelCache?.let { return@withContext Result.success(it) }
         runCatching {
             val resp = http.get("$OR_BASE/models")
-            if (!resp.status.isSuccess()) throw AiException("فهرست مدل‌ها دریافت نشد (${resp.status.value}).")
+            if (!resp.status.isSuccess()) throw AiException(tr("فهرست مدل‌ها دریافت نشد (${resp.status.value}).", "Couldn't load the model list (${resp.status.value}).", "无法获取模型列表（${resp.status.value}）。"))
             parseModels(resp.bodyAsText()).also { modelCache = it }
-        }.recoverCatching { e -> throw if (e is AiException) e else AiException("فهرست مدل‌ها دریافت نشد.") }
+        }.recoverCatching { e -> throw if (e is AiException) e else AiException(tr("فهرست مدل‌ها دریافت نشد.", "Couldn't load the model list.", "无法获取模型列表。")) }
     }
 
     private suspend fun freeAudioModels(): List<String> =
@@ -200,7 +201,7 @@ class AiClient(
     /** Tries the chosen model, then other free models when it is missing, busy or out of daily quota. */
     private suspend fun geminiWithFallback(chosenModel: String, messages: List<Msg>, maxTokens: Int): Result<String> {
         val chosen = chosenModel.trim().ifBlank { GEMINI_MODELS.first() }
-        var last: Result<String> = Result.failure(AiException("Gemini پاسخی نداد."))
+        var last: Result<String> = Result.failure(AiException(tr("Gemini پاسخی نداد.", "Gemini didn't reply.", "Gemini 没有回复。")))
         for (m in (listOf(chosen) + GEMINI_MODELS).distinct()) {
             last = geminiChat(m, messages, maxTokens)
             if (last.exceptionOrNull() !is RetryableException) break
@@ -212,7 +213,7 @@ class AiClient(
         withContext(Dispatchers.Default) {
             runCatching {
                 val apiKey = key(ProviderId.GEMINI).trim()
-                if (apiKey.isEmpty()) throw AiException("کلید Gemini در تنظیمات وارد نشده است.")
+                if (apiKey.isEmpty()) throw AiException(tr("کلید Gemini در تنظیمات وارد نشده است.", "No Gemini key in Settings.", "设置中没有 Gemini 密钥。"))
                 val resp = http.post("$GEMINI_BASE/models/$model:generateContent") {
                     header("x-goog-api-key", apiKey)
                     contentType(ContentType.Application.Json)
@@ -225,7 +226,7 @@ class AiClient(
             }.recoverCatching { e ->
                 throw when (e) {
                     is AiException, is RetryableException -> e
-                    else -> AiException("اتصال به Gemini برقرار نشد: ${e.message ?: e::class.simpleName}")
+                    else -> AiException(tr("اتصال به Gemini برقرار نشد: ${e.message ?: e::class.simpleName}", "Couldn't connect to Gemini: ${e.message ?: e::class.simpleName}", "无法连接 Gemini：${e.message ?: e::class.simpleName}"))
                 }
             }
         }
@@ -236,7 +237,7 @@ class AiClient(
         withContext(Dispatchers.Default) {
             runCatching {
                 val apiKey = key(ProviderId.CLAUDE).trim()
-                if (apiKey.isEmpty()) throw AiException("کلید Claude در تنظیمات وارد نشده است.")
+                if (apiKey.isEmpty()) throw AiException(tr("کلید Claude در تنظیمات وارد نشده است.", "No Claude key in Settings.", "设置中没有 Claude 密钥。"))
                 val modelId = resolveClaudeModel(prefs().claudeModel)
                 val body = claudeBody(modelId, messages, maxTokens, effort).toString()
                 suspend fun send(): Pair<Int, String> {
@@ -254,7 +255,7 @@ class AiClient(
                 if (code == 529 || code == 500 || code == 503) { delay(2500); send().let { code = it.first; text = it.second } }
                 parseClaude(code, text)
             }.recoverCatching { e ->
-                throw if (e is AiException) e else AiException("اتصال به Claude برقرار نشد: ${e.message ?: e::class.simpleName}")
+                throw if (e is AiException) e else AiException(tr("اتصال به Claude برقرار نشد: ${e.message ?: e::class.simpleName}", "Couldn't connect to Claude: ${e.message ?: e::class.simpleName}", "无法连接 Claude：${e.message ?: e::class.simpleName}"))
             }
         }
 
@@ -281,11 +282,11 @@ class AiClient(
                 AppJson.parseToJsonElement(body).jsonObject["error"]?.jsonObject?.get("message")?.jsonPrimitive?.content
             } catch (_: Exception) { null }
             val base = when (code) {
-                401 -> "کلید OpenAI معتبر نیست."
-                403 -> "این کلید OpenAI به این مدل دسترسی ندارد."
-                404 -> "این مدل OpenAI پیدا نشد."
-                429 -> "اعتبار یا سقف درخواست OpenAI پر شده است (platform.openai.com ← Billing)."
-                else -> "خطای OpenAI ($code)."
+                401 -> tr("کلید OpenAI معتبر نیست.", "The OpenAI key is not valid.", "OpenAI 密钥无效。")
+                403 -> tr("این کلید OpenAI به این مدل دسترسی ندارد.", "This OpenAI key has no access to this model.", "此 OpenAI 密钥无权使用该模型。")
+                404 -> tr("این مدل OpenAI پیدا نشد.", "This OpenAI model was not found.", "未找到该 OpenAI 模型。")
+                429 -> tr("اعتبار یا سقف درخواست OpenAI پر شده است (platform.openai.com ← Billing).", "OpenAI credit or rate limit is used up (platform.openai.com → Billing).", "OpenAI 余额或请求上限已用完（platform.openai.com → Billing）。")
+                else -> tr("خطای OpenAI ($code).", "OpenAI error ($code).", "OpenAI 出错（$code）。")
             }
             return if (detail.isNullOrBlank()) base else "$base\n$detail"
         }
@@ -319,7 +320,7 @@ class AiClient(
 
         fun parseGemini(code: Int, body: String): String {
             if (code !in 200..299) throw AiException(geminiError(code, body))
-            val root = try { AppJson.parseToJsonElement(body).jsonObject } catch (_: Exception) { throw AiException("پاسخ Gemini قابل خواندن نبود.") }
+            val root = try { AppJson.parseToJsonElement(body).jsonObject } catch (_: Exception) { throw AiException(tr("پاسخ Gemini قابل خواندن نبود.", "Couldn't read Gemini's reply.", "无法读取 Gemini 的回复。")) }
             val cand = (root["candidates"] as? JsonArray)?.firstOrNull() as? JsonObject
             val parts = ((cand?.get("content") as? JsonObject)?.get("parts") as? JsonArray).orEmpty()
             // Skip thought summaries; keep the answer text.
@@ -330,7 +331,10 @@ class AiClient(
             if (out.isBlank()) {
                 val reason = (cand?.get("finishReason") as? JsonPrimitive)?.content
                     ?: ((root["promptFeedback"] as? JsonObject)?.get("blockReason") as? JsonPrimitive)?.content
-                throw AiException(if (reason == "MAX_TOKENS") "پاسخ Gemini نیمه‌کاره ماند. دوباره امتحان کن." else "Gemini پاسخی نداد${if (reason != null) " ($reason)" else ""}. دوباره امتحان کن.")
+                throw AiException(if (reason == "MAX_TOKENS") tr("پاسخ Gemini نیمه‌کاره ماند. دوباره امتحان کن.", "Gemini's reply was cut off. Try again.", "Gemini 的回复被截断了。请重试。") else {
+                    val why = if (reason != null) " ($reason)" else ""
+                    tr("Gemini پاسخی نداد$why. دوباره امتحان کن.", "Gemini didn't reply$why. Try again.", "Gemini 没有回复$why。请重试。")
+                })
             }
             return out
         }
@@ -340,13 +344,13 @@ class AiClient(
             val msg = (err?.get("message") as? JsonPrimitive)?.content
             val status = (err?.get("status") as? JsonPrimitive)?.content
             val base = when {
-                msg?.contains("API key", ignoreCase = true) == true || code == 401 -> "کلید Gemini معتبر نیست. کلید را دوباره از aistudio.google.com/apikey کپی کن."
-                code == 403 -> "Gemini این درخواست را نپذیرفت؛ ممکن است این سرویس در کشور فعلی‌ات در دسترس نباشد."
-                code == 400 && status == "FAILED_PRECONDITION" -> "Gemini در این کشور در دسترس نیست."
-                code == 404 -> "این مدل Gemini پیدا نشد؛ در تنظیمات مدل دیگری بنویس."
-                code == 429 -> "سهمیه‌ی رایگان Gemini فعلاً پر است؛ کمی بعد یا فردا دوباره امتحان کن."
-                code >= 500 -> "سرور Gemini موقتاً جواب نداد ($code)."
-                else -> "خطای Gemini ($code)."
+                msg?.contains("API key", ignoreCase = true) == true || code == 401 -> tr("کلید Gemini معتبر نیست. کلید را دوباره از aistudio.google.com/apikey کپی کن.", "The Gemini key is not valid. Copy it again from aistudio.google.com/apikey.", "Gemini 密钥无效。请从 aistudio.google.com/apikey 重新复制。")
+                code == 403 -> tr("Gemini این درخواست را نپذیرفت؛ ممکن است این سرویس در کشور فعلی‌ات در دسترس نباشد.", "Gemini refused this request. The service may not be available in your country.", "Gemini 拒绝了此请求。该服务可能在你所在的国家/地区不可用。")
+                code == 400 && status == "FAILED_PRECONDITION" -> tr("Gemini در این کشور در دسترس نیست.", "Gemini is not available in this country.", "Gemini 在此国家/地区不可用。")
+                code == 404 -> tr("این مدل Gemini پیدا نشد؛ در تنظیمات مدل دیگری بنویس.", "This Gemini model was not found. Enter another model in Settings.", "未找到该 Gemini 模型。请在设置中填写其他模型。")
+                code == 429 -> tr("سهمیه‌ی رایگان Gemini فعلاً پر است؛ کمی بعد یا فردا دوباره امتحان کن.", "Gemini's free quota is used up for now. Try again later or tomorrow.", "Gemini 免费额度暂时用完了。请稍后或明天再试。")
+                code >= 500 -> tr("سرور Gemini موقتاً جواب نداد ($code).", "The Gemini server didn't respond ($code).", "Gemini 服务器暂时没有响应（$code）。")
+                else -> tr("خطای Gemini ($code).", "Gemini error ($code).", "Gemini 出错（$code）。")
             }
             return if (msg.isNullOrBlank() || base.contains(msg)) base else "$base\n$msg"
         }
@@ -356,10 +360,10 @@ class AiClient(
         const val CLAUDE_FALLBACK_BETA = "server-side-fallback-2026-07-01"
         const val CLAUDE_DEFAULT_MODEL = "claude-opus-5-5"
 
-        val CLAUDE_MODELS = listOf(
-            ModelInfo("claude-opus-5-5", "Claude Opus 5.5", "دقیق‌ترین تصحیح و ارزیابی", 4.0, 20.0),
-            ModelInfo("claude-sonnet-5-5", "Claude Sonnet 5.5", "سریع‌تر و ارزان‌تر، کیفیت بالا", 2.0, 10.0),
-            ModelInfo("claude-haiku-5-5", "Claude Haiku 5.5", "خیلی ارزان و سریع", 0.10, 0.50),
+        val CLAUDE_MODELS: List<ModelInfo> get() = listOf(
+            ModelInfo("claude-opus-5-5", "Claude Opus 5.5", tr("دقیق‌ترین تصحیح و ارزیابی", "Most accurate correction and grading", "批改和评估最准确"), 4.0, 20.0),
+            ModelInfo("claude-sonnet-5-5", "Claude Sonnet 5.5", tr("سریع‌تر و ارزان‌تر، کیفیت بالا", "Faster and cheaper, high quality", "更快更便宜，质量高"), 2.0, 10.0),
+            ModelInfo("claude-haiku-5-5", "Claude Haiku 5.5", tr("خیلی ارزان و سریع", "Very cheap and fast", "非常便宜且快速"), 0.10, 0.50),
         )
 
         fun resolveClaudeModel(stored: String): String = stored.trim().takeIf { it.startsWith("claude-") } ?: CLAUDE_DEFAULT_MODEL
@@ -387,7 +391,7 @@ class AiClient(
 
         fun parseOpenRouter(code: Int, body: String): String {
             if (code !in 200..299) throw AiException(openRouterError(code, body))
-            val root = try { AppJson.parseToJsonElement(body).jsonObject } catch (_: Exception) { throw AiException("پاسخ OpenRouter قابل خواندن نبود.") }
+            val root = try { AppJson.parseToJsonElement(body).jsonObject } catch (_: Exception) { throw AiException(tr("پاسخ OpenRouter قابل خواندن نبود.", "Couldn't read OpenRouter's reply.", "无法读取 OpenRouter 的回复。")) }
             root["error"]?.let { throw AiException(openRouterError(code, body)) }
             val content = root["choices"]?.jsonArray?.firstOrNull()?.jsonObject?.get("message")?.jsonObject?.get("content")
             val out = when (content) {
@@ -395,7 +399,7 @@ class AiClient(
                 is JsonArray -> content.joinToString("") { (it as? JsonObject)?.get("text")?.jsonPrimitive?.content.orEmpty() }
                 else -> ""
             }.let(::stripThinking)
-            if (out.isBlank()) throw AiException("مدل پاسخی نداد. دوباره امتحان کن یا در تنظیمات مدل دیگری انتخاب کن.")
+            if (out.isBlank()) throw AiException(tr("مدل پاسخی نداد. دوباره امتحان کن یا در تنظیمات مدل دیگری انتخاب کن.", "The model didn't reply. Try again or pick another model in Settings.", "模型没有回复。请重试，或在设置中换一个模型。"))
             return out
         }
 
@@ -407,11 +411,11 @@ class AiClient(
                 AppJson.parseToJsonElement(body).jsonObject["error"]?.jsonObject?.get("message")?.jsonPrimitive?.content
             } catch (_: Exception) { null }
             val base = when (code) {
-                401 -> "کلید OpenRouter معتبر نیست."
-                402 -> "این مدل رایگان نیست و اعتبار حساب کافی نیست؛ در تنظیمات یک مدل رایگان (:free) انتخاب کن."
-                404 -> "این مدل در OpenRouter پیدا نشد؛ در تنظیمات مدل دیگری انتخاب کن."
-                429 -> "سهمیه‌ی مدل‌های رایگان OpenRouter فعلاً پر است؛ کمی بعد یا فردا دوباره امتحان کن."
-                else -> "خطای OpenRouter ($code)."
+                401 -> tr("کلید OpenRouter معتبر نیست.", "The OpenRouter key is not valid.", "OpenRouter 密钥无效。")
+                402 -> tr("این مدل رایگان نیست و اعتبار حساب کافی نیست؛ در تنظیمات یک مدل رایگان (:free) انتخاب کن.", "This model isn't free and your account has no credit. Pick a free (:free) model in Settings.", "该模型不免费，且账户余额不足。请在设置中选择免费模型（:free）。")
+                404 -> tr("این مدل در OpenRouter پیدا نشد؛ در تنظیمات مدل دیگری انتخاب کن.", "This model was not found on OpenRouter. Pick another model in Settings.", "OpenRouter 上没有找到该模型。请在设置中选择其他模型。")
+                429 -> tr("سهمیه‌ی مدل‌های رایگان OpenRouter فعلاً پر است؛ کمی بعد یا فردا دوباره امتحان کن.", "OpenRouter's free-model quota is used up for now. Try again later or tomorrow.", "OpenRouter 免费模型额度暂时用完了。请稍后或明天再试。")
+                else -> tr("خطای OpenRouter ($code).", "OpenRouter error ($code).", "OpenRouter 出错（$code）。")
             }
             return if (detail.isNullOrBlank()) base else "$base\n$detail"
         }
@@ -451,21 +455,21 @@ class AiClient(
             }
         }
 
-        /** Returns the answer text, or throws [AiException] with a Persian message. */
+        /** Returns the answer text, or throws [AiException] with a message in the interface language. */
         fun parseClaude(code: Int, body: String): String {
             val root = try { AppJson.parseToJsonElement(body).jsonObject } catch (_: Exception) { null }
             if (code !in 200..299 || root == null || root["type"]?.jsonPrimitive?.content == "error") {
                 throw AiException(claudeError(code, root))
             }
             val stop = (root["stop_reason"] as? JsonPrimitive)?.content
-            if (stop == "refusal") throw AiException("Claude به این درخواست پاسخ نداد. متن را کمی تغییر بده و دوباره امتحان کن.")
+            if (stop == "refusal") throw AiException(tr("Claude به این درخواست پاسخ نداد. متن را کمی تغییر بده و دوباره امتحان کن.", "Claude declined this request. Change the text a little and try again.", "Claude 拒绝了此请求。请稍微修改文本后重试。"))
             // Only text blocks are the answer; thinking blocks and fallback markers are skipped.
             val text = root["content"]?.jsonArray.orEmpty().joinToString("") { el ->
                 val o = el as? JsonObject
                 if (o?.get("type")?.jsonPrimitive?.content == "text") o["text"]?.jsonPrimitive?.content.orEmpty() else ""
             }
             if (text.isBlank()) throw AiException(
-                if (stop == "max_tokens") "پاسخ Claude نیمه‌کاره ماند. دوباره امتحان کن." else "Claude پاسخی نداد. دوباره امتحان کن."
+                if (stop == "max_tokens") tr("پاسخ Claude نیمه‌کاره ماند. دوباره امتحان کن.", "Claude's reply was cut off. Try again.", "Claude 的回复被截断了。请重试。") else tr("Claude پاسخی نداد. دوباره امتحان کن.", "Claude didn't reply. Try again.", "Claude 没有回复。请重试。")
             )
             return text
         }
@@ -476,15 +480,15 @@ class AiClient(
             val detail = (err?.get("message") as? JsonPrimitive)?.content
             val spendCap = (err?.get("details") as? JsonObject)?.get("error_code")?.let { (it as? JsonPrimitive)?.content } == "enforced_spend_limit_reached"
             val base = when {
-                code == 401 || type == "authentication_error" -> "کلید Claude معتبر نیست. کلید را دوباره از platform.claude.com کپی کن."
-                code == 402 || type == "billing_error" -> "اعتبار حساب API Claude تمام شده یا روش پرداخت ثبت نشده است (platform.claude.com ← Billing)."
-                code == 403 || type == "permission_error" -> "این کلید اجازه‌ی استفاده از این مدل را ندارد."
-                code == 404 || type == "not_found_error" -> "این مدل پیدا نشد؛ در تنظیمات مدل دیگری انتخاب کن."
-                spendCap -> "سقف هزینه‌ی ماهانه‌ی حساب Claude پر شده است."
-                code == 429 || type == "rate_limit_error" -> "تعداد درخواست‌ها زیاد است؛ کمی بعد دوباره امتحان کن."
-                code == 529 || type == "overloaded_error" -> "سرور Claude الان شلوغ است؛ چند لحظه بعد دوباره امتحان کن."
-                code >= 500 -> "خطای موقت سرور Claude ($code). دوباره امتحان کن."
-                else -> "خطای Claude ($code)."
+                code == 401 || type == "authentication_error" -> tr("کلید Claude معتبر نیست. کلید را دوباره از platform.claude.com کپی کن.", "The Claude key is not valid. Copy it again from platform.claude.com.", "Claude 密钥无效。请从 platform.claude.com 重新复制。")
+                code == 402 || type == "billing_error" -> tr("اعتبار حساب API Claude تمام شده یا روش پرداخت ثبت نشده است (platform.claude.com ← Billing).", "Your Claude API credit has run out or no payment method is set (platform.claude.com → Billing).", "Claude API 余额已用完或未设置付款方式（platform.claude.com → Billing）。")
+                code == 403 || type == "permission_error" -> tr("این کلید اجازه‌ی استفاده از این مدل را ندارد.", "This key isn't allowed to use this model.", "此密钥无权使用该模型。")
+                code == 404 || type == "not_found_error" -> tr("این مدل پیدا نشد؛ در تنظیمات مدل دیگری انتخاب کن.", "This model was not found. Pick another model in Settings.", "未找到该模型。请在设置中选择其他模型。")
+                spendCap -> tr("سقف هزینه‌ی ماهانه‌ی حساب Claude پر شده است.", "Your Claude account's monthly spend limit is reached.", "Claude 账户已达到每月消费上限。")
+                code == 429 || type == "rate_limit_error" -> tr("تعداد درخواست‌ها زیاد است؛ کمی بعد دوباره امتحان کن.", "Too many requests. Try again in a moment.", "请求过多。请稍后再试。")
+                code == 529 || type == "overloaded_error" -> tr("سرور Claude الان شلوغ است؛ چند لحظه بعد دوباره امتحان کن.", "Claude's server is busy right now. Try again in a moment.", "Claude 服务器现在很忙。请稍后再试。")
+                code >= 500 -> tr("خطای موقت سرور Claude ($code). دوباره امتحان کن.", "Temporary Claude server error ($code). Try again.", "Claude 服务器临时出错（$code）。请重试。")
+                else -> tr("خطای Claude ($code).", "Claude error ($code).", "Claude 出错（$code）。")
             }
             return if (detail.isNullOrBlank()) base else "$base\n$detail"
         }

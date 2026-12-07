@@ -1,5 +1,6 @@
 package app.captef.ui.screens
 
+import app.captef.i18n.tr
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -68,8 +69,8 @@ fun AiSettingsSection() {
             val result = app.openRouterAuth.complete(url) ?: return@collect
             DeepLinks.consumed()
             awaiting = null
-            result.onSuccess { save(ProviderId.OPENROUTER, it, "✓ وصل شد. کلید ساخته و ذخیره شد.") }
-                .onFailure { messages[ProviderId.OPENROUTER] = it.message ?: "خطا" }
+            result.onSuccess { save(ProviderId.OPENROUTER, it, tr("✓ وصل شد. کلید ساخته و ذخیره شد.", "✓ Connected. A key was created and saved.", "✓ 已连接。密钥已创建并保存。")) }
+                .onFailure { messages[ProviderId.OPENROUTER] = it.message ?: tr("خطا", "Error", "出错了") }
         }
     }
     // Back from a key page: look for the new key on the clipboard.
@@ -82,7 +83,7 @@ fun AiSettingsSection() {
     }
     fun pickUp(id: ProviderId, text: String?): Boolean {
         val found = id.findKey(text) ?: return false
-        save(id, found, "✓ کلید از حافظه‌ی کپی برداشته و ذخیره شد.")
+        save(id, found, tr("✓ کلید از حافظه‌ی کپی برداشته و ذخیره شد.", "✓ Key taken from the clipboard and saved.", "✓ 已从剪贴板读取并保存密钥。"))
         try { clipboard.setText(androidx.compose.ui.text.AnnotatedString("")) } catch (_: Exception) {}
         awaiting = null
         return true
@@ -104,14 +105,14 @@ fun AiSettingsSection() {
         if (pickUp(id, text)) return@LaunchedEffect
         messages[id] = when {
             id == ProviderId.OPENROUTER && app.openRouterAuth.pending ->
-                "اگر بعد از تأیید به اپ برنگشتی، دوباره «اتصال» را بزن یا کلید را از openrouter.ai/keys کپی کن و برگرد."
+                tr("اگر بعد از تأیید به اپ برنگشتی، دوباره «اتصال» را بزن یا کلید را از openrouter.ai/keys کپی کن و برگرد.", "If you weren't sent back to the app after approving, tap “Connect” again, or copy a key from openrouter.ai/keys and come back.", "如果授权后没有回到应用，请再次点击“连接”，或从 openrouter.ai/keys 复制密钥后返回。")
             id == ProviderId.OPENROUTER -> ""
-            else -> "کلیدی در حافظه‌ی کپی پیدا نشد. کلید را کپی کن و «چسباندن کلید کپی‌شده» را بزن."
+            else -> tr("کلیدی در حافظه‌ی کپی پیدا نشد. کلید را کپی کن و «چسباندن کلید کپی‌شده» را بزن.", "No key found on the clipboard. Copy the key and tap “Paste copied key”.", "剪贴板中没有找到密钥。请复制密钥后点击“粘贴已复制的密钥”。")
         }
     }
 
-    Text("هوش مصنوعی", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
-    AutoText("هر سرویسی را که داری وصل کن. Gemini و OpenRouter رایگان‌اند (با سقف روزانه). کلیدها فقط روی همین گوشی می‌مانند.",
+    Text(tr("هوش مصنوعی", "AI", "人工智能"), Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
+    AutoText(tr("هر سرویسی را که داری وصل کن. Gemini و OpenRouter رایگان‌اند (با سقف روزانه). کلیدها فقط روی همین گوشی می‌مانند.", "Connect any service you have. Gemini and OpenRouter are free (with a daily limit). Keys stay on this phone only.", "连接你拥有的任意服务。Gemini 和 OpenRouter 免费（有每日上限）。密钥只保存在这台手机上。"),
         Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
     ProviderId.entries.forEach { id ->
@@ -126,21 +127,21 @@ fun AiSettingsSection() {
                 if (id == ProviderId.OPENROUTER) app.platform.openUrl(app.openRouterAuth.start())
                 else app.platform.openUrl(id.keyPage)
             },
-            onManual = { k -> save(id, k, "✓ ذخیره شد.") },
+            onManual = { k -> save(id, k, tr("✓ ذخیره شد.", "✓ Saved.", "✓ 已保存。")) },
             onPaste = {
-                if (!pickUp(id, readClip())) messages[id] = "در حافظه‌ی کپی کلید ${id.title} نیست. اول کلید را در صفحه‌ی سرویس کپی کن."
+                if (!pickUp(id, readClip())) messages[id] = tr("در حافظه‌ی کپی کلید ${id.title} نیست. اول کلید را در صفحه‌ی سرویس کپی کن.", "There's no ${id.title} key on the clipboard. Copy the key on the service's page first.", "剪贴板中没有 ${id.title} 密钥。请先在服务页面复制密钥。")
             },
-            onDisconnect = { app.keys[id] = ""; revision++; messages[id] = "قطع شد." },
+            onDisconnect = { app.keys[id] = ""; revision++; messages[id] = tr("قطع شد.", "Disconnected.", "已断开。") },
         ) {
             when (id) {
-                ProviderId.GEMINI -> ModelField(s.geminiModel, "مدل (خالی = ${AiClient.GEMINI_MODELS.first()})") { v -> set { it.copy(geminiModel = v) } }
+                ProviderId.GEMINI -> ModelField(s.geminiModel, tr("مدل (خالی = ${AiClient.GEMINI_MODELS.first()})", "Model (empty = ${AiClient.GEMINI_MODELS.first()})", "模型（留空 = ${AiClient.GEMINI_MODELS.first()}）")) { v -> set { it.copy(geminiModel = v) } }
                 ProviderId.OPENROUTER -> {
-                    ModelField(s.orModel, "مدل متن", onList = { picker = "text" }) { v -> set { it.copy(orModel = v) } }
-                    ModelField(s.audioModel, "مدل صوتی (خالی = رایگانِ خودکار)", onList = { picker = "audio" }) { v -> set { it.copy(audioModel = v) } }
+                    ModelField(s.orModel, tr("مدل متن", "Text model", "文本模型"), onList = { picker = "text" }) { v -> set { it.copy(orModel = v) } }
+                    ModelField(s.audioModel, tr("مدل صوتی (خالی = رایگانِ خودکار)", "Audio model (empty = automatic free)", "语音模型（留空 = 自动选择免费模型）"), onList = { picker = "audio" }) { v -> set { it.copy(audioModel = v) } }
                 }
                 ProviderId.OPENAI -> {
-                    ModelField(s.openaiModel, "مدل متن (خالی = ${AiClient.OPENAI_TEXT_MODEL})") { v -> set { it.copy(openaiModel = v) } }
-                    ModelField(s.openaiAudioModel, "مدل صوتی (خالی = ${AiClient.OPENAI_AUDIO_MODELS.first()})") { v -> set { it.copy(openaiAudioModel = v) } }
+                    ModelField(s.openaiModel, tr("مدل متن (خالی = ${AiClient.OPENAI_TEXT_MODEL})", "Text model (empty = ${AiClient.OPENAI_TEXT_MODEL})", "文本模型（留空 = ${AiClient.OPENAI_TEXT_MODEL}）")) { v -> set { it.copy(openaiModel = v) } }
+                    ModelField(s.openaiAudioModel, tr("مدل صوتی (خالی = ${AiClient.OPENAI_AUDIO_MODELS.first()})", "Audio model (empty = ${AiClient.OPENAI_AUDIO_MODELS.first()})", "语音模型（留空 = ${AiClient.OPENAI_AUDIO_MODELS.first()}）")) { v -> set { it.copy(openaiAudioModel = v) } }
                 }
                 ProviderId.CLAUDE -> {
                     val current = AiClient.resolveClaudeModel(s.aiModel)
@@ -162,7 +163,7 @@ fun AiSettingsSection() {
 
     val connected = ProviderId.entries.filter { keyOf(it).isNotBlank() }
     if (connected.isNotEmpty()) {
-        Text("کدام سرویس جواب بدهد؟", Modifier.padding(top = 12.dp), style = MaterialTheme.typography.titleSmall)
+        Text(tr("کدام سرویس جواب بدهد؟", "Which service should answer?", "由哪个服务回答？"), Modifier.padding(top = 12.dp), style = MaterialTheme.typography.titleSmall)
         @OptIn(ExperimentalLayoutApi::class)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             connected.forEach { id ->
@@ -170,23 +171,23 @@ fun AiSettingsSection() {
             }
         }
         val hearing = connected.filter { it.hearsAudio }
-        Text("چه کسی به صدایت گوش بدهد؟", Modifier.padding(top = 8.dp), style = MaterialTheme.typography.titleSmall)
-        if (hearing.isEmpty()) AutoText("برای تحلیل تلفظ از روی صدا، Gemini یا OpenRouter یا OpenAI را وصل کن.", Modifier.fillMaxWidth(),
+        Text(tr("چه کسی به صدایت گوش بدهد؟", "Who should listen to your voice?", "由谁来听你的声音？"), Modifier.padding(top = 8.dp), style = MaterialTheme.typography.titleSmall)
+        if (hearing.isEmpty()) AutoText(tr("برای تحلیل تلفظ از روی صدا، Gemini یا OpenRouter یا OpenAI را وصل کن.", "To analyse pronunciation from audio, connect Gemini, OpenRouter or OpenAI.", "要根据录音分析发音，请连接 Gemini、OpenRouter 或 OpenAI。"), Modifier.fillMaxWidth(),
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         else {
             @OptIn(ExperimentalLayoutApi::class)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 FilterChip(selected = ProviderId.of(s.audioProvider) == null, onClick = { set { it.copy(audioProvider = "") } },
-                    label = { Text("خودکار · ${app.ai.listener?.title ?: "—"}") })
+                    label = { Text(tr("خودکار · ${app.ai.listener?.title ?: "—"}", "Automatic · ${app.ai.listener?.title ?: "—"}", "自动 · ${app.ai.listener?.title ?: "—"}")) })
                 hearing.forEach { id ->
                     FilterChip(selected = s.audioProvider == id.id, onClick = { set { it.copy(audioProvider = id.id) } }, label = { Text(id.title) })
                 }
             }
         }
         Row(Modifier.padding(top = 8.dp)) {
-            SecondaryButton("آزمایش اتصال", enabled = app.ai.configured) {
-                test = "در حال آزمایش…"
-                scope.launch { test = app.ai.chat(listOf(Msg("user", "Réponds uniquement : OK")), maxTokens = 2000).fold({ "✓ وصل شد." }, { it.message ?: "خطا" }) }
+            SecondaryButton(tr("آزمایش اتصال", "Test connection", "测试连接"), enabled = app.ai.configured) {
+                test = tr("در حال آزمایش…", "Testing…", "正在测试…")
+                scope.launch { test = app.ai.chat(listOf(Msg("user", "Réponds uniquement : OK")), maxTokens = 2000).fold({ tr("✓ وصل شد.", "✓ Connected.", "✓ 已连接。") }, { it.message ?: tr("خطا", "Error", "出错了") }) }
             }
         }
         if (test.isNotBlank()) AutoText(test, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodySmall)
@@ -216,31 +217,31 @@ private fun ProviderCard(
         .background(MaterialTheme.colorScheme.surfaceContainerHigh).padding(12.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Fr(id.title, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
-            if (id.free) Pill("رایگان")
+            if (id.free) Pill(tr("رایگان", "Free", "免费"))
             if (id.hearsAudio) { Spacer(Modifier.width(4.dp)); Pill("🎧") }
         }
         AutoText(id.note, Modifier.fillMaxWidth().padding(top = 2.dp), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(8.dp))
         if (connected) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("✓ وصل است", Modifier.weight(1f), color = extra.success, style = MaterialTheme.typography.bodyMedium)
-                TextButton(onClick = onDisconnect) { Text("قطع اتصال") }
+                Text(tr("✓ وصل است", "✓ Connected", "✓ 已连接"), Modifier.weight(1f), color = extra.success, style = MaterialTheme.typography.bodyMedium)
+                TextButton(onClick = onDisconnect) { Text(tr("قطع اتصال", "Disconnect", "断开连接")) }
             }
             options()
         } else {
-            PrimaryButton(if (id == ProviderId.OPENROUTER) "اتصال با یک دکمه" else "ساخت کلید و برگشت", onClick = onConnect)
-            if (id != ProviderId.OPENROUTER) AutoText("صفحه‌ی ساخت کلید باز می‌شود؛ کلید بساز، Copy را بزن و به اپ برگرد. بقیه‌اش خودکار است.",
+            PrimaryButton(if (id == ProviderId.OPENROUTER) tr("اتصال با یک دکمه", "Connect with one tap", "一键连接") else tr("ساخت کلید و برگشت", "Create a key and come back", "创建密钥后返回"), onClick = onConnect)
+            if (id != ProviderId.OPENROUTER) AutoText(tr("صفحه‌ی ساخت کلید باز می‌شود؛ کلید بساز، Copy را بزن و به اپ برگرد. بقیه‌اش خودکار است.", "The key page opens. Create a key, tap Copy and come back to the app. The rest is automatic.", "将打开密钥页面。创建密钥，点击 Copy，然后回到应用。其余步骤自动完成。"),
                 Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Row(verticalAlignment = Alignment.CenterVertically) {
-                TextButton(onClick = onPaste) { Text("چسباندن کلید کپی‌شده") }
-                TextButton(onClick = { manual = !manual }) { Text(if (manual) "بستن" else "وارد کردن دستی") }
+                TextButton(onClick = onPaste) { Text(tr("چسباندن کلید کپی‌شده", "Paste copied key", "粘贴已复制的密钥")) }
+                TextButton(onClick = { manual = !manual }) { Text(if (manual) tr("بستن", "Close", "关闭") else tr("وارد کردن دستی", "Enter manually", "手动输入")) }
             }
             if (manual) {
-                OutlinedTextField(typed, { typed = it.trim() }, Modifier.fillMaxWidth(), singleLine = true, label = { Text("کلید") },
+                OutlinedTextField(typed, { typed = it.trim() }, Modifier.fillMaxWidth(), singleLine = true, label = { Text(tr("کلید", "Key", "密钥")) },
                     textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
                     visualTransformation = PasswordVisualTransformation(),
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false))
-                SecondaryButton("ذخیره", Modifier.padding(top = 4.dp), enabled = typed.length >= 20) { onManual(typed); typed = ""; manual = false }
+                SecondaryButton(tr("ذخیره", "Save", "保存"), Modifier.padding(top = 4.dp), enabled = typed.length >= 20) { onManual(typed); typed = ""; manual = false }
             }
         }
         if (message.isNotBlank()) AutoText(message, Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.bodySmall,
@@ -252,7 +253,7 @@ private fun ProviderCard(
 private fun ModelField(value: String, label: String, onList: (() -> Unit)? = null, onChange: (String) -> Unit) {
     OutlinedTextField(value = value, onValueChange = { onChange(it.trim()) }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
         singleLine = true, label = { Text(label) }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
-        trailingIcon = onList?.let { { TextButton(onClick = it) { Text("فهرست") } } })
+        trailingIcon = onList?.let { { TextButton(onClick = it) { Text(tr("فهرست", "List", "列表")) } } })
 }
 
 /** "1.25" style amount with two decimals, without platform formatting APIs. */
@@ -268,19 +269,19 @@ private fun ModelPicker(audio: Boolean, onPick: (String) -> Unit, onDismiss: () 
     var error by remember { mutableStateOf("") }
     var query by remember { mutableStateOf("") }
     var freeOnly by remember { mutableStateOf(true) }
-    LaunchedEffect(Unit) { app.ai.models().onSuccess { models = it }.onFailure { error = it.message ?: "خطا" } }
+    LaunchedEffect(Unit) { app.ai.models().onSuccess { models = it }.onFailure { error = it.message ?: tr("خطا", "Error", "出错了") } }
     Dialog(onDismissRequest = onDismiss) {
         Surface(shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.surface, modifier = Modifier.fillMaxWidth().fillMaxHeight(0.85f)) {
             Column(Modifier.padding(16.dp)) {
-                Text(if (audio) "انتخاب مدل صوتی" else "انتخاب مدل متن", style = MaterialTheme.typography.titleLarge)
-                OutlinedTextField(query, { query = it }, Modifier.fillMaxWidth().padding(vertical = 6.dp), singleLine = true, label = { Text("جست‌وجو") },
+                Text(if (audio) tr("انتخاب مدل صوتی", "Choose audio model", "选择语音模型") else tr("انتخاب مدل متن", "Choose text model", "选择文本模型"), style = MaterialTheme.typography.titleLarge)
+                OutlinedTextField(query, { query = it }, Modifier.fillMaxWidth().padding(vertical = 6.dp), singleLine = true, label = { Text(tr("جست‌وجو", "Search", "搜索")) },
                     textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr))
-                Row(verticalAlignment = Alignment.CenterVertically) { Checkbox(freeOnly, { freeOnly = it }); Text("فقط مدل‌های رایگان") }
-                if (audio) TextButton(onClick = { onPick("") }) { Text("انتخاب خودکار مدل صوتی رایگان") }
+                Row(verticalAlignment = Alignment.CenterVertically) { Checkbox(freeOnly, { freeOnly = it }); Text(tr("فقط مدل‌های رایگان", "Free models only", "仅显示免费模型")) }
+                if (audio) TextButton(onClick = { onPick("") }) { Text(tr("انتخاب خودکار مدل صوتی رایگان", "Pick a free audio model automatically", "自动选择免费语音模型")) }
                 val list = models
                 when {
                     error.isNotBlank() -> Text(error, color = MaterialTheme.colorScheme.error)
-                    list == null -> Loading("در حال دریافت فهرست…")
+                    list == null -> Loading(tr("در حال دریافت فهرست…", "Loading the list…", "正在获取列表…"))
                     else -> LazyColumn(Modifier.weight(1f)) {
                         items(list.filter { (!audio || it.audio) && (!freeOnly || it.free) && it.id.contains(query, ignoreCase = true) }.take(200), key = { it.id }) { m ->
                             Column(Modifier.fillMaxWidth().clickable { onPick(m.id) }.padding(vertical = 8.dp)) {
@@ -292,7 +293,7 @@ private fun ModelPicker(audio: Boolean, onPick: (String) -> Unit, onDismiss: () 
                         }
                     }
                 }
-                TextButton(onClick = onDismiss, modifier = Modifier.align(Alignment.End)) { Text("بستن") }
+                TextButton(onClick = onDismiss, modifier = Modifier.align(Alignment.End)) { Text(tr("بستن", "Close", "关闭")) }
             }
         }
     }

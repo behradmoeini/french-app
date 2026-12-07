@@ -1,5 +1,6 @@
 package app.captef.audio
 
+import app.captef.i18n.tr
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
@@ -49,12 +50,12 @@ class AndroidStt(context: Context) : Stt {
                         delivered = true
                         when (error) {
                             SpeechRecognizer.ERROR_NO_MATCH, SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> onResult(emptyList())
-                            SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS -> onError("اجازه‌ی میکروفون داده نشده است.")
+                            SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS -> onError(tr("اجازه‌ی میکروفون داده نشده است.", "Microphone permission was not granted.", "未授予麦克风权限。"))
                             SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT, SpeechRecognizer.ERROR_SERVER ->
-                                onError("تشخیص گفتار به اینترنت نیاز دارد یا بسته‌ی آفلاین فرانسه نصب نیست.")
+                                onError(tr("تشخیص گفتار به اینترنت نیاز دارد یا بسته‌ی آفلاین فرانسه نصب نیست.", "Speech recognition needs the internet, or the offline French pack is not installed.", "语音识别需要联网，或未安装法语离线包。"))
                             SpeechRecognizer.ERROR_LANGUAGE_NOT_SUPPORTED, SpeechRecognizer.ERROR_LANGUAGE_UNAVAILABLE ->
-                                onError("زبان فرانسه برای تشخیص گفتار روی این دستگاه نصب نیست.")
-                            else -> onError("تشخیص گفتار ناموفق بود. دوباره امتحان کن.")
+                                onError(tr("زبان فرانسه برای تشخیص گفتار روی این دستگاه نصب نیست.", "French speech recognition is not installed on this device.", "此设备未安装法语语音识别。"))
+                            else -> onError(tr("تشخیص گفتار ناموفق بود. دوباره امتحان کن.", "Speech recognition failed. Try again.", "语音识别失败。请重试。"))
                         }
                     }
                 })
@@ -67,7 +68,7 @@ class AndroidStt(context: Context) : Stt {
                     .putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, appContext.packageName)
                 r.startListening(intent)
             } catch (_: Exception) {
-                onError("تشخیص گفتار روی این دستگاه در دسترس نیست.")
+                onError(tr("تشخیص گفتار روی این دستگاه در دسترس نیست.", "Speech recognition is not available on this device.", "此设备不支持语音识别。"))
             }
         }
     }
