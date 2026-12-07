@@ -1,0 +1,972 @@
+{
+  "id": "a2-04",
+  "level": "A2",
+  "order": 4,
+  "emoji": "🍳",
+  "title": {
+    "fr": "À table",
+    "fa": "做饭与请客",
+    "en": "Cooking and meals"
+  },
+  "goals": [
+    "能看懂简单的菜谱，并说出做菜的步骤",
+    "能招待客人，在饭桌上交谈",
+    "会用代词 en 避免重复名词"
+  ],
+  "vocab": [
+    {
+      "fr": "la recette",
+      "fa": "菜谱；做法",
+      "en": "recipe",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "C'est une recette de ma grand-mère.",
+        "fa": "这是我奶奶的菜谱。"
+      }
+    },
+    {
+      "fr": "l'ingrédient",
+      "fa": "原料；配料",
+      "en": "ingredient",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a cinq ingrédients dans cette recette.",
+        "fa": "这道菜谱有五种原料。"
+      },
+      "note": "读音：[ɛ̃ɡʁedjɑ̃]；末尾的 t 不发音。"
+    },
+    {
+      "fr": "le déjeuner",
+      "fa": "早餐（魁北克）；午餐（法国）",
+      "en": "breakfast (Québec); lunch (France)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Au déjeuner, je mange des œufs.",
+        "fa": "早餐我吃鸡蛋。"
+      },
+      "note": "在魁北克指早上那顿饭。在法国，早餐是 le petit déjeuner，le déjeuner 是午餐。"
+    },
+    {
+      "fr": "le dîner",
+      "fa": "午餐（魁北克）；晚餐（法国）",
+      "en": "lunch (Québec); dinner (France)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends mon dîner au bureau à midi.",
+        "fa": "我中午十二点在办公室吃午饭。"
+      },
+      "note": "在魁北克指中午那顿饭；在法国指晚上那顿饭。"
+    },
+    {
+      "fr": "le souper",
+      "fa": "晚餐（魁北克）",
+      "en": "supper; dinner (Québec)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le souper est prêt à dix-huit heures.",
+        "fa": "晚饭六点做好。"
+      },
+      "note": "魁北克小结：le déjeuner 早上，le dîner 中午，le souper 晚上。动词也一样：déjeuner、dîner、souper。"
+    },
+    {
+      "fr": "l'invité",
+      "fa": "客人",
+      "en": "guest",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nos invités arrivent à sept heures.",
+        "fa": "我们的客人七点到。"
+      },
+      "note": "阴性：l'invitée。"
+    },
+    {
+      "fr": "apporter",
+      "fa": "带来（东西）",
+      "en": "to bring",
+      "pos": "v",
+      "ex": {
+        "fr": "J'apporte le dessert ce soir.",
+        "fa": "今晚我带甜点来。"
+      }
+    },
+    {
+      "fr": "mettre la table",
+      "fa": "摆餐具；摆桌子",
+      "en": "to set the table",
+      "pos": "expr",
+      "ex": {
+        "fr": "Les enfants mettent la table.",
+        "fa": "孩子们在摆餐桌。"
+      }
+    },
+    {
+      "fr": "servir",
+      "fa": "上（菜）；招待",
+      "en": "to serve",
+      "pos": "v",
+      "ex": {
+        "fr": "Je sers le thé après le souper.",
+        "fa": "晚饭后我上茶。"
+      },
+      "note": "变位：je sers, tu sers, il sert, nous servons。饭桌上：Servez-vous ! = 请随便吃，自己夹！"
+    },
+    {
+      "fr": "goûter",
+      "fa": "尝；品尝",
+      "en": "to taste",
+      "pos": "v",
+      "ex": {
+        "fr": "Goûte la soupe, s'il te plaît.",
+        "fa": "请尝尝这汤。"
+      }
+    },
+    {
+      "fr": "couper",
+      "fa": "切",
+      "en": "to cut",
+      "pos": "v",
+      "ex": {
+        "fr": "Je coupe les tomates en petits morceaux.",
+        "fa": "我把西红柿切成小块。"
+      }
+    },
+    {
+      "fr": "mélanger",
+      "fa": "混合；搅拌",
+      "en": "to mix",
+      "pos": "v",
+      "ex": {
+        "fr": "Mélangez le beurre et le sucre.",
+        "fa": "把黄油和糖搅拌在一起。"
+      }
+    },
+    {
+      "fr": "ajouter",
+      "fa": "加；添加",
+      "en": "to add",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ajoute un peu de sel.",
+        "fa": "我加一点盐。"
+      }
+    },
+    {
+      "fr": "verser",
+      "fa": "倒（液体）",
+      "en": "to pour",
+      "pos": "v",
+      "ex": {
+        "fr": "Versez le lait dans le bol.",
+        "fa": "把牛奶倒进碗里。"
+      }
+    },
+    {
+      "fr": "faire cuire",
+      "fa": "煮；烧；做熟",
+      "en": "to cook (something)",
+      "pos": "v",
+      "ex": {
+        "fr": "Je fais cuire le riz vingt minutes.",
+        "fa": "我把米饭煮二十分钟。"
+      },
+      "note": "cuisiner 是泛指「做饭」；faire cuire 是把某样东西放在火上做熟。"
+    },
+    {
+      "fr": "laisser",
+      "fa": "让（某物保持）；留下",
+      "en": "to leave; to let",
+      "pos": "v",
+      "ex": {
+        "fr": "Laissez le gâteau dans le four.",
+        "fa": "让蛋糕留在烤箱里。"
+      }
+    },
+    {
+      "fr": "la casserole",
+      "fa": "锅；带柄的汤锅",
+      "en": "saucepan; pot",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mets de l'eau dans la casserole.",
+        "fa": "往锅里放点水。"
+      }
+    },
+    {
+      "fr": "la poêle",
+      "fa": "平底锅；煎锅",
+      "en": "frying pan",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je fais cuire les œufs dans une poêle.",
+        "fa": "我用平底锅煎鸡蛋。"
+      },
+      "note": "读音：[pwal]。"
+    },
+    {
+      "fr": "le four",
+      "fa": "烤箱",
+      "en": "oven",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le poulet est dans le four.",
+        "fa": "鸡在烤箱里。"
+      }
+    },
+    {
+      "fr": "le bol",
+      "fa": "碗",
+      "en": "bowl",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends un bol de soupe.",
+        "fa": "我喝一碗汤。"
+      }
+    },
+    {
+      "fr": "la cuillère à soupe",
+      "fa": "汤匙；大勺",
+      "en": "tablespoon",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ajoutez une cuillère à soupe d'huile.",
+        "fa": "加一汤匙油。"
+      },
+      "note": "茶匙：la cuillère à thé（魁北克）或 la cuillère à café（法国）。"
+    },
+    {
+      "fr": "la farine",
+      "fa": "面粉",
+      "en": "flour",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il n'y a pas de farine à la maison.",
+        "fa": "家里没有面粉了。"
+      }
+    },
+    {
+      "fr": "l'huile",
+      "fa": "油",
+      "en": "oil",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je cuisine avec de l'huile d'olive.",
+        "fa": "我用橄榄油做饭。"
+      },
+      "note": "h 不发音：[ɥil]。"
+    },
+    {
+      "fr": "le sirop d'érable",
+      "fa": "枫糖浆",
+      "en": "maple syrup",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les Québécois adorent le sirop d'érable.",
+        "fa": "魁北克人特别喜欢枫糖浆。"
+      },
+      "note": "sirop 末尾的 p 不发音：[siʁo]。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Le souper est prêt, à table !",
+      "fa": "晚饭好了，来吃饭吧！",
+      "en": "Supper is ready, come to the table!"
+    },
+    {
+      "fr": "Servez-vous, s'il vous plaît !",
+      "fa": "请随便吃，自己夹！",
+      "en": "Please help yourself!"
+    },
+    {
+      "fr": "Tu en veux un peu ?",
+      "fa": "你要来一点吗？",
+      "en": "Do you want some?"
+    },
+    {
+      "fr": "Oui, j'en veux bien, merci.",
+      "fa": "好啊，来一点，谢谢。",
+      "en": "Yes, I'd like some, thanks."
+    },
+    {
+      "fr": "Non merci, je n'en veux pas.",
+      "fa": "不用了，谢谢，我不要。",
+      "en": "No thanks, I don't want any."
+    },
+    {
+      "fr": "Il y en a dans le frigo.",
+      "fa": "冰箱里有。",
+      "en": "There is some in the fridge."
+    },
+    {
+      "fr": "Ajoutez une cuillère à soupe d'huile.",
+      "fa": "加一汤匙油。",
+      "en": "Add a tablespoon of oil."
+    },
+    {
+      "fr": "Ne mettez pas trop de sel.",
+      "fa": "别放太多盐。",
+      "en": "Don't put in too much salt."
+    },
+    {
+      "fr": "N'oublie pas le dessert !",
+      "fa": "别忘了甜点！",
+      "en": "Don't forget the dessert!"
+    },
+    {
+      "fr": "Qu'est-ce que je peux apporter ?",
+      "fa": "我可以带点什么？",
+      "en": "What can I bring?"
+    },
+    {
+      "fr": "Mmm, c'est vraiment délicieux !",
+      "fa": "嗯，真好吃！",
+      "en": "Mmm, it's really delicious!"
+    },
+    {
+      "fr": "Laissez cuire dix minutes à feu doux.",
+      "fa": "用小火煮十分钟。",
+      "en": "Let it cook for ten minutes over low heat."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le pronom en",
+        "fa": "代词 en（表示数量）"
+      },
+      "explain": "**en 是什么？**\n代词 **en** 代替「**de** + 名词」，避免重复名词；也就是代替前面带 **du、de la、de l'、des**、带 **pas de** 或带**数量词**（un kilo de、beaucoup de、deux）的名词：\nTu veux **du thé** ? — Oui, j'**en** veux.（en = du thé）\nTu as **des tomates** ? — Non, je n'**en** ai pas.\n中文里，宾语常常直接省掉：「要茶吗？——要。」「有西红柿吗？——没有。」法语却不能只说「Oui, je veux」，必须说 **Oui, j'en veux**。在厨房和买东西时，en 随时都要用。\n\n**数字和数量**\n句子里有数字或数量时，en 代替名词，但**数字或数量要保留**，放在动词后面、句子末尾：\nTu as des œufs ? — Oui, j'**en** ai **six**.\nTu veux combien de tomates ? — J'**en** veux **trois**.\nJe veux un kilo de pommes → J'**en** veux **un kilo**.\nDu sucre ? — J'**en** prends **un peu**.\n这和中文「我要三个」很像：中文省掉名词留下数量，法语则用 en 代替名词，同样留下数量。用了 en 就不要再重复名词：「J'en mange du gâteau」是错的；要么说名词（Je mange du gâteau），要么用 en（J'en mange），不能两个都用。\n\n**en 在句中的位置**\nen 永远放在**变位动词的正前方**，je 在它前面要省音成 **j'**：j'**en** veux。\n否定：ne 放在 en 前面，pas 放在动词后面：Je **n'en prends pas**.\n有两个动词时（aller、vouloir、pouvoir + 原形），en 放在**原形动词**前面：Je vais **en prendre** une autre.\n在 passé composé 里，en 放在助动词前面：J'**en ai acheté** deux litres. 过去分词不变。\n和 il y a 连用时，顺序永远固定：Il y **en a** six. 否定：Il n'y en a pas.\n\n**中国学生的常见错误**\n第一个错误是漏掉 en，因为中文习惯省略宾语：「Tu veux du gâteau ? — Oui, je veux.」这个回答在法语里不完整，要说 Oui, j'**en** veux。第二个错误是按中文和英语的语序把 en 放在动词后面：「je veux en」「je prends en」都是错的；en 放在变位动词前面。只有两个动词时，en 才放在原形前面（je vais **en** prendre），而不是放在 vais 前面。第三个错误是「il y a en」；正确的是 **il y en a**。",
+      "table": [
+        [
+          "du pain → en",
+          "J'en veux.",
+          "我要（一些）。"
+        ],
+        [
+          "带数字",
+          "J'en veux trois.",
+          "我要三个。"
+        ],
+        [
+          "带数量",
+          "J'en prends un peu.",
+          "我拿一点。"
+        ],
+        [
+          "否定",
+          "Je n'en prends pas.",
+          "我不拿／我不吃。"
+        ],
+        [
+          "两个动词",
+          "Je vais en prendre.",
+          "我要拿一些。"
+        ],
+        [
+          "passé composé",
+          "J'en ai acheté deux.",
+          "我买了两个。"
+        ],
+        [
+          "和 il y a 连用",
+          "Il y en a six.",
+          "有六个。"
+        ],
+        [
+          "il y a 的否定",
+          "Il n'y en a pas.",
+          "没有。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Tu veux de la soupe ? — Oui, j'en veux bien.",
+          "fa": "你要汤吗？——好，来一点。"
+        },
+        {
+          "fr": "Tu as des œufs ? — Oui, j'en ai six.",
+          "fa": "你有鸡蛋吗？——有，我有六个。"
+        },
+        {
+          "fr": "Il y a du lait ? — Oui, il y en a dans le frigo.",
+          "fa": "有牛奶吗？——有，冰箱里有。"
+        },
+        {
+          "fr": "Tu as des tomates ? — Non, je n'en ai pas.",
+          "fa": "你有西红柿吗？——没有。"
+        },
+        {
+          "fr": "J'adore ces biscuits : j'en prends trois !",
+          "fa": "我太喜欢这些饼干了：我拿三块！"
+        },
+        {
+          "fr": "Tu as acheté des pommes ? — Oui, j'en ai acheté un kilo.",
+          "fa": "你买苹果了吗？——买了，买了一公斤。"
+        },
+        {
+          "fr": "Du fromage ? Je vais en acheter demain.",
+          "fa": "奶酪？我明天去买。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Tu veux du gâteau ? — Oui, ___ bien, merci.",
+          "answer": "j'en veux",
+          "options": [
+            "je veux en",
+            "j'en veux",
+            "je veux du"
+          ],
+          "fa": "你要蛋糕吗？——好啊，来一点，谢谢。",
+          "why": "en 代替 du gâteau，放在变位动词前面：j'en veux。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a des œufs ? — Oui, il y ___ six.",
+          "answer": "en a",
+          "options": [
+            "en a",
+            "a en",
+            "a des"
+          ],
+          "fa": "有鸡蛋吗？——有，有六个。",
+          "why": "和 il y a 连用时，顺序永远是 y + en + a：il y en a six。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous prenez du sucre ? — Non merci, je n'___ pas.",
+          "answer": "en prends",
+          "options": [
+            "prends en",
+            "en prend",
+            "en prends"
+          ],
+          "fa": "您加糖吗？——不用了，谢谢，我不加。",
+          "why": "否定时 en 放在 ne 和动词之间，动词按 je 变位：je n'en prends pas。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu veux combien de tomates ? — J'en veux ___.",
+          "answer": "trois",
+          "options": [
+            "des",
+            "trois",
+            "les"
+          ],
+          "fa": "你要几个西红柿？——我要三个。",
+          "why": "用 en 时，数字保留并放在句末：J'en veux trois。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'adore les crêpes ! Je vais ___ une autre.",
+          "answer": "en prendre",
+          "options": [
+            "en prendre",
+            "prendre en",
+            "en prends"
+          ],
+          "fa": "我太喜欢可丽饼了！我再拿一个。",
+          "why": "有两个动词时，en 放在原形动词前面：je vais en prendre。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu as acheté du lait ? — Oui, j'___ deux litres.",
+          "answer": "en ai acheté",
+          "options": [
+            "ai en acheté",
+            "en ai acheté",
+            "ai acheté en"
+          ],
+          "fa": "你买牛奶了吗？——买了，买了两升。",
+          "why": "在 passé composé 中，en 放在助动词前面：j'en ai acheté。"
+        },
+        {
+          "type": "choice",
+          "q": "对「Tu manges de la viande ?」的正确回答是哪个？",
+          "options": [
+            "Oui, je mange en.",
+            "Oui, j'en mange.",
+            "Oui, j'en mange de la viande."
+          ],
+          "answer": 1,
+          "why": "en 代替 de la viande，放在动词前面；名词不再重复。"
+        },
+        {
+          "type": "choice",
+          "q": "在「Des pommes ? J'en veux un kilo.」这句话里，en 代替什么？",
+          "options": [
+            "un kilo",
+            "je",
+            "des pommes"
+          ],
+          "answer": 2,
+          "why": "Je veux un kilo de pommes → J'en veux un kilo；en 代替「de + pommes」，数量（un kilo）保留。"
+        },
+        {
+          "type": "order",
+          "fr": "Je n'en veux pas, merci.",
+          "fa": "我不要，谢谢。"
+        },
+        {
+          "type": "order",
+          "fr": "Il y en a dans le frigo.",
+          "fa": "冰箱里有。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Tu veux du thé ? — Oui, je veux.",
+          "right": "Tu veux du thé ? — Oui, j'en veux.",
+          "why": "这里 vouloir 需要宾语，要用 en 代替 du thé，不能像中文那样直接省略。"
+        },
+        {
+          "wrong": "Je prends en un peu.",
+          "right": "J'en prends un peu.",
+          "why": "en 永远放在变位动词前面。"
+        },
+        {
+          "wrong": "Il y a en six.",
+          "right": "Il y en a six.",
+          "why": "和 il y a 连用时顺序固定：il y en a。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'impératif affirmatif et négatif",
+        "fa": "命令式：肯定和否定"
+      },
+      "explain": "**命令式：命令、请求、菜谱**\n命令式用来下命令、提请求、说明做事的步骤，所以菜谱（recette）里到处都是。命令式**没有主语**，只有三种形式，就是去掉 tu、nous、vous 的现在时形式：\ntu coupes → **Coupe** !（切！）\nnous coupons → **Coupons** !（我们切吧！）\nvous coupez → **Coupez** !（请切！）\n对朋友或孩子用 tu 的形式（加 s'il te plaît）；对几个人或表示礼貌时用 vous 的形式（加 s'il vous plaît）。菜谱一般用 vous 的形式：Mélangez、ajoutez、versez。中文的命令句只要把主语省掉（「切！」「加盐！」），法语也省主语，但动词形式必须选对。\n\n**tu 形式的 s 和不规则动词**\n以 -er 结尾的动词（还有 aller），tu 形式要去掉末尾的 **s**：tu oublies → **Oublie** !，tu touches → **Touche** !，tu vas → **Va** !\n其他动词保留 s：tu prends → **Prends** !，tu mets → **Mets** la table !，tu fais → **Fais** !\nvous 形式总是以 -ez 结尾：**mettez**、**prenez**、**touchez**；只有 faire 例外 → **faites**。\n两个完全不规则的动词：être → **sois、soyons、soyez**（Sois sage !），avoir → **aie、ayons、ayez**。\n\n**否定命令式**\n否定时，把命令式动词放在 **ne** 和 **pas** 中间，和其他否定句一样：\n**Ne** coupe **pas** le pain. **Ne** touchez **pas** la casserole !\n在元音前，ne 变成 **n'**：**N'**oublie **pas** le dessert ! **N'**ajoutez **pas** de sel.\n否定句中，pas 后面的 du、de la、des 要变成 **de**（或 d'）：Ajoutez **du** sucre → N'ajoutez pas **de** sucre. Mettez **de l'**huile → Ne mettez pas **d'**huile.\n否定时 s 的规则不变：Ne mange pas（没有 s），Ne mets pas（有 s）。\n\n**中国学生的常见错误**\n中文的「别」「不要」整个放在动词前面（别吃、不要切），所以中国学生常把 ne 和 pas 一起放在动词前：「Ne pas mangez le gâteau」。否定命令式里，动词永远夹在 ne 和 pas **中间**：Ne **mangez** pas le gâteau。第二个错误是 -er 动词的 tu 形式加了 s：「N'oublies pas」；正确的是 N'oublie pas。第三个错误是 pas 后面保留 du：「N'ajoutez pas du sel」；正确的是 pas **de** sel。第四个错误是用原形代替命令式：「Ne toucher pas」；正确的是 Ne **touchez** pas。",
+      "table": [
+        [
+          "tu",
+          "Coupe ! / Ne coupe pas !",
+          "切！／别切！"
+        ],
+        [
+          "nous",
+          "Coupons ! / Ne coupons pas !",
+          "我们切吧！／我们别切！"
+        ],
+        [
+          "vous",
+          "Coupez ! / Ne coupez pas !",
+          "请切！／请别切！"
+        ],
+        [
+          "oublier",
+          "Oublie ! / N'oublie pas !",
+          "忘掉吧！／别忘了！"
+        ],
+        [
+          "toucher",
+          "Ne touche pas ! / Ne touchez pas !",
+          "别碰！／请别碰！"
+        ],
+        [
+          "mettre",
+          "Mets ! / Mettez ! / Ne mettez pas !",
+          "放！／请放！／请别放！"
+        ],
+        [
+          "prendre",
+          "Prends ! / Prenez !",
+          "拿！／请拿！"
+        ],
+        [
+          "faire",
+          "Fais ! / Faites !",
+          "做！／请做！"
+        ],
+        [
+          "être",
+          "Sois ! / Soyez !",
+          "要……！／请……！（être）"
+        ],
+        [
+          "avoir",
+          "Aie ! / Ayez !",
+          "要有……！／请要有……！"
+        ],
+        [
+          "pas de",
+          "N'ajoutez pas de sel.",
+          "别加盐。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Mélangez la farine et les œufs.",
+          "fa": "把面粉和鸡蛋搅拌在一起。"
+        },
+        {
+          "fr": "Mets le bol sur la table, s'il te plaît.",
+          "fa": "请把碗放在桌子上。"
+        },
+        {
+          "fr": "Faites cuire le riz dix minutes.",
+          "fa": "把米饭煮十分钟。"
+        },
+        {
+          "fr": "N'ajoutez pas de sucre.",
+          "fa": "不要加糖。"
+        },
+        {
+          "fr": "Ne touchez pas le four : il est chaud !",
+          "fa": "别碰烤箱：很烫！"
+        },
+        {
+          "fr": "N'oublie pas le pain !",
+          "fa": "别忘了面包！"
+        },
+        {
+          "fr": "Goûte la sauce, mais ne mange pas le gâteau !",
+          "fa": "尝尝酱汁，但别吃蛋糕！"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Les enfants, ___ les légumes en petits morceaux, s'il vous plaît.",
+          "answer": "coupez",
+          "options": [
+            "coupes",
+            "coupez",
+            "coupent"
+          ],
+          "fa": "孩子们，请把蔬菜切成小块。",
+          "why": "对几个人说话（s'il vous plaît），所以用 vous 的命令式：coupez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Léa, ___ la table, s'il te plaît !",
+          "answer": "mets",
+          "options": [
+            "mets",
+            "mettez",
+            "met"
+          ],
+          "fa": "Léa，请摆一下桌子！",
+          "why": "s'il te plaît 表示对 tu 说话，mettre 的 tu 命令式保留 s：mets。"
+        },
+        {
+          "type": "cloze",
+          "fr": "S'il te plaît, n'___ pas le dessert !",
+          "answer": "oublie",
+          "options": [
+            "oublies",
+            "oubliez",
+            "oublie"
+          ],
+          "fa": "请别忘了甜点！",
+          "why": "对 tu 说话、-er 动词的命令式没有 s：n'oublie pas。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ne ___ pas trop de sel, s'il vous plaît.",
+          "answer": "mettez",
+          "options": [
+            "mettez",
+            "mets",
+            "mettre"
+          ],
+          "fa": "请别放太多盐。",
+          "why": "s'il vous plaît 表示用 vous 的否定命令式，以 -ez 结尾：ne mettez pas。"
+        },
+        {
+          "type": "cloze",
+          "fr": "N'ajoutez pas ___ sucre : le sirop est très sucré.",
+          "answer": "de",
+          "options": [
+            "du",
+            "de",
+            "des"
+          ],
+          "fa": "别加糖：糖浆已经很甜了。",
+          "why": "否定句中，pas 后面的 du 变成 de：pas de sucre。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Attention, c'est chaud ! Ne ___ pas la casserole.",
+          "answer": "touchez",
+          "options": [
+            "touches",
+            "toucher",
+            "touchez"
+          ],
+          "fa": "小心，很烫！别碰锅。",
+          "why": "ne 和 pas 之间要用命令式，vous 的形式以 -ez 结尾：touchez；toucher 是原形。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是对的？",
+          "options": [
+            "Ne pas mangez trop vite.",
+            "Mangez ne pas trop vite.",
+            "Ne mangez pas trop vite."
+          ],
+          "answer": 2,
+          "why": "否定命令式中，动词放在 ne 和 pas 之间：Ne mangez pas。"
+        },
+        {
+          "type": "choice",
+          "q": "「Ajoute du sel !」的否定式是哪个？",
+          "options": [
+            "N'ajoute pas de sel !",
+            "N'ajoutes pas du sel !",
+            "Ne pas ajoute de sel !"
+          ],
+          "answer": 0,
+          "why": "ne … pas 夹住动词，-er 动词的 tu 命令式没有 s，pas 后面的 du 变成 de。"
+        },
+        {
+          "type": "order",
+          "fr": "N'oubliez pas le sirop d'érable !",
+          "fa": "别忘了枫糖浆！"
+        },
+        {
+          "type": "order",
+          "fr": "Mélangez la farine et les œufs.",
+          "fa": "把面粉和鸡蛋搅拌在一起。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ne pas mangez le gâteau !",
+          "right": "Ne mangez pas le gâteau !",
+          "why": "否定命令式中，动词放在 ne 和 pas 之间，不能像中文「别」那样整个放在前面。"
+        },
+        {
+          "wrong": "N'oublies pas le dessert !",
+          "right": "N'oublie pas le dessert !",
+          "why": "-er 动词的 tu 命令式没有 s。"
+        },
+        {
+          "wrong": "N'ajoutez pas du sel.",
+          "right": "N'ajoutez pas de sel.",
+          "why": "pas 后面的 du 要变成 de。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un souper chez Lina",
+      "fa": "在 Lina 家吃晚饭"
+    },
+    "context": "Lina 请朋友们来家里吃晚饭。Julien 比别人早到，在厨房帮 Lina 的忙。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Bienvenue, Julien ! Entre, le souper est presque prêt.",
+        "fa": "欢迎，Julien！进来吧，晚饭快好了。"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Merci ! Ça sent très bon. J'ai apporté une tarte au sirop d'érable pour le dessert.",
+        "fa": "谢谢！好香啊。我带了一个枫糖挞当甜点。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Oh, merci ! Tu veux du jus de pomme ?",
+        "fa": "哇，谢谢！你要喝苹果汁吗？"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Oui, j'en veux bien un verre. Qu'est-ce que tu prépares ?",
+        "fa": "好啊，来一杯。你在做什么菜？"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Un plat chinois : du poulet au gingembre avec du riz. Goûte la sauce, s'il te plaît. Elle est assez salée ?",
+        "fa": "一道中国菜：姜汁鸡配米饭。请尝尝酱汁。咸淡够吗？"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Mmm, elle est parfaite ! N'ajoute pas de sel.",
+        "fa": "嗯，正好！别再加盐了。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Tu peux mettre la table ? Les assiettes sont dans le placard.",
+        "fa": "你能摆一下桌子吗？盘子在柜子里。"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Bien sûr. Il y en a six ici. On est combien ce soir ?",
+        "fa": "当然。这里有六个。今晚我们几个人？"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Nous sommes quatre : Chloé et Marc arrivent à sept heures.",
+        "fa": "我们四个人：Chloé 和 Marc 七点到。"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Parfait. Et après le souper, ne fais pas la vaisselle : c'est mon travail !",
+        "fa": "好极了。晚饭后你别洗碗：那是我的活儿！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Julien 带了什么来？",
+        "options": [
+          "一个枫糖挞",
+          "苹果汁",
+          "姜汁鸡"
+        ],
+        "answer": 0,
+        "why": "他说：「J'ai apporté une tarte au sirop d'érable pour le dessert」。"
+      },
+      {
+        "q": "Julien 觉得酱汁怎么样？",
+        "options": [
+          "太淡了",
+          "正好，不用加盐",
+          "太辣了"
+        ],
+        "answer": 1,
+        "why": "他说：「elle est parfaite ! N'ajoute pas de sel」。"
+      },
+      {
+        "q": "今晚几个人吃饭？",
+        "options": [
+          "六个人",
+          "七个人",
+          "四个人"
+        ],
+        "answer": 2,
+        "why": "Lina 说：「Nous sommes quatre」。six 是盘子的数量，sept 是客人到达的时间。"
+      },
+      {
+        "q": "晚饭后谁洗碗？",
+        "options": [
+          "Lina",
+          "Chloé 和 Marc",
+          "Julien"
+        ],
+        "answer": 2,
+        "why": "Julien 说：「ne fais pas la vaisselle : c'est mon travail」。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Crêpes au sirop d'érable",
+      "fa": "枫糖浆可丽饼"
+    },
+    "kind": "recette",
+    "fr": "Crêpes au sirop d'érable\nPour 4 personnes. Préparation : 10 minutes. Cuisson : 20 minutes.\n\nIngrédients : 1 tasse de farine, 2 œufs, 1 tasse et demie de lait, 1 cuillère à soupe d'huile, un peu de sel, du beurre, du sirop d'érable.\n\n1. Dans un grand bol, mélangez la farine et le sel.\n2. Ajoutez les œufs et l'huile, puis versez le lait lentement. Mélangez bien.\n3. Laissez reposer la pâte 30 minutes. N'ajoutez pas de sucre : le sirop est très sucré !\n4. Faites chauffer une poêle avec un peu de beurre. Versez un peu de pâte et faites cuire une minute de chaque côté.\n5. Servez les crêpes chaudes avec du sirop d'érable. Vous n'en avez pas ? Utilisez du miel.",
+    "fa": "枫糖浆可丽饼\n4 人份。准备：10 分钟。烹饪：20 分钟。\n\n原料：1 杯面粉，2 个鸡蛋，1 杯半牛奶，1 汤匙油，少许盐，黄油，枫糖浆。\n\n1. 在一个大碗里，把面粉和盐混合。\n2. 加入鸡蛋和油，然后慢慢倒入牛奶。充分搅拌。\n3. 让面糊静置 30 分钟。不要加糖：枫糖浆已经很甜了！\n4. 平底锅里放一点黄油加热。倒入少许面糊，每面煎一分钟。\n5. 可丽饼趁热配枫糖浆上桌。没有枫糖浆？用蜂蜜代替。",
+    "questions": [
+      {
+        "q": "这个菜谱是几人份的？",
+        "options": [
+          "两人",
+          "四人",
+          "十人"
+        ],
+        "answer": 1,
+        "why": "菜谱开头写着：「Pour 4 personnes」。2 是鸡蛋的数量，10 是准备时间。"
+      },
+      {
+        "q": "面糊要静置多久？",
+        "options": [
+          "10 分钟",
+          "20 分钟",
+          "30 分钟"
+        ],
+        "answer": 2,
+        "why": "第 3 步：「Laissez reposer la pâte 30 minutes」。"
+      },
+      {
+        "q": "为什么面糊里不加糖？",
+        "options": [
+          "因为枫糖浆本身就很甜",
+          "因为可丽饼应该是咸的",
+          "因为糖会把面糊弄坏"
+        ],
+        "answer": 0,
+        "why": "文中写道：「N'ajoutez pas de sucre : le sirop est très sucré」。"
+      },
+      {
+        "q": "如果没有枫糖浆，该怎么办？",
+        "options": [
+          "多放点黄油",
+          "用蜂蜜代替",
+          "在面糊里加糖"
+        ],
+        "answer": 1,
+        "why": "「Vous n'en avez pas ? Utilisez du miel」；这里的 en 指枫糖浆。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "会消失的 e：samedi → sam'di",
+    "explain": "不带重音符号的 e（就是 je、le 里那个短短的音）在日常口语里常常被省掉，只要省掉后不难发音就行。比如 samedi 说成 [samdi]，而不是 [samədi]；petit 说成 [pti]。\n\n这种省略不是强制的，说得慢、说得清楚时你也会听到 e；但要听懂真实的法语（还有 TEF 听力），你的耳朵必须习惯它。\n\n中国学生正好相反：习惯一个字一个音节，常在辅音后面加一个元音，把 petit 说成「坡提」、samedi 说成「萨么迪」。这里不需要加！两个辅音可以直接连在一起。",
+    "examples": [
+      {
+        "fr": "samedi",
+        "fa": "星期六——[samdi]（sam'di）"
+      },
+      {
+        "fr": "maintenant",
+        "fa": "现在——[mɛ̃tnɑ̃]（maint'nant）"
+      },
+      {
+        "fr": "la casserole",
+        "fa": "锅——[kasʁɔl]（cass'role）"
+      },
+      {
+        "fr": "Je voudrais un petit café.",
+        "fa": "我想要一小杯咖啡——[œ̃ pti kafe]（un p'tit café）"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用命令式写一道你会做的简单菜的做法（比如凉拌黄瓜、西红柿炒蛋或泡一壶绿茶），分 5 到 6 步。其中要有一句否定命令（ne … pas）。",
+    "minWords": 40,
+    "model": "Salade de concombre à la chinoise\nCoupez deux concombres en petits morceaux. Mettez les concombres dans un grand bol. Ajoutez une gousse d'ail, une cuillère à soupe de sauce soja et une cuillère à soupe de vinaigre. Ajoutez un peu d'huile de sésame, mais n'ajoutez pas de sel : la sauce soja est déjà salée. Mélangez bien. Laissez la salade au frigo vingt minutes. Servez froid, avec du riz.",
+    "checklist": [
+      "动词用了 vous 的命令式（Coupez、Ajoutez……）",
+      "写了数量（deux、un peu de、une cuillère à soupe de）",
+      "有一句 ne … pas 的否定命令",
+      "pas 后面用 de 代替了 du / de la"
+    ]
+  },
+  "speaking": {
+    "prompt": "你家来了客人。欢迎他，请他喝点东西，说说你做了什么菜。至少用一次 en。",
+    "model": "Bienvenue ! Entre, le souper est prêt. Tu veux du thé ou du jus ? Ce soir, j'ai préparé une soupe et du poulet avec du riz. Goûte la soupe : elle n'est pas trop salée ? Il y a aussi de la salade. Tu en veux ? Sers-toi !",
+    "hints": [
+      "Bienvenue ! Entre ...",
+      "Tu veux du ... ou de la ... ?",
+      "J'ai préparé ...",
+      "Tu en veux ?"
+    ]
+  },
+  "tefTip": "TEF Canada 听力里的日常对话只播放一遍，人们说话时不停地用 j'en veux、il y en a、je n'en ai pas。如果你的耳朵能抓住 en，并知道它代替的是哪个名词，就更容易找到答案。"
+}

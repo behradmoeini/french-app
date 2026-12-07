@@ -1,0 +1,982 @@
+{
+  "id": "a1-14",
+  "level": "A1",
+  "order": 14,
+  "emoji": "📖",
+  "title": {
+    "fr": "Mon histoire",
+    "fa": "我的经历与健康",
+    "en": "My story, health"
+  },
+  "goals": [
+    "能简单讲述自己的经历（在哪里出生、什么时候来加拿大）",
+    "会用 être 构成移动类动词的过去时，并让过去分词配合",
+    "能说出哪里疼，以及刚刚做了什么（je viens de ...）"
+  ],
+  "vocab": [
+    {
+      "fr": "naître",
+      "fa": "出生",
+      "en": "to be born",
+      "pos": "v",
+      "ex": {
+        "fr": "Je suis née à Canton en 1995.",
+        "fa": "我 1995 年出生在广州。"
+      },
+      "note": "不规则过去分词：né（阴性：née）。几乎总用在过去时：je suis né(e)。"
+    },
+    {
+      "fr": "mourir",
+      "fa": "死；去世",
+      "en": "to die",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon grand-père est mort en 2010.",
+        "fa": "我爷爷 2010 年去世了。"
+      },
+      "note": "不规则过去分词：mort（阴性：morte，这里 t 要发音）。"
+    },
+    {
+      "fr": "la vie",
+      "fa": "生活；生命",
+      "en": "life",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'aime ma vie au Canada.",
+        "fa": "我喜欢我在加拿大的生活。"
+      }
+    },
+    {
+      "fr": "devenir",
+      "fa": "成为；变成",
+      "en": "to become",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle est devenue infirmière en 2020.",
+        "fa": "她 2020 年成了护士。"
+      },
+      "note": "变位和 venir 一样；过去分词：devenu。后面接职业时不加冠词。"
+    },
+    {
+      "fr": "arriver",
+      "fa": "到达",
+      "en": "to arrive",
+      "pos": "v",
+      "ex": {
+        "fr": "Je suis arrivé au Canada il y a un an.",
+        "fa": "我一年前到了加拿大。"
+      },
+      "note": "过去时用 être 变位：je suis arrivé(e)。"
+    },
+    {
+      "fr": "rester",
+      "fa": "留下；待",
+      "en": "to stay",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous sommes restés deux ans à Toronto.",
+        "fa": "我们在多伦多待了两年。"
+      },
+      "note": "假朋友！它不是英语的 rest（休息），意思是「待、留下」。休息 = se reposer。"
+    },
+    {
+      "fr": "retourner",
+      "fa": "回到（某地）",
+      "en": "to go back",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle est retournée en Chine en mars.",
+        "fa": "她三月回中国了。"
+      },
+      "note": "过去时用 être 变位：je suis retourné(e)。"
+    },
+    {
+      "fr": "déménager",
+      "fa": "搬家",
+      "en": "to move (house)",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous avons déménagé à Laval en juillet.",
+        "fa": "我们七月搬到了拉瓦尔。"
+      },
+      "note": "用 avoir 变位：j'ai déménagé。在魁北克，7 月 1 日是有名的「搬家日」！"
+    },
+    {
+      "fr": "entrer",
+      "fa": "进入",
+      "en": "to enter; to come in",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle est entrée dans la cuisine.",
+        "fa": "她走进了厨房。"
+      },
+      "note": "和 dans 连用：entrer dans le salon。过去时用 être。"
+    },
+    {
+      "fr": "monter",
+      "fa": "上去；上（车）",
+      "en": "to go up; to get on",
+      "pos": "v",
+      "ex": {
+        "fr": "Je suis monté au troisième étage.",
+        "fa": "我上到了三楼。"
+      },
+      "note": "monter dans l'autobus = 上公交车。过去时用 être。"
+    },
+    {
+      "fr": "descendre",
+      "fa": "下来；下（车）",
+      "en": "to go down; to get off",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous sommes descendus à la station Berri.",
+        "fa": "我们在 Berri 站下了车。"
+      },
+      "note": "过去分词：descendu。descendre de l'autobus = 下公交车。"
+    },
+    {
+      "fr": "tomber",
+      "fa": "摔倒；掉下",
+      "en": "to fall",
+      "pos": "v",
+      "ex": {
+        "fr": "Hier, je suis tombé dans l'escalier.",
+        "fa": "昨天我在楼梯上摔了一跤。"
+      },
+      "note": "过去时用 être 变位。tomber malade = 生病。"
+    },
+    {
+      "fr": "malade",
+      "fa": "生病的；病人",
+      "en": "ill; sick",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis malade, je reste à la maison.",
+        "fa": "我病了，待在家里。"
+      },
+      "note": "阳性和阴性同形。"
+    },
+    {
+      "fr": "la fièvre",
+      "fa": "发烧",
+      "en": "fever",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon fils a de la fièvre ce matin.",
+        "fa": "我儿子今天早上发烧了。"
+      },
+      "note": "avoir de la fièvre = 发烧（字面是「有烧」）。"
+    },
+    {
+      "fr": "avoir mal",
+      "fa": "疼；痛",
+      "en": "to hurt; to be in pain",
+      "pos": "expr",
+      "ex": {
+        "fr": "Où est-ce que vous avez mal ?",
+        "fa": "您哪里疼？"
+      },
+      "note": "avoir mal à + 身体部位：au dos、à la tête、aux dents。"
+    },
+    {
+      "fr": "la tête",
+      "fa": "头",
+      "en": "head",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai mal à la tête.",
+        "fa": "我头疼。"
+      }
+    },
+    {
+      "fr": "le ventre",
+      "fa": "肚子",
+      "en": "belly; stomach",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bébé a mal au ventre.",
+        "fa": "宝宝肚子疼。"
+      },
+      "note": "en 是鼻化元音，n 不单独发音。"
+    },
+    {
+      "fr": "le dos",
+      "fa": "背；后腰",
+      "en": "back",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il a mal au dos : il a déménagé hier.",
+        "fa": "他背疼：他昨天搬家了。"
+      },
+      "note": "s 不发音：[do]。"
+    },
+    {
+      "fr": "la gorge",
+      "fa": "喉咙；嗓子",
+      "en": "throat",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai mal à la gorge et j'ai de la fièvre.",
+        "fa": "我嗓子疼，还发烧。"
+      }
+    },
+    {
+      "fr": "la dent",
+      "fa": "牙齿",
+      "en": "tooth",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai mal aux dents, je vais chez le dentiste.",
+        "fa": "我牙疼，要去看牙医。"
+      },
+      "note": "t 不发音，en 是鼻化元音。和英语 dentist 同源。"
+    },
+    {
+      "fr": "le bras",
+      "fa": "胳膊（肩到手腕）",
+      "en": "arm",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle est tombée : elle a mal au bras.",
+        "fa": "她摔倒了：胳膊疼。"
+      },
+      "note": "s 不发音。中文的「手」有时也指整条胳膊；法语分得很清楚：le bras（肩到手腕）和 la main（手腕以下）。"
+    },
+    {
+      "fr": "la main",
+      "fa": "手（手腕以下）",
+      "en": "hand",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je me lave les mains.",
+        "fa": "我洗手。"
+      },
+      "note": "虽然不以 e 结尾，却是阴性。ain 是鼻化元音。"
+    },
+    {
+      "fr": "la jambe",
+      "fa": "腿（大腿到脚踝）",
+      "en": "leg",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai mal aux jambes après le sport.",
+        "fa": "运动后我腿疼。"
+      },
+      "note": "中文的「脚」和「腿」有时混用；法语分得很清楚：la jambe（腿）和 le pied（脚，脚踝以下）。"
+    },
+    {
+      "fr": "le pied",
+      "fa": "脚（脚踝以下）",
+      "en": "foot",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je vais au travail à pied.",
+        "fa": "我走路去上班。"
+      },
+      "note": "d 不发音：[pje]。à pied = 步行。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Elle est née à Canton.",
+      "fa": "她出生在广州。",
+      "en": "She was born in Guangzhou."
+    },
+    {
+      "fr": "Il est arrivé au Canada en mars.",
+      "fa": "他三月到了加拿大。",
+      "en": "He arrived in Canada in March."
+    },
+    {
+      "fr": "Ils sont restés deux ans à Toronto.",
+      "fa": "他们在多伦多待了两年。",
+      "en": "They stayed in Toronto for two years."
+    },
+    {
+      "fr": "Elle est allée chez le médecin.",
+      "fa": "她去看医生了。",
+      "en": "She went to the doctor's."
+    },
+    {
+      "fr": "Je viens de finir mon travail.",
+      "fa": "我刚做完工作。",
+      "en": "I've just finished my work."
+    },
+    {
+      "fr": "Il vient de partir.",
+      "fa": "他刚走。",
+      "en": "He has just left."
+    },
+    {
+      "fr": "J'ai mal à la tête.",
+      "fa": "我头疼。",
+      "en": "I have a headache."
+    },
+    {
+      "fr": "Où est-ce que vous avez mal ?",
+      "fa": "您哪里疼？",
+      "en": "Where does it hurt?"
+    },
+    {
+      "fr": "Il est tombé dans l'escalier.",
+      "fa": "他在楼梯上摔倒了。",
+      "en": "He fell on the stairs."
+    },
+    {
+      "fr": "Vous êtes né en quelle année ?",
+      "fa": "您是哪一年出生的？",
+      "en": "What year were you born?"
+    },
+    {
+      "fr": "Je suis malade et j'ai de la fièvre.",
+      "fa": "我病了，还发烧。",
+      "en": "I'm ill and I have a fever."
+    },
+    {
+      "fr": "Nous avons déménagé en juillet.",
+      "fa": "我们七月搬了家。",
+      "en": "We moved in July."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le passé composé avec être",
+        "fa": "用 être 构成过去时及过去分词的配合"
+      },
+      "explain": "**哪些动词用 être？**\n上一课学了用 avoir 构成 passé composé。大约有十五个动词不用 avoir，而用 **être**。它们大多表示**从一个地方到另一个地方的移动**，或者**状态的变化**（出生、死亡、成为）。最好成对地记：\naller / venir · arriver / partir · entrer / sortir · monter / descendre · naître / mourir · rester · tomber · retourner · devenir\n其他动词，即使和移动有关，比如 déménager（搬家）和 voyager（旅行），仍然用 avoir：Nous **avons** déménagé. Ils **ont** voyagé en Chine.\n\n**构成：être + 过去分词**\n① 变位 être：je **suis**、tu **es**、il / elle / on **est**、nous **sommes**、vous **êtes**、ils / elles **sont**。\n② 加上过去分词。er 动词和以前一样变 é：allé、arrivé、entré、monté、resté、tombé、retourné。不规则过去分词：venir → **venu**，devenir → **devenu**，partir → **parti**，sortir → **sorti**，descendre → **descendu**，naître → **né**，mourir → **mort**。\n例如：Je **suis allé** au travail. 否定时 ne 和 pas 夹住 être：Je **ne** suis **pas** sorti. Ils **ne** sont **pas** venus.\n\n**和主语配合**\n这是和 avoir 最大的区别：用 être 时，过去分词像形容词一样要和**主语**配合：\n主语是阴性 → 加 **e**：Elle est arrivé**e**. Lina est né**e** à Canton.\n主语是阳性复数 → 加 **s**：Mes amis sont parti**s**.\n主语是阴性复数 → 加 **es**：Léa et Nadia sont allé**es** au restaurant.\n只要一群人里有一位男性，就用阳性复数：Lina et Wei sont partis. 用 je、tu、nous、vous 时，形式取决于说话人的性别和人数；女性要写 Je suis allé**e**。大多数动词加上 e 和 s 只是写法变了，读音不变。\n\n**中国学生的常见错误**\n中文没有助动词，也没有阴阳性和单复数变化，所以中国学生常常一律用 avoir：「J'ai allé」或「Elle a tombé」。要把 être 动词表背熟，每次都问自己：这个动词在表里吗？第二个错误是忘记配合：「Elle est tombé」。用 être 时，一定要回头看主语：是阴性吗？是复数吗？第三个错误正好相反：用 avoir 时过去分词不和主语配合，所以「Elle a mangée」是错的，正确的是 Elle a mangé。对比一下同一个人的两句话：Elle **est** allée au cinéma, puis elle **a** mangé au restaurant.（她去看了电影，然后在餐馆吃了饭。）",
+      "table": [
+        [
+          "je suis",
+          "allé / allée",
+          "我去了"
+        ],
+        [
+          "tu es",
+          "venu / venue",
+          "你来了"
+        ],
+        [
+          "il est",
+          "parti",
+          "他走了"
+        ],
+        [
+          "elle est",
+          "partie",
+          "她走了"
+        ],
+        [
+          "elle est",
+          "née",
+          "她出生了"
+        ],
+        [
+          "nous sommes",
+          "arrivés / arrivées",
+          "我们到了"
+        ],
+        [
+          "vous êtes",
+          "resté(e)(s)",
+          "您／你们待了"
+        ],
+        [
+          "ils sont",
+          "partis",
+          "他们走了（阳性）"
+        ],
+        [
+          "elles sont",
+          "allées",
+          "她们去了（阴性）"
+        ],
+        [
+          "elles sont",
+          "sorties",
+          "她们出去了（阴性）"
+        ],
+        [
+          "nous avons",
+          "déménagé",
+          "我们搬了家（用 avoir）"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Lina est née à Canton en 1995.",
+          "fa": "Lina 1995 年出生在广州。"
+        },
+        {
+          "fr": "Elle est arrivée à Montréal il y a un an.",
+          "fa": "她一年前到了蒙特利尔。"
+        },
+        {
+          "fr": "Hier, nous sommes allés au cinéma.",
+          "fa": "昨天我们去看了电影。"
+        },
+        {
+          "fr": "Léa et Nadia sont allées au café.",
+          "fa": "Léa 和 Nadia 去了咖啡馆。"
+        },
+        {
+          "fr": "Lina et Wei sont partis au Mexique.",
+          "fa": "Lina 和 Wei 去了墨西哥。"
+        },
+        {
+          "fr": "Elle est tombée dans l'escalier.",
+          "fa": "她在楼梯上摔倒了。"
+        },
+        {
+          "fr": "Mes parents ne sont pas venus au Canada.",
+          "fa": "我父母没有来加拿大。"
+        },
+        {
+          "fr": "Ils ont déménagé à Toronto.",
+          "fa": "他们搬到了多伦多。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Hier, je ___ allé au travail en métro.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "ai",
+            "es",
+            "est"
+          ],
+          "fa": "昨天我坐地铁去上班了。",
+          "why": "aller 用 être 变位，être 和 je 搭配是 suis。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ arrivée au Canada en 2023.",
+          "answer": "est",
+          "options": [
+            "est",
+            "a",
+            "es",
+            "sont"
+          ],
+          "fa": "她 2023 年到了加拿大。",
+          "why": "arriver 用 être 变位：elle est arrivée。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Lina est ___ à Canton.",
+          "answer": "née",
+          "options": [
+            "née",
+            "né",
+            "nés",
+            "naître"
+          ],
+          "fa": "Lina 出生在广州。",
+          "why": "用 être 时过去分词和主语配合；Lina 是女性，所以 né + e = née。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes amis sont ___ à huit heures.",
+          "answer": "partis",
+          "options": [
+            "partis",
+            "parti",
+            "partie",
+            "partir"
+          ],
+          "fa": "我的朋友们八点走了。",
+          "why": "用 être 时过去分词和主语配合；mes amis 是阳性复数：partis。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Léa et Nadia sont ___ au restaurant.",
+          "answer": "allées",
+          "options": [
+            "allées",
+            "allés",
+            "allée",
+            "allé"
+          ],
+          "fa": "Léa 和 Nadia 去了餐馆。",
+          "why": "两位女性，主语是阴性复数，过去分词加 es：allées。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Samedi, nous ___ déménagé à Laval.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "sommes",
+            "sont",
+            "avez"
+          ],
+          "fa": "星期六我们搬到了拉瓦尔。",
+          "why": "déménager 不在 être 动词表里，用 avoir 变位：nous avons déménagé。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是对的？",
+          "options": [
+            "J'ai allé au cinéma.",
+            "Je suis allé au cinéma.",
+            "Je suis aller au cinéma."
+          ],
+          "answer": 1,
+          "why": "aller 用 être 变位，过去分词是 allé。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是对的？",
+          "options": [
+            "Elle est tombé hier.",
+            "Elle a tombé hier.",
+            "Elle est tombée hier."
+          ],
+          "answer": 2,
+          "why": "tomber 用 être 变位，主语是阴性时加 e：tombée。"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne suis pas sorti hier soir.",
+          "fa": "我昨晚没出去。"
+        },
+        {
+          "type": "order",
+          "fr": "Ils sont montés au troisième étage.",
+          "fa": "他们上到了三楼。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai allé au cinéma.",
+          "right": "Je suis allé au cinéma.",
+          "why": "aller 是移动动词，用 être 变位。"
+        },
+        {
+          "wrong": "Elle est tombé dans l'escalier.",
+          "right": "Elle est tombée dans l'escalier.",
+          "why": "用 être 时过去分词和主语配合；主语是阴性，所以加 e。"
+        },
+        {
+          "wrong": "Nous sommes déménagé à Laval.",
+          "right": "Nous avons déménagé à Laval.",
+          "why": "déménager 不在 être 动词表里，用 avoir。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Venir de + infinitif ; avoir mal à",
+        "fa": "用 venir de 表示「刚刚」，用 avoir mal à 说哪里疼"
+      },
+      "explain": "**venir de + 动词原形：「刚刚」**\n要说「刚刚」做完的事，法语有一个很简单的结构：**venir** 的现在时 + **de** + 动词原形。Je **viens de** manger 就是「我刚吃完饭」。它正好和 futur proche（最近将来时）对称：\nJe **vais** manger = 我马上要吃（最近将来）\nJe **viens de** manger = 我刚吃完（最近过去）\nvenir 的变位：je **viens**、tu **viens**、il / elle / on **vient**、nous **venons**、vous **venez**、ils / elles **viennent**。只变 venir，第二个动词保持原形。再比如：Tu viens de finir ? Elle vient de manger. Ils viennent de partir.中文的「刚」是一个副词，法语却要用一个变位的动词来表达。\n\n**venir de 的要点**\n在元音前，de 省音成 **d'**：Il vient **d'**arriver.\nde 绝不能省：「Je viens manger」的意思是「我来吃饭」，不是「我刚吃完」。aller 后面永远不加 de：Nous **allons** déménager（我们要搬家了），但 Nous **venons de** déménager（我们刚搬完家）。\n别和 venir de + 国家混淆：Je viens de Chine 是「我来自中国」。de 后面如果是动词原形，意思才是「刚刚」。\n\n**avoir mal à：说哪里疼**\n中文说「我头疼」，法语说「我在头上有疼」：J'**ai mal à la** tête。动词是 avoir，不是 être。à 要和身体部位的冠词结合：\n阳性部位：à + le = **au** → J'ai mal **au** dos、**au** ventre、**au** bras\n阴性部位：**à la** → J'ai mal **à la** tête、**à la** gorge、**à la** jambe\n复数部位：à + les = **aux** → J'ai mal **aux** dents、**aux** pieds\n法语里绝不说「à le」和「à les」。问别人哪里疼：Où est-ce que vous avez mal ? 回答：J'ai mal au ventre.\n\n**中国学生的常见错误**\n中文说「我的头」，所以中国学生常说「J'ai mal à ma tête」。法语里，疼的人已经由主语表示了，身体部位只用 le、la 或 les：J'ai mal **à la** tête，Il a mal **au** dos。第二个错误是用 être：「Je suis mal à la tête」是错的。还要分清这三句话：**J'ai mal à la gorge**（我嗓子疼）、**Je suis malade**（我病了）、**J'ai de la fièvre**（我发烧了）。",
+      "table": [
+        [
+          "je viens de",
+          "manger",
+          "我刚吃完"
+        ],
+        [
+          "il / elle vient d'",
+          "arriver",
+          "他／她刚到"
+        ],
+        [
+          "nous venons de",
+          "déménager",
+          "我们刚搬完家"
+        ],
+        [
+          "vous venez de",
+          "finir",
+          "你们刚做完"
+        ],
+        [
+          "ils / elles viennent de",
+          "partir",
+          "他们刚走"
+        ],
+        [
+          "avoir mal au",
+          "dos, ventre, bras, pied",
+          "阳性部位"
+        ],
+        [
+          "avoir mal à la",
+          "tête, gorge, main, jambe",
+          "阴性部位"
+        ],
+        [
+          "avoir mal aux",
+          "dents, jambes, pieds",
+          "复数部位"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je viens de parler avec le médecin.",
+          "fa": "我刚和医生谈过。"
+        },
+        {
+          "fr": "Nous venons d'arriver à Montréal.",
+          "fa": "我们刚到蒙特利尔。"
+        },
+        {
+          "fr": "Ils viennent de partir.",
+          "fa": "他们刚走。"
+        },
+        {
+          "fr": "J'ai mal à la gorge et à la tête.",
+          "fa": "我嗓子疼，头也疼。"
+        },
+        {
+          "fr": "Il est tombé et il a mal au bras.",
+          "fa": "他摔倒了，胳膊疼。"
+        },
+        {
+          "fr": "Elle a mal aux pieds.",
+          "fa": "她脚疼。"
+        },
+        {
+          "fr": "Je suis malade : j'ai de la fièvre.",
+          "fa": "我病了：我发烧了。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ de finir mon travail.",
+          "answer": "viens",
+          "options": [
+            "viens",
+            "vais",
+            "vient",
+            "suis"
+          ],
+          "fa": "我刚做完工作。",
+          "why": "「刚刚」= venir de + 原形，venir 和 je 搭配是 viens。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle vient ___ partir.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "du",
+            "des"
+          ],
+          "fa": "她刚走。",
+          "why": "venir de + 原形结构中，venir 后面总是 de。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ de déménager à Laval.",
+          "answer": "venons",
+          "options": [
+            "venons",
+            "allons",
+            "venez",
+            "viennent"
+          ],
+          "fa": "我们刚搬到拉瓦尔。",
+          "why": "venir 和 nous 搭配是 venons；allons 后面不加 de。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai mal ___ tête.",
+          "answer": "à la",
+          "options": [
+            "à la",
+            "au",
+            "aux",
+            "à"
+          ],
+          "fa": "我头疼。",
+          "why": "tête 是阴性，avoir mal à 和它连用是 à la。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il a mal ___ dos.",
+          "answer": "au",
+          "options": [
+            "au",
+            "à la",
+            "aux",
+            "à le"
+          ],
+          "fa": "他背疼。",
+          "why": "dos 是阳性，à + le = au。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a mal ___ dents.",
+          "answer": "aux",
+          "options": [
+            "aux",
+            "au",
+            "à la",
+            "à les"
+          ],
+          "fa": "她牙疼。",
+          "why": "dents 是复数，à + les = aux。"
+        },
+        {
+          "type": "choice",
+          "q": "「我刚吃完饭」用法语怎么说？",
+          "options": [
+            "Je vais manger.",
+            "Je viens de manger.",
+            "Je viens manger."
+          ],
+          "answer": 1,
+          "why": "venir de + 原形表示「刚刚」；je vais manger 是「我要去吃」，je viens manger 是「我来吃饭」。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是对的？",
+          "options": [
+            "J'ai mal à ma tête.",
+            "Je suis mal à la tête.",
+            "J'ai mal à la tête."
+          ],
+          "answer": 2,
+          "why": "说疼用 avoir mal à，身体部位用 le / la / les，不用 mon / ma。"
+        },
+        {
+          "type": "order",
+          "fr": "Je viens de prendre un café.",
+          "fa": "我刚喝了一杯咖啡。"
+        },
+        {
+          "type": "order",
+          "fr": "Mon fils a mal à la gorge.",
+          "fa": "我儿子嗓子疼。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai mal à ma tête.",
+          "right": "J'ai mal à la tête.",
+          "why": "avoir mal à 后面的身体部位用冠词，不用物主形容词，不能照搬中文的「我的头」。"
+        },
+        {
+          "wrong": "Il a mal à le dos.",
+          "right": "Il a mal au dos.",
+          "why": "à + le 一定要缩合成 au。"
+        },
+        {
+          "wrong": "Je viens manger.",
+          "right": "Je viens de manger.",
+          "why": "表示「刚刚」时，venir 后面一定要有 de + 原形。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Chez le médecin",
+      "fa": "在诊所"
+    },
+    "context": "Lina 这几天身体不舒服，去了蒙特利尔的一家诊所。医生在问她情况。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Médecin",
+        "fr": "Bonjour madame Wang. Où est-ce que vous avez mal ?",
+        "fa": "您好，王女士。您哪里疼？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bonjour docteur. J'ai mal à la gorge et à la tête.",
+        "fa": "医生您好。我嗓子疼，头也疼。"
+      },
+      {
+        "s": "A",
+        "name": "Médecin",
+        "fr": "Vous avez de la fièvre ?",
+        "fa": "您发烧吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui. Hier, je suis restée au lit : je ne suis pas allée au travail.",
+        "fa": "发烧。昨天我一直躺在床上：没去上班。"
+      },
+      {
+        "s": "A",
+        "name": "Médecin",
+        "fr": "Qu'est-ce que vous avez fait dimanche ?",
+        "fa": "您星期天做了什么？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Je suis allée au parc avec des amis. Nous sommes restés trois heures dans la neige !",
+        "fa": "我和朋友们去了公园。我们在雪地里待了三个小时！"
+      },
+      {
+        "s": "A",
+        "name": "Médecin",
+        "fr": "Ce n'est pas grave : c'est un rhume. Vous devez rester à la maison et boire beaucoup d'eau.",
+        "fa": "不严重：是感冒。您要待在家里，多喝水。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "D'accord. Merci, docteur !",
+        "fa": "好的。谢谢医生！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 哪里疼？",
+        "options": [
+          "嗓子和头",
+          "肚子和背",
+          "牙齿"
+        ],
+        "answer": 0,
+        "why": "Lina 说「J'ai mal à la gorge et à la tête」。"
+      },
+      {
+        "q": "Lina 昨天做了什么？",
+        "options": [
+          "去上班了",
+          "躺在床上",
+          "去了公园"
+        ],
+        "answer": 1,
+        "why": "「Hier, je suis restée au lit」；去公园是星期天，她也没去上班。"
+      },
+      {
+        "q": "Lina 和朋友们在雪地里待了多久？",
+        "options": [
+          "一个小时",
+          "两个小时",
+          "三个小时"
+        ],
+        "answer": 2,
+        "why": "Lina 说「Nous sommes restés trois heures dans la neige」。"
+      },
+      {
+        "q": "医生对 Lina 说了什么？",
+        "options": [
+          "待在家里，多喝水",
+          "去医院",
+          "明天去上班"
+        ],
+        "answer": 0,
+        "why": "医生说「Vous devez rester à la maison et boire beaucoup d'eau」。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Portrait d'une nouvelle Montréalaise",
+      "fa": "一位蒙特利尔新居民的介绍"
+    },
+    "kind": "article",
+    "fr": "Portrait : Lina Wang, nouvelle Montréalaise\n\nLina est née à Canton, en Chine, en 1995. Elle est allée à l'université à Pékin et elle est devenue ingénieure. En 2023, elle est partie au Canada. Elle est arrivée à Montréal en hiver : il a fait très froid ! Elle est restée un mois chez une amie, puis elle a trouvé un appartement. Elle vient de commencer un nouveau travail.",
+    "fa": "人物介绍：Lina Wang，蒙特利尔新居民\n\nLina 1995 年出生在中国广州。她在北京上了大学，成了一名工程师。2023 年，她去了加拿大。她是冬天到的蒙特利尔：天气非常冷！她在一个朋友家住了一个月，然后找到了一套公寓。她刚开始一份新工作。",
+    "questions": [
+      {
+        "q": "Lina 出生在哪里？",
+        "options": [
+          "北京",
+          "广州",
+          "蒙特利尔"
+        ],
+        "answer": 1,
+        "why": "文中写道：「Lina est née à Canton, en Chine」。"
+      },
+      {
+        "q": "Lina 在北京做了什么？",
+        "options": [
+          "上了大学",
+          "找到了公寓",
+          "开始了新工作"
+        ],
+        "answer": 0,
+        "why": "「Elle est allée à l'université à Pékin」，也就是在北京上了大学。"
+      },
+      {
+        "q": "Lina 刚到蒙特利尔时，先住在哪里？",
+        "options": [
+          "酒店",
+          "她自己的公寓",
+          "一个朋友家"
+        ],
+        "answer": 2,
+        "why": "「Elle est restée un mois chez une amie」：chez une amie 就是「在一个朋友家」。"
+      },
+      {
+        "q": "「Elle vient de commencer un nouveau travail」是什么意思？",
+        "options": [
+          "她刚开始一份新工作",
+          "她打算开始一份新工作",
+          "她刚从新工作的地方回来"
+        ],
+        "answer": 0,
+        "why": "venir de + 原形表示刚刚做完的事。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "区分 [s] 和 [z]：ils sont 和 ils ont",
+    "explain": "普通话有 [s]（拼音 s），却没有浊音 [z]。注意：拼音里的 z 读 [ts]，不是法语的 z！法语 [z] 就是发 s 的口型，同时让声带振动，像蜜蜂「嗞——」的声音。在 passé composé 里，这两个音会改变意思：\n\n**ils sont**，发 [s] = 他们是（être）\n**ils ont**，发 [z] = 他们有（avoir）；这个 [z] 就是 ils 末尾的 s 通过 liaison（联诵）连到 ont 上。\n\n所以：Ils **s**ont partis（他们走了）发 [s]，而 Ils ont mangé（他们吃了）发 [z]。\n\n拼写规则：\n词首的 s 和 ss = [s]：sortir、poisson、dessert\n两个元音之间的 s = [z]：maison、valise、désert\nz 总是 [z]：zéro、douze\n联诵时，s 和 x 都读 [z]：les amis、vous avez、deux ans、elles ont。\n\n危险的词对：poisson（鱼）和 poison（毒药）；dessert（甜点）和 désert（沙漠）。摸着喉咙练习：发 [z] 时应该感觉到振动。",
+    "examples": [
+      {
+        "fr": "ils sont / ils ont",
+        "fa": "他们是（[s]）／他们有（[z]）"
+      },
+      {
+        "fr": "Elles sont arrivées. / Elles ont mangé.",
+        "fa": "她们到了（[s]）／她们吃了（[z]）"
+      },
+      {
+        "fr": "le poisson / le poison",
+        "fa": "鱼（[s]）／毒药（[z]）"
+      },
+      {
+        "fr": "nous savons / nous avons",
+        "fa": "我们知道（[s]）／我们有（联诵 [z]）"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 4 到 5 句话写一份简短的个人经历：你哪年在哪里出生，在哪里上学或工作过，什么时候来到现在住的城市。",
+    "minWords": 25,
+    "model": "Je suis née à Canton en 1995. Je suis allée à l'université à Pékin, puis j'ai travaillé trois ans. Je suis arrivée à Montréal en 2023. Je suis restée un mois chez une amie. Maintenant, j'habite à Laval et je viens de trouver un travail.",
+    "checklist": [
+      "移动类动词用了 être（je suis né、je suis arrivé）",
+      "如果我是女性，过去分词加了 e（née、arrivée）",
+      "其他动词用了 avoir（j'ai travaillé）",
+      "年份前用 en，城市前用 à"
+    ]
+  },
+  "speaking": {
+    "prompt": "你在看医生：说说你哪里疼，有没有发烧，昨天做了什么。",
+    "model": "Bonjour docteur. J'ai mal à la gorge et au ventre. J'ai un peu de fièvre. Hier, je suis resté à la maison et j'ai beaucoup dormi.",
+    "hints": [
+      "J'ai mal à la / au / aux ...",
+      "J'ai de la fièvre.",
+      "Hier, je suis resté(e) ..."
+    ]
+  },
+  "tefTip": "TEF Canada 写作要用过去时，配合错误（elle est arrivée、ils sont partis）非常显眼。写完后，专门为这一点再检查一遍：这个动词用 être 吗？主语是阴性还是复数？"
+}

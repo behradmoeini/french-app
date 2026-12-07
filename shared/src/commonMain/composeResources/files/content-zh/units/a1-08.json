@@ -1,0 +1,1011 @@
+{
+  "id": "a1-08",
+  "level": "A1",
+  "order": 8,
+  "emoji": "☕",
+  "title": {
+    "fr": "Au café",
+    "fa": "在咖啡馆和餐厅",
+    "en": "At the café"
+  },
+  "goals": [
+    "能在咖啡馆或餐厅点吃的和喝的",
+    "能问价钱、要求结账",
+    "能听懂、会说 70 到 1000 的数字"
+  ],
+  "vocab": [
+    {
+      "fr": "le café",
+      "fa": "咖啡；咖啡馆",
+      "en": "coffee; café",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends un café au lait.",
+        "fa": "我要一杯拿铁（牛奶咖啡）。"
+      },
+      "note": "既是饮料，也是地方：un café 可以是“一杯咖啡”，也可以是“一家咖啡馆”。重音在最后：ca-FÉ。"
+    },
+    {
+      "fr": "le thé",
+      "fa": "茶",
+      "en": "tea",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais un thé, s'il vous plaît.",
+        "fa": "请给我一杯茶。"
+      },
+      "note": "h 不发音，读作 [te]，像“特”但嘴角向两边拉开，不要读成英语 tea。"
+    },
+    {
+      "fr": "l'eau",
+      "fa": "水",
+      "en": "water",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je voudrais de l'eau, s'il vous plaît.",
+        "fa": "请给我一些水。"
+      },
+      "note": "阴性名词（la → l'eau）。eau 三个字母只发一个音 [o]，嘴唇要圆。"
+    },
+    {
+      "fr": "le lait",
+      "fa": "牛奶",
+      "en": "milk",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends du lait dans mon café.",
+        "fa": "我在咖啡里加牛奶。"
+      },
+      "note": "词尾 t 不发音，读作 [lɛ]，不要读成“莱特”。"
+    },
+    {
+      "fr": "le jus",
+      "fa": "果汁",
+      "en": "juice",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un jus d'orange pour moi, s'il vous plaît.",
+        "fa": "请给我一杯橙汁。"
+      },
+      "note": "s 不发音；u 是法语的 u，和汉语拼音 ü（“绿”的韵母）一样，不是“朱”的 u。"
+    },
+    {
+      "fr": "le sucre",
+      "fa": "糖",
+      "en": "sugar",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je ne prends pas de sucre.",
+        "fa": "我不加糖。"
+      }
+    },
+    {
+      "fr": "le pain",
+      "fa": "面包",
+      "en": "bread",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle mange du pain le matin.",
+        "fa": "她早上吃面包。"
+      },
+      "note": "ain 是鼻化元音，n 不单独发音，不要读成汉语的 pan“盘”，后面没有 -n 的收尾。"
+    },
+    {
+      "fr": "le fromage",
+      "fa": "奶酪",
+      "en": "cheese",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'aime le fromage, mais pas le lait.",
+        "fa": "我喜欢奶酪，但不喜欢牛奶。"
+      },
+      "note": "以 -age 结尾的名词大多是阳性：le fromage、le voyage。"
+    },
+    {
+      "fr": "le poulet",
+      "fa": "鸡肉；鸡",
+      "en": "chicken",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais du poulet avec de la salade.",
+        "fa": "我想要鸡肉配沙拉。"
+      },
+      "note": "词尾 t 不发音，读作 [pulɛ]。ou 读“乌”。"
+    },
+    {
+      "fr": "la soupe",
+      "fa": "汤",
+      "en": "soup",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le soir, il mange de la soupe.",
+        "fa": "他晚上喝汤。"
+      },
+      "note": "法语说 manger de la soupe（“吃”汤），和汉语“喝汤”不同。"
+    },
+    {
+      "fr": "la salade",
+      "fa": "沙拉",
+      "en": "salad",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je prends une salade et un sandwich.",
+        "fa": "我要一份沙拉和一个三明治。"
+      },
+      "note": "词尾 e 不发音，所以 d 要读出来：[salad]。注意 l 和 r 的区别。"
+    },
+    {
+      "fr": "le plat",
+      "fa": "菜；主菜",
+      "en": "dish; main course",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le plat du jour est très bon.",
+        "fa": "今日特色菜很好吃。"
+      },
+      "note": "t 不发音。le plat du jour = 今日特色菜，法国和魁北克餐厅很常见。"
+    },
+    {
+      "fr": "le dessert",
+      "fa": "甜点",
+      "en": "dessert",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous prenez un dessert, madame ?",
+        "fa": "女士，您要甜点吗？"
+      },
+      "note": "ss 读 [s]。别和 le désert（沙漠，s 读 [z]）搞混。"
+    },
+    {
+      "fr": "la boisson",
+      "fa": "饮料",
+      "en": "drink",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Et comme boisson, madame ?",
+        "fa": "女士，饮料要什么？"
+      },
+      "note": "来自动词 boire（喝）。词尾 on 是鼻化元音，n 不单独发音。"
+    },
+    {
+      "fr": "boire",
+      "fa": "喝",
+      "en": "to drink",
+      "pos": "v",
+      "ex": {
+        "fr": "Je bois du thé, pas de café.",
+        "fa": "我喝茶，不喝咖啡。"
+      },
+      "note": "不规则动词：je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent。"
+    },
+    {
+      "fr": "manger",
+      "fa": "吃",
+      "en": "to eat",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous mangeons au restaurant le samedi.",
+        "fa": "我们星期六在餐厅吃饭。"
+      },
+      "note": "nous 的形式要多加一个 e，让 g 保持 [ʒ] 的音：nous mangeons。"
+    },
+    {
+      "fr": "le serveur",
+      "fa": "服务员",
+      "en": "waiter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le serveur parle français et anglais.",
+        "fa": "这位服务员会说法语和英语。"
+      },
+      "note": "阴性：la serveuse（女服务员）。"
+    },
+    {
+      "fr": "l'addition",
+      "fa": "账单",
+      "en": "bill; check",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'addition, s'il vous plaît !",
+        "fa": "买单，谢谢！"
+      },
+      "note": "在魁北克也常说 la facture。以 -tion 结尾的词都是阴性，读 [sjɔ̃]。不是英语的“加法”意思。"
+    },
+    {
+      "fr": "le menu",
+      "fa": "菜单",
+      "en": "menu",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez un menu en anglais ?",
+        "fa": "你们有英文菜单吗？"
+      },
+      "note": "u 读法语的 u，即拼音 ü，不要读成“木”。在法国 le menu 也可以指“套餐”。"
+    },
+    {
+      "fr": "soixante-dix",
+      "fa": "七十",
+      "en": "seventy",
+      "pos": "num",
+      "ex": {
+        "fr": "Mon père a soixante-dix ans.",
+        "fa": "我父亲七十岁了。"
+      },
+      "note": "字面是“六十 + 十”。71 = soixante et onze，72 = soixante-douze。"
+    },
+    {
+      "fr": "quatre-vingts",
+      "fa": "八十",
+      "en": "eighty",
+      "pos": "num",
+      "ex": {
+        "fr": "Ça fait quatre-vingts dollars.",
+        "fa": "一共八十加元。"
+      },
+      "note": "字面是“四个二十”。只有 80 本身带 s；81 = quatre-vingt-un（没有 s，也没有 et）。"
+    },
+    {
+      "fr": "quatre-vingt-dix",
+      "fa": "九十",
+      "en": "ninety",
+      "pos": "num",
+      "ex": {
+        "fr": "Ma grand-mère a quatre-vingt-dix ans.",
+        "fa": "我奶奶九十岁了。"
+      },
+      "note": "字面是“八十 + 十”。91 = quatre-vingt-onze，99 = quatre-vingt-dix-neuf。"
+    },
+    {
+      "fr": "cent",
+      "fa": "一百",
+      "en": "hundred",
+      "pos": "num",
+      "ex": {
+        "fr": "Ça fait cent dix dollars, madame.",
+        "fa": "女士，一共一百一十加元。"
+      },
+      "note": "t 不发音，en 是鼻化元音。注意：法语“一百”就是 cent，前面不加 un。deux cents（200）带 s，deux cent dix（210）不带。"
+    },
+    {
+      "fr": "mille",
+      "fa": "一千",
+      "en": "thousand",
+      "pos": "num",
+      "ex": {
+        "fr": "Il y a mille étudiants à l'université.",
+        "fa": "这所大学有一千名学生。"
+      },
+      "note": "永远不加 s：deux mille。读作 [mil]，ll 读 [l]。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je voudrais un café, s'il vous plaît.",
+      "fa": "请给我一杯咖啡。",
+      "en": "I would like a coffee, please."
+    },
+    {
+      "fr": "Qu'est-ce que vous prenez ?",
+      "fa": "您要点什么？",
+      "en": "What will you have?"
+    },
+    {
+      "fr": "Je prends le plat du jour.",
+      "fa": "我要今日特色菜。",
+      "en": "I'll have the dish of the day."
+    },
+    {
+      "fr": "Vous avez du thé ?",
+      "fa": "你们有茶吗？",
+      "en": "Do you have tea?"
+    },
+    {
+      "fr": "Je ne bois pas de café.",
+      "fa": "我不喝咖啡。",
+      "en": "I don't drink coffee."
+    },
+    {
+      "fr": "L'addition, s'il vous plaît.",
+      "fa": "请结账。／买单，谢谢。",
+      "en": "The bill, please."
+    },
+    {
+      "fr": "Ça fait combien ?",
+      "fa": "一共多少钱？",
+      "en": "How much is it?"
+    },
+    {
+      "fr": "Ça fait quinze dollars.",
+      "fa": "一共十五加元。",
+      "en": "That's fifteen dollars."
+    },
+    {
+      "fr": "J'ai faim et j'ai soif.",
+      "fa": "我又饿又渴。",
+      "en": "I'm hungry and thirsty."
+    },
+    {
+      "fr": "Un verre d'eau, s'il vous plaît.",
+      "fa": "请给我一杯水。",
+      "en": "A glass of water, please."
+    },
+    {
+      "fr": "C'est très bon, merci.",
+      "fa": "很好吃，谢谢。",
+      "en": "It's very good, thank you."
+    },
+    {
+      "fr": "Une table pour deux, s'il vous plaît.",
+      "fa": "请给我们一张两人桌。",
+      "en": "A table for two, please."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les articles partitifs",
+        "fa": "部分冠词 du、de la、de l' 和否定的 pas de：“一些……”"
+      },
+      "explain": "**“一些”：du、de la、de l'**\n汉语说“我吃面包”“我想要茶”，名词前面什么都不用加。法语不行：名词前面几乎总要有冠词。说到一样**不可数**、数量又不确定的东西（面包、水、咖啡、奶酪）时，要用**部分冠词** **du** 、 **de la** 或 **de l'** 。它的意思大约是“一些、一点”，译成中文时通常不用翻出来： Je bois du café = 我喝咖啡。 Elle mange du pain = 她吃面包。\n\n**怎么用：一步一步**\n1. 先记住名词本来的冠词： le pain 、 la soupe 、 l'eau 。\n2. 选对形式：阳性 → **du** （ du pain 、 du sucre ）；阴性 → **de la** （ de la soupe ）；元音开头 → **de l'** （ de l'eau ）。可数名词的复数用 **des** ： des légumes 。\n3. 放在 manger 、 boire 、 prendre 、 je voudrais 这类动词后面： Elle prend de la soupe 。\n顺便记住 boire 是不规则动词： je bois 、 tu bois 、 il boit 、 nous buvons 、 vous buvez 、 ils boivent 。\n\n**否定句：pas de**\n在否定句里， du 、 de la 、 de l' 和 des 都变成 **de** ，元音前变成 **d'** ： Je bois du café → Je ne bois pas de café 。 Nous avons de l'eau → Nous n'avons pas d'eau 。 il y a 的否定也一样： Il y a du sucre → Il n'y a pas de sucre 。所以 pas 后面绝对不要再放 du 或 de la 。 un 和 une 在否定句里也变成 de ： Je ne prends pas de dessert 。\n\n**aimer 还是 boire ？中国学生的常见错误**\n aimer 、 adorer 、 détester 后面用 le 、 la 、 les ，因为说的是这类东西的整体： J'aime le café （我喜欢咖啡这种东西）。但吃、喝、要其中一部分时用 du ： Je bois du café 。中国学生最常见的错误是照着中文直接省掉冠词，说成 Je mange pain 。第二个错误是否定句里留着 du ： Je ne bois pas du café 是错的。还要记住：元音前面不能用 de la ，要说 de l'eau 。",
+      "table": [
+        [
+          "du",
+          "du pain, du fromage, du sucre",
+          "阳性"
+        ],
+        [
+          "de la",
+          "de la soupe, de la salade",
+          "阴性"
+        ],
+        [
+          "de l'",
+          "de l'eau",
+          "元音开头的词前"
+        ],
+        [
+          "des",
+          "des légumes",
+          "可数名词复数"
+        ],
+        [
+          "pas de / pas d'",
+          "pas de café, pas d'eau",
+          "否定句"
+        ],
+        [
+          "aimer + le / la / les",
+          "J'aime le café.",
+          "说整体（喜欢／讨厌）"
+        ],
+        [
+          "boire",
+          "je bois, tu bois, il boit",
+          "nous buvons, vous buvez, ils boivent"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je mange du pain le matin.",
+          "fa": "我早上吃面包。"
+        },
+        {
+          "fr": "Je voudrais du pain et du fromage.",
+          "fa": "我想要面包和奶酪。"
+        },
+        {
+          "fr": "Elle boit de l'eau.",
+          "fa": "她喝水。"
+        },
+        {
+          "fr": "Tu prends de la salade ?",
+          "fa": "你要沙拉吗？"
+        },
+        {
+          "fr": "Nous ne prenons pas de dessert.",
+          "fa": "我们不要甜点。"
+        },
+        {
+          "fr": "Il n'y a pas de sucre et pas d'eau.",
+          "fa": "没有糖，也没有水。"
+        },
+        {
+          "fr": "J'aime le thé. Je bois du thé le matin.",
+          "fa": "我喜欢茶。我早上喝茶。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je mange pain.",
+          "right": "Je mange du pain.",
+          "why": "中文名词前不用冠词，但法语说数量不确定的不可数东西时，必须加 du、de la 或 de l'。"
+        },
+        {
+          "wrong": "Je ne bois pas du café.",
+          "right": "Je ne bois pas de café.",
+          "why": "否定句里 du、de la、de l' 都要变成 de。"
+        },
+        {
+          "wrong": "J'aime du fromage.",
+          "right": "J'aime le fromage.",
+          "why": "aimer 后面说的是这类东西的整体，所以用 le、la、les。"
+        },
+        {
+          "wrong": "Je bois de la eau.",
+          "right": "Je bois de l'eau.",
+          "why": "元音开头的词前面用 de l'。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je mange ___ pain le matin.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de la",
+            "de l'",
+            "des"
+          ],
+          "fa": "我早上吃面包。",
+          "why": "pain 是阳性，数量不确定，所以用 du pain。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle prend ___ soupe.",
+          "answer": "de la",
+          "options": [
+            "du",
+            "de la",
+            "de l'",
+            "des"
+          ],
+          "fa": "她喝汤。",
+          "why": "soupe 是阴性，所以用 de la soupe。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是对的？",
+          "options": [
+            "Je bois du eau.",
+            "Je bois de la eau.",
+            "Je bois de l'eau."
+          ],
+          "answer": 2,
+          "why": "eau 以元音开头，所以用 de l'。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne bois pas ___ café.",
+          "answer": "de",
+          "options": [
+            "de",
+            "du",
+            "de la",
+            "des"
+          ],
+          "fa": "我不喝咖啡。",
+          "why": "否定句里 du 变成 de：pas de café。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il n'y a pas ___ sucre dans mon café.",
+          "answer": "de",
+          "options": [
+            "de",
+            "du",
+            "de la",
+            "de l'"
+          ],
+          "fa": "我的咖啡里没有糖。",
+          "why": "il y a 的否定句里，pas 后面也只用 de：pas de sucre。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是对的？",
+          "options": [
+            "J'aime du fromage.",
+            "J'aime le fromage.",
+            "J'aime de fromage."
+          ],
+          "answer": 1,
+          "why": "aimer 后面用定冠词：le fromage。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是对的？",
+          "options": [
+            "Nous n'avons pas d'eau.",
+            "Nous n'avons pas de l'eau.",
+            "Nous n'avons pas du eau."
+          ],
+          "answer": 0,
+          "why": "否定句里 de l' 变成 de，元音前再变成 d'：pas d'eau。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu prends ___ sucre dans ton thé ?",
+          "answer": "du",
+          "options": [
+            "du",
+            "de la",
+            "des",
+            "de l'"
+          ],
+          "fa": "你的茶里加糖吗？",
+          "why": "sucre 是阳性，以辅音开头：du sucre。"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne mange pas de fromage.",
+          "fa": "我不吃奶酪。"
+        },
+        {
+          "type": "order",
+          "fr": "Mon fils ne boit pas de lait.",
+          "fa": "我儿子不喝牛奶。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Je voudrais ; les nombres de 70 à 1000",
+        "fa": "用 je voudrais 礼貌点单；70 到 1000 的数字"
+      },
+      "explain": "**用 je voudrais 礼貌点单**\n在咖啡馆、餐厅或商店点东西， **je voudrais** （我想要）是最礼貌的说法。 je veux （我要）在这种场合听起来很生硬，像中文直接说“给我一个！”。现在先把 je voudrais 当作固定用语记住： Je voudrais + 名词（ Je voudrais un café 、 Je voudrais du pain ），或 Je voudrais + 动词原形（ Je voudrais payer ）。后面总是加上 s'il vous plaît 。在咖啡馆也常说 je prends 。问价钱用 **Ça fait combien ?** ，回答是： Ça fait dix dollars 。\n\n**70 到 99 ：用算术来说**\n这些数字是“算”出来的。 70 =“六十加十”： soixante-dix 。所以 71 到 79 用 soixante 加 11 到 19 ： soixante et onze 、 soixante-douze 、 soixante-seize （ 60 + 16 = 76 ）、 soixante-dix-neuf 。 80 =“四个二十”： quatre-vingts 。 81 到 89 ： quatre-vingt-un 、 quatre-vingt-cinq 。 90 =“四个二十加十”： quatre-vingt-dix 。 91 到 99 ： quatre-vingt-onze 、 quatre-vingt-douze 、 quatre-vingt-quinze 。中文的七十、八十、九十很规则，法语却不是，所以听到 soixante 或 quatre-vingt 时别急，要等整个数字说完！\n\n**拼写规则： et 和 s**\n**et** 只出现在 71 （ soixante et onze ），和 21 到 61 一样； 81 和 91 不用 et ，而用连字符： quatre-vingt-un 、 quatre-vingt-onze 。 quatre-vingts 只有单独用时带 s ；后面再跟数字， s 就去掉： quatre-vingt-deux 。 100 就是 **cent** ，前面不加 un （和中文“一百”不同）。 cent 在 200 、 300 等数字里带 s ： deux cents 、 trois cents 、 sept cents ；但后面还有数字时不带 s ： deux cent cinquante 。 **mille** （ 1000 ）永远不加 s ： deux mille 。\n\n**中国学生的常见错误**\n很多学生照中文习惯拼数字，比如把 81 说成 quatre-vingts et un ，把 100 说成 un cent （“一百”）。这两种都错。听力中还容易把 soixante-seize （ 76 ）和 soixante-six （ 66 ）听混，所以一定要听清数字的结尾。另一个错误是点单时用 je veux ，或者只说名词，不加 s'il vous plaît 。 TEF 考试的正式对话里，请一直说 Je voudrais ..., s'il vous plaît 。",
+      "table": [
+        [
+          "Je voudrais + 名词",
+          "Je voudrais un café.",
+          "我想要一杯咖啡。"
+        ],
+        [
+          "Je voudrais + 动词原形",
+          "Je voudrais payer.",
+          "我想结账。"
+        ],
+        [
+          "Ça fait combien ?",
+          "Ça fait dix dollars.",
+          "一共多少钱？十加元。"
+        ],
+        [
+          "70",
+          "soixante-dix",
+          "60 + 10"
+        ],
+        [
+          "71",
+          "soixante et onze",
+          "60 + 11"
+        ],
+        [
+          "76",
+          "soixante-seize",
+          "60 + 16"
+        ],
+        [
+          "77",
+          "soixante-dix-sept",
+          "60 + 17"
+        ],
+        [
+          "80",
+          "quatre-vingts",
+          "4 × 20"
+        ],
+        [
+          "81",
+          "quatre-vingt-un",
+          "80 + 1"
+        ],
+        [
+          "85",
+          "quatre-vingt-cinq",
+          "80 + 5"
+        ],
+        [
+          "90",
+          "quatre-vingt-dix",
+          "80 + 10"
+        ],
+        [
+          "92",
+          "quatre-vingt-douze",
+          "80 + 12"
+        ],
+        [
+          "99",
+          "quatre-vingt-dix-neuf",
+          "80 + 19"
+        ],
+        [
+          "100",
+          "cent",
+          "一百"
+        ],
+        [
+          "200",
+          "deux cents",
+          "两百"
+        ],
+        [
+          "250",
+          "deux cent cinquante",
+          "两百五十"
+        ],
+        [
+          "1000",
+          "mille",
+          "一千"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je voudrais un thé et du pain, s'il vous plaît.",
+          "fa": "请给我一杯茶和一些面包。"
+        },
+        {
+          "fr": "Je voudrais un verre d'eau, s'il vous plaît.",
+          "fa": "请给我一杯水。"
+        },
+        {
+          "fr": "Je voudrais payer, s'il vous plaît.",
+          "fa": "我想结账，谢谢。"
+        },
+        {
+          "fr": "L'addition, s'il vous plaît. Ça fait combien ?",
+          "fa": "买单，谢谢。一共多少钱？"
+        },
+        {
+          "fr": "Ça fait soixante-quinze dollars.",
+          "fa": "一共七十五加元。"
+        },
+        {
+          "fr": "Ma grand-mère a quatre-vingt-douze ans.",
+          "fa": "我奶奶九十二岁了。"
+        },
+        {
+          "fr": "Ça fait deux cent cinquante dollars.",
+          "fa": "一共两百五十加元。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je veux un café.",
+          "right": "Je voudrais un café, s'il vous plaît.",
+          "why": "在咖啡馆和商店说 je veux 显得生硬不礼貌，点单要说 je voudrais。"
+        },
+        {
+          "wrong": "quatre-vingts et un",
+          "right": "quatre-vingt-un",
+          "why": "81 不用 et，也不带 s；et 只用在 21 到 71。"
+        },
+        {
+          "wrong": "Ça fait un cent dollars.",
+          "right": "Ça fait cent dollars.",
+          "why": "法语的 100 就是 cent，不能照中文“一百”说成 un cent。"
+        },
+        {
+          "wrong": "Ça fait deux cent dollars.",
+          "right": "Ça fait deux cents dollars.",
+          "why": "cent 在 200、300 等数字里带 s，除非后面还有数字。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "quatre-vingt-douze 是多少？",
+          "options": [
+            "72",
+            "82",
+            "92"
+          ],
+          "answer": 2,
+          "why": "quatre-vingts 是 80，douze 是 12；80 + 12 = 92。"
+        },
+        {
+          "type": "choice",
+          "q": "soixante-seize 是多少？",
+          "options": [
+            "66",
+            "76",
+            "96"
+          ],
+          "answer": 1,
+          "why": "soixante 是 60，seize 是 16；60 + 16 = 76。"
+        },
+        {
+          "type": "choice",
+          "q": "81 用法语怎么说？",
+          "options": [
+            "quatre-vingt-un",
+            "quatre-vingts et un",
+            "quatre-vingt-onze"
+          ],
+          "answer": 0,
+          "why": "81 既不用 et 也不带 s：quatre-vingt-un。quatre-vingt-onze 是 91。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Quatre-vingts plus dix, ça fait ___.",
+          "answer": "quatre-vingt-dix",
+          "options": [
+            "quatre-vingt-dix",
+            "soixante-dix",
+            "quatre-vingt-dix-neuf"
+          ],
+          "fa": "八十加十等于九十。",
+          "why": "90 就是“四个二十加十”：80 + 10 = quatre-vingt-dix。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ un café et un verre d'eau, s'il vous plaît.",
+          "answer": "voudrais",
+          "options": [
+            "voudrais",
+            "vais",
+            "ai",
+            "es"
+          ],
+          "fa": "请给我一杯咖啡和一杯水。",
+          "why": "礼貌点单用 je voudrais + 名词。"
+        },
+        {
+          "type": "choice",
+          "q": "在咖啡馆，哪一句最礼貌？",
+          "options": [
+            "Je veux un café.",
+            "Je voudrais un café, s'il vous plaît.",
+            "Un café !"
+          ],
+          "answer": 1,
+          "why": "je voudrais 加上 s'il vous plaît 是最礼貌的点单方式。"
+        },
+        {
+          "type": "choice",
+          "q": "“一共八十五加元”用法语怎么说？",
+          "options": [
+            "Ça fait quatre-vingt-cinq dollars.",
+            "Ça fait soixante-quinze dollars.",
+            "Ça fait quatre-vingt-quinze dollars."
+          ],
+          "answer": 0,
+          "why": "85 = quatre-vingt-cinq（80 + 5）；soixante-quinze 是 75，quatre-vingt-quinze 是 95。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Trois cents plus sept cents, ça fait ___.",
+          "answer": "mille",
+          "options": [
+            "mille",
+            "cent",
+            "quatre-vingts"
+          ],
+          "fa": "三百加七百等于一千。",
+          "why": "300 + 700 = 1000，法语的“一千”是 mille。"
+        },
+        {
+          "type": "order",
+          "fr": "Je voudrais payer, s'il vous plaît.",
+          "fa": "我想结账，谢谢。"
+        },
+        {
+          "type": "order",
+          "fr": "Ça fait quatre-vingt-dix dollars.",
+          "fa": "一共九十加元。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Au café du quartier",
+      "fa": "在街区的咖啡馆"
+    },
+    "context": "下课后，Lina 和 Hugo 去蒙特利尔的一家咖啡馆。服务员给他们点单，最后 Lina 结账。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Serveur",
+        "fr": "Bonjour ! Qu'est-ce que vous prenez ?",
+        "fa": "你们好！要点什么？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bonjour. Je voudrais un thé et un sandwich au poulet, s'il vous plaît.",
+        "fa": "你好。请给我一杯茶和一个鸡肉三明治。"
+      },
+      {
+        "s": "C",
+        "name": "Hugo",
+        "fr": "Pour moi, un café au lait. Vous avez des croissants ?",
+        "fa": "我要一杯拿铁。你们有牛角面包吗？"
+      },
+      {
+        "s": "A",
+        "name": "Serveur",
+        "fr": "Désolé, il n'y a pas de croissants aujourd'hui. Mais nous avons du gâteau au chocolat.",
+        "fa": "抱歉，今天没有牛角面包了。不过我们有巧克力蛋糕。"
+      },
+      {
+        "s": "C",
+        "name": "Hugo",
+        "fr": "Très bien, je prends du gâteau.",
+        "fa": "好的，那我要蛋糕。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "L'addition, s'il vous plaît. Ça fait combien ?",
+        "fa": "请结账。一共多少钱？"
+      },
+      {
+        "s": "A",
+        "name": "Serveur",
+        "fr": "Ça fait vingt-trois dollars soixante-quinze.",
+        "fa": "一共二十三加元七十五分。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Voilà vingt-cinq dollars. Merci, bonne journée !",
+        "fa": "给您二十五加元。谢谢，祝您今天愉快！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 点了什么饮料？",
+        "options": [
+          "茶",
+          "拿铁",
+          "橙汁"
+        ],
+        "answer": 0,
+        "why": "Lina 说“Je voudrais un thé”；café au lait 是 Hugo 点的。"
+      },
+      {
+        "q": "Hugo 为什么没吃牛角面包？",
+        "options": [
+          "因为他不喜欢牛角面包",
+          "因为咖啡馆今天没有牛角面包",
+          "因为他不饿"
+        ],
+        "answer": 1,
+        "why": "服务员说“il n'y a pas de croissants aujourd'hui”。"
+      },
+      {
+        "q": "Hugo 最后点了什么来代替牛角面包？",
+        "options": [
+          "鸡肉三明治",
+          "沙拉",
+          "巧克力蛋糕"
+        ],
+        "answer": 2,
+        "why": "服务员推荐“gâteau au chocolat”，Hugo 说“je prends du gâteau”。"
+      },
+      {
+        "q": "账单一共多少钱？",
+        "options": [
+          "23 加元 65 分",
+          "20 加元 75 分",
+          "23 加元 75 分"
+        ],
+        "answer": 2,
+        "why": "“vingt-trois dollars soixante-quinze”：vingt-trois 是 23，soixante-quinze 是 75。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Le menu du midi",
+      "fa": "午餐菜单"
+    },
+    "kind": "menu",
+    "fr": "Café Chez Louise\nMenu du midi\n\nSoupe du jour : 6 $\nSalade au poulet : 14 $\nSandwich au fromage : 11 $\nPlat du jour (poisson et riz) : 18 $\nGâteau au chocolat ou tarte au sucre : 7 $\nCafé, thé ou jus d'orange : 3 $\n\nLe midi, le café est gratuit avec le plat du jour !\nNous ne prenons pas la carte de crédit.",
+    "fa": "Chez Louise 咖啡馆\n午餐菜单\n\n今日例汤：6 加元\n鸡肉沙拉：14 加元\n奶酪三明治：11 加元\n今日特色菜（鱼配米饭）：18 加元\n巧克力蛋糕或糖挞：7 加元\n咖啡、茶或橙汁：3 加元\n\n中午点今日特色菜，咖啡免费！\n本店不收信用卡。",
+    "questions": [
+      {
+        "q": "这是什么文本？",
+        "options": [
+          "一家咖啡馆的午餐菜单",
+          "招聘服务员的广告",
+          "一个聚会的邀请"
+        ],
+        "answer": 0,
+        "why": "顶部写着“Menu du midi”，下面列出了菜品和价格。"
+      },
+      {
+        "q": "今日特色菜是什么？",
+        "options": [
+          "鸡肉和沙拉",
+          "鱼和米饭",
+          "汤和三明治"
+        ],
+        "answer": 1,
+        "why": "“Plat du jour (poisson et riz)”：poisson 是鱼，riz 是米饭。"
+      },
+      {
+        "q": "什么时候咖啡免费？",
+        "options": [
+          "点任何甜点时",
+          "一直免费",
+          "中午，点今日特色菜时"
+        ],
+        "answer": 2,
+        "why": "文中写着“Le midi, le café est gratuit avec le plat du jour”；le midi 是中午。"
+      },
+      {
+        "q": "在这家咖啡馆不能用什么付款？",
+        "options": [
+          "现金",
+          "信用卡",
+          "加元"
+        ],
+        "answer": 1,
+        "why": "最后一句“Nous ne prenons pas la carte de crédit”，意思是不收信用卡。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "an 和 on：两个鼻化元音；以及 70 到 99 的数字",
+    "explain": "法语有“鼻化元音”：气流同时从嘴和鼻子出来，而且 **后面的 n 不发音**。中国学生常把它读成汉语的 an、ang 或 ong，舌头最后碰到上颚，带出一个 -n 或 -ng 的收尾。不要这样：发音时舌头不动，元音本身带鼻音就够了。\n\n**an / en / am / em** = [ɑ̃]：嘴张大，像“啊”从鼻子出来：cent、vent、enfant。\n**on / om** = [ɔ̃]：嘴唇收圆，像“哦”从鼻子出来：son、bon、onze。\n\n这两个音能区分意思：cent（一百）和 son（声音）；le vent（风）和 ils vont（他们去）。\n\n数字里：soixante、trente、cent 是 [ɑ̃]，onze 是 [ɔ̃]。每天大声练习 70 到 99：soixante-dix、quatre-vingts、quatre-vingt-dix。",
+    "examples": [
+      {
+        "fr": "cent / son",
+        "fa": "一百／声音：前者嘴张大，后者嘴唇圆；n 都不发音"
+      },
+      {
+        "fr": "le vent / ils vont",
+        "fa": "风／他们去：只有元音不同"
+      },
+      {
+        "fr": "soixante-douze",
+        "fa": "72：soixante 里的 an 是鼻化元音"
+      },
+      {
+        "fr": "quatre-vingt-onze",
+        "fa": "91：onze 里的 on 要圆唇"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你在一家咖啡馆。用 3 到 4 句话点单：点一样饮料和一样吃的，说一样你不吃或不喝的东西，再要求结账。",
+    "minWords": 15,
+    "model": "Bonjour ! Je voudrais un thé et une salade au poulet, s'il vous plaît. Je ne prends pas de sucre. Vous avez du pain ? L'addition, s'il vous plaît.",
+    "checklist": [
+      "我用 Bonjour 开头，并说了 s'il vous plaît",
+      "我用了 Je voudrais",
+      "我至少写了一个 du / de la / de l'（没有漏掉冠词）",
+      "否定句里我写的是 pas de"
+    ]
+  },
+  "speaking": {
+    "prompt": "扮演顾客：向服务员问好，点一样饮料和一样吃的，然后问价钱。",
+    "model": "Bonjour monsieur. Je voudrais un café au lait et un sandwich au fromage, s'il vous plaît. Ça fait combien ?",
+    "hints": [
+      "Je voudrais ...",
+      "Vous avez du / de la ... ?",
+      "Ça fait combien ?"
+    ]
+  },
+  "tefTip": "TEF Canada 听力部分每段录音只放一遍，价钱和号码经常出现。70 到 99 的数字最容易听错：听到 soixante 或 quatre-vingt 时别急着下结论，一定要听到数字结尾。考前可以用法语念电话号码和价签来练习。"
+}

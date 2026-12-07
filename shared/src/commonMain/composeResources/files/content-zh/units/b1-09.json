@@ -1,0 +1,1072 @@
+{
+  "id": "b1-09",
+  "level": "B1",
+  "order": 9,
+  "emoji": "📻",
+  "title": {
+    "fr": "Les médias",
+    "fa": "媒体与转述",
+    "en": "Media and reported speech"
+  },
+  "goals": [
+    "能听懂一条新闻或一段电台采访，抓住主要内容和说话人的观点",
+    "能转述别人的话（Il dit que… / Elle a demandé si… / Il a dit qu'il viendrait）",
+    "能听懂并说出统计数字和百分比（la moitié、un tiers、sept sur dix）"
+  ],
+  "vocab": [
+    {
+      "fr": "l'émission",
+      "fa": "（广播或电视）节目",
+      "en": "programme; show",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'écoute cette émission tous les matins.",
+        "fa": "我每天早上都听这个节目。"
+      },
+      "note": "别和 programme 混淆：le programme 指节目表或课程安排。"
+    },
+    {
+      "fr": "la chaîne",
+      "fa": "频道；电视台",
+      "en": "channel",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette chaîne présente des films en français.",
+        "fa": "这个频道播放法语电影。"
+      },
+      "note": "本义是“链条”。changer de chaîne = 换台。"
+    },
+    {
+      "fr": "le quotidien",
+      "fa": "日报",
+      "en": "daily newspaper",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je lis ce quotidien dans le métro.",
+        "fa": "我在地铁里看这份日报。"
+      },
+      "note": "也是形容词：quotidien = 每天的。周刊 = un hebdomadaire。"
+    },
+    {
+      "fr": "la chronique",
+      "fa": "专栏；（广播里的）短评节目",
+      "en": "column; radio segment",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Sa chronique sur l'économie passe le lundi.",
+        "fa": "他关于经济的短评每周一播出。"
+      },
+      "note": "一个人就某个话题讲解或发表看法的短节目；TEF 听力里很常见。"
+    },
+    {
+      "fr": "les actualités",
+      "fa": "新闻；时事",
+      "en": "the news",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je regarde les actualités à dix-huit heures.",
+        "fa": "我晚上六点看新闻。"
+      },
+      "note": "魁北克人更常说 les nouvelles。注意：actuel 是“当前的”，不是英语的 actual（真正的）。"
+    },
+    {
+      "fr": "le bulletin de nouvelles",
+      "fa": "新闻简报；新闻节目",
+      "en": "news bulletin",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bulletin de nouvelles commence à midi.",
+        "fa": "新闻简报中午开始。"
+      },
+      "note": "在法国更常说 le journal (télévisé)。"
+    },
+    {
+      "fr": "le reportage",
+      "fa": "（新闻）报道；专题片",
+      "en": "report",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai vu un reportage sur le Grand Nord.",
+        "fa": "我看了一部关于加拿大远北地区的报道。"
+      },
+      "note": "以 -age 结尾的名词基本都是阳性：le reportage。"
+    },
+    {
+      "fr": "le sondage",
+      "fa": "民意调查",
+      "en": "poll; survey",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Selon un sondage, les jeunes lisent moins.",
+        "fa": "根据一项调查，年轻人读书越来越少。"
+      }
+    },
+    {
+      "fr": "pour cent",
+      "fa": "百分之……",
+      "en": "percent",
+      "pos": "expr",
+      "ex": {
+        "fr": "Vingt pour cent des gens ont répondu non.",
+        "fa": "百分之二十的人回答“不”。"
+      },
+      "note": "cent 的 t 不发音，读 [pur sɑ̃]。名词“百分比”是 le pourcentage。"
+    },
+    {
+      "fr": "le taux",
+      "fa": "比率；……率",
+      "en": "rate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le taux de participation a été très élevé.",
+        "fa": "投票率非常高。"
+      },
+      "note": "x 不发音，读 [to]。单复数同形。"
+    },
+    {
+      "fr": "la moitié",
+      "fa": "一半",
+      "en": "half",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La moitié des élèves ont un téléphone.",
+        "fa": "一半的学生有手机。"
+      }
+    },
+    {
+      "fr": "le tiers",
+      "fa": "三分之一",
+      "en": "third",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un tiers des répondants n'ont pas d'opinion.",
+        "fa": "三分之一的受访者没有意见。"
+      },
+      "note": "s 不发音。四分之一 = un quart；三分之二 = deux tiers；四分之三 = trois quarts。"
+    },
+    {
+      "fr": "la majorité",
+      "fa": "大多数；多数",
+      "en": "majority",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La majorité des citoyens est d'accord.",
+        "fa": "大多数公民同意。"
+      },
+      "note": "反义词：la minorité（少数）。"
+    },
+    {
+      "fr": "augmenter",
+      "fa": "增加；上涨",
+      "en": "to increase",
+      "pos": "v",
+      "ex": {
+        "fr": "Le prix du loyer a augmenté de cinq pour cent.",
+        "fa": "房租涨了百分之五。"
+      },
+      "note": "变化的幅度用 de 引出：augmenter de 5 %（涨了 5%）。"
+    },
+    {
+      "fr": "diminuer",
+      "fa": "减少；下降",
+      "en": "to decrease",
+      "pos": "v",
+      "ex": {
+        "fr": "Le nombre de lecteurs diminue chaque année.",
+        "fa": "读者人数每年都在减少。"
+      }
+    },
+    {
+      "fr": "la hausse",
+      "fa": "上涨；增长",
+      "en": "rise; increase",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "On annonce une hausse des prix.",
+        "fa": "有消息说价格要上涨。"
+      },
+      "note": "这里的 h 是“嘘音 h”：说 la hausse（不说 l'hausse），也不联诵。en hausse = 呈上升趋势。"
+    },
+    {
+      "fr": "la baisse",
+      "fa": "下降；减少",
+      "en": "drop; decrease",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les ventes de journaux sont en baisse.",
+        "fa": "报纸的销量在下降。"
+      },
+      "note": "来自动词 baisser（下降、降低）。"
+    },
+    {
+      "fr": "le chiffre",
+      "fa": "数字；数据",
+      "en": "figure; number",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ces chiffres viennent d'un sondage récent.",
+        "fa": "这些数据来自最近的一项调查。"
+      },
+      "note": "新闻里 les chiffres 指“统计数据”。le chiffre d'affaires = 营业额。"
+    },
+    {
+      "fr": "déclarer",
+      "fa": "宣布；声明",
+      "en": "to state; to declare",
+      "pos": "v",
+      "ex": {
+        "fr": "Le maire a déclaré qu'il était satisfait.",
+        "fa": "市长表示他很满意。"
+      },
+      "note": "新闻里常用的引述动词，比 dire 正式。"
+    },
+    {
+      "fr": "en moyenne",
+      "fa": "平均",
+      "en": "on average",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je regarde la télévision une heure par jour en moyenne.",
+        "fa": "我平均每天看一个小时电视。"
+      },
+      "note": "la moyenne = 平均数；平均分。"
+    },
+    {
+      "fr": "la source",
+      "fa": "来源；消息来源",
+      "en": "source",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est la source de ce chiffre ?",
+        "fa": "这个数字的来源是什么？"
+      },
+      "note": "本义是“泉水”，和中文“源”的意思很像。"
+    },
+    {
+      "fr": "vérifier",
+      "fa": "核实；检查",
+      "en": "to check; to verify",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut toujours vérifier une information.",
+        "fa": "一条消息总是要先核实。"
+      }
+    },
+    {
+      "fr": "la fausse nouvelle",
+      "fa": "假新闻；谣言",
+      "en": "fake news item",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette fausse nouvelle circule depuis hier.",
+        "fa": "这条假新闻从昨天开始流传。"
+      },
+      "note": "fausse 是 faux（假的、错误的）的阴性形式，注意要和阴性名词 nouvelle 配合。"
+    },
+    {
+      "fr": "s'informer",
+      "fa": "了解新闻；获取信息",
+      "en": "to keep informed",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'informe surtout à la radio.",
+        "fa": "我主要通过广播了解新闻。"
+      }
+    },
+    {
+      "fr": "les réseaux sociaux",
+      "fa": "社交网络；社交媒体",
+      "en": "social media",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle passe trop de temps sur les réseaux sociaux.",
+        "fa": "她在社交媒体上花的时间太多了。"
+      },
+      "note": "介词用 sur：sur les réseaux sociaux（相当于中文的“在……上”）。"
+    },
+    {
+      "fr": "en direct",
+      "fa": "直播；现场",
+      "en": "live",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le débat est présenté en direct à la télévision.",
+        "fa": "这场辩论在电视上直播。"
+      },
+      "note": "反义词：en différé（录播）。"
+    },
+    {
+      "fr": "diffuser",
+      "fa": "播放；传播",
+      "en": "to broadcast",
+      "pos": "v",
+      "ex": {
+        "fr": "La radio diffuse ce concert samedi soir.",
+        "fa": "电台周六晚上播放这场音乐会。"
+      },
+      "note": "名词：la diffusion。"
+    },
+    {
+      "fr": "le micro-trottoir",
+      "fa": "街头采访",
+      "en": "street interview; vox pop",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le micro-trottoir donne la parole aux passants.",
+        "fa": "街头采访让路人发表看法。"
+      },
+      "note": "micro（话筒）+ trottoir（人行道）。这类采访里普通人说话又快又口语化。"
+    },
+    {
+      "fr": "le balado",
+      "fa": "播客",
+      "en": "podcast",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'écoute un balado dans le métro.",
+        "fa": "我在地铁里听播客。"
+      },
+      "note": "魁北克用词（来自 baladodiffusion）；在法国说 le podcast。"
+    },
+    {
+      "fr": "résumer",
+      "fa": "概括；总结",
+      "en": "to summarize",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous résumer cet article en deux phrases ?",
+        "fa": "您能用两句话概括这篇文章吗？"
+      },
+      "note": "陷阱：résumer 是“概括”，不是英语的 resume（重新开始 = reprendre）。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Tu as écouté les nouvelles ce matin ?",
+      "fa": "你今天早上听新闻了吗？",
+      "en": "Did you listen to the news this morning?"
+    },
+    {
+      "fr": "Je l'ai entendu à la radio.",
+      "fa": "我是在广播里听到的。",
+      "en": "I heard it on the radio."
+    },
+    {
+      "fr": "Qu'est-ce qu'il a dit exactement ?",
+      "fa": "他具体说了什么？",
+      "en": "What exactly did he say?"
+    },
+    {
+      "fr": "Il a dit qu'il viendrait demain.",
+      "fa": "他说他明天会来。",
+      "en": "He said he would come tomorrow."
+    },
+    {
+      "fr": "Elle m'a demandé si j'étais d'accord.",
+      "fa": "她问我是否同意。",
+      "en": "She asked me whether I agreed."
+    },
+    {
+      "fr": "Selon un sondage, la majorité est pour.",
+      "fa": "根据一项调查，大多数人赞成。",
+      "en": "According to a poll, the majority is in favour."
+    },
+    {
+      "fr": "Les prix ont augmenté de trois pour cent.",
+      "fa": "物价上涨了百分之三。",
+      "en": "Prices have gone up by three percent."
+    },
+    {
+      "fr": "D'où vient cette information ?",
+      "fa": "这条消息是从哪儿来的？",
+      "en": "Where does this information come from?"
+    },
+    {
+      "fr": "Cette source n'est pas fiable.",
+      "fa": "这个来源不可靠。",
+      "en": "This source is not reliable."
+    },
+    {
+      "fr": "On en parle sur les réseaux sociaux.",
+      "fa": "社交媒体上大家都在谈这件事。",
+      "en": "People are talking about it on social media."
+    },
+    {
+      "fr": "Une personne sur deux s'informe en ligne.",
+      "fa": "每两个人中就有一个在网上看新闻。",
+      "en": "One person in two gets the news online."
+    },
+    {
+      "fr": "Restez avec nous après la pause.",
+      "fa": "休息之后请继续收听。",
+      "en": "Stay with us after the break."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le discours rapporté au présent",
+        "fa": "间接引语（引述动词用现在时）"
+      },
+      "explain": "**媒体里的转述**\n广播、电视和报纸里经常转述别人的话：La ministre dit que… / Le journaliste demande si… 。TEF 听力里你也要听懂谁说了什么、谁问了什么。当引述动词（dire、demander、expliquer、vouloir savoir）用**现在时**时，后面的动词时态不变；你只需要选对连接词、把语序改回陈述句语序，并调整人称代词。一共有四种句子，见下一张卡片。\n\n**四种句子**\n**陈述句 → que**：« Je suis prêt. » → Il dit **qu'il** est prêt.\n**一般疑问句（是/否）→ si**：« Tu viens ? » → Elle demande **si** je viens。在 il 和 ils 前：**s'il**、s'ils。\n**带疑问词的问句**：où、quand、comment、pourquoi 保持不变：Il demande **où** j'habite。但 qu'est-ce que → **ce que**（Il lui demande **ce qu'elle** pense），qu'est-ce qui → **ce qui**（Il veut savoir **ce qui** se passe）。\n**命令句 → de + 动词原形**：« Écoutez ! » → Elle nous dit **d'**écouter。否定：de **ne pas** s'inquiéter。\n\n**代词和主有形容词要换**\n和中文一样，转述别人的话时，人称要从新说话人的角度改：「她说：我明天给你打电话。」→「她说她明天给我打电话。」\nLina me dit : « Je t'appelle ce soir. » → Lina me dit **qu'elle m'**appelle ce soir.\nLe professeur : « Ouvrez **vos** livres ! » → Le professeur nous dit d'ouvrir **nos** livres.\n所以 je 变成 il 或 elle，tu 变成 je，mon 变成 son，vous 和 vos 变成 nous 和 nos；具体看谁说的话、谁在转述。\n\n**中国学生的常见错误**\n1. 保留 est-ce que 或倒装：« Elle demande où est-ce que nous habitons » 和 « Il demande où habitez-vous » 都是错的，正确的是 Elle demande où nous habitons。\n2. 命令句前用 que：« Il nous dit que ouvrez » 是错的；命令句一律变成 de + 动词原形。\n3. 写成 « que il » 或 « si il »：在 il 前，que 要省音成 qu'，si 要省音成 s'。\n在 que、si、ce que、ce qui 和疑问词后面，一律用正常语序：主语 + 动词。",
+      "table": [
+        [
+          "« Je suis prêt. »",
+          "Il dit qu'il est prêt.",
+          "他说他准备好了。"
+        ],
+        [
+          "« Tu viens ? »",
+          "Elle demande si je viens.",
+          "她问我来不来。"
+        ],
+        [
+          "« Vous êtes satisfait ? »",
+          "Elle lui demande s'il est satisfait.",
+          "她问他是否满意。"
+        ],
+        [
+          "« Où habitez-vous ? »",
+          "Elle demande où nous habitons.",
+          "她问我们住在哪里。"
+        ],
+        [
+          "« Qu'est-ce que tu fais ? »",
+          "Il demande ce que je fais.",
+          "他问我在做什么。"
+        ],
+        [
+          "« Qu'est-ce qui se passe ? »",
+          "Il veut savoir ce qui se passe.",
+          "他想知道发生了什么。"
+        ],
+        [
+          "« Écoutez ! »",
+          "Elle nous dit d'écouter.",
+          "她让我们听。"
+        ],
+        [
+          "« Ne vous inquiétez pas ! »",
+          "Il nous dit de ne pas nous inquiéter.",
+          "他让我们别担心。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "La ministre dit que les résultats sont encourageants.",
+          "fa": "女部长说结果令人鼓舞。"
+        },
+        {
+          "fr": "Le journaliste demande aux passants s'ils lisent encore le journal.",
+          "fa": "记者问路人是否还看报纸。"
+        },
+        {
+          "fr": "L'animatrice veut savoir ce que les jeunes pensent de la radio.",
+          "fa": "女主持人想知道年轻人对广播有什么看法。"
+        },
+        {
+          "fr": "Les auditeurs veulent savoir ce qui a changé dans le quartier.",
+          "fa": "听众想知道街区里有什么变化。"
+        },
+        {
+          "fr": "Le journaliste demande à la ministre ce qu'elle pense du sondage.",
+          "fa": "记者问女部长她对这项调查怎么看。"
+        },
+        {
+          "fr": "Le médecin dit aux auditeurs de ne pas s'inquiéter.",
+          "fa": "医生叫听众不要担心。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il demande où habitez-vous.",
+          "right": "Il demande où vous habitez.",
+          "why": "间接引语里不倒装；疑问词后面用“主语 + 动词”。"
+        },
+        {
+          "wrong": "Elle nous dit que écoutez la radio.",
+          "right": "Elle nous dit d'écouter la radio.",
+          "why": "转述命令句时要变成 de + 动词原形。"
+        },
+        {
+          "wrong": "Le journaliste demande si il peut entrer.",
+          "right": "Le journaliste demande s'il peut entrer.",
+          "why": "si 在 il 前面一定要省音成 s'。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "La journaliste demande au maire ___ est satisfait des résultats.",
+          "answer": "s'il",
+          "options": [
+            "qu'il",
+            "s'il",
+            "est-ce qu'il",
+            "ce qu'il"
+          ],
+          "fa": "女记者问市长是否对结果满意。",
+          "why": "转述一般疑问句用 si（在 il 前变成 s'il），不用 est-ce que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'animateur demande à l'invitée ___ pense du projet.",
+          "answer": "ce qu'elle",
+          "options": [
+            "qu'est-ce qu'elle",
+            "quoi elle",
+            "ce qu'elle",
+            "ce qui elle"
+          ],
+          "fa": "主持人问女嘉宾她对这个项目怎么看。",
+          "why": "原问句是 « Qu'est-ce que vous pensez… ? »，转述时 qu'est-ce que 变成 ce que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le médecin dit aux gens ___ rester à la maison.",
+          "answer": "de",
+          "options": [
+            "que",
+            "à",
+            "de",
+            "si"
+          ],
+          "fa": "医生叫大家待在家里。",
+          "why": "命令句（Restez à la maison !）转述时变成 de + 动词原形。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mon voisin dit ___ ne regarde plus les nouvelles à la télévision.",
+          "answer": "qu'il",
+          "options": [
+            "est-ce qu'il",
+            "ce qu'il",
+            "de",
+            "qu'il"
+          ],
+          "fa": "我的邻居说他不再看电视新闻了。",
+          "why": "转述陈述句用 que；在 il 前变成 qu'il。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le reporter veut savoir ___ se passe au centre-ville.",
+          "answer": "ce qui",
+          "options": [
+            "ce qui",
+            "ce que",
+            "qu'est-ce qui",
+            "si"
+          ],
+          "fa": "记者想知道市中心发生了什么。",
+          "why": "« Qu'est-ce qui se passe ? » 转述后是 ce qui se passe，因为后面紧跟着动词（ce qui 作主语）。"
+        },
+        {
+          "type": "choice",
+          "q": "Lina me dit : Je t'appelle ce soir. 哪一个是正确的间接引语？",
+          "options": [
+            "Lina me dit qu'elle m'appelle ce soir.",
+            "Lina me dit que je t'appelle ce soir.",
+            "Lina me dit qu'elle t'appelle ce soir."
+          ],
+          "answer": 0,
+          "why": "代词要换：je（Lina）→ elle，te（我）→ me。"
+        },
+        {
+          "type": "choice",
+          "q": "Le professeur : Ouvrez vos livres ! 哪一个是正确的间接引语？",
+          "options": [
+            "Le professeur nous dit que ouvrez vos livres.",
+            "Le professeur nous dit d'ouvrir nos livres.",
+            "Le professeur nous dit d'ouvrir vos livres."
+          ],
+          "answer": 1,
+          "why": "命令句 → de + 动词原形，而 vos（指我们的）要变成 nos。"
+        },
+        {
+          "type": "choice",
+          "q": "Elle demande : Où est-ce que vous habitez ? 哪一个是正确的间接引语？",
+          "options": [
+            "Elle demande où est-ce que nous habitons.",
+            "Elle demande si où nous habitons.",
+            "Elle demande où nous habitons."
+          ],
+          "answer": 2,
+          "why": "疑问词 où 保留，去掉 est-ce que，用正常语序。"
+        },
+        {
+          "type": "order",
+          "fr": "Il demande si nous écoutons la radio.",
+          "fa": "他问我们听不听广播。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle nous dit de vérifier nos sources.",
+          "fa": "她叫我们核实消息来源。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le discours rapporté au passé",
+        "fa": "间接引语（引述动词用过去时）"
+      },
+      "explain": "**引述动词是过去时的时候**\n新闻里大多数话都是用过去时转述的：Le ministre **a déclaré que**…、La police **a annoncé que**…、Elle **a expliqué que**…、Il **a demandé si**… 。这时法语会做一件中文不做的事：后面动词的时态要**往过去退一步**，因为从今天看，那句话是过去说的。在过去时的“想、答应”类动词后面也一样：les experts pensaient que…、le maire a promis que… 。\n\n**时态怎么退**\nprésent → **imparfait**：« Je suis malade. » → Il a dit qu'il **était** malade.\npassé composé → **plus-que-parfait**：« J'ai perdu mon emploi. » → Elle a expliqué qu'elle **avait perdu** son emploi.\nfutur → **conditionnel**：« Le pont sera prêt. » → Il a promis que le pont **serait** prêt. « L'émission reprendra. » → Elle a annoncé que l'émission **reprendrait**. « Les prix augmenteront. » → Ils pensaient que les prix **augmenteraient**.\nimparfait、plus-que-parfait 和 conditionnel 不变。过去时里的一般疑问句也用 **si**：Il a demandé **si** elle était satisfaite.\n\n**时间词也要换**\n原话里的“今天”“明天”现在已经过去了，所以时间词要从说话那天的角度来换：\ndemain → **le lendemain**\nhier → **la veille**\naujourd'hui → **ce jour-là**\nla semaine prochaine → **la semaine suivante**\nle mois dernier → **le mois précédent**\n例如：« Je viendrai demain. » → Il a dit qu'il **viendrait le lendemain**. « J'ai perdu mon emploi le mois dernier. » → Elle a dit qu'elle avait perdu son emploi **le mois précédent**.\n这和中文把“明天”改成“第二天”、“昨天”改成“前一天”是一个道理。\n\n**中国学生的常见错误**\n中文动词没有时态变化：我们说“他说他会来”“她说她投了票”，动词本身不变，所以中国学生常说 « Il a dit qu'il viendra » 或 « Elle a dit qu'elle a voté »。英语倒是和法语一样：He said he **was** ready / he **would** come，可以借英语来记。还要注意：这里的 conditionnel 没有“如果”的意思，只表示“过去看将来”。所以 Il a dit qu'il viendrait 就是“他说他会来”。",
+      "table": [
+        [
+          "« Je suis en retard. »",
+          "Il a dit qu'il était en retard.",
+          "présent → imparfait"
+        ],
+        [
+          "« J'ai voté. »",
+          "Elle a dit qu'elle avait voté.",
+          "passé composé → plus-que-parfait"
+        ],
+        [
+          "« Je viendrai. »",
+          "Il a dit qu'il viendrait.",
+          "futur → conditionnel"
+        ],
+        [
+          "« Le pont sera prêt. »",
+          "Il a promis que le pont serait prêt.",
+          "futur → conditionnel"
+        ],
+        [
+          "« Êtes-vous satisfaite ? »",
+          "Il lui a demandé si elle était satisfaite.",
+          "一般疑问句 → si"
+        ],
+        [
+          "demain / hier / aujourd'hui",
+          "le lendemain / la veille / ce jour-là",
+          "时间词"
+        ],
+        [
+          "la semaine prochaine / le mois dernier",
+          "la semaine suivante / le mois précédent",
+          "时间词"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le maire a annoncé que la ville avait ouvert un nouveau centre.",
+          "fa": "市长宣布，市里开了一个新中心。"
+        },
+        {
+          "fr": "Les experts ont expliqué que la situation s'améliorerait bientôt.",
+          "fa": "专家们解释说，情况很快就会好转。"
+        },
+        {
+          "fr": "Le journaliste lui a demandé si elle était inquiète.",
+          "fa": "记者问她是否担心。"
+        },
+        {
+          "fr": "Elle a répondu qu'elle ne lisait plus les journaux.",
+          "fa": "她回答说她已经不看报纸了。"
+        },
+        {
+          "fr": "Le ministre a déclaré que les impôts n'augmenteraient pas.",
+          "fa": "部长宣布税收不会增加。"
+        },
+        {
+          "fr": "Elle m'a dit qu'elle reviendrait le lendemain.",
+          "fa": "她跟我说她第二天会回来。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il a dit qu'il viendra demain.",
+          "right": "Il a dit qu'il viendrait le lendemain.",
+          "why": "引述动词是过去时，futur 要变成 conditionnel，demain 要变成 le lendemain。"
+        },
+        {
+          "wrong": "Elle a dit qu'elle a voté.",
+          "right": "Elle a dit qu'elle avait voté.",
+          "why": "引述动词是过去时，passé composé 要变成 plus-que-parfait。"
+        },
+        {
+          "wrong": "Le journaliste a demandé qu'est-ce qu'elle pensait.",
+          "right": "Le journaliste a demandé ce qu'elle pensait.",
+          "why": "转述时 qu'est-ce que 变成 ce que，现在时和过去时都一样。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Hier, Paul m'a dit qu'il ___ malade, mais ce matin, il allait très bien.",
+          "answer": "était",
+          "options": [
+            "est",
+            "était",
+            "sera",
+            "soit"
+          ],
+          "fa": "昨天保罗跟我说他病了，可今天早上他好得很。",
+          "why": "引述动词是过去时（a dit），所以 « Je suis malade » 变成 imparfait：était。"
+        },
+        {
+          "type": "cloze",
+          "fr": "En 2010, le maire a promis que le nouveau pont ___ prêt deux ans plus tard.",
+          "answer": "serait",
+          "options": [
+            "sera",
+            "est",
+            "serait",
+            "soit"
+          ],
+          "fa": "2010 年，市长承诺新桥两年后建成。",
+          "why": "过去看将来：a promis que 后面的 futur（sera）变成 conditionnel（serait）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La semaine dernière, elle m'a expliqué qu'elle ___ son emploi le mois précédent.",
+          "answer": "avait perdu",
+          "options": [
+            "avait perdu",
+            "a perdu",
+            "perdra",
+            "perdrait"
+          ],
+          "fa": "上个星期她跟我解释说，她在前一个月丢了工作。",
+          "why": "« J'ai perdu mon emploi » 在过去时引述动词后变成 plus-que-parfait：avait perdu。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le journaliste a demandé à la ministre ___ elle était satisfaite du sondage.",
+          "answer": "si",
+          "options": [
+            "que",
+            "est-ce que",
+            "ce que",
+            "si"
+          ],
+          "fa": "记者问女部长是否对调查结果满意。",
+          "why": "转述一般疑问句永远用 si，现在时和过去时都一样。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'animatrice a annoncé que l'émission ___ après la pause, et elle a repris dix minutes plus tard.",
+          "answer": "reprendrait",
+          "options": [
+            "reprendra",
+            "reprendrait",
+            "reprend",
+            "a repris"
+          ],
+          "fa": "女主持人宣布节目休息后继续，十分钟后节目果然继续了。",
+          "why": "« L'émission reprendra »（futur）在 a annoncé que 后变成 conditionnel：reprendrait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a un an, les experts pensaient que les prix ___ ; finalement, ils ont baissé.",
+          "answer": "augmenteraient",
+          "options": [
+            "augmenteront",
+            "augmentent",
+            "augmenteraient",
+            "ont augmenté"
+          ],
+          "fa": "一年前专家们以为物价会上涨，结果却下降了。",
+          "why": "过去做出的预测用 conditionnel 表达（过去将来时）。"
+        },
+        {
+          "type": "choice",
+          "q": "两个星期前他说：Je viendrai demain. 哪一个是正确的间接引语？",
+          "options": [
+            "Il a dit qu'il viendra demain.",
+            "Il a dit qu'il viendrait le lendemain.",
+            "Il a dit qu'il venait hier."
+          ],
+          "answer": 1,
+          "why": "futur → conditionnel（viendrait），demain → le lendemain，因为那个“明天”已经过去了。"
+        },
+        {
+          "type": "choice",
+          "q": "Elle a dit : J'ai déjà voté. 哪一个是正确的间接引语？",
+          "options": [
+            "Elle a dit qu'elle votait déjà.",
+            "Elle a dit qu'elle voterait déjà.",
+            "Elle a dit qu'elle avait déjà voté."
+          ],
+          "answer": 2,
+          "why": "passé composé（j'ai voté）在 a dit que 后变成 plus-que-parfait（avait voté）。"
+        },
+        {
+          "type": "order",
+          "fr": "Il a dit qu'il était en retard.",
+          "fa": "他说他迟到了。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle a répondu qu'elle ne savait pas.",
+          "fa": "她回答说她不知道。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Midi-Info : comment s'informe-t-on aujourd'hui ?",
+      "fa": "《Midi-Info》午间资讯：今天我们怎样获取新闻？"
+    },
+    "context": "一段电台采访，和 TEF 听力的材料很像。主持人和媒体研究员 Julie Roy 讨论一项调查的结果。注意听数字和嘉宾的观点。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Bonjour et bienvenue à Midi-Info. Aujourd'hui, on parle de nos habitudes d'information. Selon un sondage réalisé pour notre émission, soixante pour cent des Québécois s'informent d'abord sur leur téléphone. J'en discute avec la chercheuse Julie Roy. Madame Roy, ce résultat vous a-t-il surprise ?",
+        "fa": "大家好，欢迎收听《Midi-Info》。今天我们谈谈大家获取新闻的习惯。根据为本节目进行的一项调查，百分之六十的魁北克人首先用手机看新闻。我和研究员 Julie Roy 一起来讨论。Roy 女士，这个结果让您意外吗？"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Pas vraiment. Il y a cinq ans, la moitié des gens nous disaient déjà qu'ils regardaient moins la télévision. La tendance continue, tout simplement.",
+        "fa": "不太意外。五年前，就已经有一半的人告诉我们他们看电视少了。这个趋势只是在继续而已。"
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Et la radio, dans tout ça ?",
+        "fa": "那广播呢？"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Bonne nouvelle pour vous : elle résiste bien. Un tiers des personnes interrogées ont déclaré qu'elles écoutaient la radio tous les jours, surtout en auto.",
+        "fa": "对你们来说是个好消息：广播坚持得很好。三分之一的受访者说他们每天听广播，尤其是在车上。"
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "On entend souvent que les jeunes ne s'informent plus. Est-ce vrai ?",
+        "fa": "我们常听人说年轻人不再关注新闻了。是真的吗？"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Non, c'est faux. Ils s'informent autrement : sur les réseaux sociaux et en écoutant des balados. Par contre, beaucoup nous ont dit qu'ils ne vérifiaient pas toujours la source.",
+        "fa": "不，这不对。他们获取新闻的方式不一样：在社交媒体上，或者听播客。不过，很多人告诉我们，他们并不总是核实来源。"
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Justement, les fausses nouvelles vous inquiètent-elles ?",
+        "fa": "说到这个，假新闻让您担心吗？"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Oui, un peu. Mais sept personnes sur dix ont répondu qu'elles faisaient davantage confiance aux médias traditionnels qu'aux réseaux sociaux. C'est plutôt rassurant.",
+        "fa": "是的，有一点。不过十个人里有七个回答说，他们更信任传统媒体，而不是社交媒体。这还是让人比较放心的。"
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Un conseil pour nos auditeurs ?",
+        "fa": "给我们的听众一个建议吧？"
+      },
+      {
+        "s": "B",
+        "name": "Julie Roy",
+        "fr": "Avant de partager une nouvelle, demandez-vous toujours qui l'a écrite et pourquoi.",
+        "fa": "在分享一条消息之前，一定要先问问自己：是谁写的，为什么写。"
+      },
+      {
+        "s": "A",
+        "name": "L'animateur",
+        "fr": "Merci, Julie Roy. Tout de suite, le bulletin de nouvelles.",
+        "fa": "谢谢您，Julie Roy。接下来是新闻简报。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quel est le sujet principal de cette émission ?",
+        "options": [
+          "La façon dont les Québécois s'informent.",
+          "Les résultats d'une élection.",
+          "La vente de téléphones au Québec.",
+          "La fermeture d'une chaîne de télévision."
+        ],
+        "answer": 0,
+        "why": "主持人一开始就说：« on parle de nos habitudes d'information »，整段对话都在谈手机、电视、广播和社交媒体这些新闻来源。"
+      },
+      {
+        "q": "Selon le sondage, quelle proportion des Québécois s'informe d'abord sur son téléphone ?",
+        "options": [
+          "La moitié",
+          "Un tiers",
+          "Soixante pour cent",
+          "Sept sur dix"
+        ],
+        "answer": 2,
+        "why": "« soixante pour cent des Québécois s'informent d'abord sur leur téléphone »。la moitié 说的是五年前的电视，un tiers 说的是广播，sept sur dix 说的是对传统媒体的信任。"
+      },
+      {
+        "q": "Pourquoi madame Roy dit-elle à l'animateur « Bonne nouvelle pour vous » ?",
+        "options": [
+          "Parce qu'il vient de gagner un prix.",
+          "Parce qu'il travaille à la radio et que la radio garde son public.",
+          "Parce que son émission passera bientôt à la télévision.",
+          "Parce que les jeunes adorent son émission."
+        ],
+        "answer": 1,
+        "why": "她接着说 « elle résiste bien »（广播坚持得很好）；主持人本人就在电台工作，所以这对他来说是好消息。"
+      },
+      {
+        "q": "Quelle est l'opinion de madame Roy sur les jeunes ?",
+        "options": [
+          "Ils ne s'intéressent plus à l'actualité.",
+          "Ils vérifient toujours leurs sources.",
+          "Ils préfèrent la télévision.",
+          "Ils s'informent, mais d'une manière différente."
+        ],
+        "answer": 3,
+        "why": "她说：« Non, c'est faux. Ils s'informent autrement »；不过她补充说，他们并不总是核实来源。"
+      },
+      {
+        "q": "Que conseille madame Roy aux auditeurs ?",
+        "options": [
+          "De quitter les réseaux sociaux.",
+          "D'écouter seulement la radio.",
+          "De se demander d'où vient une nouvelle avant de la partager.",
+          "De lire un quotidien chaque matin."
+        ],
+        "answer": 2,
+        "why": "她的建议是：« Avant de partager une nouvelle, demandez-vous toujours qui l'a écrite et pourquoi »，也就是先看看消息是从哪里来的。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Des élèves apprennent à reconnaître les fausses nouvelles",
+      "fa": "学生们学习识别假新闻"
+    },
+    "kind": "article",
+    "fr": "À Trois-Rivières, des élèves apprennent à reconnaître les fausses nouvelles\n\nDepuis septembre, les élèves d'une école secondaire de Trois-Rivières suivent un atelier d'éducation aux médias. Une fois par semaine, une journaliste du quotidien local vient en classe.\n\n« Les jeunes passent en moyenne trois heures par jour sur les réseaux sociaux », a rappelé la directrice. Elle a expliqué que l'école avait décidé d'agir après un incident : l'an dernier, une fausse nouvelle au sujet d'un enseignant avait circulé pendant plusieurs jours.\n\nPendant l'atelier, les élèves comparent des titres, cherchent la source d'une image et vérifient des chiffres. Samuel, quinze ans, a raconté qu'il partageait autrefois des articles sans les lire. Il a ajouté qu'il ne recommencerait plus.\n\nSelon un sondage mené dans l'école, 80 % des participants disent aujourd'hui qu'ils vérifient une information avant de la partager ; ils étaient seulement 35 % avant l'atelier.\n\nUne expérience simple et peu coûteuse, que d'autres écoles devraient imiter.",
+    "fa": "在三河市，学生们学习识别假新闻\n\n从九月开始，三河市一所中学的学生参加了一个媒体素养工作坊。每周一次，当地日报的一位女记者会来到课堂。\n\n“年轻人平均每天在社交媒体上花三个小时。”校长提醒道。她解释说，学校是在一次事件之后决定采取行动的：去年，一条关于一位老师的假新闻流传了好几天。\n\n在工作坊里，学生们比较新闻标题、寻找一张图片的来源、核实数字。十五岁的 Samuel 讲述说，他以前会不看内容就转发文章。他还说，他再也不会这样做了。\n\n根据校内的一项调查，现在 80% 的参与者说他们在分享一条消息前会先核实；而在工作坊之前，这个比例只有 35%。\n\n这是一项简单又花费不多的尝试，其他学校也应该效仿。",
+    "questions": [
+      {
+        "q": "Pourquoi l'école a-t-elle créé cet atelier ?",
+        "options": [
+          "Parce que le quotidien local cherchait de nouveaux lecteurs.",
+          "Parce que les élèves l'avaient demandé.",
+          "À cause d'une fausse nouvelle qui avait visé un enseignant.",
+          "Parce que les élèves n'utilisaient pas assez Internet."
+        ],
+        "answer": 2,
+        "why": "校长解释说学校 « avait décidé d'agir après un incident »：一条 « au sujet d'un enseignant » 的假新闻流传了好几天。"
+      },
+      {
+        "q": "Qui vient à l'école chaque semaine pour l'atelier ?",
+        "options": [
+          "Une journaliste du quotidien local.",
+          "La directrice d'une autre école.",
+          "Un enseignant d'informatique.",
+          "Un chercheur de l'université."
+        ],
+        "answer": 0,
+        "why": "第一段写道：« Une fois par semaine, une journaliste du quotidien local vient en classe »。"
+      },
+      {
+        "q": "Que faisait Samuel avant l'atelier ?",
+        "options": [
+          "Il écrivait de fausses nouvelles.",
+          "Il partageait des articles sans les lire.",
+          "Il n'allait jamais sur les réseaux sociaux.",
+          "Il vérifiait toujours ses sources."
+        ],
+        "answer": 1,
+        "why": "他讲述说 « qu'il partageait autrefois des articles sans les lire »。"
+      },
+      {
+        "q": "Que montrent les chiffres du sondage ?",
+        "options": [
+          "Que les élèves passent moins de temps en ligne.",
+          "Que la majorité des élèves ne vérifie toujours rien.",
+          "Que 35 % des élèves ont quitté l'atelier.",
+          "Que l'atelier a changé les habitudes de beaucoup d'élèves."
+        ],
+        "answer": 3,
+        "why": "分享前会核实消息的学生从工作坊前的 35% 增加到 80%，说明工作坊起了作用。"
+      },
+      {
+        "q": "Quelle est l'opinion de l'auteur de l'article sur cet atelier ?",
+        "options": [
+          "Il y est favorable et pense que d'autres écoles devraient faire la même chose.",
+          "Il trouve qu'il coûte trop cher.",
+          "Il doute des résultats du sondage.",
+          "Il ne donne pas son opinion."
+        ],
+        "answer": 0,
+        "why": "最后一句是作者的观点：« Une expérience simple et peu coûteuse, que d'autres écoles devraient imiter »。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "街头快速法语：chais pas、y'a、i'm'dit（只需听懂）",
+    "explain": "在街头采访和随意的聊天里，人们会“吞掉”很多音。你自己不必这样说，但一定要**听得懂**：\n• **ne** 省略：je sais pas、c'est pas vrai。\n• je + s 听起来像 [ʃ]：je sais pas → **chais pas**；je suis → **chuis**。\n• il y a → **y'a**；il n'y a pas → **y'a pas**。\n• il 在辅音前 → **i'**：il me dit → **i'm'dit**；ils sont → **i'sont**。\n• 弱读的 e 脱落：je peux → **j'peux**。\n这有点像中文口语里“不知道”说成“不造”、“这样”说成“酱”。写作和口语考试里一定要用完整形式。",
+    "examples": [
+      {
+        "fr": "Chais pas.",
+        "fa": "= Je ne sais pas.（我不知道）"
+      },
+      {
+        "fr": "Y'a pas de problème.",
+        "fa": "= Il n'y a pas de problème.（没问题）"
+      },
+      {
+        "fr": "I'm'dit qu'il vient.",
+        "fa": "= Il me dit qu'il vient.（他跟我说他会来）"
+      },
+      {
+        "fr": "J'peux pas vous dire.",
+        "fa": "= Je ne peux pas vous dire.（我没法告诉您）"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "仿照 TEF 写作 A 部分：给你一条新闻的开头，你要接着写下去。开头是：« Hier soir, une centaine de citoyens ont participé à une rencontre publique sur l'avenir de la bibliothèque du quartier. » 用 80 到 100 个词续写这条新闻：用过去时的间接引语转述女市长和两位居民的话（a expliqué que…、a demandé où…、a déclaré que…），并给出一个数字或百分比。",
+    "minWords": 80,
+    "model": "La mairesse a d'abord expliqué que le bâtiment était trop vieux et que les réparations coûteraient très cher. Elle a annoncé que la bibliothèque fermerait pendant un an pour des travaux.\n\nPlusieurs résidents ont mal réagi. Une mère de famille a demandé où ses enfants iraient faire leurs devoirs. Un retraité a déclaré qu'il avait déjà signé une pétition avec trois cents voisins.\n\nSelon un sondage du comité de citoyens, 70 % des habitants veulent une solution temporaire. À la fin de la soirée, la mairesse a promis qu'un local serait ouvert dès septembre dans l'ancienne école du quartier.",
+    "checklist": [
+      "我从新闻开头结束的地方接着写，没有重复开头",
+      "我至少用了三个间接引语，引述动词各不相同（expliquer、annoncer、demander、déclarer）",
+      "引述动词是过去时的地方，我把后面的时态往后退了（imparfait、plus-que-parfait、conditionnel）",
+      "我写了一个数字或百分比",
+      "新闻有一个清楚的结尾"
+    ]
+  },
+  "speaking": {
+    "prompt": "跟一个朋友讲讲你今天早上在广播里听到了什么：采访的是谁，主持人问了什么，嘉宾怎么回答，给了什么建议。用过去时的间接引语，最后说说你自己的看法。",
+    "model": "Tu as écouté les nouvelles ce matin ? Moi, j'ai entendu une entrevue intéressante à la radio. L'invitée était une chercheuse. Elle a dit que soixante pour cent des gens s'informaient d'abord sur leur téléphone. L'animateur lui a demandé si les jeunes s'intéressaient encore à l'actualité. Elle a répondu qu'ils s'informaient autrement, surtout sur les réseaux sociaux. Elle a aussi expliqué qu'il fallait toujours vérifier la source d'une nouvelle. À la fin, elle a dit aux auditeurs de ne pas partager une information trop vite. Moi, je trouve qu'elle a raison.",
+    "hints": [
+      "J'ai entendu à la radio que ...",
+      "L'animateur a demandé si ...",
+      "L'invitée a répondu que ...",
+      "Elle a dit aux auditeurs de ...",
+      "Moi, je trouve que ..."
+    ]
+  },
+  "tefTip": "TEF Canada 听力里每段录音只播放一次。所以播放前先读题目和四个选项，听的时候特别注意数字（pour cent、la moitié、un tiers、sept sur dix）和引述动词（a déclaré que、a demandé si）；正确选项通常是用别的词把原话再说一遍。街头采访题只要听出说话人是赞成、反对，还是有条件地赞成就够了。"
+}

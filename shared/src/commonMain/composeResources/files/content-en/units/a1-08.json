@@ -1,0 +1,251 @@
+{
+"id": "a1-08", "level": "A1", "order": 8, "emoji": "☕",
+"title": {"fr": "Au café", "fa": "At the café and restaurant", "en": "At the café"},
+"goals": [
+  "Order food and drinks in a café or restaurant",
+  "Ask the price and ask for the bill",
+  "Understand and say the numbers 70 to 1000"
+],
+"vocab": [
+  {"fr": "le café", "fa": "coffee; café", "en": "coffee; café", "pos": "n", "g": "m",
+   "ex": {"fr": "Je prends un café au lait.", "fa": "I'll have a coffee with milk."},
+   "note": "Both the drink and the place, as in English. Stress the last syllable: ca-FÉ."},
+  {"fr": "le thé", "fa": "tea", "en": "tea", "pos": "n", "g": "m",
+   "ex": {"fr": "Je voudrais un thé, s'il vous plaît.", "fa": "I'd like a tea, please."},
+   "note": "The h is silent: \"tay\", with no English y-glide at the end."},
+  {"fr": "l'eau", "fa": "water", "en": "water", "pos": "n", "g": "f",
+   "ex": {"fr": "Je voudrais de l'eau, s'il vous plaît.", "fa": "I'd like some water, please."},
+   "note": "Feminine. The three letters eau make one sound: a short \"o\"."},
+  {"fr": "le lait", "fa": "milk", "en": "milk", "pos": "n", "g": "m",
+   "ex": {"fr": "Je prends du lait dans mon café.", "fa": "I take milk in my coffee."},
+   "note": "The t is silent: \"leh\"."},
+  {"fr": "le jus", "fa": "juice", "en": "juice", "pos": "n", "g": "m",
+   "ex": {"fr": "Un jus d'orange pour moi, s'il vous plaît.", "fa": "An orange juice for me, please."},
+   "note": "The s is silent and u is the French u (lips rounded, tongue forward), not English \"oo\": \"zhü\"."},
+  {"fr": "le sucre", "fa": "sugar", "en": "sugar", "pos": "n", "g": "m",
+   "ex": {"fr": "Je ne prends pas de sucre.", "fa": "I don't take sugar."}},
+  {"fr": "le pain", "fa": "bread", "en": "bread", "pos": "n", "g": "m",
+   "ex": {"fr": "Elle mange du pain le matin.", "fa": "She eats bread in the morning."},
+   "note": "ain is a nasal vowel; the n is silent. Nothing to do with English \"pain\"!"},
+  {"fr": "le fromage", "fa": "cheese", "en": "cheese", "pos": "n", "g": "m",
+   "ex": {"fr": "J'aime le fromage, mais pas le lait.", "fa": "I like cheese, but not milk."},
+   "note": "Nouns ending in -age are usually masculine."},
+  {"fr": "le poulet", "fa": "chicken", "en": "chicken", "pos": "n", "g": "m",
+   "ex": {"fr": "Je voudrais du poulet avec de la salade.", "fa": "I'd like chicken with salad."},
+   "note": "The t is silent: \"poo-leh\"."},
+  {"fr": "la soupe", "fa": "soup", "en": "soup", "pos": "n", "g": "f",
+   "ex": {"fr": "Le soir, il mange de la soupe.", "fa": "In the evening he has soup."},
+   "note": "Same word as English, but feminine."},
+  {"fr": "la salade", "fa": "salad; lettuce", "en": "salad", "pos": "n", "g": "f",
+   "ex": {"fr": "Je prends une salade et un sandwich.", "fa": "I'll have a salad and a sandwich."},
+   "note": "The d is pronounced because an e follows it. Stress the last syllable: sa-LADE."},
+  {"fr": "le plat", "fa": "dish; main course", "en": "dish; main course", "pos": "n", "g": "m",
+   "ex": {"fr": "Le plat du jour est très bon.", "fa": "The dish of the day is very good."},
+   "note": "The t is silent. le plat du jour = today's special."},
+  {"fr": "le dessert", "fa": "dessert", "en": "dessert", "pos": "n", "g": "m",
+   "ex": {"fr": "Vous prenez un dessert, madame ?", "fa": "Will you have dessert, madam?"},
+   "note": "Same trap as English: dessert (ss = s sound) vs le désert (desert, z sound)."},
+  {"fr": "la boisson", "fa": "drink; beverage", "en": "drink", "pos": "n", "g": "f",
+   "ex": {"fr": "Et comme boisson, madame ?", "fa": "And to drink, madam?"},
+   "note": "From the verb boire. Careful: boisson (ss, drink) ≠ poison (s = z sound, poison)."},
+  {"fr": "boire", "fa": "to drink", "en": "to drink", "pos": "v",
+   "ex": {"fr": "Je bois du thé, pas de café.", "fa": "I drink tea, not coffee."},
+   "note": "Irregular: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent."},
+  {"fr": "manger", "fa": "to eat", "en": "to eat", "pos": "v",
+   "ex": {"fr": "Nous mangeons au restaurant le samedi.", "fa": "We eat at a restaurant on Saturdays."},
+   "note": "With nous an e is added to keep the g soft: nous mangeons."},
+  {"fr": "le serveur", "fa": "waiter; server", "en": "waiter", "pos": "n", "g": "m",
+   "ex": {"fr": "Le serveur parle français et anglais.", "fa": "The waiter speaks French and English."},
+   "note": "Feminine: la serveuse."},
+  {"fr": "l'addition", "fa": "bill; check", "en": "bill; check", "pos": "n", "g": "f",
+   "ex": {"fr": "L'addition, s'il vous plaît !", "fa": "The bill, please!"},
+   "note": "In Quebec you often hear la facture. Nouns in -tion are feminine and end in \"-syon\" (nasal), not English \"-shun\"."},
+  {"fr": "le menu", "fa": "menu; set menu", "en": "menu", "pos": "n", "g": "m",
+   "ex": {"fr": "Vous avez un menu en anglais ?", "fa": "Do you have a menu in English?"},
+   "note": "French u, not \"oo\": \"meh-nü\". In France, le menu is often a fixed-price set meal; the full list is la carte."},
+  {"fr": "soixante-dix", "fa": "seventy", "en": "seventy", "pos": "num",
+   "ex": {"fr": "Mon père a soixante-dix ans.", "fa": "My father is seventy."},
+   "note": "Literally \"sixty-ten\". 71 = soixante et onze, 72 = soixante-douze. (In Belgium and Switzerland: septante.)"},
+  {"fr": "quatre-vingts", "fa": "eighty", "en": "eighty", "pos": "num",
+   "ex": {"fr": "Ça fait quatre-vingts dollars.", "fa": "That's eighty dollars."},
+   "note": "Literally \"four twenties\". Only 80 itself takes an s; 81 = quatre-vingt-un (no s, no et)."},
+  {"fr": "quatre-vingt-dix", "fa": "ninety", "en": "ninety", "pos": "num",
+   "ex": {"fr": "Ma grand-mère a quatre-vingt-dix ans.", "fa": "My grandmother is ninety."},
+   "note": "Literally \"four-twenty-ten\". 91 = quatre-vingt-onze, 99 = quatre-vingt-dix-neuf."},
+  {"fr": "cent", "fa": "hundred; one hundred", "en": "hundred", "pos": "num",
+   "ex": {"fr": "Ça fait cent dix dollars, madame.", "fa": "That's a hundred and ten dollars, madam."},
+   "note": "The t is silent and en is nasal. deux cents (200) takes an s, but deux cent dix (210) does not. Not to be confused with English \"cent\": that's un cent or une cenne in Quebec."},
+  {"fr": "mille", "fa": "thousand; one thousand", "en": "thousand", "pos": "num",
+   "ex": {"fr": "Il y a mille étudiants à l'université.", "fa": "There are a thousand students at the university."},
+   "note": "Never takes an s: deux mille. Say \"meel\" (ll = l here)."}
+],
+"phrases": [
+  {"fr": "Je voudrais un café, s'il vous plaît.", "fa": "I would like a coffee, please.", "en": "I would like a coffee, please."},
+  {"fr": "Qu'est-ce que vous prenez ?", "fa": "What will you have?", "en": "What will you have?"},
+  {"fr": "Je prends le plat du jour.", "fa": "I'll have the dish of the day.", "en": "I'll have the dish of the day."},
+  {"fr": "Vous avez du thé ?", "fa": "Do you have tea?", "en": "Do you have tea?"},
+  {"fr": "Je ne bois pas de café.", "fa": "I don't drink coffee.", "en": "I don't drink coffee."},
+  {"fr": "L'addition, s'il vous plaît.", "fa": "The bill, please.", "en": "The bill, please."},
+  {"fr": "Ça fait combien ?", "fa": "How much is it?", "en": "How much is it?"},
+  {"fr": "Ça fait quinze dollars.", "fa": "That's fifteen dollars.", "en": "That's fifteen dollars."},
+  {"fr": "J'ai faim et j'ai soif.", "fa": "I'm hungry and thirsty.", "en": "I'm hungry and thirsty."},
+  {"fr": "Un verre d'eau, s'il vous plaît.", "fa": "A glass of water, please.", "en": "A glass of water, please."},
+  {"fr": "C'est très bon, merci.", "fa": "It's very good, thank you.", "en": "It's very good, thank you."},
+  {"fr": "Une table pour deux, s'il vous plaît.", "fa": "A table for two, please.", "en": "A table for two, please."}
+],
+"grammar": [
+  {
+    "title": {"fr": "Les articles partitifs", "fa": "du, de la, de l' and pas de: \"some\""},
+    "explain": "**\"Some\": du, de la, de l'**\nIn English you can say \"I eat bread\" or \"I want tea\" with nothing before the noun. In French that is impossible. When you talk about an unspecified amount of something you don't count, like bread, water, coffee or cheese, you need a **partitive article**: **du**, **de la** or **de l'**. It means \"some\", and English often leaves it out: Je bois du café = I drink coffee / I'm drinking some coffee.\n\n**How to build it, step by step**\n1. Recall the noun with its article: le pain, la soupe, l'eau.\n2. Pick the right form: masculine → **du** (du pain, du sucre), feminine → **de la** (de la soupe), before a vowel → **de l'** (de l'eau). For countable things in the plural, use **des**: des légumes.\n3. Put it after verbs like manger, boire, prendre or je voudrais: Elle prend de la soupe.\nBoire is irregular: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.\n\n**Negative: pas de**\nIn a negative sentence, du, de la, de l' and des all become **de**, and **d'** before a vowel, like English \"not any\": Je bois du café → Je ne bois pas de café. Nous avons de l'eau → Nous n'avons pas d'eau. The negative of il y a works the same way: Il y a du sucre → Il n'y a pas de sucre. So never put du or de la after pas. Un and une also become de: Je ne prends pas de dessert.\n\n**aimer or boire? And the classic mistake**\nAfter aimer, adorer and détester you always use le, la or les, because you are talking about the thing in general: J'aime le café (I like coffee). But when you eat, drink or want some of it, use du: Je bois du café. The most common English-speaker mistake is to copy English and drop the article: Je mange pain. The next is keeping du after a negative: Je ne bois pas du café is wrong. And don't forget: before a vowel it is never de la but de l': de l'eau.",
+    "table": [
+      ["du", "du pain, du fromage, du sucre", "masculine"],
+      ["de la", "de la soupe, de la salade", "feminine"],
+      ["de l'", "de l'eau", "before a vowel"],
+      ["des", "des légumes", "countable plural"],
+      ["pas de / pas d'", "pas de café, pas d'eau", "negative"],
+      ["aimer + le / la / les", "J'aime le café.", "the thing in general"],
+      ["boire", "je bois, tu bois, il boit", "nous buvons, vous buvez, ils boivent"]
+    ],
+    "examples": [
+      {"fr": "Je mange du pain le matin.", "fa": "I eat bread in the morning."},
+      {"fr": "Je voudrais du pain et du fromage.", "fa": "I'd like some bread and cheese."},
+      {"fr": "Elle boit de l'eau.", "fa": "She's drinking water."},
+      {"fr": "Tu prends de la salade ?", "fa": "Are you having some salad?"},
+      {"fr": "Nous ne prenons pas de dessert.", "fa": "We're not having dessert."},
+      {"fr": "Il n'y a pas de sucre et pas d'eau.", "fa": "There's no sugar and no water."},
+      {"fr": "J'aime le thé. Je bois du thé le matin.", "fa": "I like tea. I drink tea in the morning."}
+    ],
+    "mistakes": [
+      {"wrong": "Je mange pain.", "right": "Je mange du pain.", "why": "For an unspecified amount of something uncountable you need du, de la or de l', even where English uses nothing."},
+      {"wrong": "Je ne bois pas du café.", "right": "Je ne bois pas de café.", "why": "In a negative sentence du, de la and de l' become de."},
+      {"wrong": "J'aime du fromage.", "right": "J'aime le fromage.", "why": "After aimer you mean the thing in general, so use le, la or les."},
+      {"wrong": "Je bois de la eau.", "right": "Je bois de l'eau.", "why": "Before a vowel you use de l'."}
+    ],
+    "drills": [
+      {"type": "cloze", "fr": "Je mange ___ pain le matin.", "answer": "du", "options": ["du", "de la", "de l'", "des"], "fa": "I eat bread in the morning.", "why": "Pain is masculine and the amount is unspecified, so du pain."},
+      {"type": "cloze", "fr": "Elle prend ___ soupe.", "answer": "de la", "options": ["du", "de la", "de l'", "des"], "fa": "She's having soup.", "why": "Soupe is feminine, so de la soupe."},
+      {"type": "choice", "q": "Which sentence is correct?", "options": ["Je bois du eau.", "Je bois de la eau.", "Je bois de l'eau."], "answer": 2, "why": "Eau starts with a vowel, so de l'."},
+      {"type": "cloze", "fr": "Je ne bois pas ___ café.", "answer": "de", "options": ["de", "du", "de la", "des"], "fa": "I don't drink coffee.", "why": "In a negative sentence du becomes de: pas de café."},
+      {"type": "cloze", "fr": "Il n'y a pas ___ sucre dans mon café.", "answer": "de", "options": ["de", "du", "de la", "de l'"], "fa": "There's no sugar in my coffee.", "why": "In the negative of il y a, only de follows pas: pas de sucre."},
+      {"type": "choice", "q": "Which sentence is correct?", "options": ["J'aime du fromage.", "J'aime le fromage.", "J'aime de fromage."], "answer": 1, "why": "After aimer you use the definite article: le fromage."},
+      {"type": "choice", "q": "Which sentence is correct?", "options": ["Nous n'avons pas d'eau.", "Nous n'avons pas de l'eau.", "Nous n'avons pas du eau."], "answer": 0, "why": "In the negative de l' becomes de, and d' before a vowel: pas d'eau."},
+      {"type": "cloze", "fr": "Tu prends ___ sucre dans ton thé ?", "answer": "du", "options": ["du", "de la", "des", "de l'"], "fa": "Do you take sugar in your tea?", "why": "Sucre is masculine and starts with a consonant: du sucre."},
+      {"type": "order", "fr": "Je ne mange pas de fromage.", "fa": "I don't eat cheese."},
+      {"type": "order", "fr": "Mon fils ne boit pas de lait.", "fa": "My son doesn't drink milk."}
+    ]
+  },
+  {
+    "title": {"fr": "Je voudrais ; les nombres de 70 à 1000", "fa": "Ordering politely with je voudrais; numbers 70 to 1000"},
+    "explain": "**Ordering politely with je voudrais**\nTo order in a café, restaurant or shop, **je voudrais** (I would like) is the polite way. Je veux (I want) sounds blunt here, like saying \"Give me a coffee\" in English. For now learn je voudrais as a set phrase: Je voudrais + noun (Je voudrais un café, Je voudrais du pain) or Je voudrais + infinitive (Je voudrais payer). Always add s'il vous plaît. In a café, je prends (I'll have) is also very common. Ask the price with **Ça fait combien ?** and you'll hear: Ça fait dix dollars.\n\n**The numbers 70 to 99**\nThese are built like little sums. 70 is \"sixty-ten\": soixante-dix. So 71 to 79 are soixante plus 11 to 19: soixante et onze, soixante-douze, soixante-seize (60 + 16 = 76), soixante-dix-neuf. 80 is \"four twenties\": quatre-vingts. 81 to 89: quatre-vingt-un, quatre-vingt-cinq. 90 is \"four-twenty-ten\": quatre-vingt-dix. 91 to 99: quatre-vingt-onze, quatre-vingt-douze, quatre-vingt-quinze. When you hear soixante or quatre-vingt, don't jump to an answer: wait until the number is finished!\n\n**Spelling rules: et and s**\n**et** only appears in 71 (soixante et onze), as in 21 to 61; 81 and 91 have no et and use hyphens: quatre-vingt-un, quatre-vingt-onze. Quatre-vingts takes an s only when it stands alone; if another number follows, the s goes: quatre-vingt-deux. 100 is just **cent**, never \"un cent\" (English says \"one hundred\", French doesn't). Cent takes an s in 200, 300, etc.: deux cents, trois cents, sept cents; but not when another number follows: deux cent cinquante. **mille** (1000) never takes an s: deux mille.\n\n**The classic English-speaker mistakes**\nEnglish speakers translate \"one hundred\" as un cent and \"eighty-one\" as quatre-vingts et un: both are wrong. When listening, soixante-seize (76) is easily heard as soixante-six (66), so listen to the very end. Also, French says prices as \"23 dollars 75\", not \"23 dollars and 75 cents\". Finally, don't order with je veux or a bare noun: in the TEF, in any formal exchange, say Je voudrais ..., s'il vous plaît.",
+    "table": [
+      ["Je voudrais + noun", "Je voudrais un café.", "I'd like a coffee."],
+      ["Je voudrais + infinitive", "Je voudrais payer.", "I'd like to pay."],
+      ["Ça fait combien ?", "Ça fait dix dollars.", "How much is it? Ten dollars."],
+      ["70", "soixante-dix", "60 + 10"],
+      ["71", "soixante et onze", "60 + 11"],
+      ["76", "soixante-seize", "60 + 16"],
+      ["77", "soixante-dix-sept", "60 + 17"],
+      ["80", "quatre-vingts", "4 × 20"],
+      ["81", "quatre-vingt-un", "80 + 1"],
+      ["85", "quatre-vingt-cinq", "80 + 5"],
+      ["90", "quatre-vingt-dix", "80 + 10"],
+      ["92", "quatre-vingt-douze", "80 + 12"],
+      ["99", "quatre-vingt-dix-neuf", "80 + 19"],
+      ["100", "cent", "one hundred"],
+      ["200", "deux cents", "two hundred"],
+      ["250", "deux cent cinquante", "two hundred and fifty"],
+      ["1000", "mille", "one thousand"]
+    ],
+    "examples": [
+      {"fr": "Je voudrais un thé et du pain, s'il vous plaît.", "fa": "I'd like a tea and some bread, please."},
+      {"fr": "Je voudrais un verre d'eau, s'il vous plaît.", "fa": "I'd like a glass of water, please."},
+      {"fr": "Je voudrais payer, s'il vous plaît.", "fa": "I'd like to pay, please."},
+      {"fr": "L'addition, s'il vous plaît. Ça fait combien ?", "fa": "The bill, please. How much is it?"},
+      {"fr": "Ça fait soixante-quinze dollars.", "fa": "That's seventy-five dollars."},
+      {"fr": "Ma grand-mère a quatre-vingt-douze ans.", "fa": "My grandmother is ninety-two."},
+      {"fr": "Ça fait deux cent cinquante dollars.", "fa": "That's two hundred and fifty dollars."}
+    ],
+    "mistakes": [
+      {"wrong": "Je veux un café.", "right": "Je voudrais un café, s'il vous plaît.", "why": "Je veux sounds blunt in a café or shop; order with je voudrais."},
+      {"wrong": "quatre-vingts et un", "right": "quatre-vingt-un", "why": "81 has no et and no s; et is only used from 21 to 71."},
+      {"wrong": "Ça fait un cent dollars.", "right": "Ça fait cent dollars.", "why": "\"One hundred\" is just cent in French, without un."},
+      {"wrong": "Ça fait deux cent dollars.", "right": "Ça fait deux cents dollars.", "why": "Cent takes an s in 200, 300 and so on, unless another number follows."}
+    ],
+    "drills": [
+      {"type": "choice", "q": "What number is quatre-vingt-douze?", "options": ["72", "82", "92"], "answer": 2, "why": "Quatre-vingts is 80 and douze is 12: 80 + 12 = 92."},
+      {"type": "choice", "q": "What number is soixante-seize?", "options": ["66", "76", "96"], "answer": 1, "why": "Soixante is 60 and seize is 16: 60 + 16 = 76."},
+      {"type": "choice", "q": "How do you say 81 in French?", "options": ["quatre-vingt-un", "quatre-vingts et un", "quatre-vingt-onze"], "answer": 0, "why": "81 has neither et nor s: quatre-vingt-un. Quatre-vingt-onze is 91."},
+      {"type": "cloze", "fr": "Quatre-vingts plus dix, ça fait ___.", "answer": "quatre-vingt-dix", "options": ["quatre-vingt-dix", "soixante-dix", "quatre-vingt-dix-neuf"], "fa": "Eighty plus ten makes ninety.", "why": "90 is \"four-twenty-ten\": 80 + 10 = quatre-vingt-dix."},
+      {"type": "cloze", "fr": "Je ___ un café et un verre d'eau, s'il vous plaît.", "answer": "voudrais", "options": ["voudrais", "vais", "ai", "es"], "fa": "I'd like a coffee and a glass of water, please.", "why": "To order politely we use je voudrais + noun."},
+      {"type": "choice", "q": "Which is the most polite in a café?", "options": ["Je veux un café.", "Je voudrais un café, s'il vous plaît.", "Un café !"], "answer": 1, "why": "Je voudrais with s'il vous plaît is the most polite way to order."},
+      {"type": "choice", "q": "\"That's eighty-five dollars\" in French?", "options": ["Ça fait quatre-vingt-cinq dollars.", "Ça fait soixante-quinze dollars.", "Ça fait quatre-vingt-quinze dollars."], "answer": 0, "why": "85 = quatre-vingt-cinq (80 + 5); soixante-quinze is 75 and quatre-vingt-quinze is 95."},
+      {"type": "cloze", "fr": "Trois cents plus sept cents, ça fait ___.", "answer": "mille", "options": ["mille", "cent", "quatre-vingts"], "fa": "Three hundred plus seven hundred makes a thousand.", "why": "300 + 700 = 1000, and a thousand is mille."},
+      {"type": "order", "fr": "Je voudrais payer, s'il vous plaît.", "fa": "I'd like to pay, please."},
+      {"type": "order", "fr": "Ça fait quatre-vingt-dix dollars.", "fa": "That's ninety dollars."}
+    ]
+  }
+],
+"dialogue": {
+  "title": {"fr": "Au café du quartier", "fa": "At the neighbourhood café"},
+  "context": "After class, Sarah and Hugo go to a café in Montreal. The waiter takes their order, and at the end Sarah pays.",
+  "lines": [
+    {"s": "A", "name": "Serveur", "fr": "Bonjour ! Qu'est-ce que vous prenez ?", "fa": "Hello! What will you have?"},
+    {"s": "B", "name": "Sarah", "fr": "Bonjour. Je voudrais un thé et un sandwich au poulet, s'il vous plaît.", "fa": "Hello. I'd like a tea and a chicken sandwich, please."},
+    {"s": "C", "name": "Hugo", "fr": "Pour moi, un café au lait. Vous avez des croissants ?", "fa": "For me, a coffee with milk. Do you have croissants?"},
+    {"s": "A", "name": "Serveur", "fr": "Désolé, il n'y a pas de croissants aujourd'hui. Mais nous avons du gâteau au chocolat.", "fa": "Sorry, there are no croissants today. But we have chocolate cake."},
+    {"s": "C", "name": "Hugo", "fr": "Très bien, je prends du gâteau.", "fa": "OK, I'll have some cake."},
+    {"s": "B", "name": "Sarah", "fr": "L'addition, s'il vous plaît. Ça fait combien ?", "fa": "The bill, please. How much is it?"},
+    {"s": "A", "name": "Serveur", "fr": "Ça fait vingt-trois dollars soixante-quinze.", "fa": "That's twenty-three seventy-five."},
+    {"s": "B", "name": "Sarah", "fr": "Voilà vingt-cinq dollars. Merci, bonne journée !", "fa": "Here's twenty-five dollars. Thank you, have a nice day!"}
+  ],
+  "questions": [
+    {"q": "What does Sarah order to drink?", "options": ["Tea", "Coffee with milk", "Orange juice"], "answer": 0, "why": "Sarah says \"Je voudrais un thé\"; the café au lait is Hugo's order."},
+    {"q": "Why doesn't Hugo have a croissant?", "options": ["He doesn't like croissants", "The café has no croissants today", "He isn't hungry"], "answer": 1, "why": "The waiter says \"il n'y a pas de croissants aujourd'hui\"."},
+    {"q": "What does Hugo have instead of a croissant?", "options": ["A chicken sandwich", "A salad", "Chocolate cake"], "answer": 2, "why": "The waiter offers \"gâteau au chocolat\" and Hugo says \"je prends du gâteau\"."},
+    {"q": "How much is the bill?", "options": ["$23.65", "$20.75", "$23.75"], "answer": 2, "why": "\"vingt-trois dollars soixante-quinze\": vingt-trois is 23 and soixante-quinze is 75."}
+  ]
+},
+"reading": {
+  "title": {"fr": "Le menu du midi", "fa": "The lunch menu"},
+  "kind": "menu",
+  "fr": "Café Chez Louise\nMenu du midi\n\nSoupe du jour : 6 $\nSalade au poulet : 14 $\nSandwich au fromage : 11 $\nPlat du jour (poisson et riz) : 18 $\nGâteau au chocolat ou tarte au sucre : 7 $\nCafé, thé ou jus d'orange : 3 $\n\nLe midi, le café est gratuit avec le plat du jour !\nNous ne prenons pas la carte de crédit.",
+  "fa": "Café Chez Louise\nLunch menu\n\nSoup of the day: $6\nChicken salad: $14\nCheese sandwich: $11\nDish of the day (fish and rice): $18\nChocolate cake or sugar pie: $7\nCoffee, tea or orange juice: $3\n\nAt lunchtime, coffee is free with the dish of the day!\nWe do not take credit cards.",
+  "questions": [
+    {"q": "What is this text?", "options": ["A café's lunch menu", "A job ad for a waiter", "An invitation to a party"], "answer": 0, "why": "The top says \"Menu du midi\" and the dishes are listed with prices."},
+    {"q": "What is the dish of the day?", "options": ["Chicken and salad", "Fish and rice", "Soup and a sandwich"], "answer": 1, "why": "\"Plat du jour (poisson et riz)\": poisson is fish and riz is rice."},
+    {"q": "When is coffee free?", "options": ["With any dessert", "Always", "At lunchtime, with the dish of the day"], "answer": 2, "why": "The text says: \"Le midi, le café est gratuit avec le plat du jour\"; le midi means at noon / lunchtime."},
+    {"q": "What can't you pay with at this café?", "options": ["Cash", "A credit card", "Dollars"], "answer": 1, "why": "The last line says: \"Nous ne prenons pas la carte de crédit\": they don't take credit cards."}
+  ]
+},
+"pron": {
+  "title": "an and on: two nasal vowels, and the numbers 70 to 99",
+  "explain": "French has **nasal vowels**: air comes out through the mouth and nose at the same time, and **the n is not pronounced**. English speakers tend to say a full n or ng (\"sahn\", \"song\"); don't let your tongue touch the roof of your mouth.\n\n**an / en / am / em** = /ɑ̃/: mouth open, like the \"ah\" in \"father\" sent through the nose: cent, vent, enfant.\n**on / om** = /ɔ̃/: lips rounded and tight, like \"oh\" sent through the nose: son, bon, onze.\n\nThe difference changes the meaning: cent (hundred) vs son (sound); le vent (wind) vs ils vont (they go).\n\nIn numbers: soixante, trente and cent have /ɑ̃/, and onze has /ɔ̃/. Practise 70 to 99 out loud every day: soixante-dix, quatre-vingts, quatre-vingt-dix.",
+  "examples": [
+    {"fr": "cent / son", "fa": "hundred / sound: the first with an open mouth, the second with rounded lips; no n sound"},
+    {"fr": "le vent / ils vont", "fa": "the wind / they go: only the vowel changes"},
+    {"fr": "soixante-douze", "fa": "72: the an in soixante is nasal"},
+    {"fr": "quatre-vingt-onze", "fa": "91: the on in onze with rounded lips"}
+  ]
+},
+"writing": {
+  "prompt": "You're in a café. Order in 3 or 4 sentences: ask for a drink and something to eat, say what you don't eat or drink, and ask for the bill.",
+  "minWords": 15,
+  "model": "Bonjour ! Je voudrais un thé et une salade au poulet, s'il vous plaît. Je ne prends pas de sucre. Vous avez du pain ? L'addition, s'il vous plaît.",
+  "checklist": [
+    "I started with Bonjour and said s'il vous plaît",
+    "I used Je voudrais",
+    "I wrote at least one du / de la / de l'",
+    "I wrote pas de in the negative sentence"
+  ]
+},
+"speaking": {
+  "prompt": "Play the customer: greet the waiter, order a drink and a dish, and ask the price.",
+  "model": "Bonjour monsieur. Je voudrais un café au lait et un sandwich au fromage, s'il vous plaît. Ça fait combien ?",
+  "hints": [
+    "Je voudrais ...",
+    "Vous avez du / de la ... ?",
+    "Ça fait combien ?"
+  ]
+},
+"tefTip": "In the TEF Canada listening test each recording is played only once, and prices and numbers come up all the time. The numbers 70 to 99 cause the most errors: when you hear soixante or quatre-vingt, don't jump ahead; listen to the end of the number."
+}

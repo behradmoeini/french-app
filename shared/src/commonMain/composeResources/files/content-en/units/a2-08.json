@@ -1,0 +1,974 @@
+{
+  "id": "a2-08",
+  "level": "A2",
+  "order": 8,
+  "emoji": "✈️",
+  "title": {
+    "fr": "Voyager",
+    "fa": "Travel and bookings",
+    "en": "Travelling"
+  },
+  "goals": [
+    "Book a ticket and a hotel room, and ask about departure times and platforms",
+    "Explain a travel problem (delay, cancellation, missed train) and ask for a solution",
+    "Talk about my trips with the pronoun y and the adverbs déjà, jamais and encore"
+  ],
+  "vocab": [
+    {
+      "fr": "le billet",
+      "fa": "ticket",
+      "en": "ticket",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai acheté mon billet sur Internet.",
+        "fa": "I bought my ticket online."
+      },
+      "note": "The final t is silent: 'bee-YEH'. Also means a banknote (un billet de 20 dollars)."
+    },
+    {
+      "fr": "l'aller-retour",
+      "fa": "round-trip ticket; return ticket",
+      "en": "round trip",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un aller-retour pour Québec, s'il vous plaît.",
+        "fa": "A round trip to Québec City, please."
+      }
+    },
+    {
+      "fr": "l'aller simple",
+      "fa": "one-way ticket; single",
+      "en": "one-way ticket",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends un aller simple pour Ottawa.",
+        "fa": "I'll take a one-way ticket to Ottawa."
+      }
+    },
+    {
+      "fr": "réserver",
+      "fa": "to book; to reserve",
+      "en": "to book",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous avons réservé une chambre à Québec.",
+        "fa": "We booked a room in Québec City."
+      },
+      "note": "The noun is la réservation (feminine, like every -tion word)."
+    },
+    {
+      "fr": "annuler",
+      "fa": "to cancel",
+      "en": "to cancel",
+      "pos": "v",
+      "ex": {
+        "fr": "Je dois annuler ma réservation.",
+        "fa": "I have to cancel my booking."
+      }
+    },
+    {
+      "fr": "le vol",
+      "fa": "flight",
+      "en": "flight",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vol pour Vancouver est très long.",
+        "fa": "The flight to Vancouver is very long."
+      },
+      "note": "le vol also means 'theft'; the context tells you which one."
+    },
+    {
+      "fr": "l'aéroport",
+      "fa": "airport",
+      "en": "airport",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je vais à l'aéroport en taxi.",
+        "fa": "I'm going to the airport by taxi."
+      },
+      "note": "Say every vowel: 'a-é-ro-por', and the final t is silent."
+    },
+    {
+      "fr": "la gare",
+      "fa": "train station",
+      "en": "train station",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La gare est près du centre-ville.",
+        "fa": "The train station is near downtown."
+      },
+      "note": "la gare for trains, la station for the metro, l'arrêt for the bus."
+    },
+    {
+      "fr": "le train",
+      "fa": "train",
+      "en": "train",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le train pour Québec part à midi.",
+        "fa": "The train to Québec City leaves at noon."
+      },
+      "note": "Same spelling as English but a nasal vowel and no n sound at the end: not like English 'train'."
+    },
+    {
+      "fr": "le quai",
+      "fa": "platform",
+      "en": "platform",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le train part du quai numéro trois.",
+        "fa": "The train leaves from platform three."
+      },
+      "note": "Pronounced 'kay', with a pure vowel and no English glide. Not 'quay' in the dock sense here: at a station it's the platform."
+    },
+    {
+      "fr": "le départ",
+      "fa": "departure",
+      "en": "departure",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le départ est à sept heures.",
+        "fa": "Departure is at seven o'clock."
+      }
+    },
+    {
+      "fr": "l'arrivée",
+      "fa": "arrival",
+      "en": "arrival",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "À l'arrivée, nous avons pris un taxi.",
+        "fa": "When we arrived, we took a taxi."
+      }
+    },
+    {
+      "fr": "le retard",
+      "fa": "delay",
+      "en": "delay",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le train a vingt minutes de retard.",
+        "fa": "The train is twenty minutes late."
+      },
+      "note": "en retard = late (Je suis en retard); avoir du retard = to be delayed."
+    },
+    {
+      "fr": "à l'heure",
+      "fa": "on time",
+      "en": "on time",
+      "pos": "expr",
+      "ex": {
+        "fr": "L'avion est parti à l'heure.",
+        "fa": "The plane left on time."
+      }
+    },
+    {
+      "fr": "la correspondance",
+      "fa": "connection (next train or flight)",
+      "en": "connection",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai une correspondance à Toronto.",
+        "fa": "I have a connection in Toronto."
+      },
+      "note": "When travelling it means a connecting flight or train, not letters (although it can also mean correspondence)."
+    },
+    {
+      "fr": "les bagages",
+      "fa": "luggage; baggage",
+      "en": "luggage",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez combien de bagages, madame ?",
+        "fa": "How many bags do you have, madam?"
+      },
+      "note": "Words ending in -age are usually masculine. Unlike English 'luggage', it is countable and usually plural: un bagage, deux bagages."
+    },
+    {
+      "fr": "le passeport",
+      "fa": "passport",
+      "en": "passport",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "N'oubliez pas votre passeport !",
+        "fa": "Don't forget your passport!"
+      },
+      "note": "Note the extra e: passeport, not passport."
+    },
+    {
+      "fr": "le guichet",
+      "fa": "ticket counter; ticket window",
+      "en": "ticket counter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le guichet ouvre à six heures.",
+        "fa": "The ticket counter opens at six."
+      },
+      "note": "Also an ATM: le guichet automatique (in Québec)."
+    },
+    {
+      "fr": "l'hôtel",
+      "fa": "hotel",
+      "en": "hotel",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'hôtel est en face de la gare.",
+        "fa": "The hotel is across from the train station."
+      },
+      "note": "The h is silent, so it elides: l'hôtel, 'o-TEL', stress on the last syllable."
+    },
+    {
+      "fr": "complet",
+      "fa": "full; fully booked",
+      "en": "full; fully booked",
+      "pos": "adj",
+      "ex": {
+        "fr": "Désolé, l'hôtel est complet ce soir.",
+        "fa": "Sorry, the hotel is fully booked tonight."
+      },
+      "note": "Feminine: complète. For a hotel or train it means no vacancy, not 'complete'."
+    },
+    {
+      "fr": "le séjour",
+      "fa": "stay",
+      "en": "stay",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Bon séjour à Montréal, madame !",
+        "fa": "Enjoy your stay in Montreal, madam!"
+      }
+    },
+    {
+      "fr": "la nuit",
+      "fa": "night",
+      "en": "night",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je voudrais une chambre pour trois nuits.",
+        "fa": "I'd like a room for three nights."
+      },
+      "note": "le soir is the evening; la nuit is sleeping time, and the unit for counting hotel nights."
+    },
+    {
+      "fr": "l'hébergement",
+      "fa": "accommodation; lodging",
+      "en": "accommodation",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un hébergement pas cher à Québec.",
+        "fa": "I'm looking for cheap accommodation in Québec City."
+      },
+      "note": "Silent h: 'é-ber-zhuh-MAN'. Words ending in -ment are masculine."
+    },
+    {
+      "fr": "le siège",
+      "fa": "seat",
+      "en": "seat",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon siège est à côté de la fenêtre.",
+        "fa": "My seat is by the window."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je voudrais réserver une chambre.",
+      "fa": "I would like to book a room.",
+      "en": "I would like to book a room."
+    },
+    {
+      "fr": "Un aller-retour pour Québec, s'il vous plaît.",
+      "fa": "A round trip to Québec City, please.",
+      "en": "A round trip to Québec, please."
+    },
+    {
+      "fr": "À quelle heure part le prochain train ?",
+      "fa": "What time does the next train leave?",
+      "en": "What time does the next train leave?"
+    },
+    {
+      "fr": "Le train part de quel quai ?",
+      "fa": "Which platform does the train leave from?",
+      "en": "Which platform does the train leave from?"
+    },
+    {
+      "fr": "Mon vol est annulé.",
+      "fa": "My flight is cancelled.",
+      "en": "My flight is cancelled."
+    },
+    {
+      "fr": "J'ai manqué ma correspondance.",
+      "fa": "I missed my connection.",
+      "en": "I missed my connection."
+    },
+    {
+      "fr": "Vous y allez comment ?",
+      "fa": "How are you getting there?",
+      "en": "How are you getting there?"
+    },
+    {
+      "fr": "J'y vais en train.",
+      "fa": "I'm going there by train.",
+      "en": "I'm going there by train."
+    },
+    {
+      "fr": "Vous avez déjà visité Québec ?",
+      "fa": "Have you ever visited Québec City?",
+      "en": "Have you ever visited Québec?"
+    },
+    {
+      "fr": "Je n'ai jamais pris le train ici.",
+      "fa": "I have never taken the train here.",
+      "en": "I have never taken the train here."
+    },
+    {
+      "fr": "Je n'ai pas encore réservé l'hôtel.",
+      "fa": "I haven't booked the hotel yet.",
+      "en": "I haven't booked the hotel yet."
+    },
+    {
+      "fr": "Le petit déjeuner est compris ?",
+      "fa": "Is breakfast included?",
+      "en": "Is breakfast included?"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le pronom y",
+        "fa": "The pronoun y = 'there'"
+      },
+      "explain": "**y = 'there'**\nOnce a place has been mentioned, French doesn't repeat it: it replaces it with **y**. y stands for a place introduced by **à, en, dans, chez or sur**; it is roughly English 'there':\nTu vas **à la gare** ? — Oui, j'**y** vais.\nVous habitez **à Montréal** ? — Oui, nous **y** habitons.\nElle habite **en Irlande**. → Elle **y** habite.\ny covers both 'there' (location) and 'to there' (direction); it works the same with aller, habiter or rester.\n\n**Where y goes**\nLike other object pronouns, y goes **before the conjugated verb**, and je shortens in front of it: **j'y**. J'**y** vais demain. In a negative sentence, ne comes before y and becomes **n'y**: Je **n'y** vais **pas**. With two verbs (aller, vouloir or pouvoir + infinitive), y goes **before the infinitive**, because it belongs to that verb: Nous allons **y** rester une semaine. Je vais **y** dormir. It's the same rule you saw for le, la and lui.\n\n**y in the passé composé**\nIn the passé composé, y goes **before the auxiliary** (avoir or être), not before the past participle:\nJe suis allé à ce restaurant. → J'**y** suis allé hier.\nNous **y** sommes allés l'an dernier.\nIn the negative, ne and y both come before the auxiliary, and pas or jamais after it: Je **n'y** suis **pas** allé. Elle **n'y** est **jamais** allée. (She has never been there.) Remember the order: ne + y + auxiliary + pas or jamais + participle.\n\n**The classic mistake, and y vs en**\nEnglish speakers put y at the end like English 'there' (Je vais y demain ✗), or leave it out. In French, « Je vais. » on its own is incomplete: say **J'y vais** (I'm going there; also 'let's go!'). Never write Je y: it's always j'y. Don't mix up y and **en**: en replaces a quantity (du café → J'**en** veux bien), y replaces a place (à la gare → J'**y** vais).",
+      "table": [
+        [
+          "Je vais à Québec.",
+          "J'y vais.",
+          "I'm going there."
+        ],
+        [
+          "Elle habite en Irlande.",
+          "Elle y habite.",
+          "She lives there."
+        ],
+        [
+          "Il ne va pas à la gare.",
+          "Il n'y va pas.",
+          "He isn't going there."
+        ],
+        [
+          "Je vais dormir à l'hôtel.",
+          "Je vais y dormir.",
+          "I'm going to sleep there."
+        ],
+        [
+          "Nous sommes allés chez Marc.",
+          "Nous y sommes allés.",
+          "We went there."
+        ],
+        [
+          "Elle n'est jamais allée à Québec.",
+          "Elle n'y est jamais allée.",
+          "She has never been there."
+        ],
+        [
+          "Je veux du café. (quantity, not place)",
+          "J'en veux.",
+          "I want some."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Tu connais Québec ? Oui, j'y vais souvent.",
+          "fa": "Do you know Québec City? Yes, I go there often."
+        },
+        {
+          "fr": "L'hôtel est très calme ; nous y restons trois nuits.",
+          "fa": "The hotel is very quiet; we're staying there three nights."
+        },
+        {
+          "fr": "Vous allez à l'aéroport ? Oui, on y va en taxi.",
+          "fa": "Are you going to the airport? Yes, we're going there by taxi."
+        },
+        {
+          "fr": "La gare ? Je n'y vais pas aujourd'hui.",
+          "fa": "The station? I'm not going there today."
+        },
+        {
+          "fr": "Cet hôtel est complet ; nous ne pouvons pas y dormir.",
+          "fa": "This hotel is full; we can't sleep there."
+        },
+        {
+          "fr": "Mon frère habite à Toronto ; j'y suis allé l'été dernier.",
+          "fa": "My brother lives in Toronto; I went there last summer."
+        },
+        {
+          "fr": "Vancouver ? Ma sœur n'y est jamais allée.",
+          "fa": "Vancouver? My sister has never been there."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Tu vas à la gare ? Oui, j'___ vais maintenant.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "la",
+            "lui"
+          ],
+          "fa": "Are you going to the station? Yes, I'm going there now.",
+          "why": "à la gare is a place, so y replaces it."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous habitez à Montréal ? Oui, nous ___ habitons depuis deux ans.",
+          "answer": "y",
+          "options": [
+            "en",
+            "y",
+            "le",
+            "leur"
+          ],
+          "fa": "Do you live in Montreal? Yes, we've lived there for two years.",
+          "why": "à Montréal is a place → y, before the verb."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu veux du café ? Oui, j'___ veux bien.",
+          "answer": "en",
+          "options": [
+            "y",
+            "le",
+            "en"
+          ],
+          "fa": "Do you want some coffee? Yes, I'd love some.",
+          "why": "du café is a quantity, not a place, so it's en, not y."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je vais y demain.",
+            "J'y vais demain.",
+            "Je y vais demain."
+          ],
+          "answer": 1,
+          "why": "y goes before the verb (not at the end like 'there'), and je becomes j' in front of it."
+        },
+        {
+          "type": "choice",
+          "q": "Which negative is correct?",
+          "options": [
+            "Je n'y vais pas.",
+            "Je ne vais y pas.",
+            "Je n'y pas vais."
+          ],
+          "answer": 0,
+          "why": "ne comes before y and pas after the verb: n'y vais pas."
+        },
+        {
+          "type": "choice",
+          "q": "'We went there last year.'",
+          "options": [
+            "Nous sommes y allés l'an dernier.",
+            "Nous sommes allés y l'an dernier.",
+            "Nous y sommes allés l'an dernier."
+          ],
+          "answer": 2,
+          "why": "In the passé composé, y goes before the auxiliary (sommes)."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'hôtel est bien ? Oui, nous allons ___ rester une semaine.",
+          "answer": "y",
+          "options": [
+            "la",
+            "lui",
+            "y",
+            "leur"
+          ],
+          "fa": "Is the hotel good? Yes, we're going to stay there for a week.",
+          "why": "With two verbs, y goes before the infinitive (rester)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu connais ce restaurant ? Oui, j'___ suis allé hier.",
+          "answer": "y",
+          "options": [
+            "en",
+            "y",
+            "lui",
+            "le"
+          ],
+          "fa": "Do you know this restaurant? Yes, I went there yesterday.",
+          "why": "'To that restaurant' is a place → y, which goes before the auxiliary (suis) in the passé composé."
+        },
+        {
+          "type": "order",
+          "fr": "J'y vais avec ma sœur.",
+          "fa": "I'm going there with my sister."
+        },
+        {
+          "type": "order",
+          "fr": "Elle n'y est jamais allée.",
+          "fa": "She has never been there."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je vais y demain.",
+          "right": "J'y vais demain.",
+          "why": "y goes before the conjugated verb, not after it like English 'there'."
+        },
+        {
+          "wrong": "Je y vais en train.",
+          "right": "J'y vais en train.",
+          "why": "je elides in front of y: j'y."
+        },
+        {
+          "wrong": "Nous sommes y allés l'an dernier.",
+          "right": "Nous y sommes allés l'an dernier.",
+          "why": "In the passé composé, y goes before the auxiliary."
+        },
+        {
+          "wrong": "Tu veux du café ? Oui, j'y veux bien.",
+          "right": "Tu veux du café ? Oui, j'en veux bien.",
+          "why": "Quantities take en; y only replaces a place."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La place de déjà, jamais, encore",
+        "fa": "Where to put déjà, jamais and encore"
+      },
+      "explain": "**Three adverbs for experiences**\nTo ask about and describe experiences, for example when travelling, three adverbs are everywhere:\n**déjà** = already, ever: Vous avez **déjà** pris le train ? (Have you ever taken the train?)\n**ne … jamais** = never: Je **n'**ai **jamais** pris l'avion.\n**ne … pas encore** = not yet: Je **n'**ai **pas encore** réservé.\n**encore** in a positive sentence (no ne) means 'still' or 'again': Il dort **encore**. (He's still asleep.) In correct French, jamais and pas encore always come with ne.\n\n**Position in one-word tenses**\nIn one-word tenses (present, futur simple), the adverb goes **right after the verb**, never between the subject and the verb as in English:\nJe prends **souvent** le train. (souvent = often)\nIl est **encore** à l'aéroport.\nJe **ne** prends **jamais** l'avion.\nIn the negative, ne goes before the verb and jamais or pas encore after it: Le vol **n'**est **pas encore** complet. English says 'I often take the train', but Je souvent prends is wrong in French.\n\n**Position in the passé composé**\nIn the passé composé, these short adverbs sit **between the auxiliary and the past participle**:\nJ'ai **déjà** réservé. (I've already booked.)\nJe n'ai **jamais** pris le train.\nLe train n'est **pas encore** arrivé.\nNegative order: ne + auxiliary + jamais or pas encore + participle. Same with y: Elle **n'y** est **jamais** allée. Short answers to « Tu as déjà … ? »: Oui, déjà. / Non, jamais. / Non, pas encore.\n\n**Two classic mistakes**\nFirst, putting the adverb at the end or after the participle, as in English 'I've visited Toronto already': J'ai visité déjà Toronto ✗ → J'ai **déjà** visité Toronto ✓. Second, using pas and jamais together, like 'I haven't never': Je n'ai pas jamais ✗. jamais replaces pas: Je n'ai **jamais** pris l'avion ✓. But pas encore do go together, because encore alone is not negative. And watch the false friend: encore never means a show's 'encore' here; it means still or again.",
+      "table": [
+        [
+          "déjà",
+          "J'ai déjà visité Québec.",
+          "I've already visited Québec City."
+        ],
+        [
+          "ne … jamais",
+          "Je n'ai jamais pris le train.",
+          "I've never taken the train."
+        ],
+        [
+          "ne … pas encore",
+          "Je n'ai pas encore réservé.",
+          "I haven't booked yet."
+        ],
+        [
+          "encore (positive)",
+          "Il est encore à l'aéroport.",
+          "He's still at the airport."
+        ],
+        [
+          "souvent (one-word tense)",
+          "Je prends souvent le train.",
+          "I often take the train."
+        ],
+        [
+          "ne … jamais (one-word tense)",
+          "Je ne prends jamais l'avion.",
+          "I never fly."
+        ],
+        [
+          "ne + y + … jamais",
+          "Elle n'y est jamais allée.",
+          "She has never been there."
+        ],
+        [
+          "short answers",
+          "Oui, déjà. / Non, jamais. / Non, pas encore."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Vous avez déjà pris le train au Canada ?",
+          "fa": "Have you ever taken the train in Canada?"
+        },
+        {
+          "fr": "Non, je n'ai jamais pris le train ici.",
+          "fa": "No, I've never taken the train here."
+        },
+        {
+          "fr": "Nous n'avons pas encore acheté les billets.",
+          "fa": "We haven't bought the tickets yet."
+        },
+        {
+          "fr": "Le train n'est pas encore arrivé.",
+          "fa": "The train hasn't arrived yet."
+        },
+        {
+          "fr": "Je prends souvent le train le soir.",
+          "fa": "I often take the train in the evening."
+        },
+        {
+          "fr": "Mon vol a du retard : je suis encore à l'aéroport.",
+          "fa": "My flight is delayed: I'm still at the airport."
+        },
+        {
+          "fr": "Tu as déjà réservé l'hôtel ? — Non, pas encore.",
+          "fa": "Have you booked the hotel yet? — No, not yet."
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "J'ai visité déjà Toronto.",
+            "J'ai déjà visité Toronto.",
+            "Déjà j'ai visité Toronto."
+          ],
+          "answer": 1,
+          "why": "In the passé composé, déjà goes between ai and visité."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu connais Vancouver ? Non, je n'ai ___ visité cette ville.",
+          "answer": "jamais",
+          "options": [
+            "déjà",
+            "souvent",
+            "jamais"
+          ],
+          "fa": "Do you know Vancouver? No, I've never visited that city.",
+          "why": "With ne, only jamais makes a correct negative: ne … jamais = never."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le train n'est pas ___ arrivé : il a vingt minutes de retard.",
+          "answer": "encore",
+          "options": [
+            "encore",
+            "déjà",
+            "jamais"
+          ],
+          "fa": "The train hasn't arrived yet: it's twenty minutes late.",
+          "why": "ne … pas encore = not yet."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai ___ acheté mon billet : je pars demain !",
+          "answer": "déjà",
+          "options": [
+            "jamais",
+            "pas encore",
+            "déjà",
+            "pas"
+          ],
+          "fa": "I've already bought my ticket: I'm leaving tomorrow!",
+          "why": "There is no ne, so the sentence is positive; only déjà (already) fits."
+        },
+        {
+          "type": "choice",
+          "q": "'I haven't bought the ticket yet.'",
+          "options": [
+            "Je n'ai pas encore acheté le billet.",
+            "Je n'ai encore acheté pas le billet.",
+            "Je ne pas encore ai acheté le billet."
+          ],
+          "answer": 0,
+          "why": "Correct order: ne + auxiliary + pas encore + participle."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je n'ai pas jamais pris l'avion.",
+            "Je n'ai pris jamais l'avion.",
+            "Je n'ai jamais pris l'avion."
+          ],
+          "answer": 2,
+          "why": "jamais replaces pas and goes between ai and pris."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je prends souvent le train.",
+            "Je souvent prends le train.",
+            "Je prends le souvent train."
+          ],
+          "answer": 0,
+          "why": "In a one-word tense, the adverb goes right after the verb, not before it as in English."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il est midi et Paul dort ___ !",
+          "answer": "encore",
+          "options": [
+            "jamais",
+            "encore",
+            "pas encore"
+          ],
+          "fa": "It's noon and Paul is still asleep!",
+          "why": "The sentence is positive (no ne); encore means 'still'."
+        },
+        {
+          "type": "order",
+          "fr": "Je n'ai jamais pris le train.",
+          "fa": "I have never taken the train."
+        },
+        {
+          "type": "order",
+          "fr": "Nous avons déjà réservé la chambre.",
+          "fa": "We've already booked the room."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai visité déjà Toronto.",
+          "right": "J'ai déjà visité Toronto.",
+          "why": "In the passé composé, déjà goes between the auxiliary and the participle, not at the end as in English."
+        },
+        {
+          "wrong": "Je n'ai pas jamais pris l'avion.",
+          "right": "Je n'ai jamais pris l'avion.",
+          "why": "jamais replaces pas; the two never go together."
+        },
+        {
+          "wrong": "Je souvent prends le train.",
+          "right": "Je prends souvent le train.",
+          "why": "In a one-word tense, the adverb goes after the verb, unlike English 'I often take'."
+        },
+        {
+          "wrong": "Je n'ai encore pas réservé.",
+          "right": "Je n'ai pas encore réservé.",
+          "why": "The order is fixed: ne … pas encore."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un train annulé",
+      "fa": "A cancelled train"
+    },
+    "context": "Sarah is at Montreal's Central Station and wants to go to Québec City, but her train has been cancelled. She talks to the agent at the ticket counter.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Bonjour monsieur. Mon train pour Québec est annulé. Qu'est-ce que je peux faire ?",
+        "fa": "Hello. My train to Québec City is cancelled. What can I do?"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Bonjour madame. Oui, il y a beaucoup de neige ce matin. Le prochain train part à treize heures dix.",
+        "fa": "Hello, madam. Yes, there's a lot of snow this morning. The next train leaves at 1:10 p.m."
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Il y a encore des places ? Je dois y être avant ce soir.",
+        "fa": "Are there still seats? I need to be there before this evening."
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Oui, il y a encore des places. Vous avez déjà votre billet ?",
+        "fa": "Yes, there are still seats. Do you already have your ticket?"
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Oui, je l'ai acheté hier sur Internet. Je dois payer quelque chose ?",
+        "fa": "Yes, I bought it online yesterday. Do I have to pay anything?"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Non, c'est gratuit. Je change votre billet tout de suite. Voilà : voiture quatre, siège douze.",
+        "fa": "No, it's free. I'll change your ticket right away. There you go: car four, seat twelve."
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Merci beaucoup. Le train part de quel quai ?",
+        "fa": "Thank you very much. Which platform does the train leave from?"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Du quai seize. Vous arriverez à Québec à seize heures trente.",
+        "fa": "Platform sixteen. You'll arrive in Québec City at 4:30 p.m."
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Parfait. J'ai réservé une chambre à l'hôtel du Vieux-Port, mais je n'y suis jamais allée. C'est loin de la gare ?",
+        "fa": "Perfect. I've booked a room at the Hôtel du Vieux-Port, but I've never been there. Is it far from the station?"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Non, vous y serez en dix minutes à pied. Bon voyage, madame !",
+        "fa": "No, it's a ten-minute walk. Have a good trip, madam!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why was Sarah's train cancelled?",
+        "options": [
+          "Because of a technical problem",
+          "Because of heavy snow",
+          "Because the train was full"
+        ],
+        "answer": 1,
+        "why": "The agent says: « il y a beaucoup de neige ce matin »."
+      },
+      {
+        "q": "What time does the next train leave?",
+        "options": [
+          "1:10 p.m.",
+          "1:16 p.m.",
+          "4:30 p.m."
+        ],
+        "answer": 0,
+        "why": "« Le prochain train part à treize heures dix ». 4:30 p.m. is the arrival time and 16 is the platform number."
+      },
+      {
+        "q": "How much does Sarah have to pay to change her ticket?",
+        "options": [
+          "Twelve dollars",
+          "The price of a new ticket",
+          "Nothing"
+        ],
+        "answer": 2,
+        "why": "The agent says: « Non, c'est gratuit »."
+      },
+      {
+        "q": "How far is Sarah's hotel from the station in Québec City?",
+        "options": [
+          "Ten minutes by taxi",
+          "Ten minutes on foot",
+          "Sixteen minutes on foot"
+        ],
+        "answer": 1,
+        "why": "« vous y serez en dix minutes à pied »: ten minutes' walk."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Confirmation de réservation",
+      "fa": "Hotel booking confirmation"
+    },
+    "kind": "courriel",
+    "fr": "Objet : Confirmation de votre réservation\n\nBonjour madame Miller,\nNous avons bien reçu votre réservation à l'hôtel du Vieux-Port, à Québec. Vous avez une chambre pour une personne, du vendredi 14 au dimanche 16 février (deux nuits). Le prix est de 120 $ par nuit. Le petit déjeuner est compris : nous le servons de 7 h à 10 h.\nVous pouvez arriver à partir de 15 h. Le dimanche, il faut quitter la chambre avant 11 h.\nVous pouvez annuler gratuitement jusqu'au mercredi 12 février. Après cette date, nous gardons le prix de la première nuit.\nL'hôtel est à dix minutes à pied de la gare. Il n'y a pas de stationnement.\nBon voyage et à bientôt !\nJulien Roy, réception",
+    "fa": "Subject: Confirmation of your booking\n\nDear Ms. Miller,\nWe have received your booking at the Hôtel du Vieux-Port in Québec City. You have a single room from Friday, February 14 to Sunday, February 16 (two nights). The price is $120 per night. Breakfast is included: we serve it from 7 to 10 a.m.\nCheck-in is from 3 p.m. On Sunday, you must check out before 11 a.m.\nYou can cancel free of charge until Wednesday, February 12. After that date, we keep the price of the first night.\nThe hotel is a ten-minute walk from the train station. There is no parking.\nHave a good trip and see you soon!\nJulien Roy, front desk",
+    "questions": [
+      {
+        "q": "How many nights is Ms. Miller staying at the hotel?",
+        "options": [
+          "One night",
+          "Two nights",
+          "Three nights"
+        ],
+        "answer": 1,
+        "why": "The text says: « du vendredi 14 au dimanche 16 février (deux nuits) »."
+      },
+      {
+        "q": "What do we know about breakfast?",
+        "options": [
+          "It is included in the room price",
+          "The hotel doesn't serve breakfast",
+          "It is served from 7 to 11 a.m."
+        ],
+        "answer": 0,
+        "why": "« Le petit déjeuner est compris », and it's served from 7 to 10, not 11."
+      },
+      {
+        "q": "What happens if she cancels on Thursday, February 13?",
+        "options": [
+          "She pays nothing",
+          "She pays for both nights",
+          "She pays for the first night"
+        ],
+        "answer": 2,
+        "why": "Free cancellation is only until Wednesday the 12th: « Après cette date, nous gardons le prix de la première nuit »."
+      },
+      {
+        "q": "On Sunday, by what time must she leave the room?",
+        "options": [
+          "Before 11 a.m.",
+          "Before 10 a.m.",
+          "Before 3 p.m."
+        ],
+        "answer": 0,
+        "why": "The text says: « il faut quitter la chambre avant 11 h »."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Three ways to ask a question, and intonation",
+    "explain": "French has three ways to ask a yes/no question:\n1) Intonation only (friendly): a plain statement, but your voice **rises** at the end.\n2) With est-ce que (neutral, everyday): the voice rises a little at the end.\n3) Inverting the verb and pronoun (formal): the voice rises at the end.\nBut in questions that start with a question word (où, quand, à quelle heure, combien), the voice is high on the question word and **falls** at the end of the sentence, just like English 'What time does the train leave?'.\nIn the first type the rise is the only signal: if your voice stays flat, people will hear a statement, not a question. Keep the syllables even and put the rise on the very last syllable, not on a stressed word in the middle as in English.",
+    "examples": [
+      {
+        "fr": "Vous partez demain ?",
+        "fa": "Intonation only — the voice rises on demain ↗"
+      },
+      {
+        "fr": "Est-ce que vous partez demain ?",
+        "fa": "With est-ce que ('ESS-kuh') — the voice rises slightly at the end ↗"
+      },
+      {
+        "fr": "Partez-vous demain ?",
+        "fa": "Formal, verb before pronoun — the voice rises at the end ↗"
+      },
+      {
+        "fr": "À quelle heure part le train ?",
+        "fa": "With a question word — the voice falls at the end ↘"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short email to a hotel: say what room you want and for which dates, how and when you will arrive, and ask two questions (for example about breakfast and the distance to the station).",
+    "minWords": 40,
+    "model": "Bonjour,\nJe voudrais réserver une chambre pour deux personnes du 3 au 6 juillet (trois nuits). Nous arriverons en train vers 18 heures. Est-ce que le petit déjeuner est compris dans le prix ? Est-ce que l'hôtel est loin de la gare ? Je n'ai jamais visité votre ville.\nMerci et bonne journée,\nSarah Miller",
+    "checklist": [
+      "I gave the dates and the number of nights",
+      "I used Je voudrais réserver",
+      "I asked at least two questions, with a space before the question mark",
+      "I put an adverb such as déjà, jamais or pas encore in the right place"
+    ]
+  },
+  "speaking": {
+    "prompt": "You are at a train station and you have missed your train. Explain the problem to the agent at the counter, ask when the next train leaves and whether you can change your ticket.",
+    "model": "Bonjour monsieur. J'ai manqué mon train pour Ottawa. À quelle heure part le prochain train ? Est-ce que je peux changer mon billet ? Je dois y être avant dix-huit heures. Le train part de quel quai ?",
+    "hints": [
+      "J'ai manqué mon train pour ...",
+      "À quelle heure part ... ?",
+      "Est-ce que je peux changer ... ?",
+      "Je dois y être avant ..."
+    ]
+  },
+  "tefTip": "Station and airport announcements come up often in the TEF Canada listening test. Words like annulé, en retard, quai and correspondance usually give away why the announcement is being made: listen for them first, then for the times and numbers."
+}

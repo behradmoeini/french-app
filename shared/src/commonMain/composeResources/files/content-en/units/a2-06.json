@@ -1,0 +1,952 @@
+{
+  "id": "a2-06",
+  "level": "A2",
+  "order": 6,
+  "emoji": "💼",
+  "title": {
+    "fr": "Au travail",
+    "fa": "Work and job experience",
+    "en": "At work"
+  },
+  "goals": [
+    "Describe my job, my tasks and my workplace",
+    "Talk about my work experience with depuis, pendant and il y a",
+    "Use lui and leur to say who I tell or give something to"
+  ],
+  "vocab": [
+    {
+      "fr": "le collègue",
+      "fa": "colleague; co-worker",
+      "en": "colleague; co-worker",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mes collègues sont très sympathiques.",
+        "fa": "My colleagues are very friendly."
+      },
+      "note": "Feminine: la collègue (same spelling). Note: sympathique means friendly or nice, not \"sympathetic\"."
+    },
+    {
+      "fr": "le patron",
+      "fa": "boss; employer",
+      "en": "boss",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon patron arrive tôt le matin.",
+        "fa": "My boss arrives early in the morning."
+      },
+      "note": "Feminine: la patronne. Not \"patron\" in the English sense of a customer or sponsor."
+    },
+    {
+      "fr": "l'employé",
+      "fa": "employee",
+      "en": "employee",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'entreprise a deux cents employés.",
+        "fa": "The company has two hundred employees."
+      },
+      "note": "Feminine: l'employée. Just one é in the middle, and the ending sounds like \"ay\"."
+    },
+    {
+      "fr": "l'entreprise",
+      "fa": "company; business",
+      "en": "company",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je travaille dans une petite entreprise.",
+        "fa": "I work in a small company."
+      },
+      "note": "The everyday word for a company; it does not mean \"enterprise\" in the sense of a bold project."
+    },
+    {
+      "fr": "l'équipe",
+      "fa": "team",
+      "en": "team",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Nous sommes six dans mon équipe.",
+        "fa": "There are six of us on my team."
+      }
+    },
+    {
+      "fr": "le client",
+      "fa": "customer; client",
+      "en": "customer; client",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je réponds aux questions des clients.",
+        "fa": "I answer customers' questions."
+      },
+      "note": "Feminine: la cliente. The final t of client is silent, and -ent is a nasal vowel."
+    },
+    {
+      "fr": "le poste",
+      "fa": "position; job",
+      "en": "position; job",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a un poste libre dans mon entreprise.",
+        "fa": "There's a job opening at my company."
+      },
+      "note": "Don't confuse it with la poste (the post office): only the gender differs. In Québec, le poste is also a phone extension."
+    },
+    {
+      "fr": "l'emploi",
+      "fa": "job; employment",
+      "en": "job; employment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un emploi dans une banque.",
+        "fa": "I'm looking for a job in a bank."
+      },
+      "note": "In spoken Québec French you will also hear une job (feminine!)."
+    },
+    {
+      "fr": "le salaire",
+      "fa": "salary; wages; pay",
+      "en": "salary; wages",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le salaire est de vingt dollars l'heure.",
+        "fa": "The pay is twenty dollars an hour."
+      },
+      "note": "Masculine despite the -e ending: le salaire."
+    },
+    {
+      "fr": "l'horaire",
+      "fa": "schedule; working hours",
+      "en": "schedule; working hours",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon horaire change chaque semaine.",
+        "fa": "My schedule changes every week."
+      },
+      "note": "The h is silent: l'horaire, said \"lo-rair\"."
+    },
+    {
+      "fr": "la réunion",
+      "fa": "meeting",
+      "en": "meeting",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La réunion commence à dix heures.",
+        "fa": "The meeting starts at ten."
+      },
+      "note": "False friend: a work meeting, not a \"reunion\" of old friends."
+    },
+    {
+      "fr": "la tâche",
+      "fa": "task; duty",
+      "en": "task; duty",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai beaucoup de tâches aujourd'hui.",
+        "fa": "I have a lot of tasks today."
+      },
+      "note": "Don't confuse it with la tache (a stain), which has no accent."
+    },
+    {
+      "fr": "la pause",
+      "fa": "break",
+      "en": "break",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Nous prenons une pause à midi.",
+        "fa": "We take a break at noon."
+      },
+      "note": "Prendre une pause = to take a break. The s sounds like z."
+    },
+    {
+      "fr": "le congé",
+      "fa": "time off; leave; day off",
+      "en": "leave; day off",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je suis en congé vendredi.",
+        "fa": "I'm off on Friday."
+      },
+      "note": "Être en congé = to be off work. Un congé de maternité = maternity leave."
+    },
+    {
+      "fr": "l'expérience",
+      "fa": "experience; work experience",
+      "en": "experience",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle a dix ans d'expérience.",
+        "fa": "She has ten years of experience."
+      },
+      "note": "Careful: it also means \"experiment\" in a lab."
+    },
+    {
+      "fr": "le stage",
+      "fa": "internship; work placement",
+      "en": "internship",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je fais un stage dans un hôpital.",
+        "fa": "I'm doing an internship in a hospital."
+      },
+      "note": "False friend: it does not mean a theatre stage (that's la scène). An intern is un stagiaire."
+    },
+    {
+      "fr": "l'entrevue",
+      "fa": "(job) interview",
+      "en": "(job) interview",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai une entrevue demain matin.",
+        "fa": "I have an interview tomorrow morning."
+      },
+      "note": "Used in Québec; in France people say un entretien."
+    },
+    {
+      "fr": "embaucher",
+      "fa": "to hire",
+      "en": "to hire",
+      "pos": "v",
+      "ex": {
+        "fr": "L'entreprise embauche dix employés.",
+        "fa": "The company is hiring ten employees."
+      },
+      "note": "In Québec engager is also common."
+    },
+    {
+      "fr": "s'occuper de",
+      "fa": "to take care of; to be in charge of; to handle",
+      "en": "to take care of; to be in charge of",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'occupe des nouveaux clients.",
+        "fa": "I handle the new customers."
+      },
+      "note": "de + les becomes des: je m'occupe des clients."
+    },
+    {
+      "fr": "expliquer",
+      "fa": "to explain",
+      "en": "to explain",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu peux expliquer cette tâche à Léa ?",
+        "fa": "Can you explain this task to Léa?"
+      },
+      "note": "Like English: explain something TO someone (expliquer quelque chose à quelqu'un)."
+    },
+    {
+      "fr": "montrer",
+      "fa": "to show",
+      "en": "to show",
+      "pos": "v",
+      "ex": {
+        "fr": "Je montre le bureau aux nouveaux employés.",
+        "fa": "I show the office to the new employees."
+      }
+    },
+    {
+      "fr": "à temps plein",
+      "fa": "full-time",
+      "en": "full-time",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle travaille à temps plein.",
+        "fa": "She works full-time."
+      },
+      "note": "Part-time: à temps partiel."
+    },
+    {
+      "fr": "depuis",
+      "fa": "since; for (an action still going on)",
+      "en": "since; for",
+      "pos": "prep",
+      "ex": {
+        "fr": "Je travaille ici depuis deux ans.",
+        "fa": "I've been working here for two years."
+      },
+      "note": "English uses \"have been ...ing\"; French uses the simple present."
+    },
+    {
+      "fr": "pendant",
+      "fa": "for; during (a finished period)",
+      "en": "for; during",
+      "pos": "prep",
+      "ex": {
+        "fr": "J'ai travaillé à Londres pendant cinq ans.",
+        "fa": "I worked in London for five years."
+      },
+      "note": "Never use pour for a past duration: pendant cinq ans, not pour cinq ans."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je travaille ici depuis trois ans.",
+      "fa": "I've been working here for three years.",
+      "en": "I've been working here for three years."
+    },
+    {
+      "fr": "J'ai travaillé pendant cinq ans en Angleterre.",
+      "fa": "I worked in England for five years.",
+      "en": "I worked for five years in England."
+    },
+    {
+      "fr": "J'ai commencé il y a six mois.",
+      "fa": "I started six months ago.",
+      "en": "I started six months ago."
+    },
+    {
+      "fr": "Vous travaillez ici depuis combien de temps ?",
+      "fa": "How long have you been working here?",
+      "en": "How long have you been working here?"
+    },
+    {
+      "fr": "Je m'occupe des clients.",
+      "fa": "I look after the customers.",
+      "en": "I look after the customers."
+    },
+    {
+      "fr": "Je lui envoie un courriel aujourd'hui.",
+      "fa": "I'm sending him/her an e-mail today.",
+      "en": "I'm sending him/her an e-mail today."
+    },
+    {
+      "fr": "Je leur explique le travail.",
+      "fa": "I explain the work to them.",
+      "en": "I explain the work to them."
+    },
+    {
+      "fr": "Tu peux lui poser des questions.",
+      "fa": "You can ask him/her questions.",
+      "en": "You can ask him/her questions."
+    },
+    {
+      "fr": "Je travaille à temps plein.",
+      "fa": "I work full-time.",
+      "en": "I work full-time."
+    },
+    {
+      "fr": "La réunion est à quelle heure ?",
+      "fa": "What time is the meeting?",
+      "en": "What time is the meeting?"
+    },
+    {
+      "fr": "J'ai six ans d'expérience en comptabilité.",
+      "fa": "I have six years of experience in accounting.",
+      "en": "I have six years of experience in accounting."
+    },
+    {
+      "fr": "Bienvenue dans l'équipe !",
+      "fa": "Welcome to the team!",
+      "en": "Welcome to the team!"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les pronoms lui et leur",
+        "fa": "The pronouns lui and leur (to him/her, to them)"
+      },
+      "explain": "**The pronouns lui and leur**\nMany verbs take the other person with the preposition **à**, usually where English says \"to\" (sometimes hidden): parler à (talk to), téléphoner à (phone), écrire à (write to), répondre à (answer), donner à (give to), expliquer à (explain to), montrer à (show to), demander à (ask). To avoid repeating the person, replace \"à + person\" with a pronoun:\n**lui** = to him OR to her\n**leur** = to them\nJe téléphone **à mon patron**. → Je **lui** téléphone.\nJ'écris **aux clients**. → Je **leur** écris.\n\n**Where the pronoun goes**\nLike le / la / les, lui and leur go **before the conjugated verb**, not after it as in English (\"I write to them\"). In the negative, ne … pas wraps around the pronoun and the verb together: Je **ne lui** parle **pas**. Je **ne leur** réponds **pas**. With two verbs (aller, pouvoir or vouloir + infinitive), the pronoun sits **before the infinitive**: Je vais **lui** donner des conseils. Je vais **leur** répondre. Remember: lui is also used for a woman (Je téléphone à ma patronne → Je **lui** téléphone), and lui and leur never elide: je lui écris, never je l'écris.\n\n**le / la / les or lui / leur?**\nThe choice depends on the French verb, not on the person. If the verb takes its object **without à** (voir, connaître, attendre, appeler), you need a direct pronoun: Je connais Julie → Je **la** connais. Je vois les clients → Je **les** vois. If the verb needs **à**, use lui or leur: Je parle à Julie → Je **lui** parle. Je montre le projet à la directrice → Je **lui** montre le projet. English \"her\" covers both, so ask yourself: is there an à in French?\n\n**Traps for English speakers**\nFirst, \"I phone him\" has no \"to\" in English, but téléphoner takes **à** in French: Je **lui** téléphone, not Je le téléphone. Appeler, on the other hand, takes a direct object: Je **l'**appelle. Second, this leur is a **pronoun** and never takes an s: Je **leur** écris un courriel. Leurs with an s is only the possessive (leurs clients, their customers). Third, don't copy English word order: J'écris leur ✗ → Je leur écris ✓.",
+      "table": [
+        [
+          "à + one person (man or woman)",
+          "lui",
+          "Je lui parle."
+        ],
+        [
+          "à + several people",
+          "leur",
+          "Je leur écris."
+        ],
+        [
+          "negative",
+          "ne + lui / leur + verb + pas",
+          "Je ne leur réponds pas."
+        ],
+        [
+          "two verbs",
+          "first verb + lui / leur + infinitive",
+          "Je vais lui téléphoner."
+        ],
+        [
+          "verb without à",
+          "le / la / les",
+          "Julie ? Je la vois tous les jours."
+        ],
+        [
+          "téléphoner à ≠ appeler",
+          "lui ≠ l'",
+          "Je lui téléphone. / Je l'appelle."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Ma patronne est sympathique : je lui parle tous les jours.",
+          "fa": "My boss is nice: I talk to her every day."
+        },
+        {
+          "fr": "Mon collègue est malade ; je lui téléphone ce soir.",
+          "fa": "My colleague is sick; I'm phoning him tonight."
+        },
+        {
+          "fr": "Les clients attendent ; je leur réponds aujourd'hui.",
+          "fa": "The customers are waiting; I'm answering them today."
+        },
+        {
+          "fr": "Les nouveaux employés ? Nous leur expliquons les tâches le premier jour.",
+          "fa": "The new employees? We explain the tasks to them on the first day."
+        },
+        {
+          "fr": "Marc a une entrevue. Je vais lui donner des conseils.",
+          "fa": "Marc has an interview. I'm going to give him some advice."
+        },
+        {
+          "fr": "Je ne leur montre pas ce document.",
+          "fa": "I don't show them this document."
+        },
+        {
+          "fr": "Julie ? Je la connais bien, mais je ne lui parle pas souvent.",
+          "fa": "Julie? I know her well, but I don't talk to her often."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Mon patron est en réunion. Je ___ téléphone cet après-midi.",
+          "answer": "lui",
+          "options": [
+            "le",
+            "lui",
+            "leur"
+          ],
+          "fa": "My boss is in a meeting. I'll phone him this afternoon.",
+          "why": "Téléphoner à quelqu'un, one person → lui (not le, even though English says \"phone him\")."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les clients attendent une réponse. Tu ___ écris aujourd'hui ?",
+          "answer": "leur",
+          "options": [
+            "leur",
+            "les",
+            "lui"
+          ],
+          "fa": "The customers are waiting for an answer. Are you writing to them today?",
+          "why": "Écrire à quelqu'un, several people → leur."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je connais bien Julie : je ___ vois tous les jours au bureau.",
+          "answer": "la",
+          "options": [
+            "lui",
+            "leur",
+            "la"
+          ],
+          "fa": "I know Julie well: I see her every day at the office.",
+          "why": "Voir takes a direct object (no à) → la, not lui."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nos collègues sont nouveaux. Nous ___ expliquons les tâches.",
+          "answer": "leur",
+          "options": [
+            "les",
+            "leur",
+            "lui"
+          ],
+          "fa": "Our colleagues are new. We explain the tasks to them.",
+          "why": "Expliquer quelque chose à quelqu'un, several people → leur."
+        },
+        {
+          "type": "cloze",
+          "fr": "Marc a une entrevue demain. Je vais ___ donner des conseils.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "le",
+            "leur"
+          ],
+          "fa": "Marc has an interview tomorrow. I'm going to give him some advice.",
+          "why": "Donner quelque chose à quelqu'un → lui; with two verbs it goes before the infinitive."
+        },
+        {
+          "type": "cloze",
+          "fr": "La directrice arrive. Vous ___ montrez votre projet ?",
+          "answer": "lui",
+          "options": [
+            "la",
+            "leur",
+            "lui"
+          ],
+          "fa": "The director is coming. Are you showing her your project?",
+          "why": "Montrer à quelqu'un → lui; it's lui for a woman too, not la."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je leurs écris un courriel.",
+            "J'écris leur un courriel.",
+            "Je leur écris un courriel."
+          ],
+          "answer": 2,
+          "why": "The pronoun leur goes before the verb and never takes an s."
+        },
+        {
+          "type": "choice",
+          "q": "Which is the correct negative?",
+          "options": [
+            "Je ne lui parle pas.",
+            "Je lui ne parle pas.",
+            "Je ne parle lui pas."
+          ],
+          "answer": 0,
+          "why": "The pronoun sticks to the verb, and ne … pas goes around both."
+        },
+        {
+          "type": "order",
+          "fr": "Elle leur explique les nouvelles tâches.",
+          "fa": "She explains the new tasks to them."
+        },
+        {
+          "type": "order",
+          "fr": "Je vais lui téléphoner demain matin.",
+          "fa": "I'm going to phone him/her tomorrow morning."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je le téléphone ce soir.",
+          "right": "Je lui téléphone ce soir.",
+          "why": "English says \"phone him\" with no \"to\", but French says téléphoner à quelqu'un, so the pronoun is lui."
+        },
+        {
+          "wrong": "Je leurs écris un courriel.",
+          "right": "Je leur écris un courriel.",
+          "why": "The pronoun leur never takes an s; leurs is only the possessive \"their\"."
+        },
+        {
+          "wrong": "Ma patronne ? Je la parle tous les jours.",
+          "right": "Ma patronne ? Je lui parle tous les jours.",
+          "why": "Parler à → lui; lui is used for a woman too, not la."
+        },
+        {
+          "wrong": "Julie ? Je lui vois au bureau.",
+          "right": "Julie ? Je la vois au bureau.",
+          "why": "Voir takes no à, so you need the direct pronoun la."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Depuis, pendant, il y a",
+        "fa": "depuis, pendant and il y a (for, since, ago)"
+      },
+      "explain": "**depuis: \"for / since\" with something still going on**\n**depuis** + a duration or a date is for something that started in the past and **is still going on**. Here is the big surprise for English speakers: the verb is in the **present tense**, where English uses \"have been ...ing\":\nJe travaille ici **depuis** deux ans. (I've been working here for two years.)\nJ'habite à Montréal **depuis** 2022. (since 2022)\nSo depuis covers both English \"for\" (deux ans, un mois) and \"since\" (2022, lundi). To ask: **Depuis quand** … ? (since when?) or **Depuis combien de temps** … ? (how long … ?)\n\n**pendant: a finished period**\n**pendant** + a duration gives the length of something that **is over**. The verb is usually in the passé composé, like English \"I worked there for five years\":\nJ'ai travaillé à Londres **pendant** cinq ans. (I don't work there any more.)\nHier, nous avons parlé **pendant** trois heures.\nDon't translate this \"for\" with **pour**: *pour cinq ans* is wrong for a past duration. Pendant answers \"how long?\" for a finished action; depuis answers \"since when / for how long so far?\" for one that continues.\n\n**il y a: \"ago\"**\n**il y a** + a duration means \"… ago\" and marks a **point** in the past, not a length of time. The verb is usually in the passé composé, and il y a comes where English puts \"ago\", but before the number:\nJ'ai trouvé cet emploi **il y a** six mois. (six months ago)\nJ'ai passé une entrevue **il y a** deux semaines.\nIt's the same il y a as \"there is\"; the duration after it and the past tense tell you it means \"ago\". Note: passer une entrevue means to have (sit) an interview, not to pass it.\n\n**The classic mistake and a quick test**\nEnglish speakers copy \"I have worked here for two years\" and say J'ai travaillé ici depuis deux ans ✗. If the job is still going on, French uses the **present**: Je travaille ici depuis deux ans ✓. Quick test: still true today → depuis + present; finished period → pendant + passé composé; \"… ago\" → il y a.",
+      "table": [
+        [
+          "depuis + duration or date",
+          "still going on; verb in the present",
+          "Je travaille ici depuis un an."
+        ],
+        [
+          "pendant + duration",
+          "length of a finished action; passé composé",
+          "J'ai étudié pendant quatre ans."
+        ],
+        [
+          "il y a + duration",
+          "… ago (a point in the past)",
+          "Je suis arrivé il y a un an."
+        ],
+        [
+          "Depuis quand … ?",
+          "since when?",
+          "Depuis quand est-ce que tu habites ici ?"
+        ],
+        [
+          "Depuis combien de temps … ?",
+          "how long … (so far)?",
+          "Depuis combien de temps est-ce que vous travaillez ici ?"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Elle est comptable depuis dix ans.",
+          "fa": "She has been an accountant for ten years."
+        },
+        {
+          "fr": "J'habite à Montréal depuis 2022.",
+          "fa": "I've been living in Montréal since 2022."
+        },
+        {
+          "fr": "J'ai fait un stage pendant trois mois.",
+          "fa": "I did an internship for three months."
+        },
+        {
+          "fr": "J'ai travaillé à Londres pendant cinq ans.",
+          "fa": "I worked in London for five years."
+        },
+        {
+          "fr": "Nous avons embauché Sarah il y a deux semaines.",
+          "fa": "We hired Sarah two weeks ago."
+        },
+        {
+          "fr": "J'ai trouvé cet emploi il y a six mois.",
+          "fa": "I found this job six months ago."
+        },
+        {
+          "fr": "Depuis combien de temps est-ce que vous travaillez ici ? — Depuis deux ans.",
+          "fa": "How long have you been working here? — For two years."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je cherche un emploi ___ un mois, mais je n'ai pas de réponse.",
+          "answer": "depuis",
+          "options": [
+            "depuis",
+            "pendant",
+            "il y a"
+          ],
+          "fa": "I've been looking for a job for a month, but I haven't had an answer.",
+          "why": "The search started a month ago and is still going on (present tense) → depuis."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'habite à Montréal ___ 2022.",
+          "answer": "depuis",
+          "options": [
+            "pendant",
+            "il y a",
+            "depuis"
+          ],
+          "fa": "I've been living in Montréal since 2022.",
+          "why": "A starting point (a date) + present tense → depuis."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai passé une entrevue ___ deux semaines et j'attends la réponse.",
+          "answer": "il y a",
+          "options": [
+            "depuis",
+            "il y a",
+            "pendant"
+          ],
+          "fa": "I had an interview two weeks ago and I'm waiting for the answer.",
+          "why": "A point in the past (\"two weeks ago\") + passé composé → il y a."
+        },
+        {
+          "type": "cloze",
+          "fr": "Hier, la réunion a été longue : nous avons parlé ___ trois heures.",
+          "answer": "pendant",
+          "options": [
+            "pendant",
+            "depuis",
+            "il y a"
+          ],
+          "fa": "Yesterday the meeting was long: we talked for three hours.",
+          "why": "The length of a finished action (three hours) → pendant."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai rencontré mon patron pour la première fois ___ cinq ans.",
+          "answer": "il y a",
+          "options": [
+            "pendant",
+            "depuis",
+            "il y a"
+          ],
+          "fa": "I met my boss for the first time five years ago.",
+          "why": "\"Five years ago\" is a point in the past → il y a."
+        },
+        {
+          "type": "cloze",
+          "fr": "Depuis ___ de temps est-ce que vous travaillez ici ?",
+          "answer": "combien",
+          "options": [
+            "quand",
+            "combien",
+            "quel"
+          ],
+          "fa": "How long have you been working here?",
+          "why": "To ask how long something has been going on: Depuis combien de temps … ? (Depuis quand is never followed by de temps.)"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ ici depuis 2021 et j'aime beaucoup mon équipe.",
+          "answer": "travaille",
+          "options": [
+            "ai travaillé",
+            "travaille",
+            "vais travailler"
+          ],
+          "fa": "I've been working here since 2021 and I really like my team.",
+          "why": "The job is still going on; with depuis French uses the present, not the passé composé."
+        },
+        {
+          "type": "choice",
+          "q": "\"J'habite ici depuis deux ans.\" means:",
+          "options": [
+            "I lived here two years ago, but not any more.",
+            "I've been living here for two years (and still do).",
+            "I will live here for two more years."
+          ],
+          "answer": 1,
+          "why": "Depuis + present tense means the action started in the past and is still going on."
+        },
+        {
+          "type": "order",
+          "fr": "Je travaille ici depuis trois ans.",
+          "fa": "I've been working here for three years."
+        },
+        {
+          "type": "order",
+          "fr": "J'ai travaillé à Londres pendant huit ans.",
+          "fa": "I worked in London for eight years."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai travaillé ici depuis deux ans.",
+          "right": "Je travaille ici depuis deux ans.",
+          "why": "This copies English \"I have worked\"; when the job is still going on, depuis takes the present tense."
+        },
+        {
+          "wrong": "J'ai trouvé cet emploi depuis six mois.",
+          "right": "J'ai trouvé cet emploi il y a six mois.",
+          "why": "For \"… ago\", a point in the past, you need il y a, not depuis."
+        },
+        {
+          "wrong": "Hier, nous avons parlé pour trois heures.",
+          "right": "Hier, nous avons parlé pendant trois heures.",
+          "why": "English \"for\" + a finished duration is pendant in French, not pour."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Bienvenue dans l'équipe !",
+      "fa": "Welcome to the team!"
+    },
+    "context": "It's Sarah's first day in the accounting department of a company in Montréal. Her colleague Marc welcomes her and explains a few things.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Bienvenue dans l'équipe, Sarah ! Tu travailles au Canada depuis longtemps ?",
+        "fa": "Welcome to the team, Sarah! Have you been working in Canada for long?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Non, je suis arrivée il y a un an. En Angleterre, j'ai travaillé pendant six ans comme comptable.",
+        "fa": "No, I arrived a year ago. In England, I worked as an accountant for six years."
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Six ans, c'est une belle expérience ! Moi, je travaille ici depuis 2019.",
+        "fa": "Six years, that's good experience! I've been working here since 2019."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Et notre patronne, madame Lavoie, elle est comment ?",
+        "fa": "And our boss, Ms. Lavoie, what's she like?"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Elle est très sympathique. Tu peux lui poser des questions : elle aide toujours les nouveaux.",
+        "fa": "She's very nice. You can ask her questions: she always helps new people."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Parfait. Et les clients ? Est-ce que je leur téléphone ou je leur écris ?",
+        "fa": "Perfect. And the customers? Do I phone them or write to them?"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Écris d'abord un courriel. Je vais te montrer nos modèles après la pause.",
+        "fa": "Write an e-mail first. I'll show you our templates after the break."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Merci ! La réunion d'équipe est à quelle heure ?",
+        "fa": "Thanks! What time is the team meeting?"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "À dix heures, tous les lundis. Viens, je vais te présenter tes collègues.",
+        "fa": "At ten, every Monday. Come on, I'll introduce you to your colleagues."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Avec plaisir !",
+        "fa": "With pleasure!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "When did Sarah come to Canada?",
+        "options": [
+          "A year ago",
+          "Six years ago",
+          "In 2019"
+        ],
+        "answer": 0,
+        "why": "She says \"je suis arrivée il y a un an\". Six years is how long she worked in England, and 2019 is about Marc."
+      },
+      {
+        "q": "How many years did Sarah work in England?",
+        "options": [
+          "One year",
+          "Six years",
+          "Ten years"
+        ],
+        "answer": 1,
+        "why": "Sarah says \"j'ai travaillé pendant six ans comme comptable\"."
+      },
+      {
+        "q": "According to Marc, how should Sarah contact the customers first?",
+        "options": [
+          "Phone them",
+          "See them in person",
+          "Write them an e-mail"
+        ],
+        "answer": 2,
+        "why": "Marc says \"Écris d'abord un courriel\"."
+      },
+      {
+        "q": "When is the team meeting?",
+        "options": [
+          "Mondays at ten",
+          "Every day after the break",
+          "Fridays at ten"
+        ],
+        "answer": 0,
+        "why": "Marc says \"À dix heures, tous les lundis\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Bienvenue à notre nouvelle collègue",
+      "fa": "Welcome to our new colleague"
+    },
+    "kind": "courriel",
+    "fr": "Objet : Bienvenue à notre nouvelle collègue\n\nBonjour à tous,\nSarah Miller commence lundi au service de la comptabilité. Sarah vient d'Angleterre et elle habite à Montréal depuis un an. Elle a travaillé pendant six ans dans une grande entreprise de Londres, où elle s'occupait des salaires. Il y a trois mois, elle a terminé un stage dans une banque de Laval.\nSarah travaille à temps plein, du lundi au vendredi. Son bureau est à côté de la salle de réunion. Vous avez des questions ? Vous pouvez lui écrire ou lui téléphoner au poste 214.\nLundi midi, nous lui souhaitons la bienvenue avec un dîner d'équipe. Venez nombreux !\n\nAnnie Lavoie, directrice",
+    "fa": "Subject: Welcome to our new colleague\n\nHello everyone,\nSarah Miller starts on Monday in the accounting department. Sarah is from England and has been living in Montréal for a year. She worked for six years at a large company in London, where she was in charge of payroll. Three months ago, she finished an internship at a bank in Laval.\nSarah works full-time, Monday to Friday. Her office is next to the meeting room. Do you have any questions? You can write to her or phone her at extension 214.\nOn Monday at noon, we're welcoming her with a team lunch. Come one, come all!\n\nAnnie Lavoie, Director",
+    "questions": [
+      {
+        "q": "What was Sarah in charge of in London?",
+        "options": [
+          "The employees' pay",
+          "Team meetings",
+          "The interns"
+        ],
+        "answer": 0,
+        "why": "The text says \"une grande entreprise de Londres, où elle s'occupait des salaires\"."
+      },
+      {
+        "q": "When did Sarah finish her internship?",
+        "options": [
+          "A year ago",
+          "Three months ago",
+          "Six years ago"
+        ],
+        "answer": 1,
+        "why": "The text says \"Il y a trois mois, elle a terminé un stage\"."
+      },
+      {
+        "q": "What is Sarah's schedule?",
+        "options": [
+          "Part-time, Mondays only",
+          "Full-time, weekends included",
+          "Full-time, Monday to Friday"
+        ],
+        "answer": 2,
+        "why": "The text says \"Sarah travaille à temps plein, du lundi au vendredi\"."
+      },
+      {
+        "q": "What is planned for Monday at noon?",
+        "options": [
+          "A team lunch to welcome Sarah",
+          "A work meeting in the meeting room",
+          "Sarah's job interview"
+        ],
+        "answer": 0,
+        "why": "\"Lundi midi, nous lui souhaitons la bienvenue avec un dîner d'équipe\"; in Québec le dîner is the midday meal (lunch), not dinner."
+      }
+    ]
+  },
+  "pron": {
+    "title": "bon / bonne: a nasal vowel in the masculine, a real n in the feminine",
+    "explain": "Many nouns and adjectives end in a nasal vowel in the masculine, and the n is NOT pronounced: bon, patron, voisin, américain, canadien. The air goes through your nose and your tongue never touches the roof of your mouth.\n\nIn the feminine, an e (or ne) is added; now the vowel is no longer nasal and you clearly hear the **n**: bonne (like \"bun\" with a rounded o), patronne (\"pa-tronn\"), voisine (\"vwa-zeen\"), américaine (\"a-may-ree-ken\"), canadienne (\"ka-na-dyen\").\n\nIn speech, this is often the only clue to masculine or feminine: hear an n? It's feminine. English speakers tend to pronounce the n in the masculine too (\"bon\" like \"bonn\", \"canadien\" like \"Canadian\"). Stop the sound before your tongue touches your teeth.",
+    "examples": [
+      {
+        "fr": "un bon patron / une bonne patronne",
+        "fa": "a good boss (man / woman)"
+      },
+      {
+        "fr": "Il est canadien. / Elle est canadienne.",
+        "fa": "He's Canadian. / She's Canadian."
+      },
+      {
+        "fr": "mon voisin / ma voisine",
+        "fa": "my neighbour (man / woman)"
+      },
+      {
+        "fr": "un collègue américain / une collègue américaine",
+        "fa": "an American colleague (man / woman)"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "In 5 or 6 sentences, describe your work experience: what you did before and for how long, what you do now and since when, and what your tasks are.",
+    "minWords": 45,
+    "model": "Je m'appelle Sarah et je suis comptable. En Angleterre, j'ai travaillé pendant six ans dans une grande entreprise. Je suis arrivée au Canada il y a un an. Depuis trois mois, je travaille à temps plein dans une entreprise de Montréal. Je m'occupe des salaires et je réponds aux questions des employés. J'aime beaucoup mon équipe : mes collègues sont sympathiques.",
+    "checklist": [
+      "I wrote one sentence with pendant and the passé composé (a finished period)",
+      "I wrote one sentence with depuis and the present tense (something still going on)",
+      "I have one sentence with il y a (\"ago\")",
+      "I described my tasks with je m'occupe de …"
+    ]
+  },
+  "speaking": {
+    "prompt": "You're introducing yourself at a work meeting: say what your job is, your experience and your current position in 30 to 45 seconds.",
+    "model": "Bonjour, je m'appelle Sarah Miller. Je suis comptable et j'ai six ans d'expérience. J'ai travaillé pendant six ans à Londres. J'habite à Montréal depuis un an et je travaille dans cette entreprise depuis trois mois. Je m'occupe des salaires. Je suis très contente de mon équipe.",
+    "hints": [
+      "Je suis ... et j'ai ... ans d'expérience.",
+      "J'ai travaillé pendant ...",
+      "Je travaille ici depuis ...",
+      "Je m'occupe de ..."
+    ]
+  },
+  "tefTip": "For the TEF Canada speaking and writing sections, have two error-free sentences about yourself ready: one with depuis and the present (Je travaille … depuis …) and one with pendant and the passé composé (J'ai travaillé … pendant …). Mixing them up, or saying *j'ai travaillé ici depuis* because of English \"I have worked\", is one of the most common errors English speakers make."
+}

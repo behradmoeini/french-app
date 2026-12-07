@@ -1,0 +1,1073 @@
+{
+  "id": "b1-14",
+  "level": "B1",
+  "order": 14,
+  "emoji": "🗣️",
+  "title": {
+    "fr": "Mon point de vue",
+    "fa": "写观点文章（TEF 写作 B 部分）",
+    "en": "My opinion (TEF writing B)"
+  },
+  "goals": [
+    "能写一封观点信（TEF 写作 B 部分），至少包含三个论据和例子",
+    "能用逻辑连接词组织文章：tout d'abord、de plus、cependant、en conclusion",
+    "能在表达观点的句型后选对动词语式（indicatif、subjonctif、conditionnel）"
+  ],
+  "vocab": [
+    {
+      "fr": "le télétravail",
+      "fa": "远程办公",
+      "en": "remote work; telework",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le télétravail me fait gagner deux heures.",
+        "fa": "远程办公让我节省了两个小时。"
+      },
+      "note": "être en télétravail = 在家远程办公。动词是 télétravailler。"
+    },
+    {
+      "fr": "à distance",
+      "fa": "远程；远距离",
+      "en": "remotely",
+      "pos": "adv",
+      "ex": {
+        "fr": "Elle suit ses cours à distance.",
+        "fa": "她上网课。"
+      },
+      "note": "工作和学习都能用：travailler à distance、les cours à distance。"
+    },
+    {
+      "fr": "en présentiel",
+      "fa": "线下；到场",
+      "en": "in person; on site",
+      "pos": "adv",
+      "ex": {
+        "fr": "Nous travaillons en présentiel deux jours par semaine.",
+        "fa": "我们每周有两天到公司上班。"
+      },
+      "note": "à distance 的反义词。在魁北克也常说 en personne。"
+    },
+    {
+      "fr": "la productivité",
+      "fa": "生产率；效率",
+      "en": "productivity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La productivité a augmenté cette année.",
+        "fa": "今年生产率提高了。"
+      },
+      "note": "-té 结尾 → 阴性。形容词是 productif / productive。"
+    },
+    {
+      "fr": "l'isolement",
+      "fa": "孤立；孤独",
+      "en": "isolation",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'isolement est le grand risque du télétravail.",
+        "fa": "孤独是远程办公的一大风险。"
+      },
+      "note": "形容词 isolé（孤立的）。两个元音之间的 s 读 [z]。"
+    },
+    {
+      "fr": "concilier",
+      "fa": "兼顾；协调",
+      "en": "to reconcile; to balance",
+      "pos": "v",
+      "ex": {
+        "fr": "Il est difficile de concilier travail et famille.",
+        "fa": "兼顾工作和家庭很难。"
+      },
+      "note": "la conciliation travail-famille（工作与家庭的平衡）在魁北克是非常常见的说法。"
+    },
+    {
+      "fr": "l'équilibre",
+      "fa": "平衡",
+      "en": "balance",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un meilleur équilibre de vie.",
+        "fa": "我在寻找更好的生活平衡。"
+      },
+      "note": "虽然以 e 结尾，却是阳性：un équilibre。形容词是 équilibré。"
+    },
+    {
+      "fr": "le déplacement",
+      "fa": "出行；通勤；出差",
+      "en": "travel; commute; trip",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mes déplacements me coûtent très cher.",
+        "fa": "我的通勤费用很高。"
+      },
+      "note": "动词是 se déplacer（出行、走动）。être en déplacement = 在出差。"
+    },
+    {
+      "fr": "le transport en commun",
+      "fa": "公共交通",
+      "en": "public transit",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends le transport en commun chaque matin.",
+        "fa": "我每天早上坐公共交通。"
+      },
+      "note": "在加拿大常用单数；在法国用复数：les transports en commun。"
+    },
+    {
+      "fr": "l'embouteillage",
+      "fa": "堵车；交通堵塞",
+      "en": "traffic jam",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je perds une heure dans les embouteillages.",
+        "fa": "我在堵车上浪费一个小时。"
+      },
+      "note": "来自 bouteille（瓶子），就像车流卡在瓶口！口语说 le bouchon，魁北克也说 la congestion。"
+    },
+    {
+      "fr": "les heures de pointe",
+      "fa": "高峰时段",
+      "en": "rush hour",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le métro est plein aux heures de pointe.",
+        "fa": "高峰时段地铁很挤。"
+      },
+      "note": "总是用复数，搭配 aux：aux heures de pointe。"
+    },
+    {
+      "fr": "le covoiturage",
+      "fa": "拼车",
+      "en": "carpooling",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le covoiturage réduit le nombre de voitures.",
+        "fa": "拼车能减少汽车数量。"
+      },
+      "note": "faire du covoiturage。-age 结尾 → 阳性。"
+    },
+    {
+      "fr": "la piste cyclable",
+      "fa": "自行车道",
+      "en": "bike path",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La ville a construit une nouvelle piste cyclable.",
+        "fa": "市政府修了一条新的自行车道。"
+      },
+      "note": "骑自行车的人是 le cycliste 或 la cycliste。"
+    },
+    {
+      "fr": "la gratuité",
+      "fa": "免费",
+      "en": "free access; being free of charge",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La gratuité du transport aiderait les familles.",
+        "fa": "公共交通免费会帮助很多家庭。"
+      },
+      "note": "形容词 gratuit 的名词形式。-té 结尾 → 阴性。"
+    },
+    {
+      "fr": "l'automobiliste",
+      "fa": "开车的人；汽车司机",
+      "en": "motorist; driver",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Les automobilistes paient déjà beaucoup de taxes.",
+        "fa": "司机们已经交了很多税。"
+      },
+      "note": "阴阳性同形：un automobiliste / une automobiliste。"
+    },
+    {
+      "fr": "l'écran",
+      "fa": "屏幕",
+      "en": "screen",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les enfants passent trop de temps devant les écrans.",
+        "fa": "孩子们在屏幕前花的时间太多了。"
+      },
+      "note": "le temps d'écran = 使用手机、平板和电视的时间。"
+    },
+    {
+      "fr": "la dépendance",
+      "fa": "依赖；成瘾",
+      "en": "dependence; addiction",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La dépendance aux écrans touche aussi les adultes.",
+        "fa": "屏幕成瘾也影响到成年人。"
+      },
+      "note": "搭配 à：la dépendance à + 名词。形容词是 dépendant de。"
+    },
+    {
+      "fr": "la concentration",
+      "fa": "注意力；专注",
+      "en": "concentration",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le bruit nuit à la concentration des élèves.",
+        "fa": "噪音影响学生的注意力。"
+      },
+      "note": "动词是 se concentrer sur（专注于）。"
+    },
+    {
+      "fr": "néfaste",
+      "fa": "有害的",
+      "en": "harmful",
+      "pos": "adj",
+      "ex": {
+        "fr": "Cette habitude est néfaste pour le sommeil.",
+        "fa": "这个习惯对睡眠有害。"
+      },
+      "note": "和 nocif 同义，但多用于影响和后果：des effets néfastes。"
+    },
+    {
+      "fr": "surveiller",
+      "fa": "监督；看管",
+      "en": "to monitor; to supervise",
+      "pos": "v",
+      "ex": {
+        "fr": "Les parents doivent surveiller le temps d'écran.",
+        "fa": "父母应该监督孩子使用屏幕的时间。"
+      },
+      "note": "假朋友：没有英语 survey（调查）的意思；“调查”是 le sondage。"
+    },
+    {
+      "fr": "le point de vue",
+      "fa": "观点；看法",
+      "en": "point of view",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je ne partage pas votre point de vue.",
+        "fa": "我不同意您的观点。"
+      },
+      "note": "复数是 les points de vue。partager un point de vue = 持相同观点。"
+    },
+    {
+      "fr": "l'affirmation",
+      "fa": "说法；断言",
+      "en": "statement; claim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette affirmation me semble exagérée.",
+        "fa": "我觉得这个说法太夸张了。"
+      },
+      "note": "写作 B 部分要你回应一个 affirmation。动词是 affirmer。"
+    },
+    {
+      "fr": "être favorable à",
+      "fa": "赞成",
+      "en": "to be in favour of",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je suis favorable à cette mesure.",
+        "fa": "我赞成这项措施。"
+      },
+      "note": "比 être pour 正式，更适合给报纸写信。"
+    },
+    {
+      "fr": "s'opposer à",
+      "fa": "反对",
+      "en": "to oppose",
+      "pos": "v",
+      "ex": {
+        "fr": "Plusieurs citoyens s'opposent à ce projet.",
+        "fa": "好几位市民反对这个项目。"
+      },
+      "note": "比 être contre 正式。名词是 l'opposition。"
+    },
+    {
+      "fr": "estimer",
+      "fa": "认为；估计",
+      "en": "to consider; to reckon",
+      "pos": "v",
+      "ex": {
+        "fr": "J'estime que cette idée est dangereuse.",
+        "fa": "我认为这个想法很危险。"
+      },
+      "note": "estimer que + indicatif；比 penser que 正式。"
+    },
+    {
+      "fr": "convaincu",
+      "fa": "确信的；被说服的",
+      "en": "convinced",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis convaincue que c'est possible.",
+        "fa": "我确信这是可能的。"
+      },
+      "note": "来自动词 convaincre（说服）。être convaincu que + indicatif。"
+    },
+    {
+      "fr": "il me semble que",
+      "fa": "我觉得；在我看来",
+      "en": "it seems to me that",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il me semble que vous oubliez un point.",
+        "fa": "我觉得您忽略了一点。"
+      },
+      "note": "后面用 indicatif。但 il semble que（没有 me）通常接 subjonctif。"
+    },
+    {
+      "fr": "la mesure",
+      "fa": "措施",
+      "en": "measure",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le gouvernement a pris des mesures sévères.",
+        "fa": "政府采取了严厉的措施。"
+      },
+      "note": "prendre des mesures = 采取措施。另一个意思是“尺寸、测量”。"
+    },
+    {
+      "fr": "inciter à",
+      "fa": "促使；鼓励",
+      "en": "to encourage to; to prompt to",
+      "pos": "v",
+      "ex": {
+        "fr": "Des prix bas incitent à prendre l'autobus.",
+        "fa": "低价能促使人们坐公交车。"
+      },
+      "note": "inciter quelqu'un à + 动词原形。比 encourager 正式。"
+    },
+    {
+      "fr": "la qualité de vie",
+      "fa": "生活质量",
+      "en": "quality of life",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le télétravail améliore ma qualité de vie.",
+        "fa": "远程办公提高了我的生活质量。"
+      },
+      "note": "观点信里的万能论据：améliorer la qualité de vie。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je vous écris pour réagir à votre article.",
+      "fa": "我写信是想回应您的文章。",
+      "en": "I am writing to react to your article."
+    },
+    {
+      "fr": "Je ne partage pas ce point de vue.",
+      "fa": "我不同意这个观点。",
+      "en": "I do not share this point of view."
+    },
+    {
+      "fr": "À mon avis, cette affirmation est exagérée.",
+      "fa": "在我看来，这个说法太夸张了。",
+      "en": "In my opinion, this statement is exaggerated."
+    },
+    {
+      "fr": "Je suis tout à fait favorable à cette mesure.",
+      "fa": "我完全赞成这项措施。",
+      "en": "I am entirely in favour of this measure."
+    },
+    {
+      "fr": "Tout d'abord, le télétravail fait gagner du temps.",
+      "fa": "首先，远程办公能节省时间。",
+      "en": "First of all, remote work saves time."
+    },
+    {
+      "fr": "De plus, on dépense moins d'argent.",
+      "fa": "此外，花的钱也更少。",
+      "en": "Moreover, you spend less money."
+    },
+    {
+      "fr": "Cependant, il faut penser à l'isolement.",
+      "fa": "不过，也得考虑孤独的问题。",
+      "en": "However, we must think about isolation."
+    },
+    {
+      "fr": "Prenons l'exemple de ma ville.",
+      "fa": "以我所在的城市为例。",
+      "en": "Let's take the example of my city."
+    },
+    {
+      "fr": "C'est pourquoi je m'oppose à cette idée.",
+      "fa": "所以我反对这个想法。",
+      "en": "That is why I oppose this idea."
+    },
+    {
+      "fr": "Il me semble que c'est une erreur.",
+      "fa": "我觉得这是一个错误。",
+      "en": "It seems to me that this is a mistake."
+    },
+    {
+      "fr": "Il faudrait que la ville agisse rapidement.",
+      "fa": "市政府应该尽快行动。",
+      "en": "The city should act quickly."
+    },
+    {
+      "fr": "En conclusion, je reste convaincu de son utilité.",
+      "fa": "总之，我仍然相信它是有用的。",
+      "en": "In conclusion, I remain convinced of its usefulness."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les connecteurs logiques",
+        "fa": "用逻辑连接词组织文章"
+      },
+      "explain": "**为什么连接词很重要？**\n在 TEF 写作 B 部分，你要写大约 200 个词，为一个观点辩护。考官会给文章的**连贯性**打分：读者要能看出哪句是第一个论据，哪句是例子，哪句是反驳，哪句是结论。逻辑连接词就是这些路标。它们是你在口语里学过的 d'abord、en plus、par contre、donc 的书面版。它们通常放在**句首**，后面加逗号：Cependant, je ne suis pas d'accord。只有 c'est pourquoi 后面不加逗号。\n\n**顺序、补充、举例**\n**论据的顺序：** tout d'abord（首先）→ ensuite（其次）→ enfin（最后）。tout d'abord 只用于**第一个**论据。\n**补充同方向的论据：** de plus（此外）；两句话方向一致，都是优点或都是缺点：Le covoiturage est économique. De plus, il réduit la pollution.\n**举例：** par exemple；在一般性说法后面给出具体例子：Le télétravail se développe. Par exemple, mon frère travaille à distance trois jours par semaine.\n\n**解释、结果、转折、总结**\n**解释和理由：** en effet = “确实、因为事实上”；解释或证实前一句：Je suis favorable au télétravail. En effet, je gagne deux heures par jour.\n**结果：** par conséquent（因此）和 c'est pourquoi（所以）：Il y a moins de déplacements. Par conséquent, l'air est plus propre.\n**转折：** cependant（然而；比 mais 正式），还有你已经认识的 pourtant（可是）和 par contre（相反）。\n**总结：** en conclusion 或 pour conclure，只用在最后一段。\n\n**陷阱和考试建议**\n1. en effet 没有“因此”的意思；表示结果要用 par conséquent。2. en fait（其实、说实话）和 en effet 不一样。3. cependant 和 pourtant 表示转折；如果第二句是同一方向的延续，要用 de plus。中国学生常把“也”“而且”都译成 aussi 放在句首，书面语句首用 de plus 更好；另外，中文习惯“因为……所以……”成对使用，法语里一个连接词就够了。200 个词的文章用五六个连接词就够了；每段用一个开头，同一个连接词不要重复两次。",
+      "table": [
+        [
+          "tout d'abord / ensuite / enfin",
+          "首先 / 其次 / 最后"
+        ],
+        [
+          "de plus",
+          "此外（同方向的论据）"
+        ],
+        [
+          "par exemple",
+          "例如"
+        ],
+        [
+          "en effet",
+          "确实、因为事实上（解释）"
+        ],
+        [
+          "c'est pourquoi / par conséquent",
+          "所以 / 因此"
+        ],
+        [
+          "cependant / pourtant / par contre",
+          "然而 / 可是 / 相反"
+        ],
+        [
+          "en conclusion / pour conclure",
+          "总之；综上所述"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Tout d'abord, le télétravail réduit les déplacements.",
+          "fa": "首先，远程办公减少了通勤。"
+        },
+        {
+          "fr": "En effet, je gagne deux heures par jour.",
+          "fa": "确实，我每天能多出两个小时。"
+        },
+        {
+          "fr": "Cependant, certains employés souffrent d'isolement.",
+          "fa": "然而，有些员工感到孤独。"
+        },
+        {
+          "fr": "C'est pourquoi je propose une solution mixte.",
+          "fa": "所以我建议一种混合的方案。"
+        },
+        {
+          "fr": "Ensuite, les transports en commun coûtent moins cher que la voiture.",
+          "fa": "其次，公共交通比开车便宜。"
+        },
+        {
+          "fr": "De plus, le vélo ne pollue pas.",
+          "fa": "此外，骑自行车没有污染。"
+        },
+        {
+          "fr": "Par exemple, mon frère travaille à distance trois jours par semaine.",
+          "fa": "例如，我哥哥每周远程办公三天。"
+        },
+        {
+          "fr": "Pour conclure, je pense que les écrans doivent être limités à l'école.",
+          "fa": "总之，我认为学校里应该限制使用屏幕。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il pleut beaucoup. En effet, je prends l'autobus.",
+          "right": "Il pleut beaucoup. Par conséquent, je prends l'autobus.",
+          "why": "第二句是结果，不是解释；en effet 用于解释，par conséquent 用于结果。"
+        },
+        {
+          "wrong": "Le vélo est économique. Cependant, il est bon pour la santé.",
+          "right": "Le vélo est économique. De plus, il est bon pour la santé.",
+          "why": "两句都是优点；补充同方向的论据用 de plus，不用表示转折的连接词。"
+        },
+        {
+          "wrong": "C'est pourquoi, je m'oppose à cette mesure.",
+          "right": "C'est pourquoi je m'oppose à cette mesure.",
+          "why": "c'est pourquoi 后面不加逗号。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'ai trois arguments. ___, le télétravail fait gagner du temps.",
+          "answer": "Tout d'abord",
+          "options": [
+            "Enfin",
+            "Tout d'abord",
+            "Cependant",
+            "Par conséquent"
+          ],
+          "fa": "我有三个论据。首先，远程办公能节省时间。",
+          "why": "列举的第一个论据用 tout d'abord 开头。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le télétravail réduit les déplacements. ___, il y a moins d'embouteillages.",
+          "answer": "Par conséquent",
+          "options": [
+            "Par conséquent",
+            "Cependant",
+            "Pourtant",
+            "Tout d'abord"
+          ],
+          "fa": "远程办公减少了通勤。因此，堵车也少了。",
+          "why": "第二句是第一句的结果，所以用 par conséquent；cependant 和 pourtant 表示转折。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les écrans sont utiles à l'école. ___, ils peuvent nuire à la concentration.",
+          "answer": "Cependant",
+          "options": [
+            "En effet",
+            "C'est pourquoi",
+            "Cependant",
+            "De plus"
+          ],
+          "fa": "屏幕在学校里很有用。然而，它们会影响注意力。",
+          "why": "第二句和第一句相反（有用 ≠ 有害），所以用 cependant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis favorable à cette mesure. ___, elle améliorerait la qualité de vie de tous.",
+          "answer": "En effet",
+          "options": [
+            "Cependant",
+            "Par contre",
+            "Pourtant",
+            "En effet"
+          ],
+          "fa": "我赞成这项措施。确实，它会提高大家的生活质量。",
+          "why": "第二句解释赞成的理由；en effet 用来解释和证实前一句。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le vélo est bon pour la santé. ___, il ne coûte presque rien.",
+          "answer": "De plus",
+          "options": [
+            "De plus",
+            "Cependant",
+            "C'est pourquoi",
+            "En conclusion"
+          ],
+          "fa": "骑自行车对健康有好处。此外，几乎不花钱。",
+          "why": "在第一个优点上再加一个优点；补充同方向的论据用 de plus。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les villes font des efforts pour les cyclistes. ___, ma ville a construit trois pistes cyclables cette année.",
+          "answer": "Par exemple",
+          "options": [
+            "Cependant",
+            "Par exemple",
+            "Pourtant",
+            "En conclusion"
+          ],
+          "fa": "各个城市都在为骑车的人努力。例如，我们市今年修了三条自行车道。",
+          "why": "第二句是第一句一般性说法的具体例子，所以用 par exemple。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai présenté mes trois arguments. ___, je pense que le télétravail doit rester un choix.",
+          "answer": "En conclusion",
+          "options": [
+            "Tout d'abord",
+            "Par exemple",
+            "En conclusion"
+          ],
+          "fa": "我讲完了三个论据。总之，我认为远程办公应该是一种选择。",
+          "why": "论据讲完了，该总结了；总结用 en conclusion 开头。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个连接词引出相反的想法？",
+          "options": [
+            "en effet",
+            "de plus",
+            "cependant",
+            "par conséquent"
+          ],
+          "answer": 2,
+          "why": "cependant 意思是“然而”，表示转折；其他几个分别表示解释、补充和结果。"
+        },
+        {
+          "type": "order",
+          "fr": "C'est pourquoi je m'oppose à cette mesure.",
+          "fa": "所以我反对这项措施。"
+        },
+        {
+          "type": "order",
+          "fr": "En conclusion, je reste favorable au télétravail.",
+          "fa": "总之，我仍然赞成远程办公。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Indicatif, subjonctif ou conditionnel ?",
+        "fa": "复习：观点句型后的语式"
+      },
+      "explain": "**三种语式，三种用途**\n写观点文章时你会不断在三种语式之间切换，TEF 考官正好看这一点。\n**indicatif** 用于事实和有把握的观点：je pense que、je crois que、j'estime que、il me semble que、je suis convaincu(e) que、il est vrai que、même si、parce que。\n**subjonctif** 用于怀疑、必要、愿望、目的和让步：je ne pense pas que、je ne crois pas que、il faut que、il est important que、je voudrais que、pour que、bien que。\n**conditionnel** 用于礼貌的建议和假设：il faudrait、on pourrait、ce serait，以及 si + imparfait 的结果。\n\n**必须掌握的形式**\nsubjonctif：现在时 ils 的词根 + e、es、e、ions、iez、ent：ils construisent → qu'elle **construise**；ils prennent → qu'il prenne。不规则：être → soit、avoir → ait、faire → fasse、savoir → **sache**、pouvoir → puisse。\nconditionnel présent：将来时词根 + imparfait 词尾（ais、ais、ait、ions、iez、aient）：laisser → je **laisserais**、il laisserait；pouvoir → on pourrait；être → ce serait；falloir → il faudrait。je laisserai（futur）和 je laisserais（conditionnel）只差一个 s，意思却完全不同。\n\n**肯定还是否定？**\n这一课最重要的一点：表达观点的动词用**肯定**形式时接 indicatif，用**否定**形式时接 subjonctif，因为否定表示怀疑：\nJe crois que cette mesure **est** utile. → Je ne crois pas que cette mesure **soit** utile.\nbien que 后面永远用 subjonctif：Bien que le covoiturage **ait** des avantages, peu de gens le pratiquent。但 même si 后面永远用 indicatif。表示条件的 si 后面绝不用 conditionnel：Si le métro **était** gratuit, je le **prendrais** tous les jours.\n\n**中国学生的陷阱**\n中文动词没有语式变化，“我认为这**是**好的”“我不认为这**是**好的”“必须让城市**修**更多车道”，动词都一样。所以中国学生常常处处用 indicatif：« il faut que la ville construit » 或 « je ne pense pas que c'est possible » 都是错的。反过来，刚学了 subjonctif 的人又容易在 je pense que 后面也用 subjonctif（« je pense que ce soit »），这也不对。第二个陷阱：在 on pourrait、il faudrait 和其他助动词后面，第二个动词保持**原形**：On pourrait **réduire** les heures de pointe。考试小窍门：每写一个 que 之前问自己：“这是事实，还是怀疑、必要、愿望？”",
+      "table": [
+        [
+          "je pense que / il me semble que",
+          "+ indicatif",
+          "… c'est juste."
+        ],
+        [
+          "je ne pense pas que / bien que",
+          "+ subjonctif",
+          "… ce soit juste."
+        ],
+        [
+          "il faut que / il est important que",
+          "+ subjonctif",
+          "… qu'elle construise / qu'il sache"
+        ],
+        [
+          "on pourrait / il faudrait",
+          "+ infinitif",
+          "On pourrait réduire le trafic."
+        ],
+        [
+          "si + imparfait",
+          "+ conditionnel",
+          "… ce serait juste. / … je laisserais ma voiture."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je suis convaincu que cette mesure est nécessaire.",
+          "fa": "我确信这项措施是必要的。"
+        },
+        {
+          "fr": "Il faut que les employeurs fassent confiance à leurs équipes.",
+          "fa": "雇主必须信任他们的团队。"
+        },
+        {
+          "fr": "Si j'habitais plus près, j'irais au travail à vélo.",
+          "fa": "如果我住得近一点，我就骑自行车上班。"
+        },
+        {
+          "fr": "Je ne crois pas que l'interdiction soit la meilleure solution.",
+          "fa": "我不认为禁止是最好的解决办法。"
+        },
+        {
+          "fr": "Il est important que chaque élève sache utiliser un ordinateur.",
+          "fa": "重要的是每个学生都会用电脑。"
+        },
+        {
+          "fr": "Bien que la voiture soit pratique, elle pollue beaucoup.",
+          "fa": "虽然汽车很方便，但污染很严重。"
+        },
+        {
+          "fr": "On pourrait encourager le covoiturage aux heures de pointe.",
+          "fa": "可以在高峰时段鼓励拼车。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je pense que ce soit utile.",
+          "right": "Je pense que c'est utile.",
+          "why": "je pense que 用肯定形式时接 indicatif。"
+        },
+        {
+          "wrong": "Je ne pense pas que c'est possible.",
+          "right": "Je ne pense pas que ce soit possible.",
+          "why": "观点动词的否定形式表示怀疑，要接 subjonctif。"
+        },
+        {
+          "wrong": "Si le métro serait gratuit, je le prendrais.",
+          "right": "Si le métro était gratuit, je le prendrais.",
+          "why": "si 后面绝不用 conditionnel；si + imparfait，后面接 conditionnel。"
+        },
+        {
+          "wrong": "Il faut que les parents savent ce que font leurs enfants.",
+          "right": "Il faut que les parents sachent ce que font leurs enfants.",
+          "why": "il faut que 后面永远用 subjonctif；savoir 的 subjonctif 不规则：sachent。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je pense que le télétravail ___ une bonne solution.",
+          "answer": "est",
+          "options": [
+            "soit",
+            "est",
+            "être",
+            "sois"
+          ],
+          "fa": "我认为远程办公是一个好办法。",
+          "why": "je pense que（肯定）后面用 indicatif：est。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne pense pas que la gratuité ___ possible partout.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "être"
+          ],
+          "fa": "我不认为处处都能免费。",
+          "why": "je ne pense pas que 表示怀疑，要接 subjonctif：soit。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut que la ville ___ plus de pistes cyclables.",
+          "answer": "construise",
+          "options": [
+            "construit",
+            "construira",
+            "construise",
+            "construire"
+          ],
+          "fa": "市政府必须修更多的自行车道。",
+          "why": "il faut que 后面永远用 subjonctif：qu'elle construise。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Si le transport en commun était gratuit, je ___ ma voiture à la maison.",
+          "answer": "laisserais",
+          "options": [
+            "laisserai",
+            "laisse",
+            "laisserait",
+            "laisserais"
+          ],
+          "fa": "如果公共交通免费，我就把车留在家里。",
+          "why": "si + imparfait 后面接 conditionnel présent，je 的词尾是 -ais：laisserais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il est important que chaque parent ___ ce que font ses enfants en ligne.",
+          "answer": "sache",
+          "options": [
+            "sait",
+            "sache",
+            "saura",
+            "savoir"
+          ],
+          "fa": "重要的是每位家长都知道孩子在网上做什么。",
+          "why": "il est important que 表示必要，接 subjonctif；savoir 的 subjonctif 是 sache。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Bien que le télétravail ___ des avantages, il ne convient pas à tout le monde.",
+          "answer": "ait",
+          "options": [
+            "a",
+            "aura",
+            "ait",
+            "avait"
+          ],
+          "fa": "虽然远程办公有优点，但并不适合所有人。",
+          "why": "bien que 后面永远用 subjonctif，avoir 的 subjonctif 是 ait。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je pense que ce soit une bonne idée.",
+            "Je pense que c'est une bonne idée.",
+            "Je pense que ce être une bonne idée."
+          ],
+          "answer": 1,
+          "why": "je pense que 用肯定形式时接 indicatif：c'est。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的礼貌建议？",
+          "options": [
+            "On pourrait limité les écrans à l'école.",
+            "On pourra limitant les écrans à l'école.",
+            "On pourrait limiter les écrans à l'école."
+          ],
+          "answer": 2,
+          "why": "礼貌建议用 conditionnel（on pourrait），pouvoir 后面的动词保持原形：limiter。"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne crois pas que ce soit utile.",
+          "fa": "我不认为这有用。"
+        },
+        {
+          "type": "order",
+          "fr": "Il me semble que cette mesure est nécessaire.",
+          "fa": "我觉得这项措施是必要的。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Tribune téléphonique : les cellulaires à l'école",
+      "fa": "电台热线：学校里的手机"
+    },
+    "context": "在一档电台节目里，听众打电话进来，说说他们对中学禁止手机的看法。主持人 Isabelle 和两位听众交谈：Lei 和 Sylvie。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Bonsoir à tous. Notre question du jour : faut-il interdire les cellulaires dans les écoles secondaires ? Nous avons un premier auditeur en ligne. Lei, bonsoir.",
+        "fa": "大家晚上好。我们今天的问题是：中学应该禁止手机吗？第一位听众已经在线了。Lei，晚上好。"
+      },
+      {
+        "s": "B",
+        "name": "Lei",
+        "fr": "Bonsoir, Isabelle. Moi, je suis tout à fait favorable à l'interdiction.",
+        "fa": "晚上好，Isabelle。我完全赞成禁止。"
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Pour quelles raisons ?",
+        "fa": "理由是什么？"
+      },
+      {
+        "s": "B",
+        "name": "Lei",
+        "fr": "Tout d'abord, les écrans nuisent à la concentration. Mon fils me dit que la moitié de sa classe regarde des vidéos pendant les cours.",
+        "fa": "首先，屏幕会影响注意力。我儿子告诉我，他们班一半的人上课时在看视频。"
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Et ensuite ?",
+        "fa": "其次呢？"
+      },
+      {
+        "s": "B",
+        "name": "Lei",
+        "fr": "Ensuite, les jeunes ne se parlent plus pendant les pauses. Je suis convaincu qu'ils seraient plus heureux sans leur téléphone.",
+        "fa": "其次，年轻人课间都不再互相聊天了。我确信，没有手机他们会更快乐。"
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Merci, Lei. Nous avons maintenant Sylvie, qui est enseignante à Gatineau. Sylvie, partagez-vous ce point de vue ?",
+        "fa": "谢谢，Lei。现在接进来的是 Sylvie，她是加蒂诺的一名老师。Sylvie，您同意这个观点吗？"
+      },
+      {
+        "s": "C",
+        "name": "Sylvie",
+        "fr": "Pas complètement. Il est vrai que le cellulaire dérange souvent. Cependant, je ne pense pas qu'une interdiction totale soit la solution.",
+        "fa": "不完全同意。手机确实经常干扰课堂。然而，我不认为全面禁止是解决办法。"
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Que proposez-vous, alors ?",
+        "fa": "那您有什么建议？"
+      },
+      {
+        "s": "C",
+        "name": "Sylvie",
+        "fr": "Dans ma classe, les élèves déposent leur appareil dans une boîte au début du cours. Par contre, ils peuvent le reprendre pour certaines activités, par exemple une recherche.",
+        "fa": "在我的班上，学生上课开始时把手机放进一个盒子里。不过，在某些活动中，比如查资料，他们可以拿回来用。"
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Donc, vous préférez des règles claires plutôt qu'une interdiction.",
+        "fa": "所以，比起禁止，您更喜欢明确的规则。"
+      },
+      {
+        "s": "C",
+        "name": "Sylvie",
+        "fr": "Exactement. Il faut que les jeunes apprennent à utiliser cet outil, parce qu'ils en auront besoin toute leur vie.",
+        "fa": "没错。年轻人必须学会使用这个工具，因为他们一辈子都会需要它。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quel est le sujet de l'émission ?",
+        "options": [
+          "Le prix des cellulaires pour les jeunes",
+          "L'interdiction des cellulaires à l'école secondaire",
+          "Les cours à distance au secondaire",
+          "La dépendance des adultes aux écrans"
+        ],
+        "answer": 1,
+        "why": "主持人问：« faut-il interdire les cellulaires dans les écoles secondaires ? »。"
+      },
+      {
+        "q": "Quelle est la position de Lei sur l'interdiction ?",
+        "options": [
+          "Totalement pour",
+          "Pour, à certaines conditions",
+          "Totalement contre",
+          "Ne se prononce pas"
+        ],
+        "answer": 0,
+        "why": "Lei 说：« je suis tout à fait favorable à l'interdiction »；tout à fait 就是“完全”。"
+      },
+      {
+        "q": "Quel argument Lei donne-t-il en premier ?",
+        "options": [
+          "Les téléphones coûtent trop cher aux familles.",
+          "Les jeunes dorment mal à cause des écrans.",
+          "Les élèves sont moins concentrés en classe."
+        ],
+        "answer": 2,
+        "why": "« Tout d'abord, les écrans nuisent à la concentration »：他的第一个论据是学生的注意力。"
+      },
+      {
+        "q": "Que pense Sylvie d'une interdiction totale ?",
+        "options": [
+          "Elle l'applique déjà dans sa classe.",
+          "Elle pense que ce n'est pas la bonne solution.",
+          "Elle la trouve nécessaire au secondaire."
+        ],
+        "answer": 1,
+        "why": "« je ne pense pas qu'une interdiction totale soit la solution »；她在班上有规则，而不是全面禁止。"
+      },
+      {
+        "q": "Que laisse entendre Sylvie à la fin de l'appel ?",
+        "options": [
+          "Les jeunes n'auront bientôt plus besoin de téléphone.",
+          "Les parents sont responsables du problème.",
+          "L'école doit apprendre aux jeunes à bien utiliser le téléphone."
+        ],
+        "answer": 2,
+        "why": "她说 « Il faut que les jeunes apprennent à utiliser cet outil »；也就是学校应该教会正确使用，而不只是禁止。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Courrier des lecteurs : le télétravail pour tous ?",
+      "fa": "读者来信：人人都远程办公？"
+    },
+    "kind": "lettre",
+    "fr": "Bonjour,\n\nJ'ai lu dans votre journal que « le télétravail devrait devenir la règle pour tous les employés de bureau ». Je ne partage pas entièrement ce point de vue : à mon avis, le télétravail doit rester un choix.\n\nTout d'abord, il est vrai que travailler à distance fait gagner du temps. Moi-même, j'évite deux heures d'embouteillages par jour et je peux enfin souper avec mes enfants.\n\nCependant, tout le monde n'a pas un bureau tranquille à la maison. Ma collègue, par exemple, travaille sur la table de sa cuisine, dans un petit appartement qu'elle partage avec deux colocataires.\n\nDe plus, l'isolement est un vrai danger. Bien que les réunions en ligne soient pratiques, elles ne remplacent pas les discussions autour d'un café. Plusieurs membres de mon équipe se sentent seuls et moins motivés.\n\nEn conclusion, il me semble qu'une formule mixte, avec deux ou trois jours en présentiel, serait la meilleure solution. Il faudrait surtout que chaque employé puisse choisir.\n\nNa Huang, Montréal",
+    "fa": "您好：\n\n我在贵报上读到“远程办公应该成为所有办公室职员的常规”。我并不完全同意这个观点：在我看来，远程办公应该是一种选择。\n\n首先，远程工作确实能节省时间。我自己每天能少堵两个小时的车，终于可以和孩子们一起吃晚饭了。\n\n然而，并不是每个人在家里都有一个安静的办公空间。比如我的同事，她和两个室友合住一套小公寓，只能在厨房的餐桌上工作。\n\n此外，孤独是一个真正的危险。虽然线上会议很方便，但它们代替不了围着一杯咖啡的交谈。我们团队里有好几个人感到孤单，干劲也不足了。\n\n总之，我觉得混合模式，即每周到公司两三天，才是最好的解决办法。最重要的是，应该让每个员工都能自己选择。\n\nNa Huang，蒙特利尔",
+    "questions": [
+      {
+        "q": "Pourquoi Na Huang écrit-elle au journal ?",
+        "options": [
+          "Pour réagir à une affirmation qu'elle y a lue",
+          "Pour chercher un emploi en télétravail",
+          "Pour se plaindre de son employeur",
+          "Pour remercier un journaliste"
+        ],
+        "answer": 0,
+        "why": "信以 « J'ai lu dans votre journal que… » 开头，接着马上表达她对这句话的看法。"
+      },
+      {
+        "q": "Quelle est sa position sur le télétravail obligatoire pour tous ?",
+        "options": [
+          "Elle y est totalement favorable.",
+          "Elle est contre toute forme de télétravail.",
+          "Elle accepte le télétravail, mais refuse qu'il soit imposé à tous."
+        ],
+        "answer": 2,
+        "why": "« Je ne partage pas entièrement ce point de vue : à mon avis, le télétravail doit rester un choix »；她不反对远程办公，反对的是强制所有人远程办公。"
+      },
+      {
+        "q": "Quel avantage du télétravail reconnaît-elle ?",
+        "options": [
+          "On dépense moins pour le logement.",
+          "On perd moins de temps dans les déplacements.",
+          "On travaille mieux en équipe."
+        ],
+        "answer": 1,
+        "why": "« travailler à distance fait gagner du temps »，她的例子是：« j'évite deux heures d'embouteillages par jour »。"
+      },
+      {
+        "q": "Que montre l'exemple de sa collègue ?",
+        "options": [
+          "Tous les logements ne sont pas adaptés au travail à la maison.",
+          "Les colocataires travaillent tous à distance.",
+          "Les loyers sont trop élevés à Montréal."
+        ],
+        "answer": 0,
+        "why": "这个例子紧跟在 « tout le monde n'a pas un bureau tranquille à la maison » 后面，说明的正是这一点；文中没有谈到房租。"
+      },
+      {
+        "q": "Quelle solution propose-t-elle à la fin ?",
+        "options": [
+          "Le retour au bureau cinq jours par semaine",
+          "Des réunions en ligne plus courtes",
+          "Quelques jours au bureau et le reste à la maison"
+        ],
+        "answer": 2,
+        "why": "« une formule mixte, avec deux ou trois jours en présentiel »：几天到公司，其余时间在家。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "朗读：停顿和意群",
+    "explain": "朗读一段文字或口头陈述论点时，把句子分成三到七个音节的意群。每个意群内部的词要连在一起读（连音 enchaînement 和联诵 liaison），只有意群的最后一个音节稍微拉长。\n\n在哪里停顿？\n1) 句首的连接词后面：Tout d'abord / …\n2) 很长的主语和动词之间：Les employés de mon bureau / travaillent à distance.\n3) que、qui、parce que 和 mais 前面。\n4) 逗号处短停顿（声调保持上扬 ↗），句号处长停顿（声调下降 ↘）。\n\n哪里不停顿？冠词和名词之间、代词和动词之间、名词和它的形容词之间（les écrans、nous avons）。\n\n中国学生的常见错误：受汉语一字一音、一字一调的影响，每个词后面都停一下，每个音节都读得一样重，听起来像在念单词。法语没有字调：要整组地读，把重音放在意群最后一个音节上。练习方法：先用斜线（/）把文字分好组，再朗读。",
+    "examples": [
+      {
+        "fr": "À mon avis, le télétravail doit rester un choix.",
+        "fa": "两个意群：À mon avis ↗ / le télétravail doit rester un choix ↘"
+      },
+      {
+        "fr": "Tout d'abord, travailler à distance fait gagner du temps.",
+        "fa": "三个意群：Tout d'abord ↗ / travailler à distance ↗ / fait gagner du temps ↘"
+      },
+      {
+        "fr": "Les réunions en ligne ne remplacent pas les discussions autour d'un café.",
+        "fa": "主语和动词之间停顿：Les réunions en ligne ↗ / ne remplacent pas ↗ / les discussions autour d'un café ↘"
+      },
+      {
+        "fr": "Je pense que cette mesure est utile, mais qu'elle coûte trop cher.",
+        "fa": "在 que 和 mais 前换气：Je pense ↗ / que cette mesure est utile ↗ / mais qu'elle coûte trop cher ↘"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "TEF Canada 写作 B 部分（35 分钟，至少 200 个词）。你在一份报纸上读到这句话：\n« Le transport en commun devrait être gratuit pour tous. »\n给报纸写一封信，表达你的观点。至少提出三个论据，每个论据都用解释或个人例子展开。简短的问候就够了，不需要信头和地址。",
+    "minWords": 200,
+    "model": "Bonjour,\n\nJ'ai lu dans votre journal que « le transport en commun devrait être gratuit pour tous ». Je suis tout à fait favorable à cette idée, et voici pourquoi.\n\nTout d'abord, la gratuité aiderait les familles qui ont un petit budget. Dans ma ville, une famille de quatre personnes doit acheter quatre cartes mensuelles : c'est une dépense très lourde. Si l'autobus était gratuit, ces familles pourraient utiliser cet argent pour se nourrir ou se loger.\n\nEnsuite, cette mesure serait bénéfique pour l'environnement et pour la circulation. En effet, beaucoup d'automobilistes prennent leur voiture parce que le métro leur coûte presque aussi cher que l'essence. Quand je vivais à Pékin, je perdais deux heures par jour dans les embouteillages. Je suis convaincu que la gratuité inciterait des milliers de personnes à laisser leur voiture à la maison.\n\nEnfin, le transport gratuit améliorerait la qualité de vie de tous. Les étudiants, les personnes âgées et les nouveaux arrivants pourraient se déplacer librement pour étudier, se faire soigner ou chercher un emploi. Par exemple, mon voisin a déjà refusé un travail parce que les déplacements lui coûtaient trop cher.\n\nCertains diront que cette mesure coûterait trop cher à la ville. Cependant, il me semble que les routes et les stationnements coûtent encore plus cher à tout le monde.\n\nEn conclusion, bien que la gratuité demande un effort financier important, je pense que c'est un excellent investissement pour l'avenir. Il faudrait que nos villes aient le courage d'essayer.\n\nWei Zhang",
+    "checklist": [
+      "我用简短的问候开头，并在前两句就说明了我赞成还是反对",
+      "我写了三个独立的论据，每个都有解释或个人例子",
+      "每段都用一个连接词开头（Tout d'abord、Ensuite、Enfin、En conclusion）",
+      "我检查了动词语式：je pense que + indicatif，il faudrait que + subjonctif，si + imparfait → conditionnel",
+      "我的文章至少 200 个词，没有冗长空泛的开头"
+    ]
+  },
+  "speaking": {
+    "prompt": "你的朋友每天一个人开车上班，总是抱怨堵车和油费。说服他试试拼车（covoiturage）：给出三个理由，用连接词把它们组织好，并回应他的一个反对意见。像 TEF 口语 B 部分那样，用 tu 跟他说话。",
+    "model": "Écoute, tu te plains tous les jours des embouteillages et du prix de l'essence. Pourquoi tu n'essaies pas le covoiturage ? D'abord, tu partagerais les frais, donc tu dépenserais beaucoup moins chaque mois. Ensuite, à plusieurs dans la voiture, on peut prendre la voie réservée et arriver plus vite au bureau. En plus, c'est beaucoup moins stressant : un jour tu conduis, le lendemain tu te reposes ou tu discutes avec les autres. Je sais que tu aimes être libre de tes horaires. Pourtant, tu pars déjà à la même heure chaque matin ! Et même si ça ne te plaît pas, tu pourras toujours arrêter. Il faut vraiment que tu essaies, au moins une semaine.",
+    "hints": [
+      "D'abord, ... Ensuite, ... En plus, ...",
+      "Je sais que ..., pourtant ...",
+      "Si tu essayais, tu ...",
+      "Il faut vraiment que tu ..."
+    ]
+  },
+  "tefTip": "TEF Canada 写作 B 部分：35 分钟，至少 200 个词。一句简短的问候（Bonjour,）就够了，不需要信头。一开始就亮明立场，把时间花在三个带例子的个人论据上，而不是写一段套在什么题目上都行的冗长开头。留出最后几分钟检查：配合、动词语式和同音词。"
+}

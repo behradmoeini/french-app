@@ -1,0 +1,1084 @@
+{
+  "id": "b1-11",
+  "level": "B1",
+  "order": 11,
+  "emoji": "✉️",
+  "title": {
+    "fr": "La lettre formelle",
+    "fa": "Formal letters and complaints",
+    "en": "Formal letters"
+  },
+  "goals": [
+    "Write a formal complaint or request letter or email (subject line, the problem, the request, closing formula)",
+    "Use two object pronouns together correctly: Je vous l'envoie, Il me l'a promis",
+    "Complain politely with the conditionnel passé: Vous auriez dû me prévenir"
+  ],
+  "vocab": [
+    {
+      "fr": "la réclamation",
+      "fa": "complaint (formal); claim",
+      "en": "complaint; claim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai envoyé une réclamation au magasin.",
+        "fa": "I sent a complaint to the store."
+      },
+      "note": "faire une réclamation = to make a formal complaint about a product or service. Nouns in -tion are always feminine."
+    },
+    {
+      "fr": "le remboursement",
+      "fa": "refund; reimbursement",
+      "en": "refund",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je demande le remboursement de ma commande.",
+        "fa": "I'm asking for a refund for my order."
+      },
+      "note": "Nouns in -ment are masculine."
+    },
+    {
+      "fr": "rembourser",
+      "fa": "to refund; to reimburse; to pay back",
+      "en": "to refund; to reimburse",
+      "pos": "v",
+      "ex": {
+        "fr": "Le magasin m'a remboursé hier.",
+        "fa": "The store refunded me yesterday."
+      },
+      "note": "Two patterns: rembourser quelqu'un (refund someone) and rembourser quelque chose à quelqu'un."
+    },
+    {
+      "fr": "le service à la clientèle",
+      "fa": "customer service",
+      "en": "customer service",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai appelé le service à la clientèle.",
+        "fa": "I called customer service."
+      },
+      "note": "The usual form in Canada; in France you'll hear le service client."
+    },
+    {
+      "fr": "la commande",
+      "fa": "order (purchase)",
+      "en": "order",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma commande n'est pas encore arrivée.",
+        "fa": "My order hasn't arrived yet."
+      },
+      "note": "passer une commande = to place an order. le numéro de commande = order number. Not 'command' (= un ordre)."
+    },
+    {
+      "fr": "la livraison",
+      "fa": "delivery",
+      "en": "delivery",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La livraison a pris trois semaines.",
+        "fa": "Delivery took three weeks."
+      },
+      "note": "Verb: livrer (to deliver). le délai de livraison = delivery time. False friend: délai means 'time allowed, deadline', not 'delay' (= le retard)."
+    },
+    {
+      "fr": "défectueux",
+      "fa": "defective; faulty",
+      "en": "defective; faulty",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'appareil que j'ai reçu est défectueux.",
+        "fa": "The device I received is faulty."
+      },
+      "note": "Feminine: défectueuse."
+    },
+    {
+      "fr": "endommagé",
+      "fa": "damaged",
+      "en": "damaged",
+      "pos": "adj",
+      "ex": {
+        "fr": "La boîte est arrivée endommagée.",
+        "fa": "The box arrived damaged."
+      },
+      "note": "défectueux = badly made from the start; endommagé = damaged in transit or afterwards."
+    },
+    {
+      "fr": "la garantie",
+      "fa": "warranty; guarantee",
+      "en": "warranty; guarantee",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cet ordinateur est encore sous garantie.",
+        "fa": "This computer is still under warranty."
+      },
+      "note": "sous garantie = under warranty (French says 'under', like English)."
+    },
+    {
+      "fr": "la succursale",
+      "fa": "branch (of a store or bank)",
+      "en": "branch (of a store or bank)",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai rapporté l'article à la succursale de Laval.",
+        "fa": "I took the item back to the Laval branch."
+      },
+      "note": "Used in Canada for stores and banks. In France, a bank branch is usually l'agence."
+    },
+    {
+      "fr": "le dédommagement",
+      "fa": "compensation (for damage or trouble)",
+      "en": "compensation",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je demande un dédommagement pour ce retard.",
+        "fa": "I'm asking for compensation for this delay."
+      },
+      "note": "From dommage (damage). Verb: dédommager quelqu'un."
+    },
+    {
+      "fr": "ci-joint",
+      "fa": "enclosed; attached",
+      "en": "enclosed; attached",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous trouverez ci-joint une copie du contrat.",
+        "fa": "Please find attached a copy of the contract."
+      },
+      "note": "For formal letters and emails. Invariable when placed before the noun: Ci-joint la facture."
+    },
+    {
+      "fr": "la preuve d'achat",
+      "fa": "proof of purchase (receipt or invoice)",
+      "en": "proof of purchase",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Gardez toujours votre preuve d'achat.",
+        "fa": "Always keep your proof of purchase."
+      }
+    },
+    {
+      "fr": "le montant",
+      "fa": "amount (of money)",
+      "en": "amount",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le montant de la facture est incorrect.",
+        "fa": "The amount on the bill is wrong."
+      },
+      "note": "The final t is silent."
+    },
+    {
+      "fr": "facturer",
+      "fa": "to bill; to charge",
+      "en": "to bill; to charge",
+      "pos": "v",
+      "ex": {
+        "fr": "On m'a facturé deux fois le même article.",
+        "fa": "I was charged twice for the same item."
+      },
+      "note": "From la facture (bill, invoice). Not 'to manufacture' (= fabriquer)."
+    },
+    {
+      "fr": "résilier",
+      "fa": "to cancel; to terminate (a contract, a subscription)",
+      "en": "to cancel; to terminate (a contract)",
+      "pos": "v",
+      "ex": {
+        "fr": "Je souhaite résilier mon contrat de téléphone.",
+        "fa": "I would like to cancel my phone contract."
+      },
+      "note": "Only for contracts and subscriptions. For a ticket, appointment or order, use annuler."
+    },
+    {
+      "fr": "le malentendu",
+      "fa": "misunderstanding",
+      "en": "misunderstanding",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "C'est sûrement un simple malentendu.",
+        "fa": "It's surely just a simple misunderstanding."
+      },
+      "note": "mal + entendu = 'badly heard', built just like 'mis-understanding'."
+    },
+    {
+      "fr": "constater",
+      "fa": "to notice; to observe; to note",
+      "en": "to notice; to observe",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai constaté une erreur sur ma facture.",
+        "fa": "I noticed an error on my bill."
+      },
+      "note": "More formal than voir or remarquer; very common in complaint letters: J'ai constaté que…"
+    },
+    {
+      "fr": "signaler",
+      "fa": "to report; to point out",
+      "en": "to report; to point out",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vous signale un problème de livraison.",
+        "fa": "I'm writing to report a delivery problem."
+      },
+      "note": "Pattern: signaler quelque chose à quelqu'un. Not 'to signal' in the sense of making a sign."
+    },
+    {
+      "fr": "réclamer",
+      "fa": "to demand; to claim (what you are owed)",
+      "en": "to demand; to claim",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle réclame un remboursement complet.",
+        "fa": "She is demanding a full refund."
+      },
+      "note": "Stronger than demander: you are asking for something you have a right to. Not 'reclaim'."
+    },
+    {
+      "fr": "s'engager à",
+      "fa": "to commit to; to undertake to",
+      "en": "to commit to; to undertake to",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous vous étiez engagés à me rappeler.",
+        "fa": "You had committed to calling me back."
+      },
+      "note": "Followed by an infinitive: s'engager à + infinitif. It has nothing to do with getting engaged (= se fiancer)."
+    },
+    {
+      "fr": "le geste commercial",
+      "fa": "goodwill gesture (discount or perk from a company)",
+      "en": "goodwill gesture",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le magasin a fait un geste commercial.",
+        "fa": "The store made a goodwill gesture."
+      },
+      "note": "E.g. a discount, free shipping or a gift after a mistake. faire un geste commercial."
+    },
+    {
+      "fr": "veuillez",
+      "fa": "please (very formal)",
+      "en": "please (formal)",
+      "pos": "expr",
+      "ex": {
+        "fr": "Veuillez me rappeler avant vendredi.",
+        "fa": "Please call me back before Friday."
+      },
+      "note": "The imperative of vouloir; used only in letters and official notices. Followed by an infinitive."
+    },
+    {
+      "fr": "les salutations",
+      "fa": "regards; greetings",
+      "en": "regards; greetings",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Veuillez agréer mes salutations distinguées.",
+        "fa": "Yours faithfully (literally: please accept my distinguished regards)."
+      },
+      "note": "The closing formula of a formal letter. In a short email, simply: Cordialement (Best regards)."
+    },
+    {
+      "fr": "à la suite de",
+      "fa": "following; further to",
+      "en": "following; further to",
+      "pos": "prep",
+      "ex": {
+        "fr": "Je vous écris à la suite de notre conversation.",
+        "fa": "I am writing to you further to our conversation."
+      }
+    },
+    {
+      "fr": "dans les meilleurs délais",
+      "fa": "as soon as possible (formal)",
+      "en": "as soon as possible",
+      "pos": "expr",
+      "ex": {
+        "fr": "Merci de me répondre dans les meilleurs délais.",
+        "fa": "I would appreciate a reply at your earliest convenience."
+      },
+      "note": "The polite, formal version of le plus vite possible."
+    },
+    {
+      "fr": "mécontent",
+      "fa": "dissatisfied; unhappy",
+      "en": "dissatisfied; unhappy",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis très mécontente de ce service.",
+        "fa": "I am very dissatisfied with this service."
+      },
+      "note": "mécontent de + noun ('with' in English). Noun: le mécontentement (dissatisfaction)."
+    },
+    {
+      "fr": "l'appareil",
+      "fa": "device; appliance",
+      "en": "device; appliance",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet appareil ne fonctionne plus.",
+        "fa": "This appliance no longer works."
+      },
+      "note": "For electrical and electronic devices. On the phone: Julien à l'appareil = Julien speaking."
+    },
+    {
+      "fr": "le désagrément",
+      "fa": "inconvenience",
+      "en": "inconvenience",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous nous excusons pour ce désagrément.",
+        "fa": "We apologize for this inconvenience."
+      },
+      "note": "Companies always write this in reply to a complaint. It is not 'disagreement' (= le désaccord)."
+    },
+    {
+      "fr": "remplacer",
+      "fa": "to replace",
+      "en": "to replace",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous remplacer l'article endommagé ?",
+        "fa": "Can you replace the damaged item?"
+      },
+      "note": "nous remplaçons is spelled with ç."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je vous écris au sujet de ma commande.",
+      "fa": "I am writing to you about my order.",
+      "en": "I am writing to you about my order."
+    },
+    {
+      "fr": "Je vous l'ai envoyé la semaine dernière.",
+      "fa": "I sent it to you last week.",
+      "en": "I sent it to you last week."
+    },
+    {
+      "fr": "Vous auriez dû me prévenir.",
+      "fa": "You should have let me know.",
+      "en": "You should have let me know."
+    },
+    {
+      "fr": "Je souhaite obtenir un remboursement complet.",
+      "fa": "I would like to get a full refund.",
+      "en": "I would like to get a full refund."
+    },
+    {
+      "fr": "Veuillez trouver ci-joint ma preuve d'achat.",
+      "fa": "Please find my proof of purchase attached.",
+      "en": "Please find my proof of purchase attached."
+    },
+    {
+      "fr": "L'appareil est tombé en panne après deux jours.",
+      "fa": "The device broke down after two days.",
+      "en": "The device broke down after two days."
+    },
+    {
+      "fr": "Pourriez-vous me le confirmer par écrit ?",
+      "fa": "Could you confirm it to me in writing?",
+      "en": "Could you confirm it to me in writing?"
+    },
+    {
+      "fr": "J'aurais aimé recevoir une réponse plus rapide.",
+      "fa": "I would have liked a quicker answer.",
+      "en": "I would have liked to get a quicker answer."
+    },
+    {
+      "fr": "Je vous demande de régler ce problème rapidement.",
+      "fa": "I ask you to resolve this problem quickly.",
+      "en": "I ask you to solve this problem quickly."
+    },
+    {
+      "fr": "Je reste dans l'attente de votre réponse.",
+      "fa": "I look forward to your reply.",
+      "en": "I look forward to your reply."
+    },
+    {
+      "fr": "Je vous remercie de votre compréhension.",
+      "fa": "Thank you for your understanding.",
+      "en": "Thank you for your understanding."
+    },
+    {
+      "fr": "Je vous prie d'agréer mes salutations distinguées.",
+      "fa": "Yours faithfully / Yours sincerely.",
+      "en": "Yours faithfully."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les doubles pronoms",
+        "fa": "Two object pronouns together"
+      },
+      "explain": "**Two pronouns in one sentence**\nIn a formal letter or a call to customer service you keep saying 'I'll send it to you' or 'I told him that'. In French, when a direct object (le, la, les = it, them) and an indirect object (me, vous, lui, leur = to me, to you, to him/her, to them) appear together, **both go before the conjugated verb**, not after it as in English. Their order is fixed and must be learned:\n**me / te / se / nous / vous** → **le / la / les** → **lui / leur** → **y** → **en**\n\n**The two main cases**\n1. me, te, nous and vous come **before** le, la and les: Je **vous le** donne (I give it to you). Il **me l'**envoie (le and la become l' before a vowel).\n2. lui and leur come **after** le, la and les: Je **le lui** donne. La preuve d'achat ? Je **la lui** montre. Ces factures ? Nous **les leur** envoyons.\nThe pronoun leur never takes an s. **en** always comes last: Je vous **en** envoie deux. Personne ne **m'en** a parlé (me becomes m' before en). **y** comes before en and after the rest: Je vous y attends.\n\n**Past, negative and imperative**\nIn the passé composé, both pronouns go before the **auxiliary**: Il **me l'**a promis (he promised it to me). In the negative, ne goes before the pronouns and pas after the auxiliary: Vous **ne me l'**avez **pas** envoyé. Un échange ? Le magasin **ne m'en** a **pas** proposé. If le, la or les comes before avoir, the past participle agrees with it: La facture ? Le vendeur me **l'a** envoyé**e**. Only in the **positive imperative** do the pronouns follow the verb, with hyphens, and me becomes moi: Envoyez-**le-moi** (Send it to me). Donnez-**la-lui**.\n\n**English-speaker traps**\nEnglish puts pronouns after the verb ('send it to me'), so English speakers write « Je envoie le à vous ». Except in the positive imperative, French pronouns always come before the verb. Second trap: the order with lui and leur. With vous you say vous le, but with lui you say **le lui**, never « lui le ». Third trap: in the negative, ne never goes between the two pronouns. Learn one ready-made sentence for formal letters: Je vous le confirme par écrit.",
+      "table": [
+        [
+          "me / te / nous / vous + le / la / les",
+          "Il me le donne.",
+          "He gives it to me."
+        ],
+        [
+          "le / la / les + lui",
+          "Je la lui montre.",
+          "I show it to him / her."
+        ],
+        [
+          "le / la / les + leur",
+          "Nous les leur envoyons.",
+          "We send them to them."
+        ],
+        [
+          "me / vous / lui / leur + en",
+          "Je vous en envoie deux.",
+          "I'm sending you two (of them)."
+        ],
+        [
+          "passé composé",
+          "Il me l'a promis.",
+          "He promised it to me."
+        ],
+        [
+          "négation",
+          "Vous ne me l'avez pas envoyé.",
+          "You haven't sent it to me."
+        ],
+        [
+          "impératif positif",
+          "Envoyez-le-moi. / Donnez-la-lui.",
+          "Send it to me. / Give it to him."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Votre facture ? Je vous l'envoie aujourd'hui.",
+          "fa": "Your bill? I'm sending it to you today."
+        },
+        {
+          "fr": "Le vendeur ne me l'a pas dit.",
+          "fa": "The salesperson didn't tell me that."
+        },
+        {
+          "fr": "Ces documents, je les lui ai remis hier.",
+          "fa": "These documents, I handed them to him yesterday."
+        },
+        {
+          "fr": "Des excuses ? Personne ne m'en a présenté.",
+          "fa": "An apology? Nobody offered me one."
+        },
+        {
+          "fr": "La preuve d'achat ? Je la lui ai montrée hier.",
+          "fa": "The proof of purchase? I showed it to her yesterday."
+        },
+        {
+          "fr": "Ces informations sont importantes : je les leur explique tout de suite.",
+          "fa": "This information is important: I'll explain it to them right away."
+        },
+        {
+          "fr": "Le remboursement ? Veuillez me le confirmer par courriel.",
+          "fa": "The refund? Please confirm it to me by email."
+        },
+        {
+          "fr": "Votre numéro de commande ? Donnez-le-moi, s'il vous plaît.",
+          "fa": "Your order number? Give it to me, please."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je le vous envoie.",
+          "right": "Je vous l'envoie.",
+          "why": "me, te, nous and vous always come before le, la and les."
+        },
+        {
+          "wrong": "Je lui la donne demain.",
+          "right": "Je la lui donne demain.",
+          "why": "lui and leur come after le, la and les: la lui, les leur."
+        },
+        {
+          "wrong": "Envoyez-moi-le.",
+          "right": "Envoyez-le-moi.",
+          "why": "In the positive imperative, le, la and les come before moi and lui, unlike English 'send me it'."
+        },
+        {
+          "wrong": "Il ne me pas l'a dit.",
+          "right": "Il ne me l'a pas dit.",
+          "why": "ne goes before both pronouns and pas after the auxiliary."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le reçu ? Je ___ donne tout de suite, madame.",
+          "answer": "vous le",
+          "options": [
+            "vous le",
+            "le vous",
+            "vous lui",
+            "lui vous"
+          ],
+          "fa": "The receipt? I'll give it to you right away, ma'am.",
+          "why": "vous (to you) comes before le (it): me/te/nous/vous always precede le/la/les."
+        },
+        {
+          "type": "cloze",
+          "fr": "Cette lettre est pour le directeur : je ___ donne demain.",
+          "answer": "la lui",
+          "options": [
+            "lui la",
+            "la lui",
+            "le lui",
+            "la leur"
+          ],
+          "fa": "This letter is for the director: I'll give it to him tomorrow.",
+          "why": "lettre is feminine (la) and the director is one person (lui); the order is always le/la/les + lui/leur."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les clients veulent leurs factures ? Nous ___ envoyons ce soir.",
+          "answer": "les leur",
+          "options": [
+            "leur les",
+            "les lui",
+            "les leur",
+            "leurs les"
+          ],
+          "fa": "The customers want their bills? We'll send them to them tonight.",
+          "why": "factures is plural (les) and the customers are plural (leur, no s); les comes before leur."
+        },
+        {
+          "type": "cloze",
+          "fr": "La garantie ? Le vendeur me ___ expliquée.",
+          "answer": "l'a",
+          "options": [
+            "l'a",
+            "la a",
+            "lui a",
+            "les a"
+          ],
+          "fa": "The warranty? The salesperson explained it to me.",
+          "why": "la becomes l' before the auxiliary a and goes in front of it; expliquée agrees with la garantie."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je le vous envoie.",
+            "Je vous l'envoie.",
+            "Je vous envoie le."
+          ],
+          "answer": 1,
+          "why": "Both pronouns go before the verb, and vous comes before le: Je vous l'envoie."
+        },
+        {
+          "type": "choice",
+          "q": "Which is the correct negative form?",
+          "options": [
+            "Il ne me pas l'a dit.",
+            "Il me ne l'a pas dit.",
+            "Il ne me l'a pas dit."
+          ],
+          "answer": 2,
+          "why": "ne goes before both pronouns and pas after the auxiliary: ne me l'a pas dit."
+        },
+        {
+          "type": "cloze",
+          "fr": "Des excuses ? Le magasin ne ___ a pas présenté.",
+          "answer": "m'en",
+          "options": [
+            "en me",
+            "m'en",
+            "me le",
+            "m'y"
+          ],
+          "fa": "An apology? The store didn't offer me one.",
+          "why": "des excuses is replaced by en, and en always comes last: m'en."
+        },
+        {
+          "type": "choice",
+          "q": "Which is the correct imperative? (Send it to me.)",
+          "options": [
+            "Envoyez-le-moi.",
+            "Envoyez-moi-le.",
+            "Me l'envoyez."
+          ],
+          "answer": 0,
+          "why": "In the positive imperative the pronouns follow the verb with hyphens, and le/la/les come before moi."
+        },
+        {
+          "type": "order",
+          "fr": "Je vous le confirme par courriel.",
+          "fa": "I'm confirming it to you by email."
+        },
+        {
+          "type": "order",
+          "fr": "Vous ne me l'avez pas remboursé.",
+          "fa": "You haven't refunded it to me."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le conditionnel passé : j'aurais dû, vous auriez pu",
+        "fa": "The conditionnel passé for complaints and regrets"
+      },
+      "explain": "**Complaints and regrets about the past**\nThe conditionnel passé talks about something that should have happened or could have happened in the past but **didn't**. That makes it the key tool of a complaint letter: you criticize, but politely. Compare: Vous ne m'avez pas prévenu (You didn't warn me: blunt) and Vous **auriez dû** me prévenir (You should have warned me: polite and formal). It is exactly English 'should have', 'could have', 'would have liked'. Careful: Vous deviez me prévenir means 'You were supposed to warn me', a plain fact, not a reproach.\n\n**Forming the conditionnel passé**\nTwo steps: 1. put the passé composé auxiliary (avoir or être) in the conditionnel présent; 2. add the past participle.\navoir: j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient\nêtre: je serais, tu serais, il serait, nous serions, vous seriez, ils seraient\nExamples: nous aurions aimé, vous auriez pu, je serais allé. After the auxiliary comes only the past participle (dû, pu, aimé, fallu), and the verb after them is an **infinitive**: Il aurait fallu **vérifier** la commande.\n\n**Golden patterns for a complaint letter**\n**vous auriez dû** + infinitive = you should have…: Vous auriez dû me rembourser.\n**vous auriez pu** + infinitive = you could have…: Vous auriez pu me proposer un échange.\n**j'aurais aimé / préféré** + infinitive = I would have liked / preferred to…\n**il aurait fallu** + infinitive = it would have been necessary to…\nIt is also used for a result that didn't happen: Sans ce malentendu, nous serions arrivés à l'heure (Without this misunderstanding, we would have arrived on time). À votre place, je serais allé voir le responsable (In your shoes, I would have gone…).\n\n**Agreement and traps**\nVerbs that take être in the passé composé (aller, venir, arriver, partir…) take être here too, and the past participle agrees with the subject: la livraison serait **arrivée**, elle serait **venue**, nous serions **allés**. Two classic English-speaker mistakes: 1. translating 'should have **replaced**' word for word: « vous auriez dû remplacé » is wrong; after dû comes an infinitive (French says 'should have to-replace'). 2. Using avoir for every verb because English uses 'have': « j'aurais allé » is wrong; it is je serais allé. Remember je becomes j' before aurais.",
+      "table": [
+        [
+          "avoir au conditionnel",
+          "j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient",
+          "+ participe passé"
+        ],
+        [
+          "être au conditionnel",
+          "je serais, tu serais, il serait, nous serions, vous seriez, ils seraient",
+          "+ participe passé (accord avec le sujet)"
+        ],
+        [
+          "vous auriez dû + infinitif",
+          "Vous auriez dû me prévenir.",
+          "You should have warned me."
+        ],
+        [
+          "vous auriez pu + infinitif",
+          "Vous auriez pu me répondre.",
+          "You could have answered me."
+        ],
+        [
+          "j'aurais aimé / préféré + infinitif",
+          "J'aurais préféré un remboursement.",
+          "I would have preferred a refund."
+        ],
+        [
+          "il aurait fallu + infinitif",
+          "Il aurait fallu vérifier la commande.",
+          "The order should have been checked."
+        ],
+        [
+          "être + accord",
+          "Elle serait arrivée à l'heure.",
+          "She would have arrived on time."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Vous auriez dû m'informer du retard.",
+          "fa": "You should have informed me of the delay."
+        },
+        {
+          "fr": "J'aurais aimé recevoir une réponse.",
+          "fa": "I would have liked to receive a reply."
+        },
+        {
+          "fr": "Vous auriez pu me proposer un échange.",
+          "fa": "You could have offered me an exchange."
+        },
+        {
+          "fr": "À votre place, je serais allée voir le responsable.",
+          "fa": "In your place, I would have gone to see the manager."
+        },
+        {
+          "fr": "Nous aurions aimé recevoir un dédommagement.",
+          "fa": "We would have liked to receive compensation."
+        },
+        {
+          "fr": "Sans ce malentendu, nous serions arrivés à l'heure.",
+          "fa": "Without this misunderstanding, we would have arrived on time."
+        },
+        {
+          "fr": "Il aurait fallu remplacer l'appareil tout de suite.",
+          "fa": "The appliance should have been replaced right away."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Vous auriez dû remplacé l'appareil.",
+          "right": "Vous auriez dû remplacer l'appareil.",
+          "why": "After dû, pu, aimé and fallu, the second verb stays in the infinitive, even though English says 'should have replaced'."
+        },
+        {
+          "wrong": "J'aurais allé au magasin.",
+          "right": "Je serais allé au magasin.",
+          "why": "aller takes être in compound tenses, so it takes être in the conditionnel passé too, despite English 'would have gone'."
+        },
+        {
+          "wrong": "La livraison serait arrivé hier.",
+          "right": "La livraison serait arrivée hier.",
+          "why": "With the auxiliary être, the past participle agrees with the feminine subject."
+        },
+        {
+          "wrong": "Vous auriez dû de me rembourser.",
+          "right": "Vous auriez dû me rembourser.",
+          "why": "devoir takes an infinitive directly, with no de."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Vous ___ dû me prévenir du retard.",
+          "answer": "auriez",
+          "options": [
+            "auriez",
+            "seriez",
+            "aviez eu",
+            "auraient"
+          ],
+          "fa": "You should have warned me about the delay.",
+          "why": "devoir takes avoir, and its conditionnel with vous is auriez: vous auriez dû."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ aimé recevoir une réponse plus rapide.",
+          "answer": "aurions",
+          "options": [
+            "serions",
+            "aurions",
+            "aurait",
+            "avoir"
+          ],
+          "fa": "We would have liked to get a quicker reply.",
+          "why": "aimer takes avoir, and with nous it is aurions: nous aurions aimé."
+        },
+        {
+          "type": "cloze",
+          "fr": "À votre place, je ___ allé directement au magasin.",
+          "answer": "serais",
+          "options": [
+            "aurais",
+            "serait",
+            "serais",
+            "avais"
+          ],
+          "fa": "In your place, I would have gone straight to the store.",
+          "why": "aller takes être, and its conditionnel with je is serais: je serais allé."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le technicien aurait ___ venir lundi, mais personne n'est venu.",
+          "answer": "dû",
+          "options": [
+            "devoir",
+            "devait",
+            "doit",
+            "dû"
+          ],
+          "fa": "The technician should have come on Monday, but nobody came.",
+          "why": "After the auxiliary (aurait) only the past participle can follow: dû."
+        },
+        {
+          "type": "choice",
+          "q": "What does « J'aurais dû garder la facture. » mean?",
+          "options": [
+            "I should have kept the receipt (but I didn't).",
+            "I have to keep the receipt.",
+            "I had kept the receipt."
+          ],
+          "answer": 0,
+          "why": "j'aurais dû + infinitive is something I should have done in the past and didn't (regret)."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is a polite complaint about the past?",
+          "options": [
+            "Vous pourrez m'avertir.",
+            "Vous pouvez m'avertir.",
+            "Vous auriez pu m'avertir."
+          ],
+          "answer": 2,
+          "why": "vous auriez pu = 'you could have (but didn't)'; the other two are about the present and the future."
+        },
+        {
+          "type": "cloze",
+          "fr": "Sans votre erreur, la commande serait ___ à temps.",
+          "answer": "arrivée",
+          "options": [
+            "arrivé",
+            "arrivée",
+            "arriver",
+            "arrivait"
+          ],
+          "fa": "Without your mistake, the order would have arrived on time.",
+          "why": "With the auxiliary être, the past participle agrees with the subject: la commande is feminine → arrivée."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Il aurait fallu vérifié l'adresse.",
+            "Il aurait fallu vérifier l'adresse.",
+            "Il aurait falloir vérifier l'adresse."
+          ],
+          "answer": 1,
+          "why": "il aurait fallu + infinitive: fallu is the past participle and the next verb stays in the infinitive."
+        },
+        {
+          "type": "order",
+          "fr": "Vous auriez dû me rembourser plus tôt.",
+          "fa": "You should have refunded me sooner."
+        },
+        {
+          "type": "order",
+          "fr": "J'aurais préféré recevoir une réponse écrite.",
+          "fa": "I would have preferred to receive a written reply."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un appel au service à la clientèle",
+      "fa": "A call to customer service"
+    },
+    "context": "Two weeks ago, Sarah ordered a coffee maker from a Québec store's website. It arrived yesterday but doesn't work. She calls customer service.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Boutique Érable, service à la clientèle, bonjour. Julien à l'appareil. Comment puis-je vous aider ?",
+        "fa": "Boutique Érable, customer service, hello. Julien speaking. How can I help you?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Bonjour, monsieur. Je vous appelle au sujet d'une cafetière que j'ai commandée sur votre site il y a deux semaines.",
+        "fa": "Hello. I'm calling about a coffee maker I ordered on your website two weeks ago."
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Très bien. Avez-vous votre numéro de commande ?",
+        "fa": "Very well. Do you have your order number?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Oui, je vous le donne : c'est le quatre, huit, deux, sept. La cafetière est arrivée hier, mais elle est défectueuse : elle ne chauffe pas du tout.",
+        "fa": "Yes, here it is: four, eight, two, seven. The coffee maker arrived yesterday, but it's faulty: it doesn't heat up at all."
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Je suis désolé pour ce désagrément, madame. L'appareil est sous garantie. Nous pouvons vous le remplacer ou vous le rembourser.",
+        "fa": "I'm sorry for the inconvenience, ma'am. The appliance is under warranty. We can replace it for you or refund it."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Honnêtement, j'aurais préféré recevoir un appareil qui fonctionne. La livraison a déjà pris deux semaines, alors je préfère un remboursement.",
+        "fa": "Honestly, I would have preferred to receive an appliance that works. Delivery already took two weeks, so I'd rather have a refund."
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Je comprends. Pour cela, il me faut une photo de l'appareil et votre preuve d'achat. Pouvez-vous me les envoyer par courriel ?",
+        "fa": "I understand. For that, I need a photo of the appliance and your proof of purchase. Can you send them to me by email?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Oui, je vous les envoie ce soir. Et qui paie le retour de la cafetière ?",
+        "fa": "Yes, I'll send them to you tonight. And who pays for returning the coffee maker?"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "C'est nous, bien sûr. Je vous envoie une étiquette de retour gratuite. Il suffit de la coller sur la boîte.",
+        "fa": "We do, of course. I'll send you a free return label. Just stick it on the box."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Parfait. Et le remboursement, quand est-ce que je le recevrai ? Pourriez-vous me le confirmer par écrit ?",
+        "fa": "Perfect. And when will I get the refund? Could you confirm it to me in writing?"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Bien sûr. Comptez cinq à sept jours ouvrables après la réception de l'appareil. Je vous envoie la confirmation par courriel tout de suite.",
+        "fa": "Of course. Allow five to seven business days after we receive the appliance. I'm emailing you the confirmation right now."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Merci beaucoup, monsieur. Bonne journée !",
+        "fa": "Thank you very much. Have a good day!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Pourquoi Sarah appelle-t-elle la boutique ?",
+        "options": [
+          "Sa cafetière n'est jamais arrivée.",
+          "Sa cafetière ne fonctionne pas.",
+          "Elle veut commander une deuxième cafetière.",
+          "Elle a reçu un mauvais modèle."
+        ],
+        "answer": 1,
+        "why": "Sarah says: « elle est défectueuse : elle ne chauffe pas du tout »; the appliance arrived but doesn't work."
+      },
+      {
+        "q": "Quelles solutions l'agent propose-t-il ?",
+        "options": [
+          "Une réparation ou un rabais",
+          "Un bon d'achat ou un échange en magasin",
+          "Un remplacement ou un remboursement"
+        ],
+        "answer": 2,
+        "why": "Julien says: « Nous pouvons vous le remplacer ou vous le rembourser »."
+      },
+      {
+        "q": "Pourquoi Sarah choisit-elle le remboursement ?",
+        "options": [
+          "Elle ne veut pas attendre une nouvelle livraison.",
+          "Elle a trouvé une cafetière moins chère ailleurs.",
+          "L'agent lui conseille cette solution."
+        ],
+        "answer": 0,
+        "why": "She says « La livraison a déjà pris deux semaines, alors je préfère un remboursement »: she doesn't want to wait for another delivery."
+      },
+      {
+        "q": "Que doit-elle envoyer par courriel ?",
+        "options": [
+          "Son numéro de commande et son adresse",
+          "Une lettre de réclamation signée",
+          "Une photo de l'appareil et sa preuve d'achat"
+        ],
+        "answer": 2,
+        "why": "Julien says: « il me faut une photo de l'appareil et votre preuve d'achat »."
+      },
+      {
+        "q": "Quand Sarah recevra-t-elle son argent ?",
+        "options": [
+          "Le soir même",
+          "Deux semaines après son appel",
+          "Avant de renvoyer la cafetière",
+          "Cinq à sept jours ouvrables après le retour de l'appareil"
+        ],
+        "answer": 3,
+        "why": "« Comptez cinq à sept jours ouvrables après la réception de l'appareil »: that is, once the appliance is back at the store."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Une lettre de réclamation",
+      "fa": "A letter of complaint"
+    },
+    "kind": "lettre",
+    "fr": "Objet : Double facturation – demande de remboursement\n\nMadame, Monsieur,\n\nJe suis cliente de votre entreprise depuis trois ans (numéro de client 58214). En vérifiant mon relevé bancaire, j'ai constaté que mon forfait Internet du mois d'octobre m'avait été facturé deux fois. Le montant de 65 dollars a donc été prélevé en trop sur mon compte.\n\nJ'ai déjà signalé cette erreur à votre service à la clientèle, par téléphone, les 4 et 12 novembre. Chaque fois, on m'a promis un remboursement « dans les dix jours ». Un mois plus tard, je n'ai toujours rien reçu. Vous auriez pu, au moins, m'envoyer une confirmation écrite.\n\nJe vous demande donc de me rembourser cette somme dans un délai de quinze jours. Sans réponse de votre part, je me verrai obligée de résilier mon contrat et de m'adresser à l'Office de la protection du consommateur.\n\nVous trouverez ci-joint une copie de mon relevé bancaire.\n\nDans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nOlivia Bennett",
+    "fa": "Subject: Double billing – refund request\n\nDear Sir or Madam,\n\nI have been a customer of your company for three years (customer number 58214). While checking my bank statement, I noticed that my Internet plan for October had been billed to me twice. The amount of 65 dollars was therefore overcharged to my account.\n\nI already reported this error to your customer service by phone on November 4 and 12. Each time, I was promised a refund 'within ten days'. A month later, I still have not received anything. You could at least have sent me a written confirmation.\n\nI therefore ask you to refund this sum within fifteen days. If I receive no reply from you, I will be obliged to cancel my contract and to contact the Office de la protection du consommateur (Québec's consumer protection office).\n\nPlease find enclosed a copy of my bank statement.\n\nI look forward to your reply.\n\nYours faithfully,\n\nOlivia Bennett",
+    "questions": [
+      {
+        "q": "Quel est le problème de madame Bennett ?",
+        "options": [
+          "Sa connexion Internet ne fonctionne plus depuis octobre.",
+          "Elle a payé deux fois le même mois.",
+          "Le prix de son forfait a augmenté sans avertissement.",
+          "Elle n'a pas reçu sa facture d'octobre."
+        ],
+        "answer": 1,
+        "why": "« mon forfait Internet du mois d'octobre m'avait été facturé deux fois »: she was charged twice for the same month."
+      },
+      {
+        "q": "Qu'a-t-elle déjà fait pour régler ce problème ?",
+        "options": [
+          "Elle a écrit deux lettres.",
+          "Elle s'est rendue au magasin.",
+          "Elle a téléphoné deux fois."
+        ],
+        "answer": 2,
+        "why": "« J'ai déjà signalé cette erreur […] par téléphone, les 4 et 12 novembre »: two phone calls."
+      },
+      {
+        "q": "Que demande-t-elle dans cette lettre ?",
+        "options": [
+          "Le remboursement de 65 dollars dans les quinze jours",
+          "Une réduction sur son prochain forfait",
+          "La résiliation immédiate de son contrat"
+        ],
+        "answer": 0,
+        "why": "« Je vous demande donc de me rembourser cette somme dans un délai de quinze jours ». Cancelling the contract is only a warning, not her current request."
+      },
+      {
+        "q": "Que peut-on déduire à propos du service à la clientèle ?",
+        "options": [
+          "Il a refusé de rembourser la cliente.",
+          "Il n'a pas tenu sa promesse.",
+          "Il n'a jamais répondu au téléphone."
+        ],
+        "answer": 1,
+        "why": "Twice « on m'a promis un remboursement », yet « je n'ai toujours rien reçu »: they promised and didn't follow through (they never refused)."
+      },
+      {
+        "q": "Pourquoi madame Bennett mentionne-t-elle l'Office de la protection du consommateur ?",
+        "options": [
+          "Pour demander un conseil juridique à l'entreprise",
+          "Parce qu'elle y travaille depuis trois ans",
+          "Pour remercier l'entreprise de son aide",
+          "Pour faire pression sur l'entreprise"
+        ],
+        "answer": 3,
+        "why": "« Sans réponse de votre part, je me verrai obligée de… » is a polite warning to push the company to act quickly."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Homophones in dictation: a/à, et/est, ces/ses, ou/où",
+    "explain": "These pairs sound the same (or almost), so in dictation and writing only the meaning tells them apart, much like English 'their/there/they're'.\n\na (verb avoir: 'has') / à (preposition: 'to, at, in'): if you can replace it with avait, it has no accent.\net ('and') / est (verb être: 'is'): if you can replace it with était, it is est.\nces ('these') / ses ('his, her' + plural): if something belongs to someone, it's ses.\nou ('or') / où ('where'): if you can replace it with ou bien, it has no accent.\n\nIn careful speech, et is a closed 'ay' sound and est slightly more open, but in fast speech they are very close. Remember: no glide at the end, French 'é' is a pure vowel, not English 'ay-ee'. In a formal letter these spelling mistakes really stand out, so always check them when you proofread.",
+    "examples": [
+      {
+        "fr": "Elle a envoyé une lettre à la directrice.",
+        "fa": "first a = verb avoir (you could say avait envoyé); second à = 'to'"
+      },
+      {
+        "fr": "Le colis est arrivé et il est endommagé.",
+        "fa": "est = 'is' (you could say était); et = 'and'"
+      },
+      {
+        "fr": "Ces clients attendent ses excuses.",
+        "fa": "ces = 'these' customers; ses = 'his/her' apologies"
+      },
+      {
+        "fr": "Où voulez-vous être livré, à la maison ou au bureau ?",
+        "fa": "où = 'where'; ou = 'or' (you could say ou bien)"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a formal email to the online store Sport Boréal: three weeks ago you ordered a winter coat; it arrived ten days late and the zipper is broken. Describe the problem, complain politely (conditionnel passé) and ask for a refund or a replacement. Don't forget the subject line (Objet), the greeting and the closing formula. (About 100 to 120 words)",
+    "minWords": 100,
+    "model": "Objet : Réclamation – commande numéro 7731\n\nMadame, Monsieur,\n\nLe 3 novembre, j'ai commandé un manteau d'hiver sur votre site. Vous vous étiez engagés à me le livrer en cinq jours, mais il est arrivé avec dix jours de retard. De plus, j'ai constaté que la fermeture éclair était défectueuse : il est impossible de fermer le manteau.\n\nJe suis très mécontent de ce service. Vous auriez dû m'informer du retard, et j'aurais aimé recevoir un article en bon état.\n\nJe vous demande donc de me rembourser le montant de ma commande ou de remplacer le manteau dans les meilleurs délais. Vous trouverez ci-joint ma preuve d'achat ainsi qu'une photo de l'article.\n\nDans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nDaniel Walker",
+    "checklist": [
+      "I wrote a subject line (Objet) and the greeting Madame, Monsieur (not 'Cher Monsieur' to a stranger)",
+      "I described the problem with dates and details",
+      "I used at least one conditionnel passé (vous auriez dû / j'aurais aimé) followed by an infinitive",
+      "I stated my request clearly (rembourser or remplacer)",
+      "I ended with a formal closing formula and used vous throughout"
+    ]
+  },
+  "speaking": {
+    "prompt": "You call your Internet provider's customer service and leave a voicemail: your Internet has been down for three days; a technician was supposed to come yesterday and didn't. Introduce yourself, explain the problem, complain politely and ask them to call you back.",
+    "model": "Bonjour, ici Daniel Walker. Je vous appelle parce que ma connexion Internet ne fonctionne plus depuis trois jours. Un technicien devait passer hier après-midi, mais personne n'est venu et personne ne m'a prévenu. Vous auriez pu m'appeler pour me le dire. J'aimerais obtenir un nouveau rendez-vous dans les meilleurs délais, ainsi qu'un dédommagement pour ces jours sans service. Pourriez-vous me rappeler aujourd'hui, s'il vous plaît ? Je vous remercie.",
+    "hints": [
+      "Je vous appelle au sujet de ...",
+      "Un technicien devait passer, mais ...",
+      "Vous auriez pu / Vous auriez dû ...",
+      "Pourriez-vous me rappeler ... ?"
+    ]
+  },
+  "tefTip": "TEF Canada doesn't ask you to write a full administrative letter, but the formal tone, vous and phrases like Je vous écris au sujet de… help directly both in the letter to a newspaper (writing section B) and in understanding the administrative letters and emails of the reading test. Always check the homophones a/à and et/est when you proofread."
+}

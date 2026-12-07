@@ -1,0 +1,974 @@
+{
+  "id": "a1-03",
+  "level": "A1",
+  "order": 3,
+  "emoji": "🔢",
+  "title": {
+    "fr": "Mes coordonnées",
+    "fa": "年龄、电话和地址",
+    "en": "Age, phone, address"
+  },
+  "goals": [
+    "会说自己的年龄，也会问别人的年龄",
+    "会给出电话号码和地址，会拼读自己的名字",
+    "听得懂、说得出 0 到 69 的数字",
+    "会用 ne … pas 把句子变成否定句"
+  ],
+  "vocab": [
+    {
+      "fr": "avoir",
+      "fa": "有；拥有",
+      "en": "to have",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous avez mon adresse ?",
+        "fa": "您有我的地址吗？"
+      },
+      "note": "不规则动词，变位见语法部分。je + ai 要写成 j'ai。"
+    },
+    {
+      "fr": "l'âge",
+      "fa": "年龄",
+      "en": "age",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quel âge avez-vous ?",
+        "fa": "您多大年纪？"
+      },
+      "note": "以 -age 结尾的名词通常是阳性。"
+    },
+    {
+      "fr": "l'an",
+      "fa": "年；岁",
+      "en": "year",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai vingt-huit ans.",
+        "fa": "我二十八岁。"
+      },
+      "note": "年龄 = avoir + 数字 + ans。中文说“二十八岁”，法语的 ans 就相当于“岁”，不能省。复数的 s 不发音。"
+    },
+    {
+      "fr": "le numéro",
+      "fa": "号码；编号",
+      "en": "number",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez mon numéro de téléphone ?",
+        "fa": "您有我的电话号码吗？"
+      },
+      "note": "在加拿大，电话号码通常一个数字一个数字地读：cinq, un, quatre……和中文报号码的方式一样。"
+    },
+    {
+      "fr": "l'adresse",
+      "fa": "地址",
+      "en": "address",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est votre adresse ?",
+        "fa": "您的地址是什么？"
+      },
+      "note": "只有一个 d（和英语 address 不同）。"
+    },
+    {
+      "fr": "la rue",
+      "fa": "街；路",
+      "en": "street",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le café est rue Saint-Denis.",
+        "fa": "咖啡馆在圣德尼街。"
+      },
+      "note": "法语地址先说门牌号，再说街名：42, rue Cartier。顺序和中文“卡蒂埃街 42 号”正好相反。"
+    },
+    {
+      "fr": "le code postal",
+      "fa": "邮政编码",
+      "en": "postal code",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon code postal, c'est H2K 1Y4.",
+        "fa": "我的邮政编码是 H2K 1Y4。"
+      },
+      "note": "加拿大邮编由字母和数字组成，正好练习字母表！"
+    },
+    {
+      "fr": "marié",
+      "fa": "已婚的",
+      "en": "married",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous êtes marié, monsieur ?",
+        "fa": "先生，您结婚了吗？"
+      },
+      "note": "阴性：mariée；读音和阳性相同。"
+    },
+    {
+      "fr": "célibataire",
+      "fa": "单身的",
+      "en": "single",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je ne suis pas marié, je suis célibataire.",
+        "fa": "我没结婚，我是单身。"
+      },
+      "note": "阳性和阴性形式相同。"
+    },
+    {
+      "fr": "quel",
+      "fa": "哪个；什么",
+      "en": "which; what",
+      "pos": "det",
+      "ex": {
+        "fr": "Quel est votre numéro de téléphone ?",
+        "fa": "您的电话号码是多少？"
+      },
+      "note": "阴性：quelle；读音和 quel 相同，都读 [kɛl]。"
+    },
+    {
+      "fr": "la lettre",
+      "fa": "字母；信",
+      "en": "letter",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon prénom a quatre lettres : L, I, N, A.",
+        "fa": "我的名字有四个字母：L、I、N、A。"
+      },
+      "note": "有些字母的读法和英语、拼音都不同：E 读 [ə]，I 读 [i]，U 读 [y]（拼音 ü），G 读 [ʒe]，J 读 [ʒi]，H 读 [aʃ]，R 读 [ɛʁ]，W 读 [dubləve]，Y 读 [igʁɛk]。"
+    },
+    {
+      "fr": "zéro",
+      "fa": "零",
+      "en": "zero",
+      "pos": "num",
+      "ex": {
+        "fr": "Le code, c'est zéro, deux, cinq.",
+        "fa": "密码是零、二、五。"
+      }
+    },
+    {
+      "fr": "un",
+      "fa": "一",
+      "en": "one",
+      "pos": "num",
+      "ex": {
+        "fr": "Léo, le bébé de Julie, a un an.",
+        "fa": "莱奥是朱莉的宝宝，他一岁了。"
+      },
+      "note": "鼻化元音，n 不发音。在阴性名词前用 une。"
+    },
+    {
+      "fr": "deux",
+      "fa": "二",
+      "en": "two",
+      "pos": "num",
+      "ex": {
+        "fr": "J'ai deux numéros de téléphone.",
+        "fa": "我有两个电话号码。"
+      },
+      "note": "x 不发音。和中文不同，数字后面的名词要用复数：deux numéros（两个号码）。"
+    },
+    {
+      "fr": "trois",
+      "fa": "三",
+      "en": "three",
+      "pos": "num",
+      "ex": {
+        "fr": "Nous sommes trois : Lina, Hugo et moi.",
+        "fa": "我们一共三个人：丽娜、雨果和我。"
+      },
+      "note": "读 [tʁwa]，s 不发音。"
+    },
+    {
+      "fr": "quatre",
+      "fa": "四",
+      "en": "four",
+      "pos": "num",
+      "ex": {
+        "fr": "Nous avons quatre professeurs.",
+        "fa": "我们有四位老师。"
+      }
+    },
+    {
+      "fr": "cinq",
+      "fa": "五",
+      "en": "five",
+      "pos": "num",
+      "ex": {
+        "fr": "J'ai cinq minutes.",
+        "fa": "我有五分钟时间。"
+      },
+      "note": "读 [sɛ̃k]，鼻化元音，词尾的 q 要读出来。"
+    },
+    {
+      "fr": "six",
+      "fa": "六",
+      "en": "six",
+      "pos": "num",
+      "ex": {
+        "fr": "Elle a six ans.",
+        "fa": "她六岁。"
+      },
+      "note": "单独说读 [sis]；在元音前读 [siz]（six ans）；在辅音前读 [si]（six minutes）。dix（十）也是这样。"
+    },
+    {
+      "fr": "sept",
+      "fa": "七",
+      "en": "seven",
+      "pos": "num",
+      "ex": {
+        "fr": "Mon adresse, c'est le sept, rue Cartier.",
+        "fa": "我的地址是卡蒂埃街 7 号。"
+      },
+      "note": "p 不发音，读 [sɛt]。"
+    },
+    {
+      "fr": "huit",
+      "fa": "八",
+      "en": "eight",
+      "pos": "num",
+      "ex": {
+        "fr": "C'est l'appartement huit.",
+        "fa": "这是 8 号公寓。"
+      },
+      "note": "词尾 t 要读出来，读 [ɥit]。"
+    },
+    {
+      "fr": "neuf",
+      "fa": "九",
+      "en": "nine",
+      "pos": "num",
+      "ex": {
+        "fr": "Elle a neuf ans.",
+        "fa": "她九岁。"
+      },
+      "note": "在 ans 前，f 读成 [v]：neuf ans [nœvɑ̃]。"
+    },
+    {
+      "fr": "dix",
+      "fa": "十",
+      "en": "ten",
+      "pos": "num",
+      "ex": {
+        "fr": "Vous avez dix minutes ?",
+        "fa": "您有十分钟时间吗？"
+      },
+      "note": "11 到 16 要单独记：onze, douze, treize, quatorze, quinze, seize。之后就简单了：dix-sept（17）、dix-huit（18）、dix-neuf（19），和中文“十七、十八、十九”的构造一样。"
+    },
+    {
+      "fr": "vingt",
+      "fa": "二十",
+      "en": "twenty",
+      "pos": "num",
+      "ex": {
+        "fr": "Hugo a vingt ans.",
+        "fa": "雨果二十岁。"
+      },
+      "note": "g 不发音。21 = vingt et un，22 = vingt-deux，23 = vingt-trois……从 22 到 29，t 要读出来。"
+    },
+    {
+      "fr": "trente",
+      "fa": "三十",
+      "en": "thirty",
+      "pos": "num",
+      "ex": {
+        "fr": "Nous sommes trente dans le groupe.",
+        "fa": "我们小组有三十个人。"
+      },
+      "note": "后面的整十：quarante（40）、cinquante（50）、soixante（60）。规律都一样：trente et un（31）、quarante-deux（42）、soixante-neuf（69）。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Quel âge avez-vous ?",
+      "fa": "您多大年纪？",
+      "en": "How old are you? (formal)"
+    },
+    {
+      "fr": "Tu as quel âge ?",
+      "fa": "你多大了？",
+      "en": "How old are you? (informal)"
+    },
+    {
+      "fr": "J'ai trente ans.",
+      "fa": "我三十岁。",
+      "en": "I am thirty years old."
+    },
+    {
+      "fr": "Quel est votre numéro de téléphone ?",
+      "fa": "您的电话号码是多少？",
+      "en": "What is your phone number?"
+    },
+    {
+      "fr": "Quelle est votre adresse ?",
+      "fa": "您的地址是什么？",
+      "en": "What is your address?"
+    },
+    {
+      "fr": "Vous êtes marié ou célibataire ?",
+      "fa": "您是已婚还是单身？",
+      "en": "Are you married or single?"
+    },
+    {
+      "fr": "Je ne suis pas marié.",
+      "fa": "我没结婚。",
+      "en": "I am not married."
+    },
+    {
+      "fr": "Ça s'écrit comment ?",
+      "fa": "怎么拼写？",
+      "en": "How do you spell it?"
+    },
+    {
+      "fr": "Je n'ai pas votre numéro.",
+      "fa": "我没有您的号码。",
+      "en": "I don't have your number."
+    },
+    {
+      "fr": "Ce n'est pas mon numéro.",
+      "fa": "这不是我的号码。",
+      "en": "That is not my number."
+    },
+    {
+      "fr": "Nous n'avons pas le code postal.",
+      "fa": "我们没有邮政编码。",
+      "en": "We don't have the postal code."
+    },
+    {
+      "fr": "Elle a vingt-deux ans.",
+      "fa": "她二十二岁。",
+      "en": "She is twenty-two years old."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le verbe avoir ; quel / quelle",
+        "fa": "动词 avoir（有）和疑问词 quel / quelle"
+      },
+      "explain": "**动词 avoir：“有”**\n动词 **avoir** 和 être 一样是不规则的，六个形式要背下来：j'ai、tu as、il / elle a、nous avons、vous avez、ils / elles ont。注意 je 在 ai 前面要变成 **j'**，因为 ai 以元音开头，所以千万不要写成 je ai。tu as 的 s 不发音。nous avons、vous avez、ils ont 中间要连读出 [z] 音：[nuzavɔ̃]、[vuzave]、[ilzɔ̃]。不要把 ils ont （他们有）和 ils sont （他们是）弄混：sont 是 [s] 音。\n\n**用 avoir 说年龄**\n法语说年龄要用 avoir，字面意思是“我有三十年”：J'ai trente ans。中文说“我三十岁”，不用动词；英语说 I am thirty，用“是”。法语两种都不对，必须用“有”。**ans** （岁）一定要说出来：只有一岁时说 un an，两岁以上 ans 带 s：deux ans、vingt-cinq ans。问年龄有三种说法：非正式说 Tu as quel âge ?，正式说 Vous avez quel âge ? 或 Quel âge avez-vous ?。Je suis trente ans 是错的，J'ai trente 少了 ans 也不完整。\n\n**69 以内的数字**\n 11 到 16 是独立的词：onze、douze、treize、quatorze、quinze、seize。17 以后用 dix 组合，跟中文“十七”一样：dix-sept、dix-huit、dix-neuf。整十：vingt （20）、trente （30）、quarante （40）、cinquante （50）、soixante （60）。要特别注意 six （6）、seize （16）、soixante （60），它们听起来很像。复合数字用连字符：vingt-deux、trente-cinq、quarante-sept、cinquante-sept、soixante-sept。只有 21、31、41、51、61 用 et 代替连字符：vingt et un、trente et un。\n\n**用 quel / quelle 提问**\n **quel** 的意思是“什么”或“哪个”，用来问某样东西。后面的名词是阳性就用 quel，是阴性就用 quelle，两者读音相同，都读 [kɛl]。âge 和 numéro 是阳性，所以说 Quel âge ? 和 Quel est votre numéro ?；而 adresse 是阴性，所以说 Quelle est votre adresse ? （votre 是“您的”。）不要把 quel 和 **qui** 混淆：qui 是“谁”，只用来问人。",
+      "table": [
+        [
+          "j'",
+          "ai",
+          "我有"
+        ],
+        [
+          "tu",
+          "as",
+          "你有"
+        ],
+        [
+          "il / elle",
+          "a",
+          "他 / 她有"
+        ],
+        [
+          "nous",
+          "avons",
+          "我们有"
+        ],
+        [
+          "vous",
+          "avez",
+          "您有 / 你们有"
+        ],
+        [
+          "ils / elles",
+          "ont",
+          "他们 / 她们有"
+        ],
+        [
+          "quel + 阳性名词",
+          "Quel âge ? Quel numéro ?",
+          "多大年纪？哪个号码？"
+        ],
+        [
+          "quelle + 阴性名词",
+          "Quelle adresse ?",
+          "什么地址？"
+        ],
+        [
+          "11 – 16",
+          "onze, douze, treize, quatorze, quinze, seize"
+        ],
+        [
+          "17 – 19",
+          "dix-sept, dix-huit, dix-neuf"
+        ],
+        [
+          "20 – 60",
+          "vingt, trente, quarante, cinquante, soixante"
+        ],
+        [
+          "21, 22, 47",
+          "vingt et un, vingt-deux, quarante-sept"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'ai vingt-huit ans.",
+          "fa": "我二十八岁。"
+        },
+        {
+          "fr": "Tu as quel âge ?",
+          "fa": "你多大了？"
+        },
+        {
+          "fr": "Quel âge avez-vous ?",
+          "fa": "您多大年纪？"
+        },
+        {
+          "fr": "Elle a un an et il a seize ans.",
+          "fa": "她一岁，他十六岁。"
+        },
+        {
+          "fr": "Quelle est votre adresse ?",
+          "fa": "您的地址是什么？"
+        },
+        {
+          "fr": "Quel est votre numéro de téléphone ?",
+          "fa": "您的电话号码是多少？"
+        },
+        {
+          "fr": "Nous avons deux numéros et ils ont trois numéros.",
+          "fa": "我们有两个号码，他们有三个号码。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis trente ans.",
+          "right": "J'ai trente ans.",
+          "why": "法语用 avoir（有）说年龄，不用 être（是）。"
+        },
+        {
+          "wrong": "J'ai vingt.",
+          "right": "J'ai vingt ans.",
+          "why": "数字后面一定要加 ans，相当于中文的“岁”。"
+        },
+        {
+          "wrong": "Quel est votre adresse ?",
+          "right": "Quelle est votre adresse ?",
+          "why": "adresse 是阴性，所以要用 quelle（两个 l，词尾加 e）。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Tu ___ quel âge ?",
+          "answer": "as",
+          "options": [
+            "a",
+            "as",
+            "ai",
+            "avez"
+          ],
+          "fa": "你多大了？",
+          "why": "主语是 tu，用 as（词尾 s 不发音）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Lina ___ trente ans.",
+          "answer": "a",
+          "options": [
+            "est",
+            "as",
+            "a",
+            "ont"
+          ],
+          "fa": "丽娜三十岁。",
+          "why": "年龄用 avoir，不用 être；主语 elle（丽娜）对应的形式是 a。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ votre adresse.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "avez",
+            "ont",
+            "sommes"
+          ],
+          "fa": "我们有您的地址。",
+          "why": "主语是 nous，用 avons。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ deux numéros de téléphone.",
+          "answer": "ont",
+          "options": [
+            "sont",
+            "a",
+            "avons",
+            "ont"
+          ],
+          "fa": "他们有两个电话号码。",
+          "why": "主语是 ils，用 ont；不要和 sont（是）混淆。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai vingt-cinq ___.",
+          "answer": "ans",
+          "options": [
+            "an",
+            "ans",
+            "âge"
+          ],
+          "fa": "我二十五岁。",
+          "why": "年龄要用 ans，数字大于一时 ans 带复数 s。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ est votre adresse ?",
+          "answer": "Quelle",
+          "options": [
+            "Quel",
+            "Qui",
+            "Quelle"
+          ],
+          "fa": "您的地址是什么？",
+          "why": "adresse 是阴性，所以用 quelle。"
+        },
+        {
+          "type": "choice",
+          "q": "“我二十岁”用法语怎么说？",
+          "options": [
+            "Je suis vingt ans.",
+            "J'ai vingt ans.",
+            "J'ai vingt."
+          ],
+          "answer": 1,
+          "why": "年龄 = avoir + 数字 + ans；既不能用 être，也不能省略 ans。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个数字是 47？",
+          "options": [
+            "cinquante-sept",
+            "soixante-sept",
+            "quarante-sept"
+          ],
+          "answer": 2,
+          "why": "quarante = 40，cinquante = 50，soixante = 60，所以 47 是 quarante-sept。"
+        },
+        {
+          "type": "choice",
+          "q": "seize 是多少？",
+          "options": [
+            "6",
+            "16",
+            "60"
+          ],
+          "answer": 1,
+          "why": "six = 6，seize = 16，soixante = 60；这三个词听起来很像，要分清。"
+        },
+        {
+          "type": "order",
+          "fr": "Quel est votre numéro de téléphone ?",
+          "fa": "您的电话号码是多少？"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La négation : ne … pas",
+        "fa": "用 ne … pas 构成否定"
+      },
+      "explain": "**否定句：ne … pas 像个“夹子”**\n中文的否定很简单，在动词前加“不”或“没”就行：是 → 不是，有 → 没有。法语的否定却有两部分，把动词夹在中间：\n1. 先放主语：je。\n2. 动词前放 **ne**。\n3. 放变位后的动词：suis。\n4. 动词后紧跟 **pas**。\n5. 再加上句子的其余部分：Je ne suis pas marié，意思是“我没结婚”。书面法语里这两部分都不能少。注意：中文“不是”和“没有”用两个不同的字，法语都用同一个 ne … pas：je ne suis pas （我不是），je n'ai pas （我没有）。\n\n**元音前的 ne 变成 n'**\n如果动词以元音字母（a、e、é、ê、i、o、u）开头，ne 的 e 要省掉，变成 **n'**。avoir 的所有形式都是这样：je n'ai pas、tu n'as pas、il n'a pas、nous n'avons pas、vous n'avez pas、ils n'ont pas。être 的大部分形式也一样：tu n'es pas、elle n'est pas、vous n'êtes pas。但 suis、sommes、sont 以辅音开头，ne 保持完整：nous ne sommes pas。c'est 的否定是 **ce n'est pas**：Ce n'est pas mon numéro （这不是我的号码）。\n\n**中国学生的常见错误**\n因为中文的“不”放在动词前面，中国学生常常把 pas 也放到动词前（Je ne pas suis），或者干脆漏掉 pas （Il n'est marié）。pas 永远紧跟在动词后面，哪怕后面是数字：Il n'a pas vingt ans。另一个错误是写成 ne ai 或 ne est；元音前一律写 n'。还要分清 **non** 和 pas：non 是“不”“不是”，只能单独用来回答问题；而 pas 是否定句的一部分。\n\n**日常口语**\n在日常口语里，特别是在魁北克，人们常常省略 ne，只说 pas：J'ai pas vingt ans。你要能听懂这种说法，以免听力时糊涂。但你自己写作和参加 TEF 考试时，一定要把 ne … pas 说完整，因为书面语里没有 ne 的句子被看作错误或过于随便。练习的简单方法：先说肯定句，再在动词前加 ne、动词后加 pas。",
+      "table": [
+        [
+          "être（否定）",
+          "avoir（否定）",
+          "意思"
+        ],
+        [
+          "je ne suis pas",
+          "je n'ai pas",
+          "我不是 / 我没有"
+        ],
+        [
+          "tu n'es pas",
+          "tu n'as pas",
+          "你不是 / 你没有"
+        ],
+        [
+          "il / elle n'est pas",
+          "il / elle n'a pas",
+          "他（她）不是 / 他（她）没有"
+        ],
+        [
+          "nous ne sommes pas",
+          "nous n'avons pas",
+          "我们不是 / 我们没有"
+        ],
+        [
+          "vous n'êtes pas",
+          "vous n'avez pas",
+          "您不是 / 您没有"
+        ],
+        [
+          "ils / elles ne sont pas",
+          "ils / elles n'ont pas",
+          "他们不是 / 他们没有"
+        ],
+        [
+          "c'est → ce n'est pas",
+          "这不是……"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je ne suis pas canadien.",
+          "fa": "我不是加拿大人。"
+        },
+        {
+          "fr": "Elle n'a pas trente ans.",
+          "fa": "她不到三十岁。"
+        },
+        {
+          "fr": "Nous ne sommes pas mariés.",
+          "fa": "我们没结婚。"
+        },
+        {
+          "fr": "Ce n'est pas mon numéro.",
+          "fa": "这不是我的号码。"
+        },
+        {
+          "fr": "Je n'ai pas vingt ans.",
+          "fa": "我不到二十岁。"
+        },
+        {
+          "fr": "Vous n'avez pas le code postal ?",
+          "fa": "您没有邮政编码吗？"
+        },
+        {
+          "fr": "Tu n'es pas célibataire ?",
+          "fa": "你不是单身吗？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je ne pas suis marié.",
+          "right": "Je ne suis pas marié.",
+          "why": "动词夹在 ne 和 pas 之间；pas 永远在动词后面。"
+        },
+        {
+          "wrong": "Je ne ai pas votre numéro.",
+          "right": "Je n'ai pas votre numéro.",
+          "why": "在元音前，ne 变成 n'。"
+        },
+        {
+          "wrong": "Il n'est marié.",
+          "right": "Il n'est pas marié.",
+          "why": "书面法语的否定有两部分，pas 不能省略。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ne suis ___ marié.",
+          "answer": "pas",
+          "options": [
+            "ne",
+            "pas",
+            "non"
+          ],
+          "fa": "我没结婚。",
+          "why": "否定有两部分：ne 在动词前，pas 在动词后；non 只能单独用来回答。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ pas étudiante.",
+          "answer": "n'est",
+          "options": [
+            "n'est",
+            "ne est",
+            "est ne"
+          ],
+          "fa": "她不是大学生。",
+          "why": "est 以元音开头，所以 ne 变成 n'：n'est。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ pas votre adresse.",
+          "answer": "n'ai",
+          "options": [
+            "ne ai",
+            "n'a",
+            "n'ai"
+          ],
+          "fa": "我没有您的地址。",
+          "why": "主语 je 用 ai，ne 在元音前变成 n'：je n'ai。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ sommes pas français.",
+          "answer": "ne",
+          "options": [
+            "n'",
+            "ne",
+            "pas"
+          ],
+          "fa": "我们不是法国人。",
+          "why": "sommes 以辅音开头，所以 ne 保持完整。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ pas trente ans ?",
+          "answer": "n'avez",
+          "options": [
+            "n'êtes",
+            "n'avez",
+            "ne avez"
+          ],
+          "fa": "您不是三十岁吗？",
+          "why": "年龄用 avoir，ne 在 avez 前变成 n'：n'avez。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je ne pas suis chinois.",
+            "Je suis ne pas chinois.",
+            "Je ne suis pas chinois."
+          ],
+          "answer": 2,
+          "why": "正确的顺序是：ne + 动词 + pas。"
+        },
+        {
+          "type": "choice",
+          "q": "“C'est mon numéro.”的否定是哪一句？",
+          "options": [
+            "Ce n'est pas mon numéro.",
+            "Ce ne pas est mon numéro.",
+            "C'est ne pas mon numéro."
+          ],
+          "answer": 0,
+          "why": "c'est 的否定是 ce n'est pas。"
+        },
+        {
+          "type": "choice",
+          "q": "“Il a vingt ans.”的否定是哪一句？",
+          "options": [
+            "Il ne a pas vingt ans.",
+            "Il n'a pas vingt ans.",
+            "Il n'a vingt pas ans."
+          ],
+          "answer": 1,
+          "why": "ne 在 a 前变成 n'，pas 紧跟在动词后面。"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne suis pas marié.",
+          "fa": "我没结婚。"
+        },
+        {
+          "type": "order",
+          "fr": "Nous n'avons pas le code postal.",
+          "fa": "我们没有邮政编码。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une inscription au centre communautaire",
+      "fa": "在社区中心报名"
+    },
+    "context": "丽娜想报名参加社区中心的法语课。前台工作人员在询问她的个人信息。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Bonjour ! Vous êtes madame Wong ?",
+        "fa": "您好！您是 Wong 女士吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Non, ce n'est pas Wong. C'est Wang : W, A, N, G.",
+        "fa": "不是，不是 Wong，是 Wang：W、A、N、G。"
+      },
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Ah, pardon ! Quel âge avez-vous, madame Wang ?",
+        "fa": "啊，对不起！您多大年纪，王女士？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "J'ai trente ans.",
+        "fa": "我三十岁。"
+      },
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Et quelle est votre adresse ?",
+        "fa": "您的地址是什么？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "C'est le quarante-deux, rue Cartier, à Montréal.",
+        "fa": "蒙特利尔卡蒂埃街 42 号。"
+      },
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Très bien. Vous avez un numéro de téléphone ?",
+        "fa": "很好。您有电话号码吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui, c'est le cinq, un, quatre, cinq, cinq, cinq, zéro, un, trois, deux.",
+        "fa": "有，是 5、1、4、5、5、5、0、1、3、2。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "丽娜的姓怎么拼写？",
+        "options": [
+          "Wong",
+          "Wang",
+          "Wan"
+        ],
+        "answer": 1,
+        "why": "丽娜说“ce n'est pas Wong”，然后拼出：W, A, N, G。"
+      },
+      {
+        "q": "丽娜多大年纪？",
+        "options": [
+          "13",
+          "20",
+          "30"
+        ],
+        "answer": 2,
+        "why": "她说“J'ai trente ans”；trente = 30（treize = 13，vingt = 20）。"
+      },
+      {
+        "q": "丽娜住在卡蒂埃街几号？",
+        "options": [
+          "42",
+          "52",
+          "24"
+        ],
+        "answer": 0,
+        "why": "她说“le quarante-deux, rue Cartier”；quarante-deux = 42。"
+      },
+      {
+        "q": "丽娜电话号码的最后四位是什么？",
+        "options": [
+          "0123",
+          "0132",
+          "1032"
+        ],
+        "answer": 1,
+        "why": "号码的最后她说：“zéro, un, trois, deux”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Une fiche d'inscription",
+      "fa": "一张报名表"
+    },
+    "kind": "formulaire",
+    "fr": "FICHE D'INSCRIPTION\nCours de français pour adultes\n\nNom : Wang\nPrénom : Lina\nÂge : 30 ans\nNationalité : chinoise\nÉtat civil : célibataire\nProfession : ingénieure\nAdresse : 42, rue Cartier, Montréal (Québec) H2K 1Y4\nTéléphone : 514 555-0132\n\nMessage : Bonjour ! J'ai une question : quel est le numéro de la salle ? Merci !",
+    "fa": "报名表\n成人法语课\n\n姓：王\n名：丽娜\n年龄：30 岁\n国籍：中国\n婚姻状况：单身\n职业：工程师\n地址：卡蒂埃街 42 号，蒙特利尔（魁北克省）H2K 1Y4\n电话：514 555-0132\n\n留言：您好！我有一个问题：教室号码是多少？谢谢！",
+    "questions": [
+      {
+        "q": "这篇文字是什么？",
+        "options": [
+          "一张报名表",
+          "一封朋友的来信",
+          "一则招聘广告"
+        ],
+        "answer": 0,
+        "why": "标题是“FICHE D'INSCRIPTION”，意思是报名表。"
+      },
+      {
+        "q": "丽娜结婚了吗？",
+        "options": [
+          "结婚了",
+          "没有，她是单身",
+          "文中没有提到"
+        ],
+        "answer": 1,
+        "why": "“État civil”一栏写的是 célibataire（单身）。"
+      },
+      {
+        "q": "丽娜的邮政编码是哪一个？",
+        "options": [
+          "42",
+          "514 555-0132",
+          "H2K 1Y4"
+        ],
+        "answer": 2,
+        "why": "加拿大邮编由字母和数字组成，写在地址的最后：H2K 1Y4。42 是门牌号。"
+      },
+      {
+        "q": "丽娜在留言里问了什么？",
+        "options": [
+          "老师的电话号码",
+          "教室号码",
+          "中心的地址"
+        ],
+        "answer": 1,
+        "why": "她问：“quel est le numéro de la salle ?”；la salle 是教室、厅。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "连诵：读出 [z] 和 [n]",
+    "explain": "词尾的辅音字母通常不发音；但如果下一个词以元音（或哑音 h）开头，这个辅音就会被“叫醒”，和下一个词连在一起读。这叫 liaison（连诵）。\n• s 和 x 读成 [z]：vous avez、deux ans。\n• n 读成 [n]：un an。\n代词（nous、vous、ils、elles）和数字后面的连诵是必须的。注意：ils ont 读 [ilzɔ̃]，带 [z] 音。中文每个字都是独立的音节，中国学生习惯一个词一个词地读，读法语时要把词连起来，像一个长词一样一口气读出。",
+    "examples": [
+      {
+        "fr": "vous avez",
+        "fa": "[vuzave]：s 读成 [z]"
+      },
+      {
+        "fr": "nous avons",
+        "fa": "[nuzavɔ̃]：s 读成 [z]，和后面的 a 连读"
+      },
+      {
+        "fr": "un an",
+        "fa": "[œ̃nɑ̃]：n 要读出来"
+      },
+      {
+        "fr": "deux ans, trois ans, dix ans",
+        "fa": "[døzɑ̃]、[tʁwazɑ̃]、[dizɑ̃]：数字词尾的 x 和 s 都读成 [z]"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 3～4 句话写下你的个人信息：年龄、婚姻状况、地址和电话号码。（可以写虚构的地址和号码。）",
+    "minWords": 15,
+    "model": "J'ai trente ans. Je ne suis pas mariée, je suis célibataire. Mon adresse, c'est le 42, rue Cartier, à Montréal. Mon numéro de téléphone, c'est le 514 555-0132.",
+    "checklist": [
+      "我用 avoir 和 ans 写了年龄",
+      "我写了一个 ne … pas 的否定句",
+      "地址里我把门牌号写在 rue 前面",
+      "我在冒号和问号前加了空格"
+    ]
+  },
+  "speaking": {
+    "prompt": "报名时介绍自己：拼出你的姓，说出你的年龄和地址。",
+    "model": "Je m'appelle Lina Wang. Wang, ça s'écrit W, A, N, G. J'ai trente ans. Mon adresse, c'est le quarante-deux, rue Cartier.",
+    "hints": [
+      "Je m'appelle ...",
+      "Ça s'écrit ...",
+      "J'ai ... ans.",
+      "Mon adresse, c'est le ..."
+    ]
+  },
+  "tefTip": "考试听力部分每段录音只播放一次，里面经常出现年龄、时间、价格和电话号码。从现在起，每天用法语大声说几个数字和一个电话号码，让耳朵和嘴巴习惯它们，尤其是发音相近的 treize / trente 和 six / seize / soixante。"
+}

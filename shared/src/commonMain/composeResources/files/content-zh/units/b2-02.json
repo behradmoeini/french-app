@@ -1,0 +1,1064 @@
+{
+  "id": "b2-02",
+  "level": "B2",
+  "order": 2,
+  "emoji": "🗞️",
+  "title": {
+    "fr": "Courrier des lecteurs",
+    "fa": "给编辑部的信（TEF 写作 B 部分）",
+    "en": "Letters to the editor (TEF writing B)"
+  },
+  "goals": [
+    "能就报上读到的一句话给报社写信发表看法，并给出至少三个充分展开的论据（TEF 写作 B 部分）",
+    "能用 en outre、or、néanmoins、toutefois 和 en revanche 推进论证，转述对立观点并加以反驳",
+    "能识别听起来一样的拼写陷阱（过去分词、tout/tous、leur/leurs）"
+  ],
+  "vocab": [
+    {
+      "fr": "la une",
+      "fa": "头版",
+      "en": "front page",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ce scandale fait la une de tous les journaux.",
+        "fa": "这则丑闻上了各大报纸的头版。"
+      },
+      "note": "faire la une 意为「上头条」。这里不省音：写 la une，不写 l'une。"
+    },
+    {
+      "fr": "un éditorial",
+      "fa": "社论",
+      "en": "editorial",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'éditorial de ce matin critique le gouvernement.",
+        "fa": "今天早上的社论批评了政府。"
+      },
+      "note": "复数是 des éditoriaux。"
+    },
+    {
+      "fr": "le courrier des lecteurs",
+      "fa": "读者来信（栏目）",
+      "en": "letters to the editor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ma lettre a paru dans le courrier des lecteurs.",
+        "fa": "我的信登在了读者来信栏目上。"
+      }
+    },
+    {
+      "fr": "la rédaction",
+      "fa": "编辑部",
+      "en": "editorial staff; newsroom",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La rédaction a reçu des centaines de lettres.",
+        "fa": "编辑部收到了几百封信。"
+      },
+      "note": "另一个意思是「撰写、写作」：la rédaction d'une lettre。"
+    },
+    {
+      "fr": "un abonné",
+      "fa": "订户；订阅者",
+      "en": "subscriber",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le journal compte cent mille abonnés.",
+        "fa": "这家报纸有十万订户。"
+      },
+      "note": "阴性：une abonnée。动词是 s'abonner à（订阅）。"
+    },
+    {
+      "fr": "un chroniqueur",
+      "fa": "专栏作者",
+      "en": "columnist",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce chroniqueur écrit sur la vie politique.",
+        "fa": "这位专栏作者写政治生活。"
+      },
+      "note": "阴性：une chroniqueuse。"
+    },
+    {
+      "fr": "une tribune",
+      "fa": "评论文章；署名文章",
+      "en": "opinion piece; op-ed",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Une médecin signe une tribune dans le journal.",
+        "fa": "一位女医生在报上发表了一篇署名评论。"
+      }
+    },
+    {
+      "fr": "une prise de position",
+      "fa": "表态；立场",
+      "en": "stance; stand",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Sa prise de position a surpris ses lecteurs.",
+        "fa": "他的表态让读者感到意外。"
+      }
+    },
+    {
+      "fr": "un parti pris",
+      "fa": "偏见；先入为主的立场",
+      "en": "bias",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je regrette le parti pris de ce journaliste.",
+        "fa": "我对这位记者的偏颇立场感到遗憾。"
+      }
+    },
+    {
+      "fr": "un constat",
+      "fa": "观察结论；现状判断",
+      "en": "observation; finding",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je partage votre constat, mais pas votre conclusion.",
+        "fa": "我同意您对现状的判断，但不同意您的结论。"
+      },
+      "note": "来自动词 constater，词尾 t 不发音。"
+    },
+    {
+      "fr": "un préjugé",
+      "fa": "成见；偏见",
+      "en": "prejudice",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet article repose sur un vieux préjugé.",
+        "fa": "这篇文章建立在一个老成见之上。"
+      }
+    },
+    {
+      "fr": "contester",
+      "fa": "质疑；反驳",
+      "en": "to dispute; to challenge",
+      "pos": "v",
+      "ex": {
+        "fr": "Personne ne conteste ces chiffres.",
+        "fa": "没有人质疑这些数字。"
+      }
+    },
+    {
+      "fr": "approuver",
+      "fa": "赞成；认可",
+      "en": "to approve of",
+      "pos": "v",
+      "ex": {
+        "fr": "J'approuve entièrement cette initiative.",
+        "fa": "我完全赞成这项倡议。"
+      },
+      "note": "直接跟宾语，不加 de：approuver une décision（中文说「赞成某事」，法语同样不需要介词）。"
+    },
+    {
+      "fr": "s'indigner",
+      "fa": "感到愤慨",
+      "en": "to be outraged",
+      "pos": "v",
+      "ex": {
+        "fr": "Les lecteurs s'indignent de cette décision.",
+        "fa": "读者们对这个决定感到愤慨。"
+      },
+      "note": "接名词：s'indigner de；接从句：s'indigner que + subjonctif。"
+    },
+    {
+      "fr": "se réjouir",
+      "fa": "感到高兴",
+      "en": "to be delighted",
+      "pos": "v",
+      "ex": {
+        "fr": "Je me réjouis que vous abordiez ce sujet.",
+        "fa": "我很高兴您谈到这个话题。"
+      },
+      "note": "接从句：se réjouir que + subjonctif；接名词：se réjouir de。"
+    },
+    {
+      "fr": "nuancer",
+      "fa": "使（观点）更有分寸；补充限定",
+      "en": "to qualify; to nuance",
+      "pos": "v",
+      "ex": {
+        "fr": "Permettez-moi de nuancer cette idée.",
+        "fa": "请允许我对这个观点做些补充限定。"
+      }
+    },
+    {
+      "fr": "démontrer",
+      "fa": "证明；论证",
+      "en": "to demonstrate; to prove",
+      "pos": "v",
+      "ex": {
+        "fr": "Plusieurs études démontrent le contraire.",
+        "fa": "好几项研究证明了相反的结论。"
+      }
+    },
+    {
+      "fr": "réfuter",
+      "fa": "驳斥；反驳",
+      "en": "to refute",
+      "pos": "v",
+      "ex": {
+        "fr": "Il est facile de réfuter cet argument.",
+        "fa": "这个论点很容易驳倒。"
+      }
+    },
+    {
+      "fr": "admettre",
+      "fa": "承认",
+      "en": "to admit; to concede",
+      "pos": "v",
+      "ex": {
+        "fr": "J'admets que la question est complexe.",
+        "fa": "我承认这个问题很复杂。"
+      },
+      "note": "变位和 mettre 一样：j'admets，j'ai admis。"
+    },
+    {
+      "fr": "redouter",
+      "fa": "担心；害怕",
+      "en": "to dread; to fear",
+      "pos": "v",
+      "ex": {
+        "fr": "Je redoute les conséquences de cette décision.",
+        "fa": "我担心这个决定的后果。"
+      },
+      "note": "比 avoir peur de 更正式；接从句：redouter que + subjonctif。"
+    },
+    {
+      "fr": "mettre en doute",
+      "fa": "怀疑；对……提出质疑",
+      "en": "to cast doubt on",
+      "pos": "v",
+      "ex": {
+        "fr": "Personne ne met en doute votre bonne foi.",
+        "fa": "没有人怀疑您的诚意。"
+      }
+    },
+    {
+      "fr": "dénoncer",
+      "fa": "揭露；谴责",
+      "en": "to denounce; to condemn",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette lettre dénonce le manque de logements.",
+        "fa": "这封信谴责了住房短缺。"
+      }
+    },
+    {
+      "fr": "en outre",
+      "fa": "此外",
+      "en": "furthermore",
+      "pos": "adv",
+      "ex": {
+        "fr": "Ce projet coûte cher et, en outre, il pollue.",
+        "fa": "这个项目很贵，此外还污染环境。"
+      }
+    },
+    {
+      "fr": "or",
+      "fa": "然而事实上；可是（推理中引出事实）",
+      "en": "yet; now (in reasoning)",
+      "pos": "conj",
+      "ex": {
+        "fr": "On dit que c'est gratuit. Or, rien n'est gratuit.",
+        "fa": "人们说这是免费的。可事实上，没有什么是免费的。"
+      },
+      "note": "别和 ou（或者）以及 l'or（黄金）混淆；r 要发音。"
+    },
+    {
+      "fr": "néanmoins",
+      "fa": "尽管如此；然而",
+      "en": "nevertheless",
+      "pos": "adv",
+      "ex": {
+        "fr": "C'est risqué. Néanmoins, il faut essayer.",
+        "fa": "这有风险。尽管如此，还是得试一试。"
+      },
+      "note": "读音近似 /ne-ã-mwɛ̃/，词尾 s 不发音。"
+    },
+    {
+      "fr": "toutefois",
+      "fa": "不过；然而",
+      "en": "however",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je comprends votre choix. Toutefois, je le regrette.",
+        "fa": "我理解您的选择。不过，我感到遗憾。"
+      }
+    },
+    {
+      "fr": "en revanche",
+      "fa": "相反；另一方面",
+      "en": "on the other hand",
+      "pos": "adv",
+      "ex": {
+        "fr": "Le train est lent ; en revanche, il pollue peu.",
+        "fa": "火车慢；另一方面，它污染少。"
+      },
+      "note": "是 par contre 更正式的说法。"
+    },
+    {
+      "fr": "à juste titre",
+      "fa": "有道理地；正确地",
+      "en": "rightly",
+      "pos": "expr",
+      "ex": {
+        "fr": "Vous rappelez, à juste titre, que les loyers augmentent.",
+        "fa": "您说得对，房租在上涨。"
+      }
+    },
+    {
+      "fr": "il va de soi que",
+      "fa": "不言而喻",
+      "en": "it goes without saying that",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il va de soi que chacun reste libre.",
+        "fa": "不言而喻，每个人都保有自由。"
+      }
+    },
+    {
+      "fr": "en tant que",
+      "fa": "作为（某种身份）",
+      "en": "as (in my capacity as)",
+      "pos": "prep",
+      "ex": {
+        "fr": "En tant que mère, je me sens concernée.",
+        "fa": "作为母亲，我觉得这事和我有关。"
+      },
+      "note": "后面不加冠词：en tant que parent，不说 en tant qu'un parent。中文「作为一个家长」里的「一个」不要翻进去。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "J'ai lu votre article avec intérêt.",
+      "fa": "我饶有兴趣地读了您的文章。",
+      "en": "I read your article with interest."
+    },
+    {
+      "fr": "Je souhaite réagir à cette affirmation.",
+      "fa": "我想回应这个说法。",
+      "en": "I wish to respond to this statement."
+    },
+    {
+      "fr": "Cette affirmation me paraît très discutable.",
+      "fa": "我觉得这个说法很值得商榷。",
+      "en": "This statement seems very debatable to me."
+    },
+    {
+      "fr": "En tant que parent, je me sens concerné.",
+      "fa": "作为家长，我觉得这事和我有关。",
+      "en": "As a parent, I feel concerned."
+    },
+    {
+      "fr": "Tout d'abord, les chiffres disent le contraire.",
+      "fa": "首先，数据说明的恰恰相反。",
+      "en": "First of all, the figures say the opposite."
+    },
+    {
+      "fr": "Prenons un exemple concret.",
+      "fa": "我们举一个具体的例子。",
+      "en": "Let us take a concrete example."
+    },
+    {
+      "fr": "Or, la réalité est bien différente.",
+      "fa": "可是，现实却大不相同。",
+      "en": "Yet the reality is quite different."
+    },
+    {
+      "fr": "En revanche, je comprends votre inquiétude.",
+      "fa": "另一方面，我理解您的担忧。",
+      "en": "On the other hand, I understand your concern."
+    },
+    {
+      "fr": "Il va de soi que rien n'est parfait.",
+      "fa": "不言而喻，没有什么是完美的。",
+      "en": "It goes without saying that nothing is perfect."
+    },
+    {
+      "fr": "Voilà pourquoi je conteste votre conclusion.",
+      "fa": "这就是我反驳您结论的原因。",
+      "en": "That is why I dispute your conclusion."
+    },
+    {
+      "fr": "Pour toutes ces raisons, je reste optimiste.",
+      "fa": "基于以上种种理由，我依然乐观。",
+      "en": "For all these reasons, I remain optimistic."
+    },
+    {
+      "fr": "J'espère que ma lettre sera publiée.",
+      "fa": "希望我的信能够刊登。",
+      "en": "I hope my letter will be published."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "En outre, or, néanmoins, toutefois, en revanche",
+        "fa": "五个正式连接词：en outre、or、néanmoins、toutefois、en revanche"
+      },
+      "explain": "**B2 级的连接词**\n在写作 B 部分（给报社写信），光有观点还不够，论据之间必须衔接得准确。B1 阶段你学过 de plus、cependant、par contre 和 donc。下面五个词是它们更正式、更精确的版本，能让文章读起来像「报刊文章」：en outre、or、néanmoins、toutefois、en revanche。每个词都有明确的逻辑功能，不能随便互换。它们通常放在句首，前面是句号或分号，后面加逗号。\n\n**递进与转折**\n**en outre** = 此外、而且；补充一个**同方向**的论据（比 de plus 正式）：Le centre-ville est mal desservi. En outre, les stationnements y sont rares. 两句说的都是缺点，再如：Ce quartier est bruyant. En outre, les loyers y sont très élevés.\n**néanmoins** 和 **toutefois** = 尽管如此、不过；先承认一点，再加以限定（和 cependant 同义）：Cette mesure est populaire. Néanmoins, elle coûtera très cher. 这两个词也可以放在句中：Je reste **toutefois** prudent.\n**en revanche** = 相反、另一方面；把**两样东西**的相反情况做对比（比 par contre 正式）：Mon frère adore l'hiver ; moi, en revanche, je le supporte mal.\n\n**or：最容易误解的连接词**\n**or** 的意思是「可是事实上」「然而实际情况是」。它在一个说法或一条原则之后，引出一个与之不符的事实，通常为下结论铺路：On affirme que les jeunes ne lisent plus. Or, ils n'ont jamais autant écrit. or 总是放在句首并加逗号。不要把它和 **ou**（或者）混淆，也不要和 **donc**、**ainsi**（所以、因此）混用：它们引出结论，而 or 引出的是一个相反的事实。中文里的「可是」「而」都可能对应 or，但关键是后面必须是事实，比如回应报纸时说：Or, les chiffres démontrent le contraire.\n\n**陷阱**\n1. en revanche 用来对比**两样东西**；如果你只是对一件事加以限定（「有好处，不过……」），用 toutefois 或 néanmoins 更好：Le projet est intéressant. Toutefois, son coût reste élevé.2. en outre 永远不表示转折；如果第二句和第一句方向相反，用 en outre 就错了：要说 Le loyer est cher. En revanche, l'appartement est très lumineux.3. 懂英语的同学容易把 or 当成英语的 or（或者）；法语里「或者」只能是 ou：Tu veux du thé ou du café ?4. 不要把这些连接词一个接一个地堆砌；考官看的是文章是否自然，三四个用得准的连接词胜过十个随便堆上去的。",
+      "table": [
+        [
+          "en outre",
+          "补充同方向的论据",
+          "= de plus"
+        ],
+        [
+          "or",
+          "引出与说法相矛盾的事实",
+          "≠ ou, ≠ donc"
+        ],
+        [
+          "néanmoins / toutefois",
+          "先承认，再限定",
+          "= cependant"
+        ],
+        [
+          "en revanche",
+          "两样东西的对比",
+          "= par contre"
+        ],
+        [
+          "donc / ainsi",
+          "结论",
+          "≠ or"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le centre-ville est mal desservi. En outre, les stationnements y sont rares.",
+          "fa": "市中心交通不便。此外，那里停车位也很少。"
+        },
+        {
+          "fr": "On affirme que les jeunes ne lisent plus. Or, ils n'ont jamais autant écrit.",
+          "fa": "有人说年轻人不再读书了。可事实上，他们写的东西从来没有这么多过。"
+        },
+        {
+          "fr": "Cette mesure est populaire. Néanmoins, elle coûtera très cher.",
+          "fa": "这项措施很受欢迎。尽管如此，它的代价会非常高。"
+        },
+        {
+          "fr": "Mon frère adore l'hiver ; moi, en revanche, je le supporte mal.",
+          "fa": "我哥哥非常喜欢冬天；而我呢，却很难忍受冬天。"
+        },
+        {
+          "fr": "Le projet est intéressant. Toutefois, son coût reste élevé.",
+          "fa": "这个项目很有意思。不过，它的成本仍然很高。"
+        },
+        {
+          "fr": "Votre éditorial est convaincant ; je reste néanmoins prudent.",
+          "fa": "您的社论很有说服力；不过我仍持保留态度。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Vous préférez la version papier or la version numérique ?",
+          "right": "Vous préférez la version papier ou la version numérique ?",
+          "why": "法语的「或者」是 ou；or 是用来引出一个相反的事实的。"
+        },
+        {
+          "wrong": "Le loyer est cher. En outre, l'appartement est très lumineux.",
+          "right": "Le loyer est cher. En revanche, l'appartement est très lumineux.",
+          "why": "一个缺点对一个优点，是对比关系，要用 en revanche，而不是表示同方向递进的 en outre。"
+        },
+        {
+          "wrong": "Le métro est rapide. Or, je le prends tous les jours.",
+          "right": "Le métro est rapide. C'est pourquoi je le prends tous les jours.",
+          "why": "第二句是结果，不是相反的事实；or 不能用来引出结论。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Ce quartier est bruyant. ___, les loyers y sont très élevés.",
+          "answer": "En outre",
+          "options": [
+            "En outre",
+            "En revanche",
+            "Par conséquent",
+            "En effet"
+          ],
+          "fa": "这个街区很吵。此外，那里的房租非常高。",
+          "why": "两句都在说这个街区的缺点（方向一致），所以要用表示递进的 En outre。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce quartier est bruyant. ___, il est très bien desservi par le métro.",
+          "answer": "En revanche",
+          "options": [
+            "En revanche",
+            "En outre",
+            "Par conséquent",
+            "En effet"
+          ],
+          "fa": "这个街区很吵。另一方面，它的地铁交通非常方便。",
+          "why": "一个缺点和一个优点形成对比，这种对比要用 En revanche。"
+        },
+        {
+          "type": "cloze",
+          "fr": "On nous promet que cette réforme réduira les impôts. ___, aucun chiffre ne le prouve.",
+          "answer": "Or",
+          "options": [
+            "Or",
+            "Donc",
+            "En outre",
+            "Ainsi"
+          ],
+          "fa": "有人向我们承诺这项改革会减税。可事实上，没有任何数字能证明这一点。",
+          "why": "第二句引出一个让承诺站不住脚的事实，这是 Or 的作用；Donc 表结论，En outre 表递进，都不对。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le télétravail présente des avantages évidents. ___, il ne convient pas à tous les métiers.",
+          "answer": "Toutefois",
+          "options": [
+            "Toutefois",
+            "En outre",
+            "C'est pourquoi",
+            "Par exemple"
+          ],
+          "fa": "远程办公有明显的好处。不过，它并不适合所有职业。",
+          "why": "先承认一点，再加以限定，这正是 Toutefois 的作用。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Votre article est bien documenté ; je reste ___ en désaccord avec sa conclusion.",
+          "answer": "néanmoins",
+          "options": [
+            "néanmoins",
+            "en outre",
+            "donc",
+            "en effet"
+          ],
+          "fa": "您的文章资料翔实；不过我仍不同意它的结论。",
+          "why": "先夸文章再表示反对，需要表转折的词，而 néanmoins 可以放在句中。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les journaux papier perdent des lecteurs ; les sites d'information, ___, en gagnent chaque année.",
+          "answer": "en revanche",
+          "options": [
+            "en revanche",
+            "en outre",
+            "par conséquent",
+            "en effet"
+          ],
+          "fa": "纸质报纸在流失读者；相反，新闻网站每年都在增加读者。",
+          "why": "两样东西（纸质报纸和新闻网站）情况相反，形成对比：en revanche。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句中的 or 用得对？",
+          "options": [
+            "Tu veux du thé or du café ?",
+            "Il pleut, or je prends mon parapluie.",
+            "Tout citoyen devrait voter. Or, beaucoup de jeunes s'abstiennent."
+          ],
+          "answer": 2,
+          "why": "or 引出与前一句相矛盾的事实；「或者」要用 ou，表结论要用 donc。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个词和 toutefois 意思相同？",
+          "options": [
+            "de plus",
+            "cependant",
+            "en effet",
+            "par conséquent"
+          ],
+          "answer": 1,
+          "why": "toutefois 和 cependant、néanmoins 一样，表示转折和限定。"
+        },
+        {
+          "type": "order",
+          "fr": "Toutefois, je ne partage pas votre conclusion.",
+          "fa": "不过，我并不认同您的结论。"
+        },
+        {
+          "type": "order",
+          "fr": "Or, les chiffres démontrent le contraire.",
+          "fa": "可事实上，数据证明的恰恰相反。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Thèse et antithèse : rapporter une opinion, puis la réfuter",
+        "fa": "正题与反题：转述别人的观点，再加以反驳"
+      },
+      "explain": "**回应信的结构**\n在 TEF 写作 B 部分，你要对报上的一句话做出回应。最有力的信会先公正地转述对方观点（**thèse**，正题），承认其中一部分，然后再加以反驳（**antithèse**，反题）。这样显得你的观点经过思考，而不是情绪化。一共三步：转述、让步、反驳。每一步都要注意 que 后面的**语式**：有的表达要求 indicatif（直陈式），有的要求 subjonctif（虚拟式）。中文动词没有这种变化，所以要把每个表达和它要求的语式一起背下来。\n\n**1. 转述别人的观点**\nSelon l'auteur, … / D'après votre chroniqueur, … / Certains **soutiennent** que … / On entend souvent dire que …\nsoutenir que、affirmer que、prétendre que 后面用 **indicatif**：Certains soutiennent que les réseaux sociaux **informent** mieux que les journaux. 如果想和这个说法拉开距离，就用 conditionnel（条件式）：Selon l'auteur, les bibliothèques **seraient** inutiles（意思是「据他说」，不是我的看法），相当于中文的「据称」「号称」。但表示情感的动词，如 **se réjouir que**、**s'indigner que**、**déplorer que**、**redouter que**，要求 subjonctif：Certains redoutent que la presse **disparaisse**.\n\n**2. 让步与 3. 反驳**\n**承认一部分：** Il est vrai que … / J'admets que … + **indicatif**，因为你确认的是一个事实：Il est vrai que les journaux papier **sont** chers.\n**反驳：** Néanmoins, … / **Contrairement à ce qu'**affirme l'auteur, … / Je doute que … + **subjonctif**：Je doute que cette solution **soit** réaliste.\n固定表达 **Il n'en reste pas moins que** + indicatif，意思是「尽管如此，……这一事实依然存在」：Il n'en reste pas moins que la lecture **est** essentielle.\n\n**陷阱**\n1. il est vrai que 和 j'admets que 后面不能用 subjonctif，「Il est vrai que le problème soit grave」是错的；而 je doute que 后面一定用 subjonctif。2. contrairement 总是带 **à**：contrairement à l'auteur，contrairement à ce que pense l'auteur。中文说「与作者所说的相反」，介词「与」对应的就是 à，不能省。3. au contraire（相反地）单独使用，不带 à，不能代替 contrairement à。一个段落的现成模板：Il est vrai que … ; néanmoins, … En effet, …",
+      "table": [
+        [
+          "Selon l'auteur, ...",
+          "转述别人的观点",
+          "+ indicatif 或 conditionnel"
+        ],
+        [
+          "Certains soutiennent que ...",
+          "转述某种说法",
+          "+ indicatif"
+        ],
+        [
+          "se réjouir que / s'indigner que / déplorer que / redouter que",
+          "情感反应",
+          "+ subjonctif"
+        ],
+        [
+          "Il est vrai que ... / J'admets que ...",
+          "承认其中一部分",
+          "+ indicatif"
+        ],
+        [
+          "Je doute que ...",
+          "怀疑与反驳",
+          "+ subjonctif"
+        ],
+        [
+          "Contrairement à ce qu'affirme l'auteur, ...",
+          "反驳",
+          "+ indicatif"
+        ],
+        [
+          "Il n'en reste pas moins que ...",
+          "尽管如此，事实依然是",
+          "+ indicatif"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Selon l'auteur, les bibliothèques seraient devenues inutiles.",
+          "fa": "据作者称，图书馆已经变得没有用了。"
+        },
+        {
+          "fr": "Il est vrai que tout le monde possède un téléphone ; néanmoins, tout le monde ne sait pas s'informer.",
+          "fa": "确实，人人都有手机；然而，并不是人人都懂得如何获取可靠信息。"
+        },
+        {
+          "fr": "Contrairement à ce qu'affirme votre chroniqueur, les jeunes lisent beaucoup.",
+          "fa": "与您的专栏作者所说的相反，年轻人读书很多。"
+        },
+        {
+          "fr": "Je doute que cette solution soit réaliste.",
+          "fa": "我怀疑这个办法是否现实。"
+        },
+        {
+          "fr": "Certains soutiennent que les réseaux sociaux informent mieux que les journaux.",
+          "fa": "有些人认为，社交网络比报纸更能让人了解信息。"
+        },
+        {
+          "fr": "Je déplore que la rédaction n'ait pas consulté les lecteurs.",
+          "fa": "我很遗憾编辑部没有征求读者的意见。"
+        },
+        {
+          "fr": "Il n'en reste pas moins que la lecture est essentielle.",
+          "fa": "尽管如此，阅读依然是必不可少的。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il est vrai que le problème soit grave.",
+          "right": "Il est vrai que le problème est grave.",
+          "why": "il est vrai que 确认的是一个事实，要用 indicatif。"
+        },
+        {
+          "wrong": "Je doute que cette réforme est utile.",
+          "right": "Je doute que cette réforme soit utile.",
+          "why": "douter que 后面一定用 subjonctif。"
+        },
+        {
+          "wrong": "Contrairement ce que dit l'auteur, les jeunes lisent.",
+          "right": "Contrairement à ce que dit l'auteur, les jeunes lisent beaucoup.",
+          "why": "contrairement 总是和 à 连用：contrairement à ce que …，不能像中文那样省掉介词。"
+        },
+        {
+          "wrong": "Certains se réjouissent que la presse va disparaître.",
+          "right": "Certains se réjouissent que la presse disparaisse.",
+          "why": "se réjouir que 这类表示情感的动词后面用 subjonctif，不用 indicatif。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Il est vrai que les écrans ___ partout, mais ils ne remplacent pas les professeurs.",
+          "answer": "sont",
+          "options": [
+            "sont",
+            "soient",
+            "étant",
+            "être"
+          ],
+          "fa": "确实，屏幕无处不在，但它们无法取代老师。",
+          "why": "Il est vrai que 确认一个事实，所以用 indicatif：sont。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je doute que cette mesure ___ efficace.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "serait"
+          ],
+          "fa": "我怀疑这项措施是否有效。",
+          "why": "douter que 后面一定用 subjonctif：soit。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ à ce qu'affirme l'auteur, les jeunes lisent encore.",
+          "answer": "Contrairement",
+          "options": [
+            "Contrairement",
+            "Malgré",
+            "Pourtant",
+            "Au contraire"
+          ],
+          "fa": "与作者所说的相反，年轻人仍然在读书。",
+          "why": "固定结构是 contrairement à ce que …；其他三个选项都不能和 à ce que 搭配。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ l'auteur de l'article, les bibliothèques seraient inutiles.",
+          "answer": "Selon",
+          "options": [
+            "Selon",
+            "Pendant",
+            "Malgré",
+            "Parmi"
+          ],
+          "fa": "据文章作者称，图书馆没有用了。",
+          "why": "转述别人的观点用 Selon；条件式 seraient 表明这是他的说法，不是你的观点。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les transports en commun sont lents, c'est vrai. Il n'en reste pas ___ qu'ils sont indispensables.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "plus",
+            "peu",
+            "mieux"
+          ],
+          "fa": "公共交通慢，这没错。尽管如此，它依然是不可或缺的。",
+          "why": "固定表达是 il n'en reste pas moins que，意思是「尽管如此，……依然是事实」。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Certains ___ que la presse écrite va disparaître ; je pense le contraire.",
+          "answer": "soutiennent",
+          "options": [
+            "soutiennent",
+            "déplorent",
+            "s'indignent",
+            "se réjouissent"
+          ],
+          "fa": "有些人认为纸质媒体将会消失；我的看法相反。",
+          "why": "va 是 indicatif；四个动词中只有 soutenir que 接 indicatif，另外三个都要求 subjonctif。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'admets que le sujet ___ complexe ; je conteste toutefois vos chiffres.",
+          "answer": "est",
+          "options": [
+            "est",
+            "soit",
+            "être",
+            "ait"
+          ],
+          "fa": "我承认这个话题很复杂；不过我对您的数据有异议。",
+          "why": "J'admets que 是承认一个事实，所以用 indicatif：est。"
+        },
+        {
+          "type": "choice",
+          "q": "你想先部分承认作者说得有道理，再表示反对。哪一句做到了这一点？",
+          "options": [
+            "Le problème existe, donc la solution proposée est mauvaise.",
+            "Il est vrai que le problème existe ; néanmoins, la solution proposée est mauvaise.",
+            "Le problème n'existe pas ; en outre, la solution proposée est mauvaise."
+          ],
+          "answer": 1,
+          "why": "Il est vrai que 承认对方的一部分观点，néanmoins 引出反对意见，这就是「让步＋反驳」的模式。"
+        },
+        {
+          "type": "order",
+          "fr": "Je doute que ce soit la bonne solution.",
+          "fa": "我怀疑这是不是正确的解决办法。"
+        },
+        {
+          "type": "order",
+          "fr": "Il est vrai que le problème existe.",
+          "fa": "确实，这个问题是存在的。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Dans les coulisses du courrier des lecteurs",
+      "fa": "读者来信栏目的幕后"
+    },
+    "context": "一段电台访谈。记者采访 Sophie Bélanger，她在蒙特利尔一家大报负责挑选读者来信。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Chaque jour, des dizaines de lecteurs écrivent à leur journal. Pour en parler, je reçois Sophie Bélanger, responsable du courrier des lecteurs dans un grand quotidien montréalais. Bonjour Sophie. Combien de lettres recevez-vous ?",
+        "fa": "每天都有几十位读者给报社写信。为了谈谈这个话题，我请来了 Sophie Bélanger，她在蒙特利尔一家大型日报负责读者来信栏目。您好，Sophie。您每周收到多少封信？"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Bonjour. Environ deux cents par semaine. Or, nous ne pouvons en publier qu'une quinzaine. Il faut donc choisir, et ce n'est jamais facile.",
+        "fa": "您好。大约每周两百封。可是，我们只能刊登十五封左右。所以必须挑选，而这从来都不容易。"
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Justement, comment choisissez-vous ?",
+        "fa": "正好问一下，您是怎么挑选的？"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Je cherche d'abord une position claire. Si, après trois lignes, je ne sais toujours pas ce que pense l'auteur, je passe à la lettre suivante.",
+        "fa": "我首先看立场是否清楚。如果读了三行，我还是不知道作者怎么想，我就直接看下一封。"
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Les lecteurs écrivent-ils surtout pour protester ?",
+        "fa": "读者写信主要是为了抗议吗？"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Souvent, oui. Ils s'indignent, ils contestent un éditorial. Toutefois, la colère ne suffit pas. Une bonne lettre démontre quelque chose : elle avance deux ou trois arguments, et chacun s'appuie sur un exemple vécu.",
+        "fa": "常常是的。他们感到愤慨，他们反驳某篇社论。不过，光有愤怒是不够的。一封好的信要论证一些东西：它提出两三个论据，每个论据都以亲身经历为依据。"
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Un exemple vécu, c'est-à-dire ?",
+        "fa": "亲身经历，具体指什么？"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "La semaine dernière, une infirmière a réagi à un article sur les urgences. Elle n'a pas écrit que tout allait mal. Elle a raconté une nuit de travail, heure par heure. C'était bien plus convaincant qu'un long discours.",
+        "fa": "上周，一位护士对一篇关于急诊室的文章做出了回应。她没有写「一切都很糟糕」，而是按小时讲述了自己的一个夜班。这比长篇大论有说服力得多。"
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Et quels sont les défauts qui vous font refuser une lettre ?",
+        "fa": "那么，哪些毛病会让您拒绝一封信？"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Les introductions interminables, les insultes, et les lettres qui répètent l'article sans rien y ajouter. En revanche, une faute d'orthographe ne me dérange pas : nous corrigeons.",
+        "fa": "没完没了的开头、侮辱性的言辞，还有只是重复原文、什么新东西都没加的信。相反，拼写错误我并不在意：我们会改。"
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Publiez-vous aussi les lettres qui critiquent votre propre journal ?",
+        "fa": "批评你们自己报纸的信，你们也刊登吗？"
+      },
+      {
+        "s": "B",
+        "name": "Sophie Bélanger",
+        "fr": "Bien sûr, et je dirais même que ce sont mes préférées. Un journal qui ne publierait que des compliments perdrait vite la confiance de ses abonnés.",
+        "fa": "当然，我甚至可以说，那是我最喜欢的。一份只刊登恭维话的报纸，很快就会失去订户的信任。"
+      },
+      {
+        "s": "A",
+        "name": "Journaliste",
+        "fr": "Sophie Bélanger, merci, et bonne lecture.",
+        "fa": "Sophie Bélanger，谢谢您，祝您阅读愉快。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Que fait Sophie Bélanger lorsqu'elle ne saisit pas rapidement l'opinion de l'auteur ?",
+        "options": [
+          "Elle lui écrit pour demander des précisions.",
+          "Elle abandonne la lecture de sa lettre.",
+          "Elle corrige la lettre avant de la publier.",
+          "Elle ne publie que les trois premières lignes."
+        ],
+        "answer": 1,
+        "why": "「Si, après trois lignes, je ne sais toujours pas ce que pense l'auteur, je passe à la lettre suivante」：她会放下这封信不读。"
+      },
+      {
+        "q": "Selon elle, qu'est-ce qui rend une lettre convaincante ?",
+        "options": [
+          "Un ton indigné et beaucoup de colère.",
+          "Une longue introduction qui résume l'article.",
+          "Quelques arguments fondés sur une expérience personnelle.",
+          "Un grand nombre de chiffres officiels."
+        ],
+        "answer": 2,
+        "why": "「elle avance deux ou trois arguments, et chacun s'appuie sur un exemple vécu」；她还明确说了「la colère ne suffit pas」。"
+      },
+      {
+        "q": "Pourquoi cite-t-elle la lettre de l'infirmière ?",
+        "options": [
+          "Pour montrer qu'un récit concret vaut mieux que des généralités.",
+          "Pour prouver que les urgences fonctionnent mal.",
+          "Pour expliquer qu'une lettre doit être très longue.",
+          "Pour rappeler que les lecteurs protestent trop."
+        ],
+        "answer": 0,
+        "why": "那位护士「n'a pas écrit que tout allait mal」，而是讲述了一个夜班，这「bien plus convaincant qu'un long discours」：具体的叙述胜过空泛的概括。"
+      },
+      {
+        "q": "Quelle est son attitude à l'égard des fautes d'orthographe ?",
+        "options": [
+          "Elle refuse les lettres qui en contiennent.",
+          "Elle les juge aussi graves que les insultes.",
+          "Elle demande aux lecteurs de récrire leur lettre.",
+          "Elle y attache peu d'importance, puisque le journal les corrige."
+        ],
+        "answer": 3,
+        "why": "「une faute d'orthographe ne me dérange pas : nous corrigeons」：她不在意，因为报社会修改。"
+      },
+      {
+        "q": "Que pense-t-elle des lettres qui critiquent son journal ?",
+        "options": [
+          "Elles font perdre des abonnés au journal.",
+          "Elle les apprécie, car elles renforcent la crédibilité du journal.",
+          "Elle les publie rarement, faute de place.",
+          "Elles sont trop souvent insultantes."
+        ],
+        "answer": 1,
+        "why": "「ce sont mes préférées」，而且只登恭维话的报纸「perdrait vite la confiance de ses abonnés」；所以批评反而维护了读者的信任。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Non, les bibliothèques ne sont pas dépassées",
+      "fa": "不，图书馆并没有过时"
+    },
+    "kind": "lettre",
+    "fr": "Bonjour,\n\nDans votre édition de samedi, un chroniqueur affirmait que « les bibliothèques publiques n'ont plus de raison d'être à l'ère d'Internet ». Abonnée à votre journal depuis des années et mère de deux enfants, je conteste vivement cette affirmation.\n\nTout d'abord, tout le monde n'a pas Internet à la maison. Dans mon quartier de Montréal-Nord, je vois chaque jour des élèves faire leurs devoirs à la bibliothèque parce que leur famille n'a ni ordinateur ni connexion fiable. Fermer ce lieu, ce serait leur fermer une porte.\n\nEn outre, une bibliothèque offre bien plus que des livres. La nôtre propose des ateliers de francisation, de l'aide pour remplir les formulaires et une heure du conte où mes fils ont appris à aimer la lecture. Quand je suis arrivée au Québec, c'est là que j'ai rencontré mes premières amies.\n\nVotre chroniqueur soutient enfin que tout se trouve en ligne. Or, trouver une information ne signifie pas savoir l'évaluer. Les bibliothécaires nous aident justement à distinguer une source sérieuse d'une rumeur, ce qu'aucun moteur de recherche ne fait à notre place.\n\nJe reconnais que ces établissements coûtent cher et que certains sont peu fréquentés. Néanmoins, la solution consiste à les moderniser, non à les supprimer.\n\nPour toutes ces raisons, j'espère que nos élus continueront d'investir dans ces lieux qui, loin d'être dépassés, n'ont jamais été aussi nécessaires.\n\nJing Liu, Montréal",
+    "fa": "您好：\n\n在贵报周六版上，一位专栏作者断言「在互联网时代，公共图书馆已经没有存在的理由」。作为多年订阅贵报的读者，也作为两个孩子的母亲，我强烈反对这个说法。\n\n首先，并不是人人家里都有网。在我住的 Montréal-Nord 街区，我每天都看到一些学生在图书馆写作业，因为他们家里既没有电脑，也没有稳定的网络。关掉这个地方，就等于对他们关上了一扇门。\n\n此外，图书馆提供的远不止书。我们这里的图书馆开设法语融入课程，帮忙填写各种表格，还有讲故事时间，我的两个儿子就是在那里爱上了阅读。我刚到魁北克的时候，也是在那里结识了我的第一批朋友。\n\n最后，您的专栏作者认为一切都能在网上找到。可是，找到信息并不等于会判断信息。图书馆员恰恰帮助我们分辨可靠的来源和谣言，而这是任何搜索引擎都无法替我们做到的。\n\n我承认这些机构花费不小，有些也很少有人光顾。尽管如此，解决办法应该是让它们现代化，而不是撤销它们。\n\n基于以上种种理由，我希望我们选出的官员继续投资这些场所。它们远没有过时，反而从来没有像今天这样必不可少。\n\nJing Liu，蒙特利尔",
+    "questions": [
+      {
+        "q": "Dans quel but Jing Liu écrit-elle au journal ?",
+        "options": [
+          "Pour féliciter un chroniqueur de son article.",
+          "Pour s'opposer à une opinion parue dans le journal.",
+          "Pour réclamer l'ouverture d'une bibliothèque dans son quartier.",
+          "Pour se plaindre des services de sa bibliothèque."
+        ],
+        "answer": 1,
+        "why": "「je conteste vivement cette affirmation」：她反对专栏作者的说法。"
+      },
+      {
+        "q": "Que montre l'exemple des élèves de son quartier ?",
+        "options": [
+          "Que les jeunes préfèrent les livres aux écrans.",
+          "Que les écoles donnent trop de devoirs.",
+          "Que la bibliothèque est trop peu fréquentée.",
+          "Que tous les foyers ne sont pas équipés pour le numérique."
+        ],
+        "answer": 3,
+        "why": "他们在图书馆学习，「parce que leur famille n'a ni ordinateur ni connexion fiable」，也就是说并不是每个家庭都具备上网条件。"
+      },
+      {
+        "q": "Quel rôle la bibliothèque a-t-elle joué pour l'auteure à son arrivée au Québec ?",
+        "options": [
+          "Elle y a trouvé un emploi.",
+          "Elle y a rempli ses formulaires d'immigration.",
+          "Elle y a noué ses premières relations.",
+          "Elle y a suivi des ateliers de francisation."
+        ],
+        "answer": 2,
+        "why": "「c'est là que j'ai rencontré mes premières amies」。法语融入课程和填表是图书馆提供的服务，但她并没有说自己用过。"
+      },
+      {
+        "q": "Que veut dire l'auteure lorsqu'elle écrit que « trouver une information ne signifie pas savoir l'évaluer » ?",
+        "options": [
+          "Qu'un accompagnement humain reste nécessaire pour juger de la fiabilité des sources.",
+          "Qu'Internet contient peu d'informations utiles.",
+          "Que les moteurs de recherche sont trop lents.",
+          "Que les bibliothécaires connaissent toutes les réponses."
+        ],
+        "answer": 0,
+        "why": "下一句做了解释：图书馆员帮助我们「distinguer une source sérieuse d'une rumeur」；也就是说，判断信息来源需要人的帮助。"
+      },
+      {
+        "q": "Quelle attitude l'auteure adopte-t-elle face aux arguments opposés aux siens ?",
+        "options": [
+          "Elle les ignore complètement.",
+          "Elle finit par donner raison au chroniqueur.",
+          "Elle en admet une partie, tout en maintenant sa position.",
+          "Elle les tourne en ridicule."
+        ],
+        "answer": 2,
+        "why": "「Je reconnais que ces établissements coûtent cher … Néanmoins, la solution consiste à les moderniser」：她承认一部分，但坚持自己的立场。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "听写陷阱：听起来一样的写法",
+    "explain": "听写中，大多数错误来自读音相同、写法不同的形式。中文里也有同音字，靠意思和语法来分辨；法语也是这样。三个主要陷阱：\n\n1. é / er / ez：publié、publier 和 publiez 读音完全一样。检验方法：用 vendre 替换这个动词。如果 vendu 说得通，就写 é；如果 vendre 说得通，就写 er。\n\n2. tout / tous：在 tous les jours 里，s 不发音；但 tous 作代词（＝他们全都）时，s 要发音：ils sont tous là。\n\n3. leur / leurs：两者读音相同。在动词前（＝给他们）一律写 leur，不加 s：je leur écris。在复数名词前写 leurs：leurs lettres。遇到元音开头的词时，连诵出来的 z 音会暴露复数：leurs idées。",
+    "examples": [
+      {
+        "fr": "Ils ont publié ma lettre ; ils vont publier la vôtre.",
+        "fa": "他们刊登了我的信；他们也会刊登您的。"
+      },
+      {
+        "fr": "Tous les lecteurs ont écrit ; ils sont tous en colère.",
+        "fa": "所有读者都写了信；他们全都很生气。"
+      },
+      {
+        "fr": "Je leur ai répondu ; leurs lettres étaient très claires.",
+        "fa": "我给他们回了信；他们的信写得很清楚。"
+      },
+      {
+        "fr": "Leurs idées sont intéressantes, mais leur exemple est faible.",
+        "fa": "他们的想法很有意思，但他们举的例子很弱。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "TEF 写作 B 部分（35 分钟，至少 200 词）。你在一份报纸上读到这句话：「Aujourd'hui, il est inutile d'apprendre des langues étrangères : les applications de traduction suffisent.」给这家报纸写一封信，用至少三个充分展开的论据表明你的看法。开头只写一句简短的问候，尽早亮明立场，每个论据都配一个亲身经历的例子。",
+    "minWords": 200,
+    "model": "Bonjour,\n\nJ'ai lu dans votre journal qu'il serait désormais inutile d'apprendre des langues étrangères, puisque les applications de traduction suffiraient. Je ne partage pas du tout cet avis, et mon expérience d'immigrant me pousse à vous écrire.\n\nTout d'abord, une application traduit des mots, pas des relations. Quand je suis arrivé à Montréal, mon téléphone m'aidait à lire les étiquettes au supermarché. En revanche, il ne m'a jamais permis de plaisanter avec mes voisins ni de rassurer mon fils devant son enseignante. C'est en parlant français, avec mes fautes, que je me suis fait des amis.\n\nEn outre, apprendre une langue ouvre des portes qu'aucune machine n'ouvre. Dans mon domaine, la comptabilité, les employeurs exigent que l'on comprenne un client au téléphone, que l'on rédige un courriel précis, que l'on participe aux réunions. Personne ne passe une entrevue d'embauche avec un traducteur automatique à la main.\n\nEnfin, une langue est une façon de penser. Depuis que j'étudie le français, je découvre des chansons, de l'humour, des expressions québécoises intraduisibles. Les applications se trompent d'ailleurs souvent sur le ton : elles confondent « tu » et « vous », ce qui peut être très gênant.\n\nJe reconnais que ces outils rendent service en voyage ou en cas d'urgence. Toutefois, ils devraient accompagner l'apprentissage, non le remplacer.\n\nPour toutes ces raisons, j'espère que vos lecteurs continueront d'apprendre des langues, et que nos écoles continueront de les enseigner.\n\nHao Zhang",
+    "checklist": [
+      "我只写了一句简短的问候，没有写信头、地址和日期",
+      "在开头两三句里就说明了我回应的是哪句话、我的立场是什么",
+      "我提出了三个独立的论据，每个都用一个亲身经历或具体的例子展开",
+      "我用了 tout d'abord、en outre、or、en revanche、toutefois 这样的连接词",
+      "我向对方让了一步（je reconnais que …），然后再加以反驳",
+      "结尾简短，全文至少 200 词"
+    ]
+  },
+  "speaking": {
+    "prompt": "你在报上读到：「Les journaux papier n'ont plus d'avenir.」用大约一分钟做出回应：说明立场，给出两个理由，向对方让一步（Je reconnais que …），然后得出结论。",
+    "model": "J'ai lu que les journaux papier n'auraient plus d'avenir. Je ne partage pas cet avis. Tout d'abord, beaucoup de lecteurs restent attachés au papier : mon père lit son journal chaque matin et ne s'informe jamais sur un écran. En outre, je trouve qu'on lit mieux sur papier : on est moins distrait et on prend le temps de finir un article. Je reconnais que les abonnements diminuent et que l'information en ligne est plus rapide. Néanmoins, rapide ne veut pas dire fiable. À mon avis, le journal papier ne disparaîtra pas ; il deviendra plus rare, mais aussi plus soigné.",
+    "hints": [
+      "Je ne partage pas cet avis.",
+      "Tout d'abord, ... En outre, ...",
+      "Je reconnais que ... Néanmoins, ...",
+      "À mon avis, ..."
+    ]
+  },
+  "tefTip": "TEF Canada 写作 B 部分：35 分钟，至少 200 词。你会读到报纸上的一句话，要给这家报社写信，用至少三个充分展开的论据表明观点。开头只写一句简短问候（不需要信头和地址），一开始就亮明立场，每个论据配一个亲身经历的例子；冗长、套话式的开头和结尾只会浪费时间和字数。"
+}

@@ -1,0 +1,1085 @@
+{
+  "id": "b2-07",
+  "level": "B2",
+  "order": 7,
+  "emoji": "🔎",
+  "title": {
+    "fr": "Négocier et se renseigner",
+    "fa": "谈判与精准提问（TEF 口语 A 部分）",
+    "en": "Negotiating, probing (TEF speaking A)"
+  },
+  "goals": [
+    "能就一则广告用 vous 正式地打电话，提出大约十个准确而多样的问题",
+    "对方回答不完整时能追问、复述对方的话并请求解释（Si je comprends bien… / C'est-à-dire ?）",
+    "能用 lequel、auquel 和 dans quelle mesure 提出精确的问题，并看懂合同、保险和租房条款"
+  ],
+  "vocab": [
+    {
+      "fr": "la cession de bail",
+      "fa": "转租；租约转让",
+      "en": "lease transfer",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je cherche une cession de bail pour mars.",
+        "fa": "我在找三月份开始的租约转让。"
+      },
+      "note": "魁北克很常见：现任租客把自己的租约整个转给你，房租和条件不变。动词是 céder son bail。"
+    },
+    {
+      "fr": "le préavis",
+      "fa": "（书面）提前通知",
+      "en": "notice",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le contrat exige un préavis écrit.",
+        "fa": "合同要求提前书面通知。"
+      },
+      "note": "词尾的 s 不发音。"
+    },
+    {
+      "fr": "la résiliation",
+      "fa": "解约；终止合同",
+      "en": "cancellation; termination",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les frais de résiliation sont élevés.",
+        "fa": "解约费很高。"
+      },
+      "note": "动词是之前学过的 résilier：résilier un contrat。"
+    },
+    {
+      "fr": "la pénalité",
+      "fa": "罚金；违约金",
+      "en": "penalty",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Y a-t-il une pénalité en cas d'annulation ?",
+        "fa": "取消的话有违约金吗？"
+      }
+    },
+    {
+      "fr": "le renouvellement",
+      "fa": "续约；更新",
+      "en": "renewal",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le renouvellement du bail est automatique.",
+        "fa": "租约自动续期。"
+      },
+      "note": "名词有两个 l，动词 renouveler 只有一个 l。"
+    },
+    {
+      "fr": "l'échéance",
+      "fa": "到期日；期限",
+      "en": "due date; expiry",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le contrat arrive à échéance en juin.",
+        "fa": "合同六月到期。"
+      }
+    },
+    {
+      "fr": "la clause",
+      "fa": "（合同）条款",
+      "en": "clause",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette clause figure dans le bail.",
+        "fa": "这一条写在租约里。"
+      }
+    },
+    {
+      "fr": "la franchise",
+      "fa": "免赔额（理赔时自己承担的部分）",
+      "en": "deductible",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La franchise est de cinq cents dollars.",
+        "fa": "免赔额是五百加元。"
+      },
+      "note": "注意：这里不是“特许经营”的意思。另一个意思是“坦率”：en toute franchise（坦白地说）。"
+    },
+    {
+      "fr": "la prime",
+      "fa": "保费",
+      "en": "premium",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La prime d'assurance augmente chaque année.",
+        "fa": "保费每年都在涨。"
+      },
+      "note": "另一个意思是“奖金”：une prime de fin d'année（年终奖）。"
+    },
+    {
+      "fr": "la couverture",
+      "fa": "（保险）保障范围",
+      "en": "coverage",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette couverture inclut-elle le vol ?",
+        "fa": "这个保障包括盗窃吗？"
+      },
+      "note": "本义是“被子、封面”；在保险里指保险公司负责赔偿的风险。动词是 couvrir。"
+    },
+    {
+      "fr": "le sinistre",
+      "fa": "（保险）出险事故；损失",
+      "en": "claim; loss",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous devez déclarer le sinistre rapidement.",
+        "fa": "您必须尽快申报事故。"
+      }
+    },
+    {
+      "fr": "l'assureur",
+      "fa": "保险人；保险公司",
+      "en": "insurer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon assureur m'a envoyé le contrat.",
+        "fa": "我的保险公司把合同寄给我了。"
+      }
+    },
+    {
+      "fr": "souscrire",
+      "fa": "投保；订立（合同）",
+      "en": "to take out; to sign up for",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aimerais souscrire une assurance habitation.",
+        "fa": "我想买一份房屋保险。"
+      },
+      "note": "变位和 écrire 一样：je souscris、nous souscrivons、j'ai souscrit。"
+    },
+    {
+      "fr": "la mensualité",
+      "fa": "月供；每月分期付款",
+      "en": "monthly payment",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les mensualités sont de quatre-vingts dollars.",
+        "fa": "每月分期付款是八十加元。"
+      },
+      "note": "由形容词 mensuel（每月的）构成。"
+    },
+    {
+      "fr": "le supplément",
+      "fa": "附加费；额外费用",
+      "en": "extra charge",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Faut-il payer un supplément pour le stationnement ?",
+        "fa": "停车要另付费吗？"
+      }
+    },
+    {
+      "fr": "le plafond",
+      "fa": "（金额）上限",
+      "en": "cap; ceiling",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le plafond de remboursement est assez bas.",
+        "fa": "报销上限相当低。"
+      },
+      "note": "本义是房间的天花板；词尾 d 不发音。动词是 plafonner（封顶）。"
+    },
+    {
+      "fr": "s'appliquer",
+      "fa": "适用；生效",
+      "en": "to apply",
+      "pos": "v",
+      "ex": {
+        "fr": "Ce rabais s'applique aux nouveaux clients.",
+        "fa": "这个折扣适用于新客户。"
+      },
+      "note": "广告里的 Certaines conditions s'appliquent 意思是“有些条件没写出来”，所以一定要问！"
+    },
+    {
+      "fr": "stipuler",
+      "fa": "明确规定",
+      "en": "to stipulate",
+      "pos": "v",
+      "ex": {
+        "fr": "Le bail stipule que les animaux sont interdits.",
+        "fa": "租约明确规定禁止养宠物。"
+      }
+    },
+    {
+      "fr": "être tenu de",
+      "fa": "有义务……",
+      "en": "to be required to",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le locataire est tenu de s'assurer.",
+        "fa": "租客必须买保险。"
+      },
+      "note": "tenu 要和主语配合：elle est tenue de payer。"
+    },
+    {
+      "fr": "à la charge de",
+      "fa": "由……承担（费用）",
+      "en": "payable by; at the expense of",
+      "pos": "prep",
+      "ex": {
+        "fr": "L'électricité est à la charge du locataire.",
+        "fa": "电费由租客承担。"
+      }
+    },
+    {
+      "fr": "sous réserve de",
+      "fa": "以……为条件",
+      "en": "subject to",
+      "pos": "prep",
+      "ex": {
+        "fr": "L'offre est valable sous réserve de disponibilité.",
+        "fa": "此优惠在有货的前提下有效。"
+      }
+    },
+    {
+      "fr": "le cas échéant",
+      "fa": "如有需要；如有此情况",
+      "en": "if applicable; should the case arise",
+      "pos": "expr",
+      "ex": {
+        "fr": "Indiquez, le cas échéant, votre numéro de client.",
+        "fa": "如有客户编号，请填写。"
+      }
+    },
+    {
+      "fr": "en vigueur",
+      "fa": "现行的；有效的",
+      "en": "in force; current",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ce tarif est en vigueur jusqu'en juin.",
+        "fa": "这个价格六月前有效。"
+      }
+    },
+    {
+      "fr": "en sus",
+      "fa": "另计；另外加收",
+      "en": "extra; on top",
+      "pos": "expr",
+      "ex": {
+        "fr": "Les taxes sont en sus.",
+        "fa": "税费另计。"
+      },
+      "note": "词尾 s 要发音。加拿大的广告里经常看到：taxes en sus（税另计）。"
+    },
+    {
+      "fr": "autrement dit",
+      "fa": "换句话说",
+      "en": "in other words",
+      "pos": "expr",
+      "ex": {
+        "fr": "Autrement dit, le prix n'est pas garanti.",
+        "fa": "换句话说，价格并没有保证。"
+      }
+    },
+    {
+      "fr": "dans quelle mesure",
+      "fa": "在多大程度上",
+      "en": "to what extent",
+      "pos": "expr",
+      "ex": {
+        "fr": "Dans quelle mesure le prix peut-il changer ?",
+        "fa": "价格可能变动到什么程度？"
+      }
+    },
+    {
+      "fr": "négocier",
+      "fa": "谈判；讨价还价",
+      "en": "to negotiate",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aimerais négocier la date d'entrée.",
+        "fa": "我想商量一下入住日期。"
+      },
+      "note": "形容词是 négociable：Le prix est-il négociable ?（价格可以商量吗？）"
+    },
+    {
+      "fr": "en contrepartie",
+      "fa": "作为交换；作为回报",
+      "en": "in return",
+      "pos": "expr",
+      "ex": {
+        "fr": "En contrepartie, je signe pour deux ans.",
+        "fa": "作为交换，我签两年。"
+      }
+    },
+    {
+      "fr": "moyennant",
+      "fa": "以……为代价；只要支付……",
+      "en": "in exchange for; for",
+      "pos": "prep",
+      "ex": {
+        "fr": "Vous pouvez annuler moyennant des frais.",
+        "fa": "付一笔费用就可以取消。"
+      },
+      "note": "正式用语，合同和广告里很常见：moyennant un supplément（另付附加费）。"
+    },
+    {
+      "fr": "le devis",
+      "fa": "报价单；估价",
+      "en": "quote; estimate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Pourriez-vous m'envoyer un devis détaillé ?",
+        "fa": "您能给我发一份详细的报价吗？"
+      },
+      "note": "词尾 s 不发音。魁北克也说 la soumission。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "J'appelle au sujet de votre annonce.",
+      "fa": "我是看到您的广告打来的。",
+      "en": "I'm calling about your ad."
+    },
+    {
+      "fr": "Pourriez-vous préciser ce qui est inclus ?",
+      "fa": "您能具体说一下包括哪些吗？",
+      "en": "Could you specify what is included?"
+    },
+    {
+      "fr": "Si je comprends bien, le chauffage est compris.",
+      "fa": "如果我没理解错，暖气是包含在内的。",
+      "en": "If I understand correctly, heating is included."
+    },
+    {
+      "fr": "Qu'entendez-vous par là, exactement ?",
+      "fa": "您这句话具体是什么意思？",
+      "en": "What exactly do you mean by that?"
+    },
+    {
+      "fr": "Dans quelle mesure le prix est-il négociable ?",
+      "fa": "价格能商量到什么程度？",
+      "en": "To what extent is the price negotiable?"
+    },
+    {
+      "fr": "À quelle date le contrat prend-il fin ?",
+      "fa": "合同哪天到期？",
+      "en": "On what date does the contract end?"
+    },
+    {
+      "fr": "Y a-t-il des frais en sus ?",
+      "fa": "还有另外的费用吗？",
+      "en": "Are there any additional fees?"
+    },
+    {
+      "fr": "Autrement dit, il faut payer une pénalité ?",
+      "fa": "换句话说，要付违约金？",
+      "en": "In other words, there is a penalty to pay?"
+    },
+    {
+      "fr": "Laquelle de ces formules me conseillez-vous ?",
+      "fa": "这几种方案里您推荐哪一种？",
+      "en": "Which of these plans do you recommend?"
+    },
+    {
+      "fr": "Pourriez-vous me le confirmer par écrit ?",
+      "fa": "您能书面确认一下吗？",
+      "en": "Could you confirm that in writing?"
+    },
+    {
+      "fr": "Permettez-moi d'insister sur un dernier point.",
+      "fa": "请允许我再强调最后一点。",
+      "en": "Allow me to press one last point."
+    },
+    {
+      "fr": "Je vous remercie de ces précisions.",
+      "fa": "谢谢您的详细说明。",
+      "en": "Thank you for these details."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Lequel, auquel, dans quelle mesure",
+        "fa": "用 lequel、auquel 和 dans quelle mesure 精确提问"
+      },
+      "explain": "**用途：谈判中的精确提问**\n在 TEF 口语 A 部分，你要就一则广告（合同、保险、租房、套餐）打电话询问信息。考官常常故意回答得很笼统：« Nous avons plusieurs formules »、« Il y a des frais »。能**准确追问**的人才拿高分。你有两个工具：**lequel** 意思是“哪一个？”，代替前面已经说过的名词：Vous avez deux forfaits : **lequel** est sans engagement ? 另一个是 **dans quelle mesure**，意思是“在多大程度上？”，逼对方不能只回答 oui 或 non，而要具体解释。比如：**Dans quelle mesure** la franchise est-elle négociable ?\n\n**lequel 要和名词配合**\nlequel 有四种形式：**lequel**（阳性单数）、**laquelle**（阴性单数）、**lesquels**（阳性复数）、**lesquelles**（阴性复数）。用哪个，由它所代替的名词的性和数决定；动词也能帮你判断：deux formules → **laquelle** comprend…（问其中一个），ces garanties → **lesquelles** sont…（问好几个）。想说明是“哪一组里的”，后面加 de + 名词：**Lequel de** ces forfaits est le moins cher ? 中文的“哪个”永远只有一种形式，所以中国学生很容易忘记这种配合，比如把 formule 说成 lequel。再看两个例子：Parmi ces options, **laquelle** me conseillez-vous ? Il y a des frais supplémentaires ? **Lesquels** ?\n\n**动词要求 à 或 de 的时候**\n如果动词后面接 **à**（penser à、s'attendre à、envoyer à、faire attention à），à 和 lequel 要合并：**auquel**、**auxquels**、**auxquelles**；但阴性单数不合并：**à laquelle**。如果动词接 **de**（parler de、s'agir de），就变成 **duquel**、**desquels**、**desquelles**，阴性单数是 **de laquelle**。其他介词一律不合并：pour lequel、avec laquelle。如果动词直接带宾语（conseiller、choisir），不需要介词：**Lequel** me conseillez-vous ? 介词要放在疑问词**前面**，不能像中文那样放到句末。比较：**Auquel** de ces numéros puis-je vous joindre ? Vous mentionnez deux devis : **duquel** s'agit-il ?\n\n**dans quelle mesure 和倒装**\ndans quelle mesure 是固定搭配，不能说 de quelle mesure。注意它和 manière、façon 意思不同：**de quelle manière** 是“用什么方式”。在用 vous 的正式场合，这些疑问词后面主语和动词要倒装：Laquelle me conseillez-vous ? 如果主语是名词，名词留在前面，动词后再加 il 或 elle：**Dans quelle mesure** le loyer **est-il** négociable ? 中文说“房租能商量到什么程度”，语序完全不同，开口前先想好这个结构。主语是代词时直接倒装：**Dans quelle mesure** puis-je modifier le contrat après la signature ?",
+      "table": [
+        [
+          "lequel / laquelle",
+          "lesquels / lesquelles",
+          "哪一个 / 哪几个"
+        ],
+        [
+          "auquel / à laquelle",
+          "auxquels / auxquelles",
+          "对哪一个 / 对哪几个（动词 + à）"
+        ],
+        [
+          "duquel / de laquelle",
+          "desquels / desquelles",
+          "关于哪一个 / 关于哪几个（动词 + de）"
+        ],
+        [
+          "pour lequel, avec laquelle…",
+          "不合并",
+          "其他介词"
+        ],
+        [
+          "Dans quelle mesure + inversion ?",
+          "Dans quelle mesure le prix est-il négociable ?",
+          "在多大程度上……？"
+        ],
+        [
+          "De quelle manière / façon ?",
+          "≠ dans quelle mesure",
+          "用什么方式……？"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Vous avez deux forfaits : lequel est sans engagement ?",
+          "fa": "您有两种套餐：哪一种是无合约的？"
+        },
+        {
+          "fr": "Parmi ces options, laquelle me conseillez-vous ?",
+          "fa": "这些选项里，您推荐我哪一个？"
+        },
+        {
+          "fr": "Il y a des frais supplémentaires ? Lesquels ?",
+          "fa": "有额外费用吗？哪些？"
+        },
+        {
+          "fr": "Auquel de ces numéros puis-je vous joindre ?",
+          "fa": "这几个号码里，我打哪一个能联系到您？"
+        },
+        {
+          "fr": "Plusieurs clauses s'appliquent : auxquelles dois-je faire attention ?",
+          "fa": "有好几条条款适用：我要注意哪几条？"
+        },
+        {
+          "fr": "Vous mentionnez deux devis : duquel s'agit-il ?",
+          "fa": "您提到两份报价：说的是哪一份？"
+        },
+        {
+          "fr": "Dans quelle mesure la franchise est-elle négociable ?",
+          "fa": "免赔额能商量到什么程度？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il y a deux formules : lequel est la moins chère ?",
+          "right": "Il y a deux formules : laquelle est la moins chère ?",
+          "why": "formule 是阴性名词，所以 lequel 要变成 laquelle；法语的“哪一个”要和名词配合性数。"
+        },
+        {
+          "wrong": "À lequel de ces numéros puis-je vous joindre ?",
+          "right": "Auquel de ces numéros puis-je vous joindre ?",
+          "why": "à + lequel 一定要合并成 auquel；只有 à laquelle 分开写。"
+        },
+        {
+          "wrong": "De quelle mesure le prix est-il négociable ?",
+          "right": "Dans quelle mesure le prix est-il négociable ?",
+          "why": "“在多大程度上”在法语里是固定搭配 dans quelle mesure。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Vous offrez deux formules : ___ comprend l'assurance ?",
+          "answer": "laquelle",
+          "options": [
+            "laquelle",
+            "lequel",
+            "lesquelles",
+            "auquel"
+          ],
+          "fa": "您提供两种方案：哪一种包含保险？",
+          "why": "formule 是阴性，这里问的是其中一个，所以用 laquelle；动词 comprend 也是单数。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a trois forfaits. ___ me conseillez-vous ?",
+          "answer": "Lequel",
+          "options": [
+            "Lequel",
+            "Laquelle",
+            "Auquel",
+            "Duquel"
+          ],
+          "fa": "有三种套餐。您推荐我哪一种？",
+          "why": "forfait 是阳性，conseiller 直接带宾语，不需要介词：lequel。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous parlez de plusieurs frais : ___ dois-je m'attendre ?",
+          "answer": "auxquels",
+          "options": [
+            "auxquels",
+            "lesquels",
+            "desquels",
+            "auquel"
+          ],
+          "fa": "您说有好几项费用：我得准备付哪几项？",
+          "why": "s'attendre 要接 à，frais 是阳性复数：à + lesquels = auxquels。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Parmi ces garanties, ___ sont obligatoires ?",
+          "answer": "lesquelles",
+          "options": [
+            "lesquelles",
+            "lesquels",
+            "laquelle",
+            "auxquelles"
+          ],
+          "fa": "这些保障里，哪几项是必须的？",
+          "why": "garanties 是阴性复数，动词 sont 也是复数：lesquelles。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous mentionnez deux contrats : ___ parlez-vous exactement ?",
+          "answer": "duquel",
+          "options": [
+            "duquel",
+            "lequel",
+            "auquel",
+            "laquelle"
+          ],
+          "fa": "您提到两份合同：您说的具体是哪一份？",
+          "why": "parler 要接 de，contrat 是阳性：de + lequel = duquel。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Dans quelle ___ puis-je modifier le contrat après la signature ?",
+          "answer": "mesure",
+          "options": [
+            "mesure",
+            "manière",
+            "quantité",
+            "façon"
+          ],
+          "fa": "签字以后，我能在多大程度上修改合同？",
+          "why": "固定搭配 dans quelle mesure 表示“在多大程度上”；manière 和 façon 要用 de（de quelle manière），意思是“用什么方式”。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ de ces deux adresses dois-je envoyer le formulaire ?",
+          "answer": "À laquelle",
+          "options": [
+            "À laquelle",
+            "Laquelle",
+            "De laquelle",
+            "Auquel"
+          ],
+          "fa": "这两个地址，我应该把表格寄到哪一个？",
+          "why": "envoyer 要接 à，adresse 是阴性；阴性单数不合并：à laquelle。"
+        },
+        {
+          "type": "choice",
+          "q": "销售员说：Certains frais s'appliquent. 最好的追问是哪一个？",
+          "options": [
+            "Laquelle, précisément ?",
+            "Auquel, précisément ?",
+            "Lesquels, précisément ?"
+          ],
+          "answer": 2,
+          "why": "frais 是阳性复数，所以“哪些？”是 lesquels。"
+        },
+        {
+          "type": "order",
+          "fr": "Dans quelle mesure le loyer est-il négociable ?",
+          "fa": "房租能商量到什么程度？"
+        },
+        {
+          "type": "order",
+          "fr": "Lequel de ces forfaits est le moins cher ?",
+          "fa": "这些套餐里哪一个最便宜？"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les relatifs composés",
+        "fa": "复合关系代词：dans lequel、pour laquelle、auquel……"
+      },
+      "explain": "**用途：把“在其中……的”说成一个词组**\n中文说“**写有**条件**的**合同”、“我打电话**的**原因”，只要一个“的”就够了，介词关系藏在句子里。法语必须把介词说出来，并且把“介词 + 关系代词”放在从句**开头**：le contrat **dans lequel** figurent les conditions（条件写在其中的合同）、la raison **pour laquelle** je vous appelle（我给您打电话的原因）。这些结构在 TEF 的正式信件和电话里非常有用，能明显体现你的语言水平。再如：Le devis **dans lequel** figurent les prix est en pièce jointe.\n\n**规则：介词 + lequel**\n1. 先看动词或短语需要什么介词（figurer dans、pendant、répondre à）。\n2. 让 lequel 和前面的名词配合：lequel、laquelle、lesquels、lesquelles。\n3. 把介词放在它前面：la période **pendant laquelle** le prix est garanti。遇到 à 要合并：**auquel**、**auxquels**、**auxquelles**（但 à laquelle 不合并）：les conditions **auxquelles** je dois répondre、le forfait **auquel** je pensais。介词后面永远不能用 que。表示时间和地点也可以用 où（la période où…），但 où 前面不能再加介词。\n\n**指人、dont 和 duquel**\n指**人**的时候通常用**介词 + qui**：la personne **à qui** je dois écrire、le conseiller **avec qui** j'ai parlé。如果介词只是一个 **de**（parler de、avoir besoin de），就用 **dont**：l'offre **dont** vous parlez。但如果是以 de 结尾的**复合介词**（au cours de、à côté de、près de），不能用 dont，要用 **duquel**、**de laquelle**、**desquels** 或 **desquelles**：le délai **au cours duquel** on peut annuler（可以取消的期限）。比较：l'assurance **dont** je vous ai parlé，但 il y a un préavis d'un mois **au cours duquel** vous pouvez changer d'avis。\n\n**中国学生的陷阱**\n中文一个“的”包打天下，所以很多人在法语里处处用 que：C'est l'offre que je m'intéresse ✗。也有人受英语影响，把介词放到句末：la raison que j'appelle pour ✗。正确方法：先把动词和它的介词连起来想（s'intéresser **à** l'offre），再把介词提到关系代词前面：C'est l'offre **à laquelle** je m'intéresse。同样：C'est la raison **pour laquelle** je vous écris，而不是 la raison que je vous écris pour。",
+      "table": [
+        [
+          "dans + le contrat",
+          "le contrat dans lequel…",
+          "（条件）写在其中的合同"
+        ],
+        [
+          "pour + la raison",
+          "la raison pour laquelle…",
+          "……的原因"
+        ],
+        [
+          "pendant + la période",
+          "la période pendant laquelle…",
+          "在此期间……的那段时间"
+        ],
+        [
+          "à + le forfait / les conditions",
+          "le forfait auquel… / les conditions auxquelles…",
+          "（我）想到的套餐 / 要满足的条件"
+        ],
+        [
+          "à + l'offre (féminin)",
+          "l'offre à laquelle…",
+          "（我）感兴趣的优惠"
+        ],
+        [
+          "au cours de + le délai",
+          "le délai au cours duquel…",
+          "在此期限内……的期限"
+        ],
+        [
+          "de seul (parler de)",
+          "l'offre dont…",
+          "（您）谈到的优惠"
+        ],
+        [
+          "à + une personne",
+          "la personne à qui…",
+          "（我要写信）给他的人"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "C'est la raison pour laquelle je vous appelle.",
+          "fa": "这就是我给您打电话的原因。"
+        },
+        {
+          "fr": "Le devis dans lequel figurent les prix est en pièce jointe.",
+          "fa": "列有价格的报价单在附件里。"
+        },
+        {
+          "fr": "Voici les conditions auxquelles l'offre est soumise.",
+          "fa": "以下是这个优惠所附带的条件。"
+        },
+        {
+          "fr": "Quelle est la période pendant laquelle le tarif est garanti ?",
+          "fa": "价格保证不变的期限是多长？"
+        },
+        {
+          "fr": "Il y a un préavis d'un mois au cours duquel vous pouvez changer d'avis.",
+          "fa": "有一个月的提前通知期，在此期间您可以改变主意。"
+        },
+        {
+          "fr": "L'assurance dont je vous ai parlé coûte trente dollars par mois.",
+          "fa": "我跟您说过的那份保险每月三十加元。"
+        },
+        {
+          "fr": "Je cherche la personne à qui envoyer mon dossier.",
+          "fa": "我在找应该接收我材料的那个人。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "C'est la raison que je vous écris pour.",
+          "right": "C'est la raison pour laquelle je vous écris.",
+          "why": "法语的介词不能放在句末，要放在 lequel/laquelle 前面。"
+        },
+        {
+          "wrong": "C'est le forfait à lequel je pensais.",
+          "right": "C'est le forfait auquel je pensais.",
+          "why": "à + lequel 要合并成 auquel。"
+        },
+        {
+          "wrong": "Voici le délai au cours dont vous pouvez annuler.",
+          "right": "Voici le délai au cours duquel vous pouvez annuler.",
+          "why": "复合介词（au cours de）后面不能用 dont，要用 duquel。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "C'est la raison pour ___ je vous appelle.",
+          "answer": "laquelle",
+          "options": [
+            "laquelle",
+            "lequel",
+            "que",
+            "quoi"
+          ],
+          "fa": "这就是我给您打电话的原因。",
+          "why": "介词 pour 后面指阴性名词 raison，用 laquelle。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Voici le contrat dans ___ figurent toutes les conditions.",
+          "answer": "lequel",
+          "options": [
+            "lequel",
+            "laquelle",
+            "que",
+            "dont"
+          ],
+          "fa": "这就是写有所有条件的那份合同。",
+          "why": "contrat 是阳性，dans 后面用 lequel；介词后面不能用 que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Quelles sont les conditions ___ je dois répondre pour obtenir ce tarif ?",
+          "answer": "auxquelles",
+          "options": [
+            "auxquelles",
+            "lesquelles",
+            "dont",
+            "auxquels"
+          ],
+          "fa": "要拿到这个价格，我需要满足哪些条件？",
+          "why": "répondre à des conditions 要用 à，conditions 是阴性复数：à + lesquelles = auxquelles。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Pourriez-vous préciser la période pendant ___ le prix est garanti ?",
+          "answer": "laquelle",
+          "options": [
+            "laquelle",
+            "lequel",
+            "que",
+            "où"
+          ],
+          "fa": "您能具体说明价格保证不变的期限吗？",
+          "why": "période 是阴性，pendant 后面用 laquelle。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je voudrais parler à la personne ___ je dois envoyer mon dossier.",
+          "answer": "à qui",
+          "options": [
+            "à qui",
+            "que",
+            "dont",
+            "auquel"
+          ],
+          "fa": "我想和应该接收我材料的那个人通话。",
+          "why": "指人时介词后面一般用 qui：envoyer à quelqu'un → à qui。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a un délai de dix jours au cours ___ vous pouvez annuler.",
+          "answer": "duquel",
+          "options": [
+            "duquel",
+            "dont",
+            "lequel",
+            "de qui"
+          ],
+          "fa": "有十天的期限，在此期间您可以取消。",
+          "why": "以 de 结尾的复合介词（au cours de）后面用 duquel，不用 dont。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'assurance ___ vous parlez couvre-t-elle les dégâts d'eau ?",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "que",
+            "à laquelle",
+            "laquelle"
+          ],
+          "fa": "您说的那份保险包括水损吗？",
+          "why": "parler 接 de，介词只有一个 de 时用 dont。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "C'est l'offre que je m'intéresse.",
+            "C'est l'offre à laquelle je m'intéresse.",
+            "C'est l'offre dont je m'intéresse."
+          ],
+          "answer": 1,
+          "why": "s'intéresser 接 à，offre 是阴性：à laquelle。"
+        },
+        {
+          "type": "order",
+          "fr": "C'est le forfait auquel je pensais.",
+          "fa": "这就是我之前考虑的那个套餐。"
+        },
+        {
+          "type": "order",
+          "fr": "Voici la raison pour laquelle j'hésite.",
+          "fa": "这就是我犹豫的原因。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un appel au sujet d'une cession de bail",
+      "fa": "关于转租的一通电话"
+    },
+    "context": "陈美（Mei Chen）看到一则蒙特利尔 Rosemont 区一套“四个半”（4½）公寓的转租广告，给现任租客 Côté 女士打电话。Côté 女士像 A 部分的考官一样，回答简短又不完整；注意看 Mei 是怎么追问的。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Mei Chen",
+        "fr": "Bonjour madame, Mei Chen à l'appareil. J'appelle au sujet de votre annonce pour la cession de bail d'un quatre et demie dans Rosemont. L'annonce indique un loyer de 1250 dollars par mois : qu'est-ce que ce montant comprend, exactement ?",
+        "fa": "您好，女士，我是陈美。我打电话是关于您那则 Rosemont 区四个半公寓的转租广告。广告上写房租每月 1250 加元：这个金额具体包括哪些？"
+      },
+      {
+        "s": "B",
+        "name": "Madame Côté",
+        "fr": "Bonjour madame. Oh, presque tout.",
+        "fa": "您好。哦，差不多全包。"
+      },
+      {
+        "s": "A",
+        "name": "Mei Chen",
+        "fr": "C'est-à-dire ? Le chauffage et l'électricité sont-ils inclus ?",
+        "fa": "具体是指？暖气和电费都包括吗？"
+      },
+      {
+        "s": "B",
+        "name": "Madame Côté",
+        "fr": "Le chauffage, oui. L'électricité, elle, est à la charge du locataire.",
+        "fa": "暖气包括。至于电费，由租客自己付。"
+      },
+      {
+        "s": "A",
+        "name": "Mei Chen",
+        "fr": "Je vois. Et jusqu'à quelle date le bail est-il en vigueur ?",
+        "fa": "明白了。那租约到哪天为止有效？"
+      },
+      {
+        "s": "B",
+        "name": "Madame Côté",
+        "fr": "Jusqu'au 30 juin. Ensuite, il se renouvelle, avec une petite augmentation.",
+        "fa": "到 6 月 30 日。之后会续约，稍微涨一点。"
+      },
+      {
+        "s": "A",
+        "name": "Mei Chen",
+        "fr": "Pourriez-vous préciser de quel ordre serait cette augmentation ?",
+        "fa": "您能具体说一下大概涨多少吗？"
+      },
+      {
+        "s": "B",
+        "name": "Madame Côté",
+        "fr": "Le propriétaire a parlé d'environ trois pour cent. Et il exige une assurance habitation, c'est une clause du bail.",
+        "fa": "房东说大约百分之三。另外他要求买房屋保险，这是租约里的一条。"
+      },
+      {
+        "s": "A",
+        "name": "Mei Chen",
+        "fr": "Si je comprends bien, le loyer passerait à près de 1290 dollars en juillet, et l'assurance est en sus. Par ailleurs, dans quelle mesure la date d'emménagement est-elle négociable ? Je ne serai libre que le 15 mars.",
+        "fa": "如果我没理解错，七月起房租会涨到将近 1290 加元，保险另算。另外，搬入日期能商量到什么程度？我要到 3 月 15 日才有空。"
+      },
+      {
+        "s": "B",
+        "name": "Madame Côté",
+        "fr": "Ça peut s'arranger, à condition que vous payiez le mois de mars au complet.",
+        "fa": "可以安排，条件是三月的房租您要全额付。"
+      },
+      {
+        "s": "A",
+        "name": "Mei Chen",
+        "fr": "Entendu. Serait-il possible de visiter le logement samedi ? Et auquel des deux numéros de l'annonce dois-je vous rappeler pour confirmer l'heure ?",
+        "fa": "好的。周六能去看房吗？还有，广告上有两个号码，我应该打哪一个跟您确认时间？"
+      },
+      {
+        "s": "B",
+        "name": "Madame Côté",
+        "fr": "Samedi à dix heures, ça me convient. Rappelez-moi plutôt sur mon cellulaire.",
+        "fa": "周六十点我可以。您还是打我手机吧。"
+      },
+      {
+        "s": "A",
+        "name": "Mei Chen",
+        "fr": "C'est noté. Je vous remercie de ces précisions, madame. À samedi !",
+        "fa": "记下了。谢谢您的详细说明，女士。周六见！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Pourquoi Mei téléphone-t-elle à madame Côté ?",
+        "options": [
+          "Pour se plaindre d'une augmentation de loyer",
+          "Pour obtenir des précisions sur un logement dont le bail est à reprendre",
+          "Pour résilier son assurance habitation",
+          "Pour annuler une visite prévue samedi"
+        ],
+        "answer": 1,
+        "why": "一开始她就说：« J'appelle au sujet de votre annonce pour la cession de bail »，之后问了房租、日期和看房的事。"
+      },
+      {
+        "q": "Qu'est-ce qui n'est pas compris dans le loyer ?",
+        "options": [
+          "Le chauffage seulement",
+          "Le chauffage et l'électricité",
+          "Rien : tout est inclus",
+          "L'électricité et l'assurance habitation"
+        ],
+        "answer": 3,
+        "why": "« L'électricité, elle, est à la charge du locataire »，Mei 还总结说 « l'assurance est en sus »。暖气包括在房租里（Le chauffage, oui）。"
+      },
+      {
+        "q": "Que fait Mei quand madame Côté parle d'une « petite augmentation » ?",
+        "options": [
+          "Elle demande un chiffre, puis vérifie qu'elle a bien compris en calculant le nouveau loyer.",
+          "Elle refuse l'augmentation et propose de garder le même loyer.",
+          "Elle change de sujet pour parler de la visite.",
+          "Elle demande à parler directement au propriétaire."
+        ],
+        "answer": 0,
+        "why": "她先问 « de quel ordre serait cette augmentation ? »，然后复述：« Si je comprends bien, le loyer passerait à près de 1290 dollars »。"
+      },
+      {
+        "q": "À quelle condition Mei peut-elle emménager le 15 mars ?",
+        "options": [
+          "Si elle paie seulement la moitié du mois",
+          "Si le propriétaire augmente le loyer de trois pour cent",
+          "Si elle paie quand même le mois de mars en entier",
+          "Si elle visite le logement avant samedi"
+        ],
+        "answer": 2,
+        "why": "« à condition que vous payiez le mois de mars au complet »；au complet 意思是“全部、全额”。"
+      },
+      {
+        "q": "Que peut-on dire des réponses de madame Côté ?",
+        "options": [
+          "Elles sont détaillées dès la première question.",
+          "Elles montrent qu'elle ne veut plus céder son bail.",
+          "Elles sont impolies envers Mei.",
+          "Elles sont souvent incomplètes, ce qui oblige Mei à relancer."
+        ],
+        "answer": 3,
+        "why": "« Oh, presque tout »、« une petite augmentation » 这样的回答都很模糊，Mei 每次都得追问：« C'est-à-dire ? »、« Pourriez-vous préciser… ? »。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Forfait Duo Liberté : lisez les petits caractères",
+      "fa": "Duo Liberté 套餐：请看清小字"
+    },
+    "kind": "annonce",
+    "fr": "BORÉAL TÉLÉCOM\nForfait Duo Liberté : Internet et mobile enfin réunis !\n\nPourquoi payer deux factures quand une seule suffit ? Avec le forfait Duo Liberté, profitez d'Internet haute vitesse illimité à la maison et d'un forfait mobile avec appels illimités partout au Canada, à partir de 75 $ par mois*.\n\nVos avantages :\n- installation rapide par un technicien, sur rendez-vous ;\n- modem fourni ;\n- service à la clientèle en français, sept jours sur sept ;\n- un mois gratuit si vous transférez votre numéro actuel**.\n\nEt ce n'est pas tout : en regroupant vos services, vous simplifiez votre budget et vous n'avez plus qu'un seul numéro à composer en cas de problème.\n\nVous déménagez ? Votre forfait vous suit, sous réserve de la disponibilité du réseau à votre nouvelle adresse.\n\nNouveaux arrivants au Canada : aucune vérification de crédit n'est exigée, moyennant un dépôt remboursable.\n\nOffre d'une durée limitée. Appelez-nous au 1 800 555-0142 ou passez dans l'une de nos boutiques pour connaître les modalités.\n\n* Tarif promotionnel en vigueur pendant les 12 premiers mois d'un contrat de 24 mois ; le tarif courant s'applique ensuite. Données mobiles : 20 Go par mois ; des frais supplémentaires s'appliquent au-delà. Frais d'installation et taxes en sus. Des frais de résiliation s'appliquent en cas d'annulation avant l'échéance du contrat.\n** Le mois gratuit est crédité sur la troisième facture.",
+    "fa": "北极光电信（BORÉAL TÉLÉCOM）\nDuo Liberté 套餐：网络和手机终于合二为一！\n\n一张账单就够了，为什么要付两张？选择 Duo Liberté 套餐，在家享受无限流量高速宽带，外加一个全加拿大无限通话的手机套餐，每月 75 加元起*。\n\n您的优势：\n- 技术人员预约上门，快速安装；\n- 提供调制解调器；\n- 法语客服，每周七天；\n- 携号转网可享一个月免费**。\n\n还不止这些：合并服务让您的预算更简单，出了问题也只需拨打一个号码。\n\n要搬家？套餐跟着您走，前提是新地址有网络覆盖。\n\n加拿大新移民：无需信用审查，只需支付一笔可退还的押金。\n\n限时优惠。请拨打 1 800 555-0142 或到我们的门店了解具体条款。\n\n* 优惠价仅适用于 24 个月合同的前 12 个月，之后按标准价收费。手机数据：每月 20 GB，超出另行收费。安装费和税费另计。合同到期前取消须支付解约费。\n** 免费的一个月将在第三张账单中抵扣。",
+    "questions": [
+      {
+        "q": "Quel est le but de ce document ?",
+        "options": [
+          "Informer les clients d'une hausse de tarif",
+          "Expliquer comment résilier un contrat",
+          "Promouvoir une offre groupée de télécommunications",
+          "Annoncer l'ouverture d'une nouvelle boutique"
+        ],
+        "answer": 2,
+        "why": "这是一则推销广告：« Forfait Duo Liberté : Internet et mobile enfin réunis ! » 以及 « Offre d'une durée limitée »。"
+      },
+      {
+        "q": "Pendant combien de temps le client paie-t-il le tarif de 75 $ par mois ?",
+        "options": [
+          "Pendant la première année seulement",
+          "Pendant les 24 mois du contrat",
+          "Jusqu'à la troisième facture",
+          "Tant qu'il ne déménage pas"
+        ],
+        "answer": 0,
+        "why": "« Tarif promotionnel en vigueur pendant les 12 premiers mois d'un contrat de 24 mois »，也就是只有第一年。"
+      },
+      {
+        "q": "Que peut-on déduire au sujet du prix à partir du treizième mois ?",
+        "options": [
+          "Il restera à 75 $, taxes en sus.",
+          "Il baissera grâce au mois gratuit.",
+          "Il dépendra du nombre d'appels au Canada.",
+          "Il sera différent, sans doute plus élevé, mais l'annonce n'en donne pas le montant."
+        ],
+        "answer": 3,
+        "why": "« le tarif courant s'applique ensuite »：75 加元是 « promotionnel » 优惠价，所以标准价更高，但广告里哪里都没写具体金额；这正是你电话里该问的问题。"
+      },
+      {
+        "q": "Que doit faire un nouvel arrivant pour profiter de l'offre ?",
+        "options": [
+          "Fournir une vérification de crédit",
+          "Verser une somme qui lui sera rendue plus tard",
+          "Transférer son numéro actuel",
+          "Signer un contrat de 12 mois"
+        ],
+        "answer": 1,
+        "why": "« aucune vérification de crédit n'est exigée, moyennant un dépôt remboursable »：也就是交一笔以后会退还的押金。"
+      },
+      {
+        "q": "Pourquoi les conditions marquées d'un astérisque sont-elles placées à la fin ?",
+        "options": [
+          "Pour rappeler que l'offre est d'une durée limitée",
+          "Pour mettre en valeur les avantages et rendre les restrictions moins visibles",
+          "Pour expliquer en détail le fonctionnement du réseau",
+          "Pour encourager le client à résilier avant l'échéance"
+        ],
+        "answer": 1,
+        "why": "广告上方只列优点（illimité、gratuit、à partir de 75 $），限制条件（12 个月、20 Go、frais en sus、frais de résiliation）都用小字放到最后；这是作者有意的广告策略。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "正式对话中快速说出的价格和日期",
+    "explain": "电话里，价格和日期说得很快，而且只说一遍。几个常见陷阱：\n\n• **60 到 99**：soixante-quinze（75）和 soixante-cinq（65）、quatre-vingt-quinze（95）和 quatre-vingt-cinq（85）听起来很像。要听清最后一个词。\n• six、huit、dix 在辅音前，词尾字母不发音：dix dollars（读作“迪 多拉”）、huit mois。在元音前要连读：dix heures 读作 [di-zœʁ]，容易和 deux heures [dø-zœʁ] 混淆。\n• 每月第一天说 **le premier**（不说 le un）：le premier mars。其他日子用普通数字：le trente juin。\n• 千位：mille deux cent cinquante；mille 永远不加 s。\n\n考试中的救命办法：把数字重复一遍，请对方确认。这样做既礼貌、正式（用 vous），又是一次加分的“复述”。",
+    "examples": [
+      {
+        "fr": "soixante-quinze dollars par mois",
+        "fa": "每月 75 加元；别和 soixante-cinq（65）混淆。"
+      },
+      {
+        "fr": "du premier mars au trente juin",
+        "fa": "从三月一日到六月三十日；每月第一天说 premier。"
+      },
+      {
+        "fr": "un contrat de vingt-quatre mois",
+        "fa": "一份 24 个月的合同；vingt-quatre 里的 t 要发音。"
+      },
+      {
+        "fr": "à dix heures, pas à deux heures",
+        "fa": "十点，不是两点；区别只在元音上。"
+      },
+      {
+        "fr": "Vous avez bien dit quatre-vingt-quinze dollars ?",
+        "fa": "“您是说九十五加元吗？”重复数字，请对方确认。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你看到这则广告：« Assurance locataire à partir de 19 $ par mois. Deux formules. Certaines conditions s'appliquent. » 给保险公司写一封 130 到 180 词的正式邮件，至少提出六个精确的问题：保障项目及其上限、两种方案的区别、免赔额、价格有效期、解约条件。要用上 lequel / laquelle、一个复合关系代词和 dans quelle mesure。",
+    "minWords": 130,
+    "model": "Objet : Demande de précisions sur votre assurance locataire\n\nMadame, Monsieur,\n\nJ'ai lu avec intérêt votre publicité pour une assurance locataire à partir de 19 $ par mois. Avant de souscrire, je souhaiterais obtenir quelques précisions.\n\nTout d'abord, pourriez-vous m'indiquer les garanties auxquelles ce tarif donne droit ? Les dégâts d'eau et le vol sont-ils couverts, et jusqu'à quel plafond ? Par ailleurs, votre publicité mentionne deux formules : laquelle conviendrait le mieux à un logement de quatre pièces ?\n\nJ'aimerais également connaître le montant de la franchise en cas de sinistre, ainsi que la période pendant laquelle le tarif annoncé est garanti. Dans quelle mesure la prime peut-elle augmenter lors du renouvellement ?\n\nEnfin, quelles sont les modalités de résiliation ? Suis-je tenue de respecter un préavis et, le cas échéant, une pénalité s'applique-t-elle ?\n\nJe vous remercie d'avance de votre réponse et vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nMei Chen",
+    "checklist": [
+      "语气正式：Madame, Monsieur、vous、疑问句倒装和结尾套语",
+      "至少问了六个不同的问题（保障、上限、方案、免赔额、价格期限、解约）",
+      "用了一个 lequel / laquelle 和一个复合关系代词（auxquelles、pendant laquelle…）",
+      "用 dans quelle mesure 问了一个“在多大程度上”的问题",
+      "用 Tout d'abord / Par ailleurs / Enfin 把问题排好顺序"
+    ]
+  },
+  "speaking": {
+    "prompt": "把阅读部分的 « Forfait Duo Liberté » 广告放在眼前。给 Boréal Télécom 公司打电话（正式，用 vous），提出大约十个问题。不要问广告上已经写明的内容；去问那些模糊的、藏在小字里的东西。至少用一次 Si je comprends bien 或 Autrement dit 复述对方的话。",
+    "model": "Bonjour monsieur. J'ai lu votre annonce pour le forfait Duo Liberté et j'aimerais obtenir quelques précisions.\nQuel est le tarif courant qui s'applique après les douze premiers mois ?\nÀ combien s'élèvent les frais d'installation ?\nSi je comprends bien, je m'engage pour vingt-quatre mois : quels sont les frais de résiliation si je dois annuler avant l'échéance ?\nLes vingt gigaoctets de données sont-ils valables partout au Canada, et que se passe-t-il si je les dépasse ?\nQuel est le montant du dépôt demandé aux nouveaux arrivants, et dans quel délai est-il remboursé ?\nDans quelle mesure la vitesse de connexion est-elle garantie ?\nLe mois gratuit est crédité sur la troisième facture : autrement dit, je paie normalement les deux premiers mois ?\nLes appels vers l'étranger sont-ils inclus, ou faut-il payer un supplément ?\nQuel est le délai pour obtenir un rendez-vous avec le technicien ?\nPourriez-vous m'envoyer ces conditions par écrit avant que je prenne ma décision ?\nJe vous remercie de ces précisions, monsieur. Bonne journée !",
+    "hints": [
+      "J'appelle au sujet de votre annonce.",
+      "Pourriez-vous préciser… ?",
+      "Si je comprends bien, …",
+      "C'est-à-dire ?",
+      "Dans quelle mesure… ?",
+      "Autrement dit, … ?"
+    ]
+  },
+  "tefTip": "TEF Canada 口语 A 部分（5 分钟）要求你就一则广告提出大约十个多样的问题，正式地用 vous。考官会故意回答得不完整，能追问的人才拿高分：« C'est-à-dire ? »、« Si je comprends bien… »、« Dans quelle mesure… ? »。不要问广告上写明的内容；去问没写的，比如星号和 « certaines conditions »。"
+}

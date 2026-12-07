@@ -1,0 +1,263 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "order": 3,
+  "emoji": "🏢",
+  "title": {"fr": "Se loger", "fa": "Finding a place to live", "en": "Finding housing"},
+  "goals": [
+    "Read a rental ad and pick out the key information",
+    "Compare two apartments (bigger, cheaper, the best)",
+    "Add details about a home with qui, que and où"
+  ],
+  "vocab": [
+    {"fr": "le logement", "fa": "housing; place to live; apartment", "en": "housing; dwelling", "pos": "n", "g": "m",
+     "ex": {"fr": "Je cherche un logement près du métro.", "fa": "I'm looking for a place near the metro."},
+     "note": "In Quebec a rented apartment is usually called un logement. Think \"lodging\"."},
+    {"fr": "le loyer", "fa": "rent", "en": "rent", "pos": "n", "g": "m",
+     "ex": {"fr": "Le loyer est de 1 200 dollars par mois.", "fa": "The rent is 1,200 dollars a month."},
+     "note": "Pronounced \"lwa-yay\". Not \"lawyer\" (that is un avocat)!"},
+    {"fr": "le bail", "fa": "lease", "en": "lease", "pos": "n", "g": "m",
+     "ex": {"fr": "Nous signons le bail demain matin.", "fa": "We're signing the lease tomorrow morning."},
+     "note": "Pronounced \"bye\", not like English \"bail\". Plural: les baux. In Quebec many leases run for a year and start on July 1st."},
+    {"fr": "le locataire", "fa": "tenant", "en": "tenant", "pos": "n", "g": "m",
+     "ex": {"fr": "Il y a dix locataires dans l'immeuble.", "fa": "There are ten tenants in the building."},
+     "note": "Feminine: la locataire. From louer (to rent)."},
+    {"fr": "le propriétaire", "fa": "landlord; owner", "en": "landlord; owner", "pos": "n", "g": "m",
+     "ex": {"fr": "Le propriétaire habite au premier étage.", "fa": "The landlord lives on the first floor."},
+     "note": "Feminine: la propriétaire. Informally: le proprio. Think \"proprietor\"."},
+    {"fr": "le colocataire", "fa": "roommate; flatmate", "en": "roommate; flatmate", "pos": "n", "g": "m",
+     "ex": {"fr": "Mon colocataire fait bien la cuisine.", "fa": "My roommate is a good cook."},
+     "note": "Feminine: la colocataire. In everyday Quebec speech: le coloc."},
+    {"fr": "louer", "fa": "to rent; to rent out", "en": "to rent", "pos": "v",
+     "ex": {"fr": "Je loue un petit appartement à Verdun.", "fa": "I rent a small apartment in Verdun."},
+     "note": "Used by both tenant and landlord, like English \"let / rent\". On signs: À louer = For rent. Don't confuse with louer = to praise (rare)."},
+    {"fr": "l'annonce", "fa": "ad; advertisement; listing", "en": "ad; advertisement", "pos": "n", "g": "f",
+     "ex": {"fr": "J'ai vu votre annonce sur Internet.", "fa": "I saw your ad online."},
+     "note": "Looks like \"announcement\", but in this context it means an ad. The double n: \"a-nonce\"."},
+    {"fr": "l'immeuble", "fa": "apartment building; block", "en": "apartment building", "pos": "n", "g": "m",
+     "ex": {"fr": "Notre immeuble a six étages.", "fa": "Our building has six floors."},
+     "note": "A multi-unit building; la maison is a house. Nothing to do with \"immobile\" in meaning, though both share a root (l'immobilier = real estate)."},
+    {"fr": "disponible", "fa": "available; vacant", "en": "available", "pos": "adj",
+     "ex": {"fr": "L'appartement est disponible en juillet.", "fa": "The apartment is available in July."},
+     "note": "Not \"disposable\"! It means available."},
+    {"fr": "le quatre et demie", "fa": "two-bedroom apartment (a \"4½\")", "en": "two-bedroom apartment (4½)", "pos": "n", "g": "m",
+     "ex": {"fr": "Nous cherchons un quatre et demie à Rosemont.", "fa": "We're looking for a two-bedroom in Rosemont."},
+     "note": "In Quebec you count rooms: kitchen + living room + two bedrooms = 4, and the bathroom = ½. So a 3½ is a one-bedroom. In ads: 4½."},
+    {"fr": "chauffé", "fa": "heated (heating included in the rent)", "en": "heated (heating included)", "pos": "adj",
+     "ex": {"fr": "C'est un logement chauffé, près du parc.", "fa": "It's a heated apartment near the park."},
+     "note": "In Quebec ads it means the landlord pays for heating: a big deal in a Canadian winter! From chauffer (to heat), think \"chauffeur\", once the man who stoked the engine."},
+    {"fr": "meublé", "fa": "furnished", "en": "furnished", "pos": "adj",
+     "ex": {"fr": "Je loue un studio meublé.", "fa": "I rent a furnished studio."},
+     "note": "From le meuble (a piece of furniture: table, bed, wardrobe). Unfurnished = non meublé."},
+    {"fr": "rénové", "fa": "renovated", "en": "renovated", "pos": "adj",
+     "ex": {"fr": "La cuisine est rénovée et très moderne.", "fa": "The kitchen is renovated and very modern."}},
+    {"fr": "inclus", "fa": "included", "en": "included", "pos": "adj",
+     "ex": {"fr": "L'eau chaude est incluse dans le loyer.", "fa": "Hot water is included in the rent."},
+     "note": "Feminine: incluse (the s is then heard: \"an-klooz\"). In the masculine the s is silent: \"an-klu\"."},
+    {"fr": "l'électricité", "fa": "electricity; power", "en": "electricity", "pos": "n", "g": "f",
+     "ex": {"fr": "L'électricité n'est pas incluse.", "fa": "Electricity isn't included."}},
+    {"fr": "la laveuse", "fa": "washing machine; washer", "en": "washing machine", "pos": "n", "g": "f",
+     "ex": {"fr": "Il y a une laveuse dans la cuisine.", "fa": "There's a washer in the kitchen."},
+     "note": "Quebec word; in France: la machine à laver. Dryer: la sécheuse. Like North American \"washer and dryer\"."},
+    {"fr": "le stationnement", "fa": "parking; parking space", "en": "parking", "pos": "n", "g": "m",
+     "ex": {"fr": "Le stationnement est derrière l'immeuble.", "fa": "The parking is behind the building."},
+     "note": "Quebec usage; in France: le parking. Think \"stationary\"."},
+    {"fr": "le sous-sol", "fa": "basement", "en": "basement", "pos": "n", "g": "m",
+     "ex": {"fr": "Le logement au sous-sol est moins cher.", "fa": "The basement apartment is cheaper."},
+     "note": "Literally \"under-ground\" (sous = under, sol = ground)."},
+    {"fr": "le voisin", "fa": "neighbour", "en": "neighbour", "pos": "n", "g": "m",
+     "ex": {"fr": "Mes voisins sont très gentils.", "fa": "My neighbours are very nice."},
+     "note": "Feminine: la voisine."},
+    {"fr": "bruyant", "fa": "noisy; loud", "en": "noisy", "pos": "adj",
+     "ex": {"fr": "La rue est bruyante le soir.", "fa": "The street is noisy in the evening."},
+     "note": "From le bruit (noise). Feminine: bruyante."},
+    {"fr": "tranquille", "fa": "quiet; peaceful; calm", "en": "quiet; peaceful", "pos": "adj",
+     "ex": {"fr": "C'est un quartier tranquille.", "fa": "It's a quiet neighbourhood."},
+     "note": "Here ll is a plain l: \"tran-keel\". Same root as \"tranquil\", but much more everyday in French."},
+    {"fr": "lumineux", "fa": "bright; full of light", "en": "bright; full of light", "pos": "adj",
+     "ex": {"fr": "Le salon est grand et lumineux.", "fa": "The living room is big and bright."},
+     "note": "Feminine: lumineuse. Think \"luminous\"; it's the standard word in apartment ads."},
+    {"fr": "le quartier", "fa": "neighbourhood; area; district", "en": "neighbourhood", "pos": "n", "g": "m",
+     "ex": {"fr": "J'aime beaucoup mon nouveau quartier.", "fa": "I really like my new neighbourhood."},
+     "note": "The final r is silent: \"kar-tyay\". Not a \"quarter\" of a city in the English sense, just any area."}
+  ],
+  "phrases": [
+    {"fr": "Je cherche un quatre et demie.", "fa": "I'm looking for a two-bedroom apartment.", "en": "I'm looking for a two-bedroom apartment."},
+    {"fr": "Le loyer est de combien par mois ?", "fa": "How much is the rent per month?", "en": "How much is the rent per month?"},
+    {"fr": "Est-ce que le chauffage est inclus ?", "fa": "Is heating included?", "en": "Is heating included?"},
+    {"fr": "Le logement est disponible le premier juillet.", "fa": "The apartment is available on July 1st.", "en": "The apartment is available on July 1st."},
+    {"fr": "Est-ce que je peux visiter l'appartement ?", "fa": "Can I view the apartment?", "en": "Can I view the apartment?"},
+    {"fr": "C'est plus cher que mon ancien logement.", "fa": "It's more expensive than my old place.", "en": "It's more expensive than my old place."},
+    {"fr": "Ce quartier est moins bruyant.", "fa": "This neighbourhood is less noisy.", "en": "This neighbourhood is less noisy."},
+    {"fr": "C'est le logement le plus tranquille.", "fa": "It's the quietest apartment.", "en": "It's the quietest apartment."},
+    {"fr": "J'ai un voisin qui joue du piano.", "fa": "I have a neighbour who plays the piano.", "en": "I have a neighbour who plays the piano."},
+    {"fr": "C'est le quartier où je travaille.", "fa": "It's the neighbourhood where I work.", "en": "It's the neighbourhood where I work."},
+    {"fr": "L'appartement que je préfère est au sous-sol.", "fa": "The apartment I prefer is in the basement.", "en": "The apartment I prefer is in the basement."},
+    {"fr": "J'appelle pour l'annonce du logement à louer.", "fa": "I'm calling about the ad for the apartment for rent.", "en": "I'm calling about the ad for the apartment for rent."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Le comparatif et le superlatif", "fa": "Comparing: \"-er\" and \"the -est\""},
+      "explain": "**Comparing adjectives: plus, moins, aussi**\nEnglish adds -er to short adjectives (bigger, cheaper). French never does: it always puts a separate word **before** the adjective, like \"more expensive\", and \"than\" is always **que**:\n**plus** + adjective + **que** = more ... than / -er than: plus grand que\n**moins** + adjective + **que** = less ... than: moins cher que (cheaper than)\n**aussi** + adjective + **que** = as ... as: aussi tranquille que\nLe studio est **moins cher que** le quatre et demie. The adjective still agrees with its noun: Cette rue est plus bruyant**e** que l'autre. If the second part is obvious, drop que and what follows: Le studio est moins cher.\n\n**Comparing nouns and verbs**\nTo compare **amounts** of a noun, add **de** after plus, moins and autant (like \"more of\", \"less of\"):\n**plus de** + noun: Il y a **plus de** parcs ici.\n**moins de** + noun: Il y a **moins de** bruit ici **que** dans mon ancien quartier.\n**autant de** + noun (as much / as many): Il y a **autant de** chambres **que** chez toi.\nCareful: with an adjective use **aussi**, with a noun **autant de**; so *aussi de bruit* and *autant cher* are wrong. With a verb, plus, moins and autant come after the verb: Je travaille **plus que** toi.\n\n**Two exceptions: meilleur and mieux**\nEnglish \"better\" is two words in French:\n**bon** (good, adjective) → **meilleur** (better): un **meilleur** quartier, une **meilleure** chambre. Never *plus bon*. meilleur agrees like any adjective: meilleur, meilleure, meilleurs, meilleures.\n**bien** (well, adverb) → **mieux** (better): Je dors **mieux** ici. Never *plus bien*.\nHow to choose: if \"better\" describes a noun (a better room), meilleur; if it describes a verb (I sleep better), mieux. Ask yourself: would English say \"good\" or \"well\" in the base form? mieux never goes before a noun.\n\n**\"The -est\": the superlative**\nFor \"the -est / the most\", put le, la or les before plus or moins: le **plus** grand, la **plus** lumineuse, le **moins** cher. If the adjective comes after the noun, the article appears twice: le quartier **le plus tranquille**, l'appartement **le moins cher**. Short adjectives that go before the noun stay there: le plus grand appartement, **la meilleure** chambre. \"In the city\" after a superlative is **de**, not dans: le plus tranquille **de** la ville (English \"in\" tempts you to say dans). And never translate \"than\" as de: *plus grand de* is wrong; say plus grand **que**.",
+      "table": [
+        ["plus … que", "more … than / -er than", "plus grand que"],
+        ["moins … que", "less … than", "moins cher que"],
+        ["aussi … que", "as … as", "aussi tranquille que"],
+        ["plus de / moins de / autant de + noun", "more / less / as much of", "moins de bruit que"],
+        ["bon → meilleur / meilleure", "better (adjective)", "un meilleur quartier, la meilleure chambre"],
+        ["bien → mieux", "better (adverb)", "je dors mieux"],
+        ["le / la / les plus … de", "the most … in / the -est in", "le quartier le plus tranquille de la ville"],
+        ["le / la / les moins … de", "the least … in", "l'appartement le moins cher de l'immeuble"]
+      ],
+      "examples": [
+        {"fr": "Le studio est moins cher que le quatre et demie.", "fa": "The studio is cheaper than the two-bedroom."},
+        {"fr": "Mon nouveau logement est plus grand que l'ancien.", "fa": "My new place is bigger than the old one."},
+        {"fr": "Le quartier est aussi tranquille que mon village.", "fa": "The neighbourhood is as quiet as my village."},
+        {"fr": "Cette rue est aussi bruyante que l'autre.", "fa": "This street is as noisy as the other one."},
+        {"fr": "Ici, je dors mieux : il y a moins de bruit.", "fa": "I sleep better here: there's less noise."},
+        {"fr": "Ce quartier est meilleur pour les enfants.", "fa": "This neighbourhood is better for children."},
+        {"fr": "C'est la chambre la plus lumineuse de l'appartement.", "fa": "It's the brightest room in the apartment."},
+        {"fr": "C'est le logement le moins cher du quartier.", "fa": "It's the cheapest place in the neighbourhood."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Le studio coûte 800 $ et le quatre et demie coûte 1 400 $. Le studio est ___ cher.", "answer": "moins", "options": ["plus", "moins", "aussi"],
+         "fa": "The studio costs $800 and the two-bedroom costs $1,400. The studio is cheaper.", "why": "800 is less than 1,400, so moins cher (cheaper)."},
+        {"type": "cloze", "fr": "Cet appartement est plus grand ___ mon studio.", "answer": "que", "options": ["de", "que", "comme"],
+         "fa": "This apartment is bigger than my studio.", "why": "In a comparison, \"than\" is always que, never de."},
+        {"type": "cloze", "fr": "C'est le quartier le plus tranquille ___ la ville.", "answer": "de", "options": ["de", "que", "comme"],
+         "fa": "It's the quietest neighbourhood in the city.", "why": "After a superlative, \"in the city\" is said with de: le plus tranquille de la ville."},
+        {"type": "cloze", "fr": "C'est la ___ chambre de l'appartement : elle est grande et tranquille.", "answer": "meilleure", "options": ["mieux", "plus bonne", "meilleure"],
+         "fa": "It's the best room in the apartment: it's big and quiet.", "why": "bon becomes meilleur when comparing, and with feminine chambre it's meilleure; mieux is an adverb and can't go before a noun."},
+        {"type": "cloze", "fr": "Je dors ___ dans mon nouveau logement.", "answer": "mieux", "options": ["mieux", "meilleur", "plus bien"],
+         "fa": "I sleep better in my new place.", "why": "Describing a verb (dormir) needs an adverb, and bien becomes mieux when comparing."},
+        {"type": "cloze", "fr": "Il y a ___ bruit ici que dans mon ancien quartier.", "answer": "moins de", "options": ["moins", "moins de", "moins que"],
+         "fa": "There's less noise here than in my old neighbourhood.", "why": "Before a noun (bruit), moins needs de: moins de bruit."},
+        {"type": "cloze", "fr": "Nous payons 950 $ tous les deux : mon loyer est ___ cher que ton loyer.", "answer": "aussi", "options": ["plus", "autant", "aussi"],
+         "fa": "We both pay $950: my rent is as expensive as your rent.", "why": "The prices are equal, and with an adjective you use aussi; autant only goes with nouns (autant de)."},
+        {"type": "choice", "q": "\"It's the cheapest apartment in the building.\" In French:", "options": ["C'est l'appartement moins cher que l'immeuble.", "C'est l'appartement le moins cher de l'immeuble.", "C'est le moins appartement cher dans l'immeuble."], "answer": 1,
+         "why": "\"The cheapest\" = le moins + adjective, and \"in the building\" is de: le moins cher de l'immeuble."},
+        {"type": "order", "fr": "Cet appartement est plus grand que ma chambre.", "fa": "This apartment is bigger than my room."},
+        {"type": "order", "fr": "C'est le quartier le plus tranquille de Montréal.", "fa": "It's the quietest neighbourhood in Montreal."}
+      ],
+      "mistakes": [
+        {"wrong": "Cet appartement est plus grand de mon studio.", "right": "Cet appartement est plus grand que mon studio.", "why": "In a comparison, \"than\" is always que, not de."},
+        {"wrong": "Ici, je dors plus bien.", "right": "Ici, je dors mieux.", "why": "bien never takes plus; \"better\" with a verb is mieux."},
+        {"wrong": "C'est la plus bonne chambre.", "right": "C'est la meilleure chambre.", "why": "bon never takes plus; \"best\" with a feminine noun is la meilleure."},
+        {"wrong": "C'est le quartier le plus tranquille dans la ville.", "right": "C'est le quartier le plus tranquille de la ville.", "why": "English says \"in the city\", but after a superlative French uses de, not dans."}
+      ]
+    },
+    {
+      "title": {"fr": "Les pronoms relatifs qui, que, où", "fa": "who, that, where: qui, que, où"},
+      "explain": "**One idea, three words**\nqui, que and où join two sentences to add information about a noun: J'ai un voisin. Il joue du piano. → J'ai un voisin **qui** joue du piano. English uses who, which, that and where; French chooses by the noun's role in the second sentence, not by whether it's a person or a thing. This pattern is everywhere in rental ads: un appartement **qui** est près du métro, un quartier **où** il y a des parcs, le logement **que** je préfère.\n\n**qui and que**\n**qui** is the subject of the second sentence: the noun itself does the action, and qui is followed directly by a **verb**: un appartement **qui est** près du métro, un colocataire **qui fait** la cuisine. qui works for things too, so don't think \"qui = who\".\n**que** is the object of the second sentence: someone does something to the noun, and que is followed by a **subject**: le logement **que je** visite, le quatre et demie **que nous** louons.\nBefore a vowel, que becomes **qu'**: le studio **qu'il** loue. But qui never shortens: un voisin **qui est** gentil.\n\n**où for place and time**\n**où** is for a place, where English says \"where\" or \"that ... in\": C'est l'immeuble **où** je travaille. Je cherche un quartier **où** il y a un grand parc.\nThe same où is used for time, where English says \"when\": le jour **où** je suis arrivé (the day when I arrived). Never *le jour quand*.\nA quick way to choose: is there a verb right after the gap? → **qui**. A subject (je, nous, elle, mon ami...)? If the noun before is a place or a time → **où**; otherwise → **que**.\n\n**Classic English-speaker mistakes**\nEnglish often drops \"that\": \"the apartment I like\", \"the place we rent\". French never can: l'appartement **que j'aime**, never *l'appartement j'aime*. Second, English ends sentences with a preposition: \"the house I grew up in\". French can't do that: use où, la maison **où** j'ai grandi, and don't add anything at the end. Third, putting que before a verb: *un appartement que est près du métro*; before a verb only qui is right. And don't shorten qui: *un voisin qu'est gentil* is wrong. Finally, don't add an extra pronoun: *que je l'aime* is wrong; que already is the object.",
+      "examples": [
+        {"fr": "C'est un appartement qui est près du métro.", "fa": "It's an apartment that's near the metro."},
+        {"fr": "J'ai un colocataire qui est très gentil.", "fa": "I have a roommate who's very nice."},
+        {"fr": "Voici le logement que je préfère.", "fa": "Here's the place I prefer."},
+        {"fr": "Le studio qu'il loue est meublé.", "fa": "The studio he rents is furnished."},
+        {"fr": "Je cherche un quartier où il y a des parcs.", "fa": "I'm looking for a neighbourhood with parks."},
+        {"fr": "C'est l'immeuble où j'habite.", "fa": "That's the building where I live."},
+        {"fr": "Le jour où je suis arrivé, il neigeait.", "fa": "The day I arrived, it was snowing."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "C'est un appartement ___ est près du métro.", "answer": "qui", "options": ["qui", "que", "où"],
+         "fa": "It's an apartment that's near the metro.", "why": "A verb (est) follows the gap, so you need the subject form: qui."},
+        {"type": "cloze", "fr": "Le logement ___ je visite demain est à Rosemont.", "answer": "que", "options": ["qui", "où", "que"],
+         "fa": "The place I'm viewing tomorrow is in Rosemont.", "why": "A subject (je) follows the gap and logement is the object of visite, so que."},
+        {"type": "cloze", "fr": "C'est l'immeuble ___ je travaille.", "answer": "où", "options": ["que", "où", "qui"],
+         "fa": "That's the building where I work.", "why": "The building is the place of work (\"where I work\"), so où."},
+        {"type": "cloze", "fr": "Je cherche un quartier ___ il y a un grand parc.", "answer": "où", "options": ["où", "qui", "que"],
+         "fa": "I'm looking for a neighbourhood with a big park.", "why": "The neighbourhood is a place (\"where there is a park\"), so où."},
+        {"type": "cloze", "fr": "Le quatre et demie ___ nous louons est chauffé.", "answer": "que", "options": ["qui", "que", "où"],
+         "fa": "The two-bedroom we're renting is heated.", "why": "A subject (nous) follows the gap and the apartment is the object of louons, so que."},
+        {"type": "cloze", "fr": "J'ai un colocataire ___ fait très bien la cuisine.", "answer": "qui", "options": ["que", "où", "qui"],
+         "fa": "I have a roommate who cooks really well.", "why": "A verb (fait) follows the gap, so you need the subject form: qui."},
+        {"type": "choice", "q": "Which sentence is correct?", "options": ["C'est l'appartement que je l'aime.", "C'est l'appartement qui j'aime.", "C'est l'appartement que j'aime."], "answer": 2,
+         "why": "The object takes que, with no extra pronoun; and unlike English, que can't be dropped."},
+        {"type": "choice", "q": "\"The house I grew up in was small.\" In French:", "options": ["La maison où j'ai grandi était petite.", "La maison que j'ai grandi était petite.", "La maison qui j'ai grandi était petite."], "answer": 0,
+         "why": "\"Grew up in\" refers to a place, so où, with no preposition at the end."},
+        {"type": "order", "fr": "J'ai un voisin qui joue du piano.", "fa": "I have a neighbour who plays the piano."},
+        {"type": "order", "fr": "C'est le logement que je préfère.", "fa": "It's the place I prefer."}
+      ],
+      "table": [
+        ["qui + verb", "subject", "un voisin qui joue du piano"],
+        ["que + subject", "object", "le logement que je préfère"],
+        ["qu' + vowel", "object", "le studio qu'il loue"],
+        ["où", "place or time (\"where\", \"when\")", "le quartier où je travaille"]
+      ],
+      "mistakes": [
+        {"wrong": "C'est l'appartement que je l'aime.", "right": "C'est l'appartement que j'aime.", "why": "que is already the object, so no extra pronoun (l') is added."},
+        {"wrong": "C'est un appartement que est près du métro.", "right": "C'est un appartement qui est près du métro.", "why": "A verb follows, so the subject form qui is needed."},
+        {"wrong": "La maison que j'ai grandi était petite.", "right": "La maison où j'ai grandi était petite.", "why": "\"The house I grew up in\" is a place, so où."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Un appel pour un logement", "fa": "A phone call about an apartment"},
+    "context": "Emily has seen an ad for a two-bedroom apartment and calls the landlord, Mr Gagnon, to get more information.",
+    "lines": [
+      {"s": "A", "name": "Emily", "fr": "Bonjour monsieur, j'appelle pour le quatre et demie de la rue Saint-Denis. Est-ce qu'il est disponible ?", "fa": "Hello, I'm calling about the two-bedroom on Saint-Denis Street. Is it available?"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Oui madame, il est libre le premier juillet. C'est un logement rénové, au deuxième étage.", "fa": "Yes, it's free on July 1st. It's a renovated apartment on the second floor."},
+      {"s": "A", "name": "Emily", "fr": "Le loyer est de combien par mois ?", "fa": "How much is the rent per month?"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Mille deux cent cinquante dollars par mois, chauffé. L'électricité n'est pas incluse.", "fa": "Twelve hundred and fifty dollars a month, heated. Electricity isn't included."},
+      {"s": "A", "name": "Emily", "fr": "C'est un peu plus cher que mon studio, mais c'est plus grand. Est-ce que le quartier est tranquille ?", "fa": "That's a bit more than my studio, but it's bigger. Is the neighbourhood quiet?"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Oui, c'est la rue la plus tranquille du quartier. Et le métro est à cinq minutes à pied.", "fa": "Yes, it's the quietest street in the neighbourhood. And the metro is a five-minute walk."},
+      {"s": "A", "name": "Emily", "fr": "Parfait. Est-ce qu'il y a une laveuse dans l'appartement ?", "fa": "Perfect. Is there a washer in the apartment?"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Non, mais il y a une laveuse et une sécheuse au sous-sol, pour les locataires.", "fa": "No, but there's a washer and a dryer in the basement for the tenants."},
+      {"s": "A", "name": "Emily", "fr": "Très bien. Est-ce que je peux visiter le logement demain soir ?", "fa": "Great. Can I view the apartment tomorrow evening?"},
+      {"s": "B", "name": "M. Gagnon", "fr": "Bien sûr. Demain à dix-huit heures, à l'adresse qui est dans l'annonce.", "fa": "Of course. Tomorrow at 6 p.m., at the address in the ad."}
+    ],
+    "questions": [
+      {"q": "When will the apartment be free?", "options": ["June 1st", "July 1st", "Tomorrow evening"], "answer": 1,
+       "why": "Mr Gagnon says: \"il est libre le premier juillet\"."},
+      {"q": "Which cost is NOT included in the rent?", "options": ["Heating", "None, everything is included", "Electricity"], "answer": 2,
+       "why": "The rent is chauffé (heating included), but \"L'électricité n'est pas incluse\"."},
+      {"q": "Where is the washing machine?", "options": ["In the building's basement", "Inside the apartment", "The building has no washer"], "answer": 0,
+       "why": "Mr Gagnon says: \"il y a une laveuse et une sécheuse au sous-sol, pour les locataires\"."},
+      {"q": "How does Emily compare her current studio with this apartment?", "options": ["Her studio is more expensive and bigger", "Both cost the same", "Her studio is cheaper but smaller"], "answer": 2,
+       "why": "She says the new apartment is \"un peu plus cher que mon studio, mais … plus grand\", so the studio is cheaper and smaller."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Deux logements à louer", "fa": "Two apartments for rent"},
+    "kind": "annonce",
+    "fr": "À LOUER — Plateau-Mont-Royal\nBeau 4½ rénové au 3e étage d'un immeuble tranquille qui est près du parc. Deux chambres, cuisine moderne, grand balcon. Chauffé, eau chaude incluse. Laveuse et sécheuse au sous-sol. Métro à 5 minutes à pied. Chats acceptés. Loyer : 1 480 $ par mois. Bail de 12 mois. Libre le 1er juillet. Appelez Marc au 514 555-0188.\n\nÀ LOUER — Verdun\nGrand 3½ meublé au sous-sol d'une maison. Une chambre. Électricité et Internet inclus. Stationnement dans la rue. Quartier agréable où il y a beaucoup de commerces. Métro à 15 minutes à pied. Loyer : 1 050 $ par mois. Disponible maintenant. Visites le samedi : appelez Lucie au 514 555-0142.",
+    "fa": "FOR RENT — Plateau-Mont-Royal\nLovely renovated 4½ (two-bedroom) on the 3rd floor of a quiet building near the park. Two bedrooms, modern kitchen, large balcony. Heated, hot water included. Washer and dryer in the basement. Metro 5 minutes' walk. Cats accepted. Rent: $1,480 a month. 12-month lease. Available July 1st. Call Marc at 514 555-0188.\n\nFOR RENT — Verdun\nLarge furnished 3½ (one-bedroom) in the basement of a house. One bedroom. Electricity and Internet included. Street parking. Pleasant neighbourhood with lots of shops. Metro 15 minutes' walk. Rent: $1,050 a month. Available now. Viewings on Saturdays: call Lucie at 514 555-0142.",
+    "questions": [
+      {"q": "Which apartment is cheaper?", "options": ["The Plateau apartment", "The Verdun apartment", "They cost the same"], "answer": 1,
+       "why": "Verdun is $1,050 and the Plateau is $1,480, so the Verdun apartment is moins cher."},
+      {"q": "What is included in the rent in the Plateau ad?", "options": ["Electricity and Internet", "A parking space", "Heating and hot water"], "answer": 2,
+       "why": "The first ad says: \"Chauffé, eau chaude incluse\". Electricity and Internet are in the Verdun ad."},
+      {"q": "Which apartment is closer to the metro?", "options": ["The Plateau apartment", "The Verdun apartment", "Both are the same distance"], "answer": 0,
+       "why": "Plateau: \"Métro à 5 minutes à pied\"; Verdun: \"à 15 minutes\"."},
+      {"q": "When can you rent the Verdun apartment?", "options": ["From July 1st", "From Saturday", "Right now"], "answer": 2,
+       "why": "\"Disponible maintenant\". Saturday is only for viewings, and July 1st is in the Plateau ad."}
+    ]
+  },
+  "pron": {
+    "title": "lui or Louis? Two similar glides",
+    "explain": "French has two \"glides\" (half-vowels) that sound alike to English ears:\n\n/w/ is the English w in \"we\", written ou or oi: oui, Louis, louer, moi.\n\n/ɥ/ is written u + vowel (ui, ué, ua): lui, huit, nuit, bruit, cuisine, juillet. English has no such sound. Round your lips for the French u (the sound in tu), keep your tongue forward as for \"ee\", then glide quickly into the next vowel.\n\nEnglish speakers usually say lui like the name Louis (\"lwee\" or \"loo-ee\"), and huit like \"wheat\". Practise like this: tu → tu-i → lui.",
+    "examples": [
+      {"fr": "lui / Louis", "fa": "him / Louis (name) — the first with /ɥ/, the second with /w/"},
+      {"fr": "huit / oui", "fa": "eight / yes"},
+      {"fr": "le bruit, la nuit, en juillet", "fa": "noise, night, in July — all three with /ɥ/"},
+      {"fr": "Louis loue un logement en juillet.", "fa": "Louis is renting a place in July — Louis and loue with /w/; juillet with /ɥ/"}
+    ]
+  },
+  "writing": {
+    "prompt": "Write to a friend that you have seen two apartments. In 5 or 6 sentences, compare them and say which one you prefer.",
+    "minWords": 45,
+    "model": "J'ai visité deux logements cette semaine. Le premier est un quatre et demie qui est près du métro. Il est plus grand et plus tranquille, mais le loyer est plus cher. Le deuxième est un studio meublé au sous-sol. Il est moins cher, mais il est moins lumineux. Le logement que je préfère, c'est le premier : c'est le meilleur pour ma famille.",
+    "checklist": [
+      "I used plus … que or moins … que",
+      "I included a superlative or meilleur",
+      "I have at least one sentence with qui, que or où",
+      "My adjectives agree with their nouns"
+    ]
+  },
+  "speaking": {
+    "prompt": "You are calling a landlord. Say which ad you are calling about and ask four questions: availability, rent, what's included, and a viewing.",
+    "model": "Bonjour madame, j'appelle pour l'annonce du quatre et demie. Est-ce qu'il est disponible ? Le loyer est de combien par mois ? Est-ce que le chauffage et l'électricité sont inclus ? Est-ce que je peux visiter le logement samedi ?",
+    "hints": ["J'appelle pour l'annonce ...", "Le loyer est de combien ?", "Est-ce que ... est inclus ?", "Est-ce que je peux visiter ... ?"]
+  },
+  "tefTip": "In Section A of the TEF Canada speaking test you are given an ad (a rental ad, for example) and must call and ask about it, formally. Have this unit's words ready (loyer, bail, chauffé, inclus, disponible) and build your questions with Est-ce que and vous."
+}

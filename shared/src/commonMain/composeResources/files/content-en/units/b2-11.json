@@ -1,0 +1,1112 @@
+{
+  "id": "b2-11",
+  "level": "B2",
+  "order": 11,
+  "emoji": "🎭",
+  "title": {
+    "fr": "Registres et implicite",
+    "fa": "Tone, irony and register",
+    "en": "Registers and implied meaning"
+  },
+  "goals": [
+    "Recognise a speaker's or writer's tone, irony and unspoken meaning",
+    "Tell the three registers apart (familier, courant, soutenu) and choose the right one for each situation",
+    "Use the infinitif passé and handle the tricky past participle agreements correctly"
+  ],
+  "vocab": [
+    {
+      "fr": "avoir le cœur sur la main",
+      "fa": "to be very generous; to have a heart of gold",
+      "en": "to be very generous",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ma voisine a le cœur sur la main.",
+        "fa": "My neighbour is very generous."
+      },
+      "note": "Literally \"to have your heart in your hand\", ready to give."
+    },
+    {
+      "fr": "tomber des nues",
+      "fa": "to be flabbergasted; to be stunned",
+      "en": "to be flabbergasted",
+      "pos": "expr",
+      "ex": {
+        "fr": "En lisant la critique, je suis tombé des nues.",
+        "fa": "When I read the review, I was flabbergasted."
+      },
+      "note": "nues is an old word for clouds: as if you had fallen from the sky."
+    },
+    {
+      "fr": "tourner autour du pot",
+      "fa": "to beat around the bush",
+      "en": "to beat around the bush",
+      "pos": "expr",
+      "ex": {
+        "fr": "Arrête de tourner autour du pot !",
+        "fa": "Stop beating around the bush!"
+      },
+      "note": "Literally \"to go around the pot\"."
+    },
+    {
+      "fr": "mettre les pieds dans le plat",
+      "fa": "to put your foot in it; to blunder into a sensitive topic",
+      "en": "to put one's foot in it",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il a encore mis les pieds dans le plat.",
+        "fa": "He put his foot in it again."
+      },
+      "note": "Literally \"to put your feet in the dish\"."
+    },
+    {
+      "fr": "ne pas mâcher ses mots",
+      "fa": "not to mince your words; to speak bluntly",
+      "en": "not to mince one's words",
+      "pos": "expr",
+      "ex": {
+        "fr": "Cette journaliste ne mâche pas ses mots.",
+        "fa": "This journalist doesn't mince her words."
+      },
+      "note": "mâcher means \"to chew\": she doesn't chew her words to soften them."
+    },
+    {
+      "fr": "en faire tout un plat",
+      "fa": "to make a big fuss about it; to make a mountain out of a molehill",
+      "en": "to make a big fuss about it",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ce n'est qu'un retard, n'en fais pas tout un plat.",
+        "fa": "It's only a delay, don't make such a fuss about it."
+      },
+      "note": "Literally \"to make a whole dish of it\"."
+    },
+    {
+      "fr": "prendre au pied de la lettre",
+      "fa": "to take literally",
+      "en": "to take literally",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ne prends pas tout au pied de la lettre.",
+        "fa": "Don't take everything literally."
+      }
+    },
+    {
+      "fr": "descendre en flammes",
+      "fa": "to tear to pieces; to pan (a film, a book)",
+      "en": "to tear to pieces; to pan",
+      "pos": "expr",
+      "ex": {
+        "fr": "La presse a descendu le film en flammes.",
+        "fa": "The press tore the film to pieces."
+      },
+      "note": "Literally \"to shoot down in flames\". Here descendre has an object, so it takes avoir: elle a descendu le film."
+    },
+    {
+      "fr": "l'ironie",
+      "fa": "irony; sarcasm",
+      "en": "irony",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a de l'ironie dans sa voix.",
+        "fa": "There's irony in his voice."
+      }
+    },
+    {
+      "fr": "le sous-entendu",
+      "fa": "insinuation; implied meaning; hint",
+      "en": "insinuation; implied meaning",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Son discours était plein de sous-entendus.",
+        "fa": "His speech was full of insinuations."
+      },
+      "note": "Literally \"under-heard\": what is meant without being said."
+    },
+    {
+      "fr": "insinuer",
+      "fa": "to insinuate; to hint",
+      "en": "to insinuate; to hint",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle insinue que le critique n'a rien compris.",
+        "fa": "She's hinting that the critic didn't understand a thing."
+      }
+    },
+    {
+      "fr": "l'euphémisme",
+      "fa": "euphemism; understatement",
+      "en": "euphemism",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Dire qu'il est sévère est un euphémisme.",
+        "fa": "Saying he's strict is an understatement."
+      },
+      "note": "In French, c'est un euphémisme is the usual way to say \"that's an understatement\"."
+    },
+    {
+      "fr": "au second degré",
+      "fa": "tongue-in-cheek; not to be taken literally",
+      "en": "tongue-in-cheek; not literally",
+      "pos": "expr",
+      "ex": {
+        "fr": "C'était une blague, à prendre au second degré.",
+        "fa": "It was a joke, not to be taken literally."
+      },
+      "note": "In second, the c sounds like g and the d is silent: \"suh-GON\"."
+    },
+    {
+      "fr": "moqueur",
+      "fa": "mocking; teasing",
+      "en": "mocking",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il a répondu sur un ton moqueur.",
+        "fa": "He answered in a mocking tone."
+      },
+      "note": "Feminine: moqueuse. From se moquer de (to make fun of)."
+    },
+    {
+      "fr": "élogieux",
+      "fa": "full of praise; glowing",
+      "en": "full of praise; glowing",
+      "pos": "adj",
+      "ex": {
+        "fr": "Les critiques sont très élogieuses.",
+        "fa": "The reviews are glowing."
+      },
+      "note": "Feminine: élogieuse. The noun is un éloge (praise; cf. English \"eulogy\")."
+    },
+    {
+      "fr": "mitigé",
+      "fa": "mixed; lukewarm",
+      "en": "mixed; lukewarm",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le public a eu une réaction mitigée.",
+        "fa": "The audience's reaction was mixed."
+      },
+      "note": "False friend: it means \"half-satisfied, neither good nor bad\", not English \"mitigated\"."
+    },
+    {
+      "fr": "encenser",
+      "fa": "to praise to the skies; to rave about",
+      "en": "to praise to the skies",
+      "pos": "v",
+      "ex": {
+        "fr": "La presse a encensé son premier roman.",
+        "fa": "The press raved about her first novel."
+      },
+      "note": "Literally \"to burn incense for\". Not \"to incense\" (anger)!"
+    },
+    {
+      "fr": "le chef-d'œuvre",
+      "fa": "masterpiece",
+      "en": "masterpiece",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce tableau est un chef-d'œuvre.",
+        "fa": "This painting is a masterpiece."
+      },
+      "note": "The f is silent: \"sheh-DUVR\". Plural: des chefs-d'œuvre."
+    },
+    {
+      "fr": "le navet",
+      "fa": "flop; turkey (a terrible film, informal)",
+      "en": "flop; turkey (bad film)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce film est un vrai navet.",
+        "fa": "This film is a real turkey."
+      },
+      "note": "Its literal meaning is \"turnip\"!"
+    },
+    {
+      "fr": "la mise en scène",
+      "fa": "staging; direction (theatre, film)",
+      "en": "staging; direction",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La mise en scène est très sobre.",
+        "fa": "The staging is very understated."
+      },
+      "note": "The person who does it is le metteur en scène or la metteuse en scène (the director)."
+    },
+    {
+      "fr": "la représentation",
+      "fa": "performance (of a show)",
+      "en": "performance",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La représentation commence à vingt heures.",
+        "fa": "The performance starts at 8 p.m."
+      }
+    },
+    {
+      "fr": "le vernissage",
+      "fa": "exhibition opening; private view",
+      "en": "exhibition opening",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous sommes invités au vernissage jeudi.",
+        "fa": "We're invited to the exhibition opening on Thursday."
+      },
+      "note": "Originally the day the paintings got their final coat of varnish (le vernis)."
+    },
+    {
+      "fr": "l'intrigue",
+      "fa": "plot (of a story)",
+      "en": "plot",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'intrigue du roman est assez mince.",
+        "fa": "The novel's plot is rather thin."
+      },
+      "note": "In a story it means the plot, not \"intrigue\" in the sense of scheming."
+    },
+    {
+      "fr": "le dénouement",
+      "fa": "ending; outcome; resolution",
+      "en": "ending; outcome",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je n'avais pas deviné le dénouement.",
+        "fa": "I hadn't guessed the ending."
+      },
+      "note": "From dénouer (to untie); un nœud is a knot. English borrowed it as \"denouement\"."
+    },
+    {
+      "fr": "bouleversant",
+      "fa": "deeply moving; overwhelming",
+      "en": "deeply moving",
+      "pos": "adj",
+      "ex": {
+        "fr": "Son témoignage est bouleversant.",
+        "fa": "Her account is deeply moving."
+      }
+    },
+    {
+      "fr": "convenu",
+      "fa": "conventional; predictable; formulaic",
+      "en": "conventional; predictable",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le scénario est trop convenu.",
+        "fa": "The script is too predictable."
+      },
+      "note": "Not \"convenient\" (that's pratique)."
+    },
+    {
+      "fr": "soutenu",
+      "fa": "formal; elevated (of register)",
+      "en": "formal (register)",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il écrit dans un style soutenu.",
+        "fa": "He writes in a formal, literary style."
+      }
+    },
+    {
+      "fr": "familier",
+      "fa": "informal; colloquial",
+      "en": "informal; colloquial",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce mot est trop familier pour une lettre.",
+        "fa": "This word is too informal for a letter."
+      },
+      "note": "Feminine: familière. It also means \"familiar\", but about language it means \"informal\"."
+    },
+    {
+      "fr": "le bouquin",
+      "fa": "book (informal)",
+      "en": "book (informal)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai dévoré ce bouquin en deux jours.",
+        "fa": "I devoured that book in two days."
+      },
+      "note": "Only in casual speech; in letters and in the exam, write le livre."
+    },
+    {
+      "fr": "rigoler",
+      "fa": "to laugh; to joke (informal)",
+      "en": "to laugh; to joke (informal)",
+      "pos": "v",
+      "ex": {
+        "fr": "On a bien rigolé pendant le spectacle.",
+        "fa": "We had a good laugh during the show."
+      },
+      "note": "The standard equivalents are rire and plaisanter. Tu rigoles ! = You're kidding!"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Ce n'est pas mauvais du tout.",
+      "fa": "It's not bad at all. (= it's actually quite good)",
+      "en": "It's not bad at all. (= it's quite good)"
+    },
+    {
+      "fr": "C'est le moins qu'on puisse dire.",
+      "fa": "That's putting it mildly.",
+      "en": "That's the least one can say."
+    },
+    {
+      "fr": "Je n'irais pas jusque-là.",
+      "fa": "I wouldn't go that far.",
+      "en": "I wouldn't go that far."
+    },
+    {
+      "fr": "Ça ne casse pas des briques.",
+      "fa": "It's nothing to write home about. (informal)",
+      "en": "It's nothing special. (informal)"
+    },
+    {
+      "fr": "Disons que j'ai vu mieux.",
+      "fa": "Let's just say I've seen better.",
+      "en": "Let's say I've seen better."
+    },
+    {
+      "fr": "Tu parles d'une surprise !",
+      "fa": "Some surprise that is! (ironic)",
+      "en": "Some surprise! (ironic)"
+    },
+    {
+      "fr": "Il fallait oser, quand même.",
+      "fa": "That took some nerve, you have to admit.",
+      "en": "That took some nerve."
+    },
+    {
+      "fr": "J'ai pas trop accroché, franchement.",
+      "fa": "Honestly, it didn't really grab me. (informal)",
+      "en": "Honestly, I didn't really get into it. (informal)"
+    },
+    {
+      "fr": "Je vous prie de m'excuser.",
+      "fa": "I do apologise. (formal)",
+      "en": "I beg your pardon. (formal)"
+    },
+    {
+      "fr": "Merci de m'avoir prévenu.",
+      "fa": "Thanks for letting me know.",
+      "en": "Thanks for letting me know."
+    },
+    {
+      "fr": "Après avoir vu la pièce, j'hésite.",
+      "fa": "Having seen the play, I'm not so sure.",
+      "en": "After seeing the play, I'm not sure."
+    },
+    {
+      "fr": "Je regrette d'être parti si tôt.",
+      "fa": "I regret leaving so early.",
+      "en": "I regret having left so early."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Infinitif passé et accords délicats",
+        "fa": "The infinitif passé and tricky past participle agreements"
+      },
+      "explain": "**The infinitif passé: what it's for**\nThe infinitif passé expresses an action completed **before** the main verb, with the same subject: **Après avoir lu** le roman, j'ai vu le film. English says \"after reading\" with an -ing form, so English speakers produce après lisant ✗ or après lire ✗. After **après**, only the infinitif passé is correct (\"after having read\"). It also follows **sans**, **merci de**, **regretter de** and **être désolé de**, and is very useful in TEF letters: Merci de m'**avoir répondu** (thank you for replying).\n\n**Building it: avoir or être + past participle**\nUse the same auxiliary as in the passé composé, in the infinitive, then the past participle: lire → **avoir lu**, dire → **avoir dit**, conseiller → **avoir conseillé**; arriver → **être arrivé(e)**, venir → **être venu(e)**; a pronominal verb → **s'être reposé(e)**. Object pronouns go before avoir or être: Merci de **m'avoir** conseillé cette exposition. In the negative, ne pas **both** go before avoir or être: Je regrette de **ne pas avoir vu** la fin. Elle est désolée de **ne pas être venue**.\n\n**Past participle agreement**\nThe rules are those of the passé composé. With **être**, the participle agrees with the **subject**: Après **être arrivées** en retard, les deux actrices se sont excusées. Après **s'être reposée**, elle a repris la lecture. With **avoir**, it agrees only when the direct object comes **before** the verb: Ces films ? Après **les avoir vus**, j'ai écrit une critique. If the object comes after, no change: après avoir vu ces films.\n\n**Pronominal verbs: three subtle cases**\n1) Usually **se is the direct object** and the participle agrees with the subject: elles se sont **vues**, **assises**, **excusées**, **embrassées**.\n2) If se means \"**to** someone\" (parler à, téléphoner à, écrire à, sourire à), there is **no** agreement: Elles se sont **parlé**, **téléphoné**, **écrit**, **souri**.\n3) If a direct object comes **after** the verb, no agreement: Elle s'est **lavé** les mains.\n\n**fait + infinitive**\nWhen fait is followed by an infinitive (\"to have something done\"), fait **never** agrees, even with an object placed before it: Les décors, il les a **fait** construire. Ces chansons, je les ai **fait** écouter à mes enfants. The trap: adding s and e mechanically. Always ask first: which auxiliary, and where is the direct object?",
+      "table": [
+        [
+          "après avoir lu / sans avoir dit",
+          "after reading / without saying",
+          "avoir + past participle"
+        ],
+        [
+          "merci de m'avoir conseillé",
+          "thanks for recommending",
+          "pronoun before avoir"
+        ],
+        [
+          "après être arrivé(e)(s)",
+          "after arriving",
+          "être: agrees with the subject"
+        ],
+        [
+          "après s'être reposé(e)",
+          "after resting",
+          "pronominal verb: être"
+        ],
+        [
+          "ne pas avoir vu / ne pas être venu(e)",
+          "not having seen / not having come",
+          "ne pas before avoir / être"
+        ],
+        [
+          "elles se sont vues / assises",
+          "they saw each other / sat down",
+          "agreement (se = direct object)"
+        ],
+        [
+          "elles se sont parlé / téléphoné / souri",
+          "they talked to each other…",
+          "no agreement (se = to someone)"
+        ],
+        [
+          "elle s'est lavé les mains",
+          "she washed her hands",
+          "no agreement (object after the verb)"
+        ],
+        [
+          "il les a fait construire",
+          "he had them built",
+          "fait + infinitive: never agrees"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Après avoir lu la critique, j'ai annulé ma réservation.",
+          "fa": "After reading the review, I cancelled my booking."
+        },
+        {
+          "fr": "Merci de m'avoir conseillé ce spectacle.",
+          "fa": "Thanks for recommending this show to me."
+        },
+        {
+          "fr": "Il est parti sans avoir dit merci.",
+          "fa": "He left without saying thank you."
+        },
+        {
+          "fr": "Elle est désolée de ne pas être venue au vernissage.",
+          "fa": "She's sorry she didn't come to the opening."
+        },
+        {
+          "fr": "Après être arrivées au théâtre, elles se sont reposées.",
+          "fa": "After arriving at the theatre, they rested."
+        },
+        {
+          "fr": "Les deux sœurs se sont assises près de la scène.",
+          "fa": "The two sisters sat down near the stage."
+        },
+        {
+          "fr": "Les deux actrices se sont souri, puis se sont embrassées.",
+          "fa": "The two actresses smiled at each other, then kissed each other on the cheek."
+        },
+        {
+          "fr": "Ces chansons, je les ai fait écouter à mes enfants.",
+          "fa": "These songs, I played them for my children."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Après lire la critique, j'ai annulé ma réservation.",
+          "right": "Après avoir lu la critique, j'ai annulé ma réservation.",
+          "why": "After après you need the infinitif passé: avoir + past participle (English \"after reading\" misleads you)."
+        },
+        {
+          "wrong": "Elles se sont écrites pendant des années.",
+          "right": "Elles se sont écrit pendant des années.",
+          "why": "It's écrire à quelqu'un, so se is indirect and the participle doesn't agree."
+        },
+        {
+          "wrong": "Elle s'est lavée les mains.",
+          "right": "Elle s'est lavé les mains.",
+          "why": "The direct object (les mains) comes after the verb, so there's no agreement."
+        },
+        {
+          "wrong": "Les décors, il les a faits construire.",
+          "right": "Les décors, il les a fait construire.",
+          "why": "fait never agrees when an infinitive follows it."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Après ___ le roman, elle a voulu voir le film.",
+          "answer": "avoir lu",
+          "options": [
+            "avoir lu",
+            "avoir lire",
+            "être lu",
+            "lu"
+          ],
+          "fa": "After reading the novel, she wanted to see the film.",
+          "why": "After après you need the infinitif passé: avoir + past participle (lu)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Après ___ en retard, les deux actrices se sont excusées.",
+          "answer": "être arrivées",
+          "options": [
+            "être arrivées",
+            "être arrivé",
+            "avoir arrivé",
+            "arriver"
+          ],
+          "fa": "After arriving late, the two actresses apologised.",
+          "why": "arriver takes être, and the participle agrees with the subject (les deux actrices: feminine plural)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Merci de m'___ cette exposition.",
+          "answer": "avoir conseillé",
+          "options": [
+            "avoir conseillé",
+            "être conseillé",
+            "conseillant",
+            "avoir conseiller"
+          ],
+          "fa": "Thanks for recommending this exhibition to me.",
+          "why": "After merci de, a completed action takes the infinitif passé, with the pronoun before avoir: m'avoir conseillé."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle est partie sans ___ au revoir.",
+          "answer": "avoir dit",
+          "options": [
+            "avoir dit",
+            "être dit",
+            "dit",
+            "avoir dire"
+          ],
+          "fa": "She left without saying goodbye.",
+          "why": "sans is followed by an infinitive; for something not done in the past, the infinitif passé with avoir: sans avoir dit."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les deux critiques se sont ___ pendant une heure.",
+          "answer": "parlé",
+          "options": [
+            "parlé",
+            "parlés",
+            "parlées",
+            "parler"
+          ],
+          "fa": "The two critics talked to each other for an hour.",
+          "why": "We say parler \"à\" quelqu'un, so se is an indirect object and the participle doesn't agree."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle s'est ___ les mains avant de monter sur scène.",
+          "answer": "lavé",
+          "options": [
+            "lavé",
+            "lavée",
+            "lavées",
+            "laver"
+          ],
+          "fa": "She washed her hands before going on stage.",
+          "why": "The direct object (les mains) comes after the verb, so no agreement: lavé."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les décors, le metteur en scène les a ___ construire à Québec.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faits",
+            "faites",
+            "faire"
+          ],
+          "fa": "The sets, the director had them built in Québec City.",
+          "why": "When an infinitive follows fait (fait construire), fait never agrees."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les spectatrices se sont ___ au premier rang.",
+          "answer": "assises",
+          "options": [
+            "assises",
+            "assis",
+            "assise",
+            "asseoir"
+          ],
+          "fa": "The (female) audience members sat in the front row.",
+          "why": "s'asseoir: here se is the direct object (they seated themselves), so the participle agrees with the feminine plural subject: assises."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is spelled correctly?",
+          "options": [
+            "Ils se sont téléphonés hier soir.",
+            "Ils se sont téléphoné hier soir.",
+            "Ils se sont téléphonées hier soir."
+          ],
+          "answer": 1,
+          "why": "We say téléphoner \"à\" quelqu'un, so se is indirect and the participle stays unchanged."
+        },
+        {
+          "type": "order",
+          "fr": "Après s'être reposée, elle a repris la lecture.",
+          "fa": "After resting, she went back to her reading."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les trois registres : familier, courant, soutenu",
+        "fa": "The three registers: informal, standard, formal"
+      },
+      "explain": "**Why: three levels of language**\nFrench has three **registers** (registres), and choosing the wrong one makes a sentence feel off even when the grammar is right. English works the same way: \"dunno\" (informal), \"I don't know\" (standard), \"I am not aware\" (formal). In the TEF: a letter to a newspaper = courant to soutenu; a formal phone call = courant with vous; persuading a friend = courant with tu, a little familier. In the listening test you also need to understand informal speech, irony and understatement, even if you never write that way.\n\n**familier: friendly speech**\n• ne disappears: c'est pas grave, ça casse pas des briques.\n• Words get shortened: j'sais pas or chais pas (= je ne sais pas), t'as (= tu as), y (= il): Chais pas si y vient.\n• Questions by intonation only: Tu viens ? and on instead of nous.\n• Vocabulary: un bouquin (book), un navet (bad film), rigoler (to laugh), bof (meh), super.\n• Idiom: ça ne casse pas des briques = \"nothing special\".\n• With tu: **Dis donc**, t'as lu ce bouquin ? (Dites and Veuillez go with vous.)\n\n**courant and soutenu**\n**courant** is correct everyday French and should be your default in the exam: full ne, est-ce que, Je ne sais pas s'il vient. **soutenu** is the language of formal letters and literary reviews, always with **vous**: inversion (Viendrez-vous ?), the conditional for politeness (Pourriez-vous… ? Auriez-vous l'amabilité de… ?), letter formulas (Je me permets de…, Je vous serais reconnaissant de…, Veuillez…) and more precise words: j'ignore (= I don't know), un ouvrage, cela, ne… guère (hardly), fort médiocre (very poor).\n\n**Irony, understatement and the classic trap**\nWith **irony** (l'ironie), the speaker says the opposite of what they mean and the situation gives it away: in the pouring rain, Quel temps magnifique ! With **understatement** (l'euphémisme), they say less than they mean: Ce film ne manque pas d'intérêt means \"it's an interesting film\". English speakers know both tricks; the real trap is mixing registers in one text, like Monsieur le Directeur, votre article est super cool, or addressing someone as Monsieur and then using te. Pick one register per text and keep it to the end.",
+      "table": [
+        [
+          "familier",
+          "courant",
+          "soutenu"
+        ],
+        [
+          "J'sais pas. / Chais pas.",
+          "Je ne sais pas.",
+          "Je l'ignore."
+        ],
+        [
+          "Chais pas si y vient.",
+          "Je ne sais pas s'il vient.",
+          "J'ignore s'il vient."
+        ],
+        [
+          "un bouquin",
+          "un livre",
+          "un ouvrage"
+        ],
+        [
+          "Tu viens ?",
+          "Est-ce que tu viens ?",
+          "Viendrez-vous ?"
+        ],
+        [
+          "C'est un navet.",
+          "Ce n'est pas bon.",
+          "C'est fort médiocre."
+        ],
+        [
+          "Bof, ça casse pas des briques.",
+          "Ce n'est pas extraordinaire.",
+          "Cela ne m'a guère convaincu."
+        ],
+        [
+          "Dis donc… (tu)",
+          "Dites-moi… (vous)",
+          "Veuillez me dire…"
+        ],
+        [
+          "ça",
+          "ça / cela",
+          "cela"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "T'as vu ce film ? C'est un vrai navet.",
+          "fa": "Seen that film? It's a real turkey. (informal)"
+        },
+        {
+          "fr": "Dis donc, t'as lu ce bouquin ? Bof, ça casse pas des briques.",
+          "fa": "Hey, have you read that book? Meh, it's nothing special. (informal)"
+        },
+        {
+          "fr": "Je n'ai pas beaucoup aimé ce film.",
+          "fa": "I didn't like this film much. (standard)"
+        },
+        {
+          "fr": "Cet ouvrage ne m'a guère convaincu.",
+          "fa": "This work hardly convinced me. (formal)"
+        },
+        {
+          "fr": "Je vous serais reconnaissant de bien vouloir me répondre.",
+          "fa": "I would be grateful if you would kindly reply. (formal)"
+        },
+        {
+          "fr": "Pourriez-vous me renseigner sur les horaires ?",
+          "fa": "Could you give me information about the schedule? (formal)"
+        },
+        {
+          "fr": "Il pleut depuis trois jours… Quel temps magnifique !",
+          "fa": "It's been raining for three days… What gorgeous weather! (irony: the weather is awful)"
+        },
+        {
+          "fr": "Ce film ne manque pas d'intérêt.",
+          "fa": "This film is not without interest. (understatement: it's interesting)"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Monsieur, je te serais reconnaissant de me répondre.",
+          "right": "Monsieur, je vous serais reconnaissant de me répondre.",
+          "why": "Addressing someone as Monsieur with a formal letter formula only works with vous."
+        },
+        {
+          "wrong": "Madame, votre article est super cool.",
+          "right": "Madame, votre article m'a beaucoup intéressé.",
+          "why": "Informal words like super cool don't belong in a formal letter; don't mix registers."
+        },
+        {
+          "wrong": "Chais pas si y vient.",
+          "right": "Je ne sais pas s'il vient.",
+          "why": "In exam writing and speaking, say ne and il in full; chais pas and y are for casual speech only."
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "Which sentence is in the soutenu (formal) register?",
+          "options": [
+            "J'sais pas.",
+            "Je ne sais pas.",
+            "Je l'ignore."
+          ],
+          "answer": 2,
+          "why": "ignorer meaning \"not to know\" is formal; j'sais pas is informal and je ne sais pas is standard. (False friend: ignorer doesn't mean \"to ignore\" here.)"
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence suits a letter to a newspaper editor?",
+          "options": [
+            "Je me permets de réagir à votre article.",
+            "Je veux réagir à ton article, là.",
+            "Votre article, franchement, bof."
+          ],
+          "answer": 0,
+          "why": "A formal letter uses vous and formulas like je me permets de; the other two are informal."
+        },
+        {
+          "type": "cloze",
+          "fr": "Monsieur, je ___ serais reconnaissant de bien vouloir me répondre.",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "te",
+            "tu"
+          ],
+          "fa": "Sir, I would be grateful if you would kindly reply.",
+          "why": "Addressing someone as Monsieur with a formal letter formula only works with vous."
+        },
+        {
+          "type": "choice",
+          "q": "What does «Ça ne casse pas des briques.» mean?",
+          "options": [
+            "C'est très solide.",
+            "Ce n'est pas extraordinaire.",
+            "C'est un chef-d'œuvre."
+          ],
+          "answer": 1,
+          "why": "This informal idiom means \"it's nothing special\"; it has nothing to do with bricks or strength."
+        },
+        {
+          "type": "choice",
+          "q": "What is the informal equivalent of «Ce film est très mauvais.»?",
+          "options": [
+            "Ce film est fort médiocre.",
+            "Ce film ne manque pas d'intérêt.",
+            "Ce film, c'est un vrai navet."
+          ],
+          "answer": 2,
+          "why": "navet is the informal word for a bad film; fort médiocre is formal, and the second sentence is actually praise."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ donc, t'as lu ce bouquin ?",
+          "answer": "Dis",
+          "options": [
+            "Dis",
+            "Dites",
+            "Veuillez"
+          ],
+          "fa": "Hey, have you read that book?",
+          "why": "t'as and bouquin are informal and go with tu, so Dis donc; Dites and Veuillez are for vous."
+        },
+        {
+          "type": "choice",
+          "q": "In heavy rain, your friend says: Quel temps magnifique ! What does he mean?",
+          "options": [
+            "Il trouve vraiment qu'il fait beau.",
+            "Il dit le contraire de ce qu'il pense, pour plaisanter.",
+            "Il n'a pas remarqué qu'il pleuvait."
+          ],
+          "answer": 1,
+          "why": "This is irony: the words don't match the situation, so they mean the opposite."
+        },
+        {
+          "type": "choice",
+          "q": "What is the standard (courant) form of «Chais pas si y vient.»?",
+          "options": [
+            "Je ne sais pas s'il vient.",
+            "J'ignore s'il vient.",
+            "J'sais pas s'il vient."
+          ],
+          "answer": 0,
+          "why": "In standard French, ne and il are said in full; j'ignore is formal and j'sais pas is still informal."
+        },
+        {
+          "type": "order",
+          "fr": "Auriez-vous l'amabilité de me renseigner ?",
+          "fa": "Would you be so kind as to give me some information?"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne partage pas tout à fait votre avis.",
+          "fa": "I don't entirely share your opinion."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une pièce qui divise la critique",
+      "fa": "A play that divides the critics"
+    },
+    "context": "A radio arts programme. The host and two critics discuss a new play. One speaks formally and full of praise, the other casually and with irony; pay attention to the gap between what is said and what is meant.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Bienvenue à Côté scène. Ce soir, nous parlons de la pièce Les Silences de l'hiver, à l'affiche à Montréal depuis une semaine. Trois heures sans entracte, et presque sans paroles. Marc-André, vous en êtes sorti enchanté ?",
+        "fa": "Welcome to Côté scène. Tonight we're talking about the play Les Silences de l'hiver, which opened in Montréal a week ago. Three hours with no intermission, and almost no dialogue. Marc-André, did you come out delighted?"
+      },
+      {
+        "s": "B",
+        "name": "Marc-André",
+        "fr": "Enchanté, le mot est faible. Après avoir vu tant de spectacles convenus cette saison, j'ai enfin assisté à une véritable proposition artistique. La mise en scène est d'une rigueur admirable.",
+        "fa": "Delighted is an understatement. After seeing so many predictable shows this season, I finally saw a genuine artistic statement. The staging is admirably rigorous."
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Joëlle, je vous vois sourire.",
+        "fa": "Joëlle, I can see you smiling."
+      },
+      {
+        "s": "C",
+        "name": "Joëlle",
+        "fr": "Ah, moi, j'ai adoré. Surtout la deuxième heure, où il se passe absolument rien. J'ai eu tout le temps de réfléchir à ma liste d'épicerie.",
+        "fa": "Oh, I loved it. Especially the second hour, where absolutely nothing happens. I had plenty of time to think about my grocery list."
+      },
+      {
+        "s": "B",
+        "name": "Marc-André",
+        "fr": "Vous plaisantez, mais ce vide est voulu. Le metteur en scène nous oblige à écouter le silence.",
+        "fa": "You're joking, but that emptiness is deliberate. The director forces us to listen to the silence."
+      },
+      {
+        "s": "C",
+        "name": "Joëlle",
+        "fr": "Écouter le silence, on peut le faire chez soi, et c'est gratuit. À soixante dollars le billet, je trouve ça un peu fort, franchement.",
+        "fa": "You can listen to silence at home, and it's free. At sixty dollars a ticket, frankly, I find that a bit rich."
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Vous ne sauvez rien, Joëlle ?",
+        "fa": "Is there nothing you'd salvage, Joëlle?"
+      },
+      {
+        "s": "C",
+        "name": "Joëlle",
+        "fr": "Si, quand même. La comédienne principale est bouleversante dans la dernière scène. Dommage qu'il faille attendre deux heures et demie pour s'en rendre compte.",
+        "fa": "Yes, there is. The lead actress is deeply moving in the final scene. Shame you have to wait two and a half hours to find that out."
+      },
+      {
+        "s": "B",
+        "name": "Marc-André",
+        "fr": "Je vous trouve bien sévère. Après s'être fait descendre en flammes pour sa pièce précédente, jugée trop bavarde, l'auteur a eu le courage de se taire. Reconnaissez-le.",
+        "fa": "I think you're being very harsh. After being torn to pieces for his previous play, which was judged too wordy, the author had the courage to stay silent. Admit it."
+      },
+      {
+        "s": "C",
+        "name": "Joëlle",
+        "fr": "Je reconnais surtout qu'il aurait pu trouver un juste milieu. Disons que ce n'est pas le spectacle que je conseillerais à quelqu'un qui rentre fatigué du travail.",
+        "fa": "What I admit is that he could have found a happy medium. Let's just say it's not the show I'd recommend to someone coming home tired from work."
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Un chef-d'œuvre pour l'un, une épreuve pour l'autre. Le public, lui, semble mitigé : hier soir, plusieurs spectateurs sont partis avant la fin.",
+        "fa": "A masterpiece for one, an ordeal for the other. The audience seems mixed: last night several people left before the end."
+      },
+      {
+        "s": "B",
+        "name": "Marc-André",
+        "fr": "Les grandes œuvres ont rarement fait l'unanimité à leurs débuts.",
+        "fa": "Great works have rarely won everyone over at first."
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Ce sera le mot de la fin. Merci à vous deux.",
+        "fa": "We'll leave it there. Thank you both."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Que pense réellement Joëlle de la pièce ?",
+        "options": [
+          "Elle l'a adorée, surtout la deuxième heure.",
+          "Elle la trouve trop bavarde.",
+          "Elle s'y est ennuyée, malgré ce qu'elle affirme d'abord.",
+          "Elle n'a pas eu le temps de se faire une opinion."
+        ],
+        "answer": 2,
+        "why": "\"j'ai adoré\" is ironic: right away she says that in the second hour \"il se passe absolument rien\" and that she thought about her grocery list; she was bored."
+      },
+      {
+        "q": "Pourquoi Joëlle évoque-t-elle sa « liste d'épicerie » ?",
+        "options": [
+          "Pour se moquer d'un passage qui ne retenait pas son attention.",
+          "Parce que l'action de la pièce se déroule dans une épicerie.",
+          "Pour montrer que le spectacle l'a fait réfléchir à sa vie.",
+          "Parce qu'elle devait faire des courses après la représentation."
+        ],
+        "answer": 0,
+        "why": "Her tone is mocking: if you're thinking about groceries in the middle of a play, the scene isn't holding your attention at all."
+      },
+      {
+        "q": "Comment Marc-André interprète-t-il l'absence d'action ?",
+        "options": [
+          "Comme une erreur de mise en scène.",
+          "Comme une conséquence d'un manque de moyens.",
+          "Comme une plaisanterie de l'auteur.",
+          "Comme un choix délibéré de l'artiste."
+        ],
+        "answer": 3,
+        "why": "\"ce vide est voulu\" means the emptiness is deliberate; \"Le metteur en scène nous oblige à écouter le silence\"."
+      },
+      {
+        "q": "Quel élément Joëlle apprécie-t-elle malgré tout ?",
+        "options": [
+          "Le prix du billet.",
+          "Le jeu d'une actrice à la fin du spectacle.",
+          "Le courage de l'auteur.",
+          "La rigueur de la mise en scène."
+        ],
+        "answer": 1,
+        "why": "\"Si, quand même. La comédienne principale est bouleversante dans la dernière scène\"; though she immediately adds another jab with \"Dommage que…\"."
+      },
+      {
+        "q": "Que laisse entendre l'animatrice en parlant du public ?",
+        "options": [
+          "Que la pièce fait l'unanimité.",
+          "Que les spectateurs partagent l'enthousiasme de Marc-André.",
+          "Que les spectateurs ont trouvé la pièce trop courte.",
+          "Que les spectateurs ne sont pas tous convaincus."
+        ],
+        "answer": 3,
+        "why": "\"Le public… semble mitigé\" and \"plusieurs spectateurs sont partis avant la fin\": without saying it outright, she implies not everyone is pleased."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Les Heures lentes, un roman qui porte bien son titre",
+      "fa": "Les Heures lentes: a novel that lives up to its title"
+    },
+    "kind": "critique",
+    "fr": "Critique — « Les Heures lentes » : un roman qui porte bien son titre\n\nOn nous avait promis l'événement de la rentrée. Après avoir lu les quatre cents pages du nouveau roman de Vincent Malo, on comprend mieux pourquoi l'éditeur a tant investi dans la publicité : il fallait bien que quelqu'un fasse le travail.\n\nL'intrigue tient en une phrase, ce qui est une qualité, et s'étire sur vingt chapitres, ce qui en est moins une. Un architecte montréalais revient dans le village de son enfance, y retrouve une maison, une ancienne amoureuse et, vers la page trois cents, un secret de famille que le lecteur avait deviné dès la page douze. L'auteur, visiblement soucieux de ne brusquer personne, prend tout son temps pour nous y conduire.\n\nSoyons justes : Malo sait écrire. Certaines descriptions du fleuve en hiver sont d'une beauté réelle, et l'on se surprend à relire deux ou trois paragraphes pour le simple plaisir. Mais de belles phrases ne font pas un roman, pas plus que de bons ingrédients ne font un repas.\n\nQuant au dénouement, que la quatrième de couverture qualifie de « bouleversant », je ne voudrais pas le gâcher. Disons seulement qu'il ne risque pas de troubler votre sommeil ; il pourrait même le favoriser.\n\nLes admirateurs de l'auteur y trouveront sans doute leur compte. Les autres attendront la sortie en format de poche, ou le prochain livre.\n\nHélène Bédard",
+    "fa": "Review — \"Les Heures lentes\" (The Slow Hours): a novel that lives up to its title\n\nWe were promised the literary event of the fall. Having read the four hundred pages of Vincent Malo's new novel, we better understand why the publisher spent so much on advertising: someone had to do the work.\n\nThe plot fits in one sentence, which is a virtue, and stretches over twenty chapters, which is less of one. A Montréal architect returns to the village of his childhood, where he finds a house, an old flame and, around page three hundred, a family secret the reader had guessed by page twelve. The author, clearly anxious not to rush anyone, takes all the time in the world getting us there.\n\nLet's be fair: Malo can write. Some of his descriptions of the river in winter are genuinely beautiful, and you catch yourself rereading two or three paragraphs purely for the pleasure. But fine sentences don't make a novel, any more than good ingredients make a meal.\n\nAs for the ending, which the back cover calls \"deeply moving\", I wouldn't want to spoil it. Let's just say it's unlikely to disturb your sleep; it might even help it along.\n\nThe author's fans will no doubt find what they're looking for. Everyone else can wait for the paperback, or for the next book.\n\nHélène Bédard",
+    "questions": [
+      {
+        "q": "Que laisse entendre la critique à propos de la publicité faite au roman ?",
+        "options": [
+          "Qu'elle reflète fidèlement la qualité du livre.",
+          "Qu'elle compense les faiblesses du livre.",
+          "Que l'éditeur n'y a pas assez investi.",
+          "Qu'elle a été rédigée par l'auteur lui-même."
+        ],
+        "answer": 1,
+        "why": "The irony in \"il fallait bien que quelqu'un fasse le travail\": the novel itself didn't do its job, so the advertising had to make up for it."
+      },
+      {
+        "q": "Que reproche-t-elle à l'intrigue ?",
+        "options": [
+          "D'être trop compliquée pour tenir en une phrase.",
+          "De brusquer le lecteur.",
+          "De se dérouler trop loin de Montréal.",
+          "D'être prévisible et inutilement étirée."
+        ],
+        "answer": 3,
+        "why": "The plot \"s'étire sur vingt chapitres\" (drags on) and the reader \"avait deviné dès la page douze\" (predictable). \"ne brusquer personne\" is an ironic dig at the slowness."
+      },
+      {
+        "q": "Quelle qualité la critique reconnaît-elle à l'auteur ?",
+        "options": [
+          "Son style, par moments remarquable.",
+          "Son sens du suspense.",
+          "Sa connaissance de l'architecture.",
+          "Son art de construire un récit."
+        ],
+        "answer": 0,
+        "why": "\"Malo sait écrire\" and descriptions \"d'une beauté réelle\"; but \"de belles phrases ne font pas un roman\", so storytelling is not his strength."
+      },
+      {
+        "q": "Que signifie la remarque selon laquelle le dénouement « pourrait même favoriser » le sommeil ?",
+        "options": [
+          "Que la fin est apaisante et réussie.",
+          "Que la fin est trop troublante pour être lue le soir.",
+          "Que la fin est ennuyeuse plutôt qu'émouvante.",
+          "Que la critique a refusé de lire la fin."
+        ],
+        "answer": 2,
+        "why": "Against the back cover's word \"bouleversant\", the critic ironically says the ending will put you to sleep: boring, not moving."
+      },
+      {
+        "q": "Quel est le ton général de cette critique ?",
+        "options": [
+          "Enthousiaste et élogieux.",
+          "Ironique, mais nuancé par quelques compliments.",
+          "Neutre et purement informatif.",
+          "Violent et insultant envers l'auteur."
+        ],
+        "answer": 1,
+        "why": "Almost every paragraph has an indirect jab (irony), but \"Soyons justes\" and the praise for the descriptions show the critic stays fair."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Dropped ne and optional liaisons: clues to register",
+    "explain": "You can hear register as well as read it.\n\n1) **Dropping ne**: in casual speech ne is almost always dropped and only pas remains: C'est pas grave. J'ai pas vu. In formal speech and in writing, ne is always there. It's like English \"I dunno\" versus \"I do not know\".\n\n2) **Optional liaison**: some liaisons are compulsory (les‿amis, vous‿avez), but others are heard only in formal speech: je suis‿allé, pas‿encore, ils sont‿arrivés. The more liaisons, the more formal the register.\n\nFor the exam: recognise these forms, but say ne in full yourself and make the compulsory liaisons; skipping an optional liaison is not a mistake.",
+    "examples": [
+      {
+        "fr": "Je ne sais pas.",
+        "fa": "Standard and formal: you hear ne. In casual speech the same sentence becomes \"J'sais pas\" or \"Chais pas\" (\"shay pa\")."
+      },
+      {
+        "fr": "C'est pas grave, t'inquiète.",
+        "fa": "Informal for Ce n'est pas grave, ne t'inquiète pas. No big deal, don't worry."
+      },
+      {
+        "fr": "Je suis allé au théâtre.",
+        "fa": "Formal: \"swee-za-LAY\" with liaison; casual: \"swee a-LAY\" without. Both are correct."
+      },
+      {
+        "fr": "Ce n'est pas encore fini.",
+        "fa": "Formal: \"pa-zan-KOR\" with liaison after pas; in everyday speech it's often said without it."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "For your neighbourhood's arts blog, write a review of about 150 words of a film, play or book you've recently seen or read. Keep the tone balanced: one strength, one weakness (with a touch of irony or understatement, like ce n'est pas d'une grande discrétion) and a recommendation to the reader. Use the infinitif passé at least twice and keep the same register from start to finish.",
+    "minWords": 150,
+    "model": "« Les Marées de mars » : un documentaire qui touche, malgré tout\n\nAprès avoir lu plusieurs critiques élogieuses, je suis allée voir ce documentaire avec de grandes attentes. Je n'ai pas été déçue, ou presque.\n\nCommençons par ce qui est réussi. Pendant un an, la réalisatrice a suivi trois pêcheurs de la Gaspésie, et cela se voit : ils parlent devant la caméra comme s'ils l'avaient oubliée. La scène où le plus âgé vend son bateau, après avoir travaillé quarante ans en mer, est bouleversante. Elle vaut à elle seule le déplacement.\n\nLa musique, en revanche, n'est pas d'une grande discrétion. Les violons arrivent chaque fois qu'il faudrait se taire, au cas où le spectateur n'aurait pas compris qu'il doit être ému. Quant à la voix hors champ, disons qu'elle ne nous laisse pas beaucoup réfléchir par nous-mêmes.\n\nFaut-il y aller quand même ? Oui, sans hésiter. Ce n'est pas un chef-d'œuvre, mais c'est un film sincère, ce qui n'est déjà pas si mal. Après être sortie de la salle, j'y ai repensé toute la soirée.",
+    "checklist": [
+      "I gave one clear strength and one clear weakness, each with an example",
+      "I used the infinitif passé at least twice (après avoir…, après être…) and checked the agreements",
+      "I expressed criticism indirectly (irony or understatement), not with insults",
+      "I kept the register consistent (no informal words like bouquin or navet unless on purpose)",
+      "I ended with a clear recommendation to the reader"
+    ]
+  },
+  "speaking": {
+    "prompt": "Your friend says theatre isn't their thing. In a friendly tone (tu, relaxed but correct French), spend about a minute persuading them to come and see a comedy with you on Saturday. Use at least two idioms from this unit and one infinitif passé.",
+    "model": "Bon, je ne vais pas tourner autour du pot : j'ai deux billets pour samedi et je veux que tu viennes. Je sais, le théâtre, ce n'est pas ton truc. Mais là, c'est une comédie, pas trois heures de silence ! Les critiques l'ont encensée, et même ma sœur, qui ne mâche pas ses mots, a rigolé du début à la fin. Tu vas me dire que c'est cher : pas du tout, c'est moi qui t'invite. Et après avoir passé la semaine devant ton ordinateur, ça te fera du bien de sortir. Au pire, si c'est un navet, on en rira ensemble autour d'un verre. Allez, n'en fais pas tout un plat : dis oui !",
+    "hints": [
+      "Je ne vais pas tourner autour du pot : ...",
+      "Je sais, ce n'est pas ton truc, mais...",
+      "Après avoir passé la semaine à..., ça te fera du bien.",
+      "Au pire, on en rira ensemble.",
+      "Allez, n'en fais pas tout un plat !"
+    ]
+  },
+  "tefTip": "In \"what does the speaker think?\" questions, don't trust the words alone: «j'ai adoré» can be ironic and «ce n'est pas mauvais» means \"it's good\". Always check the words against the situation and the next sentence. When you write or speak, keep one register: a letter with vous and no informal words; a chat with a friend with tu, but still with a full ne."
+}

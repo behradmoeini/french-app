@@ -1,0 +1,956 @@
+{
+  "id": "a1-11",
+  "level": "A1",
+  "order": 11,
+  "emoji": "📅",
+  "title": {
+    "fr": "Rendez-vous",
+    "fa": "约人与邀请",
+    "en": "Making plans"
+  },
+  "goals": [
+    "能邀请别人，也能接受或拒绝邀请",
+    "能约定见面的星期、日期和时间",
+    "能谈论近期的打算（je vais + 动词原形）"
+  ],
+  "vocab": [
+    {
+      "fr": "le rendez-vous",
+      "fa": "约会；预约（看医生等）",
+      "en": "appointment; meeting",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai un rendez-vous à trois heures.",
+        "fa": "我三点有个约。"
+      },
+      "note": "朋友见面、看医生、去政府部门办事的预约都用它。复数形式不变：des rendez-vous。"
+    },
+    {
+      "fr": "sortir",
+      "fa": "出去（玩）",
+      "en": "to go out",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu veux sortir samedi soir ?",
+        "fa": "你周六晚上想出去玩吗？"
+      },
+      "note": "不规则动词：je sors, tu sors, il sort, nous sortons, vous sortez, ils sortent。"
+    },
+    {
+      "fr": "libre",
+      "fa": "有空；空闲的",
+      "en": "free; available",
+      "pos": "adj",
+      "ex": {
+        "fr": "Tu es libre demain soir ?",
+        "fa": "你明天晚上有空吗？"
+      },
+      "note": "指“有空”或“（座位）空着”。“免费”要说 gratuit，别混淆。"
+    },
+    {
+      "fr": "occupé",
+      "fa": "忙；没空",
+      "en": "busy",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis très occupé cette semaine.",
+        "fa": "我这周很忙。"
+      },
+      "note": "阴性写作 occupée，发音不变。"
+    },
+    {
+      "fr": "demain",
+      "fa": "明天",
+      "en": "tomorrow",
+      "pos": "adv",
+      "ex": {
+        "fr": "Demain, on va au cinéma.",
+        "fa": "明天我们去看电影。"
+      },
+      "note": "ain 是鼻化元音，n 不单独发音，不要读成 “dəmain-n”。"
+    },
+    {
+      "fr": "aujourd'hui",
+      "fa": "今天",
+      "en": "today",
+      "pos": "adv",
+      "ex": {
+        "fr": "Aujourd'hui, je suis libre à midi.",
+        "fa": "今天中午我有空。"
+      },
+      "note": "是一个词，中间有撇号；h 不发音。la date = 日期：Quelle est la date aujourd'hui ?"
+    },
+    {
+      "fr": "d'accord",
+      "fa": "好的；同意",
+      "en": "OK; agreed",
+      "pos": "expr",
+      "ex": {
+        "fr": "D'accord, on va au restaurant.",
+        "fa": "好的，我们去餐馆。"
+      },
+      "note": "词尾 d 不发音，读作 “da-kor”。"
+    },
+    {
+      "fr": "désolé",
+      "fa": "抱歉；对不起",
+      "en": "sorry",
+      "pos": "adj",
+      "ex": {
+        "fr": "Désolée, je ne peux pas venir.",
+        "fa": "抱歉，我来不了。"
+      },
+      "note": "女性说话者写 désolée，发音不变。"
+    },
+    {
+      "fr": "pouvoir",
+      "fa": "能；可以",
+      "en": "can; to be able to",
+      "pos": "v",
+      "ex": {
+        "fr": "Je peux venir à huit heures.",
+        "fa": "我八点能来。"
+      },
+      "note": "不规则动词：je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent。"
+    },
+    {
+      "fr": "vouloir",
+      "fa": "想要",
+      "en": "to want",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous voulez aller au cinéma ?",
+        "fa": "您想去看电影吗？"
+      },
+      "note": "不规则动词：je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent。在商店或办事时，别说 je veux，要说更礼貌的 je voudrais。"
+    },
+    {
+      "fr": "devoir",
+      "fa": "必须；应该",
+      "en": "must; to have to",
+      "pos": "v",
+      "ex": {
+        "fr": "Je dois travailler demain matin.",
+        "fa": "我明天上午得上班。"
+      },
+      "note": "相当于中文的“得、必须”，但中文“必须”不变，法语 devoir 要变位：je dois, tu dois, il doit, nous devons, vous devez, ils doivent。"
+    },
+    {
+      "fr": "l'anniversaire",
+      "fa": "生日；周年纪念",
+      "en": "birthday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Samedi, c'est l'anniversaire de Lina.",
+        "fa": "周六是 Lina 的生日。"
+      },
+      "note": "最常用的意思是“生日”。祝福：Bon anniversaire !（魁北克也说 Bonne fête !）"
+    },
+    {
+      "fr": "janvier",
+      "fa": "一月",
+      "en": "January",
+      "pos": "expr",
+      "ex": {
+        "fr": "Mon anniversaire est en janvier.",
+        "fa": "我的生日在一月。"
+      },
+      "note": "月份首字母小写，前面不加冠词：en janvier = 在一月。"
+    },
+    {
+      "fr": "février",
+      "fa": "二月",
+      "en": "February",
+      "pos": "expr",
+      "ex": {
+        "fr": "Nous allons à Québec en février.",
+        "fa": "我们二月去魁北克城。"
+      },
+      "note": "词尾 r 不发音，读作 “fé-vri-é”。"
+    },
+    {
+      "fr": "mars",
+      "fa": "三月",
+      "en": "March",
+      "pos": "expr",
+      "ex": {
+        "fr": "Lina va à Shanghai en mars.",
+        "fa": "Lina 三月去上海。"
+      },
+      "note": "词尾 s 要发音：“mars”。"
+    },
+    {
+      "fr": "avril",
+      "fa": "四月",
+      "en": "April",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le rendez-vous est le deux avril.",
+        "fa": "约会在四月二日。"
+      },
+      "note": "日期顺序和中文相反：le + 日 + 月（le deux avril = 四月二日）。只有每月一号特殊：le premier avril。"
+    },
+    {
+      "fr": "mai",
+      "fa": "五月",
+      "en": "May",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle va avoir trente ans en mai.",
+        "fa": "她五月满三十岁。"
+      },
+      "note": "读音像 “mè”，词尾 i 不单独发音。"
+    },
+    {
+      "fr": "juin",
+      "fa": "六月",
+      "en": "June",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le festival de jazz est en juin.",
+        "fa": "爵士音乐节在六月。"
+      },
+      "note": "词尾 in 是鼻化元音，n 不发音。别和 juillet 混淆。"
+    },
+    {
+      "fr": "juillet",
+      "fa": "七月",
+      "en": "July",
+      "pos": "expr",
+      "ex": {
+        "fr": "La fête du Canada est le premier juillet.",
+        "fa": "加拿大国庆日是七月一日。"
+      },
+      "note": "ill 读作 “y” 的音，词尾 t 不发音：“jui-yé”。"
+    },
+    {
+      "fr": "août",
+      "fa": "八月",
+      "en": "August",
+      "pos": "expr",
+      "ex": {
+        "fr": "En août, je ne vais pas travailler.",
+        "fa": "八月我不上班。"
+      },
+      "note": "a 不发音：读作 “ou” 或 “out”。"
+    },
+    {
+      "fr": "septembre",
+      "fa": "九月",
+      "en": "September",
+      "pos": "expr",
+      "ex": {
+        "fr": "L'école commence en septembre.",
+        "fa": "学校九月开学。"
+      },
+      "note": "p 要发音，em 是鼻化元音。"
+    },
+    {
+      "fr": "octobre",
+      "fa": "十月",
+      "en": "October",
+      "pos": "expr",
+      "ex": {
+        "fr": "Mon rendez-vous est le dix octobre.",
+        "fa": "我的约会在十月十日。"
+      }
+    },
+    {
+      "fr": "novembre",
+      "fa": "十一月",
+      "en": "November",
+      "pos": "expr",
+      "ex": {
+        "fr": "En novembre, on va chercher un appartement.",
+        "fa": "十一月我们要去找公寓。"
+      }
+    },
+    {
+      "fr": "décembre",
+      "fa": "十二月",
+      "en": "December",
+      "pos": "expr",
+      "ex": {
+        "fr": "Noël, c'est le vingt-cinq décembre.",
+        "fa": "圣诞节是十二月二十五日。"
+      },
+      "note": "c 在 e 前面读 “s”。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Tu es libre samedi soir ?",
+      "fa": "你周六晚上有空吗？",
+      "en": "Are you free on Saturday evening?"
+    },
+    {
+      "fr": "On va au cinéma ce soir ?",
+      "fa": "我们今晚去看电影吧？",
+      "en": "Shall we go to the cinema tonight?"
+    },
+    {
+      "fr": "Tu veux venir avec nous ?",
+      "fa": "你想跟我们一起来吗？",
+      "en": "Do you want to come with us?"
+    },
+    {
+      "fr": "Oui, avec plaisir !",
+      "fa": "好啊，很乐意！",
+      "en": "Yes, with pleasure!"
+    },
+    {
+      "fr": "Désolé, je ne peux pas.",
+      "fa": "抱歉，我去不了。",
+      "en": "Sorry, I can't."
+    },
+    {
+      "fr": "Je dois travailler demain.",
+      "fa": "我明天得上班。",
+      "en": "I have to work tomorrow."
+    },
+    {
+      "fr": "On se retrouve à quelle heure ?",
+      "fa": "我们几点见？",
+      "en": "What time shall we meet?"
+    },
+    {
+      "fr": "Rendez-vous à sept heures devant le cinéma.",
+      "fa": "七点在电影院门口见。",
+      "en": "Let's meet at seven in front of the cinema."
+    },
+    {
+      "fr": "Quelle est la date aujourd'hui ?",
+      "fa": "今天几号？",
+      "en": "What is the date today?"
+    },
+    {
+      "fr": "On est le quinze mars.",
+      "fa": "今天三月十五号。",
+      "en": "It's the fifteenth of March."
+    },
+    {
+      "fr": "D'accord, à demain !",
+      "fa": "好的，明天见！",
+      "en": "OK, see you tomorrow!"
+    },
+    {
+      "fr": "Je vais réserver une table.",
+      "fa": "我要订一张桌子。",
+      "en": "I'm going to book a table."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le futur proche",
+        "fa": "最近将来时：aller + 动词原形"
+      },
+      "explain": "**用途：说马上要做的事**\n谈计划、谈很快就要做的事，最简单的将来时是 **futur proche**（最近将来时）。中文说“我要去”“我打算去”“我准备吃饭”，英语说 I'm going to。法语的思路一样：动词 **aller**（去）的现在时 + 主要动词的 **原形**。Je **vais manger** 就是“我要吃饭了”。中文靠“要、会、打算”这些词表示将来，动词本身不变；法语则要把 aller 按主语变位。这个时态常和时间词一起用：demain（明天）、ce soir（今晚）、samedi（周六）、en juillet（七月）。例如：Demain, je vais travailler chez moi. Ce soir, ils vont regarder un film. En juillet, nous allons visiter Québec.\n\n**两步构成**\n① 按主语给 aller 变位：je **vais**，tu **vas**，il / elle / on **va**，nous **allons**，vous **allez**，ils / elles **vont**。\n② 后面直接放主要动词的 **原形**，原封不动：sortir、travailler、regarder、faire。\n只有 aller 变位，第二个动词永远是原形：Elle va **regarder** un film，不能说 Elle va regarde。aller 和原形之间不加任何介词：On va **faire** les courses。口语里 **on** 常代替 nous，但动词按 il 变位：**On va** sortir = Nous allons sortir。再比如：Je vais prendre le métro. Tu vas manger au restaurant ?\n\n**否定和代词式动词**\n否定时，ne 和 pas 包住变位的那个动词 aller，而不是包住原形：Je **ne** vais **pas** sortir。在元音前 ne 变成 **n'**：Nous **n'allons pas** travailler。\n代词式动词（如 se lever）的代词放在原形前面，并且要和主语一致：je vais **me** lever，tu vas **te** lever，il va **se** lever，nous allons **nous** lever，vous allez **vous** lever。所以主语是 tu 时不能说 se lever，tu 对应的永远是 te。\n\n**中国学生的常见错误**\n第一，忘了第二个动词要用原形，把两个都变位：“Je vais mange”“On va fait”。最近将来时里只有 aller 变位。第二，受中文“我不要出去”的语序影响，把 pas 放错位置：“Je vais ne pas sortir”和“Je ne vais sortir pas”都错，ne ... pas 只包住 vais。第三，中文说“我们明天去购物”，“去”后面直接接名词，于是漏掉动词：“On va les courses”不完整，缺了 faire：On va **faire** les courses。",
+      "table": [
+        [
+          "je vais",
+          "sortir",
+          "我要出去"
+        ],
+        [
+          "tu vas",
+          "travailler",
+          "你要上班"
+        ],
+        [
+          "il / elle / on va",
+          "manger",
+          "他/她要吃饭；我们要吃饭"
+        ],
+        [
+          "nous allons",
+          "regarder un film",
+          "我们要看电影"
+        ],
+        [
+          "vous allez",
+          "prendre le métro",
+          "你们要坐地铁"
+        ],
+        [
+          "ils / elles vont",
+          "faire les courses",
+          "他们要去买东西"
+        ],
+        [
+          "je ne vais pas",
+          "sortir",
+          "我不打算出去"
+        ],
+        [
+          "nous n'allons pas",
+          "travailler",
+          "我们不打算上班"
+        ],
+        [
+          "tu vas",
+          "te lever tôt",
+          "你要早起"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Demain, je vais travailler chez moi.",
+          "fa": "明天我要在家工作。"
+        },
+        {
+          "fr": "On va manger au restaurant samedi soir.",
+          "fa": "周六晚上我们要去餐馆吃饭。"
+        },
+        {
+          "fr": "Ils vont regarder un film ce soir.",
+          "fa": "他们今晚要看电影。"
+        },
+        {
+          "fr": "Elle ne va pas sortir ce soir.",
+          "fa": "她今晚不打算出去。"
+        },
+        {
+          "fr": "Nous n'allons pas sortir dimanche.",
+          "fa": "我们周日不出去。"
+        },
+        {
+          "fr": "Demain, je vais me lever tôt.",
+          "fa": "明天我要早起。"
+        },
+        {
+          "fr": "Qu'est-ce que tu vas faire en juillet ?",
+          "fa": "你七月打算做什么？"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Demain, je ___ travailler.",
+          "answer": "vais",
+          "options": [
+            "vais",
+            "vas",
+            "va",
+            "allons"
+          ],
+          "fa": "明天我要上班。",
+          "why": "最近将来时里 aller 按主语变位，je 对应 vais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "On ___ manger au restaurant ce soir.",
+          "answer": "va",
+          "options": [
+            "va",
+            "vont",
+            "allons",
+            "vas"
+          ],
+          "fa": "今晚我们要去餐馆吃饭。",
+          "why": "on 意思是“我们”，但按 il 变位：on va。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ visiter Québec en août.",
+          "answer": "allons",
+          "options": [
+            "allons",
+            "allez",
+            "vont",
+            "va"
+          ],
+          "fa": "我们八月要去魁北克城参观。",
+          "why": "最近将来时里 nous 对应 allons。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes amis ___ arriver à huit heures.",
+          "answer": "vont",
+          "options": [
+            "vont",
+            "va",
+            "allez",
+            "vais"
+          ],
+          "fa": "我的朋友们八点到。",
+          "why": "mes amis 相当于 ils，所以 aller 变成 vont。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce soir, elle va ___ un film.",
+          "answer": "regarder",
+          "options": [
+            "regarder",
+            "regarde",
+            "regardes",
+            "regardent"
+          ],
+          "fa": "她今晚要看一部电影。",
+          "why": "aller 后面的第二个动词永远用原形：regarder。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je vais ne pas sortir.",
+            "Je ne vais sortir pas.",
+            "Je ne vais pas sortir."
+          ],
+          "answer": 2,
+          "why": "否定时 ne 和 pas 包住变位动词 vais，而不是原形。"
+        },
+        {
+          "type": "choice",
+          "q": "“我们明天要去买东西”用法语怎么说？",
+          "options": [
+            "On va les courses demain.",
+            "On va faire les courses demain.",
+            "On va fait les courses demain."
+          ],
+          "answer": 1,
+          "why": "最近将来时 = aller + 原形，所以不能漏掉 faire，也不能把它变位：on va faire。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Tu vas te lever à six heures ?",
+            "Tu vas se lever à six heures ?",
+            "Tu te vas lever à six heures ?"
+          ],
+          "answer": 0,
+          "why": "代词式动词的代词放在原形前，并与主语一致：tu vas te lever。"
+        },
+        {
+          "type": "order",
+          "fr": "Qu'est-ce que tu vas faire samedi ?",
+          "fa": "你周六打算做什么？"
+        },
+        {
+          "type": "order",
+          "fr": "Nous n'allons pas travailler demain.",
+          "fa": "我们明天不上班。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Elle va regarde un film.",
+          "right": "Elle va regarder un film.",
+          "why": "最近将来时里只有 aller 变位，第二个动词永远是原形。"
+        },
+        {
+          "wrong": "Je vais ne pas sortir.",
+          "right": "Je ne vais pas sortir.",
+          "why": "ne 和 pas 包住变位的 aller，不是包住原形。"
+        },
+        {
+          "wrong": "Tu vas se lever à six heures ?",
+          "right": "Tu vas te lever à six heures ?",
+          "why": "代词式动词的代词要和主语一致：tu 对应 te。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Pouvoir, vouloir, devoir",
+        "fa": "三个关键动词：能、想、必须"
+      },
+      "explain": "**用途：邀请、接受、拒绝**\n**vouloir**（想要）、**pouvoir**（能、可以）和 **devoir**（必须、得）是约人时离不开的三个动词。用 vouloir 发出邀请：Tu **veux** sortir ? 用 pouvoir 提建议或拒绝：On **peut** aller au cinéma ? 用 devoir 说理由：Je **dois** travailler。接受邀请说 **D'accord !** 或 **Oui, avec plaisir !**，礼貌地拒绝说 **Désolé, je ne peux pas.**（女性写 Désolée）。对陌生人提要求，比如在咖啡馆点东西，要说 **je voudrais**；je veux 听起来太直接，像中文的“我要……”少了“请”。\n\n**结构：变位动词 + 原形**\n这三个动词后面，第二个动词都用 **原形**，和最近将来时一样：Je veux **aller** au cinéma. Tu peux **venir** ? Elle doit **travailler**.\n否定只包住第一个（变位的）动词：Je **ne** peux **pas** sortir. Il **ne** veut **pas** venir.\n**on**（口语里的“我们”）按 il 变位：On **peut** sortir dimanche ? On **doit** travailler.\n提问时最简单的方法是句末语调上扬：Tu veux sortir ? Vous pouvez venir à huit heures ? 注意法语没有声调，这里的上扬是整句的语调，不是某个字的声调。\n\n**不规则变位**\n三个动词都不规则，但规律相似：\nje 和 tu 以 **x** 或 **s** 结尾：je **peux**，tu **veux**，je **dois**。\nil / elle / on 以 **t** 结尾：il **peut**，elle **veut**，elle **doit**。\nnous 和 vous 换了词根：nous **pouvons**，vous **pouvez**，vous **voulez**，vous **devez**。\nils / elles 回到第一个词根，加 **-ent**：ils **peuvent**，ils **veulent**，ils **doivent**。\n词尾的 x、s、t、ent 都不发音，所以 je peux 和 il peut 听起来一样，但写的时候必须选对形式。\n\n**中国学生的常见错误**\n中文“想、能、得”本身不变，后面的动词也不变：“我想去”“她得上班”。所以中国学生最容易忘记给 vouloir、pouvoir、devoir 变位，说成“elle dois”“il peux”；正确是 elle **doit**，il **peut**。第二，学了变位以后又把后面的动词也变位：“Je veux vais”“Je peux viens”；正确是 Je veux **aller**，Je peux **venir**，第二个动词永远是原形。第三，因为 on 表示“我们”，就按 nous 变位：“On pouvons”是错的；正确是 On **peut**。例如：On peut aller au restaurant demain ?",
+      "table": [
+        [
+          "主语",
+          "pouvoir / vouloir",
+          "devoir"
+        ],
+        [
+          "je",
+          "peux / veux",
+          "dois"
+        ],
+        [
+          "tu",
+          "peux / veux",
+          "dois"
+        ],
+        [
+          "il / elle / on",
+          "peut / veut",
+          "doit"
+        ],
+        [
+          "nous",
+          "pouvons / voulons",
+          "devons"
+        ],
+        [
+          "vous",
+          "pouvez / voulez",
+          "devez"
+        ],
+        [
+          "ils / elles",
+          "peuvent / veulent",
+          "doivent"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Tu veux aller au cinéma samedi ?",
+          "fa": "你周六想去看电影吗？"
+        },
+        {
+          "fr": "Désolé, je ne peux pas : je dois travailler.",
+          "fa": "抱歉，我去不了：我得上班。"
+        },
+        {
+          "fr": "On peut sortir dimanche ?",
+          "fa": "我们周日可以出去吗？"
+        },
+        {
+          "fr": "Vous devez prendre un rendez-vous.",
+          "fa": "您得先预约。"
+        },
+        {
+          "fr": "Elle ne veut pas sortir ce soir.",
+          "fa": "她今晚不想出去。"
+        },
+        {
+          "fr": "Mes amis veulent venir samedi.",
+          "fa": "我的朋友们想周六来。"
+        },
+        {
+          "fr": "Nous pouvons venir à huit heures.",
+          "fa": "我们八点能来。"
+        },
+        {
+          "fr": "Oui, avec plaisir ! D'accord pour samedi.",
+          "fa": "好啊，很乐意！周六就这么定了。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Tu ___ venir avec nous samedi ?",
+          "answer": "veux",
+          "options": [
+            "veux",
+            "veut",
+            "voulez",
+            "veulent"
+          ],
+          "fa": "你周六想跟我们一起来吗？",
+          "why": "vouloir 不规则，tu 对应 veux。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne ___ pas sortir ce soir, je suis occupé.",
+          "answer": "peux",
+          "options": [
+            "peux",
+            "peut",
+            "pouvez",
+            "peuvent"
+          ],
+          "fa": "我今晚出不去，我很忙。",
+          "why": "pouvoir 不规则，je 对应 peux，ne ... pas 包住它。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ travailler dimanche.",
+          "answer": "doit",
+          "options": [
+            "doit",
+            "dois",
+            "devez",
+            "doivent"
+          ],
+          "fa": "她周日得上班。",
+          "why": "devoir 在 il / elle 后以 t 结尾：doit。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ prendre l'autobus ou le métro.",
+          "answer": "pouvez",
+          "options": [
+            "pouvez",
+            "pouvons",
+            "peuvent",
+            "peux"
+          ],
+          "fa": "你们可以坐公交车或者地铁。",
+          "why": "vous 的 pouvoir 换了词根：pouvez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ visiter Ottawa en mai.",
+          "answer": "veulent",
+          "options": [
+            "veulent",
+            "veut",
+            "voulons",
+            "voulez"
+          ],
+          "fa": "他们想五月去渥太华参观。",
+          "why": "ils 的 vouloir 回到第一个词根并加 -ent：veulent。"
+        },
+        {
+          "type": "cloze",
+          "fr": "On ___ aller au restaurant demain ?",
+          "answer": "peut",
+          "options": [
+            "peut",
+            "peux",
+            "pouvons",
+            "peuvent"
+          ],
+          "fa": "我们明天能去餐馆吗？",
+          "why": "on 意思是“我们”，但按 il 变位：on peut。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je veux vais au cinéma.",
+            "Je veux aller au cinéma.",
+            "Je veux allé au cinéma."
+          ],
+          "answer": 1,
+          "why": "vouloir 后面的第二个动词永远是原形：aller。"
+        },
+        {
+          "type": "choice",
+          "q": "朋友邀请你，但你去不了。你怎么说？",
+          "options": [
+            "Oui, avec plaisir !",
+            "D'accord, à samedi !",
+            "Désolé, je ne peux pas."
+          ],
+          "answer": 2,
+          "why": "礼貌拒绝邀请说 Désolé, je ne peux pas；另外两个选项都是接受邀请。"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne peux pas venir demain.",
+          "fa": "我明天来不了。"
+        },
+        {
+          "type": "order",
+          "fr": "Tu veux sortir avec nous ?",
+          "fa": "你想跟我们出去玩吗？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je veux vais au cinéma.",
+          "right": "Je veux aller au cinéma.",
+          "why": "vouloir、pouvoir、devoir 后面的第二个动词永远是原形。"
+        },
+        {
+          "wrong": "Elle dois travailler dimanche.",
+          "right": "Elle doit travailler dimanche.",
+          "why": "主语是 il / elle / on 时，devoir 以 t 结尾：doit。"
+        },
+        {
+          "wrong": "On pouvons sortir ?",
+          "right": "On peut sortir ?",
+          "why": "on 即使表示“我们”，也按 il 变位。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une invitation",
+      "fa": "一次邀请"
+    },
+    "context": "Hugo 给 Lina 打电话，约她周六晚上出去。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Salut Lina ! Tu es libre samedi soir ?",
+        "fa": "嗨，Lina！你周六晚上有空吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Samedi ? Je dois travailler le matin, mais le soir, je suis libre. Pourquoi ?",
+        "fa": "周六？我上午得上班，不过晚上有空。怎么了？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "C'est l'anniversaire de Léa. On va manger au restaurant, et après on va danser.",
+        "fa": "是 Léa 的生日。我们去餐馆吃饭，然后去跳舞。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Super ! Je veux bien venir. On se retrouve à quelle heure ?",
+        "fa": "太好了！我很乐意去。我们几点见？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "À sept heures et demie, devant le métro Mont-Royal.",
+        "fa": "七点半，在 Mont-Royal 地铁站门口。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "D'accord. Je peux inviter mon amie Nadia ?",
+        "fa": "好的。我可以叫上我的朋友 Nadia 吗？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Bien sûr ! Elle peut venir avec nous.",
+        "fa": "当然！她可以跟我们一起来。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Parfait. À samedi, Hugo !",
+        "fa": "太好了。周六见，Hugo！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hugo 为什么给 Lina 打电话？",
+        "options": [
+          "邀请她去参加 Léa 的生日聚会",
+          "谈工作上的事",
+          "告诉她看医生的预约时间"
+        ],
+        "answer": 0,
+        "why": "Hugo 说“C'est l'anniversaire de Léa. On va manger au restaurant”。"
+      },
+      {
+        "q": "Lina 周六什么时候上班？",
+        "options": [
+          "晚上",
+          "上午",
+          "一整天"
+        ],
+        "answer": 1,
+        "why": "Lina 说“Je dois travailler le matin, mais le soir, je suis libre”。"
+      },
+      {
+        "q": "他们约在几点见面？",
+        "options": [
+          "7:00",
+          "7:15",
+          "7:30"
+        ],
+        "answer": 2,
+        "why": "“À sept heures et demie”：et demie 意思是“半”。"
+      },
+      {
+        "q": "Lina 想带谁一起去？",
+        "options": [
+          "她的妹妹",
+          "她的朋友 Nadia",
+          "她的同事"
+        ],
+        "answer": 1,
+        "why": "Lina 问“Je peux inviter mon amie Nadia ?”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "L'invitation de Léa",
+      "fa": "Léa 的邀请"
+    },
+    "kind": "message",
+    "fr": "Salut tout le monde !\nSamedi 14 juin, c'est mon anniversaire : je vais avoir trente ans ! Je veux fêter ça avec vous.\nOn va faire un pique-nique au parc La Fontaine à midi. Le soir, on va danser au centre-ville.\nVous pouvez venir ? Vous devez répondre avant jeudi, s'il vous plaît.\nÀ bientôt,\nLéa",
+    "fa": "大家好！\n6月14日星期六是我的生日：我要满三十岁了！我想和你们一起庆祝。\n中午我们在 La Fontaine 公园野餐。晚上去市中心跳舞。\n你们能来吗？请在星期四之前回复。\n回头见，\nLéa",
+    "questions": [
+      {
+        "q": "Léa 为什么写这条消息？",
+        "options": [
+          "邀请朋友们参加她的生日聚会",
+          "取消一次约会",
+          "感谢她的朋友们"
+        ],
+        "answer": 0,
+        "why": "她写道“c'est mon anniversaire”和“Je veux fêter ça avec vous”。"
+      },
+      {
+        "q": "Léa 要满几岁？",
+        "options": [
+          "13岁",
+          "30岁",
+          "40岁"
+        ],
+        "answer": 1,
+        "why": "“je vais avoir trente ans”：trente 是 30。注意法语说年龄用 avoir，不用 être。"
+      },
+      {
+        "q": "中午安排了什么活动？",
+        "options": [
+          "在市中心跳舞",
+          "在餐馆吃晚饭",
+          "在公园野餐"
+        ],
+        "answer": 2,
+        "why": "“On va faire un pique-nique au parc La Fontaine à midi”；跳舞是晚上的安排。"
+      },
+      {
+        "q": "Léa 的朋友们最晚什么时候要回复？",
+        "options": [
+          "星期四之前",
+          "星期六之前",
+          "6月14日之前"
+        ],
+        "answer": 0,
+        "why": "“Vous devez répondre avant jeudi”：avant jeudi 意思是“星期四之前”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "连读与意群末尾重音",
+    "explain": "法语不是一个词一个词地说，同一个意群里的词会连在一起，像一个长词。中文习惯一个字一个字清楚地发音，说法语时要特别注意把词连起来。\n\n**1. 连音（enchaînement）：** 如果一个词以要发音的辅音结尾，下一个词以元音开头，这个辅音就移到下一个音节去：il arrive 读成 “i-la-rive”，elle habite 读成 “è-la-bite”，sept heures 读成 “sè-teur”。\n它和 liaison 的区别是：这里的辅音本来就发音，只是连到了下一个词上。\n\n**2. 重音：** 中文每个字都有声调，英语每个词有自己的重音。法语没有声调，也没有词重音：只有 **每个意群的最后一个音节** 稍微拉长一点：Tu veux sortir sa-me-**di** ? / On va au ci-né-**ma**。\n所以不要给每个音节加“声调”，也不要重读词首，而是平稳均匀地说，直到意群末尾。",
+    "examples": [
+      {
+        "fr": "Il arrive à sept heures.",
+        "fa": "l 连到 arrive 上，t 连到 heures 上；只有 heures 稍重"
+      },
+      {
+        "fr": "Elle habite à Ottawa.",
+        "fa": "整句像一个长词，词与词之间不停顿"
+      },
+      {
+        "fr": "On va au cinéma.",
+        "fa": "只有最后一个音节稍重：ci-né-ma"
+      },
+      {
+        "fr": "Tu veux sortir samedi ?",
+        "fa": "一个意群，一个重音：sa-me-di"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给一个朋友写条消息，邀请他/她周末出来：说说你们的安排、地点和时间。",
+    "minWords": 20,
+    "model": "Salut Nadia ! Tu es libre samedi soir ? On va manger au restaurant avec Hugo et Léa. Tu veux venir avec nous ? Rendez-vous à sept heures devant le métro. À samedi !",
+    "checklist": [
+      "我用 on va + 原形说了安排",
+      "我用 Tu veux ... ? 或 Tu es libre ... ? 发出了邀请",
+      "我写了见面的日子、时间和地点"
+    ]
+  },
+  "speaking": {
+    "prompt": "朋友邀请你周五晚上去看电影，但你去不了。礼貌地拒绝，说明理由，并提议另一天。",
+    "model": "Désolé, je ne peux pas vendredi soir : je dois travailler. Mais je suis libre samedi. On peut aller au cinéma samedi soir ?",
+    "hints": [
+      "Désolé(e), je ne peux pas ...",
+      "Je dois ...",
+      "On peut ... samedi ?"
+    ]
+  },
+  "tefTip": "TEF Canada 口语 B 部分要求你用 tu 说服一个朋友去做某件事。本课的句型就是基础：Tu veux venir ? On peut ... On va ... 从现在起养成习惯，邀请时把日子、时间和地点都说完整。"
+}

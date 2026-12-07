@@ -1,0 +1,956 @@
+{
+  "id": "a2-09",
+  "level": "A2",
+  "order": 9,
+  "emoji": "🏦",
+  "title": {
+    "fr": "Les services",
+    "fa": "Bank, post office and services",
+    "en": "Services"
+  },
+  "goals": [
+    "Get things done at the bank, the post office and in a shop",
+    "Exchange an item and complain politely about a problem",
+    "Choose between several things with lequel and celui, and ask politely with je voudrais and pourriez-vous"
+  ],
+  "vocab": [
+    {
+      "fr": "le compte",
+      "fa": "(bank) account",
+      "en": "account",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais ouvrir un compte, s'il vous plaît.",
+        "fa": "I'd like to open an account, please."
+      },
+      "note": "The p is silent and the vowel is nasal: roughly \"kõt\". Same sound as le conte (tale)."
+    },
+    {
+      "fr": "la carte de débit",
+      "fa": "debit card",
+      "en": "debit card",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je paie avec ma carte de débit.",
+        "fa": "I pay with my debit card."
+      }
+    },
+    {
+      "fr": "retirer",
+      "fa": "to withdraw (money)",
+      "en": "to withdraw",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais retirer cent dollars.",
+        "fa": "I'm going to withdraw a hundred dollars."
+      },
+      "note": "Not \"to retire\": that is prendre sa retraite."
+    },
+    {
+      "fr": "déposer",
+      "fa": "to deposit; to drop off",
+      "en": "to deposit",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai déposé mon chèque à la banque.",
+        "fa": "I deposited my cheque at the bank."
+      },
+      "note": "Also \"to drop someone off\": Je te dépose à la gare."
+    },
+    {
+      "fr": "le guichet automatique",
+      "fa": "ATM; cash machine",
+      "en": "ATM",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a un guichet automatique au dépanneur.",
+        "fa": "There's an ATM at the corner store."
+      },
+      "note": "This is the Canadian word; in France people say le distributeur."
+    },
+    {
+      "fr": "les frais",
+      "fa": "fees; charges",
+      "en": "fees",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a des frais de deux dollars.",
+        "fa": "There's a two-dollar fee."
+      },
+      "note": "Always plural in this meaning. Don't confuse it with the adjective frais (fresh, cool)."
+    },
+    {
+      "fr": "le bureau de poste",
+      "fa": "post office",
+      "en": "post office",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bureau de poste ferme à dix-sept heures.",
+        "fa": "The post office closes at 5 p.m."
+      }
+    },
+    {
+      "fr": "le colis",
+      "fa": "parcel; package",
+      "en": "parcel",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai reçu un colis de ma mère.",
+        "fa": "I got a parcel from my mother."
+      },
+      "note": "The final s is silent: \"ko-lee\"."
+    },
+    {
+      "fr": "le timbre",
+      "fa": "stamp",
+      "en": "stamp",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais dix timbres pour le Canada.",
+        "fa": "I'd like ten stamps for Canada."
+      },
+      "note": "im here is a nasal vowel, no m sound: \"tanbr\". English \"timbre\" (tone quality) comes from it."
+    },
+    {
+      "fr": "envoyer",
+      "fa": "to send",
+      "en": "to send",
+      "pos": "v",
+      "ex": {
+        "fr": "J'envoie une lettre à mes parents.",
+        "fa": "I'm sending a letter to my parents."
+      },
+      "note": "Irregular future: j'enverrai."
+    },
+    {
+      "fr": "recevoir",
+      "fa": "to receive; to get",
+      "en": "to receive",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous recevrez votre carte dans cinq jours.",
+        "fa": "You'll receive your card in five days."
+      },
+      "note": "Past participle: reçu (j'ai reçu). Remember the cedilla."
+    },
+    {
+      "fr": "le forfait",
+      "fa": "plan (phone, internet); package",
+      "en": "plan (phone)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon forfait coûte quarante dollars par mois.",
+        "fa": "My phone plan costs forty dollars a month."
+      },
+      "note": "Not \"forfeit\"! A forfait is a flat-rate plan or package."
+    },
+    {
+      "fr": "la facture",
+      "fa": "bill; invoice",
+      "en": "bill; invoice",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je n'ai pas encore payé ma facture.",
+        "fa": "I haven't paid my bill yet."
+      },
+      "note": "False friend: not a \"factory\" (une usine). In Canada it's any bill: electricity, phone, internet."
+    },
+    {
+      "fr": "échanger",
+      "fa": "to exchange; to swap",
+      "en": "to exchange",
+      "pos": "v",
+      "ex": {
+        "fr": "Je voudrais échanger ce pantalon.",
+        "fa": "I'd like to exchange these trousers."
+      }
+    },
+    {
+      "fr": "essayer",
+      "fa": "to try; to try on",
+      "en": "to try (on)",
+      "pos": "v",
+      "ex": {
+        "fr": "Est-ce que je peux essayer cette robe ?",
+        "fa": "Can I try on this dress?"
+      }
+    },
+    {
+      "fr": "la cabine d'essayage",
+      "fa": "fitting room; changing room",
+      "en": "fitting room",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les cabines d'essayage sont à gauche.",
+        "fa": "The fitting rooms are on the left."
+      }
+    },
+    {
+      "fr": "serré",
+      "fa": "tight",
+      "en": "tight",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce pantalon est trop serré pour moi.",
+        "fa": "These trousers are too tight for me."
+      }
+    },
+    {
+      "fr": "large",
+      "fa": "loose; wide",
+      "en": "loose; wide",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce manteau est un peu trop large.",
+        "fa": "This coat is a bit too loose."
+      },
+      "note": "False friend: large means \"wide / loose\", not \"big\". For \"large\" say grand: une grande taille."
+    },
+    {
+      "fr": "la pointure",
+      "fa": "shoe size",
+      "en": "shoe size",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est votre pointure, madame ?",
+        "fa": "What's your shoe size, madam?"
+      },
+      "note": "Clothes size is la taille; shoe size is la pointure."
+    },
+    {
+      "fr": "le rabais",
+      "fa": "discount; reduction",
+      "en": "discount",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a un rabais de vingt pour cent.",
+        "fa": "There's a twenty percent discount."
+      },
+      "note": "Common in Québec; in France you'll also hear une réduction or une remise."
+    },
+    {
+      "fr": "le reçu",
+      "fa": "receipt",
+      "en": "receipt",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Gardez votre reçu, s'il vous plaît.",
+        "fa": "Please keep your receipt."
+      },
+      "note": "Literally \"received\": it is the past participle of recevoir used as a noun."
+    },
+    {
+      "fr": "le modèle",
+      "fa": "model; style",
+      "en": "model",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce modèle existe aussi en bleu.",
+        "fa": "This model also comes in blue."
+      }
+    },
+    {
+      "fr": "le vendeur",
+      "fa": "salesperson; shop assistant",
+      "en": "salesperson",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vendeur m'a montré trois modèles.",
+        "fa": "The salesman showed me three models."
+      },
+      "note": "Feminine: la vendeuse."
+    },
+    {
+      "fr": "fonctionner",
+      "fa": "to work (of a device)",
+      "en": "to work (device)",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon téléphone ne fonctionne pas bien.",
+        "fa": "My phone isn't working properly."
+      },
+      "note": "For machines say fonctionner or marcher, never travailler (which is only for people)."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je voudrais ouvrir un compte.",
+      "fa": "I would like to open an account.",
+      "en": "I would like to open an account."
+    },
+    {
+      "fr": "Pourriez-vous m'aider, s'il vous plaît ?",
+      "fa": "Could you help me, please?",
+      "en": "Could you help me, please?"
+    },
+    {
+      "fr": "J'aimerais envoyer ce colis en Angleterre.",
+      "fa": "I'd like to send this parcel to England.",
+      "en": "I would like to send this parcel to England."
+    },
+    {
+      "fr": "Est-ce que je peux essayer celui-ci ?",
+      "fa": "Can I try this one on?",
+      "en": "Can I try this one on?"
+    },
+    {
+      "fr": "Lequel préférez-vous, madame ?",
+      "fa": "Which one do you prefer, madam?",
+      "en": "Which one do you prefer, madam?"
+    },
+    {
+      "fr": "Je préfère celui de gauche.",
+      "fa": "I prefer the one on the left.",
+      "en": "I prefer the one on the left."
+    },
+    {
+      "fr": "Auriez-vous une taille plus grande ?",
+      "fa": "Would you have a bigger size?",
+      "en": "Would you have a bigger size?"
+    },
+    {
+      "fr": "Je voudrais échanger ces chaussures.",
+      "fa": "I'd like to exchange these shoes.",
+      "en": "I would like to exchange these shoes."
+    },
+    {
+      "fr": "Est-ce que vous pouvez me rembourser ?",
+      "fa": "Can you give me a refund?",
+      "en": "Can you give me a refund?"
+    },
+    {
+      "fr": "Voici mon reçu.",
+      "fa": "Here's my receipt.",
+      "en": "Here is my receipt."
+    },
+    {
+      "fr": "Il y a une erreur sur ma facture.",
+      "fa": "There's a mistake on my bill.",
+      "en": "There is a mistake on my bill."
+    },
+    {
+      "fr": "Mon téléphone ne fonctionne pas.",
+      "fa": "My phone isn't working.",
+      "en": "My phone isn't working."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Lequel ? Celui-ci !",
+        "fa": "\"Which one?\" and \"this one\": lequel and celui"
+      },
+      "explain": "**lequel: \"which one?\"**\nWhen several things are in front of you and everyone knows what they are, you don't repeat quel + noun: you just say **lequel**, \"which one?\". It is built from le + quel and, like quel, it agrees with the noun it replaces:\nQuel forfait ? → **Lequel** ? (masculine singular)\nQuelle robe ? → **Laquelle** ? (feminine singular)\nQuels timbres ? → **Lesquels** ? (masculine plural)\nQuelles chaussures ? → **Lesquelles** ? (feminine plural)\nIt can open the question (**Laquelle** préférez-vous ?) or close it (Vous voulez **lequel** ?). If the verb after it is singular (est, coûte), use a singular form.\n\n**celui, celle, ceux, celles: \"the one\"**\nTo answer without repeating the noun, use **celui** (masc. sing.), **celle** (fem. sing.), **ceux** (masc. plural) or **celles** (fem. plural): \"this one, that one, the one who, the one of…\". It never stands alone; one of three things always follows it:\n1) **-ci / -là**: celui-ci (this one), celui-là (that one), celles-ci (these ones)\n2) **de** + noun: celle de mon mari (my husband's), celui de gauche (the one on the left)\n3) **qui / que**: celle qui parle anglais (the one who speaks English)\n\n**Choosing the right form**\nPick the form from the noun it stands for: ce manteau → **celui-là**; ma facture → **celle** de mon mari; les timbres → **ceux-ci**; ces chaussures → **celles-ci**. When de or qui / que follows, drop -ci / -là: c'est **celle** de mon mari, not celle-ci de mon mari. The verb after qui agrees too: **celle** qui parle, **celles** qui parlent. Note that French has no 's for possession: \"my husband's\" is **celle de mon mari**. -ci means \"this\" (near), -là \"that\" (further), though in everyday speech -là is often used for both.\n\n**Common mistakes**\nFirst, translating \"this one\" word for word: ce un ✗ → **celui-ci** ✓. Second, using celui on its own: Je prends celui ✗ → Je prends **celui-ci** ✓. Third, forgetting gender: English \"one\" has no gender, but French does, so before choosing celui or celle (lequel or laquelle), recall the gender of the noun: la robe → laquelle, celle-ci; le modèle → lequel, celui-ci.",
+      "table": [
+        [
+          "le forfait",
+          "lequel ?",
+          "celui-ci / celui-là"
+        ],
+        [
+          "la carte",
+          "laquelle ?",
+          "celle-ci / celle-là"
+        ],
+        [
+          "les timbres",
+          "lesquels ?",
+          "ceux-ci / ceux-là"
+        ],
+        [
+          "les chaussures",
+          "lesquelles ?",
+          "celles-ci / celles-là"
+        ],
+        [
+          "+ de + noun",
+          "the one of… / …'s",
+          "celui de gauche, celle de mon mari"
+        ],
+        [
+          "+ qui / que",
+          "the one who / that…",
+          "celle qui parle anglais, ceux que je préfère"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Il y a deux forfaits. Lequel voulez-vous ?",
+          "fa": "There are two plans. Which one do you want?"
+        },
+        {
+          "fr": "Je prends celui qui coûte quarante dollars.",
+          "fa": "I'll take the one that costs forty dollars."
+        },
+        {
+          "fr": "Cette robe est jolie, mais je préfère celle-là.",
+          "fa": "This dress is pretty, but I prefer that one."
+        },
+        {
+          "fr": "Ce n'est pas mon colis, c'est celui de mon frère.",
+          "fa": "It's not my parcel, it's my brother's."
+        },
+        {
+          "fr": "Vous voulez quels timbres ? — Ceux-ci, s'il vous plaît.",
+          "fa": "Which stamps do you want? — These ones, please."
+        },
+        {
+          "fr": "Ces chaussures sont serrées ; je vais essayer celles-là.",
+          "fa": "These shoes are tight; I'll try those ones."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Il y a trois forfaits. ___ est le moins cher ?",
+          "answer": "Lequel",
+          "options": [
+            "Lequel",
+            "Laquelle",
+            "Lesquels",
+            "Lesquelles"
+          ],
+          "fa": "There are three plans. Which one is the cheapest?",
+          "why": "Forfait is masculine and est is singular, so lequel."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ces deux robes sont jolies. ___ préférez-vous ?",
+          "answer": "Laquelle",
+          "options": [
+            "Lequel",
+            "Lesquels",
+            "Laquelle"
+          ],
+          "fa": "These two dresses are pretty. Which one do you prefer?",
+          "why": "Robe is feminine, so laquelle."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu veux quelles chaussures ? ___ : les noires.",
+          "answer": "Celles-ci",
+          "options": [
+            "Celui-ci",
+            "Celle-ci",
+            "Ceux-ci",
+            "Celles-ci"
+          ],
+          "fa": "Which shoes do you want? These ones: the black ones.",
+          "why": "Chaussures is feminine plural, so celles-ci."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce manteau est trop petit. Est-ce que je peux essayer ___ ?",
+          "answer": "celui-là",
+          "options": [
+            "celle-là",
+            "celui-là",
+            "ceux-là",
+            "celui"
+          ],
+          "fa": "This coat is too small. Can I try that one on?",
+          "why": "Manteau is masculine singular and celui never stands alone, so celui-là."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce n'est pas ma facture, c'est ___ de mon mari.",
+          "answer": "celle",
+          "options": [
+            "celui",
+            "celle-ci",
+            "celle",
+            "laquelle"
+          ],
+          "fa": "It's not my bill, it's my husband's.",
+          "why": "Facture is feminine, and before de you use plain celle (no -ci)."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je prends celui.",
+            "Je prends ce un.",
+            "Je prends celui-ci."
+          ],
+          "answer": 2,
+          "why": "Celui never stands alone: it needs -ci, -là, de or qui / que after it."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a deux vendeuses. Je cherche ___ qui parle anglais.",
+          "answer": "celle",
+          "options": [
+            "celle",
+            "celui",
+            "celles",
+            "laquelle"
+          ],
+          "fa": "There are two saleswomen. I'm looking for the one who speaks English.",
+          "why": "Vendeuse is feminine and parle is singular, so celle qui."
+        },
+        {
+          "type": "choice",
+          "q": "Your friend says \"Tu as vu mes timbres ?\". How do you ask \"Which ones?\"",
+          "options": [
+            "Lesquelles ?",
+            "Lesquels ?",
+            "Lequel ?"
+          ],
+          "answer": 1,
+          "why": "Timbres is masculine plural, so lesquels."
+        },
+        {
+          "type": "order",
+          "fr": "Je préfère celui de gauche.",
+          "fa": "I prefer the one on the left."
+        },
+        {
+          "type": "order",
+          "fr": "Laquelle est la moins chère ?",
+          "fa": "Which one is the cheapest?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je prends ce un.",
+          "right": "Je prends celui-ci.",
+          "why": "\"This one\" is celui-ci or celle-ci in French, never a word-for-word ce un."
+        },
+        {
+          "wrong": "Je prends celui.",
+          "right": "Je prends celui-là.",
+          "why": "Celui never stands alone; it needs -ci, -là, de or qui / que."
+        },
+        {
+          "wrong": "C'est celle-ci de mon mari.",
+          "right": "C'est celle de mon mari.",
+          "why": "Before de you use plain celle, without -ci or -là."
+        },
+        {
+          "wrong": "Cette robe ? Lequel ?",
+          "right": "Cette robe ? Laquelle ?",
+          "why": "Robe is feminine, so laquelle."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le conditionnel de politesse",
+        "fa": "Polite requests: je voudrais, pourriez-vous"
+      },
+      "explain": "**Why the conditional?**\nAt the bank, the post office or in a shop, \"Je veux…\" sounds blunt, even bossy, just like \"I want…\" in English. French softens requests exactly the way English does: with the **conditionnel**, the \"would / could\" form. Je voudrais = \"I would like\", pourriez-vous = \"could you\", auriez-vous = \"would you have\". You already know je voudrais; now you'll see where it comes from and how to make other verbs polite. With any stranger, these forms are your best choice.\n\n**How it's built: future stem + imparfait endings**\nIt combines two things you know: the **futur simple stem** + the **imparfait endings**: je -ais, tu -ais, il / elle / ce -ait, vous -iez.\nvouloir (voudr-) → je **voudrais**\naimer (aimer-) → j'**aimerais**\npouvoir (pourr-) → tu **pourrais**, vous **pourriez**\navoir (aur-) → vous **auriez**\nêtre (ser-) → ce **serait**\nJe voudrais and il voudrait sound exactly the same (final consonants are silent), so when writing, choose the ending from the subject: je and tu → -ais; il, elle and ce → -ait; vous → -iez.\n\n**Ready-made formulas**\nFor now, learn these high-frequency formulas:\n**Je voudrais** + infinitive or noun = I'd like…\n**J'aimerais** + infinitive = I'd like to… / I'd love to…\n**Pourriez-vous** + infinitive… ? = Could you…?\n**Auriez-vous** + noun… ? = Would you have…? / Do you happen to have…?\n**Ce serait possible** de… ? = Would it be possible to…?\nAfter pourriez-vous the next verb is an infinitive: Pourriez-vous **répéter** ? After auriez-vous comes a noun: Auriez-vous **ce modèle** en noir ? You'll see these in formal e-mails and letters too.\n\n**Common mistakes**\nFirst, mixing up pourriez and auriez: \"could you do something?\" is pourriez-vous + infinitive; \"do you have…?\" is auriez-vous + noun. Second, the wrong ending: tu pourriez ✗ → tu **pourrais** ✓; je voudrait ✗ → je **voudrais** ✓. Third, don't make the English mistake of \"Can I have…\" → *Je peux avoir…* is fine with friends, but with staff je voudrais is more natural. Use vous with clerks and shop staff and add s'il vous plaît. With a friend: Tu pourrais m'aider ? is friendly but polite; pourriez-vous is more formal.",
+      "table": [
+        [
+          "Je veux …",
+          "Je voudrais …",
+          "I'd like …"
+        ],
+        [
+          "J'aime …",
+          "J'aimerais …",
+          "I'd like to / I'd love to …"
+        ],
+        [
+          "Tu peux … ?",
+          "Tu pourrais … ?",
+          "Could you …? (friend)"
+        ],
+        [
+          "Vous pouvez … ?",
+          "Pourriez-vous … ?",
+          "Could you …?"
+        ],
+        [
+          "Vous avez … ?",
+          "Auriez-vous … ?",
+          "Would you have …?"
+        ],
+        [
+          "C'est possible ?",
+          "Ce serait possible ?",
+          "Would it be possible?"
+        ],
+        [
+          "endings",
+          "je / tu -ais, il / elle / ce -ait, vous -iez"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je voudrais retirer deux cents dollars.",
+          "fa": "I'd like to withdraw two hundred dollars."
+        },
+        {
+          "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+          "fa": "Could you repeat that, please?"
+        },
+        {
+          "fr": "Auriez-vous ce modèle en noir ?",
+          "fa": "Would you have this model in black?"
+        },
+        {
+          "fr": "J'aimerais changer de forfait.",
+          "fa": "I'd like to change my phone plan."
+        },
+        {
+          "fr": "Ce serait possible d'échanger ce pantalon ?",
+          "fa": "Would it be possible to exchange these trousers?"
+        },
+        {
+          "fr": "Tu pourrais m'aider avec ce colis ?",
+          "fa": "Could you help me with this parcel?"
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "At the bank, which sentence is more polite?",
+          "options": [
+            "Je veux ouvrir un compte.",
+            "Je voudrais ouvrir un compte."
+          ],
+          "answer": 1,
+          "why": "Je voudrais is the polite form of je veux, like \"I'd like\" vs \"I want\"."
+        },
+        {
+          "type": "cloze",
+          "fr": "Bonjour madame, je ___ envoyer ce colis à Londres.",
+          "answer": "voudrais",
+          "options": [
+            "voudrait",
+            "voudrais",
+            "voudriez"
+          ],
+          "fa": "Hello madam, I'd like to send this parcel to London.",
+          "why": "With je the ending is -ais: je voudrais."
+        },
+        {
+          "type": "cloze",
+          "fr": "___-vous me montrer celui-là, s'il vous plaît ?",
+          "answer": "Pourriez",
+          "options": [
+            "Pourriez",
+            "Pourrais",
+            "Pourrait",
+            "Auriez"
+          ],
+          "fa": "Could you show me that one, please?",
+          "why": "With vous → pourriez, followed by an infinitive (montrer)."
+        },
+        {
+          "type": "cloze",
+          "fr": "___-vous cette robe en bleu ?",
+          "answer": "Auriez",
+          "options": [
+            "Pourriez",
+            "Seriez",
+            "Auriez",
+            "Aurais"
+          ],
+          "fa": "Would you have this dress in blue?",
+          "why": "To ask politely \"do you have…?\": auriez-vous + noun."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'___ changer de forfait, c'est possible ?",
+          "answer": "aimerais",
+          "options": [
+            "aimerais",
+            "aimerait",
+            "aimeriez"
+          ],
+          "fa": "I'd like to change my plan, is that possible?",
+          "why": "With je (j') → aimerais."
+        },
+        {
+          "type": "choice",
+          "q": "You want the salesperson to repeat the price. Which is most appropriate?",
+          "options": [
+            "Répétez le prix.",
+            "Tu peux répéter le prix ?",
+            "Pourriez-vous répéter le prix, s'il vous plaît ?"
+          ],
+          "answer": 2,
+          "why": "With a stranger you use vous and the polite form pourriez-vous."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce ___ possible d'échanger ces chaussures ?",
+          "answer": "serait",
+          "options": [
+            "serais",
+            "serait",
+            "seriez",
+            "aurait"
+          ],
+          "fa": "Would it be possible to exchange these shoes?",
+          "why": "With ce (third person singular) → serait."
+        },
+        {
+          "type": "choice",
+          "q": "What is the polite form of \"Tu peux m'aider ?\"",
+          "options": [
+            "Tu pourrais m'aider ?",
+            "Tu pourriez m'aider ?",
+            "Tu pourrait m'aider ?"
+          ],
+          "answer": 0,
+          "why": "With tu the ending is -ais: tu pourrais."
+        },
+        {
+          "type": "order",
+          "fr": "Pourriez-vous m'aider, s'il vous plaît ?",
+          "fa": "Could you help me, please?"
+        },
+        {
+          "type": "order",
+          "fr": "Je voudrais échanger ce pantalon.",
+          "fa": "I'd like to exchange these trousers."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je veux ouvrir un compte.",
+          "right": "Je voudrais ouvrir un compte.",
+          "why": "At a bank or shop je veux sounds blunt, like \"I want\"; je voudrais is polite."
+        },
+        {
+          "wrong": "Tu pourriez m'aider ?",
+          "right": "Tu pourrais m'aider ?",
+          "why": "With tu the ending is -ais; -iez is only for vous."
+        },
+        {
+          "wrong": "Pourriez-vous ce modèle en noir ?",
+          "right": "Auriez-vous ce modèle en noir ?",
+          "why": "\"Do you have…?\" needs auriez-vous + noun; pourriez-vous needs an infinitive."
+        },
+        {
+          "wrong": "Je voudrait envoyer ce colis.",
+          "right": "Je voudrais envoyer ce colis.",
+          "why": "With je the ending is -ais, not -ait."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un échange au magasin",
+      "fa": "An exchange at the shop"
+    },
+    "context": "Last week Sarah bought a pair of boots (des bottes), but they are too tight. She goes back to the shop with her receipt.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Bonjour monsieur. J'ai acheté ces bottes samedi, mais elles sont trop serrées. Je voudrais les échanger.",
+        "fa": "Hello sir. I bought these boots on Saturday, but they're too tight. I'd like to exchange them."
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Bien sûr, madame. Auriez-vous votre reçu ?",
+        "fa": "Of course, madam. Would you have your receipt?"
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Oui, le voici. Est-ce que vous avez la pointure trente-neuf ?",
+        "fa": "Yes, here it is. Do you have size thirty-nine?"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Dans ce modèle, non, désolé. Mais j'ai deux autres modèles en trente-neuf. Lequel préférez-vous : celui-ci ou celui-là ?",
+        "fa": "Not in this model, sorry. But I have two other models in thirty-nine. Which one do you prefer: this one or that one?"
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Celui de droite est très joli. Pourriez-vous me dire le prix ?",
+        "fa": "The one on the right is very pretty. Could you tell me the price?"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Cent dix dollars. Vos bottes ont coûté quatre-vingt-dix dollars. Il faut payer vingt dollars de plus.",
+        "fa": "A hundred and ten dollars. Your boots cost ninety dollars. You'll need to pay twenty dollars more."
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "D'accord. J'aimerais les essayer.",
+        "fa": "OK. I'd like to try them on."
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Voilà, madame. La pointure, ça va ?",
+        "fa": "There you go, madam. Is the size OK?"
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Oui, celles-ci sont parfaites. Je les prends. Je peux payer par carte de débit ?",
+        "fa": "Yes, these are perfect. I'll take them. Can I pay by debit card?"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Oui, bien sûr. Et gardez bien votre nouveau reçu !",
+        "fa": "Yes, of course. And keep your new receipt safe!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why has Sarah come back to the shop?",
+        "options": [
+          "The boots are too tight for her",
+          "The boots are damaged",
+          "She doesn't like the colour of the boots"
+        ],
+        "answer": 0,
+        "why": "She says: \"elles sont trop serrées. Je voudrais les échanger\"."
+      },
+      {
+        "q": "What does the salesman ask Sarah for first?",
+        "options": [
+          "Her debit card",
+          "Her phone number",
+          "Her receipt"
+        ],
+        "answer": 2,
+        "why": "He asks: \"Auriez-vous votre reçu ?\"."
+      },
+      {
+        "q": "How much extra does Sarah have to pay for the new boots?",
+        "options": [
+          "Ninety dollars",
+          "Twenty dollars",
+          "A hundred and ten dollars"
+        ],
+        "answer": 1,
+        "why": "\"Il faut payer vingt dollars de plus\": $110 is the new model, $90 was the old pair."
+      },
+      {
+        "q": "How does Sarah pay?",
+        "options": [
+          "In cash",
+          "By debit card",
+          "By cheque"
+        ],
+        "answer": 1,
+        "why": "She asks \"Je peux payer par carte de débit ?\" and the salesman says \"Oui, bien sûr\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Deux forfaits de téléphone",
+      "fa": "Two mobile phone plans"
+    },
+    "kind": "annonce",
+    "fr": "MOBILE BORÉAL : nos forfaits de l'automne\n\nForfait Essentiel : 35 $ par mois. Appels illimités au Canada et 10 Go de données.\nForfait Plus : 50 $ par mois. Appels illimités au Canada et aux États-Unis, 40 Go de données et 100 minutes d'appels vers les autres pays.\n\nLequel choisir ? Celui à 35 $ est parfait pour les petits budgets. Celui à 50 $ est idéal pour les personnes qui appellent souvent leur famille à l'étranger.\n\nNouveau client ? Le premier mois est gratuit ! Apportez une pièce d'identité avec photo.\n\nDes questions ? Passez nous voir en boutique : nos conseillers vous aideront avec plaisir.",
+    "fa": "MOBILE BORÉAL: our autumn plans\n\nEssentiel plan: $35 a month. Unlimited calls within Canada and 10 GB of data.\nPlus plan: $50 a month. Unlimited calls within Canada and to the United States, 40 GB of data and 100 minutes of calls to other countries.\n\nWhich one to choose? The $35 one is perfect for small budgets. The $50 one is ideal for people who often call their family abroad.\n\nNew customer? The first month is free! Bring photo ID.\n\nQuestions? Drop by our store: our advisers will be happy to help you.",
+    "questions": [
+      {
+        "q": "Sarah wants to call her mother in Ireland regularly. Which plan includes calls to other countries?",
+        "options": [
+          "The Essentiel plan",
+          "The Plus plan",
+          "Both plans"
+        ],
+        "answer": 1,
+        "why": "Only the Forfait Plus includes \"100 minutes d'appels vers les autres pays\"."
+      },
+      {
+        "q": "Who is the $35 plan recommended for?",
+        "options": [
+          "People on a small budget",
+          "People who often call abroad",
+          "People who often travel to the US"
+        ],
+        "answer": 0,
+        "why": "The text says: \"Celui à 35 $ est parfait pour les petits budgets\"."
+      },
+      {
+        "q": "What do new customers get?",
+        "options": [
+          "10 GB of extra data",
+          "A free phone",
+          "The first month free"
+        ],
+        "answer": 2,
+        "why": "The text says: \"Nouveau client ? Le premier mois est gratuit !\"."
+      },
+      {
+        "q": "What must you bring to sign up?",
+        "options": [
+          "Your last phone bill",
+          "Photo ID",
+          "A debit card"
+        ],
+        "answer": 1,
+        "why": "The text says: \"Apportez une pièce d'identité avec photo\"."
+      }
+    ]
+  },
+  "pron": {
+    "title": "The sounds sh, zh, s, z and a polite tone",
+    "explain": "English has all four of these sounds; the trap is the spelling:\n**ch** = \"sh\" as in shoe, never \"ch\" as in church: chaussures, chèque.\n**j**, and **g** before e and i = \"zh\", the sound in measure or beige, never the \"j\" of jam: je, changer, échange.\n**s** at the start of a word, **ss**, **ç**, and **c** before e and i = \"s\": service, reçu, adresse.\n**z**, and **s** between two vowels = \"z\": zéro, cuisine, je voudrais essayer.\n\nPolite tone: in a request, the voice is soft and slightly drawn out and **rises** a little at the end. If you end the sentence firmly on a low note, even je voudrais can sound like an order.",
+    "examples": [
+      {
+        "fr": "Je cherche des chaussures.",
+        "fa": "\"zhuh shersh day shoh-syur\": ch is always \"sh\""
+      },
+      {
+        "fr": "J'ai changé de forfait.",
+        "fa": "\"zhay shahn-zhay\": j and g(e) both \"zh\""
+      },
+      {
+        "fr": "Voici mon reçu et mon adresse.",
+        "fa": "ç and ss are both \"s\": \"ruh-syu\", \"a-dress\""
+      },
+      {
+        "fr": "Excusez-moi, pourriez-vous m'aider ?",
+        "fa": "the s between vowels in excusez is \"z\"; the voice rises gently at the end ↗"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short message to a shop: say what you bought and when, what the problem is, and politely ask to exchange it. Ask one question too.",
+    "minWords": 40,
+    "model": "Bonjour,\nJ'ai acheté un manteau noir dans votre magasin samedi dernier, mais il est trop petit pour moi. Je voudrais l'échanger. Auriez-vous ce modèle dans une taille plus grande ? J'ai encore le reçu. Pourriez-vous me répondre par courriel, s'il vous plaît ?\nMerci et bonne journée,\nSarah Miller",
+    "checklist": [
+      "I said what I bought and when (passé composé)",
+      "I explained the problem simply (trop petit, trop serré, ne fonctionne pas)",
+      "I used Je voudrais and Pourriez-vous or Auriez-vous",
+      "I started with a greeting and ended with thanks"
+    ]
+  },
+  "speaking": {
+    "prompt": "You're at the post office. Politely say you want to send a parcel to Australia, ask the price, ask how many days it will take, and ask for some stamps too.",
+    "model": "Bonjour madame. Je voudrais envoyer ce colis en Australie. Pourriez-vous me dire le prix, s'il vous plaît ? Il arrivera dans combien de jours ? J'aimerais aussi acheter cinq timbres.",
+    "hints": [
+      "Je voudrais envoyer ...",
+      "Pourriez-vous me dire ... ?",
+      "Il arrivera dans combien de jours ?",
+      "J'aimerais aussi ..."
+    ]
+  },
+  "tefTip": "In Section A of the TEF Canada speaking test you talk formally to a stranger. Saying Je voudrais and Pourriez-vous instead of Je veux and Vous pouvez shows from your very first sentence that you master the formal register."
+}

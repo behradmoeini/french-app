@@ -1,0 +1,1076 @@
+{
+  "id": "b1-08",
+  "level": "B1",
+  "order": 8,
+  "emoji": "🧑‍💼",
+  "title": {
+    "fr": "L'emploi",
+    "fa": "求职与面试",
+    "en": "Jobs and interviews"
+  },
+  "goals": [
+    "能在求职面试中谈自己的经历、能力和动机",
+    "能用 ce qui / ce que / ce dont 强调重点（Ce qui m'intéresse, c'est…）",
+    "能用副动词（gérondif，如 en travaillant）说明自己是怎样做成某事、或一边做什么一边做什么"
+  ],
+  "vocab": [
+    {
+      "fr": "l'offre d'emploi",
+      "fa": "招聘启事",
+      "en": "job posting",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai vu votre offre d'emploi en ligne.",
+        "fa": "我在网上看到了你们的招聘启事。"
+      },
+      "note": "offre 是阴性：une offre intéressante。"
+    },
+    {
+      "fr": "postuler",
+      "fa": "申请（职位）；应聘",
+      "en": "to apply (for a job)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai postulé à trois postes cette semaine.",
+        "fa": "这个星期我申请了三个职位。"
+      },
+      "note": "postuler à un poste 或 postuler pour un emploi。别用 appliquer（应用；实施），这是英语 apply 造成的错误。"
+    },
+    {
+      "fr": "la candidature",
+      "fa": "求职申请",
+      "en": "application",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai envoyé ma candidature hier soir.",
+        "fa": "我昨晚把申请发出去了。"
+      },
+      "note": "poser sa candidature = 提交申请。以 -ure 结尾的名词是阴性。"
+    },
+    {
+      "fr": "le candidat",
+      "fa": "应聘者；候选人",
+      "en": "candidate; applicant",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous avons rencontré dix candidats ce matin.",
+        "fa": "今天上午我们见了十位应聘者。"
+      },
+      "note": "阴性：la candidate。在 TEF 考试中，你也被称为 le candidat（考生）。"
+    },
+    {
+      "fr": "l'employeur",
+      "fa": "雇主",
+      "en": "employer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon ancien employeur peut vous parler de moi.",
+        "fa": "我以前的雇主可以跟您谈谈我的情况。"
+      },
+      "note": "employeur = 雇主；employé = 雇员。阴性：l'employeuse。"
+    },
+    {
+      "fr": "la lettre de présentation",
+      "fa": "求职信（随简历附上）",
+      "en": "cover letter",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Envoyez votre CV avec une lettre de présentation.",
+        "fa": "请把简历和求职信一起发来。"
+      },
+      "note": "这是魁北克的说法；在法国叫 la lettre de motivation。"
+    },
+    {
+      "fr": "la compétence",
+      "fa": "能力；技能",
+      "en": "skill",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelles sont vos principales compétences ?",
+        "fa": "您的主要技能有哪些？"
+      },
+      "note": "以 -ence 结尾的名词是阴性。"
+    },
+    {
+      "fr": "la réalisation",
+      "fa": "成就；工作成果",
+      "en": "achievement",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Décrivez vos réalisations dans votre CV.",
+        "fa": "请在简历中描述您的工作成果。"
+      },
+      "note": "来自 réaliser（实现；完成）。在加拿大的简历里，成果比职责清单更重要。"
+    },
+    {
+      "fr": "le parcours",
+      "fa": "（学习和工作）经历",
+      "en": "background; career path",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Parlez-moi de votre parcours professionnel.",
+        "fa": "跟我说说您的职业经历。"
+      },
+      "note": "末尾的 s 不发音。例句通常是面试的第一个问题。"
+    },
+    {
+      "fr": "à temps partiel",
+      "fa": "兼职",
+      "en": "part-time",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle travaille à temps partiel dans une pharmacie.",
+        "fa": "她在一家药店做兼职。"
+      },
+      "note": "反义：à temps plein（全职）。partiel 的发音：[paʁsjɛl]，t 读 [s]。"
+    },
+    {
+      "fr": "permanent",
+      "fa": "长期的；固定的",
+      "en": "permanent",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je cherche un poste permanent.",
+        "fa": "我在找一份长期工作。"
+      },
+      "note": "阴性：permanente。反义：temporaire（临时的）。"
+    },
+    {
+      "fr": "le quart de travail",
+      "fa": "班次；工作班",
+      "en": "work shift",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon quart de travail finit à minuit.",
+        "fa": "我的班半夜结束。"
+      },
+      "note": "魁北克用法：quart de jour（白班）、de soir（晚班）、de nuit（夜班）。quart 的 t 不发音。"
+    },
+    {
+      "fr": "les avantages sociaux",
+      "fa": "员工福利",
+      "en": "employee benefits",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce poste offre de bons avantages sociaux.",
+        "fa": "这个职位的福利很好。"
+      },
+      "note": "指雇主在工资以外提供的东西，比如补充保险和假期。"
+    },
+    {
+      "fr": "la période d'essai",
+      "fa": "试用期",
+      "en": "probation period",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La période d'essai dure trois mois.",
+        "fa": "试用期为三个月。"
+      }
+    },
+    {
+      "fr": "la référence",
+      "fa": "推荐人；推荐信",
+      "en": "reference",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Pouvez-vous nous donner deux références ?",
+        "fa": "您能给我们提供两位推荐人吗？"
+      },
+      "note": "推荐人是雇主可以打电话了解你情况的人（通常是以前的上司）。"
+    },
+    {
+      "fr": "la responsabilité",
+      "fa": "责任；职责",
+      "en": "responsibility",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'aimerais avoir plus de responsabilités.",
+        "fa": "我希望承担更多的责任。"
+      },
+      "note": "以 -té 结尾的名词是阴性。拼写是 a，不是英语的 i。"
+    },
+    {
+      "fr": "motivé",
+      "fa": "有干劲的；积极的",
+      "en": "motivated",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis très motivé par ce poste.",
+        "fa": "我对这个职位非常有热情。"
+      },
+      "note": "阴性：motivée。名词：la motivation（动力；动机）。"
+    },
+    {
+      "fr": "acquérir",
+      "fa": "获得；积累",
+      "en": "to acquire; to gain",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai acquis de l'expérience en gestion.",
+        "fa": "我积累了管理方面的经验。"
+      },
+      "note": "不规则：j'acquiers、nous acquérons。过去分词：acquis。"
+    },
+    {
+      "fr": "s'adapter",
+      "fa": "适应",
+      "en": "to adapt",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'adapte vite à un nouveau milieu.",
+        "fa": "我能很快适应新环境。"
+      },
+      "note": "和 à 连用：s'adapter à quelque chose。"
+    },
+    {
+      "fr": "correspondre",
+      "fa": "符合；相符",
+      "en": "to match",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon profil correspond à ce poste.",
+        "fa": "我的条件符合这个职位。"
+      },
+      "note": "correspondre à…。变位同 répondre：correspondu。"
+    },
+    {
+      "fr": "polyvalent",
+      "fa": "多面手的；多才多艺的",
+      "en": "versatile",
+      "pos": "adj",
+      "ex": {
+        "fr": "Nous cherchons une personne polyvalente.",
+        "fa": "我们在找一位多面手。"
+      },
+      "note": "阴性：polyvalente。在招聘启事中很常见。"
+    },
+    {
+      "fr": "autonome",
+      "fa": "能独立工作的",
+      "en": "self-reliant; autonomous",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis autonome dans mon travail.",
+        "fa": "我能独立完成工作。"
+      },
+      "note": "意思是不需要别人一直盯着，你也能把工作做好。"
+    },
+    {
+      "fr": "ponctuel",
+      "fa": "守时的",
+      "en": "punctual",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis ponctuel et organisé.",
+        "fa": "我守时，做事有条理。"
+      },
+      "note": "阴性：ponctuelle。"
+    },
+    {
+      "fr": "bilingue",
+      "fa": "双语的",
+      "en": "bilingual",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce poste demande une personne bilingue.",
+        "fa": "这个职位要求双语人才。"
+      },
+      "note": "在加拿大通常指法语 + 英语。发音：[bilɛ̃g]，in 是鼻化元音。"
+    },
+    {
+      "fr": "le point fort",
+      "fa": "长处；优势",
+      "en": "strength",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon point fort, c'est l'organisation.",
+        "fa": "我的长处是有条理。"
+      },
+      "note": "反义：le point faible（弱点）。"
+    },
+    {
+      "fr": "l'atout",
+      "fa": "优势；加分项",
+      "en": "asset",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Parler trois langues est un atout.",
+        "fa": "会说三种语言是一个优势。"
+      },
+      "note": "招聘启事里的“Le bilinguisme est un atout”表示：不是必需的，但会加分。"
+    },
+    {
+      "fr": "le défi",
+      "fa": "挑战",
+      "en": "challenge",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'aime relever de nouveaux défis.",
+        "fa": "我喜欢迎接新的挑战。"
+      },
+      "note": "relever un défi = 迎接挑战；战胜挑战。"
+    },
+    {
+      "fr": "le travail d'équipe",
+      "fa": "团队合作",
+      "en": "teamwork",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'aime beaucoup le travail d'équipe.",
+        "fa": "我非常喜欢团队合作。"
+      }
+    },
+    {
+      "fr": "le marché du travail",
+      "fa": "就业市场",
+      "en": "job market",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le marché du travail change rapidement.",
+        "fa": "就业市场变化很快。"
+      }
+    },
+    {
+      "fr": "le réseau",
+      "fa": "（人脉）网络",
+      "en": "network",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon réseau m'a aidé à trouver cet emploi.",
+        "fa": "我的人脉帮我找到了这份工作。"
+      },
+      "note": "复数：les réseaux。在魁北克，le réseautage = 建立人脉，结识同行。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Parlez-moi de votre parcours.",
+      "fa": "跟我说说您的经历。",
+      "en": "Tell me about your background."
+    },
+    {
+      "fr": "Pourquoi avez-vous postulé à ce poste ?",
+      "fa": "您为什么申请这个职位？",
+      "en": "Why did you apply for this position?"
+    },
+    {
+      "fr": "Quels sont vos points forts ?",
+      "fa": "您有哪些长处？",
+      "en": "What are your strengths?"
+    },
+    {
+      "fr": "J'ai trois ans d'expérience dans ce domaine.",
+      "fa": "我在这个领域有三年经验。",
+      "en": "I have three years of experience in this field."
+    },
+    {
+      "fr": "Ce qui m'intéresse, c'est le travail d'équipe.",
+      "fa": "让我感兴趣的是团队合作。",
+      "en": "What interests me is teamwork."
+    },
+    {
+      "fr": "J'apprends vite et je suis autonome.",
+      "fa": "我学得快，也能独立工作。",
+      "en": "I learn fast and I'm self-reliant."
+    },
+    {
+      "fr": "J'ai appris le métier en travaillant.",
+      "fa": "我是在工作中学会这一行的。",
+      "en": "I learned the trade on the job."
+    },
+    {
+      "fr": "Je suis disponible dès maintenant.",
+      "fa": "我现在就可以上班。",
+      "en": "I'm available right away."
+    },
+    {
+      "fr": "Quand pourriez-vous commencer ?",
+      "fa": "您什么时候可以开始工作？",
+      "en": "When could you start?"
+    },
+    {
+      "fr": "Avez-vous des questions pour nous ?",
+      "fa": "您对我们有什么问题吗？",
+      "en": "Do you have any questions for us?"
+    },
+    {
+      "fr": "Nous vous donnerons une réponse bientôt.",
+      "fa": "我们会尽快给您答复。",
+      "en": "We'll give you an answer soon."
+    },
+    {
+      "fr": "Je vous remercie pour cette entrevue.",
+      "fa": "感谢您给我这次面试机会。",
+      "en": "Thank you for this interview."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Ce qui, ce que, ce dont",
+        "fa": "“……的（东西）”：ce qui、ce que、ce dont"
+      },
+      "explain": "**没有先行词的“……的”**\n**ce** 的意思是“那个东西；那件事”。当关系代词前面没有具体的名词，也就是中文说“……的（东西 / 事）”或“所……的”时，法语就在 qui、que 或 dont 前面加上 ce。在求职面试和 TEF 里，这个结构非常有用，因为它能突出重点：\n**Ce qui** m'intéresse dans ce poste, **c'est** le contact avec les clients.（这个职位让我感兴趣的，是和客户打交道。）\n**Ce que** je cherche, **c'est** un emploi permanent.\n句型：Ce qui / Ce que / Ce dont … , c'est + 名词。\n\n**用哪一个？一步步判断**\n看空格**后面**的词：\n1. 如果紧接着就是**动词**（也就是 ce 是这个动词的主语）→ **ce qui**：ce qui me plaît、ce qui se passe、ce qui compte。\n2. 如果后面是**主语 + 动词**，而且这个动词带直接宾语（chercher、faire、savoir、attendre quelque chose）→ **ce que**：ce que je cherche、ce que vous savez faire。在元音前：ce qu'il、ce qu'elle。\n3. 如果后面是**主语 + 接 de 的动词**（avoir besoin de、parler de、avoir peur de、être fier de）→ **ce dont**：ce dont j'ai besoin、ce dont nous avons parlé、ce dont j'ai peur。\n\n**在间接疑问句中**\n把问题放进另一个句子里时（Dites-moi…、Je ne sais pas…、Expliquez-moi…），疑问词要变：\nQu'est-ce que vous savez faire ? → Dites-moi **ce que** vous savez faire.\nQu'est-ce qui se passe ? → Je ne comprends pas **ce qui** se passe.\nQu'est-ce que vous attendez de moi ? → Expliquez-moi **ce que** vous attendez de moi.\n也就是 qu'est-ce que → ce que，qu'est-ce qui → ce qui。后面用普通语序：主语 + 动词。\n\n**中国学习者的常见错误**\n中文说“我不知道您想要**什么**”，疑问词“什么”直接放在句子中间，所以很多学生在句中照搬疑问形式：“Je ne sais pas qu'est-ce que vous voulez”或“Je ne sais pas quoi vous voulez”。两种都是错的；正确的是 Je ne sais pas **ce que** vous voulez。第二个错误：漏掉 ce（“Dont j'ai besoin, c'est…”）；前面没有名词时，必须有 ce。第三个错误：在主语前用 ce qui（“ce qui vous cherchez”）；后面有主语时，用 ce que。",
+      "table": [
+        [
+          "ce qui + verbe",
+          "Ce qui me motive, c'est le contact avec les clients.",
+          "激励我的，是和客户打交道。"
+        ],
+        [
+          "ce que + sujet + verbe",
+          "Ce que je cherche, c'est un poste permanent.",
+          "我在找的，是一份长期工作。"
+        ],
+        [
+          "ce dont + sujet + verbe (de)",
+          "Ce dont je suis fier, c'est mon dernier projet.",
+          "我引以为豪的，是我最近的项目。"
+        ],
+        [
+          "qu'est-ce que → ce que",
+          "Dites-moi ce que vous savez faire.",
+          "跟我说说您会做什么。"
+        ],
+        [
+          "qu'est-ce qui → ce qui",
+          "Je ne sais pas ce qui se passe.",
+          "我不知道发生了什么。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Ce qui compte pour moi, c'est l'ambiance de travail.",
+          "fa": "对我来说重要的，是工作氛围。"
+        },
+        {
+          "fr": "Expliquez-moi ce que vous faisiez dans votre dernier emploi.",
+          "fa": "请跟我讲讲您上一份工作是做什么的。"
+        },
+        {
+          "fr": "Voilà ce dont nous avons besoin : une personne bilingue.",
+          "fa": "这正是我们需要的：一位双语人才。"
+        },
+        {
+          "fr": "Je ne comprends pas ce qui se passe.",
+          "fa": "我不明白发生了什么。"
+        },
+        {
+          "fr": "Dites-moi ce que vous attendez de ce poste.",
+          "fa": "告诉我您对这个职位有什么期望。"
+        },
+        {
+          "fr": "Le travail d'équipe, c'est ce dont je suis le plus fier.",
+          "fa": "团队合作是我最引以为豪的。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je ne sais pas qu'est-ce que vous voulez.",
+          "right": "Je ne sais pas ce que vous voulez.",
+          "why": "句子中间不能用 qu'est-ce que；在间接疑问句里要变成 ce que。"
+        },
+        {
+          "wrong": "Ce que m'intéresse, c'est le salaire.",
+          "right": "Ce qui m'intéresse, c'est le salaire.",
+          "why": "后面紧接着是动词，ce 是主语，所以用 ce qui。"
+        },
+        {
+          "wrong": "Voilà ce que j'ai besoin.",
+          "right": "Voilà ce dont j'ai besoin.",
+          "why": "avoir besoin de 接 de，所以要用 ce dont。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "___ m'intéresse dans ce poste, c'est le contact avec les clients.",
+          "answer": "Ce qui",
+          "options": [
+            "Ce que",
+            "Ce qui",
+            "Ce dont",
+            "Qu'est-ce qui"
+          ],
+          "fa": "这个职位让我感兴趣的，是和客户打交道。",
+          "why": "后面紧接着是动词（m'intéresse），没有别的主语；所以用 ce qui。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ je cherche, c'est un emploi à temps plein.",
+          "answer": "Ce que",
+          "options": [
+            "Ce que",
+            "Ce qui",
+            "Ce dont",
+            "Quoi"
+          ],
+          "fa": "我在找的，是一份全职工作。",
+          "why": "后面有主语（je），chercher 带直接宾语；所以用 ce que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ j'ai besoin, c'est une formation en informatique.",
+          "answer": "Ce dont",
+          "options": [
+            "Ce que",
+            "Ce qui",
+            "Dont",
+            "Ce dont"
+          ],
+          "fa": "我需要的，是一个电脑培训课程。",
+          "why": "avoir besoin de → 动词接 de，所以要用 ce dont。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Dites-moi ___ vous savez faire.",
+          "answer": "ce que",
+          "options": [
+            "ce qui",
+            "qu'est-ce que",
+            "ce que",
+            "ce dont"
+          ],
+          "fa": "跟我说说您会做什么。",
+          "why": "在间接疑问句里，qu'est-ce que 变成 ce que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne comprends pas ___ se passe avec ma candidature.",
+          "answer": "ce qui",
+          "options": [
+            "ce que",
+            "ce dont",
+            "qu'est-ce qui",
+            "ce qui"
+          ],
+          "fa": "我不明白我的申请出了什么状况。",
+          "why": "后面直接是动词（se passe）；在间接疑问句里 qu'est-ce qui 变成 ce qui。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Voici ___ nous avons parlé pendant l'entrevue.",
+          "answer": "ce dont",
+          "options": [
+            "ce que",
+            "ce qui",
+            "ce dont",
+            "quoi"
+          ],
+          "fa": "这就是我们在面试中谈到的。",
+          "why": "动词 parler 接 de（parler de quelque chose），所以用 ce dont。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je ne sais pas qu'est-ce que vous cherchez.",
+            "Je ne sais pas ce que vous cherchez.",
+            "Je ne sais pas ce qui vous cherchez."
+          ],
+          "answer": 1,
+          "why": "句子中间不能用 qu'est-ce que；因为后面有主语（vous），所以用 ce que。"
+        },
+        {
+          "type": "choice",
+          "q": "“我害怕的（事）”（avoir peur de）用法语怎么说？",
+          "options": [
+            "ce que j'ai peur",
+            "ce qui j'ai peur",
+            "ce dont j'ai peur"
+          ],
+          "answer": 2,
+          "why": "avoir peur de → 动词接 de，所以用 ce dont。"
+        },
+        {
+          "type": "order",
+          "fr": "Ce qui me plaît, c'est le travail d'équipe.",
+          "fa": "我喜欢的，是团队合作。"
+        },
+        {
+          "type": "order",
+          "fr": "Expliquez-moi ce que vous attendez de moi.",
+          "fa": "请跟我说说您对我有什么期望。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le gérondif",
+        "fa": "副动词（gérondif）：“通过……”“一边……一边……”"
+      },
+      "explain": "**什么是副动词？**\n副动词就是 **en + 以 -ant 结尾的动词形式**：en travaillant、en parlant。相当于中文的“通过……”“靠……”“一边……一边……”。在求职面试和 TEF 里，用它可以简洁地说明你是怎样取得某个结果的：J'ai trouvé ce poste **en consultant** un site d'emploi.（我是通过浏览求职网站找到这个职位的。）J'ai amélioré mon français **en parlant** avec les clients. 一句话顶两句，而且显得更专业。这个形式不随主语变化：elles ont réussi en travaillant。\n\n**一步步构成**\n1. 取动词现在时的 **nous** 形式：nous parlons、nous faisons、nous prenons、nous lisons、nous finissons。\n2. 去掉 -ons：parl-、fais-、pren-、lis-、finiss-。\n3. 加上 -ant，前面放 en：en **parlant**、en **faisant**、en **prenant**、en **lisant**、en finissant、en **regardant**、en **acceptant**、en envoyant。\n只有三个例外：être → en **étant**，avoir → en **ayant**，savoir → en **sachant**。\n词根要从 nous 形式来，不能从原形来：prendre → en prenant（不是 prendant），lire → en lisant（不是 lirant）。\n\n**两个主要用法**\n1. **同时**（一边……一边……）：Je travaille en écoutant la radio. Elle étudie en travaillant à temps partiel.\n2. **方式或手段**（怎么做到的？靠什么？）：Il a acquis de l'expérience en faisant un stage. On devient meilleur en acceptant de nouveaux défis. J'ai appris ce logiciel en regardant des vidéos.\n重要条件：两个动作的主语必须**相同**。副动词也可以放在句首：En étant bilingue, vous avez un atout important. 代词放在 en 和动词之间：en **me** levant、en **vous** écoutant。\n\n**中国学习者的常见错误**\n中文说“**通过**工作”“**用**这个方法”，所以很多学生会加介词 avec 或 par：“avec travailler”“par travaillant”。两种都是错的；副动词**只用 en** 构成。第二个错误：en 后面用原形或过去分词：“en travailler”和“en travaillé”都不表示“通过工作”。副动词里 en 后面永远是 -ant 形式。第三个错误：从 ils 形式（regardent）或原形去构词根；词根永远来自 nous 形式。",
+      "table": [
+        [
+          "travailler → nous travaillons",
+          "en travaillant",
+          "通过工作；一边工作"
+        ],
+        [
+          "parler → nous parlons",
+          "en parlant",
+          "通过说话"
+        ],
+        [
+          "regarder → nous regardons",
+          "en regardant",
+          "通过观看"
+        ],
+        [
+          "accepter → nous acceptons",
+          "en acceptant",
+          "通过接受"
+        ],
+        [
+          "finir → nous finissons",
+          "en finissant",
+          "通过完成"
+        ],
+        [
+          "prendre → nous prenons",
+          "en prenant",
+          "通过拿；通过采取"
+        ],
+        [
+          "faire → nous faisons",
+          "en faisant",
+          "通过做"
+        ],
+        [
+          "lire → nous lisons",
+          "en lisant",
+          "通过阅读"
+        ],
+        [
+          "être / avoir / savoir",
+          "en étant / en ayant / en sachant",
+          "例外"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'ai trouvé ce poste en consultant un site d'emploi.",
+          "fa": "我是通过浏览一个求职网站找到这个职位的。"
+        },
+        {
+          "fr": "Elle a payé ses études en travaillant à temps partiel.",
+          "fa": "她靠做兼职支付了学费。"
+        },
+        {
+          "fr": "On apprend beaucoup en faisant un stage.",
+          "fa": "实习能让人学到很多东西。"
+        },
+        {
+          "fr": "Je prépare le dîner en écoutant la radio.",
+          "fa": "我一边听广播一边做晚饭。"
+        },
+        {
+          "fr": "Il a appris le français en regardant des films.",
+          "fa": "他是通过看电影学会法语的。"
+        },
+        {
+          "fr": "En étant ponctuel, vous faites une bonne impression.",
+          "fa": "守时能给人留下好印象。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai trouvé un emploi avec envoyer des CV.",
+          "right": "J'ai trouvé un emploi en envoyant des CV.",
+          "why": "副动词只能用 en + -ant 形式构成，不能用 avec + 动词原形。"
+        },
+        {
+          "wrong": "Il apprend en prendant des notes.",
+          "right": "Il apprend en prenant des notes.",
+          "why": "词根来自 nous prenons：en prenant。"
+        },
+        {
+          "wrong": "On progresse en parler tous les jours.",
+          "right": "On progresse en parlant tous les jours.",
+          "why": "副动词里 en 后面不用动词原形；要用 -ant 形式。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'ai amélioré mon français en ___ avec les clients.",
+          "answer": "parlant",
+          "options": [
+            "parler",
+            "parlant",
+            "parlé",
+            "parle"
+          ],
+          "fa": "我通过和客户交谈提高了法语。",
+          "why": "en 后面用 -ant 形式：nous parlons → parlant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il a acquis de l'expérience en ___ un stage de six mois.",
+          "answer": "faisant",
+          "options": [
+            "faire",
+            "fait",
+            "faisons",
+            "faisant"
+          ],
+          "fa": "他通过六个月的实习积累了经验。",
+          "why": "由 nous 形式构成：nous faisons → en faisant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "On devient meilleur en ___ de nouveaux défis.",
+          "answer": "acceptant",
+          "options": [
+            "acceptant",
+            "accepter",
+            "accepté",
+            "accepte"
+          ],
+          "fa": "接受新的挑战，人就会变得更好。",
+          "why": "方式（“怎么做到的？”）用 en + -ant 表达：en acceptant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a trouvé un emploi ___ envoyant vingt candidatures.",
+          "answer": "en",
+          "options": [
+            "par",
+            "avec",
+            "en",
+            "à"
+          ],
+          "fa": "她投了二十份申请，找到了一份工作。",
+          "why": "副动词只用 en 构成，不用 par 或 avec。"
+        },
+        {
+          "type": "cloze",
+          "fr": "En ___ bilingue, vous avez un atout important.",
+          "answer": "étant",
+          "options": [
+            "êtes",
+            "étant",
+            "été",
+            "être"
+          ],
+          "fa": "会说两种语言，您就有一个重要的优势。",
+          "why": "être 是三个例外之一：en étant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai appris à utiliser ce logiciel en ___ des vidéos.",
+          "answer": "regardant",
+          "options": [
+            "regardé",
+            "regarder",
+            "regardant",
+            "regardent"
+          ],
+          "fa": "我是通过看视频学会用这个软件的。",
+          "why": "nous regardons → en regardant；regardent 是 ils 的形式，不是副动词。"
+        },
+        {
+          "type": "choice",
+          "q": "“通过阅读招聘启事”用法语怎么说？",
+          "options": [
+            "en lisant les offres",
+            "en lirant les offres",
+            "avec lire les offres"
+          ],
+          "answer": 0,
+          "why": "由 nous 形式构成：nous lisons → en lisant。"
+        },
+        {
+          "type": "choice",
+          "q": "动词 prendre 的副动词是哪一个？",
+          "options": [
+            "en prendant",
+            "en prennant",
+            "en prenant"
+          ],
+          "answer": 2,
+          "why": "nous prenons → en prenant（一个 n，没有 d）。"
+        },
+        {
+          "type": "order",
+          "fr": "J'ai trouvé ce poste en consultant un site.",
+          "fa": "我是通过浏览一个网站找到这个职位的。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle étudie en travaillant à temps partiel.",
+          "fa": "她一边做兼职一边读书。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une entrevue à l'hôtel",
+      "fa": "在酒店面试"
+    },
+    "context": "刘明（Ming Liu）申请了魁北克城一家酒店的前台工作。酒店经理拉瓦太太（Mme Lavoie）正在面试他。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Bonjour, monsieur Liu, asseyez-vous. Pour commencer, parlez-moi de votre parcours.",
+        "fa": "你好，刘先生，请坐。首先，跟我说说您的经历。"
+      },
+      {
+        "s": "B",
+        "name": "Ming",
+        "fr": "Bonjour, madame. J'ai une formation en gestion hôtelière et j'ai travaillé quatre ans à la réception d'un hôtel à Pékin. Depuis mon arrivée au Québec, l'année dernière, j'ai acquis une première expérience ici en faisant un stage de trois mois dans une auberge.",
+        "fa": "您好，女士。我学的是酒店管理，在北京一家酒店的前台工作过四年。去年来到魁北克以后，我在一家小旅馆做了三个月实习，在这里积累了第一份经验。"
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Pourquoi avez-vous postulé chez nous ?",
+        "fa": "您为什么申请我们这里？"
+      },
+      {
+        "s": "B",
+        "name": "Ming",
+        "fr": "Ce qui m'attire dans votre hôtel, c'est la clientèle internationale. Je parle chinois, anglais et français, et je pense que c'est un atout à la réception.",
+        "fa": "你们酒店吸引我的，是国际化的客户群。我会说中文、英语和法语，我觉得这在前台是一个优势。"
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "En effet. Quels sont vos points forts, d'après vous ?",
+        "fa": "确实。您认为自己有哪些长处？"
+      },
+      {
+        "s": "B",
+        "name": "Ming",
+        "fr": "Je suis polyvalent et je reste calme quand il y a beaucoup de monde. Ce que mes anciens employeurs appréciaient, c'était ma patience avec les clients difficiles.",
+        "fa": "我是个多面手，人多的时候也能保持冷静。我以前的雇主欣赏的，是我对难缠客户的耐心。"
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Le poste est à temps plein. Il faut travailler le soir et parfois le samedi. Est-ce un problème pour vous ?",
+        "fa": "这是全职工作。要上晚班，有时星期六也要上班。这对您来说有问题吗？"
+      },
+      {
+        "s": "B",
+        "name": "Ming",
+        "fr": "Pas du tout. Je suis disponible pour tous les quarts de travail.",
+        "fa": "完全没有。所有班次我都可以。"
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Très bien. Avez-vous des questions ?",
+        "fa": "很好。您有什么问题吗？"
+      },
+      {
+        "s": "B",
+        "name": "Ming",
+        "fr": "Oui. J'aimerais savoir ce que vous offrez comme avantages sociaux et quand le poste commence.",
+        "fa": "有的。我想知道你们提供哪些福利，以及这份工作什么时候开始。"
+      },
+      {
+        "s": "A",
+        "name": "Mme Lavoie",
+        "fr": "Le poste commence le premier juin. Les assurances sont offertes après la période d'essai de trois mois. Nous vous donnerons une réponse vendredi.",
+        "fa": "工作从六月一日开始。三个月试用期过后提供保险。我们星期五给您答复。"
+      },
+      {
+        "s": "B",
+        "name": "Ming",
+        "fr": "Je vous remercie, madame. J'attends votre appel avec impatience.",
+        "fa": "谢谢您，女士。我非常期待您的电话。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quelle expérience Ming a-t-il acquise au Québec ?",
+        "options": [
+          "Quatre ans à la réception d'un hôtel.",
+          "Un emploi à temps partiel dans un restaurant.",
+          "Un stage de trois mois dans une auberge.",
+          "Aucune expérience pour le moment."
+        ],
+        "answer": 2,
+        "why": "“j'ai acquis une première expérience ici en faisant un stage de trois mois dans une auberge”；四年的前台工作是在北京。"
+      },
+      {
+        "q": "Pourquoi Ming veut-il travailler dans cet hôtel ?",
+        "options": [
+          "Il est attiré par la clientèle internationale.",
+          "L'hôtel est près de chez lui.",
+          "Le salaire y est plus élevé.",
+          "Un ami y travaille déjà."
+        ],
+        "answer": 0,
+        "why": "他说：“Ce qui m'attire dans votre hôtel, c'est la clientèle internationale”。"
+      },
+      {
+        "q": "D'après Ming, qu'est-ce que ses anciens employeurs appréciaient chez lui ?",
+        "options": [
+          "Sa rapidité.",
+          "Sa patience avec les clients difficiles.",
+          "Ses compétences en informatique.",
+          "Sa connaissance de la ville."
+        ],
+        "answer": 1,
+        "why": "刘明说：“Ce que mes anciens employeurs appréciaient, c'était ma patience avec les clients difficiles”。"
+      },
+      {
+        "q": "Que sait-on de l'horaire du poste ?",
+        "options": [
+          "Il est seulement de jour, du lundi au vendredi.",
+          "Il est à temps partiel.",
+          "Il change chaque semaine.",
+          "Il comprend des soirs et certains samedis."
+        ],
+        "answer": 3,
+        "why": "经理说：“Il faut travailler le soir et parfois le samedi”，而且这份工作是“à temps plein”。"
+      },
+      {
+        "q": "Quelle impression Ming veut-il donner à la fin de l'entrevue ?",
+        "options": [
+          "Qu'il hésite encore.",
+          "Qu'il a reçu d'autres offres.",
+          "Qu'il est très intéressé par le poste.",
+          "Qu'il veut négocier le salaire."
+        ],
+        "answer": 2,
+        "why": "他问了福利和开始日期，还说“J'attends votre appel avec impatience”；说明他真的很想要这份工作。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Chercher un emploi au Québec : les conseils d'une professionnelle",
+      "fa": "在魁北克找工作：一位专业人士的建议"
+    },
+    "kind": "article",
+    "fr": "Chercher un emploi au Québec : les conseils d'une professionnelle\n\nNadia Tremblay est conseillère en emploi à Laval. Chaque semaine, elle aide les nouveaux arrivants à entrer sur le marché du travail. Selon elle, beaucoup de candidats font la même erreur : ils envoient le même CV à cinquante employeurs. « Ce qui compte, ce n'est pas la quantité, explique-t-elle. Il faut adapter chaque candidature au poste. »\n\nElle rappelle aussi qu'ici, le CV est court : deux pages au maximum, sans photo ni date de naissance. Ce que l'employeur veut voir, ce sont vos compétences et vos réalisations.\n\nAutre conseil : ne restez pas seul devant votre écran. De nombreux postes ne sont jamais affichés. On les trouve en parlant à ses voisins, en faisant du bénévolat ou en participant à des activités de réseautage.\n\nEnfin, madame Tremblay encourage les candidats à accepter un premier emploi, même modeste. « En travaillant, on se construit un réseau et on acquiert l'expérience locale que les employeurs recherchent », dit-elle.",
+    "fa": "在魁北克找工作：一位专业人士的建议\n\n纳迪娅·特朗布莱是拉瓦尔的一位就业顾问。她每周都帮助新移民进入就业市场。在她看来，很多求职者都犯同一个错误：把同一份简历发给五十个雇主。她解释说：“重要的不是数量。每一份申请都要根据职位来调整。”\n\n她还提醒，这里的简历很短：最多两页，不放照片，也不写出生日期。雇主想看到的，是你的技能和工作成果。\n\n另一条建议：别一个人守在屏幕前。很多职位从来不公开招聘。要找到它们，就得和邻居聊天、做义工，或者参加拓展人脉的活动。\n\n最后，特朗布莱女士鼓励求职者接受第一份工作，哪怕它很普通。她说：“通过工作，你会建立起自己的人脉，积累雇主看重的本地经验。”",
+    "questions": [
+      {
+        "q": "Quel est le but de cet article ?",
+        "options": [
+          "Présenter une offre d'emploi à Laval.",
+          "Donner des conseils pratiques aux personnes qui cherchent un emploi.",
+          "Critiquer les employeurs québécois.",
+          "Raconter la vie de Nadia Tremblay."
+        ],
+        "answer": 1,
+        "why": "文章标题是“les conseils d'une professionnelle”，每一段都有一条建议：简历、人脉、第一份工作。"
+      },
+      {
+        "q": "Selon la conseillère, quelle erreur font beaucoup de candidats ?",
+        "options": [
+          "Ils envoient partout le même CV.",
+          "Ils écrivent un CV trop court.",
+          "Ils n'envoient pas assez de candidatures.",
+          "Ils refusent de faire du bénévolat."
+        ],
+        "answer": 0,
+        "why": "“ils envoient le même CV à cinquante employeurs”；她认为应该“adapter chaque candidature au poste”。"
+      },
+      {
+        "q": "Que faut-il éviter de mettre dans un CV au Québec ?",
+        "options": [
+          "Ses compétences.",
+          "Ses réalisations.",
+          "Ses anciens emplois.",
+          "Sa photo."
+        ],
+        "answer": 3,
+        "why": "文中说简历应该“sans photo ni date de naissance”；而技能和成果恰恰是雇主想看到的。"
+      },
+      {
+        "q": "Pourquoi la conseillère recommande-t-elle de parler aux gens autour de soi ?",
+        "options": [
+          "Parce que c'est la meilleure façon d'améliorer son français.",
+          "Parce que les employeurs demandent toujours des références.",
+          "Parce que beaucoup d'emplois se trouvent par les contacts et non dans les annonces.",
+          "Parce que les voisins connaissent bien les conseillers en emploi."
+        ],
+        "answer": 2,
+        "why": "“De nombreux postes ne sont jamais affichés. On les trouve en parlant à ses voisins…”；也就是说，这些工作只能通过人脉找到。"
+      },
+      {
+        "q": "Que pense madame Tremblay d'un premier emploi modeste ?",
+        "options": [
+          "C'est une bonne façon de commencer.",
+          "C'est une perte de temps.",
+          "Il vaut mieux attendre un meilleur poste.",
+          "C'est réservé aux étudiants."
+        ],
+        "answer": 0,
+        "why": "她鼓励求职者“à accepter un premier emploi, même modeste”，因为通过工作能积累人脉和本地经验。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "元音和元音的连接",
+    "explain": "在法语里，当一个词以元音结尾、下一个词以元音开头时，声音**不中断**：两个元音顺畅地连在一起，不停顿，也不加喉塞音。中国学习者习惯一个字一个字地说，常常在两个元音之间停一下，或者像说“西安”时那样把音节隔开，这样句子就显得一顿一顿的。\n练习：把 j'ai‿eu 当成一个词来说：[ʒey]。在面试中这种组合会反复出现：j'ai‿été、j'ai‿étudié、il a‿acquis、à‿Ottawa。\n注意：这和连诵（liaison）不同；这里没有增加任何辅音，只是元音之间不能停顿。",
+    "examples": [
+      {
+        "fr": "J'ai eu une entrevue.",
+        "fa": "ai‿eu‿une：三个元音接连出现，中间不停顿"
+      },
+      {
+        "fr": "Il a été embauché à Ottawa.",
+        "fa": "a‿été‿embauché‿à‿Ottawa：一口气说完"
+      },
+      {
+        "fr": "Elle a acquis de l'expérience.",
+        "fa": "a‿acquis：两个 a 之间不加停顿"
+      },
+      {
+        "fr": "J'ai étudié à Edmonton.",
+        "fa": "ai‿étudié‿à‿Edmonton：声音不中断"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你看到这则广告：“Entreprise de Longueuil cherche un commis de bureau, temps plein. Envoyez votre CV et une lettre de présentation.” 写一封简短、正式的求职信（90 到 120 词）：说明你申请哪个职位，介绍你的学历和经验，用 Ce qui… / Ce que… 强调你的长处，用一个副动词，说明你什么时候可以上班，并用礼貌的结束语结尾。",
+    "minWords": 90,
+    "model": "Objet : Candidature au poste de commis de bureau\n\nMadame, Monsieur,\n\nJ'ai lu avec intérêt votre offre d'emploi et je souhaite postuler au poste de commis de bureau.\n\nJ'ai une formation en comptabilité et trois ans d'expérience dans une entreprise de transport. J'ai acquis de bonnes compétences en informatique en gérant les dossiers des clients. Ce qui me motive, c'est le travail bien fait ; ce que mes anciens collègues appréciaient, c'était mon sens de l'organisation.\n\nJe suis autonome, polyvalente et bilingue. Je suis disponible à temps plein dès maintenant.\n\nVous trouverez mon CV en pièce jointe. J'espère avoir l'occasion de vous rencontrer en entrevue.\n\nJe vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nJing Huang",
+    "checklist": [
+      "在 Objet 一栏和第一句话里说明了申请的职位",
+      "用数字和细节介绍了学历和经验",
+      "至少用了一次 Ce qui… c'est 或 Ce que… c'est",
+      "用了一个副动词（en + -ant）",
+      "写了可以开始工作的时间和正式的结束语"
+    ]
+  },
+  "speaking": {
+    "prompt": "你在参加求职面试（职位：蒙特利尔一家公司的技术员）。面试官说：“Parlez-moi de vous et dites-moi pourquoi vous voulez ce poste.” 用 vous 回答一分钟左右：学历、经验、来到这里后做了什么、动机、长处，以及什么时候可以开始工作。",
+    "model": "Bonjour, madame. Je m'appelle Lei Zhang. J'ai une formation en électricité et j'ai travaillé six ans comme technicien en Chine. Je suis arrivé à Montréal il y a un an. Depuis, j'ai amélioré mon français en suivant des cours du soir et en faisant du bénévolat. Ce qui m'intéresse dans votre entreprise, c'est la possibilité d'apprendre les normes canadiennes. Ce que je peux vous apporter, c'est mon expérience et mon sérieux. Je suis ponctuel, autonome et j'aime relever des défis. Je suis disponible dès lundi, à temps plein. Ce dont j'ai besoin, c'est d'une première chance au Québec.",
+    "hints": [
+      "J'ai une formation en ... et j'ai travaillé ... ans comme ...",
+      "Depuis mon arrivée, j'ai ... en ...ant ...",
+      "Ce qui m'intéresse dans votre entreprise, c'est ...",
+      "Ce que je peux vous apporter, c'est ...",
+      "Je suis disponible dès ..."
+    ]
+  },
+  "tefTip": "工作是 TEF Canada 的常见话题：如果口语 A 部分的广告是一则招聘启事，就问问 poste、horaire、quarts de travail、période d'essai 和 avantages sociaux。“Ce qui…, c'est…”这个结构在口语和观点信（书面 B 部分）中都能突出你的观点，让你的语言显得更成熟。"
+}

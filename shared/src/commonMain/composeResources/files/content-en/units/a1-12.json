@@ -1,0 +1,251 @@
+{
+"id": "a1-12", "level": "A1", "order": 12, "emoji": "⛅",
+"title": {"fr": "Météo et voyages", "fa": "Weather and travel", "en": "Weather and travel"},
+"goals": [
+  "Talk about the weather and the seasons (il fait froid, il neige)",
+  "Say which city and country I'm going to and where I'm from (à, en, au, aux and venir de)",
+  "Talk about my travel and holiday plans"
+],
+"vocab": [
+  {"fr": "le temps", "fa": "weather; time", "en": "weather; time", "pos": "n", "g": "m",
+   "ex": {"fr": "Quel temps fait-il à Montréal ?", "fa": "What's the weather like in Montreal?"},
+   "note": "Two meanings: weather and time (think of \"tempo\"). The ps is silent and em is nasal."},
+  {"fr": "la météo", "fa": "weather forecast", "en": "weather forecast", "pos": "n", "g": "f",
+   "ex": {"fr": "Je regarde la météo le matin.", "fa": "I check the weather forecast in the morning."},
+   "note": "Short for la météorologie, like English \"meteorology\"."},
+  {"fr": "le soleil", "fa": "sun; sunshine", "en": "sun", "pos": "n", "g": "m",
+   "ex": {"fr": "Il y a du soleil aujourd'hui.", "fa": "It's sunny today."},
+   "note": "eil sounds like \"ay\" + y: \"so-lay\". Think of \"solar\"."},
+  {"fr": "la pluie", "fa": "rain", "en": "rain", "pos": "n", "g": "f",
+   "ex": {"fr": "Je n'aime pas la pluie.", "fa": "I don't like the rain."},
+   "note": "The verb: il pleut = it's raining."},
+  {"fr": "la neige", "fa": "snow", "en": "snow", "pos": "n", "g": "f",
+   "ex": {"fr": "Il y a beaucoup de neige en janvier.", "fa": "There's a lot of snow in January."},
+   "note": "The verb: il neige = it's snowing."},
+  {"fr": "le vent", "fa": "wind", "en": "wind", "pos": "n", "g": "m",
+   "ex": {"fr": "Il y a beaucoup de vent ce matin.", "fa": "It's very windy this morning."},
+   "note": "en is nasal and the t is silent. Think of \"ventilation\"."},
+  {"fr": "le nuage", "fa": "cloud", "en": "cloud", "pos": "n", "g": "m",
+   "ex": {"fr": "Il y a des nuages, mais il fait chaud.", "fa": "It's cloudy, but it's warm."},
+   "note": "Masculine, like most nouns in -age."},
+  {"fr": "le degré", "fa": "degree", "en": "degree", "pos": "n", "g": "m",
+   "ex": {"fr": "Il fait moins vingt degrés à Montréal !", "fa": "It's minus twenty degrees in Montreal!"},
+   "note": "Canada uses Celsius, not Fahrenheit: 20 degrees is warm, 0 is freezing. moins = minus (below zero)."},
+  {"fr": "chaud", "fa": "hot; warm", "en": "hot; warm", "pos": "adj",
+   "ex": {"fr": "Il fait très chaud en juillet.", "fa": "It's very hot in July."},
+   "note": "The d is silent: \"show\". Feminine: chaude. \"I'm hot\" = J'ai chaud, with avoir. False friend on taps: C = chaud = hot, not cold!"},
+  {"fr": "froid", "fa": "cold", "en": "cold", "pos": "adj",
+   "ex": {"fr": "Il fait froid, je prends mon manteau.", "fa": "It's cold, I'm taking my coat."},
+   "note": "The d is silent. \"I'm cold\" = J'ai froid, not Je suis froid."},
+  {"fr": "la saison", "fa": "season", "en": "season", "pos": "n", "g": "f",
+   "ex": {"fr": "Il y a quatre saisons au Canada.", "fa": "There are four seasons in Canada."},
+   "note": "An s between two vowels sounds like z: \"say-zon\" (nasal on)."},
+  {"fr": "le printemps", "fa": "spring", "en": "spring", "pos": "n", "g": "m",
+   "ex": {"fr": "Au printemps, il pleut beaucoup.", "fa": "In spring it rains a lot."},
+   "note": "The only season that takes au: au printemps. The others take en: en été, en automne, en hiver."},
+  {"fr": "l'été", "fa": "summer", "en": "summer", "pos": "n", "g": "m",
+   "ex": {"fr": "En été, nous allons à la plage.", "fa": "In summer we go to the beach."},
+   "note": "Masculine, even though it ends in é. Don't confuse with été, the past participle of être."},
+  {"fr": "l'automne", "fa": "autumn; fall", "en": "autumn; fall", "pos": "n", "g": "m",
+   "ex": {"fr": "En automne, les arbres sont rouges.", "fa": "In the fall the trees are red."},
+   "note": "The m is silent: \"oh-tonn\". Same root as English \"autumn\"; Canadians say \"fall\" but French has only l'automne."},
+  {"fr": "l'hiver", "fa": "winter", "en": "winter", "pos": "n", "g": "m",
+   "ex": {"fr": "L'hiver est très froid au Québec.", "fa": "Winter is very cold in Quebec."},
+   "note": "The h is silent and the final r is pronounced: \"ee-vair\"."},
+  {"fr": "les vacances", "fa": "holidays; vacation", "en": "holidays; vacation", "pos": "n", "g": "f",
+   "ex": {"fr": "Je vais prendre des vacances en août.", "fa": "I'm going to take a vacation in August."},
+   "note": "Always plural, even for one vacation. en vacances = on holiday / on vacation."},
+  {"fr": "le voyage", "fa": "trip; journey", "en": "trip; journey", "pos": "n", "g": "m",
+   "ex": {"fr": "Nous faisons un voyage au Mexique.", "fa": "We're taking a trip to Mexico."},
+   "note": "Any trip, not just a sea voyage. Nouns in -age are usually masculine. Bon voyage ! = Have a good trip!"},
+  {"fr": "voyager", "fa": "to travel", "en": "to travel", "pos": "v",
+   "ex": {"fr": "J'adore voyager en train.", "fa": "I love travelling by train."},
+   "note": "With nous an e is added: nous voyageons (like manger)."},
+  {"fr": "partir", "fa": "to leave; to go away; to depart", "en": "to leave", "pos": "v",
+   "ex": {"fr": "Le train part à huit heures.", "fa": "The train leaves at eight o'clock."},
+   "note": "Irregular, like sortir: je pars, tu pars, il part, nous partons, vous partez, ils partent. Think of \"depart\"."},
+  {"fr": "venir", "fa": "to come", "en": "to come", "pos": "v",
+   "ex": {"fr": "Tu viens avec nous au cinéma ?", "fa": "Are you coming to the cinema with us?"},
+   "note": "Irregular: je viens, tu viens, il vient, nous venons, vous venez, ils viennent."},
+  {"fr": "l'avion", "fa": "plane; airplane", "en": "plane", "pos": "n", "g": "m",
+   "ex": {"fr": "L'avion pour Toronto part à midi.", "fa": "The plane to Toronto leaves at noon."},
+   "note": "en avion = by plane. Think of \"aviation\"."},
+  {"fr": "la valise", "fa": "suitcase", "en": "suitcase", "pos": "n", "g": "f",
+   "ex": {"fr": "Je vais faire ma valise ce soir.", "fa": "I'm going to pack my suitcase tonight."},
+   "note": "faire sa valise = to pack. Same root as English \"valise\". The s between vowels sounds like z."},
+  {"fr": "l'Angleterre", "fa": "England", "en": "England", "pos": "n", "g": "f",
+   "ex": {"fr": "Mes parents habitent en Angleterre.", "fa": "My parents live in England."},
+   "note": "Feminine and starts with a vowel: en Angleterre (in/to England), d'Angleterre (from England). English = anglais; the UK = le Royaume-Uni (masculine: au Royaume-Uni)."},
+  {"fr": "le Mexique", "fa": "Mexico", "en": "Mexico", "pos": "n", "g": "m",
+   "ex": {"fr": "En hiver, ils vont au Mexique.", "fa": "In winter they go to Mexico."},
+   "note": "Masculine even though it ends in e (an exception): au Mexique."}
+],
+"phrases": [
+  {"fr": "Quel temps fait-il aujourd'hui ?", "fa": "What's the weather like today?", "en": "What's the weather like today?"},
+  {"fr": "Il fait beau et chaud.", "fa": "The weather is nice and warm.", "en": "The weather is nice and warm."},
+  {"fr": "Il fait très froid en hiver.", "fa": "It's very cold in winter.", "en": "It's very cold in winter."},
+  {"fr": "Il neige beaucoup en janvier.", "fa": "It snows a lot in January.", "en": "It snows a lot in January."},
+  {"fr": "Il pleut, prends ton parapluie !", "fa": "It's raining, take your umbrella!", "en": "It's raining, take your umbrella!"},
+  {"fr": "Je viens d'Angleterre.", "fa": "I come from England.", "en": "I come from England."},
+  {"fr": "Nous allons au Mexique en février.", "fa": "We're going to Mexico in February.", "en": "We're going to Mexico in February."},
+  {"fr": "Je pars en vacances demain.", "fa": "I'm leaving on holiday tomorrow.", "en": "I'm leaving on holiday tomorrow."},
+  {"fr": "Tu viens de quel pays ?", "fa": "Which country do you come from?", "en": "Which country do you come from?"},
+  {"fr": "Je vais à Toronto en train.", "fa": "I'm going to Toronto by train.", "en": "I'm going to Toronto by train."},
+  {"fr": "Bon voyage et bonnes vacances !", "fa": "Have a good trip and a nice holiday!", "en": "Have a good trip and a nice holiday!"},
+  {"fr": "Il fait moins dix degrés.", "fa": "It's minus ten degrees.", "en": "It's minus ten degrees."}
+],
+"grammar": [
+  {
+    "title": {"fr": "Quel temps fait-il ?", "fa": "Talking about the weather: il fait, il y a, il pleut"},
+    "explain": "**An il that means nothing**\nTo talk about the weather, French always starts with **il**. This il doesn't refer to any person or thing, exactly like \"it\" in \"it's cold\", and it can't be dropped. But French doesn't use être here: \"It is cold\" is **not** Il est froid. French has three main structures, shown on the next card: **il fait** + adjective, **il y a** + noun, and two special verbs, **il pleut** and **il neige**. To ask about the weather, say: **Quel temps fait-il ?** (What's the weather like?)\n\n**Three structures**\n1) **Il fait** + adjective or number: Il fait **beau** (the weather's nice), Il fait **mauvais** (the weather's bad), Il fait **chaud**, Il fait **froid**, Il fait vingt degrés, Il fait moins cinq.\n2) **Il y a** + du / de la / des + noun, where English uses an adjective in -y: Il y a **du** soleil (it's sunny), **du** vent (it's windy) (masculine), **de la** neige (feminine), **des** nuages (it's cloudy) (plural); the same rule as in the café unit.\n3) Weather verbs: **Il pleut** (it's raining; infinitive pleuvoir) and **Il neige** (it's snowing; infinitive neiger). These two are only used with il. La pluie and la neige are nouns, not verbs.\n\n**Negatives, the future and seasons**\nThe negative goes around the conjugated verb as usual: Il **ne** fait **pas** froid. Il **ne** pleut **pas**.\nFor tomorrow's forecast use the futur proche, il **va** + infinitive: Il va **faire** beau, Il va **pleuvoir**, Il va **neiger**. Never put fait or pleut after va; only the infinitive.\nSeasons: **en** été, **en** automne, **en** hiver, but **au** printemps. A way to remember: été, automne and hiver start with a vowel sound and take en; printemps starts with a consonant and takes au.\n\n**The classic English-speaker mistakes**\nTwo mistakes are very common. First, translating \"it is cold\" word for word: Il est froid or Le temps est froid; the right form is **Il fait froid**. Second, mixing up the weather with how you feel. For the weather: **Il fait froid** (it's cold). For your own body, French uses **avoir**: **J'ai froid** (I'm cold), **J'ai chaud** (I'm hot). So never say \"Je suis froid\": it means \"I'm a cold person\", and Je suis chaud(e) can sound like \"I'm hot\" in the flirty sense! Likewise Il a froid means \"he's cold\", not \"the weather is cold\".",
+    "table": [
+      ["Il fait beau.", "The weather is nice."],
+      ["Il fait mauvais.", "The weather is bad."],
+      ["Il fait chaud / froid.", "It's hot / cold."],
+      ["Il fait moins cinq.", "It's minus five."],
+      ["Il y a du soleil.", "It's sunny."],
+      ["Il y a du vent.", "It's windy."],
+      ["Il y a des nuages.", "It's cloudy."],
+      ["Il y a de la neige.", "There's snow."],
+      ["Il pleut.", "It's raining."],
+      ["Il neige.", "It's snowing."],
+      ["Il ne fait pas froid.", "It's not cold."],
+      ["Il va faire beau. / Il va pleuvoir.", "It's going to be nice. / It's going to rain."],
+      ["en été · en automne · en hiver", "in summer · in the fall · in winter"],
+      ["au printemps", "in spring"],
+      ["J'ai froid. / J'ai chaud.", "I'm cold. / I'm hot."]
+    ],
+    "examples": [
+      {"fr": "Aujourd'hui, il fait beau et il y a du soleil.", "fa": "Today the weather is nice and it's sunny."},
+      {"fr": "Il y a des nuages et du vent.", "fa": "It's cloudy and windy."},
+      {"fr": "En hiver, il neige et il fait très froid.", "fa": "In winter it snows and it's very cold."},
+      {"fr": "Au printemps, il fait beau à Montréal.", "fa": "In spring the weather is nice in Montreal."},
+      {"fr": "Il ne pleut pas aujourd'hui.", "fa": "It's not raining today."},
+      {"fr": "Demain, il va pleuvoir.", "fa": "Tomorrow it's going to rain."},
+      {"fr": "Il fait moins quinze, mais je n'ai pas froid.", "fa": "It's minus fifteen, but I'm not cold."},
+      {"fr": "Quel temps fait-il à Québec ?", "fa": "What's the weather like in Quebec City?"}
+    ],
+    "drills": [
+      {"type": "choice", "q": "\"It's cold\" (the weather) in French?", "options": ["Il fait froid.", "Il a froid.", "Il est froid."], "answer": 0, "why": "For the weather we use il fait + adjective; Il a froid means \"he's cold\"."},
+      {"type": "choice", "q": "\"I'm cold\" in French?", "options": ["Je suis froid.", "Je fais froid.", "J'ai froid."], "answer": 2, "why": "Feeling cold or hot is expressed with avoir: j'ai froid, j'ai chaud."},
+      {"type": "cloze", "fr": "Regarde, il ___ ! Prends ton parapluie.", "answer": "pleut", "options": ["pleut", "pluie", "pleuvoir", "fait"], "fa": "Look, it's raining! Take your umbrella.", "why": "\"It's raining\" is the special verb il pleut; la pluie is a noun and pleuvoir an infinitive."},
+      {"type": "cloze", "fr": "En hiver, il ___ beaucoup à Québec.", "answer": "neige", "options": ["neige", "neiger", "fait", "froid"], "fa": "In winter it snows a lot in Quebec City.", "why": "\"It snows\" is the conjugated verb il neige, not the infinitive neiger."},
+      {"type": "cloze", "fr": "Il y a ___ nuages ce matin.", "answer": "des", "options": ["des", "du", "de la", "un"], "fa": "It's cloudy this morning.", "why": "After il y a, a plural noun takes des: des nuages."},
+      {"type": "cloze", "fr": "Demain, il va ___ beau.", "answer": "faire", "options": ["faire", "fait", "fais", "font"], "fa": "Tomorrow the weather is going to be nice.", "why": "In the futur proche an infinitive follows va: il va faire beau."},
+      {"type": "cloze", "fr": "___ printemps, il pleut beaucoup.", "answer": "Au", "options": ["Au", "En", "À", "Dans"], "fa": "In spring it rains a lot.", "why": "Printemps is the only season that takes au; the other three take en."},
+      {"type": "choice", "q": "Which is correct?", "options": ["au hiver", "dans hiver", "en hiver"], "answer": 2, "why": "Été, automne and hiver take en: en hiver."},
+      {"type": "order", "fr": "Il ne fait pas froid aujourd'hui.", "fa": "It's not cold today."},
+      {"type": "order", "fr": "Demain, il va neiger à Montréal.", "fa": "Tomorrow it's going to snow in Montreal."}
+    ],
+    "mistakes": [
+      {"wrong": "Le temps est froid.", "right": "Il fait froid.", "why": "For the weather French says il fait + adjective, not a word-for-word \"the weather is cold\" or \"it is cold\"."},
+      {"wrong": "Je suis froid.", "right": "J'ai froid.", "why": "Feeling cold or hot is expressed with avoir; Je suis froid means \"I'm a cold person\"."},
+      {"wrong": "Demain, il va pleut.", "right": "Demain, il va pleuvoir.", "why": "In the futur proche only an infinitive follows va: pleuvoir."},
+      {"wrong": "En printemps, il pleut.", "right": "Au printemps, il pleut.", "why": "Printemps is the only season that takes au."}
+    ]
+  },
+  {
+    "title": {"fr": "À, en, au, aux ; venir de", "fa": "Cities and countries: à, en, au, aux and venir de"},
+    "explain": "**\"In\" and \"to\" in French**\nEnglish says \"in England\", \"in Canada\", \"in Montreal\", and the preposition never changes. In French the preposition depends on the kind of place: is it a city or a country? Is the country masculine, feminine or plural? The good news: the same preposition means both \"in\" and \"to\": J'habite **au** Canada (I live in Canada) and Je vais **au** Canada (I'm going to Canada). So with verbs like habiter, travailler, aller and voyager, always apply the same rule.\n\n**The full rule**\n**à** + city: à Montréal, à Vancouver, à Londres\n**en** + feminine country (most countries ending in e; le Mexique is an exception): en France, en Chine, en Angleterre, en Australie\n**en** + any country or province starting with a vowel: en Irlande, en Ontario\n**au** + masculine country: au Canada, au Japon, au Mexique\n**aux** + plural country: aux États-Unis\nCanadian provinces follow the same logic: **au** Québec (masculine), **en** Ontario (vowel). To know a country's gender, always learn it with its article: le Canada, la France, l'Angleterre, les États-Unis.\n\n**venir de: \"from\"**\nTo say where you come from, use **venir** (to come) + **de**. Conjugation of venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent. De changes just like à:\ncity: Je viens **de** Londres.\nfeminine country: Je viens **de** France (no article).\ncountry starting with a vowel: de shortens to **d'**: Je viens **d'**Angleterre, Je viens **d'**Irlande.\nmasculine country: de + le = **du**: Il vient **du** Canada.\nplural country: de + les = **des**: Il vient **des** États-Unis.\n\n**The classic English-speaker mistakes**\nBecause English has one \"in\" and one \"to\", learners use à or en for everything: J'habite à Canada, Je vais en États-Unis. Before naming a country, think of its article: le Canada → au, la France → en, les États-Unis → aux. The second mistake is \"Je viens de le Canada\": de + le always becomes du. The third is adding the article after venir de: Je viens de l'Irlande or de l'Angleterre is wrong; with a feminine or vowel-initial country there's no article: d'Irlande, d'Angleterre. And remember the city names that change in French: Londres (London), Édimbourg (Edinburgh).",
+    "table": [
+      ["Place", "in / to", "from (venir de)"],
+      ["à + city", "à Montréal", "de Montréal"],
+      ["en + feminine country", "en France", "de France"],
+      ["en + vowel", "en Irlande", "d'Irlande"],
+      ["au + masculine country", "au Canada", "du Canada"],
+      ["aux + plural", "aux États-Unis", "des États-Unis"],
+      ["au + masculine province", "au Québec", "du Québec"],
+      ["en + province with a vowel", "en Ontario", "d'Ontario"]
+    ],
+    "examples": [
+      {"fr": "Je viens d'Angleterre et j'habite au Canada.", "fa": "I'm from England and I live in Canada."},
+      {"fr": "Mes parents habitent à Manchester, en Angleterre.", "fa": "My parents live in Manchester, in England."},
+      {"fr": "Nous allons à Vancouver en avion.", "fa": "We're flying to Vancouver."},
+      {"fr": "En mars, nous allons aux États-Unis.", "fa": "In March we're going to the United States."},
+      {"fr": "Elle vient du Mexique, mais elle travaille en France.", "fa": "She's from Mexico, but she works in France."},
+      {"fr": "Il vient des États-Unis.", "fa": "He's from the United States."},
+      {"fr": "Vous venez de France ?", "fa": "Are you from France?"}
+    ],
+    "drills": [
+      {"type": "cloze", "fr": "J'habite ___ Canada.", "answer": "au", "options": ["au", "en", "à", "aux"], "fa": "I live in Canada.", "why": "Canada is a masculine country and takes au."},
+      {"type": "cloze", "fr": "Nous allons ___ France en juillet.", "answer": "en", "options": ["en", "au", "à", "aux"], "fa": "We're going to France in July.", "why": "France is a feminine country and takes en."},
+      {"type": "cloze", "fr": "Mon frère travaille ___ États-Unis.", "answer": "aux", "options": ["aux", "au", "en", "à"], "fa": "My brother works in the United States.", "why": "États-Unis is a plural country and takes aux."},
+      {"type": "cloze", "fr": "Mes parents habitent ___ Angleterre.", "answer": "en", "options": ["en", "au", "à", "aux"], "fa": "My parents live in England.", "why": "Angleterre is feminine and starts with a vowel, so it takes en."},
+      {"type": "cloze", "fr": "Elle va ___ Vancouver en avion.", "answer": "à", "options": ["à", "en", "au", "aux"], "fa": "She's flying to Vancouver.", "why": "Cities always take à."},
+      {"type": "cloze", "fr": "Je viens ___ Canada.", "answer": "du", "options": ["du", "de", "des", "de la"], "fa": "I'm from Canada.", "why": "With venir, a masculine country takes de + le = du: du Canada."},
+      {"type": "choice", "q": "\"I'm from England\" in French?", "options": ["Je viens de l'Angleterre.", "Je viens d'Angleterre.", "Je viens du Angleterre."], "answer": 1, "why": "With a feminine country starting with a vowel, venir takes just d', with no article."},
+      {"type": "choice", "q": "Which sentence is correct?", "options": ["Il vient des États-Unis.", "Il vient du États-Unis.", "Il vient d'États-Unis."], "answer": 0, "why": "États-Unis is plural, so with venir de + les = des."},
+      {"type": "order", "fr": "Je viens d'Angleterre et j'habite à Montréal.", "fa": "I'm from England and I live in Montreal."},
+      {"type": "order", "fr": "Ma sœur habite aux États-Unis.", "fa": "My sister lives in the United States."}
+    ],
+    "mistakes": [
+      {"wrong": "J'habite à Canada.", "right": "J'habite au Canada.", "why": "Canada is a masculine country and takes au; à is only for cities."},
+      {"wrong": "Je viens de l'Irlande.", "right": "Je viens d'Irlande.", "why": "After venir de, a feminine or vowel-initial country takes no article: just d'."},
+      {"wrong": "Je vais en États-Unis.", "right": "Je vais aux États-Unis.", "why": "A plural country takes aux."}
+    ]
+  }
+],
+"dialogue": {
+  "title": {"fr": "Moins vingt !", "fa": "Minus twenty!"},
+  "context": "A cold January morning in Montreal. Sarah and her colleague Marc are chatting outside work about the weather and their holiday plans.",
+  "lines": [
+    {"s": "A", "name": "Marc", "fr": "Il fait moins vingt aujourd'hui ! Tu as froid, Sarah ?", "fa": "It's minus twenty today! Are you cold, Sarah?"},
+    {"s": "B", "name": "Sarah", "fr": "Oui, très froid ! À Londres, il ne neige pas beaucoup.", "fa": "Yes, very cold! In London it doesn't snow much."},
+    {"s": "A", "name": "Marc", "fr": "Tu viens de Londres ? Quel temps fait-il à Londres en hiver ?", "fa": "You're from London? What's the weather like in London in winter?"},
+    {"s": "B", "name": "Sarah", "fr": "Il fait huit degrés et il pleut souvent. Et toi, tu vas prendre des vacances ?", "fa": "It's eight degrees and it often rains. And you, are you going to take a vacation?"},
+    {"s": "A", "name": "Marc", "fr": "Oui ! En février, je pars au Mexique avec ma famille. Je veux aller à la plage !", "fa": "Yes! In February I'm going to Mexico with my family. I want to go to the beach!"},
+    {"s": "B", "name": "Sarah", "fr": "Tu as de la chance ! Moi, je ne pars pas : je dois travailler.", "fa": "Lucky you! I'm not going anywhere: I have to work."},
+    {"s": "A", "name": "Marc", "fr": "Et en été, tu vas voyager ?", "fa": "And in the summer, are you going to travel?"},
+    {"s": "B", "name": "Sarah", "fr": "Oui ! En juillet, je vais aux États-Unis : je vais visiter New York.", "fa": "Yes! In July I'm going to the United States: I'm going to visit New York."}
+  ],
+  "questions": [
+    {"q": "What's the temperature in Montreal today?", "options": ["Minus 10", "Minus 20", "20 above zero"], "answer": 1, "why": "Marc says \"Il fait moins vingt\": moins means minus and vingt is 20."},
+    {"q": "What's the weather like in London in winter?", "options": ["Eight degrees and often rainy", "Snowy and very cold", "Sunny and hot"], "answer": 0, "why": "Sarah says \"Il fait huit degrés et il pleut souvent\"."},
+    {"q": "Where is Marc going in February?", "options": ["The United States", "England", "Mexico"], "answer": 2, "why": "Marc says \"En février, je pars au Mexique avec ma famille\"."},
+    {"q": "What is Sarah's plan for July?", "options": ["Working in Montreal", "A trip to the United States", "Going to Mexico"], "answer": 1, "why": "Sarah says \"En juillet, je vais aux États-Unis : je vais visiter New York\"."}
+  ]
+},
+"reading": {
+  "title": {"fr": "La météo de la fin de semaine", "fa": "The weekend forecast"},
+  "kind": "bulletin météo",
+  "fr": "Météo du samedi 18 janvier\n\nMontréal : il neige ce matin. Cet après-midi, il va faire moins douze degrés, avec beaucoup de vent.\nQuébec : il fait très froid, moins vingt degrés, mais il y a du soleil.\nToronto : il pleut et il fait deux degrés.\nVancouver : il y a des nuages, il fait huit degrés.\n\nDemain, il va neiger à Montréal et à Québec. Prenez un manteau chaud !",
+  "fa": "Weather for Saturday 18 January\n\nMontreal: snow this morning. This afternoon it will be minus twelve degrees, with strong wind.\nQuebec City: very cold, minus twenty degrees, but sunny.\nToronto: rain, two degrees.\nVancouver: cloudy, eight degrees.\n\nTomorrow it will snow in Montreal and Quebec City. Take a warm coat!",
+  "questions": [
+    {"q": "What is this text?", "options": ["A weather report", "A travel itinerary", "An ad for winter clothes"], "answer": 0, "why": "Its title is \"Météo du samedi 18 janvier\" and it gives the weather in four cities."},
+    {"q": "Which city is the coldest?", "options": ["Montreal", "Quebec City", "Toronto"], "answer": 1, "why": "Quebec City has \"moins vingt degrés\"; Montreal has \"moins douze\" and Toronto \"deux degrés\"."},
+    {"q": "What's the weather like in Toronto?", "options": ["Snowy", "Sunny", "Rainy"], "answer": 2, "why": "The text says: \"Toronto : il pleut\", meaning it's raining."},
+    {"q": "What will happen in Montreal tomorrow?", "options": ["It will snow", "It will rain", "It will be sunny"], "answer": 0, "why": "\"Demain, il va neiger à Montréal et à Québec\": il va neiger means it's going to snow."}
+  ]
+},
+"pron": {
+  "title": "The French r in every position",
+  "explain": "The French r /ʁ/ is nothing like the English r. It is made at the back of the throat: keep the tip of your tongue down behind your lower teeth and make a soft, light friction where you would say g or k, close to the \"ch\" in Scottish \"loch\" but voiced. Don't curl your tongue as in English.\n\n**At the start:** rue, rouge, regarder\n**Between vowels:** Paris, arriver, américain\n**After a consonant:** train, froid, printemps, quatre. Say the t and the r together, with no English-style rounded r.\n**At the end:** hiver, partir, soir, voir. It is pronounced, short and soft. British speakers, careful: don't drop it as in \"winter\"!\n\nRemember: in -er infinitives (voyager, neiger) the r is silent, but in -ir infinitives (partir, venir) it is pronounced.",
+  "examples": [
+    {"fr": "la rue / rouge", "fa": "at the start of a word: soft friction at the back of the throat"},
+    {"fr": "partir en train", "fa": "r at the end of partir and after t in train"},
+    {"fr": "quatre degrés", "fa": "tr and gr with no extra vowel and no English r"},
+    {"fr": "En hiver, il fait très froid.", "fa": "three r's in one sentence: hiver, très, froid"}
+  ]
+},
+"writing": {
+  "prompt": "Write to a friend: what the weather is like in your city today, where you're from, and where you're going on your next holiday. (4 or 5 sentences)",
+  "minWords": 25,
+  "model": "Aujourd'hui, à Montréal, il fait froid et il neige. Je viens d'Angleterre : à Londres, il pleut beaucoup en hiver. En juillet, je vais prendre des vacances. Je vais aller aux États-Unis en train. J'adore voyager !",
+  "checklist": [
+    "I described the weather with il fait / il y a / il neige",
+    "I wrote à for cities and en / au / aux for countries",
+    "I said where I'm from with Je viens de / d' / du",
+    "I wrote my plans with je vais + infinitive"
+  ]
+},
+"speaking": {
+  "prompt": "Say where you're from, where you live now, what the weather is like today and which season you like.",
+  "model": "Je viens d'Angleterre et j'habite au Canada, à Montréal. Aujourd'hui, il fait froid et il y a du vent. J'adore l'été : il fait chaud et il y a du soleil.",
+  "hints": [
+    "Je viens de / d' ...",
+    "J'habite à ..., au / en ...",
+    "Aujourd'hui, il fait ..."
+  ]
+},
+"tefTip": "In the TEF Canada listening test, short announcements (station, airport, city) are played only once. In travel and weather announcements, listen for three things: the city name, the number (especially moins = below zero) and the main verb (il neige, il part, il arrive)."
+}

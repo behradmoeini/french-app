@@ -1,0 +1,241 @@
+{
+"id": "a1-11", "level": "A1", "order": 11, "emoji": "📅",
+"title": {"fr": "Rendez-vous", "fa": "Making plans and invitations", "en": "Making plans"},
+"goals": [
+  "Invite someone, and accept or turn down an invitation",
+  "Set the day, date and time of a meeting",
+  "Talk about plans for the near future (je vais + infinitive)"
+],
+"vocab": [
+  {"fr": "le rendez-vous", "fa": "appointment; meeting; date", "en": "appointment; meeting", "pos": "n", "g": "m",
+   "ex": {"fr": "J'ai un rendez-vous à trois heures.", "fa": "I have an appointment at three o'clock."},
+   "note": "For meeting friends and for doctor's or office appointments alike. Plural is the same: des rendez-vous. Both s and z are silent: \"ron-day-voo\"."},
+  {"fr": "sortir", "fa": "to go out", "en": "to go out", "pos": "v",
+   "ex": {"fr": "Tu veux sortir samedi soir ?", "fa": "Do you want to go out on Saturday night?"},
+   "note": "Irregular: je sors, tu sors, il sort, nous sortons, vous sortez, ils sortent. Not \"to sort\"!"},
+  {"fr": "libre", "fa": "free; available", "en": "free; available", "pos": "adj",
+   "ex": {"fr": "Tu es libre demain soir ?", "fa": "Are you free tomorrow evening?"},
+   "note": "Free as in available or unoccupied. Free of charge is gratuit, unlike English where \"free\" means both."},
+  {"fr": "occupé", "fa": "busy; taken", "en": "busy", "pos": "adj",
+   "ex": {"fr": "Je suis très occupé cette semaine.", "fa": "I'm very busy this week."},
+   "note": "Feminine: occupée; same sound. Also used for a seat or a toilet that is taken."},
+  {"fr": "demain", "fa": "tomorrow", "en": "tomorrow", "pos": "adv",
+   "ex": {"fr": "Demain, on va au cinéma.", "fa": "Tomorrow we're going to the cinema."},
+   "note": "ain is nasal; the n is silent."},
+  {"fr": "aujourd'hui", "fa": "today", "en": "today", "pos": "adv",
+   "ex": {"fr": "Aujourd'hui, je suis libre à midi.", "fa": "Today I'm free at noon."},
+   "note": "One word with an apostrophe. The h is silent: \"oh-zhoor-dwee\". la date = the date: Quelle est la date aujourd'hui ?"},
+  {"fr": "d'accord", "fa": "OK; all right; agreed", "en": "OK; agreed", "pos": "expr",
+   "ex": {"fr": "D'accord, on va au restaurant.", "fa": "OK, let's go to the restaurant."},
+   "note": "The final d is silent: \"da-kor\". Think of English \"accord\" (agreement)."},
+  {"fr": "désolé", "fa": "sorry", "en": "sorry", "pos": "adj",
+   "ex": {"fr": "Désolée, je ne peux pas venir.", "fa": "Sorry, I can't come."},
+   "note": "Women write désolée; same sound. It is an adjective, so it agrees: Je suis désolé(e)."},
+  {"fr": "pouvoir", "fa": "can; to be able to", "en": "can; to be able to", "pos": "v",
+   "ex": {"fr": "Je peux venir à huit heures.", "fa": "I can come at eight o'clock."},
+   "note": "Irregular: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent."},
+  {"fr": "vouloir", "fa": "to want", "en": "to want", "pos": "v",
+   "ex": {"fr": "Vous voulez aller au cinéma ?", "fa": "Do you want to go to the cinema?"},
+   "note": "Irregular: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. In shops and offices say je voudrais instead of je veux."},
+  {"fr": "devoir", "fa": "must; to have to", "en": "must; to have to", "pos": "v",
+   "ex": {"fr": "Je dois travailler demain matin.", "fa": "I have to work tomorrow morning."},
+   "note": "Unlike English \"must\", it changes with the subject: je dois, tu dois, il doit, nous devons, vous devez, ils doivent."},
+  {"fr": "l'anniversaire", "fa": "birthday; anniversary", "en": "birthday", "pos": "n", "g": "m",
+   "ex": {"fr": "Samedi, c'est l'anniversaire de Sarah.", "fa": "Saturday is Sarah's birthday."},
+   "note": "False friend: the main meaning is birthday, not just \"anniversary\". Happy birthday: Bon anniversaire ! (in Quebec: Bonne fête !)"},
+  {"fr": "janvier", "fa": "January", "en": "January", "pos": "expr",
+   "ex": {"fr": "Mon anniversaire est en janvier.", "fa": "My birthday is in January."},
+   "note": "Unlike English, months are written with a small letter and take no article: en janvier = in January."},
+  {"fr": "février", "fa": "February", "en": "February", "pos": "expr",
+   "ex": {"fr": "Nous allons à Québec en février.", "fa": "We're going to Quebec City in February."},
+   "note": "The final r is silent: \"fay-vree-ay\"."},
+  {"fr": "mars", "fa": "March", "en": "March", "pos": "expr",
+   "ex": {"fr": "La fête de la Saint-Patrick est en mars.", "fa": "St Patrick's Day is in March."},
+   "note": "The final s is pronounced: \"marss\". Same word as the planet Mars."},
+  {"fr": "avril", "fa": "April", "en": "April", "pos": "expr",
+   "ex": {"fr": "Le rendez-vous est le deux avril.", "fa": "The appointment is on the second of April."},
+   "note": "Dates: le + number + month (le deux avril), never \"le deuxième\". Only the first is different: le premier avril (April Fool's Day)."},
+  {"fr": "mai", "fa": "May", "en": "May", "pos": "expr",
+   "ex": {"fr": "Elle va avoir trente ans en mai.", "fa": "She's going to be thirty in May."},
+   "note": "Said \"meh\", with no English y-glide."},
+  {"fr": "juin", "fa": "June", "en": "June", "pos": "expr",
+   "ex": {"fr": "Le festival de jazz est en juin.", "fa": "The jazz festival is in June."},
+   "note": "The final in is nasal and the n is silent. Don't confuse it with juillet."},
+  {"fr": "juillet", "fa": "July", "en": "July", "pos": "expr",
+   "ex": {"fr": "La fête du Canada est le premier juillet.", "fa": "Canada Day is on the first of July."},
+   "note": "ill sounds like y and the final t is silent: \"zhwee-yeh\"."},
+  {"fr": "août", "fa": "August", "en": "August", "pos": "expr",
+   "ex": {"fr": "En août, je ne vais pas travailler.", "fa": "In August I'm not going to work."},
+   "note": "The a is silent: \"oo\" or \"oot\"."},
+  {"fr": "septembre", "fa": "September", "en": "September", "pos": "expr",
+   "ex": {"fr": "L'école commence en septembre.", "fa": "School starts in September."},
+   "note": "The p is pronounced and em is nasal. Stress the last syllable: sep-TEMBRE."},
+  {"fr": "octobre", "fa": "October", "en": "October", "pos": "expr",
+   "ex": {"fr": "Mon rendez-vous est le dix octobre.", "fa": "My appointment is on the tenth of October."},
+   "note": "Say the number, not \"tenth\": le dix octobre."},
+  {"fr": "novembre", "fa": "November", "en": "November", "pos": "expr",
+   "ex": {"fr": "En novembre, on va chercher un appartement.", "fa": "In November we're going to look for an apartment."}},
+  {"fr": "décembre", "fa": "December", "en": "December", "pos": "expr",
+   "ex": {"fr": "Noël, c'est le vingt-cinq décembre.", "fa": "Christmas is on the twenty-fifth of December."},
+   "note": "c before e sounds like s."}
+],
+"phrases": [
+  {"fr": "Tu es libre samedi soir ?", "fa": "Are you free on Saturday evening?", "en": "Are you free on Saturday evening?"},
+  {"fr": "On va au cinéma ce soir ?", "fa": "Shall we go to the cinema tonight?", "en": "Shall we go to the cinema tonight?"},
+  {"fr": "Tu veux venir avec nous ?", "fa": "Do you want to come with us?", "en": "Do you want to come with us?"},
+  {"fr": "Oui, avec plaisir !", "fa": "Yes, with pleasure!", "en": "Yes, with pleasure!"},
+  {"fr": "Désolé, je ne peux pas.", "fa": "Sorry, I can't.", "en": "Sorry, I can't."},
+  {"fr": "Je dois travailler demain.", "fa": "I have to work tomorrow.", "en": "I have to work tomorrow."},
+  {"fr": "On se retrouve à quelle heure ?", "fa": "What time shall we meet?", "en": "What time shall we meet?"},
+  {"fr": "Rendez-vous à sept heures devant le cinéma.", "fa": "Let's meet at seven in front of the cinema.", "en": "Let's meet at seven in front of the cinema."},
+  {"fr": "Quelle est la date aujourd'hui ?", "fa": "What is the date today?", "en": "What is the date today?"},
+  {"fr": "On est le quinze mars.", "fa": "It's the fifteenth of March.", "en": "It's the fifteenth of March."},
+  {"fr": "D'accord, à demain !", "fa": "OK, see you tomorrow!", "en": "OK, see you tomorrow!"},
+  {"fr": "Je vais réserver une table.", "fa": "I'm going to book a table.", "en": "I'm going to book a table."}
+],
+"grammar": [
+  {
+    "title": {"fr": "Le futur proche", "fa": "The near future: aller + infinitive"},
+    "explain": "**What it is for: near-future plans**\nTo talk about plans and things that are about to happen, the simplest future is the **futur proche** (near future). Good news: it works exactly like English \"I'm going to\": the verb **aller** (to go) in the present + the **infinitive** of the main verb. Je **vais manger** = I'm going to eat. It often comes with time words: demain (tomorrow), ce soir (tonight), samedi (on Saturday), en juillet (in July).\n\n**Two steps**\n1) Conjugate aller with the subject: je **vais**, tu **vas**, il / elle / on **va**, nous **allons**, vous **allez**, ils / elles **vont**.\n2) Add the main verb unchanged, as an **infinitive**: sortir, travailler, regarder, faire.\nOnly aller is conjugated; the second verb always stays an infinitive: Elle va **regarder** un film, not Elle va regarde. And unlike English \"going **to** eat\", there is **no preposition** between aller and the infinitive: On va **faire** les courses. **on** is used in speech instead of nous, but its verb is conjugated like il: **On va** sortir = Nous allons sortir.\n\n**Negatives and reflexive verbs**\nIn the negative, ne and pas go around the conjugated verb, aller, not around the infinitive: Je **ne** vais **pas** sortir (I'm not going to go out). Before a vowel ne becomes **n'**: Nous **n'allons pas** travailler.\nWith reflexive verbs like se lever, the pronoun goes right before the infinitive and matches the subject: je vais **me** lever, tu vas **te** lever, il va **se** lever, nous allons **nous** lever, vous allez **vous** lever. So with tu don't say \"se lever\": the tu pronoun is always te.\n\n**The classic English-speaker mistakes**\nThe first is translating \"going to\" literally: Je vais à manger. In French there is no à: Je vais manger. The second is conjugating the second verb too: Je vais mange, On va fait. Only one verb is conjugated: aller. The third is the position of pas: Je vais ne pas sortir and Je ne vais sortir pas are both wrong; ne ... pas only goes around vais. Finally, don't drop the infinitive: On va les courses is incomplete, because faire is missing: On va **faire** les courses.",
+    "table": [
+      ["je vais", "sortir", "I'm going to go out"],
+      ["tu vas", "travailler", "you're going to work"],
+      ["il / elle / on va", "manger", "he / she is going to eat, we're going to eat"],
+      ["nous allons", "regarder un film", "we're going to watch a film"],
+      ["vous allez", "prendre le métro", "you're going to take the metro"],
+      ["ils / elles vont", "faire les courses", "they're going to do the shopping"],
+      ["je ne vais pas", "sortir", "I'm not going to go out"],
+      ["nous n'allons pas", "travailler", "we're not going to work"],
+      ["tu vas", "te lever tôt", "you're going to get up early"]
+    ],
+    "examples": [
+      {"fr": "Demain, je vais travailler chez moi.", "fa": "Tomorrow I'm going to work from home."},
+      {"fr": "On va manger au restaurant samedi soir.", "fa": "We're going to eat at a restaurant on Saturday evening."},
+      {"fr": "Ils vont regarder un film ce soir.", "fa": "They're going to watch a film tonight."},
+      {"fr": "Elle ne va pas sortir ce soir.", "fa": "She's not going to go out tonight."},
+      {"fr": "Nous n'allons pas sortir dimanche.", "fa": "We're not going out on Sunday."},
+      {"fr": "Demain, je vais me lever tôt.", "fa": "Tomorrow I'm going to get up early."},
+      {"fr": "Qu'est-ce que tu vas faire en juillet ?", "fa": "What are you going to do in July?"}
+    ],
+    "drills": [
+      {"type": "cloze", "fr": "Demain, je ___ travailler.", "answer": "vais", "options": ["vais", "vas", "va", "allons"], "fa": "Tomorrow I'm going to work.", "why": "In the futur proche, aller agrees with the subject; with je it is vais."},
+      {"type": "cloze", "fr": "On ___ manger au restaurant ce soir.", "answer": "va", "options": ["va", "vont", "allons", "vas"], "fa": "We're going to eat at a restaurant tonight.", "why": "On means \"we\" but is conjugated like il: on va."},
+      {"type": "cloze", "fr": "Nous ___ visiter Québec en août.", "answer": "allons", "options": ["allons", "allez", "vont", "va"], "fa": "We're going to visit Quebec City in August.", "why": "In the futur proche, aller with nous is allons."},
+      {"type": "cloze", "fr": "Mes amis ___ arriver à huit heures.", "answer": "vont", "options": ["vont", "va", "allez", "vais"], "fa": "My friends are going to arrive at eight.", "why": "Mes amis = ils, so aller is vont."},
+      {"type": "cloze", "fr": "Ce soir, elle va ___ un film.", "answer": "regarder", "options": ["regarder", "regarde", "regardes", "regardent"], "fa": "Tonight she's going to watch a film.", "why": "After aller the second verb always stays an infinitive: regarder."},
+      {"type": "choice", "q": "Which sentence is correct?", "options": ["Je vais ne pas sortir.", "Je ne vais sortir pas.", "Je ne vais pas sortir."], "answer": 2, "why": "In the negative, ne and pas go around the conjugated verb (vais), not around the infinitive."},
+      {"type": "choice", "q": "\"We're going to do the shopping tomorrow\" in French?", "options": ["On va les courses demain.", "On va faire les courses demain.", "On va fait les courses demain."], "answer": 1, "why": "Futur proche = aller + infinitive, so faire can't be dropped and isn't conjugated: on va faire."},
+      {"type": "choice", "q": "Which sentence is correct?", "options": ["Tu vas te lever à six heures ?", "Tu vas se lever à six heures ?", "Tu te vas lever à six heures ?"], "answer": 0, "why": "With a reflexive verb, the pronoun goes before the infinitive and matches the subject: tu vas te lever."},
+      {"type": "order", "fr": "Qu'est-ce que tu vas faire samedi ?", "fa": "What are you going to do on Saturday?"},
+      {"type": "order", "fr": "Nous n'allons pas travailler demain.", "fa": "We're not going to work tomorrow."}
+    ],
+    "mistakes": [
+      {"wrong": "Elle va regarde un film.", "right": "Elle va regarder un film.", "why": "In the futur proche only aller is conjugated; the second verb always stays an infinitive."},
+      {"wrong": "Je vais ne pas sortir.", "right": "Je ne vais pas sortir.", "why": "Ne and pas go around the conjugated verb, aller, not around the infinitive."},
+      {"wrong": "Tu vas se lever à six heures ?", "right": "Tu vas te lever à six heures ?", "why": "The reflexive pronoun matches the subject: with tu it is always te."}
+    ]
+  },
+  {
+    "title": {"fr": "Pouvoir, vouloir, devoir", "fa": "Three key verbs: can, want, must"},
+    "explain": "**What they are for: inviting, accepting, refusing**\nThree verbs are essential for making plans: **vouloir** (to want), **pouvoir** (can, to be able to) and **devoir** (must, to have to). With vouloir you invite: Tu **veux** sortir ? With pouvoir you suggest or refuse: On **peut** aller au cinéma ? With devoir you give a reason: Je **dois** travailler. To accept, say **D'accord !** or **Oui, avec plaisir !**, and to refuse politely **Désolé, je ne peux pas.** (a woman writes Désolée). For polite requests to strangers, for example in a café, use **je voudrais**; je veux sounds a little blunt.\n\n**Structure: conjugated verb + infinitive**\nAfter all three verbs, the second verb is an **infinitive**, just like in the futur proche: Je veux **aller** au cinéma. Tu peux **venir** ? Elle doit **travailler**.\nThere is no \"to\" in between, even where English has one: \"I want **to** go\" = Je veux aller, \"I have **to** work\" = Je dois travailler.\nThe negative goes around the first, conjugated verb: Je **ne** peux **pas** sortir. Il **ne** veut **pas** venir.\nWith **on** (\"we\" in speech) the verb is conjugated like il: On **peut** sortir dimanche ? On **doit** travailler.\nTo ask a question, just raise your voice at the end: Tu veux sortir ?\n\n**Irregular conjugation**\nAll three are irregular but share a pattern:\nwith je and tu they end in **x** or **s**: je **peux**, tu **veux**, je **dois**.\nwith il / elle / on they end in **t**: il **peut**, elle **veut**, elle **doit**.\nwith nous and vous the stem changes: nous **pouvons**, vous **pouvez**, vous **voulez**, vous **devez**.\nwith ils / elles the first stem returns and takes **-ent**: ils **peuvent**, ils **veulent**, ils **doivent**.\nThe final x, s, t and ent are silent, so je peux and il peut sound the same; in writing you must choose the right form.\n\n**The classic English-speaker mistakes**\nEnglish \"can\" and \"must\" never change (I can, she can), so learners leave devoir and pouvoir in one form: elle dois instead of elle **doit**. The second mistake is copying the English \"to\": Je dois de travailler or Je veux à aller; just use the infinitive: Je dois **travailler**, Je veux **aller**. The third is conjugating the second verb: Je veux vais, Je peux viens. And on is conjugated like il, not nous: On pouvons is wrong; say On **peut**.",
+    "table": [
+      ["Subject", "pouvoir / vouloir", "devoir"],
+      ["je", "peux / veux", "dois"],
+      ["tu", "peux / veux", "dois"],
+      ["il / elle / on", "peut / veut", "doit"],
+      ["nous", "pouvons / voulons", "devons"],
+      ["vous", "pouvez / voulez", "devez"],
+      ["ils / elles", "peuvent / veulent", "doivent"]
+    ],
+    "examples": [
+      {"fr": "Tu veux aller au cinéma samedi ?", "fa": "Do you want to go to the cinema on Saturday?"},
+      {"fr": "Désolé, je ne peux pas : je dois travailler.", "fa": "Sorry, I can't: I have to work."},
+      {"fr": "On peut sortir dimanche ?", "fa": "Can we go out on Sunday?"},
+      {"fr": "Vous devez prendre un rendez-vous.", "fa": "You have to make an appointment."},
+      {"fr": "Elle ne veut pas sortir ce soir.", "fa": "She doesn't want to go out tonight."},
+      {"fr": "Mes amis veulent venir samedi.", "fa": "My friends want to come on Saturday."},
+      {"fr": "Nous pouvons venir à huit heures.", "fa": "We can come at eight o'clock."},
+      {"fr": "Oui, avec plaisir ! D'accord pour samedi.", "fa": "Yes, with pleasure! Saturday works for me."}
+    ],
+    "drills": [
+      {"type": "cloze", "fr": "Tu ___ venir avec nous samedi ?", "answer": "veux", "options": ["veux", "veut", "voulez", "veulent"], "fa": "Do you want to come with us on Saturday?", "why": "Vouloir is irregular; with tu it is veux."},
+      {"type": "cloze", "fr": "Je ne ___ pas sortir ce soir, je suis occupé.", "answer": "peux", "options": ["peux", "peut", "pouvez", "peuvent"], "fa": "I can't go out tonight, I'm busy.", "why": "Pouvoir is irregular; with je it is peux, with ne ... pas around it."},
+      {"type": "cloze", "fr": "Elle ___ travailler dimanche.", "answer": "doit", "options": ["doit", "dois", "devez", "doivent"], "fa": "She has to work on Sunday.", "why": "With il / elle, devoir ends in t: doit."},
+      {"type": "cloze", "fr": "Vous ___ prendre l'autobus ou le métro.", "answer": "pouvez", "options": ["pouvez", "pouvons", "peuvent", "peux"], "fa": "You can take the bus or the metro.", "why": "With vous the stem of pouvoir changes: pouvez."},
+      {"type": "cloze", "fr": "Ils ___ visiter Ottawa en mai.", "answer": "veulent", "options": ["veulent", "veut", "voulons", "voulez"], "fa": "They want to visit Ottawa in May.", "why": "With ils, vouloir goes back to its first stem and takes -ent: veulent."},
+      {"type": "cloze", "fr": "On ___ aller au restaurant demain ?", "answer": "peut", "options": ["peut", "peux", "pouvons", "peuvent"], "fa": "Can we go to a restaurant tomorrow?", "why": "On means \"we\" but is conjugated like il: on peut."},
+      {"type": "choice", "q": "Which sentence is correct?", "options": ["Je veux vais au cinéma.", "Je veux aller au cinéma.", "Je veux allé au cinéma."], "answer": 1, "why": "After vouloir the second verb is always an infinitive: aller."},
+      {"type": "choice", "q": "A friend has invited you, but you can't go. What do you say?", "options": ["Oui, avec plaisir !", "D'accord, à samedi !", "Désolé, je ne peux pas."], "answer": 2, "why": "To decline politely we say Désolé, je ne peux pas; the other two accept the invitation."},
+      {"type": "order", "fr": "Je ne peux pas venir demain.", "fa": "I can't come tomorrow."},
+      {"type": "order", "fr": "Tu veux sortir avec nous ?", "fa": "Do you want to go out with us?"}
+    ],
+    "mistakes": [
+      {"wrong": "Je veux vais au cinéma.", "right": "Je veux aller au cinéma.", "why": "After vouloir, pouvoir and devoir the second verb is always an infinitive."},
+      {"wrong": "Elle dois travailler dimanche.", "right": "Elle doit travailler dimanche.", "why": "With il / elle / on, devoir ends in t: doit. Unlike English \"must\", it changes."},
+      {"wrong": "On pouvons sortir ?", "right": "On peut sortir ?", "why": "Even when it means \"we\", on is conjugated like il."}
+    ]
+  }
+],
+"dialogue": {
+  "title": {"fr": "Une invitation", "fa": "An invitation"},
+  "context": "Hugo calls Sarah to invite her out on Saturday evening.",
+  "lines": [
+    {"s": "A", "name": "Hugo", "fr": "Salut Sarah ! Tu es libre samedi soir ?", "fa": "Hi Sarah! Are you free on Saturday evening?"},
+    {"s": "B", "name": "Sarah", "fr": "Samedi ? Je dois travailler le matin, mais le soir, je suis libre. Pourquoi ?", "fa": "Saturday? I have to work in the morning, but in the evening I'm free. Why?"},
+    {"s": "A", "name": "Hugo", "fr": "C'est l'anniversaire de Léa. On va manger au restaurant, et après on va danser.", "fa": "It's Léa's birthday. We're going to eat at a restaurant, and then we're going dancing."},
+    {"s": "B", "name": "Sarah", "fr": "Super ! Je veux bien venir. On se retrouve à quelle heure ?", "fa": "Great! I'd love to come. What time shall we meet?"},
+    {"s": "A", "name": "Hugo", "fr": "À sept heures et demie, devant le métro Mont-Royal.", "fa": "At half past seven, in front of Mont-Royal metro station."},
+    {"s": "B", "name": "Sarah", "fr": "D'accord. Je peux inviter mon amie Nadia ?", "fa": "OK. Can I invite my friend Nadia?"},
+    {"s": "A", "name": "Hugo", "fr": "Bien sûr ! Elle peut venir avec nous.", "fa": "Of course! She can come with us."},
+    {"s": "B", "name": "Sarah", "fr": "Parfait. À samedi, Hugo !", "fa": "Perfect. See you Saturday, Hugo!"}
+  ],
+  "questions": [
+    {"q": "Why does Hugo call Sarah?", "options": ["To invite her to Léa's birthday", "To talk about work", "To tell her about a doctor's appointment"], "answer": 0, "why": "Hugo says \"C'est l'anniversaire de Léa. On va manger au restaurant\"."},
+    {"q": "When does Sarah work on Saturday?", "options": ["In the evening", "In the morning", "All day"], "answer": 1, "why": "Sarah says \"Je dois travailler le matin, mais le soir, je suis libre\"."},
+    {"q": "What time do they arrange to meet?", "options": ["7:00", "7:15", "7:30"], "answer": 2, "why": "\"À sept heures et demie\": et demie means \"half past\"."},
+    {"q": "Who does Sarah want to bring along?", "options": ["Her sister", "Her friend Nadia", "A colleague"], "answer": 1, "why": "Sarah asks \"Je peux inviter mon amie Nadia ?\"."}
+  ]
+},
+"reading": {
+  "title": {"fr": "L'invitation de Léa", "fa": "Léa's invitation"},
+  "kind": "message",
+  "fr": "Salut tout le monde !\nSamedi 14 juin, c'est mon anniversaire : je vais avoir trente ans ! Je veux fêter ça avec vous.\nOn va faire un pique-nique au parc La Fontaine à midi. Le soir, on va danser au centre-ville.\nVous pouvez venir ? Vous devez répondre avant jeudi, s'il vous plaît.\nÀ bientôt,\nLéa",
+  "fa": "Hi everyone!\nSaturday 14 June is my birthday: I'm turning thirty! I want to celebrate with you.\nWe're going to have a picnic in La Fontaine Park at noon. In the evening we're going dancing downtown.\nCan you come? Please reply before Thursday.\nSee you soon,\nLéa",
+  "questions": [
+    {"q": "Why did Léa write this message?", "options": ["To invite her friends to her birthday", "To cancel a meeting", "To thank her friends"], "answer": 0, "why": "She writes \"c'est mon anniversaire\" and \"Je veux fêter ça avec vous\"."},
+    {"q": "How old will Léa be?", "options": ["13", "30", "40"], "answer": 1, "why": "\"je vais avoir trente ans\": trente is 30. Note avoir, not être, for age."},
+    {"q": "What is the plan at noon?", "options": ["Dancing downtown", "Dinner at a restaurant", "A picnic in the park"], "answer": 2, "why": "\"On va faire un pique-nique au parc La Fontaine à midi\"; the dancing is in the evening."},
+    {"q": "By when must Léa's friends reply?", "options": ["Before Thursday", "By Saturday", "By 14 June"], "answer": 0, "why": "\"Vous devez répondre avant jeudi\": avant jeudi means before Thursday."}
+  ]
+},
+"pron": {
+  "title": "Linking words and stress at the end of the group",
+  "explain": "French is not spoken word by word: the words of a meaning group run together like one long word.\n\n**1. Linking (enchaînement):** if a word ends in a pronounced consonant and the next word starts with a vowel, that consonant moves over to the next syllable: il arrive sounds like \"ee-la-reeve\", elle habite like \"eh-la-beet\", sept heures like \"seh-teur\".\nThe difference from liaison: here the consonant was always pronounced; it simply attaches to the next word.\n\n**2. Stress:** in English every word has its own stressed syllable, often near the start (CI-ne-ma, SA-tur-day). In French only **the last syllable of each group** is slightly longer: Tu veux sortir sa-me-**di** ? / On va au ci-né-**ma**.\nSo don't hit the start of words; keep the syllables even until you reach the end of the group.",
+  "examples": [
+    {"fr": "Il arrive à sept heures.", "fa": "the l links to arrive and the t to heures; stress only on heures"},
+    {"fr": "Elle habite à Ottawa.", "fa": "all like one long word, no pause between words; not OT-ta-wa but Ot-ta-WA"},
+    {"fr": "On va au cinéma.", "fa": "stress only on the last syllable: ci-né-MA"},
+    {"fr": "Tu veux sortir samedi ?", "fa": "one group, one stress: sa-me-DI"}
+  ]
+},
+"writing": {
+  "prompt": "Write a message inviting a friend out at the weekend: say what the plan is, where and at what time.",
+  "minWords": 20,
+  "model": "Salut Nadia ! Tu es libre samedi soir ? On va manger au restaurant avec Hugo et Léa. Tu veux venir avec nous ? Rendez-vous à sept heures devant le métro. À samedi !",
+  "checklist": [
+    "I gave the plan with on va + infinitive (no à after va)",
+    "I invited with Tu veux ... ? or Tu es libre ... ?",
+    "I wrote the day, time and meeting place"
+  ]
+},
+"speaking": {
+  "prompt": "A friend has invited you to the cinema on Friday evening, but you can't go. Decline politely, give a reason and suggest another day.",
+  "model": "Désolé, je ne peux pas vendredi soir : je dois travailler. Mais je suis libre samedi. On peut aller au cinéma samedi soir ?",
+  "hints": [
+    "Désolé(e), je ne peux pas ...",
+    "Je dois ...",
+    "On peut ... samedi ?"
+  ]
+},
+"tefTip": "In Section B of the TEF Canada speaking test you have to invite a friend (using tu) to do something and convince them. This unit's structures are the foundation: Tu veux venir ? On peut ... On va ... Get into the habit now of completing every invitation with a day, a time and a place."
+}

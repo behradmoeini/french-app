@@ -1,0 +1,239 @@
+{
+  "id": "a2-11",
+  "level": "A2",
+  "order": 11,
+  "emoji": "🎬",
+  "title": {
+    "fr": "Les sorties",
+    "fa": "Going out and giving opinions",
+    "en": "Going out, opinions"
+  },
+  "goals": [
+    "Suggest going out to a friend and react to their suggestions",
+    "Give a simple opinion about a film or a show (je trouve que, à mon avis)",
+    "Say how something is done with -ment adverbs"
+  ],
+  "vocab": [
+    {"fr": "le spectacle", "fa": "show; performance", "en": "show", "pos": "n", "g": "m",
+     "ex": {"fr": "Le spectacle commence à vingt heures.", "fa": "The show starts at 8 p.m."},
+     "note": "Not \"spectacles\" (glasses): un spectacle is a live show. Glasses are les lunettes."},
+    {"fr": "la pièce de théâtre", "fa": "play (theatre)", "en": "play", "pos": "n", "g": "f",
+     "ex": {"fr": "J'ai vu une pièce de théâtre très drôle.", "fa": "I saw a very funny play."},
+     "note": "On its own, la pièce usually means \"room\" (or \"coin\"); here it means a play."},
+    {"fr": "le concert", "fa": "concert", "en": "concert", "pos": "n", "g": "m",
+     "ex": {"fr": "Il y a un concert gratuit au parc.", "fa": "There's a free concert in the park."},
+     "note": "Same word as English, but the final t is silent: \"kon-SAIR\"."},
+    {"fr": "l'exposition", "fa": "exhibition", "en": "exhibition", "pos": "n", "g": "f",
+     "ex": {"fr": "L'exposition est ouverte jusqu'à dimanche.", "fa": "The exhibition is open until Sunday."}},
+    {"fr": "le musée", "fa": "museum", "en": "museum", "pos": "n", "g": "m",
+     "ex": {"fr": "Le musée est fermé le lundi.", "fa": "The museum is closed on Mondays."},
+     "note": "Masculine even though it ends in -ée."},
+    {"fr": "le festival", "fa": "festival", "en": "festival", "pos": "n", "g": "m",
+     "ex": {"fr": "Le festival de jazz commence en juin.", "fa": "The jazz festival starts in June."}},
+    {"fr": "la séance", "fa": "showing; screening (film time)", "en": "showing; screening", "pos": "n", "g": "f",
+     "ex": {"fr": "La prochaine séance est à dix-neuf heures.", "fa": "The next showing is at 7 p.m."},
+     "note": "Not a \"séance\" with ghosts: at the cinema it is simply a showing."},
+    {"fr": "la salle", "fa": "hall; auditorium; (cinema) screen", "en": "hall; theatre", "pos": "n", "g": "f",
+     "ex": {"fr": "La salle était pleine hier soir.", "fa": "The auditorium was full last night."}},
+    {"fr": "l'acteur", "fa": "actor", "en": "actor", "pos": "n", "g": "m",
+     "ex": {"fr": "Cet acteur joue dans beaucoup de films.", "fa": "This actor is in a lot of films."},
+     "note": "Feminine: l'actrice."},
+    {"fr": "l'histoire", "fa": "story; history", "en": "story; history", "pos": "n", "g": "f",
+     "ex": {"fr": "L'histoire se passe à Montréal en hiver.", "fa": "The story takes place in Montreal in winter."},
+     "note": "The h is silent: l'histoire, \"lees-TWAR\"."},
+    {"fr": "la fin", "fa": "end; ending", "en": "end; ending", "pos": "n", "g": "f",
+     "ex": {"fr": "Je n'ai pas aimé la fin du film.", "fa": "I didn't like the ending of the film."},
+     "note": "Nasal vowel, like vin: don't pronounce an n or say English \"fin\"."},
+    {"fr": "drôle", "fa": "funny", "en": "funny", "pos": "adj",
+     "ex": {"fr": "Cette comédie est très drôle.", "fa": "This comedy is very funny."}},
+    {"fr": "ennuyeux", "fa": "boring", "en": "boring", "pos": "adj",
+     "ex": {"fr": "Le film était long et ennuyeux.", "fa": "The film was long and boring."},
+     "note": "Feminine: ennuyeuse. Related to ennui (boredom) and s'ennuyer (to be bored)."},
+    {"fr": "génial", "fa": "great; awesome", "en": "great; awesome", "pos": "adj",
+     "ex": {"fr": "Le concert d'hier était génial !", "fa": "Yesterday's concert was awesome!"},
+     "note": "False friend: it does not mean \"genial\" (friendly). It means great, brilliant."},
+    {"fr": "émouvant", "fa": "moving; touching", "en": "moving", "pos": "adj",
+     "ex": {"fr": "C'est une histoire vraie et très émouvante.", "fa": "It's a true and very moving story."}},
+    {"fr": "nul", "fa": "rubbish; awful (informal)", "en": "rubbish; awful (informal)", "pos": "adj",
+     "ex": {"fr": "Le début est bien, mais la fin est nulle.", "fa": "The beginning is good, but the ending is rubbish."},
+     "note": "Feminine: nulle. Informal; in a formal situation say mauvais."},
+    {"fr": "les sous-titres", "fa": "subtitles", "en": "subtitles", "pos": "n", "g": "m",
+     "ex": {"fr": "Je regarde les films avec des sous-titres.", "fa": "I watch films with subtitles."}},
+    {"fr": "la critique", "fa": "review; critic's review", "en": "review", "pos": "n", "g": "f",
+     "ex": {"fr": "Les critiques du spectacle sont excellentes.", "fa": "The reviews of the show are excellent."}},
+    {"fr": "l'avis", "fa": "opinion; view", "en": "opinion", "pos": "n", "g": "m",
+     "ex": {"fr": "À mon avis, c'est son meilleur film.", "fa": "In my opinion, it's his best film."},
+     "note": "Final s is silent: \"a-VEE\". Not \"advice\" (that is un conseil)."},
+    {"fr": "penser", "fa": "to think", "en": "to think", "pos": "v",
+     "ex": {"fr": "Je pense que tu vas adorer ce spectacle.", "fa": "I think you're going to love this show."}},
+    {"fr": "proposer", "fa": "to suggest; to offer", "en": "to suggest", "pos": "v",
+     "ex": {"fr": "Hugo propose un film québécois ce soir.", "fa": "Hugo suggests a Quebec film tonight."},
+     "note": "Usually \"to suggest/offer\", rarely \"to propose marriage\" (that is demander en mariage)."},
+    {"fr": "avoir envie de", "fa": "to feel like; to want to", "en": "to feel like", "pos": "expr",
+     "ex": {"fr": "J'ai envie de voir une comédie.", "fa": "I feel like seeing a comedy."},
+     "note": "Not \"to envy\" (that is envier). J'ai envie de… = I feel like…"},
+    {"fr": "vraiment", "fa": "really", "en": "really", "pos": "adv",
+     "ex": {"fr": "Les acteurs jouent vraiment bien.", "fa": "The actors act really well."}},
+    {"fr": "recommander", "fa": "to recommend", "en": "to recommend", "pos": "v",
+     "ex": {"fr": "Je vous recommande cette exposition.", "fa": "I recommend this exhibition to you."},
+     "note": "One c, two m (English has two m's too, but only one c)."}
+  ],
+  "phrases": [
+    {"fr": "Ça te dit d'aller au cinéma ?", "fa": "Do you feel like going to the movies?", "en": "Do you feel like going to the movies?"},
+    {"fr": "Qu'est-ce que tu penses de ce film ?", "fa": "What do you think of this film?", "en": "What do you think of this film?"},
+    {"fr": "Je trouve que c'est génial.", "fa": "I think it's great.", "en": "I think it's great."},
+    {"fr": "Je pense que tu vas aimer.", "fa": "I think you'll like it.", "en": "I think you'll like it."},
+    {"fr": "À mon avis, c'est trop long.", "fa": "In my opinion, it's too long.", "en": "In my opinion, it's too long."},
+    {"fr": "Je suis d'accord avec toi.", "fa": "I agree with you.", "en": "I agree with you."},
+    {"fr": "Je ne suis pas d'accord.", "fa": "I don't agree.", "en": "I don't agree."},
+    {"fr": "Bonne idée, j'ai envie de sortir !", "fa": "Good idea, I feel like going out!", "en": "Good idea, I feel like going out!"},
+    {"fr": "J'ai vraiment adoré ce spectacle.", "fa": "I really loved this show.", "en": "I really loved this show."},
+    {"fr": "C'était drôle, mais un peu long.", "fa": "It was funny, but a bit long.", "en": "It was funny, but a bit long."},
+    {"fr": "Quelle belle soirée !", "fa": "What a lovely evening!", "en": "What a lovely evening!"},
+    {"fr": "On se retrouve à quelle heure ?", "fa": "What time shall we meet?", "en": "What time shall we meet?"}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Donner son avis : je trouve que, je pense que", "fa": "Giving your opinion: je trouve que, je pense que"},
+      "explain": "**Three ways to give an opinion**\nWhen you talk about a film, a show or a concert, these three openers are the most common:\n**Je trouve que** … = I find that … / I think …\n**Je pense que** … = I think …\n**À mon avis,** … = In my opinion, …\nAfter je trouve que and je pense que comes a **full clause** (subject + verb): Je trouve que **la fin est** nulle. À mon avis is a fixed phrase followed by a comma and a sentence: À mon avis, c'est le meilleur spectacle de l'année.\n\n**Never drop que**\nIn English you can say \"I think it's good\" without \"that\". In French you can't: Je pense ce film est bon is wrong. **que** is always there. Before a vowel it becomes **qu'**: Je pense **qu'elle** adore ce chanteur. Je trouve **qu'il** est drôle. Before a consonant it stays whole: Je trouve **que** ce film est génial. For a negative opinion, for now make the second part negative: Je pense que ce film **n'**est **pas** drôle.\n\n**Short pattern: trouver + noun + adjective**\nHere trouver means \"to find\" in the sense of \"to consider\", exactly like English \"I find this film boring\". This short pattern has **no que and no second verb**: Je trouve **ce film** ennuyeux.\nIf you replace the noun with a pronoun, use a **direct object** pronoun, le / la / les, before trouve, never lui or leur:\nCette actrice ? Je **la** trouve excellente.\nCes acteurs ? Je **les** trouve drôles.\nThe adjective agrees with the noun: excellente (feminine), drôles (plural).\n\n**Typical mistakes and agreeing**\nDon't mix the two patterns: Je trouve que ce film ennuyeux ✗ (no verb) and Je trouve ce film est ennuyeux ✗ (no que). Say either **Je trouve que ce film est ennuyeux** or **Je trouve ce film ennuyeux**. To react to someone else's opinion: Je suis d'accord (I agree; not *j'agree* or *je suis agree*) / Je ne suis pas d'accord. Avoid Je ne pense pas que … for now: it needs a special verb form you'll learn later.",
+      "table": [
+        ["Je trouve que …", "I find that … / I think …", "Je trouve que la fin est nulle."],
+        ["Je pense que …", "I think …", "Je pense que tu vas aimer."],
+        ["Je pense qu'il / qu'elle …", "before a vowel", "Je pense qu'elle adore le théâtre."],
+        ["À mon avis, …", "In my opinion, …", "À mon avis, c'est trop long."],
+        ["Je trouve + noun + adjective", "I find … (adj)", "Je trouve ce festival génial."],
+        ["Je le / la / les trouve …", "I find him / her / it / them …", "Je la trouve très drôle."],
+        ["Je suis d'accord. / Je ne suis pas d'accord.", "I agree. / I don't agree."]
+      ],
+      "examples": [
+        {"fr": "Je trouve que les acteurs jouent très bien.", "fa": "I think the actors act very well."},
+        {"fr": "Je pense que ce film est trop long.", "fa": "I think this film is too long."},
+        {"fr": "Je pense qu'elle adore le théâtre.", "fa": "I think she loves the theatre."},
+        {"fr": "À mon avis, la musique est magnifique.", "fa": "In my opinion, the music is beautiful."},
+        {"fr": "Je trouve ce festival génial.", "fa": "I find this festival great."},
+        {"fr": "Cette pièce ? Je la trouve un peu ennuyeuse.", "fa": "This play? I find it a bit boring."},
+        {"fr": "Les sous-titres ? Je les trouve trop petits.", "fa": "The subtitles? I find them too small."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Je trouve ___ ce film est génial.", "answer": "que", "options": ["qu'", "que", "qui", "de"], "fa": "I think this film is great.", "why": "trouver que + clause; before ce (a consonant) que stays whole."},
+        {"type": "cloze", "fr": "Je pense ___ adore ce chanteur.", "answer": "qu'elle", "options": ["que elle", "elle", "qu'elle", "qui elle"], "fa": "I think she loves this singer.", "why": "que can't be dropped, and before elle it becomes qu'elle."},
+        {"type": "choice", "q": "Which sentence is correct?", "options": ["Je pense que ce film n'est pas drôle.", "Je pense ce film n'est pas drôle.", "Je pense que ce film ne pas est drôle."], "answer": 0, "why": "que is required, and ne … pas goes around the verb est."},
+        {"type": "cloze", "fr": "À mon ___, c'est le meilleur spectacle de l'année.", "answer": "avis", "options": ["pense", "trouve", "avis"], "fa": "In my opinion, it's the best show of the year.", "why": "The fixed phrase for giving an opinion is à mon avis."},
+        {"type": "cloze", "fr": "Cette actrice ? Je ___ trouve excellente.", "answer": "la", "options": ["le", "la", "lui", "les"], "fa": "This actress? I find her excellent.", "why": "actrice is feminine singular, so the direct object pronoun is la."},
+        {"type": "cloze", "fr": "Ces acteurs ? Je ___ trouve vraiment drôles.", "answer": "les", "options": ["leur", "le", "la", "les"], "fa": "These actors? I find them really funny.", "why": "acteurs is plural, so les (trouver takes a direct object, not leur)."},
+        {"type": "choice", "q": "In \"Je trouve que ce musée est intéressant\", what does trouver mean?", "options": ["I discover", "I think / in my view", "I look for"], "answer": 1, "why": "trouver que gives an opinion: I think this museum is interesting."},
+        {"type": "choice", "q": "Which sentence is correct?", "options": ["Je trouve que ce film ennuyeux.", "Je trouve ce film est ennuyeux.", "Je trouve ce film ennuyeux."], "answer": 2, "why": "Either trouver + noun + adjective (no que, no verb) or trouver que + a full clause."},
+        {"type": "order", "fr": "Je trouve que la fin est géniale.", "fa": "I think the ending is great."},
+        {"type": "order", "fr": "Je pense que tu vas aimer ce concert.", "fa": "I think you're going to like this concert."}
+      ],
+      "mistakes": [
+        {"wrong": "Je pense ce film est drôle.", "right": "Je pense que ce film est drôle.", "why": "English can drop \"that\"; French can't: after penser and trouver, que is compulsory."},
+        {"wrong": "Je pense que elle adore ce concert.", "right": "Je pense qu'elle adore ce concert.", "why": "que is shortened before a vowel: qu'elle."},
+        {"wrong": "Je trouve que ce film ennuyeux.", "right": "Je trouve ce film ennuyeux.", "why": "With que you need a full clause with a verb; without a verb, use the short pattern trouver + noun + adjective."},
+        {"wrong": "Cette actrice ? Je lui trouve excellente.", "right": "Cette actrice ? Je la trouve excellente.", "why": "trouver takes a direct object, so la, not lui."}
+      ]
+    },
+    {
+      "title": {"fr": "Les adverbes en -ment", "fa": "Adverbs ending in -ment"},
+      "explain": "**Adverbs: \"how?\"**\nAn adverb says **how** something is done. French -ment is the equivalent of English **-ly**: slowly, seriously, perfectly. Most French adverbs are built from an adjective.\nMain rule: **feminine adjective + ment**\nlent → lente → **lentement** (slowly)\nheureux → heureuse → **heureusement** (fortunately)\nsérieux → sérieuse → **sérieusement** (seriously)\nparfait → parfaite → **parfaitement** (perfectly)\nSo first make the feminine form, then add ment.\n\n**Special cases**\n**1)** If the masculine adjective ends in a vowel (other than e), -ment goes straight onto it: vrai → **vraiment** (not vraiement).\n**2)** Adjectives that already end in e just add ment: facile → **facilement**, rapide → **rapidement**.\n**3)** Adjectives in **-ent** and **-ant** give **-emment** and **-amment**, both pronounced \"a-MAN\": récent → **récemment**, courant → couramment. Important exception: lent → **lentement**.\n**4)** Irregular: bon → **bien**, mauvais → **mal**.\n\n**Where the adverb goes**\nIn simple tenses the adverb comes **after the verb**, never between subject and verb as in English \"I really like\": Il parle **lentement**. Elle chante très **bien**. It can also sit before an adjective: **vraiment** génial. In the passé composé, short common adverbs such as bien and vraiment usually go **between the auxiliary and the past participle**: J'ai **vraiment** aimé ce spectacle. Longer ones usually go **after the participle**: J'ai compris **facilement** l'histoire. A comment adverb such as heureusement usually opens the sentence, with a comma: **Heureusement**, il y avait des sous-titres.\n\n**Adjective or adverb?**\nEnglish speakers know this one from \"good\" vs \"well\": un **bon** film (adjective, next to a noun) but elle chante **bien** (adverb, describing a verb). Elle chante bon ✗ → Elle chante **bien** ✓. Simple test: if the word answers \"how?\" about a **verb**, you need the adverb. An adverb never takes feminine or plural endings.",
+      "table": [
+        ["lent → lente", "lentement", "slowly (exception to -ent)"],
+        ["heureux → heureuse", "heureusement", "fortunately"],
+        ["sérieux → sérieuse", "sérieusement", "seriously"],
+        ["parfait → parfaite", "parfaitement", "perfectly"],
+        ["vrai", "vraiment", "really"],
+        ["facile / rapide", "facilement / rapidement", "easily / quickly"],
+        ["récent / courant", "récemment / couramment", "recently / fluently"],
+        ["bon / mauvais", "bien / mal", "well / badly (how?)"]
+      ],
+      "examples": [
+        {"fr": "Les acteurs parlent trop rapidement pour moi.", "fa": "The actors speak too quickly for me."},
+        {"fr": "Heureusement, il y avait des sous-titres.", "fa": "Fortunately, there were subtitles."},
+        {"fr": "J'ai vraiment aimé ce spectacle.", "fa": "I really liked this show."},
+        {"fr": "Elle chante bien et elle danse parfaitement.", "fa": "She sings well and dances perfectly."},
+        {"fr": "Cet acteur parle lentement : je comprends tout.", "fa": "This actor speaks slowly: I understand everything."},
+        {"fr": "Avec les sous-titres, on comprend facilement.", "fa": "With subtitles, you understand easily."},
+        {"fr": "J'ai vu ce film récemment.", "fa": "I saw this film recently."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Parlez plus ___, s'il vous plaît.", "answer": "lentement", "options": ["lent", "lente", "lentement", "lentment"], "fa": "Please speak more slowly.", "why": "The adverb is built on the feminine: lente + ment (lent is the exception to the -ent rule)."},
+        {"type": "cloze", "fr": "___, il restait deux billets pour le concert.", "answer": "Heureusement", "options": ["Heureusement", "Heureux", "Heureuse", "Heureuxment"], "fa": "Fortunately, there were two tickets left for the concert.", "why": "The adverb is built on the feminine: heureux → heureuse → heureusement."},
+        {"type": "cloze", "fr": "Ce film est ___ génial, tu dois le voir !", "answer": "vraiment", "options": ["vrai", "vraiment", "vraiement", "vraie"], "fa": "This film is really great, you have to see it!", "why": "vrai ends in a vowel, so -ment goes straight onto the masculine."},
+        {"type": "choice", "q": "What is the adverb of sérieux?", "options": ["sérieuxment", "sérieusement", "sérieument"], "answer": 1, "why": "sérieux → feminine sérieuse → sérieusement."},
+        {"type": "choice", "q": "What is the adverb of facile?", "options": ["facilement", "facilment", "facilemment"], "answer": 0, "why": "facile already ends in e: facile + ment."},
+        {"type": "cloze", "fr": "Cette chanteuse chante très ___.", "answer": "bien", "options": ["bon", "bonne", "bien", "bons"], "fa": "This singer sings very well.", "why": "A verb needs an adverb: bien (well), not the adjective bon (good)."},
+        {"type": "choice", "q": "What is the adverb of récent?", "options": ["récentement", "récentment", "récemment"], "answer": 2, "why": "Adjectives in -ent give adverbs in -emment: récemment."},
+        {"type": "cloze", "fr": "J'ai compris ___ l'histoire : les acteurs parlaient lentement.", "answer": "facilement", "options": ["facile", "facilement", "faciles"], "fa": "I understood the story easily: the actors were speaking slowly.", "why": "To describe the verb (j'ai compris) you need an adverb: facilement."},
+        {"type": "order", "fr": "J'ai vraiment adoré ce spectacle.", "fa": "I really loved this show."},
+        {"type": "order", "fr": "Les acteurs parlent trop rapidement.", "fa": "The actors speak too quickly."}
+      ],
+      "mistakes": [
+        {"wrong": "Elle chante bon.", "right": "Elle chante bien.", "why": "Like \"good\" vs \"well\": a verb needs the adverb bien, not the adjective bon."},
+        {"wrong": "Il parle lent.", "right": "Il parle lentement.", "why": "Next to a verb you need the adverb: lente + ment."},
+        {"wrong": "Heureuxment, il reste des billets.", "right": "Heureusement, il reste des billets.", "why": "The adverb is built on the feminine adjective: heureuse + ment."},
+        {"wrong": "J'ai vu ce film récentment.", "right": "J'ai vu ce film récemment.", "why": "Adjectives in -ent give adverbs in -emment."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "On sort samedi ?", "fa": "Shall we go out on Saturday?"},
+    "context": "Hugo suggests to Sarah that they go to the cinema together on Saturday night. At first Sarah hesitates a little.",
+    "lines": [
+      {"s": "A", "name": "Hugo", "fr": "Salut Sarah ! Tu es libre samedi soir ? Ça te dit d'aller au cinéma ?", "fa": "Hi Sarah! Are you free on Saturday night? Do you feel like going to the movies?"},
+      {"s": "B", "name": "Sarah", "fr": "Bonne idée ! Qu'est-ce que tu proposes ?", "fa": "Good idea! What do you suggest?"},
+      {"s": "A", "name": "Hugo", "fr": "Il y a un nouveau film québécois, une comédie. Les critiques disent qu'il est vraiment drôle.", "fa": "There's a new Quebec film, a comedy. The reviews say it's really funny."},
+      {"s": "B", "name": "Sarah", "fr": "Une comédie ? Je pense que c'est trop difficile pour moi : les acteurs parlent tellement vite !", "fa": "A comedy? I think it's too hard for me: the actors speak so fast!"},
+      {"s": "A", "name": "Hugo", "fr": "Ne t'inquiète pas, il y a une séance avec des sous-titres français à dix-neuf heures.", "fa": "Don't worry, there's a showing with French subtitles at 7 p.m."},
+      {"s": "B", "name": "Sarah", "fr": "Ah, parfait ! Avec les sous-titres, je comprends facilement. Et après, on mange quelque part ?", "fa": "Ah, perfect! With subtitles, I understand easily. And afterwards, shall we eat somewhere?"},
+      {"s": "A", "name": "Hugo", "fr": "Oui ! Je connais un petit restaurant libanais juste à côté. À mon avis, c'est le meilleur du quartier.", "fa": "Yes! I know a little Lebanese restaurant right next door. In my opinion, it's the best in the neighbourhood."},
+      {"s": "B", "name": "Sarah", "fr": "Génial ! Les billets coûtent combien ?", "fa": "Great! How much are the tickets?"},
+      {"s": "A", "name": "Hugo", "fr": "Douze dollars. Je les achète ce soir sur Internet. On se retrouve devant le cinéma à dix-huit heures trente ?", "fa": "Twelve dollars. I'll buy them online tonight. Shall we meet in front of the cinema at 6:30?"},
+      {"s": "B", "name": "Sarah", "fr": "D'accord, à samedi ! J'ai vraiment hâte !", "fa": "OK, see you Saturday! I'm really looking forward to it!"}
+    ],
+    "questions": [
+      {"q": "What does Hugo suggest?", "options": ["Going to the cinema on Saturday night", "Going to the theatre on Saturday night", "Going to a concert on Sunday"], "answer": 0, "why": "We hear: «Tu es libre samedi soir ? Ça te dit d'aller au cinéma ?»."},
+      {"q": "Why does Sarah hesitate at first?", "options": ["Because the tickets are expensive", "Because she doesn't like comedies", "Because she thinks the film will be hard to understand"], "answer": 2, "why": "She says «c'est trop difficile pour moi : les acteurs parlent tellement vite»."},
+      {"q": "What time is the showing with subtitles?", "options": ["6:30 p.m.", "7:00 p.m.", "12:00 p.m."], "answer": 1, "why": "«une séance avec des sous-titres français à dix-neuf heures». 6:30 is when they meet in front of the cinema."},
+      {"q": "What will they do after the film?", "options": ["Go to Hugo's place", "Eat at a Lebanese restaurant", "Buy the tickets"], "answer": 1, "why": "Sarah asks «on mange quelque part ?» and Hugo suggests «un petit restaurant libanais juste à côté»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Vos avis sur le film", "fa": "Your opinions on the film"},
+    "kind": "forum",
+    "fr": "FORUM « Sorties à Montréal » : vos avis sur le film Un hiver à Rimouski\n\nCamille_MTL : J'ai vraiment adoré ! L'histoire est simple, mais émouvante, et les acteurs jouent parfaitement. J'ai ri et j'ai pleuré. Je trouve que c'est le meilleur film québécois de l'année.\n\nMarco88 : Je ne suis pas d'accord. Les paysages sont magnifiques, mais le film dure presque trois heures et il ne se passe rien pendant la première heure. Honnêtement, je l'ai trouvé ennuyeux.\n\nSarah_K : J'apprends le français depuis un an. Heureusement, il y avait des sous-titres ! Les acteurs parlent rapidement, mais j'ai compris l'histoire. À mon avis, la fin est un peu triste, mais je recommande ce film.",
+    "fa": "FORUM \"Going out in Montreal\": your opinions on the film A Winter in Rimouski\n\nCamille_MTL: I absolutely loved it! The story is simple but moving, and the actors are perfect. I laughed and I cried. I think it's the best Quebec film of the year.\n\nMarco88: I don't agree. The scenery is beautiful, but the film lasts almost three hours and nothing happens in the first hour. Honestly, I found it boring.\n\nSarah_K: I've been learning French for a year. Fortunately, there were subtitles! The actors speak quickly, but I understood the story. In my opinion, the ending is a bit sad, but I recommend this film.",
+    "questions": [
+      {"q": "What does Camille think of the film?", "options": ["It's far too long", "It's the best Quebec film of the year", "Its ending isn't good"], "answer": 1, "why": "The text says: «Je trouve que c'est le meilleur film québécois de l'année»."},
+      {"q": "Why didn't Marco like the film?", "options": ["Because it's long and nothing happens at the start", "Because the actors are bad", "Because it had no subtitles"], "answer": 0, "why": "The text says: «le film dure presque trois heures et il ne se passe rien pendant la première heure»."},
+      {"q": "What does Marco praise in the film?", "options": ["The story", "The music", "The scenery"], "answer": 2, "why": "«Les paysages sont magnifiques, mais …»: the scenery is the only thing he praises."},
+      {"q": "What helped Sarah understand the film?", "options": ["A friend translated for her", "The subtitles", "She had already seen it"], "answer": 1, "why": "The text says: «Heureusement, il y avait des sous-titres !»."}
+    ]
+  },
+  "pron": {
+    "title": "Emphasis and the melody of exclamations",
+    "explain": "English stresses one syllable inside each word (WONderful, MAgic). Normal French doesn't: syllables are even and the stress falls on the **last syllable** of each word group (magni**FIQUE**). But when you want to show excitement, French speakers hit the **first syllable** of the key word harder and longer: C'est **MA**gnifique ! C'est **VRAI**ment drôle !\n\nIn an exclamation the voice starts high and **falls** at the end (the opposite of a question).\n\nTwo very common patterns: **Quel / Quelle** + noun ! (Quelle belle soirée !) and **C'est / C'était** + adjective ! (C'était génial !)\n\nIn writing, put a space before the exclamation mark.",
+    "examples": [
+      {"fr": "C'est génial !", "fa": "It's great!"},
+      {"fr": "Quelle belle soirée !", "fa": "What a lovely evening!"},
+      {"fr": "C'était vraiment magnifique !", "fa": "It was really beautiful!"},
+      {"fr": "Quel film ennuyeux !", "fa": "What a boring film!"}
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short review for an online forum about a film or show you saw recently: what you saw and who with, what you think of the story and the actors, and whether you recommend it.",
+    "minWords": 45,
+    "model": "Samedi dernier, j'ai vu une comédie québécoise au cinéma avec mon ami Hugo. Je trouve que l'histoire est simple, mais vraiment drôle. Les acteurs jouent très bien. Ils parlent rapidement, mais heureusement il y avait des sous-titres. À mon avis, le film est un peu long. Je pense que c'est un bon film et je le recommande.",
+    "checklist": [
+      "I said what I saw, when and who with (passé composé)",
+      "I used Je trouve que or Je pense que and didn't drop que",
+      "I used at least two -ment adverbs",
+      "I said whether I recommend it"
+    ]
+  },
+  "speaking": {
+    "prompt": "Suggest to a friend (using tu) that you go out together at the weekend: say where and when, give your opinion of the plan and try to get them excited about it.",
+    "model": "Salut Léa ! Tu es libre vendredi soir ? Ça te dit d'aller au festival de jazz ? Il y a un concert gratuit à vingt heures. Je trouve que ce groupe est génial. À mon avis, tu vas vraiment aimer !",
+    "hints": ["Tu es libre ... ?", "Ça te dit de ... ?", "Je trouve que ...", "À mon avis, tu vas ..."]
+  },
+  "tefTip": "In Section B of the TEF Canada speaking test you have to persuade a friend to join you in something. The phrases in this unit (Ça te dit … ?, Je trouve que …, À mon avis …) are exactly the tools you'll need there, so start practising them with tu now."
+}

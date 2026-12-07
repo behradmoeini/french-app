@@ -1,0 +1,956 @@
+{
+  "id": "a1-05",
+  "level": "A1",
+  "order": 5,
+  "emoji": "🎵",
+  "title": {
+    "fr": "Mes goûts",
+    "fa": "Likes, dislikes and hobbies",
+    "en": "Likes and dislikes"
+  },
+  "goals": [
+    "Say what I love, like, don't like or hate",
+    "Talk about my hobbies and ask about other people's",
+    "Conjugate -er verbs in the present tense"
+  ],
+  "vocab": [
+    {
+      "fr": "aimer",
+      "fa": "to like; to love",
+      "en": "to like; to love",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aime la musique irlandaise.",
+        "fa": "I like Irish music."
+      },
+      "note": "Je + aime becomes j'aime. With things it means \"like\"; with a person (Je t'aime) it means \"love\"."
+    },
+    {
+      "fr": "adorer",
+      "fa": "to love; to adore",
+      "en": "to love; to adore",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous adorons Montréal !",
+        "fa": "We love Montréal!"
+      },
+      "note": "Stronger than aimer and very common in everyday speech, much less formal than English \"adore\"."
+    },
+    {
+      "fr": "détester",
+      "fa": "to hate; to detest",
+      "en": "to hate",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle déteste le sport.",
+        "fa": "She hates sport."
+      }
+    },
+    {
+      "fr": "préférer",
+      "fa": "to prefer",
+      "en": "to prefer",
+      "pos": "v",
+      "ex": {
+        "fr": "Je préfère le cinéma.",
+        "fa": "I prefer the movies."
+      },
+      "note": "The second accent changes: je préfère, tu préfères, il préfère, ils préfèrent; but nous préférons, vous préférez."
+    },
+    {
+      "fr": "regarder",
+      "fa": "to watch; to look at",
+      "en": "to watch; to look at",
+      "pos": "v",
+      "ex": {
+        "fr": "Ils regardent un match de hockey.",
+        "fa": "They are watching a hockey game."
+      },
+      "note": "No preposition: regarder la télé (not \"regarder à\"), even though English says \"look at\"."
+    },
+    {
+      "fr": "écouter",
+      "fa": "to listen to",
+      "en": "to listen to",
+      "pos": "v",
+      "ex": {
+        "fr": "J'écoute la radio en français.",
+        "fa": "I listen to the radio in French."
+      },
+      "note": "No preposition: écouter la radio, not \"écouter à\". The \"to\" of \"listen to\" is already inside the verb."
+    },
+    {
+      "fr": "jouer",
+      "fa": "to play",
+      "en": "to play",
+      "pos": "v",
+      "ex": {
+        "fr": "Les enfants jouent avec leur père.",
+        "fa": "The children are playing with their father."
+      }
+    },
+    {
+      "fr": "danser",
+      "fa": "to dance",
+      "en": "to dance",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous dansez très bien !",
+        "fa": "You dance very well!"
+      }
+    },
+    {
+      "fr": "chanter",
+      "fa": "to sing",
+      "en": "to sing",
+      "pos": "v",
+      "ex": {
+        "fr": "Ma mère chante très bien.",
+        "fa": "My mother sings very well."
+      }
+    },
+    {
+      "fr": "cuisiner",
+      "fa": "to cook",
+      "en": "to cook",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aime cuisiner pour mes amis.",
+        "fa": "I like cooking for my friends."
+      },
+      "note": "Related to English \"cuisine\"."
+    },
+    {
+      "fr": "habiter",
+      "fa": "to live (somewhere)",
+      "en": "to live (somewhere)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'habite à Montréal.",
+        "fa": "I live in Montréal."
+      },
+      "note": "The h is silent, so j'habite, and with liaison vous habitez = \"voo-za-bee-tay\". Like English \"inhabit\"."
+    },
+    {
+      "fr": "lire",
+      "fa": "to read",
+      "en": "to read",
+      "pos": "v",
+      "ex": {
+        "fr": "J'adore lire en français.",
+        "fa": "I love reading in French."
+      },
+      "note": "Not an -er verb; it is irregular. For now, just use the infinitive after aimer / adorer / détester."
+    },
+    {
+      "fr": "la musique",
+      "fa": "music",
+      "en": "music",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Tu écoutes quelle musique ?",
+        "fa": "What music do you listen to?"
+      },
+      "note": "Don't say \"myoo-\": the u is the French u of tu, and the stress is even: \"mu-zeek\"."
+    },
+    {
+      "fr": "le sport",
+      "fa": "sport; sports",
+      "en": "sport",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je n'aime pas beaucoup le sport.",
+        "fa": "I don't like sports much."
+      },
+      "note": "The final t is silent: \"spor\"."
+    },
+    {
+      "fr": "le hockey",
+      "fa": "hockey (ice hockey)",
+      "en": "hockey",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les Canadiens adorent le hockey.",
+        "fa": "Canadians love hockey."
+      },
+      "note": "Canada's national winter sport. Exception: even though the h is silent, you say le hockey (not l'hockey)."
+    },
+    {
+      "fr": "le football",
+      "fa": "soccer; football",
+      "en": "soccer; football",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon frère aime le football.",
+        "fa": "My brother likes soccer."
+      },
+      "note": "In France le football (le foot) is soccer. In Québec soccer is le soccer, and le football means American / Canadian football."
+    },
+    {
+      "fr": "le cinéma",
+      "fa": "cinema; the movies; movie theatre",
+      "en": "cinema; movies",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle adore le cinéma québécois.",
+        "fa": "She loves Québec cinema."
+      }
+    },
+    {
+      "fr": "la télévision",
+      "fa": "television; TV",
+      "en": "television",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Nous regardons la télévision en français.",
+        "fa": "We watch TV in French."
+      },
+      "note": "Informally: la télé."
+    },
+    {
+      "fr": "le film",
+      "fa": "film; movie",
+      "en": "film; movie",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Tu aimes les films québécois ?",
+        "fa": "Do you like movies from Québec?"
+      }
+    },
+    {
+      "fr": "le chocolat",
+      "fa": "chocolate",
+      "en": "chocolate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les enfants adorent le chocolat.",
+        "fa": "Children love chocolate."
+      },
+      "note": "Pronounced \"sho-ko-la\": the final t is silent and all three syllables are even."
+    },
+    {
+      "fr": "les légumes",
+      "fa": "vegetables",
+      "en": "vegetables",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon fils déteste les légumes.",
+        "fa": "My son hates vegetables."
+      },
+      "note": "Singular: un légume. Masculine, even though it ends in -e."
+    },
+    {
+      "fr": "la natation",
+      "fa": "swimming",
+      "en": "swimming",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma fille aime beaucoup la natation.",
+        "fa": "My daughter really likes swimming."
+      },
+      "note": "Nouns ending in -tion are feminine; the t here sounds like s: \"na-ta-syon\"."
+    },
+    {
+      "fr": "le loisir",
+      "fa": "hobby; leisure activity",
+      "en": "leisure activity; hobby",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quels sont vos loisirs ?",
+        "fa": "What are your hobbies?"
+      },
+      "note": "Usually plural: les loisirs. Related to English \"leisure\"."
+    },
+    {
+      "fr": "beaucoup",
+      "fa": "a lot; very much",
+      "en": "a lot; very much",
+      "pos": "adv",
+      "ex": {
+        "fr": "Elle parle beaucoup !",
+        "fa": "She talks a lot!"
+      },
+      "note": "It goes after the verb: J'aime beaucoup le cinéma (not \"Je beaucoup aime\"). The p is silent: \"bo-koo\"."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "J'aime beaucoup la musique.",
+      "fa": "I really like music.",
+      "en": "I like music very much."
+    },
+    {
+      "fr": "Je n'aime pas le sport.",
+      "fa": "I don't like sports.",
+      "en": "I don't like sport."
+    },
+    {
+      "fr": "J'adore cuisiner pour mes amis.",
+      "fa": "I love cooking for my friends.",
+      "en": "I love cooking for my friends."
+    },
+    {
+      "fr": "Je déteste danser.",
+      "fa": "I hate dancing.",
+      "en": "I hate dancing."
+    },
+    {
+      "fr": "Tu aimes le hockey ?",
+      "fa": "Do you like hockey?",
+      "en": "Do you like hockey?"
+    },
+    {
+      "fr": "Quels sont vos loisirs ?",
+      "fa": "What are your hobbies?",
+      "en": "What are your hobbies?"
+    },
+    {
+      "fr": "Je préfère le cinéma.",
+      "fa": "I prefer the movies.",
+      "en": "I prefer the cinema."
+    },
+    {
+      "fr": "Nous regardons un film.",
+      "fa": "We're watching a movie.",
+      "en": "We are watching a film."
+    },
+    {
+      "fr": "Elle écoute la radio.",
+      "fa": "She's listening to the radio.",
+      "en": "She listens to the radio."
+    },
+    {
+      "fr": "J'habite à Montréal.",
+      "fa": "I live in Montréal.",
+      "en": "I live in Montréal."
+    },
+    {
+      "fr": "Vous aimez lire ?",
+      "fa": "Do you like reading?",
+      "en": "Do you like reading?"
+    },
+    {
+      "fr": "Moi aussi, j'adore le chocolat.",
+      "fa": "Me too, I love chocolate.",
+      "en": "Me too, I love chocolate."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le présent des verbes en -er",
+        "fa": "The present tense of -er verbs"
+      },
+      "explain": "**-er verbs: the biggest family**\nMost French verbs end in **-er**: parler, aimer, habiter, regarder, écouter, jouer, danser, chanter, cuisiner. The good news: they are all conjugated the same way, so learn one and you know hundreds. The French present tense covers two English tenses: Je parle means both \"I speak\" and \"I am speaking\". There is no separate -ing form and no helper verb: no \"am\", no \"do\".\n\n**Building it, step by step**\n1. Write the infinitive: parler.\n2. Remove -er to get the stem: parl.\n3. Add the ending for each person: je **-e**, tu **-es**, il/elle **-e**, nous **-ons**, vous **-ez**, ils/elles **-ent**.\nThe other verbs work the same way: je cuisine, tu écoutes, elle joue, nous regardons, vous habitez, ils jouent, elles dansent. A noun or a group of people is conjugated like il or ils: Mes parents regardent un film.\n\n**Pronunciation and special cases**\nThe endings -e, -es and -ent are **silent**, so parle, parles and parlent are all pronounced \"parl\". Only nous parlons (\"par-lon\") and vous parlez (\"par-lay\") have an audible ending. Before a vowel or a silent h, je becomes **j'**: j'aime, j'écoute, j'habite. In nous habitons, vous aimez and ils écoutent you hear a z linking the words. The negative works as before: Je ne parle pas anglais, Je n'aime pas, Elles ne dansent pas.\n\n**The classic English-speaker mistakes**\nFrom \"I am watching\", English speakers add être: Je suis regarde. That is wrong; just say Je regarde. Likewise, \"Do you speak?\" needs no \"do\": Tu parles ? Second mistake: because the endings are silent, learners forget them in writing: Tu parle instead of Tu parles. Whenever you write, look at the subject and check the ending. Third mistake, the reverse: pronouncing -ent, as in \"parl-ent\". In verbs these three letters are always silent.",
+      "table": [
+        [
+          "je",
+          "parle",
+          "I speak / I'm speaking"
+        ],
+        [
+          "tu",
+          "parles",
+          "you speak (informal)"
+        ],
+        [
+          "il / elle",
+          "parle",
+          "he / she speaks"
+        ],
+        [
+          "nous",
+          "parlons",
+          "we speak"
+        ],
+        [
+          "vous",
+          "parlez",
+          "you speak (formal / plural)"
+        ],
+        [
+          "ils / elles",
+          "parlent",
+          "they speak"
+        ],
+        [
+          "j' + vowel or h",
+          "j'aime, j'écoute, j'habite",
+          "I like, I listen, I live"
+        ],
+        [
+          "negative",
+          "je ne parle pas, je n'aime pas",
+          "I don't speak, I don't like"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'habite à Montréal.",
+          "fa": "I live in Montréal."
+        },
+        {
+          "fr": "Vous habitez à Toronto ?",
+          "fa": "Do you live in Toronto?"
+        },
+        {
+          "fr": "Tu écoutes le professeur ?",
+          "fa": "Are you listening to the teacher?"
+        },
+        {
+          "fr": "Nous regardons un film.",
+          "fa": "We're watching a movie."
+        },
+        {
+          "fr": "Les enfants jouent avec leur père.",
+          "fa": "The children are playing with their father."
+        },
+        {
+          "fr": "Elles dansent bien.",
+          "fa": "They (women) dance well."
+        },
+        {
+          "fr": "Je cuisine avec mon frère.",
+          "fa": "I cook with my brother."
+        },
+        {
+          "fr": "Tu ne danses pas ?",
+          "fa": "Aren't you dancing?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis regarde la télévision.",
+          "right": "Je regarde la télévision.",
+          "why": "The French present already means \"I am watching\"; don't add être to copy English \"am\"."
+        },
+        {
+          "wrong": "Je habite à Montréal.",
+          "right": "J'habite à Montréal.",
+          "why": "Before a vowel or a silent h, je becomes j'."
+        },
+        {
+          "wrong": "Tu parle anglais ?",
+          "right": "Tu parles anglais ?",
+          "why": "With tu the ending is -es; the s is silent but must be written."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Nous ___ la télévision.",
+          "answer": "regardons",
+          "options": [
+            "regardez",
+            "regardons",
+            "regardent",
+            "regarde"
+          ],
+          "fa": "We watch TV.",
+          "why": "With nous the ending is -ons."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ à Québec ?",
+          "answer": "habitez",
+          "options": [
+            "habitez",
+            "habitons",
+            "habites",
+            "habitent"
+          ],
+          "fa": "Do you live in Québec City?",
+          "why": "With vous the ending is -ez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ la radio ?",
+          "answer": "écoutes",
+          "options": [
+            "écoute",
+            "écoutez",
+            "écoutes",
+            "écoutent"
+          ],
+          "fa": "Do you listen to the radio?",
+          "why": "With tu the ending is -es; the s is silent but written."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ avec leurs amis.",
+          "answer": "jouent",
+          "options": [
+            "joue",
+            "jouons",
+            "jouez",
+            "jouent"
+          ],
+          "fa": "They play with their friends.",
+          "why": "With ils the ending is -ent, which is silent: jouent."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elles ne ___ pas.",
+          "answer": "dansent",
+          "options": [
+            "dansent",
+            "danse",
+            "dansons",
+            "dansez"
+          ],
+          "fa": "They (women) don't dance.",
+          "why": "With elles the ending is -ent, and ne ... pas goes around the verb."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ avec ma mère.",
+          "answer": "cuisine",
+          "options": [
+            "cuisines",
+            "cuisinez",
+            "cuisine",
+            "cuisinent"
+          ],
+          "fa": "I cook with my mother.",
+          "why": "With je the ending is -e: je cuisine."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je habite à Toronto.",
+            "J'habite à Toronto.",
+            "J'habites à Toronto."
+          ],
+          "answer": 1,
+          "why": "Before a silent h, je becomes j', and the ending for je is just -e."
+        },
+        {
+          "type": "choice",
+          "q": "Which form sounds exactly like parle?",
+          "options": [
+            "parlons",
+            "parlez",
+            "parlent"
+          ],
+          "answer": 2,
+          "why": "The verb ending -ent is silent: parlent = \"parl\"."
+        },
+        {
+          "type": "order",
+          "fr": "Mes parents regardent un film américain.",
+          "fa": "My parents are watching an American movie."
+        },
+        {
+          "type": "order",
+          "fr": "Je ne parle pas anglais.",
+          "fa": "I don't speak English."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Aimer, adorer, détester + nom ou infinitif",
+        "fa": "Aimer / adorer / détester + noun or infinitive"
+      },
+      "explain": "**The scale of liking**\nTo say how much you like something, use this scale: **adorer** (to love) → **aimer beaucoup** (to like a lot) → **aimer** (to like) → **ne pas aimer** (not to like) → **détester** (to hate). All three are -er verbs conjugated like parler: j'adore, tu aimes, nous détestons. Note: j'aime and j'adore have an apostrophe, but je déteste doesn't, because déteste starts with a consonant. Beaucoup comes after the verb: J'aime beaucoup le sport.\n\n**Verb + le / la / les + noun**\nWhen you talk about something in general, the noun after these verbs takes the definite article: le (masculine), la (feminine), l' (before a vowel) or les (plural): J'aime la musique, Elle adore le chocolat, Nous détestons les légumes. English uses no article here (\"I like music\", \"I hate vegetables\"), but French needs one. In the negative, le, la and les don't change: Je n'aime pas le sport. Hockey starts with an h but takes le: le hockey.\n\n**Verb + infinitive**\nTo say you like doing something, put the second verb in the **infinitive** (the -er form) after aimer, adorer or détester: J'aime danser, Elle aime chanter, Tu détestes cuisiner ? English says \"I like dancing\" or \"I like to dance\", but French uses neither -ing nor \"to\": just the infinitive. Only the first verb is conjugated; the second always stays in the infinitive: Ils aiment regarder la télévision. In the negative, ne and pas go around the first verb: Je n'aime pas cuisiner.\n\n**The classic English-speaker mistakes**\nTwo mistakes are very common. First, dropping the article as in English: J'aime sport is wrong; it is J'aime le sport. So always ask: is the noun masculine, feminine or plural? Second, conjugating the second verb, or adding à as for \"to\": Ils aiment regardent, Elle déteste cuisine and J'aime à danser are all wrong. After a verb of liking, the second verb is an infinitive: Elle déteste cuisiner. A simple test: if an action follows aimer, it ends in -er; if a thing follows, it needs le, la or les.",
+      "table": [
+        [
+          "adorer + le / la / les + noun",
+          "J'adore le chocolat.",
+          "I love chocolate."
+        ],
+        [
+          "aimer beaucoup + noun",
+          "J'aime beaucoup la musique.",
+          "I really like music."
+        ],
+        [
+          "aimer + infinitive",
+          "J'aime danser.",
+          "I like dancing."
+        ],
+        [
+          "ne pas aimer + noun",
+          "Je n'aime pas le sport.",
+          "I don't like sports."
+        ],
+        [
+          "détester + infinitive",
+          "Je déteste cuisiner.",
+          "I hate cooking."
+        ],
+        [
+          "détester + les + plural noun",
+          "Je déteste les légumes.",
+          "I hate vegetables."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'adore la musique irlandaise.",
+          "fa": "I love Irish music."
+        },
+        {
+          "fr": "Il n'aime pas le hockey.",
+          "fa": "He doesn't like hockey."
+        },
+        {
+          "fr": "Nous aimons regarder des films.",
+          "fa": "We like watching movies."
+        },
+        {
+          "fr": "Tu détestes cuisiner ?",
+          "fa": "Do you hate cooking?"
+        },
+        {
+          "fr": "Elle aime chanter.",
+          "fa": "She likes singing."
+        },
+        {
+          "fr": "J'aime beaucoup la natation.",
+          "fa": "I really like swimming."
+        },
+        {
+          "fr": "Je n'aime pas beaucoup le football.",
+          "fa": "I don't like soccer much."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'aime sport.",
+          "right": "J'aime le sport.",
+          "why": "After aimer, adorer and détester, a noun takes le, la or les, even where English uses no article."
+        },
+        {
+          "wrong": "Nous aimons dansons.",
+          "right": "Nous aimons danser.",
+          "why": "Only the first verb is conjugated; the second stays in the infinitive."
+        },
+        {
+          "wrong": "Elle déteste cuisine.",
+          "right": "Elle déteste cuisiner.",
+          "why": "After détester an action is in the infinitive (with -er), where English uses -ing."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'aime ___ musique.",
+          "answer": "la",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "I like music.",
+          "why": "After aimer you need the definite article, and musique is feminine, so la."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle adore ___ chocolat.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "She loves chocolate.",
+          "why": "After adorer you need the definite article, and chocolat is masculine singular, so le."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous détestons ___ légumes.",
+          "answer": "les",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "We hate vegetables.",
+          "why": "After détester you need the definite article, and légumes is plural, so les."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je n'aime pas ___ sport.",
+          "answer": "le",
+          "options": [
+            "la",
+            "les",
+            "le"
+          ],
+          "fa": "I don't like sports.",
+          "why": "In the negative, the le after aimer stays the same."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'adore ___ en français.",
+          "answer": "chanter",
+          "options": [
+            "chante",
+            "chanter",
+            "chantez"
+          ],
+          "fa": "I love singing in French.",
+          "why": "After adorer, the second verb is in the infinitive."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils aiment ___ la télévision.",
+          "answer": "regarder",
+          "options": [
+            "regardent",
+            "regardez",
+            "regarder"
+          ],
+          "fa": "They like watching TV.",
+          "why": "Only the first verb (aiment) is conjugated; the second stays in the infinitive."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "J'aime cinéma.",
+            "J'aime le cinéma.",
+            "J'aime au cinéma."
+          ],
+          "answer": 1,
+          "why": "After aimer, a noun takes le / la / les: le cinéma."
+        },
+        {
+          "type": "choice",
+          "q": "How do you say \"I love hockey\" in French?",
+          "options": [
+            "J'adore le hockey.",
+            "Je n'aime pas le hockey.",
+            "Je déteste le hockey."
+          ],
+          "answer": 0,
+          "why": "Adorer means to love; détester means to hate."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Elle déteste cuisinez.",
+            "Elle déteste cuisine.",
+            "Elle déteste cuisiner."
+          ],
+          "answer": 2,
+          "why": "After détester, the verb is in the infinitive: cuisiner."
+        },
+        {
+          "type": "order",
+          "fr": "Je n'aime pas beaucoup le sport.",
+          "fa": "I don't like sports much."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Tu aimes le sport ?",
+      "fa": "Do you like sports?"
+    },
+    "context": "During the class break, Sarah and Hugo talk about their hobbies.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Sarah, tu aimes le sport ?",
+        "fa": "Sarah, do you like sports?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Non, pas beaucoup. Je préfère la musique et le cinéma. Et toi ?",
+        "fa": "No, not much. I prefer music and movies. And you?"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Moi, j'adore le hockey ! Je regarde les matchs avec mes amis.",
+        "fa": "Me, I love hockey! I watch the games with my friends."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Et tu aimes cuisiner ?",
+        "fa": "And do you like cooking?"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Ah non, je déteste cuisiner ! Et toi ?",
+        "fa": "Oh no, I hate cooking! And you?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Moi, j'adore ça ! Je cuisine souvent pour mes amis.",
+        "fa": "I love it! I often cook for my friends."
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Super ! J'aime beaucoup la cuisine américaine.",
+        "fa": "Great! I really like American food."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "C'est vrai ? Alors, je cuisine pour toi !",
+        "fa": "Really? Then I'll cook for you!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does Sarah prefer?",
+        "options": [
+          "Sports",
+          "Music and movies",
+          "Hockey"
+        ],
+        "answer": 1,
+        "why": "She says: \"Je préfère la musique et le cinéma\"."
+      },
+      {
+        "q": "Who does Hugo watch hockey games with?",
+        "options": [
+          "With his family",
+          "With Sarah",
+          "With his friends"
+        ],
+        "answer": 2,
+        "why": "He says: \"Je regarde les matchs avec mes amis\"."
+      },
+      {
+        "q": "Who hates cooking?",
+        "options": [
+          "Hugo",
+          "Sarah",
+          "Both of them"
+        ],
+        "answer": 0,
+        "why": "Hugo says \"je déteste cuisiner\", but Sarah says \"j'adore ça\"."
+      },
+      {
+        "q": "What does Hugo say about American food?",
+        "options": [
+          "He doesn't like it",
+          "He really likes it",
+          "He doesn't know it"
+        ],
+        "answer": 1,
+        "why": "He says: \"J'aime beaucoup la cuisine américaine\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Club de loisirs",
+      "fa": "Leisure club"
+    },
+    "kind": "annonce",
+    "fr": "Club de loisirs : nouveaux membres\n\nBonjour ! Je m'appelle Olivia, j'ai trente-deux ans et j'habite à Montréal. J'adore la natation et la musique country. J'aime aussi cuisiner et danser. Je n'aime pas beaucoup le hockey et je déteste regarder la télévision !\nVous aimez le cinéma ? Moi aussi ! Je cherche des amis québécois.",
+    "fa": "Leisure club: new members\n\nHello! My name is Olivia, I'm thirty-two and I live in Montréal. I love swimming and country music. I also like cooking and dancing. I don't like hockey much and I hate watching TV!\nDo you like movies? Me too! I'm looking for friends from Québec.",
+    "questions": [
+      {
+        "q": "What does Olivia love?",
+        "options": [
+          "Hockey and TV",
+          "Swimming and country music",
+          "Movies and soccer"
+        ],
+        "answer": 1,
+        "why": "She writes: \"J'adore la natation et la musique country\"."
+      },
+      {
+        "q": "What does Olivia hate doing?",
+        "options": [
+          "Watching TV",
+          "Cooking",
+          "Dancing"
+        ],
+        "answer": 0,
+        "why": "\"je déteste regarder la télévision\". She likes cooking and dancing (J'aime aussi cuisiner et danser)."
+      },
+      {
+        "q": "What does Olivia think of hockey?",
+        "options": [
+          "She loves it",
+          "She doesn't like it much",
+          "She hates it"
+        ],
+        "answer": 1,
+        "why": "\"Je n'aime pas beaucoup le hockey\": she doesn't like it much, which is milder than détester."
+      },
+      {
+        "q": "What is Olivia looking for?",
+        "options": [
+          "A French teacher",
+          "A home in Montréal",
+          "Friends from Québec"
+        ],
+        "answer": 2,
+        "why": "At the end she writes: \"Je cherche des amis québécois\"."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Silent endings: -e, -es, -ent",
+    "explain": "In -er verbs, the endings -e, -es and -ent are not pronounced at all. English speakers tend to pronounce what they see, but if you say \"parl-ent\" or \"parl-es\", listeners won't understand you.\nSo je parle, tu parles, il parle and ils parlent all sound the same, and only the pronoun tells you who the subject is. The only endings you hear are -ons (a nasal \"on\") and -ez (\"ay\", without the English glide into \"ee\").\nTip: if the verb starts with a vowel, you hear the plural through liaison: ils aiment with a z sound.",
+    "examples": [
+      {
+        "fr": "je parle, tu parles, ils parlent",
+        "fa": "all three: \"parl\""
+      },
+      {
+        "fr": "elle danse, elles dansent",
+        "fa": "both: \"dahns\""
+      },
+      {
+        "fr": "il aime, ils aiment",
+        "fa": "\"eel-em / eel-zem\": only the liaison differs"
+      },
+      {
+        "fr": "vous parlez, nous parlons",
+        "fa": "\"par-lay / par-lon\": these two endings are heard"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "In 4 or 5 sentences, write about what you like: two things you like, one thing you don't like much and one thing you hate.",
+    "minWords": 20,
+    "model": "J'adore la musique et le cinéma. J'aime aussi cuisiner pour mes amis. Je n'aime pas beaucoup le sport, mais je regarde le hockey avec mon mari. Je déteste danser !",
+    "checklist": [
+      "I put le / la / les after aimer / adorer / détester",
+      "I used an infinitive at least once (J'aime cuisiner)",
+      "I wrote one negative sentence with ne … pas",
+      "My verb endings match their subjects"
+    ]
+  },
+  "speaking": {
+    "prompt": "Talk about your hobbies: what you like and what you don't; at the end, ask the other person too.",
+    "model": "J'aime beaucoup la natation et j'adore lire. Je n'aime pas le football et je déteste cuisiner. Et vous, quels sont vos loisirs ?",
+    "hints": [
+      "J'adore ...",
+      "J'aime beaucoup ...",
+      "Je n'aime pas ...",
+      "Je déteste ...",
+      "Et vous, quels sont vos loisirs ?"
+    ]
+  },
+  "tefTip": "Talking about likes and hobbies is the basis of every friendly conversation in the speaking test. Instead of repeating j'aime, practise the whole scale now (j'adore, j'aime beaucoup, je n'aime pas beaucoup, je déteste) so your speech sounds more varied."
+}

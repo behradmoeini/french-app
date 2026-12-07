@@ -1,0 +1,1075 @@
+{
+  "id": "b1-12",
+  "level": "B1",
+  "order": 12,
+  "emoji": "🥗",
+  "title": {
+    "fr": "Santé et modes de vie",
+    "fa": "生活方式与让步",
+    "en": "Lifestyles, concession"
+  },
+  "goals": [
+    "能谈论生活方式、饮食、睡眠和压力，并发表看法",
+    "能用 bien que、même si、malgré 和 alors que 表达转折和让步（“虽然……”）",
+    "能区分嘘音 h 和哑音 h（l'hôpital，但 le hockey）"
+  ],
+  "vocab": [
+    {
+      "fr": "le mode de vie",
+      "fa": "生活方式",
+      "en": "lifestyle",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle a changé de mode de vie après son accident.",
+        "fa": "出车祸以后，她改变了生活方式。"
+      },
+      "note": "注意：le mode（方式）是阳性，la mode（时尚）是阴性。"
+    },
+    {
+      "fr": "l'alimentation",
+      "fa": "饮食；营养",
+      "en": "diet; nutrition",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Une bonne alimentation protège le cœur.",
+        "fa": "良好的饮食能保护心脏。"
+      },
+      "note": "指每天吃的东西。“减肥节食”是 le régime。"
+    },
+    {
+      "fr": "équilibré",
+      "fa": "均衡的",
+      "en": "balanced",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je prépare des repas équilibrés pour mes enfants.",
+        "fa": "我给孩子们做营养均衡的饭菜。"
+      },
+      "note": "口语里说 manger équilibré = 饮食均衡。"
+    },
+    {
+      "fr": "le sommeil",
+      "fa": "睡眠",
+      "en": "sleep",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le sommeil est essentiel pour la mémoire.",
+        "fa": "睡眠对记忆力至关重要。"
+      },
+      "note": "avoir sommeil = 困了。“梦”是另一个词：le rêve。"
+    },
+    {
+      "fr": "sédentaire",
+      "fa": "久坐的；不爱活动的",
+      "en": "sedentary",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mon travail de bureau est très sédentaire.",
+        "fa": "我的办公室工作非常久坐少动。"
+      },
+      "note": "阴阳性同形。名词：la sédentarité（久坐少动）。"
+    },
+    {
+      "fr": "le surpoids",
+      "fa": "超重",
+      "en": "overweight",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le médecin dit que je suis en surpoids.",
+        "fa": "医生说我超重了。"
+      },
+      "note": "être en surpoids = 超重。词尾 ds 不发音：[syʁpwa]。"
+    },
+    {
+      "fr": "le régime",
+      "fa": "（饮食）节食；食谱",
+      "en": "diet",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il suit un régime sans sel.",
+        "fa": "他吃无盐饮食。"
+      },
+      "note": "suivre un régime 或 être au régime = 节食。"
+    },
+    {
+      "fr": "grignoter",
+      "fa": "吃零食；随便吃点",
+      "en": "to snack; to nibble",
+      "pos": "v",
+      "ex": {
+        "fr": "Je grignote souvent devant la télévision.",
+        "fa": "我常在电视前吃零食。"
+      },
+      "note": "gn 读 [ɲ]，像“妮”的声母：[ɡʁiɲɔte]。"
+    },
+    {
+      "fr": "transformé",
+      "fa": "加工过的",
+      "en": "processed",
+      "pos": "adj",
+      "ex": {
+        "fr": "Évitez les aliments transformés, trop salés.",
+        "fa": "避免吃太咸的加工食品。"
+      },
+      "note": "les aliments transformés = 加工食品、方便食品。来自动词 transformer（转变）。"
+    },
+    {
+      "fr": "la malbouffe",
+      "fa": "垃圾食品",
+      "en": "junk food",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La malbouffe coûte souvent moins cher.",
+        "fa": "垃圾食品往往更便宜。"
+      },
+      "note": "非正式的词（mal + bouffe），但在魁北克和法国的媒体里很常见。"
+    },
+    {
+      "fr": "l'activité physique",
+      "fa": "体育活动；身体活动",
+      "en": "physical activity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Trente minutes d'activité physique par jour suffisent.",
+        "fa": "每天三十分钟的身体活动就够了。"
+      },
+      "note": "健康类文章用它代替 le sport，因为它也包括走路和做家务。"
+    },
+    {
+      "fr": "se détendre",
+      "fa": "放松",
+      "en": "to relax",
+      "pos": "v",
+      "ex": {
+        "fr": "Je lis un roman pour me détendre.",
+        "fa": "我读小说来放松。"
+      },
+      "note": "变位和 attendre 一样：je me détends、je me suis détendu。名词：la détente。"
+    },
+    {
+      "fr": "l'épuisement",
+      "fa": "精疲力竭；过劳",
+      "en": "exhaustion; burnout",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle est en arrêt de travail pour épuisement.",
+        "fa": "她因为过劳在休病假。"
+      },
+      "note": "魁北克用 l'épuisement professionnel 代替 burn-out。形容词：épuisé（筋疲力尽的）。"
+    },
+    {
+      "fr": "l'anxiété",
+      "fa": "焦虑",
+      "en": "anxiety",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'anxiété l'empêche de dormir.",
+        "fa": "焦虑让他睡不着觉。"
+      },
+      "note": "形容词是 anxieux / anxieuse。-té 结尾 → 阴性。"
+    },
+    {
+      "fr": "la santé mentale",
+      "fa": "心理健康",
+      "en": "mental health",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "On parle plus de santé mentale aujourd'hui.",
+        "fa": "如今人们更多地谈论心理健康。"
+      }
+    },
+    {
+      "fr": "la prévention",
+      "fa": "预防",
+      "en": "prevention",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La prévention coûte moins cher que les soins.",
+        "fa": "预防比治疗便宜。"
+      },
+      "note": "动词 prévenir 有两个意思：“预防”和“事先通知”。"
+    },
+    {
+      "fr": "le dépistage",
+      "fa": "筛查",
+      "en": "screening",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon médecin m'a proposé un test de dépistage.",
+        "fa": "我的医生建议我做一个筛查检测。"
+      },
+      "note": "指在出现症状前检查是否有疾病。-age 结尾 → 阳性。"
+    },
+    {
+      "fr": "le tabagisme",
+      "fa": "吸烟（问题）",
+      "en": "smoking (as a health issue)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La ville lutte contre le tabagisme.",
+        "fa": "这座城市在开展控烟行动。"
+      },
+      "note": "正式、媒体用语。口语说 fumer（抽烟）。“烟草”是 le tabac，词尾 c 不发音。"
+    },
+    {
+      "fr": "nuire à",
+      "fa": "有害于；损害",
+      "en": "to harm",
+      "pos": "v",
+      "ex": {
+        "fr": "Le manque de sommeil nuit à la concentration.",
+        "fa": "睡眠不足会影响注意力。"
+      },
+      "note": "变位和 conduire 一样：il nuit、ils nuisent。一定接 à。"
+    },
+    {
+      "fr": "nocif",
+      "fa": "有害的",
+      "en": "harmful",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce produit est nocif pour les poumons.",
+        "fa": "这种物质对肺有害。"
+      },
+      "note": "阴性：nocive。常和 pour 连用：nocif pour la santé。"
+    },
+    {
+      "fr": "bénéfique",
+      "fa": "有益的",
+      "en": "beneficial",
+      "pos": "adj",
+      "ex": {
+        "fr": "La marche est bénéfique pour le moral.",
+        "fa": "走路对心情有好处。"
+      },
+      "note": "nocif 的反义词。阴阳性同形。"
+    },
+    {
+      "fr": "l'espérance de vie",
+      "fa": "预期寿命",
+      "en": "life expectancy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'espérance de vie augmente dans ce pays.",
+        "fa": "这个国家的预期寿命在提高。"
+      },
+      "note": "espérance（期望）+ de vie（生命的）。"
+    },
+    {
+      "fr": "la maladie chronique",
+      "fa": "慢性病",
+      "en": "chronic illness",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le diabète est une maladie chronique.",
+        "fa": "糖尿病是一种慢性病。"
+      },
+      "note": "chronique 里的 ch 读 [k]：[kʁɔnik]。"
+    },
+    {
+      "fr": "garder la forme",
+      "fa": "保持身材；保持健康",
+      "en": "to stay in shape",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je nage pour garder la forme.",
+        "fa": "我游泳是为了保持身体健康。"
+      },
+      "note": "être en forme = 状态好、精神好。"
+    },
+    {
+      "fr": "la liste d'attente",
+      "fa": "候诊名单；等候名单",
+      "en": "waiting list",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Nous sommes sur la liste d'attente depuis un an.",
+        "fa": "我们排在等候名单上已经一年了。"
+      },
+      "note": "在加拿大，想找家庭医生通常要先登记排队。"
+    },
+    {
+      "fr": "la clinique sans rendez-vous",
+      "fa": "免预约诊所",
+      "en": "walk-in clinic",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je suis allé à la clinique sans rendez-vous.",
+        "fa": "我去了免预约诊所。"
+      },
+      "note": "在加拿大，不是急诊又找不到自己的医生时，就去这种诊所。"
+    },
+    {
+      "fr": "se priver de",
+      "fa": "放弃；不让自己享受",
+      "en": "to deprive oneself of; to go without",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle ne se prive pas de dessert.",
+        "fa": "她从不亏待自己，甜点照吃。"
+      },
+      "note": "de 后面不加冠词：se priver de sucre。"
+    },
+    {
+      "fr": "souffrir de",
+      "fa": "患有；受……之苦",
+      "en": "to suffer from",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon père souffre de diabète depuis dix ans.",
+        "fa": "我父亲患糖尿病已经十年了。"
+      },
+      "note": "变位和 ouvrir 一样：je souffre、j'ai souffert。"
+    },
+    {
+      "fr": "le manque",
+      "fa": "缺乏；不足",
+      "en": "lack",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le manque d'exercice est mauvais pour le cœur.",
+        "fa": "缺乏运动对心脏不好。"
+      },
+      "note": "le manque de + 名词（不加冠词）：le manque de temps。动词是 manquer de。"
+    },
+    {
+      "fr": "sauter un repas",
+      "fa": "不吃某一顿饭",
+      "en": "to skip a meal",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je saute souvent un repas quand je travaille.",
+        "fa": "我工作的时候经常不吃饭。"
+      },
+      "note": "sauter 原意是“跳”；这里是“跳过、略过”。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je mange équilibré, même si c'est difficile.",
+      "fa": "我饮食均衡，尽管这并不容易。",
+      "en": "I eat a balanced diet, even if it's hard."
+    },
+    {
+      "fr": "Bien qu'il soit fatigué, il fait du sport.",
+      "fa": "虽然他很累，他还是去运动。",
+      "en": "Although he is tired, he exercises."
+    },
+    {
+      "fr": "Malgré le stress, je dors assez bien.",
+      "fa": "尽管有压力，我睡得还算不错。",
+      "en": "Despite the stress, I sleep fairly well."
+    },
+    {
+      "fr": "Il faudrait que tu dormes davantage.",
+      "fa": "你应该多睡一点。",
+      "en": "You should sleep more."
+    },
+    {
+      "fr": "Je n'arrive pas à me détendre.",
+      "fa": "我没法放松下来。",
+      "en": "I can't manage to relax."
+    },
+    {
+      "fr": "Le tabac nuit gravement à la santé.",
+      "fa": "吸烟严重危害健康。",
+      "en": "Tobacco seriously harms your health."
+    },
+    {
+      "fr": "J'essaie de bouger un peu chaque jour.",
+      "fa": "我尽量每天都活动一下。",
+      "en": "I try to move a little every day."
+    },
+    {
+      "fr": "Tu devrais éviter de sauter des repas.",
+      "fa": "你最好别不吃饭。",
+      "en": "You should avoid skipping meals."
+    },
+    {
+      "fr": "Je suis sur une liste d'attente.",
+      "fa": "我在等候名单上。",
+      "en": "I am on a waiting list."
+    },
+    {
+      "fr": "Elle a arrêté de fumer l'an dernier.",
+      "fa": "她去年戒烟了。",
+      "en": "She quit smoking last year."
+    },
+    {
+      "fr": "Je marche beaucoup, alors que lui conduit partout.",
+      "fa": "我经常走路，而他去哪儿都开车。",
+      "en": "I walk a lot, whereas he drives everywhere."
+    },
+    {
+      "fr": "Prends soin de toi, c'est important.",
+      "fa": "照顾好自己，这很重要。",
+      "en": "Take care of yourself, it's important."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Bien que + subjonctif, même si + indicatif",
+        "fa": "“虽然”和“即使”"
+      },
+      "explain": "**表达“虽然”的两种方法**\n表达转折（“虽然我运动，但是瘦不下来”）有两个常用连接词，意思接近，但后面动词的**语式**不同：\n**bien que + subjonctif** = 虽然、尽管；比较正式，适合 TEF 写作：Bien qu'il **soit** fatigué, il va au gym.\n**même si + indicatif** = 即使、尽管；口语和书面都常用：Même s'il **est** fatigué, il va au gym.\n两个都可以放在句首或句中。在议论性的信里，bien que 会让你的文章显得水平更高。\n\n**bien que + subjonctif**\nbien que 后面一定用 subjonctif。规则动词：ils 的词根 + e、es、e、ions、iez、ent：ils dorment → qu'il dorme；ils disent → qu'il dise。常用不规则动词：\nêtre → que je sois、qu'il soit、que nous soyons\navoir → que j'aie、qu'il ait、que nous ayons\nfaire → que je fasse；pouvoir → qu'il puisse\nsavoir → qu'il sache；pleuvoir → qu'il pleuve\n在 il、elle、on 前 e 要省音：bien qu'il、bien qu'elle。例如：Bien que je fasse du sport, je suis souvent fatigué.\n\n**même si + indicatif**\nmême si 和表示条件的 si 一样：后面用 indicatif，一般是 présent 或 imparfait，**绝不**用 futur 或 conditionnel。即使说的是明天的事，也用 présent：Nous irons courir même s'il **fait** froid demain. Même s'il **dort** huit heures, il se sent fatigué。i 只在 il 和 ils 前省音：même s'il、même s'ils；但 même si elle、même si on。意思上的区别：bien que 说的是事实（他确实累了）；même si 也可以是假设（即使他累了）。\n\n**中国学生的陷阱**\n中文“虽然……但是……”是成对用的，所以中国学生常写 « Bien qu'il soit fatigué, mais il travaille »：法语里 bien que 和 mais 不能同时用，去掉 mais。第二，中文动词没有语式变化，“虽然他**是**”“即使他**是**”都一样，所以很容易写成 « bien qu'il est fatigué »（错），或者反过来写 « même s'il soit »（也错）。不要靠感觉，记住简单规则：**bien que → subjonctif，même si → indicatif**。",
+      "table": [
+        [
+          "bien que + subjonctif",
+          "Bien qu'elle ait le temps, elle ne cuisine pas.",
+          "虽然她有时间，她却不做饭。"
+        ],
+        [
+          "même si + indicatif",
+          "Même si elle a le temps, elle ne cuisine pas.",
+          "即使她有时间，她也不做饭。"
+        ],
+        [
+          "même si + présent (pour le futur)",
+          "Je sortirai même s'il pleut.",
+          "即使下雨，我也要出去。"
+        ],
+        [
+          "subjonctif : être / avoir",
+          "qu'il soit, que nous soyons / qu'il ait, que nous ayons",
+          "用在 bien que 后面"
+        ],
+        [
+          "subjonctif : faire / savoir / dire",
+          "qu'il fasse / qu'il sache / qu'il dise",
+          "用在 bien que 后面"
+        ],
+        [
+          "subjonctif : dormir / pleuvoir",
+          "qu'il dorme / qu'il pleuve",
+          "用在 bien que 后面"
+        ],
+        [
+          "indicatif : dormir / faire / dire",
+          "il dort / il fait / il dit",
+          "用在 même si 后面"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Bien que je fasse attention, je grossis.",
+          "fa": "虽然我很注意，还是在长胖。"
+        },
+        {
+          "fr": "Même si je suis fatigué, je vais courir.",
+          "fa": "即使我很累，我也要去跑步。"
+        },
+        {
+          "fr": "Bien qu'il sache que c'est nocif, il fume un paquet par jour.",
+          "fa": "虽然他知道这有害，他每天还是抽一包烟。"
+        },
+        {
+          "fr": "Je ne changerai pas d'avis, même si tu insistes.",
+          "fa": "就算你坚持，我也不会改变主意。"
+        },
+        {
+          "fr": "Bien que nous ayons une clinique sans rendez-vous près de chez nous, nous attendons souvent deux heures.",
+          "fa": "虽然我们家附近有一家免预约诊所，我们还是经常要等两个小时。"
+        },
+        {
+          "fr": "Bien que son médecin lui dise de manger équilibré, il saute souvent des repas.",
+          "fa": "虽然医生叫他饮食均衡，他还是经常不吃饭。"
+        },
+        {
+          "fr": "Même s'il fait froid demain, nous irons courir.",
+          "fa": "即使明天天冷，我们也要去跑步。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Bien qu'il est stressé, il dort bien.",
+          "right": "Bien qu'il soit stressé, il dort bien.",
+          "why": "bien que 后面一定用 subjonctif，虽然中文里动词“是”不会变。"
+        },
+        {
+          "wrong": "Même s'il soit malade, il travaille.",
+          "right": "Même s'il est malade, il travaille.",
+          "why": "même si 后面一定用 indicatif，不用 subjonctif。"
+        },
+        {
+          "wrong": "Je viendrai même s'il fera froid.",
+          "right": "Je viendrai même s'il fait froid.",
+          "why": "même si 和 si 一样，即使说将来也用 présent，不用 futur。"
+        },
+        {
+          "wrong": "Même si il pleut, je cours.",
+          "right": "Même s'il pleut, je cours.",
+          "why": "si 在 il 前要省音成 s'。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Bien qu'il ___ fatigué, il va au gym trois fois par semaine.",
+          "answer": "soit",
+          "options": [
+            "est",
+            "soit",
+            "sera",
+            "était"
+          ],
+          "fa": "虽然他很累，他每周还是去健身房三次。",
+          "why": "bien que 后面一定用 subjonctif：il soit。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Même si elle ___ peu, elle se sent en forme.",
+          "answer": "dort",
+          "options": [
+            "dorme",
+            "dormira",
+            "dort",
+            "dormir"
+          ],
+          "fa": "即使她睡得少，她也觉得精神很好。",
+          "why": "même si 后面用 indicatif，不用 subjonctif，也不用 futur：elle dort。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ je fasse attention à mon alimentation, je grignote le soir.",
+          "answer": "Bien que",
+          "options": [
+            "Même si",
+            "Parce que",
+            "Bien que",
+            "Alors que"
+          ],
+          "fa": "虽然我注意饮食，晚上还是会吃零食。",
+          "why": "fasse 是 subjonctif，这四个词里只有 bien que 接 subjonctif。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ je fais du sport, je n'arrive pas à maigrir.",
+          "answer": "Même si",
+          "options": [
+            "Même si",
+            "Bien que",
+            "Malgré",
+            "Pour que"
+          ],
+          "fa": "尽管我在运动，还是瘦不下来。",
+          "why": "fais 是 indicatif；bien que 和 pour que 要接 subjonctif，malgré 后面只能接名词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Bien que nous ___ un médecin de famille, l'attente est longue.",
+          "answer": "ayons",
+          "options": [
+            "avons",
+            "aurons",
+            "avions",
+            "ayons"
+          ],
+          "fa": "虽然我们有家庭医生，等待的时间还是很长。",
+          "why": "avoir 的 subjonctif，nous 的形式是 ayons。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Bien qu'elle sait que c'est nocif, elle fume.",
+            "Bien qu'elle sache que c'est nocif, elle fume.",
+            "Bien qu'elle saura que c'est nocif, elle fume."
+          ],
+          "answer": 1,
+          "why": "bien que 后面要用 subjonctif，savoir 的 subjonctif 是 sache。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Bien que le médecin lui dit de se reposer, il travaille.",
+            "Même si le médecin lui dise de se reposer, il travaille.",
+            "Bien que le médecin lui dise de se reposer, il travaille."
+          ],
+          "answer": 2,
+          "why": "bien que 接 subjonctif（dise），même si 接 indicatif（dit）；只有第三句符合规则。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je viendrai marcher avec toi même s'il ___ froid.",
+          "answer": "fait",
+          "options": [
+            "fasse",
+            "fera",
+            "ferait",
+            "fait"
+          ],
+          "fa": "即使天冷，我也会来陪你散步。",
+          "why": "même si（和 si 一样）后面只用 indicatif présent，即使说的是将来。"
+        },
+        {
+          "type": "order",
+          "fr": "Bien qu'il pleuve, elle sort courir.",
+          "fa": "虽然在下雨，她还是出去跑步了。"
+        },
+        {
+          "type": "order",
+          "fr": "Même si je suis stressé, je dors bien.",
+          "fa": "即使我有压力，我也睡得很好。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Malgré + nom, alors que + indicatif",
+        "fa": "“尽管”和“而”"
+      },
+      "explain": "**malgré + 名词**\nmalgré 意思是“尽管、不顾”，后面**只能接名词或代词**，不能接句子，也不能接动词原形：Malgré **la pluie**, nous marchons. Malgré **sa fatigue**, elle travaille. Malgré **les conseils** de son médecin, il saute des repas。如果后面是变位动词，就要用 bien que（+ subjonctif）或 même si（+ indicatif）：Bien qu'il pleuve… / Même s'il pleut… 意思几乎一样，只是结构不同。固定表达：**malgré tout** = 尽管如此、无论如何。标准法语里不要写 « malgré que »。\n\n**alors que + indicatif**\nalors que 意思是“而、然而”，把**两个事实**放在一起对比。后面用 indicatif，因为两部分都是真实的：Je dors huit heures, **alors que** mon mari dort cinq heures。有时还带一点惊讶或批评，接近“明明……却……”：Il mange de la malbouffe **alors qu'**il est malade。在 il、elle、on 前：alors qu'il、alors qu'elle。alors que 一般放在句中逗号后，后面的分句常用重读代词开头：…, alors que moi, je dors peu.\n\n**哪个连接词，后面接什么？**\n**malgré** → 名词：malgré le froid\n**bien que** → subjonctif：bien qu'il fasse froid\n**même si** → indicatif：même s'il fait froid\n**alors que** → indicatif：alors qu'il fait froid\n**grâce à** 和 **à cause de** 也接名词，但表示**原因**，不是转折。所以 Malgré son stress, il dort bien 意思是“尽管有压力，他睡得很好”，而 À cause de son stress, il dort mal 意思是“因为压力，他睡得不好”。\n\n**中国学生的陷阱**\n中文“尽管”后面名词、句子都能接（“尽管下雨”“尽管天在下雨”），所以中国学生常在 malgré 后面放句子：« Malgré il pleut » 是错的。有两个正确的办法：要么换成名词（Malgré **la pluie**），要么换连接词（**Bien qu'il pleuve**）。第二个陷阱：alors que 后面不要用 subjonctif；« alors qu'il soit malade » 是错的，因为 alors que 比较的是两个事实。另外，中文“而”可以连接很多东西，法语 alors que 只用于对比两个分句。",
+      "table": [
+        [
+          "malgré + nom",
+          "Malgré le froid, nous marchons tous les soirs.",
+          "尽管天冷，我们每天晚上都散步。"
+        ],
+        [
+          "malgré + nom",
+          "Malgré sa fatigue, elle travaille.",
+          "尽管很累，她还在工作。"
+        ],
+        [
+          "alors que + indicatif",
+          "Il fume alors qu'il tousse.",
+          "他明明在咳嗽，却还抽烟。"
+        ],
+        [
+          "bien que + subjonctif",
+          "Bien qu'il soit malade, il travaille.",
+          "虽然他病了，他还在工作。"
+        ],
+        [
+          "même si + indicatif",
+          "Même s'il est malade, il travaille.",
+          "即使他病了，他也工作。"
+        ],
+        [
+          "malgré tout",
+          "Malgré tout, je garde la forme.",
+          "尽管如此，我还是保持着好状态。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Malgré son âge, ma grand-mère marche tous les jours.",
+          "fa": "我奶奶尽管年纪大了，每天还是去散步。"
+        },
+        {
+          "fr": "Je cuisine tous les soirs, alors que mon frère commande toujours.",
+          "fa": "我每天晚上都做饭，而我哥哥总是叫外卖。"
+        },
+        {
+          "fr": "Il continue à fumer alors qu'il tousse beaucoup.",
+          "fa": "他咳嗽得很厉害，却还在继续抽烟。"
+        },
+        {
+          "fr": "Malgré les conseils de son médecin, il saute souvent le petit-déjeuner.",
+          "fa": "尽管医生给了建议，他还是经常不吃早饭。"
+        },
+        {
+          "fr": "Malgré l'épuisement, elle continue à travailler le soir.",
+          "fa": "尽管精疲力竭，她晚上还在继续工作。"
+        },
+        {
+          "fr": "Beaucoup de gens grignotent le soir, alors qu'ils savent que c'est nocif.",
+          "fa": "很多人晚上吃零食，尽管他们知道这有害。"
+        },
+        {
+          "fr": "Bien qu'il fasse froid, nous marchons une heure par jour.",
+          "fa": "虽然天冷，我们每天还是走一个小时。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Malgré il pleut, je sors courir.",
+          "right": "Malgré la pluie, je sors courir.",
+          "why": "malgré 后面只能接名词，不能接句子。"
+        },
+        {
+          "wrong": "Malgré être fatiguée, elle travaille.",
+          "right": "Bien qu'elle soit fatiguée, elle travaille.",
+          "why": "malgré 不接动词原形；接动词要用 bien que + subjonctif 或 même si + indicatif。"
+        },
+        {
+          "wrong": "Il fume alors qu'il soit malade.",
+          "right": "Il fume alors qu'il est malade.",
+          "why": "alors que 后面用 indicatif。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "___ la pluie, ils ont marché une heure.",
+          "answer": "Malgré",
+          "options": [
+            "Bien que",
+            "Malgré",
+            "Même si",
+            "Alors que"
+          ],
+          "fa": "尽管下雨，他们还是走了一个小时。",
+          "why": "空格后面只有一个名词（la pluie），所以要用 malgré；其他三个选项都要接完整的句子。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mon frère dort huit heures, ___ moi, je dors à peine cinq heures.",
+          "answer": "alors que",
+          "options": [
+            "alors que",
+            "malgré",
+            "bien que",
+            "pour que"
+          ],
+          "fa": "我哥哥睡八个小时，而我勉强睡五个小时。",
+          "why": "这里对比两个事实，动词 dors 是 indicatif，所以用 alors que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Malgré ___, elle continue à travailler douze heures par jour.",
+          "answer": "sa fatigue",
+          "options": [
+            "elle est fatiguée",
+            "être fatiguée",
+            "sa fatigue"
+          ],
+          "fa": "尽管很累，她还是每天工作十二个小时。",
+          "why": "malgré 后面只能接名词（sa fatigue），不能接句子或动词原形。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il fume encore ___ les conseils de son médecin.",
+          "answer": "malgré",
+          "options": [
+            "alors que",
+            "même si",
+            "bien que",
+            "malgré"
+          ],
+          "fa": "尽管医生劝过，他还在抽烟。",
+          "why": "les conseils de son médecin 是名词短语，没有动词，所以只能用 malgré。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Beaucoup d'adultes dorment peu, alors que le sommeil ___ essentiel.",
+          "answer": "est",
+          "options": [
+            "soit",
+            "est",
+            "être"
+          ],
+          "fa": "很多成年人睡得很少，而睡眠是必不可少的。",
+          "why": "alors que 后面用 indicatif：est。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Malgré il est malade, il travaille.",
+            "Malgré sa maladie, il travaille.",
+            "Malgré d'être malade, il travaille."
+          ],
+          "answer": 1,
+          "why": "malgré 直接接名词：malgré sa maladie。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句和 « Bien qu'il soit stressé, il dort bien. » 意思相同？",
+          "options": [
+            "Grâce à son stress, il dort bien.",
+            "À cause de son stress, il dort bien.",
+            "Malgré son stress, il dort bien."
+          ],
+          "answer": 2,
+          "why": "bien que + 句子 和 malgré + 名词 意思相同；grâce à 和 à cause de 表示原因，不表示转折。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je vais au gym ___ je n'ai pas toujours envie d'y aller.",
+          "answer": "même si",
+          "options": [
+            "malgré",
+            "même si",
+            "bien que",
+            "pour que"
+          ],
+          "fa": "我去健身房，尽管我并不总是想去。",
+          "why": "动词 ai 是 indicatif；bien que 和 pour que 要接 subjonctif（aie），malgré 不能接句子。"
+        },
+        {
+          "type": "order",
+          "fr": "Malgré le froid, je cours chaque matin.",
+          "fa": "尽管天冷，我每天早上都跑步。"
+        },
+        {
+          "type": "order",
+          "fr": "Il fume alors qu'il est malade.",
+          "fa": "他明明病了，却还在抽烟。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Chronique santé à la radio",
+      "fa": "电台健康节目"
+    },
+    "context": "在魁北克的一档电台节目里，主持人 Catherine 和一位家庭医生聊睡眠、饮食和没时间的问题。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Bonjour et bienvenue à notre chronique santé. Aujourd'hui, je reçois la docteure Hélène Gagnon, médecin de famille à Sherbrooke. Bonjour, docteure.",
+        "fa": "大家好，欢迎收听我们的健康节目。今天的嘉宾是舍布鲁克的家庭医生 Hélène Gagnon 医生。您好，医生。"
+      },
+      {
+        "s": "B",
+        "name": "Docteure Gagnon",
+        "fr": "Bonjour, Catherine.",
+        "fa": "你好，Catherine。"
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Vous dites que vos patients connaissent les règles d'une vie saine. Pourtant, ils ne les appliquent pas. Pourquoi ?",
+        "fa": "您说您的病人都知道健康生活的原则，可是他们并不照着做。为什么呢？"
+      },
+      {
+        "s": "B",
+        "name": "Docteure Gagnon",
+        "fr": "C'est vrai. Bien qu'ils sachent qu'il faut bouger et bien manger, la plupart manquent de temps. Entre le travail et les enfants, ils grignotent et ils sautent des repas.",
+        "fa": "没错。虽然他们知道要多活动、吃得健康，但大多数人缺少时间。在工作和孩子之间，他们吃零食，还常常不吃饭。"
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Et le sommeil ?",
+        "fa": "那睡眠呢？"
+      },
+      {
+        "s": "B",
+        "name": "Docteure Gagnon",
+        "fr": "C'est le problème numéro un dans mon bureau. Beaucoup de gens dorment moins de six heures, alors qu'un adulte a besoin de sept à huit heures. Le manque de sommeil nuit à la mémoire et augmente l'anxiété.",
+        "fa": "这是我诊室里的头号问题。很多人睡不到六个小时，而一个成年人需要七到八个小时。睡眠不足会损害记忆力，还会加重焦虑。"
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Que conseillez-vous à quelqu'un qui est très occupé ?",
+        "fa": "对一个非常忙的人，您有什么建议？"
+      },
+      {
+        "s": "B",
+        "name": "Docteure Gagnon",
+        "fr": "De commencer petit. Même si vous avez seulement dix minutes, allez marcher. Malgré le froid, une promenade en hiver est très bénéfique.",
+        "fa": "从小事做起。即使您只有十分钟，也出去走走。尽管天冷，冬天散散步也非常有益。"
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Faut-il suivre un régime strict ?",
+        "fa": "需要严格节食吗？"
+      },
+      {
+        "s": "B",
+        "name": "Docteure Gagnon",
+        "fr": "Non, je ne crois pas aux régimes. Je préfère que mes patients mangent de tout, sans se priver, mais en évitant les aliments transformés.",
+        "fa": "不，我不相信节食。我更希望我的病人什么都吃，不必亏待自己，但要避免加工食品。"
+      },
+      {
+        "s": "A",
+        "name": "Catherine",
+        "fr": "Un dernier conseil pour nos auditeurs ?",
+        "fa": "最后给我们的听众一个建议？"
+      },
+      {
+        "s": "B",
+        "name": "Docteure Gagnon",
+        "fr": "N'attendez pas d'être malade pour consulter. La prévention reste le meilleur médicament. Et prenez le temps de vous détendre chaque jour.",
+        "fa": "不要等到生病了才去看医生。预防仍然是最好的药。还有，每天都花点时间放松一下。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Qui est l'invitée de l'émission ?",
+        "options": [
+          "Une nutritionniste de Montréal",
+          "Une médecin de famille de Sherbrooke",
+          "Une professeure de sport",
+          "Une journaliste spécialisée en santé"
+        ],
+        "answer": 1,
+        "why": "主持人这样介绍她：« la docteure Hélène Gagnon, médecin de famille à Sherbrooke »。"
+      },
+      {
+        "q": "Selon elle, pourquoi les gens ne suivent-ils pas les règles d'une vie saine ?",
+        "options": [
+          "Ils ne connaissent pas ces règles.",
+          "Ils n'ont pas assez d'argent.",
+          "Ils n'ont pas assez de temps.",
+          "Ils ne font pas confiance aux médecins."
+        ],
+        "answer": 2,
+        "why": "医生说：« Bien qu'ils sachent […], la plupart manquent de temps »；他们知道原则，但没有时间。"
+      },
+      {
+        "q": "Quel est le problème le plus fréquent chez ses patients ?",
+        "options": [
+          "Le manque de sommeil",
+          "Le surpoids",
+          "Le tabagisme"
+        ],
+        "answer": 0,
+        "why": "回答关于睡眠的问题时，她说：« C'est le problème numéro un dans mon bureau »。"
+      },
+      {
+        "q": "Que pense la docteure Gagnon des régimes stricts ?",
+        "options": [
+          "Elle les recommande à tous ses patients.",
+          "Elle les trouve utiles en hiver.",
+          "Elle n'y est pas favorable."
+        ],
+        "answer": 2,
+        "why": "她说 « je ne crois pas aux régimes »，更希望病人 « mangent de tout, sans se priver »。"
+      },
+      {
+        "q": "Que peut-on déduire du conseil de « commencer petit » ?",
+        "options": [
+          "Il faut s'inscrire dans un centre sportif.",
+          "Un peu d'exercice vaut mieux que pas d'exercice du tout.",
+          "Il vaut mieux ne pas sortir quand il fait froid."
+        ],
+        "answer": 1,
+        "why": "她说 « Même si vous avez seulement dix minutes, allez marcher »；也就是少量运动也有价值，天冷也不是借口。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Bouger plus, même en hiver",
+      "fa": "多活动，冬天也不例外"
+    },
+    "kind": "article",
+    "fr": "Sherbrooke — Un sondage réalisé cet automne auprès de 800 employés de bureau de la région montre que leur mode de vie reste très sédentaire. Bien que neuf personnes sur dix sachent que l'activité physique est bénéfique pour la santé, seulement une sur trois bouge au moins trente minutes par jour.\n\nLes raisons sont connues : le manque de temps, la fatigue et, bien sûr, l'hiver. « Malgré mes bonnes intentions, je rentre chez moi épuisée et je m'installe devant la télévision », explique Julie, comptable et mère de deux enfants.\n\nPourtant, des solutions simples existent. Une entreprise de la ville offre à ses employés une pause active de quinze minutes chaque après-midi. Même si certains étaient sceptiques au début, la majorité y participe aujourd'hui, et les congés de maladie ont diminué.\n\nPour la kinésiologue Annie Roy, il ne faut pas attendre le printemps. « On n'a pas besoin d'un abonnement coûteux. Marcher, monter les escaliers, pelleter la neige : tout compte », rappelle-t-elle.",
+    "fa": "舍布鲁克讯——今年秋天对本地区 800 名办公室职员进行的一项调查显示，他们的生活方式仍然非常久坐少动。虽然十个人里有九个知道身体活动对健康有益，但只有三分之一的人每天至少活动三十分钟。\n\n原因大家都知道：没时间、疲劳，当然还有冬天。“尽管我有很好的打算，可回到家已经筋疲力尽，就往电视机前一坐。”两个孩子的母亲、会计 Julie 解释说。\n\n不过，简单的办法是有的。城里一家公司每天下午给员工十五分钟的“活动休息”。尽管一开始有些人持怀疑态度，如今大多数人都参加了，病假也减少了。\n\n运动学专家 Annie Roy 认为，不必等到春天。“不需要昂贵的健身卡。走路、爬楼梯、铲雪：都算数。”她提醒道。",
+    "questions": [
+      {
+        "q": "Que montre le sondage ?",
+        "options": [
+          "Les employés de bureau bougent trop peu.",
+          "Les employés ignorent les bienfaits de l'activité physique.",
+          "Les employés font plus de sport en hiver.",
+          "La majorité des employés bouge trente minutes par jour."
+        ],
+        "answer": 0,
+        "why": "« leur mode de vie reste très sédentaire »，而且 « seulement une sur trois bouge au moins trente minutes par jour »。他们知道运动的好处（neuf sur dix）。"
+      },
+      {
+        "q": "Pourquoi Julie ne fait-elle pas d'exercice le soir ?",
+        "options": [
+          "Elle n'aime pas le sport.",
+          "Elle est trop fatiguée après le travail.",
+          "Elle travaille aussi le soir."
+        ],
+        "answer": 1,
+        "why": "她自己说：« je rentre chez moi épuisée »；épuisée 就是“筋疲力尽”。"
+      },
+      {
+        "q": "Quel a été l'effet de la pause active dans l'entreprise ?",
+        "options": [
+          "Les employés quittent le bureau plus tôt.",
+          "La plupart des employés refusent d'y participer.",
+          "Il y a moins d'absences pour maladie."
+        ],
+        "answer": 2,
+        "why": "« les congés de maladie ont diminué »：病假减少了。"
+      },
+      {
+        "q": "Que laisse entendre Annie Roy à propos des centres sportifs ?",
+        "options": [
+          "Ils sont indispensables en hiver.",
+          "Ils ne sont pas nécessaires pour rester actif.",
+          "Ils devraient être gratuits."
+        ],
+        "answer": 1,
+        "why": "她说 « On n'a pas besoin d'un abonnement coûteux »，并举了日常简单活动的例子；所以不需要去健身房。"
+      },
+      {
+        "q": "Quel est le but principal de cet article ?",
+        "options": [
+          "Faire la publicité d'une entreprise de Sherbrooke",
+          "Critiquer les employés de bureau",
+          "Expliquer comment pelleter la neige",
+          "Encourager les lecteurs à bouger, même un peu"
+        ],
+        "answer": 3,
+        "why": "文章先提出问题，再给出简单的解决办法，最后以 « tout compte » 结尾；目的是鼓励读者行动起来。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "嘘音 h 和哑音 h",
+    "explain": "法语的 h 永远不发音（和汉语拼音的 h、英语的 h 都不同），但它有两种表现：\n\n哑音 h（大多数单词）：就当 h 不存在；要省音、要联诵：l'hôpital、l'heure、j'habite、les hommes（[le zɔm]）。\n\n嘘音 h：同样不发音，但像一堵墙；既不省音，也不联诵：le hockey、la hanche、les haricots（[le aʁiko]）、en haut（[ɑ̃ o]）。\n\n很遗憾，区分的办法只有记。词典里嘘音 h 会用一个星号标出。常用的有：le hockey、le hasard、la hausse、la honte、le handicap、le héros、le hamburger、le homard、haut、huit。\n\n中国学生的常见错误：把 h 读成拼音的 h（像“哈”的声母）。不要说“霍基”；hockey 读 [ɔkɛ]。",
+    "examples": [
+      {
+        "fr": "l'hôpital, les hôpitaux",
+        "fa": "哑音 h：[lɔpital] 和 [le zɔpito]，有省音和联诵"
+      },
+      {
+        "fr": "Les enfants jouent au hockey.",
+        "fa": "嘘音 h：说 au hockey 和 le hockey，不说 « à l'hockey »"
+      },
+      {
+        "fr": "les habitudes alimentaires",
+        "fa": "哑音 h：要联诵，读 [le zabityd]"
+      },
+      {
+        "fr": "les haricots verts",
+        "fa": "嘘音 h：不联诵，读 [le aʁiko]，不读 [le zaʁiko]"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "一个网络论坛上有人提问：« Peut-on vraiment rester en forme quand on travaille à temps plein ? » 用 80 到 100 个词回答：说出你的观点，用自己的经历举例，并至少用三种表示转折的结构（bien que、même si、malgré、alors que）。",
+    "minWords": 80,
+    "model": "Bonjour à tous,\n\nÀ mon avis, oui, c'est possible, même si ce n'est pas toujours facile. Je travaille quarante heures par semaine dans un bureau, donc mon travail est très sédentaire. Bien que je sois souvent fatigué le soir, je marche trente minutes après le souper, malgré le froid. Le midi, mes collègues mangent de la malbouffe, alors que moi, j'apporte un repas équilibré de la maison. Je ne me prive pas de dessert, mais j'évite de grignoter devant la télévision. Le plus important, selon moi, c'est le sommeil : je me couche avant onze heures. Bref, il faut de petites habitudes, pas un régime strict.",
+    "checklist": [
+      "我第一句就表明了观点",
+      "bien que 后面我用了 subjonctif（bien que je sois…）",
+      "malgré 后面我只用了名词",
+      "我至少用了本课的五个单词"
+    ]
+  },
+  "speaking": {
+    "prompt": "你的朋友 Hao 压力很大，睡得很少，完全不运动。说服他跟你一起去参加街区的散步俱乐部（club de marche）。用 même si、malgré 和 bien que 回应他的借口（“我没时间”“天太冷”）。像 TEF 口语 B 部分那样，用 tu 跟他说话。",
+    "model": "Écoute, Hao, je m'inquiète un peu pour toi. Tu dors mal, tu sautes des repas et tu ne bouges presque plus. Viens avec moi au club de marche du quartier ! C'est le mardi et le jeudi soir, et c'est gratuit. Je sais que tu manques de temps, mais même si tu es très occupé, une heure par semaine, c'est possible. Et malgré le froid, on se sent vraiment bien après. Bien que je sois aussi fatigué que toi après le travail, je dors beaucoup mieux depuis que je marche. Allez, essaie une fois, et si tu n'aimes pas ça, je ne t'en parlerai plus !",
+    "hints": [
+      "Je m'inquiète pour toi, parce que ...",
+      "Même si tu es occupé, ...",
+      "Malgré le froid, ...",
+      "Essaie une fois, tu verras !"
+    ]
+  },
+  "tefTip": "在 TEF Canada 写作和口语的 B 部分，先部分承认对方的说法，再提出自己的观点（bien que…、même si…、malgré…），论证会显得更成熟，句式也更丰富。只要注意：bien que + subjonctif，même si + indicatif，malgré + 名词。"
+}

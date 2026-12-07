@@ -1,0 +1,1420 @@
+{
+  "prompts": [
+    {
+      "id": "eo-a-01",
+      "section": "A",
+      "title": "Emploi d'été dans un café",
+      "document": "CAFÉ-TERRASSE LES TROIS ÉRABLES (Vieux-Québec)\nRecherche serveurs et serveuses pour la saison d'été\nTemps plein ou temps partiel\nExpérience souhaitée, bonne humeur indispensable\nSalaire intéressant + pourboires\nAppelez Mme Fortin : 418 555-0142",
+      "prompt": "Vous avez lu cette annonce pour un emploi d'été dans un café et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You have seen an ad for summer waiting staff at a café in Old Québec and you are interested. You call Mrs Fortin; the examiner plays her and gives short, incomplete answers. Ask about ten questions, using vous and a formal tone. The ad leaves a lot out: start and end dates, hours, the exact pay, how tips are shared, whether experience or English is required, and how to apply. Whenever an answer is vague (\"salaire intéressant\": how much, exactly?), ask for details. Watch the false friend: in Québec \"une entrevue\" is a job interview, and \"la formation\" means training, not formation.",
+      "minutes": 5,
+      "model": [
+        "Bonjour madame, je vous appelle au sujet de votre annonce : le poste de serveur est-il toujours disponible ?",
+        "Pourriez-vous me dire à quelle date commence la saison et jusqu'à quand elle dure ?",
+        "Combien d'heures par semaine représente le temps partiel ?",
+        "Est-ce que les horaires sont fixes ou est-ce qu'ils changent d'une semaine à l'autre ?",
+        "Faut-il travailler les soirs et les fins de semaine ?",
+        "Vous indiquez que l'expérience est souhaitée : est-ce qu'une formation est prévue pour les débutants ?",
+        "J'aimerais savoir quel est le salaire horaire, sans compter les pourboires.",
+        "Vous parlez de pourboires : sont-ils partagés entre tous les employés ?",
+        "Est-il nécessaire de parler anglais pour servir les touristes ?",
+        "Y a-t-il une tenue obligatoire, et est-elle fournie par le café ?",
+        "Comment dois-je poser ma candidature : faut-il vous envoyer un CV ou me présenter sur place ?",
+        "Si ma candidature vous intéresse, quand pourrais-je passer une entrevue ?"
+      ],
+      "useful": [
+        {
+          "fr": "Je vous appelle au sujet de votre annonce.",
+          "fa": "I'm calling about your ad."
+        },
+        {
+          "fr": "Le poste est-il toujours disponible ?",
+          "fa": "Is the position still available?"
+        },
+        {
+          "fr": "Pourriez-vous me dire ... ?",
+          "fa": "Could you tell me ...?"
+        },
+        {
+          "fr": "Qu'entendez-vous par salaire intéressant ?",
+          "fa": "What do you mean by a good salary?"
+        },
+        {
+          "fr": "le salaire horaire",
+          "fa": "the hourly wage"
+        },
+        {
+          "fr": "poser sa candidature",
+          "fa": "to apply (for a job)"
+        },
+        {
+          "fr": "passer une entrevue",
+          "fa": "to have a job interview (the usual word in Québec)"
+        },
+        {
+          "fr": "Je vous remercie de ces précisions.",
+          "fa": "Thank you for the details."
+        }
+      ]
+    },
+    {
+      "id": "eo-a-02",
+      "section": "A",
+      "title": "Appartement à louer",
+      "document": "À LOUER : beau 4 ½ dans Rosemont (Montréal)\nLumineux, 2e étage, près du métro\nLibre bientôt\nLoyer raisonnable, certains services inclus\nIdéal pour couple ou petite famille\nPropriétaire : M. Gauthier, 514 555-0178",
+      "prompt": "Vous avez lu cette annonce pour un appartement à louer et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You have seen an ad for a \"four and a half\" apartment in the Rosemont area of Montréal. You call the landlord, Mr Gauthier; the examiner plays him. Ask about ten questions with vous. The ad is full of vague words: \"libre bientôt\" (when exactly?), \"loyer raisonnable\" (how much?), \"certains services inclus\" (which ones?), \"près du métro\" (how many minutes?). Also ask about appliances, pets, the lease and when you can visit. Careful: \"le loyer\" is the rent, while \"louer\" means both to rent and to rent out; \"la location\" means renting, not a location.",
+      "minutes": 5,
+      "model": [
+        "Bonjour monsieur, j'ai vu votre annonce pour le quatre et demie : est-il encore libre ?",
+        "À partir de quelle date exactement le logement sera-t-il disponible ?",
+        "Quel est le montant du loyer par mois ?",
+        "Vous écrivez que certains services sont inclus : s'agit-il du chauffage, de l'électricité ou d'Internet ?",
+        "Pouvez-vous me dire si la cuisinière et le réfrigérateur sont fournis ?",
+        "À combien de minutes à pied se trouve la station de métro ?",
+        "Est-ce qu'il y a une laveuse et une sécheuse dans l'appartement ou dans l'immeuble ?",
+        "Le quartier est-il calme, et y a-t-il des écoles et des commerces à proximité ?",
+        "J'aimerais savoir si les animaux sont acceptés, car nous avons un chat.",
+        "Y a-t-il un stationnement ou un espace de rangement avec le logement ?",
+        "Quelle est la durée du bail, et quels documents demandez-vous pour le dossier ?",
+        "Serait-il possible de visiter l'appartement cette semaine, en fin de journée par exemple ?"
+      ],
+      "useful": [
+        {
+          "fr": "Le logement est-il encore libre ?",
+          "fa": "Is the place still available?"
+        },
+        {
+          "fr": "Quel est le montant du loyer ?",
+          "fa": "How much is the rent?"
+        },
+        {
+          "fr": "Qu'est-ce qui est inclus exactement ?",
+          "fa": "What exactly is included?"
+        },
+        {
+          "fr": "un quatre et demie",
+          "fa": "a four and a half (in Québec: two bedrooms, living room, kitchen and bathroom)"
+        },
+        {
+          "fr": "signer un bail",
+          "fa": "to sign a lease"
+        },
+        {
+          "fr": "à proximité",
+          "fa": "nearby"
+        },
+        {
+          "fr": "Serait-il possible de visiter l'appartement ?",
+          "fa": "Would it be possible to see the apartment?"
+        },
+        {
+          "fr": "Je vous rappelle pour confirmer la visite.",
+          "fa": "I'll call you back to confirm the visit."
+        }
+      ]
+    },
+    {
+      "id": "eo-a-03",
+      "section": "A",
+      "title": "Ateliers de pâtisserie",
+      "document": "ATELIERS DE PÂTISSERIE POUR ADULTES\nApprenez à réussir croissants, tartes et macarons avec une chef pâtissière\nPetits groupes, ambiance conviviale\nSessions d'automne : inscrivez-vous dès maintenant\nÉcole culinaire La Cuillère d'or, Sherbrooke\nRenseignements : 819 555-0126",
+      "prompt": "Vous avez lu cette annonce pour des ateliers de pâtisserie et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You have seen an ad for adult pastry workshops in Sherbrooke and you want to sign up. You call the school; the examiner plays the person in charge of registration. Ask about ten questions with vous: the start date and number of sessions, the day and time, how long each session lasts, the level required, the group size (\"petits groupes\": how many people?), the price and whether ingredients are included, how to register, and making up a missed session. Note: \"une séance\" is one class, \"une session\" is the whole term.",
+      "minutes": 5,
+      "model": [
+        "Bonjour, je vous téléphone à propos de vos ateliers de pâtisserie : reste-t-il des places pour l'automne ?",
+        "Quand la session commence-t-elle, et combien de séances comprend-elle ?",
+        "Quel jour et à quelle heure les ateliers ont-ils lieu ?",
+        "Combien de temps dure chaque séance ?",
+        "Je n'ai jamais fait de pâtisserie : est-ce que les cours conviennent aux débutants ?",
+        "Vous parlez de petits groupes : combien de participants y a-t-il au maximum ?",
+        "Pourriez-vous me dire quel est le prix de la session complète ?",
+        "Est-ce que les ingrédients et le matériel sont compris dans ce prix, ou faut-il apporter quelque chose ?",
+        "Peut-on rapporter à la maison ce qu'on a préparé ?",
+        "J'aimerais savoir s'il est possible de s'inscrire à une seule séance pour essayer.",
+        "Comment se fait l'inscription : en ligne, par téléphone ou sur place ?",
+        "Que se passe-t-il si je dois manquer un cours : est-il possible de le reprendre plus tard ?"
+      ],
+      "useful": [
+        {
+          "fr": "Reste-t-il des places ?",
+          "fa": "Are there any places left?"
+        },
+        {
+          "fr": "Les cours conviennent-ils aux débutants ?",
+          "fa": "Are the classes suitable for beginners?"
+        },
+        {
+          "fr": "Est-ce compris dans le prix ?",
+          "fa": "Is that included in the price?"
+        },
+        {
+          "fr": "Faut-il apporter quelque chose ?",
+          "fa": "Do I need to bring anything?"
+        },
+        {
+          "fr": "s'inscrire à une séance d'essai",
+          "fa": "to sign up for a trial session"
+        },
+        {
+          "fr": "Vous parlez de petits groupes : c'est-à-dire ?",
+          "fa": "You mention small groups: meaning what?"
+        },
+        {
+          "fr": "reprendre un cours manqué",
+          "fa": "to make up a missed class"
+        },
+        {
+          "fr": "Parfait, c'est noté.",
+          "fa": "Perfect, I've made a note of it."
+        }
+      ]
+    },
+    {
+      "id": "eo-a-04",
+      "section": "A",
+      "title": "Croisière aux baleines",
+      "document": "CROISIÈRES AUX BALEINES - TADOUSSAC\nVivez une rencontre inoubliable avec les géants du Saint-Laurent !\nDéparts tous les jours en saison\nBateau confortable ou canot pneumatique\nTarifs réduits pour les familles et les groupes\nRéservations : Croisières du Fjord, 418 555-0193",
+      "prompt": "Vous avez lu cette annonce pour des croisières d'observation des baleines et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You have seen an ad for whale-watching cruises in Tadoussac and you want to go with your family. You call the company; the examiner plays the booking agent. Ask about ten questions with vous: the season and departure times, how long the trip lasts, the difference between the boat and the inflatable dinghy, prices and family discounts, what happens if no whales are seen or the weather is bad, what to wear, whether there is a guide, where you board and how to book. \"En saison\" and \"tarifs réduits\" are vague: ask for specifics. Note: \"le quai\" is the dock, and \"un canot pneumatique\" is an inflatable boat, not a canoe.",
+      "minutes": 5,
+      "model": [
+        "Bonjour, je souhaiterais des renseignements sur vos croisières : de quel mois à quel mois la saison dure-t-elle ?",
+        "À quelles heures les départs ont-ils lieu, et combien de temps dure la sortie ?",
+        "Quelle différence y a-t-il entre le bateau et le canot pneumatique ?",
+        "Est-ce que le canot pneumatique convient à de jeunes enfants ?",
+        "Pourriez-vous m'indiquer le prix d'un billet pour un adulte ?",
+        "Vous annoncez des tarifs réduits pour les familles : à partir de combien de personnes s'appliquent-ils ?",
+        "Est-on certain de voir des baleines, et que proposez-vous si l'on n'en voit aucune ?",
+        "Que se passe-t-il en cas de mauvais temps : la sortie est-elle reportée ou remboursée ?",
+        "Faut-il apporter des vêtements chauds, ou est-ce que vous fournissez des imperméables ?",
+        "Y a-t-il un guide à bord, et les explications sont-elles données en français ?",
+        "J'aimerais savoir où se trouve le quai d'embarquement et si l'on peut stationner à proximité.",
+        "Doit-on réserver longtemps à l'avance, et peut-on payer par carte au téléphone ?"
+      ],
+      "useful": [
+        {
+          "fr": "Je souhaiterais des renseignements sur vos croisières.",
+          "fa": "I'd like some information about your cruises."
+        },
+        {
+          "fr": "Combien de temps dure la sortie ?",
+          "fa": "How long does the trip last?"
+        },
+        {
+          "fr": "Quelle différence y a-t-il entre ... et ... ?",
+          "fa": "What's the difference between ... and ...?"
+        },
+        {
+          "fr": "en cas de mauvais temps",
+          "fa": "in case of bad weather"
+        },
+        {
+          "fr": "être reporté ou remboursé",
+          "fa": "to be postponed or refunded"
+        },
+        {
+          "fr": "À partir de combien de personnes ... ?",
+          "fa": "From how many people ...?"
+        },
+        {
+          "fr": "le quai d'embarquement",
+          "fa": "the boarding dock"
+        },
+        {
+          "fr": "Si je comprends bien, ...",
+          "fa": "If I understand correctly, ..."
+        }
+      ]
+    },
+    {
+      "id": "eo-a-05",
+      "section": "A",
+      "title": "Service de déménagement",
+      "document": "DÉMÉNAGEMENT EXPRESS\nÉquipe rapide et soignée, camions de toutes tailles\nLocal et longue distance\nEstimation gratuite\nService d'emballage offert en option\nOuvert 7 jours sur 7 - Tél. : 450 555-0111",
+      "prompt": "Vous avez lu cette annonce pour un service de déménagement et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You are moving next month and have seen an ad for a moving company. You call; the examiner plays an employee of the company. Ask about ten questions with vous: whether they are free on your date, how the price is calculated (by the hour or by distance), how the free estimate works, how many movers come, the packing service and its price, insurance and damage, extra fees, the deposit and the cancellation terms. If an answer is too general, follow up with a more precise question. Note: \"un dépôt\" is a deposit, and \"les frais\" are fees or charges.",
+      "minutes": 5,
+      "model": [
+        "Bonjour, je dois déménager bientôt et j'aurais quelques questions : êtes-vous disponibles à la fin du mois prochain ?",
+        "Comment calculez-vous vos tarifs : à l'heure ou selon la distance ?",
+        "Combien coûterait environ le déménagement d'un quatre et demie situé au troisième étage sans ascenseur ?",
+        "Vous mentionnez une estimation gratuite : est-ce que quelqu'un se déplace à domicile pour la faire ?",
+        "Combien de déménageurs envoyez-vous pour un logement de cette taille ?",
+        "En quoi consiste exactement le service d'emballage, et quel est son prix ?",
+        "Est-ce que vous fournissez les boîtes et les couvertures de protection ?",
+        "Mes meubles sont-ils assurés pendant le transport ?",
+        "Que se passe-t-il si un objet est cassé ou abîmé : comment se fait le remboursement ?",
+        "Y a-t-il des frais supplémentaires pour les objets lourds, comme un piano ou un réfrigérateur ?",
+        "Faut-il verser un dépôt pour réserver, et quels modes de paiement acceptez-vous ?",
+        "Si je devais changer la date, jusqu'à quand pourrais-je annuler sans frais ?"
+      ],
+      "useful": [
+        {
+          "fr": "J'aurais quelques questions à vous poser.",
+          "fa": "I have a few questions for you."
+        },
+        {
+          "fr": "Comment calculez-vous vos tarifs ?",
+          "fa": "How do you calculate your rates?"
+        },
+        {
+          "fr": "obtenir une estimation",
+          "fa": "to get an estimate"
+        },
+        {
+          "fr": "En quoi consiste exactement ce service ?",
+          "fa": "What exactly does this service involve?"
+        },
+        {
+          "fr": "des frais supplémentaires",
+          "fa": "extra charges"
+        },
+        {
+          "fr": "verser un dépôt",
+          "fa": "to pay a deposit"
+        },
+        {
+          "fr": "annuler sans frais",
+          "fa": "to cancel free of charge"
+        },
+        {
+          "fr": "Pourriez-vous m'envoyer tout cela par courriel ?",
+          "fa": "Could you send me all that by email?"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-06",
+      "section": "A",
+      "title": "Bénévoles pour un festival",
+      "document": "BÉNÉVOLES RECHERCHÉS\nFestival Les Nuits du court métrage, Moncton\nJoignez-vous à une équipe dynamique : accueil, billetterie, logistique\nAucune expérience nécessaire\nNombreux avantages pour nos bénévoles\nContact : Sylvie Arsenault, 506 555-0157",
+      "prompt": "Vous avez lu cette annonce pour devenir bénévole dans un festival de cinéma et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "A short-film festival in Moncton is looking for volunteers and you are interested. You call Mrs Arsenault; the examiner plays her. Ask about ten questions with vous: the festival dates, how many hours a day, whether you can choose your shifts, what the jobs are exactly (what does \"logistique\" mean here?), training beforehand, what the \"nombreux avantages\" are, meals and transport, any age or language requirement, and how to sign up. Pick up on the vague words in the ad and ask for examples. False friend: \"assister à\" means to attend, not to assist.",
+      "minutes": 5,
+      "model": [
+        "Bonjour madame, j'ai lu que vous recherchiez des bénévoles pour le festival : est-ce encore le cas ?",
+        "Quelles sont les dates exactes du festival ?",
+        "Combien d'heures par jour demandez-vous aux bénévoles ?",
+        "Est-ce que je peux choisir mes horaires, par exemple seulement le soir ou la fin de semaine ?",
+        "Pourriez-vous m'expliquer en quoi consiste le travail à la billetterie ?",
+        "Vous parlez de logistique : de quelles tâches s'agit-il concrètement ?",
+        "Y a-t-il une séance de formation avant le début du festival ?",
+        "Vous mentionnez de nombreux avantages : pourriez-vous me donner des exemples ?",
+        "Est-ce que les bénévoles peuvent assister gratuitement aux projections ?",
+        "Les repas et les frais de transport sont-ils pris en charge ?",
+        "J'aimerais savoir s'il faut avoir un certain âge ou parler anglais pour participer.",
+        "Comment puis-je m'inscrire, et quand saurai-je si ma candidature est retenue ?"
+      ],
+      "useful": [
+        {
+          "fr": "J'ai lu que vous recherchiez des bénévoles.",
+          "fa": "I read that you're looking for volunteers."
+        },
+        {
+          "fr": "De quelles tâches s'agit-il concrètement ?",
+          "fa": "What tasks are we talking about, in practice?"
+        },
+        {
+          "fr": "Pourriez-vous me donner des exemples ?",
+          "fa": "Could you give me some examples?"
+        },
+        {
+          "fr": "être pris en charge",
+          "fa": "to be covered (a cost paid by the organizer)"
+        },
+        {
+          "fr": "assister aux projections",
+          "fa": "to attend the screenings"
+        },
+        {
+          "fr": "Est-ce que je peux choisir mes horaires ?",
+          "fa": "Can I choose my own hours?"
+        },
+        {
+          "fr": "Ma candidature est-elle retenue ?",
+          "fa": "Has my application been accepted?"
+        },
+        {
+          "fr": "Je suis disponible dès maintenant.",
+          "fa": "I'm available right away."
+        }
+      ]
+    },
+    {
+      "id": "eo-a-07",
+      "section": "A",
+      "title": "Voiture d'occasion à vendre",
+      "document": "À VENDRE : voiture compacte, 2017\nFaible kilométrage, très propre\nPneus d'hiver inclus\nEntretien régulier\nPrix à discuter\nAppelez Luc après 17 h : 613 555-0164",
+      "prompt": "Vous avez lu cette annonce pour une voiture d'occasion et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You have seen an ad for a used 2017 car. You call the seller (Luc); the examiner plays him. Even though the seller is a private individual, in section A you stay formal and use vous. Ask about ten questions: make and model, exact mileage (\"faible kilométrage\": how many kilometres?), accidents, manual or automatic, servicing and receipts, the condition of the winter tyres, why it is being sold, the price, a test drive and a mechanic's inspection, and when and where you can see the car. In French you \"essayer\" a car (test-drive it); \"tester\" sounds less natural here.",
+      "minutes": 5,
+      "model": [
+        "Bonjour monsieur, je vous appelle pour la voiture que vous vendez : est-elle toujours disponible ?",
+        "De quelle marque et de quel modèle s'agit-il ?",
+        "Vous indiquez un faible kilométrage : combien de kilomètres a-t-elle exactement ?",
+        "Est-ce que vous êtes le premier propriétaire ?",
+        "La voiture a-t-elle déjà eu un accident ?",
+        "Est-elle manuelle ou automatique, et combien consomme-t-elle ?",
+        "Pourriez-vous me dire quand le dernier entretien a été fait et si vous avez gardé les factures ?",
+        "Les pneus d'hiver sont-ils en bon état, et sont-ils montés sur des jantes ?",
+        "Puis-je vous demander pourquoi vous vendez cette voiture ?",
+        "Quel prix en demandez-vous, et dans quelle mesure est-il négociable ?",
+        "Serait-il possible de l'essayer et de la faire examiner par un mécanicien avant de me décider ?",
+        "Où et quand pourrais-je venir la voir ?"
+      ],
+      "useful": [
+        {
+          "fr": "Est-elle toujours à vendre ?",
+          "fa": "Is it still for sale?"
+        },
+        {
+          "fr": "le kilométrage",
+          "fa": "the mileage (in kilometres)"
+        },
+        {
+          "fr": "le premier propriétaire",
+          "fa": "the first owner"
+        },
+        {
+          "fr": "Puis-je vous demander pourquoi ... ?",
+          "fa": "May I ask why ...?"
+        },
+        {
+          "fr": "Le prix est-il négociable ?",
+          "fa": "Is the price negotiable?"
+        },
+        {
+          "fr": "essayer la voiture",
+          "fa": "to test-drive the car"
+        },
+        {
+          "fr": "faire examiner la voiture par un mécanicien",
+          "fa": "to have the car checked by a mechanic"
+        },
+        {
+          "fr": "Je vous rappelle demain pour vous donner ma réponse.",
+          "fa": "I'll call you back tomorrow with my answer."
+        }
+      ]
+    },
+    {
+      "id": "eo-a-08",
+      "section": "A",
+      "title": "Fin de semaine nordique",
+      "document": "FIN DE SEMAINE NORDIQUE AU LAC-SAINT-JEAN\nChalet en bois rond, traîneau à chiens et pêche sur glace\nDeux nuits, de janvier à mars\nForfait par personne, plusieurs activités comprises\nPlaces limitées\nAventures Boréales : 418 555-0135",
+      "prompt": "Vous avez lu cette annonce pour une fin de semaine d'hiver en chalet et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You have seen an ad for a winter weekend in a log cabin on Lac-Saint-Jean, with dog-sledding and ice fishing. You call the agency; the examiner plays the agent. Ask about ten questions with vous: available dates, the package price, which activities exactly are included (\"plusieurs activités comprises\"), meals, the cabin's capacity and facilities, whether experience is needed, cold-weather clothing, transport, minimum age for children and the cancellation terms. In Québec \"une fin de semaine\" is a weekend; \"le week-end\" is the European word.",
+      "minutes": 5,
+      "model": [
+        "Bonjour, votre fin de semaine nordique m'intéresse : pour quelles dates reste-t-il des places ?",
+        "Quel est le prix du forfait par personne ?",
+        "Vous dites que plusieurs activités sont comprises : lesquelles exactement, et lesquelles sont en supplément ?",
+        "Est-ce que les repas sont inclus dans le forfait ?",
+        "Combien de personnes le chalet peut-il accueillir, et le partage-t-on avec d'autres voyageurs ?",
+        "Le chalet est-il chauffé, et y a-t-il l'eau courante et l'électricité ?",
+        "Faut-il déjà avoir fait du traîneau à chiens, ou est-ce accessible aux débutants ?",
+        "Combien de temps dure la sortie en traîneau, et conduit-on soi-même l'attelage ?",
+        "Pourriez-vous me dire si vous prêtez des vêtements adaptés au grand froid ?",
+        "Comment se rend-on au chalet : est-ce que vous organisez un transport depuis Québec ?",
+        "J'aimerais savoir à partir de quel âge les enfants sont acceptés.",
+        "Si je devais annuler à cause d'une tempête, est-ce que vous me rembourseriez ?"
+      ],
+      "useful": [
+        {
+          "fr": "Votre offre m'intéresse beaucoup.",
+          "fa": "I'm very interested in your offer."
+        },
+        {
+          "fr": "Qu'est-ce qui est compris dans le forfait ?",
+          "fa": "What's included in the package?"
+        },
+        {
+          "fr": "en supplément",
+          "fa": "at extra cost"
+        },
+        {
+          "fr": "Lesquelles exactement ?",
+          "fa": "Which ones exactly?"
+        },
+        {
+          "fr": "Est-ce accessible aux débutants ?",
+          "fa": "Is it suitable for beginners?"
+        },
+        {
+          "fr": "Comment se rend-on au chalet ?",
+          "fa": "How do you get to the cabin?"
+        },
+        {
+          "fr": "À partir de quel âge ... ?",
+          "fa": "From what age ...?"
+        },
+        {
+          "fr": "réserver une place",
+          "fa": "to book a place"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-09",
+      "section": "A",
+      "title": "Centre d'escalade",
+      "document": "CENTRE D'ESCALADE LE SOMMET (Gatineau)\nMurs pour tous les niveaux, de 6 à 77 ans\nCours d'initiation et abonnements\nLocation d'équipement sur place\nOffre spéciale de la rentrée\nInfos : 819 555-0188",
+      "prompt": "Vous avez lu cette annonce pour un centre d'escalade et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You have seen an ad for a climbing gym in Gatineau and want to take up the sport. You call; the examiner plays the receptionist. Ask about ten questions with vous: opening hours, the intro course (length, price, whether it's compulsory), types of membership, what the back-to-school special is and how long it lasts, equipment rental, safety and instructors, kids' classes, putting a membership on hold, and facilities (changing rooms, parking). Remember: \"la rentrée\" is the return to school and work in September, and \"un abonnement\" is a membership or subscription.",
+      "minutes": 5,
+      "model": [
+        "Bonjour, j'aimerais avoir des renseignements sur votre centre d'escalade : quelles sont vos heures d'ouverture ?",
+        "Je n'ai jamais grimpé : comment se déroule le cours d'initiation ?",
+        "Combien de temps dure ce cours, et combien coûte-t-il ?",
+        "Est-il obligatoire de suivre l'initiation avant de prendre un abonnement ?",
+        "Quels types d'abonnements proposez-vous : au mois, à l'année, à la séance ?",
+        "Vous annoncez une offre spéciale de la rentrée : en quoi consiste-t-elle, et jusqu'à quand est-elle valable ?",
+        "Est-ce que la location des chaussons et du baudrier est comprise dans l'abonnement ?",
+        "Peut-on venir grimper sans partenaire, ou faut-il obligatoirement être deux ?",
+        "Y a-t-il des moniteurs sur place pour assurer la sécurité ?",
+        "Pourriez-vous me dire s'il existe des cours pour les enfants le samedi ?",
+        "Est-ce qu'il est possible de suspendre l'abonnement en cas de blessure ou de voyage ?",
+        "Y a-t-il des vestiaires et des douches, et peut-on stationner facilement ?"
+      ],
+      "useful": [
+        {
+          "fr": "Comment se déroule le cours d'initiation ?",
+          "fa": "How does the intro course work?"
+        },
+        {
+          "fr": "Quels types d'abonnements proposez-vous ?",
+          "fa": "What kinds of memberships do you offer?"
+        },
+        {
+          "fr": "En quoi consiste cette offre ?",
+          "fa": "What does this offer involve?"
+        },
+        {
+          "fr": "Jusqu'à quand est-elle valable ?",
+          "fa": "Until when is it valid?"
+        },
+        {
+          "fr": "Est-il obligatoire de ... ?",
+          "fa": "Is it compulsory to ...?"
+        },
+        {
+          "fr": "la location d'équipement",
+          "fa": "equipment rental"
+        },
+        {
+          "fr": "suspendre son abonnement",
+          "fa": "to put your membership on hold"
+        },
+        {
+          "fr": "Je passerai vous voir cette semaine.",
+          "fa": "I'll drop by this week."
+        }
+      ]
+    },
+    {
+      "id": "eo-a-10",
+      "section": "A",
+      "title": "Garderie en milieu familial",
+      "document": "GARDERIE EN MILIEU FAMILIAL LES PETITS LOUPS\nDeux places disponibles\nÉducatrice d'expérience, maison avec cour clôturée\nRepas maison et activités éducatives\nQuartier Limoilou, Québec\nMme Bélanger : 418 555-0119",
+      "prompt": "Vous avez lu cette annonce pour une garderie en milieu familial et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You are looking for daycare for your two-year-old and have seen an ad for a home daycare (garderie en milieu familial) in the Limoilou area. You call Mrs Bélanger; the examiner plays the caregiver. Ask about ten questions with vous: start date, opening hours, how many children and their ages, a typical day, what \"activités éducatives\" means, going outside, meals and allergies, the price, what happens when a child is sick or she is away, holidays, and whether you can visit. Note: \"garder\" means to look after (a child), and \"une éducatrice\" is a daycare worker.",
+      "minutes": 5,
+      "model": [
+        "Bonjour madame, je cherche une garderie pour ma fille de deux ans : vos deux places sont-elles toujours libres ?",
+        "À partir de quelle date pourriez-vous l'accueillir ?",
+        "Quelles sont vos heures d'ouverture, le matin et le soir ?",
+        "Combien d'enfants gardez-vous en tout, et quel âge ont-ils ?",
+        "Pourriez-vous me décrire une journée type ?",
+        "Vous parlez d'activités éducatives : de quel genre d'activités s'agit-il ?",
+        "Est-ce que les enfants sortent dehors tous les jours, même en hiver ?",
+        "Les repas et les collations sont-ils compris, et pouvez-vous tenir compte des allergies ?",
+        "Quel est le tarif par jour ?",
+        "J'aimerais savoir ce qui se passe quand un enfant est malade ou quand vous devez vous absenter.",
+        "La garderie ferme-t-elle pendant les vacances d'été ou les jours fériés ?",
+        "Serait-il possible de venir visiter les lieux avec ma fille avant de prendre une décision ?"
+      ],
+      "useful": [
+        {
+          "fr": "Je cherche une place pour ma fille.",
+          "fa": "I'm looking for a place for my daughter."
+        },
+        {
+          "fr": "une journée type",
+          "fa": "a typical day"
+        },
+        {
+          "fr": "De quel genre d'activités s'agit-il ?",
+          "fa": "What kind of activities are they?"
+        },
+        {
+          "fr": "tenir compte des allergies",
+          "fa": "to take allergies into account"
+        },
+        {
+          "fr": "Que se passe-t-il quand un enfant est malade ?",
+          "fa": "What happens when a child is sick?"
+        },
+        {
+          "fr": "les jours fériés",
+          "fa": "public holidays"
+        },
+        {
+          "fr": "visiter les lieux",
+          "fa": "to visit the premises"
+        },
+        {
+          "fr": "Cela me rassure, merci.",
+          "fa": "That reassures me, thank you."
+        }
+      ]
+    },
+    {
+      "id": "eo-a-11",
+      "section": "A",
+      "title": "École de conduite",
+      "document": "ÉCOLE DE CONDUITE HORIZON\nCours théoriques et pratiques pour obtenir votre permis\nMoniteurs patients et bilingues\nHoraires flexibles, soirs et fins de semaine\nPaiement en plusieurs versements possible\nLongueuil - 450 555-0102",
+      "prompt": "Vous avez lu cette annonce pour une école de conduite et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "You want to get your licence and have seen an ad for a driving school in Longueuil. You call; the examiner plays the person in charge. Ask about ten questions with vous: when the next course starts, the number of theory and practical hours, how long the course takes, the total price and the number of instalments, whether classes are in person or online, what \"horaires flexibles\" means, the type of car, where lessons start, the car for the test day and the documents needed. Only ask about the rules; don't state anything as fact yourself. Note: \"un moniteur\" is a driving instructor, and \"le permis\" is the licence.",
+      "minutes": 5,
+      "model": [
+        "Bonjour, je voudrais apprendre à conduire et j'ai vu votre annonce : quand le prochain cours commence-t-il ?",
+        "Combien d'heures de théorie et combien d'heures de pratique la formation comprend-elle ?",
+        "Sur combien de mois la formation s'étale-t-elle en général ?",
+        "Quel est le prix total du cours ?",
+        "Vous proposez un paiement en plusieurs versements : en combien de fois peut-on payer ?",
+        "Est-ce que les cours théoriques se donnent en classe ou en ligne ?",
+        "Vous parlez d'horaires flexibles : peut-on choisir soi-même les heures des leçons pratiques ?",
+        "Les leçons de conduite se font-elles sur une voiture automatique ou manuelle ?",
+        "Est-ce que le moniteur vient me chercher à la maison, ou dois-je me rendre à l'école ?",
+        "J'ai déjà conduit dans mon pays d'origine : savez-vous si je dois quand même suivre toute la formation ?",
+        "Pourriez-vous me dire si la voiture de l'école est fournie le jour de l'examen pratique ?",
+        "Quels documents faut-il apporter pour s'inscrire ?"
+      ],
+      "useful": [
+        {
+          "fr": "Quand le prochain cours commence-t-il ?",
+          "fa": "When does the next course start?"
+        },
+        {
+          "fr": "les cours théoriques et pratiques",
+          "fa": "theory and practical classes"
+        },
+        {
+          "fr": "payer en plusieurs versements",
+          "fa": "to pay in instalments"
+        },
+        {
+          "fr": "En combien de fois peut-on payer ?",
+          "fa": "In how many instalments can you pay?"
+        },
+        {
+          "fr": "Savez-vous si ... ?",
+          "fa": "Do you know whether ...?"
+        },
+        {
+          "fr": "l'examen pratique",
+          "fa": "the road test"
+        },
+        {
+          "fr": "Quels documents faut-il apporter ?",
+          "fa": "What documents do I need to bring?"
+        },
+        {
+          "fr": "Pouvez-vous répéter, s'il vous plaît ? Je n'ai pas bien saisi.",
+          "fa": "Could you repeat that, please? I didn't quite catch it."
+        }
+      ]
+    },
+    {
+      "id": "eo-a-12",
+      "section": "A",
+      "title": "Jardin communautaire",
+      "document": "JARDIN COMMUNAUTAIRE DES TOURNESOLS\nParcelles à louer pour la saison\nCultivez vos légumes au cœur du quartier !\nOutils et conseils sur place\nNombre de parcelles limité\nComité du jardin, Verdun : 514 555-0147",
+      "prompt": "Vous avez lu cette annonce pour la location d'une parcelle dans un jardin communautaire et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "A community garden in Verdun is renting out plots for the season and you want to grow your own vegetables. You call the garden committee; the examiner plays a committee member. Ask about ten questions with vous: whether plots are still available, size and price, start and end of the season, whether you must live in the neighbourhood, water and tools, access hours, who gives the \"conseils sur place\" and when, planting rules, shared chores, being away in summer, and how to register. Note the false friend: \"le quartier\" is the neighbourhood, not a quarter.",
+      "minutes": 5,
+      "model": [
+        "Bonjour, j'ai vu que vous louiez des parcelles au jardin des Tournesols : en reste-t-il pour cette saison ?",
+        "Quelle est la superficie d'une parcelle ?",
+        "Combien coûte la location pour toute la saison ?",
+        "De quelle date à quelle date peut-on cultiver sa parcelle ?",
+        "Faut-il habiter le quartier pour avoir le droit de s'inscrire ?",
+        "Vous mentionnez des outils sur place : est-ce que l'eau et le compost sont aussi fournis ?",
+        "À quelles heures le jardin est-il accessible ?",
+        "Je débute en jardinage : qui donne les conseils dont vous parlez, et à quel moment ?",
+        "Est-ce qu'on peut planter ce qu'on veut, ou y a-t-il des règles à respecter ?",
+        "Les membres doivent-ils participer à des tâches communes, comme l'entretien des allées ?",
+        "J'aimerais savoir ce qui se passe si je m'absente deux ou trois semaines pendant l'été.",
+        "Comment se fait l'inscription, et y a-t-il une liste d'attente ?"
+      ],
+      "useful": [
+        {
+          "fr": "En reste-t-il pour cette saison ?",
+          "fa": "Are there any left for this season?"
+        },
+        {
+          "fr": "une parcelle",
+          "fa": "a plot (a small piece of land)"
+        },
+        {
+          "fr": "Faut-il habiter le quartier ?",
+          "fa": "Do I have to live in the neighbourhood?"
+        },
+        {
+          "fr": "Y a-t-il des règles à respecter ?",
+          "fa": "Are there rules to follow?"
+        },
+        {
+          "fr": "les tâches communes",
+          "fa": "shared chores"
+        },
+        {
+          "fr": "une liste d'attente",
+          "fa": "a waiting list"
+        },
+        {
+          "fr": "Qui s'en occupe, au juste ?",
+          "fa": "Who exactly is in charge of that?"
+        },
+        {
+          "fr": "Merci, c'est très clair maintenant.",
+          "fa": "Thanks, it's very clear now."
+        }
+      ]
+    },
+    {
+      "id": "eo-b-01",
+      "section": "B",
+      "title": "Service de covoiturage",
+      "document": "COVOITURAGE BORÉAL\nPartagez vos trajets entre la Rive-Sud et le centre-ville de Montréal\nConducteurs : réduisez vos frais d'essence et de stationnement\nPassagers : voyagez pour quelques dollars\nProfils vérifiés, accès aux voies réservées\nInscription gratuite sur l'application",
+      "prompt": "Vous avez lu cette annonce pour un service de covoiturage. Vous en parlez à un(e) ami(e) qui se rend au travail en voiture tous les jours, sans passager, et qui se plaint du prix de l'essence. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire.",
+      "fa": "You have seen an ad for a carpooling service between the South Shore (Rive-Sud) and downtown Montréal. Your friend drives to work alone every day and complains about the price of gas. The examiner plays this friend, knows nothing about the ad and keeps raising objections. First sum up the ad (what it is, who it's for, what the benefits are), then use tu and a friendly tone to persuade them to sign up. Answer every objection: partly agree, then bring your own argument. In Québec \"l'essence\" is gas (petrol) and \"les bouchons\" are traffic jams.",
+      "minutes": 10,
+      "model": [
+        "Tu te plains toujours du prix de l'essence : avec deux ou trois passagers, tu partagerais les frais et tu économiserais facilement une centaine de dollars par mois.",
+        "Tu pourrais aussi diviser le coût du stationnement au centre-ville, qui te coûte une fortune.",
+        "Grâce aux voies réservées au covoiturage, tu éviterais une bonne partie des bouchons sur le pont et tu arriverais plus tôt au bureau.",
+        "L'inscription est gratuite, alors tu ne risques rien à essayer pendant une semaine ou deux.",
+        "Les profils sont vérifiés, et tu peux lire les commentaires des autres membres avant d'accepter quelqu'un dans ta voiture.",
+        "C'est toi qui choisis tes jours et tes horaires : rien ne t'oblige à prendre des passagers tous les matins.",
+        "Toi qui trouves la route longue et ennuyeuse, tu aurais enfin de la compagnie, et tu rencontrerais peut-être des gens qui travaillent près de ton bureau.",
+        "En plus, moins de voitures sur la route, c'est moins de pollution : tu ferais un geste pour l'environnement sans changer tes habitudes."
+      ],
+      "objections": [
+        "Je n'ai pas envie de faire la conversation à des inconnus à sept heures du matin.",
+        "Et si un passager est en retard ? C'est moi qui vais arriver en retard au travail.",
+        "Mes horaires changent souvent, je ne peux pas m'engager.",
+        "Je n'aime pas l'idée de laisser monter n'importe qui dans ma voiture.",
+        "Pour quelques dollars, ça ne vaut pas la peine de faire des détours.",
+        "Ma voiture, c'est le seul moment de la journée où j'ai la paix."
+      ],
+      "useful": [
+        {
+          "fr": "Tiens, j'ai vu une annonce qui pourrait t'intéresser.",
+          "fa": "Hey, I saw an ad that might interest you."
+        },
+        {
+          "fr": "Il s'agit d'un service de covoiturage.",
+          "fa": "It's a carpooling service (several people sharing one car)."
+        },
+        {
+          "fr": "partager les frais d'essence",
+          "fa": "to split the cost of gas"
+        },
+        {
+          "fr": "Je comprends, mais rien ne t'oblige à ...",
+          "fa": "I get it, but nothing forces you to ..."
+        },
+        {
+          "fr": "Fais le calcul !",
+          "fa": "Do the math!"
+        },
+        {
+          "fr": "Tu n'as rien à perdre.",
+          "fa": "You've got nothing to lose."
+        },
+        {
+          "fr": "Essaie au moins une semaine.",
+          "fa": "At least try it for a week."
+        },
+        {
+          "fr": "Alors, je t'envoie le lien ?",
+          "fa": "So, shall I send you the link?"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-02",
+      "section": "B",
+      "title": "Chorale amateur",
+      "document": "LA CHORALE DU QUARTIER RECRUTE !\nChanteurs et chanteuses de tous âges, débutants bienvenus\nRépertoire varié : chanson francophone, pop, gospel\nRépétitions le mardi soir au centre communautaire\nConcert de fin d'année\nPremière répétition gratuite",
+      "prompt": "Vous avez lu cette annonce pour une chorale amateur. Vous en parlez à un(e) ami(e) qui vient de s'installer dans votre ville, qui ne connaît presque personne et qui aime chanter. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire à la chorale avec vous.",
+      "fa": "You have seen an ad for an amateur neighbourhood choir. Your friend has just moved to your city, hardly knows anyone and loves singing. The examiner plays your friend and makes excuses (my voice isn't good, I'm tired, I'm shy ...). Present the ad and use tu to persuade them to sign up with you. Link your arguments to their own situation: loneliness, love of singing, practising French. Note: \"une répétition\" is a rehearsal, not a repetition, and \"chanter faux\" means to sing out of tune.",
+      "minutes": 10,
+      "model": [
+        "Tu me disais que tu ne connaissais presque personne ici : dans une chorale, tu rencontrerais d'un seul coup trente ou quarante personnes du quartier.",
+        "Tu chantes tout le temps chez toi, alors autant le faire avec d'autres et en profiter pour progresser.",
+        "Les débutants sont les bienvenus, donc personne ne te demandera de lire une partition ni de passer une audition.",
+        "La première répétition est gratuite : tu peux venir voir comment ça se passe sans t'engager.",
+        "Les répétitions n'ont lieu qu'un soir par semaine, le mardi, ce qui te laisse tout le reste de ton temps libre.",
+        "Le répertoire est varié, avec de la chanson francophone : ce serait aussi une excellente façon d'améliorer ton français et ta prononciation.",
+        "Chanter en groupe, ça détend énormément ; après une journée de travail, tu rentrerais chez toi de bien meilleure humeur.",
+        "Je m'inscris moi aussi, alors on irait ensemble et tu connaîtrais déjà quelqu'un dès le premier soir."
+      ],
+      "objections": [
+        "Je chante faux, je vais avoir honte devant tout le monde.",
+        "Le mardi soir, je n'ai plus d'énergie après le travail.",
+        "Je ne connais aucune chanson en français.",
+        "Un concert devant un public ? Jamais de la vie, j'ai trop le trac.",
+        "Ça doit coûter cher, une inscription pour toute l'année.",
+        "Je ne sais pas si je vais rester longtemps dans cette ville, alors à quoi bon ?"
+      ],
+      "useful": [
+        {
+          "fr": "Devine ce que j'ai trouvé !",
+          "fa": "Guess what I found!"
+        },
+        {
+          "fr": "C'est fait pour toi.",
+          "fa": "It's made for you."
+        },
+        {
+          "fr": "Justement, les débutants sont les bienvenus.",
+          "fa": "Actually, beginners are welcome."
+        },
+        {
+          "fr": "Personne ne te demandera de ...",
+          "fa": "Nobody will ask you to ..."
+        },
+        {
+          "fr": "Tu dis ça parce que tu n'as jamais essayé.",
+          "fa": "You say that because you've never tried."
+        },
+        {
+          "fr": "avoir le trac",
+          "fa": "to have stage fright"
+        },
+        {
+          "fr": "On irait ensemble.",
+          "fa": "We'd go together."
+        },
+        {
+          "fr": "Allez, viens au moins à la première répétition !",
+          "fa": "Come on, at least come to the first rehearsal!"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-03",
+      "section": "B",
+      "title": "Formation en programmation web",
+      "document": "DEVENEZ DÉVELOPPEUR WEB EN 12 SEMAINES\nFormation intensive pour adultes en reconversion\nAucun diplôme en informatique exigé\nProjets concrets et accompagnement vers l'emploi\nCours du soir ou de jour, à Montréal ou à distance\nSéance d'information gratuite chaque mois",
+      "prompt": "Vous avez lu cette annonce pour une formation en programmation web. Vous en parlez à un(e) ami(e) qui s'ennuie dans son travail depuis des années et qui rêve de changer de métier. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire à la formation.",
+      "fa": "You have seen an ad for a twelve-week intensive web development course for adults changing careers. Your friend has been bored at work for years and dreams of a new career, but is scared. The examiner plays the friend and objects (I'm too old, it's expensive, I don't have time, what if I don't find a job?). Present the ad and use tu to persuade them; use details from the ad (evening classes, no degree needed, free information session) to answer the objections. False friends: \"actuel\" means current (ton poste actuel = your current job), and \"la reconversion\" is a career change.",
+      "minutes": 10,
+      "model": [
+        "Ça fait des années que tu me répètes que tu t'ennuies au bureau : cette formation est justement conçue pour les adultes qui veulent changer de métier.",
+        "Elle ne dure que douze semaines, donc dans trois mois tu pourrais déjà chercher un nouvel emploi au lieu d'attendre encore des années.",
+        "Aucun diplôme en informatique n'est exigé, et toi qui adores résoudre des problèmes, tu as exactement le bon profil.",
+        "Il y a des cours du soir : tu pourrais garder ton poste actuel pendant la formation et ne prendre aucun risque financier.",
+        "Tu travaillerais sur des projets concrets, que tu pourrais ensuite montrer aux employeurs pendant tes entrevues.",
+        "L'école accompagne ses étudiants vers l'emploi, alors on t'aiderait à préparer ton CV et tes entrevues après le dernier cours.",
+        "Les développeurs peuvent souvent travailler de la maison, ce qui te permettrait enfin d'éviter tes deux heures de transport.",
+        "Il y a une séance d'information gratuite chaque mois : viens au moins écouter, ça ne t'engage à rien, et je t'accompagne si tu veux."
+      ],
+      "objections": [
+        "À mon âge, c'est trop tard pour retourner à l'école.",
+        "Je n'ai jamais rien compris aux ordinateurs.",
+        "Douze semaines, ça me paraît trop court pour apprendre un vrai métier.",
+        "Une formation comme ça doit coûter une fortune.",
+        "Avec le travail et les enfants, je n'aurai jamais le temps d'étudier le soir.",
+        "Et si je ne trouve pas d'emploi après ? J'aurai perdu mon temps et mon argent."
+      ],
+      "useful": [
+        {
+          "fr": "Ça fait des années que tu me dis que ...",
+          "fa": "You've been telling me for years that ..."
+        },
+        {
+          "fr": "changer de métier",
+          "fa": "to change careers"
+        },
+        {
+          "fr": "Il n'est jamais trop tard pour apprendre.",
+          "fa": "It's never too late to learn."
+        },
+        {
+          "fr": "Tu as exactement le bon profil.",
+          "fa": "You have exactly the right profile."
+        },
+        {
+          "fr": "D'accord, ce n'est pas donné, mais c'est un investissement.",
+          "fa": "OK, it's not cheap, but it's an investment."
+        },
+        {
+          "fr": "Ça ne t'engage à rien.",
+          "fa": "It doesn't commit you to anything."
+        },
+        {
+          "fr": "Qu'est-ce qui te retient, au fond ?",
+          "fa": "What's really holding you back?"
+        },
+        {
+          "fr": "Je t'accompagne à la séance d'information, si tu veux.",
+          "fa": "I'll come with you to the information session, if you like."
+        }
+      ]
+    },
+    {
+      "id": "eo-b-04",
+      "section": "B",
+      "title": "Cohabitation entre générations",
+      "document": "UN TOIT, DEUX GÉNÉRATIONS\nÉtudiants : logez chez une personne aînée à petit prix\nChambre meublée dans une maison ou un grand appartement\nEn échange : un peu de présence et quelques services\nJumelage soigné selon vos goûts et vos horaires\nProgramme offert à Québec et à Trois-Rivières",
+      "prompt": "Vous avez lu cette annonce pour un programme de cohabitation entre étudiants et personnes aînées. Vous en parlez à un(e) ami(e) étudiant(e) qui cherche un logement et qui trouve les loyers beaucoup trop chers. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire au programme.",
+      "fa": "You have seen an ad for a program that matches students with seniors as housemates: a furnished room at a low price in exchange for some company and a few small services. Your student friend is looking for a place and finds rents far too expensive. The examiner plays the friend, who worries about their independence (I can't have friends over, I come home late, what if we don't get along?). Explain the ad and use tu to persuade them to sign up; stress the savings, the quiet for studying and the careful matching (\"jumelage\"). Note: \"s'entendre avec\" means to get along with, and \"une personne aînée\" is a senior.",
+      "minutes": 10,
+      "model": [
+        "Tu cherches un logement depuis un mois et tout est hors de prix : avec ce programme, tu aurais une chambre meublée pour une fraction d'un loyer normal.",
+        "La chambre est déjà meublée, alors tu n'aurais ni lit ni bureau à acheter, et ton déménagement tiendrait dans deux valises.",
+        "Tu vivrais dans une vraie maison, au calme, ce qui est bien mieux pour étudier qu'une colocation où l'on fait la fête tous les soirs.",
+        "On te demande seulement un peu de présence et quelques services, comme faire des courses ou sortir les poubelles : ce n'est pas un travail.",
+        "Le jumelage tient compte de tes goûts et de tes horaires, donc on ne te placerait pas avec n'importe qui.",
+        "Toi qui es loin de ta famille, tu aurais quelqu'un avec qui parler le soir, et tu souffrirais moins de la solitude.",
+        "Ce serait aussi l'occasion de pratiquer ton français tous les jours avec une personne qui a mille histoires à raconter sur le Québec.",
+        "Avec l'argent économisé, tu pourrais travailler moins d'heures au restaurant et te concentrer sur tes examens."
+      ],
+      "objections": [
+        "Vivre avec une personne âgée ? Je ne pourrai jamais inviter mes amis.",
+        "Je rentre souvent tard, je vais la déranger.",
+        "Et si on ne s'entend pas du tout ?",
+        "Quelques services, ça veut dire quoi ? Je ne veux pas passer mes soirées à m'occuper de quelqu'un.",
+        "J'ai besoin de mon indépendance, moi.",
+        "Je préfère habiter avec des gens de mon âge."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai peut-être la solution à ton problème de logement.",
+          "fa": "I might have the solution to your housing problem."
+        },
+        {
+          "fr": "Le principe est simple : ...",
+          "fa": "The idea is simple: ..."
+        },
+        {
+          "fr": "en échange de quelques services",
+          "fa": "in exchange for a few services"
+        },
+        {
+          "fr": "Je te comprends, mais regarde le bon côté.",
+          "fa": "I understand, but look on the bright side."
+        },
+        {
+          "fr": "On ne te placerait pas avec n'importe qui.",
+          "fa": "They wouldn't put you with just anyone."
+        },
+        {
+          "fr": "Rien ne t'empêche de voir tes amis ailleurs.",
+          "fa": "Nothing stops you from seeing your friends somewhere else."
+        },
+        {
+          "fr": "Pense à tout l'argent que tu économiserais.",
+          "fa": "Think of all the money you'd save."
+        },
+        {
+          "fr": "Renseigne-toi, au moins.",
+          "fa": "At least look into it."
+        }
+      ]
+    },
+    {
+      "id": "eo-b-05",
+      "section": "B",
+      "title": "Club de course pour débutants",
+      "document": "CLUB DE COURSE LES LÈVE-TÔT\nProgramme pour débutants : de zéro à cinq kilomètres en dix semaines\nSorties en groupe le mardi et le jeudi à 6 h 30, le samedi à 9 h\nEntraîneur certifié, ambiance amicale\nParc La Fontaine, Montréal\nPremière sortie d'essai gratuite",
+      "prompt": "Vous avez lu cette annonce pour un club de course à pied. Vous en parlez à un(e) ami(e) qui veut se remettre en forme depuis longtemps, mais qui manque de motivation. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire au club avec vous.",
+      "fa": "You have seen an ad for a beginners' running club in Parc La Fontaine, Montréal: from zero to five kilometres in ten weeks. Your friend has wanted to get back in shape for ages but lacks motivation. The examiner plays the friend and makes excuses (early mornings, bad knees, the cold, I gave up before). Present the ad and use tu to persuade them to sign up with you; have a concrete answer for every excuse, from the ad or from your own experience. Note: \"un entraîneur\" is a coach, and times are written \"6 h 30\" in French, said \"six heures et demie\".",
+      "minutes": 10,
+      "model": [
+        "Tu me dis depuis un an que tu veux te remettre en forme : ce programme part vraiment de zéro, donc il est fait pour toi.",
+        "L'objectif est raisonnable, cinq kilomètres en dix semaines, et on avance petit à petit en alternant la marche et la course.",
+        "Tu dis que tu manques de motivation, mais quand tout un groupe t'attend au parc, c'est beaucoup plus difficile de rester au lit.",
+        "Il y a un entraîneur certifié qui te montrerait comment courir sans te blesser, ce qui est rassurant quand on débute.",
+        "Les sorties ont lieu au parc La Fontaine, à cinq minutes de chez toi : tu n'aurais même pas besoin de prendre le métro.",
+        "La première sortie est gratuite, alors viens essayer samedi, et si ça ne te plaît pas, on ira prendre un café à la place.",
+        "La course, ça ne coûte presque rien : une bonne paire de chaussures suffit, contrairement à un abonnement dans une salle de sport.",
+        "Après quelques semaines, tu dormirais mieux et tu aurais beaucoup plus d'énergie au travail ; moi, ça m'a complètement changé la vie."
+      ],
+      "objections": [
+        "Six heures et demie du matin ? Tu plaisantes, je ne me lève jamais aussi tôt.",
+        "Je vais traîner derrière tout le monde, c'est gênant.",
+        "J'ai mal aux genoux, la course, ce n'est pas pour moi.",
+        "L'hiver, courir dehors par moins vingt, non merci.",
+        "J'ai déjà essayé de courir et j'ai abandonné au bout de deux semaines.",
+        "Je préfère faire du sport à mon rythme, sans horaire fixe."
+      ],
+      "useful": [
+        {
+          "fr": "Ça te dirait de courir avec moi ?",
+          "fa": "How about running with me?"
+        },
+        {
+          "fr": "se remettre en forme",
+          "fa": "to get back in shape"
+        },
+        {
+          "fr": "On avance petit à petit.",
+          "fa": "We build up little by little."
+        },
+        {
+          "fr": "Justement, c'est prévu pour les débutants.",
+          "fa": "Actually, it's designed for beginners."
+        },
+        {
+          "fr": "Tu trouves toujours une excuse !",
+          "fa": "You always find an excuse!"
+        },
+        {
+          "fr": "Je te promets que tu ne le regretteras pas.",
+          "fa": "I promise you won't regret it."
+        },
+        {
+          "fr": "Si ça ne te plaît pas, on arrête.",
+          "fa": "If you don't like it, we stop."
+        },
+        {
+          "fr": "Rendez-vous samedi à neuf heures, d'accord ?",
+          "fa": "See you Saturday at nine, OK?"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-06",
+      "section": "B",
+      "title": "Emploi d'été dans un camp de jour",
+      "document": "CAMP DE JOUR LES EXPLORATEURS\nNous recrutons des animateurs et animatrices pour l'été\nEnfants de 5 à 12 ans : sports, bricolage, sorties, baignade\nFormation payée avant le début du camp\nDu lundi au vendredi, de la fin juin à la mi-août\nEnvoyez votre candidature à la Ville de Drummondville",
+      "prompt": "Vous avez lu cette offre d'emploi pour des animateurs de camp de jour. Vous en parlez à un(e) ami(e) étudiant(e) qui cherche un emploi d'été et qui s'entend très bien avec les enfants. Présentez-lui ce document et essayez de le (la) convaincre de poser sa candidature.",
+      "fa": "The City of Drummondville is hiring counsellors for its summer day camp (camp de jour). Your student friend is looking for a summer job and is great with kids. The examiner plays the friend, who hesitates (it's exhausting, I have no experience, the pay is low, I wanted to travel). Present the ad and use tu to persuade them to apply; use details from the ad (paid training, Monday to Friday, ends mid-August). Note: \"un animateur / une animatrice\" is a camp counsellor or activity leader, not an animator, and \"poser sa candidature\" means to apply.",
+      "minutes": 10,
+      "model": [
+        "Tu cherches un emploi pour l'été et tu adores les enfants : franchement, ce poste est fait pour toi.",
+        "Tu passerais tes journées dehors à faire du sport et des sorties, au lieu de rester derrière une caisse dans un magasin.",
+        "Le travail est du lundi au vendredi, donc tu aurais tes soirées et toutes tes fins de semaine libres pour voir tes amis.",
+        "Le camp se termine à la mi-août, ce qui te laisserait deux semaines de vraies vacances avant la rentrée.",
+        "La formation est payée et elle a lieu avant le début du camp, alors tu ne commencerais pas sans savoir quoi faire.",
+        "Toi qui veux travailler dans l'enseignement, cette expérience avec des groupes d'enfants serait excellente sur ton CV.",
+        "C'est la Ville qui embauche, donc le salaire est versé régulièrement et les conditions sont sérieuses.",
+        "Tu travaillerais en équipe avec d'autres jeunes de ton âge, et l'ambiance dans ces camps est généralement formidable."
+      ],
+      "objections": [
+        "S'occuper de vingt enfants toute la journée, c'est épuisant.",
+        "Je n'ai jamais fait d'animation, ils ne me prendront pas.",
+        "Ce genre d'emploi est mal payé, non ?",
+        "Et s'il arrive un accident pendant la baignade ? C'est une grosse responsabilité.",
+        "Je voulais plutôt un travail en lien avec mes études.",
+        "Je comptais partir en voyage en juillet."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai pensé à toi en lisant cette annonce.",
+          "fa": "I thought of you when I read this ad."
+        },
+        {
+          "fr": "Ce poste est fait pour toi.",
+          "fa": "This job is made for you."
+        },
+        {
+          "fr": "poser sa candidature",
+          "fa": "to apply (for a job)"
+        },
+        {
+          "fr": "Toi qui adores les enfants, ...",
+          "fa": "You who love kids, ..."
+        },
+        {
+          "fr": "C'est vrai que c'est fatigant, mais ...",
+          "fa": "It's true it's tiring, but ..."
+        },
+        {
+          "fr": "Ça ferait très bien sur ton CV.",
+          "fa": "It would look great on your CV."
+        },
+        {
+          "fr": "Tu peux toujours partir en voyage à la fin du mois d'août.",
+          "fa": "You can always go travelling at the end of August."
+        },
+        {
+          "fr": "Envoie ta candidature ce soir, avant qu'il soit trop tard.",
+          "fa": "Send your application tonight, before it's too late."
+        }
+      ]
+    },
+    {
+      "id": "eo-b-07",
+      "section": "B",
+      "title": "Escapade en canot-camping",
+      "document": "ESCAPADE EN CANOT-CAMPING\nTrois jours sur les lacs du parc de la Mauricie\nGuide expérimenté, groupes de huit personnes maximum\nCanots, tentes et repas fournis\nAucune expérience requise\nDéparts chaque vendredi de juin à septembre",
+      "prompt": "Vous avez lu cette annonce pour une escapade en canot-camping. Vous en parlez à un(e) ami(e) qui travaille trop, qui ne quitte jamais la ville et qui passe ses journées devant un écran. Présentez-lui ce document et essayez de le (la) convaincre de partir avec vous.",
+      "fa": "You have seen an ad for a three-day canoe-camping trip on the lakes of La Mauricie park. Your friend works too much, never leaves the city and spends all day in front of a screen. The examiner plays the friend and raises objections (tents, mosquitoes, I can't swim well, I can't be offline, rain). Present the ad and use tu to persuade them to come with you; show that everything is provided and no experience is needed. Note: \"décrocher\" here means to switch off or disconnect, and \"un orignal\" is a moose.",
+      "minutes": 10,
+      "model": [
+        "Tu travailles sans arrêt et tu ne sors jamais de la ville : trois jours sur un lac, sans courriels ni réunions, te feraient le plus grand bien.",
+        "Ce n'est que trois jours, du vendredi au dimanche, donc tu n'aurais qu'une seule journée de congé à prendre.",
+        "Aucune expérience n'est requise, et le guide t'apprendrait à pagayer dès la première heure.",
+        "Tout est fourni, les canots, les tentes et même les repas : tu n'aurais qu'à apporter tes vêtements et ton sac de couchage.",
+        "Les groupes sont limités à huit personnes, alors l'ambiance est tranquille, rien à voir avec un voyage en autobus avec cinquante touristes.",
+        "Imagine le silence, les couchers de soleil sur le lac et peut-être un orignal au bord de l'eau : tu ne verras jamais ça depuis ton bureau.",
+        "Le parc n'est qu'à deux ou trois heures de route ; on partirait dans ma voiture et on partagerait l'essence.",
+        "Là-bas, il n'y a presque pas de réseau, alors pour une fois tu décrocherais vraiment de ton téléphone et tu reviendrais en pleine forme le lundi."
+      ],
+      "objections": [
+        "Dormir sous la tente ? J'ai mal au dos rien que d'y penser.",
+        "Et les moustiques ? En juin, c'est l'enfer dans le bois.",
+        "Je ne sais pas très bien nager, j'ai peur que le canot se renverse.",
+        "Trois jours sans Internet, c'est impossible avec mon travail.",
+        "S'il pleut tout le temps, on va passer une fin de semaine horrible.",
+        "Je ne fais jamais de sport, je ne tiendrai pas le rythme."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai une proposition à te faire.",
+          "fa": "I've got a proposal for you."
+        },
+        {
+          "fr": "Ça te ferait le plus grand bien.",
+          "fa": "It would do you a world of good."
+        },
+        {
+          "fr": "décrocher du travail",
+          "fa": "to switch off from work"
+        },
+        {
+          "fr": "Tout est fourni.",
+          "fa": "Everything is provided."
+        },
+        {
+          "fr": "Ne t'inquiète pas pour ça.",
+          "fa": "Don't worry about that."
+        },
+        {
+          "fr": "Au pire, on rentre un jour plus tôt.",
+          "fa": "Worst case, we come back a day early."
+        },
+        {
+          "fr": "Tu exagères un peu, non ?",
+          "fa": "Aren't you exaggerating a bit?"
+        },
+        {
+          "fr": "Allez, dis oui, on réserve ce soir !",
+          "fa": "Come on, say yes, let's book tonight!"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-08",
+      "section": "B",
+      "title": "Vélo électrique d'occasion",
+      "document": "À VENDRE : VÉLO ÉLECTRIQUE\nAcheté il y a un an, très peu utilisé\nAutonomie d'environ 60 km, batterie amovible\nVendu avec casque, cadenas et sacoches\nMoitié du prix d'un vélo neuf\nEssai possible - Camille, quartier Saint-Roch, Québec",
+      "prompt": "Vous avez lu cette annonce pour un vélo électrique d'occasion. Vous en parlez à un(e) ami(e) qui arrive souvent en retard au travail à cause des embouteillages et qui dépense beaucoup pour sa voiture. Présentez-lui ce document et essayez de le (la) convaincre d'acheter ce vélo.",
+      "fa": "You have seen an ad for a used electric bike in Québec City: one year old, barely used, half the price of a new one, with helmet, lock and panniers. Your friend is often late for work because of traffic and spends a lot on their car. The examiner plays the friend and objects (winter, theft, the price, a used battery, danger, rain). Present the ad and use tu to persuade them to buy the bike, or at least try it. Note: \"une occasion\" means both a second-hand item and a bargain, and \"l'autonomie\" is a battery's range.",
+      "minutes": 10,
+      "model": [
+        "Tu arrives en retard une fois sur deux à cause des bouchons : à vélo, tu passerais à côté des voitures et ton trajet durerait toujours le même temps.",
+        "Avec l'assistance électrique, tu monterais les côtes sans effort et tu n'arriverais pas en sueur au bureau.",
+        "Il est vendu à la moitié du prix d'un vélo neuf alors qu'il n'a qu'un an et qu'il a très peu roulé : c'est une vraie occasion.",
+        "Le casque, le cadenas et les sacoches sont compris, donc tu n'aurais absolument rien d'autre à acheter.",
+        "Pense à tout ce que tu dépenses en essence et en stationnement : en quelques mois, le vélo serait remboursé.",
+        "Tu habites à huit kilomètres de ton travail et la batterie a une autonomie de soixante kilomètres : tu ne la rechargerais que deux fois par semaine.",
+        "La batterie est amovible, alors tu pourrais la monter chez toi pour la recharger et laisser le vélo en bas.",
+        "Un essai est possible : allons-y ensemble samedi, tu verras bien si ça te plaît avant de te décider."
+      ],
+      "objections": [
+        "Et l'hiver ? Je ne vais quand même pas rouler dans la neige.",
+        "Un vélo électrique, ça se fait voler en deux minutes.",
+        "Même à moitié prix, ça reste une grosse somme.",
+        "Une batterie d'occasion, ça ne dure pas longtemps.",
+        "Rouler au milieu des voitures, je trouve ça dangereux.",
+        "Et les jours de pluie, je fais comment pour arriver au sec ?"
+      ],
+      "useful": [
+        {
+          "fr": "Regarde ce que je viens de trouver.",
+          "fa": "Look what I've just found."
+        },
+        {
+          "fr": "C'est une vraie occasion.",
+          "fa": "It's a real bargain."
+        },
+        {
+          "fr": "Fini les embouteillages !",
+          "fa": "No more traffic jams!"
+        },
+        {
+          "fr": "Le vélo serait vite remboursé.",
+          "fa": "The bike would pay for itself quickly."
+        },
+        {
+          "fr": "Je sais bien que l'hiver est long, mais ...",
+          "fa": "I know winter is long, but ..."
+        },
+        {
+          "fr": "L'hiver, tu peux toujours reprendre l'autobus.",
+          "fa": "In winter, you can always go back to the bus."
+        },
+        {
+          "fr": "Ça ne coûte rien d'aller l'essayer.",
+          "fa": "It costs nothing to go and try it."
+        },
+        {
+          "fr": "Dépêche-toi, il va partir vite à ce prix-là.",
+          "fa": "Hurry up, it'll go fast at that price."
+        }
+      ]
+    },
+    {
+      "id": "eo-b-09",
+      "section": "B",
+      "title": "Paniers de légumes biologiques",
+      "document": "PANIERS BIO DE LA FERME DES QUATRE VENTS\nLégumes frais cueillis la veille, de juin à octobre\nPetit ou grand panier chaque semaine\nLivraison dans plusieurs points de chute à Gatineau\nRecettes simples incluses\nAbonnez-vous avant le 1er mai !",
+      "prompt": "Vous avez lu cette annonce pour des paniers de légumes biologiques. Vous en parlez à un(e) ami(e) qui mange souvent des plats préparés et qui dit ne jamais avoir le temps de faire l'épicerie. Présentez-lui ce document et essayez de le (la) convaincre de s'abonner.",
+      "fa": "You have seen an ad for a farm that delivers a weekly basket of organic vegetables to several pick-up points in Gatineau from June to October. Your friend mostly eats ready meals and says they never have time to shop. The examiner plays the friend and objects (I can't cook, I don't get to choose, it's expensive, I'm away in summer). Present the ad and use tu to persuade them to subscribe; give a practical solution to each objection (small basket, recipes, sharing a basket). In Québec \"faire l'épicerie\" means to do the grocery shopping.",
+      "minutes": 10,
+      "model": [
+        "Tu dis que tu n'as jamais le temps de faire l'épicerie : là, ton panier t'attendrait chaque semaine, déjà préparé, à un point de chute près de chez toi.",
+        "Les légumes sont cueillis la veille, alors ils sont beaucoup plus frais et plus savoureux que ceux qui traînent une semaine au supermarché.",
+        "Tu manges des plats préparés presque tous les soirs ; avec des légumes sous la main, tu cuisinerais plus souvent et tu te sentirais mieux.",
+        "Il y a des recettes simples dans chaque panier, donc même si tu ne sais pas quoi faire d'un légume, on t'explique tout.",
+        "Il existe un petit panier, parfait pour une personne, donc tu ne gaspillerais rien.",
+        "À la fin du mois, ça te reviendrait moins cher que tous les repas que tu te fais livrer.",
+        "Tu ferais vivre une ferme de la région au lieu d'acheter des légumes qui ont traversé le continent en camion.",
+        "Il faut s'abonner avant le premier mai : si tu veux, on prend un grand panier à deux pour commencer et on le partage."
+      ],
+      "objections": [
+        "Je ne sais pas cuisiner, les légumes vont pourrir dans mon frigo.",
+        "On ne choisit pas ce qu'il y a dans le panier, et il y a plein de légumes que je n'aime pas.",
+        "Le bio, c'est toujours plus cher.",
+        "Je pars trois semaines en vacances cet été, je vais payer pour rien.",
+        "Aller chercher le panier à heure fixe, c'est une contrainte de plus.",
+        "Le soir, quand je rentre, je n'ai aucune envie d'éplucher des carottes."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai trouvé quelque chose qui te simplifierait la vie.",
+          "fa": "I found something that would make your life easier."
+        },
+        {
+          "fr": "un point de chute",
+          "fa": "a pick-up point (where you collect your basket)"
+        },
+        {
+          "fr": "Tu n'aurais qu'à passer le prendre.",
+          "fa": "You'd just have to stop by and pick it up."
+        },
+        {
+          "fr": "Même si tu ne sais pas cuisiner, ...",
+          "fa": "Even if you can't cook, ..."
+        },
+        {
+          "fr": "Ça te reviendrait moins cher.",
+          "fa": "It would work out cheaper for you."
+        },
+        {
+          "fr": "On pourrait partager un panier.",
+          "fa": "We could share a basket."
+        },
+        {
+          "fr": "Tu vois, il y a une solution à tout.",
+          "fa": "See, there's a solution to everything."
+        },
+        {
+          "fr": "On s'abonne avant le premier mai ?",
+          "fa": "Shall we subscribe before May 1st?"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-10",
+      "section": "B",
+      "title": "Coopérative de garde entre parents",
+      "document": "COOPÉRATIVE DE GARDE LES PARENTS SOLIDAIRES\nÉchangez des heures de garde avec d'autres familles du quartier\nVous gardez les enfants d'un voisin, on garde les vôtres en retour\nSans argent : tout fonctionne avec des points\nRencontre de bienvenue pour faire connaissance\nPlateau-Mont-Royal, Montréal",
+      "prompt": "Vous avez lu cette annonce pour une coopérative de garde entre parents. Vous en parlez à un(e) ami(e) qui a deux jeunes enfants, qui ne sort plus jamais et qui trouve les gardiennes trop chères. Présentez-lui ce document et essayez de le (la) convaincre de rejoindre la coopérative.",
+      "fa": "You have seen an ad for a babysitting co-op between parents in the neighbourhood: you look after a neighbour's children, they look after yours, with no money involved, using a points system. Your friend has two young children, never goes out any more and finds babysitters (gardiennes) too expensive. The examiner plays the friend, who is worried (I don't trust strangers, my place is small, what if a child gets hurt?). Explain the ad and use tu to persuade them to join; take their worries seriously, then answer. Note: \"confier\" means to entrust, and \"souffler\" here means to catch your breath.",
+      "minutes": 10,
+      "model": [
+        "Tu me disais que tu n'avais pas mis les pieds au cinéma depuis deux ans : avec cette coopérative, tu pourrais enfin sortir un soir de temps en temps.",
+        "Ça ne coûte rien, puisque tout fonctionne avec des points : fini les soirées à quatre-vingts dollars de gardienne.",
+        "Ce sont des parents du quartier qui garderaient tes enfants, des gens qui ont eux-mêmes des petits et qui savent s'en occuper.",
+        "Il y a une rencontre de bienvenue, donc tu ferais connaissance avec les autres familles avant de leur confier tes enfants.",
+        "Tes enfants se feraient des amis de leur âge juste à côté de chez vous, et ils seraient ravis d'aller jouer chez eux.",
+        "Garder deux enfants de plus un samedi après-midi, ce n'est pas beaucoup plus de travail quand les tiens sont déjà là, et ils s'amusent ensemble.",
+        "Tu rencontrerais d'autres parents du Plateau, avec qui tu pourrais échanger des conseils, des vêtements ou même partager les trajets vers l'école.",
+        "Tu utilises le système seulement quand tu en as besoin : il n'y a aucune obligation de garder chaque semaine."
+      ],
+      "objections": [
+        "Je ne confie pas mes enfants à des gens que je connais à peine.",
+        "J'ai déjà du mal avec mes deux enfants, alors garder ceux des autres, non merci.",
+        "Et si un enfant se blesse chez moi ? Ce serait ma faute.",
+        "Mon plus jeune pleure dès que je m'en vais, ça ne marchera jamais.",
+        "Mon appartement est trop petit pour accueillir d'autres enfants.",
+        "Il y a sûrement des parents qui profitent du système sans jamais rien donner."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai entendu parler d'une coopérative de garde.",
+          "fa": "I've heard about a babysitting co-op."
+        },
+        {
+          "fr": "Voilà comment ça marche : ...",
+          "fa": "Here's how it works: ..."
+        },
+        {
+          "fr": "confier ses enfants à quelqu'un",
+          "fa": "to leave your children with someone"
+        },
+        {
+          "fr": "C'est normal d'hésiter, mais ...",
+          "fa": "It's normal to hesitate, but ..."
+        },
+        {
+          "fr": "Tu ferais d'abord connaissance avec les familles.",
+          "fa": "You'd get to know the families first."
+        },
+        {
+          "fr": "Tu as bien le droit de souffler un peu.",
+          "fa": "You have every right to take a breather."
+        },
+        {
+          "fr": "Il n'y a aucune obligation.",
+          "fa": "There's no obligation."
+        },
+        {
+          "fr": "Viens au moins à la rencontre de bienvenue.",
+          "fa": "At least come to the welcome meeting."
+        }
+      ]
+    },
+    {
+      "id": "eo-b-11",
+      "section": "B",
+      "title": "Ateliers d'improvisation théâtrale",
+      "document": "ATELIERS D'IMPROVISATION THÉÂTRALE POUR ADULTES\nOsez prendre la parole et amusez-vous !\nAucune expérience de la scène nécessaire\nDix séances le jeudi soir, groupe de douze personnes\nAnimés par une comédienne professionnelle\nMaison de la culture de Sherbrooke - soirée portes ouvertes en septembre",
+      "prompt": "Vous avez lu cette annonce pour des ateliers d'improvisation théâtrale. Vous en parlez à un(e) ami(e) timide qui apprend le français et qui a peur de prendre la parole en public. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire.",
+      "fa": "You have seen an ad for adult improv theatre workshops in Sherbrooke: ten sessions, Thursday evenings, groups of twelve. Your friend is shy, is learning French and is afraid of speaking in front of people. The examiner plays the friend and resists (my French isn't good enough, they'll laugh at my accent, I hate being looked at). Present the ad and use tu to persuade them to sign up; show that the workshop answers exactly those fears. Note: \"une comédienne\" is an actress, not a comedian, and \"perdre ses moyens\" means to freeze up.",
+      "minutes": 10,
+      "model": [
+        "Tu me disais que tu perdais tes moyens dès que tu devais parler devant des gens : ces ateliers sont justement faits pour apprendre à oser.",
+        "Aucune expérience n'est nécessaire et tout le monde débute, donc personne ne te jugera.",
+        "Le groupe ne compte que douze personnes : c'est beaucoup moins intimidant qu'une grande classe.",
+        "En improvisation, on parle sans préparer ses phrases ; pour ton français, c'est le meilleur entraînement possible, bien plus efficace qu'un manuel.",
+        "Les erreurs font partie du jeu et font rire tout le monde, alors tu apprendrais à ne plus en avoir peur.",
+        "Ce n'est que dix jeudis soir : c'est un petit engagement, et tu verrais vite des résultats.",
+        "Pense à ton entrevue d'embauche ou à ton examen oral : avec plus d'assurance, tu serais beaucoup plus à l'aise le jour venu.",
+        "Il y a une soirée portes ouvertes en septembre : viens juste regarder avec moi, et tu décideras ensuite."
+      ],
+      "objections": [
+        "Moi, sur une scène ? Je vais rester sans voix.",
+        "Mon français n'est pas assez bon, je ne comprendrai pas les blagues.",
+        "Les autres vont se moquer de mon accent.",
+        "Je déteste qu'on me regarde.",
+        "Le jeudi soir, j'ai déjà mon cours de français.",
+        "Je ne vois pas à quoi ça me servirait dans la vraie vie."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai une idée pour t'aider à prendre confiance en toi.",
+          "fa": "I have an idea to help you gain confidence."
+        },
+        {
+          "fr": "prendre la parole en public",
+          "fa": "to speak in public"
+        },
+        {
+          "fr": "Personne ne te jugera.",
+          "fa": "Nobody will judge you."
+        },
+        {
+          "fr": "Les erreurs font partie du jeu.",
+          "fa": "Mistakes are part of the game."
+        },
+        {
+          "fr": "Au contraire, ton accent a du charme.",
+          "fa": "On the contrary, your accent is charming."
+        },
+        {
+          "fr": "C'est en parlant qu'on apprend à parler.",
+          "fa": "You learn to speak by speaking."
+        },
+        {
+          "fr": "Tu te sous-estimes.",
+          "fa": "You underestimate yourself."
+        },
+        {
+          "fr": "Viens juste regarder, tu décideras après.",
+          "fa": "Just come and watch, you'll decide afterwards."
+        }
+      ]
+    },
+    {
+      "id": "eo-b-12",
+      "section": "B",
+      "title": "Échange de maisons pour les vacances",
+      "document": "ÉCHANGE DE MAISONS ENTRE PARTICULIERS\nPartez en vacances sans payer l'hébergement !\nVous prêtez votre logement, vous habitez celui d'une autre famille\nDes milliers d'offres au Canada et dans le monde\nMembres vérifiés, assurance comprise dans l'adhésion\nAdhésion annuelle - essai gratuit de 30 jours",
+      "prompt": "Vous avez lu cette annonce pour un site d'échange de maisons. Vous en parlez à un(e) ami(e) qui rêve de voyager avec sa famille, mais qui trouve les hôtels beaucoup trop chers. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire.",
+      "fa": "You have seen an ad for a holiday home-exchange site: you lend your home to a family and stay in theirs, with no accommodation costs. Your friend dreams of travelling with their family but finds hotels far too expensive. The examiner plays the friend, who is sceptical (strangers in my home? what if they break something? my place is small, the membership fee). Explain the ad and use tu to persuade them to sign up; use \"membres vérifiés\", the insurance and the free trial to answer. Note: \"l'adhésion\" is the membership, and \"prêter\" means to lend.",
+      "minutes": 10,
+      "model": [
+        "Tu répètes que vous ne partez jamais parce que l'hôtel coûte trop cher pour quatre : avec un échange, l'hébergement ne vous coûterait rien du tout.",
+        "Vous auriez une maison entière, avec une cuisine et des chambres pour les enfants, au lieu d'une seule pièce à l'hôtel.",
+        "En cuisinant sur place, tu économiserais aussi sur les restaurants, qui représentent une grosse partie du budget des vacances.",
+        "Les membres sont vérifiés et une assurance est comprise dans l'adhésion, donc ta maison serait protégée en cas de problème.",
+        "Pendant ton absence, quelqu'un habiterait chez toi, arroserait les plantes et nourrirait même ton chat : c'est plus sûr qu'une maison vide.",
+        "Il y a des milliers d'offres, au Canada comme à l'étranger : tu pourrais commencer par une semaine à Vancouver ou en Gaspésie avant de partir plus loin.",
+        "Tu vivrais dans un vrai quartier, comme les gens de l'endroit, et la famille te laisserait sûrement ses bonnes adresses.",
+        "L'essai est gratuit pendant trente jours : crée ton profil ce soir, regarde les offres, et tu verras bien si quelque chose te tente."
+      ],
+      "objections": [
+        "Laisser des inconnus dormir dans mon lit ? Non merci.",
+        "Et s'ils cassent ou volent quelque chose ?",
+        "Mon appartement est petit et ordinaire, personne n'en voudra.",
+        "Il faut faire un grand ménage avant de partir, c'est beaucoup de travail.",
+        "Avec le calendrier scolaire des enfants, on ne trouvera jamais une famille libre en même temps que nous.",
+        "Une adhésion annuelle, ça veut dire payer même si on ne part pas."
+      ],
+      "useful": [
+        {
+          "fr": "Et si vous partiez enfin en vacances cet été ?",
+          "fa": "What if you finally went on holiday this summer?"
+        },
+        {
+          "fr": "Le principe, c'est que chacun prête son logement.",
+          "fa": "The idea is that everyone lends their home."
+        },
+        {
+          "fr": "L'hébergement ne vous coûterait rien.",
+          "fa": "Accommodation wouldn't cost you anything."
+        },
+        {
+          "fr": "Je comprends que ça te fasse peur, mais ...",
+          "fa": "I understand it scares you, but ..."
+        },
+        {
+          "fr": "en cas de problème",
+          "fa": "in case of a problem"
+        },
+        {
+          "fr": "Détrompe-toi !",
+          "fa": "Think again! (That's not true.)"
+        },
+        {
+          "fr": "Tu peux annuler pendant l'essai gratuit.",
+          "fa": "You can cancel during the free trial."
+        },
+        {
+          "fr": "Crée ton profil, tu verras bien.",
+          "fa": "Create your profile, you'll see."
+        }
+      ]
+    }
+  ]
+}

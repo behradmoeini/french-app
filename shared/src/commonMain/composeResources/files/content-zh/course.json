@@ -1,0 +1,523 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": "A1",
+      "title": "入门",
+      "subtitle": "从零开始到简单的日常句子",
+      "nclc": "NCLC 1-2",
+      "units": [
+        {
+          "id": "a1-01",
+          "emoji": "👋",
+          "title": {
+            "fr": "Bonjour !",
+            "fa": "打招呼和自我介绍",
+            "en": "Hello & introductions"
+          }
+        },
+        {
+          "id": "a1-02",
+          "emoji": "🌍",
+          "title": {
+            "fr": "Qui êtes-vous ?",
+            "fa": "国籍、职业和语言",
+            "en": "Nationality, job, languages"
+          }
+        },
+        {
+          "id": "a1-03",
+          "emoji": "🔢",
+          "title": {
+            "fr": "Mes coordonnées",
+            "fa": "年龄、电话和地址",
+            "en": "Age, phone, address"
+          }
+        },
+        {
+          "id": "a1-04",
+          "emoji": "👨‍👩‍👧",
+          "title": {
+            "fr": "Ma famille",
+            "fa": "我的家庭",
+            "en": "My family"
+          }
+        },
+        {
+          "id": "a1-05",
+          "emoji": "🎵",
+          "title": {
+            "fr": "Mes goûts",
+            "fa": "爱好与喜恶",
+            "en": "Likes and dislikes"
+          }
+        },
+        {
+          "id": "a1-06",
+          "emoji": "⏰",
+          "title": {
+            "fr": "Ma journée",
+            "fa": "我的一天和时间",
+            "en": "My day and the time"
+          }
+        },
+        {
+          "id": "a1-07",
+          "emoji": "🏙️",
+          "title": {
+            "fr": "En ville",
+            "fa": "在城里：问路与指路",
+            "en": "In town, directions"
+          }
+        },
+        {
+          "id": "a1-08",
+          "emoji": "☕",
+          "title": {
+            "fr": "Au café",
+            "fa": "在咖啡馆和餐厅",
+            "en": "At the café"
+          }
+        },
+        {
+          "id": "a1-09",
+          "emoji": "🛒",
+          "title": {
+            "fr": "Les courses",
+            "fa": "购物",
+            "en": "Shopping"
+          }
+        },
+        {
+          "id": "a1-10",
+          "emoji": "🏠",
+          "title": {
+            "fr": "Chez moi",
+            "fa": "我的家",
+            "en": "My home"
+          }
+        },
+        {
+          "id": "a1-11",
+          "emoji": "📅",
+          "title": {
+            "fr": "Rendez-vous",
+            "fa": "约人与邀请",
+            "en": "Making plans"
+          }
+        },
+        {
+          "id": "a1-12",
+          "emoji": "⛅",
+          "title": {
+            "fr": "Météo et voyages",
+            "fa": "天气与旅行",
+            "en": "Weather and travel"
+          }
+        },
+        {
+          "id": "a1-13",
+          "emoji": "⏪",
+          "title": {
+            "fr": "Hier",
+            "fa": "昨天做了什么",
+            "en": "Yesterday"
+          }
+        },
+        {
+          "id": "a1-14",
+          "emoji": "📖",
+          "title": {
+            "fr": "Mon histoire",
+            "fa": "我的经历与健康",
+            "en": "My story, health"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "基础",
+      "subtitle": "过去、将来和日常场景",
+      "nclc": "NCLC 3-4",
+      "units": [
+        {
+          "id": "a2-01",
+          "emoji": "🧒",
+          "title": {
+            "fr": "Souvenirs",
+            "fa": "回忆与过去的习惯",
+            "en": "Memories"
+          }
+        },
+        {
+          "id": "a2-02",
+          "emoji": "😮",
+          "title": {
+            "fr": "Anecdotes",
+            "fa": "讲一件事",
+            "en": "Telling a story"
+          }
+        },
+        {
+          "id": "a2-03",
+          "emoji": "🏢",
+          "title": {
+            "fr": "Se loger",
+            "fa": "找房子",
+            "en": "Finding housing"
+          }
+        },
+        {
+          "id": "a2-04",
+          "emoji": "🍳",
+          "title": {
+            "fr": "À table",
+            "fa": "做饭与请客",
+            "en": "Cooking and meals"
+          }
+        },
+        {
+          "id": "a2-05",
+          "emoji": "🩺",
+          "title": {
+            "fr": "La santé",
+            "fa": "健康与看病",
+            "en": "Health"
+          }
+        },
+        {
+          "id": "a2-06",
+          "emoji": "💼",
+          "title": {
+            "fr": "Au travail",
+            "fa": "工作与工作经历",
+            "en": "At work"
+          }
+        },
+        {
+          "id": "a2-07",
+          "emoji": "🎓",
+          "title": {
+            "fr": "Les études",
+            "fa": "学业与未来",
+            "en": "Studies and the future"
+          }
+        },
+        {
+          "id": "a2-08",
+          "emoji": "✈️",
+          "title": {
+            "fr": "Voyager",
+            "fa": "旅行与预订",
+            "en": "Travelling"
+          }
+        },
+        {
+          "id": "a2-09",
+          "emoji": "🏦",
+          "title": {
+            "fr": "Les services",
+            "fa": "银行、邮局和各种服务",
+            "en": "Services"
+          }
+        },
+        {
+          "id": "a2-10",
+          "emoji": "📞",
+          "title": {
+            "fr": "Au téléphone",
+            "fa": "电话和简单的邮件",
+            "en": "Phone and e-mail"
+          }
+        },
+        {
+          "id": "a2-11",
+          "emoji": "🎬",
+          "title": {
+            "fr": "Les sorties",
+            "fa": "娱乐活动与发表看法",
+            "en": "Going out, opinions"
+          }
+        },
+        {
+          "id": "a2-12",
+          "emoji": "📝",
+          "title": {
+            "fr": "Les démarches",
+            "fa": "办手续与提问",
+            "en": "Paperwork, asking for information"
+          }
+        },
+        {
+          "id": "a2-13",
+          "emoji": "💬",
+          "title": {
+            "fr": "Les relations",
+            "fa": "性格与情感",
+            "en": "Character and feelings"
+          }
+        },
+        {
+          "id": "a2-14",
+          "emoji": "🧭",
+          "title": {
+            "fr": "Mes projets",
+            "fa": "未来计划与移民",
+            "en": "Plans and immigration"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "title": "中级",
+      "subtitle": "叙述、表达观点和TEF题型",
+      "nclc": "NCLC 5-6",
+      "units": [
+        {
+          "id": "b1-01",
+          "emoji": "📚",
+          "title": {
+            "fr": "Récits de vie",
+            "fa": "详细讲述过去的经历",
+            "en": "Life stories"
+          }
+        },
+        {
+          "id": "b1-02",
+          "emoji": "📰",
+          "title": {
+            "fr": "Faits divers",
+            "fa": "社会新闻（TEF 写作 A 部分）",
+            "en": "News stories (TEF writing A)"
+          }
+        },
+        {
+          "id": "b1-03",
+          "emoji": "⚖️",
+          "title": {
+            "fr": "Règles et souhaits",
+            "fa": "规定与愿望",
+            "en": "Rules and wishes"
+          }
+        },
+        {
+          "id": "b1-04",
+          "emoji": "❤️",
+          "title": {
+            "fr": "Sentiments",
+            "fa": "情感与怀疑",
+            "en": "Feelings and doubt"
+          }
+        },
+        {
+          "id": "b1-05",
+          "emoji": "💡",
+          "title": {
+            "fr": "Conseils et hypothèses",
+            "fa": "建议与假设",
+            "en": "Advice and hypotheses"
+          }
+        },
+        {
+          "id": "b1-06",
+          "emoji": "🤝",
+          "title": {
+            "fr": "Convaincre un ami",
+            "fa": "说服朋友（TEF 口语 B 部分）",
+            "en": "Persuading a friend (TEF speaking B)"
+          }
+        },
+        {
+          "id": "b1-07",
+          "emoji": "❓",
+          "title": {
+            "fr": "Se renseigner",
+            "fa": "询问信息（TEF 口语 A 部分）",
+            "en": "Asking for information (TEF speaking A)"
+          }
+        },
+        {
+          "id": "b1-08",
+          "emoji": "🧑‍💼",
+          "title": {
+            "fr": "L'emploi",
+            "fa": "求职与面试",
+            "en": "Jobs and interviews"
+          }
+        },
+        {
+          "id": "b1-09",
+          "emoji": "📻",
+          "title": {
+            "fr": "Les médias",
+            "fa": "媒体与转述",
+            "en": "Media and reported speech"
+          }
+        },
+        {
+          "id": "b1-10",
+          "emoji": "♻️",
+          "title": {
+            "fr": "Consommation et environnement",
+            "fa": "消费与环境",
+            "en": "Consumption and environment"
+          }
+        },
+        {
+          "id": "b1-11",
+          "emoji": "✉️",
+          "title": {
+            "fr": "La lettre formelle",
+            "fa": "正式信函与投诉",
+            "en": "Formal letters"
+          }
+        },
+        {
+          "id": "b1-12",
+          "emoji": "🥗",
+          "title": {
+            "fr": "Santé et modes de vie",
+            "fa": "生活方式与让步",
+            "en": "Lifestyles, concession"
+          }
+        },
+        {
+          "id": "b1-13",
+          "emoji": "🍁",
+          "title": {
+            "fr": "Vivre au Canada",
+            "fa": "在加拿大生活与魁北克法语",
+            "en": "Living in Canada"
+          }
+        },
+        {
+          "id": "b1-14",
+          "emoji": "🗣️",
+          "title": {
+            "fr": "Mon point de vue",
+            "fa": "写观点文章（TEF 写作 B 部分）",
+            "en": "My opinion (TEF writing B)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "title": "中高级",
+      "subtitle": "论证说理，最终目标：NCLC 7 及以上",
+      "nclc": "NCLC 7-8",
+      "units": [
+        {
+          "id": "b2-01",
+          "emoji": "⚔️",
+          "title": {
+            "fr": "Débats de société",
+            "fa": "社会议题辩论",
+            "en": "Social debates"
+          }
+        },
+        {
+          "id": "b2-02",
+          "emoji": "🗞️",
+          "title": {
+            "fr": "Courrier des lecteurs",
+            "fa": "给编辑部的信（TEF 写作 B 部分）",
+            "en": "Letters to the editor (TEF writing B)"
+          }
+        },
+        {
+          "id": "b2-03",
+          "emoji": "🚨",
+          "title": {
+            "fr": "Récit de presse",
+            "fa": "新闻体续写社会新闻（TEF 写作 A 部分）",
+            "en": "Press narrative (TEF writing A)"
+          }
+        },
+        {
+          "id": "b2-04",
+          "emoji": "😔",
+          "title": {
+            "fr": "Regrets et reproches",
+            "fa": "遗憾与责备",
+            "en": "Regrets and reproaches"
+          }
+        },
+        {
+          "id": "b2-05",
+          "emoji": "🎙️",
+          "title": {
+            "fr": "Rapporter et synthétiser",
+            "fa": "转述与概括",
+            "en": "Reporting and summarising"
+          }
+        },
+        {
+          "id": "b2-06",
+          "emoji": "🎯",
+          "title": {
+            "fr": "Convaincre avec méthode",
+            "fa": "有条理地说服别人（TEF 口语 B 部分）",
+            "en": "Methodical persuasion (TEF speaking B)"
+          }
+        },
+        {
+          "id": "b2-07",
+          "emoji": "🔎",
+          "title": {
+            "fr": "Négocier et se renseigner",
+            "fa": "谈判与精准提问（TEF 口语 A 部分）",
+            "en": "Negotiating, probing (TEF speaking A)"
+          }
+        },
+        {
+          "id": "b2-08",
+          "emoji": "📈",
+          "title": {
+            "fr": "Travail et économie",
+            "fa": "工作与经济",
+            "en": "Work and the economy"
+          }
+        },
+        {
+          "id": "b2-09",
+          "emoji": "🌡️",
+          "title": {
+            "fr": "Climat, science et numérique",
+            "fa": "气候、科学与数字技术",
+            "en": "Climate, science, digital"
+          }
+        },
+        {
+          "id": "b2-10",
+          "emoji": "🏛️",
+          "title": {
+            "fr": "Le Canada et la francophonie",
+            "fa": "加拿大的机构与法语世界",
+            "en": "Canada and la francophonie"
+          }
+        },
+        {
+          "id": "b2-11",
+          "emoji": "🎭",
+          "title": {
+            "fr": "Registres et implicite",
+            "fa": "语域、语气与言外之意",
+            "en": "Registers and implied meaning"
+          }
+        },
+        {
+          "id": "b2-12",
+          "emoji": "🏁",
+          "title": {
+            "fr": "Objectif TEF Canada",
+            "fa": "总复习与考前冲刺",
+            "en": "Final TEF preparation"
+          }
+        }
+      ]
+    }
+  ]
+}

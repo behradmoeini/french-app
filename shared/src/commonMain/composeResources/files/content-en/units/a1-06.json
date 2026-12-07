@@ -1,0 +1,971 @@
+{
+  "id": "a1-06",
+  "level": "A1",
+  "order": 6,
+  "emoji": "⏰",
+  "title": {
+    "fr": "Ma journée",
+    "fa": "My day and telling the time",
+    "en": "My day and the time"
+  },
+  "goals": [
+    "Describe my daily routine",
+    "Ask and tell the time",
+    "Say the days of the week and what I do each day",
+    "Use reflexive verbs and faire, aller and prendre"
+  ],
+  "vocab": [
+    {
+      "fr": "se lever",
+      "fa": "to get up",
+      "en": "to get up",
+      "pos": "v",
+      "ex": {
+        "fr": "Je me lève à six heures.",
+        "fa": "I get up at six."
+      },
+      "note": "It takes an accent in some forms: je me lève, tu te lèves, il se lève, ils se lèvent; but nous nous levons, vous vous levez."
+    },
+    {
+      "fr": "se doucher",
+      "fa": "to take a shower; to shower",
+      "en": "to take a shower",
+      "pos": "v",
+      "ex": {
+        "fr": "Il se douche le matin.",
+        "fa": "He showers in the morning."
+      },
+      "note": "Like English \"douche\" but it simply means shower. You can also say prendre une douche (take a shower)."
+    },
+    {
+      "fr": "s'habiller",
+      "fa": "to get dressed",
+      "en": "to get dressed",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'habille et je prends le métro.",
+        "fa": "I get dressed and take the metro."
+      },
+      "note": "The h is silent, so je m'habille: \"ma-bee-y\". Related to English \"habit\" (clothing of a monk)."
+    },
+    {
+      "fr": "se coucher",
+      "fa": "to go to bed",
+      "en": "to go to bed",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu te couches à quelle heure ?",
+        "fa": "What time do you go to bed?"
+      },
+      "note": "Think of a couch: se coucher = to lie down, go to bed."
+    },
+    {
+      "fr": "travailler",
+      "fa": "to work",
+      "en": "to work",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous travaillez le samedi ?",
+        "fa": "Do you work on Saturdays?"
+      },
+      "note": "False friend: it looks like \"travel\" but means to work (to travel = voyager). Pronounced \"tra-va-yay\"."
+    },
+    {
+      "fr": "faire",
+      "fa": "to do; to make",
+      "en": "to do; to make",
+      "pos": "v",
+      "ex": {
+        "fr": "Je fais la cuisine le soir.",
+        "fa": "I cook in the evening."
+      },
+      "note": "A key question: Qu'est-ce que tu fais ? (What are you doing? / What do you do?). Learn it as a block for now."
+    },
+    {
+      "fr": "aller",
+      "fa": "to go",
+      "en": "to go",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais à l'université à huit heures.",
+        "fa": "I go to university at eight."
+      },
+      "note": "The only -er verb that is completely irregular: je vais, tu vas, il va …"
+    },
+    {
+      "fr": "prendre",
+      "fa": "to take; to have (a meal, a drink)",
+      "en": "to take",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous prenons le métro le matin.",
+        "fa": "We take the metro in the morning."
+      },
+      "note": "Used for transport, meals and showers: prendre le métro, le petit déjeuner, une douche. Where English says \"have breakfast\", French says \"take\"."
+    },
+    {
+      "fr": "le petit déjeuner",
+      "fa": "breakfast",
+      "en": "breakfast",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends le petit déjeuner à sept heures.",
+        "fa": "I have breakfast at seven."
+      },
+      "note": "Goes with prendre. In Québec breakfast is often called le déjeuner, lunch le dîner and dinner le souper; in France le déjeuner is lunch."
+    },
+    {
+      "fr": "l'heure",
+      "fa": "time (on the clock); hour",
+      "en": "hour; time",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il est quelle heure, s'il vous plaît ?",
+        "fa": "What time is it, please?"
+      },
+      "note": "Il est sept heures (7:00), sept heures et quart (7:15), sept heures et demie (7:30), huit heures moins le quart (7:45). Midi = noon, minuit = midnight. Written: 7 h 30. The h is silent: \"ur\"."
+    },
+    {
+      "fr": "le matin",
+      "fa": "morning",
+      "en": "morning",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le matin, je me lève tôt.",
+        "fa": "In the morning, I get up early."
+      },
+      "note": "Le matin with no preposition means \"in the morning(s)\"; don't translate \"in\". The final in is nasal."
+    },
+    {
+      "fr": "l'après-midi",
+      "fa": "afternoon",
+      "en": "afternoon",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'après-midi, j'ai un cours de français.",
+        "fa": "In the afternoon I have a French class."
+      }
+    },
+    {
+      "fr": "le soir",
+      "fa": "evening",
+      "en": "evening",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le soir, nous regardons un film.",
+        "fa": "In the evening, we watch a movie."
+      },
+      "note": "From sunset until bedtime. After that it is la nuit (night)."
+    },
+    {
+      "fr": "la journée",
+      "fa": "day; daytime (morning to night)",
+      "en": "day; daytime",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma journée commence à six heures.",
+        "fa": "My day starts at six."
+      },
+      "note": "False friend: la journée means the day, not a journey (a journey or trip = le voyage)."
+    },
+    {
+      "fr": "le lundi",
+      "fa": "Monday",
+      "en": "Monday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le lundi, je travaille à Laval.",
+        "fa": "On Mondays, I work in Laval."
+      },
+      "note": "Le lundi = on Mondays (every week); lundi without le = this Monday. Unlike English, days take no capital letter, and the French week starts on Monday."
+    },
+    {
+      "fr": "le mardi",
+      "fa": "Tuesday",
+      "en": "Tuesday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mardi, je vais à Québec.",
+        "fa": "On Tuesday (this week), I'm going to Québec City."
+      }
+    },
+    {
+      "fr": "le mercredi",
+      "fa": "Wednesday",
+      "en": "Wednesday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le cours de français est le mercredi.",
+        "fa": "French class is on Wednesdays."
+      }
+    },
+    {
+      "fr": "le jeudi",
+      "fa": "Thursday",
+      "en": "Thursday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le jeudi, je me lève tôt.",
+        "fa": "On Thursdays, I get up early."
+      }
+    },
+    {
+      "fr": "le vendredi",
+      "fa": "Friday",
+      "en": "Friday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vendredi soir, je me couche tard.",
+        "fa": "On Friday nights, I go to bed late."
+      }
+    },
+    {
+      "fr": "le samedi",
+      "fa": "Saturday",
+      "en": "Saturday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le samedi, je fais les courses.",
+        "fa": "On Saturdays, I do the shopping."
+      }
+    },
+    {
+      "fr": "le dimanche",
+      "fa": "Sunday",
+      "en": "Sunday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le dimanche, je ne travaille pas.",
+        "fa": "On Sundays, I don't work."
+      }
+    },
+    {
+      "fr": "la semaine",
+      "fa": "week",
+      "en": "week",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je travaille cinq jours par semaine.",
+        "fa": "I work five days a week."
+      },
+      "note": "Par semaine = a week, per week."
+    },
+    {
+      "fr": "tôt",
+      "fa": "early",
+      "en": "early",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je me couche tôt le dimanche.",
+        "fa": "I go to bed early on Sundays."
+      },
+      "note": "The final t is silent: \"toh\"."
+    },
+    {
+      "fr": "tard",
+      "fa": "late",
+      "en": "late",
+      "pos": "adv",
+      "ex": {
+        "fr": "Le samedi, je me lève tard.",
+        "fa": "On Saturdays, I get up late."
+      },
+      "note": "The final d is silent: \"tar\". Don't confuse it with en retard (late for an appointment)."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Il est quelle heure ?",
+      "fa": "What time is it?",
+      "en": "What time is it?"
+    },
+    {
+      "fr": "Il est sept heures et demie.",
+      "fa": "It's half past seven.",
+      "en": "It is half past seven."
+    },
+    {
+      "fr": "Il est midi et quart.",
+      "fa": "It's a quarter past twelve (noon).",
+      "en": "It is quarter past twelve (noon)."
+    },
+    {
+      "fr": "Je me lève à six heures.",
+      "fa": "I get up at six o'clock.",
+      "en": "I get up at six o'clock."
+    },
+    {
+      "fr": "Tu te couches à quelle heure ?",
+      "fa": "What time do you go to bed?",
+      "en": "What time do you go to bed?"
+    },
+    {
+      "fr": "Je prends le métro le matin.",
+      "fa": "I take the metro in the morning.",
+      "en": "I take the metro in the morning."
+    },
+    {
+      "fr": "Qu'est-ce que tu fais le samedi ?",
+      "fa": "What do you do on Saturdays?",
+      "en": "What do you do on Saturdays?"
+    },
+    {
+      "fr": "Je vais à l'université.",
+      "fa": "I'm going to university.",
+      "en": "I am going to the university."
+    },
+    {
+      "fr": "Le dimanche, je ne travaille pas.",
+      "fa": "On Sundays, I don't work.",
+      "en": "On Sundays I don't work."
+    },
+    {
+      "fr": "Elle se couche très tard.",
+      "fa": "She goes to bed very late.",
+      "en": "She goes to bed very late."
+    },
+    {
+      "fr": "Nous faisons la cuisine ensemble.",
+      "fa": "We cook together.",
+      "en": "We cook together."
+    },
+    {
+      "fr": "Je travaille de neuf heures à cinq heures.",
+      "fa": "I work from nine to five.",
+      "en": "I work from nine to five."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les verbes pronominaux",
+        "fa": "Reflexive verbs (se lever, se coucher …)"
+      },
+      "explain": "**What are reflexive verbs?**\nFor daily routines like getting up and getting dressed, French uses verbs with an extra pronoun: **se lever** (to get up), **se doucher** (to shower), **s'habiller** (to get dressed), **se coucher** (to go to bed). The pronoun points back to the subject, like \"myself\" in \"I wash myself\" or \"I dress myself\". You have already seen this structure in **je m'appelle**. In the dictionary these verbs are always listed with se.\n\n**Building it, step by step**\n1. Start with the subject.\n2. Put the matching pronoun **before the verb**: je **me**, tu **te**, il/elle **se**, nous **nous**, vous **vous**, ils/elles **se**.\n3. Conjugate the verb like any -er verb: je me couche, tu te couches, elle se douche.\nBefore a vowel or a silent h, me, te and se become **m', t', s'**: je m'habille, ils s'habillent. With nous and vous the second pronoun is nous and vous again: nous nous couchons, vous vous levez. The repetition is correct.\n\n**The spelling change in se lever, and the negative**\nIn se lever, when the ending is silent (with je, tu, il/elle and ils/elles), e becomes **è**: je me lève, tu te lèves, il se lève, ils se lèvent. But with nous and vous, whose endings are pronounced, the e stays plain: nous nous levons, vous vous levez. In the negative, ne goes before the pronoun and pas after the verb; the pronoun and verb are never separated: Je ne me couche pas tard. Elle ne se douche pas le soir.\n\n**The classic English-speaker mistakes**\nEnglish \"I get up\" has no pronoun, so learners drop it: Je lève à six heures. That means \"I lift (something) at six\", not \"I get up\"! The second mistake is the wrong pronoun, as in Je se lève; the pronoun must match the subject. The third is putting ne between the pronoun and the verb: Je me ne couche pas. Remember the order: ne, then the pronoun, then the verb, and finally pas.",
+      "table": [
+        [
+          "je me lève",
+          "je me couche",
+          "I get up / I go to bed"
+        ],
+        [
+          "tu te lèves",
+          "tu te couches",
+          "you get up / you go to bed"
+        ],
+        [
+          "il / elle se lève",
+          "il / elle se couche",
+          "he / she gets up / goes to bed"
+        ],
+        [
+          "nous nous levons",
+          "nous nous couchons",
+          "we get up / we go to bed"
+        ],
+        [
+          "vous vous levez",
+          "vous vous couchez",
+          "you get up / you go to bed"
+        ],
+        [
+          "ils / elles se lèvent",
+          "ils / elles se couchent",
+          "they get up / they go to bed"
+        ],
+        [
+          "je m'habille",
+          "ils s'habillent",
+          "I get dressed / they get dressed"
+        ],
+        [
+          "je ne me lève pas",
+          "je ne m'habille pas",
+          "I don't get up / I don't get dressed"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je me lève à six heures.",
+          "fa": "I get up at six."
+        },
+        {
+          "fr": "Tu te lèves tôt ?",
+          "fa": "Do you get up early?"
+        },
+        {
+          "fr": "Elle se douche le matin.",
+          "fa": "She showers in the morning."
+        },
+        {
+          "fr": "Nous nous couchons tard.",
+          "fa": "We go to bed late."
+        },
+        {
+          "fr": "Vous vous levez tôt le lundi ?",
+          "fa": "Do you get up early on Mondays?"
+        },
+        {
+          "fr": "Mes enfants s'habillent le matin.",
+          "fa": "My children get dressed in the morning."
+        },
+        {
+          "fr": "Tu ne t'habilles pas ?",
+          "fa": "Aren't you getting dressed?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je lève à six heures.",
+          "right": "Je me lève à six heures.",
+          "why": "Se lever is reflexive; without me it means \"I lift (something)\", not \"I get up\"."
+        },
+        {
+          "wrong": "Je me habille.",
+          "right": "Je m'habille.",
+          "why": "Before a silent h, me becomes m'."
+        },
+        {
+          "wrong": "Je me ne couche pas tard.",
+          "right": "Je ne me couche pas tard.",
+          "why": "Ne goes before the pronoun and pas after the verb."
+        },
+        {
+          "wrong": "Tu te leves tôt ?",
+          "right": "Tu te lèves tôt ?",
+          "why": "In se lever, when the ending is silent, e becomes è."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ à sept heures.",
+          "answer": "me lève",
+          "options": [
+            "te lèves",
+            "me lève",
+            "se lève",
+            "nous levons"
+          ],
+          "fa": "I get up at seven.",
+          "why": "With je the pronoun is me, and since the ending is silent, e becomes è: je me lève."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ tard le samedi ?",
+          "answer": "te couches",
+          "options": [
+            "te couches",
+            "nous couchons",
+            "se couche",
+            "vous couchez"
+          ],
+          "fa": "Do you go to bed late on Saturdays?",
+          "why": "With tu the pronoun is te and the ending is -es: tu te couches."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ le matin.",
+          "answer": "se douche",
+          "options": [
+            "te douches",
+            "nous douchons",
+            "se douche"
+          ],
+          "fa": "She showers in the morning.",
+          "why": "With il and elle the pronoun is se: elle se douche."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ à onze heures.",
+          "answer": "nous couchons",
+          "options": [
+            "vous couchez",
+            "nous couchons",
+            "se couchent"
+          ],
+          "fa": "We go to bed at eleven.",
+          "why": "With nous the pronoun is nous too; two nous in a row is correct."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ à quelle heure ?",
+          "answer": "vous levez",
+          "options": [
+            "nous levons",
+            "se lèvent",
+            "te lèves",
+            "vous levez"
+          ],
+          "fa": "What time do you get up?",
+          "why": "With vous the pronoun is vous, and since the -ez ending is pronounced, the e stays plain: vous vous levez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les enfants ___ pour l'école.",
+          "answer": "s'habillent",
+          "options": [
+            "s'habillent",
+            "s'habille",
+            "nous habillons"
+          ],
+          "fa": "The children get dressed for school.",
+          "why": "Les enfants = ils, so the pronoun se, which becomes s' before a silent h, and the ending -ent."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je me habille.",
+            "Je m'habille.",
+            "Je s'habille."
+          ],
+          "answer": 1,
+          "why": "With je the pronoun is me, which becomes m' before a silent h."
+        },
+        {
+          "type": "choice",
+          "q": "What is the negative of \"Je me couche tard.\"?",
+          "options": [
+            "Je me ne couche pas tard.",
+            "Je ne couche me pas tard.",
+            "Je ne me couche pas tard."
+          ],
+          "answer": 2,
+          "why": "Ne goes before the pronoun and pas after the verb: ne me couche pas."
+        },
+        {
+          "type": "choice",
+          "q": "Which one means \"I get up at six\"?",
+          "options": [
+            "Je lève à six heures.",
+            "Je me lève à six heures.",
+            "Je suis lève à six heures."
+          ],
+          "answer": 1,
+          "why": "Se lever is reflexive; without me it doesn't mean \"get up\"."
+        },
+        {
+          "type": "order",
+          "fr": "Elle ne se douche pas le soir.",
+          "fa": "She doesn't shower in the evening."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Faire, aller, prendre",
+        "fa": "Three irregular verbs: faire, aller, prendre"
+      },
+      "explain": "**Three common irregular verbs**\nTo describe your daily routine you need three very important verbs: **faire** (to do, to make), **aller** (to go) and **prendre** (to take). They don't follow the -er pattern; even aller, which ends in -er, is irregular. So you have to learn their forms separately; all three are in the table for this lesson. Many everyday activities are built with faire and prendre, much as English uses \"do\", \"make\", \"take\" and \"have\".\n\n**Faire: to do, to make**\nForms: je fais, tu fais, il/elle fait, nous faisons, vous faites, ils/elles font. Note that vous is **faites**, not \"faisez\". Nous faisons is pronounced \"fuh-zon\". Faire combines with nouns for chores: faire la cuisine (to cook), faire le ménage (to clean the house), faire les courses (to do the shopping, like English \"do the shopping\"). So \"we do the shopping\" is Nous faisons les courses. Don't confuse ils font (they do) with ils vont (they go).\n\n**Aller: to go**\nForms: je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont. It is the verb in Comment allez-vous ? To say where you are going, use **à** after aller: Je vais à Québec, Elle va à l'université. Times also take à: à huit heures = at eight o'clock. Le before a day of the week means \"every week on that day\": le samedi = on Saturdays (no word for \"on\").\n\n**Prendre: to take, to have**\nForms: je prends, tu prends, il/elle prend, nous prenons, vous prenez, ils/elles prennent. With il and elle it ends in d, not s. With nous and vous the d drops, and with ils/elles the n doubles: prennent. Prendre is used for transport, as in English (prendre le métro = to take the metro), but also for meals, where English says \"have\": prendre le petit déjeuner = to have breakfast. English speakers often say avoir here; remember: shopping with faire, the metro and breakfast with prendre.",
+      "table": [
+        [
+          "faire",
+          "je fais, tu fais, il fait",
+          "nous faisons, vous faites, ils font"
+        ],
+        [
+          "aller",
+          "je vais, tu vas, il va",
+          "nous allons, vous allez, ils vont"
+        ],
+        [
+          "prendre",
+          "je prends, tu prends, il prend",
+          "nous prenons, vous prenez, ils prennent"
+        ],
+        [
+          "faire la cuisine / le ménage / les courses",
+          "to cook / to clean / to do the shopping"
+        ],
+        [
+          "aller à Québec / à l'université",
+          "to go to Québec City / to university"
+        ],
+        [
+          "prendre le métro / le petit déjeuner",
+          "to take the metro / to have breakfast"
+        ],
+        [
+          "à huit heures",
+          "at eight o'clock"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je fais la cuisine le soir.",
+          "fa": "I cook in the evening."
+        },
+        {
+          "fr": "Le samedi, nous faisons les courses.",
+          "fa": "On Saturdays, we do the shopping."
+        },
+        {
+          "fr": "Vous faites le ménage le dimanche ?",
+          "fa": "Do you clean the house on Sundays?"
+        },
+        {
+          "fr": "Elle va à l'université à huit heures.",
+          "fa": "She goes to university at eight."
+        },
+        {
+          "fr": "Mes parents vont à Québec le vendredi.",
+          "fa": "My parents go to Québec City on Fridays."
+        },
+        {
+          "fr": "Il prend le petit déjeuner tôt.",
+          "fa": "He has breakfast early."
+        },
+        {
+          "fr": "Ils prennent le métro le matin.",
+          "fa": "They take the metro in the morning."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Vous faisez la cuisine ?",
+          "right": "Vous faites la cuisine ?",
+          "why": "The vous form of faire is irregular: faites."
+        },
+        {
+          "wrong": "Ils prenent le métro.",
+          "right": "Ils prennent le métro.",
+          "why": "The ils form of prendre has a double n and no d."
+        },
+        {
+          "wrong": "Je vais l'université.",
+          "right": "Je vais à l'université.",
+          "why": "After aller, you need à before the destination, like English \"to\"."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ à l'université à huit heures.",
+          "answer": "vais",
+          "options": [
+            "vas",
+            "vais",
+            "va",
+            "allez"
+          ],
+          "fa": "I go to university at eight.",
+          "why": "Aller with je is vais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ la cuisine le soir ?",
+          "answer": "faites",
+          "options": [
+            "faisez",
+            "font",
+            "fais",
+            "faites"
+          ],
+          "fa": "Do you cook in the evening?",
+          "why": "The vous form is irregular: faites (\"faisez\" doesn't exist)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ le métro.",
+          "answer": "prenons",
+          "options": [
+            "prenons",
+            "prenez",
+            "prennent",
+            "prends"
+          ],
+          "fa": "We take the metro.",
+          "why": "Prendre with nous is prenons (no d)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ à Québec le samedi.",
+          "answer": "vont",
+          "options": [
+            "va",
+            "allons",
+            "vont",
+            "font"
+          ],
+          "fa": "They go to Québec City on Saturdays.",
+          "why": "Aller with ils is vont; font comes from faire."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ le petit déjeuner à sept heures.",
+          "answer": "prend",
+          "options": [
+            "prends",
+            "prend",
+            "prenez",
+            "va"
+          ],
+          "fa": "She has breakfast at seven.",
+          "why": "Breakfast goes with prendre, and its il/elle form is prend (with d, no s)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ les courses le samedi ?",
+          "answer": "fais",
+          "options": [
+            "fait",
+            "fais",
+            "faites",
+            "vas"
+          ],
+          "fa": "Do you do the shopping on Saturdays?",
+          "why": "Shopping is built with faire (faire les courses), and faire with tu is fais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes parents ___ le ménage le dimanche.",
+          "answer": "font",
+          "options": [
+            "fait",
+            "faisons",
+            "vont",
+            "font"
+          ],
+          "fa": "My parents clean the house on Sundays.",
+          "why": "Mes parents = ils, and faire with ils is font."
+        },
+        {
+          "type": "choice",
+          "q": "How do you say \"We do the shopping\" in French?",
+          "options": [
+            "Nous prenons les courses.",
+            "Nous faisons les courses.",
+            "Nous allons les courses."
+          ],
+          "answer": 1,
+          "why": "Shopping is built with faire: faire les courses."
+        },
+        {
+          "type": "choice",
+          "q": "Which one means \"They take the metro\"?",
+          "options": [
+            "Ils prennent le métro.",
+            "Ils prenent le métro.",
+            "Ils prendent le métro."
+          ],
+          "answer": 0,
+          "why": "The ils form of prendre has a double n and no d: prennent."
+        },
+        {
+          "type": "order",
+          "fr": "Je prends le métro à huit heures.",
+          "fa": "I take the metro at eight."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une infirmière de nuit",
+      "fa": "A night-shift nurse"
+    },
+    "context": "Sarah has met Chloé, Hugo's sister. Chloé is a nurse and her daily schedule is different from everyone else's.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Chloé, tu te lèves à quelle heure le matin ?",
+        "fa": "Chloé, what time do you get up in the morning?"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Le matin ? Je me couche à huit heures ! Je travaille la nuit.",
+        "fa": "In the morning? I go to bed at eight! I work nights."
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Ah oui, tu es infirmière ! Tu travailles le samedi et le dimanche aussi ?",
+        "fa": "Oh right, you're a nurse! Do you work on Saturdays and Sundays too?"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Non, je travaille quatre nuits par semaine.",
+        "fa": "No, I work four nights a week."
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Et qu'est-ce que tu fais le vendredi ?",
+        "fa": "And what do you do on Fridays?"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Le vendredi, je fais les courses et je vais à la piscine.",
+        "fa": "On Fridays, I do the shopping and I go to the pool."
+      },
+      {
+        "s": "A",
+        "name": "Sarah",
+        "fr": "Moi, je me lève à six heures et je prends le métro à sept heures.",
+        "fa": "I get up at six and take the metro at seven."
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Six heures ? C'est très tôt !",
+        "fa": "Six o'clock? That's very early!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What time does Chloé go to bed?",
+        "options": [
+          "8 a.m.",
+          "8 p.m.",
+          "6 a.m."
+        ],
+        "answer": 0,
+        "why": "In answer to \"le matin\" she says: \"Je me couche à huit heures ! Je travaille la nuit\"."
+      },
+      {
+        "q": "How many nights a week does Chloé work?",
+        "options": [
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "answer": 1,
+        "why": "She says: \"je travaille quatre nuits par semaine\"."
+      },
+      {
+        "q": "What does Chloé do on Fridays?",
+        "options": [
+          "She works",
+          "She goes to university",
+          "She does the shopping and goes to the pool"
+        ],
+        "answer": 2,
+        "why": "Chloé says: \"je fais les courses et je vais à la piscine\"."
+      },
+      {
+        "q": "What time does Sarah take the metro?",
+        "options": [
+          "Six",
+          "Seven",
+          "Eight"
+        ],
+        "answer": 1,
+        "why": "\"je me lève à six heures et je prends le métro à sept heures\": six is when she gets up."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "La semaine de Sarah",
+      "fa": "Sarah's week"
+    },
+    "kind": "courriel",
+    "fr": "Bonjour Julie,\nVoici ma semaine. Le lundi, le mardi et le jeudi, je travaille de 9 h à 17 h. Le mercredi, je vais à l'université le matin et je fais les courses l'après-midi. Le soir, je fais la cuisine et je me couche tôt. Le vendredi, je ne travaille pas : je me lève tard !\nUn cours le vendredi après-midi, c'est parfait pour moi.\nÀ bientôt,\nSarah",
+    "fa": "Hello Julie,\nHere is my week. On Mondays, Tuesdays and Thursdays, I work from 9 a.m. to 5 p.m. On Wednesdays, I go to university in the morning and do the shopping in the afternoon. In the evening, I cook and go to bed early. On Fridays I don't work: I get up late!\nA class on Friday afternoon would be perfect for me.\nSee you soon,\nSarah",
+    "questions": [
+      {
+        "q": "Which days does Sarah work?",
+        "options": [
+          "Monday to Friday",
+          "Wednesday and Friday",
+          "Monday, Tuesday and Thursday"
+        ],
+        "answer": 2,
+        "why": "Sarah writes: \"Le lundi, le mardi et le jeudi, je travaille de 9 h à 17 h\"."
+      },
+      {
+        "q": "Where does Sarah go on Wednesday mornings?",
+        "options": [
+          "To university",
+          "To work",
+          "Shopping"
+        ],
+        "answer": 0,
+        "why": "\"Le mercredi, je vais à l'université le matin\"; the shopping (les courses) is in the afternoon."
+      },
+      {
+        "q": "On Fridays, Sarah …",
+        "options": [
+          "works",
+          "gets up early",
+          "gets up late"
+        ],
+        "answer": 2,
+        "why": "\"Le vendredi, je ne travaille pas : je me lève tard\"; tard means late."
+      },
+      {
+        "q": "When would a class suit Sarah?",
+        "options": [
+          "Wednesday morning",
+          "Friday afternoon",
+          "Monday evening"
+        ],
+        "answer": 1,
+        "why": "At the end she writes: \"Un cours le vendredi après-midi, c'est parfait pour moi\"."
+      }
+    ]
+  },
+  "pron": {
+    "title": "The e in je and le vs the é in j'ai and les",
+    "explain": "Two close sounds that English speakers often blur:\n• **e** without an accent in short words (je, le, me, te, se, de): a short, neutral \"uh\", like the a in \"about\" or the e in \"the\", with slightly rounded lips.\n• **é / ai / es** (j'ai, les, mes, tes, des): a pure \"ay\", with spread lips as in a smile. Unlike English \"day\", it must not glide into \"ee\" at the end.\nThis difference really matters, because singular and plural are often told apart only by this sound: le lundi (a Monday) / les lundis (Mondays). The same goes for je and j'ai: \"I\" / \"I have\".",
+    "examples": [
+      {
+        "fr": "je / j'ai",
+        "fa": "\"zhuh\" (short) / \"zhay\""
+      },
+      {
+        "fr": "le lundi / les lundis",
+        "fa": "\"luh\" / \"lay\": only this sound separates singular and plural"
+      },
+      {
+        "fr": "me / mes",
+        "fa": "\"muh\" / \"may\""
+      },
+      {
+        "fr": "Je me lève et j'ai un cours.",
+        "fa": "I get up and I have a class. Je and me with rounded lips, j'ai with a smile"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Describe a typical day in 5 sentences: when you get up, breakfast, work or classes, and the evening.",
+    "minWords": 25,
+    "model": "Je me lève à six heures et demie. Je me douche et je prends le petit déjeuner. Je prends le métro à sept heures et demie. Je travaille de neuf heures à cinq heures. Le soir, je fais la cuisine et je me couche à onze heures.",
+    "checklist": [
+      "I put me before reflexive verbs (je me lève)",
+      "I gave times with à (à six heures)",
+      "I used faire, aller or prendre",
+      "I didn't add a preposition before le matin / le soir"
+    ]
+  },
+  "speaking": {
+    "prompt": "Say what you usually do on Saturdays: when you get up, and what you do in the morning, afternoon and evening.",
+    "model": "Le samedi, je me lève tard. Le matin, je fais les courses. L'après-midi, je vais à la piscine. Le soir, je regarde un film avec mes amis.",
+    "hints": [
+      "Le samedi, je me lève ...",
+      "Le matin, je ...",
+      "L'après-midi, je vais ...",
+      "Le soir, je ..."
+    ]
+  },
+  "tefTip": "Public announcements (station, shop, school) are one of the document types in the listening test, and times are usually given on the 24-hour clock: 17 h 30 is dix-sept heures trente, not \"half past five\". Get used to hearing the numbers 13 to 24 followed by heures, and jot down the day and time as soon as you hear them."
+}

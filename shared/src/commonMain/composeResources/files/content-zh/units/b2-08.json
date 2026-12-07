@@ -1,0 +1,1105 @@
+{
+  "id": "b2-08",
+  "level": "B2",
+  "order": 8,
+  "emoji": "📈",
+  "title": {
+    "fr": "Travail et économie",
+    "fa": "工作与经济",
+    "en": "Work and the economy"
+  },
+  "goals": [
+    "能说明一个经济问题（通货膨胀、住房危机、罢工）的原因和后果",
+    "能用名词化（nominalisation）把句子写得紧凑、有新闻语体",
+    "能正确使用 en raison de、faute de、si bien que 和 d'où，听懂长数字和缩略语"
+  ],
+  "vocab": [
+    {
+      "fr": "la pénurie",
+      "fa": "短缺；匮乏",
+      "en": "shortage",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La pénurie de logements touche tout le pays.",
+        "fa": "住房短缺影响着全国。"
+      },
+      "note": "后面接不带冠词的 de：une pénurie de main-d'œuvre。"
+    },
+    {
+      "fr": "la main-d'œuvre",
+      "fa": "劳动力",
+      "en": "workforce; labour",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le secteur manque de main-d'œuvre qualifiée.",
+        "fa": "这个行业缺少熟练劳动力。"
+      },
+      "note": "总是单数；œu 的发音和 sœur 里的 œ 一样。"
+    },
+    {
+      "fr": "le pouvoir d'achat",
+      "fa": "购买力",
+      "en": "purchasing power",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le pouvoir d'achat des ménages diminue.",
+        "fa": "家庭的购买力在下降。"
+      },
+      "note": "经济文章里 les ménages 是“家庭、住户”，不是“家务”。"
+    },
+    {
+      "fr": "l'inflation",
+      "fa": "通货膨胀",
+      "en": "inflation",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'inflation ralentit depuis quelques mois.",
+        "fa": "几个月来通胀在放缓。"
+      }
+    },
+    {
+      "fr": "la flambée",
+      "fa": "（价格）飙升",
+      "en": "surge; spike",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La flambée des loyers inquiète les locataires.",
+        "fa": "房租飙升让租客很担心。"
+      },
+      "note": "来自动词 flamber（燃烧）：价格像“着了火”一样往上蹿。"
+    },
+    {
+      "fr": "le taux d'intérêt",
+      "fa": "利率",
+      "en": "interest rate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La banque a relevé son taux d'intérêt.",
+        "fa": "银行上调了利率。"
+      },
+      "note": "taux 里的 x 不发音。"
+    },
+    {
+      "fr": "le taux d'inoccupation",
+      "fa": "（出租房）空置率",
+      "en": "vacancy rate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le taux d'inoccupation est très bas ici.",
+        "fa": "这里的空置率很低。"
+      },
+      "note": "魁北克新闻的常用词；空置率越低，找房子越难。"
+    },
+    {
+      "fr": "le syndicat",
+      "fa": "工会",
+      "en": "union",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le syndicat a rejeté l'offre de la direction.",
+        "fa": "工会拒绝了管理层的提议。"
+      },
+      "note": "词尾 t 不发音。注意不是“辛迪加（垄断组织）”的意思。"
+    },
+    {
+      "fr": "la grève",
+      "fa": "罢工",
+      "en": "strike",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les chauffeurs sont en grève depuis lundi.",
+        "fa": "司机们从周一开始罢工。"
+      },
+      "note": "常用搭配：être en grève、faire la grève、déclencher une grève。"
+    },
+    {
+      "fr": "la convention collective",
+      "fa": "集体劳动协议",
+      "en": "collective agreement",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La convention collective est échue depuis un an.",
+        "fa": "集体协议已经过期一年了。"
+      }
+    },
+    {
+      "fr": "la revendication",
+      "fa": "诉求；要求",
+      "en": "demand; claim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les salaires sont leur principale revendication.",
+        "fa": "工资是他们的主要诉求。"
+      },
+      "note": "动词是 revendiquer。"
+    },
+    {
+      "fr": "le salarié",
+      "fa": "雇员；工薪族",
+      "en": "employee",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'entreprise compte deux cents salariés.",
+        "fa": "这家公司有两百名员工。"
+      },
+      "note": "阴性是 la salariée。"
+    },
+    {
+      "fr": "le licenciement",
+      "fa": "解雇；裁员",
+      "en": "dismissal; layoff",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'usine annonce le licenciement de trente personnes.",
+        "fa": "工厂宣布裁员三十人。"
+      },
+      "note": "魁北克说（常为临时的）裁员用 la mise à pied。"
+    },
+    {
+      "fr": "l'embauche",
+      "fa": "招聘；雇用",
+      "en": "hiring",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'embauche de dix infirmières est prévue.",
+        "fa": "计划招聘十名护士。"
+      },
+      "note": "阴性名词；由动词 embaucher 直接去掉词尾构成，没有后缀。"
+    },
+    {
+      "fr": "l'usager",
+      "fa": "（公共服务的）使用者；乘客",
+      "en": "user (of a public service)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les usagers attendent l'autobus depuis une heure.",
+        "fa": "乘客已经等公交车等了一个小时。"
+      },
+      "note": "用于公交、地铁、医院等公共服务；阴性是 l'usagère。"
+    },
+    {
+      "fr": "la croissance",
+      "fa": "（经济）增长",
+      "en": "growth",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La croissance économique reste faible cette année.",
+        "fa": "今年经济增长依然疲软。"
+      }
+    },
+    {
+      "fr": "le ralentissement",
+      "fa": "放缓；减速",
+      "en": "slowdown",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "On observe un ralentissement de l'économie.",
+        "fa": "经济出现放缓。"
+      },
+      "note": "来自动词 ralentir；以 -ment 结尾的名词是阳性。"
+    },
+    {
+      "fr": "l'hypothèque",
+      "fa": "房屋抵押贷款；房贷",
+      "en": "mortgage",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ils ont renouvelé leur hypothèque à un taux élevé.",
+        "fa": "他们以高利率续了房贷。"
+      },
+      "note": "魁北克买房贷款就用这个词；法国更常说 prêt immobilier。"
+    },
+    {
+      "fr": "l'entente",
+      "fa": "协议；共识",
+      "en": "agreement; deal",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Aucune entente n'a été conclue hier soir.",
+        "fa": "昨晚没有达成任何协议。"
+      },
+      "note": "魁北克常用来指工会和雇主之间的协议；法国更常说 un accord。"
+    },
+    {
+      "fr": "la rémunération",
+      "fa": "报酬；薪酬",
+      "en": "pay; remuneration",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le conflit porte sur la rémunération.",
+        "fa": "争议在于薪酬。"
+      },
+      "note": "注意拼写：rémunération，不是 « rénumération »。"
+    },
+    {
+      "fr": "abordable",
+      "fa": "价格合理的；负担得起的",
+      "en": "affordable",
+      "pos": "adj",
+      "ex": {
+        "fr": "On manque de logements abordables en ville.",
+        "fa": "城里缺少负担得起的住房。"
+      }
+    },
+    {
+      "fr": "s'endetter",
+      "fa": "负债；借钱",
+      "en": "to get into debt",
+      "pos": "v",
+      "ex": {
+        "fr": "Bien des familles s'endettent pour se loger.",
+        "fa": "很多家庭为了有地方住而背上债务。"
+      },
+      "note": "由名词 la dette（债务）构成。"
+    },
+    {
+      "fr": "grimper",
+      "fa": "（价格）攀升；上涨",
+      "en": "to climb; to soar",
+      "pos": "v",
+      "ex": {
+        "fr": "Les prix ont grimpé de huit pour cent.",
+        "fa": "价格上涨了百分之八。"
+      },
+      "note": "grimper en flèche 意思是“直线飙升”。"
+    },
+    {
+      "fr": "stagner",
+      "fa": "停滞；原地踏步",
+      "en": "to stagnate",
+      "pos": "v",
+      "ex": {
+        "fr": "Les salaires stagnent depuis trois ans.",
+        "fa": "工资三年来停滞不前。"
+      },
+      "note": "例外：这个动词里的 gn 分开读，先发 g 再发 n，不读成 [ɲ]。"
+    },
+    {
+      "fr": "freiner",
+      "fa": "抑制；减缓",
+      "en": "to slow down; to curb",
+      "pos": "v",
+      "ex": {
+        "fr": "La hausse des taux freine la construction.",
+        "fa": "利率上升抑制了建筑业。"
+      }
+    },
+    {
+      "fr": "engendrer",
+      "fa": "引起；导致",
+      "en": "to cause; to generate",
+      "pos": "v",
+      "ex": {
+        "fr": "La pénurie engendre une hausse des prix.",
+        "fa": "短缺导致价格上涨。"
+      }
+    },
+    {
+      "fr": "en raison de",
+      "fa": "由于；因为",
+      "en": "because of; owing to",
+      "pos": "prep",
+      "ex": {
+        "fr": "Le magasin ferme en raison de la grève.",
+        "fa": "商店因罢工而关门。"
+      },
+      "note": "中性、正式；à cause de 带负面色彩，grâce à 带正面色彩。"
+    },
+    {
+      "fr": "faute de",
+      "fa": "由于缺少……",
+      "en": "for lack of",
+      "pos": "prep",
+      "ex": {
+        "fr": "Faute de personnel, le café ferme le lundi.",
+        "fa": "由于缺人手，咖啡馆周一关门。"
+      },
+      "note": "后面接不带冠词的名词或不定式：faute de temps、faute d'avoir réservé。"
+    },
+    {
+      "fr": "si bien que",
+      "fa": "以致于；结果",
+      "en": "so that; with the result that",
+      "pos": "conj",
+      "ex": {
+        "fr": "Tout coûte cher, si bien qu'on épargne moins.",
+        "fa": "什么都贵，以致于我们存的钱少了。"
+      },
+      "note": "后面用直陈式，不用虚拟式。"
+    },
+    {
+      "fr": "d'où",
+      "fa": "因此有……；……由此而来",
+      "en": "hence",
+      "pos": "adv",
+      "ex": {
+        "fr": "Les loyers montent, d'où l'inquiétude des locataires.",
+        "fa": "房租上涨，租客因此很担心。"
+      },
+      "note": "以前学过它表示“从哪里”；这里引出结果，后面只能接名词，不接动词。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Les prix ont grimpé en flèche.",
+      "fa": "价格直线飙升。",
+      "en": "Prices have soared."
+    },
+    {
+      "fr": "Le pouvoir d'achat des ménages recule.",
+      "fa": "家庭购买力在下降。",
+      "en": "Household purchasing power is falling."
+    },
+    {
+      "fr": "Faute de logements, les loyers explosent.",
+      "fa": "由于缺少住房，房租暴涨。",
+      "en": "For lack of housing, rents are exploding."
+    },
+    {
+      "fr": "La grève a été déclenchée lundi matin.",
+      "fa": "罢工在周一上午开始。",
+      "en": "The strike was called on Monday morning."
+    },
+    {
+      "fr": "Les salaires ne suivent pas l'inflation.",
+      "fa": "工资跟不上通胀。",
+      "en": "Wages are not keeping up with inflation."
+    },
+    {
+      "fr": "Le syndicat réclame une hausse des salaires.",
+      "fa": "工会要求涨工资。",
+      "en": "The union is demanding a pay rise."
+    },
+    {
+      "fr": "Le vol est annulé en raison d'une grève.",
+      "fa": "航班因罢工被取消。",
+      "en": "The flight is cancelled owing to a strike."
+    },
+    {
+      "fr": "D'où la colère des locataires.",
+      "fa": "租客们的愤怒由此而来。",
+      "en": "Hence the tenants' anger."
+    },
+    {
+      "fr": "Les négociations sont dans l'impasse.",
+      "fa": "谈判陷入僵局。",
+      "en": "The negotiations are deadlocked."
+    },
+    {
+      "fr": "Le coût de la vie ne cesse d'augmenter.",
+      "fa": "生活成本不断上涨。",
+      "en": "The cost of living keeps rising."
+    },
+    {
+      "fr": "Beaucoup de familles peinent à se loger.",
+      "fa": "很多家庭很难找到住处。",
+      "en": "Many families struggle to find housing."
+    },
+    {
+      "fr": "Les deux parties ont conclu une entente.",
+      "fa": "双方达成了协议。",
+      "en": "The two sides reached an agreement."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "La nominalisation",
+        "fa": "名词化：把动词和形容词变成名词"
+      },
+      "explain": "**用途：新闻和经济语体**\n报刊和经济报告不用完整的句子，而是大量使用**名词**。这样文章更紧凑、更正式，在标题、摘要和 TEF 写作（续写新闻、写议论文）中特别有用：\nLes prix augmentent, et cela inquiète les familles. → **L'augmentation des prix** inquiète les familles.\n中文也有类似的说法：“价格上涨” → “价格的**上涨**”。但中文的动词不用变形就能当名词用，法语却必须换成另一个词：augmenter → l'augmentation。所以中国学生的难点是记住每个名词的形式和阴阳性。再比如：L'usine ferme. → **La fermeture de l'usine** touche trois cents salariés.\n\n**一步一步构成**\n1. 把动词或形容词变成名词：augmenter → l'augmentation。\n2. 用 **de** 把原来的主语接在名词后面（相当于中文的“的”，但顺序相反）：de + les = **des**，de + le = **du**：la fermeture **de** l'usine（工厂的关闭）、la baisse **du** pouvoir d'achat（购买力的下降）。\n3. 副词要变成**形容词**，一般放在名词前面：augmenter **fortement** → une **forte** augmentation；ralentir **nettement** → un **net** ralentissement。\n4. 冠词（le、la、une）后面只能接名词，不能接动词或形容词。完整例子：Le pouvoir d'achat baisse fortement cette année. → **Forte baisse du pouvoir d'achat** cette année.\n\n**后缀和名词的性**\n• **-tion / -sion**（阴性）：augmenter → l'augmentation\n• **-ment**（阳性）：licencier → le licenciement、ralentir → le ralentissement\n• **-ure**（阴性）：fermer → la fermeture\n• **-té**（阴性，来自形容词）：rare → la rareté\n• **没有后缀**：hausser → la hausse、baisser → la baisse、embaucher → l'embauche（阴性）、reculer → le recul、reprendre → la reprise\n名词的性会影响句子其他部分：L'embauche de cent employés est **prévue**（阴性，因为 embauche 是阴性）。又如：Après la crise, **la reprise** a été lente. **Le ralentissement** de la construction aggrave la crise.\n\n**中国学生的陷阱**\n因为中文的“下降”既是动词又是名词，很多人干脆直接在冠词后面放动词：la baisser ✗、une reprendre ✗。另一种错误是自己**发明**后缀：le baissement ✗、la baissure ✗。没有后缀的名词（la baisse、la hausse、la reprise、l'embauche）必须死记：**La baisse des salaires** inquiète les syndicats.第二个错误：标题里保留副词（Fortement augmentation des loyers ✗ → Forte augmentation des loyers ✓）。第三个错误：忘记名词的性，形容词和过去分词没有配合，比如 L'embauche de cent employés est prévu ✗。",
+      "table": [
+        [
+          "augmenter",
+          "l'augmentation (f)",
+          "增加；上涨"
+        ],
+        [
+          "fermer",
+          "la fermeture (f)",
+          "关闭；停业"
+        ],
+        [
+          "licencier",
+          "le licenciement (m)",
+          "解雇；裁员"
+        ],
+        [
+          "ralentir",
+          "le ralentissement (m)",
+          "放缓"
+        ],
+        [
+          "embaucher",
+          "l'embauche (f)",
+          "招聘"
+        ],
+        [
+          "hausser / baisser",
+          "la hausse / la baisse (f)",
+          "上涨 / 下降"
+        ],
+        [
+          "reculer",
+          "le recul (m)",
+          "下降；倒退"
+        ],
+        [
+          "reprendre",
+          "la reprise (f)",
+          "恢复；复苏"
+        ],
+        [
+          "rare",
+          "la rareté (f)",
+          "稀缺"
+        ],
+        [
+          "fortement / nettement",
+          "fort(e) / net(te)",
+          "副词 → 形容词"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "L'augmentation des loyers pèse sur les ménages.",
+          "fa": "房租上涨给家庭带来压力。"
+        },
+        {
+          "fr": "La fermeture de l'usine touche trois cents salariés.",
+          "fa": "工厂关闭影响到三百名员工。"
+        },
+        {
+          "fr": "Forte baisse du pouvoir d'achat cette année.",
+          "fa": "今年购买力大幅下降。"
+        },
+        {
+          "fr": "Le ralentissement de la construction aggrave la crise.",
+          "fa": "建筑业放缓加剧了危机。"
+        },
+        {
+          "fr": "L'embauche de vingt infirmières est prévue en mars.",
+          "fa": "计划三月招聘二十名护士。"
+        },
+        {
+          "fr": "Après la crise, la reprise a été lente.",
+          "fa": "危机过后，经济复苏很缓慢。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Le baissement des salaires inquiète les syndicats.",
+          "right": "La baisse des salaires inquiète les syndicats.",
+          "why": "baisser 的名词没有后缀，而且是阴性：la baisse；不要自己造后缀。"
+        },
+        {
+          "wrong": "Fortement augmentation des loyers",
+          "right": "Forte augmentation des loyers",
+          "why": "动词变成名词时，副词也要变成形容词：fortement → forte。"
+        },
+        {
+          "wrong": "L'embauche de cent employés est prévu.",
+          "right": "L'embauche de cent employés est prévue.",
+          "why": "embauche 是阴性名词，所以过去分词也要用阴性。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "La ___ de l'usine a entraîné la perte de deux cents emplois.",
+          "answer": "fermeture",
+          "options": [
+            "fermeture",
+            "fermer",
+            "fermée",
+            "fermant"
+          ],
+          "fa": "工厂关闭导致两百个工作岗位消失。",
+          "why": "冠词 la 后面必须是名词，fermer 的名词是 la fermeture。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le ___ de l'économie inquiète les entreprises.",
+          "answer": "ralentissement",
+          "options": [
+            "ralentissement",
+            "ralentir",
+            "ralentie",
+            "ralentit"
+          ],
+          "fa": "经济放缓让企业担心。",
+          "why": "ralentir 的名词用 -ment 后缀构成，是阳性：le ralentissement。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les syndicats dénoncent le ___ de cinquante salariés.",
+          "answer": "licenciement",
+          "options": [
+            "licenciement",
+            "licencier",
+            "licencié",
+            "licencie"
+          ],
+          "fa": "工会抗议裁掉五十名员工。",
+          "why": "licencier 的名词是 le licenciement，« de cinquante salariés » 用 de 接在后面，相当于“……的”。"
+        },
+        {
+          "type": "choice",
+          "q": "把句子 Les loyers augmentent fortement 改写成报纸标题。",
+          "options": [
+            "Fortement augmentation des loyers",
+            "Forte augmenter des loyers",
+            "Forte augmentation des loyers"
+          ],
+          "answer": 2,
+          "why": "动词变名词（augmentation），副词变形容词（forte），原来的主语用 de 连接。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La ___ des logements abordables fait grimper les prix.",
+          "answer": "rareté",
+          "options": [
+            "rareté",
+            "rare",
+            "rarement",
+            "raréfier"
+          ],
+          "fa": "负担得起的住房稀缺，推高了价格。",
+          "why": "形容词 rare 加后缀 -té 变成阴性名词：la rareté。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'___ de cent nouveaux employés est prévue cet automne.",
+          "answer": "embauche",
+          "options": [
+            "embauche",
+            "embaucher",
+            "embauché",
+            "embauchant"
+          ],
+          "fa": "计划今年秋天招聘一百名新员工。",
+          "why": "embaucher 的名词没有后缀，是阴性：l'embauche；所以 prévue 也用阴性。"
+        },
+        {
+          "type": "choice",
+          "q": "Les salaires ont baissé 的名词化形式是哪一个？",
+          "options": [
+            "le baissement des salaires",
+            "la baisse des salaires",
+            "la baissure des salaires"
+          ],
+          "answer": 1,
+          "why": "baisser 的名词没有后缀：la baisse。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les économistes prévoient une ___ de la croissance l'an prochain.",
+          "answer": "reprise",
+          "options": [
+            "reprise",
+            "reprendre",
+            "reprenant",
+            "reprit"
+          ],
+          "fa": "经济学家预测明年增长会恢复。",
+          "why": "reprendre 的名词是 la reprise；une 后面只能接名词。"
+        },
+        {
+          "type": "order",
+          "fr": "La hausse des prix inquiète les ménages.",
+          "fa": "物价上涨让家庭担心。"
+        },
+        {
+          "type": "order",
+          "fr": "La fermeture de l'usine a surpris tout le monde.",
+          "fa": "工厂关闭让所有人都很意外。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "En raison de, faute de, si bien que, d'où",
+        "fa": "B2 水平的因果表达：en raison de、faute de、si bien que、d'où"
+      },
+      "explain": "**用途：解释一个经济问题**\n在 TEF 写作或口语中解释一场危机（房价高、缺劳动力、罢工）时，要准确、正式地说出原因和结果。只用 parce que 和 donc 是不够的。比较：Le bureau est fermé parce qu'il y a une panne. → Le bureau est fermé **en raison d'une panne**.这一课有四个工具：两个表示**原因**（en raison de、faute de），两个表示**结果**（si bien que、d'où）。它们意思相近，但**后面接的东西**不一样：带冠词的名词、不带冠词的名词、完整的句子，或者只有名词。练习考的就是这一点。\n\n**原因：en raison de 和 faute de**\n**en raison de + 带冠词的名词**，意思是“由于”。它中性、正式（à cause de 带负面色彩，grâce à 带正面色彩）：en raison **de la** grève、en raison **du** froid、en raison **d'une** panne。\n**faute de** 意思是“因为没有……”，总是表示**缺少**。后面接**不带冠词的名词**：faute **de** personnel、faute **de** temps；或者接不定式：faute de trouver；表示没做成的事要用过去不定式：faute **d'avoir** trouvé un logement。\n\n**结果：si bien que 和 d'où**\n**si bien que** 意思是“以致于；结果”，后面接**完整的直陈式句子**，绝不用虚拟式：Les salaires stagnent, si bien que les familles ne **peuvent** plus épargner。（别和要求虚拟式的 bien que“虽然”混淆。）\n**d'où** 意思是“……由此而来”，后面**只接名词**，没有动词：…, d'où **la colère** des locataires。所以 d'où 和名词化总是搭配使用：L'offre est insuffisante, **d'où la flambée des prix**.\n\n**中国学生的陷阱和快速检验**\n中文一个“因为”“所以”就够了，不管后面是什么，所以很多人说 faute des logements ✗ 或 d'où les gens sont en colère ✗。正确的是 Faute de logements, les prix grimpent 和 Les loyers montent, d'où la colère des locataires。快速检验：看空格**后面**是什么。\n• 带冠词（la、une）的名词 → en raison de\n• 不带冠词的名词或不定式，表示“缺少” → faute de\n• 有主语和动词的句子 → si bien que\n• 说出结果的名词 → d'où\n例如：Les taux d'intérêt ont monté, **si bien que** les ménages hésitent à acheter.",
+      "table": [
+        [
+          "en raison de + nom avec article",
+          "en raison de la grève / d'une panne",
+          "由于（中性、正式）"
+        ],
+        [
+          "faute de + nom sans article",
+          "faute de personnel, faute de temps",
+          "由于缺少……"
+        ],
+        [
+          "faute de + infinitif passé",
+          "faute d'avoir trouvé un logement",
+          "因为没能……"
+        ],
+        [
+          "si bien que + indicatif",
+          "si bien que les familles ne peuvent plus épargner",
+          "以致于；结果"
+        ],
+        [
+          "d'où + nom (sans verbe)",
+          "d'où la colère des locataires",
+          "……由此而来"
+        ],
+        [
+          "à cause de / grâce à",
+          "cause négative / positive",
+          "因为（坏的原因 / 好的原因）"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le service est réduit en raison de la grève.",
+          "fa": "由于罢工，服务减少了。"
+        },
+        {
+          "fr": "Le bureau est fermé en raison d'une panne.",
+          "fa": "办公室因故障关闭。"
+        },
+        {
+          "fr": "Faute de main-d'œuvre, le chantier a pris du retard.",
+          "fa": "由于缺少劳动力，工程延误了。"
+        },
+        {
+          "fr": "Faute d'avoir trouvé un logement, elle vit chez une amie.",
+          "fa": "因为没找到住处，她住在一个朋友家。"
+        },
+        {
+          "fr": "Les loyers montent, si bien que les jeunes restent chez leurs parents.",
+          "fa": "房租上涨，以致于年轻人留在父母家住。"
+        },
+        {
+          "fr": "Les salaires stagnent, si bien que les familles ne peuvent plus épargner.",
+          "fa": "工资停滞，以致于家庭再也存不了钱。"
+        },
+        {
+          "fr": "L'offre est insuffisante, d'où la flambée des prix.",
+          "fa": "供应不足，因此价格飙升。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Faute des logements, les prix grimpent.",
+          "right": "Faute de logements, les prix grimpent.",
+          "why": "faute de 后面不加冠词：faute de logements。"
+        },
+        {
+          "wrong": "Les loyers montent, d'où les locataires sont en colère.",
+          "right": "Les loyers montent, d'où la colère des locataires.",
+          "why": "d'où 后面不能接动词；要用名词表达结果。"
+        },
+        {
+          "wrong": "Les prix montent, si bien que les familles ne puissent plus épargner.",
+          "right": "Les prix montent, si bien que les familles ne peuvent plus épargner.",
+          "why": "si bien que 表示真实发生的结果，要用直陈式，不用虚拟式。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le chantier a été retardé ___ la pénurie de main-d'œuvre.",
+          "answer": "en raison de",
+          "options": [
+            "en raison de",
+            "faute de",
+            "si bien que",
+            "d'où"
+          ],
+          "fa": "由于劳动力短缺，工程延误了。",
+          "why": "原因是带冠词的名词（la pénurie），所以用 en raison de；faute de 后面不加冠词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ personnel, le restaurant ferme deux jours par semaine.",
+          "answer": "Faute de",
+          "options": [
+            "Faute de",
+            "En raison de",
+            "Si bien que",
+            "D'où"
+          ],
+          "fa": "由于缺人手，餐厅每周关门两天。",
+          "why": "不带冠词的名词（personnel）加上“缺少”的意思，只有 faute de 合适。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les taux d'intérêt ont monté, ___ les ménages hésitent à acheter.",
+          "answer": "si bien que",
+          "options": [
+            "si bien que",
+            "d'où",
+            "faute de",
+            "en raison de"
+          ],
+          "fa": "利率上升了，以致于家庭对买房犹豫不决。",
+          "why": "空格后面是有动词的完整句子，所以用 si bien que；d'où 后面只能接名词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les loyers ont bondi de dix pour cent, ___ la colère des locataires.",
+          "answer": "d'où",
+          "options": [
+            "d'où",
+            "si bien que",
+            "faute de",
+            "parce que"
+          ],
+          "fa": "房租暴涨了百分之十，租客们的愤怒由此而来。",
+          "why": "结果用一个名词（la colère）表达，没有动词，所以用 d'où。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Faute ___ trouvé un logement, il vit encore chez ses parents.",
+          "answer": "d'avoir",
+          "options": [
+            "d'avoir",
+            "avoir",
+            "de",
+            "qu'il a"
+          ],
+          "fa": "因为没找到住处，他还住在父母家。",
+          "why": "结构是 faute de + 过去不定式：faute d'avoir trouvé。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "D'où les salariés sont en grève.",
+            "D'où la grève des salariés.",
+            "D'où que les salariés font la grève."
+          ],
+          "answer": 1,
+          "why": "d'où 后面不接动词，要用名词说出结果：la grève des salariés。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'inflation dépasse les hausses de salaire, si bien que beaucoup de familles ne ___ plus épargner.",
+          "answer": "peuvent",
+          "options": [
+            "peuvent",
+            "puissent",
+            "pouvoir",
+            "pu"
+          ],
+          "fa": "通胀超过了工资涨幅，以致于很多家庭再也存不了钱。",
+          "why": "si bien que 后面用直陈式，不用虚拟式：peuvent。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le vol a été annulé en raison ___ grève des pilotes.",
+          "answer": "d'une",
+          "options": [
+            "d'une",
+            "de",
+            "une",
+            "qu'une"
+          ],
+          "fa": "航班因飞行员罢工被取消。",
+          "why": "en raison de 后面接带冠词的名词：en raison d'une grève；只有 faute de 后面去掉冠词。"
+        },
+        {
+          "type": "order",
+          "fr": "Faute de temps, la réunion a été annulée.",
+          "fa": "由于没有时间，会议取消了。"
+        },
+        {
+          "type": "order",
+          "fr": "Les prix montent, d'où l'inquiétude des familles.",
+          "fa": "物价上涨，家庭的担忧由此而来。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Chronique économique : pourquoi est-il si difficile de se loger ?",
+      "fa": "经济专栏：为什么找房子这么难？"
+    },
+    "context": "在魁北克一档早间电台节目的经济专栏里，主持人 Marc 问经济学家 Nadia Benali：为什么找房子变得这么难。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Bienvenue à notre chronique économique. Ce matin, on parle de la crise du logement avec l'économiste Nadia Benali. Nadia, pourquoi est-il devenu si difficile de se loger ?",
+        "fa": "欢迎收听我们的经济专栏。今天早上，我们和经济学家 Nadia Benali 聊聊住房危机。Nadia，为什么找房子变得这么难？"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Bonjour Marc. Il y a d'abord un problème d'offre : on ne construit pas assez. Dans plusieurs villes de la province, le taux d'inoccupation est tombé sous la barre d'un pour cent.",
+        "fa": "你好，Marc。首先是供应问题：房子建得不够。在本省好几个城市，空置率已经跌破百分之一。"
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Concrètement, qu'est-ce que ça veut dire, un pour cent ?",
+        "fa": "具体来说，百分之一意味着什么？"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Ça veut dire que sur cent logements locatifs, un seul est libre. Les locataires n'ont donc presque aucun choix, d'où la flambée des loyers.",
+        "fa": "意思是每一百套出租房里只有一套空着。所以租客几乎没有选择，房租飙升就是这么来的。"
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Et pourquoi ne construit-on pas davantage ?",
+        "fa": "那为什么不多建一些呢？"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Pour deux raisons. D'une part, la hausse des taux d'intérêt a freiné les promoteurs. D'autre part, faute de main-d'œuvre, les chantiers avancent lentement.",
+        "fa": "有两个原因。一方面，利率上升让开发商放慢了脚步。另一方面，由于缺少劳动力，工地进展缓慢。"
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Pendant ce temps, les salaires suivent-ils ?",
+        "fa": "与此同时，工资跟上了吗？"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Pas vraiment. Les loyers ont augmenté plus vite que les salaires, si bien que beaucoup de ménages consacrent maintenant plus du tiers de leur revenu au logement.",
+        "fa": "并没有。房租涨得比工资快，以致于很多家庭现在要把收入的三分之一以上花在住房上。"
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Les syndicats réclament justement des hausses de salaire. Est-ce la solution ?",
+        "fa": "工会正好在要求涨工资。这是解决办法吗？"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "C'est une partie de la réponse, mais ça ne crée aucun logement. À mon avis, la priorité, c'est la construction de logements abordables, avec l'aide des gouvernements.",
+        "fa": "这是答案的一部分，但它造不出一套房子。我认为，当务之急是在政府帮助下建造负担得起的住房。"
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Faut-il s'attendre à une amélioration cette année ?",
+        "fa": "今年会有好转吗？"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Honnêtement, non. Un immeuble ne se construit pas en six mois. Il faudra être patient, et ce n'est pas ce que les familles ont envie d'entendre.",
+        "fa": "说实话，不会。一栋楼不是六个月就能建起来的。需要耐心，而这不是家庭们想听到的话。"
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Merci, Nadia Benali. On se retrouve la semaine prochaine.",
+        "fa": "谢谢你，Nadia Benali。我们下周再见。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quel est le thème de cette chronique ?",
+        "options": [
+          "Une grève des travailleurs de la construction",
+          "La baisse des taux d'intérêt",
+          "Les causes de la crise du logement et les solutions possibles",
+          "Les négociations salariales dans la fonction publique"
+        ],
+        "answer": 2,
+        "why": "主持人说 « on parle de la crise du logement »，又问 « pourquoi est-il devenu si difficile de se loger ? »；后面还谈到了原因和解决办法。"
+      },
+      {
+        "q": "Selon l'économiste, que signifie un taux d'inoccupation d'un pour cent ?",
+        "options": [
+          "Presque tous les logements à louer sont déjà occupés.",
+          "Les loyers ont augmenté d'un pour cent.",
+          "Un locataire sur cent a perdu son logement.",
+          "Un pour cent des logements sont abordables."
+        ],
+        "answer": 0,
+        "why": "« sur cent logements locatifs, un seul est libre »：也就是一百套里有九十九套已经租出去了。"
+      },
+      {
+        "q": "Pourquoi les chantiers avancent-ils lentement ?",
+        "options": [
+          "Parce que les syndicats sont en grève",
+          "Parce que les gouvernements refusent d'aider",
+          "Parce que les familles sont trop endettées",
+          "Parce qu'on manque de travailleurs"
+        ],
+        "answer": 3,
+        "why": "« faute de main-d'œuvre, les chantiers avancent lentement »；faute de main-d'œuvre 意思是“由于缺少劳动力”。"
+      },
+      {
+        "q": "Que pense Nadia Benali des hausses de salaire ?",
+        "options": [
+          "Elles sont la cause principale de la flambée des loyers.",
+          "Elles sont utiles, mais elles ne règlent pas le manque de logements.",
+          "Elles suffiraient à résoudre la crise.",
+          "Elles freinent la construction de logements."
+        ],
+        "answer": 1,
+        "why": "« C'est une partie de la réponse, mais ça ne crée aucun logement »：她先承认，再指出局限。"
+      },
+      {
+        "q": "Quel est le ton de l'économiste à la fin de l'entrevue ?",
+        "options": [
+          "Optimiste : la situation s'améliorera en six mois.",
+          "Indifférent : le sujet ne la concerne pas.",
+          "Lucide : elle ne prévoit pas d'amélioration rapide.",
+          "Alarmiste : elle annonce une récession imminente."
+        ],
+        "answer": 2,
+        "why": "« Honnêtement, non. Un immeuble ne se construit pas en six mois. Il faudra être patient »：她很现实，既不乐观，也没有预言灾难。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Transport en commun : la grève se poursuit à Val-des-Érables",
+      "fa": "公共交通：Val-des-Érables 罢工仍在继续"
+    },
+    "kind": "article",
+    "fr": "Pour le troisième jour consécutif, aucun autobus ne circule à Val-des-Érables. Les quelque 300 chauffeurs de la société de transport ont déclenché lundi une grève illimitée, faute d'entente sur le renouvellement de leur convention collective, échue depuis huit mois.\n\nAu cœur du conflit : la rémunération. Le syndicat réclame une augmentation de 15 % sur trois ans, en raison de la flambée du coût de la vie. « Nos membres ont perdu du pouvoir d'achat chaque année depuis la pandémie », fait valoir sa présidente, Josée Lavoie. La direction, elle, plafonne son offre à 9 %. Elle affirme ne pas pouvoir aller plus loin sans hausser les tarifs ou réduire le service.\n\nÀ ce désaccord s'ajoute la question des horaires. Les départs à la retraite ne sont pas remplacés, si bien que les heures supplémentaires se multiplient, d'où l'épuisement dénoncé par les chauffeurs. La société reconnaît d'ailleurs peiner à recruter.\n\nEn attendant, ce sont les usagers qui paient la note. Étudiants, aînés, travailleurs sans voiture : des milliers de personnes doivent se débrouiller autrement. Plusieurs commerçants du centre-ville signalent déjà un recul de leur clientèle.\n\nUn médiateur a été nommé hier par le gouvernement. Reste à savoir si les deux parties sauront faire preuve de souplesse. Chacune a de bons arguments, mais plus le conflit dure, moins la population aura de patience pour les écouter.",
+    "fa": "Val-des-Érables 已经连续第三天没有一辆公交车运行。交通公司约 300 名司机因续签集体协议未能达成一致（协议已过期八个月），于周一开始无限期罢工。\n\n冲突的核心是薪酬。由于生活成本飙升，工会要求三年内加薪 15%。工会主席 Josée Lavoie 强调：“自疫情以来，我们的会员每年都在失去购买力。”而管理层的报价最多只到 9%。管理层表示，如果不提高票价或削减服务，就无法再让步。\n\n除了这一分歧，还有工作时间的问题。退休的人没有补上，以致于加班越来越多，司机们抱怨的疲惫正是由此而来。公司也承认招人很困难。\n\n在此期间，买单的是乘客。学生、老人、没有车的上班族：成千上万的人只好另想办法。市中心的好几家商户已经反映顾客减少了。\n\n政府昨天任命了一名调解人。双方能否表现出灵活性，还有待观察。双方都有充分的理由，但冲突持续越久，民众就越没有耐心听他们说。",
+    "questions": [
+      {
+        "q": "Pourquoi les chauffeurs ont-ils cessé le travail ?",
+        "options": [
+          "Parce que la direction a réduit le service",
+          "Parce que les négociations sur leur contrat de travail n'ont pas abouti",
+          "Parce qu'un médiateur a été nommé",
+          "Parce que les tarifs ont été haussés"
+        ],
+        "answer": 1,
+        "why": "« faute d'entente sur le renouvellement de leur convention collective »：也就是因为在续签劳动协议上没有达成一致。"
+      },
+      {
+        "q": "Sur quoi le désaccord porte-t-il principalement ?",
+        "options": [
+          "Sur l'ampleur de l'augmentation des salaires",
+          "Sur l'âge du départ à la retraite",
+          "Sur le prix des billets d'autobus",
+          "Sur la nomination du médiateur"
+        ],
+        "answer": 0,
+        "why": "« Au cœur du conflit : la rémunération »；工会要 15%，管理层只给到 9%。"
+      },
+      {
+        "q": "D'après l'article, pourquoi les chauffeurs sont-ils épuisés ?",
+        "options": [
+          "Ils font la grève depuis huit mois.",
+          "Ils doivent se débrouiller sans voiture.",
+          "Ils ont perdu leur clientèle au centre-ville.",
+          "Ils travaillent davantage parce que les retraités ne sont pas remplacés."
+        ],
+        "answer": 3,
+        "why": "« Les départs à la retraite ne sont pas remplacés, si bien que les heures supplémentaires se multiplient, d'où l'épuisement »：这就是因果链。"
+      },
+      {
+        "q": "Que peut-on déduire de la position de la direction ?",
+        "options": [
+          "Elle prévoit de remplacer les chauffeurs en grève.",
+          "Elle refuse toute augmentation de salaire.",
+          "Selon elle, céder au syndicat aurait un coût pour les usagers.",
+          "Elle juge que le coût de la vie n'a pas augmenté."
+        ],
+        "answer": 2,
+        "why": "« ne pas pouvoir aller plus loin sans hausser les tarifs ou réduire le service »：也就是说，再加薪就要由乘客承担，票价上涨或服务减少。管理层并没有拒绝加薪，它提出了 9%。"
+      },
+      {
+        "q": "Quelle est l'attitude de l'auteur à l'égard du conflit ?",
+        "options": [
+          "Il prend clairement le parti du syndicat.",
+          "Il comprend les deux camps, mais s'inquiète surtout pour la population.",
+          "Il reproche au gouvernement d'avoir nommé un médiateur.",
+          "Il estime que la direction a de meilleurs arguments."
+        ],
+        "answer": 1,
+        "why": "« Chacune a de bons arguments » 说明作者不偏向任何一方，« ce sont les usagers qui paient la note » 和最后一句说明他最担心的是民众。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "缩略语和长数字",
+    "explain": "**缩略语（sigles）**在经济新闻里很多，一般**逐个字母**念，用的是法语字母的读音：\n• le **PIB** 读 [pe-i-be]（国内生产总值）\n• une **PME** 读 [pe-ɛm-ø]（中小企业）\n• la **TPS** 和 la **TVQ** 读 [te-pe-ɛs] 和 [te-ve-ky]（联邦销售税和魁北克销售税）\n\n陷阱：**E** 读 [ø]（像“饿”但圆唇），**G** 读 [ʒe]，**J** 读 [ʒi]（和英语正好相反），**Q** 读 [ky]，用法语的 u，**H** 读 [aʃ]。有些缩略语当作一个词来念：le cégep、la RAMQ（读作“拉姆克” [ʁamk]）。\n\n**长数字**要分组说、分组听：1 250 000 = un million | deux cent cinquante | mille。注意：**un milliard** 是十亿（中文的“十亿”，英语的 billion）。中文按“万”分组，法语按“千”分组，所以先在脑子里换算好。小数用 **virgule** 读：2,5 % = deux virgule cinq pour cent。",
+    "examples": [
+      {
+        "fr": "le PIB du Québec",
+        "fa": "[pe-i-be]：魁北克的国内生产总值。"
+      },
+      {
+        "fr": "une PME de quarante salariés",
+        "fa": "[pe-ɛm-ø]：一家有四十名员工的中小企业。"
+      },
+      {
+        "fr": "la TPS et la TVQ",
+        "fa": "[te-pe-ɛs] 和 [te-ve-ky]：魁北克发票上的两种销售税。"
+      },
+      {
+        "fr": "deux virgule cinq pour cent",
+        "fa": "2.5%；法语用逗号写小数点，也读作 virgule。"
+      },
+      {
+        "fr": "un million deux cent cinquante mille dollars",
+        "fa": "1 250 000 加元（一百二十五万）；三组：百万、百位、千。"
+      },
+      {
+        "fr": "trois cent mille emplois",
+        "fa": "300 000 个工作岗位（三十万）；cent 后面跟着 mille，所以不加 s。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "为你们社区的简报写一篇 130 到 170 词的短文，解释食品涨价：两三个原因、后果和一个建议的解决办法。至少用三个名词化结构（la hausse de…、l'augmentation de…），并使用 en raison de、faute de、si bien que 和 d'où。",
+    "minWords": 130,
+    "model": "Depuis deux ans, la hausse du prix des aliments pèse lourdement sur le budget des familles de notre quartier. Comment expliquer cette situation ?\n\nD'abord, l'augmentation des coûts de transport et d'énergie se répercute sur les prix en magasin. Ensuite, en raison de la pénurie de main-d'œuvre, les producteurs doivent offrir de meilleurs salaires, ce qui fait grimper leurs dépenses. Enfin, faute de concurrence, quelques grandes chaînes fixent les prix à leur guise.\n\nLes conséquences sont visibles : les salaires stagnent alors que l'épicerie coûte de plus en plus cher, si bien que beaucoup de ménages réduisent leurs achats de fruits et de légumes frais. Les banques alimentaires, elles, reçoivent de plus en plus de demandes, d'où l'inquiétude des organismes communautaires.\n\nQue faire ? À mon avis, la création d'une épicerie coopérative dans le quartier permettrait d'offrir des produits locaux à prix abordable. Une telle initiative ne réglerait pas tout, mais elle redonnerait un peu de pouvoir d'achat aux familles.",
+    "checklist": [
+      "文章分三部分：原因、后果、解决办法",
+      "至少用了三个名词化结构（la hausse、l'augmentation、la création…）",
+      "en raison de 后面用了带冠词的名词，faute de 后面用了不带冠词的名词",
+      "si bien que 后面用了带直陈式动词的句子，d'où 后面只用了名词",
+      "用条件式提出了解决办法（permettrait、redonnerait）"
+    ]
+  },
+  "speaking": {
+    "prompt": "用大约一分钟解释为什么你所在城市的住房变贵了：两三个原因、一个后果和一个解决办法。至少用上其中三个：en raison de、faute de、si bien que、d'où。",
+    "model": "Dans ma ville, se loger est devenu très difficile, et je vois trois raisons à cela. Premièrement, on ne construit pas assez : faute de main-d'œuvre, les chantiers prennent du retard. Deuxièmement, en raison de la hausse des taux d'intérêt, beaucoup de gens renoncent à acheter et restent locataires. Résultat : la demande augmente, d'où la flambée des loyers. Les salaires, eux, n'ont pas suivi, si bien que de nombreuses familles consacrent près de la moitié de leur revenu au logement. À mon avis, la solution passe par la construction de logements abordables.",
+    "hints": [
+      "Je vois trois raisons à cela.",
+      "Faute de…, …",
+      "En raison de la hausse de…, …",
+      "…, si bien que…",
+      "…, d'où…",
+      "À mon avis, la solution passe par…"
+    ]
+  },
+  "tefTip": "TEF 阅读部分的新闻标题和文章充满名词化结构（hausse、recul、fermeture、embauche）；如果你能认出每个名词背后的动词，读得会快得多。在写作 B 部分，用 en raison de、si bien que 和 d'où 构成因果链，能让论证更连贯，也更能体现你的语言水平。"
+}

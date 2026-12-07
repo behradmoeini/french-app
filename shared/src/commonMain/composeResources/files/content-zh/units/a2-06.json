@@ -1,0 +1,941 @@
+{
+  "id": "a2-06",
+  "level": "A2",
+  "order": 6,
+  "emoji": "💼",
+  "title": {
+    "fr": "Au travail",
+    "fa": "工作与工作经历",
+    "en": "At work"
+  },
+  "goals": [
+    "能介绍自己的职业、工作内容和工作地点",
+    "能用 depuis、pendant 和 il y a 谈工作经历",
+    "会用 lui 和 leur 说“对谁说、给谁”"
+  ],
+  "vocab": [
+    {
+      "fr": "le collègue",
+      "fa": "同事",
+      "en": "colleague; co-worker",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mes collègues sont très sympathiques.",
+        "fa": "我的同事们都很好相处。"
+      },
+      "note": "阴性：la collègue（形式相同，只换冠词）。"
+    },
+    {
+      "fr": "le patron",
+      "fa": "老板；雇主",
+      "en": "boss",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon patron arrive tôt le matin.",
+        "fa": "我的老板早上来得很早。"
+      },
+      "note": "阴性：la patronne。"
+    },
+    {
+      "fr": "l'employé",
+      "fa": "员工；职员",
+      "en": "employee",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'entreprise a deux cents employés.",
+        "fa": "这家公司有两百名员工。"
+      },
+      "note": "阴性：l'employée（发音相同）。"
+    },
+    {
+      "fr": "l'entreprise",
+      "fa": "公司；企业",
+      "en": "company",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je travaille dans une petite entreprise.",
+        "fa": "我在一家小公司工作。"
+      }
+    },
+    {
+      "fr": "l'équipe",
+      "fa": "团队；小组",
+      "en": "team",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Nous sommes six dans mon équipe.",
+        "fa": "我们组有六个人。"
+      }
+    },
+    {
+      "fr": "le client",
+      "fa": "客户；顾客",
+      "en": "customer; client",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je réponds aux questions des clients.",
+        "fa": "我回答客户的问题。"
+      },
+      "note": "阴性：la cliente。client 词尾的 t 不发音。"
+    },
+    {
+      "fr": "le poste",
+      "fa": "职位；岗位",
+      "en": "position; job",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a un poste libre dans mon entreprise.",
+        "fa": "我们公司有一个空缺职位。"
+      },
+      "note": "别和 la poste（邮局）混淆，只是阴阳性不同。在魁北克 le poste 还指电话分机号。"
+    },
+    {
+      "fr": "l'emploi",
+      "fa": "工作；职业",
+      "en": "job; employment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un emploi dans une banque.",
+        "fa": "我在找银行的工作。"
+      },
+      "note": "魁北克口语也说 une job。"
+    },
+    {
+      "fr": "le salaire",
+      "fa": "工资；薪水",
+      "en": "salary; wages",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le salaire est de vingt dollars l'heure.",
+        "fa": "时薪是二十加元。"
+      }
+    },
+    {
+      "fr": "l'horaire",
+      "fa": "工作时间；时间表",
+      "en": "schedule; working hours",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon horaire change chaque semaine.",
+        "fa": "我的排班每周都不一样。"
+      }
+    },
+    {
+      "fr": "la réunion",
+      "fa": "会议",
+      "en": "meeting",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La réunion commence à dix heures.",
+        "fa": "会议十点开始。"
+      }
+    },
+    {
+      "fr": "la tâche",
+      "fa": "任务；工作",
+      "en": "task; duty",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai beaucoup de tâches aujourd'hui.",
+        "fa": "我今天有很多事要做。"
+      },
+      "note": "别和 la tache（污渍，没有长音符）混淆。"
+    },
+    {
+      "fr": "la pause",
+      "fa": "休息；歇一会儿",
+      "en": "break",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Nous prenons une pause à midi.",
+        "fa": "我们中午休息一下。"
+      }
+    },
+    {
+      "fr": "le congé",
+      "fa": "假期；休假",
+      "en": "leave; day off",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je suis en congé vendredi.",
+        "fa": "我星期五休假。"
+      }
+    },
+    {
+      "fr": "l'expérience",
+      "fa": "经验；工作经历",
+      "en": "experience",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle a dix ans d'expérience.",
+        "fa": "她有十年工作经验。"
+      }
+    },
+    {
+      "fr": "le stage",
+      "fa": "实习",
+      "en": "internship",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je fais un stage dans un hôpital.",
+        "fa": "我在一家医院实习。"
+      },
+      "note": "假朋友：不是英语 stage（舞台）的意思。实习生：le stagiaire。"
+    },
+    {
+      "fr": "l'entrevue",
+      "fa": "（工作）面试",
+      "en": "(job) interview",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai une entrevue demain matin.",
+        "fa": "我明天上午有个面试。"
+      },
+      "note": "魁北克用法；法国说 un entretien。"
+    },
+    {
+      "fr": "embaucher",
+      "fa": "雇用；招聘",
+      "en": "to hire",
+      "pos": "v",
+      "ex": {
+        "fr": "L'entreprise embauche dix employés.",
+        "fa": "这家公司招了十名员工。"
+      },
+      "note": "魁北克也常说 engager。"
+    },
+    {
+      "fr": "s'occuper de",
+      "fa": "负责；照料",
+      "en": "to take care of; to be in charge of",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'occupe des nouveaux clients.",
+        "fa": "我负责新客户。"
+      }
+    },
+    {
+      "fr": "expliquer",
+      "fa": "解释；说明",
+      "en": "to explain",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu peux expliquer cette tâche à Léa ?",
+        "fa": "你能给 Léa 讲一下这项任务吗？"
+      }
+    },
+    {
+      "fr": "montrer",
+      "fa": "给……看；展示",
+      "en": "to show",
+      "pos": "v",
+      "ex": {
+        "fr": "Je montre le bureau aux nouveaux employés.",
+        "fa": "我带新员工参观办公室。"
+      }
+    },
+    {
+      "fr": "à temps plein",
+      "fa": "全职",
+      "en": "full-time",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle travaille à temps plein.",
+        "fa": "她做全职工作。"
+      },
+      "note": "兼职：à temps partiel。"
+    },
+    {
+      "fr": "depuis",
+      "fa": "自从；……以来（至今）",
+      "en": "since; for",
+      "pos": "prep",
+      "ex": {
+        "fr": "Je travaille ici depuis deux ans.",
+        "fa": "我在这里工作两年了。"
+      }
+    },
+    {
+      "fr": "pendant",
+      "fa": "在……期间；（持续）……时间",
+      "en": "for; during",
+      "pos": "prep",
+      "ex": {
+        "fr": "J'ai travaillé à Pékin pendant cinq ans.",
+        "fa": "我在北京工作过五年。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je travaille ici depuis trois ans.",
+      "fa": "我在这里工作三年了。",
+      "en": "I've been working here for three years."
+    },
+    {
+      "fr": "J'ai travaillé pendant cinq ans en Chine.",
+      "fa": "我在中国工作过五年。",
+      "en": "I worked for five years in China."
+    },
+    {
+      "fr": "J'ai commencé il y a six mois.",
+      "fa": "我六个月前开始的。",
+      "en": "I started six months ago."
+    },
+    {
+      "fr": "Vous travaillez ici depuis combien de temps ?",
+      "fa": "您在这里工作多久了？",
+      "en": "How long have you been working here?"
+    },
+    {
+      "fr": "Je m'occupe des clients.",
+      "fa": "我负责客户。",
+      "en": "I look after the customers."
+    },
+    {
+      "fr": "Je lui envoie un courriel aujourd'hui.",
+      "fa": "我今天给他／她发邮件。",
+      "en": "I'm sending him/her an e-mail today."
+    },
+    {
+      "fr": "Je leur explique le travail.",
+      "fa": "我给他们讲解工作。",
+      "en": "I explain the work to them."
+    },
+    {
+      "fr": "Tu peux lui poser des questions.",
+      "fa": "你可以问他／她问题。",
+      "en": "You can ask him/her questions."
+    },
+    {
+      "fr": "Je travaille à temps plein.",
+      "fa": "我做全职工作。",
+      "en": "I work full-time."
+    },
+    {
+      "fr": "La réunion est à quelle heure ?",
+      "fa": "会议几点开始？",
+      "en": "What time is the meeting?"
+    },
+    {
+      "fr": "J'ai six ans d'expérience en comptabilité.",
+      "fa": "我有六年会计工作经验。",
+      "en": "I have six years of experience in accounting."
+    },
+    {
+      "fr": "Bienvenue dans l'équipe !",
+      "fa": "欢迎加入我们团队！",
+      "en": "Welcome to the team!"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les pronoms lui et leur",
+        "fa": "间接宾语代词 lui 和 leur（给他／她、给他们）"
+      },
+      "explain": "**lui 和 leur 是什么？**\n有些动词要用介词 **à** 引出对方，大致相当于中文的“给、对、跟、向”某人： parler à 、 téléphoner à 、 écrire à 、 répondre à 、 donner à 、 expliquer à 、 montrer à 、 demander à 。为了不重复这个人的名字，就把“ à + 人”换成一个代词：\n**lui** = 给他／给她（男女都用）\n**leur** = 给他们／给她们\nJe téléphone **à mon patron**. → Je **lui** téléphone.\nJ'écris **aux clients**. → Je **leur** écris.\n\n**代词放在哪里？**\nlui 和 leur 和 le / la / les 一样，放在 **变位动词前面**。否定句里 ne … pas 把代词和动词一起包住： Je **ne lui** parle **pas**. Je **ne leur** réponds **pas**. 有两个动词时（ aller 、 pouvoir 、 vouloir + 不定式），代词放在 **不定式前面**： Je vais **lui** donner des conseils. Je vais **leur** répondre. 记住：女性也用 lui （ Je téléphone à ma patronne → Je **lui** téléphone ），而且 lui 和 leur 永远不省音：说 je lui écris ，不说 je l'écris 。\n\n**用 le / la / les 还是 lui / leur ？**\n选哪个取决于动词，不取决于人。动词直接带宾语、 **不用 à** （ voir 、 connaître 、 attendre 、 appeler ），就用直接宾语代词： Je connais Julie → Je **la** connais. Je vois les clients → Je **les** vois. 动词要 **à** ，就用 lui 或 leur ： Je parle à Julie → Je **lui** parle. Je montre le projet à la directrice → Je **lui** montre le projet. 中文里“见她、认识她”是直接宾语；“给她打电话、跟她说话”里有“给、跟”，就提示要用 lui 。\n\n**中国学生容易掉进的坑**\n第一， téléphoner 要带 **à** ，所以说 Je **lui** téléphone ，不说 Je le téléphone ；但 appeler 直接带宾语： Je **l'**appelle. 第二，这个 leur 是 **代词**，永远不加 s ： Je **leur** écris un courriel. 带 s 的 leurs 只是物主形容词，比如 leurs clients （他们的客户）。第三，别按中文语序把代词放在动词后面： J'écris leur ✗ → Je leur écris ✓。",
+      "table": [
+        [
+          "à + 一个人（男或女）",
+          "lui",
+          "Je lui parle."
+        ],
+        [
+          "à + 几个人",
+          "leur",
+          "Je leur écris."
+        ],
+        [
+          "否定",
+          "ne + lui / leur + 动词 + pas",
+          "Je ne leur réponds pas."
+        ],
+        [
+          "两个动词",
+          "第一个动词 + lui / leur + 不定式",
+          "Je vais lui téléphoner."
+        ],
+        [
+          "不带 à 的动词",
+          "le / la / les",
+          "Julie ? Je la vois tous les jours."
+        ],
+        [
+          "téléphoner à ≠ appeler",
+          "lui ≠ l'",
+          "Je lui téléphone. / Je l'appelle."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Ma patronne est sympathique : je lui parle tous les jours.",
+          "fa": "我的老板人很好：我每天都跟她说话。"
+        },
+        {
+          "fr": "Mon collègue est malade ; je lui téléphone ce soir.",
+          "fa": "我的同事病了，我今晚给他打电话。"
+        },
+        {
+          "fr": "Les clients attendent ; je leur réponds aujourd'hui.",
+          "fa": "客户们在等着，我今天给他们回复。"
+        },
+        {
+          "fr": "Les nouveaux employés ? Nous leur expliquons les tâches le premier jour.",
+          "fa": "新员工吗？第一天我们就给他们讲解工作任务。"
+        },
+        {
+          "fr": "Marc a une entrevue. Je vais lui donner des conseils.",
+          "fa": "Marc 有个面试。我要给他提些建议。"
+        },
+        {
+          "fr": "Je ne leur montre pas ce document.",
+          "fa": "我不给他们看这份文件。"
+        },
+        {
+          "fr": "Julie ? Je la connais bien, mais je ne lui parle pas souvent.",
+          "fa": "Julie 吗？我跟她很熟，但不常跟她说话。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Mon patron est en réunion. Je ___ téléphone cet après-midi.",
+          "answer": "lui",
+          "options": [
+            "le",
+            "lui",
+            "leur"
+          ],
+          "fa": "我的老板在开会。我今天下午给他打电话。",
+          "why": "téléphoner à quelqu'un → 一个人 = lui（不是 le）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les clients attendent une réponse. Tu ___ écris aujourd'hui ?",
+          "answer": "leur",
+          "options": [
+            "leur",
+            "les",
+            "lui"
+          ],
+          "fa": "客户们在等回复。你今天给他们写信吗？",
+          "why": "écrire à quelqu'un，而且是几个人 → leur。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je connais bien Julie : je ___ vois tous les jours au bureau.",
+          "answer": "la",
+          "options": [
+            "lui",
+            "leur",
+            "la"
+          ],
+          "fa": "我和 Julie 很熟：我每天都在办公室见到她。",
+          "why": "voir 直接带宾语（voir quelqu'un，没有 à）→ la，不是 lui。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nos collègues sont nouveaux. Nous ___ expliquons les tâches.",
+          "answer": "leur",
+          "options": [
+            "les",
+            "leur",
+            "lui"
+          ],
+          "fa": "我们的同事是新来的。我们给他们讲解工作任务。",
+          "why": "expliquer quelque chose à quelqu'un，而且是几个人 → leur。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Marc a une entrevue demain. Je vais ___ donner des conseils.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "le",
+            "leur"
+          ],
+          "fa": "Marc 明天有面试。我要给他提些建议。",
+          "why": "donner quelque chose à quelqu'un → lui；有两个动词时放在不定式前面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La directrice arrive. Vous ___ montrez votre projet ?",
+          "answer": "lui",
+          "options": [
+            "la",
+            "leur",
+            "lui"
+          ],
+          "fa": "女主任来了。您给她看您的项目吗？",
+          "why": "montrer à quelqu'un → lui；女性也用 lui，不用 la。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Je leurs écris un courriel.",
+            "J'écris leur un courriel.",
+            "Je leur écris un courriel."
+          ],
+          "answer": 2,
+          "why": "代词 leur 放在动词前面，而且永远不加 s。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个否定句是正确的？",
+          "options": [
+            "Je ne lui parle pas.",
+            "Je lui ne parle pas.",
+            "Je ne parle lui pas."
+          ],
+          "answer": 0,
+          "why": "代词紧贴动词，ne … pas 把两者一起包住。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle leur explique les nouvelles tâches.",
+          "fa": "她给他们讲解新的工作任务。"
+        },
+        {
+          "type": "order",
+          "fr": "Je vais lui téléphoner demain matin.",
+          "fa": "我明天上午给他打电话。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je le téléphone ce soir.",
+          "right": "Je lui téléphone ce soir.",
+          "why": "téléphoner 要带 à（téléphoner à quelqu'un），所以代词是 lui。"
+        },
+        {
+          "wrong": "Je leurs écris un courriel.",
+          "right": "Je leur écris un courriel.",
+          "why": "代词 leur 永远不加 s；leurs 只是物主形容词。"
+        },
+        {
+          "wrong": "Ma patronne ? Je la parle tous les jours.",
+          "right": "Ma patronne ? Je lui parle tous les jours.",
+          "why": "parler à → lui；女性也用 lui，不用 la。"
+        },
+        {
+          "wrong": "Julie ? Je lui vois au bureau.",
+          "right": "Julie ? Je la vois au bureau.",
+          "why": "voir 不带 à，所以要用直接宾语代词 la。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Depuis, pendant, il y a",
+        "fa": "depuis、pendant 和 il y a"
+      },
+      "explain": "**depuis ：“……以来，到现在已经……了”**\n**depuis** + 时长或日期，表示一件事在过去开始、 **现在还在继续**。动词用 **现在时**，相当于中文句末的“了”：“我在这里工作两年了”：\nJe travaille ici **depuis** deux ans.\nJ'habite à Montréal **depuis** 2022. （从 2022 年起）\ndepuis 后面可以是一段时间（ deux ans 、 un mois ），也可以是起点（ 2022 、 lundi ）。提问用： **Depuis quand** … ? （从什么时候开始？）或 **Depuis combien de temps** … ? （……多久了？）\n\n**pendant ：已经结束的一段时间**\n**pendant** + 时长，表示一件 **已经结束** 的事持续了多久。动词通常用 passé composé ，相当于中文的“工作过五年”“说了三个小时”。\nJ'ai travaillé à Pékin **pendant** cinq ans. （现在不在那里工作了。）\nHier, nous avons parlé **pendant** trois heures.\n所以 pendant 回答“（做完的事）做了多久？”，而 depuis 回答“（还在做的事）从什么时候开始？”。\n\n**il y a ：“……以前”**\n**il y a** + 时长 = “……以前”，指过去的一个 **时间点**，不是一段时间。动词通常用 passé composé ：\nJ'ai trouvé cet emploi **il y a** six mois. （六个月前）\nJ'ai passé une entrevue **il y a** deux semaines.\n这个 il y a 就是“有”的那个 il y a ；后面接时长、动词用过去时，就表示“……以前”。\n\n**常见错误和简单判断法**\n懂英语的学生会受 I have worked here for two years 影响，说成 J'ai travaillé ici depuis deux ans ✗。法语里事情还在继续，就用 **现在时**： Je travaille ici depuis deux ans ✓。用中文来判断：“……了”（现在还在做）→ depuis + 现在时；“做过……时间”（已经结束）→ pendant ；“……以前”→ il y a 。注意中文“我工作了两年”有歧义，法语必须分清楚：还在做 → Je travaille ici depuis deux ans ；已经不做了 → J'ai travaillé là-bas pendant deux ans 。",
+      "table": [
+        [
+          "depuis + 时长或日期",
+          "还在继续；动词用现在时",
+          "Je travaille ici depuis un an."
+        ],
+        [
+          "pendant + 时长",
+          "已结束的事持续多久；passé composé",
+          "J'ai étudié pendant quatre ans."
+        ],
+        [
+          "il y a + 时长",
+          "……以前（过去的一个时间点）",
+          "Je suis arrivé il y a un an."
+        ],
+        [
+          "Depuis quand … ?",
+          "从什么时候开始？",
+          "Depuis quand est-ce que tu habites ici ?"
+        ],
+        [
+          "Depuis combien de temps … ?",
+          "……多久了？",
+          "Depuis combien de temps est-ce que vous travaillez ici ?"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Elle est comptable depuis dix ans.",
+          "fa": "她当会计十年了。"
+        },
+        {
+          "fr": "J'habite à Montréal depuis 2022.",
+          "fa": "我从 2022 年起住在蒙特利尔。"
+        },
+        {
+          "fr": "J'ai fait un stage pendant trois mois.",
+          "fa": "我实习了三个月。"
+        },
+        {
+          "fr": "J'ai travaillé à Pékin pendant cinq ans.",
+          "fa": "我在北京工作过五年。"
+        },
+        {
+          "fr": "Nous avons embauché Lina il y a deux semaines.",
+          "fa": "我们两周前雇用了 Lina。"
+        },
+        {
+          "fr": "J'ai trouvé cet emploi il y a six mois.",
+          "fa": "我六个月前找到了这份工作。"
+        },
+        {
+          "fr": "Depuis combien de temps est-ce que vous travaillez ici ? — Depuis deux ans.",
+          "fa": "您在这里工作多久了？——两年了。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je cherche un emploi ___ un mois, mais je n'ai pas de réponse.",
+          "answer": "depuis",
+          "options": [
+            "depuis",
+            "pendant",
+            "il y a"
+          ],
+          "fa": "我找工作找了一个月了，但还没有回音。",
+          "why": "事情一个月前开始，现在还在继续（动词用现在时）→ depuis。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'habite à Montréal ___ 2022.",
+          "answer": "depuis",
+          "options": [
+            "pendant",
+            "il y a",
+            "depuis"
+          ],
+          "fa": "我从 2022 年起住在蒙特利尔。",
+          "why": "起点（一个日期）+ 现在时 → depuis。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai passé une entrevue ___ deux semaines et j'attends la réponse.",
+          "answer": "il y a",
+          "options": [
+            "depuis",
+            "il y a",
+            "pendant"
+          ],
+          "fa": "我两周前参加了面试，正在等结果。",
+          "why": "过去的一个具体时间点（两周前）+ passé composé → il y a。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Hier, la réunion a été longue : nous avons parlé ___ trois heures.",
+          "answer": "pendant",
+          "options": [
+            "pendant",
+            "depuis",
+            "il y a"
+          ],
+          "fa": "昨天的会开了很久：我们谈了三个小时。",
+          "why": "已经结束的事持续的时间（三个小时）→ pendant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai rencontré mon patron pour la première fois ___ cinq ans.",
+          "answer": "il y a",
+          "options": [
+            "pendant",
+            "depuis",
+            "il y a"
+          ],
+          "fa": "五年前我第一次见到我的老板。",
+          "why": "“五年前”是过去的一个时间点 → il y a。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Depuis ___ de temps est-ce que vous travaillez ici ?",
+          "answer": "combien",
+          "options": [
+            "quand",
+            "combien",
+            "quel"
+          ],
+          "fa": "您在这里工作多久了？",
+          "why": "问还在继续的事持续多久：Depuis combien de temps … ?（Depuis quand 后面不加 de temps。）"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ ici depuis 2021 et j'aime beaucoup mon équipe.",
+          "answer": "travaille",
+          "options": [
+            "ai travaillé",
+            "travaille",
+            "vais travailler"
+          ],
+          "fa": "我从 2021 年起在这里工作，很喜欢我的团队。",
+          "why": "事情还在继续；depuis 要配现在时，不用 passé composé。"
+        },
+        {
+          "type": "choice",
+          "q": "“J'habite ici depuis deux ans.” 的意思是：",
+          "options": [
+            "我两年前住在这里，现在不住了。",
+            "我在这里住了两年了（现在还住）。",
+            "我两年后会住在这里。"
+          ],
+          "answer": 1,
+          "why": "depuis + 现在时表示事情已经开始，现在还在继续。"
+        },
+        {
+          "type": "order",
+          "fr": "Je travaille ici depuis trois ans.",
+          "fa": "我在这里工作三年了。"
+        },
+        {
+          "type": "order",
+          "fr": "J'ai travaillé à Pékin pendant huit ans.",
+          "fa": "我在北京工作过八年。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai travaillé ici depuis deux ans.",
+          "right": "Je travaille ici depuis deux ans.",
+          "why": "事情还在继续时，depuis 要配现在时，不用 passé composé。"
+        },
+        {
+          "wrong": "J'ai trouvé cet emploi depuis six mois.",
+          "right": "J'ai trouvé cet emploi il y a six mois.",
+          "why": "过去的一个时间点（“……以前”）要用 il y a，不用 depuis。"
+        },
+        {
+          "wrong": "Hier, nous avons parlé depuis trois heures.",
+          "right": "Hier, nous avons parlé pendant trois heures.",
+          "why": "已经结束的事持续了多久，用 pendant。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Bienvenue dans l'équipe !",
+      "fa": "欢迎加入团队！"
+    },
+    "context": "今天是 Lina 在蒙特利尔一家公司会计部上班的第一天。同事 Marc 欢迎她，并给她介绍了一些情况。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Bienvenue dans l'équipe, Lina ! Tu travailles au Canada depuis longtemps ?",
+        "fa": "欢迎加入团队，Lina！你在加拿大工作很久了吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Non, je suis arrivée il y a un an. En Chine, j'ai travaillé pendant six ans comme comptable.",
+        "fa": "没有，我一年前来的。在中国，我当了六年会计。"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Six ans, c'est une belle expérience ! Moi, je travaille ici depuis 2019.",
+        "fa": "六年，经验很丰富啊！我呢，从 2019 年起就在这里工作。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Et notre patronne, madame Lavoie, elle est comment ?",
+        "fa": "我们的老板 Lavoie 女士，她人怎么样？"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Elle est très sympathique. Tu peux lui poser des questions : elle aide toujours les nouveaux.",
+        "fa": "她人很好。你可以问她问题：她总是帮助新人。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Parfait. Et les clients ? Est-ce que je leur téléphone ou je leur écris ?",
+        "fa": "太好了。那客户呢？我是给他们打电话还是写信？"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Écris d'abord un courriel. Je vais te montrer nos modèles après la pause.",
+        "fa": "先写邮件。休息之后我给你看我们的模板。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Merci ! La réunion d'équipe est à quelle heure ?",
+        "fa": "谢谢！团队会议几点开？"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "À dix heures, tous les lundis. Viens, je vais te présenter tes collègues.",
+        "fa": "每周一十点。来，我给你介绍一下同事们。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Avec plaisir !",
+        "fa": "好啊！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 什么时候来到加拿大？",
+        "options": [
+          "一年前",
+          "六年前",
+          "2019 年"
+        ],
+        "answer": 0,
+        "why": "她说：“je suis arrivée il y a un an”。六年是她在中国工作的时间，2019 年说的是 Marc。"
+      },
+      {
+        "q": "Lina 在中国工作了几年？",
+        "options": [
+          "一年",
+          "六年",
+          "十年"
+        ],
+        "answer": 1,
+        "why": "Lina 说：“j'ai travaillé pendant six ans comme comptable”。"
+      },
+      {
+        "q": "Marc 说 Lina 应该先怎样联系客户？",
+        "options": [
+          "给他们打电话",
+          "当面见他们",
+          "给他们发邮件"
+        ],
+        "answer": 2,
+        "why": "Marc 说：“Écris d'abord un courriel”。"
+      },
+      {
+        "q": "团队会议是什么时候？",
+        "options": [
+          "每周一十点",
+          "每天休息之后",
+          "每周五十点"
+        ],
+        "answer": 0,
+        "why": "Marc 说：“À dix heures, tous les lundis”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Bienvenue à notre nouvelle collègue",
+      "fa": "欢迎我们的新同事"
+    },
+    "kind": "courriel",
+    "fr": "Objet : Bienvenue à notre nouvelle collègue\n\nBonjour à tous,\nLina Wang commence lundi au service de la comptabilité. Lina vient de Chine et elle habite à Montréal depuis un an. Elle a travaillé pendant six ans dans une grande entreprise de Pékin, où elle s'occupait des salaires. Il y a trois mois, elle a terminé un stage dans une banque de Laval.\nLina travaille à temps plein, du lundi au vendredi. Son bureau est à côté de la salle de réunion. Vous avez des questions ? Vous pouvez lui écrire ou lui téléphoner au poste 214.\nLundi midi, nous lui souhaitons la bienvenue avec un dîner d'équipe. Venez nombreux !\n\nAnnie Lavoie, directrice",
+    "fa": "主题：欢迎我们的新同事\n\n大家好：\nLina Wang 下周一开始在会计部上班。Lina 来自中国，在蒙特利尔已经住了一年。她曾在北京一家大公司工作六年，负责工资事务。三个月前，她在拉瓦尔的一家银行结束了实习。\nLina 做全职工作，周一到周五上班。她的办公室在会议室旁边。有问题吗？可以给她写邮件，或拨打分机 214 给她打电话。\n周一中午，我们将以团队午餐欢迎她。欢迎大家踊跃参加！\n\n主任 Annie Lavoie",
+    "questions": [
+      {
+        "q": "Lina 在北京负责什么工作？",
+        "options": [
+          "员工工资",
+          "团队会议",
+          "实习生"
+        ],
+        "answer": 0,
+        "why": "文中写道：“une grande entreprise de Pékin, où elle s'occupait des salaires”。"
+      },
+      {
+        "q": "Lina 什么时候结束实习？",
+        "options": [
+          "一年前",
+          "三个月前",
+          "六年前"
+        ],
+        "answer": 1,
+        "why": "文中写道：“Il y a trois mois, elle a terminé un stage”。"
+      },
+      {
+        "q": "Lina 的工作时间是怎样的？",
+        "options": [
+          "兼职，只有周一",
+          "全职，周末也上班",
+          "全职，周一到周五"
+        ],
+        "answer": 2,
+        "why": "文中写道：“Lina travaille à temps plein, du lundi au vendredi”。"
+      },
+      {
+        "q": "周一中午有什么安排？",
+        "options": [
+          "欢迎 Lina 的团队午餐",
+          "在会议室开工作会",
+          "Lina 的工作面试"
+        ],
+        "answer": 0,
+        "why": "“Lundi midi, nous lui souhaitons la bienvenue avec un dîner d'équipe”；在魁北克 le dîner 指午餐。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "bon / bonne：阳性是鼻化元音，阴性要发 n",
+    "explain": "很多名词和形容词的阳性形式以鼻化元音结尾，n 不发音：bon, patron, voisin, américain, canadien。\n\n阴性加 e（或 ne）后，元音不再是鼻化元音，**n** 要清楚地发出来：bonne [bɔn]、patronne [patʁɔn]、voisine [vwazin]、américaine [ameʁikɛn]、canadienne [kanadjɛn]。chinois / chinoise 也是这个道理：阴性多出一个 [z] 音。\n\n口语里分辨阴阳性就靠这一点：听到 n 就是阴性。中国学生常把阳性读成汉语的 -an、-en 前鼻音，舌尖碰到上齿龈，这样听起来就像阴性。阳性鼻化元音要让气流从鼻子和嘴同时出来，舌尖不要碰上齿龈。",
+    "examples": [
+      {
+        "fr": "un bon patron / une bonne patronne",
+        "fa": "好老板（男／女）"
+      },
+      {
+        "fr": "Il est canadien. / Elle est canadienne.",
+        "fa": "他／她是加拿大人。"
+      },
+      {
+        "fr": "mon voisin / ma voisine",
+        "fa": "我的邻居（男／女）"
+      },
+      {
+        "fr": "un collègue américain / une collègue américaine",
+        "fa": "美国同事（男／女）"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 5 到 6 个句子写写你的工作经历：以前做什么、做了几年；现在做什么、从什么时候开始；你的工作内容是什么。",
+    "minWords": 45,
+    "model": "Je m'appelle Lina et je suis comptable. En Chine, j'ai travaillé pendant six ans dans une grande entreprise. Je suis arrivée au Canada il y a un an. Depuis trois mois, je travaille à temps plein dans une entreprise de Montréal. Je m'occupe des salaires et je réponds aux questions des employés. J'aime beaucoup mon équipe : mes collègues sont sympathiques.",
+    "checklist": [
+      "我写了一个 pendant + passé composé 的句子（已经结束的事）",
+      "我写了一个 depuis + 现在时的句子（还在继续的事）",
+      "我有一个带 il y a 的句子",
+      "我用 je m'occupe de … 说了自己的工作内容"
+    ]
+  },
+  "speaking": {
+    "prompt": "在一次工作会议上做自我介绍：用 30 到 45 秒说说你的职业、经验和现在的工作。",
+    "model": "Bonjour, je m'appelle Lina Wang. Je suis comptable et j'ai six ans d'expérience. J'ai travaillé pendant six ans à Pékin. J'habite à Montréal depuis un an et je travaille dans cette entreprise depuis trois mois. Je m'occupe des salaires. Je suis très contente de mon équipe.",
+    "hints": [
+      "Je suis ... et j'ai ... ans d'expérience.",
+      "J'ai travaillé pendant ...",
+      "Je travaille ici depuis ...",
+      "Je m'occupe de ..."
+    ]
+  },
+  "tefTip": "为 TEF Canada 的口语和写作准备两句关于自己的“零错误”句子：一句用 depuis + 现在时（Je travaille … depuis …），一句用 pendant + passé composé（J'ai travaillé … pendant …）。中文“工作了两年”不区分是否结束，所以这两个结构是中国考生最常混淆的地方。"
+}

@@ -1,0 +1,955 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "order": 4,
+  "emoji": "👨‍👩‍👧",
+  "title": {
+    "fr": "Ma famille",
+    "fa": "My family",
+    "en": "My family"
+  },
+  "goals": [
+    "Introduce the members of my family",
+    "Describe what someone looks like, simply",
+    "Use mon / ma / mes, un / une / des and le / la / les correctly"
+  ],
+  "vocab": [
+    {
+      "fr": "la famille",
+      "fa": "family",
+      "en": "family",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma famille est à Londres.",
+        "fa": "My family is in London."
+      },
+      "note": "Pronounced \"fa-mee-y\": the ll sounds like the y in \"yes\", not like an l."
+    },
+    {
+      "fr": "le père",
+      "fa": "father",
+      "en": "father",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon père a soixante ans.",
+        "fa": "My father is sixty."
+      },
+      "note": "Informal: papa."
+    },
+    {
+      "fr": "la mère",
+      "fa": "mother",
+      "en": "mother",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma mère s'appelle Linda.",
+        "fa": "My mother's name is Linda."
+      },
+      "note": "Informal: maman."
+    },
+    {
+      "fr": "les parents",
+      "fa": "parents; relatives",
+      "en": "parents",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mes parents sont à Manchester.",
+        "fa": "My parents are in Manchester."
+      },
+      "note": "Careful: les parents can also mean relatives in general. The ending is a nasal vowel: \"pa-rahn\"."
+    },
+    {
+      "fr": "le frère",
+      "fa": "brother",
+      "en": "brother",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai un frère à Toronto.",
+        "fa": "I have a brother in Toronto."
+      }
+    },
+    {
+      "fr": "la sœur",
+      "fa": "sister",
+      "en": "sister",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma sœur est étudiante.",
+        "fa": "My sister is a student."
+      },
+      "note": "The œu sound has no exact English match: say the \"u\" of \"fur\" with rounded lips, and don't pronounce the r the English way."
+    },
+    {
+      "fr": "le mari",
+      "fa": "husband",
+      "en": "husband",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Son mari est québécois.",
+        "fa": "Her husband is from Québec."
+      },
+      "note": "Related to marié (married)."
+    },
+    {
+      "fr": "la femme",
+      "fa": "woman; wife",
+      "en": "woman; wife",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Sa femme est médecin.",
+        "fa": "His wife is a doctor."
+      },
+      "note": "Pronounced \"fam\", not \"fem\". The same word means both woman and wife."
+    },
+    {
+      "fr": "l'enfant",
+      "fa": "child",
+      "en": "child",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Ils ont trois enfants.",
+        "fa": "They have three children."
+      },
+      "note": "Both en are nasal: \"ahn-fahn\". For a girl: une enfant. Related to English \"infant\", but it means any child."
+    },
+    {
+      "fr": "le fils",
+      "fa": "son",
+      "en": "son",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Leur fils a dix ans.",
+        "fa": "Their son is ten."
+      },
+      "note": "Pronounced \"fees\": the l is silent but the s is heard. The plural is also fils."
+    },
+    {
+      "fr": "la fille",
+      "fa": "daughter; girl",
+      "en": "daughter; girl",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ils ont une fille, Léa.",
+        "fa": "They have a daughter, Léa."
+      },
+      "note": "Pronounced \"fee-y\": the ll is not an l sound. It means both \"someone's daughter\" and \"a girl\". Don't mix it up with fils (\"fees\")."
+    },
+    {
+      "fr": "le grand-père",
+      "fa": "grandfather",
+      "en": "grandfather",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon grand-père est à Dublin.",
+        "fa": "My grandfather is in Dublin."
+      }
+    },
+    {
+      "fr": "la grand-mère",
+      "fa": "grandmother",
+      "en": "grandmother",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma grand-mère a deux sœurs.",
+        "fa": "My grandmother has two sisters."
+      },
+      "note": "Exception: even though it is feminine, grand takes no e here."
+    },
+    {
+      "fr": "l'ami",
+      "fa": "friend",
+      "en": "friend",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "C'est mon ami Hugo.",
+        "fa": "This is my friend Hugo."
+      },
+      "note": "Feminine: l'amie; both sound the same. You say mon amie (not ma amie)."
+    },
+    {
+      "fr": "avec",
+      "fa": "with",
+      "en": "with",
+      "pos": "prep",
+      "ex": {
+        "fr": "Sarah est avec sa mère.",
+        "fa": "Sarah is with her mother."
+      }
+    },
+    {
+      "fr": "grand",
+      "fa": "tall; big",
+      "en": "tall; big",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mon frère est très grand.",
+        "fa": "My brother is very tall."
+      },
+      "note": "For people it means tall, not \"grand\". Feminine: grande (you hear the d)."
+    },
+    {
+      "fr": "petit",
+      "fa": "small; short",
+      "en": "small; short",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ma sœur est petite.",
+        "fa": "My sister is short."
+      },
+      "note": "Feminine: petite (you hear the t)."
+    },
+    {
+      "fr": "jeune",
+      "fa": "young",
+      "en": "young",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mes parents ne sont pas jeunes.",
+        "fa": "My parents are not young."
+      },
+      "note": "Same form for masculine and feminine."
+    },
+    {
+      "fr": "âgé",
+      "fa": "elderly; old",
+      "en": "elderly; old",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mon grand-père est très âgé.",
+        "fa": "My grandfather is very old."
+      },
+      "note": "Feminine: âgée. More polite than vieux (old)."
+    },
+    {
+      "fr": "beau",
+      "fa": "beautiful; handsome; good-looking",
+      "en": "beautiful; handsome",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ton fils est très beau !",
+        "fa": "Your son is very good-looking!"
+      },
+      "note": "Irregular feminine: belle. Beau sounds like \"boh\"."
+    },
+    {
+      "fr": "brun",
+      "fa": "dark-haired; brown",
+      "en": "dark-haired; brown",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mon père est brun.",
+        "fa": "My father has dark hair."
+      },
+      "note": "Feminine: brune. Said of a person, it describes their hair."
+    },
+    {
+      "fr": "blond",
+      "fa": "blond; fair-haired",
+      "en": "blond",
+      "pos": "adj",
+      "ex": {
+        "fr": "Sa fille est blonde.",
+        "fa": "His daughter is blond."
+      },
+      "note": "Feminine: blonde (you hear the d)."
+    },
+    {
+      "fr": "les cheveux",
+      "fa": "hair (on the head)",
+      "en": "hair",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai les cheveux de mon père.",
+        "fa": "I have my father's hair."
+      },
+      "note": "Unlike English \"hair\", it is always plural, with les: Elle a les cheveux bruns (She has dark hair)."
+    },
+    {
+      "fr": "les yeux",
+      "fa": "eyes",
+      "en": "eyes",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il a les yeux de sa mère.",
+        "fa": "He has his mother's eyes."
+      },
+      "note": "The singular is irregular: l'œil. With liaison: les yeux = \"lay-zyuh\"."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Voici ma famille.",
+      "fa": "Here is my family.",
+      "en": "Here is my family."
+    },
+    {
+      "fr": "J'ai un frère et une sœur.",
+      "fa": "I have a brother and a sister.",
+      "en": "I have a brother and a sister."
+    },
+    {
+      "fr": "Vous avez des enfants ?",
+      "fa": "Do you have children?",
+      "en": "Do you have children?"
+    },
+    {
+      "fr": "Ma mère s'appelle Linda.",
+      "fa": "My mother's name is Linda.",
+      "en": "My mother's name is Linda."
+    },
+    {
+      "fr": "Mon père a soixante ans.",
+      "fa": "My father is sixty.",
+      "en": "My father is sixty."
+    },
+    {
+      "fr": "Elle est grande et brune.",
+      "fa": "She is tall and dark-haired.",
+      "en": "She is tall and dark-haired."
+    },
+    {
+      "fr": "Il a les yeux de sa mère.",
+      "fa": "He has his mother's eyes.",
+      "en": "He has his mother's eyes."
+    },
+    {
+      "fr": "Mes parents sont à Londres.",
+      "fa": "My parents are in London.",
+      "en": "My parents are in London."
+    },
+    {
+      "fr": "C'est le mari de ma sœur.",
+      "fa": "He's my sister's husband.",
+      "en": "He is my sister's husband."
+    },
+    {
+      "fr": "Ton frère est marié ?",
+      "fa": "Is your brother married?",
+      "en": "Is your brother married?"
+    },
+    {
+      "fr": "Nous avons deux filles.",
+      "fa": "We have two daughters.",
+      "en": "We have two daughters."
+    },
+    {
+      "fr": "Leur fils s'appelle Léo.",
+      "fa": "Their son's name is Léo.",
+      "en": "Their son's name is Léo."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les possessifs : mon, ma, mes…",
+        "fa": "Possessives: mon, ma, mes …"
+      },
+      "explain": "**My, your, his, her in French**\nAs in English, French puts a small word before the noun to show who owns it: mon père = my father. But here is the big difference: this word agrees with the **gender and number of the noun**, not with the owner. To choose between mon, ma and mes, look at the noun itself: is it masculine, feminine or plural? mon père (masculine), ma mère (feminine), mes parents (plural).\n\n**Building it, step by step**\n1. Find the owner to pick the right row: I → mon / ma / mes, you (tu) → ton / ta / tes, he or she → son / sa / ses, we → notre / nos, you (vous) → votre / vos, they → leur / leurs.\n2. Look at the noun: masculine singular, feminine singular or plural?\n3. Put the matching form before the noun: ton frère, ta sœur, tes amis.\nFor we, you (vous) and they, masculine and feminine share one form; only singular and plural differ: votre fille, vos enfants; leur fils, leurs enfants. Votre is also used for one person you address formally: Monsieur, c'est votre fille ?\n\n**Special cases**\nIf a feminine noun starts with a vowel, you use **mon, ton, son** instead of ma, ta, sa, so that two vowels don't collide: mon amie, son adresse. So mon amie is perfectly correct even though amie is feminine. The n links to the next word: \"mo-na-mee\". In the plural, the s of mes, tes, ses, nos, vos and leurs sounds like z before a vowel: mes amis \"may-za-mee\", leurs enfants. Leur without s is for one thing; leurs with s is for several.\n\n**The classic English-speaker mistake**\nIn English, his is for a male owner and her for a female owner, so English speakers assume son = his and sa = her. Wrong! Son and sa both mean his or her; only the gender of the noun matters. Sa mère means \"his mother\" or \"her mother\", whether it is Sarah's mother or Hugo's. And son frère means \"her brother\" when the owner is Sarah. The second mistake is ma amie; before a vowel say mon.",
+      "table": [
+        [
+          "mon, ma, mes",
+          "mon père, ma mère, mes parents",
+          "my father, my mother, my parents"
+        ],
+        [
+          "ton, ta, tes",
+          "ton frère, ta sœur, tes amis",
+          "your brother, your sister, your friends"
+        ],
+        [
+          "son, sa, ses",
+          "son mari, sa femme, ses enfants",
+          "her husband, his wife, his / her children"
+        ],
+        [
+          "notre, nos",
+          "notre fils, nos enfants",
+          "our son, our children"
+        ],
+        [
+          "votre, vos",
+          "votre fille, vos enfants",
+          "your daughter, your children"
+        ],
+        [
+          "leur, leurs",
+          "leur fils, leurs enfants",
+          "their son, their children"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Mon frère s'appelle James.",
+          "fa": "My brother's name is James."
+        },
+        {
+          "fr": "Hugo est avec sa mère.",
+          "fa": "Hugo is with his mother."
+        },
+        {
+          "fr": "Sarah et son mari sont à Montréal.",
+          "fa": "Sarah and her husband are in Montréal."
+        },
+        {
+          "fr": "Mes parents sont à Londres.",
+          "fa": "My parents are in London."
+        },
+        {
+          "fr": "C'est mon amie Sarah.",
+          "fa": "This is my friend Sarah."
+        },
+        {
+          "fr": "Madame, c'est votre fils ?",
+          "fa": "Madam, is this your son?"
+        },
+        {
+          "fr": "Leurs enfants sont grands.",
+          "fa": "Their children are tall."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Hugo est avec son mère.",
+          "right": "Hugo est avec sa mère.",
+          "why": "The possessive agrees with the noun, not the owner; mère is feminine, so sa, even though Hugo is a man."
+        },
+        {
+          "wrong": "C'est ma amie Sarah.",
+          "right": "C'est mon amie Sarah.",
+          "why": "Before a feminine noun starting with a vowel, ma becomes mon."
+        },
+        {
+          "wrong": "Leur parents sont jeunes.",
+          "right": "Leurs parents sont jeunes.",
+          "why": "Parents is plural, so leurs with an s."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "C'est ___ père.",
+          "answer": "mon",
+          "options": [
+            "ma",
+            "mon",
+            "mes"
+          ],
+          "fa": "This is my father.",
+          "why": "Père is masculine singular, so mon."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ mère est médecin.",
+          "answer": "Ma",
+          "options": [
+            "Ma",
+            "Mon",
+            "Mes"
+          ],
+          "fa": "My mother is a doctor.",
+          "why": "Mère is feminine singular, so ma."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ parents sont à Manchester.",
+          "answer": "Mes",
+          "options": [
+            "Mon",
+            "Ma",
+            "Mes"
+          ],
+          "fa": "My parents are in Manchester.",
+          "why": "Parents is plural, so mes."
+        },
+        {
+          "type": "cloze",
+          "fr": "Sarah a un frère. ___ frère s'appelle James.",
+          "answer": "Son",
+          "options": [
+            "Sa",
+            "Son",
+            "Ses"
+          ],
+          "fa": "Sarah has a brother. Her brother's name is James.",
+          "why": "Frère is masculine, so son; it doesn't matter that the owner (Sarah) is a woman."
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est ___ amie Priya.",
+          "answer": "mon",
+          "options": [
+            "mon",
+            "ma",
+            "mes"
+          ],
+          "fa": "This is my friend Priya.",
+          "why": "Amie is feminine but starts with a vowel, so you say mon, not ma."
+        },
+        {
+          "type": "cloze",
+          "fr": "Monsieur Roy, c'est ___ fille ?",
+          "answer": "votre",
+          "options": [
+            "vos",
+            "ton",
+            "votre"
+          ],
+          "fa": "Mr. Roy, is this your daughter?",
+          "why": "One daughter (singular) and a formal address, so votre; vos is for plural."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ont deux enfants. ___ enfants sont petits.",
+          "answer": "Leurs",
+          "options": [
+            "Leur",
+            "Leurs",
+            "Son"
+          ],
+          "fa": "They have two children. Their children are small.",
+          "why": "The owners are \"they\" and enfants is plural, so leurs (with an s)."
+        },
+        {
+          "type": "choice",
+          "q": "How do you say \"his mother\" (Hugo's mother) in French?",
+          "options": [
+            "son mère",
+            "sa mère",
+            "ses mère"
+          ],
+          "answer": 1,
+          "why": "Mère is feminine, so sa; Hugo's gender doesn't matter."
+        },
+        {
+          "type": "order",
+          "fr": "Ma sœur a deux enfants.",
+          "fa": "My sister has two children."
+        },
+        {
+          "type": "order",
+          "fr": "Leur fils s'appelle Léo.",
+          "fa": "Their son's name is Léo."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les articles et le pluriel",
+        "fa": "Articles (un / une / des and le / la / les) and the plural"
+      },
+      "explain": "**Why articles matter even more in French**\nEnglish has articles too (a, the), but French uses them far more: almost no noun appears alone. Every French noun also has a gender, masculine or feminine, and the article shows it. So always learn a noun together with its article: le frère, la sœur. There are two families: **un / une / des** for something not specific (like \"a\" or \"some\"), and **le / la / les** for something specific (like \"the\").\n\n**Un / une / des**\nWhen you mention something for the first time or mean \"one\", say un (masculine) or une (feminine): J'ai un frère et une sœur. The plural of un and une is **des**. English often uses no word at all here (\"Do you have children?\"), but French needs des: Vous avez des enfants ? After a number, though, there is no article: deux filles, trois frères. Remember: J'ai frère without un is wrong.\n\n**Le / la / l' / les**\nWhen the thing is specific or known, say le (masculine), la (feminine) or les (plural). French has no 's: \"Sarah's brother\" becomes \"the brother of Sarah\", built with **de** and le, la or les before the first noun: le frère de Sarah, la mère de Marc, les parents de Sarah. Before a vowel, both le and la become **l'**: l'ami, l'amie, l'enfant. Les doesn't change, and its s sounds like z: les amis \"lay-za-mee\".\n\n**Plural of nouns and adjectives**\nTo make a plural, add an **s** to the noun, but it is silent; you hear the plural in the article: le frère \"luh frair\" vs les frères \"lay frair\". So in writing, don't forget the s you can't hear: deux filles. Adjectives agree too: feminine adds e and plural adds s: mon frère est grand, ma sœur est grande, mes frères sont grands, mes sœurs sont grandes. A few words take x instead of s: beau → beaux, les cheveux, les yeux.",
+      "table": [
+        [
+          "type",
+          "not specific (a / some)",
+          "specific (the)"
+        ],
+        [
+          "masculine",
+          "un frère",
+          "le frère"
+        ],
+        [
+          "feminine",
+          "une sœur",
+          "la sœur"
+        ],
+        [
+          "before a vowel",
+          "un ami / une amie",
+          "l'ami / l'amie"
+        ],
+        [
+          "plural",
+          "des enfants",
+          "les enfants"
+        ],
+        [
+          "after a number",
+          "deux filles",
+          "trois frères"
+        ],
+        [
+          "masculine adjective",
+          "grand",
+          "grands"
+        ],
+        [
+          "feminine adjective",
+          "grande",
+          "grandes"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'ai un frère et une sœur.",
+          "fa": "I have a brother and a sister."
+        },
+        {
+          "fr": "Ils ont des enfants ?",
+          "fa": "Do they have children?"
+        },
+        {
+          "fr": "Le frère de Sarah s'appelle James.",
+          "fa": "Sarah's brother is called James."
+        },
+        {
+          "fr": "L'ami de Marc est canadien.",
+          "fa": "Marc's friend is Canadian."
+        },
+        {
+          "fr": "Ma sœur a deux filles et un fils.",
+          "fa": "My sister has two daughters and a son."
+        },
+        {
+          "fr": "Les enfants de Julie sont blonds.",
+          "fa": "Julie's children are blond."
+        },
+        {
+          "fr": "Mes frères sont grands et ma sœur est petite.",
+          "fa": "My brothers are tall and my sister is short."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Vous avez enfants ?",
+          "right": "Vous avez des enfants ?",
+          "why": "English says \"Do you have children?\" with no article, but French needs des before a plural noun."
+        },
+        {
+          "wrong": "le frère Sarah",
+          "right": "le frère de Sarah",
+          "why": "French has no 's; \"Sarah's brother\" is le frère de Sarah."
+        },
+        {
+          "wrong": "J'ai deux fille.",
+          "right": "J'ai deux filles.",
+          "why": "After a number above one, the noun takes a plural s, even though you can't hear it."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'ai ___ sœur.",
+          "answer": "une",
+          "options": [
+            "un",
+            "une",
+            "des"
+          ],
+          "fa": "I have a sister.",
+          "why": "Sœur is feminine singular, so une."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous avez ___ enfants ?",
+          "answer": "des",
+          "options": [
+            "un",
+            "une",
+            "des"
+          ],
+          "fa": "Do you have children?",
+          "why": "Enfants is plural, and the plural of un and une is des."
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est ___ mère de Marc.",
+          "answer": "la",
+          "options": [
+            "le",
+            "les",
+            "la"
+          ],
+          "fa": "She is Marc's mother.",
+          "why": "With de showing possession you use the specific article; mère is feminine, so la."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ parents de Sarah sont à Londres.",
+          "answer": "Les",
+          "options": [
+            "Les",
+            "Le",
+            "La"
+          ],
+          "fa": "Sarah's parents are in London.",
+          "why": "Parents is plural, so the plural specific article: les."
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est ___ de Sarah.",
+          "answer": "l'ami",
+          "options": [
+            "le ami",
+            "l'ami",
+            "la ami"
+          ],
+          "fa": "He is Sarah's friend.",
+          "why": "Before a vowel, both le and la become l'."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ont deux ___.",
+          "answer": "filles",
+          "options": [
+            "fille",
+            "filles",
+            "la fille"
+          ],
+          "fa": "They have two daughters.",
+          "why": "After a number above one, the noun is plural: deux filles."
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes frères sont ___.",
+          "answer": "grands",
+          "options": [
+            "grand",
+            "grande",
+            "grands"
+          ],
+          "fa": "My brothers are tall.",
+          "why": "Adjectives become plural like nouns: masculine plural → grands."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "J'ai frère.",
+            "J'ai un frère.",
+            "J'ai une frère."
+          ],
+          "answer": 1,
+          "why": "A noun needs an article, and frère is masculine, so un frère."
+        },
+        {
+          "type": "choice",
+          "q": "How do you say \"Sarah's brother\" in French?",
+          "options": [
+            "le frère Sarah",
+            "Sarah frère",
+            "le frère de Sarah"
+          ],
+          "answer": 2,
+          "why": "French has no 's; you say \"the brother of Sarah\": le frère de Sarah."
+        },
+        {
+          "type": "order",
+          "fr": "Le mari de ma sœur est médecin.",
+          "fa": "My sister's husband is a doctor."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "La photo de famille",
+      "fa": "The family photo"
+    },
+    "context": "During the class break, Sarah shows Hugo a photo of her family on her phone.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "C'est ta famille sur la photo ?",
+        "fa": "Is that your family in the photo?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Oui. Voici mes parents, mon frère et ma sœur.",
+        "fa": "Yes. Here are my parents, my brother and my sister."
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Ton frère est très grand ! Il a quel âge ?",
+        "fa": "Your brother is really tall! How old is he?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "James a trente-cinq ans. Il est marié et il a deux enfants.",
+        "fa": "James is thirty-five. He's married and he has two children."
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Et ta sœur ? Elle est mariée aussi ?",
+        "fa": "And your sister? Is she married too?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Non, Olivia est célibataire. Elle est étudiante à Londres.",
+        "fa": "No, Olivia is single. She's a student in London."
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Elle a les yeux de ta mère !",
+        "fa": "She has your mother's eyes!"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Oui, c'est vrai ! Et moi, j'ai les cheveux de mon père.",
+        "fa": "Yes, that's true! And I have my father's hair."
+      }
+    ],
+    "questions": [
+      {
+        "q": "How old is Sarah's brother?",
+        "options": [
+          "25",
+          "35",
+          "45"
+        ],
+        "answer": 1,
+        "why": "Sarah says: \"James a trente-cinq ans\"."
+      },
+      {
+        "q": "How many children does Sarah's brother have?",
+        "options": [
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 0,
+        "why": "She says: \"il a deux enfants\"."
+      },
+      {
+        "q": "What is true about Sarah's sister?",
+        "options": [
+          "She is married",
+          "She has two children",
+          "She is single and a student"
+        ],
+        "answer": 2,
+        "why": "Sarah says: \"Olivia est célibataire. Elle est étudiante à Londres.\""
+      },
+      {
+        "q": "Whose eyes does Olivia have?",
+        "options": [
+          "Her father's",
+          "Her mother's",
+          "Her brother's"
+        ],
+        "answer": 1,
+        "why": "Hugo says: \"Elle a les yeux de ta mère\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Un message pour Sarah",
+      "fa": "A message for Sarah"
+    },
+    "kind": "message",
+    "fr": "Salut Sarah !\nVoici une photo de ma famille. Mes parents s'appellent Louise et Pierre. Ils sont à Québec. Mon père est grand et brun. Ma mère est petite et blonde.\nJ'ai une sœur, Chloé. Elle a vingt-six ans et elle est infirmière. Son mari s'appelle Ryan. Ils ont un fils, Léo. Il a deux ans et il a les yeux de sa mère !\nÀ bientôt,\nHugo",
+    "fa": "Hi Sarah!\nHere is a photo of my family. My parents are called Louise and Pierre. They are in Québec City. My father is tall and dark-haired. My mother is short and blond.\nI have a sister, Chloé. She is twenty-six and she is a nurse. Her husband's name is Ryan. They have a son, Léo. He is two and he has his mother's eyes!\nSee you soon,\nHugo",
+    "questions": [
+      {
+        "q": "Where are Hugo's parents?",
+        "options": [
+          "Montréal",
+          "Québec City",
+          "Toronto"
+        ],
+        "answer": 1,
+        "why": "He writes: \"Ils sont à Québec\"."
+      },
+      {
+        "q": "What does Hugo's mother look like?",
+        "options": [
+          "Tall and dark-haired",
+          "Tall and blond",
+          "Short and blond"
+        ],
+        "answer": 2,
+        "why": "\"Ma mère est petite et blonde\". Tall and dark-haired (grand et brun) is his father."
+      },
+      {
+        "q": "Who is Ryan?",
+        "options": [
+          "Chloé's husband",
+          "Hugo's brother",
+          "Chloé's son"
+        ],
+        "answer": 0,
+        "why": "Right after introducing Chloé he writes: \"Son mari s'appelle Ryan\"."
+      },
+      {
+        "q": "How old is Léo?",
+        "options": [
+          "Twenty-six",
+          "Two",
+          "Twelve"
+        ],
+        "answer": 1,
+        "why": "\"Il a deux ans\". Twenty-six (vingt-six) is Chloé's age."
+      }
+    ]
+  },
+  "pron": {
+    "title": "The u sound (as in tu) vs ou (as in tout)",
+    "explain": "French has two separate sounds that English speakers tend to hear as the same \"oo\":\n• **ou** is the English \"oo\" of \"food\": vous, tout, nous.\n• **u** does not exist in English. Keep your tongue in the position for \"ee\" (as in \"see\") and round your lips tightly as if to whistle or say \"oo\": tu, rue, salut.\nIf you say u like \"oo\", the meaning changes: tu (you) becomes tout (all), and rue (street) becomes roue (wheel). Don't say \"you\" or \"yoo\" either (no y sound before it); it is one short, pure vowel.",
+    "examples": [
+      {
+        "fr": "tu / tout",
+        "fa": "you / all: the first one with \"ee\" tongue and rounded lips"
+      },
+      {
+        "fr": "rue / roue",
+        "fa": "street / wheel"
+      },
+      {
+        "fr": "vu / vous",
+        "fa": "seen / you"
+      },
+      {
+        "fr": "Tu as une sœur ?",
+        "fa": "Do you have a sister? Both tu and une have the u sound"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Introduce your family in 4 or 5 sentences: the name and age of your father or mother, your brothers and sisters, and what one of them looks like.",
+    "minWords": 20,
+    "model": "Voici ma famille. Mon père s'appelle David, il a soixante ans. Ma mère s'appelle Linda, elle est petite et brune. J'ai un frère, James. Il est marié et il a deux enfants.",
+    "checklist": [
+      "I used mon / ma / mes correctly",
+      "I put an article un / une / des after J'ai",
+      "My adjectives agree (masculine or feminine)",
+      "I gave ages with avoir"
+    ]
+  },
+  "speaking": {
+    "prompt": "Describe one member of your family: name, age, appearance, and marital status or job.",
+    "model": "Ma sœur s'appelle Olivia. Elle a vingt-sept ans. Elle est grande et brune. Elle est célibataire et elle est étudiante.",
+    "hints": [
+      "Mon frère / Ma sœur s'appelle ...",
+      "Il a ... ans. / Elle a ... ans.",
+      "Il est ... / Elle est ...",
+      "Il a les yeux de ..."
+    ]
+  },
+  "tefTip": "In the writing and speaking tests, two English-speaker mistakes stand out immediately: dropping the article (J'ai enfants) and choosing son / sa according to the owner's gender, as with his / her. Every time you talk about your family, focus on these two points."
+}

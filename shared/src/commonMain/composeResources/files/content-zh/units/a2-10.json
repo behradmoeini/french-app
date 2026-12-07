@@ -1,0 +1,936 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "order": 10,
+  "emoji": "📞",
+  "title": {
+    "fr": "Au téléphone",
+    "fa": "电话和简单的邮件",
+    "en": "Phone and e-mail"
+  },
+  "goals": [
+    "能在电话里找人、留言，能逐个字母拼出自己的名字和电话号码",
+    "能写一封简单而礼貌的邮件",
+    "会用 ne … plus / rien / personne 构成否定，会用 il dit que 转述别人的话"
+  ],
+  "vocab": [
+    {
+      "fr": "appeler",
+      "fa": "打电话；呼叫",
+      "en": "to call",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vous appelle au sujet de l'annonce.",
+        "fa": "我打电话来是关于那则广告的事。"
+      },
+      "note": "直接带宾语：appeler quelqu'un（没有 à）。说 Je l'appelle，不说 Je lui appelle。"
+    },
+    {
+      "fr": "rappeler",
+      "fa": "回电话；再打电话",
+      "en": "to call back",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous me rappeler demain matin ?",
+        "fa": "您明天上午能给我回个电话吗？"
+      }
+    },
+    {
+      "fr": "l'appel",
+      "fa": "（电话）来电；通话",
+      "en": "call",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai manqué trois appels ce matin.",
+        "fa": "今天早上我有三个未接来电。"
+      }
+    },
+    {
+      "fr": "le message",
+      "fa": "留言；信息",
+      "en": "message",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez deux nouveaux messages.",
+        "fa": "您有两条新留言。"
+      },
+      "note": "-age 结尾的词一般是阳性。"
+    },
+    {
+      "fr": "la réponse",
+      "fa": "回答；答复",
+      "en": "answer; reply",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Merci de votre réponse rapide.",
+        "fa": "感谢您的及时答复。"
+      }
+    },
+    {
+      "fr": "la boîte vocale",
+      "fa": "语音信箱",
+      "en": "voicemail",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Laissez un message sur ma boîte vocale.",
+        "fa": "请在我的语音信箱留言。"
+      },
+      "note": "加拿大的说法；法国说 le répondeur。"
+    },
+    {
+      "fr": "répondre",
+      "fa": "回答；接（电话）",
+      "en": "to answer",
+      "pos": "v",
+      "ex": {
+        "fr": "Il ne répond jamais au téléphone.",
+        "fa": "他从来不接电话。"
+      },
+      "note": "要带 à：répondre à quelqu'un / au téléphone。"
+    },
+    {
+      "fr": "raccrocher",
+      "fa": "挂电话",
+      "en": "to hang up",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne raccrochez pas, s'il vous plaît.",
+        "fa": "请不要挂断。"
+      }
+    },
+    {
+      "fr": "la ligne",
+      "fa": "线路",
+      "en": "line",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Désolé, la ligne est occupée.",
+        "fa": "抱歉，占线。"
+      }
+    },
+    {
+      "fr": "le mauvais numéro",
+      "fa": "错误的号码",
+      "en": "wrong number",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Désolé, vous avez le mauvais numéro.",
+        "fa": "抱歉，您打错了。"
+      }
+    },
+    {
+      "fr": "ne quittez pas",
+      "fa": "请别挂断；请稍等",
+      "en": "hold on, please",
+      "pos": "expr",
+      "ex": {
+        "fr": "Un instant, ne quittez pas.",
+        "fa": "请稍等，别挂断。"
+      }
+    },
+    {
+      "fr": "de la part de",
+      "fa": "代表……；以……的名义",
+      "en": "on behalf of; from",
+      "pos": "expr",
+      "ex": {
+        "fr": "C'est de la part de qui ?",
+        "fa": "请问您是哪位？"
+      }
+    },
+    {
+      "fr": "patienter",
+      "fa": "等一等；耐心等待",
+      "en": "to hold; to wait",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous patienter un instant ?",
+        "fa": "您能稍等一下吗？"
+      }
+    },
+    {
+      "fr": "noter",
+      "fa": "记下",
+      "en": "to write down",
+      "pos": "v",
+      "ex": {
+        "fr": "Je note votre numéro de téléphone.",
+        "fa": "我记下您的电话号码。"
+      },
+      "note": "«C'est noté» 意思是“记下了”，电话里经常听到。"
+    },
+    {
+      "fr": "absent",
+      "fa": "不在的；缺席的",
+      "en": "absent; away",
+      "pos": "adj",
+      "ex": {
+        "fr": "Madame Gagnon est absente cette semaine.",
+        "fa": "Gagnon 女士这周不在。"
+      },
+      "note": "阴性：absente（t 要发音）。"
+    },
+    {
+      "fr": "le courriel",
+      "fa": "电子邮件",
+      "en": "e-mail",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je vous envoie un courriel ce soir.",
+        "fa": "我今晚给您发邮件。"
+      },
+      "note": "加拿大的说法（courrier + électronique）。法国多说 un mail。"
+    },
+    {
+      "fr": "l'objet",
+      "fa": "（邮件）主题",
+      "en": "subject (of an e-mail)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "N'oubliez pas d'écrire l'objet du courriel.",
+        "fa": "别忘了写邮件主题。"
+      }
+    },
+    {
+      "fr": "la pièce jointe",
+      "fa": "附件",
+      "en": "attachment",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon CV est en pièce jointe.",
+        "fa": "我的简历在附件里。"
+      }
+    },
+    {
+      "fr": "cordialement",
+      "fa": "此致敬礼（邮件结尾）",
+      "en": "kind regards",
+      "pos": "adv",
+      "ex": {
+        "fr": "Merci de votre réponse. Cordialement.",
+        "fa": "感谢您的答复。此致敬礼。"
+      }
+    },
+    {
+      "fr": "transférer",
+      "fa": "转接（电话）；转发",
+      "en": "to transfer; to forward",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais transférer votre courriel à mon collègue.",
+        "fa": "我会把您的邮件转给我的同事。"
+      }
+    },
+    {
+      "fr": "épeler",
+      "fa": "拼写；逐个字母念",
+      "en": "to spell",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous épeler votre nom, s'il vous plaît ?",
+        "fa": "请您拼一下您的名字好吗？"
+      }
+    },
+    {
+      "fr": "dire",
+      "fa": "说",
+      "en": "to say; to tell",
+      "pos": "v",
+      "ex": {
+        "fr": "Il dit qu'il rappellera demain.",
+        "fa": "他说他明天再打来。"
+      },
+      "note": "不规则变位：je dis、il dit、nous disons、vous dites、ils disent。过去分词：dit。"
+    },
+    {
+      "fr": "urgent",
+      "fa": "紧急的",
+      "en": "urgent",
+      "pos": "adj",
+      "ex": {
+        "fr": "C'est urgent, je dois lui parler aujourd'hui.",
+        "fa": "很急，我今天必须跟他谈。"
+      }
+    },
+    {
+      "fr": "composer",
+      "fa": "拨（号码）",
+      "en": "to dial",
+      "pos": "v",
+      "ex": {
+        "fr": "Composez le zéro, puis attendez un instant.",
+        "fa": "请拨零，然后稍等。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Allô, bonjour, c'est Lina Wang.",
+      "fa": "喂，您好，我是 Lina Wang。",
+      "en": "Hello, this is Lina Wang."
+    },
+    {
+      "fr": "Je voudrais parler à madame Roy.",
+      "fa": "我想找 Roy 女士。",
+      "en": "I would like to speak to Mrs. Roy."
+    },
+    {
+      "fr": "C'est de la part de qui ?",
+      "fa": "请问您是哪位？",
+      "en": "Who's calling, please?"
+    },
+    {
+      "fr": "Ne quittez pas, s'il vous plaît.",
+      "fa": "请稍等，别挂断。",
+      "en": "Hold on, please."
+    },
+    {
+      "fr": "Elle n'est plus au bureau.",
+      "fa": "她已经不在办公室了。",
+      "en": "She is no longer at the office."
+    },
+    {
+      "fr": "Voulez-vous laisser un message ?",
+      "fa": "您要留言吗？",
+      "en": "Would you like to leave a message?"
+    },
+    {
+      "fr": "Pouvez-vous lui dire que j'ai appelé ?",
+      "fa": "您能告诉他／她我打过电话吗？",
+      "en": "Can you tell him/her that I called?"
+    },
+    {
+      "fr": "Je n'entends rien.",
+      "fa": "我什么也听不见。",
+      "en": "I can't hear anything."
+    },
+    {
+      "fr": "Personne ne répond.",
+      "fa": "没人接。",
+      "en": "Nobody is answering."
+    },
+    {
+      "fr": "Pouvez-vous épeler votre nom ?",
+      "fa": "您能拼一下您的名字吗？",
+      "en": "Can you spell your name?"
+    },
+    {
+      "fr": "Je vous rappelle demain matin.",
+      "fa": "我明天上午再给您打电话。",
+      "en": "I'll call you back tomorrow morning."
+    },
+    {
+      "fr": "Vous trouverez le document en pièce jointe.",
+      "fa": "文件请见附件。",
+      "en": "You will find the document attached."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Ne … plus, ne … rien, ne … personne",
+        "fa": "否定：“不再”“什么都没”“谁都没”"
+      },
+      "explain": "**三个新的否定**\n你已经学过 ne … pas 和 ne … jamais 。这三个新的否定词也正好 **代替 pas** ，永远不和 pas 一起用：\n**ne … plus** = 不再、已经不（和 encore 相反）： Il **ne** travaille **plus** ici.\n**ne … rien** = 什么也不、什么都没（和 quelque chose 相反）： Je **n'**entends **rien**.\n**ne … personne** = 谁也不、没有人（和 quelqu'un 相反）： Je **ne** connais **personne**.\n和以前一样， ne 在元音前省音成 n' ： Il **n'**y a **personne**. Je **n'**ai **plus** de batterie.\n\n**中文的陷阱：多加一个 pas**\n中文说“谁都 **没** 来”“什么都 **没** 听懂”，既有“谁、什么”，又有“没”。所以中国学生会把 pas 也加上： Je n'ai pas rien compris ✗。法语里保留 ne ，但 **去掉 pas** ，因为 rien 、 personne 、 plus 已经代替了 pas ： Je n'ai **rien** compris ✓。 plus 后面和 pas 后面一样，不用 du / de la / des ，只用 **de** ： Je n'ai plus **de** batterie.\n\n**passé composé 里否定词的位置**\n在 passé composé 里， **plus** 和 **rien** 和 pas 一样，放在助动词和过去分词之间：\nJe n'ai **rien** dit. Je n'ai **rien** entendu.\nIl n'a **plus** appelé.\n但 **personne** 不一样，它放在 **过去分词后面** ：\nJe n'ai vu **personne**. （不说 Je n'ai personne vu ）\n把它当作例外记住： personne 总是占宾语的位置，也就是放在完整的动词后面，就像一个名词。\n\n**personne 和 rien 作主语**\npersonne 和 rien 也可以作句子的 **主语** ，放在句首。这时 ne 紧跟在它们后面、动词前面，同样没有 pas ：\n**Personne ne** répond. （没有人接。）\n**Personne n'**a laissé de message.\n**Rien ne** fonctionne. （什么都不好用。）\n后面的动词永远用单数。 Personne ne répond pas ✗ 和 Personne répond ✗ 在规范法语里都是错的。",
+      "table": [
+        [
+          "encore",
+          "ne … plus",
+          "Il ne travaille plus ici."
+        ],
+        [
+          "quelque chose",
+          "ne … rien",
+          "Je n'entends rien."
+        ],
+        [
+          "quelqu'un",
+          "ne … personne",
+          "Je ne connais personne."
+        ],
+        [
+          "passé composé + rien / plus",
+          "ne + 助动词 + rien + 过去分词",
+          "Je n'ai rien dit."
+        ],
+        [
+          "passé composé + personne",
+          "ne + 助动词 + 过去分词 + personne",
+          "Je n'ai vu personne."
+        ],
+        [
+          "quelqu'un（主语）",
+          "Personne ne …",
+          "Personne ne répond."
+        ],
+        [
+          "quelque chose（主语）",
+          "Rien ne …",
+          "Rien ne fonctionne."
+        ],
+        [
+          "encore du / de la / des",
+          "ne … plus de",
+          "Je n'ai plus de batterie."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Madame Roy ne travaille plus ici.",
+          "fa": "Roy 女士已经不在这里工作了。"
+        },
+        {
+          "fr": "Je n'ai rien compris, pouvez-vous répéter ?",
+          "fa": "我什么都没听懂，您能再说一遍吗？"
+        },
+        {
+          "fr": "Il n'y a personne au bureau aujourd'hui.",
+          "fa": "今天办公室里一个人也没有。"
+        },
+        {
+          "fr": "Je n'ai vu personne ce matin.",
+          "fa": "今天早上我谁也没看见。"
+        },
+        {
+          "fr": "Personne n'a laissé de message.",
+          "fa": "没有人留言。"
+        },
+        {
+          "fr": "Rien ne fonctionne sur mon téléphone.",
+          "fa": "我手机上什么都不好用了。"
+        },
+        {
+          "fr": "Je n'ai plus de batterie ; je te rappelle ce soir.",
+          "fa": "我手机没电了，今晚再给你打。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Vous avez dit quelque chose ? Non, je n'ai ___ dit.",
+          "answer": "rien",
+          "options": [
+            "personne",
+            "rien",
+            "quelque chose"
+          ],
+          "fa": "您说什么了吗？没有，我什么也没说。",
+          "why": "quelque chose 的反义是 rien，放在 ai 和 dit 之间。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a quelqu'un au bureau ? Non, il n'y a ___.",
+          "answer": "personne",
+          "options": [
+            "personne",
+            "quelqu'un",
+            "pas"
+          ],
+          "fa": "办公室里有人吗？没有，一个人也没有。",
+          "why": "quelqu'un 的反义是 ne … personne。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Monsieur Lavoie a changé de travail : il ne travaille ___ ici.",
+          "answer": "plus",
+          "options": [
+            "rien",
+            "personne",
+            "plus"
+          ],
+          "fa": "Lavoie 先生换工作了：他已经不在这里工作了。",
+          "why": "ne … plus 表示“不再”：以前在这里工作，现在不了。"
+        },
+        {
+          "type": "choice",
+          "q": "“没有人接。”",
+          "options": [
+            "Personne ne répond pas.",
+            "Personne répond.",
+            "Personne ne répond."
+          ],
+          "answer": 2,
+          "why": "personne 作主语时和 ne 连用，不加 pas。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Je n'ai vu personne.",
+            "Je n'ai personne vu.",
+            "Je n'ai pas vu personne."
+          ],
+          "answer": 0,
+          "why": "passé composé 里 personne 放在过去分词后面，不加 pas。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Je n'ai compris rien.",
+            "Je n'ai rien compris.",
+            "Je n'ai pas rien compris."
+          ],
+          "answer": 1,
+          "why": "rien 放在助动词和过去分词之间，不加 pas。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Désolé, je n'ai ___ de batterie, je te rappelle ce soir.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "rien",
+            "personne"
+          ],
+          "fa": "抱歉，我手机没电了，今晚再给你打。",
+          "why": "ne … plus de + 名词 = 已经没有……了。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ n'a laissé de message aujourd'hui.",
+          "answer": "Personne",
+          "options": [
+            "Quelqu'un",
+            "Personne",
+            "Jamais"
+          ],
+          "fa": "今天没有人留言。",
+          "why": "表示人的否定主语：Personne ne …"
+        },
+        {
+          "type": "order",
+          "fr": "Elle ne travaille plus ici.",
+          "fa": "她已经不在这里工作了。"
+        },
+        {
+          "type": "order",
+          "fr": "Je n'ai rien entendu.",
+          "fa": "我什么也没听见。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je n'ai pas rien compris.",
+          "right": "Je n'ai rien compris.",
+          "why": "rien 本身就代替了 pas，两者不能一起用；中文“什么都没”里的“没”不用译成 pas。"
+        },
+        {
+          "wrong": "Je n'ai personne vu.",
+          "right": "Je n'ai vu personne.",
+          "why": "passé composé 里，personne 放在过去分词后面。"
+        },
+        {
+          "wrong": "Personne ne répond pas.",
+          "right": "Personne ne répond.",
+          "why": "personne 作主语时，只要 ne，不加 pas。"
+        },
+        {
+          "wrong": "Je n'ai plus de la batterie.",
+          "right": "Je n'ai plus de batterie.",
+          "why": "ne … plus 后面和 pas 一样，只用 de。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Rapporter des paroles : il dit que …",
+        "fa": "转述别人的话：il dit que …"
+      },
+      "explain": "**转述别人的话**\n传话或转述别人说的话时，用 **dire que** （说……）或 **répondre que** （回答说……）+ 一个完整的句子。打电话和写邮件时非常有用：\nLina : « J'arriverai à neuf heures. » → Lina **dit qu'**elle arrivera à neuf heures.\nPouvez-vous lui **dire que** j'ai appelé ?\n动词要和主语一致：单数主语 → il / elle **dit** 、 il / elle **répond** ；复数主语 → ils / elles **disent** 、 ils / elles **répondent** 。\n\n**que 永远不能省**\n中文说“他说他病了”，中间不需要任何连接词；英语的 that 也常常省略。但法语里 **que 是必须的** ： Il dit **qu'**il est malade ，不能说 Il dit il est malade 。 que 在元音前省音： **qu'il** 、 **qu'elle** 、 **qu'ils** 、 qu'on 。在辅音前保持完整： que j'ai appelé ， que le docteur est absent 。也别把 que 和 qui 搞混： dire 和 répondre 后面永远用 que 。\n\n**人称和动词要跟着变**\n转述时，要从你自己的角度调整代词和物主形容词，动词也要按新的主语变位：\nPaul : « **Je** cherche **mon** téléphone. » → Paul dit qu'**il** cherche **son** téléphone.\nJulie : « Je **suis** malade. » → Elle dit qu'elle **est** malade.\nLes clients : « Nous **n'avons** rien reçu. » → Ils disent qu'ils **n'ont** rien reçu.\nne 在元音前也要省音： qu'ils n'ont 、 qu'il n'a 。\n\n**动词时态和常见错误**\n第一个动词是现在时（ il dit 、 elle répond ）时， **第二个动词的时态不变** ：现在时还是现在时， passé composé 还是 passé composé ， futur 还是 futur ：\n« J'ai envoyé le courriel. » → Elle dit qu'elle **a envoyé** le courriel.\n« Je rappellerai demain. » → Léa dit qu'elle **rappellera** demain.\n常见错误是保留原说话人的“我”： Paul dit que j'ai perdu son téléphone ✗。每次都问问自己“说的是谁？”，再让代词和这个人一致。",
+      "table": [
+        [
+          "« Je suis malade. »",
+          "Il dit qu'il est malade."
+        ],
+        [
+          "« J'ai envoyé le courriel. »",
+          "Elle dit qu'elle a envoyé le courriel."
+        ],
+        [
+          "« Nous n'avons rien reçu. »",
+          "Ils disent qu'ils n'ont rien reçu."
+        ],
+        [
+          "« Nous rappellerons demain. »",
+          "Ils disent qu'ils rappelleront demain."
+        ],
+        [
+          "« Mon téléphone ne fonctionne plus. »",
+          "Il dit que son téléphone ne fonctionne plus."
+        ],
+        [
+          "dire / répondre",
+          "il dit, ils disent / il répond, ils répondent"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Lina dit qu'elle arrivera à neuf heures.",
+          "fa": "Lina 说她九点到。"
+        },
+        {
+          "fr": "Le médecin répond qu'il n'est pas disponible lundi.",
+          "fa": "医生回答说他星期一没空。"
+        },
+        {
+          "fr": "Pouvez-vous lui dire que j'ai appelé ?",
+          "fa": "您能告诉他我打过电话吗？"
+        },
+        {
+          "fr": "Mes collègues disent qu'ils n'ont pas reçu la pièce jointe.",
+          "fa": "我的同事们说他们没收到附件。"
+        },
+        {
+          "fr": "Paul dit qu'il cherche son téléphone.",
+          "fa": "Paul 说他在找他的手机。"
+        },
+        {
+          "fr": "La secrétaire dit que madame Roy est absente.",
+          "fa": "秘书说 Roy 女士不在。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Marc dit ___ est en retard.",
+          "answer": "qu'il",
+          "options": [
+            "que il",
+            "qu'il",
+            "il",
+            "qui il"
+          ],
+          "fa": "Marc 说他迟到了。",
+          "why": "dire 后面一定要有 que，在 il 前省音成 qu'il。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Julie est restée à la maison. Elle dit qu'elle ___ malade.",
+          "answer": "est",
+          "options": [
+            "suis",
+            "es",
+            "est",
+            "êtes"
+          ],
+          "fa": "Julie 待在家里。她说她病了。",
+          "why": "«Je suis malade» 转述时变成 elle est malade：动词按 elle 变位。"
+        },
+        {
+          "type": "choice",
+          "q": "Paul 说：“J'ai perdu mon téléphone.” 哪个转述是正确的？",
+          "options": [
+            "Paul dit qu'il a perdu mon téléphone.",
+            "Paul dit qu'il a perdu son téléphone.",
+            "Paul dit que j'ai perdu son téléphone."
+          ],
+          "answer": 1,
+          "why": "je → il，mon → son，因为是 Paul 自己的手机。"
+        },
+        {
+          "type": "choice",
+          "q": "Léa 说：“Je rappellerai demain.” 哪个转述是正确的？",
+          "options": [
+            "Léa dit qu'elle rappellera demain.",
+            "Léa dit que je rappellerai demain.",
+            "Léa dit elle rappellera demain."
+          ],
+          "answer": 0,
+          "why": "je → elle，动词按 elle 变位，而且需要 que。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Il dit il n'a rien reçu.",
+            "Il dit que il n'a rien reçu.",
+            "Il dit qu'il n'a rien reçu."
+          ],
+          "answer": 2,
+          "why": "que 不能省，在 il 前省音成 qu'il。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Pouvez-vous lui dire ___ j'ai appelé ?",
+          "answer": "que",
+          "options": [
+            "qu'",
+            "que",
+            "qui",
+            "de"
+          ],
+          "fa": "您能告诉他我打过电话吗？",
+          "why": "dire que + 句子；j'ai 以辅音 j 开头，所以 que 保持完整。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les clients disent qu'ils ___ rien reçu.",
+          "answer": "n'ont",
+          "options": [
+            "n'a",
+            "n'ont",
+            "n'avez",
+            "ne sont"
+          ],
+          "fa": "客户们说他们什么也没收到。",
+          "why": "«Nous n'avons» 转述时变成 ils n'ont：动词按新主语（ils）变位。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La secrétaire ___ que le docteur est absent.",
+          "answer": "répond",
+          "options": [
+            "répondre",
+            "répondent",
+            "répond"
+          ],
+          "fa": "秘书回答说医生不在。",
+          "why": "主语是单数（la secrétaire），所以用 répond。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle dit qu'elle est occupée.",
+          "fa": "她说她很忙。"
+        },
+        {
+          "type": "order",
+          "fr": "Il répond qu'il n'a pas le temps.",
+          "fa": "他回答说他没时间。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il dit il est malade.",
+          "right": "Il dit qu'il est malade.",
+          "why": "法语里 dire 后面的 que 是必须的，不能像中文那样省略。"
+        },
+        {
+          "wrong": "Elle dit que elle est occupée.",
+          "right": "Elle dit qu'elle est occupée.",
+          "why": "que 在元音前要省音：qu'elle。"
+        },
+        {
+          "wrong": "Paul dit qu'il a perdu mon téléphone.",
+          "right": "Paul dit qu'il a perdu son téléphone.",
+          "why": "是 Paul 自己的手机，所以转述时 mon 要变成 son。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un message pour madame Gagnon",
+      "fa": "给 Gagnon 女士的留言"
+    },
+    "context": "Lina 给一家就业服务中心打电话，想找她的顾问 Gagnon 女士。接电话的是前台。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "Centre Horizon, bonjour !",
+        "fa": "地平线中心，您好！"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bonjour madame. Je voudrais parler à madame Gagnon, s'il vous plaît.",
+        "fa": "您好，女士。我想找 Gagnon 女士。"
+      },
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "C'est de la part de qui ?",
+        "fa": "请问您是哪位？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "De Lina Wang. J'ai appelé ce matin, mais personne n'a répondu.",
+        "fa": "我是 Lina Wang。我今天早上打过电话，可是没人接。"
+      },
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "Un instant, ne quittez pas. Je suis désolée, elle n'est plus au bureau aujourd'hui. Voulez-vous laisser un message ?",
+        "fa": "请稍等，别挂断。抱歉，她今天已经不在办公室了。您要留言吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui, merci. Pouvez-vous lui dire que je ne peux plus venir jeudi ? Je voudrais un autre rendez-vous.",
+        "fa": "好的，谢谢。您能告诉她我星期四来不了了吗？我想另约一个时间。"
+      },
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "C'est noté. Pouvez-vous épeler votre nom et me donner votre numéro ?",
+        "fa": "记下了。您能拼一下您的名字，再给我您的电话号码吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bien sûr. Wang : W, A, N, G. Mon numéro est le cinq, un, quatre, cinq, cinq, cinq, zéro, un, quatre, deux.",
+        "fa": "当然。Wang：W、A、N、G。我的号码是 514 555-0142。"
+      },
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "Merci, madame Wang. Madame Gagnon vous rappellera demain matin.",
+        "fa": "谢谢，Wang 女士。Gagnon 女士明天上午会给您回电话。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Parfait. Merci beaucoup et bonne journée !",
+        "fa": "太好了。非常感谢，祝您一天愉快！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 为什么没能和 Gagnon 女士通话？",
+        "options": [
+          "占线",
+          "她今天已经不在办公室了",
+          "她已经不在这个中心工作了"
+        ],
+        "answer": 1,
+        "why": "“elle n'est plus au bureau aujourd'hui”：只是今天已经不在了，不是换了工作。"
+      },
+      {
+        "q": "Lina 的留言是什么？",
+        "options": [
+          "她星期四来不了，想另约时间",
+          "她星期四会晚一点到",
+          "她不再需要咨询了"
+        ],
+        "answer": 0,
+        "why": "“je ne peux plus venir jeudi” 和 “Je voudrais un autre rendez-vous”。"
+      },
+      {
+        "q": "前台请 Lina 做什么？",
+        "options": [
+          "告诉她地址和出生日期",
+          "以后再打来",
+          "拼出名字并留下电话号码"
+        ],
+        "answer": 2,
+        "why": "对话中说：“Pouvez-vous épeler votre nom et me donner votre numéro ?”。"
+      },
+      {
+        "q": "Gagnon 女士什么时候给 Lina 回电话？",
+        "options": [
+          "今天傍晚",
+          "星期四",
+          "明天上午"
+        ],
+        "answer": 2,
+        "why": "对话中说：“Madame Gagnon vous rappellera demain matin”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Un courriel à la professeure",
+      "fa": "写给老师的邮件"
+    },
+    "kind": "courriel",
+    "fr": "Objet : Absence au cours de jeudi\n\nBonjour madame Tremblay,\nJe ne pourrai pas venir au cours de français jeudi soir : j'ai un rendez-vous important au travail. J'ai téléphoné à l'école ce matin, mais personne n'a répondu et je n'ai rien trouvé sur le site Internet.\nMon ami Hugo dit que nous avons un examen la semaine prochaine. Est-ce que c'est vrai ? Il dit aussi que vous donnerez des exercices jeudi. Pouvez-vous m'envoyer ces exercices par courriel ?\nVous trouverez mon devoir de la semaine dernière en pièce jointe.\nMerci beaucoup de votre aide.\nCordialement,\nLina Wang",
+    "fa": "主题：星期四的课请假\n\nTremblay 老师您好：\n星期四晚上我不能来上法语课了：我工作上有一个重要的约会。今天早上我给学校打过电话，可是没人接，我在网站上也什么都没找到。\n我的朋友 Hugo 说我们下周有考试。是真的吗？他还说您星期四会布置练习。您能把这些练习用邮件发给我吗？\n我上周的作业在附件里。\n非常感谢您的帮助。\n此致敬礼\nLina Wang",
+    "questions": [
+      {
+        "q": "Lina 为什么写这封邮件？",
+        "options": [
+          "为了报名参加一个新课程",
+          "为了告知星期四的课她不能来",
+          "为了投诉学校的网站"
+        ],
+        "answer": 1,
+        "why": "邮件主题是 “Absence au cours de jeudi”，她写道 “Je ne pourrai pas venir au cours”。"
+      },
+      {
+        "q": "Lina 星期四为什么不能来上课？",
+        "options": [
+          "她工作上有一个重要的约会",
+          "她病了",
+          "她要考试"
+        ],
+        "answer": 0,
+        "why": "文中写道：“j'ai un rendez-vous important au travail”。"
+      },
+      {
+        "q": "Hugo 说下周会怎样？",
+        "options": [
+          "停课",
+          "老师不在",
+          "有考试"
+        ],
+        "answer": 2,
+        "why": "文中写道：“Hugo dit que nous avons un examen la semaine prochaine”。"
+      },
+      {
+        "q": "邮件附件里是什么？",
+        "options": [
+          "星期四的练习",
+          "Lina 上周的作业",
+          "考试安排"
+        ],
+        "answer": 1,
+        "why": "文中写道：“Vous trouverez mon devoir de la semaine dernière en pièce jointe”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "说电话号码和拼写名字",
+    "explain": "打电话时你一定要拼自己的名字，所以字母的读法要准确。主要的陷阱：\n**E** 读 [ə]（像“呃”），**I** 读 [i]（和英语正好相反）。\n**G** 读 [ʒe]，**J** 读 [ʒi]（又和英语相反！）。\n**H** 读 [aʃ]，**W** 读 [dubləve]（“两个 v”），**Y** 读 [igʁɛk]。\n拼音姓名尤其要注意：Wang 的 W 是 double vé，G 是 gé；Zhang 的 Z 是 zède，H 是 ache。\n两个相同的字母说 deux L。带重音符的字母：é = e accent aigu。\n邮件地址：@ = arobas，点 = point，连字符 = trait d'union。\n\n加拿大的电话号码有十位，通常一位一位地念，分三组（3－3－4），组与组之间稍作停顿。说完后请对方复述一遍：Pouvez-vous répéter ?",
+    "examples": [
+      {
+        "fr": "G comme Gabriel, J comme Julie.",
+        "fa": "G 读 [ʒe]，J 读 [ʒi]"
+      },
+      {
+        "fr": "Wang : W, A, N, G.",
+        "fa": "W 读 double vé，G 读 gé：[dubləve, a, ɛn, ʒe]"
+      },
+      {
+        "fr": "cinq, un, quatre, cinq, cinq, cinq, zéro, un, quatre, deux",
+        "fa": "514 555-0142——一位一位地念，组与组之间停顿"
+      },
+      {
+        "fr": "lina point wang, arobas, courriel point ca",
+        "fa": "电子邮件地址：lina.wang@courriel.ca"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "写一封简短、礼貌的邮件，更改你的约会时间：写上邮件主题，说明你为什么来不了，提议另一天，并留下你的电话号码。",
+    "minWords": 40,
+    "model": "Objet : Changement de rendez-vous\n\nBonjour madame Gagnon,\nJ'ai un rendez-vous avec vous jeudi à 10 heures, mais je ne peux plus venir : je travaille ce jour-là. Est-ce que vous êtes disponible vendredi matin ? Mon numéro de téléphone est le 514 555-0142.\nMerci de votre réponse.\nCordialement,\nLina Wang",
+    "checklist": [
+      "我写了邮件主题（Objet）",
+      "我以 Bonjour madame / monsieur 开头，以 Cordialement 结尾",
+      "我用了 ne … plus（je ne peux plus venir）",
+      "我提议了另一天，并写了我的电话号码"
+    ]
+  },
+  "speaking": {
+    "prompt": "没人接电话，你要在语音信箱留言：介绍自己，说明打电话的原因，一位一位地报出你的电话号码，请对方给你回电话。",
+    "model": "Bonjour, c'est Lina Wang. J'appelle au sujet de mon rendez-vous de jeudi. Je ne peux plus venir et je voudrais un autre rendez-vous. Pouvez-vous me rappeler au cinq, un, quatre, cinq, cinq, cinq, zéro, un, quatre, deux ? Merci et bonne journée.",
+    "hints": [
+      "Bonjour, c'est ...",
+      "J'appelle au sujet de ...",
+      "Je ne peux plus ...",
+      "Pouvez-vous me rappeler au ... ?"
+    ]
+  },
+  "tefTip": "TEF Canada 听力部分也会出现语音留言，问题通常是“这个人为什么打电话？”。答案几乎总在自我介绍之后：仔细听以 J'appelle … 或 Je vous appelle … 开头的那句话。"
+}

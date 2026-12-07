@@ -1,0 +1,1093 @@
+{
+  "id": "b2-03",
+  "level": "B2",
+  "order": 3,
+  "emoji": "🚨",
+  "title": {
+    "fr": "Récit de presse",
+    "fa": "Continuing a news story in press style (TEF writing, section A)",
+    "en": "Press narrative (TEF writing A)"
+  },
+  "goals": [
+    "I can continue a news item (fait divers) over several paragraphs, adding new events in a neutral press tone (TEF writing, section A)",
+    "I can combine the narrative tenses correctly and report unconfirmed news with the conditional (aurait, serait)",
+    "I can recognise the passé simple in a text and catch dates and numbers in a fast radio bulletin"
+  ],
+  "vocab": [
+    {
+      "fr": "un sinistré",
+      "fa": "disaster victim (someone whose home was damaged)",
+      "en": "disaster victim",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les sinistrés ont été logés dans une école.",
+        "fa": "The disaster victims were housed in a school."
+      },
+      "note": "Feminine: une sinistrée. The damaging event itself is un sinistre, which does not mean 'sinister'."
+    },
+    {
+      "fr": "une inondation",
+      "fa": "flood; flooding",
+      "en": "flood",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les inondations ont touché trois cents maisons.",
+        "fa": "The floods affected three hundred houses."
+      }
+    },
+    {
+      "fr": "le verglas",
+      "fa": "black ice; freezing rain (ice coating the ground)",
+      "en": "black ice; freezing rain",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le verglas a rendu les routes dangereuses.",
+        "fa": "Black ice made the roads dangerous."
+      },
+      "note": "The final s is silent: 'vair-glah'. In Quebec you hear it on the news all winter."
+    },
+    {
+      "fr": "une panne de courant",
+      "fa": "power outage; blackout",
+      "en": "power outage",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Une panne de courant a touché tout le quartier.",
+        "fa": "A power outage hit the whole neighbourhood."
+      }
+    },
+    {
+      "fr": "les décombres",
+      "fa": "rubble; debris",
+      "en": "rubble",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un chien a été retrouvé vivant sous les décombres.",
+        "fa": "A dog was found alive under the rubble."
+      },
+      "note": "Always plural and masculine."
+    },
+    {
+      "fr": "un rescapé",
+      "fa": "survivor",
+      "en": "survivor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les rescapés ont raconté leur nuit d'angoisse.",
+        "fa": "The survivors described their night of anguish."
+      },
+      "note": "Feminine: une rescapée."
+    },
+    {
+      "fr": "les lieux",
+      "fa": "the scene (of an incident)",
+      "en": "the scene",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La police est toujours sur les lieux.",
+        "fa": "The police are still at the scene."
+      },
+      "note": "In news reports it is plural: sur les lieux (at the scene), quitter les lieux."
+    },
+    {
+      "fr": "les circonstances",
+      "fa": "circumstances (of an incident)",
+      "en": "circumstances",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les circonstances de l'accident restent inconnues.",
+        "fa": "The circumstances of the accident are still unknown."
+      }
+    },
+    {
+      "fr": "un malfaiteur",
+      "fa": "criminal; wrongdoer",
+      "en": "criminal; wrongdoer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les malfaiteurs sont entrés par une fenêtre.",
+        "fa": "The criminals got in through a window."
+      }
+    },
+    {
+      "fr": "une effraction",
+      "fa": "break-in; forced entry",
+      "en": "break-in; forced entry",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il n'y a aucune trace d'effraction.",
+        "fa": "There is no sign of forced entry."
+      },
+      "note": "Common phrase: entrer par effraction (to break in)."
+    },
+    {
+      "fr": "un délit",
+      "fa": "offence; crime",
+      "en": "offence",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Conduire sans permis est un délit.",
+        "fa": "Driving without a licence is an offence."
+      },
+      "note": "The final t is silent. un délit de fuite = a hit-and-run. Nothing to do with English 'delight'."
+    },
+    {
+      "fr": "un mobile",
+      "fa": "motive (for a crime)",
+      "en": "motive",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les enquêteurs ignorent encore le mobile du crime.",
+        "fa": "Investigators still don't know the motive for the crime."
+      },
+      "note": "False friend: here it means 'motive', not a mobile phone (in Quebec a mobile is le cellulaire)."
+    },
+    {
+      "fr": "un procès",
+      "fa": "trial; court case",
+      "en": "trial",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le procès s'ouvrira en janvier à Québec.",
+        "fa": "The trial will open in January in Quebec City."
+      },
+      "note": "False friend: un procès is a trial, not a 'process' (that is un processus). The final s is silent: 'pro-say'."
+    },
+    {
+      "fr": "un tribunal",
+      "fa": "court",
+      "en": "court",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'affaire sera jugée par le tribunal.",
+        "fa": "The case will be heard by the court."
+      },
+      "note": "Plural: des tribunaux."
+    },
+    {
+      "fr": "un accusé",
+      "fa": "defendant; the accused",
+      "en": "defendant; accused",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'accusé a nié les faits devant le juge.",
+        "fa": "The defendant denied the charges before the judge."
+      },
+      "note": "Feminine: une accusée."
+    },
+    {
+      "fr": "un verdict",
+      "fa": "verdict",
+      "en": "verdict",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le jury rendra son verdict demain.",
+        "fa": "The jury will deliver its verdict tomorrow."
+      },
+      "note": "Both final consonants are pronounced: 'vair-deekt'."
+    },
+    {
+      "fr": "une peine",
+      "fa": "sentence; penalty",
+      "en": "sentence; penalty",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il risque une peine de cinq ans de prison.",
+        "fa": "He faces a five-year prison sentence."
+      },
+      "note": "Its other meaning is 'sorrow; trouble, effort': ça vaut la peine (it's worth it). Not English 'pain'."
+    },
+    {
+      "fr": "évacuer",
+      "fa": "to evacuate",
+      "en": "to evacuate",
+      "pos": "v",
+      "ex": {
+        "fr": "Les pompiers ont évacué tout l'immeuble.",
+        "fa": "Firefighters evacuated the whole building."
+      }
+    },
+    {
+      "fr": "s'effondrer",
+      "fa": "to collapse",
+      "en": "to collapse",
+      "pos": "v",
+      "ex": {
+        "fr": "Le toit s'est effondré sous le poids de la neige.",
+        "fa": "The roof collapsed under the weight of the snow."
+      }
+    },
+    {
+      "fr": "se propager",
+      "fa": "to spread",
+      "en": "to spread",
+      "pos": "v",
+      "ex": {
+        "fr": "Le feu s'est propagé aux maisons voisines.",
+        "fa": "The fire spread to the neighbouring houses."
+      },
+      "note": "Like English 'propagate', but far more common: used for fire, rumours, viruses."
+    },
+    {
+      "fr": "maîtriser",
+      "fa": "to bring under control; to master",
+      "en": "to bring under control",
+      "pos": "v",
+      "ex": {
+        "fr": "L'incendie a été maîtrisé vers minuit.",
+        "fa": "The fire was brought under control around midnight."
+      }
+    },
+    {
+      "fr": "survenir",
+      "fa": "to occur; to happen (suddenly)",
+      "en": "to occur",
+      "pos": "v",
+      "ex": {
+        "fr": "L'accident est survenu à l'heure de pointe.",
+        "fa": "The accident happened at rush hour."
+      },
+      "note": "Conjugated with être, like venir: il est survenu."
+    },
+    {
+      "fr": "interpeller",
+      "fa": "to arrest; to apprehend; to detain",
+      "en": "to arrest; to apprehend",
+      "pos": "v",
+      "ex": {
+        "fr": "Deux suspects ont été interpellés ce matin.",
+        "fa": "Two suspects were arrested this morning."
+      },
+      "note": "The usual press verb instead of arrêter. Not 'to interpellate' in the political sense."
+    },
+    {
+      "fr": "avouer",
+      "fa": "to confess; to admit",
+      "en": "to confess",
+      "pos": "v",
+      "ex": {
+        "fr": "L'homme a fini par tout avouer.",
+        "fa": "The man ended up confessing everything."
+      }
+    },
+    {
+      "fr": "comparaître",
+      "fa": "to appear in court",
+      "en": "to appear in court",
+      "pos": "v",
+      "ex": {
+        "fr": "Le suspect comparaîtra lundi au palais de justice.",
+        "fa": "The suspect will appear in court on Monday."
+      },
+      "note": "Conjugated like connaître: il comparaît, il a comparu."
+    },
+    {
+      "fr": "condamner",
+      "fa": "to sentence; to convict; to condemn",
+      "en": "to sentence; to convict",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a été condamnée à six mois de prison.",
+        "fa": "She was sentenced to six months in prison."
+      },
+      "note": "The m is silent: 'kohn-da-nay'."
+    },
+    {
+      "fr": "prendre la fuite",
+      "fa": "to flee; to run away",
+      "en": "to flee",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le conducteur a pris la fuite après l'accident.",
+        "fa": "The driver fled after the accident."
+      }
+    },
+    {
+      "fr": "présumé",
+      "fa": "alleged; presumed",
+      "en": "alleged",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'auteur présumé du vol a dix-neuf ans.",
+        "fa": "The alleged thief is nineteen."
+      },
+      "note": "Until a court rules, the press always writes présumé, exactly like English 'alleged'."
+    },
+    {
+      "fr": "indemne",
+      "fa": "unharmed; unhurt",
+      "en": "unharmed",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le pilote est sorti indemne de l'accident.",
+        "fa": "The pilot walked away from the accident unharmed."
+      },
+      "note": "Both m and n are pronounced: 'an-dem-n'. Not English 'indemnify'."
+    },
+    {
+      "fr": "grièvement",
+      "fa": "seriously; badly (injured)",
+      "en": "seriously (injured)",
+      "pos": "adv",
+      "ex": {
+        "fr": "Une passagère a été grièvement blessée.",
+        "fa": "A female passenger was seriously injured."
+      },
+      "note": "Only used with blessé and brûlé; otherwise say gravement."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "L'incident est survenu vers vingt-deux heures.",
+      "fa": "The incident occurred around 10 p.m.",
+      "en": "The incident occurred around ten p.m."
+    },
+    {
+      "fr": "Selon un témoin, le conducteur roulait vite.",
+      "fa": "According to a witness, the driver was going fast.",
+      "en": "According to a witness, the driver was going fast."
+    },
+    {
+      "fr": "Une enquête a été ouverte.",
+      "fa": "An investigation has been opened.",
+      "en": "An investigation has been opened."
+    },
+    {
+      "fr": "Le suspect aurait agi seul.",
+      "fa": "The suspect reportedly acted alone.",
+      "en": "The suspect reportedly acted alone."
+    },
+    {
+      "fr": "Les causes du sinistre restent inconnues.",
+      "fa": "The cause of the disaster is still unknown.",
+      "en": "The causes of the disaster remain unknown."
+    },
+    {
+      "fr": "Personne n'a été blessé.",
+      "fa": "Nobody was injured.",
+      "en": "No one was injured."
+    },
+    {
+      "fr": "Les pompiers ont rapidement maîtrisé les flammes.",
+      "fa": "Firefighters quickly brought the flames under control.",
+      "en": "Firefighters quickly brought the flames under control."
+    },
+    {
+      "fr": "L'homme a été conduit au poste de police.",
+      "fa": "The man was taken to the police station.",
+      "en": "The man was taken to the police station."
+    },
+    {
+      "fr": "Les habitants ont pu regagner leur domicile.",
+      "fa": "Residents were able to return home.",
+      "en": "Residents were able to return home."
+    },
+    {
+      "fr": "Il pourrait s'agir d'un acte volontaire.",
+      "fa": "It may have been a deliberate act.",
+      "en": "It could be a deliberate act."
+    },
+    {
+      "fr": "Le procès aura lieu le mois prochain.",
+      "fa": "The trial will take place next month.",
+      "en": "The trial will take place next month."
+    },
+    {
+      "fr": "Les dégâts s'élèvent à plusieurs milliers de dollars.",
+      "fa": "The damage amounts to several thousand dollars.",
+      "en": "The damage amounts to several thousand dollars."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les temps du récit de presse",
+        "fa": "Narrative tenses in news reports, and recognising the passé simple"
+      },
+      "explain": "**Three tenses to tell a news story**\nIn TEF writing section A you must continue a news item (fait divers). News is told with three past tenses, much as in English:\n**passé composé** = the main, sudden events, one after another (English simple past 'hit, arrived'): Soudain, un camion **a percuté** un autobus. Les pompiers sont arrivés.\n**imparfait** = background, situations and actions in progress (English 'was snowing, were sleeping'): Il neigeait. Les habitants dormaient.\n**plus-que-parfait** = what had finished **before** the story (English past perfect 'had drunk'): Le conducteur avait bu.\nForming the plus-que-parfait: avoir or être in the imparfait + past participle: ils **avaient** quitté, il **était sorti**.\n\n**Signals: soudain, depuis … quand, la veille**\n• **soudain**, **tout à coup**, **à 22 h** → main event, passé composé.\n• **depuis … quand / lorsque** → something that was going on until the main event interrupted it, imparfait: Il **neigeait** depuis le matin quand l'autobus a quitté la route. Les sinistrés **attendaient** depuis deux jours lorsque le courant est revenu. English says 'had been snowing / had been waiting', but French uses the imparfait here.\n• **déjà**, **la veille** (the day before), **quelques minutes plus tôt** → plus-que-parfait: Quand les pompiers sont arrivés, les habitants avaient déjà quitté l'immeuble.\nIn a news story say la veille, not hier, because the reference point is the day of the event.\n\n**The passé simple: recognise it only**\nIn newspapers and books you will see a fourth tense: the **passé simple** (il arriva, ils furent). It means exactly the same as the passé composé, but is written and literary. You don't need to use it yourself, and in the TEF write with the passé composé; you just need to **recognise** it. Third-person endings: -a / -èrent (arriva, arrivèrent), -it / -irent (prit, prirent), -ut / -urent (put, purent). A few common verbs are irregular: il fut (être), il eut (avoir), il fit (faire), il vint (venir). Don't mistake fut for faire or falloir: fut = a été.\n\n**The English speaker's traps**\nEnglish simple past covers both 'it snowed for two hours' and 'the roof collapsed', so English speakers tend to write everything in the passé composé. Ask yourself: was this **ongoing** when the main event happened? → imparfait. Did it **finish and move the story forward**? → passé composé. Had it finished **before** the story? → plus-que-parfait. Second trap: in the plus-que-parfait, verbs like sortir, arriver and partir take **être**: il était sorti, elles étaient parties.",
+      "table": [
+        [
+          "passé composé",
+          "événement principal",
+          "Soudain, un camion a percuté un autobus."
+        ],
+        [
+          "imparfait",
+          "décor, action en cours",
+          "Les sinistrés attendaient depuis deux jours."
+        ],
+        [
+          "plus-que-parfait",
+          "action antérieure",
+          "Ils avaient déjà quitté l'immeuble. / Il était sorti la veille."
+        ],
+        [
+          "il fut / ils furent",
+          "être",
+          "il a été"
+        ],
+        [
+          "il eut / ils eurent",
+          "avoir",
+          "il a eu"
+        ],
+        [
+          "il fit / ils firent",
+          "faire",
+          "il a fait"
+        ],
+        [
+          "il vint / ils vinrent",
+          "venir",
+          "il est venu"
+        ],
+        [
+          "il prit / ils prirent",
+          "prendre",
+          "il a pris"
+        ],
+        [
+          "il put / ils purent",
+          "pouvoir",
+          "il a pu"
+        ],
+        [
+          "il arriva / ils arrivèrent",
+          "arriver",
+          "il est arrivé"
+        ],
+        [
+          "il vit / ils virent",
+          "voir",
+          "il a vu"
+        ],
+        [
+          "il dit / ils dirent",
+          "dire",
+          "il a dit"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Il neigeait depuis le matin quand l'autobus a quitté la route.",
+          "fa": "It had been snowing since morning when the bus went off the road."
+        },
+        {
+          "fr": "Le conducteur, qui avait remarqué la glace, roulait lentement.",
+          "fa": "The driver, who had noticed the ice, was driving slowly."
+        },
+        {
+          "fr": "Les pompiers arrivèrent vers minuit et évacuèrent les passagers.",
+          "fa": "The firefighters arrived around midnight and evacuated the passengers. (passé simple = sont arrivés, ont évacué)"
+        },
+        {
+          "fr": "Le juge prit la parole, puis l'accusé fut conduit hors de la salle.",
+          "fa": "The judge began to speak, then the defendant was taken out of the room. (prit = a pris, fut = a été)"
+        },
+        {
+          "fr": "Quand les pompiers sont arrivés, les habitants avaient déjà quitté l'immeuble.",
+          "fa": "When the firefighters arrived, the residents had already left the building."
+        },
+        {
+          "fr": "Le conducteur était sorti d'un restaurant quelques minutes plus tôt.",
+          "fa": "The driver had come out of a restaurant a few minutes earlier."
+        },
+        {
+          "fr": "L'accusé avoua le délit, puis le tribunal rendit son verdict.",
+          "fa": "The defendant confessed to the offence, then the court delivered its verdict. (avoua = a avoué, rendit = a rendu)"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Les habitants ont dormi quand l'incendie a commencé.",
+          "right": "Les habitants dormaient quand l'incendie a commencé.",
+          "why": "Sleeping was a situation still going on when the main event happened, so the imparfait is needed (English 'were sleeping')."
+        },
+        {
+          "wrong": "Le suspect a quitté la ville la veille.",
+          "right": "Le suspect avait quitté la ville la veille.",
+          "why": "la veille means before the main event, so use the plus-que-parfait."
+        },
+        {
+          "wrong": "Le conducteur avait sorti du bar.",
+          "right": "Le conducteur était sorti du bar.",
+          "why": "sortir (to go out) is conjugated with être: il était sorti."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Quand la police est arrivée, les malfaiteurs ___ déjà pris la fuite.",
+          "answer": "avaient",
+          "options": [
+            "avaient",
+            "ont",
+            "auront",
+            "avoir"
+          ],
+          "fa": "When the police arrived, the criminals had already fled.",
+          "why": "The escape was over before the police arrived, so the plus-que-parfait is needed: avaient pris."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il ___ depuis deux heures quand le toit s'est effondré.",
+          "answer": "neigeait",
+          "options": [
+            "neigeait",
+            "a neigé",
+            "neigera",
+            "neige"
+          ],
+          "fa": "It had been snowing for two hours when the roof collapsed.",
+          "why": "Background still going on at the time of the main event (depuis … quand) takes the imparfait."
+        },
+        {
+          "type": "cloze",
+          "fr": "Soudain, un camion ___ la voiture qui le précédait.",
+          "answer": "a percuté",
+          "options": [
+            "a percuté",
+            "percutait",
+            "percutera",
+            "percuter"
+          ],
+          "fa": "Suddenly, a truck hit the car in front of it.",
+          "why": "Soudain introduces a sudden, completed event, so the passé composé."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'homme, qui ___ de prison la veille, a été interpellé dans un bar.",
+          "answer": "était sorti",
+          "options": [
+            "était sorti",
+            "sort",
+            "sortira",
+            "sortirait"
+          ],
+          "fa": "The man, who had got out of prison the day before, was arrested in a bar.",
+          "why": "la veille means 'the day before'; an action completed before the main event takes the plus-que-parfait."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les passagers ___ depuis une heure lorsque le train est enfin reparti.",
+          "answer": "attendaient",
+          "options": [
+            "attendaient",
+            "ont attendu",
+            "attendront",
+            "attendent"
+          ],
+          "fa": "The passengers had been waiting for an hour when the train finally set off again.",
+          "why": "Waiting is an ongoing situation in the past (depuis … lorsque), so the imparfait."
+        },
+        {
+          "type": "choice",
+          "q": "«Les pompiers arrivèrent sur les lieux.» What is the everyday equivalent of this sentence?",
+          "options": [
+            "Les pompiers sont arrivés sur les lieux.",
+            "Les pompiers arrivaient sur les lieux.",
+            "Les pompiers arriveront sur les lieux."
+          ],
+          "answer": 0,
+          "why": "arrivèrent is the passé simple and means the same as the passé composé: sont arrivés."
+        },
+        {
+          "type": "choice",
+          "q": "«Il fut condamné à deux ans de prison.» fut is the passé simple of which verb?",
+          "options": [
+            "faire",
+            "falloir",
+            "être",
+            "avoir"
+          ],
+          "answer": 2,
+          "why": "fut is the third-person passé simple of être: il fut = il a été."
+        },
+        {
+          "type": "choice",
+          "q": "In «Le suspect prit la fuite», the verb prit means:",
+          "options": [
+            "prenait",
+            "a pris",
+            "prendra"
+          ],
+          "answer": 1,
+          "why": "prit is the passé simple of prendre and is equivalent to a pris."
+        },
+        {
+          "type": "order",
+          "fr": "Le feu s'est propagé en quelques minutes.",
+          "fa": "The fire spread within a few minutes."
+        },
+        {
+          "type": "order",
+          "fr": "Les habitants dormaient quand l'alarme a sonné.",
+          "fa": "The residents were asleep when the alarm went off."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le conditionnel de presse",
+        "fa": "The conditional for unconfirmed news (aurait, serait)"
+      },
+      "explain": "**Unconfirmed news**\nWhen a journalist has heard something from a source but it is not yet confirmed, the verb goes into the **conditional** so the paper does not vouch for it. This conditional has nothing to do with 'if', and you must not translate it as 'would'. Its English equivalent is 'reportedly', 'allegedly' or 'is said to'. It usually comes with **selon** or **d'après**. Compare: Le feu **a pris** dans la cuisine (certain) and Le feu **aurait pris** dans la cuisine (the fire reportedly started in the kitchen; not yet confirmed).\n\n**For the present: present conditional**\nWhen the unconfirmed news is about the **present**, use the present conditional: future stem + the endings ais, ais, ait, ions, iez, aient.\nêtre → il serait, ils seraient: Le suspect **serait** à Toronto (the suspect is reportedly in Toronto).\navoir → il aurait: La victime **aurait** une trentaine d'années.\nconnaître → elle **connaîtrait**: Selon un voisin, la victime connaîtrait bien le quartier.\ns'agir → il s'agirait de: Il s'agirait d'un incendie criminel.\nil y a → **il y aurait**, always singular, even with a plural noun: Il y aurait deux blessés.\n\n**For the past: past conditional**\nWhen the news is about something in the **past**: avoir or être in the conditional + past participle (same auxiliary as the passé composé).\nWith avoir: Le feu **aurait pris** dans la cuisine. Le voleur aurait agi la nuit.\nWith être (aller, partir, entrer, sortir, arriver…): Deux hommes **seraient entrés** par le garage. Les malfaiteurs **seraient sortis** par une fenêtre. With être, the participle agrees with the subject: Deux femmes seraient **sorties**.\nThe passive works the same way: Le suspect **aurait été** interpellé (was reportedly arrested). il y a in the past: il y aurait eu une explosion.\n\n**In the TEF, and traps**\nWhen continuing a news story (writing section A), write confirmed facts (time, place, confirmed figures) in the passé composé, and **causes, hypotheses and witness claims** in the conditional. That contrast is what makes your writing sound like real press. Three traps: 1. Don't confuse aurait (he/she, conditional) with aurai (I, future) or aurais (I/you); in news the subject is usually third person: il aurait, ils auraient. 2. Don't build être verbs with avoir: «ils auraient partis» is wrong. 3. il y aurait never becomes plural.",
+      "table": [
+        [
+          "Le feu a pris dans la cuisine.",
+          "confirmed fact",
+          "The fire started in the kitchen."
+        ],
+        [
+          "Le feu aurait pris dans la cuisine.",
+          "unconfirmed news (past)",
+          "The fire reportedly started in the kitchen."
+        ],
+        [
+          "Deux hommes seraient entrés par le garage.",
+          "unconfirmed news (past, with être)",
+          "Two men reportedly got in through the garage."
+        ],
+        [
+          "Le suspect serait à Toronto.",
+          "unconfirmed news (present)",
+          "The suspect is reportedly in Toronto."
+        ],
+        [
+          "Il y aurait trois blessés.",
+          "il y a → il y aurait (singulier)",
+          "There are reportedly three injured."
+        ],
+        [
+          "il serait / ils seraient · il aurait / ils auraient",
+          "conditionnel présent",
+          "être / avoir"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Selon un témoin, la voiture aurait grillé un feu rouge.",
+          "fa": "According to a witness, the car allegedly ran a red light."
+        },
+        {
+          "fr": "Les malfaiteurs seraient repartis à bord d'une camionnette blanche.",
+          "fa": "The criminals reportedly left in a white van."
+        },
+        {
+          "fr": "D'après la police, il s'agirait d'un incendie criminel.",
+          "fa": "According to the police, it was apparently arson."
+        },
+        {
+          "fr": "Le conducteur serait grièvement blessé.",
+          "fa": "The driver is reportedly seriously injured."
+        },
+        {
+          "fr": "Selon des voisins, il y aurait eu une explosion vers trois heures.",
+          "fa": "According to neighbours, there was reportedly an explosion around three o'clock."
+        },
+        {
+          "fr": "Le malfaiteur aurait été interpellé à son domicile.",
+          "fa": "The criminal was reportedly arrested at his home."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Les malfaiteurs auraient partis en voiture.",
+          "right": "Les malfaiteurs seraient partis en voiture.",
+          "why": "partir is conjugated with être, so the past conditional also uses seraient."
+        },
+        {
+          "wrong": "Il y auraient trois blessés.",
+          "right": "Il y aurait trois blessés.",
+          "why": "il y a stays singular in every tense: il y aurait."
+        },
+        {
+          "wrong": "Selon la police, le feu aurai pris dans la cuisine.",
+          "right": "Selon la police, le feu aurait pris dans la cuisine.",
+          "why": "The subject is third-person singular, so the conditional ending is ait; aurai is the future for je."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le feu ___ pris dans la cuisine, selon une source non confirmée.",
+          "answer": "aurait",
+          "options": [
+            "aurait",
+            "serait",
+            "aurai",
+            "auraient"
+          ],
+          "fa": "According to an unconfirmed source, the fire reportedly started in the kitchen.",
+          "why": "prendre takes avoir and the subject (le feu) is singular: aurait pris."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les deux suspects ___ partis en direction de Toronto, d'après un témoin.",
+          "answer": "seraient",
+          "options": [
+            "seraient",
+            "auraient",
+            "serait",
+            "sera"
+          ],
+          "fa": "According to a witness, the two suspects reportedly left in the direction of Toronto.",
+          "why": "partir takes être and the subject is plural: seraient partis."
+        },
+        {
+          "type": "choice",
+          "q": "«Le conducteur aurait bu avant de prendre le volant.» What does it mean?",
+          "options": [
+            "The driver allegedly drank before driving, but this is not yet confirmed.",
+            "The driver definitely had been drinking before driving.",
+            "The driver would drink before driving if he could."
+          ],
+          "answer": 0,
+          "why": "In the news, the past conditional means 'reportedly / allegedly'; the journalist does not vouch for the information."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le bilan est encore provisoire : il y ___ au moins trois blessés.",
+          "answer": "aurait",
+          "options": [
+            "aurait",
+            "auraient",
+            "aurai",
+            "ait"
+          ],
+          "fa": "The toll is still provisional: there are reportedly at least three injured.",
+          "why": "il y a in the conditional is il y aurait and always stays singular, even before a plural noun."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence states a confirmed fact?",
+          "options": [
+            "Le suspect aurait été interpellé à son domicile.",
+            "Le suspect serait toujours en fuite.",
+            "Le suspect a été interpellé à son domicile."
+          ],
+          "answer": 2,
+          "why": "Only the passé composé (a été interpellé) presents the news as certain; the other two use the conditional to show doubt."
+        },
+        {
+          "type": "cloze",
+          "fr": "D'après nos informations, la victime ___ le malfaiteur.",
+          "answer": "connaîtrait",
+          "options": [
+            "connaîtrait",
+            "connaîtrais",
+            "connaîtront",
+            "connaisse"
+          ],
+          "fa": "According to our information, the victim reportedly knows the criminal.",
+          "why": "Unconfirmed news about the present: present conditional, third-person singular with the ending ait."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le voleur ___ agi seul, mais la police n'exclut aucune piste.",
+          "answer": "aurait",
+          "options": [
+            "aurait",
+            "serait",
+            "aurais",
+            "auront"
+          ],
+          "fa": "The thief reportedly acted alone, but the police are not ruling anything out.",
+          "why": "agir takes avoir and the subject is third-person singular: aurait agi."
+        },
+        {
+          "type": "choice",
+          "q": "The news is not yet confirmed. Which sentence shows that?",
+          "options": [
+            "Le feu a pris dans la cuisine.",
+            "Le feu aurait pris dans la cuisine.",
+            "Le feu prendra dans la cuisine."
+          ],
+          "answer": 1,
+          "why": "The past conditional (aurait pris) shows it is only a hypothesis."
+        },
+        {
+          "type": "order",
+          "fr": "Le suspect aurait pris la fuite à pied.",
+          "fa": "The suspect reportedly fled on foot."
+        },
+        {
+          "type": "order",
+          "fr": "Selon la police, il s'agirait d'un accident.",
+          "fa": "According to the police, it was apparently an accident."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Le journal de dix-huit heures",
+      "fa": "The six o'clock news"
+    },
+    "context": "The news on a Quebec radio station on a winter Wednesday. The host talks to a reporter at the scene of an ice storm, then gives a court story. Pay attention to the numbers and days.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Bonsoir, il est dix-huit heures, voici le journal. La tempête de verglas qui frappe le sud du Québec depuis mardi prive encore d'électricité cent quatre-vingt mille foyers. Notre journaliste Julien Morin est sur place, à Saint-Hyacinthe. Julien, quelle est la situation ?",
+        "fa": "Good evening, it's six o'clock, here is the news. The ice storm that has been hitting southern Quebec since Tuesday is still leaving a hundred and eighty thousand homes without power. Our reporter Julien Morin is on the scene in Saint-Hyacinthe. Julien, what's the situation?"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "Elle s'améliore lentement, Claire. Hier soir, on comptait encore trois cent mille abonnés sans courant. Mais ici, plusieurs rues restent fermées : des dizaines d'arbres se sont effondrés sous le poids de la glace.",
+        "fa": "It's slowly improving, Claire. Last night there were still three hundred thousand customers without power. But here, several streets are still closed: dozens of trees have collapsed under the weight of the ice."
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Y a-t-il des victimes ?",
+        "fa": "Are there any casualties?"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "Le bilan est heureusement léger : quatre blessés, dont un grièvement. Il s'agit d'un homme de soixante-douze ans, qui serait tombé de son toit en voulant enlever la glace.",
+        "fa": "Fortunately the toll is light: four injured, one of them seriously. He is a seventy-two-year-old man who reportedly fell from his roof while trying to clear the ice."
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Et les sinistrés, où passent-ils la nuit ?",
+        "fa": "And the people affected, where are they spending the night?"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "La Ville a ouvert deux centres d'hébergement. Environ quatre cent cinquante personnes y ont dormi la nuit dernière. Les autres ont été accueillies par des proches.",
+        "fa": "The city has opened two shelters. About four hundred and fifty people slept there last night. The others were taken in by relatives."
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Les écoles rouvriront-elles demain ?",
+        "fa": "Will schools reopen tomorrow?"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "Pas toutes. Seize écoles sur vingt-trois resteront fermées jeudi, le temps de vérifier les toits et le chauffage.",
+        "fa": "Not all of them. Sixteen of the twenty-three schools will stay closed on Thursday, to give time to check the roofs and the heating."
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Et quand le courant sera-t-il rétabli ?",
+        "fa": "And when will power be restored?"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "D'après le porte-parole d'Hydro-Québec, quatre-vingt-dix pour cent des clients devraient retrouver l'électricité d'ici vendredi soir. Dans les secteurs isolés, en revanche, il faudra patienter jusqu'à dimanche.",
+        "fa": "According to the Hydro-Québec spokesperson, ninety percent of customers should have power back by Friday evening. In isolated areas, on the other hand, they'll have to wait until Sunday."
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Merci, Julien. Un mot de justice, maintenant. Le procès de l'ancien maire de Val-des-Pins s'est ouvert ce matin à Québec. Accusé d'avoir détourné un million deux cent mille dollars entre deux mille dix-sept et deux mille vingt et un, il a plaidé non coupable. Le verdict est attendu le seize juin.",
+        "fa": "Thank you, Julien. Now a court story. The trial of the former mayor of Val-des-Pins opened this morning in Quebec City. Accused of embezzling one million two hundred thousand dollars between 2017 and 2021, he pleaded not guilty. The verdict is expected on June sixteenth."
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "C'était l'essentiel de l'actualité. Prochain bulletin à dix-neuf heures.",
+        "fa": "That's the main news. Next bulletin at seven."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Combien de foyers sont encore privés d'électricité au moment du journal ?",
+        "options": [
+          "300 000",
+          "180 000",
+          "90 000",
+          "450"
+        ],
+        "answer": 1,
+        "why": "The host says «cent quatre-vingt mille foyers», i.e. 180,000. «trois cent mille» was last night's figure and «quatre cent cinquante» is the number of people in the shelters."
+      },
+      {
+        "q": "Qu'est-il arrivé à l'homme de soixante-douze ans ?",
+        "options": [
+          "Il aurait fait une chute en dégageant son toit.",
+          "Un arbre se serait effondré sur lui.",
+          "Il aurait glissé dans une rue fermée.",
+          "Il se serait blessé dans un centre d'hébergement."
+        ],
+        "answer": 0,
+        "why": "«qui serait tombé de son toit en voulant enlever la glace»: he reportedly fell while clearing ice from his roof. The trees and closed streets are in the report but have nothing to do with him."
+      },
+      {
+        "q": "Selon Hydro-Québec, quand la plupart des clients retrouveront-ils l'électricité ?",
+        "options": [
+          "Jeudi matin",
+          "Vendredi soir au plus tard",
+          "Dimanche",
+          "Mardi prochain"
+        ],
+        "answer": 1,
+        "why": "«quatre-vingt-dix pour cent des clients devraient retrouver l'électricité d'ici vendredi soir». Sunday is only for «les secteurs isolés»."
+      },
+      {
+        "q": "Combien d'écoles accueilleront leurs élèves jeudi ?",
+        "options": [
+          "Seize",
+          "Vingt-trois",
+          "Sept",
+          "Aucune"
+        ],
+        "answer": 2,
+        "why": "«Seize écoles sur vingt-trois resteront fermées», so 23 − 16 = 7 schools will open."
+      },
+      {
+        "q": "Que sait-on de l'ancien maire de Val-des-Pins ?",
+        "options": [
+          "Il a été condamné ce matin à Québec.",
+          "Il a reconnu avoir détourné de l'argent.",
+          "Il rejette les accusations portées contre lui.",
+          "Son procès commencera le seize juin."
+        ],
+        "answer": 2,
+        "why": "«il a plaidé non coupable» means he rejects the charges. The trial started today and June sixteenth is when the verdict is due."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Sherbrooke : un cambrioleur présumé retrouvé endormi chez ses victimes",
+      "fa": "Sherbrooke: alleged burglar found asleep in his victims' home"
+    },
+    "kind": "fait divers",
+    "fr": "Un homme de 34 ans a été interpellé dimanche matin dans une maison du quartier nord de Sherbrooke, où il s'était introduit pendant la nuit. Les propriétaires, qui rentraient d'une fin de semaine à Québec, l'ont découvert profondément endormi sur le canapé du salon.\n\nSelon la police, le suspect serait entré par effraction vers 2 h du matin en forçant la porte du garage. Il aurait ensuite rassemblé dans un sac de sport des bijoux, deux tablettes et une somme d'argent, avant de se servir dans le réfrigérateur. Plusieurs bouteilles vides ont été retrouvées près de lui.\n\n« J'ai d'abord cru que c'était mon beau-frère », a raconté la propriétaire, encore sous le choc. Son mari a aussitôt composé le 911 pendant que le couple attendait dehors. Arrivés sur les lieux en moins de dix minutes, les policiers ont dû secouer l'homme à plusieurs reprises pour le réveiller. Celui-ci n'a opposé aucune résistance.\n\nL'individu, déjà condamné en 2022 pour des faits semblables, aurait avoué qu'il comptait repartir avant l'aube. Il comparaîtra mardi au palais de justice de Sherbrooke, où il devra répondre d'introduction par effraction et de vol.\n\nAucun objet n'a disparu, mais la porte du garage a été sérieusement endommagée. Le porte-parole du Service de police rappelle qu'il vaut mieux ne jamais affronter soi-même un intrus et appeler immédiatement les secours.",
+    "fa": "A 34-year-old man was arrested on Sunday morning in a house in the north end of Sherbrooke, which he had entered during the night. The owners, who were coming back from a weekend in Quebec City, found him fast asleep on the living-room sofa.\n\nAccording to police, the suspect allegedly broke in around 2 a.m. by forcing the garage door. He then reportedly gathered jewellery, two tablets and some cash into a sports bag, before helping himself from the fridge. Several empty bottles were found next to him.\n\n'At first I thought it was my brother-in-law,' said the owner, still in shock. Her husband immediately dialled 911 while the couple waited outside. Arriving at the scene in under ten minutes, the officers had to shake the man several times to wake him up. He offered no resistance.\n\nThe individual, already convicted in 2022 for similar offences, reportedly admitted that he had planned to leave before dawn. He will appear on Tuesday at the Sherbrooke courthouse, where he will face charges of breaking and entering and theft.\n\nNothing was taken, but the garage door was seriously damaged. The police spokesperson reminds the public that it is better never to confront an intruder yourself and to call emergency services immediately.",
+    "questions": [
+      {
+        "q": "Comment le suspect a-t-il été découvert ?",
+        "options": [
+          "Des voisins ont entendu du bruit dans le garage.",
+          "Des policiers faisaient une ronde dans le quartier.",
+          "Les occupants de la maison l'ont trouvé à leur retour.",
+          "Le beau-frère de la propriétaire l'a surpris au salon."
+        ],
+        "answer": 2,
+        "why": "«Les propriétaires, qui rentraient d'une fin de semaine à Québec, l'ont découvert»: the owners found him when they got back."
+      },
+      {
+        "q": "Parmi ces informations, laquelle est présentée comme non confirmée ?",
+        "options": [
+          "L'homme a été interpellé dimanche matin.",
+          "L'homme est entré vers 2 h en forçant la porte du garage.",
+          "Les policiers sont arrivés en moins de dix minutes.",
+          "La porte du garage a été endommagée."
+        ],
+        "answer": 1,
+        "why": "The text says «le suspect serait entré par effraction vers 2 h»: the verb is in the conditional, so it isn't confirmed yet. The other three are in the passé composé, stated as facts."
+      },
+      {
+        "q": "Comment l'interpellation s'est-elle déroulée ?",
+        "options": [
+          "Sans difficulté : une fois réveillé, l'homme s'est laissé arrêter.",
+          "L'homme a tenté de prendre la fuite par le garage.",
+          "Le couple a retenu l'homme jusqu'à l'arrivée des policiers.",
+          "Les policiers ont dû employer la force face à sa résistance."
+        ],
+        "answer": 0,
+        "why": "The police only had to shake him awake and «Celui-ci n'a opposé aucune résistance», so he was arrested without resistance."
+      },
+      {
+        "q": "Que peut-on déduire de la présence de bouteilles vides près du suspect ?",
+        "options": [
+          "Qu'il avait apporté sa propre nourriture.",
+          "Que les propriétaires avaient fait une fête avant de partir.",
+          "Que plusieurs malfaiteurs étaient présents.",
+          "Qu'il s'est probablement endormi après avoir bu."
+        ],
+        "answer": 3,
+        "why": "He «s'est servi dans le réfrigérateur», there were empty bottles next to him, and he was so deeply asleep he was hard to wake; the logical inference is that he fell asleep after drinking."
+      },
+      {
+        "q": "Pourquoi l'article se termine-t-il par les propos du porte-parole de la police ?",
+        "options": [
+          "Pour critiquer la réaction du couple.",
+          "Pour donner au public un conseil de prudence.",
+          "Pour annoncer de nouvelles arrestations.",
+          "Pour préciser la peine que risque le suspect."
+        ],
+        "answer": 1,
+        "why": "The spokesperson «rappelle qu'il vaut mieux ne jamais affronter soi-même un intrus»: it's safety advice for readers."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Dates and numbers in a fast news bulletin",
+    "explain": "On the radio, numbers and dates are said fast and only once. A few points that will save your ear:\n\n1. Hear 70 to 99 as sums: soixante-douze = 60 + 12, quatre-vingt-dix = 4 × 20 + 10. Don't write the number down until you've heard the word after soixante or quatre-vingt.\n\n2. six and dix before a consonant sound 'see' and 'dee' (dix blessés), before a vowel 'seez' and 'deez' (dix heures), and on their own 'seess' and 'deess'.\n\n3. Years are said in full, never split like English 'twenty twenty-one': deux mille vingt et un. Dates use le and no 'of': le seize juin; only the first of the month is premier.\n\n4. mille never takes an s; cent and vingt (in quatre-vingts) take s only when no number follows: trois cents, but trois cent mille.",
+    "examples": [
+      {
+        "fr": "soixante-douze ans",
+        "fa": "72 years: 60 + 12; don't confuse it with soixante-deux (62)"
+      },
+      {
+        "fr": "quatre-vingt-dix pour cent",
+        "fa": "90 percent: 4 × 20 + 10"
+      },
+      {
+        "fr": "dix blessés, dix évacués",
+        "fa": "The first is 'dee blessay', the second 'deez ay-va-kway'"
+      },
+      {
+        "fr": "le seize juin deux mille vingt et un",
+        "fa": "16 June 2021; the year is read in full"
+      },
+      {
+        "fr": "cent quatre-vingt mille foyers",
+        "fa": "180,000 homes; quatre-vingt has no s before mille"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "TEF writing section A (25 minutes, at least 80 words). Read the start of this news item and continue it over several paragraphs. Don't rewrite the opening, add new events and keep a neutral press tone (third person):\n«Une résidente de Trois-Rivières a eu une étrange surprise, hier matin, en ouvrant la porte de son garage : sa voiture avait disparu, et une autre, beaucoup plus luxueuse, était stationnée à sa place.»",
+    "minWords": 80,
+    "model": "Inquiète, la propriétaire a immédiatement appelé la police. Les agents ont constaté que le véhicule de luxe, une berline noire, avait été déclaré volé trois jours plus tôt à Montréal.\n\nSelon les premiers éléments de l'enquête, les malfaiteurs auraient abandonné la berline pour repartir avec une voiture plus discrète. Une voisine affirme avoir entendu un bruit de moteur vers quatre heures du matin, sans y prêter attention.\n\nLa voiture de la résidente a finalement été retrouvée en fin de journée, intacte, dans le stationnement d'un centre commercial de Québec. Deux hommes d'une vingtaine d'années ont été interpellés à proximité. Ils devraient comparaître cette semaine.\n\n« Désormais, je verrouillerai mon garage », a confié la victime, soulagée.",
+    "checklist": [
+      "I didn't copy the opening; I continued straight on",
+      "I added at least three new events (reaction, investigation, outcome) spread over several paragraphs",
+      "My tone is neutral: third person, no je and no personal opinion",
+      "I used the passé composé for events, the imparfait for background and the plus-que-parfait for earlier events",
+      "I used the conditional for hypotheses (auraient abandonné) and included a short quotation",
+      "My text has at least 80 words"
+    ]
+  },
+  "speaking": {
+    "prompt": "You are a radio reporter. In about one minute, report a news item (for example, a fire in a building): where and when, what happened, the toll, and the possible cause using the conditional.",
+    "model": "Un incendie s'est déclaré la nuit dernière, vers deux heures du matin, dans un immeuble de trois étages du centre-ville de Gatineau. Les pompiers, arrivés rapidement sur les lieux, ont évacué une trentaine de locataires et ont maîtrisé les flammes en moins d'une heure. Deux personnes, légèrement intoxiquées par la fumée, ont été conduites à l'hôpital. Selon les premiers éléments de l'enquête, le feu aurait pris dans une cuisine du deuxième étage. Les dégâts sont importants : six logements sont inhabitables. Les sinistrés ont été hébergés pour la nuit dans un gymnase du quartier.",
+    "hints": [
+      "Un incendie s'est déclaré ...",
+      "Les pompiers ont évacué ...",
+      "Selon les premiers éléments de l'enquête, le feu aurait ...",
+      "Les sinistrés ont été ..."
+    ]
+  },
+  "tefTip": "TEF Canada writing section A: 25 minutes and at least 80 words. You are given the start of a news item and must continue it over several paragraphs. Never copy the opening, bring in new events (reaction, investigation, outcome) and keep a neutral press tone: third person, no je, no personal opinion. One conditional for the likely cause and a short quote from a witness make your text read like real news."
+}

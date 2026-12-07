@@ -1,0 +1,1077 @@
+{
+  "id": "b1-06",
+  "level": "B1",
+  "order": 6,
+  "emoji": "🤝",
+  "title": {
+    "fr": "Convaincre un ami",
+    "fa": "Persuading a friend (TEF speaking, Section B)",
+    "en": "Persuading a friend (TEF speaking B)"
+  },
+  "goals": [
+    "Present an ad to a friend and encourage them to join the activity",
+    "Organise my reasons with d'abord, en plus and d'ailleurs, and answer objections with par contre and pourtant",
+    "Avoid repetition with the pronouns en and y (J'y pense, J'en ai envie)"
+  ],
+  "vocab": [
+    {
+      "fr": "le bénévolat",
+      "fa": "volunteering; volunteer work",
+      "en": "volunteering",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je fais du bénévolat le samedi matin.",
+        "fa": "I volunteer on Saturday mornings."
+      },
+      "note": "Used with faire: faire du bénévolat. In Canada it's a great way for newcomers to practise the language and build a network."
+    },
+    {
+      "fr": "le bénévole",
+      "fa": "volunteer",
+      "en": "volunteer",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "L'organisme cherche des bénévoles pour samedi.",
+        "fa": "The organization is looking for volunteers for Saturday."
+      },
+      "note": "Feminine: la bénévole. Also an adjective: un travail bénévole (unpaid work)."
+    },
+    {
+      "fr": "l'organisme",
+      "fa": "organization; agency",
+      "en": "organization",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet organisme aide les nouveaux arrivants.",
+        "fa": "This organization helps newcomers."
+      },
+      "note": "In Québec, un organisme communautaire is a local non-profit community organization. Not \"organism\" in the biological sense (that's un organisme vivant)."
+    },
+    {
+      "fr": "la banque alimentaire",
+      "fa": "food bank",
+      "en": "food bank",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La banque alimentaire prépare des paniers chaque semaine.",
+        "fa": "The food bank prepares food baskets every week."
+      }
+    },
+    {
+      "fr": "le don",
+      "fa": "donation; gift",
+      "en": "donation",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Chaque don aide une famille du quartier.",
+        "fa": "Every donation helps a family in the neighbourhood."
+      },
+      "note": "Nasal vowel, no n sound: \"dohn\" said through the nose. faire un don = to make a donation, to donate."
+    },
+    {
+      "fr": "donner un coup de main",
+      "fa": "to lend a hand; to help out",
+      "en": "to lend a hand",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tu peux me donner un coup de main ?",
+        "fa": "Can you give me a hand?"
+      },
+      "note": "Informal, with friends and colleagues. More neutral: aider."
+    },
+    {
+      "fr": "participer",
+      "fa": "to take part; to participate",
+      "en": "to take part",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aimerais participer à cet atelier.",
+        "fa": "I'd like to take part in this workshop."
+      },
+      "note": "Always with à: participer à quelque chose. With a pronoun: j'y participe."
+    },
+    {
+      "fr": "s'engager",
+      "fa": "to commit (oneself)",
+      "en": "to commit oneself",
+      "pos": "v",
+      "ex": {
+        "fr": "Je ne veux pas m'engager pour un an.",
+        "fa": "I don't want to commit for a year."
+      }
+    },
+    {
+      "fr": "convaincre",
+      "fa": "False friend: it doesn't mean \"to get engaged\" (= se fiancer). s'engager à + infinitive = to commit to doing.",
+      "en": "to convince",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu m'as convaincu, je viens avec toi.",
+        "fa": "to convince"
+      },
+      "note": "You've convinced me, I'm coming with you."
+    },
+    {
+      "fr": "insister",
+      "fa": "Conjugation: je convaincs, nous convainquons. Past participle: convaincu.",
+      "en": "to insist",
+      "pos": "v",
+      "ex": {
+        "fr": "Si elle dit non, insiste un peu !",
+        "fa": "to insist"
+      },
+      "note": "If she says no, push a little!"
+    },
+    {
+      "fr": "l'argument",
+      "fa": "insister pour + infinitive (to insist on doing) and insister sur + noun (to stress something).",
+      "en": "argument (reason)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ton argument est bon, mais j'hésite.",
+        "fa": "argument (reason); point"
+      },
+      "note": "Your point is good, but I'm not sure."
+    },
+    {
+      "fr": "l'avantage",
+      "fa": "In French it means a reason or point in a discussion, never a quarrel (a quarrel = une dispute).",
+      "en": "advantage",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le grand avantage, c'est le prix.",
+        "fa": "advantage"
+      },
+      "note": "The big advantage is the price."
+    },
+    {
+      "fr": "l'inconvénient",
+      "fa": "Words ending in -age are usually masculine: un avantage. Note the spelling: no d (English \"advantage\").",
+      "en": "drawback",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le seul inconvénient, c'est la distance.",
+        "fa": "drawback; disadvantage"
+      },
+      "note": "The only drawback is the distance."
+    },
+    {
+      "fr": "l'occasion",
+      "fa": "Three nasal vowels: in, con, ent. The final t is silent.",
+      "en": "opportunity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "C'est une belle occasion de rencontrer des gens.",
+        "fa": "opportunity; chance"
+      },
+      "note": "It's a great opportunity to meet people."
+    },
+    {
+      "fr": "rater",
+      "fa": "False friend: it usually means \"opportunity\", not \"occasion\" (a special event = un événement). d'occasion means \"second-hand\": une auto d'occasion.",
+      "en": "to miss (informal)",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne rate pas cette occasion !",
+        "fa": "to miss (informal)"
+      },
+      "note": "Don't miss this opportunity!"
+    },
+    {
+      "fr": "profiter",
+      "fa": "Informal; more formal: manquer. rater l'autobus = to miss the bus. It also means \"to fail\": rater un examen.",
+      "en": "to make the most of",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut profiter de l'été à Montréal.",
+        "fa": "to make the most of; to enjoy"
+      },
+      "note": "You have to make the most of summer in Montréal."
+    },
+    {
+      "fr": "compter sur",
+      "fa": "profiter de + noun. With a pronoun: j'en profite. It doesn't have the negative \"take advantage of someone\" sense by default; it's usually positive.",
+      "en": "to count on",
+      "pos": "v",
+      "ex": {
+        "fr": "Je compte sur toi pour samedi !",
+        "fa": "to count on"
+      },
+      "note": "I'm counting on you for Saturday!"
+    },
+    {
+      "fr": "l'ambiance",
+      "fa": "The p is silent: \"kohn-tay\". For people: compter sur lui; for things: y compter.",
+      "en": "atmosphere",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'ambiance est très bonne dans ce groupe.",
+        "fa": "atmosphere; vibe"
+      },
+      "note": "The atmosphere in this group is great."
+    },
+    {
+      "fr": "enrichissant",
+      "fa": "Words ending in -ance are feminine. Not \"ambience\" in the formal sense: it's the everyday word for \"vibe\".",
+      "en": "rewarding",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le bénévolat est une expérience enrichissante.",
+        "fa": "rewarding; enriching"
+      },
+      "note": "Volunteering is a rewarding experience."
+    },
+    {
+      "fr": "justement",
+      "fa": "From riche: something that \"enriches\" you with experience.",
+      "en": "precisely; that's just it",
+      "pos": "adv",
+      "ex": {
+        "fr": "Tu es fatigué ? Justement, ça va te détendre.",
+        "fa": "precisely; that's exactly why"
+      },
+      "note": "You're tired? That's exactly why it'll help you relax."
+    },
+    {
+      "fr": "l'atelier",
+      "fa": "Not \"justly\". With this word you turn your friend's excuse into a reason: \"that's precisely why you should come\".",
+      "en": "workshop",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La bibliothèque offre un atelier de cuisine gratuit.",
+        "fa": "workshop"
+      },
+      "note": "The library is offering a free cooking workshop."
+    },
+    {
+      "fr": "le plein air",
+      "fa": "The final r is silent: \"a-tuh-lyay\". English uses it for an artist's studio, but in French it's any hands-on workshop or class.",
+      "en": "the outdoors",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'adore les activités de plein air.",
+        "fa": "the outdoors"
+      },
+      "note": "I love outdoor activities."
+    },
+    {
+      "fr": "l'excuse",
+      "fa": "Very common in Québec: un club de plein air, un magasin de plein air (outdoor gear store).",
+      "en": "excuse",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Tu trouves toujours une excuse pour rester chez toi.",
+        "fa": "excuse"
+      },
+      "note": "You always find an excuse to stay home."
+    },
+    {
+      "fr": "tenter",
+      "fa": "Feminine: une bonne excuse. trouver une excuse = to come up with an excuse.",
+      "en": "to tempt; to appeal to",
+      "pos": "v",
+      "ex": {
+        "fr": "Une sortie en raquettes, ça te tente ?",
+        "fa": "to tempt; to appeal to"
+      },
+      "note": "A snowshoe outing, are you up for it?"
+    },
+    {
+      "fr": "en plus",
+      "fa": "Ça te tente ? = \"Are you up for it? Do you feel like it?\" A perfect way to start an invitation; very Québécois.",
+      "en": "what's more",
+      "pos": "adv",
+      "ex": {
+        "fr": "C'est gratuit et, en plus, c'est amusant.",
+        "fa": "what's more; on top of that"
+      },
+      "note": "It's free and, what's more, it's fun."
+    },
+    {
+      "fr": "d'ailleurs",
+      "fa": "When it means \"what's more\", the final s is pronounced: \"ahn plooss\".",
+      "en": "besides; in fact",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je connais ce club ; d'ailleurs, j'y vais souvent.",
+        "fa": "besides; in fact; actually"
+      },
+      "note": "I know this club; in fact, I go there often."
+    },
+    {
+      "fr": "par contre",
+      "fa": "Don't confuse it with ailleurs (elsewhere).",
+      "en": "on the other hand",
+      "pos": "adv",
+      "ex": {
+        "fr": "C'est loin ; par contre, c'est gratuit.",
+        "fa": "on the other hand; but then"
+      },
+      "note": "It's far; on the other hand, it's free."
+    },
+    {
+      "fr": "pourtant",
+      "fa": "Very common in speech. You'll see its more formal form (en revanche) later.",
+      "en": "yet; however",
+      "pos": "adv",
+      "ex": {
+        "fr": "Il fait froid, pourtant j'ai envie de sortir.",
+        "fa": "yet; and yet; however"
+      },
+      "note": "It's cold, and yet I feel like going out."
+    },
+    {
+      "fr": "franchement",
+      "fa": "The final t is silent.",
+      "en": "frankly",
+      "pos": "adv",
+      "ex": {
+        "fr": "Franchement, tu devrais essayer une fois.",
+        "fa": "frankly; honestly"
+      }
+    },
+    {
+      "fr": "ça vaut la peine",
+      "fa": "Honestly, you should try it once.",
+      "en": "it's worth it",
+      "pos": "expr",
+      "ex": {
+        "fr": "C'est un peu loin, mais ça vaut la peine.",
+        "fa": "it's worth it"
+      },
+      "note": "It's a bit far, but it's worth it."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "J'ai vu une annonce intéressante.",
+      "fa": "From the verb valoir (to be worth). Ça vaut la peine d'essayer = It's worth a try.",
+      "en": "I saw an interesting ad."
+    },
+    {
+      "fr": "Tu devrais venir avec moi.",
+      "fa": "I saw an interesting ad.",
+      "en": "You should come with me."
+    },
+    {
+      "fr": "Qu'est-ce que tu en penses ?",
+      "fa": "You should come with me.",
+      "en": "What do you think of it?"
+    },
+    {
+      "fr": "Franchement, ça vaut la peine.",
+      "fa": "What do you think of it?",
+      "en": "Frankly, it's worth it."
+    },
+    {
+      "fr": "Je comprends, mais pense aux avantages.",
+      "fa": "Honestly, it's worth it.",
+      "en": "I understand, but think of the advantages."
+    },
+    {
+      "fr": "Tu as raison, par contre c'est gratuit.",
+      "fa": "I understand, but think of the advantages.",
+      "en": "You're right, but on the other hand it's free."
+    },
+    {
+      "fr": "Tu n'as rien à perdre.",
+      "fa": "You're right, but on the other hand it's free.",
+      "en": "You have nothing to lose."
+    },
+    {
+      "fr": "On pourrait y aller ensemble.",
+      "fa": "You have nothing to lose.",
+      "en": "We could go there together."
+    },
+    {
+      "fr": "Je suis sûr que ça va te plaire.",
+      "fa": "We could go there together.",
+      "en": "I'm sure you'll like it."
+    },
+    {
+      "fr": "Et si tu essayais une fois ?",
+      "fa": "I'm sure you'll like it.",
+      "en": "What if you tried once?"
+    },
+    {
+      "fr": "Allez, laisse-toi tenter !",
+      "fa": "What if you tried it once?",
+      "en": "Come on, give in to temptation!"
+    },
+    {
+      "fr": "Alors, c'est d'accord pour samedi ?",
+      "fa": "Come on, go for it!",
+      "en": "So, is Saturday a deal?"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "D'abord, en plus, d'ailleurs, par contre, pourtant",
+        "fa": "Linking words for persuading"
+      },
+      "explain": "**Why linking words?**\nIn Section B of the TEF speaking test you have to persuade a friend to join an activity. Good reasons aren't enough; they have to be ordered and connected so the examiner sees that your argument has a structure. The five words in this lesson do the job. They usually come at the start of a sentence or after a semicolon (;), followed by a comma.\n**d'abord** = first of all. Start your first reason with it. It's often followed by **ensuite** (then, next) and **enfin** (finally): D'abord, c'est gratuit ; ensuite, c'est près d'ici ; enfin, c'est utile.\n\n**Adding a reason: en plus and d'ailleurs**\n**en plus** = what's more, on top of that. It adds another reason or positive point to the previous one: L'activité est gratuite et, en plus, on nous offre le repas.\n**d'ailleurs** = besides, in fact. It brings in a side reason or an example that **confirms** what you just said: Je connais bien cet organisme ; d'ailleurs, ma sœur y travaille. Je n'ai pas envie de sortir ; d'ailleurs, il fait très froid.\nThe difference: en plus simply adds \"one more\"; d'ailleurs brings evidence that your previous statement is true.\n\n**Contrasting: par contre and pourtant**\n**par contre** = on the other hand. It sets two things side by side, usually a negative point and a positive one: C'est vrai que c'est tôt. Par contre, on finit à midi.\n**pourtant** = and yet, even so. It shows something that **doesn't fit** with what came before, something unexpected: Elle parle trois langues ; pourtant, elle n'a pas trouvé de travail. Tu dis que tu es fatigué ; pourtant, tu sors tous les soirs !\n\n**Common mistake and use in the TEF**\nEnglish speakers mix up pourtant and par contre because both often come out as \"but\". A simple test: if you could say \"and yet, strangely...\", pourtant is right; if you'd say \"on the other hand...\", it's par contre. When your friend objects (\"C'est trop loin\"), first accept the point and then give the positive side with par contre: C'est vrai, par contre il y a un autobus direct. If what they say contradicts what they do, use pourtant: Pourtant, tu adores le sport !",
+      "table": [
+        [
+          "d'abord",
+          "D'abord, c'est gratuit.",
+          "First of all, it's free."
+        ],
+        [
+          "ensuite / enfin",
+          "Ensuite, on mange ensemble.",
+          "then / finally"
+        ],
+        [
+          "en plus",
+          "En plus, c'est près d'ici.",
+          "What's more, it's close by."
+        ],
+        [
+          "d'ailleurs",
+          "D'ailleurs, mon frère y va aussi.",
+          "In fact, my brother goes too."
+        ],
+        [
+          "par contre",
+          "Par contre, il faut se lever tôt.",
+          "On the other hand, you have to get up early."
+        ],
+        [
+          "pourtant",
+          "Pourtant, tu adores le sport !",
+          "And yet you love sport!"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "D'abord, c'est gratuit. En plus, c'est à côté de chez toi.",
+          "fa": "First of all, it's free. What's more, it's right next to your place."
+        },
+        {
+          "fr": "Je connais bien cet organisme ; d'ailleurs, ma sœur y travaille.",
+          "fa": "I know this organization well; in fact, my sister works there."
+        },
+        {
+          "fr": "C'est vrai que c'est tôt. Par contre, on finit à midi.",
+          "fa": "It's true that it's early. On the other hand, we finish at noon."
+        },
+        {
+          "fr": "Elle parle trois langues ; pourtant, elle n'a pas trouvé de travail.",
+          "fa": "She speaks three languages; and yet she hasn't found a job."
+        },
+        {
+          "fr": "Tu dis que tu es fatigué ; pourtant, tu sors tous les soirs !",
+          "fa": "You say you're tired; and yet you go out every night!"
+        },
+        {
+          "fr": "D'abord, on aide les gens ; ensuite, on rencontre du monde.",
+          "fa": "First, we help people; then, we meet new people."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Le cours est loin. Pourtant, il est gratuit.",
+          "right": "Le cours est loin. Par contre, il est gratuit.",
+          "why": "Here a negative point and a positive point are set against each other and there's nothing unexpected, so par contre."
+        },
+        {
+          "wrong": "C'est gratuit. Par contre, c'est près d'ici.",
+          "right": "C'est gratuit. En plus, c'est près d'ici.",
+          "why": "Both points are positive; to add a second reason, use en plus, not par contre."
+        },
+        {
+          "wrong": "Il travaille beaucoup. Par contre, il n'a jamais d'argent.",
+          "right": "Il travaille beaucoup. Pourtant, il n'a jamais d'argent.",
+          "why": "An unexpected result (he works a lot but has no money) is expressed with pourtant."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "___, je te présente l'annonce ; ensuite, je t'explique mon idée.",
+          "answer": "D'abord",
+          "options": [
+            "D'abord",
+            "En plus",
+            "Pourtant",
+            "Par contre"
+          ],
+          "fa": "First I'll show you the ad; then I'll explain my idea.",
+          "why": "ensuite (then) shows that \"first\" is needed before it: d'abord … ensuite."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'activité est gratuite et, ___, on nous offre le repas.",
+          "answer": "en plus",
+          "options": [
+            "pourtant",
+            "en plus",
+            "par contre",
+            "d'abord"
+          ],
+          "fa": "The activity is free and, what's more, they give us lunch.",
+          "why": "One more positive point is added to the first one: en plus."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu dis que tu n'as pas le temps ; ___, tu passes trois heures par jour sur ton téléphone.",
+          "answer": "pourtant",
+          "options": [
+            "d'abord",
+            "donc",
+            "pourtant",
+            "d'ailleurs"
+          ],
+          "fa": "You say you don't have time; and yet you spend three hours a day on your phone.",
+          "why": "The second sentence contradicts the first; for this contradiction use pourtant."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le samedi, je travaille. ___, le dimanche, je suis libre toute la journée.",
+          "answer": "Par contre",
+          "options": [
+            "Par contre",
+            "En plus",
+            "D'abord",
+            "D'ailleurs"
+          ],
+          "fa": "On Saturdays I work. On the other hand, on Sundays I'm free all day.",
+          "why": "Saturday (negative) and Sunday (positive) are set against each other: par contre."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je n'ai pas envie de sortir ce soir ; ___, il pleut.",
+          "answer": "d'ailleurs",
+          "options": [
+            "pourtant",
+            "par contre",
+            "d'ailleurs"
+          ],
+          "fa": "I don't feel like going out tonight; besides, it's raining.",
+          "why": "The rain is a side reason that confirms what came before: d'ailleurs."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai déjà fait du bénévolat. ___, j'ai rencontré ma meilleure amie là-bas.",
+          "answer": "D'ailleurs",
+          "options": [
+            "Par contre",
+            "Pourtant",
+            "D'ailleurs"
+          ],
+          "fa": "I've already done volunteer work. In fact, I met my best friend there.",
+          "why": "The second sentence is an example that completes and confirms the first, not a contrast: d'ailleurs."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence makes sense?",
+          "options": [
+            "Il a beaucoup d'expérience, par contre il a été choisi.",
+            "Il a beaucoup d'expérience, pourtant il n'a pas été choisi.",
+            "Il a beaucoup d'expérience, d'abord il a été choisi."
+          ],
+          "answer": 1,
+          "why": "He has a lot of experience but wasn't chosen; an unexpected result is expressed with pourtant."
+        },
+        {
+          "type": "choice",
+          "q": "Your friend says \"C'est trop loin\". You want to accept the point and then give a positive one:",
+          "options": [
+            "C'est vrai, d'abord il y a un autobus direct.",
+            "C'est vrai, donc il y a un autobus direct.",
+            "C'est vrai, par contre il y a un autobus direct."
+          ],
+          "answer": 2,
+          "why": "First you accept (C'est vrai), then with par contre you set the positive point against it."
+        },
+        {
+          "type": "order",
+          "fr": "En plus, tu vas rencontrer des gens.",
+          "fa": "What's more, you'll meet people."
+        },
+        {
+          "type": "order",
+          "fr": "Pourtant, tu m'avais dit oui hier.",
+          "fa": "And yet you said yes to me yesterday."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les pronoms en et y",
+        "fa": "The pronouns en and y instead of \"de + thing\" and \"à + thing\""
+      },
+      "explain": "**en and y: two small, hard-working pronouns**\nIn A2 you saw that **en** replaces a quantity (J'en veux deux) and **y** replaces a place (J'y vais). In conversation, and especially when you persuade a friend in the TEF, these two pronouns stop you repeating nouns and make you sound fluent:\nL'atelier de samedi ? Oui, j'**y** participe.\nLe bénévolat ? Tout le monde **en** parle.\nThe basic rule: **en** = de + a thing; **y** = à + a thing. So first ask yourself which preposition the verb takes. English often uses \"it\" in both cases (\"I'm thinking about it\", \"Everyone's talking about it\"), so English won't tell you; the French verb will.\n\n**Verbs with de and with à**\n**en** goes with verbs and expressions that take de: parler de, avoir besoin de, avoir envie de, profiter de, s'occuper de. en also replaces **du / de la / des + noun**: faire du bénévolat → Mon frère **en** fait depuis deux ans; faire du sport → J'**en** fais.\n**y** goes with verbs that take à: penser à, réfléchir à, participer à, s'intéresser à: Tu participes à la réunion ? → Tu **y** participes ?\nThe question \"Qu'est-ce que tu en penses ?\" (What do you think of it?) also uses en, because penser de means \"to have an opinion of\".\n\n**Where the pronoun goes**\nIn English, \"it\" comes after the verb (\"I think about it\"); in French, en and y come **before the conjugated verb**: J'y pense. Nous en avons envie. On en parle. Negative: Je n'y pense pas. Je n'en ai pas besoin.\nIf the first verb is followed by an **infinitive**, the pronoun goes before the infinitive: Je vais **y** réfléchir. Tu vas **en** avoir besoin. On pourrait **y** aller ensemble.\nIn a positive command, the pronoun goes after the verb with a hyphen, and -er verbs (and aller) get an s in the tu form: **Penses-y !** **Profites-en !** **Vas-y !**\n\n**Common mistake: people**\nFor **people**, en and y are normally not used. After à-verbs use à + a stressed pronoun: Je pense **à lui**, à elle, à eux (not J'y pense). After de-verbs too: Je parle **de lui**, d'elle.\nSecond mistake, copying English \"it\": using le or la instead of en with de-verbs: \"Je le parle\" is wrong; the correct form is J'en parle.\nThird mistake: putting the pronoun before the verb in a positive command (\"En profites !\"); the correct form is Profites-en !",
+      "table": [
+        [
+          "parler de → en",
+          "J'en parle.",
+          "I'm talking about it."
+        ],
+        [
+          "avoir besoin de → en",
+          "J'en ai besoin.",
+          "I need it."
+        ],
+        [
+          "avoir envie de → en",
+          "Nous en avons envie.",
+          "We feel like it."
+        ],
+        [
+          "faire du bénévolat → en",
+          "Il en fait.",
+          "He does it (volunteers)."
+        ],
+        [
+          "penser à → y",
+          "J'y pense.",
+          "I'm thinking about it."
+        ],
+        [
+          "participer à → y",
+          "J'y participe.",
+          "I'm taking part in it."
+        ],
+        [
+          "verb + infinitive",
+          "Je vais y réfléchir. / Tu vas en avoir besoin.",
+          "pronoun before the infinitive"
+        ],
+        [
+          "positive command",
+          "Penses-y ! / Profites-en !",
+          "pronoun after the verb, with a hyphen"
+        ],
+        [
+          "people",
+          "Je pense à lui. / Je parle d'elle.",
+          "not en or y"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Cette annonce ? Tout le monde en parle.",
+          "fa": "This ad? Everyone's talking about it."
+        },
+        {
+          "fr": "C'est une bonne idée, je vais y réfléchir.",
+          "fa": "It's a good idea, I'll think about it."
+        },
+        {
+          "fr": "Du sport ? J'en fais deux fois par semaine.",
+          "fa": "Sport? I do it twice a week."
+        },
+        {
+          "fr": "Tu as trois jours de congé : profites-en !",
+          "fa": "You have three days off: make the most of them!"
+        },
+        {
+          "fr": "L'atelier de samedi ? Oui, j'y participe.",
+          "fa": "Saturday's workshop? Yes, I'm taking part in it."
+        },
+        {
+          "fr": "Je n'en ai pas besoin, merci.",
+          "fa": "I don't need it, thanks."
+        },
+        {
+          "fr": "Ma grand-mère ? Je pense souvent à elle.",
+          "fa": "My grandmother? I often think about her."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Mon amie ? J'y pense souvent.",
+          "right": "Mon amie ? Je pense souvent à elle.",
+          "why": "For people, don't use y; you need à + a stressed pronoun (à elle)."
+        },
+        {
+          "wrong": "Ce projet ? Je le parle à tout le monde.",
+          "right": "Ce projet ? J'en parle à tout le monde.",
+          "why": "parler de quelque chose → de + thing = en, not le."
+        },
+        {
+          "wrong": "Je vais réfléchir y.",
+          "right": "Je vais y réfléchir.",
+          "why": "When there is an infinitive, the pronoun goes before the infinitive."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Ton offre m'intéresse : je vais ___ réfléchir.",
+          "answer": "y",
+          "options": [
+            "en",
+            "y",
+            "le",
+            "lui"
+          ],
+          "fa": "Your offer interests me: I'll think about it.",
+          "why": "réfléchir à quelque chose → à + thing = y, and it goes before the infinitive."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le bénévolat ? Mon frère ___ fait depuis deux ans.",
+          "answer": "en",
+          "options": [
+            "y",
+            "en",
+            "lui",
+            "leur"
+          ],
+          "fa": "Volunteering? My brother has been doing it for two years.",
+          "why": "faire du bénévolat → du + noun = en."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu as lu l'annonce ? On ___ parle même à la radio.",
+          "answer": "en",
+          "options": [
+            "en",
+            "la",
+            "le",
+            "les"
+          ],
+          "fa": "Have you read the ad? They're even talking about it on the radio.",
+          "why": "parler de quelque chose → de + thing = en."
+        },
+        {
+          "type": "cloze",
+          "fr": "La réunion est à sept heures. Tu ___ participes ?",
+          "answer": "y",
+          "options": [
+            "la",
+            "en",
+            "lui",
+            "y"
+          ],
+          "fa": "The meeting is at seven. Are you taking part in it?",
+          "why": "participer à quelque chose → à + thing = y."
+        },
+        {
+          "type": "cloze",
+          "fr": "Venir avec vous ? Bien sûr que nous ___ avons envie !",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "le",
+            "lui"
+          ],
+          "fa": "Come with you? Of course we'd love to!",
+          "why": "avoir envie de quelque chose → de + thing = en."
+        },
+        {
+          "type": "cloze",
+          "fr": "Garde ce guide : tu vas ___ avoir besoin samedi.",
+          "answer": "en",
+          "options": [
+            "y",
+            "le",
+            "en",
+            "lui"
+          ],
+          "fa": "Keep this guide: you'll need it on Saturday.",
+          "why": "avoir besoin de quelque chose → en, and it goes before the infinitive avoir."
+        },
+        {
+          "type": "choice",
+          "q": "\"I'm thinking about my friend.\" How do you say it with a pronoun?",
+          "options": [
+            "J'y pense.",
+            "Je pense à lui.",
+            "J'en pense."
+          ],
+          "answer": 1,
+          "why": "For people, don't use y; use à + a stressed pronoun: à lui, à elle."
+        },
+        {
+          "type": "choice",
+          "q": "\"Make the most of this opportunity!\"",
+          "options": [
+            "Profites-en !",
+            "Profites-y !",
+            "En profites !"
+          ],
+          "answer": 0,
+          "why": "profiter de → en. In a command the pronoun comes after the verb, and an s is added to the verb to make it easier to say: Profites-en !"
+        },
+        {
+          "type": "order",
+          "fr": "Qu'est-ce que tu en penses ?",
+          "fa": "What do you think of it?"
+        },
+        {
+          "type": "order",
+          "fr": "On pourrait y aller ensemble samedi.",
+          "fa": "We could go there together on Saturday."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Viens faire du bénévolat avec moi !",
+      "fa": "Come and volunteer with me!"
+    },
+    "context": "Liam has read an ad in Montréal and wants to persuade his friend Chloé to come with him. Chloé, like the examiner in Section B of the TEF speaking test, knows nothing about the ad and keeps coming up with excuses.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Liam",
+        "fr": "Salut Chloé ! Écoute, j'ai vu une annonce qui devrait t'intéresser. Un organisme du quartier, Partage Rosemont, cherche des bénévoles pour sa banque alimentaire.",
+        "fa": "Hi Chloé! Listen, I saw an ad that should interest you. A neighbourhood organization, Partage Rosemont, is looking for volunteers for its food bank."
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Du bénévolat ? Tu sais, je suis débordée en ce moment. Je n'ai vraiment pas le temps.",
+        "fa": "Volunteering? You know, I'm swamped at the moment. I really don't have time."
+      },
+      {
+        "s": "A",
+        "name": "Liam",
+        "fr": "Je comprends. Pourtant, ça ne prend pas beaucoup de temps : c'est seulement le samedi matin, de neuf heures à midi. Et on peut y aller une fois par mois, si on veut.",
+        "fa": "I understand. And yet it doesn't take much time: it's only Saturday mornings, from nine to noon. And we can go once a month if we want."
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Le samedi matin, je dors ! Et puis, je n'ai jamais fait ça, moi. Je serais complètement perdue.",
+        "fa": "On Saturday mornings I sleep! And anyway, I've never done that. I'd be completely lost."
+      },
+      {
+        "s": "A",
+        "name": "Liam",
+        "fr": "Justement, aucune expérience n'est nécessaire. D'abord, il y a une petite formation de trente minutes. En plus, on travaille toujours à deux, alors tu te débrouillerais très bien.",
+        "fa": "That's just it, no experience is needed. First of all, there's a short thirty-minute training session. What's more, we always work in pairs, so you'd manage just fine."
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Peut-être. Par contre, c'est loin de chez moi, Rosemont.",
+        "fa": "Maybe. On the other hand, Rosemont is far from my place."
+      },
+      {
+        "s": "A",
+        "name": "Liam",
+        "fr": "C'est vrai que ce n'est pas à côté. Par contre, c'est à deux minutes du métro, et moi, j'y vais en auto : je peux passer te chercher.",
+        "fa": "It's true that it's not next door. On the other hand, it's two minutes from the metro, and I drive there: I can pick you up."
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Hum. Et qu'est-ce qu'on y gagne, à part se lever tôt ?",
+        "fa": "Hmm. And what do we get out of it, apart from getting up early?"
+      },
+      {
+        "s": "A",
+        "name": "Liam",
+        "fr": "Beaucoup de choses ! On rencontre des gens du quartier, l'ambiance est super, et le dîner est offert. D'ailleurs, mon colocataire y va depuis un an et il adore ça.",
+        "fa": "Lots of things! We meet people from the neighbourhood, the atmosphere is great, and lunch is provided. In fact, my roommate has been going for a year and he loves it."
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Bon, j'avoue que ça a l'air sympathique. Mais je ne veux pas m'engager pour toute l'année.",
+        "fa": "OK, I admit it sounds nice. But I don't want to commit for the whole year."
+      },
+      {
+        "s": "A",
+        "name": "Liam",
+        "fr": "Tu n'as pas besoin de t'engager. Viens une fois, samedi prochain, et si ça ne te plaît pas, tu arrêtes. Franchement, ça vaut la peine d'essayer.",
+        "fa": "You don't need to commit. Come once, next Saturday, and if you don't like it, you stop. Honestly, it's worth a try."
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "D'accord, tu m'as convaincue. Mais samedi, tu apportes le café !",
+        "fa": "All right, you've convinced me. But on Saturday, you're bringing the coffee!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Pourquoi Liam parle-t-il de cette annonce à Chloé ?",
+        "options": [
+          "Il veut qu'elle vienne faire du bénévolat avec lui.",
+          "Il veut lui trouver un emploi payé.",
+          "Il a besoin d'aide pour déménager.",
+          "Il veut lui vendre des paniers de nourriture."
+        ],
+        "answer": 0,
+        "why": "Liam says the organization \"cherche des bénévoles\" and spends the whole conversation trying to persuade Chloé: \"Viens une fois, samedi prochain\"."
+      },
+      {
+        "q": "Quelle est la première objection de Chloé ?",
+        "options": [
+          "C'est trop loin de chez elle.",
+          "Elle n'a pas d'expérience.",
+          "Elle manque de temps.",
+          "Elle ne veut pas s'engager."
+        ],
+        "answer": 2,
+        "why": "Her first excuse is: \"je suis débordée en ce moment. Je n'ai vraiment pas le temps\". The other excuses come later."
+      },
+      {
+        "q": "Que propose Liam pour régler le problème de la distance ?",
+        "options": [
+          "De lui payer son billet de métro.",
+          "De passer la chercher en auto.",
+          "De choisir un organisme plus proche.",
+          "D'y aller ensemble à vélo."
+        ],
+        "answer": 1,
+        "why": "He says: \"j'y vais en auto : je peux passer te chercher\"."
+      },
+      {
+        "q": "Qu'est-ce que les bénévoles reçoivent gratuitement ?",
+        "options": [
+          "Un billet de métro",
+          "Un petit salaire",
+          "Un panier de nourriture",
+          "Le dîner"
+        ],
+        "answer": 3,
+        "why": "Liam says \"le dîner est offert\". In Québec, le dîner means lunch (and le souper is dinner)."
+      },
+      {
+        "q": "À la fin, que décide Chloé ?",
+        "options": [
+          "Elle veut encore y réfléchir.",
+          "Elle s'engage pour toute l'année.",
+          "Elle accepte d'essayer une fois.",
+          "Elle refuse poliment."
+        ],
+        "answer": 2,
+        "why": "Liam suggests \"Viens une fois\" and Chloé answers \"D'accord, tu m'as convaincue\"; earlier she said she didn't want to commit for the whole year."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Mon expérience du bénévolat",
+      "fa": "My volunteering experience"
+    },
+    "kind": "forum",
+    "fr": "Sujet : Mon expérience du bénévolat\n\nBonjour à tous,\nJe suis arrivée à Québec il y a huit mois. Au début, je ne connaissais personne et je parlais peu français. Une voisine m'a conseillé de faire du bénévolat. Franchement, j'ai hésité : je cherchais un emploi et je pensais que je n'avais pas de temps à perdre.\nFinalement, j'ai essayé. Depuis six mois, je donne un coup de main chaque mercredi soir dans un organisme qui aide les aînés. D'abord, mon français a beaucoup progressé, parce que j'y parle avec tout le monde. En plus, j'ai fait de belles rencontres. D'ailleurs, une autre bénévole m'a parlé du poste que j'occupe aujourd'hui dans une pharmacie !\nPar contre, il faut être honnête : ce n'est pas payé et, certains soirs, on est fatigué. Pourtant, je ne regrette rien.\nSi vous hésitez, essayez une fois. Vous n'avez rien à perdre !\nOlivia",
+    "fa": "Topic: My volunteering experience\n\nHi everyone,\nI arrived in Québec City eight months ago. At first I didn't know anyone and I spoke very little French. A neighbour advised me to do some volunteer work. Honestly, I hesitated: I was looking for a job and I thought I had no time to waste.\nIn the end, I gave it a try. For six months now I've been helping out every Wednesday evening at an organization that supports seniors. First of all, my French has improved a lot, because I talk to everyone there. What's more, I've met some great people. In fact, another volunteer told me about the job I now have in a pharmacy!\nOn the other hand, let's be honest: it's unpaid and some evenings you're tired. And yet I don't regret a thing.\nIf you're hesitating, try it once. You have nothing to lose!\nOlivia",
+    "questions": [
+      {
+        "q": "Pourquoi Olivia écrit-elle ce message ?",
+        "options": [
+          "Pour demander des conseils aux membres du forum.",
+          "Pour encourager les lecteurs à essayer le bénévolat.",
+          "Pour se plaindre de son organisme.",
+          "Pour annoncer qu'elle cherche un emploi."
+        ],
+        "answer": 1,
+        "why": "She describes her experience and at the end encourages the reader: \"Si vous hésitez, essayez une fois\"."
+      },
+      {
+        "q": "Au début, que pensait Olivia du bénévolat ?",
+        "options": [
+          "Que c'était une perte de temps pour quelqu'un qui cherche du travail.",
+          "Que c'était réservé aux personnes qui parlent bien français.",
+          "Que c'était trop fatigant pour elle.",
+          "Que c'était la meilleure façon de trouver un emploi."
+        ],
+        "answer": 0,
+        "why": "She writes: \"je cherchais un emploi et je pensais que je n'avais pas de temps à perdre\", so she saw it as a waste of time."
+      },
+      {
+        "q": "Comment Olivia a-t-elle trouvé son emploi actuel ?",
+        "options": [
+          "L'organisme lui a offert un poste payé.",
+          "Sa voisine travaille dans une pharmacie.",
+          "Grâce à une personne rencontrée au bénévolat.",
+          "Elle a répondu à une annonce sur le forum."
+        ],
+        "answer": 2,
+        "why": "\"une autre bénévole m'a parlé du poste que j'occupe aujourd'hui dans une pharmacie\": she got the job through someone she met at the organization."
+      },
+      {
+        "q": "Quel inconvénient Olivia mentionne-t-elle ?",
+        "options": [
+          "L'ambiance n'est pas toujours bonne.",
+          "L'organisme est loin de chez elle.",
+          "L'horaire change souvent.",
+          "On est parfois fatigué le soir."
+        ],
+        "answer": 3,
+        "why": "After par contre she says: \"ce n'est pas payé et, certains soirs, on est fatigué\"."
+      },
+      {
+        "q": "Aujourd'hui, quelle est l'opinion de Olivia sur son expérience ?",
+        "options": [
+          "Elle veut arrêter bientôt.",
+          "Elle est satisfaite : pour elle, les avantages sont plus importants que les inconvénients.",
+          "Elle regrette sa décision.",
+          "Elle trouve que le bénévolat devrait être payé."
+        ],
+        "answer": 1,
+        "why": "After mentioning the drawbacks she writes \"Pourtant, je ne regrette rien\" and recommends it to others."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Emphatic stress for persuading",
+    "explain": "In ordinary French, the stress falls on the last syllable of each group of words. English speakers tend to stress the \"important\" word wherever its English stress falls (VEry, aBSOlutely). When the French want to persuade someone, they add an extra emphatic stress on the **first syllable** of the key word and slightly lengthen its first consonant: c'est **VRAI**ment bien, c'est **GRA**tuit, **FRAN**chement.\nUse this stress on just one or two words per sentence (vraiment, super, gratuit, rien, absolument), otherwise it sounds artificial. When you accept the other person's point (C'est vrai…), the voice stays slightly high, then drops firmly after mais or par contre.",
+    "examples": [
+      {
+        "fr": "C'est vraiment une belle occasion !",
+        "fa": "Stress the first syllable of vraiment: \"VRRAI-mahn\"."
+      },
+      {
+        "fr": "Franchement, ça vaut la peine.",
+        "fa": "Slightly lengthen the opening consonants of franchement, then a short pause."
+      },
+      {
+        "fr": "C'est gratuit, complètement gratuit !",
+        "fa": "Say gratuit more firmly the second time: repetition + stress."
+      },
+      {
+        "fr": "Tu n'as absolument rien à perdre.",
+        "fa": "Stress the first syllable of absolument and the word rien."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "You saw this ad at the local library: \"Atelier de conversation en français, tous les jeudis soir, de 18 h à 19 h 30. Gratuit, ouvert à tous.\" Your friend Daniel is shy and unsure. In a friendly message (70 to 90 words, with tu), present the ad, give two or three reasons, answer one likely objection and invite him again.",
+    "minWords": 70,
+    "model": "Salut Daniel !\nJ'ai vu une annonce à la bibliothèque : il y a un atelier de conversation en français tous les jeudis soir, de dix-huit heures à dix-neuf heures trente. Ça te tente ?\nD'abord, c'est gratuit. En plus, c'est à cinq minutes de chez toi. D'ailleurs, ma voisine y participe depuis un mois et elle a déjà fait beaucoup de progrès.\nJe sais que tu es timide. Pourtant, tout le monde est là pour apprendre, alors personne ne te jugera. Viens une fois avec moi : si ça ne te plaît pas, on n'y retourne pas.\nAlors, c'est d'accord pour jeudi ?\nSara",
+    "checklist": [
+      "I presented the ad: what, where, when",
+      "I gave at least two reasons with d'abord / en plus / d'ailleurs",
+      "I answered a likely objection with pourtant or par contre",
+      "I wrote with tu and invited him again at the end",
+      "I used en or y at least once"
+    ]
+  },
+  "speaking": {
+    "prompt": "TEF speaking, Section B. You've read this ad: \"Club de plein air de Montréal : sortie en raquettes au parc du Mont-Royal, dimanche à 10 h. Raquettes prêtées, guide sur place, 5 $.\" Your friend doesn't like winter or the cold. Present the ad and persuade them to come with you. Anticipate their excuses (the cold, never having done it, the early start) and answer each one.",
+    "model": "Salut ! Écoute, j'ai lu une annonce intéressante. Un club de plein air organise une sortie en raquettes dimanche matin, au parc du Mont-Royal. Ça te tente ? D'abord, ça coûte seulement cinq dollars, et les raquettes sont prêtées. En plus, il y a un guide, alors les débutants sont les bienvenus. Je sais que tu n'aimes pas le froid. Pourtant, quand on marche, on se réchauffe vite ! Tu dis que tu n'as jamais essayé ? Justement, moi non plus : on va apprendre ensemble. C'est vrai que dix heures, c'est tôt pour un dimanche. Par contre, on rentre à midi et tu as tout l'après-midi pour te reposer. D'ailleurs, ma collègue y est allée le mois dernier et elle a adoré. Allez, viens avec moi, tu n'as rien à perdre !",
+    "hints": [
+      "J'ai lu une annonce intéressante : ...",
+      "D'abord, ... En plus, ...",
+      "Je comprends. Pourtant, ...",
+      "C'est vrai que ... Par contre, ...",
+      "Allez, viens, tu n'as rien à perdre !"
+    ]
+  },
+  "tefTip": "In Section B of the TEF Canada speaking test (10 minutes) the examiner plays your friend: they know nothing about the ad and deliberately raise one objection after another. First present the ad fully, then take four steps for each objection: accept it (C'est vrai que…), answer it (par contre / pourtant), give an example (d'ailleurs…) and invite again (Allez, viens !). Use tu and don't give up too quickly."
+}

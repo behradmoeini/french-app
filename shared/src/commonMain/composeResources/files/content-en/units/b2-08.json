@@ -1,0 +1,1109 @@
+{
+  "id": "b2-08",
+  "level": "B2",
+  "order": 8,
+  "emoji": "📈",
+  "title": {
+    "fr": "Travail et économie",
+    "fa": "Work and the economy",
+    "en": "Work and the economy"
+  },
+  "goals": [
+    "Explain an economic problem (inflation, the housing crisis, a strike) with its causes and consequences",
+    "Use nominalisation to make my sentences compact and press-like",
+    "Use en raison de, faute de, si bien que and d'où correctly, and understand long numbers and acronyms"
+  ],
+  "vocab": [
+    {
+      "fr": "la pénurie",
+      "fa": "shortage",
+      "en": "shortage",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La pénurie de logements touche tout le pays.",
+        "fa": "The housing shortage affects the whole country."
+      },
+      "note": "Followed by de with no article: une pénurie de main-d'œuvre (a labour shortage)."
+    },
+    {
+      "fr": "la main-d'œuvre",
+      "fa": "workforce; labour",
+      "en": "workforce; labour",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le secteur manque de main-d'œuvre qualifiée.",
+        "fa": "The sector lacks skilled labour."
+      },
+      "note": "Always singular; œu sounds like the œ in sœur. Not a \"manoeuvre\" (une manœuvre)."
+    },
+    {
+      "fr": "le pouvoir d'achat",
+      "fa": "purchasing power",
+      "en": "purchasing power",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le pouvoir d'achat des ménages diminue.",
+        "fa": "Household purchasing power is shrinking."
+      },
+      "note": "In economic texts les ménages means \"households\", not housework."
+    },
+    {
+      "fr": "l'inflation",
+      "fa": "inflation",
+      "en": "inflation",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'inflation ralentit depuis quelques mois.",
+        "fa": "Inflation has been slowing for a few months."
+      },
+      "note": "Same word as in English, but feminine, and pronounced the French way: nasal in-, three syllables (in-fla-sion)."
+    },
+    {
+      "fr": "la flambée",
+      "fa": "surge; spike (in prices)",
+      "en": "surge; spike",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La flambée des loyers inquiète les locataires.",
+        "fa": "The spike in rents worries tenants."
+      },
+      "note": "From flamber (to blaze, cf. English \"flambé\"): prices that \"catch fire\"."
+    },
+    {
+      "fr": "le taux d'intérêt",
+      "fa": "interest rate",
+      "en": "interest rate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La banque a relevé son taux d'intérêt.",
+        "fa": "The bank raised its interest rate."
+      },
+      "note": "The x in taux is silent: it rhymes with beau."
+    },
+    {
+      "fr": "le taux d'inoccupation",
+      "fa": "vacancy rate (of rental housing)",
+      "en": "vacancy rate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le taux d'inoccupation est très bas ici.",
+        "fa": "The vacancy rate is very low here."
+      },
+      "note": "A common term in Québec news; the lower it is, the harder it is to find a place to rent."
+    },
+    {
+      "fr": "le syndicat",
+      "fa": "(trade / labour) union",
+      "en": "union",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le syndicat a rejeté l'offre de la direction.",
+        "fa": "The union rejected management's offer."
+      },
+      "note": "False friend: not a \"syndicate\" or a crime ring, but a labour union. The final t is silent."
+    },
+    {
+      "fr": "la grève",
+      "fa": "strike",
+      "en": "strike",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les chauffeurs sont en grève depuis lundi.",
+        "fa": "The drivers have been on strike since Monday."
+      },
+      "note": "Common combinations: être en grève (to be on strike), faire la grève, déclencher une grève (to call a strike)."
+    },
+    {
+      "fr": "la convention collective",
+      "fa": "collective agreement",
+      "en": "collective agreement",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La convention collective est échue depuis un an.",
+        "fa": "The collective agreement expired a year ago."
+      },
+      "note": "Not a \"convention\" (conference): une convention is an agreement or contract."
+    },
+    {
+      "fr": "la revendication",
+      "fa": "demand; claim (by workers, protesters)",
+      "en": "demand; claim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les salaires sont leur principale revendication.",
+        "fa": "Wages are their main demand."
+      },
+      "note": "The verb is revendiquer (to demand, to claim)."
+    },
+    {
+      "fr": "le salarié",
+      "fa": "employee; wage earner",
+      "en": "employee",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'entreprise compte deux cents salariés.",
+        "fa": "The company has two hundred employees."
+      },
+      "note": "The feminine is la salariée."
+    },
+    {
+      "fr": "le licenciement",
+      "fa": "dismissal; layoff",
+      "en": "dismissal; layoff",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'usine annonce le licenciement de trente personnes.",
+        "fa": "The factory is announcing thirty layoffs."
+      },
+      "note": "Nothing to do with a licence. In Québec, a (often temporary) layoff is la mise à pied."
+    },
+    {
+      "fr": "l'embauche",
+      "fa": "hiring",
+      "en": "hiring",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'embauche de dix infirmières est prévue.",
+        "fa": "The hiring of ten nurses is planned."
+      },
+      "note": "Feminine; made from embaucher with no suffix at all."
+    },
+    {
+      "fr": "l'usager",
+      "fa": "user (of a public service); rider; passenger",
+      "en": "user (of a public service)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les usagers attendent l'autobus depuis une heure.",
+        "fa": "Riders have been waiting for the bus for an hour."
+      },
+      "note": "Used for public services like buses, the metro or hospitals; the feminine is l'usagère."
+    },
+    {
+      "fr": "la croissance",
+      "fa": "(economic) growth",
+      "en": "growth",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La croissance économique reste faible cette année.",
+        "fa": "Economic growth remains weak this year."
+      }
+    },
+    {
+      "fr": "le ralentissement",
+      "fa": "slowdown",
+      "en": "slowdown",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "On observe un ralentissement de l'économie.",
+        "fa": "We're seeing an economic slowdown."
+      },
+      "note": "From ralentir; nouns ending in -ment are masculine."
+    },
+    {
+      "fr": "l'hypothèque",
+      "fa": "mortgage",
+      "en": "mortgage",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ils ont renouvelé leur hypothèque à un taux élevé.",
+        "fa": "They renewed their mortgage at a high rate."
+      },
+      "note": "Standard in Québec for a home loan; in France people mostly say prêt immobilier. Don't confuse it with l'hypothèse (hypothesis)."
+    },
+    {
+      "fr": "l'entente",
+      "fa": "agreement; deal",
+      "en": "agreement; deal",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Aucune entente n'a été conclue hier soir.",
+        "fa": "No agreement was reached last night."
+      },
+      "note": "Common in Québec for a union–employer deal; in France people say un accord."
+    },
+    {
+      "fr": "la rémunération",
+      "fa": "pay; remuneration",
+      "en": "pay; remuneration",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le conflit porte sur la rémunération.",
+        "fa": "The dispute is about pay."
+      },
+      "note": "Watch the spelling: rémunération, like English \"remuneration\", not \"renumeration\"."
+    },
+    {
+      "fr": "abordable",
+      "fa": "affordable",
+      "en": "affordable",
+      "pos": "adj",
+      "ex": {
+        "fr": "On manque de logements abordables en ville.",
+        "fa": "There's a lack of affordable housing in the city."
+      }
+    },
+    {
+      "fr": "s'endetter",
+      "fa": "to get into debt",
+      "en": "to get into debt",
+      "pos": "v",
+      "ex": {
+        "fr": "Bien des familles s'endettent pour se loger.",
+        "fa": "Many families go into debt to find a place to live."
+      },
+      "note": "Built on la dette (debt)."
+    },
+    {
+      "fr": "grimper",
+      "fa": "to climb; to soar (prices)",
+      "en": "to climb; to soar",
+      "pos": "v",
+      "ex": {
+        "fr": "Les prix ont grimpé de huit pour cent.",
+        "fa": "Prices have climbed eight percent."
+      },
+      "note": "grimper en flèche = to skyrocket. Note de for the amount: augmenter de 8 %."
+    },
+    {
+      "fr": "stagner",
+      "fa": "to stagnate; to stall",
+      "en": "to stagnate",
+      "pos": "v",
+      "ex": {
+        "fr": "Les salaires stagnent depuis trois ans.",
+        "fa": "Wages have been stagnant for three years."
+      },
+      "note": "An exception: here gn is pronounced g + n, as in English, not like the \"ny\" of montagne."
+    },
+    {
+      "fr": "freiner",
+      "fa": "to slow down; to curb",
+      "en": "to slow down; to curb",
+      "pos": "v",
+      "ex": {
+        "fr": "La hausse des taux freine la construction.",
+        "fa": "Rising rates are slowing down construction."
+      },
+      "note": "Literally \"to brake\" (le frein = the brake)."
+    },
+    {
+      "fr": "engendrer",
+      "fa": "to cause; to generate; to give rise to",
+      "en": "to cause; to generate",
+      "pos": "v",
+      "ex": {
+        "fr": "La pénurie engendre une hausse des prix.",
+        "fa": "The shortage causes prices to rise."
+      },
+      "note": "Cognate with English \"engender\", but far more common in French."
+    },
+    {
+      "fr": "en raison de",
+      "fa": "because of; owing to; due to",
+      "en": "because of; owing to",
+      "pos": "prep",
+      "ex": {
+        "fr": "Le magasin ferme en raison de la grève.",
+        "fa": "The store is closing due to the strike."
+      },
+      "note": "Neutral and formal; à cause de sounds negative and grâce à positive (\"thanks to\")."
+    },
+    {
+      "fr": "faute de",
+      "fa": "for lack of; for want of",
+      "en": "for lack of",
+      "pos": "prep",
+      "ex": {
+        "fr": "Faute de personnel, le café ferme le lundi.",
+        "fa": "For lack of staff, the café is closed on Mondays."
+      },
+      "note": "False friend: not \"the fault of\". It is followed by a noun with no article or an infinitive: faute de temps, faute d'avoir réservé."
+    },
+    {
+      "fr": "si bien que",
+      "fa": "so that; with the result that",
+      "en": "so that; with the result that",
+      "pos": "conj",
+      "ex": {
+        "fr": "Tout coûte cher, si bien qu'on épargne moins.",
+        "fa": "Everything is expensive, so we save less."
+      },
+      "note": "Followed by the indicative, never the subjunctive."
+    },
+    {
+      "fr": "d'où",
+      "fa": "hence; which explains",
+      "en": "hence",
+      "pos": "adv",
+      "ex": {
+        "fr": "Les loyers montent, d'où l'inquiétude des locataires.",
+        "fa": "Rents are rising, hence the tenants' worry."
+      },
+      "note": "You know it as \"from where\"; here it introduces a result and is followed only by a noun, never a verb, exactly like English \"hence\"."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Les prix ont grimpé en flèche.",
+      "fa": "Prices have skyrocketed.",
+      "en": "Prices have soared."
+    },
+    {
+      "fr": "Le pouvoir d'achat des ménages recule.",
+      "fa": "Household purchasing power is falling.",
+      "en": "Household purchasing power is falling."
+    },
+    {
+      "fr": "Faute de logements, les loyers explosent.",
+      "fa": "For lack of housing, rents are exploding.",
+      "en": "For lack of housing, rents are exploding."
+    },
+    {
+      "fr": "La grève a été déclenchée lundi matin.",
+      "fa": "The strike was called on Monday morning.",
+      "en": "The strike was called on Monday morning."
+    },
+    {
+      "fr": "Les salaires ne suivent pas l'inflation.",
+      "fa": "Wages aren't keeping up with inflation.",
+      "en": "Wages are not keeping up with inflation."
+    },
+    {
+      "fr": "Le syndicat réclame une hausse des salaires.",
+      "fa": "The union is demanding a pay rise.",
+      "en": "The union is demanding a pay rise."
+    },
+    {
+      "fr": "Le vol est annulé en raison d'une grève.",
+      "fa": "The flight is cancelled due to a strike.",
+      "en": "The flight is cancelled owing to a strike."
+    },
+    {
+      "fr": "D'où la colère des locataires.",
+      "fa": "Hence the tenants' anger.",
+      "en": "Hence the tenants' anger."
+    },
+    {
+      "fr": "Les négociations sont dans l'impasse.",
+      "fa": "The negotiations are deadlocked.",
+      "en": "The negotiations are deadlocked."
+    },
+    {
+      "fr": "Le coût de la vie ne cesse d'augmenter.",
+      "fa": "The cost of living keeps going up.",
+      "en": "The cost of living keeps rising."
+    },
+    {
+      "fr": "Beaucoup de familles peinent à se loger.",
+      "fa": "Many families are struggling to find housing.",
+      "en": "Many families struggle to find housing."
+    },
+    {
+      "fr": "Les deux parties ont conclu une entente.",
+      "fa": "The two sides reached an agreement.",
+      "en": "The two sides reached an agreement."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "La nominalisation",
+        "fa": "Nominalisation: turning verbs and adjectives into nouns"
+      },
+      "explain": "**Why: the language of newspapers and economics**\nPress and economic reports prefer **nouns** to full clauses. It makes a text compact and formal, and it is very useful in headlines, in summaries and in the TEF writing test (continuing a news story or writing an argument):\nLes prix augmentent, et cela inquiète les familles. → **L'augmentation des prix** inquiète les familles.\nEnglish does the same: \"prices are rising\" → \"**the rise in** prices\". So the logic is familiar; you just need to know the nouns and their gender.\n\n**Building it, step by step**\n1. Turn the verb or adjective into a noun: augmenter → l'augmentation.\n2. Attach the subject of the verb with **de** (\"of\"): de + les = **des**, de + le = **du**: la fermeture **de** l'usine, la baisse **du** pouvoir d'achat.\n3. Turn the adverb into an **adjective**, usually placed before the noun: augmenter **fortement** → une **forte** augmentation; ralentir **nettement** → un **net** ralentissement (like \"rise sharply\" → \"a sharp rise\").\n4. After an article (le, la, une) only a noun can follow, never a verb or an adjective.\n\n**Suffixes and gender**\n• **-tion / -sion** (feminine): augmenter → l'augmentation\n• **-ment** (masculine): licencier → le licenciement, ralentir → le ralentissement\n• **-ure** (feminine): fermer → la fermeture\n• **-té** (feminine, from adjectives): rare → la rareté\n• **no suffix**: hausser → la hausse, baisser → la baisse, embaucher → l'embauche (feminine), reculer → le recul, reprendre → la reprise\nThe gender affects the rest of the sentence: L'embauche de cent employés est **prévue** (feminine, because embauche is feminine).\n\n**The English-speaker trap**\nEnglish can turn almost any verb into a noun with -ing (\"the lowering\", \"the hiring\"), so learners **invent** French suffixes: le baissement ✗, la baissure ✗. The no-suffix nouns (la baisse, la hausse, la reprise, l'embauche) simply have to be learned. Second mistake: keeping the adverb in a headline (Fortement augmentation ✗ → Forte augmentation ✓). Third: forgetting the noun's gender when agreeing adjectives and past participles.",
+      "table": [
+        [
+          "augmenter",
+          "l'augmentation (f)",
+          "increase; rise"
+        ],
+        [
+          "fermer",
+          "la fermeture (f)",
+          "closing; closure"
+        ],
+        [
+          "licencier",
+          "le licenciement (m)",
+          "dismissal; layoff"
+        ],
+        [
+          "ralentir",
+          "le ralentissement (m)",
+          "slowdown"
+        ],
+        [
+          "embaucher",
+          "l'embauche (f)",
+          "hiring"
+        ],
+        [
+          "hausser / baisser",
+          "la hausse / la baisse (f)",
+          "rise / fall"
+        ],
+        [
+          "reculer",
+          "le recul (m)",
+          "decline; drop"
+        ],
+        [
+          "reprendre",
+          "la reprise (f)",
+          "recovery; resumption"
+        ],
+        [
+          "rare",
+          "la rareté (f)",
+          "scarcity"
+        ],
+        [
+          "fortement / nettement",
+          "fort(e) / net(te)",
+          "adverb → adjective"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "L'augmentation des loyers pèse sur les ménages.",
+          "fa": "The rise in rents weighs on households."
+        },
+        {
+          "fr": "La fermeture de l'usine touche trois cents salariés.",
+          "fa": "The factory closure affects three hundred employees."
+        },
+        {
+          "fr": "Forte baisse du pouvoir d'achat cette année.",
+          "fa": "Sharp drop in purchasing power this year."
+        },
+        {
+          "fr": "Le ralentissement de la construction aggrave la crise.",
+          "fa": "The slowdown in construction is making the crisis worse."
+        },
+        {
+          "fr": "L'embauche de vingt infirmières est prévue en mars.",
+          "fa": "The hiring of twenty nurses is planned for March."
+        },
+        {
+          "fr": "Après la crise, la reprise a été lente.",
+          "fa": "After the crisis, the recovery was slow."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Le baissement des salaires inquiète les syndicats.",
+          "right": "La baisse des salaires inquiète les syndicats.",
+          "why": "The noun from baisser has no suffix and is feminine: la baisse. Don't invent a suffix."
+        },
+        {
+          "wrong": "Fortement augmentation des loyers",
+          "right": "Forte augmentation des loyers",
+          "why": "When the verb becomes a noun, the adverb becomes an adjective: fortement → forte (\"sharply\" → \"sharp\")."
+        },
+        {
+          "wrong": "L'embauche de cent employés est prévu.",
+          "right": "L'embauche de cent employés est prévue.",
+          "why": "embauche is a feminine noun, so the past participle is feminine too."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "La ___ de l'usine a entraîné la perte de deux cents emplois.",
+          "answer": "fermeture",
+          "options": [
+            "fermeture",
+            "fermer",
+            "fermée",
+            "fermant"
+          ],
+          "fa": "The closure of the factory led to the loss of two hundred jobs.",
+          "why": "After the article la you need a noun, and the noun from fermer is la fermeture."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le ___ de l'économie inquiète les entreprises.",
+          "answer": "ralentissement",
+          "options": [
+            "ralentissement",
+            "ralentir",
+            "ralentie",
+            "ralentit"
+          ],
+          "fa": "The economic slowdown worries businesses.",
+          "why": "The noun from ralentir is built with -ment and is masculine: le ralentissement."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les syndicats dénoncent le ___ de cinquante salariés.",
+          "answer": "licenciement",
+          "options": [
+            "licenciement",
+            "licencier",
+            "licencié",
+            "licencie"
+          ],
+          "fa": "The unions are condemning the layoff of fifty employees.",
+          "why": "The noun from licencier is le licenciement, and \"de cinquante salariés\" attaches to it with de (\"of\")."
+        },
+        {
+          "type": "choice",
+          "q": "Turn Les loyers augmentent fortement into a newspaper headline.",
+          "options": [
+            "Fortement augmentation des loyers",
+            "Forte augmenter des loyers",
+            "Forte augmentation des loyers"
+          ],
+          "answer": 2,
+          "why": "The verb becomes a noun (augmentation), the adverb becomes an adjective (forte), and the subject follows with de."
+        },
+        {
+          "type": "cloze",
+          "fr": "La ___ des logements abordables fait grimper les prix.",
+          "answer": "rareté",
+          "options": [
+            "rareté",
+            "rare",
+            "rarement",
+            "raréfier"
+          ],
+          "fa": "The scarcity of affordable housing is pushing prices up.",
+          "why": "The adjective rare + the suffix -té gives a feminine noun: la rareté."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'___ de cent nouveaux employés est prévue cet automne.",
+          "answer": "embauche",
+          "options": [
+            "embauche",
+            "embaucher",
+            "embauché",
+            "embauchant"
+          ],
+          "fa": "The hiring of a hundred new employees is planned for this fall.",
+          "why": "The noun from embaucher has no suffix and is feminine: l'embauche, which is why prévue is feminine."
+        },
+        {
+          "type": "choice",
+          "q": "What is the noun version of Les salaires ont baissé?",
+          "options": [
+            "le baissement des salaires",
+            "la baisse des salaires",
+            "la baissure des salaires"
+          ],
+          "answer": 1,
+          "why": "The noun from baisser has no suffix: la baisse."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les économistes prévoient une ___ de la croissance l'an prochain.",
+          "answer": "reprise",
+          "options": [
+            "reprise",
+            "reprendre",
+            "reprenant",
+            "reprit"
+          ],
+          "fa": "Economists expect growth to pick up again next year.",
+          "why": "The noun from reprendre is la reprise; after une only a noun can follow."
+        },
+        {
+          "type": "order",
+          "fr": "La hausse des prix inquiète les ménages.",
+          "fa": "The rise in prices worries households."
+        },
+        {
+          "type": "order",
+          "fr": "La fermeture de l'usine a surpris tout le monde.",
+          "fa": "The factory closure surprised everyone."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "En raison de, faute de, si bien que, d'où",
+        "fa": "Cause and effect at B2: en raison de, faute de, si bien que, d'où"
+      },
+      "explain": "**Why: explaining an economic problem**\nWhen you explain a crisis in the TEF writing or speaking tests (expensive housing, labour shortages, a strike), you need to state causes and effects precisely and formally. parce que and donc are not enough. This lesson gives you four tools: two for **causes** (en raison de, faute de) and two for **results** (si bien que, d'où). Their meanings are close, but **what follows them** differs: a noun with an article, a noun with no article, a full clause, or just a noun. The drills test exactly that.\n\n**Cause: en raison de and faute de**\n**en raison de + noun with an article** means \"due to, owing to\". It is neutral and formal (à cause de sounds negative, grâce à positive): en raison **de la** grève, en raison **du** froid, en raison **d'une** panne.\n**faute de** means \"for lack of\" and always expresses something **missing**. It is followed by a **noun with no article**: faute **de** personnel, faute **de** temps; or by an infinitive: faute de trouver; and for something not done, by a past infinitive: faute **d'avoir** trouvé un logement.\n\n**Result: si bien que and d'où**\n**si bien que** means \"so that, with the result that\" and is followed by a **full clause in the indicative**, never the subjunctive: Les salaires stagnent, si bien que les familles ne **peuvent** plus épargner. (Don't confuse it with bien que, \"although\", which takes the subjunctive.)\n**d'où** means \"hence\" and is followed **only by a noun**, with no verb: …, d'où **la colère** des locataires. That is why d'où and nominalisation always go together.\n\n**The English-speaker trap and a quick test**\nEnglish \"because of\" and \"so\" cover everything, so learners say faute des logements ✗ or d'où les gens sont en colère ✗ (\"hence people are angry\" is wrong in English too). Quick test: look at what comes after the gap.\n• noun with an article (la, une) → en raison de\n• noun with no article, or an infinitive, meaning something is lacking → faute de\n• clause with a subject and a verb → si bien que\n• noun naming the result → d'où",
+      "table": [
+        [
+          "en raison de + nom avec article",
+          "en raison de la grève / d'une panne",
+          "due to (neutral, formal)"
+        ],
+        [
+          "faute de + nom sans article",
+          "faute de personnel, faute de temps",
+          "for lack of"
+        ],
+        [
+          "faute de + infinitif passé",
+          "faute d'avoir trouvé un logement",
+          "for not having…"
+        ],
+        [
+          "si bien que + indicatif",
+          "si bien que les familles ne peuvent plus épargner",
+          "so that; with the result that"
+        ],
+        [
+          "d'où + nom (sans verbe)",
+          "d'où la colère des locataires",
+          "hence…"
+        ],
+        [
+          "à cause de / grâce à",
+          "cause négative / positive",
+          "because of (bad) / thanks to (good)"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le service est réduit en raison de la grève.",
+          "fa": "Service is reduced due to the strike."
+        },
+        {
+          "fr": "Le bureau est fermé en raison d'une panne.",
+          "fa": "The office is closed due to a breakdown."
+        },
+        {
+          "fr": "Faute de main-d'œuvre, le chantier a pris du retard.",
+          "fa": "For lack of workers, the building site has fallen behind."
+        },
+        {
+          "fr": "Faute d'avoir trouvé un logement, elle vit chez une amie.",
+          "fa": "Having found no apartment, she's living at a friend's place."
+        },
+        {
+          "fr": "Les loyers montent, si bien que les jeunes restent chez leurs parents.",
+          "fa": "Rents are rising, so young people are staying with their parents."
+        },
+        {
+          "fr": "Les salaires stagnent, si bien que les familles ne peuvent plus épargner.",
+          "fa": "Wages are stagnant, so families can no longer save."
+        },
+        {
+          "fr": "L'offre est insuffisante, d'où la flambée des prix.",
+          "fa": "Supply is insufficient, hence the price spike."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Faute des logements, les prix grimpent.",
+          "right": "Faute de logements, les prix grimpent.",
+          "why": "No article after faute de: faute de logements."
+        },
+        {
+          "wrong": "Les loyers montent, d'où les locataires sont en colère.",
+          "right": "Les loyers montent, d'où la colère des locataires.",
+          "why": "No verb after d'où; express the result with a noun, as with English \"hence\"."
+        },
+        {
+          "wrong": "Les prix montent, si bien que les familles ne puissent plus épargner.",
+          "right": "Les prix montent, si bien que les familles ne peuvent plus épargner.",
+          "why": "si bien que states a real result and takes the indicative, not the subjunctive."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le chantier a été retardé ___ la pénurie de main-d'œuvre.",
+          "answer": "en raison de",
+          "options": [
+            "en raison de",
+            "faute de",
+            "si bien que",
+            "d'où"
+          ],
+          "fa": "The building work was delayed due to the labour shortage.",
+          "why": "The cause is a noun with an article (la pénurie), so en raison de; faute de takes no article."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ personnel, le restaurant ferme deux jours par semaine.",
+          "answer": "Faute de",
+          "options": [
+            "Faute de",
+            "En raison de",
+            "Si bien que",
+            "D'où"
+          ],
+          "fa": "For lack of staff, the restaurant closes two days a week.",
+          "why": "A noun with no article (personnel) and the meaning \"for lack of\" only fit faute de."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les taux d'intérêt ont monté, ___ les ménages hésitent à acheter.",
+          "answer": "si bien que",
+          "options": [
+            "si bien que",
+            "d'où",
+            "faute de",
+            "en raison de"
+          ],
+          "fa": "Interest rates have gone up, so households are hesitant to buy.",
+          "why": "A full clause with a verb follows the gap, so si bien que; d'où is followed only by a noun."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les loyers ont bondi de dix pour cent, ___ la colère des locataires.",
+          "answer": "d'où",
+          "options": [
+            "d'où",
+            "si bien que",
+            "faute de",
+            "parce que"
+          ],
+          "fa": "Rents have jumped ten percent, hence the tenants' anger.",
+          "why": "The result is a noun (la colère) with no verb, so d'où."
+        },
+        {
+          "type": "cloze",
+          "fr": "Faute ___ trouvé un logement, il vit encore chez ses parents.",
+          "answer": "d'avoir",
+          "options": [
+            "d'avoir",
+            "avoir",
+            "de",
+            "qu'il a"
+          ],
+          "fa": "Having found no apartment, he still lives with his parents.",
+          "why": "The structure is faute de + past infinitive: faute d'avoir trouvé."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "D'où les salariés sont en grève.",
+            "D'où la grève des salariés.",
+            "D'où que les salariés font la grève."
+          ],
+          "answer": 1,
+          "why": "No verb after d'où: the result must be a noun, la grève des salariés."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'inflation dépasse les hausses de salaire, si bien que beaucoup de familles ne ___ plus épargner.",
+          "answer": "peuvent",
+          "options": [
+            "peuvent",
+            "puissent",
+            "pouvoir",
+            "pu"
+          ],
+          "fa": "Inflation is outpacing pay rises, so many families can no longer save.",
+          "why": "si bien que takes the indicative, not the subjunctive: peuvent."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le vol a été annulé en raison ___ grève des pilotes.",
+          "answer": "d'une",
+          "options": [
+            "d'une",
+            "de",
+            "une",
+            "qu'une"
+          ],
+          "fa": "The flight was cancelled due to a pilots' strike.",
+          "why": "en raison de takes a noun with an article: en raison d'une grève; only after faute de is the article dropped."
+        },
+        {
+          "type": "order",
+          "fr": "Faute de temps, la réunion a été annulée.",
+          "fa": "For lack of time, the meeting was cancelled."
+        },
+        {
+          "type": "order",
+          "fr": "Les prix montent, d'où l'inquiétude des familles.",
+          "fa": "Prices are rising, hence families' concern."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Chronique économique : pourquoi est-il si difficile de se loger ?",
+      "fa": "Economics segment: why is it so hard to find housing?"
+    },
+    "context": "In the economics segment of a Québec morning radio show, the host Marc asks the economist Nadia Benali why it has become so hard to find a place to live.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Bienvenue à notre chronique économique. Ce matin, on parle de la crise du logement avec l'économiste Nadia Benali. Nadia, pourquoi est-il devenu si difficile de se loger ?",
+        "fa": "Welcome to our economics segment. This morning we're talking about the housing crisis with the economist Nadia Benali. Nadia, why has it become so hard to find a place to live?"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Bonjour Marc. Il y a d'abord un problème d'offre : on ne construit pas assez. Dans plusieurs villes de la province, le taux d'inoccupation est tombé sous la barre d'un pour cent.",
+        "fa": "Good morning, Marc. First, there's a supply problem: we're not building enough. In several cities in the province, the vacancy rate has fallen below one percent."
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Concrètement, qu'est-ce que ça veut dire, un pour cent ?",
+        "fa": "In practical terms, what does one percent mean?"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Ça veut dire que sur cent logements locatifs, un seul est libre. Les locataires n'ont donc presque aucun choix, d'où la flambée des loyers.",
+        "fa": "It means that out of a hundred rental units, only one is available. So tenants have almost no choice, hence the spike in rents."
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Et pourquoi ne construit-on pas davantage ?",
+        "fa": "And why aren't we building more?"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Pour deux raisons. D'une part, la hausse des taux d'intérêt a freiné les promoteurs. D'autre part, faute de main-d'œuvre, les chantiers avancent lentement.",
+        "fa": "For two reasons. On the one hand, rising interest rates have held developers back. On the other, for lack of workers, construction sites are moving slowly."
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Pendant ce temps, les salaires suivent-ils ?",
+        "fa": "Meanwhile, are wages keeping up?"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Pas vraiment. Les loyers ont augmenté plus vite que les salaires, si bien que beaucoup de ménages consacrent maintenant plus du tiers de leur revenu au logement.",
+        "fa": "Not really. Rents have risen faster than wages, so many households now spend more than a third of their income on housing."
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Les syndicats réclament justement des hausses de salaire. Est-ce la solution ?",
+        "fa": "The unions are in fact demanding pay rises. Is that the solution?"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "C'est une partie de la réponse, mais ça ne crée aucun logement. À mon avis, la priorité, c'est la construction de logements abordables, avec l'aide des gouvernements.",
+        "fa": "It's part of the answer, but it doesn't create a single home. In my view, the priority is building affordable housing, with help from governments."
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Faut-il s'attendre à une amélioration cette année ?",
+        "fa": "Should we expect an improvement this year?"
+      },
+      {
+        "s": "B",
+        "name": "Nadia Benali",
+        "fr": "Honnêtement, non. Un immeuble ne se construit pas en six mois. Il faudra être patient, et ce n'est pas ce que les familles ont envie d'entendre.",
+        "fa": "Honestly, no. You can't build an apartment block in six months. We'll have to be patient, and that's not what families want to hear."
+      },
+      {
+        "s": "A",
+        "name": "Marc, animateur",
+        "fr": "Merci, Nadia Benali. On se retrouve la semaine prochaine.",
+        "fa": "Thank you, Nadia Benali. See you next week."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quel est le thème de cette chronique ?",
+        "options": [
+          "Une grève des travailleurs de la construction",
+          "La baisse des taux d'intérêt",
+          "Les causes de la crise du logement et les solutions possibles",
+          "Les négociations salariales dans la fonction publique"
+        ],
+        "answer": 2,
+        "why": "The host says \"on parle de la crise du logement\" and asks \"pourquoi est-il devenu si difficile de se loger ?\"; causes and solutions follow."
+      },
+      {
+        "q": "Selon l'économiste, que signifie un taux d'inoccupation d'un pour cent ?",
+        "options": [
+          "Presque tous les logements à louer sont déjà occupés.",
+          "Les loyers ont augmenté d'un pour cent.",
+          "Un locataire sur cent a perdu son logement.",
+          "Un pour cent des logements sont abordables."
+        ],
+        "answer": 0,
+        "why": "\"sur cent logements locatifs, un seul est libre\": 99 units out of 100 are occupied."
+      },
+      {
+        "q": "Pourquoi les chantiers avancent-ils lentement ?",
+        "options": [
+          "Parce que les syndicats sont en grève",
+          "Parce que les gouvernements refusent d'aider",
+          "Parce que les familles sont trop endettées",
+          "Parce qu'on manque de travailleurs"
+        ],
+        "answer": 3,
+        "why": "\"faute de main-d'œuvre, les chantiers avancent lentement\": faute de main-d'œuvre means for lack of workers."
+      },
+      {
+        "q": "Que pense Nadia Benali des hausses de salaire ?",
+        "options": [
+          "Elles sont la cause principale de la flambée des loyers.",
+          "Elles sont utiles, mais elles ne règlent pas le manque de logements.",
+          "Elles suffiraient à résoudre la crise.",
+          "Elles freinent la construction de logements."
+        ],
+        "answer": 1,
+        "why": "\"C'est une partie de la réponse, mais ça ne crée aucun logement\": she concedes the point, then states its limit."
+      },
+      {
+        "q": "Quel est le ton de l'économiste à la fin de l'entrevue ?",
+        "options": [
+          "Optimiste : la situation s'améliorera en six mois.",
+          "Indifférent : le sujet ne la concerne pas.",
+          "Lucide : elle ne prévoit pas d'amélioration rapide.",
+          "Alarmiste : elle annonce une récession imminente."
+        ],
+        "answer": 2,
+        "why": "\"Honnêtement, non. Un immeuble ne se construit pas en six mois. Il faudra être patient\": she is realistic, neither optimistic nor predicting disaster."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Transport en commun : la grève se poursuit à Val-des-Érables",
+      "fa": "Public transit: the strike continues in Val-des-Érables"
+    },
+    "kind": "article",
+    "fr": "Pour le troisième jour consécutif, aucun autobus ne circule à Val-des-Érables. Les quelque 300 chauffeurs de la société de transport ont déclenché lundi une grève illimitée, faute d'entente sur le renouvellement de leur convention collective, échue depuis huit mois.\n\nAu cœur du conflit : la rémunération. Le syndicat réclame une augmentation de 15 % sur trois ans, en raison de la flambée du coût de la vie. « Nos membres ont perdu du pouvoir d'achat chaque année depuis la pandémie », fait valoir sa présidente, Josée Lavoie. La direction, elle, plafonne son offre à 9 %. Elle affirme ne pas pouvoir aller plus loin sans hausser les tarifs ou réduire le service.\n\nÀ ce désaccord s'ajoute la question des horaires. Les départs à la retraite ne sont pas remplacés, si bien que les heures supplémentaires se multiplient, d'où l'épuisement dénoncé par les chauffeurs. La société reconnaît d'ailleurs peiner à recruter.\n\nEn attendant, ce sont les usagers qui paient la note. Étudiants, aînés, travailleurs sans voiture : des milliers de personnes doivent se débrouiller autrement. Plusieurs commerçants du centre-ville signalent déjà un recul de leur clientèle.\n\nUn médiateur a été nommé hier par le gouvernement. Reste à savoir si les deux parties sauront faire preuve de souplesse. Chacune a de bons arguments, mais plus le conflit dure, moins la population aura de patience pour les écouter.",
+    "fa": "For the third day in a row, no buses are running in Val-des-Érables. The transit company's roughly 300 drivers launched an open-ended strike on Monday, having failed to reach an agreement on renewing their collective agreement, which expired eight months ago.\n\nAt the heart of the dispute: pay. Citing the soaring cost of living, the union is demanding a 15% increase over three years. \"Our members have lost purchasing power every year since the pandemic,\" argues its president, Josée Lavoie. Management, for its part, has capped its offer at 9%. It says it cannot go further without raising fares or cutting service.\n\nOn top of this disagreement comes the issue of schedules. Retiring drivers are not being replaced, so overtime keeps piling up, hence the exhaustion the drivers are denouncing. The company itself admits it is struggling to recruit.\n\nIn the meantime, it is riders who are footing the bill. Students, seniors, workers without a car: thousands of people have to find other ways to get around. Several downtown businesses are already reporting a drop in customers.\n\nYesterday the government appointed a mediator. It remains to be seen whether the two sides will show some flexibility. Each has good arguments, but the longer the dispute lasts, the less patience the public will have to listen to them.",
+    "questions": [
+      {
+        "q": "Pourquoi les chauffeurs ont-ils cessé le travail ?",
+        "options": [
+          "Parce que la direction a réduit le service",
+          "Parce que les négociations sur leur contrat de travail n'ont pas abouti",
+          "Parce qu'un médiateur a été nommé",
+          "Parce que les tarifs ont été haussés"
+        ],
+        "answer": 1,
+        "why": "\"faute d'entente sur le renouvellement de leur convention collective\": because no agreement was reached on renewing their labour contract."
+      },
+      {
+        "q": "Sur quoi le désaccord porte-t-il principalement ?",
+        "options": [
+          "Sur l'ampleur de l'augmentation des salaires",
+          "Sur l'âge du départ à la retraite",
+          "Sur le prix des billets d'autobus",
+          "Sur la nomination du médiateur"
+        ],
+        "answer": 0,
+        "why": "\"Au cœur du conflit : la rémunération\"; the union wants 15% and management goes up to 9%."
+      },
+      {
+        "q": "D'après l'article, pourquoi les chauffeurs sont-ils épuisés ?",
+        "options": [
+          "Ils font la grève depuis huit mois.",
+          "Ils doivent se débrouiller sans voiture.",
+          "Ils ont perdu leur clientèle au centre-ville.",
+          "Ils travaillent davantage parce que les retraités ne sont pas remplacés."
+        ],
+        "answer": 3,
+        "why": "\"Les départs à la retraite ne sont pas remplacés, si bien que les heures supplémentaires se multiplient, d'où l'épuisement\": that is the chain of cause and effect."
+      },
+      {
+        "q": "Que peut-on déduire de la position de la direction ?",
+        "options": [
+          "Elle prévoit de remplacer les chauffeurs en grève.",
+          "Elle refuse toute augmentation de salaire.",
+          "Selon elle, céder au syndicat aurait un coût pour les usagers.",
+          "Elle juge que le coût de la vie n'a pas augmenté."
+        ],
+        "answer": 2,
+        "why": "\"ne pas pouvoir aller plus loin sans hausser les tarifs ou réduire le service\": a bigger raise would mean higher fares or less service for riders. Management hasn't refused a raise; it offers 9%."
+      },
+      {
+        "q": "Quelle est l'attitude de l'auteur à l'égard du conflit ?",
+        "options": [
+          "Il prend clairement le parti du syndicat.",
+          "Il comprend les deux camps, mais s'inquiète surtout pour la population.",
+          "Il reproche au gouvernement d'avoir nommé un médiateur.",
+          "Il estime que la direction a de meilleurs arguments."
+        ],
+        "answer": 1,
+        "why": "\"Chacune a de bons arguments\" shows he takes neither side, while \"ce sont les usagers qui paient la note\" and the last sentence show his main concern is the public."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Acronyms and long numbers",
+    "explain": "**Acronyms (sigles)** are everywhere in economic news and are usually read **letter by letter**, using the French names of the letters:\n• le **PIB** = \"pay-ee-bay\" (GDP)\n• une **PME** = \"pay-em-uh\" (a small or medium-sized business)\n• la **TPS** and la **TVQ** = \"tay-pay-ess\" and \"tay-vay-ku\" (the federal GST and the Québec sales tax)\n\nTraps for English speakers: **E** is \"uh\", **I** is \"ee\", **G** is \"zhay\" and **J** is \"zhee\" (the reverse of English!), **Q** is \"ku\" with the French u, and **H** is \"ash\". Some acronyms are read as a word: le cégep, la RAMQ (\"ramk\").\n\n**Long numbers**: say and hear them in groups: 1 250 000 = un million | deux cent cinquante | mille. Careful: **un milliard** is a thousand million, an English billion (un billion in French is a trillion!). Decimals use a comma, read **virgule**: 2,5 % = deux virgule cinq pour cent.",
+    "examples": [
+      {
+        "fr": "le PIB du Québec",
+        "fa": "\"pay-ee-bay\": Québec's GDP."
+      },
+      {
+        "fr": "une PME de quarante salariés",
+        "fa": "\"pay-em-uh\": a small business with forty employees."
+      },
+      {
+        "fr": "la TPS et la TVQ",
+        "fa": "\"tay-pay-ess\" and \"tay-vay-ku\": the two sales taxes on every Québec receipt."
+      },
+      {
+        "fr": "deux virgule cinq pour cent",
+        "fa": "2.5%; French writes and reads the decimal point as a comma."
+      },
+      {
+        "fr": "un million deux cent cinquante mille dollars",
+        "fa": "$1,250,000; three groups: million, hundreds, thousand."
+      },
+      {
+        "fr": "trois cent mille emplois",
+        "fa": "300,000 jobs; cent takes no s here because mille follows it."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a 130 to 170-word piece for your neighbourhood newsletter explaining why food has become so expensive: two or three causes, the consequences and one proposed solution. Use at least three nominalisations (la hausse de…, l'augmentation de…) and use en raison de, faute de, si bien que and d'où.",
+    "minWords": 130,
+    "model": "Depuis deux ans, la hausse du prix des aliments pèse lourdement sur le budget des familles de notre quartier. Comment expliquer cette situation ?\n\nD'abord, l'augmentation des coûts de transport et d'énergie se répercute sur les prix en magasin. Ensuite, en raison de la pénurie de main-d'œuvre, les producteurs doivent offrir de meilleurs salaires, ce qui fait grimper leurs dépenses. Enfin, faute de concurrence, quelques grandes chaînes fixent les prix à leur guise.\n\nLes conséquences sont visibles : les salaires stagnent alors que l'épicerie coûte de plus en plus cher, si bien que beaucoup de ménages réduisent leurs achats de fruits et de légumes frais. Les banques alimentaires, elles, reçoivent de plus en plus de demandes, d'où l'inquiétude des organismes communautaires.\n\nQue faire ? À mon avis, la création d'une épicerie coopérative dans le quartier permettrait d'offrir des produits locaux à prix abordable. Une telle initiative ne réglerait pas tout, mais elle redonnerait un peu de pouvoir d'achat aux familles.",
+    "checklist": [
+      "My text has three parts: causes, consequences, solution",
+      "I used at least three nominalisations (la hausse, l'augmentation, la création…)",
+      "After en raison de I used a noun with an article, and after faute de a noun with no article",
+      "After si bien que I wrote a clause in the indicative, and after d'où only a noun",
+      "I proposed the solution in the conditional (permettrait, redonnerait)"
+    ]
+  },
+  "speaking": {
+    "prompt": "In about one minute, explain why housing has become expensive in your city: two or three causes, one consequence and one solution. Use at least three of these: en raison de, faute de, si bien que, d'où.",
+    "model": "Dans ma ville, se loger est devenu très difficile, et je vois trois raisons à cela. Premièrement, on ne construit pas assez : faute de main-d'œuvre, les chantiers prennent du retard. Deuxièmement, en raison de la hausse des taux d'intérêt, beaucoup de gens renoncent à acheter et restent locataires. Résultat : la demande augmente, d'où la flambée des loyers. Les salaires, eux, n'ont pas suivi, si bien que de nombreuses familles consacrent près de la moitié de leur revenu au logement. À mon avis, la solution passe par la construction de logements abordables.",
+    "hints": [
+      "Je vois trois raisons à cela.",
+      "Faute de…, …",
+      "En raison de la hausse de…, …",
+      "…, si bien que…",
+      "…, d'où…",
+      "À mon avis, la solution passe par…"
+    ]
+  },
+  "tefTip": "Headlines and press articles in the TEF reading test are full of nominalisations (hausse, recul, fermeture, embauche); if you can see the verb behind each noun, you read much faster. In section B of the writing test, a chain of cause and effect with en raison de, si bien que and d'où makes your argument more coherent and shows a higher level of French."
+}

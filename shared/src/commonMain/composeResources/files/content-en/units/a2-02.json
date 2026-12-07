@@ -1,0 +1,255 @@
+{
+  "id": "a2-02",
+  "level": "A2",
+  "order": 2,
+  "emoji": "😮",
+  "title": {"fr": "Anecdotes", "fa": "Telling a story", "en": "Telling a story"},
+  "goals": [
+    "Tell a short incident from beginning to end",
+    "Choose correctly between the passé composé (events) and the imparfait (background)",
+    "Order a story with d'abord, ensuite, soudain and enfin"
+  ],
+  "vocab": [
+    {"fr": "d'abord", "fa": "first; first of all", "en": "first (of all)", "pos": "adv",
+     "ex": {"fr": "D'abord, j'ai pris un café.", "fa": "First, I had a coffee."}},
+    {"fr": "ensuite", "fa": "then; next", "en": "then; next", "pos": "adv",
+     "ex": {"fr": "Ensuite, je suis allée au travail.", "fa": "Then I went to work."},
+     "note": "Not \"ensuing\" in the English sense, just \"next\"."},
+    {"fr": "soudain", "fa": "suddenly", "en": "suddenly", "pos": "adv",
+     "ex": {"fr": "Soudain, le téléphone a sonné.", "fa": "Suddenly, the phone rang."},
+     "note": "Think \"sudden\"."},
+    {"fr": "tout à coup", "fa": "all of a sudden", "en": "all of a sudden", "pos": "expr",
+     "ex": {"fr": "Tout à coup, il a commencé à neiger.", "fa": "All of a sudden, it started to snow."},
+     "note": "Means the same as soudain and is more common in speech. The p of coup is silent: \"too-ta-koo\"."},
+    {"fr": "enfin", "fa": "finally; at last", "en": "finally; at last", "pos": "adv",
+     "ex": {"fr": "Enfin, l'autobus est arrivé !", "fa": "At last, the bus arrived!"},
+     "note": "Also a filler meaning \"well...\" in conversation (Enfin, je ne sais pas)."},
+    {"fr": "heureusement", "fa": "fortunately; luckily", "en": "fortunately; luckily", "pos": "adv",
+     "ex": {"fr": "Heureusement, j'avais mon téléphone.", "fa": "Luckily, I had my phone with me."},
+     "note": "-ment = English -ly. From heureux (happy)."},
+    {"fr": "malheureusement", "fa": "unfortunately", "en": "unfortunately", "pos": "adv",
+     "ex": {"fr": "Malheureusement, le magasin était fermé.", "fa": "Unfortunately, the shop was closed."},
+     "note": "mal = bad, as in \"malfunction\"."},
+    {"fr": "raconter", "fa": "to tell (a story); to recount", "en": "to tell (a story)", "pos": "v",
+     "ex": {"fr": "Mon grand-père raconte des histoires drôles.", "fa": "My grandfather tells funny stories."},
+     "note": "Think \"recount\". To tell someone something (a fact) is dire."},
+    {"fr": "retrouver", "fa": "to find (something lost); to meet up with", "en": "to find (again)", "pos": "v",
+     "ex": {"fr": "J'ai retrouvé mon sac au bureau.", "fa": "I found my bag at the office."},
+     "note": "trouver = to find; retrouver = to find something you had lost. Also: retrouver des amis = to meet up with friends."},
+    {"fr": "casser", "fa": "to break", "en": "to break", "pos": "v",
+     "ex": {"fr": "Mon fils a cassé une fenêtre.", "fa": "My son broke a window."}},
+    {"fr": "renverser", "fa": "to spill; to knock over", "en": "to spill; to knock over", "pos": "v",
+     "ex": {"fr": "J'ai renversé mon café sur la table.", "fa": "I spilled my coffee on the table."},
+     "note": "Think \"reverse\": to turn something over."},
+    {"fr": "glisser", "fa": "to slip; to slide", "en": "to slip", "pos": "v",
+     "ex": {"fr": "Attention, tu vas glisser sur la glace !", "fa": "Careful, you're going to slip on the ice!"},
+     "note": "Adjective: glissant. Le trottoir est glissant = the sidewalk is slippery. Think \"glide\"."},
+    {"fr": "ramasser", "fa": "to pick up (from the ground); to collect", "en": "to pick up", "pos": "v",
+     "ex": {"fr": "Elle a ramassé ses clés dans la neige.", "fa": "She picked her keys up out of the snow."}},
+    {"fr": "courir", "fa": "to run", "en": "to run", "pos": "v",
+     "ex": {"fr": "J'ai couru jusqu'à l'arrêt d'autobus.", "fa": "I ran to the bus stop."},
+     "note": "Present: je cours, nous courons. Participle: couru. Think \"courier\"."},
+    {"fr": "sonner", "fa": "to ring", "en": "to ring", "pos": "v",
+     "ex": {"fr": "Mon réveil sonne à six heures.", "fa": "My alarm goes off at six."},
+     "note": "For phones, doorbells and alarms (think \"sound\"). To ring / call someone is téléphoner à or appeler."},
+    {"fr": "manquer", "fa": "to miss (a bus, a train)", "en": "to miss", "pos": "v",
+     "ex": {"fr": "J'ai manqué l'autobus de huit heures.", "fa": "I missed the eight o'clock bus."},
+     "note": "In France people also say rater: J'ai raté le bus. Careful: \"I miss you\" is reversed: Tu me manques (\"you are missing to me\")."},
+    {"fr": "remarquer", "fa": "to notice", "en": "to notice", "pos": "v",
+     "ex": {"fr": "Je n'ai pas remarqué la voiture.", "fa": "I didn't notice the car."},
+     "note": "Looks like \"remark\", but the main meaning is \"to notice\", not \"to comment\"."},
+    {"fr": "le portefeuille", "fa": "wallet", "en": "wallet", "pos": "n", "g": "m",
+     "ex": {"fr": "Mon portefeuille est dans mon sac.", "fa": "My wallet is in my bag."},
+     "note": "Pronounced \"port-fuh-y\": the final -ille sounds like a y. Literally a \"carry-leaf\", the origin of English \"portfolio\"."},
+    {"fr": "la clé", "fa": "key", "en": "key", "pos": "n", "g": "f",
+     "ex": {"fr": "J'ai perdu les clés de la maison.", "fa": "I lost the house keys."},
+     "note": "Older spelling: la clef. Both are said \"clay\", with no glide at the end."},
+    {"fr": "la poche", "fa": "pocket", "en": "pocket", "pos": "n", "g": "f",
+     "ex": {"fr": "Mes clés étaient dans ma poche.", "fa": "My keys were in my pocket."}},
+    {"fr": "le trottoir", "fa": "sidewalk; pavement", "en": "sidewalk", "pos": "n", "g": "m",
+     "ex": {"fr": "Il y a de la glace sur le trottoir.", "fa": "There's ice on the sidewalk."}},
+    {"fr": "le bruit", "fa": "noise; sound", "en": "noise", "pos": "n", "g": "m",
+     "ex": {"fr": "J'ai entendu un bruit bizarre.", "fa": "I heard a strange noise."},
+     "note": "The final t is silent: \"brwee\". Also \"rumour\" (un bruit court)."},
+    {"fr": "en retard", "fa": "late (behind schedule)", "en": "late", "pos": "expr",
+     "ex": {"fr": "Je suis arrivée en retard au travail.", "fa": "I got to work late."},
+     "note": "tard = late in the day (Il est tard = it's late); en retard = later than planned (Je suis en retard = I'm running late)."},
+    {"fr": "avoir de la chance", "fa": "to be lucky", "en": "to be lucky", "pos": "expr",
+     "ex": {"fr": "Tu as de la chance : il fait beau !", "fa": "You're lucky: the weather's nice!"},
+     "note": "la chance = luck. English \"a chance\" (an opportunity) is usually une occasion or une possibilité."}
+  ],
+  "phrases": [
+    {"fr": "Qu'est-ce qui s'est passé ?", "fa": "What happened?", "en": "What happened?"},
+    {"fr": "Tu ne vas pas croire mon histoire !", "fa": "You won't believe my story!", "en": "You won't believe my story!"},
+    {"fr": "Il faisait froid et il neigeait.", "fa": "It was cold and it was snowing.", "en": "It was cold and it was snowing."},
+    {"fr": "J'attendais l'autobus quand j'ai glissé.", "fa": "I was waiting for the bus when I slipped.", "en": "I was waiting for the bus when I slipped."},
+    {"fr": "Soudain, j'ai entendu un grand bruit.", "fa": "Suddenly, I heard a loud noise.", "en": "Suddenly, I heard a loud noise."},
+    {"fr": "D'abord, j'ai cherché dans mon sac.", "fa": "First, I looked in my bag.", "en": "First, I looked in my bag."},
+    {"fr": "Ensuite, j'ai appelé ma voisine.", "fa": "Then I called my neighbour.", "en": "Then I called my neighbour."},
+    {"fr": "Heureusement, ce n'était pas grave.", "fa": "Fortunately, it wasn't serious.", "en": "Fortunately, it wasn't serious."},
+    {"fr": "Enfin, j'ai retrouvé mon portefeuille.", "fa": "At last, I found my wallet.", "en": "Finally, I found my wallet."},
+    {"fr": "J'ai eu de la chance !", "fa": "I was lucky!", "en": "I was lucky!"},
+    {"fr": "Oh là là, quelle histoire !", "fa": "Oh dear, what a story!", "en": "Oh dear, what a story!"},
+    {"fr": "Et après, qu'est-ce que tu as fait ?", "fa": "And then what did you do?", "en": "And then, what did you do?"}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Passé composé ou imparfait ?", "fa": "Passé composé or imparfait?"},
+      "explain": "**Two tenses, two jobs**\nTo tell a story in the past you need both tenses, and each has its own job. Think of a film: **the imparfait is the set and the scenery**, and **the passé composé is the events that move the plot forward**. English makes a similar split with \"I was walking\" (background) and \"I fell\" (event). But English also uses the simple past for background (\"I was tired\", \"it was cold\"), and that is where the trouble starts. So before each sentence ask yourself: does this describe the scene, or say what happened?\n\n**Imparfait: the background**\nUse the imparfait for:\nweather: Il **pleuvait**. Il **neigeait** très fort.\nstates and feelings: J'**étais** malade.\ndescribing places and things: Mon portefeuille **était** dans ma poche.\nan action in progress (\"was ...ing\"): Je **dormais**. Nous **marchions** dans le parc.\nhabits: Avant, nous **prenions** le métro tous les jours.\nThese sentences answer \"what was the situation?\", not \"what happened?\". That is why a story usually opens in the imparfait, to set the scene.\n\n**Passé composé: the events**\nUse the passé composé for an action that happened **once** and was completed: Le téléphone **a sonné**. Léa **est tombée** sur la glace. Hier, nous **avons pris** un taxi.\nThe golden pattern, when an action in progress is interrupted: imparfait + **quand** + passé composé, exactly like \"I was sleeping when the alarm rang\":\nJe **dormais** quand le réveil **a sonné**.\nAfter **soudain** and **tout à coup** (suddenly), you almost always get the passé composé. **hier** and **ce jour-là** also take the passé composé when they refer to one specific occasion.\n\n**Classic English-speaker mistakes**\nEnglish \"I was sick\" and \"it was in my pocket\" look like simple events, so learners write *j'ai été malade* or *il a été dans ma poche*. But states and descriptions in a story are almost always imparfait: j'**étais** malade, il **était** dans ma poche. The reverse mistake is telling an event in the imparfait: *Soudain, Léa tombait*. A sudden event needs the passé composé: Léa **est tombée**. A quick test: if English could say \"was ...ing\", or the sentence describes, use the imparfait; if it's a one-off action (fell, rang), use the passé composé.",
+      "table": [
+        ["imparfait", "background, description, state, action in progress", "Il neigeait. / J'étais malade."],
+        ["passé composé", "event, one-off completed action", "Léa est tombée. / Nous avons pris un taxi."],
+        ["imparfait + quand + passé composé", "action in progress interrupted by an event", "Je dormais quand le réveil a sonné."],
+        ["soudain / tout à coup + passé composé", "sudden event", "Soudain, le téléphone a sonné."]
+      ],
+      "examples": [
+        {"fr": "Je dormais quand le réveil a sonné.", "fa": "I was sleeping when the alarm went off."},
+        {"fr": "Il pleuvait quand je suis arrivé.", "fa": "It was raining when I arrived."},
+        {"fr": "Je marchais dans la rue quand j'ai vu mon voisin.", "fa": "I was walking down the street when I saw my neighbour."},
+        {"fr": "Nous marchions dans le parc quand Léa est tombée.", "fa": "We were walking in the park when Léa fell."},
+        {"fr": "Il faisait beau, mais tout à coup, il a commencé à pleuvoir.", "fa": "The weather was nice, but all of a sudden it started to rain."},
+        {"fr": "Mon portefeuille était dans ma poche.", "fa": "My wallet was in my pocket."},
+        {"fr": "J'étais en retard : j'ai couru jusqu'au métro.", "fa": "I was late: I ran to the metro."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Je ___ quand le réveil a sonné.", "answer": "dormais", "options": ["dormais", "ai dormi", "dors"],
+         "fa": "I was sleeping when the alarm went off.", "why": "Sleeping is the action in progress (the background), so imparfait; the ringing is the event."},
+        {"type": "cloze", "fr": "Je regardais un film quand le téléphone ___.", "answer": "a sonné", "options": ["sonnait", "a sonné", "sonne"],
+         "fa": "I was watching a film when the phone rang.", "why": "The ringing is an event that interrupts another action, so passé composé."},
+        {"type": "cloze", "fr": "Je suis rentrée tôt hier soir : j'___ très fatiguée.", "answer": "étais", "options": ["ai été", "avais", "étais"],
+         "fa": "I went home early last night: I was very tired.", "why": "Being tired is a state that explains the event, so imparfait: j'étais."},
+        {"type": "cloze", "fr": "Nous marchions dans le parc. Soudain, Léa ___ sur la glace.", "answer": "est tombée", "options": ["tombait", "est tombée", "tombe"],
+         "fa": "We were walking in the park. Suddenly Léa fell on the ice.", "why": "soudain introduces a sudden event, so passé composé; tomber takes être and agrees with a feminine subject: est tombée."},
+        {"type": "cloze", "fr": "Quand je suis sortie de la maison, il ___ très fort.", "answer": "neigeait", "options": ["neigeait", "a neigé", "va neiger"],
+         "fa": "When I left the house, it was snowing hard.", "why": "The weather is the background of the story, so imparfait: il neigeait."},
+        {"type": "cloze", "fr": "Avant, nous prenions le métro tous les jours, mais hier, nous ___ un taxi.", "answer": "avons pris", "options": ["prenions", "prenons", "avons pris"],
+         "fa": "We used to take the metro every day, but yesterday we took a taxi.", "why": "hier refers to one specific occasion, not a habit, so passé composé: avons pris."},
+        {"type": "cloze", "fr": "Hier soir, j'ai perdu mon portefeuille : il ___ dans la poche de mon manteau.", "answer": "était", "options": ["a été", "était", "est"],
+         "fa": "Last night I lost my wallet: it was in my coat pocket.", "why": "Where the wallet was is a description, not an event, so imparfait: était."},
+        {"type": "choice", "q": "In \"Il pleuvait quand je suis arrivé.\", which verb sets the background?", "options": ["pleuvait", "suis arrivé"], "answer": 0,
+         "why": "pleuvait (imparfait) describes the scene; suis arrivé (passé composé) is the event."},
+        {"type": "choice", "q": "\"I was having a coffee when my neighbour came in.\" In French:", "options": ["J'ai bu un café quand mon voisin entrait.", "Je buvais un café quand mon voisin entrait.", "Je buvais un café quand mon voisin est entré."], "answer": 2,
+         "why": "The action in progress is imparfait (je buvais) and the interrupting event is passé composé (est entré)."},
+        {"type": "order", "fr": "Il pleuvait quand je suis sortie.", "fa": "It was raining when I went out."}
+      ],
+      "mistakes": [
+        {"wrong": "Je suis rentrée tôt : j'ai été malade.", "right": "Je suis rentrée tôt : j'étais malade.", "why": "English says \"I was sick\", but a state explaining an event is background and needs the imparfait."},
+        {"wrong": "Soudain, Léa tombait.", "right": "Soudain, Léa est tombée.", "why": "soudain introduces a sudden event, which needs the passé composé."},
+        {"wrong": "Je dormais quand le réveil sonnait.", "right": "Je dormais quand le réveil a sonné.", "why": "The event that interrupts the action in progress is in the passé composé."}
+      ]
+    },
+    {
+      "title": {"fr": "Les mots du récit : d'abord, ensuite, soudain, enfin", "fa": "Sequencing words for telling a story"},
+      "explain": "**Signposts for your story**\nA good story has an order: the listener must know what happened first and what came next. In the TEF speaking and writing tests, these words make your account clear and organized:\n**d'abord** (first) → the start\n**ensuite / puis / après** (then, next) → the following steps\n**soudain / tout à coup** (suddenly) → the unexpected event\n**enfin** (finally, at last) → the end\nsoudain and tout à coup mean the same thing. ensuite and puis are nearly identical too.\n\n**Commenting, and where the words go**\nTo say whether something was good or bad news: **heureusement** (fortunately) and **malheureusement** (unfortunately): Heureusement, mon voisin a trouvé mon portefeuille. Malheureusement, j'étais en retard.\nThese words usually open the sentence, followed by a comma, as in English: **D'abord,** j'ai cherché mes clés. **Ensuite,** j'ai appelé ma voisine. They can also sit in the middle between two commas: ..., **enfin**, j'ai retrouvé mes clés.\n\n**Which tense goes with them?**\nThe sequencing words (d'abord, ensuite, soudain, enfin) line up events one after another, so they usually go with the **passé composé**: D'abord, j'ai pris ma douche. Tout à coup, quelqu'un a crié. But habit words like **d'habitude**, **chaque soir** and **autrefois** go with the imparfait and don't work for a sudden event.\nA story map: set the scene in the imparfait (when, where, weather); then tell the events in the passé composé with these words; finish with a one-line comment: Quelle journée !\n\n**Classic English-speaker mistakes**\nIn casual English we tell stories with \"and then... and then... and then\". In French, especially in the exam, that repetition sounds weak: open with d'abord, continue with ensuite or puis, and close with enfin. Second, confusing **avant** with **d'abord**: English \"before that\" or \"first\" can tempt you to say avant, but avant alone means \"previously, I used to\" (habits), while d'abord means \"first\", the first step of the story. Third, mixing up heureusement and malheureusement; remember that **mal** means \"bad\". And note that **enfin** is not \"in the end\" as a summary; it marks the last step or relief (\"at last\").",
+      "examples": [
+        {"fr": "D'abord, j'ai manqué l'autobus. Ensuite, j'ai oublié mon sac.", "fa": "First, I missed the bus. Then I forgot my bag."},
+        {"fr": "Il pleuvait. Soudain, j'ai glissé sur le trottoir.", "fa": "It was raining. Suddenly I slipped on the sidewalk."},
+        {"fr": "Tout à coup, j'ai entendu un grand bruit.", "fa": "All of a sudden I heard a loud noise."},
+        {"fr": "Heureusement, mon voisin a trouvé mon portefeuille.", "fa": "Luckily, my neighbour found my wallet."},
+        {"fr": "Malheureusement, j'étais en retard.", "fa": "Unfortunately, I was late."},
+        {"fr": "Enfin, je suis arrivée au bureau à dix heures.", "fa": "At last I got to the office at ten."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "___, j'ai pris ma douche. Ensuite, j'ai préparé le café.", "answer": "D'abord", "options": ["Enfin", "D'abord", "Soudain"],
+         "fa": "First I had a shower. Then I made the coffee.", "why": "The first step of the story takes d'abord, and the next sentence continues with Ensuite."},
+        {"type": "cloze", "fr": "D'abord, j'ai cherché dans mon sac, ensuite dans la voiture et, ___, j'ai retrouvé mes clés dans ma poche.", "answer": "enfin", "options": ["enfin", "d'abord", "avant"],
+         "fa": "First I looked in my bag, then in the car, and at last I found my keys in my pocket.", "why": "The last step and outcome of the story takes enfin."},
+        {"type": "cloze", "fr": "Nous mangions tranquillement. ___, quelqu'un a crié dans la rue.", "answer": "Tout à coup", "options": ["D'habitude", "Chaque soir", "Tout à coup"],
+         "fa": "We were eating quietly. All of a sudden someone shouted in the street.", "why": "a crié is a sudden event, so Tout à coup; the other two are for habits."},
+        {"type": "cloze", "fr": "J'ai oublié mon sac dans l'autobus. ___, le chauffeur a trouvé mon sac.", "answer": "Heureusement", "options": ["Malheureusement", "Heureusement", "Autrefois"],
+         "fa": "I left my bag on the bus. Luckily, the driver found my bag.", "why": "Finding the bag is good news, so Heureusement."},
+        {"type": "cloze", "fr": "Je voulais acheter du pain. ___, la boulangerie était fermée.", "answer": "Malheureusement", "options": ["Malheureusement", "Heureusement", "D'abord"],
+         "fa": "I wanted to buy bread. Unfortunately, the bakery was closed.", "why": "The bakery being closed is bad news, so Malheureusement."},
+        {"type": "choice", "q": "What is the right order for these words in a story?", "options": ["enfin → ensuite → d'abord", "d'abord → ensuite → enfin", "ensuite → enfin → d'abord"], "answer": 1,
+         "why": "d'abord starts the story, ensuite continues it and enfin ends it."},
+        {"type": "choice", "q": "Which expression means the same as soudain?", "options": ["d'habitude", "enfin", "tout à coup"], "answer": 2,
+         "why": "soudain and tout à coup both mean \"suddenly\"."},
+        {"type": "order", "fr": "Ensuite, j'ai appelé ma voisine.", "fa": "Then I called my neighbour."},
+        {"type": "order", "fr": "Tout à coup, j'ai entendu un grand bruit.", "fa": "All of a sudden I heard a loud noise."}
+      ],
+      "table": [
+        ["d'abord", "first", "start of the story"],
+        ["ensuite / puis / après", "then, next", "next steps"],
+        ["soudain / tout à coup", "suddenly", "unexpected event (passé composé)"],
+        ["enfin", "finally, at last", "end of the story"],
+        ["heureusement", "fortunately", "good news"],
+        ["malheureusement", "unfortunately", "bad news"],
+        ["d'habitude / chaque soir / autrefois", "usually / every evening / in the old days", "habit (imparfait)"]
+      ],
+      "mistakes": [
+        {"wrong": "Avant, j'ai cherché mes clés. Ensuite, j'ai appelé ma voisine.", "right": "D'abord, j'ai cherché mes clés. Ensuite, j'ai appelé ma voisine.", "why": "The first step of a story takes d'abord; avant alone means \"previously\"."},
+        {"wrong": "Malheureusement, j'ai retrouvé mes clés dans ma poche !", "right": "Heureusement, j'ai retrouvé mes clés dans ma poche !", "why": "Finding the keys is good news, so heureusement."},
+        {"wrong": "D'habitude, quelqu'un a crié dans la rue.", "right": "Tout à coup, quelqu'un a crié dans la rue.", "why": "A sudden event takes tout à coup or soudain; d'habitude is for habits."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Une mauvaise matinée", "fa": "A bad morning"},
+    "context": "Chloe got to the office late today. Her colleague Marc asks what happened, and Chloe tells him about her morning.",
+    "lines": [
+      {"s": "A", "name": "Marc", "fr": "Chloe, tu arrives tard ce matin ! Qu'est-ce qui s'est passé ?", "fa": "Chloe, you're late this morning! What happened?"},
+      {"s": "B", "name": "Chloe", "fr": "Oh là là, quelle histoire ! Ce matin, il neigeait et il y avait de la glace sur le trottoir.", "fa": "Oh dear, what a story! This morning it was snowing and there was ice on the sidewalk."},
+      {"s": "A", "name": "Marc", "fr": "Et tu es tombée ?", "fa": "And you fell?"},
+      {"s": "B", "name": "Chloe", "fr": "Oui ! Je courais vers l'arrêt d'autobus quand j'ai glissé. Mon sac est tombé, et mon téléphone aussi.", "fa": "Yes! I was running towards the bus stop when I slipped. My bag fell, and so did my phone."},
+      {"s": "A", "name": "Marc", "fr": "Oh non ! Il est cassé ?", "fa": "Oh no! Is it broken?"},
+      {"s": "B", "name": "Chloe", "fr": "Heureusement, non. Un monsieur a ramassé mes affaires. Il était très gentil.", "fa": "Luckily, no. A man picked up my things. He was really kind."},
+      {"s": "A", "name": "Marc", "fr": "Et l'autobus ?", "fa": "And the bus?"},
+      {"s": "B", "name": "Chloe", "fr": "Malheureusement, j'ai manqué l'autobus. J'ai attendu vingt minutes dans le froid !", "fa": "Unfortunately, I missed the bus. I waited twenty minutes in the cold!"},
+      {"s": "A", "name": "Marc", "fr": "Pauvre Chloe ! Tu veux un café chaud ?", "fa": "Poor Chloe! Do you want a hot coffee?"},
+      {"s": "B", "name": "Chloe", "fr": "Oui, merci. Mais attention : hier, j'ai renversé mon café sur mon clavier !", "fa": "Yes, thanks. But be careful: yesterday I spilled my coffee on my keyboard!"}
+    ],
+    "questions": [
+      {"q": "Why did Chloe fall?", "options": ["There was ice on the sidewalk and she was running", "A man bumped into her", "Her bag was too heavy"], "answer": 0,
+       "why": "She says: \"il y avait de la glace sur le trottoir\" and \"Je courais … quand j'ai glissé\"."},
+      {"q": "What happened to Chloe's phone?", "options": ["It broke", "It fell but didn't break", "She left it on the bus"], "answer": 1,
+       "why": "The phone fell (\"mon téléphone aussi\"), and when Marc asks \"Il est cassé ?\", Chloe answers \"Heureusement, non\"."},
+      {"q": "How long did Chloe wait for the next bus?", "options": ["Ten minutes", "Twelve minutes", "Twenty minutes"], "answer": 2,
+       "why": "She says: \"J'ai attendu vingt minutes dans le froid\"."},
+      {"q": "What happened to Chloe yesterday?", "options": ["She spilled her coffee on the keyboard", "She missed the bus", "She lost her bag"], "answer": 0,
+       "why": "At the end she says: \"hier, j'ai renversé mon café sur mon clavier\"."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Une histoire incroyable", "fa": "An incredible story"},
+    "kind": "courriel",
+    "fr": "Objet : Une histoire incroyable !\n\nSalut Hannah,\nTu ne vas pas croire mon histoire ! Samedi après-midi, je faisais mes courses au marché Jean-Talon. Il faisait froid et il y avait beaucoup de monde. D'abord, j'ai acheté des légumes. Ensuite, j'ai voulu payer un café, mais mon portefeuille n'était pas dans ma poche ! J'ai cherché partout. J'étais très inquiète : mes cartes et mon argent étaient dans ce portefeuille. Soudain, quelqu'un a crié : « Madame ! Madame ! » C'était le vendeur de légumes : il avait mon portefeuille dans la main ! Heureusement, mon argent était toujours là. Enfin, j'ai payé mon café et j'ai offert un café au vendeur. J'ai eu de la chance, non ?\nÀ bientôt,\nChloe",
+    "fa": "Subject: An incredible story!\n\nHi Hannah,\nYou won't believe my story! On Saturday afternoon I was doing my shopping at the Jean-Talon market. It was cold and it was very crowded. First I bought some vegetables. Then I went to pay for a coffee, but my wallet wasn't in my pocket! I looked everywhere. I was really worried: my cards and my money were in that wallet. Suddenly someone shouted: \"Madame! Madame!\" It was the vegetable seller: he had my wallet in his hand! Luckily, my money was still there. In the end I paid for my coffee and bought the seller a coffee too. I was lucky, wasn't I?\nSee you soon,\nChloe",
+    "questions": [
+      {"q": "Where was Chloe on Saturday afternoon?", "options": ["In a café near her home", "At the Jean-Talon market", "On the bus"], "answer": 1,
+       "why": "She writes: \"je faisais mes courses au marché Jean-Talon\"."},
+      {"q": "When did Chloe realize her wallet was missing?", "options": ["When she wanted to pay for a coffee", "While she was buying vegetables", "When she got home"], "answer": 0,
+       "why": "The text says: \"j'ai voulu payer un café, mais mon portefeuille n'était pas dans ma poche\"."},
+      {"q": "Who had the wallet?", "options": ["Her friend Hannah", "A woman at the market", "The vegetable seller"], "answer": 2,
+       "why": "The text says: \"C'était le vendeur de légumes : il avait mon portefeuille dans la main\"."},
+      {"q": "What did Chloe do in the end?", "options": ["She called the police", "She bought the seller a coffee", "She went home without a coffee"], "answer": 1,
+       "why": "The text says: \"j'ai payé mon café et j'ai offert un café au vendeur\"."}
+    ]
+  },
+  "pron": {
+    "title": "The melody of a story: rhythm groups",
+    "explain": "French doesn't stress individual words the way English does. A sentence is split into small groups, and only the last syllable of each group is slightly longer. In the middle of a sentence your voice rises at the end of each group, and at the end of the sentence it falls. After words like d'abord and soudain, make a short pause.\n\nEnglish speakers tend to hit the first syllable of words (\"SUD-den-ly\", \"RES-taurant\") and swallow the others. In French, give every syllable the same length and say each group like one long word, in one breath: \"sou-DAIN\", \"res-tau-RANT\". In the examples, the / marks the group boundaries.",
+    "examples": [
+      {"fr": "Hier soir, / je regardais un film / quand le téléphone a sonné.", "fa": "Three groups: the voice rises on soir and film and falls on sonné."},
+      {"fr": "D'abord, / j'ai cherché mes clés.", "fa": "A short pause after d'abord."},
+      {"fr": "Soudain, / j'ai entendu un grand bruit.", "fa": "A short pause after soudain; the voice falls on bruit."},
+      {"fr": "Il faisait froid / et il neigeait.", "fa": "Two groups; the voice rises on froid and falls on neigeait."}
+    ]
+  },
+  "writing": {
+    "prompt": "In 5 or 6 sentences, tell a small incident (real or invented) that happened to you this week: first set the scene, then tell the events in order.",
+    "minWords": 45,
+    "model": "Hier matin, il pleuvait et j'étais en retard. D'abord, j'ai couru jusqu'à l'arrêt, mais j'ai manqué l'autobus. Ensuite, j'ai pris un taxi. Dans le taxi, j'ai cherché mon portefeuille : il n'était pas dans mon sac ! Heureusement, j'avais un peu d'argent dans ma poche. Enfin, je suis arrivée au bureau à neuf heures et demie. Quelle matinée !",
+    "checklist": [
+      "I set the scene in the imparfait (weather, how I felt)",
+      "I told the events in the passé composé",
+      "I used d'abord, ensuite and enfin",
+      "I have one sentence with heureusement or malheureusement"
+    ]
+  },
+  "speaking": {
+    "prompt": "Tell a friend about a time you left something behind or lost something: where you were, what happened and how it ended.",
+    "model": "La semaine dernière, j'étais au café avec une amie. Il y avait beaucoup de monde. Quand je suis partie, j'ai oublié mon téléphone sur la table. Dans le métro, j'ai cherché dans mon sac : pas de téléphone ! Je suis retournée au café. Heureusement, le serveur avait mon téléphone.",
+    "hints": ["La semaine dernière, j'étais ...", "D'abord, ... Ensuite, ...", "Soudain, ...", "Heureusement, ..."]
+  },
+  "tefTip": "In Section A of the TEF Canada writing test you continue a news story about an incident, and this is exactly that skill: background in the imparfait, events in the passé composé, and order with d'abord, ensuite, soudain and enfin. Write a three-sentence story about your own day, every day."
+}

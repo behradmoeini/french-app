@@ -1,0 +1,2892 @@
+{
+  "items": [
+    {
+      "id": "co-c-01",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Au marché",
+      "script": [
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Bonjour, je voudrais un kilo de pommes, s'il vous plaît.",
+          "fa": "您好，我想要一公斤苹果，谢谢。"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "Voilà. Les poires sont en promotion aujourd'hui, vous en voulez ?",
+          "fa": "给您。今天梨在促销，您要一些吗？"
+        },
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Non merci, seulement les pommes. Ça fait combien ?",
+          "fa": "不用了，谢谢，只要苹果。一共多少钱？"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "Trois dollars cinquante, madame.",
+          "fa": "三块五，女士。"
+        },
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Tenez. Bonne journée !",
+          "fa": "给您钱。祝您愉快！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une femme achète des pommes et des poires au marché.",
+            "Une femme cueille des pommes dans un verger.",
+            "Une femme paie des pommes à un marchand de fruits.",
+            "Un marchand pèse des poires pour une cliente."
+          ],
+          "answer": 2,
+          "why": "她只买苹果（“Non merci, seulement les pommes”），然后把钱递过去（“Tenez”＝给您）。卖家推荐了梨，但她拒绝了，所以凡是提到 poires 的选项都不对。注意：en promotion 是“促销、打折”，不是职位“晋升”。"
+        }
+      ]
+    },
+    {
+      "id": "co-c-02",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Un mal de gorge",
+      "script": [
+        {
+          "s": "A",
+          "name": "Pharmacienne",
+          "fr": "Bonjour monsieur, je peux vous aider ?",
+          "fa": "您好，先生，有什么可以帮您的吗？"
+        },
+        {
+          "s": "B",
+          "name": "Client",
+          "fr": "Oui, j'ai mal à la gorge depuis hier. Vous avez quelque chose ?",
+          "fa": "有，我从昨天开始嗓子疼。您这儿有什么药吗？"
+        },
+        {
+          "s": "A",
+          "name": "Pharmacienne",
+          "fr": "Vous avez de la fièvre ?",
+          "fa": "您发烧吗？"
+        },
+        {
+          "s": "B",
+          "name": "Client",
+          "fr": "Non, pas de fièvre, mais je tousse un peu.",
+          "fa": "不发烧，但是有点咳嗽。"
+        },
+        {
+          "s": "A",
+          "name": "Pharmacienne",
+          "fr": "Alors prenez ces pastilles, une toutes les trois heures. Si ça continue, allez voir un médecin.",
+          "fa": "那您吃这种含片，每三小时一片。如果还不好，就去看医生。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Un homme demande conseil dans une pharmacie.",
+            "Un médecin examine la gorge d'un patient.",
+            "Un homme téléphone pour prendre rendez-vous chez le médecin.",
+            "Un homme qui a de la fièvre est couché dans son lit."
+          ],
+          "answer": 0,
+          "why": "这位男士想要治嗓子的药，对方给了他 pastilles（含片）。她说“Si ça continue, allez voir un médecin”，可见她自己不是医生：这是在药店。他也没有发烧（“pas de fièvre”）。注意句型：“j'ai mal à la gorge depuis hier”用的是现在时，跟中文“从昨天开始就疼”一样，不用过去时。"
+        }
+      ]
+    },
+    {
+      "id": "co-c-03",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Dans l'autobus",
+      "script": [
+        {
+          "s": "A",
+          "name": "Passagère",
+          "fr": "Excusez-moi, monsieur, est-ce que cet autobus va au centre-ville ?",
+          "fa": "打扰一下，先生，这辆公交车去市中心吗？"
+        },
+        {
+          "s": "B",
+          "name": "Chauffeur",
+          "fr": "Non, madame. Celui-ci va à l'aéroport. Pour le centre-ville, c'est le vingt-quatre, de l'autre côté de la rue.",
+          "fa": "不去，女士。这辆去机场。去市中心要坐24路，在马路对面。"
+        },
+        {
+          "s": "A",
+          "name": "Passagère",
+          "fr": "Ah, je me suis trompée ! Il passe à quelle heure ?",
+          "fa": "啊，我坐错车了！那辆车几点来？"
+        },
+        {
+          "s": "B",
+          "name": "Chauffeur",
+          "fr": "Dans dix minutes à peu près.",
+          "fa": "大概十分钟以后。"
+        },
+        {
+          "s": "A",
+          "name": "Passagère",
+          "fr": "Merci beaucoup, je descends alors.",
+          "fa": "非常感谢，那我下车了。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une femme prend l'autobus pour aller à l'aéroport.",
+            "Une femme attend l'autobus vingt-quatre depuis dix minutes.",
+            "Une femme est montée dans le mauvais autobus et se renseigne auprès du chauffeur.",
+            "Une femme achète un billet pour le centre-ville."
+          ],
+          "answer": 2,
+          "why": "她说“je me suis trompée”（我弄错了）和“je descends alors”（那我下车）：她上错了车，在向司机打听。这辆车去 aéroport，而她要去 centre-ville；“dix minutes”是下一班车到来的时间，不是她已经等了十分钟。"
+        }
+      ]
+    },
+    {
+      "id": "co-c-04",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Au restaurant",
+      "script": [
+        {
+          "s": "A",
+          "name": "Serveur",
+          "fr": "Vous avez choisi, madame ?",
+          "fa": "女士，您点好了吗？"
+        },
+        {
+          "s": "B",
+          "name": "Cliente",
+          "fr": "Oui, je vais prendre la soupe du jour et ensuite le poisson.",
+          "fa": "点好了，我要一份例汤，然后要鱼。"
+        },
+        {
+          "s": "A",
+          "name": "Serveur",
+          "fr": "Je suis désolé, il n'y a plus de poisson ce soir. Je peux vous proposer le poulet rôti.",
+          "fa": "很抱歉，今晚鱼已经没有了。我可以给您推荐烤鸡。"
+        },
+        {
+          "s": "B",
+          "name": "Cliente",
+          "fr": "D'accord pour le poulet. Et une carafe d'eau, s'il vous plaît.",
+          "fa": "好，那就烤鸡吧。再要一壶水，谢谢。"
+        },
+        {
+          "s": "A",
+          "name": "Serveur",
+          "fr": "Très bien, je vous apporte ça tout de suite.",
+          "fa": "好的，我马上给您端来。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une cliente mange du poisson au restaurant.",
+            "Une cliente demande l'addition au serveur.",
+            "Une femme prépare une soupe et du poulet dans sa cuisine.",
+            "Une cliente commande un repas et doit changer de plat."
+          ],
+          "answer": 3,
+          "why": "她点了鱼，但服务员说“il n'y a plus de poisson ce soir”（ne ... plus＝不再有、卖完了），她接受了鸡（“D'accord pour le poulet”）。所以她没有吃鱼，而且她还在点菜，不是在要账单（l'addition）。"
+        }
+      ]
+    },
+    {
+      "id": "co-c-05",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Un colis pour la France",
+      "script": [
+        {
+          "s": "A",
+          "name": "Client",
+          "fr": "Bonjour, je voudrais envoyer ce colis en France.",
+          "fa": "您好，我想把这个包裹寄到法国。"
+        },
+        {
+          "s": "B",
+          "name": "Employée",
+          "fr": "Par avion ou par bateau ? Par avion, il arrive en une semaine.",
+          "fa": "空运还是海运？空运的话一周到。"
+        },
+        {
+          "s": "A",
+          "name": "Client",
+          "fr": "Par avion, alors. C'est un cadeau pour l'anniversaire de ma mère.",
+          "fa": "那就空运吧。这是给我妈妈的生日礼物。"
+        },
+        {
+          "s": "B",
+          "name": "Employée",
+          "fr": "Posez-le sur la balance, s'il vous plaît. Deux kilos. Ça fait trente-deux dollars.",
+          "fa": "请把它放到秤上。两公斤，一共三十二加元。"
+        },
+        {
+          "s": "A",
+          "name": "Client",
+          "fr": "Je peux payer par carte ?",
+          "fa": "可以刷卡吗？"
+        },
+        {
+          "s": "B",
+          "name": "Employée",
+          "fr": "Bien sûr.",
+          "fa": "当然可以。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Un homme reçoit chez lui un colis venu de France.",
+            "Un homme achète un cadeau d'anniversaire dans un magasin.",
+            "Un homme expédie un paquet au bureau de poste.",
+            "Un homme fait peser sa valise à l'aéroport."
+          ],
+          "answer": 2,
+          "why": "他说“je voudrais envoyer ce colis en France”：他是在寄包裹。avion 和 balance（秤，不是“平衡”）可能让人联想到机场，但他们说的是寄 colis，不是行李箱；礼物也已经买好了。"
+        }
+      ]
+    },
+    {
+      "id": "co-c-06",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Changement de programme",
+      "script": [
+        {
+          "s": "A",
+          "name": "Hugo",
+          "fr": "Allô, Camille ? Tu viens toujours courir avec moi au parc ?",
+          "fa": "喂，Camille？你还来公园跟我一起跑步吗？"
+        },
+        {
+          "s": "B",
+          "name": "Camille",
+          "fr": "Oui, mais regarde dehors, il commence à neiger !",
+          "fa": "来啊，可你看看外面，开始下雪了！"
+        },
+        {
+          "s": "A",
+          "name": "Hugo",
+          "fr": "Ah oui, tu as raison. On va à la piscine à la place ?",
+          "fa": "啊，真的，你说得对。那我们改去游泳池吧？"
+        },
+        {
+          "s": "B",
+          "name": "Camille",
+          "fr": "Bonne idée. Je prends mon maillot et je te rejoins là-bas dans une demi-heure.",
+          "fa": "好主意。我拿上泳衣，半小时后在那儿跟你会合。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Deux amis courent ensemble dans un parc.",
+            "Deux amis se promènent sous la neige.",
+            "Deux amis décident au téléphone d'aller nager.",
+            "Deux amis se rencontrent par hasard à la piscine."
+          ],
+          "answer": 2,
+          "why": "这是一通电话（“Allô”），因为下雪，他们决定“à la piscine à la place”（改去游泳池）。去公园跑步只是原来的计划，而且他们还没到游泳池（“je te rejoins là-bas dans une demi-heure”）。"
+        }
+      ]
+    },
+    {
+      "id": "co-c-07",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "La photocopieuse",
+      "script": [
+        {
+          "s": "A",
+          "name": "Julie",
+          "fr": "Marc, la photocopieuse est encore en panne. Tu sais comment la réparer ?",
+          "fa": "Marc，复印机又坏了。你知道怎么修吗？"
+        },
+        {
+          "s": "B",
+          "name": "Marc",
+          "fr": "Non, pas du tout. Il faut appeler le technicien.",
+          "fa": "不知道，完全不会。得叫技术员来。"
+        },
+        {
+          "s": "A",
+          "name": "Julie",
+          "fr": "J'ai déjà appelé, il ne vient que demain matin. Et j'ai besoin de vingt copies pour la réunion de quatorze heures !",
+          "fa": "我已经打过电话了，他明天上午才来。可我两点开会要用二十份复印件！"
+        },
+        {
+          "s": "B",
+          "name": "Marc",
+          "fr": "Va au troisième étage, leur machine fonctionne.",
+          "fa": "你去四楼吧，他们的机器能用。"
+        },
+        {
+          "s": "A",
+          "name": "Julie",
+          "fr": "Bonne idée, merci !",
+          "fa": "好主意，谢谢！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une employée cherche une solution parce qu'une machine ne fonctionne pas.",
+            "Un technicien répare la photocopieuse du bureau.",
+            "Deux collègues distribuent des copies pendant une réunion.",
+            "Un employé apporte une nouvelle machine au troisième étage."
+          ],
+          "answer": 0,
+          "why": "机器 en panne（坏了），Julie 在想办法；同事让她去 troisième étage。技术员还没来（“il ne vient que demain matin”：ne ... que 表示“只、才”，不是否定），会议也还没开始。注意：法国和魁北克的 troisième étage 指中国说的“四楼”，因为一楼叫 rez-de-chaussée。"
+        }
+      ]
+    },
+    {
+      "id": "co-c-08",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Au magasin de vêtements",
+      "script": [
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Excusez-moi, vous avez ce manteau en taille moyenne ?",
+          "fa": "打扰一下，这件大衣有中号吗？"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "En noir, non, il ne me reste que le grand. Mais je l'ai en bleu, en taille moyenne.",
+          "fa": "黑色的没有了，只剩大号。不过蓝色的有中号。"
+        },
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Le bleu est joli aussi. Je peux l'essayer ?",
+          "fa": "蓝色的也挺好看。我可以试一下吗？"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "Bien sûr, les cabines sont au fond, à droite.",
+          "fa": "当然，试衣间在里面靠右。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une cliente achète un manteau noir en taille moyenne.",
+            "Une cliente rapporte au magasin un manteau trop grand.",
+            "Une cliente va essayer un manteau bleu dans un magasin.",
+            "Un vendeur range des manteaux dans une cabine."
+          ],
+          "answer": 2,
+          "why": "黑色的没有中号（“il ne me reste que le grand”＝只剩大号了），所以她要试蓝色的（“Je peux l'essayer ?”）。她还没有买，也不是来退货的。"
+        }
+      ]
+    },
+    {
+      "id": "co-a-01",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "À la gare",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Mesdames et messieurs, votre attention, s'il vous plaît.",
+          "fa": "女士们、先生们，请注意。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Le train numéro soixante-huit à destination de Toronto, dont le départ était prévu à seize heures dix, partira avec un retard d'environ quarante minutes en raison d'un problème technique.",
+          "fa": "原定十六点十分开往多伦多的68次列车，因技术故障，将晚点约四十分钟出发。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Il partira de la voie trois au lieu de la voie cinq.",
+          "fa": "该车将从3号站台发车，而不是5号站台。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous vous prions de nous excuser pour ce désagrément.",
+          "fa": "由此给您带来的不便，敬请谅解。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'annonce ce message ?",
+          "options": [
+            "Un train pour Toronto est annulé.",
+            "Un train arrivera de Toronto avec quarante minutes de retard.",
+            "Un train partira de la voie cinq à seize heures dix.",
+            "Un train partira plus tard et d'un autre quai."
+          ],
+          "answer": 3,
+          "why": "列车“partira avec un retard d'environ quarante minutes”，并且“de la voie trois au lieu de la voie cinq”：晚点出发，换了站台。“À destination de Toronto”是“开往多伦多”，不是从多伦多开来。广播里用二十四小时制：seize heures dix＝下午四点十分。"
+        }
+      ]
+    },
+    {
+      "id": "co-a-02",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "Au supermarché",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Chers clients, bonsoir.",
+          "fa": "各位顾客，晚上好。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Votre magasin fermera ses portes dans quinze minutes. Nous vous invitons à vous diriger vers les caisses.",
+          "fa": "本店将在十五分钟后关门。请您前往收银台结账。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous vous rappelons que demain, dimanche, le magasin sera ouvert de neuf heures à dix-sept heures.",
+          "fa": "提醒您，明天周日本店营业时间为九点至十七点。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Merci de votre visite et bonne soirée.",
+          "fa": "感谢您的光临，祝您晚上愉快。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi diffuse-t-on cette annonce ?",
+          "options": [
+            "Pour annoncer que le magasin sera fermé dimanche.",
+            "Pour demander aux clients de terminer leurs achats.",
+            "Pour annoncer l'ouverture de nouvelles caisses.",
+            "Pour présenter les promotions de la soirée."
+          ],
+          "answer": 1,
+          "why": "“Votre magasin fermera ses portes dans quinze minutes. Nous vous invitons à vous diriger vers les caisses”：商店要关门了，顾客得结束购物。周日商店是开门的（“sera ouvert de neuf heures à dix-sept heures”）。注意 les caisses 是收银台。"
+        }
+      ]
+    },
+    {
+      "id": "co-a-03",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "À l'aéroport",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Dernier appel pour les passagers du vol Air Boréal quatre cent douze à destination de Vancouver.",
+          "fa": "飞往温哥华的 Air Boréal 412 航班最后一次登机广播。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Madame Sylvie Côté et monsieur Paul Côté sont priés de se présenter immédiatement à la porte B douze.",
+          "fa": "请 Sylvie Côté 女士和 Paul Côté 先生立即到 B12 登机口。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "La fermeture des portes aura lieu dans cinq minutes.",
+          "fa": "登机口将在五分钟后关闭。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que doivent faire les deux personnes nommées dans l'annonce ?",
+          "options": [
+            "Aller chercher leurs bagages.",
+            "Changer de vol pour Vancouver.",
+            "Patienter cinq minutes avant de se présenter à la porte.",
+            "Se dépêcher d'aller embarquer."
+          ],
+          "answer": 3,
+          "why": "“Dernier appel”（最后一次广播）和“sont priés de se présenter immédiatement à la porte B douze”表示他们必须马上去登机。“Cinq minutes”是离关闭登机口还剩的时间，不是让他们等。在机场，la porte 指登机口。"
+        }
+      ]
+    },
+    {
+      "id": "co-a-04",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "À l'école",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Attention, à tous les élèves.",
+          "fa": "全体学生请注意。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "En raison de la tempête de neige, les cours de cet après-midi sont annulés. Les autobus scolaires partiront à midi et demi au lieu de quinze heures trente.",
+          "fa": "由于暴风雪，今天下午的课全部取消。校车将在十二点半出发，而不是十五点半。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Les élèves qui rentrent à pied doivent d'abord téléphoner à leurs parents depuis le secrétariat.",
+          "fa": "步行回家的学生须先在教务处给父母打电话。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Les cours reprendront normalement demain matin, sauf avis contraire.",
+          "fa": "如无另行通知，明天上午照常上课。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'annonce la direction de l'école ?",
+          "options": [
+            "L'école sera fermée demain matin.",
+            "Les élèves rentreront chez eux plus tôt que d'habitude.",
+            "Les autobus scolaires ne circuleront pas aujourd'hui.",
+            "Tous les élèves doivent attendre leurs parents au secrétariat."
+          ],
+          "answer": 1,
+          "why": "下午的课取消了，校车“à midi et demi au lieu de quinze heures trente”出发：孩子们提前回家。明天的课“reprendront normalement”，只有步行回家的学生需要打电话。注意：le secrétariat 是学校办公室（教务处），不是“秘书的工作”。"
+        }
+      ]
+    },
+    {
+      "id": "co-a-05",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "Dans le métro",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Votre attention, s'il vous plaît.",
+          "fa": "请注意。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "À la suite d'une panne d'électricité, le service est interrompu sur la ligne orange entre les stations Berri et Laurier, pour une durée indéterminée.",
+          "fa": "因停电，橙线 Berri 站至 Laurier 站之间暂停运营，恢复时间未定。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Des autobus de remplacement sont à votre disposition à la sortie de la station.",
+          "fa": "车站出口处有替代公交车供您乘坐。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Le service se poursuit normalement sur les autres lignes. Merci de votre patience.",
+          "fa": "其他线路运营正常。感谢您的耐心。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que propose cette annonce aux voyageurs de la ligne orange ?",
+          "options": [
+            "D'attendre quelques minutes sur le quai.",
+            "De poursuivre leur trajet en autobus.",
+            "De prendre la ligne orange dans l'autre direction.",
+            "De se faire rembourser leur billet à la sortie."
+          ],
+          "answer": 1,
+          "why": "“Des autobus de remplacement sont à votre disposition à la sortie de la station”：乘客可以改乘公交车继续行程。停运是“pour une durée indéterminée”（时间未定），所以“等几分钟”不对，广播也没有提到退票。"
+        }
+      ]
+    },
+    {
+      "id": "co-a-06",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "Au centre commercial",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Votre attention, s'il vous plaît.",
+          "fa": "请注意。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Le petit Noah, cinq ans, attend sa maman au comptoir d'information, au rez-de-chaussée, près de l'entrée principale.",
+          "fa": "五岁的小朋友 Noah 正在一楼正门旁边的服务台等妈妈。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Il porte un manteau rouge et une tuque bleue.",
+          "fa": "他穿着红色外套，戴着蓝色毛线帽。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous répétons : le petit Noah attend sa maman au comptoir d'information.",
+          "fa": "再广播一遍：小朋友 Noah 正在服务台等妈妈。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi fait-on cette annonce ?",
+          "options": [
+            "Un enfant a été séparé de sa mère.",
+            "Une mère a oublié son manteau au comptoir d'information.",
+            "Un enfant a perdu sa tuque près de l'entrée.",
+            "Un magasin de vêtements pour enfants vient d'ouvrir."
+          ],
+          "answer": 0,
+          "why": "“Le petit Noah, cinq ans, attend sa maman au comptoir d'information”：孩子和妈妈走散了，正在等她。manteau rouge 和 tuque bleue（魁北克说法：冬天戴的毛线帽）只是描述他的穿着。注意 attendre＝等待；rez-de-chaussée 就是中国说的“一楼”。"
+        }
+      ]
+    },
+    {
+      "id": "co-a-07",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "Avis à la population",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Avis à la population du secteur nord de la ville.",
+          "fa": "致本市北区居民的通告。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "À la suite du bris d'une conduite d'eau, il est demandé aux résidents de faire bouillir l'eau du robinet pendant au moins une minute avant de la boire ou de s'en servir pour cuisiner.",
+          "fa": "由于一条供水管道破裂，请居民在饮用自来水或用其做饭之前，先将水煮沸至少一分钟。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Il n'est pas nécessaire de faire bouillir l'eau pour se laver ou pour faire la lessive.",
+          "fa": "洗澡或洗衣服的水不必煮沸。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Cet avis reste en vigueur jusqu'à nouvel ordre.",
+          "fa": "本通告在另行通知前持续有效。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que demande-t-on aux habitants ?",
+          "options": [
+            "De ne plus utiliser l'eau pour se laver.",
+            "D'acheter de l'eau en bouteille pour cuisiner.",
+            "De fermer le robinet pendant une minute.",
+            "De ne pas boire l'eau du robinet telle quelle."
+          ],
+          "answer": 3,
+          "why": "水必须“avant de la boire”（喝之前）煮沸，所以自来水不能直接喝。洗澡不需要煮沸（“Il n'est pas nécessaire ... pour se laver”），“une minute”是煮沸的时间，不是关水龙头的时间。"
+        }
+      ]
+    },
+    {
+      "id": "co-a-08",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "Au théâtre",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Mesdames et messieurs, le spectacle va commencer dans cinq minutes. Nous vous prions de regagner vos places et d'éteindre vos téléphones.",
+          "fa": "女士们、先生们，演出将在五分钟后开始。请回到座位并关闭手机。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous vous rappelons qu'il est interdit de prendre des photos pendant la représentation.",
+          "fa": "再次提醒，演出期间禁止拍照。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "La pièce dure une heure quarante, sans entracte.",
+          "fa": "本剧时长一小时四十分钟，中间不休息。"
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Les spectateurs retardataires ne pourront entrer dans la salle qu'à la fin de la première scène.",
+          "fa": "迟到的观众要等第一场结束后才能入场。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'apprend-on dans cette annonce ?",
+          "options": [
+            "Les photos sont permises sans flash.",
+            "Il n'y aura pas de pause pendant la pièce.",
+            "Les retardataires ne pourront pas entrer du tout.",
+            "Le spectacle commencera avec cinq minutes de retard."
+          ],
+          "answer": 1,
+          "why": "“Sans entracte”就是中间没有休息（幕间休息）。迟到者“ne pourront entrer ... qu'à la fin de la première scène”：ne ... que 表示“只有……才”，所以他们能进场，只是要等第一场结束。听到 ne 不要马上以为是否定，要注意后面的 que。“Dans cinq minutes”是开演时间，不是推迟。"
+        }
+      ]
+    },
+    {
+      "id": "co-r-01",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Le cabinet du dentiste",
+      "script": [
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Bonjour madame Leclerc, ici le cabinet du docteur Simard.",
+          "fa": "您好，Leclerc 女士，这里是 Simard 医生的诊所。"
+        },
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Votre rendez-vous de jeudi à dix heures doit être déplacé, car le docteur sera absent ce jour-là.",
+          "fa": "您周四十点的预约需要改期，因为医生那天不在。"
+        },
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Nous pouvons vous recevoir vendredi à la même heure.",
+          "fa": "我们可以安排您周五同一时间来。"
+        },
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Merci de nous rappeler pour confirmer.",
+          "fa": "请回电确认，谢谢。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi le cabinet appelle-t-il madame Leclerc ?",
+          "options": [
+            "Pour lui rappeler son rendez-vous de jeudi.",
+            "Pour annuler définitivement son rendez-vous.",
+            "Pour lui dire que le docteur la recevra jeudi à dix heures.",
+            "Pour lui proposer un autre jour de rendez-vous."
+          ],
+          "answer": 3,
+          "why": "“Votre rendez-vous de jeudi ... doit être déplacé”和“Nous pouvons vous recevoir vendredi à la même heure”：预约要改到另一天。这不是简单的提醒，也不是彻底取消。这里 déplacer 是“改期”的意思。"
+        }
+      ]
+    },
+    {
+      "id": "co-r-02",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Un service à demander",
+      "script": [
+        {
+          "s": "A",
+          "name": "Wei",
+          "fr": "Salut Antoine, c'est Wei.",
+          "fa": "嗨，Antoine，我是 Wei。"
+        },
+        {
+          "s": "A",
+          "name": "Wei",
+          "fr": "J'ai un problème : ma voiture ne démarre pas ce matin.",
+          "fa": "我遇到点麻烦：今天早上我的车打不着火了。"
+        },
+        {
+          "s": "A",
+          "name": "Wei",
+          "fr": "Est-ce que tu peux passer me prendre pour aller au travail ? Je t'attends devant chez moi à sept heures et demie.",
+          "fa": "你能顺路来接我去上班吗？七点半我在家门口等你。"
+        },
+        {
+          "s": "A",
+          "name": "Wei",
+          "fr": "Rappelle-moi vite, s'il te plaît !",
+          "fa": "请尽快给我回电话！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Wei appelle-t-il Antoine ?",
+          "options": [
+            "Pour lui prêter sa voiture.",
+            "Pour le prévenir qu'il n'ira pas travailler.",
+            "Pour lui demander de réparer sa voiture.",
+            "Pour lui demander de l'emmener au travail."
+          ],
+          "answer": 3,
+          "why": "“Est-ce que tu peux passer me prendre pour aller au travail ?”意思是“你能来接我吗？”。他的车发动不了，但他没有请 Antoine 修车，而且他还是要去上班的。注意：选项二的 prévenir 是“通知、事先告诉”的意思。"
+        }
+      ]
+    },
+    {
+      "id": "co-r-03",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Le garage",
+      "script": [
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "Bonjour monsieur Bélanger, c'est le garage Lafleur.",
+          "fa": "您好，Bélanger 先生，这里是 Lafleur 修车行。"
+        },
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "Votre voiture est prête : nous avons changé les quatre pneus et vérifié les freins.",
+          "fa": "您的车修好了：我们换了四个轮胎，并检查了刹车。"
+        },
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "Vous pouvez venir la chercher aujourd'hui avant dix-huit heures, ou demain à partir de huit heures.",
+          "fa": "您可以今天十八点以前来取，或者明天八点以后来取。"
+        },
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "La facture est de quatre cent vingt dollars. Bonne journée !",
+          "fa": "账单是四百二十加元。祝您愉快！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel est le but de cet appel ?",
+          "options": [
+            "Proposer au client de changer ses freins.",
+            "Dire au client que le travail sur sa voiture est terminé.",
+            "Demander au client d'apporter sa voiture demain à huit heures.",
+            "Annoncer au client que la réparation prendra plus de temps."
+          ],
+          "answer": 1,
+          "why": "“Votre voiture est prête”表示活儿干完了，可以来取车（“venir la chercher”）。刹车只是检查了一下（“vérifié les freins”），“demain à partir de huit heures”是可以取车的时间，不是把车送来的时间。la facture＝账单、发票。"
+        }
+      ]
+    },
+    {
+      "id": "co-r-04",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Message de maman",
+      "script": [
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "Allô Julie, c'est maman.",
+          "fa": "喂，Julie，我是妈妈。"
+        },
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "Je t'appelle pour dimanche : finalement, on fête l'anniversaire de ton père au restaurant, pas à la maison.",
+          "fa": "我打电话是说周日的事：最后定了，你爸爸的生日在餐厅过，不在家里过了。"
+        },
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "J'ai réservé pour midi au restaurant italien, à côté de la gare.",
+          "fa": "我订了中午十二点火车站旁边那家意大利餐厅。"
+        },
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "Peux-tu apporter le gâteau ? Je t'embrasse.",
+          "fa": "你能把蛋糕带来吗？亲亲你。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi la mère de Julie laisse-t-elle ce message ?",
+          "options": [
+            "Pour l'inviter à dîner à la maison dimanche.",
+            "Pour lui demander de réserver un restaurant.",
+            "Pour l'avertir que le repas d'anniversaire se fera ailleurs que prévu.",
+            "Pour lui souhaiter un bon anniversaire."
+          ],
+          "answer": 2,
+          "why": "“Finalement, on fête l'anniversaire de ton père au restaurant, pas à la maison”：地点改了。这里 finalement 是“最后决定、结果”的意思，不是“终于”。是妈妈自己订的餐厅（“J'ai réservé”），过生日的是爸爸，不是 Julie。"
+        }
+      ]
+    },
+    {
+      "id": "co-r-05",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "Le propriétaire",
+      "script": [
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "Bonjour madame Diallo, ici Robert Giguère, votre propriétaire. J'ai bien reçu votre message au sujet du chauffage.",
+          "fa": "您好，Diallo 女士，我是您的房东 Robert Giguère。关于暖气的事，您的留言我收到了。"
+        },
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "Le réparateur ne peut pas venir avant lundi, malheureusement.",
+          "fa": "很遗憾，维修工周一之前来不了。"
+        },
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "En attendant, je vais vous déposer deux radiateurs électriques ce soir, vers dix-neuf heures.",
+          "fa": "这期间，我今晚七点左右给您送两台电暖器过去。"
+        },
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "Si vous n'êtes pas là, je les laisserai chez votre voisine du dessous.",
+          "fa": "如果您不在家，我就放在您楼下的邻居家。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi le propriétaire appelle-t-il ?",
+          "options": [
+            "Pour annoncer la visite du réparateur ce soir à dix-neuf heures.",
+            "Pour proposer une solution provisoire à un problème de chauffage.",
+            "Pour se plaindre de la voisine du dessous.",
+            "Pour demander à la locataire d'acheter des radiateurs électriques."
+          ],
+          "answer": 1,
+          "why": "维修工“ne peut pas venir avant lundi”，所以“En attendant”（在此期间）房东送来两台电暖器：这是临时解决办法。晚上七点来的是房东本人，不是维修工。注意：le propriétaire 在这里是“房东”，radiateur électrique 是“电暖器”。"
+        }
+      ]
+    },
+    {
+      "id": "co-r-06",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "Une candidature",
+      "script": [
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Bonjour monsieur Zhang, ici Isabelle Roy, de l'entreprise Transport Laval.",
+          "fa": "您好，Zhang 先生，我是 Transport Laval 公司的 Isabelle Roy。"
+        },
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Nous avons bien reçu votre candidature pour le poste de chauffeur-livreur.",
+          "fa": "我们已收到您应聘送货司机一职的申请。"
+        },
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Avant de fixer un entretien, j'aurais besoin de savoir si vous possédez un permis de conduire valide au Québec.",
+          "fa": "在安排面试之前，我需要了解您是否持有在魁北克有效的驾照。"
+        },
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Pourriez-vous me rappeler au bureau avant vendredi ? Merci et bonne journée.",
+          "fa": "能否请您在周五之前给我办公室回个电话？谢谢，祝您愉快。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Isabelle Roy téléphone-t-elle à monsieur Zhang ?",
+          "options": [
+            "Pour fixer la date de son entretien d'embauche.",
+            "Pour lui annoncer qu'il a obtenu le poste.",
+            "Pour lui demander d'envoyer sa candidature avant vendredi.",
+            "Pour obtenir un renseignement qui manque à son dossier."
+          ],
+          "answer": 3,
+          "why": "“Avant de fixer un entretien, j'aurais besoin de savoir si vous possédez un permis de conduire valide”：她先要了解一条信息。面试还没定，申请材料也已经收到了（“Nous avons bien reçu votre candidature”）。词汇：candidature＝求职申请，entretien＝面试。"
+        }
+      ]
+    },
+    {
+      "id": "co-r-07",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "La garderie",
+      "script": [
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Bonjour, ce message s'adresse aux parents de Zoé Martin. Ici Karine, de la garderie Les Petits Loups.",
+          "fa": "您好，这条留言是给 Zoé Martin 的家长的。我是 Les Petits Loups 托儿所的 Karine。"
+        },
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Rien de grave, rassurez-vous, mais Zoé a un peu de fièvre depuis la sieste et elle se plaint d'avoir mal à l'oreille.",
+          "fa": "请放心，没什么大事，不过 Zoé 午睡以后有点发烧，还说耳朵疼。"
+        },
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Selon notre règlement, nous ne pouvons pas la garder dans cet état.",
+          "fa": "按照我们的规定，她这种情况我们不能继续照看。"
+        },
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Pourriez-vous venir la chercher dès que possible ? Merci.",
+          "fa": "能请您尽快来接她吗？谢谢。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi la garderie appelle-t-elle ?",
+          "options": [
+            "Pour que les parents viennent récupérer leur fille, qui est souffrante.",
+            "Pour informer les parents d'un changement au règlement.",
+            "Pour annoncer que Zoé a eu un accident grave.",
+            "Pour demander aux parents d'apporter un médicament."
+          ],
+          "answer": 0,
+          "why": "“Pourriez-vous venir la chercher dès que possible ?”：托儿所希望家长来接生病（发烧、耳朵疼）的女儿。老师说了“Rien de grave”，règlement（规定）只是提出请求的理由，不是通知规定有变化。"
+        }
+      ]
+    },
+    {
+      "id": "co-r-08",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "Un lave-vaisselle qui fuit",
+      "script": [
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "Bonjour, je m'appelle Laurent Perron. J'ai acheté un lave-vaisselle chez vous il y a trois semaines et il a été installé samedi dernier.",
+          "fa": "您好，我叫 Laurent Perron。三周前我在你们店买了一台洗碗机，上周六安装好的。"
+        },
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "Depuis, il fuit à chaque lavage et j'ai de l'eau partout sur le plancher.",
+          "fa": "从那以后，每次洗碗它都漏水，地板上到处是水。"
+        },
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "L'appareil est encore sous garantie, alors j'aimerais qu'un technicien passe le plus tôt possible.",
+          "fa": "这台机器还在保修期内，所以我希望技术员尽早上门。"
+        },
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "Vous pouvez me joindre sur mon cellulaire toute la journée. Merci.",
+          "fa": "您全天都可以打我的手机联系我。谢谢。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que veut Laurent Perron ?",
+          "options": [
+            "Se faire rembourser son lave-vaisselle.",
+            "Commander un nouveau lave-vaisselle.",
+            "Faire installer son lave-vaisselle samedi.",
+            "Faire réparer un appareil qui fonctionne mal."
+          ],
+          "answer": 3,
+          "why": "“J'aimerais qu'un technicien passe le plus tôt possible”：他希望技术员来修理漏水（“il fuit”）的机器。他没有要求退款，而且机器已经装好了（“il a été installé samedi dernier”）。注意 il y a trois semaines＝三周前：il y a + 时间 表示“……以前”。"
+        }
+      ]
+    },
+    {
+      "id": "co-m-01",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Les voitures au centre-ville",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Faut-il interdire les voitures au centre-ville ?",
+          "fa": "您好，女士。应该禁止汽车进入市中心吗？"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Écoutez, moi, je n'ai rien contre l'idée. Moins de bruit, moins de pollution, ce serait agréable. Mais il faudrait d'abord plus d'autobus, et des stationnements à l'entrée de la ville. Sinon, comment font les gens qui habitent en banlieue ? Si on règle ça, alors oui, je suis d'accord.",
+          "fa": "这么说吧，我本人不反对这个想法。噪音少了，污染少了，那会很舒服。但首先得增加公交车，在城市入口建停车场。不然住在郊区的人怎么办？如果这些问题解决了，那我就同意。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'interdiction des voitures au centre-ville ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 1,
+          "why": "她说“je n'ai rien contre l'idée”，但提出了条件：“Mais il faudrait d'abord plus d'autobus”和“Si on règle ça, alors oui, je suis d'accord”。有条件的赞成＝“Pour, à certaines conditions”。街头采访题里要特别留意 si、à condition que、mais il faudrait：它们表示“有条件的同意”。"
+        }
+      ]
+    },
+    {
+      "id": "co-m-02",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Le télétravail",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Le télétravail, vous êtes pour ou contre ?",
+          "fa": "您好，先生。远程办公，您赞成还是反对？"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Ah, moi, j'adore ça ! On dit souvent que les gens se sentent isolés à la maison, mais franchement, ce n'est pas mon cas. Je gagne deux heures de transport par jour, je vois davantage mes enfants et je travaille mieux. Je ne vois vraiment aucune raison de revenir en arrière.",
+          "fa": "哎呀，我太喜欢了！大家常说在家工作会觉得孤单，可说实话，我完全不是这样。我每天省下两个小时通勤时间，陪孩子的时间多了，工作效率也更高了。我真看不出有任何理由要回到从前。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne du télétravail ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 0,
+          "why": "“J'adore ça”和“Je ne vois vraiment aucune raison de revenir en arrière”说明他完全赞成。他只是引用了“会觉得孤单”（isolés）这种反对意见，并马上否定了它（“ce n'est pas mon cas”）：这不是条件。"
+        }
+      ]
+    },
+    {
+      "id": "co-m-03",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Le vote obligatoire",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il rendre le vote obligatoire ?",
+          "fa": "您好，先生。应该实行强制投票吗？"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Obligatoire ? Ah non, pas question. Voter, c'est un droit, pas une corvée. Si on force les gens, ils vont cocher n'importe quoi, juste pour éviter l'amende. Et puis, ne pas voter, c'est aussi une façon de s'exprimer. Non, vraiment, c'est une mauvaise idée, peu importe comment on l'applique.",
+          "fa": "强制？哎，不行，绝对不行。投票是一种权利，不是一项苦差事。如果强迫大家，他们就会随便勾一个，只是为了不被罚款。再说，不投票本身也是一种表达方式。不，真的，这是个坏主意，不管怎么执行都一样。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne du vote obligatoire ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 2,
+          "why": "“Ah non, pas question”和“c'est une mauvaise idée, peu importe comment on l'applique”说明他无论什么形式都反对：“Totalement contre”。“Peu importe comment”（不管怎样）排除了任何条件。"
+        }
+      ]
+    },
+    {
+      "id": "co-m-04",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "L'uniforme à l'école",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Êtes-vous pour ou contre l'uniforme à l'école ?",
+          "fa": "您好，女士。您赞成还是反对学校穿校服？"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Oh là là, vous me posez une colle. Je n'ai pas d'enfants, alors je ne me suis jamais posé la question. Certains disent que ça réduit les différences entre les élèves, d'autres que ça ne change rien. Je n'en sais rien, moi. Demandez plutôt à des parents, ils auront sûrement un avis.",
+          "fa": "哎呀，您可把我问住了。我没有孩子，所以从来没想过这个问题。有人说校服能缩小学生之间的差距，也有人说没什么用。我自己真不知道。您还是去问问家长吧，他们肯定有看法。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'uniforme à l'école ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 3,
+          "why": "她说“je ne me suis jamais posé la question”和“Je n'en sais rien, moi”，还把问题推给别人。她转述了两方的观点，但自己没有表态：“Ne se prononce pas”。（“Vous me posez une colle”是习语，意思是“您把我问住了”。）"
+        }
+      ]
+    },
+    {
+      "id": "co-m-05",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des magasins ouverts toute la nuit",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Les magasins devraient-ils pouvoir ouvrir toute la nuit ?",
+          "fa": "您好，女士。商店应该可以通宵营业吗？"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Je comprends que ce soit pratique pour ceux qui finissent tard. Mais non, je ne peux pas être d'accord. Derrière la caisse, il y a des employés qui ont une famille, eux aussi. On a déjà les soirs et les dimanches, ça suffit largement. Même avec un meilleur salaire pour eux, je dirais non.",
+          "fa": "我理解这对下班晚的人很方便。但是不行，我没法同意。收银台后面的员工也有家庭啊。我们已经有晚上和周日可以买东西了，完全够了。就算给他们涨工资，我也会说不。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'ouverture des magasins toute la nuit ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 2,
+          "why": "她先说“Je comprends que ce soit pratique”，但紧接着说“Mais non, je ne peux pas être d'accord”，最后说“Même avec un meilleur salaire pour eux, je dirais non”：即使条件满足她也拒绝，所以是“Totalement contre”，不是有条件的赞成。不要被客气的开头迷惑，要听 mais 后面的话。"
+        }
+      ]
+    },
+    {
+      "id": "co-m-06",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Une taxe sur les boissons sucrées",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il taxer les boissons sucrées ?",
+          "fa": "您好，先生。应该对含糖饮料征税吗？"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Une taxe de plus, ça ne fait jamais plaisir. Cela dit, si l'argent sert vraiment à la prévention, dans les écoles par exemple, je veux bien. Par contre, si c'est seulement pour remplir les caisses du gouvernement, c'est non. Donc oui, mais qu'on nous dise clairement où va l'argent.",
+          "fa": "多一项税，谁都不会高兴。话虽如此，如果这笔钱真的用于预防，比如用在学校里，我愿意。可要是只为了充实政府的钱袋子，那就不行。所以我同意，但得清楚地告诉我们钱用到哪儿去了。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne d'une taxe sur les boissons sucrées ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 1,
+          "why": "“Si l'argent sert vraiment à la prévention ... je veux bien”和“Donc oui, mais qu'on nous dise clairement où va l'argent”：只要钱用于预防，他就同意。第一句（“ça ne fait jamais plaisir”）只是开场白，不是反对。注意 je veux bien＝我愿意、可以，是比较温和的“同意”。"
+        }
+      ]
+    },
+    {
+      "id": "co-m-07",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des transports en commun gratuits",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Les transports en commun devraient-ils être gratuits ?",
+          "fa": "您好，女士。公共交通应该免费吗？"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Oui, cent fois oui ! Ça aiderait les familles, les étudiants, les personnes âgées, tout le monde. Et il y aurait moins de voitures sur les routes. On me répond toujours que ça coûte cher, mais on trouve bien de l'argent pour construire des autoroutes, non ? Pour moi, il n'y a pas à hésiter.",
+          "fa": "应该，一百个应该！这对家庭、学生、老人，对所有人都有帮助。而且路上的车也会少一些。总有人跟我说这太花钱了，可修高速公路的钱不是总能找到吗？对我来说，这根本不用犹豫。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de la gratuité des transports en commun ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 0,
+          "why": "“Oui, cent fois oui !”和“il n'y a pas à hésiter”说明她无条件赞成。“太花钱”（ça coûte cher）的反对意见来自别人，而且被她驳回了。"
+        }
+      ]
+    },
+    {
+      "id": "co-m-08",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Les trottinettes électriques",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il autoriser les trottinettes électriques en libre-service dans notre ville ?",
+          "fa": "您好，先生。应该允许我们城市开设共享电动滑板车吗？"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Surtout pas ! J'en ai vu dans d'autres villes : elles traînent partout sur les trottoirs, les gens roulent trop vite et sans casque. Ma mère est en fauteuil roulant, imaginez-la au milieu de tout ça. On me dit que c'est écologique, mais je n'y crois pas une seconde. Pour moi, c'est non, un point c'est tout.",
+          "fa": "千万别！我在别的城市见过：滑板车在人行道上到处乱放，人们骑得太快，还不戴头盔。我妈妈坐轮椅，您想象一下她夹在这些车中间的样子。有人跟我说这很环保，可我一秒钟都不信。对我来说，就是不行，没什么好说的。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne des trottinettes électriques en libre-service ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 2,
+          "why": "“Surtout pas !”（千万别！这里不是“尤其”的意思）和“c'est non, un point c'est tout”表示完全反对。他连唯一的支持理由（“c'est écologique”）也否定了：“je n'y crois pas une seconde”。"
+        }
+      ]
+    },
+    {
+      "id": "co-m-09",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des tablettes à la place des manuels",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Faut-il remplacer les manuels scolaires par des tablettes ?",
+          "fa": "您好，女士。应该用平板电脑取代纸质课本吗？"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Pourquoi pas ? Les sacs des enfants sont beaucoup trop lourds, et une tablette, ça se met à jour facilement. Mais pas pour les tout-petits : au primaire, il faut apprendre à écrire à la main. Et il faudrait que l'école fournisse l'appareil, parce que toutes les familles n'ont pas les moyens. Dans ces conditions-là, je suis d'accord.",
+          "fa": "为什么不呢？孩子们的书包太重了，而且平板电脑很容易更新内容。但低年级的小孩子不行：上小学时得学会手写。而且应该由学校提供设备，因为不是每个家庭都买得起。在这些条件下，我同意。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne du remplacement des manuels scolaires par des tablettes ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 1,
+          "why": "“Pourquoi pas ?”表示态度积极，但她提出了两个条件：“pas pour les tout-petits”和“il faudrait que l'école fournisse l'appareil”。她自己也说“Dans ces conditions-là, je suis d'accord”：“Pour, à certaines conditions”。"
+        }
+      ]
+    },
+    {
+      "id": "co-m-10",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des caméras dans les parcs",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il installer des caméras de surveillance dans les parcs ?",
+          "fa": "您好，先生。应该在公园里安装监控摄像头吗？"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Hum, c'est difficile à dire. D'un côté, je me sentirais peut-être plus en sécurité le soir. De l'autre, je n'aime pas trop l'idée d'être filmé quand je me promène. Honnêtement, je n'arrive pas à trancher. Il faudrait que j'y réfléchisse plus longtemps avant de vous donner une réponse.",
+          "fa": "嗯，这很难说。一方面，晚上我也许会觉得更安全。另一方面，我不太喜欢散步的时候被拍下来。老实说，我拿不定主意。我得再想一想才能回答您。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'installation de caméras de surveillance dans les parcs ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 3,
+          "why": "他说了一条支持的理由和一条反对的理由（“D'un côté ... De l'autre ...”），然后说“je n'arrive pas à trancher”（我拿不定主意）。他也没有提出任何条件，所以是“Ne se prononce pas”。"
+        }
+      ]
+    },
+    {
+      "id": "co-ch-01",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Le vrai prix de la livraison gratuite",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Bonjour à tous. Ce matin, parlons de la livraison gratuite. Gratuite ? Pas vraiment.",
+          "fa": "大家好。今天早上我们来聊聊免费送货。免费？其实不然。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Quelqu'un paie toujours : le commerçant, qui réduit sa marge ou augmente discrètement ses prix ; le livreur, souvent mal payé ; et la planète, puisque des camionnettes à moitié vides sillonnent nos rues pour nous apporter un seul tube de dentifrice.",
+          "fa": "总有人在买单：商家，要么压缩利润，要么悄悄涨价；送货员，往往收入很低；还有地球，因为半空的小货车在我们的街道上来回穿梭，只为给我们送一支牙膏。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Je ne vous demande pas de renoncer aux achats en ligne. Mais on peut regrouper ses commandes, accepter d'attendre trois jours au lieu d'un, ou aller chercher son colis à pied dans un point de dépôt.",
+          "fa": "我不是要你们放弃网购。但我们可以把订单合并在一起，接受等三天而不是一天，或者步行去自提点取包裹。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "La livraison la plus écologique, finalement, c'est celle dont on peut se passer.",
+          "fa": "说到底，最环保的送货，就是我们可以不需要的那一次。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que recommande la chroniqueuse ?",
+          "options": [
+            "De ne plus rien acheter en ligne.",
+            "De commander en ligne de manière plus réfléchie.",
+            "De toujours choisir la livraison la plus rapide.",
+            "De donner un pourboire aux livreurs mal payés."
+          ],
+          "answer": 1,
+          "why": "她说“Je ne vous demande pas de renoncer aux achats en ligne. Mais on peut regrouper ses commandes, accepter d'attendre trois jours ...”：继续网购，但要更有考虑。“什么都别买”和“总是选最快的送货”都和她的话相反。（renoncer à＝放弃。）"
+        }
+      ]
+    },
+    {
+      "id": "co-ch-02",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Éloge de la sieste",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Vous arrive-t-il de piquer du nez devant votre écran vers quatorze heures ? Rassurez-vous, c'est tout à fait normal : notre corps est programmé pour une baisse d'énergie en début d'après-midi.",
+          "fa": "下午两点左右，您会不会对着屏幕打瞌睡？别担心，这完全正常：我们的身体天生就会在午后出现能量下降。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Plutôt que de lutter à coups de café, certaines entreprises ont choisi d'installer une salle de repos. Vingt minutes suffisent, pas davantage, sinon on se réveille encore plus fatigué.",
+          "fa": "有些公司没有靠一杯接一杯的咖啡硬撑，而是设了休息室。二十分钟就够了，不要更长，否则醒来会更累。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Les études sont formelles : après une courte sieste, on fait moins d'erreurs et on est de meilleure humeur.",
+          "fa": "研究结论很明确：短暂午睡以后，人犯错更少，心情也更好。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Pourtant, chez nous, dormir au bureau reste mal vu, comme si se reposer était un signe de paresse. Il serait temps de changer de regard.",
+          "fa": "然而在我们这里，在办公室睡觉仍然不被看好，好像休息就是懒惰的表现。是时候改变看法了。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle idée le chroniqueur défend-il ?",
+          "options": [
+            "La sieste au travail est utile et devrait être mieux acceptée.",
+            "Les employés qui dorment au bureau manquent de sérieux.",
+            "Il faut boire du café pour rester efficace l'après-midi.",
+            "Une longue sieste est plus bénéfique qu'une courte."
+          ],
+          "answer": 0,
+          "why": "他列举了短暂午睡的好处（“on fait moins d'erreurs”），最后说“Il serait temps de changer de regard”：应该接受午睡。认为午睡是 paresse（懒惰）的是社会上的看法，他并不赞同；而且午睡不应超过二十分钟。中国人对午休很熟悉，但这里要听清作者的立场：专栏的观点通常在最后一句。"
+        }
+      ]
+    },
+    {
+      "id": "co-ch-03",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Un deux trois quatre cinq six",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Parlons sécurité. Savez-vous quel est encore l'un des mots de passe les plus utilisés ? Un deux trois quatre cinq six. Eh oui.",
+          "fa": "我们来谈谈安全。您知道现在最常用的密码之一是什么吗？123456。没错。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "On nous répète de choisir des codes compliqués, avec des chiffres et des symboles, et de les changer souvent. Résultat : on les oublie, ou bien on les note sur un bout de papier collé à l'écran.",
+          "fa": "人们反复告诉我们，要选复杂的密码，带数字和符号，还要经常更换。结果呢：我们记不住，要不就写在一张小纸条上贴在屏幕上。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Les spécialistes ont changé de discours. Aujourd'hui, ils conseillent plutôt une longue phrase facile à retenir, différente pour chaque site, et un gestionnaire de mots de passe pour s'y retrouver.",
+          "fa": "专家们已经改口了。现在他们更建议用一个容易记住的长句子，每个网站都不一样，再用一个密码管理器来管理。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Autrement dit, la longueur compte plus que la complexité. Et pitié, oubliez la date de naissance de votre chat.",
+          "fa": "换句话说，长度比复杂程度更重要。还有，拜托，别再用您家猫的生日了。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Selon cette chronique, que conseillent maintenant les spécialistes ?",
+          "options": [
+            "De changer de mot de passe le plus souvent possible.",
+            "D'utiliser des mots de passe longs, mais simples à mémoriser.",
+            "D'écrire ses mots de passe sur un papier près de l'écran.",
+            "D'employer partout le même mot de passe compliqué."
+          ],
+          "answer": 1,
+          "why": "“Ils conseillent plutôt une longue phrase facile à retenir, différente pour chaque site”和“la longueur compte plus que la complexité”：要用长但好记的密码。经常更换是旧的建议（“ont changé de discours”＝改口了），而且每个网站的密码都要不同。注意 retenir 在这里是“记住”。"
+        }
+      ]
+    },
+    {
+      "id": "co-ch-04",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Laissez vos feuilles tranquilles",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Chaque automne, c'est le même rituel : on ratisse, on remplit des dizaines de sacs et on les aligne au bord du trottoir. Et si on arrêtait ?",
+          "fa": "每年秋天都是同样的老一套：耙树叶，装满几十个袋子，再把它们沿着人行道边摆成一排。要是我们不这么做了呢？"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Les feuilles mortes ne sont pas des déchets. Déchiquetées par la tondeuse et laissées sur la pelouse, elles nourrissent le sol gratuitement. Au pied des arbustes, elles protègent les racines du gel et abritent des insectes utiles.",
+          "fa": "落叶不是垃圾。用割草机打碎后留在草坪上，它们能免费给土壤施肥。堆在灌木根部，它们能保护树根不被冻坏，还能给有益的昆虫提供栖身之所。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Attention, je ne dis pas de tout laisser en place : une couche trop épaisse étouffe le gazon, et il faut évidemment dégager les trottoirs et les égouts.",
+          "fa": "注意，我不是说全部原地不动：落叶太厚会闷死草坪，人行道和下水道口当然也要清理干净。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Mais pour le reste, la paresse est ici une vertu. Votre dos et votre jardin vous diront merci.",
+          "fa": "但除此之外，在这件事上懒惰反而是美德。您的腰和您的花园都会感谢您。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que conseille la chroniqueuse à propos des feuilles mortes ?",
+          "options": [
+            "De les ramasser toutes pour protéger le gazon.",
+            "De les laisser partout, y compris sur les trottoirs.",
+            "D'en garder une partie sur le terrain pour enrichir le sol.",
+            "De les mettre dans des sacs au bord de la rue."
+          ],
+          "answer": 2,
+          "why": "落叶“nourrissent le sol gratuitement”，但她说“je ne dis pas de tout laisser en place”和“il faut évidemment dégager les trottoirs”：所以只留下一部分，不是全部，人行道上的也不能留。装袋正是她希望大家放弃的习惯。词汇：le trottoir＝人行道，les égouts＝下水道。"
+        }
+      ]
+    },
+    {
+      "id": "co-ch-05",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Trop vieux pour apprendre ?",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "On entend souvent dire qu'après un certain âge, il est trop tard pour apprendre une langue. C'est faux.",
+          "fa": "我们常听人说，过了一定年纪，学外语就太晚了。这是错的。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Certes, un enfant acquiert plus facilement un bon accent. Mais l'adulte a d'autres atouts : il sait comment il apprend, il comprend la grammaire et, surtout, il sait pourquoi il le fait.",
+          "fa": "诚然，孩子更容易学到好的口音。但成年人有别的优势：他知道自己是怎么学习的，他能理解语法，而且最重要的是，他知道自己为什么要学。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Ce qui lui manque, ce n'est pas la mémoire, c'est le temps, et parfois le courage de faire des fautes devant les autres.",
+          "fa": "他缺的不是记忆力，而是时间，有时还缺在别人面前犯错的勇气。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Quinze minutes chaque jour valent mieux que trois heures le dimanche. Alors parlez, trompez-vous, recommencez. Personne ne s'est jamais noyé dans un verbe irrégulier.",
+          "fa": "每天十五分钟胜过周日一次学三小时。所以，开口说吧，说错了，再来一遍。从来没有人淹死在一个不规则动词里。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "D'après la chroniqueuse, qu'est-ce qui freine surtout un adulte qui apprend une langue ?",
+          "options": [
+            "Une mémoire moins bonne que celle des enfants.",
+            "La difficulté de comprendre la grammaire.",
+            "L'impossibilité d'apprendre sans professeur.",
+            "Le manque de disponibilité et la peur de se tromper."
+          ],
+          "answer": 3,
+          "why": "“Ce qui lui manque, ce n'est pas la mémoire, c'est le temps, et parfois le courage de faire des fautes devant les autres”：问题是没时间、怕犯错。她明确说不是记忆力的问题，而且成年人能理解语法（“il comprend la grammaire”）。“ce n'est pas X, c'est Y”这个句型，答案总是在 Y。怕丢面子、不敢开口，也是很多中国学习者的难点。"
+        }
+      ]
+    },
+    {
+      "id": "co-ch-06",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Ces abonnements qu'on oublie",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Faites le test ce soir : ouvrez votre relevé bancaire et comptez vos abonnements. Musique, films, application de sport, stockage de photos, journal en ligne.",
+          "fa": "今晚做个测试吧：打开您的银行对账单，数一数您订了多少个会员服务。音乐、电影、运动应用、照片存储、网络报纸。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Pris un par un, ils ne coûtent presque rien. Additionnés, ils représentent parfois plus que la facture d'électricité.",
+          "fa": "一个一个看，它们几乎不花什么钱。加在一起，有时比电费还高。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Les entreprises le savent bien : s'abonner se fait en un clic, se désabonner demande cinq étapes et beaucoup de patience. Et le fameux mois d'essai gratuit ? On oublie presque toujours de l'annuler.",
+          "fa": "企业心里很清楚：订阅只要点一下，退订却要五个步骤和很大的耐心。还有那著名的免费试用月？我们几乎总是忘记取消。"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Mon conseil : une fois par saison, passez vos abonnements en revue et demandez-vous lesquels vous avez réellement utilisés. Vous serez surpris de ce que vous payez pour rien.",
+          "fa": "我的建议是：每个季度把您的订阅检查一遍，问问自己哪些是真正用过的。您会惊讶地发现，自己为多少用不上的东西付了钱。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel est le message principal de cette chronique ?",
+          "options": [
+            "Chaque abonnement en ligne coûte très cher.",
+            "Il faut vérifier régulièrement ses abonnements, car leur coût total passe inaperçu.",
+            "Il vaut mieux profiter des mois d'essai gratuits.",
+            "Il est devenu très facile de se désabonner."
+          ],
+          "answer": 1,
+          "why": "他的建议是“une fois par saison, passez vos abonnements en revue”，因为“Additionnés, ils représentent parfois plus que la facture d'électricité”。单个订阅很便宜（“Pris un par un, ils ne coûtent presque rien”），退订要“cinq étapes”，所以并不容易。注意：réellement＝真正地，而 actuellement＝目前。"
+        }
+      ]
+    },
+    {
+      "id": "co-i-01",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Une épicerie sans emballage",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Aujourd'hui, nous recevons Maude Therrien, qui a ouvert il y a quatre ans une épicerie sans emballage à Trois-Rivières. Maude, comment vous est venue cette idée ?",
+          "fa": "今天我们请来了 Maude Therrien，四年前她在三河城（Trois-Rivières）开了一家无包装杂货店。Maude，您是怎么想到这个主意的？"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "En sortant mes poubelles, tout simplement. Je me suis rendu compte que la moitié de mon bac, c'étaient des emballages que j'avais payés et que je jetais aussitôt.",
+          "fa": "其实就是倒垃圾的时候想到的。我发现我的垃圾桶里有一半都是包装，是我花钱买来、又马上扔掉的东西。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Concrètement, comment ça fonctionne chez vous ?",
+          "fa": "具体来说，您店里是怎么运作的？"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "Les clients apportent leurs propres contenants, on les pèse à l'entrée, et ils se servent : farine, riz, huile, savon. Ils achètent exactement la quantité qu'il leur faut.",
+          "fa": "顾客自带容器，进门时先称重，然后自己装：面粉、大米、油、肥皂。他们正好买自己需要的量。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "On dit souvent que ces commerces sont réservés aux gens aisés.",
+          "fa": "人们常说，这类商店只适合有钱人。"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "C'est une idée reçue. Certains produits sont plus chers, c'est vrai, parce que je choisis des producteurs locaux. Mais comme on n'achète que ce dont on a besoin, on gaspille moins, et au bout du mois, la facture est souvent la même.",
+          "fa": "这是一种成见。有些商品确实更贵，因为我选的是本地生产者。但因为只买需要的东西，浪费就少了，到月底，账单往往是一样的。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Quel a été le plus difficile ?",
+          "fa": "最难的是什么？"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "Changer les habitudes. Les gens sont convaincus, mais ils oublient leurs bocaux à la maison ! Alors j'ai mis en place un système de contenants consignés.",
+          "fa": "改变习惯。大家都认同这个理念，可总是把玻璃罐忘在家里！所以我设立了一套押金容器制度。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Et l'avenir, comment le voyez-vous ?",
+          "fa": "那未来呢，您怎么看？"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "Je n'ai pas envie d'ouvrir dix magasins. Je préférerais que les supermarchés s'y mettent : le jour où ils auront tous un rayon de vrac, j'aurai gagné mon pari.",
+          "fa": "我不想开十家店。我更希望超市也行动起来：等哪天所有超市都有了散装货架，我就算赌赢了。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que répond Maude Therrien à ceux qui trouvent ce type d'épicerie trop cher ?",
+          "options": [
+            "La dépense totale est comparable, parce qu'on y gaspille moins.",
+            "Tous ses produits sont moins chers qu'au supermarché.",
+            "Ses clients sont surtout des personnes aisées.",
+            "Les producteurs locaux lui font des prix réduits."
+          ],
+          "answer": 0,
+          "why": "她说“C'est une idée reçue”（这是一种成见），并解释：“comme on n'achète que ce dont on a besoin, on gaspille moins, et au bout du mois, la facture est souvent la même”。有些商品“plus chers”，所以“所有商品都更便宜”是错的。"
+        },
+        {
+          "q": "Que souhaite-t-elle pour l'avenir ?",
+          "options": [
+            "Ouvrir une dizaine de magasins.",
+            "Que la grande distribution adopte la vente en vrac.",
+            "Vendre son épicerie à un supermarché.",
+            "Que les supermarchés ferment leur rayon de vrac."
+          ],
+          "answer": 1,
+          "why": "“Je préférerais que les supermarchés s'y mettent : le jour où ils auront tous un rayon de vrac, j'aurai gagné mon pari”：她希望超市也卖散装商品。“Je n'ai pas envie d'ouvrir dix magasins”排除了选项一。词汇：la grande distribution＝大型连锁超市，le vrac＝散装，un rayon＝货架、柜台区。"
+        }
+      ]
+    },
+    {
+      "id": "co-i-02",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Médecin sur la Côte-Nord",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Docteur Hao Chen, vous avez quitté Montréal pour exercer sur la Côte-Nord. Pourquoi ce choix ?",
+          "fa": "Hao Chen 医生，您离开蒙特利尔，到北岸地区（Côte-Nord）行医。为什么做这个选择？"
+        },
+        {
+          "s": "B",
+          "name": "Hao Chen",
+          "fr": "Au départ, c'était pour un remplacement de trois mois. Ça fait maintenant huit ans que j'y suis.",
+          "fa": "一开始只是去顶班三个月。现在我在那儿已经八年了。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Qu'est-ce qui vous a retenu ?",
+          "fa": "是什么让您留下来的？"
+        },
+        {
+          "s": "B",
+          "name": "Hao Chen",
+          "fr": "La variété du travail. En ville, je voyais surtout des rhumes et des renouvellements d'ordonnances. Ici, dans la même journée, je fais un accouchement, je soigne une fracture et je suis mes patients âgés à domicile.",
+          "fa": "工作的多样性。在城里，我看的主要是感冒和续开处方。在这里，同一天里我会接生、治骨折，还会上门看望我的老年病人。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "N'est-ce pas épuisant ?",
+          "fa": "这不累吗？"
+        },
+        {
+          "s": "B",
+          "name": "Hao Chen",
+          "fr": "Si, parfois. Nous sommes quatre médecins pour un territoire immense, et quand un collègue s'en va, les gardes s'accumulent. C'est d'ailleurs le manque de relève qui m'inquiète, bien plus que la charge de travail.",
+          "fa": "累，有时候是。我们四个医生要负责一大片地区，只要有一个同事离开，值班就越积越多。其实让我担心的是后继无人，远远超过工作量本身。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Que faudrait-il faire pour attirer de jeunes médecins ?",
+          "fa": "要怎样才能吸引年轻医生呢？"
+        },
+        {
+          "s": "B",
+          "name": "Hao Chen",
+          "fr": "Les primes, ça ne suffit pas : ceux qui viennent pour l'argent repartent au bout de deux ans. Il faut leur faire découvrir la région pendant leurs études, grâce à des stages. Ceux qui restent sont presque toujours ceux qui y ont déjà mis les pieds.",
+          "fa": "光靠奖金是不够的：为了钱来的人，两年后就走了。要让他们在读书期间通过实习了解这个地区。留下来的人，几乎都是以前来过这里的人。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Vous ne regrettez donc rien ?",
+          "fa": "那您一点都不后悔？"
+        },
+        {
+          "s": "B",
+          "name": "Hao Chen",
+          "fr": "Les théâtres me manquent, je l'avoue. Mais je connais mes patients par leur prénom, et ça, je ne l'échangerais contre rien au monde.",
+          "fa": "我承认，我想念剧院。但我叫得出每个病人的名字，这一点，拿什么我都不换。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'est-ce qui a convaincu le docteur Chen de rester sur la Côte-Nord ?",
+          "options": [
+            "Les primes offertes aux médecins.",
+            "Le faible nombre de gardes.",
+            "La diversité des soins qu'il y pratique.",
+            "La vie culturelle de la région."
+          ],
+          "answer": 2,
+          "why": "回答“Qu'est-ce qui vous a retenu ?”（是什么让您留下的？）时，他说“La variété du travail”：接生、骨折、上门看诊。他说 primes（奖金）不够，值班越积越多（“les gardes s'accumulent”），而且他想念剧院。"
+        },
+        {
+          "q": "Selon lui, quel est le meilleur moyen d'attirer de jeunes médecins ?",
+          "options": [
+            "Leur permettre de connaître la région pendant leur formation.",
+            "Augmenter fortement les primes.",
+            "Les obliger à y travailler deux ans.",
+            "Réduire la taille du territoire à couvrir."
+          ],
+          "answer": 0,
+          "why": "“Il faut leur faire découvrir la région pendant leurs études, grâce à des stages”：在读书期间通过实习了解这里。他说“Les primes, ça ne suffit pas”，“deux ans”是为钱而来的人待的时间，不是他的建议。注意 un stage＝实习。"
+        }
+      ]
+    },
+    {
+      "id": "co-i-03",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Enseigner le français aux adultes",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Sophie Marchand, vous enseignez le français à des adultes depuis quinze ans. Qu'est-ce qui a changé dans vos classes ?",
+          "fa": "Sophie Marchand，您教成年人法语已经十五年了。您的课堂发生了什么变化？"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Le profil des élèves. Autrefois, j'avais surtout des gens qui pouvaient étudier à plein temps. Aujourd'hui, la plupart travaillent déjà et viennent en classe le soir, fatigués.",
+          "fa": "学生的情况变了。以前，我的学生大多可以全职学习。现在，大部分人已经在工作，晚上拖着疲惫的身体来上课。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Cela modifie-t-il votre façon d'enseigner ?",
+          "fa": "这改变了您的教学方式吗？"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Complètement. Je pars de leur quotidien : le courriel du propriétaire, le message de l'école, la conversation avec le patron. La grammaire vient après, quand ils en ont besoin.",
+          "fa": "完全改变了。我从他们的日常生活出发：房东的邮件、学校的通知、和老板的谈话。语法放在后面，等他们需要的时候再讲。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Certains disent qu'on peut tout apprendre avec une application.",
+          "fa": "有人说，用一个应用程序什么都能学会。"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Les applications sont formidables pour le vocabulaire, et je les recommande. Mais aucune ne vous regarde dans les yeux en attendant votre réponse. Parler, ça s'apprend avec des humains.",
+          "fa": "应用程序学词汇非常好，我也推荐。但没有一个应用会看着你的眼睛等你回答。说话，要跟人学。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Quelle est la plus grande difficulté de vos élèves ?",
+          "fa": "您的学生最大的困难是什么？"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Ce n'est pas le subjonctif ! C'est d'oser. Beaucoup comprennent très bien, mais se taisent par peur d'être jugés.",
+          "fa": "不是虚拟式！是敢不敢开口。很多人听得很懂，却因为怕被别人评判而不说话。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Et comment les aidez-vous ?",
+          "fa": "那您怎么帮助他们呢？"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "J'organise des sorties : au marché, à la bibliothèque. Dès qu'ils réussissent une vraie conversation dehors, quelque chose se débloque.",
+          "fa": "我组织外出活动：去市场、去图书馆。只要他们在外面成功地进行了一次真正的对话，就会有什么东西被打开了。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense Sophie Marchand des applications pour apprendre le français ?",
+          "options": [
+            "Elles sont inutiles et elle les déconseille.",
+            "Elles sont utiles, mais ne remplacent pas les échanges avec des personnes.",
+            "Elles suffisent pour apprendre à parler.",
+            "Elles enseignent mieux la grammaire qu'un professeur."
+          ],
+          "answer": 1,
+          "why": "“Les applications sont formidables pour le vocabulaire, et je les recommande. Mais ... Parler, ça s'apprend avec des humains”：应用有用，但不能代替和人交流。她是推荐应用的，所以 déconseille（不建议）不对。注意 formidable＝很棒。"
+        },
+        {
+          "q": "D'après elle, qu'est-ce qui gêne le plus ses élèves ?",
+          "options": [
+            "La crainte de prendre la parole.",
+            "La complexité du subjonctif.",
+            "Une mauvaise compréhension du français.",
+            "Le manque de temps pour faire des sorties."
+          ],
+          "answer": 0,
+          "why": "“Ce n'est pas le subjonctif ! C'est d'oser. Beaucoup comprennent très bien, mais se taisent par peur d'être jugés”：最大的问题是不敢开口。她自己说了不是虚拟式的问题，学生们也听得懂。"
+        }
+      ]
+    },
+    {
+      "id": "co-i-04",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Les enfants et les écrans",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Nous recevons la psychologue Annie Dufresne. Madame Dufresne, les parents s'inquiètent beaucoup du temps que leurs enfants passent devant les écrans. Ont-ils raison ?",
+          "fa": "我们请来了心理学家 Annie Dufresne。Dufresne 女士，家长们非常担心孩子花在屏幕前的时间。他们担心得对吗？"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Ils ont raison de se poser la question, mais ils se trompent souvent de cible. On compte les minutes, alors que l'essentiel, c'est ce que l'enfant fait à l'écran et avec qui.",
+          "fa": "他们提出这个问题是对的，但常常找错了重点。大家在数分钟，而关键其实是孩子在屏幕上做什么、和谁一起。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "C'est-à-dire ?",
+          "fa": "具体是什么意思？"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Regarder un documentaire avec un parent et en discuter, ce n'est pas la même chose que faire défiler des vidéos seul dans sa chambre pendant une heure. Le temps est identique, l'effet est totalement différent.",
+          "fa": "和父母一起看一部纪录片再讨论，跟一个人在房间里刷一小时视频，不是一回事。时间一样，效果完全不同。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Y a-t-il quand même des règles à respecter ?",
+          "fa": "那还是有一些规矩要遵守吧？"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Deux, surtout. Pas d'écran pendant les repas et pas d'écran dans l'heure qui précède le coucher. Là-dessus, les études sont unanimes : le sommeil en souffre.",
+          "fa": "主要有两条。吃饭时不看屏幕，睡前一小时不看屏幕。在这一点上，研究结论一致：睡眠会受影响。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Que dire aux parents qui se sentent coupables ?",
+          "fa": "对那些感到内疚的家长，您想说什么？"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Qu'ils commencent par regarder leur propre téléphone ! Un enfant imite ce qu'il voit. Si le parent consulte ses messages à table, aucune règle ne tiendra.",
+          "fa": "先看看自己的手机吧！孩子会模仿他看到的东西。如果家长吃饭时看消息，什么规矩都立不住。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Faut-il interdire complètement les écrans aux enfants ?",
+          "fa": "应该完全禁止孩子使用屏幕吗？"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Avant deux ans, oui, je le recommande : à cet âge, les écrans n'apportent rien. Ensuite, interdire totalement me paraît irréaliste et même contre-productif : mieux vaut accompagner que priver.",
+          "fa": "两岁以前，是的，我建议这样：这个年纪，屏幕没有任何益处。之后，完全禁止在我看来不现实，甚至适得其反：陪伴比剥夺更好。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Selon Annie Dufresne, à quoi les parents devraient-ils surtout faire attention ?",
+          "options": [
+            "Au nombre exact de minutes passées devant l'écran.",
+            "À la taille de l'écran utilisé.",
+            "À l'âge auquel l'enfant reçoit son premier téléphone.",
+            "Au contenu regardé et à la présence d'un adulte."
+          ],
+          "answer": 3,
+          "why": "“On compte les minutes, alors que l'essentiel, c'est ce que l'enfant fait à l'écran et avec qui”：重要的是内容和有没有大人陪伴，而不是数分钟。alors que（而）表示对比，所以数分钟正是家长的误区。"
+        },
+        {
+          "q": "Que pense-t-elle d'une interdiction totale des écrans ?",
+          "options": [
+            "Elle la recommande à tous les âges.",
+            "Elle la trouve irréaliste, même pour les bébés.",
+            "Elle pense qu'elle améliore le sommeil des adolescents.",
+            "Elle ne la conseille que pour les enfants de moins de deux ans."
+          ],
+          "answer": 3,
+          "why": "“Avant deux ans, oui, je le recommande ... Ensuite, interdire totalement me paraît irréaliste et même contre-productif”：她只建议对两岁以下的孩子完全禁止。正确选项里的 ne ... que 表示“只”，不是否定。"
+        }
+      ]
+    },
+    {
+      "id": "co-i-05",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Vivre en coopérative d'habitation",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Jean-François Paquette, vous dirigez une coopérative d'habitation à Québec. En quoi est-ce différent d'un immeuble locatif ordinaire ?",
+          "fa": "Jean-François Paquette，您在魁北克市管理一个住房合作社。它和普通的出租公寓楼有什么不同？"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Chez nous, il n'y a pas de propriétaire qui cherche à faire du profit. L'immeuble appartient à la coopérative, et les résidents en sont les membres. Ils paient un loyer, mais ils décident ensemble de tout : le budget, les travaux, les règles de vie.",
+          "fa": "我们这里没有追求利润的房东。楼房属于合作社，住户就是合作社的成员。他们交房租，但一切都由大家共同决定：预算、维修工程、生活规则。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Les loyers sont donc plus bas ?",
+          "fa": "那房租就更低了？"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Nettement, oui, puisqu'ils couvrent seulement les coûts réels. Mais il y a une contrepartie : chaque membre doit donner quelques heures par mois. L'un tient la comptabilité, l'autre tond le gazon, un troisième organise les réunions.",
+          "fa": "明显更低，因为房租只覆盖实际成本。但也有代价：每个成员每月要贡献几个小时。有人管账，有人修剪草坪，还有人组织开会。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Tout le monde joue le jeu ?",
+          "fa": "每个人都守规矩吗？"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Pas toujours, soyons francs. Il y a des gens qui veulent le loyer sans la participation. C'est notre principale source de conflits, bien avant le bruit ou les poubelles.",
+          "fa": "说实话，不总是这样。有些人只想要低房租，不想参与。这是我们最主要的矛盾来源，远远超过噪音或垃圾问题。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Malgré cela, la demande est forte ?",
+          "fa": "尽管如此，需求还是很大？"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Énorme. Notre liste d'attente est de plusieurs années. Le problème, ce n'est pas le manque de candidats, c'est le manque de terrains et de financement pour construire.",
+          "fa": "非常大。我们的排队名单要等好几年。问题不在于缺申请人，而在于缺土地和建房资金。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Qu'attendez-vous des pouvoirs publics ?",
+          "fa": "您对政府部门有什么期望？"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Qu'ils nous réservent des terrains municipaux plutôt que de les vendre au plus offrant. On ne demande pas la charité, on demande une chance de bâtir.",
+          "fa": "希望他们把市政土地留给我们，而不是卖给出价最高的人。我们不是要施舍，我们要的是一个建房的机会。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'est-ce qui provoque le plus de tensions dans la coopérative ?",
+          "options": [
+            "Le fait que certains membres ne font pas leur part de travail.",
+            "Le bruit entre voisins.",
+            "Le montant trop élevé des loyers.",
+            "La gestion des poubelles."
+          ],
+          "answer": 0,
+          "why": "“Il y a des gens qui veulent le loyer sans la participation. C'est notre principale source de conflits, bien avant le bruit ou les poubelles”：主要问题是有些成员不尽自己的义务。“Bien avant”表示这比噪音、垃圾重要得多。"
+        },
+        {
+          "q": "Que demande Jean-François Paquette aux autorités ?",
+          "options": [
+            "De verser une aide financière aux locataires.",
+            "De vendre les terrains municipaux au plus offrant.",
+            "De raccourcir la liste d'attente.",
+            "De mettre des terrains publics à la disposition des coopératives."
+          ],
+          "answer": 3,
+          "why": "“Qu'ils nous réservent des terrains municipaux plutôt que de les vendre au plus offrant”：他希望市政土地留给合作社。plutôt que＝而不是，所以卖给出价最高者恰恰是他不想要的。注意 un terrain＝一块地。"
+        }
+      ]
+    },
+    {
+      "id": "co-i-06",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Un musée qui s'ouvre",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Geneviève Caron, vous dirigez un musée régional dans Charlevoix. Depuis votre arrivée, la fréquentation a doublé. Quel est votre secret ?",
+          "fa": "Geneviève Caron，您在夏洛瓦（Charlevoix）管理一家地区博物馆。您上任以来，参观人数翻了一番。您的秘诀是什么？"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "Il n'y a pas de secret ! J'ai simplement arrêté de considérer le musée comme un endroit où l'on vient admirer des objets en silence.",
+          "fa": "没有什么秘诀！我只是不再把博物馆看成一个大家安安静静来欣赏物品的地方。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Qu'avez-vous changé, concrètement ?",
+          "fa": "具体来说，您改变了什么？"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "D'abord les horaires : nous ouvrons le jeudi soir jusqu'à vingt-deux heures, avec de la musique. Ensuite, nous avons demandé aux habitants de prêter des objets et de raconter leur histoire. L'exposition sur les métiers de la forêt a été montée presque entièrement avec eux.",
+          "fa": "首先是开放时间：我们周四晚上开到二十二点，还有音乐。其次，我们请当地居民出借物品，讲述他们的故事。林业职业展几乎全部是和他们一起办起来的。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Certains de vos collègues trouvent que c'est du divertissement, pas de la culture.",
+          "fa": "您的一些同行认为，这是娱乐，不是文化。"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "Je connais la critique. Mais un musée vide ne transmet rien à personne. Je n'ai pas baissé le niveau des expositions ; j'ai baissé la hauteur de la marche à l'entrée.",
+          "fa": "这种批评我知道。但一个空荡荡的博物馆什么也传递不了。我没有降低展览的水平；我降低的是门口台阶的高度。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Les touristes sont-ils votre public principal ?",
+          "fa": "游客是你们的主要观众吗？"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "L'été, oui. Mais ma vraie fierté, ce sont les gens d'ici, ceux qui n'étaient jamais entrés et qui reviennent maintenant avec leurs petits-enfants.",
+          "fa": "夏天是。但我真正自豪的是本地人，那些以前从没进来过、现在带着孙子孙女回来的人。"
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Un projet pour l'an prochain ?",
+          "fa": "明年有什么计划？"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "Sortir du musée, justement : une exposition itinérante dans les villages qui n'ont ni bibliothèque ni salle de spectacle.",
+          "fa": "正是走出博物馆：在那些既没有图书馆也没有演出场地的村庄办巡回展览。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Comment Geneviève Caron répond-elle aux critiques de ses collègues ?",
+          "options": [
+            "Elle reconnaît que ses expositions sont surtout du divertissement.",
+            "Elle dit que la culture n'intéresse plus personne.",
+            "Elle explique qu'elle a dû simplifier les expositions pour les touristes.",
+            "Elle affirme avoir rendu le musée plus accessible sans en diminuer la qualité."
+          ],
+          "answer": 3,
+          "why": "“Je n'ai pas baissé le niveau des expositions ; j'ai baissé la hauteur de la marche à l'entrée”：这是一个比喻，意思是质量没变，但博物馆更容易让人走进来了。所以她既没有承认只是娱乐，也没有说简化了展览。注意 la fréquentation＝参观人数。"
+        },
+        {
+          "q": "De quoi est-elle le plus fière ?",
+          "options": [
+            "D'avoir fait venir des habitants de la région qui ne fréquentaient pas le musée.",
+            "Du nombre de touristes en été.",
+            "Des soirées musicales du jeudi.",
+            "De l'exposition itinérante dans les villages."
+          ],
+          "answer": 0,
+          "why": "“Ma vraie fierté, ce sont les gens d'ici, ceux qui n'étaient jamais entrés”：她最自豪的是以前从不来的本地人。游客只是夏天的观众，巡回展览是明年的计划，还不是成绩。"
+        }
+      ]
+    },
+    {
+      "id": "co-rp-01",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "Un potager sur le toit",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Nous sommes sur le toit d'un supermarché de Montréal. Ici, pas de climatiseurs ni de gravier, mais des rangées de tomates, de fines herbes et de poivrons. Ce potager grand comme une patinoire appartient au magasin, qui vend la récolte directement, deux étages plus bas.",
+          "fa": "我们现在在蒙特利尔一家超市的屋顶上。这里没有空调机，也没有碎石，而是一排排西红柿、香草和甜椒。这片菜园有一个溜冰场那么大，属于这家超市，收获的蔬菜直接在楼下两层的店里出售。"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Marie-Ève Gauthier, la maraîchère responsable, nous explique l'intérêt du projet.",
+          "fa": "负责的菜农 Marie-Ève Gauthier 向我们介绍这个项目的好处。"
+        },
+        {
+          "s": "B",
+          "name": "Marie-Ève Gauthier",
+          "fr": "Les légumes sont cueillis le matin et ils sont sur les tablettes avant midi. Zéro transport, zéro emballage. Et le toit vert garde le magasin plus frais l'été : la facture de climatisation a baissé.",
+          "fa": "蔬菜早上采摘，中午以前就上了货架。零运输，零包装。而且绿色屋顶让商店夏天更凉快：空调费降下来了。"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Les clients apprécient, même si les prix sont un peu plus élevés que ceux des légumes importés. Mais tout n'est pas simple.",
+          "fa": "顾客很喜欢，尽管价格比进口蔬菜稍微高一点。但并不是一切都那么简单。"
+        },
+        {
+          "s": "B",
+          "name": "Marie-Ève Gauthier",
+          "fr": "Le vent, là-haut, est notre pire ennemi, bien plus que les insectes. Et la saison est courte : de mai à octobre. L'hiver, le toit ne produit rien.",
+          "fa": "上面的风是我们最大的敌人，比虫子厉害多了。而且季节很短：从五月到十月。冬天屋顶什么也种不出来。"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Malgré ces limites, l'expérience intéresse d'autres commerces. Reste un obstacle de taille : la plupart des toits existants ne sont pas assez solides pour supporter le poids de la terre. Pour l'instant, cette agriculture en hauteur demeure donc l'exception plutôt que la règle.",
+          "fa": "尽管有这些限制，这个尝试还是引起了其他商家的兴趣。但还有一个很大的障碍：大部分现有屋顶不够结实，承受不了泥土的重量。所以目前，这种高空农业仍然是例外，而不是常态。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel avantage du potager la maraîchère mentionne-t-elle ?",
+          "options": [
+            "Il permet de vendre des légumes moins chers que les légumes importés.",
+            "Il fait baisser les dépenses de climatisation du magasin.",
+            "Il produit des légumes toute l'année.",
+            "Il protège le magasin du vent."
+          ],
+          "answer": 1,
+          "why": "她说“le toit vert garde le magasin plus frais l'été : la facture de climatisation a baissé”。价格“un peu plus élevés”，冬天屋顶“ne produit rien”，风是“notre pire ennemi”。魁北克用法：les tablettes 在这里是“货架”，不是平板电脑。"
+        },
+        {
+          "q": "Pourquoi ce type de projet reste-t-il rare ?",
+          "options": [
+            "Les clients refusent de payer plus cher.",
+            "Les insectes détruisent les récoltes.",
+            "Peu de bâtiments peuvent porter une telle charge.",
+            "Les autres commerces ne s'y intéressent pas."
+          ],
+          "answer": 2,
+          "why": "“La plupart des toits existants ne sont pas assez solides pour supporter le poids de la terre”：大多数屋顶承受不了泥土的重量。顾客很喜欢（“Les clients apprécient”），其他商家也感兴趣（“l'expérience intéresse d'autres commerces”）。这里 supporter 是“承受重量”；说人的时候它的意思是“忍受”。"
+        }
+      ]
+    },
+    {
+      "id": "co-rp-02",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "Des retraités au volant",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Il est six heures trente à Drummondville, et Gilles Hamel, soixante-sept ans, fait le tour de son autobus jaune avec une lampe de poche. Ancien comptable, il a pris le volant il y a deux ans, comme beaucoup de retraités de la région.",
+          "fa": "德拉蒙德维尔（Drummondville）早上六点半，六十七岁的 Gilles Hamel 拿着手电筒绕着他的黄色校车检查一圈。他以前是会计，两年前开始当司机，和这个地区的许多退休人员一样。"
+        },
+        {
+          "s": "B",
+          "name": "Gilles Hamel",
+          "fr": "Je m'ennuyais à la maison. Ici, je travaille le matin et en fin d'après-midi, j'ai mes journées libres et mes étés aussi. Et les enfants, ça garde jeune !",
+          "fa": "我在家里闷得慌。在这里，我早上和傍晚工作，白天有空，夏天也放假。而且跟孩子们在一起，人会变年轻！"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Sans ces retraités, plusieurs trajets auraient été supprimés à la rentrée. La directrice du transporteur, Lucie Bernier, ne s'en cache pas.",
+          "fa": "如果没有这些退休人员，开学时好几条线路就会被取消。运输公司的负责人 Lucie Bernier 对此毫不掩饰。"
+        },
+        {
+          "s": "C",
+          "name": "Lucie Bernier",
+          "fr": "Plus de la moitié de mes chauffeurs ont plus de soixante ans. Les jeunes ne veulent pas d'un horaire coupé en deux, avec un salaire à temps partiel. Je les comprends, mais ça m'inquiète : dans cinq ans, qui va conduire ?",
+          "fa": "我的司机里一半以上都超过六十岁了。年轻人不想要被拆成两段的工作时间，拿的还是兼职工资。我理解他们，但这让我担心：五年以后，谁来开车？"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Pour attirer de nouveaux candidats, l'entreprise paie désormais la formation et propose aux chauffeurs des heures supplémentaires à l'entretien des véhicules. Résultat encourageant : une dizaine de personnes se sont inscrites, dont plusieurs parents d'élèves.",
+          "fa": "为了吸引新的应聘者，公司现在承担培训费用，并为司机提供维护车辆的额外工时。结果令人鼓舞：大约十个人报了名，其中有好几位是学生家长。"
+        },
+        {
+          "s": "B",
+          "name": "Gilles Hamel",
+          "fr": "Tant que la santé est là, je reste. Mais ne comptez pas sur moi à quatre-vingts ans !",
+          "fa": "只要身体还行，我就留下。不过别指望我八十岁还在开！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi les jeunes sont-ils peu attirés par ce métier, selon la directrice ?",
+          "options": [
+            "Parce que la formation coûte trop cher.",
+            "Parce qu'ils n'aiment pas travailler avec des enfants.",
+            "À cause d'un horaire morcelé et d'un revenu insuffisant.",
+            "Parce qu'il faut travailler pendant l'été."
+          ],
+          "answer": 2,
+          "why": "负责人说“Les jeunes ne veulent pas d'un horaire coupé en deux, avec un salaire à temps partiel”：工作时间被拆成两段，工资又是兼职水平。培训是公司出钱的，夏天其实是放假的（“mes étés aussi”）。"
+        },
+        {
+          "q": "Que fait l'entreprise pour recruter ?",
+          "options": [
+            "Elle prend en charge la formation et offre du travail complémentaire.",
+            "Elle n'embauche plus que des retraités.",
+            "Elle supprime certains trajets.",
+            "Elle verse une prime aux parents d'élèves."
+          ],
+          "answer": 0,
+          "why": "“L'entreprise paie désormais la formation et propose aux chauffeurs des heures supplémentaires à l'entretien des véhicules”：公司承担培训，还提供额外工时。学生家长只是报名的人中的一部分，线路也没有被取消（“auraient été supprimés”是条件式：本来会被取消）。注意 la formation＝培训，désormais＝从今以后。"
+        }
+      ]
+    },
+    {
+      "id": "co-rp-03",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "La classe dehors",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Ce matin, il fait moins huit degrés à Saint-Jérôme, et pourtant la classe de troisième année de l'école des Hauteurs n'est pas à l'intérieur. Les vingt-deux élèves sont assis sur des bûches, dans le petit bois derrière la cour. Leur enseignante, Valérie Roy, donne ainsi un cours dehors chaque jour, beau temps, mauvais temps.",
+          "fa": "今天早上圣热罗姆（Saint-Jérôme）气温零下八度，可是 des Hauteurs 小学三年级的这个班并不在教室里。二十二名学生坐在操场后面小树林里的木墩上。他们的老师 Valérie Roy 每天都在户外上一节课，不管天气好坏。"
+        },
+        {
+          "s": "B",
+          "name": "Valérie Roy",
+          "fr": "Aujourd'hui, on fait des mathématiques : ils mesurent le tour des arbres et calculent des moyennes. Dehors, ceux qui ont du mal à rester assis participent enfin. Je fais moins de discipline et plus d'enseignement.",
+          "fa": "今天我们上数学：他们测量树的周长，然后算平均数。在户外，那些坐不住的孩子终于参与进来了。我花在管纪律上的时间少了，教学的时间多了。"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Les parents étaient sceptiques au début, surtout à cause du froid. L'école a donc constitué une réserve de mitaines et de bottes pour les enfants mal équipés.",
+          "fa": "家长们一开始持怀疑态度，主要是因为天冷。所以学校准备了一批手套和靴子，给装备不足的孩子用。"
+        },
+        {
+          "s": "C",
+          "name": "Un père",
+          "fr": "Moi, je craignais qu'ils prennent du retard dans le programme. Finalement, mon fils me raconte ses journées, ce qu'il ne faisait jamais avant.",
+          "fa": "我本来担心他们会跟不上教学进度。结果呢，我儿子会跟我讲他一天的经历，这是他以前从来不做的。"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Les résultats scolaires, eux, ne sont ni meilleurs ni moins bons que dans les autres classes. Mais la direction note une baisse des absences et des conflits dans la cour. Trois autres enseignants de l'école se préparent à suivre l'exemple l'an prochain, à condition d'obtenir la formation nécessaire.",
+          "fa": "至于学习成绩，既不比其他班好，也不比其他班差。但学校领导注意到缺勤和操场上的冲突都减少了。学校另外三位老师准备明年效仿，前提是能获得必要的培训。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel changement l'enseignante observe-t-elle quand elle enseigne dehors ?",
+          "options": [
+            "Les élèves obtiennent de meilleures notes en mathématiques.",
+            "Elle doit consacrer plus de temps à la discipline.",
+            "Les élèves agités s'impliquent davantage.",
+            "Les élèves se plaignent moins du froid."
+          ],
+          "answer": 2,
+          "why": "“Dehors, ceux qui ont du mal à rester assis participent enfin. Je fais moins de discipline et plus d'enseignement”：好动的孩子参与得更多了，她花在纪律上的时间更少，而不是更多。注意 rester＝停留、保持，不是“休息”。"
+        },
+        {
+          "q": "Que constate la direction de l'école ?",
+          "options": [
+            "Les résultats scolaires se sont nettement améliorés.",
+            "Les élèves manquent moins souvent l'école et se disputent moins.",
+            "Les parents restent opposés au projet.",
+            "Tous les enseignants donneront des cours dehors l'an prochain."
+          ],
+          "answer": 1,
+          "why": "“La direction note une baisse des absences et des conflits dans la cour”：缺勤和打架都减少了。成绩“ni meilleurs ni moins bons”，而且只有“Trois autres enseignants”会加入，还要“à condition d'obtenir la formation”，不是所有老师。注意 la direction＝学校领导层，不是“方向”。"
+        }
+      ]
+    },
+    {
+      "id": "co-rp-04",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "La friperie a la cote",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Un samedi après-midi dans une friperie du quartier Limoilou, à Québec. Il faut jouer des coudes pour atteindre les présentoirs. La clientèle a changé : ce ne sont plus seulement des gens au budget serré, mais beaucoup d'adolescents et de jeunes adultes.",
+          "fa": "周六下午，魁北克市 Limoilou 街区的一家二手服装店。要挤过人群才能走到衣架前。顾客群变了：不再只是手头紧的人，还有很多青少年和年轻人。"
+        },
+        {
+          "s": "B",
+          "name": "Jeanne",
+          "fr": "Moi, je n'achète presque plus de neuf. C'est moins cher, bien sûr, mais surtout, je trouve des pièces que personne d'autre ne porte. Et je sais que je ne fais pas fabriquer un vêtement de plus.",
+          "fa": "我几乎不再买新衣服了。当然是因为便宜，但最主要的是，我能找到别人都不穿的衣服。而且我知道，我没有让工厂再多生产一件衣服。"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "La gérante, Nathalie Poirier, confirme : ses ventes ont augmenté de moitié en trois ans. Mais ce succès a un revers.",
+          "fa": "店长 Nathalie Poirier 证实：三年来她的销售额增长了一半。但这种成功也有另一面。"
+        },
+        {
+          "s": "C",
+          "name": "Nathalie Poirier",
+          "fr": "On reçoit de plus en plus de dons, mais la qualité baisse. Beaucoup de vêtements bon marché se déforment après trois lavages : on ne peut pas les revendre. On en jette presque un tiers.",
+          "fa": "我们收到的捐赠越来越多，但质量在下降。很多便宜衣服洗三次就变形了：没法再卖。我们差不多要扔掉三分之一。"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Autre effet inattendu : la demande fait monter les prix, au point que certains clients de longue date peinent à s'habiller ici.",
+          "fa": "另一个意想不到的结果是：需求推高了价格，以至于一些老顾客已经很难在这里买得起衣服了。"
+        },
+        {
+          "s": "C",
+          "name": "Nathalie Poirier",
+          "fr": "C'est notre dilemme. On veut rester accessibles à ceux qui en ont vraiment besoin. Alors on garde un rayon à prix fixe, très bas, pour les vêtements d'enfants et les manteaux d'hiver.",
+          "fa": "这就是我们的两难。我们希望让真正需要的人买得起。所以我们保留了一个固定低价区，卖童装和冬季外套。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Jeanne achète-t-elle surtout des vêtements d'occasion ?",
+          "options": [
+            "Uniquement parce qu'ils coûtent moins cher.",
+            "Parce que les vêtements neufs se déforment au lavage.",
+            "Parce qu'elle a un budget très serré.",
+            "Avant tout pour porter des vêtements originaux."
+          ],
+          "answer": 3,
+          "why": "“C'est moins cher, bien sûr, mais surtout, je trouve des pièces que personne d'autre ne porte”：“mais surtout”引出她最主要的理由，即独一无二的衣服。价格只是理由之一，所以 Uniquement 不对。（d'occasion＝二手的。）"
+        },
+        {
+          "q": "Quel problème la gérante veut-elle limiter avec son rayon à prix fixe ?",
+          "options": [
+            "La mauvaise qualité des dons reçus.",
+            "La hausse des prix, qui pénalise les clients les plus modestes.",
+            "La baisse des ventes depuis trois ans.",
+            "Le manque de vêtements pour les adolescents."
+          ],
+          "answer": 1,
+          "why": "价格上涨了（“la demande fait monter les prix”），老顾客“peinent à s'habiller ici”；“rayon à prix fixe, très bas”就是为了让店“accessibles à ceux qui en ont vraiment besoin”。销售额是上升，不是下降。注意 modeste 在这里指“收入低的”。"
+        }
+      ]
+    },
+    {
+      "id": "co-d-01",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Les titres de midi",
+      "script": [
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "Bonjour, voici les titres de midi. La Ville de Belle-Rive renonce à son projet de tramway.",
+          "fa": "大家好，下面是午间新闻提要。Belle-Rive 市放弃有轨电车项目。"
+        },
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "Le maire l'a confirmé ce matin : les coûts estimés ont presque triplé en quatre ans, et la municipalité n'a plus les moyens de poursuivre.",
+          "fa": "市长今天上午证实：四年来预算成本几乎涨了两倍，市政府已无力继续推进。"
+        },
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "À la place, la Ville promet des voies réservées aux autobus dès l'an prochain.",
+          "fa": "作为替代，市政府承诺从明年起开设公交专用道。"
+        },
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "L'opposition dénonce des années d'études pour rien, tandis que les commerçants du boulevard, qui redoutaient les travaux, se disent soulagés.",
+          "fa": "反对派指责多年的研究白费了，而原本担心施工的大道沿线商户则表示松了一口气。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle est l'information principale de ce bulletin ?",
+          "options": [
+            "Un projet de transport est abandonné pour des raisons financières.",
+            "Les travaux du tramway commenceront l'an prochain.",
+            "Les commerçants protestent contre l'abandon du tramway.",
+            "L'opposition réclame des voies réservées aux autobus."
+          ],
+          "answer": 0,
+          "why": "“La Ville de Belle-Rive renonce à son projet de tramway”，因为“les coûts estimés ont presque triplé”：项目因资金原因被放弃。商户是 soulagés（松了口气），不是在抗议；公交专用道是市政府的承诺，不是反对派的要求。注意：tripler 是“变成三倍”，即中文的“涨了两倍”；les travaux＝施工。"
+        }
+      ]
+    },
+    {
+      "id": "co-d-02",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Tribune des auditeurs",
+      "script": [
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "Moi, ce qui m'agace, c'est qu'on nous demande maintenant un pourboire partout : au comptoir de la boulangerie, au café où je me sers moi-même.",
+          "fa": "我觉得烦的是，现在到处都要我们给小费：面包店的柜台要，我自助取餐的咖啡馆也要。"
+        },
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "Je n'ai rien contre le pourboire au restaurant, le serveur le mérite.",
+          "fa": "我不反对在餐厅给小费，服务员应得的。"
+        },
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "Mais quand la machine me propose dix-huit, vingt ou vingt-cinq pour cent pour un muffin qu'on m'a tendu par-dessus le comptoir, je me sens piégé.",
+          "fa": "可是当别人隔着柜台递给我一个松饼，机器却让我选百分之十八、二十还是二十五的时候，我觉得自己被套住了。"
+        },
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "On culpabilise le client au lieu de payer correctement les employés.",
+          "fa": "这是在让顾客感到内疚，而不是给员工合理的工资。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que critique cet auditeur ?",
+          "options": [
+            "Le pourboire laissé aux serveurs dans les restaurants.",
+            "Le prix trop élevé des muffins.",
+            "L'extension du pourboire à des situations où il n'y a presque pas de service.",
+            "Le salaire trop élevé des employés de café."
+          ],
+          "answer": 2,
+          "why": "他不满的是“on nous demande maintenant un pourboire partout”，连自助的地方也要。他接受餐厅的小费（“Je n'ai rien contre le pourboire au restaurant”），并认为应该“correctement”地付员工工资，意思是员工工资太低，而不是太高。在加拿大，小费文化和中国很不一样，这类话题在考试里常见。"
+        }
+      ]
+    },
+    {
+      "id": "co-d-03",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Déclaration de la mairesse",
+      "script": [
+        {
+          "s": "A",
+          "name": "Mairesse",
+          "fr": "Je veux d'abord dire aux familles évacuées que nous ne les laisserons pas tomber.",
+          "fa": "首先我想对被疏散的家庭说：我们不会丢下你们不管。"
+        },
+        {
+          "s": "A",
+          "name": "Mairesse",
+          "fr": "Le niveau de la rivière a commencé à baisser cette nuit, mais il est trop tôt pour rentrer : tant que les ingénieurs n'auront pas inspecté chaque rue, personne ne sera autorisé à regagner son domicile.",
+          "fa": "河水水位从昨夜开始下降，但现在回家还为时过早：在工程师检查完每一条街道之前，任何人都不得返回住所。"
+        },
+        {
+          "s": "A",
+          "name": "Mairesse",
+          "fr": "Je sais que l'attente est pénible. Le centre sportif restera ouvert aussi longtemps qu'il le faudra, et une aide financière d'urgence sera versée dès lundi.",
+          "fa": "我知道等待很难熬。体育中心会一直开放，需要多久就开多久，紧急经济援助从周一起发放。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que dit la mairesse aux sinistrés ?",
+          "options": [
+            "Ils peuvent rentrer, puisque l'eau a baissé.",
+            "Le centre sportif fermera lundi.",
+            "Ils doivent patienter avant de retourner chez eux.",
+            "Les ingénieurs ont déjà inspecté toutes les rues."
+          ],
+          "answer": 2,
+          "why": "“Il est trop tôt pour rentrer : tant que les ingénieurs n'auront pas inspecté chaque rue, personne ne sera autorisé à regagner son domicile”：“tant que ... ne ... pas”相当于中文的“在……之前（不）”，所以他们必须等。水位降了，但还不够；周一是经济援助开始发放的时间。（les sinistrés＝受灾群众。）"
+        }
+      ]
+    },
+    {
+      "id": "co-d-04",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Discussion entre voisins",
+      "script": [
+        {
+          "s": "A",
+          "name": "Martine",
+          "fr": "Franchement, ces logements loués aux touristes, ça vide nos quartiers. Dans mon immeuble, il ne reste que trois vrais voisins.",
+          "fa": "说真的，这些租给游客的房子把我们的街区都掏空了。我那栋楼里只剩三户真正的邻居了。"
+        },
+        {
+          "s": "B",
+          "name": "Denis",
+          "fr": "Je comprends, mais pour beaucoup de propriétaires, c'est ce qui permet de payer l'hypothèque. Et les touristes font vivre les restaurants du coin.",
+          "fa": "我理解，但对很多房主来说，这是他们还房贷的办法。而且游客让附近的餐馆有生意做。"
+        },
+        {
+          "s": "A",
+          "name": "Martine",
+          "fr": "Peut-être, mais pendant ce temps, les familles ne trouvent plus à se loger. Qu'on loue sa propre maison pendant ses vacances, d'accord. Qu'on achète dix appartements pour en faire un hôtel déguisé, non.",
+          "fa": "也许吧，可与此同时，一家一家的人都找不到房子住了。在自己度假的时候把自家房子租出去，可以。买下十套公寓搞成变相的酒店，不行。"
+        },
+        {
+          "s": "B",
+          "name": "Denis",
+          "fr": "Là-dessus, on se rejoint : il faut distinguer les deux cas.",
+          "fa": "在这一点上，我们意见一致：这两种情况要区分开。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Sur quel point les deux personnes sont-elles d'accord ?",
+          "options": [
+            "Il ne faut pas confondre la location occasionnelle de son logement et la location à grande échelle.",
+            "Il faut interdire toute location aux touristes.",
+            "Les touristes n'apportent rien à l'économie du quartier.",
+            "Un propriétaire doit pouvoir louer autant d'appartements qu'il le souhaite."
+          ],
+          "answer": 0,
+          "why": "Martine 把出租自家住房（“d'accord”）和买十套公寓（“non”）区分开来，Denis 说“Là-dessus, on se rejoint : il faut distinguer les deux cas”。所以两人都认为这两种情况不同，谁也不主张全面禁止。注意 la location＝出租、租赁，不是“位置”。"
+        }
+      ]
+    },
+    {
+      "id": "co-d-05",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Publicité à la radio",
+      "script": [
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Vous rêvez de rénover votre cuisine, mais votre budget vous retient ?",
+          "fa": "您梦想翻新厨房，却被预算拖住了脚步？"
+        },
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Chez Rénovation Dumas, jusqu'au trente novembre, ne payez rien avant six mois sur tout projet de plus de cinq mille dollars.",
+          "fa": "在 Rénovation Dumas，即日起至十一月三十日，凡五千加元以上的项目，六个月内无需付款。"
+        },
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Attention : cette offre ne s'applique pas aux électroménagers, et l'installation doit être faite par nos équipes.",
+          "fa": "注意：本优惠不适用于家用电器，且安装必须由我们的施工团队完成。"
+        },
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Rénovation Dumas : on s'occupe de tout, sauf de la vaisselle !",
+          "fa": "Rénovation Dumas：什么都替您搞定，除了洗碗！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "À quelle condition peut-on profiter de cette offre ?",
+          "options": [
+            "Il faut acheter des électroménagers.",
+            "Il faut payer dans les six premiers mois.",
+            "Il faut confier les travaux à l'entreprise.",
+            "Il faut dépenser moins de cinq mille dollars."
+          ],
+          "answer": 2,
+          "why": "“L'installation doit être faite par nos équipes”：必须由这家公司自己的团队施工。优惠不包括 électroménagers（家用电器），项目必须“de plus de cinq mille dollars”（五千以上，不是以下），“ne payez rien avant six mois”是六个月内什么都不用付。"
+        }
+      ]
+    },
+    {
+      "id": "co-d-06",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Témoignage",
+      "script": [
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "J'ai été avocate pendant douze ans. Un bon salaire, un beau bureau, et le dimanche soir, une boule dans le ventre.",
+          "fa": "我当了十二年律师。工资高，办公室漂亮，可每到周日晚上，心里就堵得慌。"
+        },
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "Le jour où j'ai annoncé que je partais pour devenir ébéniste, mes collègues ont cru à une blague.",
+          "fa": "我宣布辞职去当细木工的那天，同事们以为我在开玩笑。"
+        },
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "Je ne vais pas vous mentir : je gagne aujourd'hui trois fois moins, et les premières années ont été dures.",
+          "fa": "我不骗你们：我现在挣的钱只有以前的三分之一，头几年也很艰难。"
+        },
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "Mais quand je livre une table que j'ai fabriquée de mes mains, je sais pourquoi je me lève le matin. Si c'était à refaire, je n'attendrais pas aussi longtemps.",
+          "fa": "但当我交付一张亲手做的桌子时，我知道自己每天早上为什么起床。如果能重来，我不会等那么久。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel regard cette femme porte-t-elle sur son changement de carrière ?",
+          "options": [
+            "Elle l'assume pleinement et regrette seulement de l'avoir fait si tard.",
+            "Elle le regrette à cause de la baisse de ses revenus.",
+            "Elle envisage de retourner à son ancien métier.",
+            "Elle estime que ses collègues avaient raison de ne pas la croire."
+          ],
+          "answer": 0,
+          "why": "“Je sais pourquoi je me lève le matin”表现出她的满足感，“Si c'était à refaire, je n'attendrais pas aussi longtemps”说明她唯一的遗憾是没有早点改行。她接受了收入下降（“trois fois moins”＝只有原来的三分之一），但并不后悔转行。"
+        }
+      ]
+    },
+    {
+      "id": "co-d-07",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Bulletin météo",
+      "script": [
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Et maintenant, les prévisions. Profitez bien de la journée d'aujourd'hui, car ça ne durera pas.",
+          "fa": "下面是天气预报。好好享受今天吧，因为好天气不会持续。"
+        },
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Le soleil dominera jusqu'en fin d'après-midi sur l'ensemble de la province, avec des températures très douces pour la saison.",
+          "fa": "全省直到傍晚都以晴天为主，气温比这个季节通常的要暖和得多。"
+        },
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Mais dès cette nuit, un front froid arrivera par l'ouest : la pluie se changera en neige sur l'Outaouais et les Laurentides, et on attend une dizaine de centimètres d'ici demain midi.",
+          "fa": "但从今晚开始，一股冷锋将从西边移来：在渥太华河谷地区（Outaouais）和劳伦琴山区（Laurentides），雨将转为雪，预计到明天中午积雪约十厘米。"
+        },
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Sur l'est de la province, en revanche, il ne tombera que de la pluie. Prudence sur les routes demain matin.",
+          "fa": "相反，在本省东部，只会下雨。明天早上请注意行车安全。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que prévoit ce bulletin pour demain ?",
+          "options": [
+            "De la neige dans l'ouest et seulement de la pluie dans l'est.",
+            "Du soleil et de la douceur sur toute la province.",
+            "De la neige partout, y compris dans l'est.",
+            "De la pluie dans l'ouest et de la neige dans l'est."
+          ],
+          "answer": 0,
+          "why": "冷锋“par l'ouest”来，渥太华河谷和劳伦琴山区（即西部）下雪；但“Sur l'est de la province, en revanche, il ne tombera que de la pluie”：ne ... que 表示“只”，东部只下雨。晴天和温暖是今天的天气，不是明天的。"
+        }
+      ]
+    },
+    {
+      "id": "co-d-08",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Critique de cinéma",
+      "script": [
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "Je suis allé voir Le Dernier Hiver avec beaucoup d'attentes : le réalisateur nous avait offert un premier film magnifique.",
+          "fa": "我是带着很高的期待去看《最后的冬天》的：这位导演的第一部电影非常出色。"
+        },
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "Cette fois, les images sont toujours aussi belles, et la jeune actrice principale est une révélation.",
+          "fa": "这一次，画面依然那么美，年轻的女主角也让人眼前一亮。"
+        },
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "Mais quelle lenteur ! Le scénario tient en trois lignes et s'étire sur deux heures et demie. Au bout d'une heure, je regardais ma montre.",
+          "fa": "可是节奏太慢了！剧情三行字就能说完，却拉长到两个半小时。看了一个小时，我就开始看表了。"
+        },
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "C'est dommage, parce qu'avec quarante minutes de moins, on tenait un grand film. À voir, à la rigueur, pour la photographie.",
+          "fa": "很可惜，因为要是短四十分钟，这本来是一部伟大的电影。勉强可以去看，冲着摄影去吧。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel est l'avis du critique sur ce film ?",
+          "options": [
+            "Il est enthousiaste et le trouve meilleur que le premier.",
+            "Il est déçu : malgré de belles images, le film est beaucoup trop long.",
+            "Il le déconseille à cause du jeu de l'actrice principale.",
+            "Il le juge trop court pour développer son histoire."
+          ],
+          "answer": 1,
+          "why": "他称赞了画面和女演员，但说“Mais quelle lenteur !”和“avec quarante minutes de moins, on tenait un grand film”：电影太长了，他很失望（“C'est dommage”）。女演员是“une révélation”，是亮点。注意 déçu＝失望。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1212 @@
+{
+  "prompts": [
+    {
+      "id": "ee-a-01",
+      "section": "A",
+      "title": "Un orignal s'offre une baignade à la piscine municipale",
+      "prompt": "Les employés de la piscine extérieure de Rimouski ont eu une surprise de taille en arrivant au travail, mardi matin. Un jeune orignal se tenait au bord du grand bassin et ne semblait pas du tout pressé de repartir.",
+      "fa": "社会新闻（fait divers）的开头：周二早上，Rimouski 市露天游泳池的员工发现一头年轻的驼鹿（orignal）站在大泳池边，一点也不急着离开。你要把这条新闻续写下去：这头动物是怎么进来的，通知了谁，他们做了什么，事情最后怎么收场。不要重复或改写开头的句子，只写新发生的事；用中立的新闻语气、第三人称，分几段写，至少 80 个法语词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Selon le responsable de la piscine, l'animal avait sauté par-dessus la clôture pendant la nuit, sans doute attiré par l'eau. Lorsque les employés se sont approchés, il est entré tranquillement dans le bassin, où il a nagé pendant près d'une heure.\n\nLes agents de protection de la faune ont été appelés vers huit heures. Ils ont expliqué que l'orignal, âgé d'environ deux ans, cherchait probablement à se rafraîchir, car il faisait très chaud depuis plusieurs jours. Par précaution, l'ouverture au public a été retardée.\n\nFinalement, l'animal a été endormi, puis transporté dans une forêt située à trente kilomètres de la ville. Personne n'a été blessé, et la piscine a rouvert ses portes en début d'après-midi, après avoir été entièrement nettoyée.",
+      "plan": [
+        "第 1 段：交代动物是怎么进来的（用愈过去时 plus-que-parfait：il avait sauté），以及员工走近时它做了什么。",
+        "第 2 段：通知了谁、他们怎么解释；写一句间接引语（Ils ont expliqué que ...）和一句被动句（ont été appelés）。",
+        "第 3 段：结局：动物被送到哪里，有没有人受伤，泳池什么时候重新开放。",
+        "最后检查时态：发生的动作用 passé composé，天气和状态的描写用 imparfait。中文靠「了」「正在」这类词表示时间，法语却必须改动词形式，这一步千万别省。"
+      ],
+      "useful": [
+        {
+          "fr": "sans doute attiré par l'eau",
+          "fa": "很可能是被水吸引来的"
+        },
+        {
+          "fr": "les agents de protection de la faune",
+          "fa": "野生动物保护人员"
+        },
+        {
+          "fr": "Ils ont expliqué que ...",
+          "fa": "他们解释说……"
+        },
+        {
+          "fr": "par précaution",
+          "fa": "出于谨慎；以防万一"
+        },
+        {
+          "fr": "être endormi, puis transporté",
+          "fa": "被麻醉，然后被运走"
+        },
+        {
+          "fr": "Personne n'a été blessé.",
+          "fa": "没有人受伤。"
+        },
+        {
+          "fr": "rouvrir ses portes",
+          "fa": "重新对公众开放"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-02",
+      "section": "A",
+      "title": "Un chauffeur d'autobus trouve 12 000 dollars sous un siège",
+      "prompt": "Vendredi soir, à la fin de son service, un chauffeur d'autobus de Montréal a découvert une enveloppe épaisse sous un siège de son véhicule. À l'intérieur se trouvaient 12 000 dollars en billets, mais aucun nom ni aucune adresse.",
+      "fa": "新闻开头：周五晚上，蒙特利尔一名公交车司机下班时，在一个座位下面发现了一个厚信封，里面有 12 000 加元现金，却没有任何姓名或地址。请续写：司机怎么处理这笔钱，失主是怎么找到的，事情最后怎样结束。不要重写开头，只写新信息；用新闻语气和第三人称，分几段写（至少 80 个词）。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Sans hésiter, le chauffeur, Marc Tremblay, a remis l'enveloppe au bureau des objets perdus. Il a déclaré qu'il n'avait jamais pensé à garder cet argent, parce que quelqu'un devait en avoir grand besoin.\n\nGrâce aux caméras de l'autobus, la propriétaire a été retrouvée dès le lendemain. Il s'agissait d'une retraitée de 71 ans qui venait de retirer ses économies pour payer la réparation de son toit. Elle avait posé l'enveloppe à côté d'elle et l'avait oubliée en descendant.\n\nTrès émue, la dame a voulu offrir une récompense au chauffeur, qui l'a refusée. Elle l'a donc invité à souper avec sa famille. De son côté, la société de transport a annoncé qu'il recevrait une médaille pour son honnêteté.",
+      "plan": [
+        "第 1 段：司机的反应（把信封交了出去），再用间接引语转述他的话：Il a déclaré que ...",
+        "第 2 段：失主是怎么找到的（被动句：a été retrouvée），以及她为什么带着这么多钱（愈过去时：elle avait posé / oubliée）。",
+        "第 3 段：结果：失主的感谢和公交公司的决定。",
+        "给人物加上名字、年龄或职业，文章会更像真实的新闻。注意 la propriétaire 是阴性，被动句里的分词也要配合：a été retrouvée。"
+      ],
+      "useful": [
+        {
+          "fr": "sans hésiter",
+          "fa": "毫不犹豫"
+        },
+        {
+          "fr": "le bureau des objets perdus",
+          "fa": "失物招领处"
+        },
+        {
+          "fr": "Il a déclaré que ...",
+          "fa": "他表示……"
+        },
+        {
+          "fr": "grâce aux caméras",
+          "fa": "多亏了摄像头"
+        },
+        {
+          "fr": "Il s'agissait d'une retraitée.",
+          "fa": "那是一位退休的女士。"
+        },
+        {
+          "fr": "retirer ses économies",
+          "fa": "把积蓄从银行取出来"
+        },
+        {
+          "fr": "offrir une récompense",
+          "fa": "给予酬谢；送一份奖励"
+        },
+        {
+          "fr": "pour son honnêteté",
+          "fa": "因为他诚实"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-03",
+      "section": "A",
+      "title": "Six voisins restent coincés cinq heures dans un ascenseur",
+      "prompt": "Dimanche après-midi, six habitants d'un immeuble du centre-ville de Québec sont restés bloqués dans l'ascenseur, entre le quatrième et le cinquième étage. Avant ce jour-là, la plupart d'entre eux ne s'étaient jamais adressé la parole.",
+      "fa": "新闻开头：周日下午，魁北克市中心一栋楼里的六位居民被困在四楼和五楼之间的电梯里；在那天之前，他们大多数人从来没有说过一句话。请你续写：救援什么时候到，这几个小时里发生了什么，之后又怎样。不要重复开头，保持中立的第三人称语气，分几段写，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "L'alarme a été déclenchée immédiatement, mais le technicien, qui se trouvait à l'autre bout de la ville, n'est arrivé que cinq heures plus tard. Pendant ce temps, il faisait de plus en plus chaud dans la cabine, et un enfant de huit ans commençait à avoir peur.\n\nPour le rassurer, une voisine a proposé un jeu, puis chacun a partagé ce qu'il avait dans son sac : de l'eau, des biscuits et même un gâteau qu'un étudiant venait d'acheter. Un passager a raconté que tout le monde avait fini par rire et par chanter.\n\nLes six voisins ont été libérés vers vingt heures, fatigués mais en bonne santé. Depuis, ils ont décidé d'organiser un repas dans la cour de l'immeuble chaque premier dimanche du mois.",
+      "plan": [
+        "第 1 段：谁被通知了，为什么救援来得晚；用 imparfait 描写电梯里的情况（il faisait chaud）。",
+        "第 2 段：邻居们怎么打发时间；让一位目击者开口说话（Un passager a raconté que ...）。",
+        "第 3 段：他们获救（被动：ont été libérés），以及这件事给邻里关系带来的意外结果。",
+        "用 pendant ce temps、puis 和 depuis 把时间顺序交代清楚。"
+      ],
+      "useful": [
+        {
+          "fr": "déclencher l'alarme",
+          "fa": "拉响警报"
+        },
+        {
+          "fr": "pendant ce temps",
+          "fa": "在这段时间里"
+        },
+        {
+          "fr": "de plus en plus chaud",
+          "fa": "越来越热"
+        },
+        {
+          "fr": "pour le rassurer",
+          "fa": "为了让他安心"
+        },
+        {
+          "fr": "Un passager a raconté que ...",
+          "fa": "一位乘客讲述说……"
+        },
+        {
+          "fr": "finir par rire",
+          "fa": "最后笑了起来"
+        },
+        {
+          "fr": "être libéré",
+          "fa": "获救；被放出来"
+        },
+        {
+          "fr": "depuis, ...",
+          "fa": "从那以后，……"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-04",
+      "section": "A",
+      "title": "Un perroquet trop bavard fait arrêter deux cambrioleurs",
+      "prompt": "Dans la nuit de lundi à mardi, un homme s'est introduit dans une maison de Sherbrooke pendant que les propriétaires étaient en vacances. Il n'avait pas prévu que le perroquet de la famille, lui, était resté sur place.",
+      "fa": "新闻开头：周一夜里，一名男子趁房主外出度假，潜入 Sherbrooke 的一栋房子；可他没想到，这家人的鹦鹉留在了家里。请续写：小偷做了什么，鹦鹉起了什么作用，警方怎样破案。不要照抄开头；写新的事件和细节，用新闻语气、第三人称，分几段，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Le cambrioleur a pris des bijoux et un ordinateur, puis il a téléphoné à un complice pour lui demander de venir le chercher. Pendant la conversation, il a répété plusieurs fois le prénom de cet ami ainsi que le nom d'une rue.\n\nÀ leur retour, les propriétaires ont constaté que la porte arrière avait été forcée. Ils ont aussi remarqué que leur perroquet, Coco, répétait sans arrêt des mots qu'ils ne lui avaient jamais appris. Ils en ont parlé aux policiers, qui ont d'abord souri avant de vérifier cette piste.\n\nGrâce à ces indices, les deux hommes ont été arrêtés trois jours plus tard. Selon la police, ils ont reconnu les faits, et les objets volés ont été rendus à la famille.",
+      "plan": [
+        "第 1 段：按顺序用 passé composé 写小偷的行动，并说出鹦鹉听到了什么。",
+        "第 2 段：房主回家：他们看到了什么（愈过去时的被动：avait été forcée），又从鹦鹉嘴里听到了什么奇怪的话。",
+        "第 3 段：警方调查的结果：逮捕、认罪、归还物品；注明消息来源（Selon la police, ...）。",
+        "注意被动句里的过去分词要和主语性数配合：ont été arrêtés、ont été rendus（复数加 -s）。中文没有这种变化，最容易漏掉。"
+      ],
+      "useful": [
+        {
+          "fr": "s'introduire dans une maison",
+          "fa": "偷偷潜入一栋房子"
+        },
+        {
+          "fr": "un complice",
+          "fa": "同伙"
+        },
+        {
+          "fr": "à leur retour",
+          "fa": "在他们回来的时候"
+        },
+        {
+          "fr": "constater que ...",
+          "fa": "发现……；注意到……"
+        },
+        {
+          "fr": "La porte avait été forcée.",
+          "fa": "门被撬开了。"
+        },
+        {
+          "fr": "grâce à ces indices",
+          "fa": "多亏了这些线索"
+        },
+        {
+          "fr": "reconnaître les faits",
+          "fa": "承认罪行"
+        },
+        {
+          "fr": "être rendu à la famille",
+          "fa": "被归还给家人"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-05",
+      "section": "A",
+      "title": "Une bouteille à la mer retrouvée trente-deux ans plus tard",
+      "prompt": "En se promenant sur une plage des Îles-de-la-Madeleine, samedi dernier, une adolescente a ramassé une vieille bouteille en verre à moitié enfouie dans le sable. Elle contenait une lettre écrite à la main, datée de l'été 1994.",
+      "fa": "新闻开头：上周六，一名少女在 Îles-de-la-Madeleine 的海滩上散步时，捡到一个半埋在沙子里的旧玻璃瓶，里面有一封手写的信，日期是 1994 年夏天。接下来由你续写：信是谁写的，写了什么，作者是怎么找到的，后来发生了什么。不要重复开头；用新闻语气、第三人称，分几段，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "La lettre avait été rédigée par un garçon de dix ans, prénommé Julien, qui passait alors ses vacances en Gaspésie. Il y racontait sa journée de pêche avec son père et demandait à la personne qui trouverait la bouteille de lui répondre. Une adresse était encore lisible au bas de la page.\n\nCurieuse, la jeune fille a publié une photo du message sur Internet. En quelques heures, l'image a été partagée des milliers de fois, et un homme de 42 ans s'est reconnu. Il a expliqué qu'il avait complètement oublié cette bouteille jetée à l'eau.\n\nLes deux correspondants se sont parlé par téléphone dès le lendemain. Julien a promis de venir aux Îles cet été pour remercier l'adolescente en personne.",
+      "plan": [
+        "第 1 段：信的内容和作者；因为说的是很久以前的事，要用 plus-que-parfait 和 imparfait（avait été rédigée、il y racontait）。",
+        "第 2 段：女孩为了找到作者做了什么，作者又说了什么（Il a expliqué que ...）。",
+        "第 3 段：圆满结局：通电话、约好见面。",
+        "年龄和日期要算对，故事才合乎逻辑：1994 年十岁，三十二年后就是 42 岁。"
+      ],
+      "useful": [
+        {
+          "fr": "avoir été rédigé par ...",
+          "fa": "由……写成"
+        },
+        {
+          "fr": "prénommé Julien",
+          "fa": "名叫 Julien"
+        },
+        {
+          "fr": "Il y racontait sa journée.",
+          "fa": "他在信里讲述了自己的一天。"
+        },
+        {
+          "fr": "encore lisible",
+          "fa": "仍然看得清"
+        },
+        {
+          "fr": "être partagé des milliers de fois",
+          "fa": "被转发了成千上万次"
+        },
+        {
+          "fr": "Il a expliqué que ...",
+          "fa": "他解释说……"
+        },
+        {
+          "fr": "dès le lendemain",
+          "fa": "从第二天起；第二天就"
+        },
+        {
+          "fr": "en personne",
+          "fa": "亲自；当面"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-06",
+      "section": "A",
+      "title": "Guidé par son GPS, un touriste se retrouve sur une piste de motoneige",
+      "prompt": "Un touriste européen qui se rendait à son hôtel, près de Mont-Tremblant, a suivi les indications de son GPS sans se poser de questions, mercredi soir. Quelques minutes plus tard, sa voiture de location roulait au milieu d'une piste de motoneige.",
+      "fa": "新闻开头：周三晚上，一名欧洲游客在 Mont-Tremblant 附近去酒店的路上，完全照着 GPS 走，几分钟后，他租来的车竟开到了雪地摩托（motoneige）专用道中间。请续写：出了什么问题，谁帮了他，事情最后怎样结束。不要改写开头；写新的事件，中立语气、第三人称，分几段，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Il neigeait fort et la nuit était déjà tombée lorsque le conducteur a compris son erreur. Il a tenté de faire demi-tour, mais sa voiture s'est enfoncée dans la neige. Comme son téléphone ne captait aucun réseau, il a dû attendre dans le froid.\n\nVers vingt-deux heures, il a été découvert par deux motoneigistes qui rentraient chez eux. L'un d'eux a raconté qu'ils avaient d'abord cru à une plaisanterie en apercevant des phares au milieu de la forêt. Ils ont conduit le touriste jusqu'à son hôtel.\n\nLa voiture a été remorquée le lendemain matin, sans aucun dégât. L'homme, qui n'avait jamais conduit en hiver, a déclaré qu'il regarderait désormais les panneaux avant d'écouter son GPS.",
+      "plan": [
+        "第 1 段：用 imparfait 搭建场景（Il neigeait、la nuit était tombée），再写司机做了什么、为什么被困住。",
+        "第 2 段：谁发现了他（被动：il a été découvert par ...），他们讲了什么（间接引语）。",
+        "第 3 段：车子的下落和司机得到的教训（a déclaré qu'il regarderait ...）。",
+        "用 comme 和 mais 交代原因和转折，把句子连起来，不要全是短句。"
+      ],
+      "useful": [
+        {
+          "fr": "La nuit était déjà tombée.",
+          "fa": "天已经黑了。"
+        },
+        {
+          "fr": "faire demi-tour",
+          "fa": "掉头"
+        },
+        {
+          "fr": "s'enfoncer dans la neige",
+          "fa": "陷进雪里"
+        },
+        {
+          "fr": "ne capter aucun réseau",
+          "fa": "完全没有信号"
+        },
+        {
+          "fr": "L'un d'eux a raconté que ...",
+          "fa": "其中一人讲述说……"
+        },
+        {
+          "fr": "croire à une plaisanterie",
+          "fa": "以为是开玩笑"
+        },
+        {
+          "fr": "être remorqué",
+          "fa": "被拖走"
+        },
+        {
+          "fr": "sans aucun dégât",
+          "fa": "毫无损坏"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-07",
+      "section": "A",
+      "title": "À neuf ans, elle sauve son grand-père grâce à un atelier suivi à l'école",
+      "prompt": "Samedi matin, à Trois-Rivières, Léa, neuf ans, jouait aux cartes avec son grand-père quand celui-ci s'est soudainement effondré sur le plancher de la cuisine. La fillette était seule avec lui dans la maison.",
+      "fa": "新闻开头：周六早上在 Trois-Rivières，九岁的 Léa 正和爷爷玩纸牌，爷爷突然倒在厨房地板上；当时家里只有她和爷爷两个人。请续写：Léa 做了什么，救援怎么赶到，爷爷情况如何。不要重复开头；只写新信息，用新闻语气、第三人称，分几段，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Sans paniquer, Léa a composé le 911 et a décrit calmement la situation. Elle a précisé que son grand-père respirait mal et qu'il ne répondait plus. Deux semaines plus tôt, elle avait suivi un atelier de premiers soins à l'école.\n\nGuidée par la répartitrice, elle a placé le vieil homme sur le côté, puis elle est allée ouvrir la porte aux ambulanciers, qui sont arrivés en sept minutes. L'homme de 74 ans a été transporté à l'hôpital, où les médecins ont confirmé qu'il avait fait un malaise cardiaque.\n\nIl est aujourd'hui hors de danger et devrait rentrer chez lui dans quelques jours. La direction de l'école, très fière, a annoncé que l'atelier serait désormais offert à tous les élèves.",
+      "plan": [
+        "第 1 段：Léa 的反应，以及她对急救中心说的话（Elle a précisé que ...）；交代她是在哪里学会的（plus-que-parfait）。",
+        "第 2 段：救护车赶到并把病人送往医院（被动：a été transporté），医生的诊断。",
+        "第 3 段：爷爷现在的情况和学校的反应。",
+        "加入数字细节（年龄、几分钟、几周前）会让文章更像新闻。"
+      ],
+      "useful": [
+        {
+          "fr": "sans paniquer",
+          "fa": "不慌不忙；没有惊慌"
+        },
+        {
+          "fr": "composer le 911",
+          "fa": "拨打 911"
+        },
+        {
+          "fr": "Elle a précisé que ...",
+          "fa": "她明确说明……"
+        },
+        {
+          "fr": "un atelier de premiers soins",
+          "fa": "急救培训课"
+        },
+        {
+          "fr": "guidée par la répartitrice",
+          "fa": "在接线员的指导下"
+        },
+        {
+          "fr": "être transporté à l'hôpital",
+          "fa": "被送往医院"
+        },
+        {
+          "fr": "faire un malaise cardiaque",
+          "fa": "心脏不适发作"
+        },
+        {
+          "fr": "être hors de danger",
+          "fa": "脱离危险"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-08",
+      "section": "A",
+      "title": "Bloqués par la tempête, cinquante clients passent la nuit à l'épicerie",
+      "prompt": "Jeudi soir, une violente tempête de neige a paralysé la région du Saguenay en moins d'une heure. Une cinquantaine de clients qui faisaient leurs courses dans une épicerie du centre-ville n'ont pas pu rentrer chez eux.",
+      "fa": "新闻开头：周四晚上，一场猛烈的暴风雪在不到一个小时内让 Saguenay 地区陷入瘫痪，市中心一家超市里大约五十名正在购物的顾客回不了家。请续写：店长做了什么决定，这一夜是怎么过的，第二天早上怎样。不要照抄开头；写新的事件，中立语气、第三人称，分几段，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Les routes avaient été fermées par la police vers dix-neuf heures, et plus aucun autobus ne circulait. Le gérant du magasin a donc décidé de garder tout le monde à l'intérieur. Il a affirmé qu'il ne pouvait pas laisser ses clients dehors par un froid pareil.\n\nLes employés ont distribué des couvertures et préparé de la soupe avec les produits du magasin. Des lits ont été improvisés entre les rayons, tandis que les enfants regardaient un film sur l'ordinateur du bureau. Malgré l'inquiétude, l'ambiance était plutôt joyeuse.\n\nLes routes ont été dégagées vers six heures du matin, et chacun a pu repartir. Plusieurs clients sont revenus le jour même pour remercier l'équipe avec des fleurs et des chocolats.",
+      "plan": [
+        "第 1 段：道路情况（愈过去时的被动：avaient été fermées），再用间接引语写店长的决定（Il a affirmé que ...）。",
+        "第 2 段：在超市里过夜：员工做了什么（passé composé），气氛怎样（imparfait）。",
+        "第 3 段：第二天早上：道路清通，顾客回来道谢。",
+        "用 tandis que 和 malgré 造出更复杂的句子。注意 malgré 后面接名词（malgré l'inquiétude），不能像中文「尽管」那样直接接一个句子。"
+      ],
+      "useful": [
+        {
+          "fr": "Les routes avaient été fermées.",
+          "fa": "道路已经被封闭了。"
+        },
+        {
+          "fr": "Plus aucun autobus ne circulait.",
+          "fa": "再也没有公交车运行了。"
+        },
+        {
+          "fr": "Le gérant a affirmé que ...",
+          "fa": "店长表示……"
+        },
+        {
+          "fr": "par un froid pareil",
+          "fa": "在这么冷的天气里"
+        },
+        {
+          "fr": "distribuer des couvertures",
+          "fa": "分发毯子"
+        },
+        {
+          "fr": "tandis que",
+          "fa": "而；与此同时"
+        },
+        {
+          "fr": "malgré l'inquiétude",
+          "fa": "尽管很担心"
+        },
+        {
+          "fr": "être dégagé",
+          "fa": "（道路）被清理通畅"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-09",
+      "section": "A",
+      "title": "Un tableau payé cinq dollars dans une vente de garage pourrait valoir une fortune",
+      "prompt": "Il y a trois semaines, une enseignante de Gatineau a acheté un petit paysage pour cinq dollars dans une vente de garage, simplement parce que le cadre lui plaisait. En le nettoyant, elle a remarqué une signature presque effacée dans un coin de la toile.",
+      "fa": "新闻开头：三周前，Gatineau 的一位女教师在一次车库旧货甩卖（vente de garage）上花五加元买了一幅小风景画，只因为喜欢它的画框；清洗时，她在画布一角发现了一个几乎磨掉的签名。请续写：她做了什么，专家怎么说，这幅画最后的命运如何。不要重复开头；用新闻语气、第三人称，分几段，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Intriguée, elle a envoyé des photos du tableau à un musée de la région. Une spécialiste lui a répondu dès le lendemain et lui a demandé d'apporter l'œuvre le plus vite possible.\n\nAprès plusieurs jours d'analyses, le paysage a été attribué à un peintre québécois du début du vingtième siècle. Selon le musée, cette toile avait disparu depuis plus de soixante ans et pourrait valoir environ 80 000 dollars. Le vendeur, lui, a avoué qu'il l'avait trouvée dans le grenier de ses parents et qu'il la croyait sans valeur.\n\nL'enseignante a finalement décidé de ne pas vendre le tableau. Elle l'a prêté au musée, où il sera exposé à partir du mois prochain.",
+      "plan": [
+        "第 1 段：买主的第一步（寄照片）和专家的回复。",
+        "第 2 段：鉴定结果（被动：a été attribué à ...），用条件式表示可能的价值（pourrait valoir），以及卖家的说法（a avoué que ...）。",
+        "第 3 段：女教师的最终决定和这幅画的去向。",
+        "不确定的信息用 selon ... 和条件式（conditionnel）表达，这是新闻文体的标志；中文说「据……」「可能」，法语则要改动词形式。"
+      ],
+      "useful": [
+        {
+          "fr": "intriguée",
+          "fa": "（她）感到好奇"
+        },
+        {
+          "fr": "après plusieurs jours d'analyses",
+          "fa": "经过几天的鉴定"
+        },
+        {
+          "fr": "être attribué à un peintre",
+          "fa": "被认定为某位画家的作品"
+        },
+        {
+          "fr": "selon le musée",
+          "fa": "据博物馆称"
+        },
+        {
+          "fr": "pourrait valoir environ ...",
+          "fa": "可能价值约……"
+        },
+        {
+          "fr": "Il a avoué que ...",
+          "fa": "他承认……"
+        },
+        {
+          "fr": "sans valeur",
+          "fa": "毫无价值"
+        },
+        {
+          "fr": "être exposé",
+          "fa": "被展出"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-10",
+      "section": "A",
+      "title": "Il se trompe de départ et remporte une course qu'il ne voulait pas faire",
+      "prompt": "Dimanche matin, à Ottawa, un coureur amateur inscrit à l'épreuve de dix kilomètres s'est trompé de ligne de départ. Sans le savoir, il s'est élancé avec les participants du demi-marathon.",
+      "fa": "新闻开头：周日早上在渥太华，一名报名参加十公里赛的业余跑者站错了起跑线，在不知情的情况下跟着半程马拉松的选手出发了。请续写：他什么时候发现弄错了，做了什么决定，结果如何。不要改写开头；写新的事件，中立语气、第三人称，分几段，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Le coureur, un infirmier de 29 ans, s'est rendu compte de son erreur au douzième kilomètre, lorsqu'il a vu un panneau qu'il ne comprenait pas. Il était trop tard pour revenir en arrière, et il se sentait en forme. Il a donc continué.\n\nÀ la surprise générale, il a franchi la ligne d'arrivée en première position, avec deux minutes d'avance sur le favori. Il a confié aux journalistes qu'il n'avait jamais couru une telle distance et qu'il avait simplement suivi les autres.\n\nAprès une courte discussion, sa victoire a été confirmée par les organisateurs, puisqu'il avait parcouru tout le trajet. Le vainqueur a reçu un trophée et une inscription gratuite pour l'an prochain.",
+      "plan": [
+        "第 1 段：跑者意识到错误的那一刻，以及他为什么继续跑（用 imparfait 描写感觉：il se sentait en forme）。",
+        "第 2 段：比赛出人意料的结局，以及他对记者说的话（Il a confié que ... + plus-que-parfait）。",
+        "第 3 段：组织者的决定（被动：a été confirmée par ...）和奖品。",
+        "每一段都要推进故事的新阶段，不要重复上一段的内容。"
+      ],
+      "useful": [
+        {
+          "fr": "se rendre compte de son erreur",
+          "fa": "意识到自己的错误"
+        },
+        {
+          "fr": "revenir en arrière",
+          "fa": "往回走；回头"
+        },
+        {
+          "fr": "à la surprise générale",
+          "fa": "出乎所有人的意料"
+        },
+        {
+          "fr": "franchir la ligne d'arrivée",
+          "fa": "冲过终点线"
+        },
+        {
+          "fr": "avec deux minutes d'avance sur le favori",
+          "fa": "领先夺冠热门两分钟"
+        },
+        {
+          "fr": "Il a confié aux journalistes que ...",
+          "fa": "他向记者透露……"
+        },
+        {
+          "fr": "être confirmé par les organisateurs",
+          "fa": "得到组织者的确认"
+        },
+        {
+          "fr": "le vainqueur",
+          "fa": "获胜者；冠军"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-11",
+      "section": "A",
+      "title": "Caché dans un camion de déménagement, un chat parcourt 800 kilomètres",
+      "prompt": "Une famille de Québec cherchait son chat, Biscuit, depuis dix jours et avait collé des affiches dans tout le quartier. Mardi, elle a reçu un appel inattendu d'une clinique vétérinaire de Toronto, à environ 800 kilomètres de là.",
+      "fa": "新闻开头：魁北克市的一家人已经找了他们的猫 Biscuit 十天，还在整个街区贴了寻猫启事；周二，他们突然接到约 800 公里外多伦多一家宠物诊所的电话。请续写：猫是怎么跑到那里的，怎么被认出来的，又怎么回家。不要重复开头；用新闻语气、第三人称，分几段，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Le vétérinaire a expliqué que l'animal avait été identifié grâce à sa micropuce. Il avait été amené la veille par un couple qui venait d'emménager à Toronto.\n\nEn ouvrant leurs boîtes, les nouveaux arrivants avaient entendu des miaulements au fond du camion. Biscuit s'y était glissé pendant le chargement, car ce couple habitait auparavant à deux rues de chez lui. Le chat avait passé tout le voyage caché derrière un canapé, sans eau ni nourriture.\n\nAmaigri mais en bonne santé, il a été soigné pendant quelques jours à la clinique. Samedi, toute la famille a pris la route pour aller le chercher. Les enfants ont affirmé qu'ils ne le laisseraient plus jamais sortir un jour de déménagement.",
+      "plan": [
+        "第 1 段：兽医在电话里的解释，用间接引语（a expliqué que ... avait été identifié）。",
+        "第 2 段：用 plus-que-parfait 倒叙：猫是怎么钻进卡车的，路上是怎么熬过来的。",
+        "第 3 段：猫的状况、一家人开车去接它，以及孩子们最后说的话。",
+        "顺序不要乱：先是电话，再回顾过去，最后是结果。中文常用「之前」「已经」表示先后，法语则要换成正确的时态。"
+      ],
+      "useful": [
+        {
+          "fr": "être identifié grâce à sa micropuce",
+          "fa": "通过芯片被识别出来"
+        },
+        {
+          "fr": "la veille",
+          "fa": "前一天"
+        },
+        {
+          "fr": "venir d'emménager",
+          "fa": "刚搬进新家"
+        },
+        {
+          "fr": "se glisser dans le camion",
+          "fa": "偷偷钻进卡车"
+        },
+        {
+          "fr": "sans eau ni nourriture",
+          "fa": "没有水也没有食物"
+        },
+        {
+          "fr": "amaigri mais en bonne santé",
+          "fa": "瘦了但很健康"
+        },
+        {
+          "fr": "prendre la route",
+          "fa": "上路；出发"
+        },
+        {
+          "fr": "Les enfants ont affirmé que ...",
+          "fa": "孩子们表示……"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-12",
+      "section": "A",
+      "title": "Erreur de commande : 2 000 croissants livrés au lieu de 200",
+      "prompt": "Lundi matin, la directrice d'une école primaire de Laval attendait 200 croissants pour le déjeuner de fin d'année de ses élèves. À sept heures, un camion s'est garé devant l'école et le livreur a commencé à décharger 2 000 croissants encore chauds.",
+      "fa": "新闻开头：周一早上，Laval 一所小学的女校长在等 200 个牛角面包，准备给学生办学年结束的早餐（在魁北克，déjeuner 指早餐），可七点钟一辆卡车停在学校门口，送货员开始卸下 2 000 个还热乎的牛角面包。请续写：错误出在哪里，他们怎么处理这么多面包，最后结果如何。不要照抄开头；写新的事件，中立语气、第三人称，分几段，至少 80 个词。",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "La directrice a d'abord cru à une blague. En vérifiant le bon de commande, elle a toutefois découvert qu'un zéro avait été ajouté par erreur au moment de la saisie en ligne. Le boulanger, joint par téléphone, a répondu qu'il avait travaillé toute la nuit et qu'il ne pouvait pas reprendre la marchandise.\n\nLes élèves ont mangé à leur faim, mais il restait plus de 1 500 croissants. Les enseignants ont alors eu une idée : les enfants les ont vendus aux passants devant l'école, au profit de la bibliothèque.\n\nÀ midi, tout avait été vendu ou offert à un organisme d'aide alimentaire du quartier. Touché par ce geste, le boulanger a finalement réduit sa facture de moitié.",
+      "plan": [
+        "第 1 段：出错的原因（愈过去时的被动：un zéro avait été ajouté），用间接引语写面包师的回答。",
+        "第 2 段：解决办法：孩子们和老师怎么处理多出来的面包。",
+        "第 3 段：结果：中午前全部处理完，面包师的反应。",
+        "用 toutefois、alors 和 finalement 表现故事的转折。"
+      ],
+      "useful": [
+        {
+          "fr": "croire à une blague",
+          "fa": "以为是开玩笑"
+        },
+        {
+          "fr": "le bon de commande",
+          "fa": "订货单"
+        },
+        {
+          "fr": "par erreur",
+          "fa": "弄错了；误"
+        },
+        {
+          "fr": "joint par téléphone",
+          "fa": "电话联系上的（他）"
+        },
+        {
+          "fr": "Il a répondu que ...",
+          "fa": "他回答说……"
+        },
+        {
+          "fr": "au profit de la bibliothèque",
+          "fa": "所得收益归图书馆"
+        },
+        {
+          "fr": "un organisme d'aide alimentaire",
+          "fa": "食物援助机构"
+        },
+        {
+          "fr": "réduire la facture de moitié",
+          "fa": "把账单减半"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-01",
+      "section": "B",
+      "title": "Le télétravail pour tous",
+      "prompt": "Le télétravail devrait devenir la règle pour tous les employés de bureau.",
+      "fa": "你在报上读到这样一句话：「所有办公室职员都应该以远程办公为常态。」请给报社写一封信，表达你的看法（至少 200 个词）。简短问候即可；开头几行就要亮明立场，再举出至少三个论点，配上具体的个人例子。下面的范文立场居中：远程办公是好事，但不应强制所有人。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJ'ai lu avec intérêt votre article sur le télétravail. Je travaille moi-même à distance trois jours par semaine et, à mon avis, il serait excessif d'en faire une règle pour tous.\n\nJe reconnais d'abord que le télétravail présente de réels avantages. Depuis que je ne passe plus deux heures par jour dans les transports, je dors mieux et je vois davantage mes enfants. Mon entreprise, de son côté, a réduit ses frais de bureau.\n\nCependant, tout le monde ne dispose pas d'un logement adapté. Une de mes collègues, qui vit dans un petit appartement avec deux colocataires, travaille assise sur son lit, faute de place. Pour elle, le bureau reste le seul endroit où elle peut se concentrer.\n\nDe plus, le travail à distance affaiblit les liens entre collègues. Bien que les réunions en ligne soient pratiques, elles ne remplacent pas une conversation autour d'un café. Les nouveaux employés, en particulier, apprennent beaucoup moins vite lorsqu'ils sont seuls devant leur écran, sans personne à qui poser leurs questions.\n\nEnfin, certaines personnes ont du mal à séparer leur vie professionnelle de leur vie privée et finissent par répondre à leurs courriels jusqu'à tard le soir.\n\nPour toutes ces raisons, je pense qu'il vaudrait mieux laisser le choix aux employés. Les entreprises pourraient, par exemple, proposer deux ou trois jours de télétravail par semaine à ceux qui le souhaitent, tout en gardant des journées communes au bureau.\n\nCordialement,\nWei Chen",
+      "plan": [
+        "简短问候（Madame, Monsieur,），紧接着表明立场：赞成远程办公，但反对把它变成人人必须遵守的规定。",
+        "论点 1（先承认对方有理）：用自己生活中的例子说明远程办公的真实好处（通勤时间、家庭）。",
+        "论点 2：不是每个人家里都有合适的工作环境；举一位具体同事的例子。",
+        "论点 3：同事关系变淡，新员工学得更慢（bien que + 虚拟式 subjonctif）。中文「虽然」后面什么都不变，法语 bien que 后面的动词却必须用虚拟式：soient。",
+        "简短结尾：提出一个可行的建议（条件式：pourraient proposer），简单告别。"
+      ],
+      "useful": [
+        {
+          "fr": "Il serait excessif d'en faire une règle.",
+          "fa": "把它定为规定就太过分了。"
+        },
+        {
+          "fr": "Je reconnais que ...",
+          "fa": "我承认……"
+        },
+        {
+          "fr": "travailler à distance",
+          "fa": "远程办公"
+        },
+        {
+          "fr": "disposer d'un logement adapté",
+          "fa": "拥有适合（工作）的住处"
+        },
+        {
+          "fr": "faute de place",
+          "fa": "由于地方不够"
+        },
+        {
+          "fr": "Bien que les réunions en ligne soient pratiques, ...",
+          "fa": "虽然线上会议很方便，……"
+        },
+        {
+          "fr": "affaiblir les liens entre collègues",
+          "fa": "削弱同事之间的联系"
+        },
+        {
+          "fr": "Il vaudrait mieux laisser le choix aux employés.",
+          "fa": "最好还是让员工自己选择。"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-02",
+      "section": "B",
+      "title": "Des centres-villes sans voitures",
+      "prompt": "Il faudrait interdire complètement les voitures dans le centre des grandes villes.",
+      "fa": "你在报上读到：「应该完全禁止汽车进入大城市的市中心。」请给报社写信，说说你的看法（至少 200 个词，至少三个论点）。正式的信头和冗长的开场白不加分，具体的个人例子才加分。下面的范文持赞成态度，但附带条件。范文作者是女性，所以写 m'a beaucoup intéressée（分词加 -e）。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nVotre article sur la place de la voiture en ville m'a beaucoup intéressée. J'habite au centre de Montréal depuis cinq ans et je suis tout à fait favorable à cette interdiction, à condition qu'elle soit bien préparée.\n\nTout d'abord, il s'agit d'une question de santé. Dans ma rue, la circulation est si dense que je n'ouvre presque jamais mes fenêtres. Mon fils, qui est asthmatique, tousse beaucoup plus les jours de forte pollution. Le bruit, lui aussi, nous empêche souvent de dormir avant minuit. Moins de voitures, c'est un air plus propre pour tous.\n\nEnsuite, les rues sans voitures sont plus agréables et plus sûres. L'été dernier, l'avenue voisine a été réservée aux piétons pendant trois mois : les enfants jouaient dehors, les terrasses étaient pleines et, contrairement à ce qu'ils craignaient, les commerçants ont vu leurs ventes augmenter. Beaucoup d'entre eux demandent maintenant que l'expérience soit renouvelée chaque été.\n\nCertes, certaines personnes ne peuvent pas se passer d'un véhicule. Je pense aux personnes âgées ou handicapées, aux livreurs et aux artisans. Il faudrait donc prévoir des exceptions pour eux, ainsi que de grands stationnements à l'entrée de la ville.\n\nEn conclusion, je crois que cette mesure améliorerait notre qualité de vie, pourvu que les transports en commun deviennent plus fréquents et moins chers. Pourquoi ne pas commencer par quelques rues, afin de convaincre les habitants peu à peu ?\n\nCordialement,\nMei Liu",
+      "plan": [
+        "简短问候，提到那篇文章，明确立场：我赞成，前提是准备充分（à condition que + subjonctif）。",
+        "论点 1：健康；举你住的街道和你孩子的例子。",
+        "论点 2：没有汽车的街道更宜人、更安全；举夏天改为步行街的那条街为例。",
+        "论点 3（让步）：有些人离不开车，所以需要例外和停车场（Certes ..., il faudrait donc ...）。",
+        "总结时加上条件（pourvu que），并提出建议：先从几条街开始。"
+      ],
+      "useful": [
+        {
+          "fr": "Je suis tout à fait favorable à cette interdiction.",
+          "fa": "我完全赞成这项禁令。"
+        },
+        {
+          "fr": "à condition qu'elle soit bien préparée",
+          "fa": "前提是它准备充分"
+        },
+        {
+          "fr": "Il s'agit d'une question de santé.",
+          "fa": "这是一个健康问题。"
+        },
+        {
+          "fr": "contrairement à ce qu'ils craignaient",
+          "fa": "与他们所担心的相反"
+        },
+        {
+          "fr": "se passer d'un véhicule",
+          "fa": "不用车也能过"
+        },
+        {
+          "fr": "prévoir des exceptions",
+          "fa": "设定一些例外"
+        },
+        {
+          "fr": "pourvu que les transports en commun deviennent plus fréquents",
+          "fa": "只要公共交通班次更多"
+        },
+        {
+          "fr": "améliorer la qualité de vie",
+          "fa": "提高生活质量"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-03",
+      "section": "B",
+      "title": "Les devoirs à la maison",
+      "prompt": "Les devoirs à la maison sont inutiles et devraient être supprimés à l'école primaire.",
+      "fa": "报上写道：「家庭作业毫无用处，小学应该取消。」请给报社写一封信（至少 200 个词），写出你的看法，并展开至少三个有例子的论点。你不必百分之百赞成或反对，折中的立场也很好，只要一开头就说清楚。下面的范文作者认为：作业应该减少，而不是取消。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJe me permets de réagir à l'affirmation publiée dans votre journal au sujet des devoirs. Mère de deux enfants de sept et dix ans, je ne partage pas entièrement ce point de vue : selon moi, il faut alléger les devoirs, mais non les supprimer.\n\nPremièrement, les devoirs permettent aux parents de suivre ce que leurs enfants apprennent. C'est en faisant lire ma fille chaque soir que j'ai remarqué ses difficultés. J'ai pu en parler rapidement à son enseignante, et elle a rattrapé son retard en quelques mois.\n\nDeuxièmement, un petit travail quotidien donne de bonnes habitudes. Un enfant qui apprend à s'organiser dix minutes par jour sera mieux préparé pour le secondaire, où le travail personnel est beaucoup plus important. Mon aîné, par exemple, prépare désormais son sac et révise ses leçons sans que je le lui demande.\n\nIl est vrai, toutefois, que les devoirs trop longs fatiguent les élèves et créent des tensions dans les familles. Mon fils rentre parfois à dix-huit heures après le service de garde ; lui imposer encore une heure d'exercices n'aurait aucun sens. Par ailleurs, tous les parents ne peuvent pas aider leurs enfants, ce qui est injuste.\n\nC'est pourquoi je propose une solution intermédiaire : que les devoirs soient limités à quinze minutes de lecture ou de révision, et qu'une aide gratuite soit offerte à l'école à ceux qui en ont besoin.\n\nCordialement,\nJing Zhao",
+      "plan": [
+        "简短问候，用一个短语介绍自己（Mère de deux enfants，注意这里不加冠词），表明立场：减少可以，取消不行。",
+        "论点 1：作业让家长知道孩子在学什么；举你女儿的例子。",
+        "论点 2：每天一点短时间的作业能养成自律和规划的习惯。",
+        "论点 3（让步）：作业太多既累人又不公平（Il est vrai, toutefois, que ...）。",
+        "用虚拟式提出具体建议：que les devoirs soient limités à ..."
+      ],
+      "useful": [
+        {
+          "fr": "Je me permets de réagir à ...",
+          "fa": "请允许我对……发表看法。"
+        },
+        {
+          "fr": "Je ne partage pas entièrement ce point de vue.",
+          "fa": "我并不完全同意这个观点。"
+        },
+        {
+          "fr": "alléger les devoirs",
+          "fa": "减轻作业负担"
+        },
+        {
+          "fr": "rattraper son retard",
+          "fa": "补上落下的进度"
+        },
+        {
+          "fr": "donner de bonnes habitudes",
+          "fa": "养成好习惯"
+        },
+        {
+          "fr": "Il est vrai, toutefois, que ...",
+          "fa": "不过，确实……"
+        },
+        {
+          "fr": "n'avoir aucun sens",
+          "fa": "毫无意义"
+        },
+        {
+          "fr": "une solution intermédiaire",
+          "fa": "折中的办法"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-04",
+      "section": "B",
+      "title": "Traducteurs automatiques et langues étrangères",
+      "prompt": "Grâce aux traducteurs automatiques, il n'est plus nécessaire d'apprendre des langues étrangères.",
+      "fa": "报上的话：「有了机器翻译，就再也不需要学外语了。」请给报社写信（至少 200 个词），用至少三个论点为你的看法辩护。你正在学法语，这个话题里有大量个人例子可用，请利用自己的经历。下面的范文持反对态度。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Bonjour,\n\nDans votre dernier numéro, j'ai lu qu'il ne serait plus nécessaire d'apprendre des langues grâce aux traducteurs automatiques. Je ne suis absolument pas d'accord, et mon expérience me l'a prouvé.\n\nD'abord, une langue ne se limite pas à des mots. Quand je suis arrivé au Québec, j'utilisais une application pour tout traduire. Je comprenais les phrases, mais ni l'humour, ni les expressions, ni le ton de mes collègues. Ce n'est qu'en apprenant le français que j'ai vraiment commencé à me faire des amis.\n\nEnsuite, les machines font encore des erreurs, parfois graves. Un ami a traduit automatiquement un courriel destiné à un client : le message était si maladroit que le client s'est senti insulté, et mon ami a failli perdre un contrat important. Dans le domaine médical ou juridique, je doute qu'on puisse se fier entièrement à un logiciel.\n\nEnfin, parler la langue de l'autre est une marque de respect. Lorsque je dis quelques mots dans la langue de quelqu'un, son visage s'éclaire aussitôt. Je l'ai constaté avec mes voisins portugais, à qui je dis simplement bonjour et merci dans leur langue. Aucun téléphone ne peut créer ce lien.\n\nBien sûr, ces outils rendent de grands services en voyage ou pour lire rapidement un document. Ils devraient cependant rester une aide, et non remplacer l'apprentissage.\n\nJe souhaiterais donc que les écoles continuent d'enseigner au moins deux langues, tout en montrant aux élèves comment utiliser intelligemment ces applications.\n\nCordialement,\nHao Li",
+      "plan": [
+        "简短问候，用两句话坚定表明立场：我反对，我的经历证明了这一点。",
+        "论点 1：语言不只是单词（幽默、语气、友谊）；举你刚到魁北克时的例子。",
+        "论点 2：机器会出错；举一位朋友发邮件的例子，再用 je doute que + 虚拟式。",
+        "论点 3：说对方的语言是一种尊重，能拉近关系。想一想外国人对你说一句「你好」「谢谢」时你的感受。",
+        "简短让步（Bien sûr ...），最后用条件式提出建议。"
+      ],
+      "useful": [
+        {
+          "fr": "Je ne suis absolument pas d'accord.",
+          "fa": "我完全不同意。"
+        },
+        {
+          "fr": "Une langue ne se limite pas à des mots.",
+          "fa": "语言不只是一些单词。"
+        },
+        {
+          "fr": "Ce n'est qu'en apprenant le français que ...",
+          "fa": "正是通过学习法语，……才……"
+        },
+        {
+          "fr": "Je doute qu'on puisse se fier à un logiciel.",
+          "fa": "我怀疑人们能否完全信赖一个软件。"
+        },
+        {
+          "fr": "une marque de respect",
+          "fa": "尊重的表现"
+        },
+        {
+          "fr": "rendre de grands services",
+          "fa": "很有帮助；派上大用场"
+        },
+        {
+          "fr": "rester une aide, et non remplacer l'apprentissage",
+          "fa": "仍然只是辅助，而不是取代学习"
+        },
+        {
+          "fr": "un traducteur automatique",
+          "fa": "机器翻译工具"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-05",
+      "section": "B",
+      "title": "Des animaux en appartement",
+      "prompt": "Les animaux de compagnie n'ont pas leur place dans un appartement en ville.",
+      "fa": "你在报上读到：「宠物不适合养在城市的公寓里。」请给报社写信，用至少三个展开的论点说出你的看法（至少 200 个词）。例子可以来自你自己、邻居或朋友的生活。下面的范文不同意这句话，但承认并不是每种动物都适合每个家。（范文里的 un trois et demie 是魁北克说法，指一室一厅的公寓。）",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nVotre article affirmant que les animaux n'ont pas leur place en appartement m'a fait réagir. Je vis avec un chien dans un trois et demie à Québec, et je trouve ce jugement trop sévère.\n\nEn premier lieu, le bien-être d'un animal dépend moins de la taille du logement que du temps qu'on lui consacre. Mon chien sort trois fois par jour et court au parc chaque matin. Le soir, je joue encore avec lui pendant une demi-heure. Il est certainement plus heureux qu'un chien laissé seul toute la journée dans le jardin d'une grande maison.\n\nEn deuxième lieu, les animaux font beaucoup de bien aux citadins. Ma voisine de quatre-vingts ans, qui vit seule, m'a confié que son chat était sa principale compagnie. Quant à moi, je marche davantage et j'ai rencontré la plupart de mes voisins grâce à mes promenades.\n\nJ'admets néanmoins que tous les animaux ne conviennent pas à la vie en ville. Il serait cruel d'enfermer un grand chien très actif dans un studio, et certains propriétaires ne pensent ni au bruit ni à la propreté des trottoirs. Avant d'adopter, il faut que chacun réfléchisse honnêtement à son mode de vie.\n\nPlutôt que de critiquer, on pourrait mieux informer les futurs propriétaires et créer davantage de parcs à chiens dans les quartiers. Ainsi, les animaux et les voisins vivraient mieux ensemble.\n\nBien cordialement,\nJulie Bergeron",
+      "plan": [
+        "简短问候，交代你的情况（我和狗住在公寓里），表明立场：这个判断太苛刻了。",
+        "论点 1：重要的是我们花在动物身上的时间，而不是房子的面积；和独自留在院子里的狗作比较。",
+        "论点 2：动物对城市居民有好处；举年长邻居和你自己的例子。",
+        "论点 3（让步）：并非每种动物都适合城市（J'admets néanmoins que ... / il faut que chacun réfléchisse）。",
+        "建议：给未来的主人提供信息，修建狗公园（条件式）。"
+      ],
+      "useful": [
+        {
+          "fr": "Je trouve ce jugement trop sévère.",
+          "fa": "我觉得这个判断太苛刻了。"
+        },
+        {
+          "fr": "dépendre moins de la taille que du temps",
+          "fa": "与其说取决于面积，不如说取决于时间"
+        },
+        {
+          "fr": "le temps qu'on lui consacre",
+          "fa": "我们花在它身上的时间"
+        },
+        {
+          "fr": "faire du bien aux citadins",
+          "fa": "对城市居民有好处"
+        },
+        {
+          "fr": "J'admets néanmoins que ...",
+          "fa": "不过我承认……"
+        },
+        {
+          "fr": "Il serait cruel d'enfermer un chien dans un studio.",
+          "fa": "把狗关在单间公寓里是残忍的。"
+        },
+        {
+          "fr": "Il faut que chacun réfléchisse à son mode de vie.",
+          "fa": "每个人都应该考虑自己的生活方式。"
+        },
+        {
+          "fr": "plutôt que de critiquer",
+          "fa": "与其批评"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-06",
+      "section": "B",
+      "title": "Renoncer à l'avion",
+      "prompt": "Pour protéger la planète, chacun devrait renoncer à prendre l'avion pour ses vacances.",
+      "fa": "报上的话：「为了保护地球，每个人都应该放弃坐飞机去度假。」请给报社写信（至少 200 个词），说明你是否赞成，并举出至少三个有例子的论点。对家人住在另一个国家的人来说，这个话题有很有力的个人例子，比如春节回国探亲。下面的范文认为：少坐飞机，但完全禁止并不现实。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJ'ai lu dans votre journal que chacun devrait renoncer à l'avion pour ses vacances. Je comprends cette inquiétude pour la planète, mais une telle règle me paraît irréaliste et, pour certains, injuste.\n\nJe pense d'abord à tous ceux dont la famille vit à l'étranger. Mes parents habitent à dix mille kilomètres d'ici. Si je ne prenais plus l'avion, je ne les verrais plus jamais, et mes enfants grandiraient sans connaître leurs grands-parents. Pour nous, voyager n'est pas un luxe.\n\nPar ailleurs, dans un pays aussi vaste que le Canada, les autres moyens de transport ne sont pas toujours une solution. Traverser le pays en train prend plusieurs jours et coûte souvent plus cher que l'avion. Quant à la voiture, elle pollue elle aussi et demande des journées entières de route, ce qui est impossible quand on ne dispose que de deux semaines de congé.\n\nCela dit, je suis convaincu que nous volons trop. Il n'est pas raisonnable de partir trois jours au soleil à l'autre bout du monde. L'année dernière, j'ai passé mes vacances en Gaspésie plutôt que dans le Sud : j'ai découvert des paysages magnifiques tout en polluant beaucoup moins.\n\nÀ mon sens, il ne s'agit donc pas d'interdire, mais de voyager moins souvent et plus longtemps. Il faudrait aussi que les gouvernements rendent le train plus rapide et plus abordable, afin que nous ayons un véritable choix.\n\nCordialement,\nJun Huang",
+      "plan": [
+        "简短问候，表明立场：我理解这种担忧，但这条规定不现实，对一些人也不公平。",
+        "论点 1：家人远隔重洋的家庭；用条件句举个人例子（Si je ne prenais plus l'avion, je ne les verrais plus）。注意：si 后面用 imparfait，主句用条件式，不能两边都用将来时。",
+        "论点 2：在加拿大这样辽阔的国家，其他交通方式并不总是可行。",
+        "论点 3（让步）：不过我们确实飞得太多了；举在 Gaspésie 度假的例子。",
+        "总结并提出建议：少出行、每次多待些日子，再加上 afin que nous ayons ..."
+      ],
+      "useful": [
+        {
+          "fr": "renoncer à l'avion",
+          "fa": "放弃坐飞机"
+        },
+        {
+          "fr": "Une telle règle me paraît irréaliste.",
+          "fa": "这样的规定在我看来不现实。"
+        },
+        {
+          "fr": "Si je ne prenais plus l'avion, je ne les verrais plus.",
+          "fa": "如果我不再坐飞机，就再也见不到他们了。"
+        },
+        {
+          "fr": "Ce n'est pas un luxe.",
+          "fa": "这不是奢侈。"
+        },
+        {
+          "fr": "Cela dit, ...",
+          "fa": "话虽如此，……"
+        },
+        {
+          "fr": "Il ne s'agit pas d'interdire, mais de voyager moins.",
+          "fa": "问题不在于禁止，而在于少出行。"
+        },
+        {
+          "fr": "afin que nous ayons un véritable choix",
+          "fa": "让我们有真正的选择"
+        },
+        {
+          "fr": "plus abordable",
+          "fa": "更实惠；价格更亲民"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-07",
+      "section": "B",
+      "title": "Le cellulaire à l'école",
+      "prompt": "Les téléphones cellulaires devraient être totalement interdits dans les écoles secondaires.",
+      "fa": "报上写道：「中学应该全面禁止手机。」（在魁北克，手机叫 cellulaire。）请给报社写信，尽早亮明立场，并展开至少三个有例子的论点（至少 200 个词）。你可以从家长、以前的学生或老师的角度来写。下面的范文出自一位老师之口，他赞成，但不赞成「全面」禁止。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nEnseignant au secondaire depuis douze ans, j'ai lu avec attention votre article sur l'interdiction des cellulaires à l'école. Je suis globalement favorable à cette mesure, même si le mot « totalement » me semble exagéré.\n\nTout d'abord, le téléphone nuit à la concentration. Dans mes classes, un élève qui reçoit un message perd le fil de la leçon pendant plusieurs minutes. Depuis que mon école exige que les appareils soient rangés à l'entrée du cours, les résultats se sont améliorés et l'ambiance est plus calme. Les élèves eux-mêmes reconnaissent qu'ils suivent mieux.\n\nDe plus, les écrans isolent les jeunes. Autrefois, la cafétéria était bruyante ; il y a deux ans, la moitié des élèves y mangeaient en silence, les yeux baissés. Sans téléphone, ils recommencent à discuter et à jouer dehors. Plusieurs parents m'ont d'ailleurs dit que leurs enfants leur paraissaient moins anxieux le soir.\n\nIl ne faudrait pourtant pas tout interdire. Le cellulaire peut être un outil utile, par exemple pour filmer une expérience de sciences ou chercher un mot dans un dictionnaire. En outre, certains élèves en ont besoin pour des raisons médicales, et les parents veulent pouvoir joindre leurs enfants après les cours.\n\nJe proposerais donc que les téléphones restent dans les casiers pendant la journée, sauf lorsque l'enseignant autorise leur usage. Encore faut-il que cette règle soit expliquée aux élèves plutôt qu'imposée sans discussion.\n\nCordialement,\nPhilippe Gagnon",
+      "plan": [
+        "简短问候，用一个短语介绍自己（老师／家长），表明立场：总体赞成，但「全面」二字太过了。",
+        "论点 1：手机破坏专注力；举课堂和学校规定的例子（exige que + subjonctif）。",
+        "论点 2：屏幕让孩子们变得孤立；对比食堂前后的变化。",
+        "论点 3（让步）：不应该什么都禁止：教学用途、医疗原因、家长联系。",
+        "用条件式提出具体建议（Je proposerais que ...），最后一句用 Encore faut-il que ...（注意这里主谓倒装）。"
+      ],
+      "useful": [
+        {
+          "fr": "Je suis globalement favorable à cette mesure.",
+          "fa": "总体上我赞成这项措施。"
+        },
+        {
+          "fr": "nuire à la concentration",
+          "fa": "损害注意力"
+        },
+        {
+          "fr": "perdre le fil de la leçon",
+          "fa": "跟不上课的思路"
+        },
+        {
+          "fr": "exiger que les appareils soient rangés",
+          "fa": "要求把设备收起来"
+        },
+        {
+          "fr": "Il ne faudrait pourtant pas tout interdire.",
+          "fa": "不过也不应该一概禁止。"
+        },
+        {
+          "fr": "en outre",
+          "fa": "此外"
+        },
+        {
+          "fr": "sauf lorsque l'enseignant autorise leur usage",
+          "fa": "除非老师允许使用"
+        },
+        {
+          "fr": "Encore faut-il que cette règle soit expliquée.",
+          "fa": "前提还得是这条规定得到解释。"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-08",
+      "section": "B",
+      "title": "Acheter local",
+      "prompt": "Acheter des produits locaux coûte trop cher et ne sert à rien.",
+      "fa": "报上的话：「买本地产品太贵，而且毫无用处。」请给报社写信（至少 200 个词），用至少三个论点说出你的看法。这句话包含两个说法（太贵／没用），最好两点都回应。下面的范文持反对态度，并用在本地市场买东西的经历举例。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Bonjour,\n\nJe souhaite répondre à l'affirmation parue dans votre journal selon laquelle acheter local serait cher et inutile. Cliente d'un marché public depuis des années, je pense exactement le contraire.\n\nPremièrement, les produits locaux ne sont pas toujours plus chers. En saison, je paie mes tomates et mes fraises moins cher au marché qu'à l'épicerie, car il n'y a ni long transport ni intermédiaire. Il suffit d'acheter les fruits et les légumes au bon moment de l'année et, si possible, d'en congeler une partie pour l'hiver.\n\nDeuxièmement, acheter local fait vivre notre région. La ferme où je me procure mes œufs emploie six personnes du village. Si tout le monde achetait des produits importés, ces emplois disparaîtraient et nos campagnes se videraient. Je préfère que mon argent reste dans la région plutôt qu'il parte à l'étranger.\n\nTroisièmement, c'est un geste concret pour l'environnement. Un fruit cueilli à trente kilomètres de chez moi n'a pas besoin de traverser un océan en avion. Il est aussi plus frais et, franchement, bien meilleur.\n\nJe reconnais toutefois que certains produits, comme la viande ou le fromage, restent coûteux pour les familles à petit budget. Il serait donc souhaitable que les municipalités soutiennent les marchés de quartier et que l'origine des aliments soit clairement indiquée dans les épiceries.\n\nSans tout changer, chacun peut remplacer deux ou trois produits par semaine : c'est déjà un bon début.\n\nCordialement,\nYan Zhang",
+      "plan": [
+        "简短问候，用 selon laquelle 引出报上的说法，表明立场：我的想法恰恰相反。",
+        "论点 1（回应「太贵」）：应季时反而更便宜；举在市场买番茄和草莓的例子。",
+        "论点 2（回应「没用」）：地方经济和就业；举农场的例子，再用条件式写一个条件句。",
+        "论点 3：环保和新鲜度。",
+        "简短让步（有些产品确实贵），用虚拟式提出建议，再用一句务实的话结尾。"
+      ],
+      "useful": [
+        {
+          "fr": "l'affirmation selon laquelle ...",
+          "fa": "认为……的说法"
+        },
+        {
+          "fr": "Je pense exactement le contraire.",
+          "fa": "我的想法恰恰相反。"
+        },
+        {
+          "fr": "en saison",
+          "fa": "应季时"
+        },
+        {
+          "fr": "ni long transport ni intermédiaire",
+          "fa": "既没有长途运输，也没有中间商"
+        },
+        {
+          "fr": "faire vivre notre région",
+          "fa": "让本地区的经济活起来"
+        },
+        {
+          "fr": "un geste concret pour l'environnement",
+          "fa": "保护环境的具体行动"
+        },
+        {
+          "fr": "les familles à petit budget",
+          "fa": "预算有限的家庭"
+        },
+        {
+          "fr": "Il serait souhaitable que l'origine soit indiquée.",
+          "fa": "最好能标明产地。"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-09",
+      "section": "B",
+      "title": "Ville ou campagne pour élever des enfants",
+      "prompt": "Pour élever des enfants, il vaut mieux vivre à la campagne qu'en ville.",
+      "fa": "你在报上读到：「要养育孩子，住在乡下比住在城里好。」请给报社写信，说说你的想法（至少 200 个词，至少三个有例子的论点）。城乡对比正好可以展示比较句型，以及修正、缓和观点（nuancer）的能力。下面的范文更偏向城市，但也承认乡村的好处。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nVous avez publié récemment une affirmation selon laquelle la campagne serait préférable à la ville pour élever des enfants. Ayant grandi dans un village et vivant aujourd'hui à Ottawa avec mes deux filles, je voudrais nuancer cette idée.\n\nBien que la campagne ait beaucoup de charme, avec son calme et ses grands espaces, la ville propose bien plus d'activités. Mes filles suivent des cours de natation et de musique à dix minutes à pied de chez nous. Dans mon village, il fallait rouler quarante minutes pour trouver une piscine, si bien que la plupart des enfants n'apprenaient pas à nager.\n\nEn outre, les services essentiels sont plus proches. Quand ma cadette s'est cassé le bras, nous étions à l'hôpital en un quart d'heure. À la campagne, les familles doivent parfois faire une heure de route pour voir un médecin, et bien davantage pour consulter un spécialiste.\n\nEnfin, les enfants des villes deviennent autonomes plus tôt grâce aux transports en commun, et ils côtoient des camarades de toutes origines, ce qui les ouvre au monde. À douze ans, mon aînée se rend seule à l'école en autobus, et cette liberté lui donne confiance en elle.\n\nEn somme, je ne crois pas qu'il y ait un lieu idéal : tout dépend de la famille. L'essentiel serait que les villes créent davantage de parcs et que les villages conservent leurs écoles et leurs médecins.\n\nCordialement,\nAnne Lavoie",
+      "plan": [
+        "简短问候，说说你在两种环境中的经历，表明立场：我想修正一下这个观点。",
+        "论点 1：虽然乡村很有魅力（Bien que + subjonctif），城市的活动却多得多；举游泳课的例子。",
+        "论点 2：基本服务（医院、医生）离得更近；举你女儿摔断胳膊的例子。",
+        "论点 3：城市的孩子更早独立，也能接触到各种背景的人。",
+        "总结：没有十全十美的地方（je ne crois pas qu'il y ait ...，否定的 croire 后面用虚拟式），并给城市和乡村各提一个建议。"
+      ],
+      "useful": [
+        {
+          "fr": "Je voudrais nuancer cette idée.",
+          "fa": "我想稍微修正一下这个观点。"
+        },
+        {
+          "fr": "Bien que la campagne ait beaucoup de charme, ...",
+          "fa": "虽然乡村很有魅力，……"
+        },
+        {
+          "fr": "à dix minutes à pied de chez nous",
+          "fa": "离我们家步行十分钟"
+        },
+        {
+          "fr": "si bien que ...",
+          "fa": "以至于……"
+        },
+        {
+          "fr": "devenir autonome plus tôt",
+          "fa": "更早独立"
+        },
+        {
+          "fr": "côtoyer des camarades de toutes origines",
+          "fa": "和来自各种背景的同龄人来往"
+        },
+        {
+          "fr": "Je ne crois pas qu'il y ait un lieu idéal.",
+          "fa": "我不认为存在一个理想的地方。"
+        },
+        {
+          "fr": "en somme",
+          "fa": "总之"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-10",
+      "section": "B",
+      "title": "Les commerces le dimanche",
+      "prompt": "Tous les commerces devraient être fermés le dimanche.",
+      "fa": "报上的话：「所有商店周日都应该关门。」请给报社写信（至少 200 个词），在开头几行表明立场，并举出至少三个有具体例子的论点。要同时考虑双方：顾客和员工。下面的范文反对全面关门，最后提出一个折中办法。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJ'ai été surpris de lire dans vos pages que tous les commerces devraient fermer le dimanche. Ayant travaillé pendant quatre ans dans une épicerie, je connais bien le sujet et je ne partage pas cet avis.\n\nEn premier lieu, beaucoup de gens n'ont pas d'autre moment pour faire leurs achats. Ma sœur est infirmière et travaille souvent six jours de suite, y compris le samedi. Si les magasins étaient fermés le dimanche, elle devrait faire ses courses le soir, épuisée, après douze heures de service. Il en va de même pour les parents seuls, qui profitent du dimanche pour faire leurs achats avec leurs enfants.\n\nEn deuxième lieu, le travail du dimanche est une source de revenus importante pour les étudiants. C'est grâce à ces heures-là que j'ai pu payer mes études sans m'endetter. De nombreux jeunes seraient pénalisés par une fermeture générale.\n\nJe comprends cependant ceux qui défendent un jour de repos commun. Les employés ont eux aussi une famille, et il est regrettable que certains soient obligés de travailler toutes les fins de semaine. Les petits commerçants, eux, n'ont pas toujours les moyens d'ouvrir sept jours sur sept.\n\nPlutôt qu'une interdiction, je proposerais donc un compromis : que le travail du dimanche reste volontaire et mieux payé, et que les magasins ferment plus tôt ce jour-là, à dix-sept heures par exemple. Chacun y trouverait son compte.\n\nCordialement,\nMing Liu",
+      "plan": [
+        "简短问候，交代你的经历（在超市工作过四年），表明立场：我不同意这个看法。",
+        "论点 1：很多人没有别的时间购物；举当护士的姐姐的例子，再用条件句（Si les magasins étaient fermés, elle devrait ...）。",
+        "论点 2：周日工作是学生的重要收入来源；举你自己的例子。",
+        "论点 3（让步）：员工的休息权和小商店的困难（il est regrettable que + subjonctif）。",
+        "折中建议：周日上班自愿、工资更高，并且提早关门。"
+      ],
+      "useful": [
+        {
+          "fr": "Je ne partage pas cet avis.",
+          "fa": "我不同意这个看法。"
+        },
+        {
+          "fr": "y compris le samedi",
+          "fa": "包括周六"
+        },
+        {
+          "fr": "une source de revenus",
+          "fa": "收入来源"
+        },
+        {
+          "fr": "payer ses études sans s'endetter",
+          "fa": "不借债就付清学费"
+        },
+        {
+          "fr": "Il est regrettable que certains soient obligés de ...",
+          "fa": "遗憾的是，有些人不得不……"
+        },
+        {
+          "fr": "un jour de repos commun",
+          "fa": "大家共同的休息日"
+        },
+        {
+          "fr": "proposer un compromis",
+          "fa": "提出一个折中方案"
+        },
+        {
+          "fr": "Chacun y trouverait son compte.",
+          "fa": "这样各方都能得到好处。"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-11",
+      "section": "B",
+      "title": "Les jeux vidéo et les adolescents",
+      "prompt": "Les jeux vidéo sont une perte de temps pour les adolescents.",
+      "fa": "报上写道：「电子游戏对青少年来说是浪费时间。」请给报社写信，说说你的看法（至少 200 个词，至少三个论点）。用你孩子、兄弟姐妹或你自己少年时代的具体例子，比空泛的议论好得多。下面的范文出自一位父亲之口，他认为这种看法不公平，但承认沉迷的危险。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Bonjour,\n\nVotre article présentait les jeux vidéo comme une simple perte de temps pour les adolescents. Père d'un garçon de quinze ans et ancien joueur moi-même, je trouve cette opinion injuste.\n\nD'abord, certains jeux développent de vraies compétences. Mon fils joue à des jeux de stratégie dans lesquels il doit gérer un budget, planifier et prendre des décisions rapidement. Comme il y joue en anglais avec des jeunes de plusieurs pays, il a aussi fait d'énormes progrès dans cette langue. Son professeur me l'a d'ailleurs confirmé lors de la dernière rencontre de parents.\n\nEnsuite, jouer est une activité sociale, contrairement à ce que l'on croit. Le samedi soir, il retrouve en ligne ses cousins qui vivent à Vancouver. Ils rient, ils collaborent, et ce lien n'existerait pas sans les jeux.\n\nEnfin, tout loisir a le droit d'être simplement un plaisir. Personne ne reproche à un adolescent de regarder un match de hockey pendant trois heures. Pourquoi serait-on plus sévère avec les jeux ?\n\nJe ne nie pas les risques pour autant. Lorsqu'un jeune joue jusqu'à deux heures du matin, son sommeil et ses résultats scolaires en souffrent. Chez nous, les écrans sont donc éteints à vingt et une heures en semaine.\n\nÀ mon avis, le problème n'est pas le jeu, mais l'excès. Il vaudrait mieux que les parents sachent à quoi jouent leurs enfants et fixent des limites claires avec eux.\n\nCordialement,\nDaniel Roy",
+      "plan": [
+        "简短问候，用一个短语介绍自己，表明立场：这种看法不公平。",
+        "论点 1：有些游戏能培养真正的能力（规划、英语）；举你儿子的例子。",
+        "论点 2：玩游戏是一种社交活动；举和住在温哥华的表兄弟在线玩的例子。",
+        "论点 3：娱乐有权只是娱乐；和看三小时冰球比赛作比较，再加一个反问句。",
+        "简短让步（沉迷的危险），并用 Il vaudrait mieux que + subjonctif 给家长提建议。"
+      ],
+      "useful": [
+        {
+          "fr": "Je trouve cette opinion injuste.",
+          "fa": "我觉得这种看法不公平。"
+        },
+        {
+          "fr": "développer de vraies compétences",
+          "fa": "培养真正的能力"
+        },
+        {
+          "fr": "contrairement à ce que l'on croit",
+          "fa": "和人们以为的相反"
+        },
+        {
+          "fr": "Je ne nie pas les risques pour autant.",
+          "fa": "不过我并不否认其中的风险。"
+        },
+        {
+          "fr": "Ses résultats scolaires en souffrent.",
+          "fa": "他的学习成绩因此受到影响。"
+        },
+        {
+          "fr": "Le problème n'est pas le jeu, mais l'excès.",
+          "fa": "问题不在于游戏，而在于过度。"
+        },
+        {
+          "fr": "fixer des limites claires",
+          "fa": "定下明确的界限"
+        },
+        {
+          "fr": "Il vaudrait mieux que les parents sachent ...",
+          "fa": "家长最好了解……"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-12",
+      "section": "B",
+      "title": "Les bibliothèques à l'ère d'Internet",
+      "prompt": "Avec Internet, les bibliothèques publiques ne servent plus à rien.",
+      "fa": "报上的话：「有了互联网，公共图书馆就再也没用了。」请给报社写信（至少 200 个词），用至少三个展开的论点说出你的看法。如果你自己也用社区图书馆（借书、法语会话工作坊、电脑），这些就是最好的例子。下面的范文持反对态度，最后提出让图书馆与时俱进的建议。",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJ'ai lu avec étonnement, dans votre édition de samedi, que les bibliothèques publiques ne serviraient plus à rien à l'ère d'Internet. Je fréquente celle de mon quartier chaque semaine et je peux vous assurer du contraire.\n\nPremièrement, tout n'est pas gratuit en ligne. Les livres récents, les journaux et les revues sont payants sur Internet, alors qu'on peut les emprunter sans frais à la bibliothèque. Pour une famille comme la mienne, qui lit beaucoup, cela représente des centaines de dollars économisés chaque année.\n\nDeuxièmement, la bibliothèque est bien plus qu'un lieu où l'on prête des livres. La mienne offre des ateliers de conversation en français, de l'aide aux devoirs et des ordinateurs en accès libre. C'est là que j'ai préparé mon CV et rencontré mes premiers amis à mon arrivée au Canada.\n\nTroisièmement, on y trouve le calme et les conseils qui manquent sur Internet. Devant des millions de résultats, comment savoir quelles informations sont fiables ? Les bibliothécaires, eux, orientent les lecteurs vers des sources sérieuses.\n\nCertes, les habitudes ont changé, et beaucoup de recherches se font désormais à la maison. Les bibliothèques doivent donc continuer à se moderniser.\n\nAu lieu de les fermer, il faudrait qu'elles soient ouvertes plus tard le soir et qu'elles prêtent davantage de livres numériques. Ce serait un excellent investissement pour toute la population.\n\nBien cordialement,\nXiu Chen",
+      "plan": [
+        "简短问候，说说你和图书馆的关系，表明立场：我可以向你们证明事实正相反。",
+        "论点 1：网上的东西并非都免费；在图书馆免费借阅，一家人能省下不少钱。",
+        "论点 2：图书馆不只是借书的地方（会话工作坊、课业辅导、电脑）；举你刚到加拿大时的个人例子。",
+        "论点 3：面对网上海量而不可靠的信息，图书馆提供安静的环境和图书管理员的指导。",
+        "简短让步（Certes ...），提出建议：延长开放时间、增加电子书（il faudrait qu'elles soient ...）。"
+      ],
+      "useful": [
+        {
+          "fr": "Je peux vous assurer du contraire.",
+          "fa": "我可以向您保证事实正相反。"
+        },
+        {
+          "fr": "emprunter sans frais",
+          "fa": "免费借阅"
+        },
+        {
+          "fr": "bien plus qu'un lieu où l'on prête des livres",
+          "fa": "远不只是一个借书的地方"
+        },
+        {
+          "fr": "des ordinateurs en accès libre",
+          "fa": "可自由使用的电脑"
+        },
+        {
+          "fr": "des sources sérieuses",
+          "fa": "可靠的来源"
+        },
+        {
+          "fr": "Certes, les habitudes ont changé.",
+          "fa": "确实，习惯已经改变了。"
+        },
+        {
+          "fr": "au lieu de les fermer",
+          "fa": "与其关闭它们"
+        },
+        {
+          "fr": "Il faudrait qu'elles soient ouvertes plus tard.",
+          "fa": "它们应该开放到更晚。"
+        }
+      ]
+    }
+  ]
+}

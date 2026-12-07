@@ -1,0 +1,983 @@
+{
+  "id": "a1-02",
+  "level": "A1",
+  "order": 2,
+  "emoji": "🌍",
+  "title": {
+    "fr": "Qui êtes-vous ?",
+    "fa": "Nationality, job and languages",
+    "en": "Nationality, job, languages"
+  },
+  "goals": [
+    "Say my nationality and which city I come from",
+    "Say what I do for a living and ask other people's jobs",
+    "Say which languages I speak",
+    "Introduce someone with c'est and il est / elle est"
+  ],
+  "vocab": [
+    {
+      "fr": "être",
+      "fa": "to be",
+      "en": "to be",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous sommes à Montréal.",
+        "fa": "We are in Montréal."
+      },
+      "note": "The most important verb in French, and irregular; see its forms in the grammar section."
+    },
+    {
+      "fr": "nous",
+      "fa": "we",
+      "en": "we",
+      "pos": "pron",
+      "ex": {
+        "fr": "Nous sommes étudiants.",
+        "fa": "We are students."
+      },
+      "note": "The s is silent: \"noo\"."
+    },
+    {
+      "fr": "ils",
+      "fa": "they (masculine or mixed group)",
+      "en": "they (masculine or mixed)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Ils sont canadiens.",
+        "fa": "They are Canadian."
+      },
+      "note": "Sounds exactly like il. If there is even one man in the group, use ils."
+    },
+    {
+      "fr": "elles",
+      "fa": "they (all women)",
+      "en": "they (feminine)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Elles sont infirmières.",
+        "fa": "They are nurses."
+      },
+      "note": "Only when everyone in the group is female. Sounds like elle."
+    },
+    {
+      "fr": "le pays",
+      "fa": "country",
+      "en": "country",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon pays, c'est l'Angleterre.",
+        "fa": "My country is England."
+      },
+      "note": "Pronounced \"pay-ee\". The final s is silent."
+    },
+    {
+      "fr": "les États-Unis",
+      "fa": "the United States",
+      "en": "the United States",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les États-Unis, c'est mon pays.",
+        "fa": "The United States is my country."
+      },
+      "note": "In French, country names take an article: les États-Unis, le Canada, l'Angleterre. This one is plural, so it uses les."
+    },
+    {
+      "fr": "le Canada",
+      "fa": "Canada",
+      "en": "Canada",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le Canada est un pays bilingue.",
+        "fa": "Canada is a bilingual country."
+      }
+    },
+    {
+      "fr": "la nationalité",
+      "fa": "nationality",
+      "en": "nationality",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il est de nationalité française.",
+        "fa": "He is of French nationality."
+      },
+      "note": "Nouns ending in -té are feminine (like English -ty words: la nationalité, la société). You will see this word on every form."
+    },
+    {
+      "fr": "américain",
+      "fa": "American",
+      "en": "American",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis américain, et vous ?",
+        "fa": "I'm American, and you?"
+      },
+      "note": "Feminine: américaine. Nationalities take no capital letter in French: il est américain."
+    },
+    {
+      "fr": "canadien",
+      "fa": "Canadian",
+      "en": "Canadian",
+      "pos": "adj",
+      "ex": {
+        "fr": "Elle est canadienne.",
+        "fa": "She is Canadian."
+      },
+      "note": "Feminine: canadienne (double n + e)."
+    },
+    {
+      "fr": "français",
+      "fa": "French; the French language",
+      "en": "French",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous êtes français ?",
+        "fa": "Are you French?"
+      },
+      "note": "Feminine: française (ending with a z sound). It is also the name of the language: le français."
+    },
+    {
+      "fr": "québécois",
+      "fa": "Quebecer; from Québec",
+      "en": "Quebecer; from Québec",
+      "pos": "adj",
+      "ex": {
+        "fr": "Hugo est québécois.",
+        "fa": "Hugo is from Québec."
+      },
+      "note": "Feminine: québécoise. In the masculine the final s is silent: \"kay-bay-kwa\"."
+    },
+    {
+      "fr": "anglais",
+      "fa": "English",
+      "en": "English",
+      "pos": "adj",
+      "ex": {
+        "fr": "Tom est anglais, il est de Londres.",
+        "fa": "Tom is English, he is from London."
+      },
+      "note": "Feminine: anglaise. Also the language: l'anglais. Careful: anglais means English (from England), so an American is américain, not anglais."
+    },
+    {
+      "fr": "l'espagnol",
+      "fa": "Spanish (the language)",
+      "en": "Spanish (language)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je parle anglais et espagnol.",
+        "fa": "I speak English and Spanish."
+      },
+      "note": "Language names are masculine and have no capital letter. After parler you usually drop the article: je parle espagnol."
+    },
+    {
+      "fr": "la langue",
+      "fa": "language",
+      "en": "language",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'anglais est ma langue maternelle.",
+        "fa": "English is my native language."
+      },
+      "note": "La langue also means \"tongue\". Langue maternelle = mother tongue."
+    },
+    {
+      "fr": "parler",
+      "fa": "to speak; to talk",
+      "en": "to speak",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous parlez français ?",
+        "fa": "Do you speak French?"
+      },
+      "note": "For now these forms are enough: je parle, tu parles, il / elle parle, vous parlez. Full conjugation in unit 5. \"A little\" = un peu: Je parle un peu français."
+    },
+    {
+      "fr": "la profession",
+      "fa": "profession; occupation",
+      "en": "profession; occupation",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Votre profession, s'il vous plaît ?",
+        "fa": "Your occupation, please?"
+      },
+      "note": "Nouns ending in -sion and -tion are feminine."
+    },
+    {
+      "fr": "l'étudiant",
+      "fa": "student (college or university)",
+      "en": "student",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Hugo est étudiant à Montréal.",
+        "fa": "Hugo is a student in Montréal."
+      },
+      "note": "Feminine: l'étudiante (you hear the t)."
+    },
+    {
+      "fr": "le professeur",
+      "fa": "teacher; professor",
+      "en": "teacher; professor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle est professeure de français.",
+        "fa": "She is a French teacher."
+      },
+      "note": "Not only a university professor: any school or language teacher. In Canada the feminine is la professeure; both sound the same."
+    },
+    {
+      "fr": "l'ingénieur",
+      "fa": "engineer",
+      "en": "engineer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je suis ingénieur, et toi ?",
+        "fa": "I'm an engineer, and you?"
+      },
+      "note": "Feminine: l'ingénieure. The g before é sounds like the s in \"measure\": \"an-zhay-nyur\"."
+    },
+    {
+      "fr": "le médecin",
+      "fa": "doctor; physician",
+      "en": "doctor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il est médecin à Ottawa.",
+        "fa": "He is a doctor in Ottawa."
+      },
+      "note": "Also used for women: Elle est médecin. Docteur is mostly a title (Docteur Roy). Don't confuse with la médecine (the field) or un médicament (a medicine you take)."
+    },
+    {
+      "fr": "l'infirmier",
+      "fa": "nurse",
+      "en": "nurse",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous sommes infirmiers à Québec.",
+        "fa": "We are nurses in Québec City."
+      },
+      "note": "Feminine: l'infirmière. Related to English \"infirmary\"."
+    },
+    {
+      "fr": "aussi",
+      "fa": "also; too",
+      "en": "also; too",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je parle aussi anglais.",
+        "fa": "I also speak English."
+      },
+      "note": "\"Me too\" = Moi aussi."
+    },
+    {
+      "fr": "mais",
+      "fa": "but",
+      "en": "but",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je suis américaine, mais je parle français.",
+        "fa": "I'm American, but I speak French."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je suis américaine.",
+      "fa": "I'm American. (woman speaking)",
+      "en": "I am American. (woman)"
+    },
+    {
+      "fr": "Vous êtes d'où ?",
+      "fa": "Where are you from?",
+      "en": "Where are you from?"
+    },
+    {
+      "fr": "Je suis de Chicago.",
+      "fa": "I'm from Chicago.",
+      "en": "I am from Chicago."
+    },
+    {
+      "fr": "Tu es étudiante ?",
+      "fa": "Are you a student? (to a woman)",
+      "en": "Are you a student? (to a woman)"
+    },
+    {
+      "fr": "Je suis ingénieur.",
+      "fa": "I'm an engineer.",
+      "en": "I am an engineer."
+    },
+    {
+      "fr": "Vous parlez français ?",
+      "fa": "Do you speak French?",
+      "en": "Do you speak French?"
+    },
+    {
+      "fr": "Je parle anglais et espagnol.",
+      "fa": "I speak English and Spanish.",
+      "en": "I speak English and Spanish."
+    },
+    {
+      "fr": "Je parle un peu français.",
+      "fa": "I speak a little French.",
+      "en": "I speak a little French."
+    },
+    {
+      "fr": "Qui est-ce ? C'est mon professeur.",
+      "fa": "Who is it? It's my teacher.",
+      "en": "Who is it? It's my teacher."
+    },
+    {
+      "fr": "C'est Sarah, elle est américaine.",
+      "fa": "This is Sarah, she's American.",
+      "en": "This is Sarah, she is American."
+    },
+    {
+      "fr": "Nous sommes étudiants à Montréal.",
+      "fa": "We are students in Montréal.",
+      "en": "We are students in Montréal."
+    },
+    {
+      "fr": "Elles sont canadiennes.",
+      "fa": "They (women) are Canadian.",
+      "en": "They (women) are Canadian."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le verbe être et l'accord de l'adjectif",
+        "fa": "The verb être and adjective agreement (masculine / feminine)"
+      },
+      "explain": "**Être means \"to be\"**\nWith **être** you give someone's nationality, job or state: Je suis américain = I am American. Like \"to be\" in English, it is irregular, so you simply learn its six forms: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. As in English, the subject pronoun is always there. Ils is for a group of men or a mixed group; elles is only for a group where everyone is female.\n\n**Building the sentence, and spelling points**\nThe pattern is simple: pronoun or name + the right form of être + the rest: Sarah est étudiante, Nous sommes à Montréal. To say which city you are from, use **de** after être: Tu es de Toronto ? Watch the spelling: es (for tu) and est (for il and elle) sound the same, roughly \"eh\", but are spelled differently. Êtes (for vous) has a circumflex (^) on the first e. Very important: for jobs, French uses no a/an after être: Je suis ingénieur (I am an engineer).\n\n**Agreement: masculine and feminine, singular and plural**\nEnglish adjectives never change, but in French nationalities and most jobs agree with the person:\n• Feminine: usually add an **e**: américaine, française, anglaise, québécoise, étudiante.\n• Adjectives ending in **ien** double the n, then add e: canadienne, australienne.\n• Plural: add an **s**: américains, canadiennes, françaises.\n• If the masculine already ends in **s**, the masculine plural doesn't change: ils sont français, ils sont québécois.\n• A mixed group, even one man among several women, counts as masculine plural.\n\n**The classic English-speaker mistakes**\nThree mistakes come straight from English. First, forgetting agreement: Elle est américain instead of Elle est américaine. Second, translating \"I am an engineer\" word for word: Je suis un ingénieur is wrong; drop the un. Third, capitalising nationalities as in English: in French the adjective is lowercase, il est canadien. Only country names take a capital: le Canada, les États-Unis. Before writing an adjective, ask yourself: is the subject male or female? One person or several?",
+      "table": [
+        [
+          "je",
+          "suis",
+          "I am"
+        ],
+        [
+          "tu",
+          "es",
+          "you are (informal)"
+        ],
+        [
+          "il / elle",
+          "est",
+          "he / she is"
+        ],
+        [
+          "nous",
+          "sommes",
+          "we are"
+        ],
+        [
+          "vous",
+          "êtes",
+          "you are (formal / plural)"
+        ],
+        [
+          "ils / elles",
+          "sont",
+          "they are"
+        ],
+        [
+          "singular: masc. → fem.",
+          "plural: masc. / fem.",
+          "meaning"
+        ],
+        [
+          "américain → américaine",
+          "américains / américaines",
+          "American"
+        ],
+        [
+          "canadien → canadienne",
+          "canadiens / canadiennes",
+          "Canadian"
+        ],
+        [
+          "français → française",
+          "français / françaises",
+          "French"
+        ],
+        [
+          "québécois → québécoise",
+          "québécois / québécoises",
+          "from Québec"
+        ],
+        [
+          "anglais → anglaise",
+          "anglais / anglaises",
+          "English"
+        ],
+        [
+          "étudiant → étudiante",
+          "étudiants / étudiantes",
+          "student"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je suis américain.",
+          "fa": "I'm American. (man speaking)"
+        },
+        {
+          "fr": "Sarah est canadienne.",
+          "fa": "Sarah is Canadian."
+        },
+        {
+          "fr": "Tu es de Toronto ?",
+          "fa": "Are you from Toronto?"
+        },
+        {
+          "fr": "Nous sommes canadiens.",
+          "fa": "We are Canadian."
+        },
+        {
+          "fr": "Ils sont québécois.",
+          "fa": "They (men) are from Québec."
+        },
+        {
+          "fr": "Elles sont françaises.",
+          "fa": "They (women) are French."
+        },
+        {
+          "fr": "Je suis ingénieur, mais Sarah est étudiante.",
+          "fa": "I'm an engineer, but Sarah is a student."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Elle est américain.",
+          "right": "Elle est américaine.",
+          "why": "The subject is feminine, so the adjective is feminine too: add an e."
+        },
+        {
+          "wrong": "Je suis un ingénieur.",
+          "right": "Je suis ingénieur.",
+          "why": "After être, a job takes no un or une; don't translate the English \"an\"."
+        },
+        {
+          "wrong": "Il est Canadien.",
+          "right": "Il est canadien.",
+          "why": "Nationality adjectives are written with a small letter in French."
+        },
+        {
+          "wrong": "Nous sommes canadien.",
+          "right": "Nous sommes canadiens.",
+          "why": "Nous is plural, so the adjective takes an s."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ ingénieur.",
+          "answer": "suis",
+          "options": [
+            "es",
+            "suis",
+            "est",
+            "êtes"
+          ],
+          "fa": "I'm an engineer.",
+          "why": "With je, être is suis."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ à Montréal.",
+          "answer": "sommes",
+          "options": [
+            "sont",
+            "êtes",
+            "sommes",
+            "suis"
+          ],
+          "fa": "We are in Montréal.",
+          "why": "With nous, être is sommes."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ professeur ?",
+          "answer": "êtes",
+          "options": [
+            "êtes",
+            "es",
+            "sommes",
+            "sont"
+          ],
+          "fa": "Are you a teacher?",
+          "why": "With vous, être is êtes (with a circumflex on the first e)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ canadiens.",
+          "answer": "sont",
+          "options": [
+            "sommes",
+            "est",
+            "êtes",
+            "sont"
+          ],
+          "fa": "They are Canadian.",
+          "why": "With ils and elles, être is sont."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ de Toronto ?",
+          "answer": "es",
+          "options": [
+            "est",
+            "es",
+            "suis",
+            "êtes"
+          ],
+          "fa": "Are you from Toronto?",
+          "why": "With tu → es. Es and est sound the same but are spelled differently."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle est ___.",
+          "answer": "canadienne",
+          "options": [
+            "canadien",
+            "canadiennes",
+            "canadienne"
+          ],
+          "fa": "She is Canadian.",
+          "why": "The subject (elle) is feminine singular, so the adjective is feminine singular: canadienne."
+        },
+        {
+          "type": "cloze",
+          "fr": "Hugo et Marc sont ___.",
+          "answer": "québécois",
+          "options": [
+            "québécoise",
+            "québécois",
+            "québécoises"
+          ],
+          "fa": "Hugo and Marc are from Québec.",
+          "why": "Two men = masculine plural; québécois already ends in s, so it takes no extra s."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elles sont ___.",
+          "answer": "françaises",
+          "options": [
+            "françaises",
+            "français",
+            "française"
+          ],
+          "fa": "They (women) are French.",
+          "why": "Elles is feminine plural: e for feminine and s for plural → françaises."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Nous sommes américain.",
+            "Nous êtes américains.",
+            "Nous sommes américains."
+          ],
+          "answer": 2,
+          "why": "With nous the verb is sommes and the adjective is plural: américains."
+        },
+        {
+          "type": "order",
+          "fr": "Nous sommes étudiants à Montréal.",
+          "fa": "We are students in Montréal."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "C'est ou il est ?",
+        "fa": "C'est or il est / elle est?"
+      },
+      "explain": "**Two ways to say \"he is / she is\"**\nTo introduce someone, French has two structures: **c'est** and **il est / elle est**. Both can be translated \"he/she is\" or \"this is\", but each is followed by a different kind of word. English makes no such distinction, which is why this point feels tricky. The general rule: **c'est** is usually followed by a noun, and **il est / elle est** by an adjective or a job on its own. C'est is the same for a man or a woman; il is for a man, elle for a woman.\n\n**When to use c'est**\nUse **c'est**:\n• before a name: C'est Sarah.\n• before a noun with un, une or mon: C'est un médecin, C'est une étudiante, C'est mon professeur. (Un and une mean \"a\": un for masculine nouns, une for feminine ones. Mon means \"my\". You will see these fully in unit 4.)\n• to answer **Qui est-ce ?** (\"Who is it?\"). By contrast, Qui êtes-vous ? means \"Who are you?\".\nSo if the blank is followed by a name, un, une or mon, the answer is c'est.\n\n**When to use il est / elle est**\nUse **il est / elle est** before a word with no un or une:\n• nationality: Il est québécois. Elle est française.\n• a job on its own: Il est médecin. Elle est professeure de français.\nTo choose between il and elle, look at the person: Hugo → il est, Julie → elle est. So \"He is an engineer\" has two correct versions: Il est ingénieur or C'est un ingénieur. But when the job is followed by another adjective, such as a nationality, use c'est un / c'est une: C'est un médecin canadien.\n\n**The classic English-speaker mistake**\nThe most common mistake is translating English word for word: He is an engineer → Il est un ingénieur. That is wrong in French! Either drop the un (Il est ingénieur) or switch to c'est (C'est un ingénieur). The opposite slip is C'est professeur, c'est with a job and no un. A third one is answering Qui est-ce ? with Il est Hugo; before a name, always use c'est. Summary: noun with un, une or mon → c'est; adjective or bare job → il est / elle est.",
+      "table": [
+        [
+          "C'est + name",
+          "C'est Sarah.",
+          "This is Sarah."
+        ],
+        [
+          "C'est + un / une + noun",
+          "C'est un médecin.",
+          "He's a doctor."
+        ],
+        [
+          "C'est + mon + noun",
+          "C'est mon professeur.",
+          "This is my teacher."
+        ],
+        [
+          "Il est + nationality",
+          "Il est québécois.",
+          "He's from Québec."
+        ],
+        [
+          "Elle est + job without un / une",
+          "Elle est médecin.",
+          "She's a doctor."
+        ],
+        [
+          "Qui est-ce ?",
+          "C'est Hugo.",
+          "Who is it? It's Hugo."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Qui est-ce ? C'est Hugo.",
+          "fa": "Who is it? It's Hugo."
+        },
+        {
+          "fr": "Il est québécois. Il est étudiant.",
+          "fa": "He's from Québec. He's a student."
+        },
+        {
+          "fr": "C'est un étudiant québécois.",
+          "fa": "He's a student from Québec."
+        },
+        {
+          "fr": "C'est madame Tremblay. Elle est professeure.",
+          "fa": "This is Mrs. Tremblay. She's a teacher."
+        },
+        {
+          "fr": "Il est ingénieur. C'est un ingénieur américain.",
+          "fa": "He's an engineer. He's an American engineer."
+        },
+        {
+          "fr": "C'est Julie. Elle est canadienne.",
+          "fa": "This is Julie. She's Canadian."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il est un ingénieur.",
+          "right": "Il est ingénieur.",
+          "why": "After il est, a job takes no un; if you want un, say C'est un ingénieur."
+        },
+        {
+          "wrong": "C'est professeur.",
+          "right": "C'est un professeur.",
+          "why": "After c'est comes a noun with un or une, not a bare job."
+        },
+        {
+          "wrong": "Qui est-ce ? Il est Hugo.",
+          "right": "Qui est-ce ? C'est Hugo.",
+          "why": "Before a name, and in answer to Qui est-ce ?, always use c'est."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Qui est-ce ? ___ Sarah Miller.",
+          "answer": "C'est",
+          "options": [
+            "Elle est",
+            "C'est",
+            "Il est"
+          ],
+          "fa": "Who is it? It's Sarah Miller.",
+          "why": "Before a name, and in answer to Qui est-ce ?, use C'est."
+        },
+        {
+          "type": "cloze",
+          "fr": "Julie ? ___ professeure de français.",
+          "answer": "Elle est",
+          "options": [
+            "Elle est",
+            "C'est",
+            "Il est"
+          ],
+          "fa": "Julie? She's a French teacher.",
+          "why": "A job with no article → Elle est. (With C'est it would be C'est une professeure.)"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ un médecin canadien.",
+          "answer": "C'est",
+          "options": [
+            "Il est",
+            "Elle est",
+            "C'est"
+          ],
+          "fa": "He's a Canadian doctor.",
+          "why": "The noun comes with un, so you need C'est."
+        },
+        {
+          "type": "cloze",
+          "fr": "Hugo est de Montréal : ___ québécois.",
+          "answer": "il est",
+          "options": [
+            "c'est",
+            "il est",
+            "elle est"
+          ],
+          "fa": "Hugo is from Montréal: he's a Quebecer.",
+          "why": "A nationality is an adjective, and for a man it goes with il est."
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est Marie. ___ française.",
+          "answer": "Elle est",
+          "options": [
+            "C'est",
+            "Il est",
+            "Elle est"
+          ],
+          "fa": "This is Marie. She's French.",
+          "why": "Française is a feminine adjective → Elle est."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ mon professeur, monsieur Laurent.",
+          "answer": "C'est",
+          "options": [
+            "C'est",
+            "Il est",
+            "Elle est"
+          ],
+          "fa": "This is my teacher, Mr. Laurent.",
+          "why": "Before a noun with mon, use C'est."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Il est un professeur.",
+            "Il est professeur.",
+            "C'est professeur."
+          ],
+          "answer": 1,
+          "why": "After il est a job takes no un. With c'est it needs un: C'est un professeur."
+        },
+        {
+          "type": "choice",
+          "q": "How do you say \"Who is it?\" in French?",
+          "options": [
+            "Qui est-ce ?",
+            "Qui êtes-vous ?",
+            "Comment ça va ?"
+          ],
+          "answer": 0,
+          "why": "Qui est-ce ? means \"Who is it?\", while Qui êtes-vous ? means \"Who are you?\"."
+        },
+        {
+          "type": "order",
+          "fr": "C'est une étudiante américaine.",
+          "fa": "She's an American student."
+        },
+        {
+          "type": "order",
+          "fr": "Elle est médecin à Ottawa.",
+          "fa": "She's a doctor in Ottawa."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "À la soirée d'accueil",
+      "fa": "At the welcome party"
+    },
+    "context": "The community centre is holding a welcome evening for newcomers. Sarah meets Marc there.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Bonsoir ! Je m'appelle Marc. Et vous ?",
+        "fa": "Good evening! My name is Marc. And you?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Bonsoir, Marc. Je m'appelle Sarah. Je suis américaine.",
+        "fa": "Good evening, Marc. My name is Sarah. I'm American."
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Enchanté, Sarah ! Vous êtes étudiante ?",
+        "fa": "Nice to meet you, Sarah! Are you a student?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Non, je suis ingénieure. Et vous, vous êtes professeur ?",
+        "fa": "No, I'm an engineer. And you, are you a teacher?"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Non, je suis infirmier. Vous parlez très bien français !",
+        "fa": "No, I'm a nurse. You speak French very well!"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Merci ! Je parle anglais, espagnol et un peu français. Vous êtes québécois ?",
+        "fa": "Thank you! I speak English, Spanish and a little French. Are you from Québec?"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Non, je suis français, de Lyon.",
+        "fa": "No, I'm French, from Lyon."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Ah, d'accord ! Moi, je suis de Chicago.",
+        "fa": "Oh, I see! I'm from Chicago."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is Sarah's job?",
+        "options": [
+          "Student",
+          "Engineer",
+          "Teacher"
+        ],
+        "answer": 1,
+        "why": "Sarah says: \"Non, je suis ingénieure\"."
+      },
+      {
+        "q": "Which city is Marc from?",
+        "options": [
+          "Montréal",
+          "Chicago",
+          "Lyon"
+        ],
+        "answer": 2,
+        "why": "Marc says: \"je suis français, de Lyon\"."
+      },
+      {
+        "q": "Which languages does Sarah speak?",
+        "options": [
+          "English, Spanish and a little French",
+          "Only English and Spanish",
+          "Only French and English"
+        ],
+        "answer": 0,
+        "why": "She says: \"Je parle anglais, espagnol et un peu français\"."
+      },
+      {
+        "q": "What is Marc's job?",
+        "options": [
+          "Teacher",
+          "Nurse",
+          "Doctor"
+        ],
+        "answer": 1,
+        "why": "Marc says: \"je suis infirmier\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Échange de langues",
+      "fa": "Language exchange"
+    },
+    "kind": "forum",
+    "fr": "Échange de langues à Montréal\n\nBonjour ! Je m'appelle Daniel Walsh. Je suis anglais, de Manchester. Je suis médecin, mais à Montréal, je suis étudiant en français. Je parle anglais et espagnol, et un peu français.\nChloe est anglaise aussi. Elle est infirmière et elle parle très bien français.\nVous êtes québécois ? Vous parlez français ? Bienvenue dans le groupe !",
+    "fa": "Language exchange in Montréal\n\nHello! My name is Daniel Walsh. I'm English, from Manchester. I'm a doctor, but in Montréal I'm a French student. I speak English and Spanish, and a little French.\nChloe is English too. She's a nurse and she speaks French very well.\nAre you from Québec? Do you speak French? Welcome to the group!",
+    "questions": [
+      {
+        "q": "Where is Daniel from?",
+        "options": [
+          "London",
+          "Manchester",
+          "Montréal"
+        ],
+        "answer": 1,
+        "why": "He writes: \"Je suis anglais, de Manchester\"."
+      },
+      {
+        "q": "What is Daniel's job?",
+        "options": [
+          "Nurse",
+          "Engineer",
+          "Doctor"
+        ],
+        "answer": 2,
+        "why": "He writes: \"Je suis médecin\". The nurse (infirmière) is Chloe."
+      },
+      {
+        "q": "Who speaks French very well?",
+        "options": [
+          "Chloe",
+          "Daniel",
+          "Neither of them"
+        ],
+        "answer": 0,
+        "why": "\"elle parle très bien français\" is about Chloe."
+      },
+      {
+        "q": "How much French does Daniel speak?",
+        "options": [
+          "Very well",
+          "A little",
+          "None at all"
+        ],
+        "answer": 1,
+        "why": "He writes: \"un peu français\"; un peu means \"a little\"."
+      }
+    ]
+  },
+  "pron": {
+    "title": "A feminine you can hear",
+    "explain": "In many adjectives and job names, the final consonant of the masculine is silent, but when the feminine adds an e, that consonant is suddenly pronounced. The e itself stays silent; it just \"wakes up\" the letter before it.\nIn adjectives like canadien, the masculine ends in a nasal vowel (the n is not pronounced, the sound goes through the nose), but in the feminine canadienne you clearly hear an n. So by listening to the end of the word, you can tell whether they are talking about a man or a woman.",
+    "examples": [
+      {
+        "fr": "français / française",
+        "fa": "\"frahn-seh / frahn-sez\": the s is heard only in the feminine (as a z)"
+      },
+      {
+        "fr": "étudiant / étudiante",
+        "fa": "\"ay-tu-dyahn / ay-tu-dyahnt\": the t is heard only in the feminine"
+      },
+      {
+        "fr": "canadien / canadienne",
+        "fa": "\"ka-na-dyan (nasal) / ka-na-dyen\": the n is heard only in the feminine"
+      },
+      {
+        "fr": "américain / américaine",
+        "fa": "\"a-may-ree-kan (nasal) / a-may-ree-ken\""
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "In 3 or 4 sentences, introduce yourself: name, nationality and city, job, and the languages you speak.",
+    "minWords": 12,
+    "model": "Bonjour ! Je m'appelle Sarah. Je suis américaine, de Chicago. Je suis ingénieure. Je parle anglais, espagnol et un peu français.",
+    "checklist": [
+      "I wrote my nationality in the right form (masculine or feminine)",
+      "I didn't put un / une before my job",
+      "I wrote the nationality with a small letter",
+      "I used Je parle for languages"
+    ]
+  },
+  "speaking": {
+    "prompt": "Introduce a friend or classmate: who they are, where they are from, what they do and which languages they speak.",
+    "model": "C'est Marc. Il est français, de Lyon. Il est infirmier. Il parle français et un peu anglais.",
+    "hints": [
+      "C'est ...",
+      "Il est ... / Elle est ...",
+      "Il parle ... / Elle parle ..."
+    ]
+  },
+  "tefTip": "In the speaking test and on every Canadian form you must state your nationality and occupation without mistakes. Get used to saying your job without un right now (Je suis ingénieur) and to choosing the correct masculine or feminine form; examiners notice both errors immediately, and they are typical of English speakers."
+}

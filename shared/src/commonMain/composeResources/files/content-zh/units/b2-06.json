@@ -1,0 +1,1074 @@
+{
+  "id": "b2-06",
+  "level": "B2",
+  "order": 6,
+  "emoji": "🎯",
+  "title": {
+    "fr": "Convaincre avec méthode",
+    "fa": "有条理地说服别人（TEF 口语 B 部分）",
+    "en": "Methodical persuasion (TEF speaking B)"
+  },
+  "goals": [
+    "能向一位完全不了解情况的朋友介绍一则广告，并针对他本人的需要说明它的好处",
+    "能先承认对方的反对意见，再举例反驳（certes… mais）",
+    "能用 à moins que 和 au cas où 提出条件、给出保证，并用一个折中方案结束对话"
+  ],
+  "vocab": [
+    {
+      "fr": "le frein",
+      "fa": "阻碍；顾虑",
+      "en": "obstacle; brake",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le prix est souvent le principal frein.",
+        "fa": "价格往往是最主要的阻碍。"
+      },
+      "note": "本义是「刹车」；结尾的 in 读鼻化元音。"
+    },
+    {
+      "fr": "le bienfait",
+      "fa": "好处；益处",
+      "en": "benefit",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les bienfaits du sport sont bien connus.",
+        "fa": "运动的好处是众所周知的。"
+      }
+    },
+    {
+      "fr": "la réticence",
+      "fa": "犹豫；不情愿",
+      "en": "reluctance",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je comprends ta réticence, mais essaie quand même.",
+        "fa": "我理解你的犹豫，不过还是试一试吧。"
+      },
+      "note": "形容词是 réticent：Il est réticent.（他不太情愿。）"
+    },
+    {
+      "fr": "l'objection",
+      "fa": "反对意见",
+      "en": "objection",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Tu as encore une objection ?",
+        "fa": "你还有反对意见吗？"
+      }
+    },
+    {
+      "fr": "le compromis",
+      "fa": "折中；妥协",
+      "en": "compromise",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "On peut sûrement trouver un compromis.",
+        "fa": "我们肯定能找到一个折中办法。"
+      },
+      "note": "结尾的 s 不发音。"
+    },
+    {
+      "fr": "la contrainte",
+      "fa": "约束；限制",
+      "en": "constraint",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il n'y a aucune contrainte d'horaire.",
+        "fa": "没有任何时间上的限制。"
+      }
+    },
+    {
+      "fr": "le prétexte",
+      "fa": "借口",
+      "en": "excuse; pretext",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le froid, c'est juste un prétexte.",
+        "fa": "天冷只不过是个借口。"
+      }
+    },
+    {
+      "fr": "l'engagement",
+      "fa": "承诺；约束",
+      "en": "commitment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La première séance est sans engagement.",
+        "fa": "第一节课不需要承诺继续报名。"
+      },
+      "note": "广告里的 sans engagement 意思是「不必继续，没有义务」。"
+    },
+    {
+      "fr": "la séance d'essai",
+      "fa": "体验课；试课",
+      "en": "trial session",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Viens au moins à la séance d'essai.",
+        "fa": "你至少来上一次体验课吧。"
+      }
+    },
+    {
+      "fr": "le déclic",
+      "fa": "触动；让人下决心的那一刻",
+      "en": "trigger; the moment it clicks",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cette annonce a été le déclic pour moi.",
+        "fa": "这则广告让我下定了决心。"
+      }
+    },
+    {
+      "fr": "la crainte",
+      "fa": "担心；害怕",
+      "en": "fear; worry",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ta crainte est tout à fait normale.",
+        "fa": "你的担心完全正常。"
+      },
+      "note": "来自动词 craindre，比 la peur 更正式。"
+    },
+    {
+      "fr": "le bémol",
+      "fa": "美中不足；小缺点",
+      "en": "downside; small drawback",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Seul bémol : il faut se lever tôt.",
+        "fa": "唯一的小缺点：得早起。"
+      },
+      "note": "来自音乐里的「降号」。用来承认一个小问题非常地道。"
+    },
+    {
+      "fr": "convaincant",
+      "fa": "有说服力的",
+      "en": "convincing",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ton argument n'est pas très convaincant.",
+        "fa": "你的理由不太有说服力。"
+      },
+      "note": "别和 convaincu（被说服的）混淆：Je suis convaincu.（我被说服了。）"
+    },
+    {
+      "fr": "sceptique",
+      "fa": "持怀疑态度的",
+      "en": "sceptical",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je vois que tu restes sceptique.",
+        "fa": "我看你还是有点怀疑。"
+      }
+    },
+    {
+      "fr": "rentable",
+      "fa": "划算的；值得的",
+      "en": "cost-effective; worthwhile",
+      "pos": "adj",
+      "ex": {
+        "fr": "À deux, l'inscription devient vraiment rentable.",
+        "fa": "两个人报名就真的很划算了。"
+      }
+    },
+    {
+      "fr": "accessible",
+      "fa": "适合的；人人可及的；价格合理的",
+      "en": "accessible; affordable",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce cours est accessible à tous les débutants.",
+        "fa": "这门课适合所有初学者。"
+      }
+    },
+    {
+      "fr": "dissuader",
+      "fa": "劝阻；使打消念头",
+      "en": "to dissuade; to put off",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne te laisse pas dissuader par le froid.",
+        "fa": "别因为天冷就打退堂鼓。"
+      },
+      "note": "结构：dissuader quelqu'un de faire quelque chose。反义词是 persuader。"
+    },
+    {
+      "fr": "inciter",
+      "fa": "促使；鼓励",
+      "en": "to encourage; to prompt",
+      "pos": "v",
+      "ex": {
+        "fr": "Ce rabais incite les gens à s'inscrire.",
+        "fa": "这个折扣促使人们报名。"
+      },
+      "note": "结构：inciter quelqu'un à faire quelque chose。"
+    },
+    {
+      "fr": "bénéficier de",
+      "fa": "享有；得到",
+      "en": "to benefit from; to get",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu bénéficies d'un rabais si tu viens avec moi.",
+        "fa": "你跟我一起来就能享受折扣。"
+      }
+    },
+    {
+      "fr": "se passer de",
+      "fa": "离不开；不需要",
+      "en": "to do without",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle ne peut plus se passer du ski.",
+        "fa": "她现在离不开滑雪了。"
+      },
+      "note": "也常和代词 en 连用：Je ne peux plus m'en passer.（我已经离不开它了。）"
+    },
+    {
+      "fr": "se laisser tenter",
+      "fa": "经不住诱惑；试一试",
+      "en": "to give in to temptation",
+      "pos": "expr",
+      "ex": {
+        "fr": "Allez, laisse-toi tenter, pour une fois !",
+        "fa": "来吧，就这一次，试试看！"
+      }
+    },
+    {
+      "fr": "valoir la peine",
+      "fa": "值得",
+      "en": "to be worth it",
+      "pos": "expr",
+      "ex": {
+        "fr": "Crois-moi, ça vaut vraiment la peine.",
+        "fa": "相信我，真的很值得。"
+      },
+      "note": "valoir 的变位：ça vaut、ça vaudrait。口语里也说 ça vaut le coup。"
+    },
+    {
+      "fr": "avoir beau",
+      "fa": "怎么……也没用",
+      "en": "however much one …",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai beau insister, il refuse toujours.",
+        "fa": "我再怎么坚持，他还是拒绝。"
+      },
+      "note": "avoir beau 后面接动词不定式，和「漂亮」毫无关系，意思是「再怎么做也没有结果」，相当于中文的「再怎么……也……」。"
+    },
+    {
+      "fr": "certes",
+      "fa": "诚然；的确",
+      "en": "admittedly; granted",
+      "pos": "adv",
+      "ex": {
+        "fr": "Certes, c'est loin, mais on ira ensemble.",
+        "fa": "的确有点远，但我们一起去。"
+      },
+      "note": "结尾的 s 不发音，后面几乎总会接 mais。"
+    },
+    {
+      "fr": "n'empêche que",
+      "fa": "尽管如此；话虽这么说",
+      "en": "all the same; even so",
+      "pos": "expr",
+      "ex": {
+        "fr": "N'empêche que tu devrais essayer.",
+        "fa": "话虽如此，你还是应该试试。"
+      },
+      "note": "口语里很常用；先承认对方的话，再用它转折，后面接直陈式。"
+    },
+    {
+      "fr": "à moins que",
+      "fa": "除非",
+      "en": "unless",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je viendrai, à moins qu'il pleuve.",
+        "fa": "我会来的，除非下雨。"
+      },
+      "note": "à moins que 后面接虚拟式。"
+    },
+    {
+      "fr": "au cas où",
+      "fa": "万一；以防",
+      "en": "in case",
+      "pos": "conj",
+      "ex": {
+        "fr": "Prends un foulard au cas où il ferait froid.",
+        "fa": "带条围巾，万一天冷呢。"
+      },
+      "note": "au cas où 后面接条件式（conditionnel），不接虚拟式。"
+    },
+    {
+      "fr": "quitte à",
+      "fa": "哪怕……；大不了……",
+      "en": "even if it means",
+      "pos": "prep",
+      "ex": {
+        "fr": "Essaie une fois, quitte à arrêter ensuite.",
+        "fa": "试一次吧，大不了以后不来了。"
+      },
+      "note": "quitte à 后面接动词不定式。"
+    },
+    {
+      "fr": "après tout",
+      "fa": "毕竟；说到底",
+      "en": "after all",
+      "pos": "adv",
+      "ex": {
+        "fr": "Après tout, tu n'as rien à perdre.",
+        "fa": "说到底，你也没什么可损失的。"
+      }
+    },
+    {
+      "fr": "au pire",
+      "fa": "最坏的情况下；大不了",
+      "en": "at worst",
+      "pos": "expr",
+      "ex": {
+        "fr": "Au pire, tu auras perdu une matinée.",
+        "fa": "大不了你浪费一个上午。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Certes, c'est cher, mais ça vaut la peine.",
+      "fa": "的确，是贵了点，但很值得。",
+      "en": "Granted, it's expensive, but it's worth it."
+    },
+    {
+      "fr": "Je comprends ta réticence, mais écoute-moi.",
+      "fa": "我理解你的犹豫，但听我说。",
+      "en": "I understand your reluctance, but hear me out."
+    },
+    {
+      "fr": "Tu as raison sur ce point.",
+      "fa": "这一点你说得对。",
+      "en": "You're right on that point."
+    },
+    {
+      "fr": "Justement, c'est fait pour les débutants.",
+      "fa": "正因为这样，它就是为初学者设计的。",
+      "en": "That's just it, it's made for beginners."
+    },
+    {
+      "fr": "Au pire, tu arrêtes après une séance.",
+      "fa": "大不了上完一次你就不来了。",
+      "en": "At worst, you stop after one session."
+    },
+    {
+      "fr": "Qu'est-ce que tu as à perdre ?",
+      "fa": "你有什么可损失的呢？",
+      "en": "What have you got to lose?"
+    },
+    {
+      "fr": "Je te propose un compromis.",
+      "fa": "我给你提个折中方案。",
+      "en": "Let me suggest a compromise."
+    },
+    {
+      "fr": "Et au cas où tu changerais d'avis ?",
+      "fa": "万一你改变主意了呢？",
+      "en": "And in case you change your mind?"
+    },
+    {
+      "fr": "À moins que tu aies une meilleure idée.",
+      "fa": "除非你有更好的主意。",
+      "en": "Unless you have a better idea."
+    },
+    {
+      "fr": "Fais-moi confiance, tu ne le regretteras pas.",
+      "fa": "相信我，你不会后悔的。",
+      "en": "Trust me, you won't regret it."
+    },
+    {
+      "fr": "Allez, laisse-toi tenter !",
+      "fa": "来吧，试一试嘛！",
+      "en": "Come on, give in!"
+    },
+    {
+      "fr": "Ça te ferait du bien, je t'assure.",
+      "fa": "这对你有好处，真的。",
+      "en": "It would do you good, I promise."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Concéder puis réfuter : certes… mais",
+        "fa": "先让步，再反驳：certes… mais"
+      },
+      "explain": "**用途：先承认，再反驳**\n在 TEF 口语 B 部分，你要说服一位「朋友」，而考官会不停地提出反对意见：「太贵了」「我没时间」。最好的回答不是「不，你错了」，而是先**承认**对方的顾虑，再**回应**。这样显得你讲道理、态度公正、语言细腻；写作部分的论证信也需要这种能力。中文里我们说「**是**远了点，**不过**我们可以一起去」。法语是：**Certes**, c'est loin, **mais** on peut y aller ensemble.\n\n**结构，一步一步来**\n1. 承认对方的意见：**Certes**、**C'est vrai que** 或 **Il est vrai que**、**Tu as raison**、**J'admets que**。\n2. 加上表示转折的词：**mais**、**cependant**（然而）、**pourtant**、**n'empêche que**（话虽如此，口语）或 **sauf que**（只不过）。\n3. 说出你自己的理由。\nCertes、il est vrai que 和 cependant 比较正式，适合写作；tu as raison… sauf que 和 n'empêche que 适合朋友间聊天。这些词后面（包括 sauf que 和 n'empêche que）都接直陈式：Sauf que tout **est** prêté.\n朋友间的例子：Tu as raison, c'est un peu loin. **N'empêche que** le métro s'arrête juste devant la porte du club.\n\n**certes、bien que 还是 malgré？**\n三者意思相近，语法却不同。**certes** 是副词：后面接普通句子，再接 mais。**bien que** 是连词，永远要求**虚拟式**，后面不再加 mais：**Bien que** tu **aies** des doutes, viens. **malgré** 后面只能接**名词**：Malgré le prix, … 。还要记住：让步之后需要的是转折词，而不是表示结果或原因的词：donc、par conséquent、c'est pourquoi 表示结果，car、puisque 表示原因，en effet 表示解释；它们都不能放在 Certes 或 Il est vrai que 之后代替 mais 或 cependant。\n\n**中国学生常踩的坑**\n中文习惯说「**虽然**贵，**但是**值得」，两个关联词成对出现。法语只要一个：要么 Bien que ce **soit** cher, ça vaut la peine，要么 Certes, c'est cher, mais ça vaut la peine；绝不能说 bien que… mais。第二个错误：bien que 后面用直陈式（bien que tu as ✗）。第三个：malgré 后面接整句话（malgré il fait froid ✗ → malgré le froid ✓），因为中文「尽管天很冷」可以直接接句子，法语的 malgré 却只接名词。",
+      "table": [
+        [
+          "Certes, … mais …",
+          "诚然……，但是……",
+          "正式"
+        ],
+        [
+          "Il est vrai que … ; cependant, …",
+          "确实……；然而……",
+          "正式，书面"
+        ],
+        [
+          "C'est vrai que … mais …",
+          "确实……，但是……",
+          "中性"
+        ],
+        [
+          "Tu as raison, … Sauf que + indicatif",
+          "你说得对……只不过……",
+          "朋友之间"
+        ],
+        [
+          "J'admets que … N'empêche que + indicatif",
+          "我承认……话虽如此……",
+          "口语"
+        ],
+        [
+          "Bien que + subjonctif (sans mais)",
+          "虽然……",
+          "连词"
+        ],
+        [
+          "Malgré + nom",
+          "尽管……",
+          "只接名词"
+        ],
+        [
+          "donc, par conséquent, c'est pourquoi / car, en effet",
+          "结果／原因和解释，不是转折",
+          "不能用在让步之后"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Certes, c'est loin, mais on peut y aller ensemble.",
+          "fa": "的确有点远，但我们可以一起去。"
+        },
+        {
+          "fr": "C'est vrai que tu es occupé, mais c'est seulement une heure.",
+          "fa": "你确实很忙，但这只要一个小时。"
+        },
+        {
+          "fr": "Il est vrai que le cours est cher ; cependant, la séance d'essai est gratuite.",
+          "fa": "这门课确实贵；然而，体验课是免费的。"
+        },
+        {
+          "fr": "Tu as raison, ça coûte cher. Sauf que le matériel est prêté.",
+          "fa": "你说得对，是挺贵的。只不过装备是借的。"
+        },
+        {
+          "fr": "J'admets que l'hiver est long. N'empêche qu'on peut en profiter.",
+          "fa": "我承认冬天很长。话虽如此，我们也可以好好享受它。"
+        },
+        {
+          "fr": "Bien que tu aies raison sur le prix, ce cours vaut la peine.",
+          "fa": "虽然你在价格上说得有道理，这门课还是值得上。"
+        },
+        {
+          "fr": "Malgré le prix, beaucoup de gens se laissent tenter.",
+          "fa": "尽管价格不低，很多人还是忍不住报了名。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Bien que c'est cher, mais ça vaut la peine.",
+          "right": "Bien que ce soit cher, ça vaut la peine.",
+          "why": "bien que 要求虚拟式，而且它本身已经表示转折，后面不能再加 mais（和中文「虽然……但是……」不同）。"
+        },
+        {
+          "wrong": "Malgré il fait froid, on sort.",
+          "right": "Malgré le froid, on sort.",
+          "why": "malgré 后面只能接名词，不能接句子。"
+        },
+        {
+          "wrong": "Tu as raison. Sauf que tout soit prêté.",
+          "right": "Tu as raison. Sauf que tout est prêté.",
+          "why": "sauf que 意思是「只不过」，后面接直陈式，不接虚拟式。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "___, le cours coûte cher, mais l'équipement est prêté gratuitement.",
+          "answer": "Certes",
+          "options": [
+            "Certes",
+            "Bien que",
+            "Malgré",
+            "Quoique"
+          ],
+          "fa": "的确，这门课很贵，但装备是免费借的。",
+          "why": "certes 是副词，后面接普通句子再接 mais；bien que 和 quoique 要求虚拟式且后面不接 mais，malgré 只接名词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est vrai que l'hiver est long, ___ on peut apprendre à l'aimer.",
+          "answer": "mais",
+          "options": [
+            "mais",
+            "car",
+            "donc",
+            "puisque"
+          ],
+          "fa": "冬天确实很长，但我们可以学着去喜欢它。",
+          "why": "用 c'est vrai que 让步之后，相反的观点要用 mais 引出。"
+        },
+        {
+          "type": "choice",
+          "q": "朋友说他没时间（Je n'ai pas le temps）。哪个回答是「先承认，再反驳」？",
+          "options": [
+            "Tu dis toujours la même chose.",
+            "Certes, tu es occupé, mais c'est seulement une heure par semaine.",
+            "Donc tu ne viendras pas."
+          ],
+          "answer": 1,
+          "why": "这个回答先接受对方的话（Certes, tu es occupé），再用 mais 给出具体的回应。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu as raison, les skis coûtent cher. ___ que là, tout est prêté.",
+          "answer": "Sauf",
+          "options": [
+            "Sauf",
+            "Bien",
+            "Pour",
+            "Afin"
+          ],
+          "fa": "你说得对，滑雪板很贵。只不过在那里，所有东西都是借的。",
+          "why": "sauf que 意思是「只不过」，后面接直陈式；bien que、pour que 和 afin que 后面要用虚拟式。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Bien que tu ___ des doutes, viens au moins à la séance d'essai.",
+          "answer": "aies",
+          "options": [
+            "aies",
+            "as",
+            "auras",
+            "aurais"
+          ],
+          "fa": "虽然你还有疑虑，至少来上一次体验课吧。",
+          "why": "bien que 后面永远用虚拟式：tu aies。"
+        },
+        {
+          "type": "order",
+          "fr": "Tu as raison, mais laisse-moi t'expliquer.",
+          "fa": "你说得对，但让我给你解释一下。"
+        },
+        {
+          "type": "order",
+          "fr": "C'est vrai, mais ça vaut la peine.",
+          "fa": "没错，但这很值得。"
+        },
+        {
+          "type": "choice",
+          "q": "在 Certes, c'est loin, mais il y a le métro 这句话里，certes 起什么作用？",
+          "options": [
+            "先承认对方的说法，然后再回应。",
+            "得出结论。",
+            "表示完全反对。"
+          ],
+          "answer": 0,
+          "why": "certes 的意思是「的确……」：说话人先接受对方的反对意见，再用 mais 回应。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il est vrai que tu n'es pas sportif ; ___, ce cours est conçu pour les débutants.",
+          "answer": "cependant",
+          "options": [
+            "cependant",
+            "c'est pourquoi",
+            "par conséquent",
+            "en effet"
+          ],
+          "fa": "你确实不爱运动；然而，这门课就是为初学者设计的。",
+          "why": "il est vrai que 之后需要转折词：cependant。c'est pourquoi 和 par conséquent 表示结果，en effet 表示解释。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le prix est élevé, je l'admets. N'___ que tu économiseras sur l'équipement.",
+          "answer": "empêche",
+          "options": [
+            "empêche",
+            "importe",
+            "évite",
+            "oublie"
+          ],
+          "fa": "价格是高，我承认。话虽如此，你能在装备上省钱。",
+          "why": "固定表达 n'empêche que 意思是「话虽如此」，用在承认对方的反对意见之后。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "À moins que, au cas où",
+        "fa": "除非与万一：à moins que, au cas où"
+      },
+      "explain": "**用途：例外和以防万一**\n说服别人或提出建议时，你要打消对方的顾虑，并把条件说清楚。有两个重要工具：**à moins que** 意思是「除非」，指会打乱计划的例外情况：On y va samedi, à moins qu'il **fasse** trop froid. **au cas où** 意思是「万一……」「以防……」，指可能发生的情况：Prends un pull au cas où tu **aurais** froid. 在 TEF 口语里，当你给对方保证（「万一你不喜欢……」）时，这两个表达特别有用。\n\n**à moins que + 虚拟式**\nà moins que 后面永远接 **subjonctif**：à moins qu'il **fasse**、à moins que tu **aies** peur。在正式语体中，动词前有时会加一个 **ne**：à moins qu'il **ne** fasse trop froid。这个 ne **不表示否定**，不改变意思。如果例外是一件已经完成的事，用过去时虚拟式（aie、aies、ait + 过去分词）：à moins que tu **aies changé** d'avis。如果前后两部分主语相同，最好用 **à moins de + 不定式**：À moins **d'avoir** une urgence, je serai là.\n\n**au cas où + 条件式，en cas de + 名词**\nau cas où 后面只接 **conditionnel**，不接虚拟式，不接将来时，也不接现在时：au cas où tu **aurais** froid、au cas où il **pleuvrait**、au cas où tu **n'aimerais pas** ça。名词前面用 **en cas de**，不加冠词：**en cas de** tempête、**en cas d'**annulation。它相当于中文的「如遇……」「若发生……」，合同和通知里很常见。\n\n**中国学生的陷阱：看动词来选**\n中文的「万一」「除非」「如果」后面动词都不变形，所以中国学生常说 au cas où il pleuve 或 à moins qu'il fait。记住：根据动词的语式来选。动词是虚拟式 → à moins que（还有 bien que、pour que、à condition que）；动词是条件式 → au cas où；动词是直陈式 → même si 或 parce que。所以，如果空格后面是 serait 或 aurais，答案就是 au cas où。再对比一组：On part à neuf heures, **à moins que** tu **aies** une meilleure idée. / Garde ton téléphone ouvert **au cas où** le cours **serait** annulé.",
+      "table": [
+        [
+          "à moins que + subjonctif",
+          "Je viendrai, à moins qu'il (ne) fasse trop froid.",
+          "除非……"
+        ],
+        [
+          "à moins que + subjonctif passé",
+          "… à moins que tu aies changé d'avis.",
+          "除非……（已完成的事）"
+        ],
+        [
+          "à moins de + infinitif",
+          "À moins d'avoir une urgence, je serai là.",
+          "除非……（主语相同）"
+        ],
+        [
+          "au cas où + conditionnel",
+          "Prends un pull au cas où tu aurais froid.",
+          "万一……"
+        ],
+        [
+          "en cas de + nom (sans article)",
+          "En cas d'annulation, on te rembourse.",
+          "如遇……；若发生……"
+        ],
+        [
+          "bien que, pour que, à condition que + subjonctif",
+          "même si, parce que + indicatif",
+          "根据动词语式来选"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "On y va samedi, à moins qu'il fasse trop froid.",
+          "fa": "我们周六去，除非天太冷。"
+        },
+        {
+          "fr": "La séance aura lieu, à moins qu'il ne neige trop.",
+          "fa": "课照常上，除非雪下得太大。"
+        },
+        {
+          "fr": "Je réserve deux places, à moins que tu aies changé d'avis.",
+          "fa": "我订两个位子，除非你改主意了。"
+        },
+        {
+          "fr": "À moins d'avoir une urgence, je serai là.",
+          "fa": "除非有急事，否则我一定到。"
+        },
+        {
+          "fr": "Prends un pull au cas où tu aurais froid.",
+          "fa": "带件毛衣，万一你冷呢。"
+        },
+        {
+          "fr": "Au cas où tu changerais d'avis, appelle-moi.",
+          "fa": "万一你改变主意，给我打电话。"
+        },
+        {
+          "fr": "En cas d'annulation, le club rembourse tout.",
+          "fa": "如遇取消，俱乐部全额退款。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Au cas où il pleuve, on reste ici.",
+          "right": "Au cas où il pleuvrait, on reste ici.",
+          "why": "au cas où 后面只接条件式（conditionnel），不接虚拟式。"
+        },
+        {
+          "wrong": "Je viendrai, à moins qu'il fait trop froid.",
+          "right": "Je viendrai, à moins qu'il fasse trop froid.",
+          "why": "à moins que 永远要求虚拟式：il fasse。"
+        },
+        {
+          "wrong": "Au cas où d'annulation, on te rembourse.",
+          "right": "En cas d'annulation, on te rembourse.",
+          "why": "名词前面用 en cas de；au cas où 只能放在带条件式动词的句子前面。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "On ira skier samedi, à moins qu'il ne ___ trop froid.",
+          "answer": "fasse",
+          "options": [
+            "fasse",
+            "fait",
+            "fera",
+            "ferait"
+          ],
+          "fa": "我们周六去越野滑雪，除非天太冷。",
+          "why": "à moins que 后面接虚拟式：il fasse。正式语体中的这个 ne 不表示否定。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Prends des gants de rechange au cas où tu ___ froid aux mains.",
+          "answer": "aurais",
+          "options": [
+            "aurais",
+            "aies",
+            "auras",
+            "as"
+          ],
+          "fa": "带一副备用手套，万一你手冷呢。",
+          "why": "au cas où 后面接条件式：tu aurais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu peux être remboursé ___ la saison serait annulée.",
+          "answer": "au cas où",
+          "options": [
+            "au cas où",
+            "à moins que",
+            "pour que",
+            "bien que"
+          ],
+          "fa": "万一这一季取消，你可以拿到退款。",
+          "why": "serait 是条件式，只有 au cas où 接条件式；另外三个选项都要求虚拟式。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je m'inscris avec toi, ___ tu aies changé d'avis.",
+          "answer": "à moins que",
+          "options": [
+            "à moins que",
+            "au cas où",
+            "parce que",
+            "même si"
+          ],
+          "fa": "我跟你一起报名，除非你改主意了。",
+          "why": "tu aies changé 是过去时虚拟式，这些选项里只有 à moins que 接虚拟式；au cas où 接条件式，parce que 和 même si 接直陈式。"
+        },
+        {
+          "type": "cloze",
+          "fr": "À moins ___ une urgence, je serai là samedi matin.",
+          "answer": "d'avoir",
+          "options": [
+            "d'avoir",
+            "que j'ai",
+            "avoir",
+            "que j'aurais"
+          ],
+          "fa": "除非有急事，否则我周六上午一定到。",
+          "why": "前后主语相同时，用 à moins de + 不定式。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Au cas où il pleuve, on annule.",
+            "Au cas où il pleuvrait, on annule.",
+            "Au cas où il pleuvra, on annule."
+          ],
+          "answer": 1,
+          "why": "au cas où 后面既不接虚拟式，也不接将来时；只有条件式正确：il pleuvrait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ de tempête, la séance est reportée au samedi suivant.",
+          "answer": "En cas",
+          "options": [
+            "En cas",
+            "Au cas où",
+            "À condition",
+            "Dans le cas"
+          ],
+          "fa": "如遇暴风雪，课程改到下一个周六。",
+          "why": "不带冠词的名词前用 en cas de：en cas de tempête。"
+        },
+        {
+          "type": "order",
+          "fr": "Viens, à moins que tu aies peur.",
+          "fa": "来吧，除非你害怕。"
+        },
+        {
+          "type": "order",
+          "fr": "Appelle-moi au cas où tu serais en retard.",
+          "fa": "万一你迟到了，给我打电话。"
+        },
+        {
+          "type": "choice",
+          "q": "朋友担心钱白花了。哪个句子正确，而且能给他一个「保证」？",
+          "options": [
+            "Au cas où tu n'aimerais pas ça, tu peux arrêter après l'essai.",
+            "À moins que tu n'aimes pas ça, tu peux arrêter après l'essai.",
+            "Au cas où tu n'aimes pas ça, tu peux arrêter après l'essai."
+          ],
+          "answer": 0,
+          "why": "保证要用 au cas où + 条件式（tu n'aimerais pas）；au cas où 后面不能用现在时，而 à moins que 意思是「除非」，放在这里说不通。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Du ski de fond ? Très peu pour moi !",
+      "fa": "越野滑雪？我可没兴趣！"
+    },
+    "context": "Hao 在蒙特利尔看到一则面向初学者的越野滑雪课广告，想说服朋友 Julien 和他一起报名。Julien 就像 B 部分的考官一样，一个接一个地提出反对意见。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hao",
+        "fr": "Salut Julien ! Écoute, j'ai vu une annonce qui m'a fait penser à toi. Un club de plein air offre des cours de ski de fond pour débutants sur le mont Royal, huit séances en janvier et février.",
+        "fa": "嗨，Julien！听我说，我看到一则广告，一下就想到了你。一家户外俱乐部在皇家山开设初学者越野滑雪课，一月和二月共八节课。"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Du ski de fond ? Tu me connais, moi, l'hiver, je le passe sur mon divan.",
+        "fa": "越野滑雪？你了解我的，冬天我都是在沙发上过的。"
+      },
+      {
+        "s": "A",
+        "name": "Hao",
+        "fr": "Justement ! Tu te plains chaque année que l'hiver te déprime. Là, tu prendrais l'air et un peu de soleil une fois par semaine.",
+        "fa": "正是因为这样！你每年都抱怨冬天让你情绪低落。这样一来，你每周能出去透透气，晒晒太阳。"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Peut-être, mais il fait moins vingt dehors. Très peu pour moi.",
+        "fa": "也许吧，可外面零下二十度。我可没兴趣。"
+      },
+      {
+        "s": "A",
+        "name": "Hao",
+        "fr": "Certes, il fait froid, mais les moniteurs t'apprennent à bien t'habiller, et on se réchauffe vite en bougeant. Ma collègue Isabelle a commencé l'an dernier, elle ne peut plus s'en passer.",
+        "fa": "的确很冷，但教练会教你怎么穿得暖和，而且一动起来很快就暖了。我同事 Isabelle 去年开始学，现在已经离不开了。"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Et puis je n'ai pas d'équipement. Ça coûte une fortune, des skis.",
+        "fa": "再说我也没有装备。滑雪板可贵得要命。"
+      },
+      {
+        "s": "A",
+        "name": "Hao",
+        "fr": "Tu as raison, acheter des skis, ça coûte cher. Sauf que là, le club prête tout gratuitement : skis, bottes et bâtons.",
+        "fa": "你说得对，买滑雪板是很贵。只不过这次俱乐部免费出借所有装备：滑雪板、雪靴和雪杖。"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "D'accord, mais le cours, lui, il n'est sûrement pas gratuit.",
+        "fa": "好吧，可课程本身肯定不是免费的。"
+      },
+      {
+        "s": "A",
+        "name": "Hao",
+        "fr": "C'est cent vingt dollars pour huit séances, et seulement quatre-vingt-quinze chacun si on s'inscrit à deux. Ça revient à moins de douze dollars la sortie, moins cher qu'un billet de cinéma.",
+        "fa": "八节课一百二十加元，如果两个人一起报名，每人只要九十五。算下来每次不到十二加元，比一张电影票还便宜。"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Je ne sais pas... Je ne suis vraiment pas sportif. Je vais être le dernier du groupe.",
+        "fa": "我不知道……我真的不爱运动。我会是全班最差的。"
+      },
+      {
+        "s": "A",
+        "name": "Hao",
+        "fr": "C'est fait pour les débutants, justement, et chacun avance à son rythme. Écoute, je te propose un compromis : la première séance est à l'essai, sans engagement. Viens samedi, et au cas où ça ne te plairait pas, tu arrêtes et je ne t'en reparle plus.",
+        "fa": "它本来就是为初学者设计的，每个人按自己的节奏来。听着，我给你提个折中方案：第一节课是体验课，不用承诺继续。周六来吧，万一你不喜欢，就不再上了，我以后也不再跟你提这事。"
+      },
+      {
+        "s": "B",
+        "name": "Julien",
+        "fr": "Bon... À moins qu'il y ait une tempête, je veux bien essayer une fois.",
+        "fa": "好吧……除非有暴风雪，我愿意试一次。"
+      },
+      {
+        "s": "A",
+        "name": "Hao",
+        "fr": "Parfait ! Je nous inscris ce soir, les places sont limitées. Et après la séance, c'est moi qui t'offre le chocolat chaud.",
+        "fa": "太好了！我今晚就给我们俩报名，名额有限。上完课，我请你喝热巧克力。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Pourquoi Hao parle-t-il de cette annonce à Julien ?",
+        "options": [
+          "Parce que Julien cherche un sport pour maigrir",
+          "Parce que sa collègue Isabelle le lui a demandé",
+          "Parce qu'il pense que l'activité l'aiderait à mieux vivre l'hiver",
+          "Parce que Julien veut acheter des skis"
+        ],
+        "answer": 2,
+        "why": "Hao 说：「Tu te plains chaque année que l'hiver te déprime. Là, tu prendrais l'air et un peu de soleil」，也就是说，他是针对 Julien 自己的问题来选好处的。"
+      },
+      {
+        "q": "Comment Hao répond-il à l'objection du froid ?",
+        "options": [
+          "Il admet le problème, puis explique qu'on apprend à s'en protéger.",
+          "Il affirme qu'il ne fait jamais vraiment froid sur la montagne.",
+          "Il promet de lui prêter des vêtements chauds.",
+          "Il propose d'attendre le mois de février."
+        ],
+        "answer": 0,
+        "why": "他先承认（「Certes, il fait froid」），再回应：「mais les moniteurs t'apprennent à bien t'habiller, et on se réchauffe vite en bougeant」。"
+      },
+      {
+        "q": "Combien Julien paierait-il s'il s'inscrivait avec Hao ?",
+        "options": [
+          "Cent vingt dollars",
+          "Douze dollars",
+          "Rien, le cours est gratuit",
+          "Quatre-vingt-quinze dollars"
+        ],
+        "answer": 3,
+        "why": "「seulement quatre-vingt-quinze chacun si on s'inscrit à deux」。一百二十加元是单人报名的价格，十二加元大约是每次课的费用。"
+      },
+      {
+        "q": "Quel compromis Hao propose-t-il ?",
+        "options": [
+          "Payer lui-même l'inscription de Julien",
+          "Faire une seule séance, puis laisser Julien libre de continuer ou non",
+          "S'inscrire seulement pour le mois de février",
+          "Reporter l'inscription à l'année suivante"
+        ],
+        "answer": 1,
+        "why": "Hao 说：「la première séance est à l'essai, sans engagement. Viens samedi, et au cas où ça ne te plairait pas, tu arrêtes」，也就是只上一次，之后 Julien 可以自由决定。"
+      },
+      {
+        "q": "Quelle est l'attitude de Julien à la fin de la conversation ?",
+        "options": [
+          "Il est enthousiaste et s'inscrit lui-même.",
+          "Il refuse poliment à cause de la tempête.",
+          "Il accepte d'essayer, mais du bout des lèvres et sous condition.",
+          "Il demande un délai de réflexion jusqu'à samedi."
+        ],
+        "answer": 2,
+        "why": "「Bon... À moins qu'il y ait une tempête, je veux bien essayer une fois」：他接受了，但有些勉强（Bon...），带一个条件（à moins que），而且只试一次。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Apprivoisez l'hiver !",
+      "fa": "和冬天交个朋友！"
+    },
+    "kind": "annonce",
+    "fr": "APPRIVOISEZ L'HIVER !\nInitiation au ski de fond pour adultes débutants\n\nVous trouvez l'hiver interminable ? Rassurez-vous, vous êtes loin d'être seul dans ce cas. Pourtant, ceux qui osent sortir vous le diront : la saison froide passe beaucoup plus vite sur des skis.\n\nLe club de plein air Les Flocons vous propose huit séances d'initiation au parc du Mont-Royal, le samedi matin ou le mercredi soir, du 10 janvier au 28 février.\n\nCe que nous vous offrons :\n- des groupes de huit personnes au maximum, encadrés par des moniteurs certifiés ;\n- le prêt gratuit de l'équipement complet (skis, bottes et bâtons) ;\n- une première séance d'essai sans engagement ;\n- un chocolat chaud au chalet après chaque sortie.\n\nCertes, il fait froid. Mais nos moniteurs vous apprendront à vous habiller en plusieurs couches, et vous verrez qu'on a vite chaud quand on bouge ! Aucune condition physique particulière n'est exigée : chacun avance à son rythme, et personne ne reste derrière.\n\nTarif : 120 $ pour les huit séances, ou 95 $ par personne si vous vous inscrivez à deux. Remboursement intégral au cas où la saison serait annulée faute de neige.\n\nLes places sont limitées : inscrivez-vous avant le 20 décembre sur notre site ou par téléphone.\n\nBouger, respirer, rencontrer du monde : et si c'était ça, le secret pour aimer l'hiver ?",
+    "fa": "和冬天交个朋友！\n成人初学者越野滑雪入门课\n\n您觉得冬天漫长得没有尽头吗？放心，有这种感觉的远不止您一个人。不过，敢于出门的人会告诉您：踩上滑雪板，寒冷的季节会过得快得多。\n\nLes Flocons 户外俱乐部为您提供八节入门课，地点在皇家山公园，时间为周六上午或周三晚上，从一月十日到二月二十八日。\n\n我们为您提供：\n- 每组最多八人，由持证教练带领；\n- 免费出借全套装备（滑雪板、雪靴和雪杖）；\n- 第一节体验课，不用承诺继续；\n- 每次活动后在木屋喝一杯热巧克力。\n\n的确，天气很冷。但我们的教练会教您如何分层穿衣，您会发现一动起来很快就热了！对体能没有任何特别要求：每个人按自己的节奏前进，没有人会被落下。\n\n价格：八节课 120 加元，两人一起报名每人 95 加元。万一因为缺雪整季取消，全额退款。\n\n名额有限：请在十二月二十日前通过我们的网站或电话报名。\n\n动一动，呼吸新鲜空气，认识新朋友：也许，这就是爱上冬天的秘诀？",
+    "questions": [
+      {
+        "q": "À qui cette annonce s'adresse-t-elle principalement ?",
+        "options": [
+          "À des skieurs qui veulent devenir moniteurs certifiés",
+          "À des adultes qui n'ont jamais fait de ski de fond",
+          "À des familles qui cherchent une activité pour enfants",
+          "À des sportifs qui préparent une compétition"
+        ],
+        "answer": 1,
+        "why": "副标题写着「pour adultes débutants」，正文还补充：「Aucune condition physique particulière n'est exigée」。"
+      },
+      {
+        "q": "Qu'est-ce qui est compris dans le tarif ?",
+        "options": [
+          "Les vêtements chauds en plusieurs couches",
+          "Le transport jusqu'au parc",
+          "Un repas complet au chalet",
+          "Le matériel nécessaire pour skier"
+        ],
+        "answer": 3,
+        "why": "「le prêt gratuit de l'équipement complet (skis, bottes et bâtons)」。关于衣服，俱乐部只是给建议；木屋里也只提供热巧克力。"
+      },
+      {
+        "q": "Dans quel cas le club rembourse-t-il les participants ?",
+        "options": [
+          "Si le manque de neige empêche la tenue des séances",
+          "S'il fait trop froid le jour de la sortie",
+          "Si le groupe compte moins de huit personnes",
+          "Si l'inscription est faite après le 20 décembre"
+        ],
+        "answer": 0,
+        "why": "「Remboursement intégral au cas où la saison serait annulée faute de neige」；faute de neige 意思是「因为没有雪」。"
+      },
+      {
+        "q": "Pourquoi l'annonce reconnaît-elle qu'« il fait froid » ?",
+        "options": [
+          "Pour avertir que l'activité comporte des risques",
+          "Pour justifier le prêt de l'équipement",
+          "Pour devancer une objection fréquente et y répondre aussitôt",
+          "Pour décourager les personnes en mauvaise forme"
+        ],
+        "answer": 2,
+        "why": "「Certes, il fait froid. Mais nos moniteurs vous apprendront…」正是「先承认，再反驳」的结构：作者预料到读者的反对意见，并立刻作出回应。"
+      },
+      {
+        "q": "Quel effet le tarif de 95 $ cherche-t-il à produire ?",
+        "options": [
+          "Récompenser ceux qui s'inscrivent tôt",
+          "Offrir un rabais aux membres du club",
+          "Compenser l'annulation de certaines séances",
+          "Inciter les gens à venir accompagnés"
+        ],
+        "answer": 3,
+        "why": "「95 $ par personne si vous vous inscrivez à deux」：优惠只针对两人一起报名，所以目的是让每个人再带一个人来。十二月二十日只是报名截止日期。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "「让步 + 反驳」中的语调和语速",
+    "explain": "在「先承认，再反驳」的结构里，语调能完成一半的工作：\n\n1. 在让步部分（Certes, c'est cher…）声音**上扬并悬着** ↗，意思是「我还没说完」。\n2. 在 mais 前面**短暂停顿**。\n3. mais 之后声音坚定地**降下来** ↘，重读你回答中的关键词。\n\n如果前后两半用同一种语调，听的人就分不清哪一句才是你自己的观点。中文靠字调区分意思，法语没有字调，靠的是整句的升降，所以要有意识地把这个「先升后降」做出来。\n\n语速：当「朋友」反对时，不要越说越快。好的法语是一组组短短的意群，中间停顿清楚，而不是追求速度。说到数字和例子时放慢一点，让对方记住。",
+    "examples": [
+      {
+        "fr": "Certes, c'est cher, mais c'est un investissement.",
+        "fa": "的确，是贵了点，但这是一种投资。"
+      },
+      {
+        "fr": "Tu as raison, il fait froid. Sauf que tout est prévu.",
+        "fa": "你说得对，天很冷。只不过一切都安排好了。"
+      },
+      {
+        "fr": "Peut-être, mais essaie au moins une fois.",
+        "fa": "也许吧，但至少试一次。"
+      },
+      {
+        "fr": "C'est vrai que c'est loin, mais on y va ensemble.",
+        "fa": "确实有点远，但我们一起去。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你的朋友 Lei 刚到蒙特利尔，社区图书馆有一个免费的法语会话工作坊，他还在犹豫：他很害羞，又说自己没时间。写一条 130 到 180 词的消息（用 tu），说服他：介绍这则广告，预判他的两个反对意见，并用「先承认，再反驳」来回应，最后提出一个折中方案。",
+    "minWords": 130,
+    "model": "Salut Lei,\n\nJe viens de lire une annonce de la bibliothèque du quartier : tous les jeudis soir, des bénévoles animent un atelier de conversation en français, gratuit et sans inscription. J'ai tout de suite pensé à toi.\n\nJe sais ce que tu vas me dire : tu es timide et tu as peur de faire des fautes. Certes, parler devant des inconnus, ça fait peur, mais tous les participants sont dans la même situation que toi, et personne ne te jugera. Tu vas aussi me répondre que tu manques de temps. C'est vrai que tes journées sont chargées. N'empêche que l'atelier dure seulement une heure et qu'il est à cinq minutes de chez toi.\n\nPense à ton entrevue du mois prochain : rien ne vaut la pratique pour gagner en confiance. Je te propose donc un compromis : viens une fois avec moi et, au cas où ça ne te plairait pas, on n'en parle plus. À moins que tu aies mieux à faire jeudi, je passe te chercher à 18 heures !\n\nÀ bientôt,\nLina",
+    "checklist": [
+      "先介绍了广告（是什么、在哪里、什么时候、多少钱）",
+      "预判了两个反对意见，并且每个都用「先承认，再反驳」来回应（Certes… mais / C'est vrai que… N'empêche que）",
+      "把一个好处和朋友自己的情况联系起来",
+      "用了 au cas où + 条件式 或 à moins que + 虚拟式",
+      "以一个折中方案和一个具体的约定结尾"
+    ]
+  },
+  "speaking": {
+    "prompt": "广告：「La chorale du quartier cherche de nouvelles voix. Aucune expérience requise. Répétitions le mardi soir. Première répétition gratuite.」你的朋友说自己嗓子不好，也没有时间。向他介绍这则广告，用大约一分钟说服他跟你一起去（用 tu）。",
+    "model": "Écoute, j'ai vu une annonce qui devrait t'intéresser : la chorale du quartier cherche de nouvelles voix, et aucune expérience n'est requise. Toi qui chantes tout le temps en cuisinant, ce serait parfait ! Je sais, tu vas me dire que tu chantes faux. Certes, tu n'es pas chanteur professionnel, mais justement, c'est une chorale d'amateurs, et le chef de chœur est là pour t'aider. C'est vrai aussi que tu es occupé, mais les répétitions ont lieu seulement le mardi soir. Et puis, chanter en groupe, c'est excellent contre le stress. Je te propose un compromis : la première répétition est gratuite, alors viens avec moi mardi. Au pire, tu auras passé une soirée agréable. Allez, qu'est-ce que tu as à perdre ?",
+    "hints": [
+      "J'ai vu une annonce qui devrait t'intéresser.",
+      "Certes, ..., mais ...",
+      "Justement, ...",
+      "Je te propose un compromis : ...",
+      "Au pire, ...",
+      "Qu'est-ce que tu as à perdre ?"
+    ]
+  },
+  "tefTip": "在 TEF Canada 口语 B 部分（10 分钟），考官扮演你的朋友，他对广告一无所知，而且会故意不停地提出反对意见。目标不是尽快「赢」：先介绍广告，对每个反对意见都用「先承认，再反驳」并举出例子，再提出一个折中方案，并且从头到尾都用 tu 说话。"
+}

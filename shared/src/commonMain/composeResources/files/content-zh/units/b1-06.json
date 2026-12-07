@@ -1,0 +1,1077 @@
+{
+  "id": "b1-06",
+  "level": "B1",
+  "order": 6,
+  "emoji": "🤝",
+  "title": {
+    "fr": "Convaincre un ami",
+    "fa": "说服朋友（TEF 口语 B 部分）",
+    "en": "Persuading a friend (TEF speaking B)"
+  },
+  "goals": [
+    "能向朋友介绍一则广告，并鼓励他参加这项活动",
+    "能用 d'abord、en plus、d'ailleurs 有条理地摆理由，并用 par contre 和 pourtant 回应反对意见",
+    "能用代词 en 和 y 避免重复（J'y pense、J'en ai envie）"
+  ],
+  "vocab": [
+    {
+      "fr": "le bénévolat",
+      "fa": "志愿服务；义工",
+      "en": "volunteering",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je fais du bénévolat le samedi matin.",
+        "fa": "我每周六上午做义工。"
+      },
+      "note": "和 faire 连用：faire du bénévolat。在加拿大，这是新移民练语言、结识朋友的好办法。"
+    },
+    {
+      "fr": "le bénévole",
+      "fa": "志愿者",
+      "en": "volunteer",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "L'organisme cherche des bénévoles pour samedi.",
+        "fa": "这个机构在找星期六的志愿者。"
+      },
+      "note": "阴性：la bénévole。也可作形容词：un travail bénévole（义务工作）。"
+    },
+    {
+      "fr": "l'organisme",
+      "fa": "机构；组织",
+      "en": "organization",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet organisme aide les nouveaux arrivants.",
+        "fa": "这个机构帮助新移民。"
+      },
+      "note": "在魁北克，un organisme communautaire 指社区非营利组织。"
+    },
+    {
+      "fr": "la banque alimentaire",
+      "fa": "食物银行",
+      "en": "food bank",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La banque alimentaire prépare des paniers chaque semaine.",
+        "fa": "食物银行每周准备食品篮。"
+      }
+    },
+    {
+      "fr": "le don",
+      "fa": "捐赠；捐款",
+      "en": "donation",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Chaque don aide une famille du quartier.",
+        "fa": "每一份捐赠都能帮助社区里的一个家庭。"
+      },
+      "note": "读鼻化元音 [dɔ̃]，听不到 n 的音。faire un don = 捐赠。"
+    },
+    {
+      "fr": "donner un coup de main",
+      "fa": "帮个忙",
+      "en": "to lend a hand",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tu peux me donner un coup de main ?",
+        "fa": "你能帮我一把吗？"
+      },
+      "note": "口语，用于朋友和同事之间。更正式的说法：aider。"
+    },
+    {
+      "fr": "participer",
+      "fa": "参加",
+      "en": "to take part",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aimerais participer à cet atelier.",
+        "fa": "我想参加这个工作坊。"
+      },
+      "note": "总是和 à 连用：participer à quelque chose。用代词：j'y participe。"
+    },
+    {
+      "fr": "s'engager",
+      "fa": "承诺；投入",
+      "en": "to commit oneself",
+      "pos": "v",
+      "ex": {
+        "fr": "Je ne veux pas m'engager pour un an.",
+        "fa": "我不想承诺干一整年。"
+      }
+    },
+    {
+      "fr": "convaincre",
+      "fa": "说服",
+      "en": "to convince",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu m'as convaincu, je viens avec toi.",
+        "fa": "你说服我了，我跟你去。"
+      },
+      "note": "变位：je convaincs, nous convainquons。过去分词：convaincu（说服女性时：convaincue）。"
+    },
+    {
+      "fr": "insister",
+      "fa": "坚持；强调",
+      "en": "to insist",
+      "pos": "v",
+      "ex": {
+        "fr": "Si elle dit non, insiste un peu !",
+        "fa": "如果她说不，就再坚持一下！"
+      },
+      "note": "insister pour + 动词原形（坚持要做某事）；insister sur + 名词（强调某事）。"
+    },
+    {
+      "fr": "l'argument",
+      "fa": "理由；论据",
+      "en": "argument (reason)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ton argument est bon, mais j'hésite.",
+        "fa": "你的理由不错，但我还在犹豫。"
+      },
+      "note": "在法语里是“理由；论据”，不是“争吵”（和英语 argument 不同）。"
+    },
+    {
+      "fr": "l'avantage",
+      "fa": "优点；好处",
+      "en": "advantage",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le grand avantage, c'est le prix.",
+        "fa": "最大的好处是价格。"
+      },
+      "note": "以 -age 结尾的词通常是阳性：un avantage。"
+    },
+    {
+      "fr": "l'inconvénient",
+      "fa": "缺点；不便之处",
+      "en": "drawback",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le seul inconvénient, c'est la distance.",
+        "fa": "唯一的缺点是距离远。"
+      },
+      "note": "有三个鼻化元音：in、con、ent。末尾的 t 不发音。"
+    },
+    {
+      "fr": "l'occasion",
+      "fa": "机会",
+      "en": "opportunity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "C'est une belle occasion de rencontrer des gens.",
+        "fa": "这是认识新朋友的好机会。"
+      },
+      "note": "d'occasion 的意思是“二手的”：une auto d'occasion（二手车）。"
+    },
+    {
+      "fr": "rater",
+      "fa": "错过",
+      "en": "to miss (informal)",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne rate pas cette occasion !",
+        "fa": "别错过这个机会！"
+      },
+      "note": "口语；更正式的说法：manquer。rater l'autobus = 没赶上公交车。"
+    },
+    {
+      "fr": "profiter",
+      "fa": "利用；好好享受",
+      "en": "to make the most of",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut profiter de l'été à Montréal.",
+        "fa": "在蒙特利尔，夏天一定要好好享受。"
+      },
+      "note": "profiter de + 名词。用代词：j'en profite。没有中文“占便宜”那种贬义。"
+    },
+    {
+      "fr": "compter sur",
+      "fa": "指望；依靠",
+      "en": "to count on",
+      "pos": "v",
+      "ex": {
+        "fr": "Je compte sur toi pour samedi !",
+        "fa": "星期六就靠你了！"
+      },
+      "note": "p 不发音：[kɔ̃te]。指人：compter sur lui；指事物：y compter。"
+    },
+    {
+      "fr": "l'ambiance",
+      "fa": "气氛",
+      "en": "atmosphere",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'ambiance est très bonne dans ce groupe.",
+        "fa": "这个小组的气氛很好。"
+      },
+      "note": "以 -ance 结尾的词是阴性。"
+    },
+    {
+      "fr": "enrichissant",
+      "fa": "有收获的；丰富人生的",
+      "en": "rewarding",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le bénévolat est une expérience enrichissante.",
+        "fa": "做志愿者是一段很有收获的经历。"
+      },
+      "note": "来自 riche（富有）；指让人在经历上“变富有”的事。"
+    },
+    {
+      "fr": "justement",
+      "fa": "正因为如此；恰恰",
+      "en": "precisely; that's just it",
+      "pos": "adv",
+      "ex": {
+        "fr": "Tu es fatigué ? Justement, ça va te détendre.",
+        "fa": "你累了？正好，这能让你放松一下。"
+      },
+      "note": "用这个词可以把朋友的借口变成你的理由：“正因为这样，你才更应该来”。"
+    },
+    {
+      "fr": "l'atelier",
+      "fa": "工作坊；实践课",
+      "en": "workshop",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La bibliothèque offre un atelier de cuisine gratuit.",
+        "fa": "图书馆开设免费的烹饪工作坊。"
+      },
+      "note": "末尾的 r 不发音：[atəlje]。也指画家、手艺人的工作室。"
+    },
+    {
+      "fr": "le plein air",
+      "fa": "户外；户外活动",
+      "en": "the outdoors",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'adore les activités de plein air.",
+        "fa": "我超爱户外活动。"
+      },
+      "note": "在魁北克很常用：un club de plein air（户外俱乐部）、un magasin de plein air（户外用品店）。"
+    },
+    {
+      "fr": "l'excuse",
+      "fa": "借口；理由",
+      "en": "excuse",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Tu trouves toujours une excuse pour rester chez toi.",
+        "fa": "你总能找到待在家里的借口。"
+      },
+      "note": "是阴性：une bonne excuse。trouver une excuse = 找借口。"
+    },
+    {
+      "fr": "tenter",
+      "fa": "吸引；让人心动",
+      "en": "to tempt; to appeal to",
+      "pos": "v",
+      "ex": {
+        "fr": "Une sortie en raquettes, ça te tente ?",
+        "fa": "穿雪鞋去远足，你有兴趣吗？"
+      },
+      "note": "Ça te tente ? = “你想去吗？有兴趣吗？”。用来发出邀请非常好。"
+    },
+    {
+      "fr": "en plus",
+      "fa": "此外；而且",
+      "en": "what's more",
+      "pos": "adv",
+      "ex": {
+        "fr": "C'est gratuit et, en plus, c'est amusant.",
+        "fa": "这是免费的，而且很好玩。"
+      },
+      "note": "表示“此外”时，末尾的 s 要发音：[ɑ̃ plys]。"
+    },
+    {
+      "fr": "d'ailleurs",
+      "fa": "再说；况且",
+      "en": "besides; in fact",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je connais ce club ; d'ailleurs, j'y vais souvent.",
+        "fa": "我知道这个俱乐部；况且，我常去那儿。"
+      },
+      "note": "别和 ailleurs（别处）混淆。"
+    },
+    {
+      "fr": "par contre",
+      "fa": "不过；另一方面",
+      "en": "on the other hand",
+      "pos": "adv",
+      "ex": {
+        "fr": "C'est loin ; par contre, c'est gratuit.",
+        "fa": "是远了点；不过，是免费的。"
+      },
+      "note": "口语中很常用。更正式的说法（en revanche）以后会学到。"
+    },
+    {
+      "fr": "pourtant",
+      "fa": "然而；可是",
+      "en": "yet; however",
+      "pos": "adv",
+      "ex": {
+        "fr": "Il fait froid, pourtant j'ai envie de sortir.",
+        "fa": "天很冷，可是我还是想出去。"
+      },
+      "note": "末尾的 t 不发音。"
+    },
+    {
+      "fr": "franchement",
+      "fa": "说实话；坦白说",
+      "en": "frankly",
+      "pos": "adv",
+      "ex": {
+        "fr": "Franchement, tu devrais essayer une fois.",
+        "fa": "说实话，你应该试一次。"
+      }
+    },
+    {
+      "fr": "ça vaut la peine",
+      "fa": "值得",
+      "en": "it's worth it",
+      "pos": "expr",
+      "ex": {
+        "fr": "C'est un peu loin, mais ça vaut la peine.",
+        "fa": "是有点远，但很值得。"
+      },
+      "note": "来自动词 valoir（值）。Ça vaut la peine d'essayer = 值得一试。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "J'ai vu une annonce intéressante.",
+      "fa": "我看到了一则有意思的广告。",
+      "en": "I saw an interesting ad."
+    },
+    {
+      "fr": "Tu devrais venir avec moi.",
+      "fa": "你应该跟我一起来。",
+      "en": "You should come with me."
+    },
+    {
+      "fr": "Qu'est-ce que tu en penses ?",
+      "fa": "你觉得怎么样？",
+      "en": "What do you think of it?"
+    },
+    {
+      "fr": "Franchement, ça vaut la peine.",
+      "fa": "说实话，很值得。",
+      "en": "Frankly, it's worth it."
+    },
+    {
+      "fr": "Je comprends, mais pense aux avantages.",
+      "fa": "我理解，但想想它的好处。",
+      "en": "I understand, but think of the advantages."
+    },
+    {
+      "fr": "Tu as raison, par contre c'est gratuit.",
+      "fa": "你说得对，不过它是免费的。",
+      "en": "You're right, but on the other hand it's free."
+    },
+    {
+      "fr": "Tu n'as rien à perdre.",
+      "fa": "你又没什么损失。",
+      "en": "You have nothing to lose."
+    },
+    {
+      "fr": "On pourrait y aller ensemble.",
+      "fa": "我们可以一起去。",
+      "en": "We could go there together."
+    },
+    {
+      "fr": "Je suis sûr que ça va te plaire.",
+      "fa": "我肯定你会喜欢的。",
+      "en": "I'm sure you'll like it."
+    },
+    {
+      "fr": "Et si tu essayais une fois ?",
+      "fa": "你试一次怎么样？",
+      "en": "What if you tried once?"
+    },
+    {
+      "fr": "Allez, laisse-toi tenter !",
+      "fa": "来吧，心动不如行动！",
+      "en": "Come on, give in to temptation!"
+    },
+    {
+      "fr": "Alors, c'est d'accord pour samedi ?",
+      "fa": "那么，星期六说定了？",
+      "en": "So, is Saturday a deal?"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "D'abord, en plus, d'ailleurs, par contre, pourtant",
+        "fa": "用来说服别人的连接词"
+      },
+      "explain": "**为什么要用连接词？**\n在 TEF 口语 B 部分，你要说服一个朋友参加某项活动。光有好理由还不够；理由要有条理、互相衔接，考官才能看出你的论证有结构。这一课的五个词就能帮你做到。它们通常放在句首或分号（;）之后，后面加逗号。\n**d'abord** = 首先。用它引出第一个理由。后面常接 **ensuite**（然后）和 **enfin**（最后）：D'abord, c'est gratuit ; ensuite, c'est près d'ici ; enfin, c'est utile.\n\n**补充理由：en plus 和 d'ailleurs**\n**en plus** = 此外；而且。在前一个理由上再加一个理由或优点：L'activité est gratuite et, en plus, on nous offre le repas.\n**d'ailleurs** = 再说；况且；事实上。补充一个旁证或例子，用来**证实**前面的话：Je connais bien cet organisme ; d'ailleurs, ma sœur y travaille. Je n'ai pas envie de sortir ; d'ailleurs, il fait très froid.\n区别：en plus 只是“再加一个”；d'ailleurs 是拿出证据，说明你前面说的是对的。\n\n**对比：par contre 和 pourtant**\n**par contre** = 不过；另一方面。把两件事放在一起对比，通常一个是缺点，一个是优点：C'est vrai que c'est tôt. Par contre, on finit à midi.\n**pourtant** = 然而；可是（却）。表示和前面的话**不相符**、出乎意料的事：Elle parle trois langues ; pourtant, elle n'a pas trouvé de travail. Tu dis que tu es fatigué ; pourtant, tu sors tous les soirs !\n\n**常见错误和 TEF 用法**\n中国学生常把 pourtant 和 par contre 混用，因为两个词都可以译成“但是”。一个简单的测试：如果能说成“奇怪的是……却……”，就用 pourtant；如果是“另一方面……”，就用 par contre。当朋友提出反对（“C'est trop loin”），先承认他的话，再用 par contre 说出优点：C'est vrai, par contre il y a un autobus direct. 如果他的话和他自己的行为对不上，就用 pourtant：Pourtant, tu adores le sport !",
+      "table": [
+        [
+          "d'abord",
+          "D'abord, c'est gratuit.",
+          "首先，这是免费的。"
+        ],
+        [
+          "ensuite / enfin",
+          "Ensuite, on mange ensemble.",
+          "然后 / 最后"
+        ],
+        [
+          "en plus",
+          "En plus, c'est près d'ici.",
+          "此外，离这儿很近。"
+        ],
+        [
+          "d'ailleurs",
+          "D'ailleurs, mon frère y va aussi.",
+          "况且，我哥哥也去。"
+        ],
+        [
+          "par contre",
+          "Par contre, il faut se lever tôt.",
+          "不过，得早起。"
+        ],
+        [
+          "pourtant",
+          "Pourtant, tu adores le sport !",
+          "可是你明明很爱运动！"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "D'abord, c'est gratuit. En plus, c'est à côté de chez toi.",
+          "fa": "首先，这是免费的。而且，就在你家旁边。"
+        },
+        {
+          "fr": "Je connais bien cet organisme ; d'ailleurs, ma sœur y travaille.",
+          "fa": "我很了解这个机构；况且，我姐姐就在那儿工作。"
+        },
+        {
+          "fr": "C'est vrai que c'est tôt. Par contre, on finit à midi.",
+          "fa": "确实有点早。不过，中午就结束了。"
+        },
+        {
+          "fr": "Elle parle trois langues ; pourtant, elle n'a pas trouvé de travail.",
+          "fa": "她会说三种语言；然而，她还没找到工作。"
+        },
+        {
+          "fr": "Tu dis que tu es fatigué ; pourtant, tu sors tous les soirs !",
+          "fa": "你说你很累；可是你每天晚上都出去！"
+        },
+        {
+          "fr": "D'abord, on aide les gens ; ensuite, on rencontre du monde.",
+          "fa": "首先，我们帮助别人；然后，我们还能认识新朋友。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Le cours est loin. Pourtant, il est gratuit.",
+          "right": "Le cours est loin. Par contre, il est gratuit.",
+          "why": "这里是一个缺点和一个优点的对比，没有什么出乎意料的，所以用 par contre。"
+        },
+        {
+          "wrong": "C'est gratuit. Par contre, c'est près d'ici.",
+          "right": "C'est gratuit. En plus, c'est près d'ici.",
+          "why": "两点都是优点；补充第二个理由用 en plus，不用 par contre。"
+        },
+        {
+          "wrong": "Il travaille beaucoup. Par contre, il n'a jamais d'argent.",
+          "right": "Il travaille beaucoup. Pourtant, il n'a jamais d'argent.",
+          "why": "出乎意料的结果（工作很多却没钱）用 pourtant 表达。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "___, je te présente l'annonce ; ensuite, je t'explique mon idée.",
+          "answer": "D'abord",
+          "options": [
+            "D'abord",
+            "En plus",
+            "Pourtant",
+            "Par contre"
+          ],
+          "fa": "首先我给你介绍这则广告；然后我跟你说说我的想法。",
+          "why": "ensuite（然后）说明前面需要“首先”：d'abord … ensuite。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'activité est gratuite et, ___, on nous offre le repas.",
+          "answer": "en plus",
+          "options": [
+            "pourtant",
+            "en plus",
+            "par contre",
+            "d'abord"
+          ],
+          "fa": "这项活动是免费的，而且还管饭。",
+          "why": "在第一个优点上再加一个优点：en plus。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu dis que tu n'as pas le temps ; ___, tu passes trois heures par jour sur ton téléphone.",
+          "answer": "pourtant",
+          "options": [
+            "d'abord",
+            "donc",
+            "pourtant",
+            "d'ailleurs"
+          ],
+          "fa": "你说你没时间；可是你每天花三个小时看手机。",
+          "why": "第二句和第一句互相矛盾；这种矛盾用 pourtant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le samedi, je travaille. ___, le dimanche, je suis libre toute la journée.",
+          "answer": "Par contre",
+          "options": [
+            "Par contre",
+            "En plus",
+            "D'abord",
+            "D'ailleurs"
+          ],
+          "fa": "星期六我上班。不过，星期天我一整天都有空。",
+          "why": "星期六（不利）和星期天（有利）形成对比：par contre。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je n'ai pas envie de sortir ce soir ; ___, il pleut.",
+          "answer": "d'ailleurs",
+          "options": [
+            "pourtant",
+            "par contre",
+            "d'ailleurs"
+          ],
+          "fa": "我今晚不想出去；况且，外面还在下雨。",
+          "why": "下雨是一个旁证，证实了前面的话：d'ailleurs。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai déjà fait du bénévolat. ___, j'ai rencontré ma meilleure amie là-bas.",
+          "answer": "D'ailleurs",
+          "options": [
+            "Par contre",
+            "Pourtant",
+            "D'ailleurs"
+          ],
+          "fa": "我以前做过志愿者。事实上，我最好的朋友就是在那儿认识的。",
+          "why": "第二句是一个例子，补充并证实第一句，而不是和它对立：d'ailleurs。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句合乎逻辑？",
+          "options": [
+            "Il a beaucoup d'expérience, par contre il a été choisi.",
+            "Il a beaucoup d'expérience, pourtant il n'a pas été choisi.",
+            "Il a beaucoup d'expérience, d'abord il a été choisi."
+          ],
+          "answer": 1,
+          "why": "他经验丰富却没被选上；出乎意料的结果用 pourtant 表达。"
+        },
+        {
+          "type": "choice",
+          "q": "朋友说“C'est trop loin”。你想先承认他的话，再说一个优点：",
+          "options": [
+            "C'est vrai, d'abord il y a un autobus direct.",
+            "C'est vrai, donc il y a un autobus direct.",
+            "C'est vrai, par contre il y a un autobus direct."
+          ],
+          "answer": 2,
+          "why": "先承认（C'est vrai），再用 par contre 提出对立的优点。"
+        },
+        {
+          "type": "order",
+          "fr": "En plus, tu vas rencontrer des gens.",
+          "fa": "而且，你会认识新朋友。"
+        },
+        {
+          "type": "order",
+          "fr": "Pourtant, tu m'avais dit oui hier.",
+          "fa": "可是你昨天明明答应我了。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les pronoms en et y",
+        "fa": "代词 en 和 y：代替“de + 事物”和“à + 事物”"
+      },
+      "explain": "**en 和 y：两个小而忙碌的代词**\n在 A2 你学过 **en** 代替数量（J'en veux deux），**y** 代替地点（J'y vais）。在对话中，尤其是在 TEF 里说服朋友时，这两个代词能避免名词重复，让你说得更流利：\nL'atelier de samedi ? Oui, j'**y** participe.\nLe bénévolat ? Tout le monde **en** parle.\n基本规则：**en** = de + 某物；**y** = à + 某物。所以先问问自己：这个动词后面接哪个介词？\n\n**接 de 和接 à 的动词**\n**en** 用于接 de 的动词和短语：parler de、avoir besoin de、avoir envie de、profiter de、s'occuper de。en 也可以代替 **du / de la / des + 名词**：faire du bénévolat → Mon frère **en** fait depuis deux ans；faire du sport → J'**en** fais。\n**y** 用于接 à 的动词：penser à、réfléchir à、participer à、s'intéresser à：Tu participes à la réunion ? → Tu **y** participes ?\n问句“Qu'est-ce que tu en penses ?”（你觉得怎么样？）也用 en，因为 penser de 的意思是“对……有什么看法”。\n\n**代词的位置**\n中文说“我在想**这件事**”，宾语放在动词后面；法语的 en 和 y 却要放在**变位动词前面**：J'y pense. Nous en avons envie. On en parle. 否定：Je n'y pense pas. Je n'en ai pas besoin.\n如果第一个动词后面还有一个**动词原形**，代词放在原形前面：Je vais **y** réfléchir. Tu vas **en** avoir besoin. On pourrait **y** aller ensemble.\n在肯定命令式里，代词放在动词后面，用连字符连接；-er 动词（以及 aller）的 tu 形式要加 s：**Penses-y !** **Profites-en !** **Vas-y !**\n\n**常见错误：指人的时候**\n指**人**时一般不用 en 和 y。接 à 的动词后面用 à + 重读人称代词：Je pense **à lui**、à elle、à eux（不说 J'y pense）。接 de 的动词也一样：Je parle **de lui**、d'elle。\n第二个错误：在接 de 的动词前用 le 或 la 代替 en：“Je le parle”是错的，正确的是 J'en parle。\n第三个错误：在肯定命令式里把代词放在动词前面（“En profites !”）；正确的是 Profites-en !",
+      "table": [
+        [
+          "parler de → en",
+          "J'en parle.",
+          "我谈论它。"
+        ],
+        [
+          "avoir besoin de → en",
+          "J'en ai besoin.",
+          "我需要它。"
+        ],
+        [
+          "avoir envie de → en",
+          "Nous en avons envie.",
+          "我们很想（做这件事）。"
+        ],
+        [
+          "faire du bénévolat → en",
+          "Il en fait.",
+          "他做这件事（做义工）。"
+        ],
+        [
+          "penser à → y",
+          "J'y pense.",
+          "我在想这件事。"
+        ],
+        [
+          "participer à → y",
+          "J'y participe.",
+          "我参加（这个活动）。"
+        ],
+        [
+          "动词 + 动词原形",
+          "Je vais y réfléchir. / Tu vas en avoir besoin.",
+          "代词放在动词原形前面"
+        ],
+        [
+          "肯定命令式",
+          "Penses-y ! / Profites-en !",
+          "代词放在动词后面，用连字符"
+        ],
+        [
+          "指人",
+          "Je pense à lui. / Je parle d'elle.",
+          "不用 en 和 y"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Cette annonce ? Tout le monde en parle.",
+          "fa": "这则广告？大家都在谈论。"
+        },
+        {
+          "fr": "C'est une bonne idée, je vais y réfléchir.",
+          "fa": "这是个好主意，我会考虑一下。"
+        },
+        {
+          "fr": "Du sport ? J'en fais deux fois par semaine.",
+          "fa": "运动？我每周运动两次。"
+        },
+        {
+          "fr": "Tu as trois jours de congé : profites-en !",
+          "fa": "你有三天假：好好利用吧！"
+        },
+        {
+          "fr": "L'atelier de samedi ? Oui, j'y participe.",
+          "fa": "星期六的工作坊？对，我会参加。"
+        },
+        {
+          "fr": "Je n'en ai pas besoin, merci.",
+          "fa": "我不需要，谢谢。"
+        },
+        {
+          "fr": "Ma grand-mère ? Je pense souvent à elle.",
+          "fa": "我奶奶？我常常想起她。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Mon amie ? J'y pense souvent.",
+          "right": "Mon amie ? Je pense souvent à elle.",
+          "why": "指人不用 y；要用 à + 重读人称代词（à elle）。"
+        },
+        {
+          "wrong": "Ce projet ? Je le parle à tout le monde.",
+          "right": "Ce projet ? J'en parle à tout le monde.",
+          "why": "parler de quelque chose → de + 某物 = en，不是 le。"
+        },
+        {
+          "wrong": "Je vais réfléchir y.",
+          "right": "Je vais y réfléchir.",
+          "why": "有动词原形时，代词放在原形前面。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Ton offre m'intéresse : je vais ___ réfléchir.",
+          "answer": "y",
+          "options": [
+            "en",
+            "y",
+            "le",
+            "lui"
+          ],
+          "fa": "你的提议我很感兴趣：我会考虑一下。",
+          "why": "réfléchir à quelque chose → à + 某物 = y，放在动词原形前面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le bénévolat ? Mon frère ___ fait depuis deux ans.",
+          "answer": "en",
+          "options": [
+            "y",
+            "en",
+            "lui",
+            "leur"
+          ],
+          "fa": "做义工？我哥哥已经做了两年了。",
+          "why": "faire du bénévolat → du + 名词 = en。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu as lu l'annonce ? On ___ parle même à la radio.",
+          "answer": "en",
+          "options": [
+            "en",
+            "la",
+            "le",
+            "les"
+          ],
+          "fa": "你看到那则广告了吗？连电台都在谈论它。",
+          "why": "parler de quelque chose → de + 某物 = en。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La réunion est à sept heures. Tu ___ participes ?",
+          "answer": "y",
+          "options": [
+            "la",
+            "en",
+            "lui",
+            "y"
+          ],
+          "fa": "会议七点开始。你参加吗？",
+          "why": "participer à quelque chose → à + 某物 = y。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Venir avec vous ? Bien sûr que nous ___ avons envie !",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "le",
+            "lui"
+          ],
+          "fa": "跟你们一起去？我们当然想去！",
+          "why": "avoir envie de quelque chose → de + 某物 = en。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Garde ce guide : tu vas ___ avoir besoin samedi.",
+          "answer": "en",
+          "options": [
+            "y",
+            "le",
+            "en",
+            "lui"
+          ],
+          "fa": "留着这本指南：星期六你会用到它。",
+          "why": "avoir besoin de quelque chose → en，放在动词原形 avoir 前面。"
+        },
+        {
+          "type": "choice",
+          "q": "“我在想我的朋友。”用代词怎么说？",
+          "options": [
+            "J'y pense.",
+            "Je pense à lui.",
+            "J'en pense."
+          ],
+          "answer": 1,
+          "why": "指人不用 y；用 à + 重读人称代词：à lui、à elle。"
+        },
+        {
+          "type": "choice",
+          "q": "“好好利用这个机会！”",
+          "options": [
+            "Profites-en !",
+            "Profites-y !",
+            "En profites !"
+          ],
+          "answer": 0,
+          "why": "profiter de → en。命令式里代词放在动词后面，为了发音顺口，动词加上 s：Profites-en !"
+        },
+        {
+          "type": "order",
+          "fr": "Qu'est-ce que tu en penses ?",
+          "fa": "你觉得怎么样？"
+        },
+        {
+          "type": "order",
+          "fr": "On pourrait y aller ensemble samedi.",
+          "fa": "我们星期六可以一起去那儿。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Viens faire du bénévolat avec moi !",
+      "fa": "跟我一起去做义工吧！"
+    },
+    "context": "阳（Yang）在蒙特利尔看到一则广告，想说服朋友克洛埃（Chloé）跟他一起去。克洛埃就像 TEF 口语 B 部分的考官一样，对广告一无所知，还不停地找借口。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Yang",
+        "fr": "Salut Chloé ! Écoute, j'ai vu une annonce qui devrait t'intéresser. Un organisme du quartier, Partage Rosemont, cherche des bénévoles pour sa banque alimentaire.",
+        "fa": "你好，克洛埃！听我说，我看到一则你应该会感兴趣的广告。社区的一个机构叫“分享罗斯蒙”（Partage Rosemont），在为他们的食物银行招志愿者。"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Du bénévolat ? Tu sais, je suis débordée en ce moment. Je n'ai vraiment pas le temps.",
+        "fa": "做义工？你知道的，我最近忙得不可开交。真的没时间。"
+      },
+      {
+        "s": "A",
+        "name": "Yang",
+        "fr": "Je comprends. Pourtant, ça ne prend pas beaucoup de temps : c'est seulement le samedi matin, de neuf heures à midi. Et on peut y aller une fois par mois, si on veut.",
+        "fa": "我理解。可是这并不怎么花时间：只在星期六上午，从九点到中午。而且如果愿意，一个月去一次也行。"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Le samedi matin, je dors ! Et puis, je n'ai jamais fait ça, moi. Je serais complètement perdue.",
+        "fa": "星期六上午我要睡觉！再说，我从来没做过这种事。我会完全不知所措的。"
+      },
+      {
+        "s": "A",
+        "name": "Yang",
+        "fr": "Justement, aucune expérience n'est nécessaire. D'abord, il y a une petite formation de trente minutes. En plus, on travaille toujours à deux, alors tu te débrouillerais très bien.",
+        "fa": "正因为如此，完全不需要经验。首先，有一个三十分钟的简短培训。而且，我们总是两人一组，所以你肯定能应付得很好。"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Peut-être. Par contre, c'est loin de chez moi, Rosemont.",
+        "fa": "也许吧。不过，罗斯蒙离我家很远。"
+      },
+      {
+        "s": "A",
+        "name": "Yang",
+        "fr": "C'est vrai que ce n'est pas à côté. Par contre, c'est à deux minutes du métro, et moi, j'y vais en auto : je peux passer te chercher.",
+        "fa": "确实不是很近。不过，那儿离地铁站只有两分钟，而且我开车去：我可以顺路接你。"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Hum. Et qu'est-ce qu'on y gagne, à part se lever tôt ?",
+        "fa": "嗯。除了早起，我们还能得到什么？"
+      },
+      {
+        "s": "A",
+        "name": "Yang",
+        "fr": "Beaucoup de choses ! On rencontre des gens du quartier, l'ambiance est super, et le dîner est offert. D'ailleurs, mon colocataire y va depuis un an et il adore ça.",
+        "fa": "很多啊！可以认识社区里的人，气氛特别好，还管午饭。况且，我室友已经去了一年了，他特别喜欢。"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Bon, j'avoue que ça a l'air sympathique. Mais je ne veux pas m'engager pour toute l'année.",
+        "fa": "好吧，我承认听起来挺不错的。可是我不想承诺干一整年。"
+      },
+      {
+        "s": "A",
+        "name": "Yang",
+        "fr": "Tu n'as pas besoin de t'engager. Viens une fois, samedi prochain, et si ça ne te plaît pas, tu arrêtes. Franchement, ça vaut la peine d'essayer.",
+        "fa": "你不需要承诺。来一次就行，就下个星期六，如果不喜欢，就不去了。说实话，值得一试。"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "D'accord, tu m'as convaincue. Mais samedi, tu apportes le café !",
+        "fa": "好吧，你说服我了。不过星期六你带咖啡！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Pourquoi Yang parle-t-il de cette annonce à Chloé ?",
+        "options": [
+          "Il veut qu'elle vienne faire du bénévolat avec lui.",
+          "Il veut lui trouver un emploi payé.",
+          "Il a besoin d'aide pour déménager.",
+          "Il veut lui vendre des paniers de nourriture."
+        ],
+        "answer": 0,
+        "why": "阳说这个机构“cherche des bénévoles”，整段对话他都在努力说服克洛埃：“Viens une fois, samedi prochain”。"
+      },
+      {
+        "q": "Quelle est la première objection de Chloé ?",
+        "options": [
+          "C'est trop loin de chez elle.",
+          "Elle n'a pas d'expérience.",
+          "Elle manque de temps.",
+          "Elle ne veut pas s'engager."
+        ],
+        "answer": 2,
+        "why": "她的第一个借口是：“je suis débordée en ce moment. Je n'ai vraiment pas le temps”。其他借口是后来才出现的。"
+      },
+      {
+        "q": "Que propose Yang pour régler le problème de la distance ?",
+        "options": [
+          "De lui payer son billet de métro.",
+          "De passer la chercher en auto.",
+          "De choisir un organisme plus proche.",
+          "D'y aller ensemble à vélo."
+        ],
+        "answer": 1,
+        "why": "他说：“j'y vais en auto : je peux passer te chercher”。"
+      },
+      {
+        "q": "Qu'est-ce que les bénévoles reçoivent gratuitement ?",
+        "options": [
+          "Un billet de métro",
+          "Un petit salaire",
+          "Un panier de nourriture",
+          "Le dîner"
+        ],
+        "answer": 3,
+        "why": "阳说“le dîner est offert”。在魁北克，le dîner 指午饭。"
+      },
+      {
+        "q": "À la fin, que décide Chloé ?",
+        "options": [
+          "Elle veut encore y réfléchir.",
+          "Elle s'engage pour toute l'année.",
+          "Elle accepte d'essayer une fois.",
+          "Elle refuse poliment."
+        ],
+        "answer": 2,
+        "why": "阳提议“Viens une fois”，克洛埃回答“D'accord, tu m'as convaincue”；她之前也说过不想承诺一整年。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Mon expérience du bénévolat",
+      "fa": "我的志愿者经历"
+    },
+    "kind": "forum",
+    "fr": "Sujet : Mon expérience du bénévolat\n\nBonjour à tous,\nJe suis arrivée à Québec il y a huit mois. Au début, je ne connaissais personne et je parlais peu français. Une voisine m'a conseillé de faire du bénévolat. Franchement, j'ai hésité : je cherchais un emploi et je pensais que je n'avais pas de temps à perdre.\nFinalement, j'ai essayé. Depuis six mois, je donne un coup de main chaque mercredi soir dans un organisme qui aide les aînés. D'abord, mon français a beaucoup progressé, parce que j'y parle avec tout le monde. En plus, j'ai fait de belles rencontres. D'ailleurs, une autre bénévole m'a parlé du poste que j'occupe aujourd'hui dans une pharmacie !\nPar contre, il faut être honnête : ce n'est pas payé et, certains soirs, on est fatigué. Pourtant, je ne regrette rien.\nSi vous hésitez, essayez une fois. Vous n'avez rien à perdre !\nXiu",
+    "fa": "主题：我的志愿者经历\n\n大家好：\n我八个月前来到魁北克城。刚开始，我一个人也不认识，法语也说得很少。一位邻居建议我去做义工。说实话，我犹豫过：我在找工作，觉得自己没有时间可以浪费。\n最后，我还是试了。六个月来，我每个星期三晚上都在一个帮助老人的机构帮忙。首先，我的法语进步了很多，因为在那儿我跟每个人都聊天。而且，我认识了很好的人。事实上，正是另一位志愿者告诉了我现在在药店的这份工作！\n不过，也得说实话：这是没有报酬的，而且有些晚上会很累。然而，我一点也不后悔。\n如果你们在犹豫，就试一次吧。你们又没什么损失！\n秀",
+    "questions": [
+      {
+        "q": "Pourquoi Xiu écrit-elle ce message ?",
+        "options": [
+          "Pour demander des conseils aux membres du forum.",
+          "Pour encourager les lecteurs à essayer le bénévolat.",
+          "Pour se plaindre de son organisme.",
+          "Pour annoncer qu'elle cherche un emploi."
+        ],
+        "answer": 1,
+        "why": "她讲述了自己的经历，最后鼓励读者：“Si vous hésitez, essayez une fois”。"
+      },
+      {
+        "q": "Au début, que pensait Xiu du bénévolat ?",
+        "options": [
+          "Que c'était une perte de temps pour quelqu'un qui cherche du travail.",
+          "Que c'était réservé aux personnes qui parlent bien français.",
+          "Que c'était trop fatigant pour elle.",
+          "Que c'était la meilleure façon de trouver un emploi."
+        ],
+        "answer": 0,
+        "why": "她写道：“je cherchais un emploi et je pensais que je n'avais pas de temps à perdre”；也就是说，她当时觉得这是浪费时间。"
+      },
+      {
+        "q": "Comment Xiu a-t-elle trouvé son emploi actuel ?",
+        "options": [
+          "L'organisme lui a offert un poste payé.",
+          "Sa voisine travaille dans une pharmacie.",
+          "Grâce à une personne rencontrée au bénévolat.",
+          "Elle a répondu à une annonce sur le forum."
+        ],
+        "answer": 2,
+        "why": "“une autre bénévole m'a parlé du poste que j'occupe aujourd'hui dans une pharmacie”；所以她是通过在这个机构认识的人找到这份工作的。"
+      },
+      {
+        "q": "Quel inconvénient Xiu mentionne-t-elle ?",
+        "options": [
+          "L'ambiance n'est pas toujours bonne.",
+          "L'organisme est loin de chez elle.",
+          "L'horaire change souvent.",
+          "On est parfois fatigué le soir."
+        ],
+        "answer": 3,
+        "why": "在 par contre 之后她说：“ce n'est pas payé et, certains soirs, on est fatigué”。"
+      },
+      {
+        "q": "Aujourd'hui, quelle est l'opinion de Xiu sur son expérience ?",
+        "options": [
+          "Elle veut arrêter bientôt.",
+          "Elle est satisfaite : pour elle, les avantages sont plus importants que les inconvénients.",
+          "Elle regrette sa décision.",
+          "Elle trouve que le bénévolat devrait être payé."
+        ],
+        "answer": 1,
+        "why": "说完缺点之后，她写道“Pourtant, je ne regrette rien”，还向别人推荐。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "用强调重音来说服别人",
+    "explain": "在普通的法语里，重音落在每个词组的最后一个音节上。但当你想说服别人时，可以在重要词语的**第一个音节**上加一个额外的强调重音，并把第一个辅音稍微拉长：c'est **VRAI**ment bien、c'est **GRA**tuit、**FRAN**chement。\n每句话只在一两个词上用这种重音（vraiment、super、gratuit、rien、absolument），否则会显得做作。注意：这不是中文的声调，而是整体加强语气。承认对方的话时（C'est vrai…），声音保持稍高，到 mais 或 par contre 之后再果断地降下来。",
+    "examples": [
+      {
+        "fr": "C'est vraiment une belle occasion !",
+        "fa": "强调 vraiment 的第一个音节：VRAI-ment。"
+      },
+      {
+        "fr": "Franchement, ça vaut la peine.",
+        "fa": "把 franchement 开头的辅音稍微拉长，然后短暂停顿。"
+      },
+      {
+        "fr": "C'est gratuit, complètement gratuit !",
+        "fa": "第二个 gratuit 说得更有力：重复 + 重音。"
+      },
+      {
+        "fr": "Tu n'as absolument rien à perdre.",
+        "fa": "重音放在 absolument 的第一个音节和 rien 上。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你在社区图书馆看到这则广告：“Atelier de conversation en français, tous les jeudis soir, de 18 h à 19 h 30. Gratuit, ouvert à tous.” 你的朋友浩（Hao）很害羞，还在犹豫。写一条朋友间的消息（70 到 90 词，用 tu）：介绍这则广告，给出两三个理由，回应一个可能的反对意见，再次邀请他。",
+    "minWords": 70,
+    "model": "Salut Hao !\nJ'ai vu une annonce à la bibliothèque : il y a un atelier de conversation en français tous les jeudis soir, de dix-huit heures à dix-neuf heures trente. Ça te tente ?\nD'abord, c'est gratuit. En plus, c'est à cinq minutes de chez toi. D'ailleurs, ma voisine y participe depuis un mois et elle a déjà fait beaucoup de progrès.\nJe sais que tu es timide. Pourtant, tout le monde est là pour apprendre, alors personne ne te jugera. Viens une fois avec moi : si ça ne te plaît pas, on n'y retourne pas.\nAlors, c'est d'accord pour jeudi ?\nLina",
+    "checklist": [
+      "介绍了广告：什么活动、在哪里、什么时候",
+      "用 d'abord / en plus / d'ailleurs 给出了至少两个理由",
+      "用 pourtant 或 par contre 回应了一个可能的反对意见",
+      "用 tu 写，并在结尾再次发出邀请",
+      "至少用了一次 en 或 y"
+    ]
+  },
+  "speaking": {
+    "prompt": "TEF 口语 B 部分。你看到了这则广告：“Club de plein air de Montréal : sortie en raquettes au parc du Mont-Royal, dimanche à 10 h. Raquettes prêtées, guide sur place, 5 $.” 你的朋友不喜欢冬天和寒冷。向他介绍这则广告，说服他跟你一起去。预想他的借口（太冷、不会、时间太早），并逐一回应。",
+    "model": "Salut ! Écoute, j'ai lu une annonce intéressante. Un club de plein air organise une sortie en raquettes dimanche matin, au parc du Mont-Royal. Ça te tente ? D'abord, ça coûte seulement cinq dollars, et les raquettes sont prêtées. En plus, il y a un guide, alors les débutants sont les bienvenus. Je sais que tu n'aimes pas le froid. Pourtant, quand on marche, on se réchauffe vite ! Tu dis que tu n'as jamais essayé ? Justement, moi non plus : on va apprendre ensemble. C'est vrai que dix heures, c'est tôt pour un dimanche. Par contre, on rentre à midi et tu as tout l'après-midi pour te reposer. D'ailleurs, ma collègue y est allée le mois dernier et elle a adoré. Allez, viens avec moi, tu n'as rien à perdre !",
+    "hints": [
+      "J'ai lu une annonce intéressante : ...",
+      "D'abord, ... En plus, ...",
+      "Je comprends. Pourtant, ...",
+      "C'est vrai que ... Par contre, ...",
+      "Allez, viens, tu n'as rien à perdre !"
+    ]
+  },
+  "tefTip": "在 TEF Canada 口语 B 部分（10 分钟），考官扮演你的朋友：他对广告一无所知，还会故意接连提出反对意见。先完整地介绍广告，然后对每个反对意见走这四步：承认（C'est vrai que…）、回应（par contre / pourtant）、举例（d'ailleurs…）、再次邀请（Allez, viens !）。用 tu 说话，不要轻易放弃。"
+}

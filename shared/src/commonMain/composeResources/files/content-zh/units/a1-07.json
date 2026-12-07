@@ -1,0 +1,981 @@
+{
+  "id": "a1-07",
+  "level": "A1",
+  "order": 7,
+  "emoji": "🏙️",
+  "title": {
+    "fr": "En ville",
+    "fa": "在城里：问路与指路",
+    "en": "In town, directions"
+  },
+  "goals": [
+    "会问一个地方在哪里，并听懂回答",
+    "会给别人指路（直走、左转、右转）",
+    "会说自己坐什么交通工具去某个地方",
+    "会用 au / à la / aux、命令式和 il y a"
+  ],
+  "vocab": [
+    {
+      "fr": "la ville",
+      "fa": "城市",
+      "en": "city; town",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'adore la ville de Québec.",
+        "fa": "我很喜欢魁北克城。"
+      },
+      "note": "发音像「维勒」，这里的 ll 发 [l] 音（和 fille 不同）。末尾的 e 不发音。"
+    },
+    {
+      "fr": "la banque",
+      "fa": "银行",
+      "en": "bank",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La banque est à côté de la pharmacie.",
+        "fa": "银行在药店旁边。"
+      },
+      "note": "an 是鼻化元音：不要发成拼音的 ban 或 bang，舌头不碰上颚，词尾的 n 不念。"
+    },
+    {
+      "fr": "la pharmacie",
+      "fa": "药店",
+      "en": "pharmacy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a une pharmacie près d'ici ?",
+        "fa": "这附近有药店吗？"
+      },
+      "note": "ph 一律发 [f] 音。词尾的 e 不发音：「法尔玛西」。"
+    },
+    {
+      "fr": "l'hôpital",
+      "fa": "医院",
+      "en": "hospital",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Chloé travaille à l'hôpital.",
+        "fa": "Chloé 在医院工作。"
+      },
+      "note": "h 不发音，读作「奥皮塔勒」。复数不规则：les hôpitaux。"
+    },
+    {
+      "fr": "l'école",
+      "fa": "学校",
+      "en": "school",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les enfants vont à l'école à pied.",
+        "fa": "孩子们走路去上学。"
+      }
+    },
+    {
+      "fr": "le parc",
+      "fa": "公园",
+      "en": "park",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le dimanche, nous allons au parc.",
+        "fa": "星期天我们去公园。"
+      },
+      "note": "词尾的 c 要发音，而且要轻轻收住，不要加元音念成「帕克」。"
+    },
+    {
+      "fr": "la bibliothèque",
+      "fa": "图书馆",
+      "en": "library",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je vais à la bibliothèque le samedi.",
+        "fa": "我每个星期六去图书馆。"
+      },
+      "note": "易混词：la librairie 是「书店」，不是英语的 library（图书馆）。"
+    },
+    {
+      "fr": "la station",
+      "fa": "（地铁）站",
+      "en": "(metro) station",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La station de métro est en face du parc.",
+        "fa": "地铁站在公园对面。"
+      },
+      "note": "地铁站用 la station，公交车站用 l'arrêt。这里 t 发 [s] 音，词尾 on 是鼻化元音。"
+    },
+    {
+      "fr": "l'arrêt",
+      "fa": "（公交）车站；停止",
+      "en": "(bus) stop",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'arrêt d'autobus est à droite.",
+        "fa": "公交车站在右边。"
+      },
+      "note": "词尾的 t 不发音。魁北克的「停车」标志上写的就是 ARRÊT。"
+    },
+    {
+      "fr": "le métro",
+      "fa": "地铁",
+      "en": "metro; subway",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je vais au travail en métro.",
+        "fa": "我坐地铁去上班。"
+      },
+      "note": "坐交通工具用 en：en métro、en autobus、en voiture。汉语说「坐地铁」，法语不用动词「坐」。"
+    },
+    {
+      "fr": "l'autobus",
+      "fa": "公交车；公共汽车",
+      "en": "bus",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Prenez l'autobus 24.",
+        "fa": "请坐 24 路公交车。"
+      },
+      "note": "口语里常缩短为 le bus。两个词末尾的 s 都要发音。"
+    },
+    {
+      "fr": "le vélo",
+      "fa": "自行车",
+      "en": "bicycle",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Hugo va à l'université à vélo.",
+        "fa": "Hugo 骑自行车去大学。"
+      },
+      "note": "例外：说 à vélo（不说 en vélo），因为是「骑在上面」。"
+    },
+    {
+      "fr": "la voiture",
+      "fa": "汽车；小汽车",
+      "en": "car",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon père va au travail en voiture.",
+        "fa": "我爸爸开车去上班。"
+      },
+      "note": "注意：la machine 在法语里是「机器」，「汽车」要说 la voiture。"
+    },
+    {
+      "fr": "à pied",
+      "fa": "步行；走路",
+      "en": "on foot",
+      "pos": "expr",
+      "ex": {
+        "fr": "C'est à dix minutes à pied.",
+        "fa": "走路十分钟就到。"
+      },
+      "note": "pied 的 d 不发音，读作「阿 皮耶」。"
+    },
+    {
+      "fr": "il y a",
+      "fa": "有（存在）",
+      "en": "there is; there are",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il y a un parc à côté de l'école.",
+        "fa": "学校旁边有一个公园。"
+      },
+      "note": "相当于汉语表示存在的「有」：单数复数都用同一个形式。发音连读成「伊利亚」。"
+    },
+    {
+      "fr": "où",
+      "fa": "哪里",
+      "en": "where",
+      "pos": "adv",
+      "ex": {
+        "fr": "Où est la station de métro ?",
+        "fa": "地铁站在哪里？"
+      },
+      "note": "带重音符的 où = 哪里；不带的 ou = 或者。两个词发音完全一样，只能靠上下文区分。"
+    },
+    {
+      "fr": "tourner",
+      "fa": "转；拐弯",
+      "en": "to turn",
+      "pos": "v",
+      "ex": {
+        "fr": "Tournez à droite après la banque.",
+        "fa": "过了银行往右拐。"
+      }
+    },
+    {
+      "fr": "traverser",
+      "fa": "穿过；过（马路）",
+      "en": "to cross",
+      "pos": "v",
+      "ex": {
+        "fr": "Traversez le parc.",
+        "fa": "穿过公园。"
+      },
+      "note": "直接加名词，不用介词：traverser la rue（过马路）。"
+    },
+    {
+      "fr": "à droite",
+      "fa": "在右边；向右",
+      "en": "on the right; to the right",
+      "pos": "adv",
+      "ex": {
+        "fr": "La pharmacie est à droite.",
+        "fa": "药店在右边。"
+      },
+      "note": "词尾的 t 要发音。la première rue à droite = 右边第一条街；la deuxième = 第二条。"
+    },
+    {
+      "fr": "à gauche",
+      "fa": "在左边；向左",
+      "en": "on the left; to the left",
+      "pos": "adv",
+      "ex": {
+        "fr": "Le parc est à gauche de l'école.",
+        "fa": "公园在学校左边。"
+      }
+    },
+    {
+      "fr": "tout droit",
+      "fa": "一直往前；直走",
+      "en": "straight ahead",
+      "pos": "adv",
+      "ex": {
+        "fr": "Allez tout droit, c'est à cinq minutes.",
+        "fa": "一直往前走，走五分钟就到。"
+      },
+      "note": "听力陷阱：droit（直走，t 不发音）≠ droite（右边，t 要发音）。只差一个尾音，意思完全不同。"
+    },
+    {
+      "fr": "à côté de",
+      "fa": "在……旁边",
+      "en": "next to",
+      "pos": "prep",
+      "ex": {
+        "fr": "J'habite à côté de la bibliothèque.",
+        "fa": "我住在图书馆旁边。"
+      }
+    },
+    {
+      "fr": "en face de",
+      "fa": "在……对面",
+      "en": "opposite; across from",
+      "pos": "prep",
+      "ex": {
+        "fr": "L'arrêt est en face de l'hôpital.",
+        "fa": "车站在医院对面。"
+      }
+    },
+    {
+      "fr": "près de",
+      "fa": "在……附近",
+      "en": "near",
+      "pos": "prep",
+      "ex": {
+        "fr": "L'école est près du parc.",
+        "fa": "学校在公园附近。"
+      },
+      "note": "反义词：loin de（离……远）。près d'ici = 这附近。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Pardon, où est la station de métro ?",
+      "fa": "请问，地铁站在哪里？",
+      "en": "Excuse me, where is the metro station?"
+    },
+    {
+      "fr": "Il y a une pharmacie près d'ici ?",
+      "fa": "这附近有药店吗？",
+      "en": "Is there a pharmacy near here?"
+    },
+    {
+      "fr": "Allez tout droit.",
+      "fa": "请一直往前走。",
+      "en": "Go straight ahead."
+    },
+    {
+      "fr": "Tournez à gauche.",
+      "fa": "请往左拐。",
+      "en": "Turn left."
+    },
+    {
+      "fr": "Prenez la première rue à droite.",
+      "fa": "请走右边第一条街。",
+      "en": "Take the first street on the right."
+    },
+    {
+      "fr": "C'est à côté de la banque.",
+      "fa": "在银行旁边。",
+      "en": "It's next to the bank."
+    },
+    {
+      "fr": "C'est loin d'ici ?",
+      "fa": "离这儿远吗？",
+      "en": "Is it far from here?"
+    },
+    {
+      "fr": "Non, c'est à cinq minutes à pied.",
+      "fa": "不远，走路五分钟。",
+      "en": "No, it's a five-minute walk."
+    },
+    {
+      "fr": "Je vais au travail en métro.",
+      "fa": "我坐地铁去上班。",
+      "en": "I go to work by metro."
+    },
+    {
+      "fr": "Traversez le parc.",
+      "fa": "请穿过公园。",
+      "en": "Cross the park."
+    },
+    {
+      "fr": "L'arrêt d'autobus est en face de l'école.",
+      "fa": "公交车站在学校对面。",
+      "en": "The bus stop is opposite the school."
+    },
+    {
+      "fr": "Je cherche la rue Cartier.",
+      "fa": "我在找 Cartier 街。",
+      "en": "I'm looking for Cartier Street."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Au, à la, à l', aux",
+        "fa": "à + 冠词：au、à la、à l'、aux"
+      },
+      "explain": "**介词 à：「去」和「在」**\n介词 **à** 既表示去哪里，也表示在哪里：Je vais à Montréal（我去蒙特利尔），J'habite à Montréal（我住在蒙特利尔）。城市名前面没有冠词，所以只用 à ：Nous allons à Toronto 。但城里的大多数地方都带冠词，比如 le parc 、 la banque 。当 à 碰到冠词 le 或 les 时，两个词会合成一个新词。\n\n**四种形式，一步一步来**\n1. 先想起名词和它的冠词： le parc 、 la banque 、 l'hôpital 、 les enfants 。\n2. 再和 à 合并： à + le = **au**（ au parc ）， à + les = **aux**（ aux enfants ）。而 à la 和 à l' 不变： à la banque 、 à l'école 。\n3. 法语里没有 「à le」 和 「à les」 这两种说法。名词以元音或哑音 h 开头时，不分阴阳性，一律用 à l' ： à l'hôpital 。\n动词 jouer à（玩、打球）和 parler à（跟……说话）也遵守这条规则： jouer au hockey 、 parler aux étudiants 。 hockey 是阳性 le hockey ，所以是 au hockey 。\n\n**表示方位的介词后面的 de**\n说一个地方在哪里，可以用 **à côté de**（在……旁边）、 **en face de**（在……对面）、 **près de**（在……附近）。它们都以 de 结尾，而 de 和 à 一样会跟 le 、 les 合并： de + le = **du** ， de + les = **des** 。 de la 和 de l' 不变： à côté du parc 、 en face de la bibliothèque 、 près de l'école 、 près des écoles 。城市名或 ici 前面只用 de 或 d' ： près de Montréal 、 près d'ici 。\n\n**中国学生的常见错误**\n汉语说「去公园」「在公园旁边」，名词前面什么都不加，所以中国学生常常把冠词丢掉（ Je vais à parc ），或者把冠词照搬上去却忘了合并（ à le parc 、 de le métro ）。这两种都是错的。办法是：每个名词都连同冠词一起记，然后再套合并规则： le parc → au parc → à côté du parc 。另一个常见错误是 au hôpital ：元音前面永远说 à l' 。",
+      "table": [
+        [
+          "à + le",
+          "au",
+          "au parc"
+        ],
+        [
+          "à + la",
+          "à la",
+          "à la banque"
+        ],
+        [
+          "à + l'",
+          "à l'",
+          "à l'école, à l'hôpital"
+        ],
+        [
+          "à + les",
+          "aux",
+          "aux enfants"
+        ],
+        [
+          "à + 城市名",
+          "à",
+          "à Toronto"
+        ],
+        [
+          "de + le",
+          "du",
+          "à côté du parc"
+        ],
+        [
+          "de + la",
+          "de la",
+          "en face de la bibliothèque"
+        ],
+        [
+          "de + l'",
+          "de l'",
+          "près de l'école"
+        ],
+        [
+          "de + les",
+          "des",
+          "près des écoles"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je vais au parc avec les enfants.",
+          "fa": "我和孩子们去公园。"
+        },
+        {
+          "fr": "Elle travaille à l'hôpital.",
+          "fa": "她在医院工作。"
+        },
+        {
+          "fr": "Nous allons à la bibliothèque.",
+          "fa": "我们去图书馆。"
+        },
+        {
+          "fr": "Le professeur parle aux enfants.",
+          "fa": "老师在跟孩子们说话。"
+        },
+        {
+          "fr": "Le samedi, nous jouons au football.",
+          "fa": "每个星期六我们踢足球。"
+        },
+        {
+          "fr": "La banque est à côté du métro.",
+          "fa": "银行在地铁站旁边。"
+        },
+        {
+          "fr": "L'école est en face de la pharmacie.",
+          "fa": "学校在药店对面。"
+        },
+        {
+          "fr": "La station est près de l'hôpital.",
+          "fa": "车站在医院附近。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je vais à le parc.",
+          "right": "Je vais au parc.",
+          "why": "à + le 一定合成 au；法语里没有「à le」。"
+        },
+        {
+          "wrong": "Elle travaille au hôpital.",
+          "right": "Elle travaille à l'hôpital.",
+          "why": "元音或哑音 h 开头的名词前面用 à l'，不用 au。"
+        },
+        {
+          "wrong": "La banque est à côté de le métro.",
+          "right": "La banque est à côté du métro.",
+          "why": "de + le 一定合成 du；法语里没有「de le」。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je vais ___ parc.",
+          "answer": "au",
+          "options": [
+            "à la",
+            "au",
+            "à l'",
+            "aux"
+          ],
+          "fa": "我去公园。",
+          "why": "parc 是阳性名词：à + le = au。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Chloé travaille ___.",
+          "answer": "à l'hôpital",
+          "options": [
+            "à l'hôpital",
+            "au hôpital",
+            "à la hôpital"
+          ],
+          "fa": "Chloé 在医院工作。",
+          "why": "元音或哑音 h 开头的名词前面，不论阴阳性都用 à l'。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le professeur parle ___ étudiants.",
+          "answer": "aux",
+          "options": [
+            "au",
+            "aux",
+            "à la"
+          ],
+          "fa": "老师在跟大学生们说话。",
+          "why": "étudiants 是复数：à + les = aux。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La pharmacie est à côté ___ parc.",
+          "answer": "du",
+          "options": [
+            "de la",
+            "des",
+            "de le",
+            "du"
+          ],
+          "fa": "药店在公园旁边。",
+          "why": "parc 是阳性：de + le = du，没有「de le」这种形式。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'arrêt est en face ___ bibliothèque.",
+          "answer": "de la",
+          "options": [
+            "du",
+            "de la",
+            "des"
+          ],
+          "fa": "车站在图书馆对面。",
+          "why": "bibliothèque 是阴性，de la 不变。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous allons ___ Toronto.",
+          "answer": "à",
+          "options": [
+            "au",
+            "à la",
+            "à"
+          ],
+          "fa": "我们去多伦多。",
+          "why": "城市名前面没有冠词，所以只用 à。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je joue ___ hockey avec mes amis.",
+          "answer": "au",
+          "options": [
+            "à la",
+            "aux",
+            "au",
+            "à l'"
+          ],
+          "fa": "我和朋友们打冰球。",
+          "why": "运动和游戏用 jouer à，而冰球是 le hockey，所以 à + le = au hockey。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je vais à le cinéma.",
+            "Je vais au cinéma.",
+            "Je vais à cinéma."
+          ],
+          "answer": 1,
+          "why": "à + le 一定合成 au，而且名词前不能没有冠词。"
+        },
+        {
+          "type": "choice",
+          "q": "「在学校旁边」用法语怎么说？",
+          "options": [
+            "à côté du école",
+            "à côté l'école",
+            "à côté de l'école"
+          ],
+          "answer": 2,
+          "why": "école 以元音开头，所以用 de l'，不变。"
+        },
+        {
+          "type": "order",
+          "fr": "La banque est à côté du parc.",
+          "fa": "银行在公园旁边。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'impératif et il y a",
+        "fa": "命令式（Tournez !）和 il y a"
+      },
+      "explain": "**命令式：给人指路**\n指路、下命令或提建议时，法语用 **命令式**，相当于汉语的「请往左拐」「你往前走」： Tournez à gauche ! 就是「请往左拐！」。在街上问路时，对方的回答几乎都是命令式： Prenez la première rue à droite （走右边第一条街）、 Traversez le parc 、 Allez tout droit 。所以这些形式既要听得懂，也要说得出。\n\n**怎么构成，一步一步来**\n1. 先把动词按 vous 或 tu 变成现在时： vous tournez 、 tu tournes 。\n2. 去掉主语代词： Tournez ! Prenez ! Allez ! Traversez !\n3. 如果是 tu 的形式，而动词是 -er 动词或 aller ，还要去掉词尾的 s ： tu tournes → **Tourne !** ， tu traverses → **Traverse !** ， tu vas → **Va !** 。但 prendre 保留 s ： **Prends !**\n在街上对陌生人一律用 vous 的形式； tu 的形式只对朋友和家人用。汉语里动词不变形，所以中国学生常直接用原形（ tourner ）来下命令，这是不对的。\n\n**否定命令式**\n要说「别……」「不要……」，就把命令式动词照常放在 ne 和 pas 中间： Ne tournez pas à droite !（别往右拐！）、 Ne traversez pas la rue ici !（别在这儿过马路！）、 Ne prends pas le métro !（别坐地铁！）。元音前面 ne 变成 n' ： N'allez pas tout droit 。否定命令式也不带主语，顺序永远是： ne + 命令式动词 + pas 。\n\n**il y a：「有」**\n表示某个地方「有」什么东西，用 **il y a** 。这是由动词 avoir 构成的固定说法，单数复数形式一样： Il y a une banque 、 Il y a deux pharmacies 、 Il y a deux parcs près de l'école 。提问时只要把语调升高： Il y a une pharmacie près d'ici ? 中国学生有时会用 être 来说（ Il est une banque ），或者照汉语「我有」的思路说成 J'ai une banque ，这都不对。表示「某处有某物」，永远用 il y a 。",
+      "table": [
+        [
+          "不定式",
+          "tu 的形式",
+          "vous 的形式"
+        ],
+        [
+          "tourner",
+          "Tourne !",
+          "Tournez !"
+        ],
+        [
+          "traverser",
+          "Traverse !",
+          "Traversez !"
+        ],
+        [
+          "aller",
+          "Va !",
+          "Allez !"
+        ],
+        [
+          "prendre",
+          "Prends !",
+          "Prenez !"
+        ],
+        [
+          "否定命令式",
+          "Ne tourne pas !",
+          "Ne traversez pas !"
+        ],
+        [
+          "il y a + 单数",
+          "Il y a une banque.",
+          "有一家银行。"
+        ],
+        [
+          "il y a + 复数",
+          "Il y a deux parcs.",
+          "有两个公园。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Prenez la rue Cartier et tournez à gauche.",
+          "fa": "请走 Cartier 街，然后往左拐。"
+        },
+        {
+          "fr": "Traversez le parc, c'est tout droit.",
+          "fa": "穿过公园，一直往前就是。"
+        },
+        {
+          "fr": "Allez tout droit, monsieur.",
+          "fa": "先生，请一直往前走。"
+        },
+        {
+          "fr": "Hugo, tourne à droite !",
+          "fa": "Hugo，往右拐！"
+        },
+        {
+          "fr": "Prends l'autobus, Lina !",
+          "fa": "Lina，坐公交车吧！"
+        },
+        {
+          "fr": "Ne traversez pas ici !",
+          "fa": "别从这里过！"
+        },
+        {
+          "fr": "Il y a un arrêt d'autobus en face de la banque.",
+          "fa": "银行对面有一个公交车站。"
+        },
+        {
+          "fr": "Il y a deux pharmacies près d'ici.",
+          "fa": "这附近有两家药店。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Tourner à gauche, madame.",
+          "right": "Tournez à gauche, madame.",
+          "why": "命令时不能用不定式；vous 的形式去掉主语就行：Tournez。"
+        },
+        {
+          "wrong": "Tournes à droite !",
+          "right": "Tourne à droite !",
+          "why": "-er 动词的 tu 命令式要去掉词尾的 s。"
+        },
+        {
+          "wrong": "Il est une banque près d'ici ?",
+          "right": "Il y a une banque près d'ici ?",
+          "why": "表示「有、存在」用固定说法 il y a，不用 être。"
+        },
+        {
+          "wrong": "Prendez le métro.",
+          "right": "Prenez le métro.",
+          "why": "prendre 的 vous 形式是 prenez，命令式就是 Prenez。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "___ à gauche, madame.",
+          "answer": "Tournez",
+          "options": [
+            "Tourner",
+            "Tournes",
+            "Tournez"
+          ],
+          "fa": "女士，请往左拐。",
+          "why": "对 madame 说话要用尊称，所以是不带主语的 vous 形式：Tournez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Hugo, ___ la rue Cartier !",
+          "answer": "prends",
+          "options": [
+            "prends",
+            "prend",
+            "prendre"
+          ],
+          "fa": "Hugo，走 Cartier 街！",
+          "why": "prendre 的 tu 命令式是 prends，保留 s。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Lina, ___ à droite !",
+          "answer": "tourne",
+          "options": [
+            "tournes",
+            "tourne",
+            "tourner"
+          ],
+          "fa": "Lina，往右拐！",
+          "why": "-er 动词的 tu 命令式去掉词尾的 s：tourne。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ne ___ pas la rue ici !",
+          "answer": "traversez",
+          "options": [
+            "traverser",
+            "traverses",
+            "traversez"
+          ],
+          "fa": "别在这儿过马路！",
+          "why": "否定命令式：ne + 命令式动词 + pas，vous 的命令式是 traversez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y ___ une banque près d'ici ?",
+          "answer": "a",
+          "options": [
+            "est",
+            "a",
+            "ont"
+          ],
+          "fa": "这附近有银行吗？",
+          "why": "固定说法 il y a 由动词 avoir 构成：a。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ deux pharmacies à côté du métro.",
+          "answer": "Il y a",
+          "options": [
+            "Il y a",
+            "Ils sont",
+            "Il y ont"
+          ],
+          "fa": "地铁站旁边有两家药店。",
+          "why": "il y a 用于复数时也不变。"
+        },
+        {
+          "type": "choice",
+          "q": "你对一位陌生路人说「请一直往前走」：",
+          "options": [
+            "Va tout droit.",
+            "Allez tout droit.",
+            "Vous aller tout droit."
+          ],
+          "answer": 1,
+          "why": "对陌生人用 vous 的形式：Allez。Va 是 tu 的形式。"
+        },
+        {
+          "type": "choice",
+          "q": "「请坐地铁」（命令式，礼貌说法）是哪一个？",
+          "options": [
+            "Prendez le métro.",
+            "Prends le métro.",
+            "Prenez le métro."
+          ],
+          "answer": 2,
+          "why": "prendre 的 vous 形式是 prenez。Prends 是 tu 的形式，「prendez」根本不存在。"
+        },
+        {
+          "type": "order",
+          "fr": "Prenez la première rue à droite.",
+          "fa": "请走右边第一条街。"
+        },
+        {
+          "type": "order",
+          "fr": "Il y a une pharmacie près d'ici ?",
+          "fa": "这附近有药店吗？"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Où est la pharmacie ?",
+      "fa": "药店在哪里？"
+    },
+    "context": "Lina 在街上找药店，她向一位女路人问路。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Pardon, madame. Il y a une pharmacie près d'ici ?",
+        "fa": "打扰一下，女士。这附近有药店吗？"
+      },
+      {
+        "s": "B",
+        "name": "Passante",
+        "fr": "Oui, il y a une pharmacie rue Cartier, à côté de la banque.",
+        "fa": "有，Cartier 街上有一家药店，在银行旁边。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "C'est loin ?",
+        "fa": "远吗？"
+      },
+      {
+        "s": "B",
+        "name": "Passante",
+        "fr": "Non, c'est à cinq minutes à pied. Allez tout droit et prenez la deuxième rue à gauche.",
+        "fa": "不远，走路五分钟。一直往前走，然后走左边第二条街。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Tout droit, et la deuxième rue à gauche. D'accord.",
+        "fa": "一直往前，然后左边第二条街。好的。"
+      },
+      {
+        "s": "B",
+        "name": "Passante",
+        "fr": "Ensuite, traversez la rue. La pharmacie est en face du parc.",
+        "fa": "然后过马路。药店在公园对面。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Merci beaucoup, madame !",
+        "fa": "非常感谢，女士！"
+      },
+      {
+        "s": "B",
+        "name": "Passante",
+        "fr": "De rien. Bonne journée !",
+        "fa": "不客气。祝您今天愉快！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 在找什么地方？",
+        "options": [
+          "银行",
+          "药店",
+          "公园"
+        ],
+        "answer": 1,
+        "why": "她问：「Il y a une pharmacie près d'ici ?」。"
+      },
+      {
+        "q": "走路过去要多久？",
+        "options": [
+          "五分钟",
+          "十分钟",
+          "十五分钟"
+        ],
+        "answer": 0,
+        "why": "女路人说：「c'est à cinq minutes à pied」。"
+      },
+      {
+        "q": "Lina 要走哪条街？",
+        "options": [
+          "左边第一条街",
+          "右边第二条街",
+          "左边第二条街"
+        ],
+        "answer": 2,
+        "why": "「prenez la deuxième rue à gauche」：第二条街，在左边。"
+      },
+      {
+        "q": "药店在哪里？",
+        "options": [
+          "在公园对面",
+          "在银行对面",
+          "在公园旁边"
+        ],
+        "answer": 0,
+        "why": "「La pharmacie est en face du parc」，而它在银行旁边（à côté de la banque），不是在银行对面。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Bibliothèque du Parc",
+      "fa": "公园图书馆"
+    },
+    "kind": "affiche",
+    "fr": "Bibliothèque du Parc\nAdresse : 35, rue des Érables, en face du parc et à côté de l'école.\nEn métro : allez à la station Champlain. Tournez à droite et allez tout droit : c'est à cinq minutes à pied.\nEn autobus : prenez le 47. L'arrêt est en face de la bibliothèque.\nÀ vélo : il y a un stationnement pour les vélos.\nBienvenue !",
+    "fa": "公园图书馆\n地址：Érables 街 35 号，公园对面，学校旁边。\n坐地铁：到 Champlain 站下车。往右拐，然后一直往前走：步行五分钟。\n坐公交：乘 47 路。车站就在图书馆对面。\n骑自行车：有自行车停车处。\n欢迎光临！",
+    "questions": [
+      {
+        "q": "图书馆在哪里？",
+        "options": [
+          "在公园旁边，学校对面",
+          "在地铁站对面",
+          "在公园对面，学校旁边"
+        ],
+        "answer": 2,
+        "why": "地址里写着：「en face du parc et à côté de l'école」。"
+      },
+      {
+        "q": "从地铁站出来应该怎么走？",
+        "options": [
+          "往左拐，然后一直往前走",
+          "往右拐，然后一直往前走",
+          "过马路"
+        ],
+        "answer": 1,
+        "why": "「Tournez à droite et allez tout droit」：à droite 就是往右。"
+      },
+      {
+        "q": "哪一路公交车到图书馆？",
+        "options": [
+          "47",
+          "35",
+          "5"
+        ],
+        "answer": 0,
+        "why": "「prenez le 47」。35 是门牌号，5 是步行的分钟数。"
+      },
+      {
+        "q": "给自行车准备了什么？",
+        "options": [
+          "公交车站",
+          "停车处",
+          "什么也没有"
+        ],
+        "answer": 1,
+        "why": "「il y a un stationnement pour les vélos」；在魁北克，stationnement 就是「停车场、停车处」。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "鼻化元音 on（如 bon）和口元音 o（如 beau）",
+    "explain": "**on** 和 **om** 是一个鼻化元音：嘴唇像发「哦」一样收圆，同时让气流从鼻子出来。n 或 m 本身不发音，舌头不要碰到上颚。\n中国学生常把它念成拼音的 ong 或 en，舌根或舌尖收住，结果 bon 听起来像 bonne（阴性）。要保持口型不动，声音「悬」在鼻腔里，不要有收尾。\n相反，**o / au / eau** 是一个简单的口元音「哦」，没有鼻音。区分不好会改变意思：bon（好的）/ beau（美的）。\n如果 n 后面紧跟一个元音字母，就不再是鼻化元音：bonne。",
+    "examples": [
+      {
+        "fr": "bon / beau",
+        "fa": "好的 / 美的——前者是鼻化元音，后者是单纯的口元音"
+      },
+      {
+        "fr": "mon / mot",
+        "fa": "我的 / 单词"
+      },
+      {
+        "fr": "ton / tôt",
+        "fa": "你的 / 早"
+      },
+      {
+        "fr": "Nous allons au parc.",
+        "fa": "我们去公园。——allons 是鼻化元音，au 是口元音"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给朋友发一条消息，告诉他从地铁站怎么走到你家（3 到 4 句，用 tu 的命令式）。",
+    "minWords": 20,
+    "model": "Salut Hugo ! Prends le métro et va à la station Champlain. Tourne à gauche et va tout droit. Traverse le parc : j'habite en face de la pharmacie, à côté de la banque.",
+    "checklist": [
+      "命令式动词前没有写主语 tu",
+      "Tourne 和 Va 后面没有加 s",
+      "au / à la / du / de la 用对了",
+      "至少用了两个方向词（à gauche、tout droit……）"
+    ]
+  },
+  "speaking": {
+    "prompt": "一位路人问你「Où est la banque ?」。请用 vous 礼貌地给他指路。",
+    "model": "Allez tout droit et prenez la deuxième rue à droite. Traversez la rue. La banque est à côté de la pharmacie. C'est à cinq minutes à pied.",
+    "hints": [
+      "Allez tout droit ...",
+      "Prenez la première / la deuxième rue à ...",
+      "Traversez ...",
+      "C'est à côté de ... / en face de ..."
+    ]
+  },
+  "tefTip": "考试听力部分开头的简短对话都是日常场景，问路是最常见的场景之一。要让耳朵习惯 droite（t 发音）和 tout droit（t 不发音）的区别，也要注意 à côté de 和 en face de：一个小词就可能决定答案。"
+}

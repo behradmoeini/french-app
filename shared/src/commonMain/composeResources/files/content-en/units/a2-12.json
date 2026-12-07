@@ -1,0 +1,241 @@
+{
+  "id": "a2-12",
+  "level": "A2",
+  "order": 12,
+  "emoji": "📝",
+  "title": {
+    "fr": "Les démarches",
+    "fa": "Paperwork and asking for information",
+    "en": "Paperwork, asking for information"
+  },
+  "goals": [
+    "Ask for information formally and politely at an office or on the phone",
+    "Ask several varied questions about an ad (the basis of TEF speaking Section A)",
+    "Build formal questions by inverting verb and pronoun, and use tout / tous correctly"
+  ],
+  "vocab": [
+    {"fr": "la démarche", "fa": "(administrative) step; procedure", "en": "(administrative) step; procedure", "pos": "n", "g": "f",
+     "ex": {"fr": "Les démarches sont longues, mais simples.", "fa": "The procedures are long, but simple."},
+     "note": "Usually plural: faire des démarches = to go through the paperwork. Also means \"gait, way of walking\"."},
+    {"fr": "le formulaire", "fa": "form (to fill in)", "en": "form", "pos": "n", "g": "m",
+     "ex": {"fr": "Où puis-je trouver le formulaire ?", "fa": "Where can I find the form?"},
+     "note": "False friend: la forme means \"shape\" or \"fitness\". A form you fill in is un formulaire."},
+    {"fr": "remplir", "fa": "to fill in; to fill out", "en": "to fill in", "pos": "v",
+     "ex": {"fr": "J'ai déjà rempli le formulaire.", "fa": "I've already filled in the form."},
+     "note": "Conjugated like finir: je remplis, nous remplissons."},
+    {"fr": "signer", "fa": "to sign", "en": "to sign", "pos": "v",
+     "ex": {"fr": "Signez ici, en bas de la page.", "fa": "Sign here, at the bottom of the page."},
+     "note": "gn sounds like the ny in \"canyon\": \"see-NYAY\"."},
+    {"fr": "la pièce d'identité", "fa": "piece of ID; identity document", "en": "piece of ID", "pos": "n", "g": "f",
+     "ex": {"fr": "Avez-vous une pièce d'identité avec photo ?", "fa": "Do you have photo ID?"}},
+    {"fr": "le permis de conduire", "fa": "driver's licence", "en": "driver's licence", "pos": "n", "g": "m",
+     "ex": {"fr": "Il faut un permis de conduire du Québec.", "fa": "You need a Quebec driver's licence."},
+     "note": "The final s of permis is silent: \"pair-MEE\"."},
+    {"fr": "le permis de travail", "fa": "work permit", "en": "work permit", "pos": "n", "g": "m",
+     "ex": {"fr": "J'ai reçu mon permis de travail hier.", "fa": "I received my work permit yesterday."}},
+    {"fr": "la date de naissance", "fa": "date of birth", "en": "date of birth", "pos": "n", "g": "f",
+     "ex": {"fr": "Quelle est votre date de naissance ?", "fa": "What is your date of birth?"}},
+    {"fr": "le document", "fa": "document", "en": "document", "pos": "n", "g": "m",
+     "ex": {"fr": "Quels documents dois-je apporter ?", "fa": "Which documents must I bring?"},
+     "note": "Nouns in -ment are masculine. The final t is silent: \"do-kü-MAN\"."},
+    {"fr": "la photocopie", "fa": "photocopy", "en": "photocopy", "pos": "n", "g": "f",
+     "ex": {"fr": "Il faut une photocopie de votre passeport.", "fa": "You need a photocopy of your passport."}},
+    {"fr": "le dossier", "fa": "file (application file)", "en": "file", "pos": "n", "g": "m",
+     "ex": {"fr": "Votre dossier est complet, madame.", "fa": "Your file is complete, madam."}},
+    {"fr": "la demande", "fa": "application; request", "en": "application; request", "pos": "n", "g": "f",
+     "ex": {"fr": "J'ai envoyé ma demande la semaine dernière.", "fa": "I sent my application last week."},
+     "note": "Not \"a demand\": une demande is a polite request or an application (une demande de permis)."},
+    {"fr": "le renseignement", "fa": "(piece of) information", "en": "(piece of) information", "pos": "n", "g": "m",
+     "ex": {"fr": "Je voudrais un renseignement, s'il vous plaît.", "fa": "I'd like some information, please."},
+     "note": "Countable, unlike English \"information\": des renseignements."},
+    {"fr": "demander", "fa": "to ask (for)", "en": "to ask (for)", "pos": "v",
+     "ex": {"fr": "J'ai demandé un rendez-vous pour lundi.", "fa": "I asked for an appointment on Monday."},
+     "note": "False friend: demander means \"to ask (for)\", not \"to demand\" (that is exiger)."},
+    {"fr": "obligatoire", "fa": "mandatory; compulsory", "en": "mandatory", "pos": "adj",
+     "ex": {"fr": "La photo est-elle obligatoire ?", "fa": "Is the photo compulsory?"}},
+    {"fr": "valide", "fa": "valid", "en": "valid", "pos": "adj",
+     "ex": {"fr": "Votre passeport est-il encore valide ?", "fa": "Is your passport still valid?"}},
+    {"fr": "l'accueil", "fa": "reception (desk)", "en": "reception desk", "pos": "n", "g": "m",
+     "ex": {"fr": "Prenez un numéro à l'accueil.", "fa": "Take a number at reception."},
+     "note": "Pronounced roughly \"a-KUY\". Tricky spelling: -ueil."},
+    {"fr": "la signature", "fa": "signature", "en": "signature", "pos": "n", "g": "f",
+     "ex": {"fr": "Votre signature est obligatoire sur ce document.", "fa": "Your signature is required on this document."}},
+    {"fr": "la petite annonce", "fa": "classified ad", "en": "classified ad", "pos": "n", "g": "f",
+     "ex": {"fr": "J'ai lu votre petite annonce sur Internet.", "fa": "I read your classified ad online."}},
+    {"fr": "le tarif", "fa": "rate; price", "en": "rate; price", "pos": "n", "g": "m",
+     "ex": {"fr": "Quel est le tarif pour les étudiants ?", "fa": "What is the rate for students?"},
+     "note": "The final f is pronounced. Not \"tariff\" (customs duty): it is just a price list or rate."},
+    {"fr": "les heures d'ouverture", "fa": "opening hours", "en": "opening hours", "pos": "n", "g": "f",
+     "ex": {"fr": "Quelles sont vos heures d'ouverture ?", "fa": "What are your opening hours?"}},
+    {"fr": "fournir", "fa": "to provide; to supply", "en": "to provide", "pos": "v",
+     "ex": {"fr": "Vous devez fournir deux photos récentes.", "fa": "You must provide two recent photos."},
+     "note": "Conjugated like finir: je fournis, vous fournissez."},
+    {"fr": "la preuve de résidence", "fa": "proof of address", "en": "proof of address", "pos": "n", "g": "f",
+     "ex": {"fr": "Une facture est une preuve de résidence.", "fa": "A bill is proof of address."}},
+    {"fr": "gratuit", "fa": "free (of charge)", "en": "free (of charge)", "pos": "adj",
+     "ex": {"fr": "Le service est gratuit pour tous les résidents.", "fa": "The service is free for all residents."},
+     "note": "Feminine: gratuite (t pronounced). English \"free\" has two meanings: free of charge = gratuit; free as in available or not busy = libre."}
+  ],
+  "phrases": [
+    {"fr": "Je vous appelle au sujet de votre annonce.", "fa": "I'm calling about your ad.", "en": "I'm calling about your ad."},
+    {"fr": "Pourriez-vous me donner quelques renseignements ?", "fa": "Could you give me some information?", "en": "Could you give me some information?"},
+    {"fr": "Quels documents dois-je apporter ?", "fa": "Which documents must I bring?", "en": "Which documents must I bring?"},
+    {"fr": "Faut-il prendre rendez-vous ?", "fa": "Do I need to make an appointment?", "en": "Is an appointment required?"},
+    {"fr": "Combien de temps faut-il attendre ?", "fa": "How long do you have to wait?", "en": "How long does one have to wait?"},
+    {"fr": "Y a-t-il des frais ?", "fa": "Are there any fees?", "en": "Are there any fees?"},
+    {"fr": "Où puis-je trouver le formulaire ?", "fa": "Where can I find the form?", "en": "Where can I find the form?"},
+    {"fr": "Le bureau est-il ouvert le samedi ?", "fa": "Is the office open on Saturdays?", "en": "Is the office open on Saturdays?"},
+    {"fr": "Quelles sont vos heures d'ouverture ?", "fa": "What are your opening hours?", "en": "What are your opening hours?"},
+    {"fr": "Pourriez-vous répéter, s'il vous plaît ?", "fa": "Could you repeat that, please?", "en": "Could you repeat that, please?"},
+    {"fr": "J'ai rempli tous les formulaires.", "fa": "I have filled in all the forms.", "en": "I have filled in all the forms."},
+    {"fr": "Tout est clair, merci beaucoup.", "fa": "Everything is clear, thank you very much.", "en": "Everything is clear, thank you very much."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "La question avec inversion", "fa": "Questions with inversion"},
+      "explain": "**Three ways to ask a question**\nFrench lets you ask the same question in three ways:\nCasual (rising voice only): Vous avez un rendez-vous ?\nNeutral: **Est-ce que** vous avez un rendez-vous ?\nFormal: **Avez-vous** un rendez-vous ?\nAt an office, at a counter and in formal letters and e-mails, the third form is very common and sounds more polite. English does something similar with \"Have you an appointment?\" in old-fashioned speech, or \"Is the office open?\": the verb jumps in front of the subject. Good news: all three forms mean exactly the same thing.\n\n**Building it: verb-pronoun**\nIn the formal form the subject pronoun goes **after the verb**, joined with a hyphen: vous avez → **Avez-vous** … ? The question word (où, quand, à quelle heure, quels) stays at the front:\nOù **habitez-vous** ?\nÀ quelle heure **fermez-vous** ?\nQuels documents **dois-je** apporter ?\nConjugate the verb as usual: vous fermez → fermez-vous. With je this form is rare except with a few common verbs: je dois → **dois-je**, and je peux → **puis-je** (special form): Où **puis**-je trouver le formulaire ?\n\n**The extra -t- and noun subjects**\nIf the verb ends in a vowel (a or e) and il, elle or on follows, French slips in a **-t-** so two vowels don't clash: A**-t-**il … ? Parle**-t-**elle français ? Y **a-t-il** des frais ? (not Y a-il, not a-t'il)\nIf the subject is a **noun**, you cannot invert the noun itself. The noun stays at the front and a matching pronoun is added after the verb: **Le bureau** est**-il** ouvert ? **La photo** est**-elle** obligatoire ? The pronoun matches the noun's gender and number: le bureau → il, la photo → elle, les documents → ils.\n\n**Passé composé and a common mistake**\nIn the passé composé only the **auxiliary and the pronoun** swap; the past participle comes after them, just like English \"Have you received…?\": **Avez-vous reçu** ma demande ? (not Avez reçu-vous). The typical mistake is mixing the two forms: Est-ce que avez-vous ✗. Use either est-ce que with normal order (Est-ce que vous avez … ?) or inversion (Avez-vous … ?), never both. And don't forget the hyphen: Avez-vous, not Avez vous.",
+      "table": [
+        ["Vous avez une pièce d'identité ?", "Avez-vous une pièce d'identité ?"],
+        ["Il y a des frais ?", "Y a-t-il des frais ?"],
+        ["Je peux venir demain ?", "Puis-je venir demain ?"],
+        ["Où est-ce que je dois envoyer le formulaire ?", "Où dois-je envoyer le formulaire ?"],
+        ["À quelle heure est-ce que vous fermez ?", "À quelle heure fermez-vous ?"],
+        ["Elle parle français ?", "Parle-t-elle français ?"],
+        ["Le bureau est ouvert ?", "Le bureau est-il ouvert ?"],
+        ["La photo est obligatoire ?", "La photo est-elle obligatoire ?"],
+        ["Vous avez reçu ma demande ?", "Avez-vous reçu ma demande ?"]
+      ],
+      "examples": [
+        {"fr": "Où dois-je envoyer le formulaire ?", "fa": "Where should I send the form?"},
+        {"fr": "À quelle heure fermez-vous ?", "fa": "What time do you close?"},
+        {"fr": "Où puis-je signer ?", "fa": "Where can I sign?"},
+        {"fr": "Y a-t-il des frais pour cette demande ?", "fa": "Are there any fees for this application?"},
+        {"fr": "Votre permis est-il encore valide ?", "fa": "Is your licence still valid?"},
+        {"fr": "La photo est-elle obligatoire ?", "fa": "Is the photo compulsory?"},
+        {"fr": "Avez-vous reçu mon dossier ?", "fa": "Have you received my file?"},
+        {"fr": "Pourriez-vous m'expliquer les démarches ?", "fa": "Could you explain the procedure to me?"}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "___-vous une pièce d'identité ?", "answer": "Avez", "options": ["As", "Avez", "Ont", "Avoir"], "fa": "Do you have a piece of ID?", "why": "With vous the verb is avez; in a formal question the verb comes before the pronoun: Avez-vous."},
+        {"type": "choice", "q": "Which one is written correctly?", "options": ["Y a-il des frais ?", "Y a-t-il des frais ?", "Y-a-t'il des frais ?"], "answer": 1, "why": "Between a and il comes a -t- with two hyphens, no apostrophe."},
+        {"type": "cloze", "fr": "Où ___-je trouver le formulaire ?", "answer": "puis", "options": ["peux", "peut", "puis", "pouvez"], "fa": "Where can I find the form?", "why": "In an inverted question, je peux becomes puis-je."},
+        {"type": "choice", "q": "Which sentence is correct?", "options": ["Le bureau est-il ouvert le samedi ?", "Est le bureau ouvert le samedi ?", "Est-il le bureau ouvert le samedi ?"], "answer": 0, "why": "When the subject is a noun, the noun stays first and the pronoun il is added after the verb."},
+        {"type": "cloze", "fr": "À quelle heure ___-vous le samedi ?", "answer": "fermez", "options": ["ferme", "fermer", "fermez", "ferment"], "fa": "What time do you close on Saturdays?", "why": "The verb is conjugated with vous and the question word stays first: À quelle heure fermez-vous ?"},
+        {"type": "choice", "q": "Which sentence is correct?", "options": ["Avez reçu-vous ma demande ?", "Vous avez-reçu ma demande ?", "Avez-vous reçu ma demande ?"], "answer": 2, "why": "In the passé composé only the auxiliary and the pronoun swap: Avez-vous reçu."},
+        {"type": "cloze", "fr": "La photo est-___ obligatoire ?", "answer": "elle", "options": ["il", "elle", "ils", "la"], "fa": "Is the photo compulsory?", "why": "photo is feminine singular, so the added pronoun is elle."},
+        {"type": "choice", "q": "Which sentence is correct?", "options": ["Est-ce que avez-vous un rendez-vous ?", "Avez-vous un rendez-vous ?", "Vous avez-vous un rendez-vous ?"], "answer": 1, "why": "est-ce que and inversion never go together; one of them is enough."},
+        {"type": "order", "fr": "Quels documents dois-je apporter ?", "fa": "Which documents must I bring?"},
+        {"type": "order", "fr": "Pourriez-vous me donner votre adresse ?", "fa": "Could you give me your address?"}
+      ],
+      "mistakes": [
+        {"wrong": "Est-ce que avez-vous un rendez-vous ?", "right": "Avez-vous un rendez-vous ?", "why": "est-ce que and inversion never go together; one of them is enough."},
+        {"wrong": "Y a-il des frais ?", "right": "Y a-t-il des frais ?", "why": "Between a verb ending in a vowel and il you need -t-."},
+        {"wrong": "Avez reçu-vous ma demande ?", "right": "Avez-vous reçu ma demande ?", "why": "In the passé composé only the auxiliary and the pronoun swap, as in English \"Have you received\"."},
+        {"wrong": "Où peux-je trouver le formulaire ?", "right": "Où puis-je trouver le formulaire ?", "why": "When inverted, je peux takes the special form puis-je."}
+      ]
+    },
+    {
+      "title": {"fr": "Tout, toute, tous, toutes", "fa": "Tout, toute, tous, toutes (all, every, everything)"},
+      "explain": "**tout + article + noun**\n**tout** means \"all (the)\" or \"the whole\" and comes before an article (le, la, les) or words like mon and ce. Like an adjective it agrees in **gender and number** with the noun, so it has four forms:\n**tout le** dossier = the whole file (masculine singular)\n**toute la** journée = the whole day (feminine singular)\n**tous les** documents = all the documents (masculine plural)\n**toutes les** questions = all the questions (feminine plural)\nTo choose, look at the noun: document is masculine, question is feminine.\n\n**Every day or all day?**\nThe plural usually means \"every\", the singular \"the whole of one thing\":\n**tous les jours** = every day\n**toute la journée** = all day (from morning to night)\nLe bureau est ouvert **tous les jours**. (The office is open every day.)\nJ'ai attendu **toute la journée**. (I waited all day.)\nPronunciation: tout and tous (before a noun) both sound \"too\"; toute and toutes both sound \"toot\". Your ear won't help you, so in writing check the noun's gender and number.\n\n**tout and tout le monde on their own**\n**tout** alone means \"everything\" and takes a singular verb: **Tout** est prêt. Merci, **tout** est clair. In the passé composé this tout sits **between the auxiliary and the past participle**, like short adverbs: J'ai **tout** compris. (not J'ai compris tout, even though English says \"I understood everything\")\n**tout le monde** means \"everybody\". Like English \"everybody is\", its verb is **singular**: Tout le monde **attend**. Tout le monde **doit** prendre un numéro.\n\n**Common mistakes**\nFirst, dropping the article because English \"all documents\" has none: tous documents ✗ → tous **les** documents ✓. Second, a plural verb after tout le monde: Tout le monde doivent ✗ → Tout le monde **doit** ✓. Third, mixing up tous les jours (every day) and toute la journée (all day long). Fourth, forgetting gender: toute la journée, because journée is feminine, but tout le formulaire.",
+      "table": [
+        ["tout le", "tout le formulaire", "the whole form"],
+        ["toute la", "toute la journée", "all day; the whole day"],
+        ["tous les", "tous les documents", "all the documents"],
+        ["toutes les", "toutes les questions", "all the questions"],
+        ["tous les jours", "Le bureau est ouvert tous les jours.", "every day"],
+        ["tout", "Tout est prêt.", "Everything is ready."],
+        ["avoir + tout + past participle", "J'ai tout compris.", "I understood everything."],
+        ["tout le monde + singular verb", "Tout le monde attend.", "Everybody is waiting."]
+      ],
+      "examples": [
+        {"fr": "Il faut remplir tout le formulaire.", "fa": "You have to fill in the whole form."},
+        {"fr": "Le bureau est ouvert tous les jours.", "fa": "The office is open every day."},
+        {"fr": "Je travaille toute la journée.", "fa": "I work all day."},
+        {"fr": "J'ai apporté toutes les photocopies.", "fa": "I brought all the photocopies."},
+        {"fr": "Toutes les signatures sont obligatoires.", "fa": "All the signatures are required."},
+        {"fr": "Tout le monde doit prendre un numéro.", "fa": "Everybody must take a number."},
+        {"fr": "Tout est prêt : vous pouvez signer.", "fa": "Everything is ready: you can sign."},
+        {"fr": "Merci, j'ai tout compris.", "fa": "Thanks, I understood everything."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Vous devez apporter ___ les documents.", "answer": "tous", "options": ["tout", "toute", "tous", "toutes"], "fa": "You must bring all the documents.", "why": "documents is masculine plural, so tous les."},
+        {"type": "cloze", "fr": "J'ai attendu ___ la journée à l'accueil.", "answer": "toute", "options": ["toute", "tout", "tous", "toutes"], "fa": "I waited all day at reception.", "why": "journée is feminine singular, so toute la."},
+        {"type": "cloze", "fr": "Répondez à ___ les questions du formulaire.", "answer": "toutes", "options": ["tous", "toutes", "tout", "toute"], "fa": "Answer all the questions on the form.", "why": "questions is feminine plural, so toutes les."},
+        {"type": "cloze", "fr": "Il faut lire ___ le document, puis signer.", "answer": "tout", "options": ["tous", "toute", "toutes", "tout"], "fa": "You have to read the whole document, then sign.", "why": "document is masculine singular, so tout le."},
+        {"type": "choice", "q": "\"The office is open every day.\"", "options": ["Le bureau est ouvert tous les jours.", "Le bureau est ouvert toute la journée.", "Le bureau est ouvert tout le jour."], "answer": 0, "why": "tous les jours = every day; toute la journée means \"all day long\"."},
+        {"type": "cloze", "fr": "Tout le monde ___ remplir ce formulaire.", "answer": "doit", "options": ["doivent", "doit", "devons", "devez"], "fa": "Everybody must fill in this form.", "why": "tout le monde takes a singular verb: doit."},
+        {"type": "choice", "q": "Which sentence is correct?", "options": ["J'ai compris tout.", "J'ai tout compris.", "J'ai tous compris."], "answer": 1, "why": "tout (= everything) goes between the auxiliary and the past participle in the passé composé."},
+        {"type": "cloze", "fr": "Merci, ___ est clair maintenant.", "answer": "tout", "options": ["tous", "toute", "tout", "toutes"], "fa": "Thanks, everything is clear now.", "why": "tout on its own means \"everything\" and takes a singular verb."},
+        {"type": "order", "fr": "Le bureau est ouvert tous les jours.", "fa": "The office is open every day."},
+        {"type": "order", "fr": "J'ai apporté toutes les photocopies.", "fa": "I brought all the photocopies."}
+      ],
+      "mistakes": [
+        {"wrong": "Vous devez apporter tous documents.", "right": "Vous devez apporter tous les documents.", "why": "English says \"all documents\", but French needs the article after tout: tous les."},
+        {"wrong": "Tout le monde doivent attendre.", "right": "Tout le monde doit attendre.", "why": "tout le monde takes a singular verb, like \"everybody is\"."},
+        {"wrong": "J'ai compris tout.", "right": "J'ai tout compris.", "why": "In the passé composé tout goes between the auxiliary and the past participle."},
+        {"wrong": "J'ai attendu tout la journée.", "right": "J'ai attendu toute la journée.", "why": "journée is feminine, so toute la."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Un appel au sujet d'une annonce", "fa": "A call about an ad"},
+    "context": "Sarah has seen an ad for an office that translates official documents. She wants her Australian driver's licence translated and calls to ask for information, formally.",
+    "lines": [
+      {"s": "A", "name": "L'employé", "fr": "Traductions Laurier, bonjour ! Comment puis-je vous aider ?", "fa": "Laurier Translations, hello! How can I help you?"},
+      {"s": "B", "name": "Sarah", "fr": "Bonjour monsieur. Je vous appelle au sujet de votre petite annonce. Traduisez-vous les documents de l'anglais au français ?", "fa": "Hello, sir. I'm calling about your ad. Do you translate documents from English into French?"},
+      {"s": "A", "name": "L'employé", "fr": "Oui, madame. Nous traduisons tous les documents officiels : permis de conduire, diplômes, actes de naissance.", "fa": "Yes, madam. We translate all official documents: driver's licences, diplomas, birth certificates."},
+      {"s": "B", "name": "Sarah", "fr": "Très bien. J'ai un permis de conduire australien. Quel est le tarif et combien de temps faut-il attendre ?", "fa": "Very good. I have an Australian driver's licence. What is the rate and how long do I have to wait?"},
+      {"s": "A", "name": "L'employé", "fr": "C'est quarante dollars par page. Votre traduction sera prête dans trois jours.", "fa": "It's forty dollars a page. Your translation will be ready in three days."},
+      {"s": "B", "name": "Sarah", "fr": "Dois-je apporter le document original ? Et faut-il prendre rendez-vous ?", "fa": "Must I bring the original document? And do I need to make an appointment?"},
+      {"s": "A", "name": "L'employé", "fr": "Apportez l'original et une pièce d'identité. Le rendez-vous n'est pas obligatoire : nous sommes ouverts du lundi au samedi, de neuf heures à dix-sept heures.", "fa": "Bring the original and a piece of ID. An appointment isn't necessary: we're open Monday to Saturday, from 9 a.m. to 5 p.m."},
+      {"s": "B", "name": "Sarah", "fr": "Parfait. Puis-je payer par carte ? Et où se trouve votre bureau exactement ?", "fa": "Perfect. Can I pay by card? And where exactly is your office?"},
+      {"s": "A", "name": "L'employé", "fr": "Oui, nous acceptons toutes les cartes. Nous sommes au deux cent cinquante, rue Laurier, près du métro.", "fa": "Yes, we accept all cards. We're at 250 Laurier Street, near the metro."},
+      {"s": "B", "name": "Sarah", "fr": "Tout est clair. Merci beaucoup, monsieur, et bonne journée !", "fa": "Everything is clear. Thank you very much, sir, and have a good day!"}
+    ],
+    "questions": [
+      {"q": "Why is Sarah calling?", "options": ["To get a Quebec driver's licence", "To have her Australian driver's licence translated", "To renew her passport"], "answer": 1, "why": "She asks «Traduisez-vous les documents de l'anglais au français ?» and says «J'ai un permis de conduire australien»."},
+      {"q": "How much does the translation cost?", "options": ["Forty dollars a page", "Fourteen dollars a page", "Two hundred and fifty dollars in total"], "answer": 0, "why": "«C'est quarante dollars par page». 250 is the office's street number."},
+      {"q": "What must Sarah bring?", "options": ["Two photos and a photocopy", "Only a photocopy of the licence", "The original document and a piece of ID"], "answer": 2, "why": "We hear: «Apportez l'original et une pièce d'identité»."},
+      {"q": "Does Sarah need to make an appointment?", "options": ["Yes, by phone", "No, it isn't necessary", "Yes, but only on Saturdays"], "answer": 1, "why": "We hear: «Le rendez-vous n'est pas obligatoire»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "La carte de citoyen", "fa": "The citizen card"},
+    "kind": "affiche",
+    "fr": "VILLE DE BELMONT\nLa carte de citoyen\n\nLa carte de citoyen est gratuite pour tous les résidents. Avec cette carte, vous pouvez emprunter des livres à la bibliothèque et aller à la piscine municipale à prix réduit.\n\nComment obtenir la carte ?\n1. Remplissez le formulaire à l'accueil de l'hôtel de ville ou en ligne.\n2. Apportez une pièce d'identité avec photo et une preuve de résidence récente (facture d'électricité ou bail).\n3. Signez votre demande. Vous recevrez votre carte par la poste dans dix jours.\n\nHeures d'ouverture : du lundi au vendredi, de 8 h 30 à 16 h 30. Il n'est pas nécessaire de prendre rendez-vous.\nAttention : la carte est valide deux ans.",
+    "fa": "TOWN OF BELMONT\nThe citizen card\n\nThe citizen card is free for all residents. With this card you can borrow books from the library and use the municipal swimming pool at a reduced price.\n\nHow do I get the card?\n1. Fill in the form at the town hall reception desk or online.\n2. Bring photo ID and recent proof of address (an electricity bill or a lease).\n3. Sign your application. You will receive your card by post within ten days.\n\nOpening hours: Monday to Friday, 8:30 a.m. to 4:30 p.m. No appointment is necessary.\nPlease note: the card is valid for two years.",
+    "questions": [
+      {"q": "How much does the citizen card cost for residents?", "options": ["Ten dollars", "Nothing; it's free", "You pay for the pool but the library is free"], "answer": 1, "why": "The text says: «La carte de citoyen est gratuite pour tous les résidents»."},
+      {"q": "Which of these is accepted as proof of address?", "options": ["An electricity bill", "A passport", "A library card"], "answer": 0, "why": "The text says: «une preuve de résidence récente (facture d'électricité ou bail)»."},
+      {"q": "How do you receive the card?", "options": ["The same day at reception", "By e-mail", "Ten days later, by post"], "answer": 2, "why": "The text says: «Vous recevrez votre carte par la poste dans dix jours»."},
+      {"q": "According to the text, which statement is true?", "options": ["You don't need an appointment", "The office is also open on Saturdays", "The card is valid for ten years"], "answer": 0, "why": "«Il n'est pas nécessaire de prendre rendez-vous». The office is only open Monday to Friday, and the card is valid for two years."}
+    ]
+  },
+  "pron": {
+    "title": "Pronouncing a-t-il and linking in formal questions",
+    "explain": "In an inverted question the verb and the pronoun are said as **one word**, with no pause.\n\n1) If the verb ends in a written t or d (normally silent), that letter is pronounced and joins il / elle / on, with a \"t\" sound: est-il = \"ay-TEEL\", ont-ils = \"on-TEEL\", peut-on = \"puh-TON\", prend-elle = \"pran-TEL\".\n\n2) If the verb ends in a vowel, the -t- you write is pronounced so the two vowels don't collide: a-t-il = \"a-TEEL\", y a-t-il = \"ya-TEEL\", parle-t-elle = \"parl-TEL\".\n\n3) With vous and je there is no special link, but don't pause between verb and pronoun: avez-vous = \"a-vay-VOO\", puis-je = \"pweezh\".",
+    "examples": [
+      {"fr": "Y a-t-il des frais ?", "fa": "Are there any fees?"},
+      {"fr": "Le bureau est-il ouvert ?", "fa": "Is the office open?"},
+      {"fr": "Quand ouvre-t-il ?", "fa": "When does it open?"},
+      {"fr": "Que peut-on faire ?", "fa": "What can we do?"}
+    ]
+  },
+  "writing": {
+    "prompt": "You saw an ad online for an office that translates documents. Write a formal e-mail and ask at least four questions (for example about the rate, how long it takes, the documents needed and the opening hours). Build at least two of your questions with verb-pronoun inversion.",
+    "minWords": 45,
+    "model": "Bonjour,\nJ'ai lu votre petite annonce sur Internet et je voudrais quelques renseignements. Traduisez-vous les diplômes de l'anglais au français ? Quel est le tarif par page ? Combien de temps faut-il attendre ? Dois-je apporter les documents originaux ? Enfin, quelles sont vos heures d'ouverture ?\nMerci de votre réponse.\nCordialement,\nSarah Miller",
+    "checklist": [
+      "I said where I saw the ad and why I'm writing",
+      "I asked at least four different questions",
+      "I built at least two questions with inversion (Traduisez-vous, Dois-je, Faut-il …)",
+      "I put a space before every question mark and ended with Cordialement"
+    ]
+  },
+  "speaking": {
+    "prompt": "You've read this ad: «École de conduite Laurier : cours de conduite pour adultes. Nouveaux groupes en mars.» Call the driving school and ask at least eight varied questions formally (with vous): times, place, price, documents, conditions.",
+    "model": "Bonjour madame. Je vous appelle au sujet de votre annonce pour les cours de conduite. Pourriez-vous me donner quelques renseignements ? Quand commencent les cours ? Ont-ils lieu le soir ou la fin de semaine ? Combien d'élèves y a-t-il dans un groupe ? Quel est le tarif ? Peut-on payer en plusieurs fois ? Quels documents dois-je apporter ? Faut-il une pièce d'identité avec photo ? Les professeurs parlent-ils anglais ? Où se trouve l'école exactement ? Y a-t-il une date limite ? Merci beaucoup, madame.",
+    "hints": ["Je vous appelle au sujet de ...", "Pourriez-vous me dire ... ?", "Quel est ... ? / Quels sont ... ?", "Faut-il ... ?", "Y a-t-il ... ?", "Où se trouve ... ?"]
+  },
+  "tefTip": "Section A of the TEF Canada speaking test is exactly this: you see an ad and must ask about ten questions on the phone. So you never run out, run through the angles in your head (what? when? where? how much? how? which documents? what conditions?) and start each question differently (Quel …, Faut-il …, Y a-t-il …, Pourriez-vous …)."
+}

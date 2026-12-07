@@ -1,0 +1,974 @@
+{
+  "id": "a1-03",
+  "level": "A1",
+  "order": 3,
+  "emoji": "🔢",
+  "title": {
+    "fr": "Mes coordonnées",
+    "fa": "Age, phone number and address",
+    "en": "Age, phone, address"
+  },
+  "goals": [
+    "Say my age and ask other people's",
+    "Give my phone number and address, and spell my name",
+    "Understand and say the numbers 0 to 69",
+    "Make a sentence negative with ne … pas"
+  ],
+  "vocab": [
+    {
+      "fr": "avoir",
+      "fa": "to have",
+      "en": "to have",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous avez mon adresse ?",
+        "fa": "Do you have my address?"
+      },
+      "note": "Irregular; see its forms in the grammar section. Je + ai becomes j'ai."
+    },
+    {
+      "fr": "l'âge",
+      "fa": "age",
+      "en": "age",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quel âge avez-vous ?",
+        "fa": "How old are you?"
+      },
+      "note": "Nouns ending in -age are usually masculine: l'âge, le fromage, le voyage."
+    },
+    {
+      "fr": "l'an",
+      "fa": "year",
+      "en": "year",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai vingt-huit ans.",
+        "fa": "I'm twenty-eight (years old)."
+      },
+      "note": "Age = avoir + number + ans. In English you can just say \"I'm 28\", but in French you can never drop ans. The plural s is silent."
+    },
+    {
+      "fr": "le numéro",
+      "fa": "number (phone, house, room …)",
+      "en": "number",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez mon numéro de téléphone ?",
+        "fa": "Do you have my phone number?"
+      },
+      "note": "Le numéro is a number that identifies something (phone, apartment). In Canada phone numbers are usually read digit by digit: cinq, un, quatre …"
+    },
+    {
+      "fr": "l'adresse",
+      "fa": "address",
+      "en": "address",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est votre adresse ?",
+        "fa": "What is your address?"
+      },
+      "note": "Spelled with one d (unlike English address), and it is feminine."
+    },
+    {
+      "fr": "la rue",
+      "fa": "street",
+      "en": "street",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le café est rue Saint-Denis.",
+        "fa": "The café is on Saint-Denis Street."
+      },
+      "note": "In an address, the number comes first, then rue: 42, rue Cartier. The u is the French u: round your lips as for \"oo\" and say \"ee\"."
+    },
+    {
+      "fr": "le code postal",
+      "fa": "postal code; zip code",
+      "en": "postal code",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon code postal, c'est H2K 1Y4.",
+        "fa": "My postal code is H2K 1Y4."
+      },
+      "note": "Canadian postal codes mix letters and digits: great practice for the French alphabet!"
+    },
+    {
+      "fr": "marié",
+      "fa": "married",
+      "en": "married",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous êtes marié, monsieur ?",
+        "fa": "Are you married, sir?"
+      },
+      "note": "Feminine: mariée; both sound the same."
+    },
+    {
+      "fr": "célibataire",
+      "fa": "single (not married)",
+      "en": "single",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je ne suis pas marié, je suis célibataire.",
+        "fa": "I'm not married, I'm single."
+      },
+      "note": "Same form for men and women. It is the normal word for \"single\" on forms; it doesn't imply \"celibate\"."
+    },
+    {
+      "fr": "quel",
+      "fa": "which; what",
+      "en": "which; what",
+      "pos": "det",
+      "ex": {
+        "fr": "Quel est votre numéro de téléphone ?",
+        "fa": "What is your phone number?"
+      },
+      "note": "Feminine: quelle; both sound the same, \"kel\"."
+    },
+    {
+      "fr": "la lettre",
+      "fa": "letter (of the alphabet); letter (mail)",
+      "en": "letter",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon prénom a cinq lettres : S, A, R, A, H.",
+        "fa": "My first name has five letters: S, A, R, A, H."
+      },
+      "note": "Letter names that trip up English speakers: A \"ah\", E \"uh\", I \"ee\" (E and I seem swapped!), G \"zhay\", J \"zhee\" (G and J too), H \"ash\", R \"air\", U (French u), W \"doo-bluh-vay\", Y \"ee-grek\"."
+    },
+    {
+      "fr": "zéro",
+      "fa": "zero",
+      "en": "zero",
+      "pos": "num",
+      "ex": {
+        "fr": "Le code, c'est zéro, deux, cinq.",
+        "fa": "The code is zero, two, five."
+      }
+    },
+    {
+      "fr": "un",
+      "fa": "one",
+      "en": "one",
+      "pos": "num",
+      "ex": {
+        "fr": "Léo, le bébé de Julie, a un an.",
+        "fa": "Léo, Julie's baby, is one year old."
+      },
+      "note": "A nasal vowel; the n is not pronounced. Before a feminine noun: une."
+    },
+    {
+      "fr": "deux",
+      "fa": "two",
+      "en": "two",
+      "pos": "num",
+      "ex": {
+        "fr": "J'ai deux numéros de téléphone.",
+        "fa": "I have two phone numbers."
+      },
+      "note": "The x is silent: \"duh\" with rounded lips."
+    },
+    {
+      "fr": "trois",
+      "fa": "three",
+      "en": "three",
+      "pos": "num",
+      "ex": {
+        "fr": "Nous sommes trois : Sarah, Hugo et moi.",
+        "fa": "There are three of us: Sarah, Hugo and me."
+      },
+      "note": "\"trwa\"; the s is silent."
+    },
+    {
+      "fr": "quatre",
+      "fa": "four",
+      "en": "four",
+      "pos": "num",
+      "ex": {
+        "fr": "Nous avons quatre professeurs.",
+        "fa": "We have four teachers."
+      }
+    },
+    {
+      "fr": "cinq",
+      "fa": "five",
+      "en": "five",
+      "pos": "num",
+      "ex": {
+        "fr": "J'ai cinq minutes.",
+        "fa": "I have five minutes."
+      },
+      "note": "\"sank\" with a nasal vowel; the final q is pronounced."
+    },
+    {
+      "fr": "six",
+      "fa": "six",
+      "en": "six",
+      "pos": "num",
+      "ex": {
+        "fr": "Elle a six ans.",
+        "fa": "She is six years old."
+      },
+      "note": "On its own: \"sees\". Before a vowel: \"seez\" (six ans). Before a consonant: \"see\" (six minutes). Dix works the same way."
+    },
+    {
+      "fr": "sept",
+      "fa": "seven",
+      "en": "seven",
+      "pos": "num",
+      "ex": {
+        "fr": "Mon adresse, c'est le sept, rue Cartier.",
+        "fa": "My address is 7 Cartier Street."
+      },
+      "note": "The p is silent: \"set\"."
+    },
+    {
+      "fr": "huit",
+      "fa": "eight",
+      "en": "eight",
+      "pos": "num",
+      "ex": {
+        "fr": "C'est l'appartement huit.",
+        "fa": "It's apartment eight."
+      },
+      "note": "The final t is pronounced: \"weet\"."
+    },
+    {
+      "fr": "neuf",
+      "fa": "nine",
+      "en": "nine",
+      "pos": "num",
+      "ex": {
+        "fr": "Elle a neuf ans.",
+        "fa": "She is nine years old."
+      },
+      "note": "Before ans, the f sounds like v: \"nuh-vahn\". Neuf also means \"new\"."
+    },
+    {
+      "fr": "dix",
+      "fa": "ten",
+      "en": "ten",
+      "pos": "num",
+      "ex": {
+        "fr": "Vous avez dix minutes ?",
+        "fa": "Do you have ten minutes?"
+      },
+      "note": "Learn 11 to 16 by heart: onze, douze, treize, quatorze, quinze, seize. Then it gets easy: dix-sept (17), dix-huit (18), dix-neuf (19). Seize is 16, nothing to do with English \"seize\"!"
+    },
+    {
+      "fr": "vingt",
+      "fa": "twenty",
+      "en": "twenty",
+      "pos": "num",
+      "ex": {
+        "fr": "Hugo a vingt ans.",
+        "fa": "Hugo is twenty."
+      },
+      "note": "Pronounced \"van\": the g and t are silent. 21 = vingt et un, 22 = vingt-deux, 23 = vingt-trois … From 22 to 29 you hear the t."
+    },
+    {
+      "fr": "trente",
+      "fa": "thirty",
+      "en": "thirty",
+      "pos": "num",
+      "ex": {
+        "fr": "Nous sommes trente dans le groupe.",
+        "fa": "There are thirty of us in the group."
+      },
+      "note": "Next tens: quarante (40), cinquante (50), soixante (60). The pattern never changes: trente et un (31), quarante-deux (42), soixante-neuf (69)."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Quel âge avez-vous ?",
+      "fa": "How old are you? (formal)",
+      "en": "How old are you? (formal)"
+    },
+    {
+      "fr": "Tu as quel âge ?",
+      "fa": "How old are you? (informal)",
+      "en": "How old are you? (informal)"
+    },
+    {
+      "fr": "J'ai trente ans.",
+      "fa": "I'm thirty years old.",
+      "en": "I am thirty years old."
+    },
+    {
+      "fr": "Quel est votre numéro de téléphone ?",
+      "fa": "What is your phone number?",
+      "en": "What is your phone number?"
+    },
+    {
+      "fr": "Quelle est votre adresse ?",
+      "fa": "What is your address?",
+      "en": "What is your address?"
+    },
+    {
+      "fr": "Vous êtes marié ou célibataire ?",
+      "fa": "Are you married or single?",
+      "en": "Are you married or single?"
+    },
+    {
+      "fr": "Je ne suis pas marié.",
+      "fa": "I'm not married.",
+      "en": "I am not married."
+    },
+    {
+      "fr": "Ça s'écrit comment ?",
+      "fa": "How do you spell it?",
+      "en": "How do you spell it?"
+    },
+    {
+      "fr": "Je n'ai pas votre numéro.",
+      "fa": "I don't have your number.",
+      "en": "I don't have your number."
+    },
+    {
+      "fr": "Ce n'est pas mon numéro.",
+      "fa": "That's not my number.",
+      "en": "That is not my number."
+    },
+    {
+      "fr": "Nous n'avons pas le code postal.",
+      "fa": "We don't have the postal code.",
+      "en": "We don't have the postal code."
+    },
+    {
+      "fr": "Elle a vingt-deux ans.",
+      "fa": "She's twenty-two.",
+      "en": "She is twenty-two years old."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le verbe avoir ; quel / quelle",
+        "fa": "The verb avoir (to have) and questions with quel / quelle"
+      },
+      "explain": "**Avoir means \"to have\"**\n**Avoir** is irregular like être, so learn its six forms: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. Notice that je becomes **j'** before ai, because ai starts with a vowel; never write \"je ai\". The s of tu as is silent. In nous avons, vous avez and ils ont you hear a z sound: \"noo-za-von\", \"voo-za-vay\", \"eel-zon\". Don't confuse ils ont (they have, with a z sound) with ils sont (they are, with an s sound).\n\n**Saying your age with avoir**\nIn French you don't \"be\" an age, you \"have\" it: J'ai trente ans = I have thirty years. The word **ans** (years) is always required; only for one year do you say un an, and from two up it is ans with an s: deux ans, vingt-cinq ans. To ask someone's age: informally Tu as quel âge ?, formally Vous avez quel âge ? or Quel âge avez-vous ? The classic English-speaker mistake comes from \"I am thirty\": Je suis trente ans is wrong. And J'ai trente without ans is incomplete.\n\n**Numbers up to 69**\nFrom 11 to 16 the numbers are separate words: onze, douze, treize, quatorze, quinze, seize. From 17 they are built with dix: dix-sept, dix-huit, dix-neuf. The tens: vingt (20), trente (30), quarante (40), cinquante (50), soixante (60). Watch six (6), seize (16) and soixante (60); they look alike. Compound numbers use a hyphen: vingt-deux, trente-cinq, quarante-sept, cinquante-sept, soixante-sept. Only 21, 31, 41, 51 and 61 use et instead: vingt et un, trente et un.\n\n**Asking with quel / quelle**\n**Quel** means \"what\" or \"which\" and asks about a thing. If the noun after it is masculine you use quel; if it is feminine, quelle. Both sound the same: \"kel\". Âge and numéro are masculine, so Quel âge ? and Quel est votre numéro ? But adresse is feminine, so Quelle est votre adresse ? (Votre means \"your\".) Don't confuse quel with **qui**: qui means \"who\" and is only for people.",
+      "table": [
+        [
+          "j'",
+          "ai",
+          "I have"
+        ],
+        [
+          "tu",
+          "as",
+          "you have (informal)"
+        ],
+        [
+          "il / elle",
+          "a",
+          "he / she has"
+        ],
+        [
+          "nous",
+          "avons",
+          "we have"
+        ],
+        [
+          "vous",
+          "avez",
+          "you have (formal / plural)"
+        ],
+        [
+          "ils / elles",
+          "ont",
+          "they have"
+        ],
+        [
+          "quel + masculine noun",
+          "Quel âge ? Quel numéro ?",
+          "how old? which number?"
+        ],
+        [
+          "quelle + feminine noun",
+          "Quelle adresse ?",
+          "what address?"
+        ],
+        [
+          "11 – 16",
+          "onze, douze, treize, quatorze, quinze, seize"
+        ],
+        [
+          "17 – 19",
+          "dix-sept, dix-huit, dix-neuf"
+        ],
+        [
+          "20 – 60",
+          "vingt, trente, quarante, cinquante, soixante"
+        ],
+        [
+          "21, 22, 47",
+          "vingt et un, vingt-deux, quarante-sept"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'ai vingt-huit ans.",
+          "fa": "I'm twenty-eight."
+        },
+        {
+          "fr": "Tu as quel âge ?",
+          "fa": "How old are you? (informal)"
+        },
+        {
+          "fr": "Quel âge avez-vous ?",
+          "fa": "How old are you? (formal)"
+        },
+        {
+          "fr": "Elle a un an et il a seize ans.",
+          "fa": "She is one and he is sixteen."
+        },
+        {
+          "fr": "Quelle est votre adresse ?",
+          "fa": "What is your address?"
+        },
+        {
+          "fr": "Quel est votre numéro de téléphone ?",
+          "fa": "What is your phone number?"
+        },
+        {
+          "fr": "Nous avons deux numéros et ils ont trois numéros.",
+          "fa": "We have two numbers and they have three."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis trente ans.",
+          "right": "J'ai trente ans.",
+          "why": "In French you give your age with avoir (to have), not être, even though English says \"I am thirty\"."
+        },
+        {
+          "wrong": "J'ai vingt.",
+          "right": "J'ai vingt ans.",
+          "why": "After the number, the word ans is always required."
+        },
+        {
+          "wrong": "Quel est votre adresse ?",
+          "right": "Quelle est votre adresse ?",
+          "why": "Adresse is feminine, so you write quelle, with two l's and a final e."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Tu ___ quel âge ?",
+          "answer": "as",
+          "options": [
+            "a",
+            "as",
+            "ai",
+            "avez"
+          ],
+          "fa": "How old are you?",
+          "why": "With tu, avoir is as (the s is silent)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Sarah ___ trente ans.",
+          "answer": "a",
+          "options": [
+            "est",
+            "as",
+            "a",
+            "ont"
+          ],
+          "fa": "Sarah is thirty.",
+          "why": "Age uses avoir, not être; for elle (Sarah) the form is a."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ votre adresse.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "avez",
+            "ont",
+            "sommes"
+          ],
+          "fa": "We have your address.",
+          "why": "With nous, avoir is avons."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ deux numéros de téléphone.",
+          "answer": "ont",
+          "options": [
+            "sont",
+            "a",
+            "avons",
+            "ont"
+          ],
+          "fa": "They have two phone numbers.",
+          "why": "With ils, avoir is ont; don't confuse it with sont (they are)."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai vingt-cinq ___.",
+          "answer": "ans",
+          "options": [
+            "an",
+            "ans",
+            "âge"
+          ],
+          "fa": "I'm twenty-five.",
+          "why": "Age is given with the word ans, plural with an s after any number above one."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ est votre adresse ?",
+          "answer": "Quelle",
+          "options": [
+            "Quel",
+            "Qui",
+            "Quelle"
+          ],
+          "fa": "What is your address?",
+          "why": "Adresse is feminine, so quelle."
+        },
+        {
+          "type": "choice",
+          "q": "How do you say \"I'm twenty\" in French?",
+          "options": [
+            "Je suis vingt ans.",
+            "J'ai vingt ans.",
+            "J'ai vingt."
+          ],
+          "answer": 1,
+          "why": "Age = avoir + number + ans; never with être and never without ans."
+        },
+        {
+          "type": "choice",
+          "q": "Which one is 47?",
+          "options": [
+            "cinquante-sept",
+            "soixante-sept",
+            "quarante-sept"
+          ],
+          "answer": 2,
+          "why": "Quarante = 40, cinquante = 50, soixante = 60."
+        },
+        {
+          "type": "choice",
+          "q": "What number is seize?",
+          "options": [
+            "6",
+            "16",
+            "60"
+          ],
+          "answer": 1,
+          "why": "Six = 6, seize = 16, soixante = 60."
+        },
+        {
+          "type": "order",
+          "fr": "Quel est votre numéro de téléphone ?",
+          "fa": "What is your phone number?"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La négation : ne … pas",
+        "fa": "Making sentences negative with ne … pas"
+      },
+      "explain": "**Negation: the ne ... pas sandwich**\nIn English you add \"not\" or \"don't\": I am not, I don't have. In French the negative has two pieces, and the verb sits between them like the filling of a sandwich:\n1. Start with the subject: je.\n2. Put **ne** before the verb.\n3. Add the conjugated verb: suis.\n4. Put **pas** right after the verb.\n5. Add the rest: Je ne suis pas marié = I am not married. In written French both pieces are required. There is no \"do\" helper: \"I don't have\" is simply je n'ai pas.\n\n**Ne before a vowel: n'**\nIf the verb starts with a vowel (a, e, é, ê, i, o, u), ne loses its e and becomes **n'**. All the forms of avoir work like this: je n'ai pas, tu n'as pas, il n'a pas, nous n'avons pas, vous n'avez pas, ils n'ont pas. So do most forms of être: tu n'es pas, elle n'est pas, vous n'êtes pas. But suis, sommes and sont start with a consonant, so ne stays whole: nous ne sommes pas. C'est becomes **ce n'est pas** in the negative: Ce n'est pas mon numéro (That's not my number).\n\n**The classic English-speaker mistakes**\nBecause English \"not\" is one word, learners often drop pas (Il n'est marié) or put pas before the verb, like \"not\" in \"I do not have\": Je ne pas suis. Pas always goes straight after the verb, even before a number: Il n'a pas vingt ans. Another slip is writing \"ne ai\" or \"ne est\"; before a vowel always write n'. And don't mix up **non** and pas: non means \"no\" and stands alone as an answer, while pas is part of a negative sentence.\n\n**In everyday speech**\nIn casual speech, especially in Québec, people often drop the ne and keep only pas: \"J'ai pas vingt ans\". Recognise it so you are not confused when listening, a bit like \"I ain't\" in English. But in writing and in the TEF, always use the full ne ... pas; a sentence without ne counts as wrong or very informal in writing. An easy way to practise: say the positive sentence, then put ne before and pas after the verb.",
+      "table": [
+        [
+          "être (negative)",
+          "avoir (negative)",
+          "meaning"
+        ],
+        [
+          "je ne suis pas",
+          "je n'ai pas",
+          "I am not / I don't have"
+        ],
+        [
+          "tu n'es pas",
+          "tu n'as pas",
+          "you are not / you don't have"
+        ],
+        [
+          "il / elle n'est pas",
+          "il / elle n'a pas",
+          "he / she is not / doesn't have"
+        ],
+        [
+          "nous ne sommes pas",
+          "nous n'avons pas",
+          "we are not / we don't have"
+        ],
+        [
+          "vous n'êtes pas",
+          "vous n'avez pas",
+          "you are not / you don't have"
+        ],
+        [
+          "ils / elles ne sont pas",
+          "ils / elles n'ont pas",
+          "they are not / they don't have"
+        ],
+        [
+          "c'est → ce n'est pas",
+          "it's not / that's not"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je ne suis pas canadien.",
+          "fa": "I'm not Canadian."
+        },
+        {
+          "fr": "Elle n'a pas trente ans.",
+          "fa": "She isn't thirty."
+        },
+        {
+          "fr": "Nous ne sommes pas mariés.",
+          "fa": "We're not married."
+        },
+        {
+          "fr": "Ce n'est pas mon numéro.",
+          "fa": "That's not my number."
+        },
+        {
+          "fr": "Je n'ai pas vingt ans.",
+          "fa": "I'm not twenty."
+        },
+        {
+          "fr": "Vous n'avez pas le code postal ?",
+          "fa": "You don't have the postal code?"
+        },
+        {
+          "fr": "Tu n'es pas célibataire ?",
+          "fa": "Aren't you single?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je ne pas suis marié.",
+          "right": "Je ne suis pas marié.",
+          "why": "The verb goes between ne and pas; pas always comes after the verb."
+        },
+        {
+          "wrong": "Je ne ai pas votre numéro.",
+          "right": "Je n'ai pas votre numéro.",
+          "why": "Before a vowel, ne becomes n'."
+        },
+        {
+          "wrong": "Il n'est marié.",
+          "right": "Il n'est pas marié.",
+          "why": "In written French the negative has two pieces; never drop pas."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ne suis ___ marié.",
+          "answer": "pas",
+          "options": [
+            "ne",
+            "pas",
+            "non"
+          ],
+          "fa": "I'm not married.",
+          "why": "The negative has two pieces: ne before the verb and pas after it; non only stands alone as an answer."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ pas étudiante.",
+          "answer": "n'est",
+          "options": [
+            "n'est",
+            "ne est",
+            "est ne"
+          ],
+          "fa": "She isn't a student.",
+          "why": "Est starts with a vowel, so ne becomes n': n'est."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ pas votre adresse.",
+          "answer": "n'ai",
+          "options": [
+            "ne ai",
+            "n'a",
+            "n'ai"
+          ],
+          "fa": "I don't have your address.",
+          "why": "With je the form is ai, and ne becomes n' before a vowel: je n'ai."
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ sommes pas français.",
+          "answer": "ne",
+          "options": [
+            "n'",
+            "ne",
+            "pas"
+          ],
+          "fa": "We're not French.",
+          "why": "Sommes starts with a consonant, so ne stays whole."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ pas trente ans ?",
+          "answer": "n'avez",
+          "options": [
+            "n'êtes",
+            "n'avez",
+            "ne avez"
+          ],
+          "fa": "You're not thirty?",
+          "why": "Age uses avoir, and ne before avez becomes n': n'avez."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je ne pas suis anglais.",
+            "Je suis ne pas anglais.",
+            "Je ne suis pas anglais."
+          ],
+          "answer": 2,
+          "why": "The right order is ne + verb + pas."
+        },
+        {
+          "type": "choice",
+          "q": "What is the negative of \"C'est mon numéro.\"?",
+          "options": [
+            "Ce n'est pas mon numéro.",
+            "Ce ne pas est mon numéro.",
+            "C'est ne pas mon numéro."
+          ],
+          "answer": 0,
+          "why": "C'est becomes ce n'est pas in the negative."
+        },
+        {
+          "type": "choice",
+          "q": "What is the negative of \"Il a vingt ans.\"?",
+          "options": [
+            "Il ne a pas vingt ans.",
+            "Il n'a pas vingt ans.",
+            "Il n'a vingt pas ans."
+          ],
+          "answer": 1,
+          "why": "Ne becomes n' before a, and pas comes right after the verb."
+        },
+        {
+          "type": "order",
+          "fr": "Je ne suis pas marié.",
+          "fa": "I'm not married."
+        },
+        {
+          "type": "order",
+          "fr": "Nous n'avons pas le code postal.",
+          "fa": "We don't have the postal code."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une inscription au centre communautaire",
+      "fa": "Signing up at the community centre"
+    },
+    "context": "Sarah wants to sign up for a French class at the community centre. The receptionist asks for her details.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Bonjour ! Vous êtes madame Millar ?",
+        "fa": "Hello! Are you Mrs. Millar?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Non, ce n'est pas Millar. C'est Miller : M, I, L, L, E, R.",
+        "fa": "No, it's not Millar. It's Miller: M, I, L, L, E, R."
+      },
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Ah, pardon ! Quel âge avez-vous, madame Miller ?",
+        "fa": "Oh, sorry! How old are you, Mrs. Miller?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "J'ai trente ans.",
+        "fa": "I'm thirty."
+      },
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Et quelle est votre adresse ?",
+        "fa": "And what is your address?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "C'est le quarante-deux, rue Cartier, à Montréal.",
+        "fa": "It's 42 Cartier Street, in Montréal."
+      },
+      {
+        "s": "A",
+        "name": "Employé",
+        "fr": "Très bien. Vous avez un numéro de téléphone ?",
+        "fa": "Very good. Do you have a phone number?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Oui, c'est le cinq, un, quatre, cinq, cinq, cinq, zéro, un, trois, deux.",
+        "fa": "Yes, it's five, one, four, five, five, five, zero, one, three, two."
+      }
+    ],
+    "questions": [
+      {
+        "q": "How is Sarah's last name spelled?",
+        "options": [
+          "Millar",
+          "Miller",
+          "Muller"
+        ],
+        "answer": 1,
+        "why": "Sarah says \"ce n'est pas Millar\" and spells it: M, I, L, L, E, R."
+      },
+      {
+        "q": "How old is Sarah?",
+        "options": [
+          "13",
+          "20",
+          "30"
+        ],
+        "answer": 2,
+        "why": "She says \"J'ai trente ans\"; trente = 30 (treize = 13 and vingt = 20)."
+      },
+      {
+        "q": "What is Sarah's house number on Cartier Street?",
+        "options": [
+          "42",
+          "52",
+          "24"
+        ],
+        "answer": 0,
+        "why": "She says \"le quarante-deux, rue Cartier\"; quarante-deux = 42."
+      },
+      {
+        "q": "What are the last four digits of Sarah's phone number?",
+        "options": [
+          "0123",
+          "0132",
+          "1032"
+        ],
+        "answer": 1,
+        "why": "At the end of the number she says: \"zéro, un, trois, deux\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Une fiche d'inscription",
+      "fa": "A registration form"
+    },
+    "kind": "formulaire",
+    "fr": "FICHE D'INSCRIPTION\nCours de français pour adultes\n\nNom : Miller\nPrénom : Sarah\nÂge : 30 ans\nNationalité : anglaise\nÉtat civil : célibataire\nProfession : ingénieure\nAdresse : 42, rue Cartier, Montréal (Québec) H2K 1Y4\nTéléphone : 514 555-0132\n\nMessage : Bonjour ! J'ai une question : quel est le numéro de la salle ? Merci !",
+    "fa": "REGISTRATION FORM\nFrench class for adults\n\nLast name: Miller\nFirst name: Sarah\nAge: 30\nNationality: English\nMarital status: single\nOccupation: engineer\nAddress: 42 Cartier Street, Montréal (Québec) H2K 1Y4\nPhone: 514 555-0132\n\nMessage: Hello! I have a question: what is the room number? Thank you!",
+    "questions": [
+      {
+        "q": "What is this text?",
+        "options": [
+          "A registration form",
+          "A friendly letter",
+          "A job ad"
+        ],
+        "answer": 0,
+        "why": "The title is \"FICHE D'INSCRIPTION\", a registration form."
+      },
+      {
+        "q": "Is Sarah married?",
+        "options": [
+          "Yes",
+          "No, she is single",
+          "The text doesn't say"
+        ],
+        "answer": 1,
+        "why": "Next to \"État civil\" it says: célibataire (single)."
+      },
+      {
+        "q": "What is Sarah's postal code?",
+        "options": [
+          "42",
+          "514 555-0132",
+          "H2K 1Y4"
+        ],
+        "answer": 2,
+        "why": "A Canadian postal code has letters and digits and comes at the end of the address: H2K 1Y4. 42 is the house number."
+      },
+      {
+        "q": "What does Sarah ask in her message?",
+        "options": [
+          "The teacher's phone number",
+          "The room number",
+          "The centre's address"
+        ],
+        "answer": 1,
+        "why": "She asks: \"quel est le numéro de la salle ?\"; la salle means the room."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Liaison with a z sound and an n sound",
+    "explain": "The final consonant of a word is usually silent, but if the next word starts with a vowel (or a silent h), that consonant \"wakes up\" and links onto the next word. This is called liaison. English speakers often pause between words; in French they flow together.\n• s and x sound like z: vous avez, deux ans.\n• n sounds like n: un an.\nThis liaison is required after pronouns (nous, vous, ils, elles) and after numbers. Careful: ils ont is said with a z (\"eel-zon\"), which is how you tell it apart from ils sont (\"eel-son\").",
+    "examples": [
+      {
+        "fr": "vous avez",
+        "fa": "\"voo-za-vay\": the s sounds like z"
+      },
+      {
+        "fr": "nous avons",
+        "fa": "\"noo-za-von\""
+      },
+      {
+        "fr": "un an",
+        "fa": "\"uh-nahn\": the n is heard"
+      },
+      {
+        "fr": "deux ans, trois ans, dix ans",
+        "fa": "\"duh-zahn, trwa-zahn, dee-zahn\""
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write your details in 3 or 4 sentences: age, marital status, address and phone number. (You can make up the address and number.)",
+    "minWords": 15,
+    "model": "J'ai trente ans. Je ne suis pas mariée, je suis célibataire. Mon adresse, c'est le 42, rue Cartier, à Montréal. Mon numéro de téléphone, c'est le 514 555-0132.",
+    "checklist": [
+      "I gave my age with avoir and the word ans",
+      "I wrote one negative sentence with ne … pas",
+      "In the address, I put the number before rue",
+      "I put a space before colons and question marks"
+    ]
+  },
+  "speaking": {
+    "prompt": "To register, introduce yourself: spell your last name, and give your age and address.",
+    "model": "Je m'appelle Sarah Miller. Miller, ça s'écrit M, I, L, L, E, R. J'ai trente ans. Mon adresse, c'est le quarante-deux, rue Cartier.",
+    "hints": [
+      "Je m'appelle ...",
+      "Ça s'écrit ...",
+      "J'ai ... ans.",
+      "Mon adresse, c'est le ..."
+    ]
+  },
+  "tefTip": "In the listening test each recording is played only once, and ages, times, prices and phone numbers come up constantly. Starting now, say a few numbers and a phone number out loud in French every day, especially the look-alike pairs treize / trente and six / seize / soixante, until you recognise them instantly."
+}

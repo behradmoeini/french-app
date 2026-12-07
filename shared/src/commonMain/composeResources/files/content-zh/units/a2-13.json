@@ -1,0 +1,998 @@
+{
+  "id": "a2-13",
+  "level": "A2",
+  "order": 13,
+  "emoji": "💬",
+  "title": {
+    "fr": "Les relations",
+    "fa": "性格与情感",
+    "en": "Character and feelings"
+  },
+  "goals": [
+    "能描述一个人的性格和自己的感受",
+    "能讲述和别人怎么认识、吵架或和好（代词式动词的 passé composé）",
+    "能用 moi、lui、eux 强调，用 parce que、donc、alors 说原因和结果"
+  ],
+  "vocab": [
+    {
+      "fr": "le caractère",
+      "fa": "性格；脾气",
+      "en": "personality; temperament",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon père a un caractère difficile.",
+        "fa": "我父亲脾气不好。"
+      },
+      "note": "易混词：电影、小说里的“人物、角色”是 le personnage，不是 le caractère。"
+    },
+    {
+      "fr": "gentil",
+      "fa": "和善的；友好的",
+      "en": "kind; nice",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mes voisins sont très gentils avec moi.",
+        "fa": "我的邻居们对我很好。"
+      },
+      "note": "词尾 l 不发音，读作 [ʒɑ̃ti]。阴性：gentille，读 [ʒɑ̃tij]。"
+    },
+    {
+      "fr": "sympathique",
+      "fa": "讨人喜欢的；随和的",
+      "en": "nice; friendly",
+      "pos": "adj",
+      "ex": {
+        "fr": "Notre nouvelle collègue est très sympathique.",
+        "fa": "我们的新同事人很好相处。"
+      },
+      "note": "英语假朋友：意思是“好相处、讨人喜欢”，不是英语 sympathetic（同情的）。口语简称 sympa。"
+    },
+    {
+      "fr": "timide",
+      "fa": "害羞的；腼腆的",
+      "en": "shy",
+      "pos": "adj",
+      "ex": {
+        "fr": "Au début, j'étais timide en classe.",
+        "fa": "一开始，我在课上很害羞。"
+      }
+    },
+    {
+      "fr": "généreux",
+      "fa": "慷慨的；大方的",
+      "en": "generous",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ma grand-mère est généreuse avec tout le monde.",
+        "fa": "我奶奶对谁都很大方。"
+      },
+      "note": "阴性：généreuse。"
+    },
+    {
+      "fr": "têtu",
+      "fa": "固执的；倔强的",
+      "en": "stubborn",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mon fils est têtu comme son père.",
+        "fa": "我儿子跟他爸爸一样倔。"
+      }
+    },
+    {
+      "fr": "bavard",
+      "fa": "话多的；爱聊天的",
+      "en": "talkative",
+      "pos": "adj",
+      "ex": {
+        "fr": "Léa est bavarde : elle parle tout le temps.",
+        "fa": "Léa 话很多：她一直在说。"
+      },
+      "note": "阴性：bavarde（阴性时 d 要发音）。"
+    },
+    {
+      "fr": "heureux",
+      "fa": "幸福的；高兴的",
+      "en": "happy",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis heureuse de vivre à Montréal.",
+        "fa": "我很高兴住在蒙特利尔。"
+      },
+      "note": "阴性：heureuse。eu 的发音和 deux 一样：嘴唇圆起来，舌头位置像发“诶”。"
+    },
+    {
+      "fr": "triste",
+      "fa": "难过的；伤心的",
+      "en": "sad",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il est triste parce que son ami est parti.",
+        "fa": "他很难过，因为他的朋友走了。"
+      }
+    },
+    {
+      "fr": "fâché",
+      "fa": "生气的；不高兴的",
+      "en": "angry; upset",
+      "pos": "adj",
+      "ex": {
+        "fr": "Tu es encore fâché contre moi ?",
+        "fa": "你还在生我的气吗？"
+      },
+      "note": "“生某人的气”用 contre：fâché contre quelqu'un。"
+    },
+    {
+      "fr": "inquiet",
+      "fa": "担心的；不安的",
+      "en": "worried",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ma mère est inquiète quand je voyage seule.",
+        "fa": "我一个人旅行时，妈妈会担心。"
+      },
+      "note": "阴性：inquiète（阴性时 t 要发音）。"
+    },
+    {
+      "fr": "déçu",
+      "fa": "失望的",
+      "en": "disappointed",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis déçu, le film était nul.",
+        "fa": "我很失望，这部电影太烂了。"
+      },
+      "note": "英语假朋友：la déception 是“失望”，不是英语 deception（欺骗）。"
+    },
+    {
+      "fr": "fier",
+      "fa": "自豪的；骄傲的",
+      "en": "proud",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mes parents sont fiers de moi.",
+        "fa": "我父母为我感到骄傲。"
+      },
+      "note": "词尾 r 要发音。阴性：fière。“为……骄傲”用 de：fier de。"
+    },
+    {
+      "fr": "jaloux",
+      "fa": "嫉妒的；爱吃醋的",
+      "en": "jealous",
+      "pos": "adj",
+      "ex": {
+        "fr": "Son copain est un peu jaloux.",
+        "fa": "她男朋友有点爱吃醋。"
+      },
+      "note": "阴性：jalouse。"
+    },
+    {
+      "fr": "le copain",
+      "fa": "朋友；男朋友",
+      "en": "friend; boyfriend",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle habite avec son copain depuis un an.",
+        "fa": "她和男朋友一起住了一年了。"
+      },
+      "note": "阴性：la copine。和 mon / ma 连用通常指“男朋友 / 女朋友”；un copain 只是“一个朋友”。"
+    },
+    {
+      "fr": "s'entendre",
+      "fa": "相处融洽；合得来",
+      "en": "to get along",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'entends bien avec mes collègues.",
+        "fa": "我和同事们相处得很好。"
+      }
+    },
+    {
+      "fr": "se disputer",
+      "fa": "吵架；争吵",
+      "en": "to argue",
+      "pos": "v",
+      "ex": {
+        "fr": "Ils se sont disputés hier soir.",
+        "fa": "他们昨晚吵架了。"
+      }
+    },
+    {
+      "fr": "s'excuser",
+      "fa": "道歉",
+      "en": "to apologize",
+      "pos": "v",
+      "ex": {
+        "fr": "Je me suis excusé tout de suite.",
+        "fa": "我马上就道歉了。"
+      }
+    },
+    {
+      "fr": "se réconcilier",
+      "fa": "和好；言归于好",
+      "en": "to make up",
+      "pos": "v",
+      "ex": {
+        "fr": "Heureusement, nous nous sommes réconciliés.",
+        "fa": "幸好，我们和好了。"
+      }
+    },
+    {
+      "fr": "tomber amoureux",
+      "fa": "爱上；坠入爱河",
+      "en": "to fall in love",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il est tombé amoureux d'une collègue.",
+        "fa": "他爱上了一位同事。"
+      },
+      "note": "阴性：tomber amoureuse。“爱上某人”用 de，复合过去时用 être：il est tombé amoureux de…"
+    },
+    {
+      "fr": "honnête",
+      "fa": "诚实的；正直的",
+      "en": "honest",
+      "pos": "adj",
+      "ex": {
+        "fr": "C'est une personne honnête et très gentille.",
+        "fa": "这是一个诚实又很和善的人。"
+      },
+      "note": "h 不发音，读作 [ɔnɛt]，和前面的词连读：une personne‿honnête。"
+    },
+    {
+      "fr": "parce que",
+      "fa": "因为",
+      "en": "because",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je suis content parce que tu es là.",
+        "fa": "我很高兴，因为你在这儿。"
+      },
+      "note": "在元音前省音：parce qu'il、parce qu'elle。"
+    },
+    {
+      "fr": "donc",
+      "fa": "所以；因此",
+      "en": "so; therefore",
+      "pos": "conj",
+      "ex": {
+        "fr": "Il était fatigué, donc il est resté chez lui.",
+        "fa": "他累了，所以待在家里。"
+      },
+      "note": "词尾 c 要发音：[dɔ̃k]。"
+    },
+    {
+      "fr": "alors",
+      "fa": "那么；于是",
+      "en": "so; then",
+      "pos": "adv",
+      "ex": {
+        "fr": "Elle ne répondait pas, alors je suis parti.",
+        "fa": "她一直没回答，于是我就走了。"
+      },
+      "note": "口语里比 donc 更常用。词尾 s 不发音。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je m'entends bien avec lui.",
+      "fa": "我和他相处得很好。",
+      "en": "I get along well with him."
+    },
+    {
+      "fr": "On s'est rencontrés au travail.",
+      "fa": "我们是在工作中认识的。",
+      "en": "We met at work."
+    },
+    {
+      "fr": "Nous nous sommes disputés hier.",
+      "fa": "我们昨天吵架了。",
+      "en": "We argued yesterday."
+    },
+    {
+      "fr": "Je me suis excusé tout de suite.",
+      "fa": "我马上就道歉了。",
+      "en": "I apologized right away."
+    },
+    {
+      "fr": "Tu es fâché contre moi ?",
+      "fa": "你在生我的气吗？",
+      "en": "Are you angry with me?"
+    },
+    {
+      "fr": "Ce n'est pas grave.",
+      "fa": "没关系；不要紧。",
+      "en": "It doesn't matter."
+    },
+    {
+      "fr": "Moi aussi, je suis triste.",
+      "fa": "我也很难过。",
+      "en": "I'm sad too."
+    },
+    {
+      "fr": "Moi non plus, je ne comprends pas.",
+      "fa": "我也不明白。",
+      "en": "I don't understand either."
+    },
+    {
+      "fr": "Je suis fier de toi.",
+      "fa": "我为你骄傲。",
+      "en": "I'm proud of you."
+    },
+    {
+      "fr": "Elle est triste parce qu'il est parti.",
+      "fa": "她很难过，因为他走了。",
+      "en": "She is sad because he left."
+    },
+    {
+      "fr": "Qu'est-ce qu'il y a ?",
+      "fa": "怎么了？",
+      "en": "What's the matter?"
+    },
+    {
+      "fr": "Je me sens bien ici.",
+      "fa": "我在这里感觉很好。",
+      "en": "I feel good here."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les verbes pronominaux au passé composé",
+        "fa": "代词式动词的复合过去时（passé composé）"
+      },
+      "explain": "**代词式动词一律用 être**\n带 se 的动词（se lever、se disputer、s'excuser、se réconcilier、s'entendre）变成 passé composé 时，**一律用 être 做助动词**，不用 avoir。就连 rencontrer 这样单独用时配 avoir 的动词（j'ai rencontré Paul），一加上 se 也要改用 être：nous nous sommes rencontrés。顺序是：\n主语 + **代词**（me / te / se / nous / vous / se）+ **être** + 过去分词\nJe **me suis** levé. Il **s'est** levé.\nNous **nous sommes** mariés. Ils **se sont** disputés.\n中文说“我们吵架了”只加一个“了”，法语却要同时注意代词、助动词和分词三样东西。\n\n**省音和代词的位置**\nme、te、se 在元音前要省音。es 和 est 以元音开头，所以写成：tu **t'es** entendu、il **s'est** excusé、elle **s'est** fâchée。但在 suis 和 sommes 前不省音：je **me suis**、nous **nous sommes**。代词永远放在**助动词前面**，不能放在后面：Je suis me levé ✗ → Je **me suis** levé ✓。所以是 tu t'es，不是 tu t'as，也不是 tu te suis。\n\n**过去分词的配合**\n因为助动词是 être，过去分词通常要像形容词一样，和主语**配合性数**：\n阴性单数主语 → 加 **-e**：Elle s'est **fâchée**.\n阳性复数或男女混合 → 加 **-s**：Mes parents se sont **rencontrés**.\n阴性复数 → 加 **-es**：Léa et Marie se sont **réconciliées**.\n用 je、tu、nous、vous 时，要看说的是男是女、单数还是复数：Je me suis levé（男）/ Je me suis levée（女）。这些字母一般不发音，但写的时候必须写。中文没有阴阳性，所以写作时最容易漏掉，写完一定要检查。\n\n**否定、“互相”和常见错误**\n否定时，ne 放在代词前，pas 放在助动词后：Je **ne** me suis **pas** excusé. Nous **ne** nous sommes **pas** disputés. Elle **ne** s'est **pas** fâchée. 主语是复数时，很多这类动词表示“互相、彼此”：Ils se sont rencontrés（他们相识了）。中国学生常见的错误有两个：一是用 avoir（J'ai me excusé ✗），二是漏掉第二个代词（Nous sommes disputés ✗），因为中文“我们吵架了”里只有一个“我们”。法语两个代词都要：**Nous nous** sommes disputés ✓。",
+      "table": [
+        [
+          "je me suis excusé(e)",
+          "我道歉了"
+        ],
+        [
+          "tu t'es excusé(e)",
+          "你道歉了"
+        ],
+        [
+          "il s'est excusé / elle s'est excusée",
+          "他 / 她道歉了"
+        ],
+        [
+          "nous nous sommes excusé(e)s",
+          "我们道歉了"
+        ],
+        [
+          "vous vous êtes excusé(e)(s)",
+          "您 / 你们道歉了"
+        ],
+        [
+          "ils se sont excusés / elles se sont excusées",
+          "他们 / 她们道歉了"
+        ],
+        [
+          "elle s'est fâchée",
+          "她生气了（女性：加 -e）"
+        ],
+        [
+          "Léa et Marie se sont réconciliées",
+          "她们和好了（几位女性：加 -es）"
+        ],
+        [
+          "je ne me suis pas excusé(e)",
+          "我没有道歉"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Lina et Hugo se sont rencontrés au cours de français.",
+          "fa": "Lina 和 Hugo 是在法语课上认识的。"
+        },
+        {
+          "fr": "Ce matin, je me suis levée à six heures.",
+          "fa": "今天早上，我六点就起床了。"
+        },
+        {
+          "fr": "Elle s'est fâchée contre son frère.",
+          "fa": "她生她哥哥的气了。"
+        },
+        {
+          "fr": "Tu t'es bien entendue avec ta nouvelle collègue ?",
+          "fa": "你和新同事处得好吗？"
+        },
+        {
+          "fr": "Léa et Marie se sont réconciliées hier.",
+          "fa": "Léa 和 Marie 昨天和好了。"
+        },
+        {
+          "fr": "Mes parents se sont mariés à Pékin.",
+          "fa": "我父母是在北京结婚的。"
+        },
+        {
+          "fr": "Je ne me suis pas disputé avec lui.",
+          "fa": "我没有和他吵架。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Hier, je me ___ levé très tard.",
+          "answer": "suis",
+          "options": [
+            "ai",
+            "suis",
+            "es",
+            "est"
+          ],
+          "fa": "昨天我起得很晚。",
+          "why": "代词式动词用 être 做助动词：je me suis。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle s'est ___ contre son copain.",
+          "answer": "fâchée",
+          "options": [
+            "fâché",
+            "fâchés",
+            "fâchée",
+            "fâcher"
+          ],
+          "fa": "她生男朋友的气了。",
+          "why": "主语是 elle，过去分词要加 -e：fâchée。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes parents se ___ rencontrés à l'université.",
+          "answer": "sont",
+          "options": [
+            "ont",
+            "est",
+            "sont",
+            "sommes"
+          ],
+          "fa": "我父母是在大学认识的。",
+          "why": "用 être，主语是复数（ils）→ se sont。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是对的？",
+          "options": [
+            "J'ai me excusé.",
+            "Je me suis excusé.",
+            "Je suis me excusé."
+          ],
+          "answer": 1,
+          "why": "顺序是：je + me + suis + 过去分词。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一个否定形式是对的？",
+          "options": [
+            "Nous ne nous sommes pas disputés.",
+            "Nous nous ne sommes pas disputés.",
+            "Nous ne sommes pas nous disputés."
+          ],
+          "answer": 0,
+          "why": "ne 放在代词 nous 前面，pas 放在 sommes 后面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Léa et Marie se sont ___ après la dispute.",
+          "answer": "réconciliées",
+          "options": [
+            "réconcilié",
+            "réconciliés",
+            "réconciliée",
+            "réconciliées"
+          ],
+          "fa": "Léa 和 Marie 吵架后和好了。",
+          "why": "主语是两位女性（阴性复数），过去分词加 -es：réconciliées。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ bien entendu avec tes nouveaux collègues ?",
+          "answer": "t'es",
+          "options": [
+            "t'as",
+            "te suis",
+            "t'es",
+            "s'est"
+          ],
+          "fa": "你和新同事们相处得好吗？",
+          "why": "s'entendre 用 être，te 在 es 前省音：tu t'es entendu。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous nous ___ mariés il y a trois ans.",
+          "answer": "sommes",
+          "options": [
+            "avons",
+            "sommes",
+            "sont",
+            "êtes"
+          ],
+          "fa": "我们三年前结婚了。",
+          "why": "主语 nous 加代词式动词 → nous nous sommes。"
+        },
+        {
+          "type": "order",
+          "fr": "Ils se sont disputés hier soir.",
+          "fa": "他们昨晚吵架了。"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne me suis pas excusé.",
+          "fa": "我没有道歉。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai me excusé.",
+          "right": "Je me suis excusé.",
+          "why": "代词式动词的 passé composé 用 être，而且代词放在助动词前面。"
+        },
+        {
+          "wrong": "Elle s'est fâché.",
+          "right": "Elle s'est fâchée.",
+          "why": "用 être 时，主语是阴性，过去分词要加 -e。"
+        },
+        {
+          "wrong": "Nous sommes disputés hier.",
+          "right": "Nous nous sommes disputés hier.",
+          "why": "第二个代词（nous）不能省：nous nous sommes。"
+        },
+        {
+          "wrong": "Je me ne suis pas excusé.",
+          "right": "Je ne me suis pas excusé.",
+          "why": "ne 放在代词前，pas 放在助动词后。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Moi, toi, lui, eux ; parce que, donc, alors",
+        "fa": "重读人称代词（moi、lui、eux）和表示原因、结果的连接词"
+      },
+      "explain": "**moi、toi、lui、eux：重读人称代词**\n中文只有一个“我”，不管在哪儿都一样用；法语却区分 **je**（紧贴动词的主语）和 **moi**（独立、强调的形式）。重读形式如下：\nje → **moi**，tu → **toi**，il → **lui**，elle → **elle**\nnous → **nous**，vous → **vous**，ils → **eux**，elles → **elles**\n注意这里的 lui 只指男性，女性用 elle。这些代词本身不能直接当动词的主语：Moi suis triste ✗ → Je suis triste ✓。\n\n**什么时候用重读代词？**\n四种主要情况：\n1）**介词后面**：avec **lui**、chez **eux**、pour **toi**（绝不能说 avec il 或 chez ils）。\n2）**强调**，放在主语前：**Moi**, je préfère rester.（我嘛，我更想待着。）**Lui**, il part.\n3）**没有动词时**，单独用或和 et、aussi、non plus 连用：Et **toi** ? **Moi** aussi.\n4）**c'est 后面**：C'est **lui**. C'est **elle**.（就是他 / 她。）\n**Moi aussi** 用来附和肯定句，**Moi non plus** 用来附和否定句。中文两种情况都说“我也……”，法语要分开：Je n'aime pas les disputes. — Moi non plus.\n\n**parce que：原因**\n说**原因**用 **parce que**（因为），后面跟一个完整的句子，回答“为什么？”：\nJe suis fatigué **parce que** j'ai mal dormi.\nElle est fâchée **parce que** tu n'as pas appelé.\n和 que 一样，在元音前要省音：**parce qu'**il est parti、parce qu'elle est malade。回答 Pourquoi … ? 时通常也用 Parce que 开头：Pourquoi tu es triste ? — Parce que mon ami est parti.\n\n**donc 和 alors：结果**\n说**结果**用 **donc** 或 **alors**（所以、于是）：\nJe suis fatigué, **donc** je reste à la maison.\nIl ne m'a pas invité, **alors** je ne suis pas allé à sa fête.\n注意方向相反：parce que 后面是**原因**，donc 和 alors 后面是**结果**。中文常说“因为……所以……”成对出现，但法语一句里只用其中一个，不要说 parce que … donc …。简单判断：后半句回答“为什么？”→ parce que；回答“结果怎么样？”→ donc 或 alors。alors 在口语中更常用，donc 稍微正式一点。",
+      "table": [
+        [
+          "je → moi",
+          "avec moi",
+          "和我一起"
+        ],
+        [
+          "tu → toi",
+          "pour toi",
+          "为了你；给你"
+        ],
+        [
+          "il → lui",
+          "chez lui",
+          "在他家（男）"
+        ],
+        [
+          "elle → elle",
+          "sans elle",
+          "没有她（女）"
+        ],
+        [
+          "nous → nous",
+          "avec nous",
+          "和我们一起"
+        ],
+        [
+          "vous → vous",
+          "chez vous",
+          "在您 / 你们家"
+        ],
+        [
+          "ils → eux",
+          "chez eux",
+          "在他们家"
+        ],
+        [
+          "elles → elles",
+          "avec elles",
+          "和她们一起（女）"
+        ],
+        [
+          "Moi aussi. / Moi non plus.",
+          "我也是。/ 我也不。"
+        ],
+        [
+          "parce que / parce qu'",
+          "原因（因为）",
+          "Je reste parce que je suis fatigué."
+        ],
+        [
+          "donc / alors",
+          "结果（所以）",
+          "Je suis fatigué, donc je reste."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Moi, je suis calme, mais lui, il est très bavard.",
+          "fa": "我嘛，性格很安静，可他话特别多。"
+        },
+        {
+          "fr": "Tu viens chez moi ce soir ?",
+          "fa": "你今晚来我家吗？"
+        },
+        {
+          "fr": "Mes parents sont gentils ; je m'entends bien avec eux.",
+          "fa": "我父母人很好；我和他们相处得很好。"
+        },
+        {
+          "fr": "Je ne suis pas jaloux. — Moi non plus.",
+          "fa": "我不爱吃醋。——我也不。"
+        },
+        {
+          "fr": "Elle est fâchée parce que tu n'as pas appelé.",
+          "fa": "她生气了，因为你没打电话。"
+        },
+        {
+          "fr": "Je suis déçue parce qu'il n'a pas appelé.",
+          "fa": "我很失望，因为他没打电话。"
+        },
+        {
+          "fr": "Il pleuvait, donc nous sommes restés chez nous.",
+          "fa": "外面在下雨，所以我们待在家里。"
+        },
+        {
+          "fr": "Il était fatigué, alors il est resté à la maison.",
+          "fa": "他累了，于是就待在家里。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Paul est très gentil. Je m'entends bien avec ___.",
+          "answer": "lui",
+          "options": [
+            "il",
+            "lui",
+            "le",
+            "se"
+          ],
+          "fa": "Paul 人很好。我和他相处得很好。",
+          "why": "介词（avec）后面用重读代词：lui，不用 il。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes parents habitent à Pékin. Je vais chez ___ cet été.",
+          "answer": "eux",
+          "options": [
+            "ils",
+            "leur",
+            "eux",
+            "les"
+          ],
+          "fa": "我父母住在北京。今年夏天我去他们家。",
+          "why": "chez 后面用重读代词；ils 的重读形式是 eux。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___, je préfère rester à la maison.",
+          "answer": "Moi",
+          "options": [
+            "Je",
+            "Me",
+            "Moi",
+            "Mon"
+          ],
+          "fa": "我嘛，我更想待在家里。",
+          "why": "在 je 前面强调时用重读代词 moi：Moi, je …"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'adore ce film. Et ___, tu l'aimes ?",
+          "answer": "toi",
+          "options": [
+            "toi",
+            "tu",
+            "te",
+            "ton"
+          ],
+          "fa": "我超爱这部电影。你呢，你喜欢吗？",
+          "why": "在 et 后面、没有动词时用重读代词 toi。"
+        },
+        {
+          "type": "choice",
+          "q": "朋友说“Je n'aime pas les disputes”。你也一样。你怎么说？",
+          "options": [
+            "Moi aussi.",
+            "Moi non plus.",
+            "Je non plus."
+          ],
+          "answer": 1,
+          "why": "附和否定句时，“我也不”是 Moi non plus。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est Julie au téléphone ? Oui, c'est ___.",
+          "answer": "elle",
+          "options": [
+            "la",
+            "il",
+            "elle"
+          ],
+          "fa": "是 Julie 打来的电话吗？对，就是她。",
+          "why": "c'est 后面用重读代词，Julie 是女性 → elle。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis fatigué ___ j'ai mal dormi.",
+          "answer": "parce que",
+          "options": [
+            "donc",
+            "parce que",
+            "alors"
+          ],
+          "fa": "我很累，因为我没睡好。",
+          "why": "“没睡好”是原因；原因前面用 parce que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle était malade, ___ elle est restée chez elle.",
+          "answer": "donc",
+          "options": [
+            "parce que",
+            "avec",
+            "donc"
+          ],
+          "fa": "她病了，所以待在家里。",
+          "why": "“待在家里”是结果；结果前面用 donc。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il ne m'a pas invité, ___ je ne suis pas allé à sa fête.",
+          "answer": "alors",
+          "options": [
+            "alors",
+            "parce que",
+            "chez"
+          ],
+          "fa": "他没邀请我，所以我没去他的聚会。",
+          "why": "“我没去”是结果；结果前面用 alors（或 donc）。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle est triste parce qu'il est parti.",
+          "fa": "她很难过，因为他走了。"
+        },
+        {
+          "type": "order",
+          "fr": "Moi aussi, je suis fier de toi.",
+          "fa": "我也为你骄傲。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je m'entends bien avec il.",
+          "right": "Je m'entends bien avec lui.",
+          "why": "介词后面用重读代词：lui，不用 il。"
+        },
+        {
+          "wrong": "Je vais chez ils.",
+          "right": "Je vais chez eux.",
+          "why": "ils 的重读形式是 eux。"
+        },
+        {
+          "wrong": "Je n'aime pas les disputes. — Moi aussi.",
+          "right": "Je n'aime pas les disputes. — Moi non plus.",
+          "why": "附和否定句要说 Moi non plus；中文都说“我也”，法语要分开。"
+        },
+        {
+          "wrong": "Je suis fatigué donc j'ai mal dormi.",
+          "right": "Je suis fatigué parce que j'ai mal dormi.",
+          "why": "“没睡好”是原因，所以要用 parce que，不能用 donc；别把“因为……所以……”的顺序搬到法语里。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une dispute entre colocataires",
+      "fa": "室友之间的争吵"
+    },
+    "context": "Léa 发现 Lina 情绪不太好。Lina 讲起她昨晚和室友 Chloé 吵了一架。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Léa",
+        "fr": "Salut Lina ! Ça va ? Tu as l'air triste aujourd'hui.",
+        "fa": "嗨，Lina！你好吗？你今天看起来不太开心。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bof. Je me suis disputée avec ma colocataire hier soir.",
+        "fa": "唉……我昨晚和室友吵架了。"
+      },
+      {
+        "s": "A",
+        "name": "Léa",
+        "fr": "Avec Chloé ? Mais vous vous entendez bien, d'habitude ! Qu'est-ce qui s'est passé ?",
+        "fa": "和 Chloé？可你们平时处得挺好的呀！发生什么事了？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Elle a invité six amis à la maison, et moi, je devais étudier. Je me suis fâchée parce qu'ils faisaient trop de bruit.",
+        "fa": "她请了六个朋友来家里，可我得学习。我生气了，因为他们太吵了。"
+      },
+      {
+        "s": "A",
+        "name": "Léa",
+        "fr": "Je te comprends. Et elle, qu'est-ce qu'elle a dit ?",
+        "fa": "我理解你。那她说什么了？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Rien ! Elle est allée dans sa chambre, donc je me suis sentie encore plus mal.",
+        "fa": "什么也没说！她回自己房间去了，所以我心里更难受了。"
+      },
+      {
+        "s": "A",
+        "name": "Léa",
+        "fr": "Et ce matin, c'était comment ?",
+        "fa": "那今天早上呢，怎么样？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Ce matin, elle s'est excusée, et moi aussi. Nous nous sommes réconciliées devant un café.",
+        "fa": "今天早上她道歉了，我也道歉了。我们一起喝了杯咖啡，就和好了。"
+      },
+      {
+        "s": "A",
+        "name": "Léa",
+        "fr": "Tant mieux ! Chloé est un peu têtue, mais elle est très gentille.",
+        "fa": "那太好了！Chloé 是有点倔，但人很好。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui, c'est vrai. Alors ce soir, je cuisine pour elle !",
+        "fa": "对，没错。所以今晚我给她做饭！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 和谁吵架了？",
+        "options": [
+          "和 Léa",
+          "和她的室友",
+          "和她的一位同事"
+        ],
+        "answer": 1,
+        "why": "对话里说：“Je me suis disputée avec ma colocataire hier soir”。"
+      },
+      {
+        "q": "Lina 为什么生气？",
+        "options": [
+          "因为客人们太吵，而她得学习",
+          "因为 Chloé 没请她参加聚会",
+          "因为 Chloé 没打扫房子"
+        ],
+        "answer": 0,
+        "why": "对话里说：“je devais étudier. Je me suis fâchée parce qu'ils faisaient trop de bruit”。"
+      },
+      {
+        "q": "昨晚吵完架以后，Chloé 做了什么？",
+        "options": [
+          "她道歉了",
+          "她出门了",
+          "她一句话也没说，回了自己的房间"
+        ],
+        "answer": 2,
+        "why": "Lina 说：“Rien ! Elle est allée dans sa chambre”。道歉是今天早上的事。"
+      },
+      {
+        "q": "今天早上发生了什么？",
+        "options": [
+          "只有 Lina 道歉了",
+          "两个人都道歉了，并且和好了",
+          "她们还是不说话"
+        ],
+        "answer": 1,
+        "why": "对话里说：“elle s'est excusée, et moi aussi. Nous nous sommes réconciliées”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Mon voisin et moi",
+      "fa": "我和我的邻居"
+    },
+    "kind": "forum",
+    "fr": "Sujet : Mon voisin et moi, une belle amitié\n\nQuand je suis arrivée à Montréal, je ne connaissais personne et je me sentais très seule. Un jour, je me suis trompée de porte et j'ai sonné chez mon voisin, Gilles, un retraité de soixante-dix ans. Il a ri, puis il m'a invitée à boire un thé chez lui.\nGilles est bavard et un peu têtu, mais il est très généreux. Moi, je suis plutôt timide, donc il parle pour deux !\nNous nous sommes disputés une seule fois, parce que je ne voulais pas goûter sa poutine. Je me suis excusée, j'ai goûté et j'ai adoré !\nAujourd'hui, nous nous entendons très bien. Grâce à lui, je me sens chez moi ici.\nLina",
+    "fa": "主题：我和我的邻居，一段美好的友谊\n\n我刚到蒙特利尔的时候，谁也不认识，觉得非常孤单。有一天，我走错了门，按了邻居 Gilles 家的门铃。他是一位七十岁的退休老人。他笑了，然后请我去他家喝茶。\nGilles 话很多，有点固执，但非常大方。我呢，比较害羞，所以他一个人说两个人的话！\n我们只吵过一次架，因为我不想尝他做的 poutine（肉汁奶酪薯条）。我道了歉，尝了一口，结果超级喜欢！\n现在我们相处得非常好。多亏了他，我在这里有了家的感觉。\nLina",
+    "questions": [
+      {
+        "q": "Lina 是怎么认识 Gilles 的？",
+        "options": [
+          "在法语课上",
+          "她按错了门铃，按到了他家",
+          "Gilles 在街上看到了她"
+        ],
+        "answer": 1,
+        "why": "文中写道：“je me suis trompée de porte et j'ai sonné chez mon voisin”。"
+      },
+      {
+        "q": "Gilles 的性格怎么样？",
+        "options": [
+          "话多，有点固执，但很大方",
+          "害羞又安静",
+          "爱嫉妒，有点固执"
+        ],
+        "answer": 0,
+        "why": "“Gilles est bavard et un peu têtu, mais il est très généreux”。害羞的是 Lina 自己。"
+      },
+      {
+        "q": "他们为什么吵过一次架？",
+        "options": [
+          "因为 Gilles 话太多",
+          "因为 Lina 回家太晚",
+          "因为 Lina 不想尝他做的 poutine"
+        ],
+        "answer": 2,
+        "why": "文中写道：“parce que je ne voulais pas goûter sa poutine”。"
+      },
+      {
+        "q": "Lina 现在感觉怎么样？",
+        "options": [
+          "还是很孤单",
+          "觉得这里就像自己的家",
+          "在生 Gilles 的气"
+        ],
+        "answer": 1,
+        "why": "文中写道：“Grâce à lui, je me sens chez moi ici”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "口语中的缩读：y'a、t'es、j'suis",
+    "explain": "在快速、随意的口语里，法国人和魁北克人会“吞掉”一些音。你自己不必这样说，但一定要**听得懂**：\n\nil y a → **y'a**（读 [ja]，像“呀”）\ntu es → **t'es**（读 [te]）/ tu as → **t'as**（读 [ta]）\nje suis → **j'suis**（读 [ʃɥi]，j 被后面的 s 带成清音，听起来像“shui”）/ je sais pas → **j'sais pas**（读 [ʃepa]）\n否定里的 ne 经常省掉：c'est pas grave、j'ai pas le temps。\n\n这种缩读就像中文口语里把“不知道”说成“不造”：熟人之间的消息里可能看到，但写作和正式场合一定要用完整形式：il y a、tu es、je ne sais pas。",
+    "examples": [
+      {
+        "fr": "Y'a pas de problème.",
+        "fa": "= Il n'y a pas de problème.（没问题。）读 [japadpʁɔblɛm]"
+      },
+      {
+        "fr": "T'es fâché ?",
+        "fa": "= Tu es fâché ?（你生气了？）读 [tefaʃe]"
+      },
+      {
+        "fr": "J'suis fatigué.",
+        "fa": "= Je suis fatigué.（我累了。）读 [ʃɥifatige]"
+      },
+      {
+        "fr": "T'as raison.",
+        "fa": "= Tu as raison.（你说得对。）读 [taʁɛzɔ̃]"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "写一写你的一位朋友或家人：他 / 她的性格怎么样，你们是怎么认识的，或者你们之间的一段回忆（比如一次吵架和和好）。要用到 parce que 和 donc 或 alors。",
+    "minWords": 50,
+    "model": "Ma meilleure amie s'appelle Mei. Nous nous sommes rencontrées à l'université, à Pékin. Elle est drôle, généreuse et un peu bavarde. Moi, je suis plus timide, donc nous sommes très différentes. Un jour, nous nous sommes disputées parce que j'ai oublié son anniversaire. Je me suis excusée et nous nous sommes réconciliées. Aujourd'hui, nous nous appelons toutes les semaines.",
+    "checklist": [
+      "我至少用了三个描述性格的形容词，并注意了阴阳性",
+      "我至少用了两个代词式动词的 passé composé（助动词 être）",
+      "我用了 parce que 和 donc 或 alors",
+      "我用了一个重读代词（Moi, je … / avec elle / chez lui）"
+    ]
+  },
+  "speaking": {
+    "prompt": "说一说你的哥哥、姐姐、弟弟、妹妹或最好的朋友：他 / 她性格怎么样，你们为什么合得来，上一次吵架是怎么回事。",
+    "model": "Mon frère s'appelle Wei. Il est gentil et très drôle, mais un peu têtu. Moi, je suis plus calme que lui. Nous nous entendons bien parce que nous aimons les mêmes choses. Hier, nous nous sommes disputés au téléphone, alors je l'ai rappelé et je me suis excusé.",
+    "hints": [
+      "Il / Elle est ..., mais un peu ...",
+      "Moi, je suis plus ... que lui / qu'elle.",
+      "Nous nous entendons bien parce que ...",
+      "Nous nous sommes disputés, alors ..."
+    ]
+  },
+  "tefTip": "TEF Canada 听力里的朋友对话是正常语速，满是 y'a、t'es 这样的缩读；现在就开始让耳朵习惯。写作中，parce que、donc 这类连接词能让你的文章更连贯。"
+}

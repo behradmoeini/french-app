@@ -1,0 +1,954 @@
+{
+  "id": "a1-05",
+  "level": "A1",
+  "order": 5,
+  "emoji": "🎵",
+  "title": {
+    "fr": "Mes goûts",
+    "fa": "爱好与喜恶",
+    "en": "Likes and dislikes"
+  },
+  "goals": [
+    "会说自己喜欢、不喜欢或讨厌什么",
+    "会谈论自己的爱好，也会问别人的爱好",
+    "会变位 -er 动词的现在时"
+  ],
+  "vocab": [
+    {
+      "fr": "aimer",
+      "fa": "喜欢；爱",
+      "en": "to like; to love",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aime la musique chinoise.",
+        "fa": "我喜欢中国音乐。"
+      },
+      "note": "je + aime 要写成 j'aime。"
+    },
+    {
+      "fr": "adorer",
+      "fa": "热爱；非常喜欢",
+      "en": "to love; to adore",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous adorons Montréal !",
+        "fa": "我们太爱蒙特利尔了！"
+      },
+      "note": "比 aimer 语气更强，日常口语里用得很多。"
+    },
+    {
+      "fr": "détester",
+      "fa": "讨厌；憎恶",
+      "en": "to hate",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle déteste le sport.",
+        "fa": "她讨厌运动。"
+      }
+    },
+    {
+      "fr": "préférer",
+      "fa": "更喜欢；宁愿",
+      "en": "to prefer",
+      "pos": "v",
+      "ex": {
+        "fr": "Je préfère le cinéma.",
+        "fa": "我更喜欢电影。"
+      },
+      "note": "第二个重音符号会变：je préfère、tu préfères、il préfère、ils préfèrent；但 nous préférons、vous préférez。"
+    },
+    {
+      "fr": "regarder",
+      "fa": "看；观看",
+      "en": "to watch; to look at",
+      "pos": "v",
+      "ex": {
+        "fr": "Ils regardent un match de hockey.",
+        "fa": "他们在看一场冰球比赛。"
+      }
+    },
+    {
+      "fr": "écouter",
+      "fa": "听",
+      "en": "to listen to",
+      "pos": "v",
+      "ex": {
+        "fr": "J'écoute la radio en français.",
+        "fa": "我听法语广播。"
+      },
+      "note": "直接接宾语，不加介词：écouter la radio（不说 écouter à）。英语说 listen to，法语没有 to。"
+    },
+    {
+      "fr": "jouer",
+      "fa": "玩；（体育）打、踢",
+      "en": "to play",
+      "pos": "v",
+      "ex": {
+        "fr": "Les enfants jouent avec leur père.",
+        "fa": "孩子们和爸爸一起玩。"
+      }
+    },
+    {
+      "fr": "danser",
+      "fa": "跳舞",
+      "en": "to dance",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous dansez très bien !",
+        "fa": "您跳舞跳得真好！"
+      }
+    },
+    {
+      "fr": "chanter",
+      "fa": "唱歌",
+      "en": "to sing",
+      "pos": "v",
+      "ex": {
+        "fr": "Ma mère chante très bien.",
+        "fa": "我妈妈唱歌唱得很好。"
+      }
+    },
+    {
+      "fr": "cuisiner",
+      "fa": "做饭；烹饪",
+      "en": "to cook",
+      "pos": "v",
+      "ex": {
+        "fr": "J'aime cuisiner pour mes amis.",
+        "fa": "我喜欢给朋友们做饭。"
+      }
+    },
+    {
+      "fr": "habiter",
+      "fa": "居住；住在",
+      "en": "to live (somewhere)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'habite à Montréal.",
+        "fa": "我住在蒙特利尔。"
+      },
+      "note": "h 不发音，所以写 j'habite；连诵：vous habitez 读 [vuzabite]。"
+    },
+    {
+      "fr": "lire",
+      "fa": "阅读；读",
+      "en": "to read",
+      "pos": "v",
+      "ex": {
+        "fr": "J'adore lire en français.",
+        "fa": "我非常喜欢读法语书。"
+      },
+      "note": "不是 -er 动词，变位不规则。目前只在 aimer / adorer / détester 后面用它的原形。"
+    },
+    {
+      "fr": "la musique",
+      "fa": "音乐",
+      "en": "music",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Tu écoutes quelle musique ?",
+        "fa": "你听什么音乐？"
+      },
+      "note": "u 读拼音的 ü，和 tu 里的音一样。"
+    },
+    {
+      "fr": "le sport",
+      "fa": "运动；体育",
+      "en": "sport",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je n'aime pas beaucoup le sport.",
+        "fa": "我不太喜欢运动。"
+      },
+      "note": "不要读成“斯泡特”：s 和 p 之间不加元音，词尾 t 不发音。"
+    },
+    {
+      "fr": "le hockey",
+      "fa": "冰球",
+      "en": "hockey",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les Canadiens adorent le hockey.",
+        "fa": "加拿大人热爱冰球。"
+      },
+      "note": "加拿大的国民冬季运动。例外：h 虽然不发音，但要说 le hockey（不说 l'hockey）。"
+    },
+    {
+      "fr": "le football",
+      "fa": "足球",
+      "en": "soccer; football",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon frère aime le football.",
+        "fa": "我哥哥喜欢足球。"
+      },
+      "note": "在魁北克说 le soccer；在那里 football 指美式橄榄球。"
+    },
+    {
+      "fr": "le cinéma",
+      "fa": "电影院；电影",
+      "en": "cinema; movies",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle adore le cinéma québécois.",
+        "fa": "她非常喜欢魁北克电影。"
+      }
+    },
+    {
+      "fr": "la télévision",
+      "fa": "电视",
+      "en": "television",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Nous regardons la télévision en français.",
+        "fa": "我们看法语电视节目。"
+      },
+      "note": "口语：la télé。"
+    },
+    {
+      "fr": "le film",
+      "fa": "电影；影片",
+      "en": "film; movie",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Tu aimes les films québécois ?",
+        "fa": "你喜欢魁北克电影吗？"
+      }
+    },
+    {
+      "fr": "le chocolat",
+      "fa": "巧克力",
+      "en": "chocolate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les enfants adorent le chocolat.",
+        "fa": "孩子们非常喜欢巧克力。"
+      },
+      "note": "读 [ʃɔkɔla]，词尾 t 不发音。"
+    },
+    {
+      "fr": "les légumes",
+      "fa": "蔬菜",
+      "en": "vegetables",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon fils déteste les légumes.",
+        "fa": "我儿子讨厌吃蔬菜。"
+      },
+      "note": "单数：un légume。"
+    },
+    {
+      "fr": "la natation",
+      "fa": "游泳",
+      "en": "swimming",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma fille aime beaucoup la natation.",
+        "fa": "我女儿很喜欢游泳。"
+      },
+      "note": "以 -tion 结尾的名词是阴性；这里的 t 读 [s]。"
+    },
+    {
+      "fr": "le loisir",
+      "fa": "业余爱好；休闲活动",
+      "en": "leisure activity; hobby",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quels sont vos loisirs ?",
+        "fa": "您有什么爱好？"
+      },
+      "note": "通常用复数：les loisirs。"
+    },
+    {
+      "fr": "beaucoup",
+      "fa": "很；很多",
+      "en": "a lot; very much",
+      "pos": "adv",
+      "ex": {
+        "fr": "Elle parle beaucoup !",
+        "fa": "她话真多！"
+      },
+      "note": "放在动词后面：J'aime beaucoup le cinéma。不能像中文“很喜欢”那样放在动词前。p 不发音，读 [boku]。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "J'aime beaucoup la musique.",
+      "fa": "我非常喜欢音乐。",
+      "en": "I like music very much."
+    },
+    {
+      "fr": "Je n'aime pas le sport.",
+      "fa": "我不喜欢运动。",
+      "en": "I don't like sport."
+    },
+    {
+      "fr": "J'adore cuisiner pour mes amis.",
+      "fa": "我很爱给朋友们做饭。",
+      "en": "I love cooking for my friends."
+    },
+    {
+      "fr": "Je déteste danser.",
+      "fa": "我讨厌跳舞。",
+      "en": "I hate dancing."
+    },
+    {
+      "fr": "Tu aimes le hockey ?",
+      "fa": "你喜欢冰球吗？",
+      "en": "Do you like hockey?"
+    },
+    {
+      "fr": "Quels sont vos loisirs ?",
+      "fa": "您有什么爱好？",
+      "en": "What are your hobbies?"
+    },
+    {
+      "fr": "Je préfère le cinéma.",
+      "fa": "我更喜欢电影。",
+      "en": "I prefer the cinema."
+    },
+    {
+      "fr": "Nous regardons un film.",
+      "fa": "我们在看电影。",
+      "en": "We are watching a film."
+    },
+    {
+      "fr": "Elle écoute la radio.",
+      "fa": "她在听广播。",
+      "en": "She listens to the radio."
+    },
+    {
+      "fr": "J'habite à Montréal.",
+      "fa": "我住在蒙特利尔。",
+      "en": "I live in Montréal."
+    },
+    {
+      "fr": "Vous aimez lire ?",
+      "fa": "您喜欢阅读吗？",
+      "en": "Do you like reading?"
+    },
+    {
+      "fr": "Moi aussi, j'adore le chocolat.",
+      "fa": "我也是，我超爱巧克力。",
+      "en": "Me too, I love chocolate."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le présent des verbes en -er",
+        "fa": "-er 动词的现在时"
+      },
+      "explain": "**-er 动词：最大的家族**\n法语的大多数动词以 **-er** 结尾：parler、aimer、habiter、regarder、écouter、jouer、danser、chanter、cuisiner。好消息是它们的变位方式完全一样，学会一个，就会了几百个。法语的现在时有两种中文意思：Je parle 既是“我说”，也是“我正在说”。中文用“在”“正在”表示进行，法语不需要任何额外的词，也不加别的动词，一个现在时就够了。\n\n**一步一步变位**\n1. 写出原形（不定式）：parler。\n2. 去掉 -er，留下词根：parl。\n3. 加上每个人称特有的词尾：je **-e**，tu **-es**，il / elle **-e**，nous **-ons**，vous **-ez**，ils / elles **-ent**。\n其他动词也一样：je cuisine、tu écoutes、elle joue、nous regardons、vous habitez、ils jouent、elles dansent。名词或一群人作主语时，像 il 或 ils 一样变位：Mes parents regardent un film。\n\n**读音和特殊情况**\n词尾 -e、-es、-ent **都不发音**，所以 parle、parles、parlent 三个词读音完全一样，都读 [paʁl]。只有 nous parlons [paʁlɔ̃] 和 vous parlez [paʁle] 能听出词尾。在元音或哑音 h 前，je 变成 **j'**：j'aime、j'écoute、j'habite。nous habitons、vous aimez、ils écoutent 中间要连读出 [z] 音。否定和以前一样：Je ne parle pas anglais、Je n'aime pas、Elles ne dansent pas。\n\n**中国学生的常见错误**\n中文动词从不变化，所以中国学生最常见的错误是不变位，直接用原形：Je parler français、Il habiter à Montréal。法语的动词必须跟主语配合：Je parle、Il habite。第二，因为词尾不发音，写作时常常漏写：Tu parle 应该是 Tu parles。写完后看一眼主语，检查词尾。第三，受“我在看”或英语 I am watching 影响，加上 être：Je suis regarde 是错的，只说 Je regarde。第四，把 -ent 读出来，读成“parlent [paʁlɑ̃t]”；动词词尾的 -ent 永远不发音。",
+      "table": [
+        [
+          "je",
+          "parle",
+          "我说"
+        ],
+        [
+          "tu",
+          "parles",
+          "你说"
+        ],
+        [
+          "il / elle",
+          "parle",
+          "他 / 她说"
+        ],
+        [
+          "nous",
+          "parlons",
+          "我们说"
+        ],
+        [
+          "vous",
+          "parlez",
+          "您说 / 你们说"
+        ],
+        [
+          "ils / elles",
+          "parlent",
+          "他们 / 她们说"
+        ],
+        [
+          "j' + 元音或 h",
+          "j'aime, j'écoute, j'habite",
+          "我喜欢、我听、我住"
+        ],
+        [
+          "否定",
+          "je ne parle pas, je n'aime pas",
+          "我不说、我不喜欢"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'habite à Montréal.",
+          "fa": "我住在蒙特利尔。"
+        },
+        {
+          "fr": "Vous habitez à Toronto ?",
+          "fa": "您住在多伦多吗？"
+        },
+        {
+          "fr": "Tu écoutes le professeur ?",
+          "fa": "你在听老师讲吗？"
+        },
+        {
+          "fr": "Nous regardons un film.",
+          "fa": "我们在看电影。"
+        },
+        {
+          "fr": "Les enfants jouent avec leur père.",
+          "fa": "孩子们和爸爸一起玩。"
+        },
+        {
+          "fr": "Elles dansent bien.",
+          "fa": "她们跳舞跳得很好。"
+        },
+        {
+          "fr": "Je cuisine avec mon frère.",
+          "fa": "我和哥哥一起做饭。"
+        },
+        {
+          "fr": "Tu ne danses pas ?",
+          "fa": "你不跳舞吗？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis regarde la télévision.",
+          "right": "Je regarde la télévision.",
+          "why": "法语现在时本身就有“正在做”的意思，不要加 être。"
+        },
+        {
+          "wrong": "Je habite à Montréal.",
+          "right": "J'habite à Montréal.",
+          "why": "在元音或哑音 h 前，je 要变成 j'。"
+        },
+        {
+          "wrong": "Tu parle anglais ?",
+          "right": "Tu parles anglais ?",
+          "why": "主语是 tu 时词尾是 -es；s 不发音，但必须写出来。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Nous ___ la télévision.",
+          "answer": "regardons",
+          "options": [
+            "regardez",
+            "regardons",
+            "regardent",
+            "regarde"
+          ],
+          "fa": "我们在看电视。",
+          "why": "主语是 nous，词尾是 -ons。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ à Québec ?",
+          "answer": "habitez",
+          "options": [
+            "habitez",
+            "habitons",
+            "habites",
+            "habitent"
+          ],
+          "fa": "您住在魁北克市吗？",
+          "why": "主语是 vous，词尾是 -ez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ la radio ?",
+          "answer": "écoutes",
+          "options": [
+            "écoute",
+            "écoutez",
+            "écoutes",
+            "écoutent"
+          ],
+          "fa": "你在听广播吗？",
+          "why": "主语是 tu，词尾是 -es；s 不发音，但要写出来。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ avec leurs amis.",
+          "answer": "jouent",
+          "options": [
+            "joue",
+            "jouons",
+            "jouez",
+            "jouent"
+          ],
+          "fa": "他们和朋友们一起玩。",
+          "why": "主语是 ils，词尾是 -ent，不发音：jouent。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elles ne ___ pas.",
+          "answer": "dansent",
+          "options": [
+            "dansent",
+            "danse",
+            "dansons",
+            "dansez"
+          ],
+          "fa": "她们不跳舞。",
+          "why": "主语是 elles，词尾是 -ent，ne … pas 夹住动词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ avec ma mère.",
+          "answer": "cuisine",
+          "options": [
+            "cuisines",
+            "cuisinez",
+            "cuisine",
+            "cuisinent"
+          ],
+          "fa": "我和妈妈一起做饭。",
+          "why": "主语是 je，词尾是 -e：je cuisine。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je habite à Toronto.",
+            "J'habite à Toronto.",
+            "J'habites à Toronto."
+          ],
+          "answer": 1,
+          "why": "在哑音 h 前，je 变成 j'；je 的动词词尾只是 -e。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个形式的读音和 parle 完全一样？",
+          "options": [
+            "parlons",
+            "parlez",
+            "parlent"
+          ],
+          "answer": 2,
+          "why": "动词词尾 -ent 不发音：parlent 读 [paʁl]。"
+        },
+        {
+          "type": "order",
+          "fr": "Mes parents regardent un film chinois.",
+          "fa": "我父母在看一部中国电影。"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne parle pas anglais.",
+          "fa": "我不会说英语。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Aimer, adorer, détester + nom ou infinitif",
+        "fa": "aimer / adorer / détester 接名词或不定式"
+      },
+      "explain": "**喜爱程度的阶梯**\n说自己有多喜欢某样东西，可以用这几个台阶：**adorer**（热爱）→ **aimer beaucoup**（很喜欢）→ **aimer**（喜欢）→ **ne pas aimer**（不喜欢）→ **détester**（讨厌）。这三个动词都是 -er 动词，变位和 parler 一样：j'adore、tu aimes、nous détestons。注意：j'aime 和 j'adore 有撇号，je déteste 没有，因为 déteste 以辅音开头。beaucoup 放在动词 **后面**：J'aime beaucoup le sport。中文说“很喜欢”，副词在动词前，所以中国学生常说成 Je beaucoup aime，这是错的。\n\n**动词 + le / la / les + 名词**\n泛指某类事物时，这些动词后面的名词要加定冠词：le（阳性）、la（阴性）、l'（元音前）或 les（复数）：J'aime la musique、Elle adore le chocolat、Nous détestons les légumes。中文说“我喜欢运动”，英语说 I like sport，都不用冠词；法语却必须加。否定句里 le、la、les 也不变：Je n'aime pas le sport。hockey 虽以 h 开头，但要用 le：le hockey。\n\n**动词 + 不定式**\n如果喜欢的是“做某事”，就在 aimer、adorer 或 détester 后面直接加第二个动词的 **原形**（以 -er 结尾）：J'aime danser、Elle aime chanter、Tu détestes cuisiner ? 只有第一个动词变位，第二个永远用原形：Ils aiment regarder la télévision。这一点和中文“我喜欢跳舞”的结构很像，中国学生通常容易掌握；但要注意第一个动词一定要变位。否定时，ne 和 pas 夹住第一个动词：Je n'aime pas cuisiner。\n\n**中国学生的常见错误**\n最常见的错误是漏掉冠词：J'aime sport 是错的，要说 J'aime le sport。所以每次都要问自己：这个名词是阳性、阴性还是复数？第二个错误是把两个动词都变位：Ils aiment regardent、Elle déteste cuisine 都是错的。喜好动词后面的第二个动词用原形：Elle déteste cuisiner。第三，beaucoup 的位置放错，要说 J'aime beaucoup，不说 Je beaucoup aime。简单的判断方法：aimer 后面如果是一个动作，就用 -er 结尾的原形；如果是一样东西，就加 le、la 或 les。",
+      "table": [
+        [
+          "adorer + le / la / les + 名词",
+          "J'adore le chocolat.",
+          "我超爱巧克力。"
+        ],
+        [
+          "aimer beaucoup + 名词",
+          "J'aime beaucoup la musique.",
+          "我非常喜欢音乐。"
+        ],
+        [
+          "aimer + 不定式",
+          "J'aime danser.",
+          "我喜欢跳舞。"
+        ],
+        [
+          "ne pas aimer + 名词",
+          "Je n'aime pas le sport.",
+          "我不喜欢运动。"
+        ],
+        [
+          "détester + 不定式",
+          "Je déteste cuisiner.",
+          "我讨厌做饭。"
+        ],
+        [
+          "détester + les + 复数名词",
+          "Je déteste les légumes.",
+          "我讨厌吃蔬菜。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'adore la musique chinoise.",
+          "fa": "我非常喜欢中国音乐。"
+        },
+        {
+          "fr": "Il n'aime pas le hockey.",
+          "fa": "他不喜欢冰球。"
+        },
+        {
+          "fr": "Nous aimons regarder des films.",
+          "fa": "我们喜欢看电影。"
+        },
+        {
+          "fr": "Tu détestes cuisiner ?",
+          "fa": "你讨厌做饭吗？"
+        },
+        {
+          "fr": "Elle aime chanter.",
+          "fa": "她喜欢唱歌。"
+        },
+        {
+          "fr": "J'aime beaucoup la natation.",
+          "fa": "我很喜欢游泳。"
+        },
+        {
+          "fr": "Je n'aime pas beaucoup le football.",
+          "fa": "我不太喜欢足球。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'aime sport.",
+          "right": "J'aime le sport.",
+          "why": "aimer、adorer、détester 后面的名词要加 le、la 或 les。"
+        },
+        {
+          "wrong": "Nous aimons dansons.",
+          "right": "Nous aimons danser.",
+          "why": "只有第一个动词变位，第二个动词用原形。"
+        },
+        {
+          "wrong": "Elle déteste cuisine.",
+          "right": "Elle déteste cuisiner.",
+          "why": "détester 后面表示动作时，用以 -er 结尾的原形。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'aime ___ musique.",
+          "answer": "la",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "我喜欢音乐。",
+          "why": "aimer 后面要加定冠词，musique 是阴性，所以用 la。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle adore ___ chocolat.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "她超爱巧克力。",
+          "why": "adorer 后面要加定冠词，chocolat 是阳性单数，所以用 le。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous détestons ___ légumes.",
+          "answer": "les",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "我们讨厌吃蔬菜。",
+          "why": "détester 后面要加定冠词，légumes 是复数，所以用 les。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je n'aime pas ___ sport.",
+          "answer": "le",
+          "options": [
+            "la",
+            "les",
+            "le"
+          ],
+          "fa": "我不喜欢运动。",
+          "why": "否定句中 aimer 后面仍然用 le。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'adore ___ en français.",
+          "answer": "chanter",
+          "options": [
+            "chante",
+            "chanter",
+            "chantez"
+          ],
+          "fa": "我很爱用法语唱歌。",
+          "why": "adorer 后面的第二个动词用原形。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils aiment ___ la télévision.",
+          "answer": "regarder",
+          "options": [
+            "regardent",
+            "regardez",
+            "regarder"
+          ],
+          "fa": "他们喜欢看电视。",
+          "why": "只有第一个动词（aiment）变位，第二个动词保持原形。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "J'aime cinéma.",
+            "J'aime le cinéma.",
+            "J'aime au cinéma."
+          ],
+          "answer": 1,
+          "why": "aimer 后面的名词要加 le / la / les：le cinéma。"
+        },
+        {
+          "type": "choice",
+          "q": "“我超爱冰球”用法语怎么说？",
+          "options": [
+            "J'adore le hockey.",
+            "Je n'aime pas le hockey.",
+            "Je déteste le hockey."
+          ],
+          "answer": 0,
+          "why": "adorer 是“热爱”，détester 是“讨厌”。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Elle déteste cuisinez.",
+            "Elle déteste cuisine.",
+            "Elle déteste cuisiner."
+          ],
+          "answer": 2,
+          "why": "détester 后面接动词原形：cuisiner。"
+        },
+        {
+          "type": "order",
+          "fr": "Je n'aime pas beaucoup le sport.",
+          "fa": "我不太喜欢运动。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Tu aimes le sport ?",
+      "fa": "你喜欢运动吗？"
+    },
+    "context": "课间休息时，丽娜和雨果在聊各自的爱好。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Lina, tu aimes le sport ?",
+        "fa": "丽娜，你喜欢运动吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Non, pas beaucoup. Je préfère la musique et le cinéma. Et toi ?",
+        "fa": "不，不太喜欢。我更喜欢音乐和电影。你呢？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Moi, j'adore le hockey ! Je regarde les matchs avec mes amis.",
+        "fa": "我呀，超爱冰球！我和朋友们一起看比赛。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Et tu aimes cuisiner ?",
+        "fa": "那你喜欢做饭吗？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Ah non, je déteste cuisiner ! Et toi ?",
+        "fa": "啊不，我讨厌做饭！你呢？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Moi, j'adore ça ! Je cuisine souvent pour mes amis.",
+        "fa": "我超爱做饭！我经常给朋友们做饭。"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Super ! J'aime beaucoup la cuisine chinoise.",
+        "fa": "太好了！我很喜欢中国菜。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "C'est vrai ? Alors, je cuisine pour toi !",
+        "fa": "真的吗？那我给你做饭！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "丽娜更喜欢什么？",
+        "options": [
+          "运动",
+          "音乐和电影",
+          "冰球"
+        ],
+        "answer": 1,
+        "why": "她说：“Je préfère la musique et le cinéma”。"
+      },
+      {
+        "q": "雨果和谁一起看冰球比赛？",
+        "options": [
+          "和家人",
+          "和丽娜",
+          "和朋友们"
+        ],
+        "answer": 2,
+        "why": "他说：“Je regarde les matchs avec mes amis”。"
+      },
+      {
+        "q": "谁讨厌做饭？",
+        "options": [
+          "雨果",
+          "丽娜",
+          "两个人都讨厌"
+        ],
+        "answer": 0,
+        "why": "雨果说“je déteste cuisiner”，而丽娜说“j'adore ça”。"
+      },
+      {
+        "q": "雨果对中国菜怎么说？",
+        "options": [
+          "他不喜欢",
+          "他很喜欢",
+          "他不了解"
+        ],
+        "answer": 1,
+        "why": "他说：“J'aime beaucoup la cuisine chinoise”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Club de loisirs",
+      "fa": "休闲俱乐部"
+    },
+    "kind": "annonce",
+    "fr": "Club de loisirs : nouveaux membres\n\nBonjour ! Je m'appelle Yan, j'ai trente-deux ans et j'habite à Montréal. J'adore la natation et la musique chinoise. J'aime aussi cuisiner et danser. Je n'aime pas beaucoup le hockey et je déteste regarder la télévision !\nVous aimez le cinéma ? Moi aussi ! Je cherche des amis québécois.",
+    "fa": "休闲俱乐部：新会员\n\n大家好！我叫燕，三十二岁，住在蒙特利尔。我超爱游泳和中国音乐，也喜欢做饭和跳舞。我不太喜欢冰球，而且讨厌看电视！\n您喜欢电影吗？我也是！我想结交魁北克朋友。",
+    "questions": [
+      {
+        "q": "燕超爱什么？",
+        "options": [
+          "冰球和电视",
+          "游泳和中国音乐",
+          "电影和足球"
+        ],
+        "answer": 1,
+        "why": "她写道：“J'adore la natation et la musique chinoise”。"
+      },
+      {
+        "q": "燕讨厌做什么？",
+        "options": [
+          "看电视",
+          "做饭",
+          "跳舞"
+        ],
+        "answer": 0,
+        "why": "“je déteste regarder la télévision”。她喜欢做饭和跳舞（J'aime aussi cuisiner et danser）。"
+      },
+      {
+        "q": "燕觉得冰球怎么样？",
+        "options": [
+          "超爱",
+          "不太喜欢",
+          "讨厌"
+        ],
+        "answer": 1,
+        "why": "“Je n'aime pas beaucoup le hockey”意思是不太喜欢，比 détester 语气轻。"
+      },
+      {
+        "q": "燕在找什么？",
+        "options": [
+          "法语老师",
+          "蒙特利尔的房子",
+          "魁北克朋友"
+        ],
+        "answer": 2,
+        "why": "文章最后她写道：“Je cherche des amis québécois”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "不发音的词尾：-e、-es、-ent",
+    "explain": "-er 动词的词尾 -e、-es、-ent 完全不发音。中国学生按拼音习惯，看到字母就想读出来，但如果把 parlent 读成 [paʁlɑ̃t] 或 [paʁlɛnt]，对方会听不懂。\n所以 je parle、tu parles、il parle、ils parlent 四个听起来一模一样，只能靠代词分辨主语。能听出来的词尾只有 -ons（鼻化元音 [ɔ̃]）和 -ez（[e]）。\n提示：如果动词以元音开头，复数要靠连诵听出来：ils aiment 带 [z] 音。",
+    "examples": [
+      {
+        "fr": "je parle, tu parles, ils parlent",
+        "fa": "三个都读 [paʁl]"
+      },
+      {
+        "fr": "elle danse, elles dansent",
+        "fa": "两个都读 [dɑ̃s]"
+      },
+      {
+        "fr": "il aime, ils aiment",
+        "fa": "[ilɛm] / [ilzɛm]：只有连诵的 [z] 不同"
+      },
+      {
+        "fr": "vous parlez, nous parlons",
+        "fa": "[paʁle] / [paʁlɔ̃]：这两个词尾听得出来"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 4～5 句话写你的喜好：两样你喜欢的、一样你不太喜欢的、一样你讨厌的。",
+    "minWords": 20,
+    "model": "J'adore la musique et le cinéma. J'aime aussi cuisiner pour mes amis. Je n'aime pas beaucoup le sport, mais je regarde le hockey avec mon mari. Je déteste danser !",
+    "checklist": [
+      "我在 aimer / adorer / détester 后面加了 le / la / les",
+      "我至少用了一次不定式（J'aime cuisiner）",
+      "我写了一个 ne … pas 的否定句",
+      "动词词尾和主语一致"
+    ]
+  },
+  "speaking": {
+    "prompt": "谈谈你的爱好：你喜欢什么、不喜欢什么；最后也问问对方。",
+    "model": "J'aime beaucoup la natation et j'adore lire. Je n'aime pas le football et je déteste cuisiner. Et vous, quels sont vos loisirs ?",
+    "hints": [
+      "J'adore ...",
+      "J'aime beaucoup ...",
+      "Je n'aime pas ...",
+      "Je déteste ...",
+      "Et vous, quels sont vos loisirs ?"
+    ]
+  },
+  "tefTip": "谈论兴趣爱好是考试口语中任何友好对话的基础。不要一直重复 j'aime，从现在起就练习这几个台阶（j'adore、j'aime beaucoup、je n'aime pas beaucoup、je déteste），让你的表达更丰富。"
+}

@@ -1,0 +1,982 @@
+{
+  "id": "a1-02",
+  "level": "A1",
+  "order": 2,
+  "emoji": "🌍",
+  "title": {
+    "fr": "Qui êtes-vous ?",
+    "fa": "国籍、职业和语言",
+    "en": "Nationality, job, languages"
+  },
+  "goals": [
+    "会说自己的国籍和来自哪个城市",
+    "会说自己的职业，也会问别人的职业",
+    "会说自己会讲哪些语言",
+    "会用 c'est 和 il est / elle est 介绍一个人"
+  ],
+  "vocab": [
+    {
+      "fr": "être",
+      "fa": "是；在",
+      "en": "to be",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous sommes à Montréal.",
+        "fa": "我们在蒙特利尔。"
+      },
+      "note": "法语里最重要的动词，而且是不规则动词；变位见语法部分。"
+    },
+    {
+      "fr": "nous",
+      "fa": "我们",
+      "en": "we",
+      "pos": "pron",
+      "ex": {
+        "fr": "Nous sommes étudiants.",
+        "fa": "我们是大学生。"
+      },
+      "note": "词尾 s 不发音，读 [nu]。"
+    },
+    {
+      "fr": "ils",
+      "fa": "他们（全是男性或男女混合）",
+      "en": "they (masculine or mixed)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Ils sont canadiens.",
+        "fa": "他们是加拿大人。"
+      },
+      "note": "读音和 il 一样。只要一群人里有一个男性，就用 ils。"
+    },
+    {
+      "fr": "elles",
+      "fa": "她们（全是女性）",
+      "en": "they (feminine)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Elles sont infirmières.",
+        "fa": "她们是护士。"
+      },
+      "note": "只有全是女性时才用。读音和 elle 一样。"
+    },
+    {
+      "fr": "le pays",
+      "fa": "国家",
+      "en": "country",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon pays, c'est la Chine.",
+        "fa": "我的国家是中国。"
+      },
+      "note": "读 [pei]，词尾 s 不发音。"
+    },
+    {
+      "fr": "la Chine",
+      "fa": "中国",
+      "en": "China",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Pékin est la capitale de la Chine.",
+        "fa": "北京是中国的首都。"
+      },
+      "note": "法语的国名前要加冠词：la Chine（阴性）、le Canada（阳性）。中文直接说“中国”，法语不能只说 Chine。"
+    },
+    {
+      "fr": "le Canada",
+      "fa": "加拿大",
+      "en": "Canada",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le Canada est un pays bilingue.",
+        "fa": "加拿大是一个双语国家。"
+      }
+    },
+    {
+      "fr": "la nationalité",
+      "fa": "国籍",
+      "en": "nationality",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il est de nationalité française.",
+        "fa": "他是法国国籍。"
+      },
+      "note": "以 -té 结尾的名词是阴性。各种表格里都会看到这个词。"
+    },
+    {
+      "fr": "chinois",
+      "fa": "中国的；中国人",
+      "en": "Chinese",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis chinois, et vous ?",
+        "fa": "我是中国人，您呢？"
+      },
+      "note": "阴性：chinoise（词尾读出 [z] 音）。法语的国籍形容词小写开头，和英语 Chinese 不同。"
+    },
+    {
+      "fr": "canadien",
+      "fa": "加拿大的；加拿大人",
+      "en": "Canadian",
+      "pos": "adj",
+      "ex": {
+        "fr": "Elle est canadienne.",
+        "fa": "她是加拿大人。"
+      },
+      "note": "阴性：canadienne（n 要双写）。"
+    },
+    {
+      "fr": "français",
+      "fa": "法国的；法国人；法语",
+      "en": "French",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous êtes français ?",
+        "fa": "您是法国人吗？"
+      },
+      "note": "阴性：française（词尾读出 [z] 音）。也是语言名：le français。"
+    },
+    {
+      "fr": "québécois",
+      "fa": "魁北克的；魁北克人",
+      "en": "Quebecer; from Québec",
+      "pos": "adj",
+      "ex": {
+        "fr": "Hugo est québécois.",
+        "fa": "雨果是魁北克人。"
+      },
+      "note": "阴性：québécoise。阳性词尾 s 不发音，读 [kebekwa]。"
+    },
+    {
+      "fr": "anglais",
+      "fa": "英国的；英国人；英语",
+      "en": "English",
+      "pos": "adj",
+      "ex": {
+        "fr": "Tom est anglais, il est de Londres.",
+        "fa": "汤姆是英国人，他来自伦敦。"
+      },
+      "note": "阴性：anglaise。也是语言名：l'anglais。"
+    },
+    {
+      "fr": "le chinois",
+      "fa": "汉语；中文",
+      "en": "Chinese (language)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je parle chinois et anglais.",
+        "fa": "我说中文和英语。"
+      },
+      "note": "法语里中文叫 le chinois，也可以说 le mandarin（普通话）。在 parler 后面通常不加 le：Je parle chinois。"
+    },
+    {
+      "fr": "la langue",
+      "fa": "语言",
+      "en": "language",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le chinois est ma langue maternelle.",
+        "fa": "中文是我的母语。"
+      }
+    },
+    {
+      "fr": "parler",
+      "fa": "说；讲",
+      "en": "to speak",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous parlez français ?",
+        "fa": "您会说法语吗？"
+      },
+      "note": "目前先记住这几个形式：je parle、tu parles、il / elle parle、vous parlez。完整变位在第 5 课。“一点儿”是 un peu：Je parle un peu français。"
+    },
+    {
+      "fr": "la profession",
+      "fa": "职业",
+      "en": "profession; occupation",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Votre profession, s'il vous plaît ?",
+        "fa": "请问您的职业？"
+      },
+      "note": "以 -sion 和 -tion 结尾的名词都是阴性。"
+    },
+    {
+      "fr": "l'étudiant",
+      "fa": "大学生；学生",
+      "en": "student",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Hugo est étudiant à Montréal.",
+        "fa": "雨果在蒙特利尔上大学。"
+      },
+      "note": "阴性：l'étudiante（词尾读出 [t] 音）。"
+    },
+    {
+      "fr": "le professeur",
+      "fa": "老师；教授",
+      "en": "teacher; professor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle est professeure de français.",
+        "fa": "她是法语老师。"
+      },
+      "note": "在加拿大阴性写作 la professeure，读音和阳性一样。"
+    },
+    {
+      "fr": "l'ingénieur",
+      "fa": "工程师",
+      "en": "engineer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je suis ingénieur, et toi ?",
+        "fa": "我是工程师，你呢？"
+      },
+      "note": "阴性：l'ingénieure。g 在 é 前读 [ʒ]，整个词读 [ɛ̃ʒenjœʁ]。"
+    },
+    {
+      "fr": "le médecin",
+      "fa": "医生",
+      "en": "doctor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il est médecin à Ottawa.",
+        "fa": "他在渥太华当医生。"
+      },
+      "note": "女医生也说 médecin：Elle est médecin。docteur 只用作称呼，类似“某某大夫”。"
+    },
+    {
+      "fr": "l'infirmier",
+      "fa": "护士",
+      "en": "nurse",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous sommes infirmiers à Québec.",
+        "fa": "我们在魁北克市当护士。"
+      },
+      "note": "阴性：l'infirmière。"
+    },
+    {
+      "fr": "aussi",
+      "fa": "也；还",
+      "en": "also; too",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je parle aussi anglais.",
+        "fa": "我也会说英语。"
+      },
+      "note": "“我也是”= Moi aussi。注意 aussi 放在动词后面，不像中文“也”放在动词前面。"
+    },
+    {
+      "fr": "mais",
+      "fa": "但是；可是",
+      "en": "but",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je suis chinoise, mais je parle français.",
+        "fa": "我是中国人，但我会说法语。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je suis chinoise.",
+      "fa": "我是中国人。（女性）",
+      "en": "I am Chinese. (woman)"
+    },
+    {
+      "fr": "Vous êtes d'où ?",
+      "fa": "您是哪里人？",
+      "en": "Where are you from?"
+    },
+    {
+      "fr": "Je suis de Pékin.",
+      "fa": "我是北京人。",
+      "en": "I am from Beijing."
+    },
+    {
+      "fr": "Tu es étudiante ?",
+      "fa": "你是大学生吗？（对女性说）",
+      "en": "Are you a student? (to a woman)"
+    },
+    {
+      "fr": "Je suis ingénieur.",
+      "fa": "我是工程师。",
+      "en": "I am an engineer."
+    },
+    {
+      "fr": "Vous parlez français ?",
+      "fa": "您会说法语吗？",
+      "en": "Do you speak French?"
+    },
+    {
+      "fr": "Je parle chinois et anglais.",
+      "fa": "我说中文和英语。",
+      "en": "I speak Chinese and English."
+    },
+    {
+      "fr": "Je parle un peu français.",
+      "fa": "我会说一点儿法语。",
+      "en": "I speak a little French."
+    },
+    {
+      "fr": "Qui est-ce ? C'est mon professeur.",
+      "fa": "这是谁？是我的老师。",
+      "en": "Who is it? It's my teacher."
+    },
+    {
+      "fr": "C'est Lina, elle est chinoise.",
+      "fa": "这是丽娜，她是中国人。",
+      "en": "This is Lina, she is Chinese."
+    },
+    {
+      "fr": "Nous sommes étudiants à Montréal.",
+      "fa": "我们是蒙特利尔的大学生。",
+      "en": "We are students in Montréal."
+    },
+    {
+      "fr": "Elles sont canadiennes.",
+      "fa": "她们是加拿大人。",
+      "en": "They (women) are Canadian."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le verbe être et l'accord de l'adjectif",
+        "fa": "动词 être 和形容词的性数配合"
+      },
+      "explain": "**动词 être：“是”**\n用动词 **être** 可以说出一个人的国籍、职业和状态：**Je suis chinois** 就是“我是中国人”。这个动词是不规则的，不遵循任何规律，六个形式必须背下来：je suis、tu es、il / elle est、nous sommes、vous êtes、ils / elles sont。中文的“是”从来不变，法语的 être 却要随主语变化：我是 = je suis，你是 = tu es，我们是 = nous sommes。另外，法语的主语代词不能省略：中文可以只说“是中国人”，法语必须说 Je suis chinois。ils 用于一群男性或男女混合的人，elles 只用于全是女性的群体。\n\n**造句方法和拼写要点**\n句型很简单：代词或名词 + être 的正确形式 + 其余部分，例如 Lina est étudiante、Nous sommes à Montréal。要说自己来自哪个城市，在 être 后面加 **de**：Tu es de Toronto ? 注意拼写：es （配 tu）和 est （配 il、elle）读音相同，都读 [ɛ]，但拼写不同。êtes （配 vous）的第一个 e 上有个“帽子”（^）。还有一点很重要：说职业时，être 后面不加 un 或 une：Je suis ingénieur。\n\n**形容词的配合：阴阳性和单复数**\n中文的形容词永远不变，“中国人”男女都一样；法语的国籍形容词和大多数职业名称却要跟主语配合：\n• 阴性：通常加 **e**：chinoise、française、anglaise、québécoise、étudiante。\n• 以 **ien** 结尾的词要双写 n 再加 e：canadien → canadienne。\n• 复数：加 **s**：canadiens、canadiennes、chinoises、françaises。\n• 阳性形式本身以 **s** 结尾的，阳性复数不变：ils sont chinois、ils sont français、ils sont québécois。\n• 男女混合的群体，哪怕只有一个男性，也用阳性复数。\n\n**中国学生的常见错误**\n中国学生最常犯三个错误。第一，形容词不配合，说成 Elle est chinois，正确的是 Elle est chinoise。第二，受英语 I am an engineer 影响，在职业前加 un：Je suis un ingénieur 是错的。第三，像英语 Chinese 那样把国籍大写。法语的国籍形容词小写：il est canadien、elle est chinoise。只有国名才大写，比如 la Chine、le Canada。写形容词之前先问自己：主语是男是女？是一个人还是几个人？",
+      "table": [
+        [
+          "je",
+          "suis",
+          "我是"
+        ],
+        [
+          "tu",
+          "es",
+          "你是"
+        ],
+        [
+          "il / elle",
+          "est",
+          "他 / 她是"
+        ],
+        [
+          "nous",
+          "sommes",
+          "我们是"
+        ],
+        [
+          "vous",
+          "êtes",
+          "您是 / 你们是"
+        ],
+        [
+          "ils / elles",
+          "sont",
+          "他们 / 她们是"
+        ],
+        [
+          "单数：阳性 → 阴性",
+          "复数：阳性 / 阴性",
+          "意思"
+        ],
+        [
+          "chinois → chinoise",
+          "chinois / chinoises",
+          "中国的；中国人"
+        ],
+        [
+          "canadien → canadienne",
+          "canadiens / canadiennes",
+          "加拿大的；加拿大人"
+        ],
+        [
+          "français → française",
+          "français / françaises",
+          "法国的；法国人"
+        ],
+        [
+          "québécois → québécoise",
+          "québécois / québécoises",
+          "魁北克的；魁北克人"
+        ],
+        [
+          "anglais → anglaise",
+          "anglais / anglaises",
+          "英国的；英国人"
+        ],
+        [
+          "étudiant → étudiante",
+          "étudiants / étudiantes",
+          "大学生"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je suis chinois.",
+          "fa": "我是中国人。（男性）"
+        },
+        {
+          "fr": "Lina est chinoise.",
+          "fa": "丽娜是中国人。"
+        },
+        {
+          "fr": "Tu es de Toronto ?",
+          "fa": "你是多伦多人吗？"
+        },
+        {
+          "fr": "Nous sommes canadiens.",
+          "fa": "我们是加拿大人。"
+        },
+        {
+          "fr": "Ils sont québécois.",
+          "fa": "他们是魁北克人。（男性）"
+        },
+        {
+          "fr": "Elles sont françaises.",
+          "fa": "她们是法国人。（女性）"
+        },
+        {
+          "fr": "Je suis ingénieur, mais Lina est étudiante.",
+          "fa": "我是工程师，而丽娜是大学生。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Elle est chinois.",
+          "right": "Elle est chinoise.",
+          "why": "主语是阴性，所以形容词也要用阴性；chinois 加 e 变成 chinoise。"
+        },
+        {
+          "wrong": "Je suis un ingénieur.",
+          "right": "Je suis ingénieur.",
+          "why": "être 后面的职业不加 un 或 une；不要照搬英语。"
+        },
+        {
+          "wrong": "Il est Canadien.",
+          "right": "Il est canadien.",
+          "why": "法语的国籍形容词要小写。"
+        },
+        {
+          "wrong": "Suis étudiant.",
+          "right": "Je suis étudiant.",
+          "why": "法语的主语代词不能省略，这和中文不同。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ ingénieur.",
+          "answer": "suis",
+          "options": [
+            "es",
+            "suis",
+            "est",
+            "êtes"
+          ],
+          "fa": "我是工程师。",
+          "why": "主语是 je，用 suis。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ à Montréal.",
+          "answer": "sommes",
+          "options": [
+            "sont",
+            "êtes",
+            "sommes",
+            "suis"
+          ],
+          "fa": "我们在蒙特利尔。",
+          "why": "主语是 nous，用 sommes。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ professeur ?",
+          "answer": "êtes",
+          "options": [
+            "êtes",
+            "es",
+            "sommes",
+            "sont"
+          ],
+          "fa": "您是老师吗？",
+          "why": "主语是 vous，用 êtes（第一个 e 上有帽子）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ canadiens.",
+          "answer": "sont",
+          "options": [
+            "sommes",
+            "est",
+            "êtes",
+            "sont"
+          ],
+          "fa": "他们是加拿大人。",
+          "why": "主语是 ils 和 elles 时用 sont。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ de Toronto ?",
+          "answer": "es",
+          "options": [
+            "est",
+            "es",
+            "suis",
+            "êtes"
+          ],
+          "fa": "你是多伦多人吗？",
+          "why": "tu → es。es 和 est 读音相同，但拼写不同。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle est ___.",
+          "answer": "chinoise",
+          "options": [
+            "chinois",
+            "chinoises",
+            "chinoise"
+          ],
+          "fa": "她是中国人。",
+          "why": "主语是阴性单数（elle），形容词也用阴性单数：chinoise。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Hugo et Marc sont ___.",
+          "answer": "québécois",
+          "options": [
+            "québécoise",
+            "québécois",
+            "québécoises"
+          ],
+          "fa": "雨果和马克是魁北克人。",
+          "why": "两个男性是阳性复数；québécois 本身以 s 结尾，复数不再加 s。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elles sont ___.",
+          "answer": "françaises",
+          "options": [
+            "françaises",
+            "français",
+            "française"
+          ],
+          "fa": "她们是法国人。",
+          "why": "elles 是阴性复数：加 e 表示阴性，加 s 表示复数 → françaises。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Nous sommes canadien.",
+            "Nous êtes canadiens.",
+            "Nous sommes canadiens."
+          ],
+          "answer": 2,
+          "why": "主语是 nous，动词用 sommes，形容词也要用复数：canadiens。"
+        },
+        {
+          "type": "order",
+          "fr": "Nous sommes étudiants à Montréal.",
+          "fa": "我们是蒙特利尔的大学生。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "C'est ou il est ?",
+        "fa": "c'est 还是 il est / elle est？"
+      },
+      "explain": "**“他是……”的两种说法**\n法语介绍一个人有两种结构：**c'est** 和 **il est / elle est**。两者都可以译成“他（她）是……”或“这是……”，但后面接的词不一样。中文一个“是”字全包了，所以中国学生要特别注意。总规则：**c'est** 后面通常接名词，**il est / elle est** 后面接形容词或单独的职业名称。c'est 不分男女；il 指男性，elle 指女性。\n\n**什么时候用 c'est？**\n以下情况用 **C'est**：\n• 人名前：C'est Lina.\n• 带 un、une 或 mon 的名词前：C'est un médecin、C'est une étudiante、C'est mon professeur。（un 和 une 相当于“一个”，un 配阳性名词，une 配阴性名词；mon 是“我的”。第 4 课会详细讲。）\n• 回答 **Qui est-ce ?** （“这是谁？”）时。注意 Qui êtes-vous ? 是“您是谁？”。\n所以，空格后面如果是人名、un、une 或 mon，答案就是 c'est。\n\n**什么时候用 il est / elle est？**\n在不带 un、une 的词前面用 **Il est / Elle est**：\n• 国籍：Il est québécois. Elle est française.\n• 单独的职业：Il est médecin. Elle est professeure de français.\n在 il 和 elle 之间选择时，看说的是男是女：Hugo → il est，Julie → elle est。所以“他是工程师”有两种正确说法：Il est ingénieur 或 C'est un ingénieur。但如果职业后面还有形容词，比如国籍，就要用 c'est un 或 c'est une：C'est un médecin canadien。\n\n**中国学生的常见错误**\n最常见的错误是照搬英语：He is an engineer → Il est un ingénieur。这在法语里是错的！要么去掉 un （Il est ingénieur），要么把 il est 换成 c'est （C'est un ingénieur）。第二个错误正好相反：C'est professeur，即 c'est 后面接没有 un 的职业。第三个错误是回答 Qui est-ce ? 时说 Il est Hugo；人名前永远用 c'est。总结：带 un、une、mon 的名词 → c'est；形容词或单独的职业 → il est / elle est。",
+      "table": [
+        [
+          "C'est + 人名",
+          "C'est Lina.",
+          "这是丽娜。"
+        ],
+        [
+          "C'est + un / une + 名词",
+          "C'est un médecin.",
+          "他是一位医生。"
+        ],
+        [
+          "C'est + mon + 名词",
+          "C'est mon professeur.",
+          "这是我的老师。"
+        ],
+        [
+          "Il est + 国籍",
+          "Il est québécois.",
+          "他是魁北克人。"
+        ],
+        [
+          "Elle est + 不带 un / une 的职业",
+          "Elle est médecin.",
+          "她是医生。"
+        ],
+        [
+          "Qui est-ce ?",
+          "C'est Hugo.",
+          "这是谁？这是雨果。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Qui est-ce ? C'est Hugo.",
+          "fa": "这是谁？这是雨果。"
+        },
+        {
+          "fr": "Il est québécois. Il est étudiant.",
+          "fa": "他是魁北克人。他是大学生。"
+        },
+        {
+          "fr": "C'est un étudiant québécois.",
+          "fa": "他是一个魁北克大学生。"
+        },
+        {
+          "fr": "C'est madame Tremblay. Elle est professeure.",
+          "fa": "这是特朗布莱女士。她是老师。"
+        },
+        {
+          "fr": "Il est ingénieur. C'est un ingénieur chinois.",
+          "fa": "他是工程师。他是一位中国工程师。"
+        },
+        {
+          "fr": "C'est Julie. Elle est canadienne.",
+          "fa": "这是朱莉。她是加拿大人。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il est un ingénieur.",
+          "right": "Il est ingénieur.",
+          "why": "il est 后面的职业不加 un；如果想用 un，就说 C'est un ingénieur。"
+        },
+        {
+          "wrong": "C'est professeur.",
+          "right": "C'est un professeur.",
+          "why": "c'est 后面接带 un 或 une 的名词，不能接单独的职业。"
+        },
+        {
+          "wrong": "Qui est-ce ? Il est Hugo.",
+          "right": "Qui est-ce ? C'est Hugo.",
+          "why": "人名前、回答 Qui est-ce ? 时，永远用 c'est。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Qui est-ce ? ___ Lina Wang.",
+          "answer": "C'est",
+          "options": [
+            "Elle est",
+            "C'est",
+            "Il est"
+          ],
+          "fa": "这是谁？这是王丽娜。",
+          "why": "人名前、回答 Qui est-ce ? 时，永远用 C'est。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Julie ? ___ professeure de français.",
+          "answer": "Elle est",
+          "options": [
+            "Elle est",
+            "C'est",
+            "Il est"
+          ],
+          "fa": "朱莉？她是法语老师。",
+          "why": "不带冠词的职业 → Elle est。（如果用 C'est，就要说 C'est une professeure。）"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ un médecin canadien.",
+          "answer": "C'est",
+          "options": [
+            "Il est",
+            "Elle est",
+            "C'est"
+          ],
+          "fa": "他是一位加拿大医生。",
+          "why": "名词前有 un，所以要用 C'est。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Hugo est de Montréal : ___ québécois.",
+          "answer": "il est",
+          "options": [
+            "c'est",
+            "il est",
+            "elle est"
+          ],
+          "fa": "雨果是蒙特利尔人：他是魁北克人。",
+          "why": "国籍是形容词，说男性时用 il est。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est Marie. ___ française.",
+          "answer": "Elle est",
+          "options": [
+            "C'est",
+            "Il est",
+            "Elle est"
+          ],
+          "fa": "这是玛丽。她是法国人。",
+          "why": "française 是阴性形容词 → Elle est。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ mon professeur, monsieur Laurent.",
+          "answer": "C'est",
+          "options": [
+            "C'est",
+            "Il est",
+            "Elle est"
+          ],
+          "fa": "这是我的老师，洛朗先生。",
+          "why": "名词前有 mon，用 C'est。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Il est un professeur.",
+            "Il est professeur.",
+            "C'est professeur."
+          ],
+          "answer": 1,
+          "why": "il est 后面的职业不加 un；用 c'est 时必须有 un：C'est un professeur。"
+        },
+        {
+          "type": "choice",
+          "q": "“这是谁？”用法语怎么说？",
+          "options": [
+            "Qui est-ce ?",
+            "Qui êtes-vous ?",
+            "Comment ça va ?"
+          ],
+          "answer": 0,
+          "why": "Qui est-ce ? 是“这是谁？”，而 Qui êtes-vous ? 是“您是谁？”。"
+        },
+        {
+          "type": "order",
+          "fr": "C'est une étudiante chinoise.",
+          "fa": "她是一位中国大学生。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle est médecin à Ottawa.",
+          "fa": "她在渥太华当医生。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "À la soirée d'accueil",
+      "fa": "在欢迎晚会上"
+    },
+    "context": "社区中心为新移民举办了一场欢迎晚会。丽娜在那里认识了马克。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Bonsoir ! Je m'appelle Marc. Et vous ?",
+        "fa": "晚上好！我叫马克。您呢？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bonsoir, Marc. Je m'appelle Lina. Je suis chinoise.",
+        "fa": "晚上好，马克。我叫丽娜。我是中国人。"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Enchanté, Lina ! Vous êtes étudiante ?",
+        "fa": "幸会，丽娜！您是大学生吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Non, je suis ingénieure. Et vous, vous êtes professeur ?",
+        "fa": "不是，我是工程师。您呢，您是老师吗？"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Non, je suis infirmier. Vous parlez très bien français !",
+        "fa": "不是，我是护士。您法语说得真好！"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Merci ! Je parle chinois, anglais et un peu français. Vous êtes québécois ?",
+        "fa": "谢谢！我会说中文、英语和一点儿法语。您是魁北克人吗？"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Non, je suis français, de Lyon.",
+        "fa": "不是，我是法国人，里昂来的。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Ah, d'accord ! Moi, je suis de Canton.",
+        "fa": "哦，原来如此！我是广州人。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "丽娜的职业是什么？",
+        "options": [
+          "大学生",
+          "工程师",
+          "老师"
+        ],
+        "answer": 1,
+        "why": "丽娜说：“Non, je suis ingénieure”。"
+      },
+      {
+        "q": "马克来自哪个城市？",
+        "options": [
+          "蒙特利尔",
+          "广州",
+          "里昂"
+        ],
+        "answer": 2,
+        "why": "马克说：“je suis français, de Lyon”。"
+      },
+      {
+        "q": "丽娜会说哪些语言？",
+        "options": [
+          "中文、英语和一点儿法语",
+          "只会中文和英语",
+          "只会法语和英语"
+        ],
+        "answer": 0,
+        "why": "她说：“Je parle chinois, anglais et un peu français”。"
+      },
+      {
+        "q": "马克的职业是什么？",
+        "options": [
+          "老师",
+          "护士",
+          "医生"
+        ],
+        "answer": 1,
+        "why": "马克说：“je suis infirmier”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Échange de langues",
+      "fa": "语言交换"
+    },
+    "kind": "forum",
+    "fr": "Échange de langues à Montréal\n\nBonjour ! Je m'appelle Hao Zhang. Je suis chinois, de Shanghai. Je suis médecin, mais à Montréal, je suis étudiant en français. Je parle chinois et anglais, et un peu français.\nMei est chinoise aussi. Elle est infirmière et elle parle très bien français.\nVous êtes québécois ? Vous parlez français ? Bienvenue dans le groupe !",
+    "fa": "蒙特利尔语言交换\n\n大家好！我叫张浩，是中国人，来自上海。我是医生，不过在蒙特利尔我是学法语的学生。我会说中文和英语，还会一点儿法语。\n梅也是中国人。她是护士，法语说得很好。\n您是魁北克人吗？您会说法语吗？欢迎加入我们的小组！",
+    "questions": [
+      {
+        "q": "张浩是哪里人？",
+        "options": [
+          "北京",
+          "上海",
+          "蒙特利尔"
+        ],
+        "answer": 1,
+        "why": "他写道：“Je suis chinois, de Shanghai”。"
+      },
+      {
+        "q": "张浩的职业是什么？",
+        "options": [
+          "护士",
+          "工程师",
+          "医生"
+        ],
+        "answer": 2,
+        "why": "他写道：“Je suis médecin”。护士（infirmière）是梅。"
+      },
+      {
+        "q": "谁的法语说得很好？",
+        "options": [
+          "梅",
+          "张浩",
+          "两个人都不是"
+        ],
+        "answer": 0,
+        "why": "“elle parle très bien français”说的是梅。"
+      },
+      {
+        "q": "张浩的法语水平怎么样？",
+        "options": [
+          "很好",
+          "会一点儿",
+          "完全不会"
+        ],
+        "answer": 1,
+        "why": "他写道：“un peu français”；un peu 就是“一点儿”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "听得出来的阴性",
+    "explain": "很多形容词和职业名称的阳性形式词尾辅音不发音，但阴性加了 e 以后，这个辅音就要读出来。e 本身不发音，它只是把前面的辅音“叫醒”。\n像 canadien 这样的词，阳性以鼻化元音结尾（n 不读），阴性的 n 却清清楚楚地读出来。中文没有词形变化，男女要靠“他 / 她”或上下文区分；法语则靠听词尾就能知道说的是男是女，所以词尾一定要听准、读准。",
+    "examples": [
+      {
+        "fr": "français / française",
+        "fa": "[fʁɑ̃sɛ] / [fʁɑ̃sɛz]：s 只在阴性中读出，发 [z] 音"
+      },
+      {
+        "fr": "étudiant / étudiante",
+        "fa": "[etydjɑ̃] / [etydjɑ̃t]：t 只在阴性中读出"
+      },
+      {
+        "fr": "canadien / canadienne",
+        "fa": "[kanadjɛ̃]（鼻化元音）/ [kanadjɛn]：n 只在阴性中读出"
+      },
+      {
+        "fr": "québécois / québécoise",
+        "fa": "[kebekwa] / [kebekwaz]：s 只在阴性中读出，发 [z] 音"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 3～4 句话介绍自己：名字、国籍和城市、职业，以及你会说的语言。",
+    "minWords": 12,
+    "model": "Bonjour ! Je m'appelle Lina. Je suis chinoise, de Canton. Je suis ingénieure. Je parle chinois, anglais et un peu français.",
+    "checklist": [
+      "我用对了国籍的阴阳性",
+      "我在职业前面没有加 un / une",
+      "我把国籍小写了",
+      "我用 Je parle 来说语言"
+    ]
+  },
+  "speaking": {
+    "prompt": "介绍一位朋友或同学：他（她）是谁、是哪里人、做什么工作、会说什么语言。",
+    "model": "C'est Marc. Il est français, de Lyon. Il est infirmier. Il parle français et un peu anglais.",
+    "hints": [
+      "C'est ...",
+      "Il est ... / Elle est ...",
+      "Il parle ... / Elle parle ..."
+    ]
+  },
+  "tefTip": "TEF 口语考试和加拿大的各种行政表格都要求你准确说出国籍和职业。从现在起就养成习惯：说职业不加 un（Je suis ingénieur），并且选对形容词的阴阳性；这两个错误考官一听就能发现。"
+}

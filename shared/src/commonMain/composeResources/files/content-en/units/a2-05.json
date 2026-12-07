@@ -1,0 +1,984 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "order": 5,
+  "emoji": "🩺",
+  "title": {
+    "fr": "La santé",
+    "fa": "Health and the doctor",
+    "en": "Health"
+  },
+  "goals": [
+    "Describe my symptoms to a doctor or a pharmacist",
+    "Make a doctor's appointment and understand the doctor's advice",
+    "Avoid repeating a noun with le, la, les, and say what has to be done with il faut"
+  ],
+  "vocab": [
+    {
+      "fr": "le symptôme",
+      "fa": "symptom",
+      "en": "symptom",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quels sont vos symptômes ?",
+        "fa": "What are your symptoms?"
+      },
+      "note": "Same word as in English, but the p is pronounced and the stress falls on the last syllable: \"sanp-TOHM\", with a nasal \"an\" at the start."
+    },
+    {
+      "fr": "le rhume",
+      "fa": "cold (illness)",
+      "en": "cold",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai un rhume, ce n'est pas grave.",
+        "fa": "I have a cold, it's nothing serious."
+      },
+      "note": "The h is silent and the u is the French u (round your lips as for \"oo\" and say \"ee\"). Not \"rheum\"! Avoid le froid here: froid is cold weather, not the illness."
+    },
+    {
+      "fr": "la grippe",
+      "fa": "flu",
+      "en": "flu",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle a la grippe et elle reste au lit.",
+        "fa": "She has the flu and she's staying in bed."
+      },
+      "note": "Not \"grip\"! la grippe is the flu. Note that rester means to stay, not to rest (to rest = se reposer)."
+    },
+    {
+      "fr": "tousser",
+      "fa": "to cough",
+      "en": "to cough",
+      "pos": "v",
+      "ex": {
+        "fr": "Je tousse beaucoup la nuit.",
+        "fa": "I cough a lot at night."
+      },
+      "note": "The noun is la toux (a cough); the x is silent. Double s = an \"s\" sound: tousser, not \"touzer\"."
+    },
+    {
+      "fr": "la douleur",
+      "fa": "pain",
+      "en": "pain",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai une douleur dans le dos.",
+        "fa": "I have a pain in my back."
+      },
+      "note": "Careful: le pain in French is bread! Pain = la douleur."
+    },
+    {
+      "fr": "l'allergie",
+      "fa": "allergy",
+      "en": "allergy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai une allergie au pollen.",
+        "fa": "I'm allergic to pollen."
+      },
+      "note": "A cognate, but feminine. The adjective is allergique à: Je suis allergique aux arachides (peanuts)."
+    },
+    {
+      "fr": "le vaccin",
+      "fa": "vaccine",
+      "en": "vaccine",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vaccin contre la grippe est important.",
+        "fa": "The flu vaccine is important."
+      },
+      "note": "Looks like English, but it ends in a nasal vowel and the n is not pronounced: \"vak-SAN\"."
+    },
+    {
+      "fr": "se sentir",
+      "fa": "to feel (how you feel)",
+      "en": "to feel",
+      "pos": "v",
+      "ex": {
+        "fr": "Je me sens mal ce matin.",
+        "fa": "I feel unwell this morning."
+      },
+      "note": "Reflexive when it's about how you feel: je me sens, il se sent, nous nous sentons. Without se, sentir means to smell."
+    },
+    {
+      "fr": "guérir",
+      "fa": "to recover; to cure",
+      "en": "to recover; to cure",
+      "pos": "v",
+      "ex": {
+        "fr": "Avec du repos, vous allez guérir vite.",
+        "fa": "With some rest, you'll get better quickly."
+      },
+      "note": "Conjugated like finir: je guéris, nous guérissons."
+    },
+    {
+      "fr": "examiner",
+      "fa": "to examine",
+      "en": "to examine",
+      "pos": "v",
+      "ex": {
+        "fr": "Le médecin examine mon genou.",
+        "fa": "The doctor examines my knee."
+      },
+      "note": "A cognate. But a school exam is un examen, and a medical test is also un examen or une analyse."
+    },
+    {
+      "fr": "avaler",
+      "fa": "to swallow",
+      "en": "to swallow",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai mal à la gorge quand j'avale.",
+        "fa": "My throat hurts when I swallow."
+      }
+    },
+    {
+      "fr": "respirer",
+      "fa": "to breathe",
+      "en": "to breathe",
+      "pos": "v",
+      "ex": {
+        "fr": "Respirez fort, s'il vous plaît.",
+        "fa": "Take a deep breath, please."
+      },
+      "note": "Think of \"respiratory\". Respirez fort = breathe in deeply."
+    },
+    {
+      "fr": "le médecin de famille",
+      "fa": "family doctor",
+      "en": "family doctor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un médecin de famille.",
+        "fa": "I'm looking for a family doctor."
+      },
+      "note": "Your GP. Le médecin is the doctor; la médecine is the science or the profession, and a medicine you take is un médicament."
+    },
+    {
+      "fr": "la clinique",
+      "fa": "clinic",
+      "en": "clinic",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La clinique ouvre à huit heures.",
+        "fa": "The clinic opens at eight."
+      },
+      "note": "In Québec, une clinique sans rendez-vous is a walk-in clinic."
+    },
+    {
+      "fr": "l'urgence",
+      "fa": "emergency room; emergency",
+      "en": "emergency (room)",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il est allé à l'urgence hier soir.",
+        "fa": "He went to the ER last night."
+      },
+      "note": "In Québec it's singular: l'urgence; in France it's plural: les urgences."
+    },
+    {
+      "fr": "prendre rendez-vous",
+      "fa": "to make an appointment",
+      "en": "to make an appointment",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je voudrais prendre rendez-vous avec le médecin.",
+        "fa": "I'd like to make an appointment with the doctor."
+      },
+      "note": "French \"takes\" an appointment: prendre, not faire. The z of rendez is silent: \"ran-day-voo\"."
+    },
+    {
+      "fr": "la carte d'assurance maladie",
+      "fa": "health insurance card",
+      "en": "health insurance card",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Apportez votre carte d'assurance maladie.",
+        "fa": "Bring your health insurance card."
+      },
+      "note": "In Québec it's the RAMQ card, nicknamed la carte soleil (the sun card)."
+    },
+    {
+      "fr": "l'ordonnance",
+      "fa": "prescription",
+      "en": "prescription",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La pharmacienne lit mon ordonnance.",
+        "fa": "The pharmacist reads my prescription."
+      },
+      "note": "In Québec you'll also hear la prescription."
+    },
+    {
+      "fr": "le médicament",
+      "fa": "medicine; drug",
+      "en": "medicine; drug",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends ce médicament le matin.",
+        "fa": "I take this medicine in the morning."
+      },
+      "note": "As in English, you \"take\" medicine: prendre un médicament. For illegal drugs, French says la drogue, never médicament."
+    },
+    {
+      "fr": "le comprimé",
+      "fa": "tablet; pill",
+      "en": "tablet; pill",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Prenez un comprimé après le repas.",
+        "fa": "Take one tablet after the meal."
+      },
+      "note": "Literally \"compressed\". You'll also hear une pilule, but comprimé is the word on the box."
+    },
+    {
+      "fr": "le pharmacien",
+      "fa": "pharmacist",
+      "en": "pharmacist",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le pharmacien explique l'ordonnance.",
+        "fa": "The pharmacist explains the prescription."
+      },
+      "note": "Feminine: la pharmacienne. The shop is la pharmacie."
+    },
+    {
+      "fr": "grave",
+      "fa": "serious",
+      "en": "serious",
+      "pos": "adj",
+      "ex": {
+        "fr": "Heureusement, ce n'est pas grave.",
+        "fa": "Fortunately, it's nothing serious."
+      },
+      "note": "Nothing to do with a grave! Ce n'est pas grave also means \"no problem / never mind\" in everyday speech."
+    },
+    {
+      "fr": "le genou",
+      "fa": "knee",
+      "en": "knee",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai mal au genou gauche.",
+        "fa": "My left knee hurts."
+      },
+      "note": "Plural with an x: les genoux."
+    },
+    {
+      "fr": "l'épaule",
+      "fa": "shoulder",
+      "en": "shoulder",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il a une douleur à l'épaule.",
+        "fa": "He has a pain in his shoulder."
+      },
+      "note": "French uses \"the\", not \"my/his\", with body parts: j'ai mal à l'épaule (my shoulder hurts)."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je ne me sens pas bien.",
+      "fa": "I don't feel well.",
+      "en": "I don't feel well."
+    },
+    {
+      "fr": "Je tousse et j'ai de la fièvre.",
+      "fa": "I'm coughing and I have a fever.",
+      "en": "I'm coughing and I have a fever."
+    },
+    {
+      "fr": "Quels sont vos symptômes ?",
+      "fa": "What are your symptoms?",
+      "en": "What are your symptoms?"
+    },
+    {
+      "fr": "Je voudrais prendre rendez-vous, s'il vous plaît.",
+      "fa": "I'd like to make an appointment, please.",
+      "en": "I'd like to make an appointment, please."
+    },
+    {
+      "fr": "Vous avez votre carte d'assurance maladie ?",
+      "fa": "Do you have your health insurance card?",
+      "en": "Do you have your health insurance card?"
+    },
+    {
+      "fr": "Oui, je l'ai. La voici.",
+      "fa": "Yes, I have it. Here it is.",
+      "en": "Yes, I have it. Here it is."
+    },
+    {
+      "fr": "Il faut prendre ce médicament le soir.",
+      "fa": "You have to take this medicine in the evening.",
+      "en": "You have to take this medicine in the evening."
+    },
+    {
+      "fr": "Prenez-le après le repas.",
+      "fa": "Take it after the meal.",
+      "en": "Take it after the meal."
+    },
+    {
+      "fr": "Ne le prenez pas avec du café.",
+      "fa": "Don't take it with coffee.",
+      "en": "Don't take it with coffee."
+    },
+    {
+      "fr": "Il faut rester au lit trois jours.",
+      "fa": "You have to stay in bed for three days.",
+      "en": "You have to stay in bed for three days."
+    },
+    {
+      "fr": "Ce n'est pas grave.",
+      "fa": "It's nothing serious.",
+      "en": "It's not serious."
+    },
+    {
+      "fr": "J'ai une allergie à ce médicament.",
+      "fa": "I'm allergic to this medicine.",
+      "en": "I'm allergic to this medicine."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les pronoms le, la, l', les",
+        "fa": "Object pronouns le, la, l', les"
+      },
+      "explain": "**What are object pronouns for?**\nOnce you've mentioned something, you don't want to repeat it. English says \"I take it\", \"I know her\", \"I buy them\". French does the same with **le, la, l', les**. They replace a specific noun that is the direct object of the verb, i.e. a noun attached to the verb with no preposition in between:\nJe prends **le médicament**. → Je **le** prends.\nJe connais **la pharmacienne**. → Je **la** connais.\nJ'achète **les comprimés**. → Je **les** achète.\n\n**Choosing the pronoun, and elision**\nChoose the pronoun from the gender and number of the noun: masculine singular → **le**; feminine singular → **la**; plural, masculine or feminine → **les**. English \"it\" is therefore le or la depending on the noun: the card (la carte) is la, the syrup (le sirop) is le. For people: \"him\" = le, \"her\" = la. Important: before a verb starting with a vowel or a silent h, both le and la become **l'**: Je **l'**ai. Le médecin **l'**examine. Ses patients **l'**aiment. So \"la ai\" or \"le aime\" is never written. les doesn't change; it just links to the verb: Je les avale (with a z sound).\n\n**Where the pronoun goes**\nThis is the big difference from English. In French the pronoun goes **before the conjugated verb**: Je **le** prends (literally \"I it take\"). In a negative sentence, ne … pas wraps around the pronoun and the verb together: Je **ne le** prends **pas**. Je **ne les** trouve **pas**. With two verbs (aller, pouvoir or vouloir + infinitive), the pronoun belongs to the infinitive and goes right **before the infinitive**: Je vais **la** donner. Tu peux **l'**appeler. The pronouns me, te, nous and vous go in the same place: Le médecin **vous** examine.\n\n**The classic mistake, and le vs en**\nEnglish speakers tend to put the pronoun after the verb as in English (Je prends le ✗), or, with two verbs, in front of the first verb (Tu le peux appeler ✗). The rule is simple: the pronoun goes in front of the verb whose object it is. One more point: en (last unit) is for an unspecified amount, \"some\" (du sirop → j'en prends), while le / la / les are for a specific thing, \"it / them\" (ce sirop, mon sirop → je le prends).",
+      "table": [
+        [
+          "le",
+          "masculine singular (it, him)",
+          "Ce médicament ? Je le prends."
+        ],
+        [
+          "la",
+          "feminine singular (it, her)",
+          "L'ordonnance ? Je la donne."
+        ],
+        [
+          "l'",
+          "le or la before a vowel or silent h",
+          "Ma carte ? Je l'ai."
+        ],
+        [
+          "les",
+          "plural, masculine and feminine (them)",
+          "Les comprimés ? Je les avale."
+        ],
+        [
+          "negative",
+          "ne + pronoun + verb + pas",
+          "Je ne les trouve pas."
+        ],
+        [
+          "two verbs",
+          "first verb + pronoun + infinitive",
+          "Je vais la donner."
+        ],
+        [
+          "me, te, nous, vous",
+          "me, you, us, you",
+          "Le médecin vous examine."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Tu connais la docteure Roy ? — Oui, je la connais bien.",
+          "fa": "Do you know Dr. Roy? — Yes, I know her well."
+        },
+        {
+          "fr": "Ce sirop est bon ; je le prends tous les soirs.",
+          "fa": "This syrup is good; I take it every evening."
+        },
+        {
+          "fr": "Votre carte d'assurance maladie ? — Oui, je l'ai.",
+          "fa": "Your health insurance card? — Yes, I have it."
+        },
+        {
+          "fr": "La docteure Roy est gentille ; ses patients l'aiment beaucoup.",
+          "fa": "Dr. Roy is kind; her patients like her a lot."
+        },
+        {
+          "fr": "Mes médicaments ? Je ne les trouve pas !",
+          "fa": "My medicines? I can't find them!"
+        },
+        {
+          "fr": "L'ordonnance, je vais la donner au pharmacien.",
+          "fa": "The prescription, I'm going to give it to the pharmacist."
+        },
+        {
+          "fr": "Le médecin est là ; tu peux l'appeler maintenant.",
+          "fa": "The doctor is here; you can call him now."
+        },
+        {
+          "fr": "Le médecin vous examine dans cinq minutes.",
+          "fa": "The doctor will examine you in five minutes."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Tu prends ce médicament ? — Oui, je ___ prends le soir.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "Do you take this medicine? — Yes, I take it in the evening.",
+          "why": "médicament is masculine singular → le, placed before the verb."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous avez votre carte d'assurance maladie ? — Oui, je ___ dans mon sac.",
+          "answer": "l'ai",
+          "options": [
+            "la ai",
+            "les ai",
+            "l'ai"
+          ],
+          "fa": "Do you have your health insurance card? — Yes, I have it in my bag.",
+          "why": "carte is feminine singular → la, which becomes l' before the vowel of ai."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ces comprimés, vous ___ avalez avec un verre d'eau.",
+          "answer": "les",
+          "options": [
+            "le",
+            "les",
+            "la"
+          ],
+          "fa": "These tablets, you swallow them with a glass of water.",
+          "why": "comprimés is plural → les."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'ordonnance ? Je vais ___ donner au pharmacien.",
+          "answer": "la",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "The prescription? I'm going to give it to the pharmacist.",
+          "why": "ordonnance is feminine → la; with two verbs, the pronoun goes before the infinitive."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne connais pas ce médecin. Et toi, tu ___ connais ?",
+          "answer": "le",
+          "options": [
+            "les",
+            "la",
+            "le"
+          ],
+          "fa": "I don't know this doctor. And you, do you know him?",
+          "why": "ce médecin is a man, so \"him\" = le."
+        },
+        {
+          "type": "cloze",
+          "fr": "La docteure Roy est très gentille. Ses patients ___ beaucoup.",
+          "answer": "l'aiment",
+          "options": [
+            "l'aiment",
+            "la aiment",
+            "les aiment"
+          ],
+          "fa": "Dr. Roy is very kind. Her patients like her a lot.",
+          "why": "\"her\" for a woman is la, which becomes l' before the vowel of aiment."
+        },
+        {
+          "type": "choice",
+          "q": "Which negative form is correct?",
+          "options": [
+            "Je ne prends la pas.",
+            "Je la ne prends pas.",
+            "Je ne la prends pas."
+          ],
+          "answer": 2,
+          "why": "The pronoun sticks to the verb and ne … pas goes around both: Je ne la prends pas."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Tu peux l'appeler demain.",
+            "Tu le peux appeler demain.",
+            "Tu peux appeler le demain."
+          ],
+          "answer": 0,
+          "why": "With two verbs, the pronoun goes before the infinitive: Tu peux l'appeler."
+        },
+        {
+          "type": "order",
+          "fr": "Je le prends trois fois par jour.",
+          "fa": "I take it three times a day."
+        },
+        {
+          "type": "order",
+          "fr": "Je ne les trouve pas.",
+          "fa": "I can't find them."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je prends le tous les soirs.",
+          "right": "Je le prends tous les soirs.",
+          "why": "In French the object pronoun goes before the verb, not after it as in \"I take it\"."
+        },
+        {
+          "wrong": "Je la ai dans mon sac.",
+          "right": "Je l'ai dans mon sac.",
+          "why": "Before a verb starting with a vowel, la and le become l'."
+        },
+        {
+          "wrong": "Tu le peux appeler demain.",
+          "right": "Tu peux l'appeler demain.",
+          "why": "With two verbs, the pronoun goes before the infinitive, because it is the infinitive's object."
+        },
+        {
+          "wrong": "Je ne prends le pas.",
+          "right": "Je ne le prends pas.",
+          "why": "In the negative, ne … pas goes around the pronoun and the verb together."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Il faut + infinitif ; l'impératif avec un pronom",
+        "fa": "Il faut, and commands with a pronoun"
+      },
+      "explain": "**Il faut + infinitive: \"you have to\"**\nTo say that something is necessary or required, French uses **il faut + infinitive**. This il doesn't refer to anyone (like the il in il y a, or English \"it\" in \"it's raining\"), so faut never changes with the person. The second verb is **always an infinitive**:\n**Il faut** boire beaucoup d'eau. (You need to drink lots of water.)\n**Il faut** prendre rendez-vous. (You have to make an appointment.)\nEnglish changes the subject (I must, you must, we have to); French doesn't: Il faut boire, never Il faut buvez.\n\n**Negative: il ne faut pas**\nFor \"you mustn't\" or \"it's not allowed\", ne … pas goes around faut and the infinitive stays after it:\n**Il ne faut pas** sortir.\n**Il ne faut pas** oublier votre carte.\nWatch out: il ne faut pas means \"you must not\", not \"you don't have to\". These sentences have no specific subject; the situation tells you who is meant, and doctors and pharmacists use them all the time. Don't confuse faut with fait (from faire) or faux (wrong): they sound exactly the same (\"foh\"), but the meanings are completely different.\n\n**Positive commands + pronoun**\nIn a **positive** command, the object pronoun, for once, goes **after the verb**, joined to it with a hyphen, just like English \"take it\". As before, the gender and number of the noun decide le, la or les:\nPrenez **ce comprimé**. → **Prenez-le**.\nApportez **l'ordonnance**. → **Apportez-la**.\nPrenez **les comprimés**. → **Prenez-les**.\nSpecial case: in a positive command, **me** becomes **moi** and te becomes toi:\n**Appelez-moi** demain. (Call me tomorrow.)\n\n**Negative commands, and the usual mistake**\nIn a **negative** command, the pronoun goes back to its usual place **before the verb**, and the hyphen disappears: ne + pronoun + verb + pas.\nNe **le** prenez pas. Ne **les** prenez pas le matin.\nNe **l'**appelle pas. (le becomes l' before a vowel.)\nThe common mistake is to put the positive form inside ne … pas (N'appelle-le pas ✗, copying \"don't call him\"), or to put the pronoun first in a positive command (La apportez ✗). In short: positive → verb-pronoun; negative → ne + pronoun + verb + pas. And never say Appelez-me.",
+      "examples": [
+        {
+          "fr": "Il faut prendre rendez-vous à la clinique.",
+          "fa": "You have to make an appointment at the clinic."
+        },
+        {
+          "fr": "Avec un rhume, il faut boire beaucoup d'eau.",
+          "fa": "With a cold, you need to drink lots of water."
+        },
+        {
+          "fr": "Il ne faut pas oublier votre carte.",
+          "fa": "You mustn't forget your card."
+        },
+        {
+          "fr": "Voici votre ordonnance : apportez-la à la pharmacie.",
+          "fa": "Here's your prescription: take it to the pharmacy."
+        },
+        {
+          "fr": "Votre médicament ? Prenez-le après le repas.",
+          "fa": "Your medicine? Take it after the meal."
+        },
+        {
+          "fr": "Ce médicament est fort : ne le prenez pas le matin.",
+          "fa": "This medicine is strong: don't take it in the morning."
+        },
+        {
+          "fr": "J'ai vos résultats. Appelez-moi demain, s'il vous plaît.",
+          "fa": "I have your results. Please call me tomorrow."
+        },
+        {
+          "fr": "La clinique est fermée : ne l'appelle pas maintenant.",
+          "fa": "The clinic is closed: don't call it now."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Vous avez la grippe : il faut ___ beaucoup d'eau.",
+          "answer": "boire",
+          "options": [
+            "buvez",
+            "boire",
+            "bois"
+          ],
+          "fa": "You have the flu: you need to drink lots of water.",
+          "why": "After il faut, always use the infinitive: il faut boire."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il ne ___ pas prendre ce médicament avec de l'alcool.",
+          "answer": "faut",
+          "options": [
+            "faut",
+            "fait",
+            "faux"
+          ],
+          "fa": "You mustn't take this medicine with alcohol.",
+          "why": "\"You mustn't\" = il ne faut pas + infinitive; don't confuse faut with fait and faux, which sound the same."
+        },
+        {
+          "type": "cloze",
+          "fr": "Voici votre ordonnance. ___ à la pharmacie.",
+          "answer": "Apportez-la",
+          "options": [
+            "La apportez",
+            "Apportez-la",
+            "Apportez-le"
+          ],
+          "fa": "Here's your prescription. Take it to the pharmacy.",
+          "why": "In a positive command the pronoun goes after the verb; ordonnance is feminine → Apportez-la."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce sirop est pour la toux. ___ le soir.",
+          "answer": "Prenez-le",
+          "options": [
+            "Prenez-le",
+            "Le prenez",
+            "Prenez-la"
+          ],
+          "fa": "This syrup is for the cough. Take it in the evening.",
+          "why": "sirop is masculine → le, and in a positive command it goes after the verb: Prenez-le."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ces comprimés sont forts. Ne ___ pas le matin.",
+          "answer": "les prenez",
+          "options": [
+            "prenez-les",
+            "le prenez",
+            "les prenez"
+          ],
+          "fa": "These tablets are strong. Don't take them in the morning.",
+          "why": "In a negative command the pronoun goes back before the verb, and comprimés is plural: Ne les prenez pas."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai les résultats de vos examens. ___ demain matin, s'il vous plaît.",
+          "answer": "Appelez-moi",
+          "options": [
+            "Appelez-moi",
+            "Appelez-me",
+            "Me appelez"
+          ],
+          "fa": "I have your test results. Please call me tomorrow morning.",
+          "why": "In a positive command, me becomes moi and goes after the verb: Appelez-moi."
+        },
+        {
+          "type": "choice",
+          "q": "What is the negative of \"Appelle-le !\"?",
+          "options": [
+            "N'appelle-le pas !",
+            "Ne l'appelle pas !",
+            "Ne appelle pas le !"
+          ],
+          "answer": 1,
+          "why": "In a negative command the pronoun goes before the verb: Ne l'appelle pas."
+        },
+        {
+          "type": "choice",
+          "q": "What does \"Il faut prendre rendez-vous.\" mean?",
+          "options": [
+            "You have to make an appointment.",
+            "He is making an appointment.",
+            "It's impossible to get an appointment."
+          ],
+          "answer": 0,
+          "why": "il faut + infinitive means \"you have to\"; il doesn't refer to a person here."
+        },
+        {
+          "type": "order",
+          "fr": "Il faut prendre rendez-vous à la clinique.",
+          "fa": "You have to make an appointment at the clinic."
+        },
+        {
+          "type": "order",
+          "fr": "Ne les prenez pas le matin.",
+          "fa": "Don't take them in the morning."
+        }
+      ],
+      "table": [
+        [
+          "il faut + infinitive",
+          "you have to …",
+          "Il faut boire beaucoup d'eau."
+        ],
+        [
+          "il ne faut pas + infinitive",
+          "you mustn't …",
+          "Il ne faut pas sortir."
+        ],
+        [
+          "positive command + le",
+          "verb-le",
+          "Prenez-le."
+        ],
+        [
+          "positive command + la",
+          "verb-la",
+          "Apportez-la."
+        ],
+        [
+          "positive command + les",
+          "verb-les",
+          "Prenez-les."
+        ],
+        [
+          "positive command + me",
+          "verb-moi",
+          "Appelez-moi."
+        ],
+        [
+          "negative command",
+          "ne + pronoun + verb + pas",
+          "Ne les prenez pas."
+        ],
+        [
+          "negative command before a vowel",
+          "ne + l' + verb + pas",
+          "Ne l'appelle pas."
+        ]
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il faut buvez beaucoup d'eau.",
+          "right": "Il faut boire beaucoup d'eau.",
+          "why": "After il faut the verb is never conjugated: it is always an infinitive."
+        },
+        {
+          "wrong": "La apportez à la pharmacie.",
+          "right": "Apportez-la à la pharmacie.",
+          "why": "In a positive command the pronoun goes after the verb, joined with a hyphen."
+        },
+        {
+          "wrong": "N'appelle-le pas !",
+          "right": "Ne l'appelle pas !",
+          "why": "In a negative command the pronoun moves back before the verb and the hyphen goes."
+        },
+        {
+          "wrong": "Appelez-me demain.",
+          "right": "Appelez-moi demain.",
+          "why": "In a positive command, me turns into moi."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "À la clinique sans rendez-vous",
+      "fa": "At the walk-in clinic"
+    },
+    "context": "Sarah has been sick for a few days and goes to a walk-in clinic in Montréal. Dr. Roy examines her.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Bonjour madame Miller. Vous avez votre carte d'assurance maladie ?",
+        "fa": "Hello, Ms. Miller. Do you have your health insurance card?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Oui, je l'ai. La voici.",
+        "fa": "Yes, I have it. Here it is."
+      },
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Merci. Quels sont vos symptômes ?",
+        "fa": "Thank you. What are your symptoms?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Je tousse beaucoup et j'ai de la fièvre. Ça a commencé lundi.",
+        "fa": "I'm coughing a lot and I have a fever. It started on Monday."
+      },
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Je vais vous examiner. Respirez fort, s'il vous plaît. Bien. Ce n'est pas grave : c'est une grippe.",
+        "fa": "I'm going to examine you. Take a deep breath, please. Good. It's nothing serious: it's the flu."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Est-ce qu'il faut prendre des médicaments ?",
+        "fa": "Do I need to take any medicine?"
+      },
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Oui. Voici votre ordonnance. Ces comprimés, prenez-les matin et soir, après le repas.",
+        "fa": "Yes. Here's your prescription. These tablets, take them morning and evening, after meals."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "D'accord. Est-ce que je peux aller au travail demain ?",
+        "fa": "OK. Can I go to work tomorrow?"
+      },
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Non, ne sortez pas. Il faut rester à la maison trois jours et boire beaucoup d'eau.",
+        "fa": "No, don't go out. You need to stay home for three days and drink lots of water."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Très bien. Merci, docteure. Bonne journée !",
+        "fa": "All right. Thank you, doctor. Have a good day!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What symptoms does Sarah have?",
+        "options": [
+          "A cough and a fever",
+          "A sore knee and shoulder",
+          "An allergy to a medicine"
+        ],
+        "answer": 0,
+        "why": "She says: \"Je tousse beaucoup et j'ai de la fièvre\"."
+      },
+      {
+        "q": "When did Sarah's illness start?",
+        "options": [
+          "Yesterday",
+          "On Monday",
+          "Three days ago"
+        ],
+        "answer": 1,
+        "why": "She says: \"Ça a commencé lundi\". The number trois is about the days of rest."
+      },
+      {
+        "q": "When should Sarah take the tablets?",
+        "options": [
+          "Only at night, before bed",
+          "Morning and evening, before meals",
+          "Morning and evening, after meals"
+        ],
+        "answer": 2,
+        "why": "The doctor says: \"prenez-les matin et soir, après le repas\"."
+      },
+      {
+        "q": "How many days must Sarah stay home?",
+        "options": [
+          "Three days",
+          "Two days",
+          "A week"
+        ],
+        "answer": 0,
+        "why": "The doctor says: \"Il faut rester à la maison trois jours\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Avis aux patients",
+      "fa": "Notice to patients"
+    },
+    "kind": "affiche",
+    "fr": "CLINIQUE MÉDICALE DU PARC\nAvis aux patients\n\nPour un rendez-vous : téléphonez à la clinique ou prenez rendez-vous en ligne.\nSans rendez-vous : il faut arriver avant 8 h. Les places sont limitées.\nVotre carte d'assurance maladie : apportez-la et présentez-la à l'accueil.\nVous toussez ou vous avez de la fièvre ? Mettez un masque. Il y en a à l'entrée.\nVotre ordonnance : ne la perdez pas ! Le pharmacien va la demander.\nIl ne faut pas téléphoner à la clinique pour une urgence grave : appelez le 911.\n\nMerci et bonne santé !",
+    "fa": "PARK MEDICAL CLINIC\nNotice to patients\n\nFor an appointment: phone the clinic or book online.\nWalk-in: you must arrive before 8 a.m. Places are limited.\nYour health insurance card: bring it and show it at reception.\nAre you coughing or do you have a fever? Put on a mask. There are some at the entrance.\nYour prescription: don't lose it! The pharmacist will ask for it.\nDo not phone the clinic for a serious emergency: call 911.\n\nThank you, and stay healthy!",
+    "questions": [
+      {
+        "q": "Without an appointment, when must you arrive at the clinic?",
+        "options": [
+          "Before 8 a.m.",
+          "After 8 a.m.",
+          "Any time you like"
+        ],
+        "answer": 0,
+        "why": "The text says: \"Sans rendez-vous : il faut arriver avant 8 h\"."
+      },
+      {
+        "q": "Who must you show your health insurance card to?",
+        "options": [
+          "The pharmacist",
+          "The clinic's reception",
+          "The emergency room"
+        ],
+        "answer": 1,
+        "why": "\"apportez-la et présentez-la à l'accueil\"; la means the card. Note: l'accueil is the reception desk."
+      },
+      {
+        "q": "Who has to wear a mask?",
+        "options": [
+          "All patients",
+          "Only people without an appointment",
+          "People who are coughing or have a fever"
+        ],
+        "answer": 2,
+        "why": "The text says: \"Vous toussez ou vous avez de la fièvre ? Mettez un masque\"."
+      },
+      {
+        "q": "What should you do in a serious emergency?",
+        "options": [
+          "Phone the clinic",
+          "Call 911",
+          "Book an appointment online"
+        ],
+        "answer": 1,
+        "why": "The text says: \"Il ne faut pas téléphoner à la clinique pour une urgence grave : appelez le 911\"."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Liaison: where it's required and where it's forbidden",
+    "explain": "Liaison means that the silent final consonant of a word (normally not pronounced) is carried over to the vowel at the start of the next word. You met it in A1 with vous avez (\"voo-za-vay\"). English does something similar with \"an apple\" or \"far away\", but in French there are clear rules.\n\n**Required:** between an article or adjective and a noun (les enfants, un ami, mon ordonnance), between a pronoun and its verb (vous avez, ils ont, je les ai, il y en a), and after très, dans, chez, en.\n\n**Forbidden:** after et, between a noun subject and its verb (le patient | attend), and between a singular noun and the adjective after it (un médicament | efficace).\n\nIn liaison, s and x sound like \"z\", and d sounds like \"t\". Don't pause or put a glottal stop before the vowel as English speakers often do: glide straight on.",
+    "examples": [
+      {
+        "fr": "Vous avez mal ?",
+        "fa": "\"voo-za-vay\" — required liaison between pronoun and verb"
+      },
+      {
+        "fr": "Je les ai dans mon sac.",
+        "fa": "\"lay-zay\" — required liaison between les and the verb"
+      },
+      {
+        "fr": "Le patient attend.",
+        "fa": "No liaison — the final t of patient does not link to attend"
+      },
+      {
+        "fr": "un médecin et une infirmière",
+        "fa": "Never a liaison after et: \"ay une\", not \"ay-t une\""
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short message to your manager: say you're sick, what your symptoms are, what the doctor said and when you'll be back at work.",
+    "minWords": 40,
+    "model": "Bonjour madame Lavoie,\nJe suis malade aujourd'hui. J'ai de la fièvre, je tousse beaucoup et j'ai mal à la tête. Ce matin, j'ai vu le médecin à la clinique : c'est la grippe. Il faut rester au lit trois jours. J'ai des médicaments : je les prends matin et soir. Je vais revenir au travail lundi.\nMerci et bonne journée,\nSarah",
+    "checklist": [
+      "I described my symptoms (j'ai de la fièvre, je tousse, j'ai mal à …)",
+      "I wrote one sentence with il faut",
+      "I used le / la / les at least once instead of repeating a noun",
+      "I opened and closed the message politely"
+    ]
+  },
+  "speaking": {
+    "prompt": "You're at the pharmacy. Tell the pharmacist what's wrong and since when, and ask how you should take the medicine.",
+    "model": "Bonjour monsieur. Je ne me sens pas bien : j'ai un rhume et je tousse beaucoup, surtout la nuit. Ça a commencé samedi. Est-ce que vous avez un sirop pour la toux ? Est-ce qu'il faut le prendre avant ou après le repas ? Merci beaucoup !",
+    "hints": [
+      "Je ne me sens pas bien : ...",
+      "Ça a commencé ...",
+      "Est-ce que vous avez ... ?",
+      "Est-ce qu'il faut le prendre ... ?"
+    ]
+  },
+  "tefTip": "The TEF Canada listening test is full of short messages such as voicemails and announcements. Their key words are exactly these: il faut, il ne faut pas and commands (apportez-la, ne le prenez pas). Whenever you hear them, that's where the main instruction or advice is."
+}

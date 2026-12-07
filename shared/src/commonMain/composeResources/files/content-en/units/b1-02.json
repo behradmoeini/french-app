@@ -1,0 +1,267 @@
+{
+  "id": "b1-02",
+  "level": "B1",
+  "order": 2,
+  "emoji": "📰",
+  "title": {
+    "fr": "Faits divers",
+    "fa": "News stories (TEF writing Section A)",
+    "en": "News stories (TEF writing A)"
+  },
+  "goals": [
+    "Understand a news item about an incident (theft, fire, accident) and find its key information",
+    "Write in a newspaper style using the passive voice and nouns formed from verbs",
+    "Continue a news story in the format of TEF Canada writing Section A (at least 80 words)"
+  ],
+  "vocab": [
+    {"fr": "le fait divers", "fa": "news item (accident, crime, odd event)", "en": "news item (accident, crime, odd event)", "pos": "n", "g": "m",
+     "ex": {"fr": "J'ai lu ce fait divers dans le journal.", "fa": "I read this news item in the paper."},
+     "note": "Plural: les faits divers. Short reports on thefts, accidents, fires and strange events; the \"in brief\" or local crime column."},
+    {"fr": "voler", "fa": "to steal", "en": "to steal", "pos": "v",
+     "ex": {"fr": "On m'a volé mon portefeuille dans le métro.", "fa": "My wallet was stolen on the metro."},
+     "note": "Also means \"to fly\". The noun has both meanings too: le vol = flight and theft. voler quelque chose à quelqu'un = to steal something from someone."},
+    {"fr": "le cambriolage", "fa": "burglary; break-in", "en": "burglary; break-in", "pos": "n", "g": "m",
+     "ex": {"fr": "Il y a eu trois cambriolages dans le quartier.", "fa": "There have been three burglaries in the neighbourhood."},
+     "note": "Verb: cambrioler. A burglar: le cambrioleur."},
+    {"fr": "le voleur", "fa": "thief", "en": "thief", "pos": "n", "g": "m",
+     "ex": {"fr": "Le voleur est entré par la fenêtre.", "fa": "The thief got in through the window."},
+     "note": "Feminine: la voleuse."},
+    {"fr": "dérober", "fa": "to steal (press register)", "en": "to steal (press register)", "pos": "v",
+     "ex": {"fr": "Les voleurs ont dérobé des bijoux.", "fa": "The thieves stole some jewellery."},
+     "note": "Formal synonym of voler, frequent in the news. Think of English \"rob\" (dé-rober)."},
+    {"fr": "l'incendie", "fa": "fire (blaze)", "en": "fire (blaze)", "pos": "n", "g": "m",
+     "ex": {"fr": "Un incendie a détruit trois maisons.", "fa": "A fire destroyed three houses."},
+     "note": "Masculine even though it ends in e: un incendie. Related to English \"incendiary\"."},
+    {"fr": "le témoin", "fa": "witness", "en": "witness", "pos": "n", "g": "m",
+     "ex": {"fr": "Un témoin a vu deux hommes sortir.", "fa": "A witness saw two men come out."},
+     "note": "Stays masculine for a woman: Elle est le seul témoin."},
+    {"fr": "le témoignage", "fa": "testimony; account; statement", "en": "testimony; account", "pos": "n", "g": "m",
+     "ex": {"fr": "La police a écouté son témoignage.", "fa": "The police listened to his statement."},
+     "note": "Verb: témoigner (to testify)."},
+    {"fr": "l'enquête", "fa": "investigation; inquiry", "en": "investigation", "pos": "n", "g": "f",
+     "ex": {"fr": "La police a ouvert une enquête.", "fa": "The police have opened an investigation."},
+     "note": "ouvrir une enquête = to open an investigation. The ê marks a lost s: enquête ≈ inquest. An investigator: un enquêteur."},
+    {"fr": "le suspect", "fa": "suspect", "en": "suspect", "pos": "n", "g": "m",
+     "ex": {"fr": "Le suspect a été arrêté hier soir.", "fa": "The suspect was arrested last night."},
+     "note": "Final ct often silent: \"süs-PAY\". Feminine: la suspecte (where ct is pronounced)."},
+    {"fr": "la victime", "fa": "victim", "en": "victim", "pos": "n", "g": "f",
+     "ex": {"fr": "La victime a été transportée à l'hôpital.", "fa": "The victim was taken to hospital."},
+     "note": "Always feminine, even for a man: so the participle agrees in the feminine."},
+    {"fr": "les dégâts", "fa": "damage", "en": "damage", "pos": "n", "g": "m",
+     "ex": {"fr": "L'orage a causé des dégâts importants.", "fa": "The storm caused serious damage."},
+     "note": "Always plural (English \"damage\" is singular); final ts silent."},
+    {"fr": "blesser", "fa": "to injure; to wound", "en": "to injure", "pos": "v",
+     "ex": {"fr": "Deux personnes ont été blessées dans l'accident.", "fa": "Two people were injured in the accident."},
+     "note": "False friend! Nothing to do with English \"bless\" (that is bénir). un blessé = an injured person."},
+    {"fr": "interroger", "fa": "to question; to interview", "en": "to question", "pos": "v",
+     "ex": {"fr": "Les policiers ont interrogé tous les voisins.", "fa": "The police questioned all the neighbours."}},
+    {"fr": "l'arrestation", "fa": "arrest", "en": "arrest", "pos": "n", "g": "f",
+     "ex": {"fr": "L'arrestation du suspect a duré quelques minutes.", "fa": "The suspect's arrest took a few minutes."},
+     "note": "From arrêter, which in the news means \"to arrest\" (not just \"to stop\")."},
+    {"fr": "s'enfuir", "fa": "to run away; to flee", "en": "to run away; to flee", "pos": "v",
+     "ex": {"fr": "Le voleur s'est enfui à vélo.", "fa": "The thief got away on a bike."},
+     "note": "Past participle: enfui. Noun: la fuite (escape, getaway; also a leak)."},
+    {"fr": "le pompier", "fa": "firefighter", "en": "firefighter", "pos": "n", "g": "m",
+     "ex": {"fr": "Les pompiers sont arrivés en dix minutes.", "fa": "The firefighters arrived within ten minutes."},
+     "note": "Feminine: la pompière."},
+    {"fr": "les secours", "fa": "emergency services; rescuers", "en": "emergency services; rescuers", "pos": "n", "g": "m",
+     "ex": {"fr": "Un passant a appelé les secours.", "fa": "A passer-by called the emergency services."},
+     "note": "Final s silent. Au secours ! = Help!"},
+    {"fr": "porter plainte", "fa": "to file a complaint; to press charges", "en": "to file a complaint; to press charges", "pos": "expr",
+     "ex": {"fr": "La propriétaire a porté plainte contre lui.", "fa": "The owner pressed charges against him."},
+     "note": "Used with contre: porter plainte contre quelqu'un. Noun: la plainte (complaint)."},
+    {"fr": "se produire", "fa": "to occur; to happen", "en": "to occur; to happen", "pos": "v",
+     "ex": {"fr": "L'accident s'est produit vers minuit.", "fa": "The accident happened around midnight."},
+     "note": "More formal than se passer and arriver; typical of news reports. Not \"to produce\" here."},
+    {"fr": "avoir lieu", "fa": "to take place", "en": "to take place", "pos": "expr",
+     "ex": {"fr": "Le cambriolage a eu lieu pendant la nuit.", "fa": "The burglary took place during the night."}},
+    {"fr": "la veille", "fa": "the day before; the previous day", "en": "the day before", "pos": "n", "g": "f",
+     "ex": {"fr": "La veille, il avait neigé toute la journée.", "fa": "The day before, it had snowed all day."},
+     "note": "In a past narrative, use la veille instead of hier. Also the eve: la veille de Noël = Christmas Eve."},
+    {"fr": "le lendemain", "fa": "the next day; the following day", "en": "the next day", "pos": "n", "g": "m",
+     "ex": {"fr": "Le lendemain, tout le quartier parlait de l'incendie.", "fa": "The next day, the whole neighbourhood was talking about the fire."},
+     "note": "In a past narrative, use le lendemain instead of demain."},
+    {"fr": "sain et sauf", "fa": "safe and sound", "en": "safe and sound", "pos": "adj",
+     "ex": {"fr": "L'enfant a été retrouvé sain et sauf.", "fa": "The child was found safe and sound."},
+     "note": "Feminine: saine et sauve; plural: sains et saufs."},
+    {"fr": "éteindre", "fa": "to put out; to switch off", "en": "to put out; to switch off", "pos": "v",
+     "ex": {"fr": "Les pompiers ont éteint le feu rapidement.", "fa": "The firefighters quickly put out the fire."},
+     "note": "Past participle: éteint. Also for lights and the TV. Opposite: allumer. Related to \"extinguish\"."},
+    {"fr": "la disparition", "fa": "disappearance", "en": "disappearance", "pos": "n", "g": "f",
+     "ex": {"fr": "La disparition du tableau reste un mystère.", "fa": "The painting's disappearance remains a mystery."},
+     "note": "From disparaître (to disappear)."},
+    {"fr": "sur les lieux", "fa": "at the scene", "en": "at the scene", "pos": "expr",
+     "ex": {"fr": "Les policiers sont arrivés rapidement sur les lieux.", "fa": "The police quickly arrived at the scene."},
+     "note": "les lieux (plural) in the news means \"the scene\" (of the incident)."},
+    {"fr": "la piste", "fa": "lead; trail", "en": "lead; trail", "pos": "n", "g": "f",
+     "ex": {"fr": "Les enquêteurs suivent plusieurs pistes.", "fa": "The investigators are following several leads."},
+     "note": "Other meaning: track, path (la piste cyclable = cycle lane; la piste de ski = ski run)."},
+    {"fr": "le passant", "fa": "passer-by", "en": "passer-by", "pos": "n", "g": "m",
+     "ex": {"fr": "Un passant a tout vu.", "fa": "A passer-by saw everything."},
+     "note": "Feminine: la passante."},
+    {"fr": "selon", "fa": "according to", "en": "according to", "pos": "prep",
+     "ex": {"fr": "Selon la police, personne n'a été blessé.", "fa": "According to the police, nobody was injured."},
+     "note": "The key tool of news writing: selon un témoin, selon les pompiers."}
+  ],
+  "phrases": [
+    {"fr": "Que s'est-il passé exactement ?", "fa": "What exactly happened?", "en": "What exactly happened?"},
+    {"fr": "Un témoin a appelé la police.", "fa": "A witness called the police.", "en": "A witness called the police."},
+    {"fr": "Personne n'a été blessé.", "fa": "Nobody was injured.", "en": "Nobody was injured."},
+    {"fr": "Le suspect a été arrêté le lendemain.", "fa": "The suspect was arrested the next day.", "en": "The suspect was arrested the next day."},
+    {"fr": "Une enquête a été ouverte.", "fa": "An investigation has been opened.", "en": "An investigation has been opened."},
+    {"fr": "Les pompiers sont arrivés sur les lieux.", "fa": "The firefighters arrived at the scene.", "en": "The firefighters arrived at the scene."},
+    {"fr": "Le voleur s'est enfui à pied.", "fa": "The thief fled on foot.", "en": "The thief fled on foot."},
+    {"fr": "L'incendie a causé d'importants dégâts.", "fa": "The fire caused extensive damage.", "en": "The fire caused extensive damage."},
+    {"fr": "Selon la police, il s'agit d'un accident.", "fa": "According to the police, it was an accident.", "en": "According to the police, it is an accident."},
+    {"fr": "La victime a porté plainte.", "fa": "The victim filed a complaint.", "en": "The victim filed a complaint."},
+    {"fr": "Les faits se sont produits la veille.", "fa": "The events took place the day before.", "en": "The events occurred the day before."},
+    {"fr": "Tout le monde est sain et sauf.", "fa": "Everyone is safe and sound.", "en": "Everyone is safe and sound."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "La voix passive", "fa": "The passive voice"},
+      "explain": "**Why the passive?**\nIn the news, and especially in the faits divers column, the event and the victim matter more than whoever did it; sometimes nobody knows who did it. That's why you'll see lots of passive sentences in TEF news texts. The good news: French builds the passive just like English, with **être + past participle** (\"was arrested\" = a été arrêté):\nLa police a arrêté le voleur. → Le voleur **a été arrêté** (par la police).\nThe object of the active sentence (le voleur) becomes the subject of the passive one.\n\n**Building it in every tense**\nOnly **être** shows the tense; the past participle follows it:\nPresent: Une enquête **est** ouverte.\nPassé composé: Une enquête **a été** ouverte. être itself takes avoir in the passé composé: a été, ont été (English \"has been\").\nImparfait: La porte **était** fermée.\nPlus-que-parfait: La porte **avait été** ouverte.\nFuture: Le suspect **sera** interrogé. Les témoins **seront** interrogés.\nRemember: été itself never changes, and \"est été\" does not exist.\n\n**Agreement and par**\nUnlike English, the past participle always **agrees with the subject** of the passive sentence, like an adjective: La voiture a été vol**ée**. La victime a été transport**ée** à l'hôpital. Deux suspects ont été arrêt**és**. Trois personnes ont été bless**ées**. But personne (nobody) counts as masculine singular: Personne n'a été blessé.\nThe doer, if mentioned, is introduced by **par** (English \"by\"): L'incendie a été éteint **par** les pompiers. In the news it is often left out because it's obvious or unimportant: Le magasin a été cambriolé.\n\n**Common mistake: passive or active with être?**\nSome verbs take être in the active passé composé, which can look like a passive. Il **est arrivé** = he arrived (active; he did it himself). Il **a été arrêté** = he was arrested (passive; someone arrested him). How to tell: in the passive a form of être (a été, sera …) comes before the participle of a verb that takes an object (arrêter, voler, blesser). So Les pompiers sont arrivés and Le voleur s'est enfui are active, but Le magasin a été fermé par la police is passive. Also beware of English \"was\": \"the door was closed\" is usually la porte était fermée (a state), not a été fermée.",
+      "table": [
+        ["On ouvre une enquête.", "Une enquête est ouverte.", "present"],
+        ["On a ouvert une enquête.", "Une enquête a été ouverte.", "passé composé"],
+        ["On fermait la porte.", "La porte était fermée.", "imparfait"],
+        ["On avait ouvert la porte.", "La porte avait été ouverte.", "plus-que-parfait"],
+        ["On interrogera les témoins.", "Les témoins seront interrogés.", "future"],
+        ["On a volé la voiture.", "La voiture a été volée.", "agreement: feminine -e"],
+        ["On a arrêté deux suspects.", "Deux suspects ont été arrêtés.", "agreement: plural -s"],
+        ["Les pompiers ont éteint l'incendie.", "L'incendie a été éteint par les pompiers.", "the doer with par"]
+      ],
+      "examples": [
+        {"fr": "Le dépanneur a été cambriolé pendant la nuit.", "fa": "The convenience store was burgled during the night."},
+        {"fr": "Trois personnes ont été blessées dans l'accident.", "fa": "Three people were injured in the accident."},
+        {"fr": "Ma bicyclette a été volée hier soir.", "fa": "My bicycle was stolen last night."},
+        {"fr": "Les bijoux avaient été cachés dans une poubelle.", "fa": "The jewellery had been hidden in a bin."},
+        {"fr": "Le suspect sera interrogé demain par les enquêteurs.", "fa": "The suspect will be questioned tomorrow by the investigators."},
+        {"fr": "Les victimes ont été transportées à l'hôpital.", "fa": "The victims were taken to hospital."}
+      ],
+      "mistakes": [
+        {"wrong": "La victime est été transportée à l'hôpital.", "right": "La victime a été transportée à l'hôpital.", "why": "être takes avoir in the passé composé: a été (\"has been\"), not est été."},
+        {"wrong": "La voiture a été volé.", "right": "La voiture a été volée.", "why": "In the passive the participle agrees with the subject (la voiture, feminine singular); English has no such ending, so it's easy to forget."},
+        {"wrong": "Deux suspects ont étés arrêtés.", "right": "Deux suspects ont été arrêtés.", "why": "été never changes; only the final participle (arrêtés) agrees."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "La voiture a été ___ devant la pharmacie.", "answer": "volée", "options": ["volée", "volé", "volés", "voler"], "fa": "The car was stolen outside the pharmacy.", "why": "In the passive the participle agrees with the subject (la voiture, feminine singular): volée."},
+        {"type": "cloze", "fr": "Deux suspects ont ___ arrêtés hier soir.", "answer": "été", "options": ["étés", "été", "étaient", "eu"], "fa": "Two suspects were arrested last night.", "why": "Passive in the passé composé: avoir + été + past participle. été itself never changes."},
+        {"type": "cloze", "fr": "L'incendie a été éteint ___ les pompiers.", "answer": "par", "options": ["pour", "chez", "par", "à"], "fa": "The fire was put out by the firefighters.", "why": "In a passive sentence the doer is introduced by par (by)."},
+        {"type": "cloze", "fr": "Demain, les témoins ___ interrogés par la police.", "answer": "seront", "options": ["sera", "ont", "sont été", "seront"], "fa": "Tomorrow the witnesses will be questioned by the police.", "why": "Demain calls for the future and the subject is plural: seront interrogés."},
+        {"type": "cloze", "fr": "La victime ___ transportée à l'hôpital en ambulance.", "answer": "a été", "options": ["a été", "a", "est été", "ont été"], "fa": "The victim was taken to hospital by ambulance.", "why": "Passive in the past: a été + participle. être takes avoir in the passé composé, not être."},
+        {"type": "cloze", "fr": "Quand la police est arrivée, la porte avait été ___.", "answer": "ouverte", "options": ["ouvert", "ouverte", "ouvrir", "ouvertes"], "fa": "When the police arrived, the door had been opened.", "why": "The participle agrees with the subject (la porte, feminine singular): ouverte."},
+        {"type": "choice", "q": "What is the passive of «Un passant a retrouvé le sac.» ?", "options": ["Le sac est retrouvé par un passant.", "Le sac a été retrouvé par un passant.", "Le sac a retrouvé un passant."], "answer": 1, "why": "The original is in the passé composé, so its passive is a été + participle."},
+        {"type": "choice", "q": "Which sentence is passive?", "options": ["Les pompiers sont arrivés à minuit.", "Le voleur s'est enfui.", "Le magasin a été fermé par la police."], "answer": 2, "why": "Only here did the subject (le magasin) not do the action: a été fermé. The other two are active passé composé with être."},
+        {"type": "order", "fr": "Personne n'a été blessé.", "fa": "Nobody was injured."},
+        {"type": "order", "fr": "Une enquête a été ouverte ce matin.", "fa": "An investigation was opened this morning."}
+      ]
+    },
+    {
+      "title": {"fr": "La nominalisation et les repères de temps du récit", "fa": "Nominalisation and time markers in a narrative"},
+      "explain": "**Headlines without verbs**\nNewspaper headlines and short news items often have no verb: the verb becomes a **noun**. This is called nominalisation: On a arrêté un suspect → **Arrestation** d'un suspect. English headlines do something similar (\"Arrest of suspect in museum theft\"). In a headline the article is often dropped too: **Vol** d'un tableau au musée. In the body of the article the same nouns help you avoid repeating the verb: Le suspect a été arrêté mardi. **Cette arrestation** a surpris ses voisins. In the TEF writing test, where you continue a news story, this skill makes your writing sound like real journalism.\n\n**Common suffixes**\n**-tion** (feminine): arrêter → l'arrestation, disparaître → la disparition\n**-ment** (masculine): changer → le changement, déménager → le déménagement\n**-age** (masculine): cambrioler → le cambriolage, plural les cambriolages\n**-ure** (feminine): fermer → la fermeture, ouvrir → l'ouverture\nSome are irregular and must be learnt: voler → le vol, s'enfuir → la fuite, mourir → la mort.\nGuess the gender from the suffix and match the demonstrative: **cette** arrestation, **ce** changement, **ces** cambriolages.\n\n**Time in a past narrative**\nWhen you tell a story in the past, the reference point is no longer your today but the day of the event. English does the same in careful writing (\"the next day\", \"the day before\"), and French is strict about it:\nhier → **la veille** (the day before)\ndemain → **le lendemain** (the next day)\naujourd'hui → **ce jour-là** (that day)\nil y a deux jours → **deux jours plus tôt** (two days earlier)\ndans deux jours → **deux jours plus tard** (two days later)\nExample: L'accident s'est produit le 3 mai. La veille, il avait beaucoup plu. Le lendemain, la route a été fermée.\n\n**Common mistakes**\nUsing demain or hier inside a past story: «Le voleur s'est enfui lundi. Demain, la police l'a retrouvé» makes no sense; you must say **Le lendemain**. demain and hier only refer to the real today. Second mistake: putting an infinitive or a past participle in a headline instead of a noun («Voler un tableau», «Volé d'un tableau»). After le, la, cette and ces you always need a noun.",
+      "table": [
+        ["arrêter", "l'arrestation", "arrest"],
+        ["disparaître", "la disparition", "disappearance"],
+        ["changer", "le changement", "change"],
+        ["cambrioler", "le cambriolage (des cambriolages)", "burglary; break-in"],
+        ["fermer / ouvrir", "la fermeture / l'ouverture", "closure / opening"],
+        ["voler / s'enfuir", "le vol / la fuite", "theft / escape (irregular)"],
+        ["hier → la veille", "demain → le lendemain", "the day before / the next day"],
+        ["aujourd'hui → ce jour-là", "il y a deux jours → deux jours plus tôt", "that day / two days earlier"],
+        ["dans deux jours", "deux jours plus tard", "two days later"]
+      ],
+      "examples": [
+        {"fr": "Fermeture du pont Jacques-Cartier après un accident", "fa": "Jacques-Cartier Bridge closed after an accident"},
+        {"fr": "Trois cambriolages en une semaine dans le quartier", "fa": "Three burglaries in one week in the neighbourhood"},
+        {"fr": "Après la disparition du tableau, le musée a fermé ses portes.", "fa": "After the painting disappeared, the museum closed its doors."},
+        {"fr": "Le suspect a été arrêté mardi ; cette arrestation a surpris le quartier.", "fa": "The suspect was arrested on Tuesday; the arrest surprised the neighbourhood."},
+        {"fr": "Le vol a eu lieu lundi ; la veille, un homme avait visité le magasin.", "fa": "The theft took place on Monday; the day before, a man had visited the shop."},
+        {"fr": "Le lendemain, la police a retrouvé la voiture à Laval.", "fa": "The next day, the police found the car in Laval."}
+      ],
+      "mistakes": [
+        {"wrong": "Le voleur s'est enfui lundi. Demain, la police l'a retrouvé.", "right": "Le voleur s'est enfui lundi. Le lendemain, la police l'a retrouvé.", "why": "In a past narrative \"the next day\" is le lendemain; demain only means tomorrow from today."},
+        {"wrong": "Voler un tableau au musée", "right": "Vol d'un tableau au musée", "why": "A headline is built on a noun, not an infinitive: voler → le vol."},
+        {"wrong": "La disparu du tableau reste un mystère.", "right": "La disparition du tableau reste un mystère.", "why": "disparu is a past participle; the noun from disparaître is la disparition."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Le suspect a été arrêté mardi. Cette ___ a surpris ses voisins.", "answer": "arrestation", "options": ["arrêt", "arrêter", "arrestation", "arrêté"], "fa": "The suspect was arrested on Tuesday. The arrest surprised his neighbours.", "why": "After cette you need a feminine noun; the noun from arrêter meaning \"to arrest\" is l'arrestation."},
+        {"type": "cloze", "fr": "Le tableau a disparu dimanche. La ___ du tableau reste un mystère.", "answer": "disparition", "options": ["disparu", "disparaître", "disparue", "disparition"], "fa": "The painting disappeared on Sunday. Its disappearance remains a mystery.", "why": "After la comes a noun: disparaître → la disparition."},
+        {"type": "cloze", "fr": "Le pont sera fermé demain. La ___ du pont durera trois jours.", "answer": "fermeture", "options": ["fermeture", "fermé", "fermer", "fermée"], "fa": "The bridge will be closed tomorrow. The closure will last three days.", "why": "The noun from fermer is built with the suffix -ure: la fermeture."},
+        {"type": "cloze", "fr": "On a cambriolé trois maisons. Ces ___ inquiètent les habitants.", "answer": "cambriolages", "options": ["cambriolage", "cambriolages", "cambrioler", "cambriolait"], "fa": "Three houses were burgled. These burglaries worry the residents.", "why": "After ces you need a plural noun: cambrioler → le cambriolage → ces cambriolages."},
+        {"type": "cloze", "fr": "L'accident s'est produit le 3 mai. ___, le 2 mai, il avait beaucoup plu.", "answer": "La veille", "options": ["Le lendemain", "Demain", "La veille", "Deux jours plus tard"], "fa": "The accident happened on 3 May. The day before, 2 May, it had rained a lot.", "why": "2 May is the day before the accident; in a past narrative that is la veille."},
+        {"type": "cloze", "fr": "Le voleur s'est enfui lundi soir. ___, mardi matin, la police l'a retrouvé.", "answer": "Le lendemain", "options": ["La veille", "Demain", "Deux jours plus tôt", "Le lendemain"], "fa": "The thief fled on Monday evening. The next day, Tuesday morning, the police found him.", "why": "Tuesday is the day after Monday; in a past narrative you say le lendemain instead of demain."},
+        {"type": "choice", "q": "Which headline suits the news «On a volé un tableau au musée.» ?", "options": ["Vol d'un tableau au musée", "Voler un tableau au musée", "Volé d'un tableau au musée"], "answer": 0, "why": "A headline is built on a noun: voler → le vol; the article is dropped in headlines."},
+        {"type": "choice", "q": "What is the noun from «s'enfuir» ?", "options": ["l'enfuite", "la fuite", "le fui"], "answer": 1, "why": "This one is irregular: s'enfuir → la fuite."},
+        {"type": "choice", "q": "In a past narrative, what do you say instead of «demain» ?", "options": ["la veille", "ce jour-là", "le lendemain"], "answer": 2, "why": "demain → le lendemain; hier → la veille; aujourd'hui → ce jour-là."},
+        {"type": "order", "fr": "La veille, il avait visité le magasin.", "fa": "The day before, he had visited the shop."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Incendie à Trois-Rivières", "fa": "Fire in Trois-Rivières"},
+    "context": "The morning news on a Quebec radio station. The presenter talks to a reporter at the scene and to a teenage witness.",
+    "lines": [
+      {"s": "A", "name": "La présentatrice", "fr": "Il est sept heures, voici les nouvelles. À Trois-Rivières, un incendie a détruit un immeuble de six logements la nuit dernière. Notre journaliste Mathieu Roy est sur les lieux. Bonjour, Mathieu.", "fa": "It's seven o'clock, here is the news. In Trois-Rivières, a fire destroyed a six-unit apartment building last night. Our reporter Mathieu Roy is at the scene. Good morning, Mathieu."},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Bonjour, Catherine. Oui, le feu s'est déclaré vers deux heures du matin, au deuxième étage de cet immeuble de la rue des Érables.", "fa": "Good morning, Catherine. Yes, the fire broke out at around two in the morning, on the second floor of this building on rue des Érables."},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Les douze locataires ont été évacués à temps. Personne n'a été blessé, mais deux personnes ont été conduites à l'hôpital par prudence, parce qu'elles avaient respiré de la fumée.", "fa": "The twelve tenants were evacuated in time. Nobody was injured, but two people were taken to hospital as a precaution, because they had breathed in smoke."},
+      {"s": "A", "name": "La présentatrice", "fr": "Comment les habitants ont-ils été réveillés ?", "fa": "How were the residents woken up?"},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Par un jeune voisin de seize ans. Il est avec moi. Samuel, que s'est-il passé ?", "fa": "By a sixteen-year-old neighbour. He's here with me. Samuel, what happened?"},
+      {"s": "C", "name": "Samuel", "fr": "Je rentrais d'une fête et j'ai vu de la fumée qui sortait d'une fenêtre. J'ai appelé les secours, puis j'ai frappé à toutes les portes.", "fa": "I was coming home from a party and I saw smoke coming out of a window. I called the emergency services, then I knocked on every door."},
+      {"s": "C", "name": "Samuel", "fr": "Au début, personne ne répondait. Tout le monde dormait. Alors j'ai crié très fort.", "fa": "At first, nobody answered. Everyone was asleep. So I shouted really loudly."},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Les pompiers sont arrivés en moins de dix minutes, mais ils ont mis trois heures à éteindre le feu.", "fa": "The firefighters arrived in under ten minutes, but it took them three hours to put out the fire."},
+      {"s": "A", "name": "La présentatrice", "fr": "Est-ce que la cause de l'incendie est connue ?", "fa": "Is the cause of the fire known?"},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Pas encore. Selon les pompiers, il s'agit probablement d'un accident : un appareil de chauffage avait été laissé allumé. Une enquête a été ouverte.", "fa": "Not yet. According to the firefighters, it was probably an accident: a heater had been left on. An investigation has been opened."},
+      {"s": "A", "name": "La présentatrice", "fr": "Et les locataires, où vont-ils dormir ce soir ?", "fa": "And the tenants, where will they sleep tonight?"},
+      {"s": "B", "name": "Mathieu Roy", "fr": "Ils ont été accueillis par la Croix-Rouge dans un hôtel du centre-ville. L'immeuble, lui, devra être démoli.", "fa": "The Red Cross has put them up in a downtown hotel. As for the building, it will have to be demolished."}
+    ],
+    "questions": [
+      {"q": "Quel est le sujet de ce reportage ?", "options": ["Un vol dans un immeuble", "Un incendie dans un immeuble d'habitation", "Un accident de la route", "L'ouverture d'un nouvel hôtel"], "answer": 1, "why": "The presenter says right at the start: «un incendie a détruit un immeuble de six logements»."},
+      {"q": "Comment vont les habitants de l'immeuble ?", "options": ["Deux personnes sont gravement blessées.", "Douze personnes ont été blessées.", "Un pompier a été blessé.", "Personne n'est blessé, mais deux personnes ont été conduites à l'hôpital."], "answer": 3, "why": "The reporter says: «Personne n'a été blessé, mais deux personnes ont été conduites à l'hôpital par prudence» (just as a precaution)."},
+      {"q": "Qu'a fait Samuel ?", "options": ["Il a appelé les secours et réveillé les voisins.", "Il a éteint le feu lui-même.", "Il a filmé l'incendie.", "Il a conduit deux personnes à l'hôpital."], "answer": 0, "why": "He says himself: «J'ai appelé les secours, puis j'ai frappé à toutes les portes»."},
+      {"q": "Que sait-on de la cause de l'incendie ?", "options": ["Un suspect a été arrêté.", "Quelqu'un a mis le feu volontairement.", "Elle est probablement accidentelle.", "Les pompiers refusent d'en parler."], "answer": 2, "why": "«Selon les pompiers, il s'agit probablement d'un accident»: a heater had been left on."},
+      {"q": "Pourquoi les locataires vont-ils dormir à l'hôtel ?", "options": ["Parce que la police veut les interroger.", "Parce que leur immeuble n'est plus habitable.", "Parce qu'ils ont peur d'un nouveau vol.", "Parce que l'hôtel appartient au propriétaire de l'immeuble."], "answer": 1, "why": "An inference: the fire destroyed the building («un incendie a détruit un immeuble») and it «devra être démoli», so nobody can live in it any more."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Un cambrioleur trahi par la neige", "fa": "A burglar betrayed by the snow"},
+    "kind": "fait divers",
+    "fr": "SAGUENAY – Un homme de 34 ans a été arrêté mardi matin, quelques heures après le cambriolage d'un dépanneur de la rue Racine.\n\nSelon la police, le vol a eu lieu vers trois heures du matin. La porte arrière du commerce a été forcée, et environ 800 dollars ont été dérobés dans la caisse, ainsi que plusieurs cartouches de cigarettes. L'alarme, en panne depuis la veille, n'a pas sonné.\n\nLe propriétaire, Jean Bouchard, a découvert les dégâts à son arrivée, à six heures. Les policiers n'ont pas cherché longtemps : il avait neigé pendant la nuit, et des traces de pas menaient du dépanneur à un immeuble situé à deux rues de là. Le suspect dormait dans son appartement quand les agents ont frappé à sa porte. L'argent et les cigarettes ont été retrouvés sous son lit.\n\n« En trente ans de commerce, c'est mon premier cambriolage, a déclaré monsieur Bouchard. Mais je remercie la neige ! » Dès le lendemain, une nouvelle alarme a été installée.\n\nL'homme, déjà connu de la police, sera présenté à un juge jeudi.",
+    "fa": "SAGUENAY – A 34-year-old man was arrested on Tuesday morning, a few hours after a break-in at a convenience store on rue Racine.\n\nAccording to the police, the theft took place at around 3 a.m. The back door of the shop was forced, and about 800 dollars was taken from the till, along with several cartons of cigarettes. The alarm, out of order since the day before, did not go off.\n\nThe owner, Jean Bouchard, discovered the damage when he arrived at six o'clock. The police didn't have to look far: it had snowed during the night, and footprints led from the store to a building two streets away. The suspect was asleep in his apartment when the officers knocked on his door. The money and the cigarettes were found under his bed.\n\n\"In thirty years in business, this is my first break-in,\" said Mr Bouchard. \"But I thank the snow!\" The very next day, a new alarm was installed.\n\nThe man, already known to the police, will appear before a judge on Thursday.",
+    "questions": [
+      {"q": "Qu'est-ce qui a été volé ?", "options": ["De l'argent et des cigarettes", "De l'argent et des bijoux", "Des cigarettes et de l'alcool", "La caisse du magasin"], "answer": 0, "why": "«environ 800 dollars ont été dérobés dans la caisse, ainsi que plusieurs cartouches de cigarettes»: the money was taken from the till, not the till itself."},
+      {"q": "Pourquoi l'alarme n'a-t-elle pas sonné ?", "options": ["Le voleur l'avait coupée.", "Le propriétaire avait oublié de l'allumer.", "Elle ne fonctionnait plus depuis la veille.", "Le dépanneur n'avait pas d'alarme."], "answer": 2, "why": "«L'alarme, en panne depuis la veille, n'a pas sonné»: the alarm had been broken since the day before."},
+      {"q": "Comment la police a-t-elle retrouvé le suspect ?", "options": ["Un témoin l'avait reconnu.", "Elle a suivi ses traces dans la neige.", "Il avait été filmé par une caméra.", "Il est revenu au dépanneur le matin."], "answer": 1, "why": "It had snowed overnight and the footprints led the police to his building: «il avait neigé pendant la nuit, et des traces de pas menaient du dépanneur à un immeuble»."},
+      {"q": "Que peut-on comprendre au sujet du suspect ?", "options": ["Il travaillait pour monsieur Bouchard.", "Il a agi avec un complice.", "C'est la première fois qu'il a des problèmes avec la police.", "Il habite tout près du dépanneur."], "answer": 3, "why": "An inference: the footprints led to a building «situé à deux rues de là» and he was asleep in his own apartment. «déjà connu de la police» rules out the \"first time\" option."},
+      {"q": "Quelle est l'attitude de monsieur Bouchard à la fin de l'article ?", "options": ["Il est furieux contre la police.", "Il garde le sens de l'humour.", "Il veut vendre son commerce.", "Il a peur de retourner travailler."], "answer": 1, "why": "He jokes: «Mais je remercie la neige !», so despite the break-in he keeps his sense of humour."}
+    ]
+  },
+  "pron": {
+    "title": "News-reading rhythm and the silent e",
+    "explain": "A newsreader splits each sentence into short **rhythm groups** (3 to 7 syllables). French doesn't stress individual words the way English does (REport, inVEStigate); only the **last syllable of each group** is slightly longer. The voice rises at the end of each group and falls at the end of the sentence. If you stress every word as in English, the news rhythm is lost.\n\n**Silent e:** an e without an accent in the middle of many common news words is not pronounced: le lend(e)main, sam(e)di, rapid(e)ment, la s(e)maine. It stays only when dropping it would bring three consonants together (as in appartement). A final e is silent too, and the consonant before it links to the next word: la port(e) arrière → \"la por-ta-RYAIR\".",
+    "examples": [
+      {"fr": "Un homme de trente-quatre ans a été arrêté mardi matin.", "fa": "A thirty-four-year-old man was arrested on Tuesday morning."},
+      {"fr": "le lendemain", "fa": "the next day"},
+      {"fr": "La porte arrière a été forcée.", "fa": "The back door was forced."},
+      {"fr": "Une enquête a été ouverte.", "fa": "An investigation has been opened."}
+    ]
+  },
+  "writing": {
+    "prompt": "TEF Canada writing Section A: you've read the start of this news story in a newspaper. Write what happens next: at least 80 words, in several paragraphs, in the third person and in a neutral news tone. Add new events (what happened next? what did the police and witnesses say? how did it end?) and don't rewrite the opening sentences.\n\nStart of the story:\n«MONTRÉAL – Hier après-midi, une promeneuse a trouvé un sac à dos dans le parc La Fontaine. À l'intérieur, il y avait cinq mille dollars en billets. Elle a aussitôt apporté le sac au poste de police du quartier.»",
+    "minWords": 80,
+    "model": "Les policiers ont examiné le sac avec attention. Sous les billets, ils ont découvert une facture au nom d'un restaurant du Plateau. Une enquête a été ouverte pour retrouver le propriétaire de l'argent.\n\nLe lendemain matin, un homme de 62 ans s'est présenté au poste. Selon son témoignage, il avait retiré cette somme la veille pour payer ses employés, puis il avait oublié son sac sur un banc. Son identité a été vérifiée et l'argent lui a été rendu.\n\nLe restaurateur a voulu remercier la promeneuse, mais celle-ci a refusé toute récompense. « Cet argent n'était pas à moi », a-t-elle simplement déclaré. Elle a finalement accepté une invitation à souper dans son restaurant.",
+    "checklist": [
+      "I didn't copy the opening and I added new events",
+      "My text has at least 80 words in 2 or 3 paragraphs",
+      "It's in the third person with a neutral tone: no je, no personal opinion",
+      "My past tenses are correct and I have at least two passive sentences (a été ouverte ...)",
+      "I used la veille / le lendemain and selon, and the story has a clear ending"
+    ]
+  },
+  "speaking": {
+    "prompt": "Something happened in your street last night (for example, a neighbour's car was stolen). Tell a friend about it: when and where it happened, who saw it, what the police did and how it ended.",
+    "model": "Tu ne sais pas ? Il y a eu un vol dans ma rue hier soir ! La voiture de mon voisin a été volée vers onze heures. Il l'avait garée devant chez lui, comme d'habitude. Une voisine a tout vu de sa fenêtre : deux jeunes ont cassé la vitre et ils sont partis très vite. Elle a appelé la police tout de suite. Les policiers sont arrivés dix minutes plus tard et ils ont écouté son témoignage. Ce matin, bonne nouvelle : la voiture a été retrouvée à Laval, mais les voleurs se sont enfuis. Mon voisin a porté plainte.",
+    "hints": ["Il y a eu ...", "... a été volé(e) / retrouvé(e)", "Un témoin a vu ...", "La police a ouvert une enquête.", "Finalement, ..."]
+  },
+  "tefTip": "In Section A of the TEF Canada writing test you're given the start of a fait divers and must continue it: at least 80 words, in several paragraphs, in the third person and in a news tone. Don't repeat the opening sentences, as they earn no marks. Keep a simple plan in mind: what happened next? → what did the police or witnesses say? → how did it end? One or two passive sentences and a selon instantly make your text sound like real news."
+}

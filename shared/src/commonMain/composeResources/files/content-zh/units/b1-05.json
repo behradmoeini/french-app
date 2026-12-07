@@ -1,0 +1,1121 @@
+{
+  "id": "b1-05",
+  "level": "B1",
+  "order": 5,
+  "emoji": "💡",
+  "title": {
+    "fr": "Conseils et hypothèses",
+    "fa": "建议与假设",
+    "en": "Advice and hypotheses"
+  },
+  "goals": [
+    "能用条件式（conditionnel）礼貌地提建议（tu devrais、à ta place ...）",
+    "能谈论假设的情况（si + imparfait 和 conditionnel）",
+    "能说明自己的问题，并为别人的问题提出解决办法"
+  ],
+  "vocab": [
+    {
+      "fr": "le conseil",
+      "fa": "建议；忠告",
+      "en": "(piece of) advice",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Merci pour tes conseils, ils m'ont aidé.",
+        "fa": "谢谢你的建议，帮了我大忙。"
+      },
+      "note": "是可数名词：un conseil, des conseils（和英语 advice 不同）。"
+    },
+    {
+      "fr": "conseiller",
+      "fa": "建议；劝",
+      "en": "to advise",
+      "pos": "v",
+      "ex": {
+        "fr": "Je te conseille de parler à ton patron.",
+        "fa": "我建议你跟老板谈谈。"
+      },
+      "note": "conseiller à quelqu'un de + 动词原形。"
+    },
+    {
+      "fr": "le souci",
+      "fa": "烦恼；麻烦事",
+      "en": "worry; problem",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle a des soucis d'argent en ce moment.",
+        "fa": "她最近手头紧，有经济上的烦恼。"
+      },
+      "note": "Pas de souci ! = 没问题！"
+    },
+    {
+      "fr": "la dette",
+      "fa": "债务；欠款",
+      "en": "debt",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il a encore beaucoup de dettes.",
+        "fa": "他还欠着很多债。"
+      },
+      "note": "avoir des dettes = 欠债。"
+    },
+    {
+      "fr": "économiser",
+      "fa": "存钱；节省",
+      "en": "to save (money)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'économise pour acheter une voiture.",
+        "fa": "我在存钱买车。"
+      },
+      "note": "les économies = 积蓄。"
+    },
+    {
+      "fr": "le budget",
+      "fa": "预算",
+      "en": "budget",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Tu devrais faire un budget chaque mois.",
+        "fa": "你应该每个月做个预算。"
+      },
+      "note": "末尾的 t 不发音；u 的发音同 tu 的 u（嘴唇圆、舌头靠前，像汉语拼音的 ü）。"
+    },
+    {
+      "fr": "les moyens",
+      "fa": "经济能力；财力",
+      "en": "means (financial)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous n'avons pas les moyens de déménager.",
+        "fa": "我们没钱搬家。"
+      },
+      "note": "avoir les moyens de + 动词原形 = 有能力（负担）做某事。总是用复数。"
+    },
+    {
+      "fr": "avoir du mal à",
+      "fa": "很难做到；做……有困难",
+      "en": "to have trouble (doing)",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai du mal à dormir en ce moment.",
+        "fa": "我最近很难入睡。"
+      },
+      "note": "+ 动词原形。别和 avoir mal à（……疼）混淆。"
+    },
+    {
+      "fr": "épuisé",
+      "fa": "筋疲力尽的",
+      "en": "exhausted",
+      "pos": "adj",
+      "ex": {
+        "fr": "Après sa semaine de travail, elle est épuisée.",
+        "fa": "工作了一个星期，她累坏了。"
+      },
+      "note": "比 fatigué 程度更强。"
+    },
+    {
+      "fr": "débordé",
+      "fa": "忙得不可开交的",
+      "en": "swamped; overloaded",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis débordé de travail cette semaine.",
+        "fa": "这个星期我忙得团团转。"
+      }
+    },
+    {
+      "fr": "déprimé",
+      "fa": "消沉的；情绪低落的",
+      "en": "depressed; down",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il est un peu déprimé depuis l'hiver.",
+        "fa": "从冬天开始，他就有点情绪低落。"
+      },
+      "note": "la déprime（口语）= 情绪低落。"
+    },
+    {
+      "fr": "la pression",
+      "fa": "压力",
+      "en": "pressure",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon patron me met trop de pression.",
+        "fa": "我老板给我的压力太大了。"
+      },
+      "note": "mettre de la pression à quelqu'un（给某人压力）；être sous pression = 处于压力之下。"
+    },
+    {
+      "fr": "hésiter",
+      "fa": "犹豫",
+      "en": "to hesitate",
+      "pos": "v",
+      "ex": {
+        "fr": "J'hésite entre deux offres d'emploi.",
+        "fa": "我在两份工作之间犹豫不决。"
+      },
+      "note": "hésiter à + 动词原形：N'hésite pas à m'appeler.（随时给我打电话。）"
+    },
+    {
+      "fr": "réfléchir",
+      "fa": "思考；考虑",
+      "en": "to think (it over)",
+      "pos": "v",
+      "ex": {
+        "fr": "Je dois réfléchir avant de répondre.",
+        "fa": "回答之前我得想一想。"
+      },
+      "note": "变位同 finir。réfléchir à quelque chose（考虑某事）。"
+    },
+    {
+      "fr": "à ta place",
+      "fa": "如果我是你；换了我",
+      "en": "if I were you; in your place",
+      "pos": "expr",
+      "ex": {
+        "fr": "À ta place, j'accepterais cette offre.",
+        "fa": "如果我是你，我会接受这个工作。"
+      },
+      "note": "正式：à votre place。后面总是接条件式。"
+    },
+    {
+      "fr": "il vaut mieux",
+      "fa": "最好……",
+      "en": "it is better (to)",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il vaut mieux attendre quelques jours.",
+        "fa": "最好等几天。"
+      },
+      "note": "+ 动词原形。用条件式更委婉：il vaudrait mieux。"
+    },
+    {
+      "fr": "éviter",
+      "fa": "避免",
+      "en": "to avoid",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu devrais éviter le café le soir.",
+        "fa": "你晚上最好别喝咖啡。"
+      },
+      "note": "éviter de + 动词原形。"
+    },
+    {
+      "fr": "se confier",
+      "fa": "倾诉；吐露心事",
+      "en": "to confide",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle se confie souvent à sa sœur.",
+        "fa": "她常常向姐姐倾诉心事。"
+      },
+      "note": "和 à 连用：se confier à quelqu'un。"
+    },
+    {
+      "fr": "soutenir",
+      "fa": "支持",
+      "en": "to support",
+      "pos": "v",
+      "ex": {
+        "fr": "Mes amis m'ont beaucoup soutenu.",
+        "fa": "朋友们给了我很大的支持。"
+      },
+      "note": "这才是英语 to support 的意思（supporter 是“忍受”）。变位同 tenir。名词：le soutien。"
+    },
+    {
+      "fr": "encourager",
+      "fa": "鼓励",
+      "en": "to encourage",
+      "pos": "v",
+      "ex": {
+        "fr": "Ses parents l'encouragent à continuer ses études.",
+        "fa": "他父母鼓励他继续读书。"
+      },
+      "note": "encourager quelqu'un à + 动词原形。"
+    },
+    {
+      "fr": "résoudre",
+      "fa": "解决",
+      "en": "to solve",
+      "pos": "v",
+      "ex": {
+        "fr": "On peut résoudre ce problème ensemble.",
+        "fa": "我们可以一起解决这个问题。"
+      },
+      "note": "过去分词：résolu。名词：la solution。"
+    },
+    {
+      "fr": "améliorer",
+      "fa": "改善；提高",
+      "en": "to improve",
+      "pos": "v",
+      "ex": {
+        "fr": "Je veux améliorer mon français.",
+        "fa": "我想提高我的法语。"
+      },
+      "note": "s'améliorer = 变好；进步：Ton français s'améliore."
+    },
+    {
+      "fr": "faire confiance",
+      "fa": "信任",
+      "en": "to trust",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tu peux me faire confiance.",
+        "fa": "你可以相信我。"
+      },
+      "note": "和 à 连用：faire confiance à quelqu'un。名词：la confiance（信任）。"
+    },
+    {
+      "fr": "pardonner",
+      "fa": "原谅",
+      "en": "to forgive",
+      "pos": "v",
+      "ex": {
+        "fr": "Je lui ai pardonné son erreur.",
+        "fa": "我原谅了他的错误。"
+      },
+      "note": "结构：pardonner quelque chose à quelqu'un（原谅某人某事）。"
+    },
+    {
+      "fr": "mentir",
+      "fa": "说谎",
+      "en": "to lie",
+      "pos": "v",
+      "ex": {
+        "fr": "Il ne faut jamais mentir à ses amis.",
+        "fa": "永远不要对朋友说谎。"
+      },
+      "note": "变位同 partir：je mens, nous mentons。名词：le mensonge（谎言）。"
+    },
+    {
+      "fr": "changer d'avis",
+      "fa": "改变主意",
+      "en": "to change one's mind",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle a changé d'avis à la dernière minute.",
+        "fa": "她在最后一刻改变了主意。"
+      }
+    },
+    {
+      "fr": "le coup de main",
+      "fa": "（朋友间的）帮忙",
+      "en": "a helping hand",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Tu peux me donner un coup de main ?",
+        "fa": "你能帮我个忙吗？"
+      },
+      "note": "donner un coup de main = 帮一把（口语）。"
+    },
+    {
+      "fr": "sinon",
+      "fa": "否则；不然",
+      "en": "otherwise",
+      "pos": "conj",
+      "ex": {
+        "fr": "Dépêche-toi, sinon tu vas rater le bus.",
+        "fa": "快点，不然你要错过公交车了。"
+      }
+    },
+    {
+      "fr": "plutôt",
+      "fa": "宁可；还是……吧",
+      "en": "rather; instead",
+      "pos": "adv",
+      "ex": {
+        "fr": "Prends plutôt le métro, c'est plus rapide.",
+        "fa": "还是坐地铁吧，更快。"
+      },
+      "note": "分开写的 plus tôt 意思是“更早”；两者发音相同。"
+    },
+    {
+      "fr": "gérer",
+      "fa": "管理；应付",
+      "en": "to manage; to handle",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle gère très bien son stress.",
+        "fa": "她很会调节自己的压力。"
+      },
+      "note": "je gère，但 nous gérons（注意重音符号的变化）。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "À ta place, je lui parlerais.",
+      "fa": "如果我是你，我会跟他谈谈。",
+      "en": "If I were you, I'd talk to him."
+    },
+    {
+      "fr": "Tu devrais te reposer un peu.",
+      "fa": "你应该休息一下。",
+      "en": "You should rest a little."
+    },
+    {
+      "fr": "Qu'est-ce que tu ferais à ma place ?",
+      "fa": "如果你是我，你会怎么做？",
+      "en": "What would you do in my place?"
+    },
+    {
+      "fr": "Si j'étais toi, j'accepterais.",
+      "fa": "如果我是你，我会接受。",
+      "en": "If I were you, I would accept."
+    },
+    {
+      "fr": "Il vaudrait mieux attendre un peu.",
+      "fa": "最好再等一等。",
+      "en": "It would be better to wait a bit."
+    },
+    {
+      "fr": "Tu pourrais en parler à un ami.",
+      "fa": "你可以跟朋友聊聊这件事。",
+      "en": "You could talk to a friend about it."
+    },
+    {
+      "fr": "Je ne sais pas quoi faire.",
+      "fa": "我不知道该怎么办。",
+      "en": "I don't know what to do."
+    },
+    {
+      "fr": "Si j'avais le temps, je voyagerais.",
+      "fa": "如果我有时间，我就去旅行了。",
+      "en": "If I had time, I would travel."
+    },
+    {
+      "fr": "Pourquoi ne pas demander de l'aide ?",
+      "fa": "为什么不找人帮忙呢？",
+      "en": "Why not ask for help?"
+    },
+    {
+      "fr": "J'ai besoin d'un conseil.",
+      "fa": "我需要一个建议。",
+      "en": "I need some advice."
+    },
+    {
+      "fr": "Ce serait une bonne idée.",
+      "fa": "那会是个好主意。",
+      "en": "That would be a good idea."
+    },
+    {
+      "fr": "Ne t'en fais pas, ça va s'arranger.",
+      "fa": "别担心，事情会解决的。",
+      "en": "Don't worry, it'll work out."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le conditionnel présent : conseiller et suggérer",
+        "fa": "条件式现在时：提建议"
+      },
+      "explain": "**用条件式提建议**\n你已经在礼貌用语里见过条件式：je voudrais、pourriez-vous。它另一个重要用途是**提建议**。条件式能让语气变得委婉，相当于中文的“你最好……”“你可以……”“要是我的话……”：\nTu **devrais** dormir plus.（你应该多睡一点。）\nVous **pourriez** prendre quelques jours de congé.\nIl **vaudrait** mieux attendre. / Il **faudrait** parler à ton patron.\nÀ ta place, je **refuserais**.（如果我是你，我会拒绝。）\n在 TEF 里，给朋友出主意或提出解决办法时，这些句子会让你的语气自然又礼貌。\n\n**一步步构成**\n1. 取**简单将来时（futur）**的词根。规则动词的词根就是动词原形：parler-、accepter-、arrêter-；以 -re 结尾的动词去掉最后的 e：prendre → prendr-。\n2. 加上**未完成过去时（imparfait）**的词尾：je **-ais**、tu **-ais**、il **-ait**、nous **-ions**、vous **-iez**、ils **-aient**。\n结果：je parlerais、tu arrêterais、elle accepterait、nous devrions、vous pourriez、ils devraient、je prendrais。\n-ais 和 -ait 发音相同，所以写的时候要看主语：je、tu 用 s；il、elle、on 用 t。\n\n**不规则词根**\n条件式的不规则词根和简单将来时完全一样：\nêtre → je **serais** / avoir → j'**aurais** / aller → j'**irais** / faire → je **ferais** / pouvoir → je **pourrais** / devoir → je **devrais** / vouloir → je **voudrais** / venir → je **viendrais**。\n有两个动词只用 il：falloir（il faut → il **faudrait**）和 il vaut mieux（最好）里的 valoir → il **vaudrait** mieux。\n一个重要的对比：“Tu dois partir”是命令或义务；“Tu devrais partir”是朋友式的建议。\n\n**常见错误：将来时还是条件式？**\nje prendrai（将来时：“我会拿”）和 je prendrais（条件式：“我就会拿”）发音几乎一样，拼写只差一个 s。在 **à ta place** 或 **à sa place**（如果我是你 / 他）之后，一定要用条件式，不用将来时：À ta place, je **prendrais** des vacances. 也别把 je serais（条件式）、je serai（将来时）和 j'étais（未完成过去时）混在一起。中文用“会”“就”“要是”这些词来表达假设，动词本身不变，所以很多中国学生干脆用现在时或将来时（“À ta place, je prends / je prendrai...”），这是错的。另一个错误是从不规则动词的原形去构词根：“vous pouveriez”是错的，正确的是 vous pourriez。",
+      "table": [
+        [
+          "je",
+          "parlerais",
+          "devrais"
+        ],
+        [
+          "tu",
+          "parlerais",
+          "devrais"
+        ],
+        [
+          "il / elle / on",
+          "parlerait",
+          "devrait"
+        ],
+        [
+          "nous",
+          "parlerions",
+          "devrions"
+        ],
+        [
+          "vous",
+          "parleriez",
+          "devriez"
+        ],
+        [
+          "ils / elles",
+          "parleraient",
+          "devraient"
+        ],
+        [
+          "être → ser- / avoir → aur-",
+          "je serais / j'aurais",
+          "（我）会是 / （我）会有"
+        ],
+        [
+          "aller → ir- / faire → fer-",
+          "j'irais / je ferais",
+          "（我）会去 / （我）会做"
+        ],
+        [
+          "pouvoir → pourr-",
+          "vous pourriez",
+          "您可以；您能"
+        ],
+        [
+          "prendre → prendr-",
+          "je prendrais",
+          "（我）会拿；会选"
+        ],
+        [
+          "falloir / valoir",
+          "il faudrait / il vaudrait mieux",
+          "应该；需要 / 最好……"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Tu devrais consulter un médecin.",
+          "fa": "你应该去看医生。"
+        },
+        {
+          "fr": "Vous pourriez prendre quelques jours de congé.",
+          "fa": "您可以请几天假。"
+        },
+        {
+          "fr": "À ta place, je chercherais un autre appartement.",
+          "fa": "如果我是你，我会另找一套公寓。"
+        },
+        {
+          "fr": "Il faudrait parler de ce problème à ton patron.",
+          "fa": "你最好跟老板谈谈这个问题。"
+        },
+        {
+          "fr": "Nous devrions faire un budget.",
+          "fa": "我们应该做个预算。"
+        },
+        {
+          "fr": "Ils devraient demander conseil à un ami.",
+          "fa": "他们应该向朋友请教一下。"
+        },
+        {
+          "fr": "Il vaudrait mieux réfléchir avant de répondre.",
+          "fa": "最好先想一想再回答。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "À ta place, je prendrai un taxi.",
+          "right": "À ta place, je prendrais un taxi.",
+          "why": "à ta place 后面用条件式（带 s），不用将来时。"
+        },
+        {
+          "wrong": "Tu devrait dormir plus.",
+          "right": "Tu devrais dormir plus.",
+          "why": "tu 的条件式词尾带 s：tu devrais。"
+        },
+        {
+          "wrong": "Vous pouveriez demander de l'aide.",
+          "right": "Vous pourriez demander de l'aide.",
+          "why": "pouvoir 的不规则词根是 pourr-，和简单将来时一样。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Tu ___ parler à ta sœur, elle peut t'aider.",
+          "answer": "devrais",
+          "options": [
+            "devrais",
+            "devrait",
+            "devriez",
+            "devoir"
+          ],
+          "fa": "你应该跟你姐姐谈谈，她能帮你。",
+          "why": "devoir 的 tu 条件式是 tu devrais（带 s）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "À ta place, je ___ quelques jours de vacances.",
+          "answer": "prendrais",
+          "options": [
+            "prendrai",
+            "prendrais",
+            "prendrait",
+            "prendre"
+          ],
+          "fa": "如果我是你，我会休几天假。",
+          "why": "à ta place 后面用条件式：je prendrais（带 s），不是将来时 je prendrai。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ essayer le yoga pour mieux dormir.",
+          "answer": "pourriez",
+          "options": [
+            "pourrais",
+            "pourrait",
+            "pourriez",
+            "pouvoir"
+          ],
+          "fa": "您可以试试瑜伽，帮助睡眠。",
+          "why": "pouvoir 的 vous 条件式：vous pourriez（词根 pourr- + -iez）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il ___ mieux attendre avant de décider.",
+          "answer": "vaudrait",
+          "options": [
+            "vaudrais",
+            "vaudraient",
+            "valoir",
+            "vaudrait"
+          ],
+          "fa": "做决定之前最好先等等。",
+          "why": "il vaut mieux 的条件式是 il vaudrait mieux（第三人称单数，用 t）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ économiser un peu plus chaque mois.",
+          "answer": "devrions",
+          "options": [
+            "devrions",
+            "devraient",
+            "devriez",
+            "devoir"
+          ],
+          "fa": "我们应该每个月多存一点钱。",
+          "why": "nous 的条件式词尾是 -ions：nous devrions。"
+        },
+        {
+          "type": "cloze",
+          "fr": "À sa place, Marie ___ tout de suite cette offre.",
+          "answer": "accepterait",
+          "options": [
+            "accepterais",
+            "accepterait",
+            "accepteraient",
+            "accepter"
+          ],
+          "fa": "换了玛丽，她会马上接受这个工作。",
+          "why": "主语是 Marie（第三人称单数），所以是 accepterait，用 t。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ faire plus de sport, ce serait bon pour eux.",
+          "answer": "devraient",
+          "options": [
+            "devrait",
+            "devrais",
+            "devraient",
+            "devriez"
+          ],
+          "fa": "他们应该多运动，这对他们有好处。",
+          "why": "ils 的词尾是 -aient：ils devraient。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是礼貌的建议？",
+          "options": [
+            "Tu dois arrêter de fumer.",
+            "Tu devrais arrêter de fumer.",
+            "Arrête de fumer !"
+          ],
+          "answer": 1,
+          "why": "条件式（tu devrais）把命令变成了委婉的建议。"
+        },
+        {
+          "type": "choice",
+          "q": "être 的 je 条件式是哪一个？",
+          "options": [
+            "je serai",
+            "j'étais",
+            "je serais"
+          ],
+          "answer": 2,
+          "why": "将来时词根（ser-）+ 未完成过去时词尾（-ais）= je serais。je serai 是将来时，j'étais 是未完成过去时。"
+        },
+        {
+          "type": "order",
+          "fr": "Vous devriez en parler à un ami.",
+          "fa": "您应该跟朋友聊聊这件事。"
+        },
+        {
+          "type": "order",
+          "fr": "À ta place, je refuserais cette offre.",
+          "fa": "如果我是你，我会拒绝这个工作。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'hypothèse : si + imparfait, conditionnel présent",
+        "fa": "假设：si + imparfait，条件式现在时"
+      },
+      "explain": "**真实条件和假设条件**\n在 A2 你学过真实条件：**si + présent → futur**：Si j'ai le temps, je viendrai（如果我有时间，我会来；这是可能的）。现在学**假设的、不太可能的**条件，也就是现在并不真实的情况：\n**si + imparfait → conditionnel présent**\nSi j'**avais** le temps, je **viendrais**.（要是我有时间，我就来了；可我没时间。）\nSi nous avions une voiture, nous **irions** au chalet.（我们没有车。）\n在 TEF 里，你会用这个结构谈梦想、想象假设的情况、给朋友出主意。\n\n**哪个动词放哪里？**\n**si** 后面用未完成过去时（imparfait）：si j'étais、si tu gagnais、si elle parlait、s'il faisait、si on allait。代词式动词也一样：si tu **te couchais** plus tôt。\n句子的另一部分用条件式：je serais、tu **arrêterais**、elle trouverait、nous sortirions、nous irions。\n两部分的顺序可以互换：Je t'aiderais si j'**étais** libre = Si j'étais libre, je t'aiderais.\n复习 imparfait：现在时 nous 的词根 + -ais、-ait、-ions……：nous faisons → il **faisait**；nous parlons → elle **parlait**；être → j'**étais**。\n\n**黄金规则和特殊情况**\n**si 后面永远不用条件式，也不用将来时。**“Si j'aurais”和“Si elle parlerait”都是著名的错误；条件式总是在另一部分。\n在 il 和 ils 前，si 变成 **s'**：s'il faisait moins froid、s'ils venaient；但在 elle 和 on 前不变：si elle、si on。\n朋友之间的提议也可以用 si + imparfait，不需要后半句：**Et si on allait** au restaurant ce soir ?（今晚去餐馆怎么样？）Et si on demandait un coup de main à Ming ?\n\n**中国学习者的常见错误**\n中文的“如果……就……”可以表示真实条件，也可以表示假设，动词不变，靠语境区分。所以中国学生常常在假设句里用现在时和将来时（“Si j'ai une voiture, je partirai”），意思就变成了“也许我会有车”。还有人在两边都用 imparfait（“Si j'avais une voiture, je partais”）或者两边都用条件式（“Si j'aurais le temps, je viendrais”）。这些都不对。记住公式：**si + imparfait，另一边用 conditionnel**。也要注意意思的区别：Si j'ai de l'argent, j'achèterai 表示我可能会有钱；Si j'avais de l'argent, j'achèterais 表示我现在没钱。",
+      "table": [
+        [
+          "Si j'ai le temps,",
+          "je viendrai.",
+          "真实条件（有可能）"
+        ],
+        [
+          "Si j'avais le temps,",
+          "je viendrais.",
+          "假设条件（我没时间）"
+        ],
+        [
+          "Si nous avions une voiture,",
+          "nous irions au chalet.",
+          "要是我们有车，我们就去小木屋了。"
+        ],
+        [
+          "Si tu te couchais plus tôt,",
+          "tu serais moins fatigué.",
+          "si 后面的代词式动词"
+        ],
+        [
+          "S'il faisait moins froid,",
+          "nous sortirions.",
+          "si + il → s'il"
+        ],
+        [
+          "Je t'aiderais",
+          "si j'étais libre.",
+          "顺序可以互换。"
+        ],
+        [
+          "Si tu étais riche,",
+          "que ferais-tu ?",
+          "要是你有钱，你会做什么？"
+        ],
+        [
+          "Et si on allait au restaurant ?",
+          "Et si + imparfait",
+          "提议：……怎么样？"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Si je gagnais plus, je pourrais économiser.",
+          "fa": "要是我挣得多一点，我就能存钱了。"
+        },
+        {
+          "fr": "Si tu dormais mieux, tu serais moins stressé.",
+          "fa": "要是你睡得好一点，你的压力就会小一些。"
+        },
+        {
+          "fr": "Si Lei parlait mieux français, il serait moins stressé au travail.",
+          "fa": "要是磊的法语说得更好，他上班时就不会那么紧张了。"
+        },
+        {
+          "fr": "S'il faisait beau, on irait au parc.",
+          "fa": "要是天气好，我们就去公园了。"
+        },
+        {
+          "fr": "Que feriez-vous si vous perdiez votre emploi ?",
+          "fa": "要是您丢了工作，您会怎么办？"
+        },
+        {
+          "fr": "Je t'aiderais si j'avais plus de temps.",
+          "fa": "要是我有更多时间，我就帮你了。"
+        },
+        {
+          "fr": "Et si on demandait un coup de main à Ming ?",
+          "fa": "我们请明帮个忙怎么样？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Si j'aurais de l'argent, j'aiderais mes parents.",
+          "right": "Si j'avais de l'argent, j'aiderais mes parents.",
+          "why": "si 后面永远不用条件式，要用 imparfait。"
+        },
+        {
+          "wrong": "Si j'avais une voiture, je partais plus souvent.",
+          "right": "Si j'avais une voiture, je partirais plus souvent.",
+          "why": "在假设条件句里，另一部分要用条件式，不用 imparfait。"
+        },
+        {
+          "wrong": "Si il faisait beau, on sortirait.",
+          "right": "S'il faisait beau, on sortirait.",
+          "why": "si 在 il 前面要变成 s'。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Si nous avions une voiture, nous ___ au chalet chaque fin de semaine.",
+          "answer": "irions",
+          "options": [
+            "irons",
+            "allons",
+            "aller",
+            "irions"
+          ],
+          "fa": "要是我们有车，我们每个周末都会去小木屋。",
+          "why": "si + imparfait（avions）→ 另一部分用条件式：nous irions。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Si tu ___ moins tard, tu serais moins fatigué.",
+          "answer": "te couchais",
+          "options": [
+            "te couchais",
+            "te coucherais",
+            "te coucheras",
+            "te couches"
+          ],
+          "fa": "要是你早点睡，就不会那么累了。",
+          "why": "另一部分是条件式（tu serais），所以 si 后面要用 imparfait：te couchais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Si elle ___ français, elle trouverait un emploi plus vite.",
+          "answer": "parlait",
+          "options": [
+            "parlerait",
+            "parlait",
+            "parlera",
+            "parle"
+          ],
+          "fa": "要是她会说法语，她就能更快找到工作。",
+          "why": "si 后面永远不用条件式；搭配 trouverait 要用 imparfait：parlait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Si tu gagnais un million de dollars, tu ___ de travailler ?",
+          "answer": "arrêterais",
+          "options": [
+            "arrêteras",
+            "arrêterait",
+            "arrêterais",
+            "arrêter"
+          ],
+          "fa": "要是你中了一百万加元，你会不再工作吗？",
+          "why": "si + imparfait（gagnais）→ tu 的条件式：tu arrêterais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "S'il ___ moins froid, nous sortirions plus souvent.",
+          "answer": "faisait",
+          "options": [
+            "ferait",
+            "fera",
+            "fait",
+            "faisait"
+          ],
+          "fa": "要是没那么冷，我们就会常出去。",
+          "why": "si 后面用 imparfait：s'il faisait；条件式只能放在句子的另一部分。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je t'aiderais avec plaisir si je ___ libre demain.",
+          "answer": "étais",
+          "options": [
+            "étais",
+            "serais",
+            "serai",
+            "suis"
+          ],
+          "fa": "要是我明天有空，我很乐意帮你。",
+          "why": "顺序不影响规则：si 后面总是用 imparfait：si j'étais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Et si on ___ au restaurant ce soir ?",
+          "answer": "allait",
+          "options": [
+            "irait",
+            "allait",
+            "ira",
+            "aller"
+          ],
+          "fa": "今晚去餐馆怎么样？",
+          "why": "提议用 Et si + imparfait：Et si on allait ... ?"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Si j'aurais le temps, je voyagerais.",
+            "Si j'avais le temps, je voyagerais.",
+            "Si j'avais le temps, je voyagerai."
+          ],
+          "answer": 1,
+          "why": "si + imparfait（avais），另一部分用条件式（voyagerais，带 s）。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句说明说话人现在没有钱？",
+          "options": [
+            "Si j'ai de l'argent, j'achèterai cette maison.",
+            "Si j'avais de l'argent, j'achèterais cette maison."
+          ],
+          "answer": 1,
+          "why": "si + imparfait 加条件式表示假设：现在没钱。第一句是真实的、可能的条件。"
+        },
+        {
+          "type": "order",
+          "fr": "Si j'étais toi, je lui pardonnerais.",
+          "fa": "如果我是你，我会原谅他。"
+        },
+        {
+          "type": "order",
+          "fr": "Que ferais-tu à ma place ?",
+          "fa": "如果你是我，你会怎么做？"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une émission de conseils à la radio",
+      "fa": "电台情感咨询节目"
+    },
+    "context": "一档夜间电台节目，听众打电话向主持人寻求建议。现在在线的是俊（Jun），他是一家仓库的工人。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Vous écoutez Parlons-en, l'émission qui répond à vos questions. Nous avons Jun en ligne. Bonsoir, Jun. Quel est votre souci ?",
+        "fa": "您正在收听《聊聊吧》，为您解答问题的节目。现在俊在线上。晚上好，俊。您遇到了什么烦恼？"
+      },
+      {
+        "s": "B",
+        "name": "Jun",
+        "fr": "Bonsoir, madame. Je travaille à temps plein dans un entrepôt et, le soir, je suis des cours de français. Je suis épuisé et j'ai du mal à me concentrer.",
+        "fa": "晚上好，女士。我在一家仓库全职工作，晚上还上法语课。我累坏了，很难集中注意力。"
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Depuis combien de temps vivez-vous à ce rythme ?",
+        "fa": "您这样的节奏持续多久了？"
+      },
+      {
+        "s": "B",
+        "name": "Jun",
+        "fr": "Depuis huit mois. Je dors cinq heures par nuit. Mon patron me met de la pression, et j'hésite à abandonner mes cours.",
+        "fa": "八个月了。我每晚只睡五个小时。我老板给我压力，我在犹豫要不要放弃法语课。"
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Surtout pas ! À votre place, je n'abandonnerais pas. Mais vous devriez changer votre horaire. Avez-vous parlé à votre patron ?",
+        "fa": "千万别！如果我是您，我不会放弃。不过您应该调整一下时间安排。您跟老板谈过吗？"
+      },
+      {
+        "s": "B",
+        "name": "Jun",
+        "fr": "Non. J'ai peur de perdre mon emploi.",
+        "fa": "没有。我怕丢了工作。"
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Je comprends. Mais si vous lui expliquiez la situation, il pourrait peut-être vous proposer un autre horaire. Beaucoup d'entreprises encouragent leurs employés à apprendre le français.",
+        "fa": "我理解。不过要是您跟他解释一下情况，他也许能给您换个班。很多公司都鼓励员工学法语。"
+      },
+      {
+        "s": "B",
+        "name": "Jun",
+        "fr": "Et s'il refusait ?",
+        "fa": "要是他拒绝呢？"
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Dans ce cas, vous pourriez suivre des cours en ligne la fin de semaine. Ce serait moins fatigant que quatre soirs par semaine.",
+        "fa": "那样的话，您可以周末上网课。这比每周四个晚上上课轻松多了。"
+      },
+      {
+        "s": "B",
+        "name": "Jun",
+        "fr": "C'est vrai. Je n'y avais pas pensé.",
+        "fa": "没错。我之前没想到这一点。"
+      },
+      {
+        "s": "A",
+        "name": "L'animatrice",
+        "fr": "Et il faudrait aussi dormir plus, Jun. Si vous étiez moins fatigué, vous apprendriez plus vite.",
+        "fa": "还有，您得多睡一点，俊。要是您没那么累，学得会更快。"
+      },
+      {
+        "s": "B",
+        "name": "Jun",
+        "fr": "Vous avez raison. Je vais parler à mon patron dès demain. Merci pour vos conseils.",
+        "fa": "您说得对。我明天就去跟老板谈。谢谢您的建议。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Pourquoi Jun appelle-t-il l'émission ?",
+        "options": [
+          "Il cherche un nouvel emploi.",
+          "Il est épuisé par son travail et ses cours.",
+          "Il veut s'inscrire à un cours de français.",
+          "Il a un conflit avec un collègue."
+        ],
+        "answer": 1,
+        "why": "他说自己全职工作、晚上上课，而且“Je suis épuisé et j'ai du mal à me concentrer”。"
+      },
+      {
+        "q": "Que pense l'animatrice des cours de français de Jun ?",
+        "options": [
+          "Il devrait les abandonner pour se reposer.",
+          "Ils sont inutiles pour son travail.",
+          "Il devrait en suivre davantage.",
+          "Il devrait les continuer, mais avec un autre horaire."
+        ],
+        "answer": 3,
+        "why": "主持人说：“À votre place, je n'abandonnerais pas. Mais vous devriez changer votre horaire”。"
+      },
+      {
+        "q": "Pourquoi Jun n'a-t-il pas parlé à son patron ?",
+        "options": [
+          "Il a peur de perdre son emploi.",
+          "Son patron est en vacances.",
+          "Il ne parle pas assez bien français.",
+          "Il pense que ce n'est pas nécessaire."
+        ],
+        "answer": 0,
+        "why": "他自己说：“J'ai peur de perdre mon emploi”。"
+      },
+      {
+        "q": "Quelle solution l'animatrice propose-t-elle si le patron refuse ?",
+        "options": [
+          "Chercher un autre emploi",
+          "Travailler à temps partiel",
+          "Suivre des cours en ligne la fin de semaine",
+          "Arrêter les cours pendant un an"
+        ],
+        "answer": 2,
+        "why": "主持人的提议：“Dans ce cas, vous pourriez suivre des cours en ligne la fin de semaine”。"
+      },
+      {
+        "q": "Que va probablement faire Jun après cet appel ?",
+        "options": [
+          "Abandonner ses cours de français",
+          "Demander un changement d'horaire à son patron",
+          "Quitter son emploi à l'entrepôt",
+          "S'inscrire tout de suite à des cours en ligne"
+        ],
+        "answer": 1,
+        "why": "推断题：他说“Je vais parler à mon patron dès demain”，也就是说，他会先试试主持人的建议，谈谈工作时间。网课只是第二方案。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Chère Louise : mon colocataire ne paie plus sa part",
+      "fa": "亲爱的路易丝：我的室友不再付他那份房租了"
+    },
+    "kind": "courrier des lecteurs",
+    "fr": "Chère Louise,\n\nJe partage un appartement à Gatineau avec Julien, un ami d'enfance. Depuis qu'il a perdu son emploi, il ne paie plus sa part du loyer et il me doit déjà 1200 dollars. Je n'ose pas parler de ce problème avec lui : j'ai peur de perdre un ami. Mais je n'ai pas les moyens de payer pour deux. Que feriez-vous à ma place ?\n\nJing\n\nChère Jing,\n\nÀ votre place, je ne garderais pas le silence plus longtemps. Si vous ne disiez rien, votre colère grandirait et votre amitié serait vraiment en danger.\n\nVous devriez choisir un moment calme et lui parler franchement, sans l'accuser. Vous pourriez lui proposer un plan : par exemple, il vous rendrait cent dollars par mois à partir de son prochain emploi. Entre-temps, il pourrait faire plus de tâches à la maison.\n\nUn véritable ami comprendrait. Et s'il refusait toute discussion, il vaudrait mieux chercher un autre colocataire.\n\nLouise",
+    "fa": "亲爱的路易丝：\n\n我在加蒂诺和儿时的朋友朱利安合租一套公寓。自从他丢了工作，他就不再付他那份房租了，到现在已经欠我1200加元。我不敢跟他谈这个问题：我怕失去一个朋友。可是我也没有能力一个人付两个人的钱。如果您是我，您会怎么做？\n\n静\n\n亲爱的静：\n\n如果我是您，我不会再继续沉默下去。要是您什么都不说，您的怒气会越来越大，你们的友谊就真的危险了。\n\n您应该选一个平静的时刻，坦率地跟他谈，但不要指责他。您可以给他提一个计划：比如，从他找到下一份工作开始，每个月还您一百加元。在这期间，他可以多做些家务。\n\n真正的朋友会理解的。如果他拒绝任何沟通，那您最好另找一个室友。\n\n路易丝",
+    "questions": [
+      {
+        "q": "Quel est le problème de Jing ?",
+        "options": [
+          "Son colocataire fait trop de bruit.",
+          "Son colocataire ne paie plus sa part du loyer.",
+          "Elle a perdu son emploi.",
+          "Elle veut quitter Gatineau."
+        ],
+        "answer": 1,
+        "why": "静写道：“il ne paie plus sa part du loyer et il me doit déjà 1200 dollars”。"
+      },
+      {
+        "q": "Pourquoi Jing n'a-t-elle encore rien dit à Julien ?",
+        "options": [
+          "Elle ne le voit jamais.",
+          "Elle pense qu'il va payer bientôt.",
+          "Elle a honte de sa propre situation.",
+          "Elle a peur de perdre son amitié."
+        ],
+        "answer": 3,
+        "why": "原因她自己说了：“Je n'ose pas parler de ce problème avec lui : j'ai peur de perdre un ami”。"
+      },
+      {
+        "q": "Que conseille Louise en premier ?",
+        "options": [
+          "De parler franchement à Julien, sans l'accuser",
+          "De chercher tout de suite un autre colocataire",
+          "D'attendre que Julien trouve un emploi",
+          "De demander de l'aide au propriétaire"
+        ],
+        "answer": 0,
+        "why": "“Vous devriez choisir un moment calme et lui parler franchement, sans l'accuser”；另找室友只是最后的办法。"
+      },
+      {
+        "q": "Selon Louise, que se passerait-il si Jing ne disait rien ?",
+        "options": [
+          "Julien finirait par payer.",
+          "Le problème disparaîtrait avec le temps.",
+          "Leur amitié serait encore plus menacée.",
+          "Le propriétaire les mettrait dehors."
+        ],
+        "answer": 2,
+        "why": "路易丝的看法：“Si vous ne disiez rien, votre colère grandirait et votre amitié serait vraiment en danger”。"
+      },
+      {
+        "q": "Que peut-on comprendre de la dernière phrase de Louise ?",
+        "options": [
+          "L'amitié doit toujours passer avant l'argent.",
+          "Jing doit aussi se protéger si Julien ne fait aucun effort.",
+          "Julien est certainement malhonnête.",
+          "Jing devrait déménager seule."
+        ],
+        "answer": 1,
+        "why": "推断题：“s'il refusait toute discussion, il vaudrait mieux chercher un autre colocataire”；也就是说，友谊很重要，但如果朱利安不作任何努力，静也要为自己着想。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "je parlerai 还是 je parlerais？-rai 和 -rais 的区别",
+    "explain": "在标准发音里，将来时词尾 **-rai** 读闭口的 [e]（像 été 里的 é），条件式词尾 **-rais** 读开口的 [ɛ]（像 mère 里的 è）。在魁北克，这个区别通常听得很清楚；但很多法国人在日常口语里几乎读成一样。\n\n所以听写和听力时也要靠**上下文**：有 si + imparfait 或 à ta place，一定是 -rais（条件式）；有 demain 或 quand，一定是 -rai（将来时）。\n\n一个写作小窍门：把主语换成 nous。如果变成 nous parler**ons**，就是将来时（je parlerai）；如果变成 nous parler**ions**，就是条件式（je parlerais）。\n\n其他人称的区别很明显：tu parleras / tu parlerais、il parlera / il parlerait。中国学习者还要注意 r 的发音：法语的 r 在喉咙后部发出，不是汉语拼音的 r，也不是 l。",
+    "examples": [
+      {
+        "fr": "Demain, je partirai tôt.",
+        "fa": "将来时：-rai 读闭口的 [e]，像 é。"
+      },
+      {
+        "fr": "À ta place, je partirais tôt.",
+        "fa": "条件式：-rais 读开口的 [ɛ]，像 è。"
+      },
+      {
+        "fr": "Je pourrai venir samedi.",
+        "fa": "将来时，很确定：我星期六能来。"
+      },
+      {
+        "fr": "Je pourrais venir samedi, si tu veux.",
+        "fa": "条件式，很礼貌：如果你愿意，我星期六可以来。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你的朋友明（Ming）给你写信：“Je travaille soixante heures par semaine, je n'ai plus de vie personnelle et je suis déprimé. Je pense à tout quitter et à rentrer au pays. Qu'est-ce que tu ferais à ma place ?” 请给他回信（至少 90 词）：先表示理解和同情，然后至少给出三条建议，并写一个 si + imparfait 的假设句。",
+    "minWords": 90,
+    "model": "Cher Ming,\n\nTon message m'a beaucoup touché. Soixante heures par semaine, c'est trop : c'est normal d'être épuisé et déprimé.\n\nÀ ta place, je ne prendrais pas de décision tout de suite. Tu devrais d'abord prendre une semaine de congé pour te reposer et réfléchir. Ensuite, tu pourrais parler à ton patron : si tu travaillais quarante heures, tu aurais du temps pour toi et tu verrais la vie autrement. Il vaudrait mieux aussi sortir un peu : pourquoi ne pas t'inscrire à un club de sport ?\n\nSi tu rentrais au pays maintenant, je pense que tu le regretterais. Mais c'est ta vie, et je te soutiendrai toujours.\n\nAppelle-moi si tu as besoin d'un coup de main.\n\nAmitiés,\nHao",
+    "checklist": [
+      "先表示了同情，再提出建议",
+      "至少有三条用条件式的建议（tu devrais, tu pourrais, à ta place je ...）",
+      "写了一个 si + imparfait 加条件式的句子，而且 si 后面没有用条件式",
+      "检查了词尾：条件式是 -ais / -ait，不是 -ai"
+    ]
+  },
+  "speaking": {
+    "prompt": "你的朋友说他想放弃法语课，因为他觉得自己没有进步。用朋友的语气（用 tu）给他建议，并告诉他如果你是他，你会怎么做。",
+    "model": "Écoute, je sais que c'est difficile, mais à ta place, je n'arrêterais pas maintenant. Tu as déjà fait beaucoup de progrès ! Tu devrais plutôt changer de méthode. Par exemple, tu pourrais regarder des séries québécoises ou écouter la radio vingt minutes par jour. Si tu parlais français avec tes collègues, tu apprendrais plus vite. Et si on étudiait ensemble le samedi ? Ce serait plus motivant à deux. Il vaudrait mieux continuer encore trois mois, et après, tu décideras. Fais-moi confiance : tu vas y arriver !",
+    "hints": [
+      "À ta place, je ...",
+      "Tu devrais ...",
+      "Tu pourrais ...",
+      "Si tu ..., tu ...",
+      "Et si on ... ?"
+    ]
+  },
+  "tefTip": "在 TEF Canada 口语 B 部分，你要说服一个朋友。不要下命令（Tu dois ...），而要用条件式提建议：Tu devrais ...、Tu pourrais ...、À ta place, je ...、Si tu venais, tu verrais ....。这些结构语气更友好，也能显示你掌握了时态和语式。只要记住：si 后面永远不能用 -rais。"
+}

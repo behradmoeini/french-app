@@ -1,0 +1,1066 @@
+{
+  "id": "b1-07",
+  "level": "B1",
+  "order": 7,
+  "emoji": "❓",
+  "title": {
+    "fr": "Se renseigner",
+    "fa": "询问信息（TEF 口语 A 部分）",
+    "en": "Asking for information (TEF speaking A)"
+  },
+  "goals": [
+    "能就一则广告打电话，用正式语气（vous）提出十个左右准确、多样的问题",
+    "能构成间接疑问句（Je voudrais savoir si… / Pourriez-vous me dire où…）",
+    "能用 dont 和 où 把信息说得更准确，回答不完整时能请对方进一步说明"
+  ],
+  "vocab": [
+    {
+      "fr": "se renseigner",
+      "fa": "打听；询问信息",
+      "en": "to inquire",
+      "pos": "v",
+      "ex": {
+        "fr": "Je voudrais me renseigner sur vos cours.",
+        "fa": "我想了解一下你们的课程。"
+      },
+      "note": "se renseigner sur… 或 au sujet de…。gn 的发音像“尼”的声母 [ɲ]，接近汉语“娘”开头的音。"
+    },
+    {
+      "fr": "les coordonnées",
+      "fa": "联系方式",
+      "en": "contact details",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Pourriez-vous me laisser vos coordonnées ?",
+        "fa": "您能留一下您的联系方式吗？"
+      },
+      "note": "总是复数，包括姓名、电话、地址和电子邮箱。"
+    },
+    {
+      "fr": "au sujet de",
+      "fa": "关于",
+      "en": "about; regarding",
+      "pos": "prep",
+      "ex": {
+        "fr": "Je vous appelle au sujet de l'annonce.",
+        "fa": "我打电话是为了那则广告。"
+      },
+      "note": "A 部分打电话的开场白。和 le、les 缩合：au sujet du cours、au sujet des frais。"
+    },
+    {
+      "fr": "davantage",
+      "fa": "更多",
+      "en": "more",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je voudrais en savoir davantage.",
+        "fa": "我想了解更多。"
+      },
+      "note": "比 plus 正式，通常放在句末。是一个词，别写成 d'avantage。"
+    },
+    {
+      "fr": "confirmer",
+      "fa": "确认",
+      "en": "to confirm",
+      "pos": "v",
+      "ex": {
+        "fr": "Pourriez-vous confirmer la date du premier cours ?",
+        "fa": "您能确认一下第一节课的日期吗？"
+      }
+    },
+    {
+      "fr": "mensuel",
+      "fa": "每月的",
+      "en": "monthly",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le paiement mensuel est de quatre-vingts dollars.",
+        "fa": "每月付款八十加元。"
+      },
+      "note": "阴性：mensuelle。来自 mois（月）。"
+    },
+    {
+      "fr": "le dépôt",
+      "fa": "定金；押金",
+      "en": "deposit",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Faut-il verser un dépôt pour réserver ?",
+        "fa": "预订需要付定金吗？"
+      },
+      "note": "p 和 t 都不发音：[depo]。"
+    },
+    {
+      "fr": "le versement",
+      "fa": "分期付款；（一笔）付款",
+      "en": "instalment; payment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "On peut payer en trois versements.",
+        "fa": "可以分三期付款。"
+      },
+      "note": "来自动词 verser（缴纳；汇入）。以 -ment 结尾的名词是阳性。"
+    },
+    {
+      "fr": "remboursable",
+      "fa": "可退还的",
+      "en": "refundable",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le dépôt est-il remboursable ?",
+        "fa": "定金可以退吗？"
+      },
+      "note": "来自 rembourser（退款）。反义：non remboursable。"
+    },
+    {
+      "fr": "requis",
+      "fa": "必需的；要求的",
+      "en": "required",
+      "pos": "adj",
+      "ex": {
+        "fr": "Aucune expérience n'est requise pour ce cours.",
+        "fa": "这门课不需要任何经验。"
+      },
+      "note": "阴性：requise（这里 s 要发音：[ʁəkiz]）。"
+    },
+    {
+      "fr": "la condition",
+      "fa": "条件",
+      "en": "condition",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelles sont les conditions pour s'inscrire ?",
+        "fa": "报名有什么条件？"
+      },
+      "note": "以 -tion 结尾的名词是阴性。"
+    },
+    {
+      "fr": "la durée",
+      "fa": "期限；时长",
+      "en": "duration",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est la durée du bail ?",
+        "fa": "租约期限是多久？"
+      },
+      "note": "来自动词 durer（持续）：Le cours dure deux heures.（课程持续两小时。）"
+    },
+    {
+      "fr": "hebdomadaire",
+      "fa": "每周的",
+      "en": "weekly",
+      "pos": "adj",
+      "ex": {
+        "fr": "Nous offrons deux cours hebdomadaires.",
+        "fa": "我们每周开两次课。"
+      },
+      "note": "每月的 = mensuel；每年的 = annuel。h 不发音。"
+    },
+    {
+      "fr": "le débutant",
+      "fa": "初学者",
+      "en": "beginner",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce cours est-il ouvert aux débutants ?",
+        "fa": "这门课对初学者开放吗？"
+      },
+      "note": "阴性：la débutante。也可作形容词：Je suis débutant(e)."
+    },
+    {
+      "fr": "l'attestation",
+      "fa": "证明；（结业）证书",
+      "en": "certificate",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Vous recevrez une attestation à la fin du cours.",
+        "fa": "课程结束时您会拿到一份证书。"
+      },
+      "note": "指参加或出勤的证明；正式的学历文凭是 le diplôme。"
+    },
+    {
+      "fr": "le matériel",
+      "fa": "用品；器材",
+      "en": "equipment; materials",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Faut-il apporter son matériel ?",
+        "fa": "需要自带用品吗？"
+      },
+      "note": "这个意思用单数：du matériel。"
+    },
+    {
+      "fr": "valable",
+      "fa": "有效的",
+      "en": "valid",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce rabais est-il valable toute l'année ?",
+        "fa": "这个折扣全年有效吗？"
+      },
+      "note": "用于车票、卡、优惠、折扣：valable jusqu'au 30 juin = 有效期至 6 月 30 日。"
+    },
+    {
+      "fr": "prévoir",
+      "fa": "预留；预计",
+      "en": "to plan for; to expect",
+      "pos": "v",
+      "ex": {
+        "fr": "Combien de temps faut-il prévoir pour la visite ?",
+        "fa": "参观要预留多长时间？"
+      },
+      "note": "变位同 voir。过去分词：prévu。"
+    },
+    {
+      "fr": "supplémentaire",
+      "fa": "额外的",
+      "en": "additional; extra",
+      "pos": "adj",
+      "ex": {
+        "fr": "Y a-t-il des frais supplémentaires ?",
+        "fa": "有额外费用吗？"
+      },
+      "note": "阳性和阴性同形。"
+    },
+    {
+      "fr": "l'emplacement",
+      "fa": "位置；地点",
+      "en": "location",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'emplacement du logement est idéal.",
+        "fa": "这套房子的位置非常理想。"
+      },
+      "note": "著名的陷阱：法语的 la location 是“租赁”，不是英语 location（地点）！地点 = l'emplacement。"
+    },
+    {
+      "fr": "sur place",
+      "fa": "在现场；当场",
+      "en": "on site",
+      "pos": "expr",
+      "ex": {
+        "fr": "Peut-on payer sur place, le premier jour ?",
+        "fa": "第一天可以在现场付款吗？"
+      }
+    },
+    {
+      "fr": "en personne",
+      "fa": "亲自；当面",
+      "en": "in person",
+      "pos": "expr",
+      "ex": {
+        "fr": "Dois-je venir en personne pour m'inscrire ?",
+        "fa": "报名需要我亲自去吗？"
+      },
+      "note": "反义：en ligne（网上）或 par téléphone（电话）。"
+    },
+    {
+      "fr": "convenir",
+      "fa": "适合（某人）；对……合适",
+      "en": "to suit",
+      "pos": "v",
+      "ex": {
+        "fr": "Le mardi soir me convient très bien.",
+        "fa": "星期二晚上对我很合适。"
+      },
+      "note": "变位同 venir，但复合过去时用 avoir：Cet horaire m'a convenu。结构：convenir à quelqu'un。"
+    },
+    {
+      "fr": "reporter",
+      "fa": "推迟；改期",
+      "en": "to postpone",
+      "pos": "v",
+      "ex": {
+        "fr": "Est-il possible de reporter mon rendez-vous ?",
+        "fa": "可以把我的预约改期吗？"
+      },
+      "note": "和“报告”无关（不是英语 report）。取消 = annuler。"
+    },
+    {
+      "fr": "l'essai",
+      "fa": "试用；试听",
+      "en": "trial",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le premier cours est un cours d'essai gratuit.",
+        "fa": "第一节课是免费试听课。"
+      },
+      "note": "来自动词 essayer。à l'essai = 试用中。"
+    },
+    {
+      "fr": "en cas de",
+      "fa": "如果发生……；遇到……时",
+      "en": "in case of",
+      "pos": "prep",
+      "ex": {
+        "fr": "Que se passe-t-il en cas d'absence ?",
+        "fa": "缺课怎么办？"
+      },
+      "note": "后面接不带冠词的名词：en cas de retard、en cas d'annulation。"
+    },
+    {
+      "fr": "le responsable",
+      "fa": "负责人",
+      "en": "person in charge",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Puis-je parler au responsable des inscriptions ?",
+        "fa": "我能和负责报名的人说话吗？"
+      },
+      "note": "阴性：la responsable。也可作形容词：être responsable de…（负责……）。"
+    },
+    {
+      "fr": "s'adresser à",
+      "fa": "向……咨询；找……",
+      "en": "to contact; to apply to",
+      "pos": "v",
+      "ex": {
+        "fr": "À qui dois-je m'adresser pour m'inscrire ?",
+        "fa": "报名要找谁？"
+      }
+    },
+    {
+      "fr": "joindre",
+      "fa": "联系上（某人）",
+      "en": "to reach",
+      "pos": "v",
+      "ex": {
+        "fr": "À quel numéro puis-je vous joindre ?",
+        "fa": "我打哪个号码能联系到您？"
+      },
+      "note": "变位：je joins, vous joignez。过去分词：joint。直接宾语：joindre quelqu'un（不加 à）。"
+    },
+    {
+      "fr": "les modalités",
+      "fa": "方式和条件；办理办法",
+      "en": "terms; arrangements",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelles sont les modalités de paiement ?",
+        "fa": "付款方式有哪些？"
+      },
+      "note": "正式用词，几乎总是复数：les modalités d'inscription（报名办法）、de paiement（付款方式）。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je vous appelle au sujet de votre annonce.",
+      "fa": "我打电话是想问问您的广告。",
+      "en": "I'm calling about your ad."
+    },
+    {
+      "fr": "Je voudrais avoir quelques renseignements.",
+      "fa": "我想了解一些情况。",
+      "en": "I would like some information."
+    },
+    {
+      "fr": "Pourriez-vous me donner plus de détails ?",
+      "fa": "您能给我更多细节吗？",
+      "en": "Could you give me more details?"
+    },
+    {
+      "fr": "Je voudrais savoir si le matériel est fourni.",
+      "fa": "我想知道是否提供用品。",
+      "en": "I would like to know whether the equipment is provided."
+    },
+    {
+      "fr": "Quels sont les frais d'inscription ?",
+      "fa": "报名费是多少？",
+      "en": "What are the registration fees?"
+    },
+    {
+      "fr": "Pourriez-vous préciser la date exacte ?",
+      "fa": "您能说一下确切的日期吗？",
+      "en": "Could you specify the exact date?"
+    },
+    {
+      "fr": "Qu'entendez-vous par là ?",
+      "fa": "您这么说是什么意思？",
+      "en": "What do you mean by that?"
+    },
+    {
+      "fr": "Y a-t-il un rabais pour les étudiants ?",
+      "fa": "学生有折扣吗？",
+      "en": "Is there a discount for students?"
+    },
+    {
+      "fr": "Est-il possible de payer en deux versements ?",
+      "fa": "可以分两期付款吗？",
+      "en": "Is it possible to pay in two instalments?"
+    },
+    {
+      "fr": "Excusez-moi, je n'ai pas bien compris.",
+      "fa": "不好意思，我没太听懂。",
+      "en": "Excuse me, I didn't quite understand."
+    },
+    {
+      "fr": "Une dernière question, si vous permettez.",
+      "fa": "如果可以的话，最后一个问题。",
+      "en": "One last question, if I may."
+    },
+    {
+      "fr": "Je vous remercie de votre aide.",
+      "fa": "感谢您的帮助。",
+      "en": "Thank you for your help."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "L'inversion et la question indirecte",
+        "fa": "正式提问：倒装和间接疑问句"
+      },
+      "explain": "**TEF 里的正式提问**\n在 TEF 口语 A 部分，你要就一则广告提出十个或更多问题，而且要用正式语气。你有两个工具：\n**1. 倒装（inversion）：**动词和主语代词调换位置，用连字符连接：Avez-vous des places ? Quand commencez-vous ? Combien coûte-t-il ?\n**2. 间接疑问句：**把问题放进一个礼貌的句子里：Je voudrais savoir… / J'aimerais savoir… / Pourriez-vous me dire… ?\n两种形式交替使用，问题听起来更自然，考官也能看出你掌握了不同的句型。\n\n**倒装的两个要点**\n**插入 t：**如果动词以元音（-e 或 -a）结尾，主语是 il、elle 或 on，中间要加 **-t-**，方便发音：Y a-t-il un stationnement ? Combien coûte-t-il ? Ferme-t-il à midi ?\n**名词作主语：**如果主语是名词，名词留在原位，在动词后面重复它的代词（阳性用 il，阴性用 elle）：Le dépôt est-il remboursable ? La salle est-elle grande ? À quelle heure le bureau **ferme-t-il** le vendredi ?\n所以“Est-il le dépôt remboursable ?”和“ferme-il”都是错的。\n\n**间接疑问句：si 和疑问词**\n• 是非疑问句 → 用 **si**（这里的意思是“是否”，不是“如果”）：Je voudrais savoir **si** le cours est complet. 在 il 和 ils 前，si 要省音：**s'il** y a un rabais、s'ils acceptent les enfants；但 si elle 不变。\n• 带疑问词的问句 → 保留疑问词：où、**quand**、**combien**、comment、pourquoi、à quelle heure：Pourriez-vous me dire quand la session se termine ?\n主语是名词时，法国人有时会把动词提到疑问词后面，不加连字符，也不加代词：J'aimerais savoir **combien coûte** l'inscription. 这也是正确的。\n\n**黄金规则和常见错误**\n在 Je voudrais savoir 和 Pourriez-vous me dire 后面，既不用 **est-ce que**，也不用带连字符的倒装。语序是普通的：主语 + 动词。中文的“我想知道……吗”“请问……在哪里”会让人保留问句的形式，所以中国学生常说“Je voudrais savoir est-ce que le cours est complet”或者“Pourriez-vous me dire où êtes-vous situés ?”。这两句都是错的。正确的是：Je voudrais savoir **si** le cours est complet. Pourriez-vous me dire où **vous êtes** situés ? 另一个错误是写成“si il”；永远是 s'il。",
+      "table": [
+        [
+          "Y a-t-il un stationnement ?",
+          "Je voudrais savoir s'il y a un stationnement.",
+          "我想知道有没有停车场。"
+        ],
+        [
+          "Le cours est-il complet ?",
+          "Je voudrais savoir si le cours est complet.",
+          "我想知道课程是否已经满员。"
+        ],
+        [
+          "Quand commencez-vous ?",
+          "Pourriez-vous me dire quand vous commencez ?",
+          "您能告诉我你们什么时候开始吗？"
+        ],
+        [
+          "Combien coûte l'inscription ?",
+          "J'aimerais savoir combien coûte l'inscription.",
+          "我想知道报名费多少钱。"
+        ],
+        [
+          "Où êtes-vous situés ?",
+          "Pourriez-vous me dire où vous êtes situés ?",
+          "您能告诉我你们在哪里吗？"
+        ],
+        [
+          "À quelle heure le bureau ferme-t-il ?",
+          "Je voudrais savoir à quelle heure le bureau ferme.",
+          "办公室几点关门"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je voudrais savoir si le dépôt est remboursable.",
+          "fa": "我想知道定金是否可以退还。"
+        },
+        {
+          "fr": "Pourriez-vous me dire à quelle heure le cours se termine ?",
+          "fa": "您能告诉我课程几点结束吗？"
+        },
+        {
+          "fr": "J'aimerais savoir comment je peux m'inscrire.",
+          "fa": "我想知道怎么报名。"
+        },
+        {
+          "fr": "Je voudrais savoir s'il y a des cours le soir.",
+          "fa": "我想知道有没有晚上的课。"
+        },
+        {
+          "fr": "Le matériel est-il fourni ?",
+          "fa": "你们提供用品吗？"
+        },
+        {
+          "fr": "À quelle heure la piscine ferme-t-elle le samedi ?",
+          "fa": "游泳池星期六几点关门？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je voudrais savoir est-ce que le dépôt est remboursable.",
+          "right": "Je voudrais savoir si le dépôt est remboursable.",
+          "why": "间接的是非疑问句用 si；这里不能用 est-ce que。"
+        },
+        {
+          "wrong": "Pourriez-vous me dire où êtes-vous situés ?",
+          "right": "Pourriez-vous me dire où vous êtes situés ?",
+          "why": "间接疑问句里不用倒装；疑问词后面是主语 + 动词。"
+        },
+        {
+          "wrong": "Je voudrais savoir si il y a un stationnement.",
+          "right": "Je voudrais savoir s'il y a un stationnement.",
+          "why": "si 在 il 前面永远要变成 s'。"
+        },
+        {
+          "wrong": "Ferme-il à midi ?",
+          "right": "Ferme-t-il à midi ?",
+          "why": "动词以元音结尾时，il 前面要加插入的 t。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je voudrais savoir ___ le cours est complet.",
+          "answer": "si",
+          "options": [
+            "si",
+            "est-ce que",
+            "qu'est-ce que",
+            "quoi"
+          ],
+          "fa": "我想知道课程是否已经满员。",
+          "why": "间接的是非疑问句用 si，不用 est-ce que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Pourriez-vous me dire ___ la session se termine ?",
+          "answer": "quand",
+          "options": [
+            "quoi",
+            "quand",
+            "est-ce que",
+            "qui"
+          ],
+          "fa": "您能告诉我这期课程什么时候结束吗？",
+          "why": "表示时间的疑问词（quand）在间接疑问句里保留，后面是普通语序：主语 + 动词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'aimerais savoir ___ coûte l'inscription.",
+          "answer": "combien",
+          "options": [
+            "si",
+            "quel",
+            "combien",
+            "est-ce que"
+          ],
+          "fa": "我想知道报名费多少钱。",
+          "why": "问价格用 combien：combien coûte…。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je voudrais savoir ___ y a un rabais pour les familles.",
+          "answer": "s'il",
+          "options": [
+            "s'il",
+            "si il",
+            "est-ce qu'il",
+            "qu'il"
+          ],
+          "fa": "我想知道家庭有没有折扣。",
+          "why": "si 在 il 前面永远要省音：s'il y a。Je voudrais savoir 后面也不用 est-ce que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "À quelle heure le bureau ___ le vendredi ?",
+          "answer": "ferme-t-il",
+          "options": [
+            "ferme-il",
+            "il ferme",
+            "ferme-t-il",
+            "ferme-t-elle"
+          ],
+          "fa": "办公室星期五几点关门？",
+          "why": "名词作主语的倒装，动词后面要重复代词 il（因为 le bureau 是阳性）；ferme 以元音结尾，所以要加插入的 t。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je voudrais savoir où êtes-vous situés.",
+            "Je voudrais savoir où est-ce que vous êtes situés.",
+            "Je voudrais savoir où vous êtes situés."
+          ],
+          "answer": 2,
+          "why": "间接疑问句里，疑问词后面用普通语序：主语（vous）+ 动词（êtes）。"
+        },
+        {
+          "type": "choice",
+          "q": "“Le matériel est-il fourni ?”的间接问法是哪一个？",
+          "options": [
+            "Je voudrais savoir est-ce que le matériel est fourni.",
+            "Je voudrais savoir si le matériel est fourni.",
+            "Je voudrais savoir si le matériel est-il fourni."
+          ],
+          "answer": 1,
+          "why": "是非疑问句 → si + 普通语序；既不用 est-ce que，也不用倒装。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个正式问句构成正确？",
+          "options": [
+            "Le dépôt est-il remboursable ?",
+            "Est-il le dépôt remboursable ?",
+            "Le dépôt est remboursable-t-il ?"
+          ],
+          "answer": 0,
+          "why": "主语是名词时，名词放在前面，紧跟在动词后面重复它的代词：Le dépôt est-il… ?"
+        },
+        {
+          "type": "order",
+          "fr": "Je voudrais savoir si le stationnement est gratuit.",
+          "fa": "我想知道停车是否免费。"
+        },
+        {
+          "type": "order",
+          "fr": "J'aimerais savoir comment je peux vous joindre.",
+          "fa": "我想知道怎么才能联系到您。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les pronoms relatifs dont et où",
+        "fa": "关系代词 dont 和 où"
+      },
+      "explain": "**复习和两个新要点**\n关系代词把两个句子连在一起，作用相当于中文的“……的”。不同的是：中文把修饰部分放在名词**前面**（“您寄给我的表格”），法语把它放在名词**后面**，再用关系代词连接（le formulaire que vous m'avez envoyé）。从 A2 起你已经认识三个：**qui** 作主语（le cours qui commence lundi），**que** 作直接宾语（le formulaire **que** vous m'avez envoyé），**où** 表示地点（le centre **où** les cours ont lieu）。在住房、课程、工作的广告里，以及在 TEF 里询问广告时，你还需要两个用法：**表示时间的 où** 和 **dont**。\n\n**表示时间的 où**\n在表示时间的词后面，比如 le jour、la semaine、le mois、l'année 和 au moment，法语用 **où**：le jour **où** la session commence（课程开始的那天），le mois **où** je déménage，au moment **où** il est arrivé。中文说“……的那天”，英语说 the day when，所以很多学生会说“le jour que”或“le jour quand”。这两种都是错的。简单的规则：地点或时间 → où。\n\n**dont = de + 名词**\n如果第二个句子里的动词或短语要接 **de**，就要用 **dont**，不能用 que：parler de → le cours **dont** vous parlez；avoir besoin de → les documents **dont** j'ai besoin。\ndont 也可以表示**所属关系**，意思是“它的……”：les photos de l'appartement → l'appartement **dont** j'ai vu les photos（我看过照片的那套公寓）。\n判断方法：问问自己“这个动词或名词后面接 de 吗？”如果是 → dont。如果动词带直接宾语（envoyer、voir、lire quelque chose）→ que。\n\n**中国学习者的常见错误**\n中文一个“的”字就能包办这一切，有时还会在后面补一个代词：“您谈到**它**的那门课”。法语的 dont 本身已经包含了“de + 它”，所以不要再重复代词：“le logement dont je vous **en** ai parlé”是错的，正确的是 le logement dont je vous ai parlé。第二个错误：接 de 的动词用 que：“le logement que je vous ai parlé”也是错的。",
+      "table": [
+        [
+          "le formulaire que vous m'avez envoyé",
+          "envoyer quelque chose（不接 de）",
+          "您寄给我的表格"
+        ],
+        [
+          "le cours dont vous parlez",
+          "parler de",
+          "您谈到的那门课"
+        ],
+        [
+          "les documents dont j'ai besoin",
+          "avoir besoin de",
+          "我需要的文件"
+        ],
+        [
+          "l'appartement dont j'ai vu les photos",
+          "les photos de l'appartement",
+          "我看过照片的那套公寓"
+        ],
+        [
+          "la rue où se trouve l'école",
+          "où = 地点",
+          "学校所在的那条街"
+        ],
+        [
+          "le jour où le cours commence",
+          "où = 时间",
+          "课程开始的那天"
+        ],
+        [
+          "le mois où je déménage",
+          "où = 时间",
+          "我搬家的那个月"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le logement dont vous parlez dans l'annonce est-il encore libre ?",
+          "fa": "您广告里说的那套房子还空着吗？"
+        },
+        {
+          "fr": "Quels sont les documents dont j'ai besoin ?",
+          "fa": "我需要哪些文件？"
+        },
+        {
+          "fr": "C'est un logement dont la cuisine est rénovée.",
+          "fa": "这套房子的厨房是翻新过的。"
+        },
+        {
+          "fr": "Pourriez-vous me donner l'adresse où je dois me présenter ?",
+          "fa": "您能告诉我该去报到的地址吗？"
+        },
+        {
+          "fr": "Je ne suis pas libre le jour où la session commence.",
+          "fa": "课程开始那天我没空。"
+        },
+        {
+          "fr": "J'ai bien reçu le contrat que vous m'avez envoyé.",
+          "fa": "您寄给我的合同我已经收到了。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "C'est le cours dont je vous en ai parlé.",
+          "right": "C'est le cours dont je vous ai parlé.",
+          "why": "dont 本身已经代替了 de + 名词；不要再重复 en。"
+        },
+        {
+          "wrong": "Voici les documents que vous avez besoin.",
+          "right": "Voici les documents dont vous avez besoin.",
+          "why": "avoir besoin de 接 de，所以要用 dont，不用 que。"
+        },
+        {
+          "wrong": "Je suis arrivé le jour quand le cours a commencé.",
+          "right": "Je suis arrivé le jour où le cours a commencé.",
+          "why": "在表示时间的词（le jour、le mois）后面，关系代词用 où，不用 quand 或 que。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le cours ___ vous parlez dans l'annonce m'intéresse.",
+          "answer": "dont",
+          "options": [
+            "que",
+            "dont",
+            "où",
+            "qui"
+          ],
+          "fa": "您在广告里谈到的那门课我很感兴趣。",
+          "why": "parler de quelque chose → 动词接 de，所以要用 dont。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Voici la liste des documents ___ vous avez besoin.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "que",
+            "qui",
+            "où"
+          ],
+          "fa": "这是您需要的文件清单。",
+          "why": "avoir besoin de 接 de，所以要用 dont。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Quelle est l'adresse du centre ___ les cours ont lieu ?",
+          "answer": "où",
+          "options": [
+            "dont",
+            "que",
+            "qui",
+            "où"
+          ],
+          "fa": "上课的那个中心地址是什么？",
+          "why": "le centre 是地点，课程“在那里”进行：où。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne peux pas venir le jour ___ la session commence.",
+          "answer": "où",
+          "options": [
+            "que",
+            "où",
+            "quand",
+            "dont"
+          ],
+          "fa": "课程开始那天我来不了。",
+          "why": "在表示时间的词（le jour、la semaine、le moment）后面也用 où，不用 que 或 quand。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est l'appartement ___ j'ai vu les photos sur votre site.",
+          "answer": "dont",
+          "options": [
+            "que",
+            "qui",
+            "dont"
+          ],
+          "fa": "这就是我在你们网站上看过照片的那套公寓。",
+          "why": "les photos de l'appartement → 用 de 表示所属，所以用 dont（=“它的照片”）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le formulaire ___ vous m'avez envoyé est incomplet.",
+          "answer": "que",
+          "options": [
+            "dont",
+            "où",
+            "que",
+            "qui"
+          ],
+          "fa": "您寄给我的表格不完整。",
+          "why": "envoyer quelque chose 不接 de，le formulaire 是直接宾语：que。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "C'est le logement dont je vous ai parlé.",
+            "C'est le logement dont je vous en ai parlé.",
+            "C'est le logement que je vous ai parlé."
+          ],
+          "answer": 0,
+          "why": "parler de → dont；dont 已经代替了 de + 名词，所以不再重复 en。"
+        },
+        {
+          "type": "choice",
+          "q": "“我搬家的那个月”用法语怎么说？",
+          "options": [
+            "le mois que je déménage",
+            "le mois où je déménage",
+            "le mois dont je déménage"
+          ],
+          "answer": 1,
+          "why": "表示时间（le mois）用 où。"
+        },
+        {
+          "type": "order",
+          "fr": "Voici les renseignements dont vous avez besoin.",
+          "fa": "这是您需要的信息。"
+        },
+        {
+          "type": "order",
+          "fr": "C'est le quartier où je voudrais habiter.",
+          "fa": "这就是我想住的那个街区。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un appel au centre sportif",
+      "fa": "给体育中心打电话"
+    },
+    "context": "燕（Yan）看到了成人游泳课的广告，给加蒂诺体育中心打电话。工作人员就像 TEF 口语 A 部分的考官一样，回答简短又不完整，燕必须追问。",
+    "lines": [
+      {
+        "s": "B",
+        "name": "L'employé",
+        "fr": "Centre sportif de Gatineau, bonjour !",
+        "fa": "加蒂诺体育中心，您好！"
+      },
+      {
+        "s": "A",
+        "name": "Yan",
+        "fr": "Bonjour, monsieur. Je vous appelle au sujet de votre annonce pour les cours de natation pour adultes. Je voudrais savoir quand la prochaine session commence.",
+        "fa": "您好，先生。我打电话是想问问你们成人游泳课的广告。我想知道下一期课程什么时候开始。"
+      },
+      {
+        "s": "B",
+        "name": "L'employé",
+        "fr": "Elle commence en janvier, madame.",
+        "fa": "一月份开始，女士。"
+      },
+      {
+        "s": "A",
+        "name": "Yan",
+        "fr": "Pourriez-vous préciser la date, s'il vous plaît ? Et combien de temps la session dure-t-elle ?",
+        "fa": "请您说一下具体日期好吗？还有，这期课程持续多久？"
+      },
+      {
+        "s": "B",
+        "name": "L'employé",
+        "fr": "Elle commence le lundi douze janvier et elle dure dix semaines. Les cours ont lieu le lundi soir, de dix-neuf heures à vingt heures.",
+        "fa": "一月十二日星期一开始，持续十个星期。每星期一晚上上课，从七点到八点。"
+      },
+      {
+        "s": "A",
+        "name": "Yan",
+        "fr": "Très bien. Je suis débutante : y a-t-il un niveau requis ? Et quel est le tarif ?",
+        "fa": "很好。我是初学者：有水平要求吗？费用是多少？"
+      },
+      {
+        "s": "B",
+        "name": "L'employé",
+        "fr": "Aucun niveau n'est requis. Le tarif est de cent quarante dollars, tout inclus.",
+        "fa": "没有任何水平要求。费用是一百四十加元，全包。"
+      },
+      {
+        "s": "A",
+        "name": "Yan",
+        "fr": "Excusez-moi, qu'entendez-vous par tout inclus ? Le matériel est-il fourni ?",
+        "fa": "不好意思，您说的“全包”是什么意思？提供用品吗？"
+      },
+      {
+        "s": "B",
+        "name": "L'employé",
+        "fr": "Les taxes et l'accès au vestiaire sont inclus. Par contre, vous devez apporter votre maillot et votre casque de bain.",
+        "fa": "税和更衣室的使用都包括在内。不过，您得自己带泳衣和泳帽。"
+      },
+      {
+        "s": "A",
+        "name": "Yan",
+        "fr": "Je comprends. Y a-t-il un rabais pour les étudiants ? Et j'aimerais savoir comment on peut s'inscrire et quelle est la date limite.",
+        "fa": "明白了。学生有折扣吗？我还想知道怎么报名，截止日期是哪天。"
+      },
+      {
+        "s": "B",
+        "name": "L'employé",
+        "fr": "Les étudiants ont dix pour cent de rabais. Vous pouvez vous inscrire en ligne ou en personne, jusqu'au vendredi neuf janvier. Mais faites vite : le groupe est presque complet.",
+        "fa": "学生打九折。您可以在网上或者亲自来报名，截止到一月九日星期五。不过要抓紧：这个班快满了。"
+      },
+      {
+        "s": "A",
+        "name": "Yan",
+        "fr": "Je vous remercie de votre aide, monsieur. Je vais m'inscrire dès aujourd'hui. Bonne journée !",
+        "fa": "谢谢您的帮助，先生。我今天就报名。祝您一天愉快！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Pourquoi Yan téléphone-t-elle au centre sportif ?",
+        "options": [
+          "Pour annuler son inscription.",
+          "Pour obtenir des renseignements sur un cours.",
+          "Pour se plaindre d'un cours.",
+          "Pour offrir ses services comme monitrice."
+        ],
+        "answer": 1,
+        "why": "她自己说：“Je vous appelle au sujet de votre annonce… Je voudrais savoir quand la prochaine session commence”。"
+      },
+      {
+        "q": "Pourquoi Yan demande-t-elle à l'employé de préciser la date ?",
+        "options": [
+          "Parce que la première réponse était incomplète.",
+          "Parce qu'elle a mal entendu.",
+          "Parce que la date a changé.",
+          "Parce qu'elle part en voyage en janvier."
+        ],
+        "answer": 0,
+        "why": "工作人员只说了“Elle commence en janvier”；这个回答不完整，所以燕问“Pourriez-vous préciser la date ?”。"
+      },
+      {
+        "q": "Combien de temps dure la session ?",
+        "options": [
+          "Un mois",
+          "Douze semaines",
+          "Dix semaines",
+          "Une heure"
+        ],
+        "answer": 2,
+        "why": "工作人员说：“elle dure dix semaines”。douze 是日期（le douze janvier），一小时是每节课的时长。"
+      },
+      {
+        "q": "Qu'est-ce que Yan devra apporter ?",
+        "options": [
+          "Une serviette et un cadenas.",
+          "Rien : tout est fourni.",
+          "Une preuve qu'elle est étudiante.",
+          "Son maillot et son casque de bain."
+        ],
+        "answer": 3,
+        "why": "“vous devez apporter votre maillot et votre casque de bain”；所以“tout inclus”不包括个人用品。"
+      },
+      {
+        "q": "Que peut-on déduire de la fin de la conversation ?",
+        "options": [
+          "Yan hésite encore à cause du prix.",
+          "Yan préfère attendre la session suivante.",
+          "Yan va s'inscrire rapidement parce qu'il reste peu de places.",
+          "Yan ira s'inscrire en personne le neuf janvier."
+        ],
+        "answer": 2,
+        "why": "工作人员提醒“le groupe est presque complet”，燕回答“Je vais m'inscrire dès aujourd'hui”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Logement à louer",
+      "fa": "房屋出租"
+    },
+    "kind": "annonce",
+    "fr": "À LOUER : grand 3½ lumineux, quartier Limoilou, Québec\n\nLogement rénové, dont les fenêtres donnent sur un parc, au deuxième étage d'un immeuble tranquille. Il est situé dans une rue où l'on trouve tous les services : épicerie, pharmacie, garderie. L'arrêt d'autobus est à deux minutes à pied.\n\nLoyer : 1 050 $ par mois. Le chauffage et l'eau chaude sont inclus ; l'électricité et Internet sont à la charge du locataire. Aucun dépôt n'est demandé, mais des références sont requises.\n\nLe logement sera libre le premier juillet. Durée du bail : douze mois. Animaux acceptés à certaines conditions. Stationnement possible derrière l'immeuble, avec des frais supplémentaires.\n\nLes visites ont lieu le samedi, sur rendez-vous seulement. Les personnes intéressées peuvent joindre madame Bélanger par téléphone, le soir de préférence, ou lui écrire un courriel.\n\nNe tardez pas : ce logement ne restera pas libre longtemps !",
+    "fa": "出租：明亮的大号 3½（一室一厅），魁北克城利穆瓦卢街区\n\n翻新过的住房，窗户朝向公园，位于一栋安静楼房的二楼。所在街道生活设施齐全：食品店、药店、托儿所。公交车站步行两分钟。\n\n租金：每月 1050 加元。含暖气和热水；电费和网费由租客承担。不收押金，但需要推荐人。\n\n房子 7 月 1 日起空出。租期：十二个月。在一定条件下可以养宠物。楼后可以停车，需另付费用。\n\n看房时间为星期六，仅限预约。有意者可以给贝朗热太太打电话（最好在晚上），或者给她发电子邮件。\n\n别犹豫了：这套房子不会空太久！",
+    "questions": [
+      {
+        "q": "Quel est le but de ce texte ?",
+        "options": [
+          "Vendre un appartement.",
+          "Présenter un quartier aux touristes.",
+          "Trouver un locataire pour un logement.",
+          "Chercher un logement à louer."
+        ],
+        "answer": 2,
+        "why": "标题是“À LOUER”，文章向可能的租客介绍房子、租金和看房条件。"
+      },
+      {
+        "q": "Qu'est-ce qui est compris dans le loyer ?",
+        "options": [
+          "Le chauffage et l'eau chaude.",
+          "L'électricité.",
+          "Internet.",
+          "Le stationnement."
+        ],
+        "answer": 0,
+        "why": "“Le chauffage et l'eau chaude sont inclus”；电费和网费“à la charge du locataire”，停车有“frais supplémentaires”。"
+      },
+      {
+        "q": "Que doit faire une personne qui veut voir le logement ?",
+        "options": [
+          "Se présenter le samedi sans appeler.",
+          "Prendre rendez-vous pour un samedi.",
+          "Verser un dépôt à madame Bélanger.",
+          "Passer à l'immeuble le soir."
+        ],
+        "answer": 1,
+        "why": "“Les visites ont lieu le samedi, sur rendez-vous seulement”。“le soir”只是打电话的合适时间。"
+      },
+      {
+        "q": "Quelle information faudrait-il demander à madame Bélanger, parce que l'annonce ne la donne pas ?",
+        "options": [
+          "La date où le logement sera libre.",
+          "La durée du bail.",
+          "L'étage où se trouve le logement.",
+          "Le montant des frais de stationnement."
+        ],
+        "answer": 3,
+        "why": "广告只说“avec des frais supplémentaires”，没有说金额；日期（le premier juillet）、租期（douze mois）和楼层（deuxième étage）文中都有。"
+      },
+      {
+        "q": "Pourquoi l'annonce se termine-t-elle par « Ne tardez pas » ?",
+        "options": [
+          "Pour pousser le lecteur à appeler rapidement.",
+          "Parce que la propriétaire part en voyage.",
+          "Parce que le loyer va bientôt augmenter.",
+          "Parce que les visites se terminent samedi."
+        ],
+        "answer": 0,
+        "why": "“ce logement ne restera pas libre longtemps”这句话是想促使读者尽快行动；文中没有提到旅行或涨租。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "正式语气：完整、平稳、多连诵",
+    "explain": "在正式对话中（给机构打电话、口语 A 部分），发音也要“正式”：\n• 保留 **ne**：Je **ne** sais pas（不说“chais pas”）。\n• 词要说完整，不要吞掉 e：je voudrais，不说“j'voudrais”。\n• 多做可选的连诵：je suis‿intéressé、pas‿encore。\n• 倒装问句的句末语调上扬，插入的 t 要听得出来：Y a-t-il… ? 读作 [jatil]。\n• 连诵时 d 读成 t：Quand‿est-il… ? = [kɑ̃tetil]。\n中国学习者注意：不要在每个音节之间停顿，法语要把一个意群连成一口气说出来。",
+    "examples": [
+      {
+        "fr": "Pourriez-vous me dire le prix ?",
+        "fa": "平稳、完整；语调在 prix 上升高"
+      },
+      {
+        "fr": "Y a-t-il un stationnement ?",
+        "fa": "[jatil]：两个元音之间能听到插入的 t"
+      },
+      {
+        "fr": "Je ne sais pas encore.",
+        "fa": "要说出 ne；连诵 pas‿encore：[pazɑ̃kɔʁ]"
+      },
+      {
+        "fr": "Quand est-il possible de visiter ?",
+        "fa": "连诵 quand‿est-il：[kɑ̃tetil]"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你看到这则广告：“Atelier d'informatique pour adultes. Petits groupes. Inscrivez-vous maintenant !” 信息很少。写一封正式的电子邮件（80 到 110 词，用 vous），提出至少六个准确的问题：开始日期和时长、水平要求、费用、用品、折扣、地点和报名截止日期。既要有倒装的直接问句，也要有间接疑问句。",
+    "minWords": 80,
+    "model": "Objet : Demande de renseignements sur l'atelier d'informatique\n\nMadame, Monsieur,\n\nJ'ai lu votre annonce au sujet de l'atelier d'informatique pour adultes et je voudrais avoir quelques renseignements.\n\nD'abord, j'aimerais savoir quand la prochaine session commence et quelle est sa durée. Pourriez-vous aussi me dire si un niveau est requis ? Je suis débutant.\n\nEnsuite, quels sont les frais d'inscription ? Le matériel dont nous avons besoin est-il fourni ? Je voudrais également savoir s'il y a un rabais pour les nouveaux arrivants.\n\nEnfin, pourriez-vous préciser l'adresse où les cours ont lieu et la date limite d'inscription ?\n\nJe vous remercie d'avance de votre réponse.\n\nCordialement,\nHao Zhao",
+    "checklist": [
+      "用 Madame, Monsieur 开头，并说明是为哪则广告写信",
+      "至少提出了六个不同的问题（日期、时长、费用、用品、地点、截止日期）",
+      "至少有两个间接疑问句，并且 si 或疑问词后面用了普通语序",
+      "用了一次 dont 或 où",
+      "以致谢和一句礼貌的结束语结尾"
+    ]
+  },
+  "speaking": {
+    "prompt": "TEF 口语 A 部分。你看到这则广告：“Jardin communautaire du quartier : jardinets à louer pour la saison. Places limitées. Renseignements par téléphone.”（jardinet = 一小块菜园）。给负责人打电话，用 vous 提出十个左右不同的问题：有没有空位、费用、季节的长短、工具、条件、所需文件、停车、报名截止日期。如果回答不清楚，请对方进一步说明。",
+    "model": "Bonjour, madame. Je vous appelle au sujet de votre annonce pour le jardin communautaire. Pourriez-vous me donner quelques renseignements ?\nD'abord, je voudrais savoir s'il reste des jardinets libres.\nQuel est le tarif pour la saison ?\nPourriez-vous préciser la durée de la saison ?\nLes outils sont-ils fournis ou faut-il apporter son matériel ?\nFaut-il habiter le quartier pour s'inscrire ?\nJ'aimerais savoir quels sont les documents dont j'ai besoin.\nEst-il possible de partager un jardinet avec une amie ?\nY a-t-il un stationnement près du jardin ?\nQuelle est la date limite d'inscription ?\nExcusez-moi, qu'entendez-vous par petit jardinet ? Pourriez-vous me donner les dimensions ?\nJe vous remercie de votre aide, madame. Bonne journée !",
+    "hints": [
+      "Je vous appelle au sujet de votre annonce pour ...",
+      "Je voudrais savoir si ...",
+      "Pourriez-vous me dire quand / où / combien ... ?",
+      "Excusez-moi, pourriez-vous préciser ?",
+      "Une dernière question : ..."
+    ]
+  },
+  "tefTip": "在 TEF Canada 口语 A 部分（5 分钟），由你打电话，用 vous 提出十个左右不同的问题：价格、日期、地点、条件、报名……。考官会故意回答得简短、不完整；所以要认真听，并追问（Pourriez-vous préciser ? / Qu'entendez-vous par… ?）。在倒装的直接问句和间接疑问句之间切换，展示你句型的多样性。"
+}

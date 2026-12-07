@@ -1,0 +1,951 @@
+{
+  "id": "a2-09",
+  "level": "A2",
+  "order": 9,
+  "emoji": "🏦",
+  "title": {
+    "fr": "Les services",
+    "fa": "银行、邮局和各种服务",
+    "en": "Services"
+  },
+  "goals": [
+    "能在银行、邮局和商店办好事情",
+    "能换货，能礼貌地投诉问题",
+    "会用 lequel 和 celui 在几样东西中做选择，会用 je voudrais 和 pourriez-vous 礼貌地提出请求"
+  ],
+  "vocab": [
+    {
+      "fr": "le compte",
+      "fa": "（银行）账户",
+      "en": "account",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais ouvrir un compte, s'il vous plaît.",
+        "fa": "我想开个账户。"
+      },
+      "note": "p 不发音：读作 [kɔ̃t]，有鼻化元音。"
+    },
+    {
+      "fr": "la carte de débit",
+      "fa": "借记卡；银行卡",
+      "en": "debit card",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je paie avec ma carte de débit.",
+        "fa": "我用借记卡付款。"
+      }
+    },
+    {
+      "fr": "retirer",
+      "fa": "取（钱）",
+      "en": "to withdraw",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais retirer cent dollars.",
+        "fa": "我要取一百加元。"
+      }
+    },
+    {
+      "fr": "déposer",
+      "fa": "存（钱）；放下",
+      "en": "to deposit",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai déposé mon chèque à la banque.",
+        "fa": "我把支票存进了银行。"
+      }
+    },
+    {
+      "fr": "le guichet automatique",
+      "fa": "自动取款机",
+      "en": "ATM",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a un guichet automatique au dépanneur.",
+        "fa": "便利店里有一台取款机。"
+      },
+      "note": "加拿大的说法；法国叫 le distributeur。"
+    },
+    {
+      "fr": "les frais",
+      "fa": "费用；手续费",
+      "en": "fees",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a des frais de deux dollars.",
+        "fa": "要收两加元手续费。"
+      },
+      "note": "总是用复数。别和形容词 frais（新鲜的；凉爽的）搞混。"
+    },
+    {
+      "fr": "le bureau de poste",
+      "fa": "邮局",
+      "en": "post office",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bureau de poste ferme à dix-sept heures.",
+        "fa": "邮局十七点关门。"
+      }
+    },
+    {
+      "fr": "le colis",
+      "fa": "包裹",
+      "en": "parcel",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai reçu un colis de ma mère.",
+        "fa": "我收到了妈妈寄来的包裹。"
+      },
+      "note": "词尾 s 不发音：读作 [kɔli]。"
+    },
+    {
+      "fr": "le timbre",
+      "fa": "邮票",
+      "en": "stamp",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais dix timbres pour le Canada.",
+        "fa": "我要十张寄加拿大国内的邮票。"
+      },
+      "note": "tim 是鼻化元音 [tɛ̃]，m 不单独发音。"
+    },
+    {
+      "fr": "envoyer",
+      "fa": "寄；发送",
+      "en": "to send",
+      "pos": "v",
+      "ex": {
+        "fr": "J'envoie une lettre à mes parents.",
+        "fa": "我给父母寄一封信。"
+      },
+      "note": "将来时不规则：j'enverrai。"
+    },
+    {
+      "fr": "recevoir",
+      "fa": "收到；接收",
+      "en": "to receive",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous recevrez votre carte dans cinq jours.",
+        "fa": "您五天后会收到卡。"
+      },
+      "note": "过去分词：reçu（j'ai reçu）。"
+    },
+    {
+      "fr": "le forfait",
+      "fa": "套餐（电话、网络）",
+      "en": "plan (phone)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon forfait coûte quarante dollars par mois.",
+        "fa": "我的手机套餐每月四十加元。"
+      }
+    },
+    {
+      "fr": "la facture",
+      "fa": "账单；发票",
+      "en": "bill; invoice",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je n'ai pas encore payé ma facture.",
+        "fa": "我还没付账单。"
+      },
+      "note": "在加拿大，电费、电话费的账单也叫 facture。"
+    },
+    {
+      "fr": "échanger",
+      "fa": "换；调换",
+      "en": "to exchange",
+      "pos": "v",
+      "ex": {
+        "fr": "Je voudrais échanger ce pantalon.",
+        "fa": "我想换这条裤子。"
+      }
+    },
+    {
+      "fr": "essayer",
+      "fa": "试；试穿",
+      "en": "to try (on)",
+      "pos": "v",
+      "ex": {
+        "fr": "Est-ce que je peux essayer cette robe ?",
+        "fa": "我可以试一下这条连衣裙吗？"
+      }
+    },
+    {
+      "fr": "la cabine d'essayage",
+      "fa": "试衣间",
+      "en": "fitting room",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les cabines d'essayage sont à gauche.",
+        "fa": "试衣间在左边。"
+      }
+    },
+    {
+      "fr": "serré",
+      "fa": "紧的；瘦的",
+      "en": "tight",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce pantalon est trop serré pour moi.",
+        "fa": "这条裤子对我来说太紧了。"
+      }
+    },
+    {
+      "fr": "large",
+      "fa": "宽松的；宽的",
+      "en": "loose; wide",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce manteau est un peu trop large.",
+        "fa": "这件大衣有点太宽松了。"
+      },
+      "note": "假朋友：large 是“宽、肥”，不是英语 large（大）的意思；“大”是 grand。"
+    },
+    {
+      "fr": "la pointure",
+      "fa": "鞋码",
+      "en": "shoe size",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est votre pointure, madame ?",
+        "fa": "女士，您穿几码的鞋？"
+      },
+      "note": "衣服尺码说 la taille，鞋码说 la pointure。"
+    },
+    {
+      "fr": "le rabais",
+      "fa": "折扣",
+      "en": "discount",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a un rabais de vingt pour cent.",
+        "fa": "有百分之二十的折扣。"
+      }
+    },
+    {
+      "fr": "le reçu",
+      "fa": "收据；小票",
+      "en": "receipt",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Gardez votre reçu, s'il vous plaît.",
+        "fa": "请保留好您的收据。"
+      }
+    },
+    {
+      "fr": "le modèle",
+      "fa": "款式；型号",
+      "en": "model",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce modèle existe aussi en bleu.",
+        "fa": "这个款式也有蓝色的。"
+      }
+    },
+    {
+      "fr": "le vendeur",
+      "fa": "售货员",
+      "en": "salesperson",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vendeur m'a montré trois modèles.",
+        "fa": "售货员给我看了三个款式。"
+      },
+      "note": "阴性：la vendeuse。"
+    },
+    {
+      "fr": "fonctionner",
+      "fa": "（机器）运转；好用",
+      "en": "to work (device)",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon téléphone ne fonctionne pas bien.",
+        "fa": "我的手机不太好用了。"
+      },
+      "note": "说机器“能用、不能用”用 fonctionner 或 marcher，不用 travailler。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je voudrais ouvrir un compte.",
+      "fa": "我想开个账户。",
+      "en": "I would like to open an account."
+    },
+    {
+      "fr": "Pourriez-vous m'aider, s'il vous plaît ?",
+      "fa": "您能帮我一下吗？",
+      "en": "Could you help me, please?"
+    },
+    {
+      "fr": "J'aimerais envoyer ce colis en Chine.",
+      "fa": "我想把这个包裹寄到中国。",
+      "en": "I would like to send this parcel to China."
+    },
+    {
+      "fr": "Est-ce que je peux essayer celui-ci ?",
+      "fa": "我可以试试这个吗？",
+      "en": "Can I try this one on?"
+    },
+    {
+      "fr": "Lequel préférez-vous, madame ?",
+      "fa": "女士，您更喜欢哪一个？",
+      "en": "Which one do you prefer, madam?"
+    },
+    {
+      "fr": "Je préfère celui de gauche.",
+      "fa": "我更喜欢左边那个。",
+      "en": "I prefer the one on the left."
+    },
+    {
+      "fr": "Auriez-vous une taille plus grande ?",
+      "fa": "请问有大一号的吗？",
+      "en": "Would you have a bigger size?"
+    },
+    {
+      "fr": "Je voudrais échanger ces chaussures.",
+      "fa": "我想换这双鞋。",
+      "en": "I would like to exchange these shoes."
+    },
+    {
+      "fr": "Est-ce que vous pouvez me rembourser ?",
+      "fa": "您能给我退款吗？",
+      "en": "Can you give me a refund?"
+    },
+    {
+      "fr": "Voici mon reçu.",
+      "fa": "这是我的收据。",
+      "en": "Here is my receipt."
+    },
+    {
+      "fr": "Il y a une erreur sur ma facture.",
+      "fa": "我的账单上有个错误。",
+      "en": "There is a mistake on my bill."
+    },
+    {
+      "fr": "Mon téléphone ne fonctionne pas.",
+      "fa": "我的手机不能用了。",
+      "en": "My phone isn't working."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Lequel ? Celui-ci !",
+        "fa": "“哪一个？”和“这一个”：lequel 和 celui"
+      },
+      "explain": "**lequel ：“哪一个？”**\n面前有几样东西、名词已经知道时，问“哪一个？”不用 quel + 名词，只说 **lequel** 。 lequel 由 le + quel 构成，和 quel 一样要跟名词的阴阳性、单复数一致：\nQuel forfait ? → **Lequel** ? （阳性单数）\nQuelle robe ? → **Laquelle** ? （阴性单数）\nQuels timbres ? → **Lesquels** ? （阳性复数）\nQuelles chaussures ? → **Lesquelles** ? （阴性复数）\n它可以放在问句开头（ **Laquelle** préférez-vous ? ），也可以放在句末（ Vous voulez **lequel** ? ）。后面的动词是单数（ est 、 coûte ）时，就用单数形式。\n\n**celui 、 celle 、 ceux 、 celles ：“那一个”**\n回答时不重复名词，而是用 **celui** （阳性单数）、 **celle** （阴性单数）、 **ceux** （阳性复数）、 **celles** （阴性复数），意思是“这个、那个、……的那个”。这个词永远不单独用，后面一定跟下面三种成分之一：\n1） **-ci / -là** ： celui-ci （这个）、 celui-là （那个）、 celles-ci （这些）\n2） **de** + 名词： celle de mon mari （我丈夫的）、 celui de gauche （左边的）\n3） **qui / que** ： celle qui parle anglais （会说英语的那位）\n\n**怎么选对形式？**\n看它代替的名词： ce manteau → **celui-là** ； ma facture → **celle** de mon mari ； les timbres → **ceux-ci** ； ces chaussures → **celles-ci** 。后面跟 de 或 qui / que 时，就不再加 -ci 或 -là ：说 c'est **celle** de mon mari ，不说 celle-ci de mon mari 。 qui 后面的动词也和这个名词一致： **celle** qui parle ， **celles** qui parlent 。 -ci 表示“这”（近）， -là 表示“那”（远），不过日常口语里 -là 两种情况都常用。\n\n**常见错误**\n第一，照中文“这一个”或英语 this one 逐字翻译： ce un ✗ → **celui-ci** ✓。第二，单独用 celui ： Je prends celui ✗ → Je prends **celui-ci** ✓。第三，忘了阴阳性：中文的“这个、那个”不分阴阳性，所以在 celui 和 celle 、 lequel 和 laquelle 之间做选择前，先想想名词是阴性还是阳性： la robe → laquelle 、 celle-ci ； le modèle → lequel 、 celui-ci 。",
+      "table": [
+        [
+          "le forfait",
+          "lequel ?",
+          "celui-ci / celui-là"
+        ],
+        [
+          "la carte",
+          "laquelle ?",
+          "celle-ci / celle-là"
+        ],
+        [
+          "les timbres",
+          "lesquels ?",
+          "ceux-ci / ceux-là"
+        ],
+        [
+          "les chaussures",
+          "lesquelles ?",
+          "celles-ci / celles-là"
+        ],
+        [
+          "+ de + 名词",
+          "……的那个",
+          "celui de gauche, celle de mon mari"
+        ],
+        [
+          "+ qui / que",
+          "……的那个（人／东西）",
+          "celle qui parle anglais, ceux que je préfère"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Il y a deux forfaits. Lequel voulez-vous ?",
+          "fa": "有两种套餐。您要哪一种？"
+        },
+        {
+          "fr": "Je prends celui qui coûte quarante dollars.",
+          "fa": "我要四十加元的那个。"
+        },
+        {
+          "fr": "Cette robe est jolie, mais je préfère celle-là.",
+          "fa": "这条连衣裙很漂亮，但我更喜欢那条。"
+        },
+        {
+          "fr": "Ce n'est pas mon colis, c'est celui de mon frère.",
+          "fa": "这不是我的包裹，是我哥哥的。"
+        },
+        {
+          "fr": "Vous voulez quels timbres ? — Ceux-ci, s'il vous plaît.",
+          "fa": "您要哪些邮票？——这些，谢谢。"
+        },
+        {
+          "fr": "Ces chaussures sont serrées ; je vais essayer celles-là.",
+          "fa": "这双鞋太紧了，我去试试那双。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Il y a trois forfaits. ___ est le moins cher ?",
+          "answer": "Lequel",
+          "options": [
+            "Lequel",
+            "Laquelle",
+            "Lesquels",
+            "Lesquelles"
+          ],
+          "fa": "有三种套餐。哪一种最便宜？",
+          "why": "forfait 是阳性，动词 est 是单数，所以用 lequel。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ces deux robes sont jolies. ___ préférez-vous ?",
+          "answer": "Laquelle",
+          "options": [
+            "Lequel",
+            "Lesquels",
+            "Laquelle"
+          ],
+          "fa": "这两条连衣裙都很漂亮。您更喜欢哪一条？",
+          "why": "robe 是阴性 → laquelle。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu veux quelles chaussures ? ___ : les noires.",
+          "answer": "Celles-ci",
+          "options": [
+            "Celui-ci",
+            "Celle-ci",
+            "Ceux-ci",
+            "Celles-ci"
+          ],
+          "fa": "你要哪双鞋？这双：黑色的。",
+          "why": "chaussures 是阴性复数 → celles-ci。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce manteau est trop petit. Est-ce que je peux essayer ___ ?",
+          "answer": "celui-là",
+          "options": [
+            "celle-là",
+            "celui-là",
+            "ceux-là",
+            "celui"
+          ],
+          "fa": "这件大衣太小了。我可以试试那件吗？",
+          "why": "manteau 是阳性单数，celui 不能单独用 → celui-là。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce n'est pas ma facture, c'est ___ de mon mari.",
+          "answer": "celle",
+          "options": [
+            "celui",
+            "celle-ci",
+            "celle",
+            "laquelle"
+          ],
+          "fa": "这不是我的账单，是我丈夫的。",
+          "why": "facture 是阴性，de 前面只能用 celle（不加 -ci）。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Je prends celui.",
+            "Je prends ce un.",
+            "Je prends celui-ci."
+          ],
+          "answer": 2,
+          "why": "celui 不能单独用；后面要跟 -ci、-là、de 或 qui / que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a deux vendeuses. Je cherche ___ qui parle anglais.",
+          "answer": "celle",
+          "options": [
+            "celle",
+            "celui",
+            "celles",
+            "laquelle"
+          ],
+          "fa": "有两位售货员。我找会说英语的那位。",
+          "why": "vendeuse 是阴性，动词 parle 是单数 → celle qui。"
+        },
+        {
+          "type": "choice",
+          "q": "朋友说：“Tu as vu mes timbres ?”你怎么问“哪些？”",
+          "options": [
+            "Lesquelles ?",
+            "Lesquels ?",
+            "Lequel ?"
+          ],
+          "answer": 1,
+          "why": "timbres 是阳性复数 → lesquels。"
+        },
+        {
+          "type": "order",
+          "fr": "Je préfère celui de gauche.",
+          "fa": "我更喜欢左边那个。"
+        },
+        {
+          "type": "order",
+          "fr": "Laquelle est la moins chère ?",
+          "fa": "哪一个最便宜？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je prends ce un.",
+          "right": "Je prends celui-ci.",
+          "why": "“这一个”在法语里是 celui-ci 或 celle-ci，不能逐字翻译。"
+        },
+        {
+          "wrong": "Je prends celui.",
+          "right": "Je prends celui-là.",
+          "why": "celui 永远不单独用；后面要跟 -ci、-là、de 或 qui / que。"
+        },
+        {
+          "wrong": "C'est celle-ci de mon mari.",
+          "right": "C'est celle de mon mari.",
+          "why": "de 前面只用 celle，不加 -ci 或 -là。"
+        },
+        {
+          "wrong": "Cette robe ? Lequel ?",
+          "right": "Cette robe ? Laquelle ?",
+          "why": "robe 是阴性，所以用 laquelle。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le conditionnel de politesse",
+        "fa": "礼貌请求：je voudrais、pourriez-vous"
+      },
+      "explain": "**为什么用 conditionnel ？**\n在银行、邮局和商店里，说 “Je veux …” 听起来很生硬，甚至像命令。中文直接说“我要……”很正常，法语却不行。法国人为了礼貌，会把动词变成 **conditionnel** （条件式），效果就像中文的“我想……”“您能不能……”“麻烦您……”。 Je voudrais 你已经认识了；现在来看它是怎么来的，以及怎样用同样的方法让其他动词变得礼貌。向陌生人提任何请求，这些形式都是最好的选择。\n\n**构成：将来时词根 + 未完成过去时词尾**\n它由两部分你已经熟悉的东西组成： **futur simple 的词根** + **imparfait 的词尾**： je -ais 、 tu -ais 、 il / elle / ce -ait 、 vous -iez 。\nvouloir （ voudr- ）→ je **voudrais**\naimer （ aimer- ）→ j'**aimerais**\npouvoir （ pourr- ）→ tu **pourrais** ， vous **pourriez**\navoir （ aur- ）→ vous **auriez**\nêtre （ ser- ）→ ce **serait**\nje voudrais 和 il voudrait 发音一样，所以写的时候要看主语选词尾： je 和 tu → -ais ； il 、 elle 、 ce → -ait ； vous → -iez 。\n\n**现成的句型**\n先背下这几个常用句型：\n**Je voudrais** + 不定式或名词 = 我想……\n**J'aimerais** + 不定式 = 我希望……\n**Pourriez-vous** + 不定式 … ? = 您能不能……？\n**Auriez-vous** + 名词 … ? = 请问有没有……？\n**Ce serait possible** de … ? = 可不可以……？\npourriez-vous 后面的动词用不定式： Pourriez-vous **répéter** ? 而 auriez-vous 后面跟名词： Auriez-vous **ce modèle** en noir ? 这些句型在邮件和正式信件中也很常见。\n\n**常见错误**\n第一，混淆 pourriez 和 auriez ：“您能做某事吗？”用 pourriez-vous + 不定式；“有没有某物？”用 auriez-vous + 名词。第二，词尾用错： tu pourriez ✗ → tu **pourrais** ✓； je voudrait ✗ → je **voudrais** ✓。第三，对陌生人忘了礼貌：对售货员和银行职员要用 vous ，句末加上 s'il vous plaît 。对朋友可以说： Tu pourrais m'aider ? 这样说亲切又礼貌； pourriez-vous 更正式。",
+      "table": [
+        [
+          "Je veux …",
+          "Je voudrais …",
+          "我想要……"
+        ],
+        [
+          "J'aime …",
+          "J'aimerais …",
+          "我希望……"
+        ],
+        [
+          "Tu peux … ?",
+          "Tu pourrais … ?",
+          "你能……吗？（对朋友）"
+        ],
+        [
+          "Vous pouvez … ?",
+          "Pourriez-vous … ?",
+          "您能不能……？"
+        ],
+        [
+          "Vous avez … ?",
+          "Auriez-vous … ?",
+          "请问您有……吗？"
+        ],
+        [
+          "C'est possible ?",
+          "Ce serait possible ?",
+          "可以吗？"
+        ],
+        [
+          "词尾",
+          "je / tu -ais, il / elle / ce -ait, vous -iez"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je voudrais retirer deux cents dollars.",
+          "fa": "我想取两百加元。"
+        },
+        {
+          "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+          "fa": "您能再说一遍吗？"
+        },
+        {
+          "fr": "Auriez-vous ce modèle en noir ?",
+          "fa": "请问这个款式有黑色的吗？"
+        },
+        {
+          "fr": "J'aimerais changer de forfait.",
+          "fa": "我想换一个手机套餐。"
+        },
+        {
+          "fr": "Ce serait possible d'échanger ce pantalon ?",
+          "fa": "可以换这条裤子吗？"
+        },
+        {
+          "fr": "Tu pourrais m'aider avec ce colis ?",
+          "fa": "你能帮我拿一下这个包裹吗？"
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "在银行里，哪句话更礼貌？",
+          "options": [
+            "Je veux ouvrir un compte.",
+            "Je voudrais ouvrir un compte."
+          ],
+          "answer": 1,
+          "why": "je voudrais 是 je veux 的礼貌形式。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Bonjour madame, je ___ envoyer ce colis à Pékin.",
+          "answer": "voudrais",
+          "options": [
+            "voudrait",
+            "voudrais",
+            "voudriez"
+          ],
+          "fa": "女士您好，我想把这个包裹寄到北京。",
+          "why": "je 的词尾是 -ais：je voudrais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___-vous me montrer celui-là, s'il vous plaît ?",
+          "answer": "Pourriez",
+          "options": [
+            "Pourriez",
+            "Pourrais",
+            "Pourrait",
+            "Auriez"
+          ],
+          "fa": "您能给我看看那个吗？",
+          "why": "vous → pourriez，后面跟不定式（montrer）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___-vous cette robe en bleu ?",
+          "answer": "Auriez",
+          "options": [
+            "Pourriez",
+            "Seriez",
+            "Auriez",
+            "Aurais"
+          ],
+          "fa": "请问这条连衣裙有蓝色的吗？",
+          "why": "礼貌地问“有没有……”：auriez-vous + 名词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'___ changer de forfait, c'est possible ?",
+          "answer": "aimerais",
+          "options": [
+            "aimerais",
+            "aimerait",
+            "aimeriez"
+          ],
+          "fa": "我想换个套餐，可以吗？",
+          "why": "主语是 je（省音成 j'），词尾用 -ais → aimerais。"
+        },
+        {
+          "type": "choice",
+          "q": "你想请售货员再说一遍价格。哪句最合适？",
+          "options": [
+            "Répétez le prix.",
+            "Tu peux répéter le prix ?",
+            "Pourriez-vous répéter le prix, s'il vous plaît ?"
+          ],
+          "answer": 2,
+          "why": "对陌生人要用 vous 和礼貌形式 pourriez-vous。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce ___ possible d'échanger ces chaussures ?",
+          "answer": "serait",
+          "options": [
+            "serais",
+            "serait",
+            "seriez",
+            "aurait"
+          ],
+          "fa": "可以换这双鞋吗？",
+          "why": "ce（第三人称单数）→ serait。"
+        },
+        {
+          "type": "choice",
+          "q": "“Tu peux m'aider ?”的礼貌形式是哪个？",
+          "options": [
+            "Tu pourrais m'aider ?",
+            "Tu pourriez m'aider ?",
+            "Tu pourrait m'aider ?"
+          ],
+          "answer": 0,
+          "why": "tu 的词尾是 -ais：tu pourrais。"
+        },
+        {
+          "type": "order",
+          "fr": "Pourriez-vous m'aider, s'il vous plaît ?",
+          "fa": "您能帮我一下吗？"
+        },
+        {
+          "type": "order",
+          "fr": "Je voudrais échanger ce pantalon.",
+          "fa": "我想换这条裤子。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je veux ouvrir un compte.",
+          "right": "Je voudrais ouvrir un compte.",
+          "why": "在银行和商店里 je veux 很生硬，像命令；je voudrais 才礼貌。"
+        },
+        {
+          "wrong": "Tu pourriez m'aider ?",
+          "right": "Tu pourrais m'aider ?",
+          "why": "tu 的词尾是 -ais；-iez 只用于 vous。"
+        },
+        {
+          "wrong": "Pourriez-vous ce modèle en noir ?",
+          "right": "Auriez-vous ce modèle en noir ?",
+          "why": "问“有没有……”要用 auriez-vous + 名词；pourriez-vous 后面要跟不定式。"
+        },
+        {
+          "wrong": "Je voudrait envoyer ce colis.",
+          "right": "Je voudrais envoyer ce colis.",
+          "why": "je 的词尾是 -ais，不是 -ait。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un échange au magasin",
+      "fa": "在商店换货"
+    },
+    "context": "Lina 上周买了一双靴子（des bottes），可是穿着太紧。她带着收据回到商店。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Bonjour monsieur. J'ai acheté ces bottes samedi, mais elles sont trop serrées. Je voudrais les échanger.",
+        "fa": "先生您好。这双靴子我星期六买的，可是太紧了。我想换一下。"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Bien sûr, madame. Auriez-vous votre reçu ?",
+        "fa": "当然可以，女士。您带收据了吗？"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Oui, le voici. Est-ce que vous avez la pointure trente-neuf ?",
+        "fa": "带了，给您。有 39 码的吗？"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Dans ce modèle, non, désolé. Mais j'ai deux autres modèles en trente-neuf. Lequel préférez-vous : celui-ci ou celui-là ?",
+        "fa": "这个款式没有，抱歉。不过另外两个款式有 39 码。您更喜欢哪一双：这双还是那双？"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Celui de droite est très joli. Pourriez-vous me dire le prix ?",
+        "fa": "右边那双很好看。您能告诉我价格吗？"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Cent dix dollars. Vos bottes ont coûté quatre-vingt-dix dollars. Il faut payer vingt dollars de plus.",
+        "fa": "一百一十加元。您的靴子是九十加元。需要补二十加元。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "D'accord. J'aimerais les essayer.",
+        "fa": "好的。我想试一下。"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Voilà, madame. La pointure, ça va ?",
+        "fa": "给您，女士。尺码合适吗？"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Oui, celles-ci sont parfaites. Je les prends. Je peux payer par carte de débit ?",
+        "fa": "合适，这双正好。我要了。可以用借记卡付吗？"
+      },
+      {
+        "s": "B",
+        "name": "Le vendeur",
+        "fr": "Oui, bien sûr. Et gardez bien votre nouveau reçu !",
+        "fa": "当然可以。请保存好您的新收据！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 为什么回到商店？",
+        "options": [
+          "靴子太紧了",
+          "靴子坏了",
+          "她不喜欢靴子的颜色"
+        ],
+        "answer": 0,
+        "why": "她说：“elles sont trop serrées. Je voudrais les échanger”。"
+      },
+      {
+        "q": "售货员先向 Lina 要什么？",
+        "options": [
+          "银行卡",
+          "电话号码",
+          "购物收据"
+        ],
+        "answer": 2,
+        "why": "他问：“Auriez-vous votre reçu ?”。"
+      },
+      {
+        "q": "Lina 买新靴子要补多少钱？",
+        "options": [
+          "九十加元",
+          "二十加元",
+          "一百一十加元"
+        ],
+        "answer": 1,
+        "why": "“Il faut payer vingt dollars de plus”。110 加元是新款的价格，90 加元是原来那双的价格。"
+      },
+      {
+        "q": "Lina 怎么付款？",
+        "options": [
+          "现金",
+          "借记卡",
+          "支票"
+        ],
+        "answer": 1,
+        "why": "她问“Je peux payer par carte de débit ?”，售货员说“Oui, bien sûr”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Deux forfaits de téléphone",
+      "fa": "两种手机套餐"
+    },
+    "kind": "annonce",
+    "fr": "MOBILE BORÉAL : nos forfaits de l'automne\n\nForfait Essentiel : 35 $ par mois. Appels illimités au Canada et 10 Go de données.\nForfait Plus : 50 $ par mois. Appels illimités au Canada et aux États-Unis, 40 Go de données et 100 minutes d'appels vers les autres pays.\n\nLequel choisir ? Celui à 35 $ est parfait pour les petits budgets. Celui à 50 $ est idéal pour les personnes qui appellent souvent leur famille à l'étranger.\n\nNouveau client ? Le premier mois est gratuit ! Apportez une pièce d'identité avec photo.\n\nDes questions ? Passez nous voir en boutique : nos conseillers vous aideront avec plaisir.",
+    "fa": "北方移动：我们的秋季套餐\n\nEssentiel 套餐：每月 35 加元。加拿大境内无限通话，10 GB 流量。\nPlus 套餐：每月 50 加元。加拿大和美国境内无限通话，40 GB 流量，另含 100 分钟拨打其他国家的通话时间。\n\n选哪一个？35 加元的套餐非常适合预算有限的人。50 加元的套餐最适合经常给国外家人打电话的人。\n\n新客户？第一个月免费！请携带带照片的身份证件。\n\n有问题吗？欢迎到门店来：我们的顾问很乐意为您服务。",
+    "questions": [
+      {
+        "q": "Lina 想经常给在中国的妈妈打电话。哪个套餐含有拨打其他国家的通话时间？",
+        "options": [
+          "Essentiel 套餐",
+          "Plus 套餐",
+          "两个都有"
+        ],
+        "answer": 1,
+        "why": "只有 Forfait Plus 含有“100 minutes d'appels vers les autres pays”。"
+      },
+      {
+        "q": "35 加元的套餐推荐给什么人？",
+        "options": [
+          "预算有限的人",
+          "经常往国外打电话的人",
+          "经常去美国旅行的人"
+        ],
+        "answer": 0,
+        "why": "文中写道：“Celui à 35 $ est parfait pour les petits budgets”。"
+      },
+      {
+        "q": "新客户有什么优惠？",
+        "options": [
+          "多送 10 GB 流量",
+          "一部免费手机",
+          "第一个月免费"
+        ],
+        "answer": 2,
+        "why": "文中写道：“Nouveau client ? Le premier mois est gratuit !”。"
+      },
+      {
+        "q": "办理时要带什么？",
+        "options": [
+          "最近一期电话账单",
+          "带照片的身份证件",
+          "银行卡"
+        ],
+        "answer": 1,
+        "why": "文中写道：“Apportez une pièce d'identité avec photo”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "ch、j、s、z 四个音和礼貌的语调",
+    "explain": "这几个音中文里有相近的，难点在拼写和读音的对应：\n**ch** = [ʃ]，接近“诗”的声母 sh，但要圆唇：chaussures、chèque。\n**j**，以及 e、i 前的 **g** = [ʒ]，是 [ʃ] 的浊音，声带振动；不要读成拼音的 j 或 r：je、changer、échange。\n词首的 **s**、**ss**、**ç**，以及 e、i 前的 **c** = [s]：service、reçu、adresse。\n**z**，以及两个元音之间的 **s** = [z]，是浊音，像蜜蜂的“嗡嗡”声；千万不要读成拼音 z（那是 [ts]）：zéro、cuisine、je voudrais essayer。\n\n礼貌的语调：提请求时声音柔和、稍微拉长，句末略微**上扬**。如果句子结尾又重又低，即使说 je voudrais 也像在命令。",
+    "examples": [
+      {
+        "fr": "Je cherche des chaussures.",
+        "fa": "ch 永远读 [ʃ]，三个 ch 都要圆唇"
+      },
+      {
+        "fr": "J'ai changé de forfait.",
+        "fa": "j 和 g(e) 都读 [ʒ]，声带振动"
+      },
+      {
+        "fr": "Voici mon reçu et mon adresse.",
+        "fa": "ç 和 ss 都读 [s]：reçu [ʁəsy]、adresse [adʁɛs]"
+      },
+      {
+        "fr": "Excusez-moi, pourriez-vous m'aider ?",
+        "fa": "excusez 里两个元音之间的 s 读 [z]；句末语调柔和上扬 ↗"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给一家商店写一条简短的消息：说明你买了什么、什么时候买的、有什么问题，礼貌地请求换货，再问一个问题。",
+    "minWords": 40,
+    "model": "Bonjour,\nJ'ai acheté un manteau noir dans votre magasin samedi dernier, mais il est trop petit pour moi. Je voudrais l'échanger. Auriez-vous ce modèle dans une taille plus grande ? J'ai encore le reçu. Pourriez-vous me répondre par courriel, s'il vous plaît ?\nMerci et bonne journée,\nLina Wang",
+    "checklist": [
+      "我说了买了什么、什么时候买的（passé composé）",
+      "我简单说明了问题（trop petit、trop serré、ne fonctionne pas）",
+      "我用了 Je voudrais 以及 Pourriez-vous 或 Auriez-vous",
+      "我以问候开头，以感谢结尾"
+    ]
+  },
+  "speaking": {
+    "prompt": "你在邮局。礼貌地说你想把一个包裹寄到中国，问价格、问几天能到，再买几张邮票。",
+    "model": "Bonjour madame. Je voudrais envoyer ce colis en Chine. Pourriez-vous me dire le prix, s'il vous plaît ? Il arrivera dans combien de jours ? J'aimerais aussi acheter cinq timbres.",
+    "hints": [
+      "Je voudrais envoyer ...",
+      "Pourriez-vous me dire ... ?",
+      "Il arrivera dans combien de jours ?",
+      "J'aimerais aussi ..."
+    ]
+  },
+  "tefTip": "TEF Canada 口语 A 部分是和陌生人进行正式交谈。把 Je veux 和 Vous pouvez 换成 Je voudrais 和 Pourriez-vous，第一句话就能让考官知道你掌握了正式语气。"
+}

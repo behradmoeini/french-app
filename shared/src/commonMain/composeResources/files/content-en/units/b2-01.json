@@ -1,0 +1,1082 @@
+{
+  "id": "b2-01",
+  "level": "B2",
+  "order": 1,
+  "emoji": "⚔️",
+  "title": {
+    "fr": "Débats de société",
+    "fa": "Social debates",
+    "en": "Social debates"
+  },
+  "goals": [
+    "I can fairly present the arguments for and against a social issue, then give my own position",
+    "I can use the subjunctive after bien que, pour que, avant que, sans que and à condition que, and I know when an infinitive is enough",
+    "I can take my turn in a debate, politely interrupt the other person and stress my main point"
+  ],
+  "vocab": [
+    {
+      "fr": "une inégalité",
+      "fa": "inequality",
+      "en": "inequality",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les inégalités de revenus augmentent d'année en année.",
+        "fa": "Income inequality is growing year after year."
+      },
+      "note": "Mostly used in the plural: les inégalités sociales."
+    },
+    {
+      "fr": "une tendance",
+      "fa": "trend; tendency",
+      "en": "trend",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette tendance s'observe partout au Canada.",
+        "fa": "This trend can be seen all over Canada."
+      },
+      "note": "Feminine, like most nouns in -ance / -ence. Note the spelling: -ance in French, unlike English 'tendency'."
+    },
+    {
+      "fr": "les mœurs",
+      "fa": "customs; social mores; ways of life",
+      "en": "customs; social mores",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les mœurs ont beaucoup changé en cinquante ans.",
+        "fa": "Social customs have changed a lot in fifty years."
+      },
+      "note": "Always plural and feminine. Many people pronounce the final s: 'mursse'. English borrowed the Latin word as 'mores'."
+    },
+    {
+      "fr": "le fossé",
+      "fa": "gap; divide",
+      "en": "gap; divide",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le fossé entre les générations se creuse.",
+        "fa": "The gap between generations is widening."
+      },
+      "note": "Literally 'ditch'. se creuser (to deepen) is its usual verb: le fossé se creuse."
+    },
+    {
+      "fr": "la parité",
+      "fa": "gender parity; equal representation of women and men",
+      "en": "gender parity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La parité progresse lentement en politique.",
+        "fa": "Gender parity is progressing slowly in politics."
+      },
+      "note": "Nouns ending in -té are almost always feminine."
+    },
+    {
+      "fr": "le lien social",
+      "fa": "social bond; social cohesion",
+      "en": "social bond",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bénévolat renforce le lien social.",
+        "fa": "Volunteering strengthens social bonds."
+      }
+    },
+    {
+      "fr": "le bien-être",
+      "fa": "well-being; wellness",
+      "en": "well-being",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bien-être des employés compte autant que les profits.",
+        "fa": "Employee well-being matters as much as profits."
+      }
+    },
+    {
+      "fr": "la charge mentale",
+      "fa": "mental load (the constant thinking about household tasks)",
+      "en": "mental load",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La charge mentale pèse souvent sur les mères.",
+        "fa": "The mental load often falls on mothers."
+      }
+    },
+    {
+      "fr": "l'épuisement professionnel",
+      "fa": "burnout; professional exhaustion",
+      "en": "burnout",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il a vécu un épuisement professionnel l'an dernier.",
+        "fa": "He went through burnout last year."
+      },
+      "note": "In everyday speech people also say le burn-out."
+    },
+    {
+      "fr": "le congé parental",
+      "fa": "parental leave",
+      "en": "parental leave",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "De plus en plus de pères prennent un congé parental.",
+        "fa": "More and more fathers are taking parental leave."
+      },
+      "note": "un congé is time off work: un jour de congé (a day off), les congés payés (paid holidays)."
+    },
+    {
+      "fr": "le taux de natalité",
+      "fa": "birth rate",
+      "en": "birth rate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le taux de natalité baisse depuis dix ans.",
+        "fa": "The birth rate has been falling for ten years."
+      },
+      "note": "The x in taux is silent: 'toh'."
+    },
+    {
+      "fr": "le vieillissement",
+      "fa": "ageing (of a population)",
+      "en": "ageing",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vieillissement de la population inquiète les économistes.",
+        "fa": "The ageing of the population worries economists."
+      }
+    },
+    {
+      "fr": "le proche aidant",
+      "fa": "family caregiver (for a sick or elderly person)",
+      "en": "family caregiver",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un proche aidant s'occupe d'un parent malade.",
+        "fa": "A family caregiver looks after a sick relative."
+      },
+      "note": "A common Quebec term. Feminine: la proche aidante. Note parent here means 'relative', not only mother or father."
+    },
+    {
+      "fr": "un partisan",
+      "fa": "supporter; advocate",
+      "en": "supporter; advocate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les partisans de la réforme sont nombreux.",
+        "fa": "The supporters of the reform are numerous."
+      },
+      "note": "Feminine: une partisane. Not necessarily 'partisan' in the political-bias sense of English."
+    },
+    {
+      "fr": "un opposant",
+      "fa": "opponent",
+      "en": "opponent",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les opposants au projet ont manifesté hier.",
+        "fa": "The opponents of the project demonstrated yesterday."
+      },
+      "note": "Followed by à: un opposant à la loi. Feminine: une opposante."
+    },
+    {
+      "fr": "un aîné",
+      "fa": "senior; elder; eldest child",
+      "en": "senior; elder",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les aînés veulent rester chez eux le plus longtemps possible.",
+        "fa": "Seniors want to stay in their own homes as long as possible."
+      },
+      "note": "In Quebec people usually say les aînés instead of les personnes âgées. Feminine: une aînée."
+    },
+    {
+      "fr": "la précarité",
+      "fa": "insecurity (of jobs and income); precariousness",
+      "en": "insecurity; precariousness",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Beaucoup de jeunes vivent dans la précarité.",
+        "fa": "Many young people live with job and financial insecurity."
+      }
+    },
+    {
+      "fr": "une revendication",
+      "fa": "demand; claim",
+      "en": "demand; claim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les employés ont présenté leurs revendications.",
+        "fa": "The employees presented their demands."
+      }
+    },
+    {
+      "fr": "remettre en question",
+      "fa": "to call into question; to challenge",
+      "en": "to call into question",
+      "pos": "v",
+      "ex": {
+        "fr": "Les jeunes remettent en question ce modèle.",
+        "fa": "Young people are challenging this model."
+      }
+    },
+    {
+      "fr": "s'épanouir",
+      "fa": "to flourish; to feel fulfilled",
+      "en": "to flourish; to feel fulfilled",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle s'épanouit dans son nouveau travail.",
+        "fa": "She is thriving in her new job."
+      },
+      "note": "No neat English equivalent: it means growing as a person and being happy in what you do."
+    },
+    {
+      "fr": "privilégier",
+      "fa": "to favour; to give priority to",
+      "en": "to favour; to give priority to",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette entreprise privilégie le travail d'équipe.",
+        "fa": "This company gives priority to teamwork."
+      },
+      "note": "Not 'to privilege' in the English sense of granting a privilege: it means to prefer or prioritise."
+    },
+    {
+      "fr": "souple",
+      "fa": "flexible",
+      "en": "flexible",
+      "pos": "adj",
+      "ex": {
+        "fr": "Elle cherche un emploi aux horaires souples.",
+        "fa": "She is looking for a job with flexible hours."
+      }
+    },
+    {
+      "fr": "compromettre",
+      "fa": "to jeopardise; to compromise (put at risk)",
+      "en": "to jeopardise",
+      "pos": "v",
+      "ex": {
+        "fr": "Ce retard compromet l'avenir du projet.",
+        "fa": "This delay jeopardises the future of the project."
+      },
+      "note": "Conjugated like mettre: il a compromis. False friend: it does not mean 'to reach a compromise' (that is trouver un compromis)."
+    },
+    {
+      "fr": "favoriser",
+      "fa": "to foster; to promote; to encourage",
+      "en": "to foster; to promote",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette loi favorise l'égalité des chances.",
+        "fa": "This law promotes equal opportunity."
+      },
+      "note": "Not 'to favour' as in having a favourite: it means to help something happen."
+    },
+    {
+      "fr": "susciter",
+      "fa": "to arouse; to give rise to; to spark",
+      "en": "to arouse; to give rise to",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette proposition suscite un vif débat.",
+        "fa": "This proposal is sparking a heated debate."
+      },
+      "note": "sc before i sounds like s: 'su-see-tay'."
+    },
+    {
+      "fr": "peser le pour et le contre",
+      "fa": "to weigh the pros and cons",
+      "en": "to weigh the pros and cons",
+      "pos": "expr",
+      "ex": {
+        "fr": "Avant de décider, pesons le pour et le contre.",
+        "fa": "Before deciding, let's weigh the pros and cons."
+      }
+    },
+    {
+      "fr": "d'une part",
+      "fa": "on the one hand",
+      "en": "on the one hand",
+      "pos": "expr",
+      "ex": {
+        "fr": "D'une part c'est utile, d'autre part c'est cher.",
+        "fa": "On the one hand it's useful, on the other hand it's expensive."
+      },
+      "note": "Its partner is d'autre part (on the other hand)."
+    },
+    {
+      "fr": "à mon sens",
+      "fa": "in my view; to my mind",
+      "en": "in my view",
+      "pos": "expr",
+      "ex": {
+        "fr": "À mon sens, cette loi arrive trop tard.",
+        "fa": "In my view, this law comes too late."
+      },
+      "note": "The final s of sens is pronounced: 'sahnss'."
+    },
+    {
+      "fr": "controversé",
+      "fa": "controversial",
+      "en": "controversial",
+      "pos": "adj",
+      "ex": {
+        "fr": "C'est un sujet très controversé.",
+        "fa": "It's a very controversial subject."
+      }
+    },
+    {
+      "fr": "équitable",
+      "fa": "fair; equitable",
+      "en": "fair",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il faut un partage équitable des tâches.",
+        "fa": "Tasks must be shared fairly."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je suis plutôt favorable à cette mesure.",
+      "fa": "I'm rather in favour of this measure.",
+      "en": "I am rather in favour of this measure."
+    },
+    {
+      "fr": "Je ne partage pas votre point de vue.",
+      "fa": "I don't share your point of view.",
+      "en": "I don't share your point of view."
+    },
+    {
+      "fr": "Permettez-moi de terminer, s'il vous plaît.",
+      "fa": "Please let me finish.",
+      "en": "Please let me finish."
+    },
+    {
+      "fr": "Je vous arrête tout de suite.",
+      "fa": "Let me stop you right there.",
+      "en": "Let me stop you right there."
+    },
+    {
+      "fr": "Là-dessus, nous sommes d'accord.",
+      "fa": "On that point, we agree.",
+      "en": "On that point, we agree."
+    },
+    {
+      "fr": "Il faut peser le pour et le contre.",
+      "fa": "We need to weigh the pros and cons.",
+      "en": "We must weigh the pros and cons."
+    },
+    {
+      "fr": "C'est justement là que je voulais en venir.",
+      "fa": "That's exactly the point I was getting at.",
+      "en": "That is exactly the point I was getting at."
+    },
+    {
+      "fr": "Tout dépend des conditions de travail.",
+      "fa": "It all depends on the working conditions.",
+      "en": "It all depends on the working conditions."
+    },
+    {
+      "fr": "À mon sens, le débat est mal posé.",
+      "fa": "In my view, the debate is wrongly framed.",
+      "en": "In my view, the debate is wrongly framed."
+    },
+    {
+      "fr": "Ce n'est pas le fond du problème.",
+      "fa": "That's not the heart of the problem.",
+      "en": "That is not the heart of the problem."
+    },
+    {
+      "fr": "Je reviens à ce que vous disiez.",
+      "fa": "Let me come back to what you were saying.",
+      "en": "Let me come back to what you were saying."
+    },
+    {
+      "fr": "Bien que ce soit difficile, c'est faisable.",
+      "fa": "Although it's difficult, it can be done.",
+      "en": "Although it is difficult, it can be done."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le subjonctif après certaines conjonctions",
+        "fa": "The subjunctive after bien que, pour que, avant que, sans que, à condition que"
+      },
+      "explain": "**Why the subjunctive?**\nSome conjunctions always put the following verb in the **subjunctive**, because they talk about something that is not yet a definite fact or that the speaker sees subjectively: a goal, a condition, a contrast, or an action that has not happened yet. In the TEF social debates, in speaking section B and in the opinion letter, these connectors are your main tools for sentences like 'I agree, provided that…' and 'Although…, …', and they show you write at B2 level.\n\n**Five conjunctions and their meaning**\n**bien que** = although (contrast): Bien que la mesure **soit** controversée, je la soutiens.\n**pour que** = so that (goal): Je répète pour que vous **compreniez** bien ma position.\n**avant que** = before: Agissons avant qu'il ne **soit** trop tard. This extra ne belongs to formal writing and does not make the sentence negative; you can leave it out.\n**sans que** = without (someone doing something): Il a démissionné sans que ses parents le **sachent**.\n**à condition que** = provided that: Je reste dans cette entreprise à condition qu'elle me **permette** de m'épanouir.\n\n**The past subjunctive for a completed action**\nIf the action in the subjunctive part was finished **before** the main verb, use the past subjunctive: avoir or être in the subjunctive + past participle.\navoir: que j'aie, que tu aies, qu'il ait, que nous ayons, qu'ils **aient** + past participle\nêtre: que je sois, que tu **sois**, qu'il soit, qu'ils soient + past participle\nBien que les salaires **aient augmenté**, le coût de la vie reste élevé. Je signerai le contrat à condition que l'entreprise **ait accepté** mes conditions. Compare English 'provided the company **has accepted**'.\n\n**Traps: which connectors do NOT take the subjunctive?**\nThe main trap is **bien que**: in English we say 'although he **is** right', a plain indicative, but French only accepts bien qu'il **ait** raison. The second trap is connectors with a similar meaning that take the **indicative**: **parce que**, **même si** (even if), **alors que** (whereas), **pendant que** and **après que**. So même si les citoyens **ont** protesté, but bien que les citoyens **aient** protesté. Before writing, look at the connector itself, not at the English verb.",
+      "table": [
+        [
+          "bien que",
+          "although",
+          "Bien qu'il soit tard, je reste."
+        ],
+        [
+          "pour que",
+          "so that",
+          "Je répète pour que vous compreniez."
+        ],
+        [
+          "avant que (ne)",
+          "before",
+          "Partons avant qu'il ne soit trop tard."
+        ],
+        [
+          "sans que",
+          "without (someone doing)",
+          "Il est parti sans que ses parents le sachent."
+        ],
+        [
+          "à condition que",
+          "provided that",
+          "J'accepte à condition qu'on me permette de travailler à distance."
+        ],
+        [
+          "subjonctif passé",
+          "completed action",
+          "Bien que les citoyens aient protesté, la loi a été adoptée."
+        ],
+        [
+          "parce que, même si, alors que, pendant que, après que",
+          "+ indicatif",
+          "Même s'il a raison, personne ne l'écoute."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Bien que les salaires aient augmenté, le coût de la vie reste élevé.",
+          "fa": "Although salaries have gone up, the cost of living is still high."
+        },
+        {
+          "fr": "Il faut plus de garderies pour que les parents puissent travailler.",
+          "fa": "We need more daycares so that parents can work."
+        },
+        {
+          "fr": "Le projet a été voté sans que la population soit consultée.",
+          "fa": "The project was voted through without the public being consulted."
+        },
+        {
+          "fr": "Je suis d'accord, à condition que la mesure soit équitable.",
+          "fa": "I agree, provided the measure is fair."
+        },
+        {
+          "fr": "Je reste dans cette entreprise à condition qu'elle me permette de m'épanouir.",
+          "fa": "I'm staying with this company provided it lets me grow and feel fulfilled."
+        },
+        {
+          "fr": "Il a démissionné sans que ses parents le sachent.",
+          "fa": "He resigned without his parents knowing."
+        },
+        {
+          "fr": "Je vous répète ma question pour que vous compreniez bien ma position.",
+          "fa": "I'm repeating my question so that you fully understand my position."
+        },
+        {
+          "fr": "Même si beaucoup de citoyens ont protesté, la réforme a été adoptée.",
+          "fa": "Even though many citizens protested, the reform was adopted."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Bien que la mesure est controversée, je la soutiens.",
+          "right": "Bien que la mesure soit controversée, je la soutiens.",
+          "why": "bien que is always followed by the subjunctive, even though English uses a normal verb after 'although'."
+        },
+        {
+          "wrong": "Même si les salaires aient augmenté, la vie reste chère.",
+          "right": "Même si les salaires ont augmenté, la vie reste chère.",
+          "why": "même si takes the indicative, not the subjunctive."
+        },
+        {
+          "wrong": "J'accepte à condition que vous me laissez du temps.",
+          "right": "J'accepte à condition que vous me laissiez du temps.",
+          "why": "à condition que expresses a condition and requires the subjunctive: vous laissiez."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Bien que le télétravail ___ pratique, il isole certains employés.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "était"
+          ],
+          "fa": "Although remote work is convenient, it isolates some employees.",
+          "why": "bien que is always followed by the subjunctive: soit, not est."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je vous explique ma position pour que vous ___ mon choix.",
+          "answer": "compreniez",
+          "options": [
+            "compreniez",
+            "comprenez",
+            "comprendrez",
+            "comprendre"
+          ],
+          "fa": "I'm explaining my position so that you understand my choice.",
+          "why": "pour que expresses a goal and requires the subjunctive: vous compreniez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut agir avant qu'il ___ trop tard.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "serait"
+          ],
+          "fa": "We must act before it's too late.",
+          "why": "avant que + subjunctive, because the event has not happened yet."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a changé d'emploi sans que ses collègues le ___.",
+          "answer": "sachent",
+          "options": [
+            "sachent",
+            "savent",
+            "sauront",
+            "savoir"
+          ],
+          "fa": "She changed jobs without her colleagues knowing.",
+          "why": "sans que + subjunctive; the subjunctive of savoir is sachent."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'accepte ce poste à condition que l'entreprise me ___ travailler de chez moi.",
+          "answer": "permette",
+          "options": [
+            "permette",
+            "permet",
+            "permettra",
+            "permettre"
+          ],
+          "fa": "I'll accept this job provided the company lets me work from home.",
+          "why": "à condition que expresses a condition and requires the subjunctive: permette."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le projet a été adopté ___ les opposants aient protesté.",
+          "answer": "bien que",
+          "options": [
+            "bien que",
+            "même si",
+            "alors que",
+            "parce que"
+          ],
+          "fa": "The project was adopted although the opponents had protested.",
+          "why": "aient protesté is a subjunctive, and of these four connectors only bien que takes the subjunctive."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je te prête ma voiture ___ tu sois rentré avant minuit.",
+          "answer": "à condition que",
+          "options": [
+            "à condition que",
+            "parce que",
+            "même si",
+            "pendant que"
+          ],
+          "fa": "I'll lend you my car provided you're back before midnight.",
+          "why": "tu sois rentré is a subjunctive; only à condition que requires that mood."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Bien qu'il a raison, personne ne l'écoute.",
+            "Bien qu'il ait raison, personne ne l'écoute.",
+            "Bien qu'il aura raison, personne ne l'écoute."
+          ],
+          "answer": 1,
+          "why": "After bien que only the subjunctive is correct: il ait, even though English says 'although he is right'."
+        },
+        {
+          "type": "order",
+          "fr": "Parlons-en avant qu'il soit trop tard.",
+          "fa": "Let's talk about it before it's too late."
+        },
+        {
+          "type": "order",
+          "fr": "Il est parti sans que je le sache.",
+          "fa": "He left without my knowing."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Subjonctif ou infinitif ?",
+        "fa": "que + subjunctive or preposition + infinitive?"
+      },
+      "explain": "**One subject or two?**\nAll the conjunctions from the previous lesson share one question: is the subject of both parts the same? With **two different subjects**, you need que + subjunctive: Elle économise **pour que ses enfants aillent** à l'université (she saves, the children go). With **the same subject**, French drops que and uses a **preposition + infinitive**: Je fais des économies **pour acheter** une maison (I save, I buy). This makes the sentence lighter and more natural, just like English 'I save to buy a house'.\n\n**The full pairs**\npour que → **pour** + infinitive: Elle travaille à temps partiel pour s'occuper de son père.\navant que → **avant de** + infinitive: Réfléchissez bien avant **de** prendre position. (Don't drop the de.)\nsans que → **sans** + infinitive: Il est parti sans **dire** un mot.\nà condition que → **à condition de** + infinitive: On peut critiquer cette mesure à condition **de** proposer une solution.\nafin que → **afin de** + infinitive.\nAfter these prepositions the verb is always an **infinitive**: sans dire, not sans dise or sans dit. Note that English uses '-ing' here (without saying, before deciding), but French never does: no sans disant. And after que there is never an infinitive.\n\n**The exception: bien que**\n**bien que** has no infinitive form. Even with the same subject you keep bien que + subjunctive: Bien qu'elle **ait** un bon salaire, elle a du mal à économiser (she has a good salary, she struggles to save). Bien qu'elle **soit** débordée, elle reste souriante. For a shorter sentence, use malgré + noun: Malgré son bon salaire, elle a du mal à économiser. Remember to conjugate the subjunctive with the second subject: sans que les employés **soient** consultés.\n\n**The English speaker's trap**\nEnglish 'so that I can…' tempts you to write pour que je…, which is wrong in French when the subject does not change. And English 'before answering' tempts you to write avant répondre. Before writing, compare the subjects of the two verbs: same subject → preposition + infinitive. Different subjects → que + subjunctive. And don't forget the exception: bien que always takes the subjunctive.",
+      "table": [
+        [
+          "pour que + subjonctif",
+          "pour + infinitif",
+          "Je parle fort pour être entendu."
+        ],
+        [
+          "avant que + subjonctif",
+          "avant de + infinitif",
+          "Réfléchis avant de répondre."
+        ],
+        [
+          "sans que + subjonctif",
+          "sans + infinitif",
+          "Il est parti sans dire un mot."
+        ],
+        [
+          "à condition que + subjonctif",
+          "à condition de + infinitif",
+          "Tu réussiras à condition de travailler."
+        ],
+        [
+          "afin que + subjonctif",
+          "afin de + infinitif",
+          "Il étudie afin de changer de métier."
+        ],
+        [
+          "bien que + subjonctif",
+          "pas d'infinitif",
+          "Bien qu'il soit malade, il travaille."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Elle travaille à temps partiel pour s'occuper de son père.",
+          "fa": "She works part-time to look after her father. (same subject)"
+        },
+        {
+          "fr": "Elle travaille à temps partiel pour que son père ne soit pas seul.",
+          "fa": "She works part-time so that her father isn't alone. (two subjects)"
+        },
+        {
+          "fr": "Ils ont pris cette décision sans consulter les employés.",
+          "fa": "They made this decision without consulting the employees."
+        },
+        {
+          "fr": "Bien qu'elle soit débordée, elle reste souriante.",
+          "fa": "Although she's swamped, she keeps smiling."
+        },
+        {
+          "fr": "Elle économise pour que ses enfants aillent à l'université.",
+          "fa": "She saves so that her children can go to university."
+        },
+        {
+          "fr": "Réfléchissez bien avant de prendre position.",
+          "fa": "Think carefully before taking a position."
+        },
+        {
+          "fr": "On peut critiquer cette mesure à condition de proposer une solution.",
+          "fa": "You can criticise this measure provided you propose a solution."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'étudie le soir pour que je réussisse l'examen.",
+          "right": "J'étudie le soir pour réussir l'examen.",
+          "why": "Both verbs have the same subject (je), so use pour + infinitive, not pour que."
+        },
+        {
+          "wrong": "Réfléchis avant répondre.",
+          "right": "Réfléchis avant de répondre.",
+          "why": "Before an infinitive you need avant de; the de cannot be dropped."
+        },
+        {
+          "wrong": "Il a accepté sans qu'il lise le contrat.",
+          "right": "Il a accepté sans lire le contrat.",
+          "why": "With the same subject, use sans + infinitive, not sans que + subjunctive."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je fais des économies ___ acheter une maison.",
+          "answer": "pour",
+          "options": [
+            "pour",
+            "pour que",
+            "afin que",
+            "bien que"
+          ],
+          "fa": "I'm saving to buy a house.",
+          "why": "The subject of both actions is 'I', so pour + infinitive; pour que and afin que are never followed by an infinitive."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je fais des économies ___ mes enfants puissent étudier.",
+          "answer": "pour que",
+          "options": [
+            "pour que",
+            "pour",
+            "afin de",
+            "sans"
+          ],
+          "fa": "I'm saving so that my children can study.",
+          "why": "Two different subjects (je and mes enfants) → pour que + subjunctive."
+        },
+        {
+          "type": "cloze",
+          "fr": "Réfléchis bien avant ___ signer ce contrat.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "fa": "Think carefully before signing this contract.",
+          "why": "Before an infinitive: avant de. avant que only comes before a full clause."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle est partie sans ___ au revoir.",
+          "answer": "dire",
+          "options": [
+            "dire",
+            "dise",
+            "dit",
+            "disant"
+          ],
+          "fa": "She left without saying goodbye.",
+          "why": "Same subject → sans + infinitive: sans dire (never the -ant form, unlike English 'without saying')."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il a pris sa décision sans que sa famille ___ consultée.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "être",
+            "sera"
+          ],
+          "fa": "He made his decision without his family being consulted.",
+          "why": "The second subject (sa famille) is different → sans que + subjunctive: soit."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct and natural?",
+          "options": [
+            "Je travaille le soir pour que je finisse plus vite.",
+            "Je travaille le soir pour finir plus vite.",
+            "Je travaille le soir pour que finir plus vite."
+          ],
+          "answer": 1,
+          "why": "Both verbs have je as subject, so pour + infinitive. pour que je … with the same subject is not used in French."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous pouvez participer au débat à condition ___ respecter les autres.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à",
+            "pour"
+          ],
+          "fa": "You can take part in the debate provided you respect the others.",
+          "why": "Before an infinitive: à condition de. With a full clause: à condition que vous respectiez …"
+        },
+        {
+          "type": "cloze",
+          "fr": "Bien qu'elle ___ deux emplois, elle a du mal à payer son loyer.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "a",
+            "avoir",
+            "aura"
+          ],
+          "fa": "Although she has two jobs, she struggles to pay her rent.",
+          "why": "bien que has no infinitive form; even with the same subject it takes the subjunctive: elle ait."
+        },
+        {
+          "type": "order",
+          "fr": "Appelle-moi avant de prendre ta décision.",
+          "fa": "Call me before you make your decision."
+        },
+        {
+          "type": "order",
+          "fr": "Parle plus fort pour que tout le monde entende.",
+          "fa": "Speak louder so that everyone can hear."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Faut-il adopter la semaine de quatre jours ?",
+      "fa": "Should we adopt the four-day week?"
+    },
+    "context": "A radio debate in Quebec. The host questions two guests: Marc Gagnon, head of an IT company, and Nadia Haddad, a restaurant owner.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Bienvenue à notre débat de la semaine. Ce soir, une question qui divise : faut-il adopter la semaine de quatre jours ? Marc Gagnon, vous dirigez une entreprise de Québec qui l'a fait. Pourquoi ?",
+        "fa": "Welcome to our weekly debate. Tonight, a question that divides people: should we adopt the four-day week? Marc Gagnon, you run a company in Quebec City that has done it. Why?"
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Parce que mes employés étaient épuisés. Depuis deux ans, ils travaillent quatre jours sans que leur salaire ait baissé, et notre productivité n'a pas diminué, bien au contraire.",
+        "fa": "Because my employees were exhausted. For two years they have worked four days without their pay going down, and our productivity hasn't dropped, quite the opposite."
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "Je vous arrête tout de suite. Ce qui fonctionne dans un bureau d'informatique ne fonctionne pas partout. Je tiens un restaurant : si je ferme un jour de plus, je perds des clients.",
+        "fa": "Let me stop you right there. What works in an IT office doesn't work everywhere. I run a restaurant: if I close one more day, I lose customers."
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Permettez-moi de terminer. Je ne dis pas que c'est facile. Bien que la transition ait été compliquée, personne chez nous ne voudrait revenir en arrière.",
+        "fa": "Let me finish. I'm not saying it's easy. Although the transition was complicated, nobody in our company would want to go back."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Nadia Haddad, vous êtes donc contre ?",
+        "fa": "Nadia Haddad, so you're against it?"
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "Pas contre le principe, mais contre une loi qui l'imposerait à tous. Pour que les petits commerces puissent suivre, il faudrait embaucher, et nous manquons déjà de personnel.",
+        "fa": "Not against the principle, but against a law that would impose it on everyone. For small businesses to keep up, we'd have to hire, and we're already short-staffed."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Marc Gagnon, que répondez-vous à cet argument ?",
+        "fa": "Marc Gagnon, how do you answer that argument?"
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Là-dessus, nous sommes d'accord : il ne faut rien imposer. Mais les jeunes remettent en question notre rapport au travail. Une entreprise qui refuse de s'adapter aura du mal à recruter.",
+        "fa": "On that point we agree: nothing should be imposed. But young people are questioning our relationship with work. A company that refuses to adapt will have trouble recruiting."
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "C'est justement là que je voulais en venir. Recruter, oui, mais à condition que l'État nous aide. Sinon, seules les grandes entreprises pourront offrir cet avantage, et le fossé se creusera.",
+        "fa": "That's exactly the point I was getting at. Recruiting, yes, but provided the government helps us. Otherwise, only big companies will be able to offer this benefit, and the gap will widen."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Autrement dit, vous craignez une société à deux vitesses.",
+        "fa": "In other words, you fear a two-tier society."
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "Exactement. D'une part, des employés de bureau qui s'épanouissent ; d'autre part, des serveurs et des infirmières qui continuent comme avant.",
+        "fa": "Exactly. On the one hand, office workers who thrive; on the other, waiters and nurses who carry on as before."
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Ce risque existe, je le reconnais. Raison de plus pour en discuter avant que chaque entreprise décide seule dans son coin.",
+        "fa": "That risk exists, I admit it. All the more reason to discuss it before each company decides alone in its corner."
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Merci à tous les deux. Le débat, on le voit, est loin d'être terminé.",
+        "fa": "Thank you both. The debate, as we can see, is far from over."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Qu'est-ce qui a changé dans l'entreprise de Marc Gagnon ?",
+        "options": [
+          "Les salaires ont baissé, mais les employés sont moins fatigués.",
+          "Le temps de travail a diminué sans perte de salaire ni de productivité.",
+          "La productivité a diminué, mais personne ne veut revenir en arrière.",
+          "L'entreprise a dû embaucher parce qu'elle manquait de personnel."
+        ],
+        "answer": 1,
+        "why": "He says: «ils travaillent quatre jours sans que leur salaire ait baissé, et notre productivité n'a pas diminué». The other options reuse the same words but reverse the meaning."
+      },
+      {
+        "q": "Quelle est la position de Nadia Haddad sur la semaine de quatre jours ?",
+        "options": [
+          "Elle s'y oppose totalement, quel que soit le secteur.",
+          "Elle souhaite qu'une loi l'impose à toutes les entreprises.",
+          "Elle n'a pas d'opinion, car elle ne l'a jamais essayée.",
+          "Elle en accepte l'idée, mais refuse qu'elle devienne obligatoire."
+        ],
+        "answer": 3,
+        "why": "«Pas contre le principe, mais contre une loi qui l'imposerait à tous»: she isn't against the idea itself, only against making it compulsory."
+      },
+      {
+        "q": "Sur quel point les deux invités sont-ils d'accord ?",
+        "options": [
+          "La mesure ne doit pas être imposée à tout le monde.",
+          "La semaine de quatre jours convient à tous les métiers.",
+          "L'État n'a pas à aider les petits commerces.",
+          "Les jeunes ne veulent plus travailler."
+        ],
+        "answer": 0,
+        "why": "Marc Gagnon says: «Là-dessus, nous sommes d'accord : il ne faut rien imposer»."
+      },
+      {
+        "q": "Que craint Nadia Haddad si l'État n'intervient pas ?",
+        "options": [
+          "Que les grandes entreprises ferment un jour de plus.",
+          "Que les restaurants perdent tous leurs clients.",
+          "Que les inégalités entre travailleurs s'aggravent.",
+          "Que les jeunes refusent de travailler dans les bureaux."
+        ],
+        "answer": 2,
+        "why": "«seules les grandes entreprises pourront offrir cet avantage, et le fossé se creusera»; the host sums it up as «une société à deux vitesses», i.e. more inequality."
+      },
+      {
+        "q": "Comment Marc Gagnon réagit-il à la dernière objection de Nadia Haddad ?",
+        "options": [
+          "Il la rejette et répète que tout est facile.",
+          "Il admet qu'elle est fondée et souhaite une discussion collective.",
+          "Il change d'avis et renonce à la semaine de quatre jours.",
+          "Il s'énerve et refuse de poursuivre le débat."
+        ],
+        "answer": 1,
+        "why": "«Ce risque existe, je le reconnais. Raison de plus pour en discuter»: he accepts the objection and calls for a collective discussion."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Trois générations sous le même toit : retour en arrière ou solution d'avenir ?",
+      "fa": "Three generations under one roof: a step backwards or a solution for the future?"
+    },
+    "kind": "article",
+    "fr": "Longtemps considérée comme une habitude du passé, la cohabitation entre grands-parents, parents et enfants gagne du terrain au Canada. D'un recensement à l'autre, le nombre de foyers réunissant trois générations augmente, surtout dans les grandes villes, où les loyers explosent.\n\nPour ses partisans, la formule ne manque pas d'atouts. Les jeunes parents économisent sur le logement et la garde des enfants ; les aînés, quant à eux, échappent à la solitude. « Ma mère va chercher les petits à l'école, et moi, je m'occupe d'elle sans avoir à traverser la ville », résume Priya, 38 ans, qui vit à Laval avec son mari, ses deux fils et sa mère.\n\nTout n'est pas rose pour autant. Bien que la famille y gagne financièrement, l'intimité du couple en souffre, et ce sont encore les femmes qui portent l'essentiel de la charge mentale. Des sociologues craignent par ailleurs que cette solidarité privée ne serve d'excuse aux gouvernements pour investir moins dans les services aux personnes âgées.\n\nFaut-il alors y voir un simple effet de la crise du logement ? Ce serait oublier que, pour bien des familles venues d'ailleurs, vivre ensemble n'a jamais cessé d'être la norme. La cohabitation peut être une chance, à condition qu'elle soit choisie et non subie, et que chacun dispose d'un espace à soi. Sans ces conditions, le rêve familial risque de tourner au huis clos.",
+    "fa": "Long seen as a habit of the past, grandparents, parents and children living together is gaining ground in Canada. From one census to the next, the number of households bringing three generations together is rising, especially in big cities, where rents are skyrocketing.\n\nFor its supporters, the arrangement has plenty of advantages. Young parents save on housing and childcare; seniors, for their part, escape loneliness. 'My mother picks the kids up from school, and I look after her without having to cross the city,' sums up Priya, 38, who lives in Laval with her husband, her two sons and her mother.\n\nNot everything is rosy, though. Although the family gains financially, the couple's privacy suffers, and it is still women who carry most of the mental load. Some sociologists also fear that this private solidarity could become an excuse for governments to invest less in services for the elderly.\n\nShould we then see it simply as a side effect of the housing crisis? That would be forgetting that, for many families who came from elsewhere, living together has never stopped being the norm. Living together can be an opportunity, provided it is chosen rather than imposed, and that everyone has a space of their own. Without these conditions, the family dream risks turning into a closed-door prison.",
+    "questions": [
+      {
+        "q": "Selon l'article, pourquoi la cohabitation entre générations progresse-t-elle surtout dans les grandes villes ?",
+        "options": [
+          "Parce que les aînés y sont plus nombreux.",
+          "Parce que les gouvernements l'encouragent.",
+          "Parce que se loger y coûte de plus en plus cher.",
+          "Parce que les écoles y sont plus éloignées."
+        ],
+        "answer": 2,
+        "why": "«surtout dans les grandes villes, où les loyers explosent»: the reason is the cost of housing."
+      },
+      {
+        "q": "Quel avantage Priya tire-t-elle de cette situation ?",
+        "options": [
+          "Elle peut prendre soin de sa mère sans longs déplacements.",
+          "Elle n'a plus besoin de travailler.",
+          "Elle a davantage d'intimité avec son mari.",
+          "Elle a pu acheter une maison à Laval."
+        ],
+        "answer": 0,
+        "why": "«je m'occupe d'elle sans avoir à traverser la ville»: she looks after her mother without long trips."
+      },
+      {
+        "q": "Que redoutent certains sociologues ?",
+        "options": [
+          "Que les familles cessent de s'entraider.",
+          "Que les personnes âgées refusent de vivre avec leurs enfants.",
+          "Que les services aux aînés deviennent trop chers pour les familles.",
+          "Que l'État compte sur les familles pour dépenser moins."
+        ],
+        "answer": 3,
+        "why": "«que cette solidarité privée ne serve d'excuse aux gouvernements pour investir moins»: the fear is that the state will spend less because families are helping."
+      },
+      {
+        "q": "Que laisse entendre l'auteur à propos des familles immigrantes ?",
+        "options": [
+          "Elles découvrent la cohabitation à cause de la crise du logement.",
+          "Pour beaucoup d'entre elles, ce mode de vie est une tradition et non une nouveauté.",
+          "Elles s'opposent à la cohabitation entre générations.",
+          "Elles souffrent plus que les autres du manque d'intimité."
+        ],
+        "answer": 1,
+        "why": "«pour bien des familles venues d'ailleurs, vivre ensemble n'a jamais cessé d'être la norme»: for them it has always been normal, not a result of the crisis."
+      },
+      {
+        "q": "Quelle est la position de l'auteur sur la cohabitation ?",
+        "options": [
+          "Il la condamne comme un retour en arrière.",
+          "Il y voit la solution idéale à la crise du logement.",
+          "Il y est favorable, pourvu que certaines conditions soient réunies.",
+          "Il reste neutre et ne donne aucun avis."
+        ],
+        "answer": 2,
+        "why": "«La cohabitation peut être une chance, à condition qu'elle soit choisie et non subie»: in favour, but with conditions; the author neither rejects it nor calls it a perfect solution."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Holding the floor and stressing a point in a debate",
+    "explain": "In a debate, your intonation matters as much as your words.\n\nHolding the floor: as long as you haven't finished, keep your voice up at the end of each word group; French speakers hear this as 'there's more coming'. Only let it fall at the real end of the sentence.\n\nInterrupting politely: a short sentence with a firm, falling tone.\n\nEmphasis: English stresses a word by hitting its normal stressed syllable harder (ABsolutely, imPOSsible). French has no word stress of that kind; normal stress falls on the last syllable of the group. To emphasise, French speakers hit the first syllable hard and stretch it: ABsolument, IMpossible. Another way is to set the key word apart with a pause: Moi, je …\n\nContrast: the voice rises on the first element and falls on the second.",
+    "examples": [
+      {
+        "fr": "Permettez-moi de terminer.",
+        "fa": "Falling, firm tone: I still have the floor"
+      },
+      {
+        "fr": "C'est absolument impossible !",
+        "fa": "Emphatic stress on the first syllable: AB-so-lu-ment, IM-po-ssible"
+      },
+      {
+        "fr": "Moi, je pense le contraire.",
+        "fa": "Short pause after Moi; the speaker sets himself apart from the others"
+      },
+      {
+        "fr": "Ce n'est pas une loi, c'est un choix.",
+        "fa": "Contrast: the voice rises on loi and falls on choix"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "On an online forum, someone asks: «Faut-il rendre le congé de paternité obligatoire ?» Give your opinion in about 150 words: first give one argument from supporters and one from opponents, then state your own position. Use bien que, pour que or à condition que at least twice.",
+    "minWords": 130,
+    "model": "Faut-il rendre le congé de paternité obligatoire ? La question est controversée, et il faut peser le pour et le contre.\n\nD'une part, les partisans de cette mesure rappellent qu'elle favoriserait l'égalité. Bien que les mentalités aient évolué, ce sont encore les mères qui interrompent leur carrière. Si les pères restaient eux aussi à la maison, les employeurs cesseraient de voir les jeunes femmes comme un risque, et la charge mentale serait mieux partagée.\n\nD'autre part, les opposants estiment que l'État n'a pas à décider à la place des familles. Dans certains couples, celui qui gagne le moins préfère garder l'enfant, et une obligation pourrait nuire à leur budget.\n\nÀ mon sens, il vaut mieux encourager qu'imposer. Je suis favorable à un congé réservé au père et bien payé, à condition que chaque famille reste libre de le prendre ou non. Pour que les pères osent s'absenter, il faut surtout que les entreprises changent de regard.",
+    "checklist": [
+      "I introduced the topic in one or two sentences",
+      "I gave one argument for and one against (d'une part … d'autre part)",
+      "I stated my own position clearly (à mon sens, je suis favorable à …)",
+      "I used at least two subjunctive connectors and conjugated the verb after them correctly",
+      "When the subject was the same, I used pour + infinitive instead of pour que"
+    ]
+  },
+  "speaking": {
+    "prompt": "A friend asks what you think of the four-day work week. Speak for about one minute: one advantage, one drawback, and finish with your own position plus a condition (à condition que).",
+    "model": "C'est une question difficile, parce qu'il y a du pour et du contre. D'une part, travailler quatre jours permettrait de mieux concilier travail et famille, et les employés seraient moins fatigués. D'autre part, je comprends les petits commerces : bien que l'idée soit séduisante, ils n'ont pas toujours les moyens d'embaucher. Quant à moi, j'y suis plutôt favorable, à condition que les salaires ne baissent pas et que chaque entreprise reste libre de choisir. Pour que ça marche, il faudrait commencer par un essai de quelques mois.",
+    "hints": [
+      "D'une part, ... D'autre part, ...",
+      "Bien que l'idée soit séduisante, ...",
+      "Quant à moi, j'y suis plutôt favorable.",
+      "... à condition que les salaires ne baissent pas."
+    ]
+  },
+  "tefTip": "In TEF Canada writing and speaking section B, an argument is more convincing when you show you've considered the other side. A sentence with bien que + subjunctive (e.g. «Bien que cette mesure soit coûteuse, elle me paraît nécessaire») does exactly that. Memorise two or three ready-made sentences with bien que and à condition que so you conjugate them correctly even under time pressure."
+}

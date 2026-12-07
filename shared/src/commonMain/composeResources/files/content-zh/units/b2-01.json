@@ -1,0 +1,1076 @@
+{
+  "id": "b2-01",
+  "level": "B2",
+  "order": 1,
+  "emoji": "⚔️",
+  "title": {
+    "fr": "Débats de société",
+    "fa": "社会议题辩论",
+    "en": "Social debates"
+  },
+  "goals": [
+    "我能客观地陈述一个社会议题的正反两方论据，然后说出自己的立场",
+    "我能在 bien que、pour que、avant que、sans que 和 à condition que 后面使用虚拟式（subjonctif），并知道什么时候用不定式就够了",
+    "我能在讨论中争取发言、礼貌地打断对方，并强调自己的核心观点"
+  ],
+  "vocab": [
+    {
+      "fr": "une inégalité",
+      "fa": "不平等",
+      "en": "inequality",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les inégalités de revenus augmentent d'année en année.",
+        "fa": "收入不平等逐年加剧。"
+      },
+      "note": "多用复数：les inégalités sociales（社会不平等）。"
+    },
+    {
+      "fr": "une tendance",
+      "fa": "趋势；倾向",
+      "en": "trend",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette tendance s'observe partout au Canada.",
+        "fa": "这种趋势在加拿大各地都能看到。"
+      }
+    },
+    {
+      "fr": "les mœurs",
+      "fa": "社会风俗；风气",
+      "en": "customs; social mores",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les mœurs ont beaucoup changé en cinquante ans.",
+        "fa": "五十年来，社会风气变化很大。"
+      },
+      "note": "永远是阴性复数。很多人会把词尾的 s 读出来：[mœʁs]。"
+    },
+    {
+      "fr": "le fossé",
+      "fa": "鸿沟；差距",
+      "en": "gap; divide",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le fossé entre les générations se creuse.",
+        "fa": "代际之间的鸿沟越来越深。"
+      }
+    },
+    {
+      "fr": "la parité",
+      "fa": "男女平等（人数对等）",
+      "en": "gender parity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La parité progresse lentement en politique.",
+        "fa": "政治领域的男女对等进展缓慢。"
+      },
+      "note": "以 -té 结尾的名词几乎都是阴性：la parité, la société, la liberté。"
+    },
+    {
+      "fr": "le lien social",
+      "fa": "社会纽带",
+      "en": "social bond",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bénévolat renforce le lien social.",
+        "fa": "志愿服务能加强社会纽带。"
+      }
+    },
+    {
+      "fr": "le bien-être",
+      "fa": "福祉；身心健康",
+      "en": "well-being",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le bien-être des employés compte autant que les profits.",
+        "fa": "员工的身心健康和利润同样重要。"
+      }
+    },
+    {
+      "fr": "la charge mentale",
+      "fa": "精神负担（家务的统筹操心）",
+      "en": "mental load",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La charge mentale pèse souvent sur les mères.",
+        "fa": "精神负担往往落在母亲身上。"
+      }
+    },
+    {
+      "fr": "l'épuisement professionnel",
+      "fa": "职业倦怠",
+      "en": "burnout",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il a vécu un épuisement professionnel l'an dernier.",
+        "fa": "他去年经历了职业倦怠。"
+      },
+      "note": "日常口语里也常说 le burn-out。"
+    },
+    {
+      "fr": "le congé parental",
+      "fa": "育儿假",
+      "en": "parental leave",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "De plus en plus de pères prennent un congé parental.",
+        "fa": "越来越多的父亲休育儿假。"
+      }
+    },
+    {
+      "fr": "le taux de natalité",
+      "fa": "出生率",
+      "en": "birth rate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le taux de natalité baisse depuis dix ans.",
+        "fa": "出生率十年来持续下降。"
+      },
+      "note": "taux 的 x 不发音，读作 [to]。"
+    },
+    {
+      "fr": "le vieillissement",
+      "fa": "老龄化",
+      "en": "ageing",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vieillissement de la population inquiète les économistes.",
+        "fa": "人口老龄化让经济学家担忧。"
+      }
+    },
+    {
+      "fr": "le proche aidant",
+      "fa": "照顾家人的亲属（家庭照护者）",
+      "en": "family caregiver",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un proche aidant s'occupe d'un parent malade.",
+        "fa": "家庭照护者照顾生病的亲人。"
+      },
+      "note": "魁北克的常用说法。阴性：la proche aidante。"
+    },
+    {
+      "fr": "un partisan",
+      "fa": "支持者",
+      "en": "supporter; advocate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les partisans de la réforme sont nombreux.",
+        "fa": "支持这项改革的人很多。"
+      },
+      "note": "阴性：une partisane。"
+    },
+    {
+      "fr": "un opposant",
+      "fa": "反对者",
+      "en": "opponent",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les opposants au projet ont manifesté hier.",
+        "fa": "反对这个项目的人昨天举行了示威。"
+      },
+      "note": "后面接 à：un opposant à la loi。阴性：une opposante。"
+    },
+    {
+      "fr": "un aîné",
+      "fa": "长者；老年人",
+      "en": "senior; elder",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les aînés veulent rester chez eux le plus longtemps possible.",
+        "fa": "老年人希望尽可能长久地住在自己家里。"
+      },
+      "note": "在魁北克，比起 personnes âgées，人们更常说 les aînés。阴性：une aînée。"
+    },
+    {
+      "fr": "la précarité",
+      "fa": "生活不稳定；朝不保夕",
+      "en": "insecurity; precariousness",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Beaucoup de jeunes vivent dans la précarité.",
+        "fa": "很多年轻人生活没有保障。"
+      }
+    },
+    {
+      "fr": "une revendication",
+      "fa": "诉求；要求",
+      "en": "demand; claim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les employés ont présenté leurs revendications.",
+        "fa": "员工们提出了他们的诉求。"
+      }
+    },
+    {
+      "fr": "remettre en question",
+      "fa": "质疑；重新审视",
+      "en": "to call into question",
+      "pos": "v",
+      "ex": {
+        "fr": "Les jeunes remettent en question ce modèle.",
+        "fa": "年轻人开始质疑这种模式。"
+      }
+    },
+    {
+      "fr": "s'épanouir",
+      "fa": "充分发展；感到充实",
+      "en": "to flourish; to feel fulfilled",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle s'épanouit dans son nouveau travail.",
+        "fa": "她在新工作里过得很充实。"
+      }
+    },
+    {
+      "fr": "privilégier",
+      "fa": "优先考虑；偏重",
+      "en": "to favour; to give priority to",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette entreprise privilégie le travail d'équipe.",
+        "fa": "这家公司重视团队合作。"
+      }
+    },
+    {
+      "fr": "souple",
+      "fa": "灵活的；有弹性的",
+      "en": "flexible",
+      "pos": "adj",
+      "ex": {
+        "fr": "Elle cherche un emploi aux horaires souples.",
+        "fa": "她在找一份工作时间灵活的工作。"
+      }
+    },
+    {
+      "fr": "compromettre",
+      "fa": "危及；损害",
+      "en": "to jeopardise",
+      "pos": "v",
+      "ex": {
+        "fr": "Ce retard compromet l'avenir du projet.",
+        "fa": "这次延误危及项目的前途。"
+      },
+      "note": "变位和 mettre 一样：il a compromis。"
+    },
+    {
+      "fr": "favoriser",
+      "fa": "促进；有利于",
+      "en": "to foster; to promote",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette loi favorise l'égalité des chances.",
+        "fa": "这项法律促进机会平等。"
+      }
+    },
+    {
+      "fr": "susciter",
+      "fa": "引起；激起",
+      "en": "to arouse; to give rise to",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette proposition suscite un vif débat.",
+        "fa": "这个提议引发了激烈的争论。"
+      },
+      "note": "sc 在 i 前读 [s]：[sysite]。"
+    },
+    {
+      "fr": "peser le pour et le contre",
+      "fa": "权衡利弊",
+      "en": "to weigh the pros and cons",
+      "pos": "expr",
+      "ex": {
+        "fr": "Avant de décider, pesons le pour et le contre.",
+        "fa": "做决定之前，我们先权衡一下利弊。"
+      }
+    },
+    {
+      "fr": "d'une part",
+      "fa": "一方面",
+      "en": "on the one hand",
+      "pos": "expr",
+      "ex": {
+        "fr": "D'une part c'est utile, d'autre part c'est cher.",
+        "fa": "一方面这很有用，另一方面这很贵。"
+      },
+      "note": "和 d'autre part（另一方面）成对使用，相当于「一方面……另一方面……」。"
+    },
+    {
+      "fr": "à mon sens",
+      "fa": "在我看来",
+      "en": "in my view",
+      "pos": "expr",
+      "ex": {
+        "fr": "À mon sens, cette loi arrive trop tard.",
+        "fa": "在我看来，这项法律来得太晚了。"
+      },
+      "note": "sens 词尾的 s 要发音：[sɑ̃s]。"
+    },
+    {
+      "fr": "controversé",
+      "fa": "有争议的",
+      "en": "controversial",
+      "pos": "adj",
+      "ex": {
+        "fr": "C'est un sujet très controversé.",
+        "fa": "这是一个很有争议的话题。"
+      }
+    },
+    {
+      "fr": "équitable",
+      "fa": "公平的",
+      "en": "fair",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il faut un partage équitable des tâches.",
+        "fa": "家务需要公平分担。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je suis plutôt favorable à cette mesure.",
+      "fa": "我比较赞成这项措施。",
+      "en": "I am rather in favour of this measure."
+    },
+    {
+      "fr": "Je ne partage pas votre point de vue.",
+      "fa": "我不同意您的观点。",
+      "en": "I don't share your point of view."
+    },
+    {
+      "fr": "Permettez-moi de terminer, s'il vous plaît.",
+      "fa": "请让我把话说完。",
+      "en": "Please let me finish."
+    },
+    {
+      "fr": "Je vous arrête tout de suite.",
+      "fa": "我马上打断您一下。",
+      "en": "Let me stop you right there."
+    },
+    {
+      "fr": "Là-dessus, nous sommes d'accord.",
+      "fa": "在这一点上，我们意见一致。",
+      "en": "On that point, we agree."
+    },
+    {
+      "fr": "Il faut peser le pour et le contre.",
+      "fa": "必须权衡利弊。",
+      "en": "We must weigh the pros and cons."
+    },
+    {
+      "fr": "C'est justement là que je voulais en venir.",
+      "fa": "这正是我想说的。",
+      "en": "That is exactly the point I was getting at."
+    },
+    {
+      "fr": "Tout dépend des conditions de travail.",
+      "fa": "一切都取决于工作条件。",
+      "en": "It all depends on the working conditions."
+    },
+    {
+      "fr": "À mon sens, le débat est mal posé.",
+      "fa": "在我看来，这个辩题本身就提错了。",
+      "en": "In my view, the debate is wrongly framed."
+    },
+    {
+      "fr": "Ce n'est pas le fond du problème.",
+      "fa": "这不是问题的根本。",
+      "en": "That is not the heart of the problem."
+    },
+    {
+      "fr": "Je reviens à ce que vous disiez.",
+      "fa": "我回到您刚才说的那一点。",
+      "en": "Let me come back to what you were saying."
+    },
+    {
+      "fr": "Bien que ce soit difficile, c'est faisable.",
+      "fa": "虽然很难，但做得到。",
+      "en": "Although it is difficult, it can be done."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le subjonctif après certaines conjonctions",
+        "fa": "某些连词后面用虚拟式"
+      },
+      "explain": "**为什么要用 subjonctif？**\n有些连词后面的动词永远用 **subjonctif（虚拟式）**，因为它们说的不是确定的事实，而是目的、条件、让步，或者还没发生的事。中文的动词没有「式」的变化，「虽然他有道理」和「他有道理」里的「有」完全一样；法语却要把动词本身换成另一套形式。在 TEF 的社会议题里，不管是口语 B 部分还是观点信，这些连词都是你造出「我同意，但前提是……」「虽然……，但……」这类句子的主要工具，也最能体现 B2 水平。\n\n**五个连词及其意思**\n**bien que** = 虽然（让步）：Bien que la mesure **soit** controversée, je la soutiens.\n**pour que** = 为了让……（目的）：Je répète pour que vous **compreniez** bien ma position.\n**avant que** = 在……之前：Agissons avant qu'il ne **soit** trop tard. 这里的 ne 是正式书面语里的「赘词 ne」，并不表示否定，可以省略。\n**sans que** = 没有……就……：Il a démissionné sans que ses parents le **sachent**.\n**à condition que** = 条件是……：Je reste dans cette entreprise à condition qu'elle me **permette** de m'épanouir.\n\n**已完成的动作：subjonctif passé**\n如果从句里的动作在主句动作 **之前** 已经完成，就用 subjonctif passé：avoir 或 être 的虚拟式 + 过去分词。\navoir：que j'aie, que tu aies, qu'il ait, que nous ayons, qu'ils **aient** + 过去分词\nêtre：que je sois, que tu **sois**, qu'il soit, qu'ils soient + 过去分词\nBien que les salaires **aient augmenté**, le coût de la vie reste élevé. Je signerai le contrat à condition que l'entreprise **ait accepté** mes conditions. 这相当于中文用「已经……了」来表示完成，只是法语把它放进了助动词里。\n\n**陷阱：哪些连词不用 subjonctif？**\n最大的陷阱就是 **bien que**：中文说「虽然他有道理」，动词没有任何变化，所以很多人写成 bien qu'il a raison，但正确的只有 bien qu'il **ait** raison。第二个陷阱是意思相近、却接 **indicatif（直陈式）** 的连词：**parce que**、**même si**、**alors que**、**pendant que** 和 **après que**。所以要说 même si les citoyens **ont** protesté，但说 bien que les citoyens **aient** protesté。还要注意：中文习惯「虽然……但是……」成对使用，法语的 bien que 后面不要再加 mais。下笔之前先看连词，而不是凭中文语感。",
+      "table": [
+        [
+          "bien que",
+          "虽然",
+          "Bien qu'il soit tard, je reste."
+        ],
+        [
+          "pour que",
+          "为了让",
+          "Je répète pour que vous compreniez."
+        ],
+        [
+          "avant que (ne)",
+          "在……之前",
+          "Partons avant qu'il ne soit trop tard."
+        ],
+        [
+          "sans que",
+          "没有……就",
+          "Il est parti sans que ses parents le sachent."
+        ],
+        [
+          "à condition que",
+          "条件是",
+          "J'accepte à condition qu'on me permette de travailler à distance."
+        ],
+        [
+          "subjonctif passé",
+          "已完成的动作",
+          "Bien que les citoyens aient protesté, la loi a été adoptée."
+        ],
+        [
+          "parce que, même si, alors que, pendant que, après que",
+          "+ indicatif",
+          "Même s'il a raison, personne ne l'écoute."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Bien que les salaires aient augmenté, le coût de la vie reste élevé.",
+          "fa": "虽然工资涨了，生活成本依然很高。"
+        },
+        {
+          "fr": "Il faut plus de garderies pour que les parents puissent travailler.",
+          "fa": "需要更多托儿所，好让父母能够工作。"
+        },
+        {
+          "fr": "Le projet a été voté sans que la population soit consultée.",
+          "fa": "这个项目在没有征询民众意见的情况下就通过了。"
+        },
+        {
+          "fr": "Je suis d'accord, à condition que la mesure soit équitable.",
+          "fa": "我同意，前提是这项措施要公平。"
+        },
+        {
+          "fr": "Je reste dans cette entreprise à condition qu'elle me permette de m'épanouir.",
+          "fa": "只要这家公司能让我充分发展，我就留下来。"
+        },
+        {
+          "fr": "Il a démissionné sans que ses parents le sachent.",
+          "fa": "他辞职了，父母却不知道。"
+        },
+        {
+          "fr": "Je vous répète ma question pour que vous compreniez bien ma position.",
+          "fa": "我再重复一遍我的问题，好让您充分理解我的立场。"
+        },
+        {
+          "fr": "Même si beaucoup de citoyens ont protesté, la réforme a été adoptée.",
+          "fa": "尽管很多市民抗议过，改革还是通过了。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Bien que la mesure est controversée, je la soutiens.",
+          "right": "Bien que la mesure soit controversée, je la soutiens.",
+          "why": "bien que 后面永远用 subjonctif，即使中文的「虽然」后面动词毫无变化。"
+        },
+        {
+          "wrong": "Même si les salaires aient augmenté, la vie reste chère.",
+          "right": "Même si les salaires ont augmenté, la vie reste chère.",
+          "why": "même si（即使）接直陈式，不接 subjonctif。"
+        },
+        {
+          "wrong": "J'accepte à condition que vous me laissez du temps.",
+          "right": "J'accepte à condition que vous me laissiez du temps.",
+          "why": "à condition que 表示条件，要求 subjonctif：vous laissiez。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Bien que le télétravail ___ pratique, il isole certains employés.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "était"
+          ],
+          "fa": "虽然远程办公很方便，但它让一些员工感到孤立。",
+          "why": "bien que 后面永远用 subjonctif：soit，而不是 est。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je vous explique ma position pour que vous ___ mon choix.",
+          "answer": "compreniez",
+          "options": [
+            "compreniez",
+            "comprenez",
+            "comprendrez",
+            "comprendre"
+          ],
+          "fa": "我向您解释我的立场，好让您理解我的选择。",
+          "why": "pour que 表示目的，要求 subjonctif：vous compreniez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut agir avant qu'il ___ trop tard.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "serait"
+          ],
+          "fa": "必须在为时已晚之前采取行动。",
+          "why": "avant que + subjonctif，因为那件事还没有发生。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a changé d'emploi sans que ses collègues le ___.",
+          "answer": "sachent",
+          "options": [
+            "sachent",
+            "savent",
+            "sauront",
+            "savoir"
+          ],
+          "fa": "她换了工作，同事们却不知道。",
+          "why": "sans que + subjonctif；savoir 的虚拟式是 sachent。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'accepte ce poste à condition que l'entreprise me ___ travailler de chez moi.",
+          "answer": "permette",
+          "options": [
+            "permette",
+            "permet",
+            "permettra",
+            "permettre"
+          ],
+          "fa": "我接受这个职位，条件是公司允许我在家工作。",
+          "why": "à condition que 表示条件，要求 subjonctif：permette。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le projet a été adopté ___ les opposants aient protesté.",
+          "answer": "bien que",
+          "options": [
+            "bien que",
+            "même si",
+            "alors que",
+            "parce que"
+          ],
+          "fa": "尽管反对者抗议过，项目还是通过了。",
+          "why": "aient protesté 是虚拟式，这四个连词里只有 bien que 接 subjonctif。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je te prête ma voiture ___ tu sois rentré avant minuit.",
+          "answer": "à condition que",
+          "options": [
+            "à condition que",
+            "parce que",
+            "même si",
+            "pendant que"
+          ],
+          "fa": "我把车借给你，条件是你午夜前回来。",
+          "why": "tu sois rentré 是虚拟式，只有 à condition que 要求这种语式。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Bien qu'il a raison, personne ne l'écoute.",
+            "Bien qu'il ait raison, personne ne l'écoute.",
+            "Bien qu'il aura raison, personne ne l'écoute."
+          ],
+          "answer": 1,
+          "why": "bien que 后面只能用 subjonctif：il ait，尽管中文说「虽然他有道理」时动词不变。"
+        },
+        {
+          "type": "order",
+          "fr": "Parlons-en avant qu'il soit trop tard.",
+          "fa": "趁还不算太晚，我们谈谈这件事吧。"
+        },
+        {
+          "type": "order",
+          "fr": "Il est parti sans que je le sache.",
+          "fa": "他走了，我却不知道。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Subjonctif ou infinitif ?",
+        "fa": "用虚拟式还是不定式？"
+      },
+      "explain": "**一个主语还是两个主语？**\n上一课的连词都有一个共同的问题：句子前后两部分的主语是不是同一个？如果是 **两个不同的主语**，就要用 que + subjonctif：Elle économise **pour que ses enfants aillent** à l'université（她存钱，孩子们上大学）。如果 **主语相同**，法语就去掉 que，改用 **介词 + 不定式**：Je fais des économies **pour acheter** une maison（我存钱，我买房）。这样句子更简洁、更自然。\n\n**完整的对应关系**\npour que → **pour** + 不定式：Elle travaille à temps partiel pour s'occuper de son père.\navant que → **avant de** + 不定式：Réfléchissez bien avant **de** prendre position.（别漏掉 de。）\nsans que → **sans** + 不定式：Il est parti sans **dire** un mot.\nà condition que → **à condition de** + 不定式：On peut critiquer cette mesure à condition **de** proposer une solution.\nafin que → **afin de** + 不定式。\n这些介词后面的动词永远是 **不定式**：sans dire，而不是 sans dise 或 sans dit。反过来，que 后面永远不能直接接不定式。\n\n**例外：bien que**\n**bien que** 没有不定式的说法。即使主语相同，也照样用 bien que + subjonctif：Bien qu'elle **ait** un bon salaire, elle a du mal à économiser（她工资不错，她却很难存下钱）。Bien qu'elle **soit** débordée, elle reste souriante. 想说得更短，可以用 malgré + 名词：Malgré son bon salaire, elle a du mal à économiser. 另外记住：subjonctif 要按第二个主语变位：sans que les employés **soient** consultés。\n\n**中国学生的陷阱**\n中文里「为了」「为了让」后面的动词从不变化，两种情况听起来差不多：「我存钱是为了买房」和「我存钱是为了让孩子上学」。于是很多人一律套用 pour que je …，这在法语里是错的。动笔前先比较两个动词的主语：相同？→ 介词 + 不定式。不同？→ que + subjonctif。比较：J'étudie pour réussir. / J'étudie pour que mes parents soient fiers. 别忘了例外：bien que 永远接 subjonctif。",
+      "table": [
+        [
+          "pour que + subjonctif",
+          "pour + infinitif",
+          "Je parle fort pour être entendu."
+        ],
+        [
+          "avant que + subjonctif",
+          "avant de + infinitif",
+          "Réfléchis avant de répondre."
+        ],
+        [
+          "sans que + subjonctif",
+          "sans + infinitif",
+          "Il est parti sans dire un mot."
+        ],
+        [
+          "à condition que + subjonctif",
+          "à condition de + infinitif",
+          "Tu réussiras à condition de travailler."
+        ],
+        [
+          "afin que + subjonctif",
+          "afin de + infinitif",
+          "Il étudie afin de changer de métier."
+        ],
+        [
+          "bien que + subjonctif",
+          "pas d'infinitif",
+          "Bien qu'il soit malade, il travaille."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Elle travaille à temps partiel pour s'occuper de son père.",
+          "fa": "她做兼职，是为了照顾父亲。"
+        },
+        {
+          "fr": "Elle travaille à temps partiel pour que son père ne soit pas seul.",
+          "fa": "她做兼职，是为了让父亲不孤单。"
+        },
+        {
+          "fr": "Ils ont pris cette décision sans consulter les employés.",
+          "fa": "他们没有征询员工意见就做了这个决定。"
+        },
+        {
+          "fr": "Bien qu'elle soit débordée, elle reste souriante.",
+          "fa": "虽然她忙得不可开交，却总是面带微笑。"
+        },
+        {
+          "fr": "Elle économise pour que ses enfants aillent à l'université.",
+          "fa": "她存钱是为了让孩子们上大学。"
+        },
+        {
+          "fr": "Réfléchissez bien avant de prendre position.",
+          "fa": "表明立场之前请好好想一想。"
+        },
+        {
+          "fr": "On peut critiquer cette mesure à condition de proposer une solution.",
+          "fa": "批评这项措施可以，但前提是要提出解决办法。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'étudie le soir pour que je réussisse l'examen.",
+          "right": "J'étudie le soir pour réussir l'examen.",
+          "why": "两个动词的主语都是 je，所以用 pour + 不定式，而不是 pour que。"
+        },
+        {
+          "wrong": "Réfléchis avant répondre.",
+          "right": "Réfléchis avant de répondre.",
+          "why": "不定式前面要说 avant de，de 不能省。"
+        },
+        {
+          "wrong": "Il a accepté sans qu'il lise le contrat.",
+          "right": "Il a accepté sans lire le contrat.",
+          "why": "主语相同时用 sans + 不定式，而不是 sans que + subjonctif。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je fais des économies ___ acheter une maison.",
+          "answer": "pour",
+          "options": [
+            "pour",
+            "pour que",
+            "afin que",
+            "bien que"
+          ],
+          "fa": "我存钱是为了买房。",
+          "why": "两件事的主语都是「我」，所以用 pour + 不定式；pour que 和 afin que 后面不能接不定式。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je fais des économies ___ mes enfants puissent étudier.",
+          "answer": "pour que",
+          "options": [
+            "pour que",
+            "pour",
+            "afin de",
+            "sans"
+          ],
+          "fa": "我存钱是为了让孩子们能读书。",
+          "why": "主语不同（je 和 mes enfants）→ pour que + subjonctif。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Réfléchis bien avant ___ signer ce contrat.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "fa": "签这份合同之前好好想想。",
+          "why": "不定式前用 avant de；avant que 只能接完整的从句。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle est partie sans ___ au revoir.",
+          "answer": "dire",
+          "options": [
+            "dire",
+            "dise",
+            "dit",
+            "disant"
+          ],
+          "fa": "她没说再见就走了。",
+          "why": "主语相同 → sans + 不定式：sans dire。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il a pris sa décision sans que sa famille ___ consultée.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "être",
+            "sera"
+          ],
+          "fa": "他做了决定，却没有征询家人的意见。",
+          "why": "第二个主语（sa famille）不同 → sans que + subjonctif：soit。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子正确又自然？",
+          "options": [
+            "Je travaille le soir pour que je finisse plus vite.",
+            "Je travaille le soir pour finir plus vite.",
+            "Je travaille le soir pour que finir plus vite."
+          ],
+          "answer": 1,
+          "why": "两个动词的主语都是 je，所以用 pour + 不定式。主语相同时，法语不说 pour que je …。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous pouvez participer au débat à condition ___ respecter les autres.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à",
+            "pour"
+          ],
+          "fa": "您可以参加辩论，前提是尊重他人。",
+          "why": "不定式前用 à condition de；如果接完整从句，则说 à condition que vous respectiez …"
+        },
+        {
+          "type": "cloze",
+          "fr": "Bien qu'elle ___ deux emplois, elle a du mal à payer son loyer.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "a",
+            "avoir",
+            "aura"
+          ],
+          "fa": "虽然她打两份工，却还是很难付得起房租。",
+          "why": "bien que 没有不定式形式；即使主语相同也用 subjonctif：elle ait。"
+        },
+        {
+          "type": "order",
+          "fr": "Appelle-moi avant de prendre ta décision.",
+          "fa": "做决定之前给我打个电话。"
+        },
+        {
+          "type": "order",
+          "fr": "Parle plus fort pour que tout le monde entende.",
+          "fa": "说大声一点，好让大家都听得见。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Faut-il adopter la semaine de quatre jours ?",
+      "fa": "该不该实行四天工作制？"
+    },
+    "context": "魁北克的一场电台辩论。主持人请教两位嘉宾：一家信息技术公司的老板 Marc Gagnon，和一家餐馆的老板 Nadia Haddad。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Bienvenue à notre débat de la semaine. Ce soir, une question qui divise : faut-il adopter la semaine de quatre jours ? Marc Gagnon, vous dirigez une entreprise de Québec qui l'a fait. Pourquoi ?",
+        "fa": "欢迎收听本周的辩论。今晚的话题颇具争议：该不该实行四天工作制？Marc Gagnon，您在魁北克市经营的公司已经这样做了。为什么？"
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Parce que mes employés étaient épuisés. Depuis deux ans, ils travaillent quatre jours sans que leur salaire ait baissé, et notre productivité n'a pas diminué, bien au contraire.",
+        "fa": "因为我的员工都累坏了。两年来，他们每周工作四天，工资没有减少，我们的生产率也没有下降，恰恰相反。"
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "Je vous arrête tout de suite. Ce qui fonctionne dans un bureau d'informatique ne fonctionne pas partout. Je tiens un restaurant : si je ferme un jour de plus, je perds des clients.",
+        "fa": "我马上打断您一下。在信息技术公司行得通的，并不是到处都行得通。我开餐馆：要是多关一天门，我就会失去客人。"
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Permettez-moi de terminer. Je ne dis pas que c'est facile. Bien que la transition ait été compliquée, personne chez nous ne voudrait revenir en arrière.",
+        "fa": "请让我把话说完。我没说这很容易。虽然过渡期很复杂，但我们公司没有人愿意回到从前。"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Nadia Haddad, vous êtes donc contre ?",
+        "fa": "Nadia Haddad，那么您是反对的？"
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "Pas contre le principe, mais contre une loi qui l'imposerait à tous. Pour que les petits commerces puissent suivre, il faudrait embaucher, et nous manquons déjà de personnel.",
+        "fa": "我不反对这个原则，而是反对强制所有人执行的法律。要让小商家跟得上，就得多招人，而我们本来就缺人手。"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Marc Gagnon, que répondez-vous à cet argument ?",
+        "fa": "Marc Gagnon，您怎么回应这个论点？"
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Là-dessus, nous sommes d'accord : il ne faut rien imposer. Mais les jeunes remettent en question notre rapport au travail. Une entreprise qui refuse de s'adapter aura du mal à recruter.",
+        "fa": "在这一点上，我们意见一致：什么都不该强制。但年轻人正在重新审视我们和工作的关系。拒绝适应的企业会很难招到人。"
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "C'est justement là que je voulais en venir. Recruter, oui, mais à condition que l'État nous aide. Sinon, seules les grandes entreprises pourront offrir cet avantage, et le fossé se creusera.",
+        "fa": "这正是我想说的。招人，可以，但前提是政府要帮我们。否则，只有大企业才能提供这种福利，差距会越拉越大。"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Autrement dit, vous craignez une société à deux vitesses.",
+        "fa": "换句话说，您担心出现一个「两种速度」的社会。"
+      },
+      {
+        "s": "C",
+        "name": "Nadia Haddad",
+        "fr": "Exactement. D'une part, des employés de bureau qui s'épanouissent ; d'autre part, des serveurs et des infirmières qui continuent comme avant.",
+        "fa": "正是这样。一方面，坐办公室的员工过得很充实；另一方面，服务员和护士照旧辛苦。"
+      },
+      {
+        "s": "B",
+        "name": "Marc Gagnon",
+        "fr": "Ce risque existe, je le reconnais. Raison de plus pour en discuter avant que chaque entreprise décide seule dans son coin.",
+        "fa": "这个风险确实存在，我承认。所以更应该趁每家企业各自为政之前好好讨论一下。"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Merci à tous les deux. Le débat, on le voit, est loin d'être terminé.",
+        "fa": "谢谢两位。可以看出，这场辩论远远没有结束。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Qu'est-ce qui a changé dans l'entreprise de Marc Gagnon ?",
+        "options": [
+          "Les salaires ont baissé, mais les employés sont moins fatigués.",
+          "Le temps de travail a diminué sans perte de salaire ni de productivité.",
+          "La productivité a diminué, mais personne ne veut revenir en arrière.",
+          "L'entreprise a dû embaucher parce qu'elle manquait de personnel."
+        ],
+        "answer": 1,
+        "why": "他说：「ils travaillent quatre jours sans que leur salaire ait baissé, et notre productivité n'a pas diminué」。其他选项用了同样的词，却把意思说反了。"
+      },
+      {
+        "q": "Quelle est la position de Nadia Haddad sur la semaine de quatre jours ?",
+        "options": [
+          "Elle s'y oppose totalement, quel que soit le secteur.",
+          "Elle souhaite qu'une loi l'impose à toutes les entreprises.",
+          "Elle n'a pas d'opinion, car elle ne l'a jamais essayée.",
+          "Elle en accepte l'idée, mais refuse qu'elle devienne obligatoire."
+        ],
+        "answer": 3,
+        "why": "「Pas contre le principe, mais contre une loi qui l'imposerait à tous」：她不反对这个想法本身，而是反对把它变成强制规定。"
+      },
+      {
+        "q": "Sur quel point les deux invités sont-ils d'accord ?",
+        "options": [
+          "La mesure ne doit pas être imposée à tout le monde.",
+          "La semaine de quatre jours convient à tous les métiers.",
+          "L'État n'a pas à aider les petits commerces.",
+          "Les jeunes ne veulent plus travailler."
+        ],
+        "answer": 0,
+        "why": "Marc Gagnon 说：「Là-dessus, nous sommes d'accord : il ne faut rien imposer」。"
+      },
+      {
+        "q": "Que craint Nadia Haddad si l'État n'intervient pas ?",
+        "options": [
+          "Que les grandes entreprises ferment un jour de plus.",
+          "Que les restaurants perdent tous leurs clients.",
+          "Que les inégalités entre travailleurs s'aggravent.",
+          "Que les jeunes refusent de travailler dans les bureaux."
+        ],
+        "answer": 2,
+        "why": "「seules les grandes entreprises pourront offrir cet avantage, et le fossé se creusera」；主持人也概括为「une société à deux vitesses」，也就是不平等加剧。"
+      },
+      {
+        "q": "Comment Marc Gagnon réagit-il à la dernière objection de Nadia Haddad ?",
+        "options": [
+          "Il la rejette et répète que tout est facile.",
+          "Il admet qu'elle est fondée et souhaite une discussion collective.",
+          "Il change d'avis et renonce à la semaine de quatre jours.",
+          "Il s'énerve et refuse de poursuivre le débat."
+        ],
+        "answer": 1,
+        "why": "「Ce risque existe, je le reconnais. Raison de plus pour en discuter」：他承认这个异议有道理，并希望大家一起讨论。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Trois générations sous le même toit : retour en arrière ou solution d'avenir ?",
+      "fa": "三代同堂：倒退还是未来的出路？"
+    },
+    "kind": "article",
+    "fr": "Longtemps considérée comme une habitude du passé, la cohabitation entre grands-parents, parents et enfants gagne du terrain au Canada. D'un recensement à l'autre, le nombre de foyers réunissant trois générations augmente, surtout dans les grandes villes, où les loyers explosent.\n\nPour ses partisans, la formule ne manque pas d'atouts. Les jeunes parents économisent sur le logement et la garde des enfants ; les aînés, quant à eux, échappent à la solitude. « Ma mère va chercher les petits à l'école, et moi, je m'occupe d'elle sans avoir à traverser la ville », résume Mei, 38 ans, qui vit à Laval avec son mari, ses deux fils et sa mère.\n\nTout n'est pas rose pour autant. Bien que la famille y gagne financièrement, l'intimité du couple en souffre, et ce sont encore les femmes qui portent l'essentiel de la charge mentale. Des sociologues craignent par ailleurs que cette solidarité privée ne serve d'excuse aux gouvernements pour investir moins dans les services aux personnes âgées.\n\nFaut-il alors y voir un simple effet de la crise du logement ? Ce serait oublier que, pour bien des familles venues d'ailleurs, vivre ensemble n'a jamais cessé d'être la norme. La cohabitation peut être une chance, à condition qu'elle soit choisie et non subie, et que chacun dispose d'un espace à soi. Sans ces conditions, le rêve familial risque de tourner au huis clos.",
+    "fa": "三代同堂——祖父母、父母和孩子住在一起——长期被看作过去的习惯，如今在加拿大却越来越普遍。从一次人口普查到下一次，三代同住的家庭数量不断增加，尤其是在房租飞涨的大城市。\n\n在支持者看来，这种方式好处不少。年轻父母在住房和托儿上省了钱；老人则摆脱了孤独。「我妈妈去学校接孩子，而我照顾她，不用横穿整个城市。」38 岁的 Mei 这样总结。她和丈夫、两个儿子以及母亲一起住在拉瓦尔（Laval）。\n\n但这并不意味着一切都美好。虽然家庭在经济上得益，夫妻的私人空间却受到影响，而且承担大部分精神负担的仍然是女性。此外，一些社会学家担心，这种家庭内部的互助会成为政府减少养老服务投入的借口。\n\n那么，这仅仅是住房危机的结果吗？这样想就忽略了一点：对许多来自其他国家的家庭来说，住在一起从来都是常态。三代同堂可以是一种幸运，前提是它出于自愿而不是迫不得已，并且每个人都有属于自己的空间。没有这些条件，家庭的美梦可能会变成一出困在密室里的戏。",
+    "questions": [
+      {
+        "q": "Selon l'article, pourquoi la cohabitation entre générations progresse-t-elle surtout dans les grandes villes ?",
+        "options": [
+          "Parce que les aînés y sont plus nombreux.",
+          "Parce que les gouvernements l'encouragent.",
+          "Parce que se loger y coûte de plus en plus cher.",
+          "Parce que les écoles y sont plus éloignées."
+        ],
+        "answer": 2,
+        "why": "「surtout dans les grandes villes, où les loyers explosent」：原因是住房越来越贵。"
+      },
+      {
+        "q": "Quel avantage Mei tire-t-elle de cette situation ?",
+        "options": [
+          "Elle peut prendre soin de sa mère sans longs déplacements.",
+          "Elle n'a plus besoin de travailler.",
+          "Elle a davantage d'intimité avec son mari.",
+          "Elle a pu acheter une maison à Laval."
+        ],
+        "answer": 0,
+        "why": "「je m'occupe d'elle sans avoir à traverser la ville」：她不用长途奔波就能照顾母亲。"
+      },
+      {
+        "q": "Que redoutent certains sociologues ?",
+        "options": [
+          "Que les familles cessent de s'entraider.",
+          "Que les personnes âgées refusent de vivre avec leurs enfants.",
+          "Que les services aux aînés deviennent trop chers pour les familles.",
+          "Que l'État compte sur les familles pour dépenser moins."
+        ],
+        "answer": 3,
+        "why": "「que cette solidarité privée ne serve d'excuse aux gouvernements pour investir moins」：担心政府以家庭互助为借口减少投入。"
+      },
+      {
+        "q": "Que laisse entendre l'auteur à propos des familles immigrantes ?",
+        "options": [
+          "Elles découvrent la cohabitation à cause de la crise du logement.",
+          "Pour beaucoup d'entre elles, ce mode de vie est une tradition et non une nouveauté.",
+          "Elles s'opposent à la cohabitation entre générations.",
+          "Elles souffrent plus que les autres du manque d'intimité."
+        ],
+        "answer": 1,
+        "why": "「pour bien des familles venues d'ailleurs, vivre ensemble n'a jamais cessé d'être la norme」：对她们来说，这种生活方式一直很平常，并不是危机的产物。很多中国家庭也是如此。"
+      },
+      {
+        "q": "Quelle est la position de l'auteur sur la cohabitation ?",
+        "options": [
+          "Il la condamne comme un retour en arrière.",
+          "Il y voit la solution idéale à la crise du logement.",
+          "Il y est favorable, pourvu que certaines conditions soient réunies.",
+          "Il reste neutre et ne donne aucun avis."
+        ],
+        "answer": 2,
+        "why": "「La cohabitation peut être une chance, à condition qu'elle soit choisie et non subie」：作者是有条件地支持；既不否定，也不认为它完美无缺。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "辩论中的抢话与强调",
+    "explain": "辩论时，语调和词语本身一样重要。法语没有声调，每个音节不分四声，意思靠整句话的语调来传达，所以要有意识地控制音高的起伏。\n\n保住发言权：话还没说完时，每个意群的末尾都把声音保持在高位；法语母语者会把它理解为「我还没说完」。只有在真正的句末，声音才降下来。\n\n礼貌地打断：用简短的句子，语调下降、语气坚定。\n\n强调：法语正常的重音落在意群的最后一个音节上，但为了强调，人们会把单词的第一个音节说得又重又长（absolument、impossible）。另一个办法是用停顿把关键词单独隔开：Moi, je …\n\n对比：第一个成分语调上扬，第二个成分语调下降。",
+    "examples": [
+      {
+        "fr": "Permettez-moi de terminer.",
+        "fa": "请让我把话说完。"
+      },
+      {
+        "fr": "C'est absolument impossible !",
+        "fa": "这绝对不可能！"
+      },
+      {
+        "fr": "Moi, je pense le contraire.",
+        "fa": "我嘛，我的看法正好相反。"
+      },
+      {
+        "fr": "Ce n'est pas une loi, c'est un choix.",
+        "fa": "这不是法律，而是选择。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "某网络论坛上有人提问：「Faut-il rendre le congé de paternité obligatoire ?」（该不该强制父亲休陪产假？）请写约 150 词发表看法：先给出支持方和反对方各一个论据，再说明你自己的立场。至少使用两次 bien que、pour que 或 à condition que。",
+    "minWords": 130,
+    "model": "Faut-il rendre le congé de paternité obligatoire ? La question est controversée, et il faut peser le pour et le contre.\n\nD'une part, les partisans de cette mesure rappellent qu'elle favoriserait l'égalité. Bien que les mentalités aient évolué, ce sont encore les mères qui interrompent leur carrière. Si les pères restaient eux aussi à la maison, les employeurs cesseraient de voir les jeunes femmes comme un risque, et la charge mentale serait mieux partagée.\n\nD'autre part, les opposants estiment que l'État n'a pas à décider à la place des familles. Dans certains couples, celui qui gagne le moins préfère garder l'enfant, et une obligation pourrait nuire à leur budget.\n\nÀ mon sens, il vaut mieux encourager qu'imposer. Je suis favorable à un congé réservé au père et bien payé, à condition que chaque famille reste libre de le prendre ou non. Pour que les pères osent s'absenter, il faut surtout que les entreprises changent de regard.",
+    "checklist": [
+      "我用一两句话引出了话题",
+      "我给出了支持方和反对方各一个论据（d'une part … d'autre part）",
+      "我清楚地表明了自己的立场（à mon sens、je suis favorable à …）",
+      "我至少用了两个接虚拟式的连词，并且后面的动词变位正确",
+      "主语相同时，我用了 pour + 不定式，而不是 pour que"
+    ]
+  },
+  "speaking": {
+    "prompt": "朋友问你对四天工作制怎么看。请说一分钟左右：一个优点、一个缺点，最后说出你的立场，并附带一个条件（à condition que）。",
+    "model": "C'est une question difficile, parce qu'il y a du pour et du contre. D'une part, travailler quatre jours permettrait de mieux concilier travail et famille, et les employés seraient moins fatigués. D'autre part, je comprends les petits commerces : bien que l'idée soit séduisante, ils n'ont pas toujours les moyens d'embaucher. Quant à moi, j'y suis plutôt favorable, à condition que les salaires ne baissent pas et que chaque entreprise reste libre de choisir. Pour que ça marche, il faudrait commencer par un essai de quelques mois.",
+    "hints": [
+      "D'une part, ... D'autre part, ...",
+      "Bien que l'idée soit séduisante, ...",
+      "Quant à moi, j'y suis plutôt favorable.",
+      "... à condition que les salaires ne baissent pas."
+    ]
+  },
+  "tefTip": "在 TEF Canada 的书面和口语 B 部分，如果你表现出也考虑过对立观点，论证会更有说服力。一个 bien que + subjonctif 的句子（例如「Bien que cette mesure soit coûteuse, elle me paraît nécessaire」）正好能做到这一点；提前背熟两三个 bien que 和 à condition que 的现成句子，考试时间紧张时也能变位正确。"
+}

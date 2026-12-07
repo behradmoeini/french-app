@@ -1,0 +1,1120 @@
+{
+  "id": "b2-05",
+  "level": "B2",
+  "order": 5,
+  "emoji": "🎙️",
+  "title": {
+    "fr": "Rapporter et synthétiser",
+    "fa": "转述与概括",
+    "en": "Reporting and summarising"
+  },
+  "goals": [
+    "能用过去时的转述动词转述别人的话，并正确调整时态",
+    "能选用合适的转述动词（affirmer、nier、souligner、prétendre…）表明说话人的立场",
+    "能用几句条理清楚的话概括一段电台采访，并说出自己的看法"
+  ],
+  "vocab": [
+    {
+      "fr": "affirmer",
+      "fa": "断言；肯定地说",
+      "en": "to state; to assert",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle affirme que le projet est utile.",
+        "fa": "她断言这个项目是有用的。"
+      },
+      "note": "比 dire 语气更强：说话人对自己的话很有把握。"
+    },
+    {
+      "fr": "nier",
+      "fa": "否认",
+      "en": "to deny",
+      "pos": "v",
+      "ex": {
+        "fr": "Il nie avoir reçu cette lettre.",
+        "fa": "他否认收到过这封信。"
+      },
+      "note": "nier + 过去时不定式（avoir reçu），中间不加 de；或 nier que + 虚拟式。"
+    },
+    {
+      "fr": "souligner",
+      "fa": "强调",
+      "en": "to stress; to underline",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a souligné l'urgence de la situation.",
+        "fa": "她强调了情况的紧迫性。"
+      }
+    },
+    {
+      "fr": "prétendre",
+      "fa": "声称；自称",
+      "en": "to claim",
+      "pos": "v",
+      "ex": {
+        "fr": "Il prétend qu'il n'était pas au courant.",
+        "fa": "他声称自己当时不知情。"
+      },
+      "note": "假朋友！不等于英语的 pretend（“假装”是 faire semblant）。用这个词说明转述者对这句话有怀疑。"
+    },
+    {
+      "fr": "préciser",
+      "fa": "明确说明；补充细节",
+      "en": "to specify; to clarify",
+      "pos": "v",
+      "ex": {
+        "fr": "Le ministre a précisé la date du vote.",
+        "fa": "部长明确说明了投票日期。"
+      }
+    },
+    {
+      "fr": "reconnaître",
+      "fa": "承认",
+      "en": "to admit; to acknowledge",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle reconnaît qu'elle a fait une erreur.",
+        "fa": "她承认自己犯了错。"
+      },
+      "note": "本义是“认出”；在转述中指承认对说话人自己不利的事。"
+    },
+    {
+      "fr": "assurer",
+      "fa": "保证；确保地说",
+      "en": "to assure; to maintain",
+      "pos": "v",
+      "ex": {
+        "fr": "Il a assuré que tout serait prêt.",
+        "fa": "他保证一切都会准备好。"
+      },
+      "note": "assurer que = 很有把握地说，让对方放心。别和“投保”的意思混淆。"
+    },
+    {
+      "fr": "laisser entendre",
+      "fa": "暗示；言外之意是",
+      "en": "to imply; to hint",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle a laissé entendre qu'elle démissionnerait.",
+        "fa": "她暗示自己会辞职。"
+      }
+    },
+    {
+      "fr": "démentir",
+      "fa": "（正式）辟谣；否认",
+      "en": "to deny (officially)",
+      "pos": "v",
+      "ex": {
+        "fr": "Le ministère a démenti cette information.",
+        "fa": "部里否认了这条消息。"
+      },
+      "note": "变位同 mentir：il dément，ils démentent。多用于正式否认一条新闻或传言。"
+    },
+    {
+      "fr": "le communiqué",
+      "fa": "公报；新闻稿",
+      "en": "press release; statement",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le parti a publié un communiqué ce matin.",
+        "fa": "该党今天上午发布了一份公报。"
+      }
+    },
+    {
+      "fr": "déplorer",
+      "fa": "对……表示遗憾；谴责",
+      "en": "to deplore; to regret",
+      "pos": "v",
+      "ex": {
+        "fr": "L'opposition déplore le manque de transparence.",
+        "fa": "反对派对缺乏透明度表示遗憾。"
+      }
+    },
+    {
+      "fr": "esquiver",
+      "fa": "回避；躲闪",
+      "en": "to dodge; to evade",
+      "pos": "v",
+      "ex": {
+        "fr": "Le candidat a esquivé la question.",
+        "fa": "候选人回避了这个问题。"
+      }
+    },
+    {
+      "fr": "les propos",
+      "fa": "言论；话",
+      "en": "remarks; words",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ses propos ont surpris tout le monde.",
+        "fa": "他的言论让所有人都很吃惊。"
+      },
+      "note": "几乎总用复数；词尾 s 不发音。"
+    },
+    {
+      "fr": "la déclaration",
+      "fa": "声明；讲话",
+      "en": "statement",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Sa déclaration a provoqué de vives réactions.",
+        "fa": "她的声明引起了强烈反响。"
+      }
+    },
+    {
+      "fr": "le porte-parole",
+      "fa": "发言人",
+      "en": "spokesperson",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Le porte-parole a répondu aux journalistes.",
+        "fa": "发言人回答了记者的提问。"
+      },
+      "note": "男女同形：le / la porte-parole。"
+    },
+    {
+      "fr": "la mairesse",
+      "fa": "（女）市长",
+      "en": "mayor (woman)",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La mairesse présentera son budget demain.",
+        "fa": "市长明天将公布她的预算。"
+      },
+      "note": "魁北克称女市长为 la mairesse；在法国说 la maire。阳性：le maire。"
+    },
+    {
+      "fr": "l'élu",
+      "fa": "民选官员",
+      "en": "elected official",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les élus ont voté contre le projet.",
+        "fa": "民选官员们投票反对这个项目。"
+      },
+      "note": "阴性：l'élue。来自动词 élire（选举）。"
+    },
+    {
+      "fr": "le conseil municipal",
+      "fa": "市议会",
+      "en": "city council",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le conseil municipal se réunit lundi soir.",
+        "fa": "市议会周一晚上开会。"
+      }
+    },
+    {
+      "fr": "le mandat",
+      "fa": "任期",
+      "en": "term of office; mandate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Son mandat se termine dans un an.",
+        "fa": "他的任期一年后结束。"
+      }
+    },
+    {
+      "fr": "la campagne électorale",
+      "fa": "竞选活动",
+      "en": "election campaign",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La campagne électorale commence en septembre.",
+        "fa": "竞选活动九月开始。"
+      },
+      "note": "campagne 单独用也有“乡下、农村”的意思。"
+    },
+    {
+      "fr": "le scrutin",
+      "fa": "投票；选举",
+      "en": "vote; ballot",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le scrutin aura lieu le 2 novembre.",
+        "fa": "投票将于11月2日举行。"
+      },
+      "note": "词尾 in 是鼻化元音，n 不单独发音。"
+    },
+    {
+      "fr": "l'opposition",
+      "fa": "反对派",
+      "en": "the opposition",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'opposition réclame un débat public.",
+        "fa": "反对派要求举行公开辩论。"
+      }
+    },
+    {
+      "fr": "l'électeur",
+      "fa": "选民",
+      "en": "voter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les électeurs attendent des réponses claires.",
+        "fa": "选民们期待明确的答复。"
+      },
+      "note": "阴性：l'électrice。和 élire、élection 同一词根。"
+    },
+    {
+      "fr": "l'enjeu",
+      "fa": "焦点问题；关键",
+      "en": "issue; what is at stake",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le logement est l'enjeu principal du scrutin.",
+        "fa": "住房是这次选举的核心议题。"
+      }
+    },
+    {
+      "fr": "le bilan",
+      "fa": "总结；政绩",
+      "en": "record; assessment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La mairesse défend le bilan de son équipe.",
+        "fa": "市长为她团队的政绩辩护。"
+      },
+      "note": "dresser / faire le bilan = 做总结，交出成绩单。"
+    },
+    {
+      "fr": "l'auditeur",
+      "fa": "听众",
+      "en": "listener",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les auditeurs peuvent poser leurs questions.",
+        "fa": "听众可以提出自己的问题。"
+      },
+      "note": "阴性：l'auditrice。"
+    },
+    {
+      "fr": "l'animateur",
+      "fa": "主持人",
+      "en": "host; presenter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'animateur a relancé son invité deux fois.",
+        "fa": "主持人两次追问嘉宾。"
+      },
+      "note": "阴性：l'animatrice。"
+    },
+    {
+      "fr": "la synthèse",
+      "fa": "综述；概括",
+      "en": "summary; synthesis",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Faites une synthèse de cet entretien.",
+        "fa": "请概括一下这次访谈。"
+      },
+      "note": "就是用自己的话，把要点简短而有条理地重述一遍。"
+    },
+    {
+      "fr": "en substance",
+      "fa": "大意是；实质上",
+      "en": "in essence",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle a dit, en substance, qu'elle resterait.",
+        "fa": "她的大意是她会留下来。"
+      }
+    },
+    {
+      "fr": "relancer",
+      "fa": "追问；再次提起",
+      "en": "to press; to follow up with",
+      "pos": "v",
+      "ex": {
+        "fr": "La journaliste l'a relancé sur les taxes.",
+        "fa": "记者就税收问题追问了他。"
+      },
+      "note": "嘉宾不正面回答时，主持人会 relancer 他，也就是把问题再抛回去。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Elle a affirmé qu'elle tiendrait ses promesses.",
+      "fa": "她表示自己会兑现承诺。",
+      "en": "She stated that she would keep her promises."
+    },
+    {
+      "fr": "Il a nié avoir dit cela.",
+      "fa": "他否认说过那句话。",
+      "en": "He denied having said that."
+    },
+    {
+      "fr": "Selon lui, la situation s'était améliorée.",
+      "fa": "据他说，情况已经好转了。",
+      "en": "According to him, the situation had improved."
+    },
+    {
+      "fr": "Elle a souligné que le budget était limité.",
+      "fa": "她强调预算有限。",
+      "en": "She stressed that the budget was limited."
+    },
+    {
+      "fr": "Il prétend que tout va bien.",
+      "fa": "他声称一切都很好。",
+      "en": "He claims that everything is fine."
+    },
+    {
+      "fr": "Elle a reconnu qu'il y avait eu des retards.",
+      "fa": "她承认出现过延误。",
+      "en": "She admitted that there had been delays."
+    },
+    {
+      "fr": "Il a demandé si la mesure serait maintenue.",
+      "fa": "他问这项措施是否会继续实行。",
+      "en": "He asked whether the measure would be kept."
+    },
+    {
+      "fr": "Elle a laissé entendre qu'elle se représenterait.",
+      "fa": "她暗示自己会再次参选。",
+      "en": "She hinted that she would run again."
+    },
+    {
+      "fr": "Pour résumer, deux idées se dégagent.",
+      "fa": "总结一下，有两个要点。",
+      "en": "To sum up, two ideas stand out."
+    },
+    {
+      "fr": "Quant à l'opposition, elle reste sceptique.",
+      "fa": "至于反对派，他们仍持怀疑态度。",
+      "en": "As for the opposition, it remains sceptical."
+    },
+    {
+      "fr": "Elle a précisé que les travaux commenceraient au printemps.",
+      "fa": "她明确说明工程将在春天开工。",
+      "en": "She specified that the work would begin in spring."
+    },
+    {
+      "fr": "En substance, elle défend son bilan.",
+      "fa": "大意是，她在为自己的政绩辩护。",
+      "en": "In essence, she is defending her record."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le discours rapporté au passé",
+        "fa": "过去时中的间接引语"
+      },
+      "explain": "**用途：转述别人的话**\n概括一次采访或一则新闻，以及在 TEF 的写作和口语里，你会不断转述别人的话：“市长说……”。如果转述动词是**现在时**（Il dit que…），被转述句子的时态不变：Il dit qu'il **viendra**。但如果转述动词是**过去时**（il a dit、elle a affirmé、il a promis），引语里的动词要**往过去退一步**。这叫“时态配合”（concordance des temps）。人称代词和主有形容词也要换成转述者的视角：«Je suis fière de mon bilan.» → Elle a dit qu'**elle** était fière de **son** bilan.\n\n**三种主要变化，一步一步来**\n先看转述动词是不是过去时，再找出原句的时态并替换：\n• présent → imparfait：«Je suis prête.» → Elle a dit qu'elle **était** prête.\n• passé composé → plus-que-parfait（avait 或 était + 过去分词）：«J'ai rencontré les résidents.» → Elle a expliqué qu'elle **avait** rencontré les résidents.\n• futur → conditionnel：«Les travaux se termineront.» → Il a assuré que les travaux **se termineraient**.\nimparfait、plus-que-parfait 和 conditionnel 这三个时态保持不变。affirmer que、assurer que、promettre que 后面永远不用虚拟式（subjonctif）。\n\n**转述疑问句和命令句**\n是非疑问句用 **si** 转述，去掉 est-ce que：«Est-ce que vous serez candidate ?» → Il lui a demandé **si** elle serait candidate。qu'est-ce que（问“什么”，作宾语）变成 **ce que**，qu'est-ce qui 变成 **ce qui**。où、quand、pourquoi、comment 等疑问词保持不变。间接引语里既不倒装，也不用问号。命令句变成 **de + 不定式**：«Patientez !» → Le maire a demandé aux citoyens **de** patienter（demander à quelqu'un de faire quelque chose）。\n\n**时间状语，以及中国学生的常见陷阱**\n如果转述的那天和说话的那天不同，时间词也要变：demain → **le lendemain**，hier → **la veille**，aujourd'hui → **ce jour-là**，l'année prochaine → **l'année suivante**。常见错误：中文的动词没有时态变化，“他说他会来”“他说他很忙”，动词形式和直接说话时一模一样，所以中国学生常写 il a dit qu'il vient。标准法语必须写 il a dit qu'il **venait**（将来的事则用 qu'il **viendrait**）。还有一点：如果主语相同，affirmer 后面也可以直接接不加 de 的不定式：Il a affirmé **avoir baissé** les taxes。",
+      "table": [
+        [
+          "présent → imparfait",
+          "Je suis prête. → … qu'elle était prête.",
+          "现在时 → 未完成过去时"
+        ],
+        [
+          "passé composé → plus-que-parfait",
+          "J'ai voté. → … qu'elle avait voté.",
+          "复合过去时 → 愈过去时"
+        ],
+        [
+          "futur → conditionnel",
+          "Le pont sera prêt. → … que le pont serait prêt.",
+          "简单将来时 → 条件式"
+        ],
+        [
+          "imparfait, plus-que-parfait, conditionnel",
+          "→ sans changement",
+          "保持不变"
+        ],
+        [
+          "question oui/non",
+          "Est-ce que… ? → … si…",
+          "是非疑问句 → si"
+        ],
+        [
+          "qu'est-ce que / qu'est-ce qui",
+          "→ ce que / ce qui",
+          "“什么” → ce que / ce qui"
+        ],
+        [
+          "impératif → de + infinitif",
+          "Patientez ! → … de patienter.",
+          "命令式 → de + 不定式"
+        ],
+        [
+          "demain / hier / aujourd'hui",
+          "→ le lendemain / la veille / ce jour-là",
+          "明天 / 昨天 / 今天 → 第二天 / 前一天 / 那天"
+        ],
+        [
+          "l'année prochaine",
+          "→ l'année suivante",
+          "明年 → 第二年"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Elle a déclaré qu'elle était fière de son bilan.",
+          "fa": "她宣布说她为自己的政绩感到骄傲。"
+        },
+        {
+          "fr": "Il a affirmé qu'ils avaient baissé les taxes.",
+          "fa": "他断言他们已经降低了税收。"
+        },
+        {
+          "fr": "Il a assuré que les travaux se termineraient avant l'hiver.",
+          "fa": "他保证工程会在冬天之前完工。"
+        },
+        {
+          "fr": "Le journaliste lui a demandé si elle serait candidate.",
+          "fa": "记者问她是否会参选。"
+        },
+        {
+          "fr": "L'animateur a voulu savoir ce que les électeurs pensaient du projet.",
+          "fa": "主持人想知道选民对这个项目有什么看法。"
+        },
+        {
+          "fr": "La mairesse a demandé aux résidents de patienter jusqu'au lendemain.",
+          "fa": "市长请居民耐心等到第二天。"
+        },
+        {
+          "fr": "Le porte-parole dit que le ministre répondra demain.",
+          "fa": "发言人说部长明天会作出回应。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Elle a dit qu'elle est prête.",
+          "right": "Elle a dit qu'elle était prête.",
+          "why": "转述动词是过去时，所以 présent 要变成 imparfait；不要照搬中文“她说她准备好了”那种不变的说法。"
+        },
+        {
+          "wrong": "Il m'a demandé est-ce que je viendrais.",
+          "right": "Il m'a demandé si je viendrais.",
+          "why": "转述疑问句时去掉 est-ce que，是非疑问句用 si 引出。"
+        },
+        {
+          "wrong": "Elle a voulu savoir qu'est-ce que je pensais.",
+          "right": "Elle a voulu savoir ce que je pensais.",
+          "why": "间接引语中 qu'est-ce que 要变成 ce que。"
+        },
+        {
+          "wrong": "Il a affirmé qu'ils aient baissé les taxes.",
+          "right": "Il a affirmé qu'ils avaient baissé les taxes.",
+          "why": "affirmer que 后面不用虚拟式；passé composé 只往后退一步，变成 plus-que-parfait。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "En 2019, le maire avait promis que le pont ___ prêt l'année suivante.",
+          "answer": "serait",
+          "options": [
+            "serait",
+            "sera",
+            "soit",
+            "a été"
+          ],
+          "fa": "2019年，市长曾承诺桥第二年就能建好。",
+          "why": "主句动词是过去时，引语中的将来时要变成条件式：sera → serait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce jour-là, la mairesse a expliqué qu'elle ___ rencontré les résidents la veille.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "a",
+            "aura",
+            "ait"
+          ],
+          "fa": "那天，市长解释说她前一天见过居民。",
+          "why": "过去时转述中，passé composé 变成 plus-que-parfait：a rencontré → avait rencontré。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le journaliste lui a demandé ___ elle comptait se représenter.",
+          "answer": "si",
+          "options": [
+            "si",
+            "est-ce que",
+            "que",
+            "ce que"
+          ],
+          "fa": "记者问她是否打算再次参选。",
+          "why": "间接引语中的是非疑问句用 si 引出，去掉 est-ce que。"
+        },
+        {
+          "type": "choice",
+          "q": "原话（一个月前说的）：Je donnerai ma réponse demain. 哪一句转述正确？",
+          "options": [
+            "Elle a dit qu'elle donnera sa réponse demain.",
+            "Elle a dit qu'elle donnait sa réponse la veille.",
+            "Elle a dit qu'elle donnerait sa réponse le lendemain."
+          ],
+          "answer": 2,
+          "why": "将来时变成条件式（donnerait），demain 变成 le lendemain。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le maire a demandé aux citoyens ___ patienter encore quelques mois.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "que",
+            "pour"
+          ],
+          "fa": "市长请市民再耐心等几个月。",
+          "why": "命令句转述时变成 de + 不定式：demander à quelqu'un de faire。"
+        },
+        {
+          "type": "choice",
+          "q": "原话：Nous avons baissé les taxes. 哪一句转述正确？",
+          "options": [
+            "Il a affirmé qu'ils aient baissé les taxes.",
+            "Il a affirmé qu'ils avaient baissé les taxes.",
+            "Il a affirmé qu'ils baisseraient les taxes.",
+            "Il a affirmé d'avoir baissé les taxes."
+          ],
+          "answer": 1,
+          "why": "passé composé → plus-que-parfait（avaient baissé）；affirmer 后不用虚拟式，接不定式时也不加 de（affirmer avoir baissé）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a voulu savoir ___ les citoyens pensaient du projet.",
+          "answer": "ce que",
+          "options": [
+            "ce que",
+            "qu'est-ce que",
+            "que",
+            "quoi"
+          ],
+          "fa": "她想知道市民对这个项目怎么看。",
+          "why": "间接引语中 qu'est-ce que 要变成 ce que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a trois ans, il avait assuré que les travaux ___ avant l'hiver suivant.",
+          "answer": "se termineraient",
+          "options": [
+            "se termineraient",
+            "se terminent",
+            "se termineront",
+            "se terminer"
+          ],
+          "fa": "三年前，他曾保证工程会在第二年冬天之前完工。",
+          "why": "转述动词是过去时（avait assuré），所以将来时变成条件式：se termineront → se termineraient。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle a affirmé qu'elle avait tenu parole.",
+          "fa": "她断言自己已经信守了诺言。"
+        },
+        {
+          "type": "order",
+          "fr": "Il a demandé si le projet serait abandonné.",
+          "fa": "他问这个项目是否会被放弃。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Choisir le verbe introducteur",
+        "fa": "选择转述动词"
+      },
+      "explain": "**为什么转述动词很重要？**\n**dire** 是中性的。概括一次采访时，尤其是在 TEF 里，如果你连写十次 il a dit，文章就显得很弱。选对转述动词能同时表达两件事：说话人**怎样**说的（很有把握、着重强调、勉强承认，还是拐弯抹角），以及你作为转述者有多相信他的话。中文也有“声称、承认、强调、暗示”这样的区分，法语同样如此。这些动词（nier 除外）后面接 que + 直陈式，用过去时时同样要遵守时态配合：Elle a reconnu que le projet **avait pris** du retard。\n\n**动词及其含义**\n• **affirmer / assurer**：肯定地说，断言。**souligner**：强调某一点（souligner ce point）。**insister sur**：坚持，反复强调某事。\n• **préciser**：补充细节，比如日期或时长：il a précisé que les travaux dureraient six mois.\n• **reconnaître / admettre**：终于承认对说话人自己不利的事。\n• **nier**：否认。**démentir**：正式否认一条新闻或传言，即“辟谣”；反义词是 **confirmer**（证实）。\n• **laisser entendre**：暗示，不明说：Le ministre a laissé entendre qu'il serait candidat.\n• **prétendre**：声称，暗含转述者的怀疑：L'opposition prétend que les chiffres sont faux.\n\n**结构：接 que 还是接不定式？**\n这些动词都可以接 que + 从句。如果两个动词的主语**相同**，affirmer、nier、prétendre 和 reconnaître 可以直接接不定式，**不加 de**：Il affirme **avoir** raison. Il prétend **être** innocent。表示已经做过的事，用过去时不定式，即 avoir 或 être + 过去分词：Elle nie **avoir menti**. Elle a nié **avoir été** au courant。在正式语体里，nier que 后面一般用虚拟式：Il nie que ce **soit** vrai。复合过去时形式：il a reconnu、il a démenti、il a précisé、il a insisté、il a laissé entendre。\n\n**中国学生的常见陷阱**\n第一，prétendre 不等于英语的 pretend；“假装”要说 **faire semblant de**。第二，affirmer 和 nier 后面不要加 de：nier avoir menti，而不是 nier d'avoir menti。第三，souligner 直接带宾语，insister 要和 **sur** 连用：elle a souligné ce point / elle a insisté sur ce point。第四，别把 démentir 和 nier 混为一谈：对一条新闻或传言用 démentir（辟谣），对针对自己的指控用 nier（否认）：Le porte-parole a démenti la rumeur, mais il nie avoir menti aux citoyens.",
+      "table": [
+        [
+          "affirmer / assurer",
+          "肯定地说",
+          "Il affirme avoir raison."
+        ],
+        [
+          "souligner + chose",
+          "强调",
+          "Elle a souligné ce point."
+        ],
+        [
+          "insister sur + chose",
+          "坚持；反复强调",
+          "Elle a insisté sur ce point."
+        ],
+        [
+          "préciser que",
+          "说明细节",
+          "Il a précisé que…"
+        ],
+        [
+          "reconnaître / admettre que",
+          "承认（对自己不利的事）",
+          "Elle a reconnu que…"
+        ],
+        [
+          "nier + infinitif / nier que + subjonctif",
+          "否认",
+          "Il nie avoir menti."
+        ],
+        [
+          "démentir ≠ confirmer",
+          "辟谣 ≠ 证实",
+          "Il a démenti la rumeur."
+        ],
+        [
+          "laisser entendre que",
+          "暗示",
+          "Elle a laissé entendre que…"
+        ],
+        [
+          "prétendre (≠ faire semblant)",
+          "声称（转述者有怀疑）",
+          "Il prétend être innocent."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le maire affirme avoir tenu toutes ses promesses.",
+          "fa": "市长断言自己兑现了所有承诺。"
+        },
+        {
+          "fr": "Elle a reconnu que le projet avait pris du retard.",
+          "fa": "她承认项目进度延误了。"
+        },
+        {
+          "fr": "Il nie avoir menti aux citoyens.",
+          "fa": "他否认对市民撒过谎。"
+        },
+        {
+          "fr": "L'opposition prétend que les chiffres sont faux.",
+          "fa": "反对派声称这些数字是假的。"
+        },
+        {
+          "fr": "Le porte-parole a démenti la rumeur : le ministre n'a pas démissionné.",
+          "fa": "发言人辟谣：部长并没有辞职。"
+        },
+        {
+          "fr": "Le ministre a laissé entendre qu'il serait candidat.",
+          "fa": "部长暗示自己会参选。"
+        },
+        {
+          "fr": "L'élue a insisté sur la sécurité des enfants.",
+          "fa": "这位民选官员着重强调了孩子们的安全。"
+        },
+        {
+          "fr": "Le porte-parole a précisé que le communiqué serait publié le lendemain.",
+          "fa": "发言人明确表示公报将在第二天发布。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il affirme d'avoir raison.",
+          "right": "Il affirme avoir raison.",
+          "why": "主语相同时，affirmer、nier 和 prétendre 直接接不定式，不加 de。"
+        },
+        {
+          "wrong": "Elle a souligné sur ce point.",
+          "right": "Elle a insisté sur ce point.",
+          "why": "souligner 直接带宾语（souligner ce point）；只有 insister 和 sur 连用。"
+        },
+        {
+          "wrong": "Il prétend dormir quand sa mère entre.",
+          "right": "Il fait semblant de dormir quand sa mère entre.",
+          "why": "“假装”要说 faire semblant de；prétendre 的意思是“声称”。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le ministre ___ avoir reçu de l'argent : selon lui, tout est faux.",
+          "answer": "nie",
+          "options": [
+            "nie",
+            "souligne",
+            "reconnaît",
+            "précise"
+          ],
+          "fa": "部长否认收过钱：据他说，这一切都是假的。",
+          "why": "«tout est faux» 说明他在否认：nier + 过去时不定式，不加 de（nier avoir reçu）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Après avoir longtemps refusé de l'admettre, la mairesse ___ enfin que le déficit avait augmenté.",
+          "answer": "a reconnu",
+          "options": [
+            "a reconnu",
+            "a nié",
+            "a prétendu",
+            "a démenti"
+          ],
+          "fa": "在长期拒绝承认之后，市长终于承认赤字增加了。",
+          "why": "reconnaître 表示终于承认一件不愉快的事；«refusé de l'admettre … enfin» 正说明了这一点。"
+        },
+        {
+          "type": "choice",
+          "q": "记者写道：Il prétend être innocent. 这句话表达了什么？",
+          "options": [
+            "他假装自己是无辜的。",
+            "记者确信他是无辜的。",
+            "他说自己无辜，但记者对此有怀疑。"
+          ],
+          "answer": 2,
+          "why": "prétendre = 声称，带有转述者并不认可这句话的意味；“假装”要说 faire semblant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle n'a rien dit clairement, mais elle a ___ qu'elle quitterait la politique.",
+          "answer": "laissé entendre",
+          "options": [
+            "laissé entendre",
+            "démenti",
+            "nié",
+            "juré"
+          ],
+          "fa": "她什么都没明说，但暗示自己将退出政坛。",
+          "why": "有人拐弯抹角地表达某事时，用 laisser entendre que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le porte-parole a ___ la rumeur d'une démission : le ministre reste en poste.",
+          "answer": "démenti",
+          "options": [
+            "démenti",
+            "confirmé",
+            "reconnu",
+            "souligné"
+          ],
+          "fa": "发言人否认了部长辞职的传言：部长仍然在任。",
+          "why": "部长留任，说明传言不实：démentir une rumeur（辟谣）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'élue a ___ deux fois sur ce point : pour elle, c'est la priorité.",
+          "answer": "insisté",
+          "options": [
+            "insisté",
+            "souligné",
+            "affirmé",
+            "précisé"
+          ],
+          "fa": "这位民选官员两次强调这一点：对她来说，这是当务之急。",
+          "why": "只有 insister 和 sur 连用；souligner 直接带宾语（souligner ce point）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il affirme ___ toujours respecté la loi.",
+          "answer": "avoir",
+          "options": [
+            "avoir",
+            "d'avoir",
+            "qu'il",
+            "être"
+          ],
+          "fa": "他断言自己一直遵守法律。",
+          "why": "主语相同时，affirmer 直接接过去时不定式，不加 de：affirmer avoir respecté。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Elle a nié d'être au courant.",
+            "Elle a nié avoir été au courant.",
+            "Elle a nié qu'elle soit pas au courant."
+          ],
+          "answer": 1,
+          "why": "主语相同时，nier 直接接不定式，不加 de：nier avoir été。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il a annoncé des travaux, puis il a ___ qu'ils dureraient six mois.",
+          "answer": "précisé",
+          "options": [
+            "précisé",
+            "nié",
+            "démenti",
+            "esquivé"
+          ],
+          "fa": "他宣布了工程，然后说明工程将持续六个月。",
+          "why": "他在消息里补充了细节：préciser que。"
+        },
+        {
+          "type": "order",
+          "fr": "Il a nié avoir menti aux électeurs.",
+          "fa": "他否认对选民撒过谎。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "L'invitée du matin : la mairesse fait son bilan",
+      "fa": "早间嘉宾：市长总结政绩"
+    },
+    "context": "魁北克一档电台早间节目里，主持人 Émilie 采访虚构城市 Rivière-aux-Pins 的市长 Hélène Bouchard。离市政选举还有一年。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Bonjour à tous. Ce matin, je reçois Hélène Bouchard, mairesse de Rivière-aux-Pins. Madame Bouchard, il reste un an avant le scrutin. Quel bilan faites-vous de votre mandat ?",
+        "fa": "大家早上好。今天早上我请到了 Rivière-aux-Pins 市长 Hélène Bouchard。Bouchard 女士，离选举还有一年，您如何评价自己的任期？"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "Bonjour. Écoutez, je suis fière de ce bilan. Nous avons rénové trois écoles et, surtout, nous avons lancé la nouvelle ligne d'autobus rapide que j'avais promise.",
+        "fa": "早上好。说实话，我为这份成绩感到骄傲。我们翻修了三所学校，更重要的是，我们开通了我当初承诺的那条快速公交新线路。"
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "L'opposition affirme pourtant que ce projet a coûté deux fois plus cher que prévu.",
+        "fa": "可是反对派断言，这个项目的花费是预算的两倍。"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "C'est faux. Les coûts ont augmenté de quinze pour cent, pas de cent pour cent. Et, euh, je le reconnais, il y a eu des retards sur le chantier.",
+        "fa": "这不是事实。成本上涨了百分之十五，不是百分之一百。而且，嗯，我承认，工地确实出现了延误。"
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Des retards de combien de temps ?",
+        "fa": "延误了多久？"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "De huit mois. Mais la ligne sera en service dès le mois de mars, je m'y engage.",
+        "fa": "八个月。但我保证，这条线路三月份就会投入运营。"
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Parlons des taxes. Allez-vous les augmenter l'an prochain ?",
+        "fa": "我们来谈谈税。您明年会加税吗？"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "Ben, vous savez, rien n'est décidé. Le conseil municipal votera le budget en décembre. Ce que je peux dire, c'est que le logement restera notre priorité.",
+        "fa": "嗯，您知道，还什么都没定。市议会十二月会表决预算。我能说的是，住房仍将是我们的首要任务。"
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Vous ne répondez pas vraiment à ma question.",
+        "fa": "您并没有真正回答我的问题。"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "Je vous réponds honnêtement : je ne peux pas promettre ce qui ne dépend pas seulement de moi.",
+        "fa": "我诚实地回答您：不完全取决于我的事情，我不能作出承诺。"
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Dernière question : serez-vous candidate l'an prochain ?",
+        "fa": "最后一个问题：明年您会参选吗？"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "Disons que j'ai encore beaucoup de projets pour cette ville. Je l'annoncerai en temps voulu.",
+        "fa": "这么说吧，我对这座城市还有很多计划。到合适的时候我会宣布的。"
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Merci, madame la mairesse. Chers auditeurs, on se retrouve après les nouvelles.",
+        "fa": "谢谢您，市长女士。各位听众，新闻之后我们再见。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quel est le sujet principal de cet entretien ?",
+        "options": [
+          "L'ouverture officielle d'une ligne d'autobus",
+          "Le bilan de la mairesse à un an des élections",
+          "Le vote du budget par le conseil municipal",
+          "La candidature d'une élue de l'opposition"
+        ],
+        "answer": 1,
+        "why": "主持人一开始就问：«il reste un an avant le scrutin. Quel bilan faites-vous de votre mandat ?»。公交线路和预算只是这份政绩的一部分。"
+      },
+      {
+        "q": "Que dit la mairesse au sujet du coût du projet d'autobus ?",
+        "options": [
+          "Il a doublé à cause des retards du chantier.",
+          "Il est resté conforme à ce qui était prévu.",
+          "Il sera voté en décembre par le conseil.",
+          "Il a dépassé les prévisions, mais bien moins que ne le dit l'opposition."
+        ],
+        "answer": 3,
+        "why": "她说：«Les coûts ont augmenté de quinze pour cent, pas de cent pour cent»，也就是说成本上涨了，但没有翻倍。"
+      },
+      {
+        "q": "Que reconnaît madame Bouchard ?",
+        "options": [
+          "Que les travaux ont pris du retard",
+          "Que les taxes augmenteront l'an prochain",
+          "Que le projet a coûté deux fois plus cher",
+          "Que trois écoles n'ont pas été rénovées"
+        ],
+        "answer": 0,
+        "why": "«je le reconnais, il y a eu des retards sur le chantier»；接着她还说延误了八个月。"
+      },
+      {
+        "q": "Comment la mairesse réagit-elle à la question sur les taxes ?",
+        "options": [
+          "Elle promet qu'elles n'augmenteront pas.",
+          "Elle annonce une hausse pour financer le logement.",
+          "Elle évite de s'engager et renvoie au vote du conseil.",
+          "Elle refuse d'en parler avant le scrutin."
+        ],
+        "answer": 2,
+        "why": "她说 «rien n'est décidé» 和 «Le conseil municipal votera le budget en décembre»；主持人也指出：«Vous ne répondez pas vraiment à ma question»。"
+      },
+      {
+        "q": "Que peut-on déduire de la dernière réponse de la mairesse ?",
+        "options": [
+          "Elle a décidé de quitter la politique municipale.",
+          "Elle envisage sans doute de se représenter, sans le dire ouvertement.",
+          "Elle annoncera sa candidature après les nouvelles.",
+          "Elle n'a plus de projets pour la ville."
+        ],
+        "answer": 1,
+        "why": "«j'ai encore beaucoup de projets pour cette ville» 和 «Je l'annoncerai en temps voulu»：她既没说会，也没说不会，但显然想继续留任。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "La mairesse Bouchard défend son bilan, mais esquive la question des taxes",
+      "fa": "Bouchard 市长为政绩辩护，却回避税收问题"
+    },
+    "kind": "article",
+    "fr": "RIVIÈRE-AUX-PINS — Invitée hier matin à l'émission « Le Grand Entretien », la mairesse Hélène Bouchard a dressé un bilan flatteur de son mandat, à un an du scrutin municipal.\n\nElle a d'abord rappelé que trois écoles avaient été rénovées et que la ligne d'autobus rapide, promise pendant sa campagne électorale, était enfin lancée. À l'opposition, qui prétend que le projet a coûté deux fois plus cher que prévu, elle a répondu que c'était faux : selon elle, la hausse des coûts se limiterait à quinze pour cent. Elle a toutefois reconnu que le chantier avait pris huit mois de retard et s'est engagée à ce que la ligne soit en service dès le mois de mars.\n\nSur les taxes, en revanche, l'élue s'est montrée beaucoup moins précise. Relancée par l'animatrice, elle a seulement indiqué que rien n'était décidé et que le conseil municipal voterait le budget en décembre. Elle a souligné que le logement resterait la priorité de son équipe, sans expliquer comment elle comptait la financer.\n\nQuant à son avenir politique, madame Bouchard a laissé entendre qu'elle pourrait être candidate, en ajoutant qu'elle l'annoncerait « en temps voulu ».\n\nJoint par téléphone, le porte-parole de l'opposition a déploré « un exercice de communication » et a affirmé que les citoyens attendaient des réponses claires. Difficile de lui donner tort : on retiendra de cet entretien une mairesse sûre de son bilan, mais étonnamment discrète dès qu'il s'agit de l'avenir.",
+    "fa": "RIVIÈRE-AUX-PINS 讯——市长 Hélène Bouchard 昨天上午做客《Le Grand Entretien》节目，在市政选举前一年，对自己的任期作了一番相当正面的总结。\n\n她首先提到，三所学校已经完成翻修，竞选时承诺的快速公交线路也终于开通。反对派声称该项目花费是预算的两倍，她回应说这不是事实：据她说，成本只上涨了百分之十五左右。不过她也承认，工地延误了八个月，并保证该线路三月份就会投入运营。\n\n相反，在税收问题上，这位民选官员的说法就含糊得多。在主持人追问下，她只表示还什么都没决定，市议会将在十二月表决预算。她强调住房仍将是她团队的首要任务，却没有说明打算如何为此筹资。\n\n至于她的政治前途，Bouchard 女士暗示自己可能参选，并补充说会“在合适的时候”宣布。\n\n反对派发言人在电话中对这次“公关表演”表示遗憾，并断言市民期待的是明确的答复。这话很难反驳：这次访谈给人留下的印象是，市长对自己的政绩很有信心，可一谈到未来，却出奇地低调。",
+    "questions": [
+      {
+        "q": "Quel est le but principal de cet article ?",
+        "options": [
+          "Annoncer la candidature de la mairesse au prochain scrutin",
+          "Présenter le budget voté par le conseil municipal",
+          "Résumer une entrevue radiophonique et en proposer une lecture critique",
+          "Publier la réponse officielle de l'opposition"
+        ],
+        "answer": 2,
+        "why": "文章转述了市长在电台节目中的话（elle a rappelé que…，elle a reconnu que…），最后还作出了评判：«Difficile de lui donner tort»。"
+      },
+      {
+        "q": "D'après l'article, qu'a admis la mairesse ?",
+        "options": [
+          "Le chantier n'a pas respecté le calendrier prévu.",
+          "Le projet a coûté le double du montant prévu.",
+          "Les taxes seront augmentées en décembre.",
+          "Le logement n'est plus sa priorité."
+        ],
+        "answer": 0,
+        "why": "«Elle a toutefois reconnu que le chantier avait pris huit mois de retard»。至于成本翻倍，她已经否认了（c'était faux）。"
+      },
+      {
+        "q": "Pourquoi le journaliste emploie-t-il le verbe « prétend » à propos de l'opposition ?",
+        "options": [
+          "Pour montrer que l'opposition fait semblant de critiquer",
+          "Pour indiquer qu'il partage l'avis de l'opposition",
+          "Pour rappeler que l'opposition a présenté ses excuses",
+          "Pour signaler que cette affirmation n'est pas vérifiée"
+        ],
+        "answer": 3,
+        "why": "prétendre = 声称；作者用这个动词表明自己并不认可这句话的真实性。它不是“假装”（faire semblant）的意思。"
+      },
+      {
+        "q": "Que sait-on de l'avenir politique de madame Bouchard ?",
+        "options": [
+          "Elle a annoncé sa candidature pendant l'émission.",
+          "Sa candidature est probable, mais elle n'est pas confirmée.",
+          "Elle renoncera à se présenter en temps voulu.",
+          "Elle attend le vote du budget pour se décider."
+        ],
+        "answer": 1,
+        "why": "«a laissé entendre qu'elle pourrait être candidate» 和 «elle l'annoncerait en temps voulu»：这只是间接的暗示，不是正式宣布。"
+      },
+      {
+        "q": "Quelle est l'attitude de l'auteur envers la mairesse ?",
+        "options": [
+          "Il admire la clarté de ses réponses sur les taxes.",
+          "Il lui reproche d'avoir un mauvais bilan.",
+          "Il juge qu'elle est restée trop vague sur ses intentions.",
+          "Il reste neutre et ne donne aucun avis."
+        ],
+        "answer": 2,
+        "why": "«beaucoup moins précise»、«sans expliquer comment»、«Difficile de lui donner tort» 和 «étonnamment discrète dès qu'il s'agit de l'avenir» 都说明作者认为她说得太含糊。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "口语填充词：euh、ben、du coup、genre、tu sais",
+    "explain": "在真实对话里（以及考试的听力材料中），人们说话时会停顿，还会说一些没有具体意思的词。你不必翻译它们，只要认得出来，别让它们分散你对主要内容的注意力就行。这和中文口语里的“那个”“就是说”“然后”是一回事。\n\n• **euh** =“呃……”：说话人在思考。\n• **ben**（bien 的口语缩略，读作鼻化元音 in）=“嗯……；那个……”。\n• **du coup** =“所以；结果”。在法国非常常用。\n• **genre** =“比如说；差不多……”。\n• **tu sais / vous savez**（魁北克说 t'sais）=“你知道……”。\n\n口试时自己不要用太多这类词；与其拖长 euh，不如说 «Eh bien…» 或 «Disons que…»。",
+    "examples": [
+      {
+        "fr": "Euh, je ne sais pas trop.",
+        "fa": "呃，我不太清楚。"
+      },
+      {
+        "fr": "Ben, ça dépend des jours.",
+        "fa": "嗯，那要看哪天了。"
+      },
+      {
+        "fr": "Il était en retard, du coup on a commencé sans lui.",
+        "fa": "他迟到了，所以我们没等他就开始了。"
+      },
+      {
+        "fr": "Il y avait, genre, deux cents personnes.",
+        "fa": "当时大概有两百个人吧。"
+      },
+      {
+        "fr": "C'est compliqué, tu sais.",
+        "fa": "这事挺复杂的，你知道。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你的朋友 Jun 没听到市长的电台采访。请写一封 120 到 160 词的电子邮件，向他概括市长说了什么：政绩、税收、是否参选。全部用过去时转述，至少用四个不同的转述动词，最后用一句话写出你自己的看法。",
+    "minWords": 120,
+    "model": "Bonjour Jun,\n\nTu m'as demandé ce que la mairesse avait dit hier à la radio. Voici l'essentiel.\n\nD'abord, elle a défendu son bilan : elle a rappelé que trois écoles avaient été rénovées et que la ligne d'autobus rapide était lancée. Elle a nié que le projet ait coûté deux fois plus cher que prévu, mais elle a reconnu que le chantier avait pris huit mois de retard. Elle a promis que la ligne serait en service en mars.\n\nEnsuite, l'animatrice lui a demandé si elle augmenterait les taxes. Là, elle est restée vague : elle a simplement répondu que le conseil municipal voterait le budget en décembre.\n\nEnfin, elle a laissé entendre qu'elle serait candidate l'an prochain, sans le confirmer.\n\nBref, elle semblait sûre d'elle, mais j'aurais aimé des réponses plus claires.\n\nÀ bientôt,\nHao",
+    "checklist": [
+      "在过去时的转述动词之后，我把时态都往后退了一步（était、avaient été、serait…）",
+      "我至少用了四个不同的转述动词（rappeler、nier、reconnaître、laisser entendre…）",
+      "我用 si 转述了疑问句，没有用问号",
+      "我用 D'abord / Ensuite / Enfin 组织全文，并在结尾写了自己的看法"
+    ]
+  },
+  "speaking": {
+    "prompt": "你的同事没听到市长的采访。请用大约一分钟向他讲述：三个要点和你自己的看法。使用多种转述动词，并保持过去时的时态配合。",
+    "model": "Hier matin, la mairesse était l'invitée de la radio. En gros, elle a dit trois choses. Premièrement, elle a défendu son bilan : elle a rappelé qu'elle avait lancé la ligne d'autobus rapide, mais elle a reconnu qu'il y avait eu huit mois de retard. Deuxièmement, quand l'animatrice lui a demandé si elle augmenterait les taxes, elle a esquivé la question en disant que le conseil municipal déciderait en décembre. Enfin, elle a laissé entendre qu'elle se représenterait. Personnellement, j'ai trouvé qu'elle était sûre d'elle, mais pas très claire.",
+    "hints": [
+      "Elle a d'abord rappelé que…",
+      "Elle a reconnu que…",
+      "Quand on lui a demandé si…, elle a répondu que…",
+      "Elle a laissé entendre que…",
+      "En résumé, …"
+    ]
+  },
+  "tefTip": "在 TEF 听力的采访和电台报道中，题目常问嘉宾“证实了什么”“否认了什么”或“承认了什么”。听的时候，在每个要点旁边记下说话人的立场（+ / − / ?）。在阅读部分，prétendre、reconnaître 这类动词也往往是“作者观点”题的关键。"
+}

@@ -1,0 +1,954 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "order": 4,
+  "emoji": "👨‍👩‍👧",
+  "title": {
+    "fr": "Ma famille",
+    "fa": "我的家庭",
+    "en": "My family"
+  },
+  "goals": [
+    "会介绍自己的家庭成员",
+    "会简单描述一个人的外貌",
+    "会正确使用 mon / ma / mes、un / une / des 和 le / la / les"
+  ],
+  "vocab": [
+    {
+      "fr": "la famille",
+      "fa": "家庭；家人",
+      "en": "family",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma famille est à Pékin.",
+        "fa": "我的家人在北京。"
+      },
+      "note": "读 [famij]，词尾 ll 读成 [j]，像“米耶”的轻音。"
+    },
+    {
+      "fr": "le père",
+      "fa": "父亲；爸爸",
+      "en": "father",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon père a soixante ans.",
+        "fa": "我爸爸六十岁。"
+      },
+      "note": "口语：papa。"
+    },
+    {
+      "fr": "la mère",
+      "fa": "母亲；妈妈",
+      "en": "mother",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma mère s'appelle Mei.",
+        "fa": "我妈妈叫梅。"
+      },
+      "note": "口语：maman。"
+    },
+    {
+      "fr": "les parents",
+      "fa": "父母",
+      "en": "parents",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mes parents sont à Canton.",
+        "fa": "我父母在广州。"
+      },
+      "note": "有时也指“亲戚”。词尾 ent 是鼻化元音，读 [paʁɑ̃]。"
+    },
+    {
+      "fr": "le frère",
+      "fa": "兄弟（哥哥或弟弟）",
+      "en": "brother",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai un frère à Toronto.",
+        "fa": "我有一个哥哥在多伦多。"
+      }
+    },
+    {
+      "fr": "la sœur",
+      "fa": "姐妹（姐姐或妹妹）",
+      "en": "sister",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma sœur est étudiante.",
+        "fa": "我姐姐是大学生。"
+      },
+      "note": "法语不分哥哥 / 弟弟、姐姐 / 妹妹：frère 和 sœur 都包括。要区分就说 grand frère（哥哥）、petite sœur（妹妹）。œu 读 [œ]，嘴唇撮圆，舌位像发“e”。"
+    },
+    {
+      "fr": "le mari",
+      "fa": "丈夫",
+      "en": "husband",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Son mari est québécois.",
+        "fa": "她丈夫是魁北克人。"
+      }
+    },
+    {
+      "fr": "la femme",
+      "fa": "女人；妻子",
+      "en": "woman; wife",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Sa femme est médecin.",
+        "fa": "他妻子是医生。"
+      },
+      "note": "读 [fam]，不是 [fem]，这是个特殊读音。"
+    },
+    {
+      "fr": "l'enfant",
+      "fa": "孩子；子女",
+      "en": "child",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Ils ont trois enfants.",
+        "fa": "他们有三个孩子。"
+      },
+      "note": "两个 en 都是鼻化元音：[ɑ̃fɑ̃]。指女孩时用 une enfant。"
+    },
+    {
+      "fr": "le fils",
+      "fa": "儿子",
+      "en": "son",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Leur fils a dix ans.",
+        "fa": "他们的儿子十岁。"
+      },
+      "note": "读 [fis]：l 不发音，s 要读出来。复数也是 fils。"
+    },
+    {
+      "fr": "la fille",
+      "fa": "女儿；女孩",
+      "en": "daughter; girl",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ils ont une fille, Léa.",
+        "fa": "他们有一个女儿，叫莱娅。"
+      },
+      "note": "读 [fij]，ll 读成 [j]。既是“某人的女儿”，也是“小女孩”。"
+    },
+    {
+      "fr": "le grand-père",
+      "fa": "祖父；外祖父",
+      "en": "grandfather",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon grand-père est à Xi'an.",
+        "fa": "我爷爷在西安。"
+      }
+    },
+    {
+      "fr": "la grand-mère",
+      "fa": "祖母；外祖母",
+      "en": "grandmother",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma grand-mère a deux sœurs.",
+        "fa": "我奶奶有两个姐妹。"
+      },
+      "note": "法语不分爷爷 / 外公、奶奶 / 外婆。例外：虽然是阴性，这里的 grand 不加 e。"
+    },
+    {
+      "fr": "l'ami",
+      "fa": "朋友",
+      "en": "friend",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "C'est mon ami Hugo.",
+        "fa": "这是我的朋友雨果。"
+      },
+      "note": "阴性：l'amie，读音相同。要说 mon amie（不说 ma amie）。"
+    },
+    {
+      "fr": "avec",
+      "fa": "和；跟",
+      "en": "with",
+      "pos": "prep",
+      "ex": {
+        "fr": "Lina est avec sa mère.",
+        "fa": "丽娜和她妈妈在一起。"
+      }
+    },
+    {
+      "fr": "grand",
+      "fa": "高的；大的",
+      "en": "tall; big",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mon frère est très grand.",
+        "fa": "我哥哥个子很高。"
+      },
+      "note": "阴性：grande（d 要读出来）。"
+    },
+    {
+      "fr": "petit",
+      "fa": "小的；矮的",
+      "en": "small; short",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ma sœur est petite.",
+        "fa": "我妹妹个子矮。"
+      },
+      "note": "阴性：petite（t 要读出来）。"
+    },
+    {
+      "fr": "jeune",
+      "fa": "年轻的",
+      "en": "young",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mes parents ne sont pas jeunes.",
+        "fa": "我父母不年轻了。"
+      },
+      "note": "阳性和阴性形式相同。"
+    },
+    {
+      "fr": "âgé",
+      "fa": "上了年纪的",
+      "en": "elderly; old",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mon grand-père est très âgé.",
+        "fa": "我爷爷年纪很大了。"
+      },
+      "note": "阴性：âgée。比 vieux（老）更礼貌。"
+    },
+    {
+      "fr": "beau",
+      "fa": "漂亮的；英俊的",
+      "en": "beautiful; handsome",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ton fils est très beau !",
+        "fa": "你儿子真帅！"
+      },
+      "note": "阴性不规则：belle。beau 读 [bo]。"
+    },
+    {
+      "fr": "brun",
+      "fa": "深色头发的；棕发的",
+      "en": "dark-haired; brown",
+      "pos": "adj",
+      "ex": {
+        "fr": "Mon père est brun.",
+        "fa": "我爸爸是深色头发。"
+      },
+      "note": "阴性：brune。注意：大多数中国人的头发在法语里就是 brun（深色），不说 noir。"
+    },
+    {
+      "fr": "blond",
+      "fa": "金发的",
+      "en": "blond",
+      "pos": "adj",
+      "ex": {
+        "fr": "Sa fille est blonde.",
+        "fa": "他女儿是金发。"
+      },
+      "note": "阴性：blonde（d 要读出来）。"
+    },
+    {
+      "fr": "les cheveux",
+      "fa": "头发",
+      "en": "hair",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai les cheveux de mon père.",
+        "fa": "我的头发像我爸爸。"
+      },
+      "note": "总是用复数，并带 les：Elle a les cheveux bruns。"
+    },
+    {
+      "fr": "les yeux",
+      "fa": "眼睛",
+      "en": "eyes",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il a les yeux de sa mère.",
+        "fa": "他的眼睛像他妈妈。"
+      },
+      "note": "单数不规则：l'œil。连诵：les yeux 读 [lezjø]。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Voici ma famille.",
+      "fa": "这是我的家人。",
+      "en": "Here is my family."
+    },
+    {
+      "fr": "J'ai un frère et une sœur.",
+      "fa": "我有一个哥哥和一个姐姐。",
+      "en": "I have a brother and a sister."
+    },
+    {
+      "fr": "Vous avez des enfants ?",
+      "fa": "您有孩子吗？",
+      "en": "Do you have children?"
+    },
+    {
+      "fr": "Ma mère s'appelle Mei.",
+      "fa": "我妈妈叫梅。",
+      "en": "My mother's name is Mei."
+    },
+    {
+      "fr": "Mon père a soixante ans.",
+      "fa": "我爸爸六十岁。",
+      "en": "My father is sixty."
+    },
+    {
+      "fr": "Elle est grande et brune.",
+      "fa": "她个子高，头发是深色的。",
+      "en": "She is tall and dark-haired."
+    },
+    {
+      "fr": "Il a les yeux de sa mère.",
+      "fa": "他的眼睛像他妈妈。",
+      "en": "He has his mother's eyes."
+    },
+    {
+      "fr": "Mes parents sont à Pékin.",
+      "fa": "我父母在北京。",
+      "en": "My parents are in Beijing."
+    },
+    {
+      "fr": "C'est le mari de ma sœur.",
+      "fa": "他是我姐姐的丈夫。",
+      "en": "He is my sister's husband."
+    },
+    {
+      "fr": "Ton frère est marié ?",
+      "fa": "你哥哥结婚了吗？",
+      "en": "Is your brother married?"
+    },
+    {
+      "fr": "Nous avons deux filles.",
+      "fa": "我们有两个女儿。",
+      "en": "We have two daughters."
+    },
+    {
+      "fr": "Leur fils s'appelle Léo.",
+      "fa": "他们的儿子叫莱奥。",
+      "en": "Their son's name is Léo."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les possessifs : mon, ma, mes…",
+        "fa": "主有形容词：mon、ma、mes……"
+      },
+      "explain": "**法语的“我的、你的、他的”**\n中文表示所属关系用“的”，而且常常省略：“我妈妈”“我家”。法语必须在名词 **前面** 加一个词，叫“主有形容词”：mon père 就是“我的父亲”，不能省略。最关键的一点：这个词要跟 **后面名词的性和数** 配合，而不是跟“拥有者”配合。所以选择 mon、ma 还是 mes，要看名词本身是阳性、阴性还是复数：mon père （阳性）、ma mère （阴性）、mes parents （复数）。\n\n**一步一步来**\n1. 先确定拥有者，选对哪一组：我 → mon / ma / mes，你 → ton / ta / tes，他或她 → son / sa / ses，我们 → notre / nos，您或你们 → votre / vos，他们 → leur / leurs。\n2. 再看名词：阳性单数、阴性单数还是复数？\n3. 把合适的形式放在名词前：ton frère、ta sœur、tes amis。\n“我们的”“您的”“他们的”不分阴阳性，只分单复数：votre fille、vos enfants；leur fils、leurs enfants。正式场合对一个人说话时也用 votre：Monsieur, c'est votre fille ?\n\n**特殊情况**\n如果阴性名词以元音开头，就不用 ma、ta、sa，而改用 **mon、ton、son**，避免两个元音连在一起：mon amie、son adresse。所以 mon amie 完全正确，尽管 amie 是阴性。这时 n 要和后面的元音连读：[mɔnami]。复数的 mes、tes、ses、nos、vos、leurs 在元音前，s 读成 [z]：mes amis [mezami]、leurs enfants。leur 不带 s 表示一样东西，leurs 带 s 表示几样东西。\n\n**中国学生的常见错误**\n中文书面语有“他的”和“她的”，英语也有 his 和 her，所以中国学生常以为 son 用于男性拥有者，sa 用于女性拥有者。这是错的！son 和 sa 都是“他的”或“她的”，只看名词的性。sa mère 是“他的妈妈”或“她的妈妈”，不管是丽娜的妈妈还是雨果的妈妈；而 son frère 是“她的哥哥”，即使拥有者是丽娜。第二个常见错误是说 ma amie；元音前要用 mon。第三，别像中文那样省略主有词：“我爸爸是医生”要说 Mon père est médecin，不能只说 Père est médecin。",
+      "table": [
+        [
+          "mon, ma, mes",
+          "mon père, ma mère, mes parents",
+          "我的父亲、我的母亲、我的父母"
+        ],
+        [
+          "ton, ta, tes",
+          "ton frère, ta sœur, tes amis",
+          "你的兄弟、你的姐妹、你的朋友们"
+        ],
+        [
+          "son, sa, ses",
+          "son mari, sa femme, ses enfants",
+          "他（她）的丈夫、他（她）的妻子、他（她）的孩子们"
+        ],
+        [
+          "notre, nos",
+          "notre fils, nos enfants",
+          "我们的儿子、我们的孩子们"
+        ],
+        [
+          "votre, vos",
+          "votre fille, vos enfants",
+          "您（你们）的女儿、您（你们）的孩子们"
+        ],
+        [
+          "leur, leurs",
+          "leur fils, leurs enfants",
+          "他们的儿子、他们的孩子们"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Mon frère s'appelle Jun.",
+          "fa": "我哥哥叫俊。"
+        },
+        {
+          "fr": "Hugo est avec sa mère.",
+          "fa": "雨果和他妈妈在一起。"
+        },
+        {
+          "fr": "Lina et son mari sont à Montréal.",
+          "fa": "丽娜和她丈夫在蒙特利尔。"
+        },
+        {
+          "fr": "Mes parents sont à Pékin.",
+          "fa": "我父母在北京。"
+        },
+        {
+          "fr": "C'est mon amie Lina.",
+          "fa": "这是我的朋友丽娜。"
+        },
+        {
+          "fr": "Madame, c'est votre fils ?",
+          "fa": "女士，这是您的儿子吗？"
+        },
+        {
+          "fr": "Leurs enfants sont grands.",
+          "fa": "他们的孩子都长大了。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Hugo est avec son mère.",
+          "right": "Hugo est avec sa mère.",
+          "why": "主有形容词跟名词的性配合，不跟拥有者配合；mère 是阴性，所以用 sa。"
+        },
+        {
+          "wrong": "C'est ma amie Lina.",
+          "right": "C'est mon amie Lina.",
+          "why": "以元音开头的阴性名词前，ma 要变成 mon。"
+        },
+        {
+          "wrong": "Leur parents sont jeunes.",
+          "right": "Leurs parents sont jeunes.",
+          "why": "parents 是复数，所以用带 s 的 leurs。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "C'est ___ père.",
+          "answer": "mon",
+          "options": [
+            "ma",
+            "mon",
+            "mes"
+          ],
+          "fa": "这是我爸爸。",
+          "why": "père 是阳性单数，所以用 mon。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ mère est médecin.",
+          "answer": "Ma",
+          "options": [
+            "Ma",
+            "Mon",
+            "Mes"
+          ],
+          "fa": "我妈妈是医生。",
+          "why": "mère 是阴性单数，所以用 ma。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ parents sont à Canton.",
+          "answer": "Mes",
+          "options": [
+            "Mon",
+            "Ma",
+            "Mes"
+          ],
+          "fa": "我父母在广州。",
+          "why": "parents 是复数，所以用 mes。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Lina a un frère. ___ frère s'appelle Jun.",
+          "answer": "Son",
+          "options": [
+            "Sa",
+            "Son",
+            "Ses"
+          ],
+          "fa": "丽娜有一个哥哥。她哥哥叫俊。",
+          "why": "frère 是阳性，所以用 son；拥有者丽娜是女性，这并不重要。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est ___ amie Yan.",
+          "answer": "mon",
+          "options": [
+            "mon",
+            "ma",
+            "mes"
+          ],
+          "fa": "这是我的朋友燕。",
+          "why": "amie 是阴性，但以元音开头，所以用 mon，不用 ma。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Monsieur Roy, c'est ___ fille ?",
+          "answer": "votre",
+          "options": [
+            "vos",
+            "ton",
+            "votre"
+          ],
+          "fa": "鲁瓦先生，这是您的女儿吗？",
+          "why": "一个女儿（单数），又是正式称呼，所以用 votre；vos 用于复数。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ont deux enfants. ___ enfants sont petits.",
+          "answer": "Leurs",
+          "options": [
+            "Leur",
+            "Leurs",
+            "Son"
+          ],
+          "fa": "他们有两个孩子。他们的孩子还小。",
+          "why": "拥有者是“他们”，enfants 是复数，所以用带 s 的 leurs。"
+        },
+        {
+          "type": "choice",
+          "q": "“他的妈妈”（雨果的妈妈）用法语怎么说？",
+          "options": [
+            "son mère",
+            "sa mère",
+            "ses mère"
+          ],
+          "answer": 1,
+          "why": "mère 是阴性，所以用 sa；雨果是男性并不重要。"
+        },
+        {
+          "type": "order",
+          "fr": "Ma sœur a deux enfants.",
+          "fa": "我姐姐有两个孩子。"
+        },
+        {
+          "type": "order",
+          "fr": "Leur fils s'appelle Léo.",
+          "fa": "他们的儿子叫莱奥。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les articles et le pluriel",
+        "fa": "冠词（un / une / des 和 le / la / les）与复数"
+      },
+      "explain": "**为什么要用冠词？**\n中文没有冠词，“我有哥哥”“孩子在家”都很自然；需要时用“一个”“这个”加量词就行。法语却几乎没有一个名词能单独出现，前面总要有冠词。每个法语名词还有阴阳性，冠词就体现这个性别。中文“桌子”“书”都没有性别，法语的性别往往没有逻辑，所以每个名词都要连同冠词一起记：le frère、la sœur。冠词分两组：**un / une / des** 表示不确定的东西（像“一个”或英语的 a），**le / la / les** 表示确定的东西（像“这个、那个”或英语的 the）。\n\n**un / une / des**\n第一次提到某样东西，或意思是“一个”时，用 un （阳性）或 une （阴性）：J'ai un frère et une sœur。un 和 une 的复数是 **des**，中文一般不翻译：Vous avez des enfants ? 就是“您有孩子吗？”。但数字后面不用冠词：deux filles、trois frères。记住：J'ai frère 没有 un 是错的。\n\n**le / la / l' / les**\n东西是确定的、双方都知道的，就用 le （阳性）、la （阴性）或 les （复数）。中文“丽娜的哥哥”在法语里用 **de** 表达，而且顺序相反：先说“哥哥”，再说“丽娜”，前面加 le、la 或 les：le frère de Lina、la mère de Marc、les parents de Lina。在元音前，le 和 la 都变成 **l'**：l'ami、l'amie、l'enfant。而 les 不变，它的 s 读成 [z]：les amis [lezami]。\n\n**名词和形容词的复数**\n复数在名词后加 **s**，但这个 s 不发音，所以复数要靠冠词听出来：le frère [lə fʁɛʁ] 和 les frères [le fʁɛʁ]。中文说“两个女儿”，名词不变；法语数字后的名词要变复数：deux filles。形容词也要和名词配合：阴性加 e，复数加 s：mon frère est grand、ma sœur est grande、mes frères sont grands、mes sœurs sont grandes。少数词复数加 x 而不是 s：beau → beaux、les cheveux、les yeux。",
+      "table": [
+        [
+          "类型",
+          "不定冠词（一个）",
+          "定冠词（确定的）"
+        ],
+        [
+          "阳性",
+          "un frère",
+          "le frère"
+        ],
+        [
+          "阴性",
+          "une sœur",
+          "la sœur"
+        ],
+        [
+          "元音前",
+          "un ami / une amie",
+          "l'ami / l'amie"
+        ],
+        [
+          "复数",
+          "des enfants",
+          "les enfants"
+        ],
+        [
+          "数字后",
+          "deux filles",
+          "trois frères"
+        ],
+        [
+          "阳性形容词",
+          "grand",
+          "grands"
+        ],
+        [
+          "阴性形容词",
+          "grande",
+          "grandes"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'ai un frère et une sœur.",
+          "fa": "我有一个哥哥和一个姐姐。"
+        },
+        {
+          "fr": "Ils ont des enfants ?",
+          "fa": "他们有孩子吗？"
+        },
+        {
+          "fr": "Le frère de Lina s'appelle Jun.",
+          "fa": "丽娜的哥哥叫俊。"
+        },
+        {
+          "fr": "L'ami de Marc est canadien.",
+          "fa": "马克的朋友是加拿大人。"
+        },
+        {
+          "fr": "Ma sœur a deux filles et un fils.",
+          "fa": "我姐姐有两个女儿和一个儿子。"
+        },
+        {
+          "fr": "Les enfants de Julie sont blonds.",
+          "fa": "朱莉的孩子们都是金发。"
+        },
+        {
+          "fr": "Mes frères sont grands et ma sœur est petite.",
+          "fa": "我的哥哥们个子很高，我妹妹个子矮。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai frère.",
+          "right": "J'ai un frère.",
+          "why": "法语名词前几乎都要有冠词；frère 是阳性，所以用 un。"
+        },
+        {
+          "wrong": "le frère Lina",
+          "right": "le frère de Lina",
+          "why": "中文“丽娜的哥哥”在法语里要用 de，顺序相反：le frère de Lina。"
+        },
+        {
+          "wrong": "J'ai deux fille.",
+          "right": "J'ai deux filles.",
+          "why": "数字大于一时，名词要加 s 变成复数。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'ai ___ sœur.",
+          "answer": "une",
+          "options": [
+            "un",
+            "une",
+            "des"
+          ],
+          "fa": "我有一个姐姐。",
+          "why": "sœur 是阴性单数，所以用 une。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous avez ___ enfants ?",
+          "answer": "des",
+          "options": [
+            "un",
+            "une",
+            "des"
+          ],
+          "fa": "您有孩子吗？",
+          "why": "enfants 是复数，un 和 une 的复数是 des。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est ___ mère de Marc.",
+          "answer": "la",
+          "options": [
+            "le",
+            "les",
+            "la"
+          ],
+          "fa": "她是马克的妈妈。",
+          "why": "用 de 表示“……的”时，前面用定冠词；mère 是阴性，所以用 la。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ parents de Lina sont à Pékin.",
+          "answer": "Les",
+          "options": [
+            "Les",
+            "Le",
+            "La"
+          ],
+          "fa": "丽娜的父母在北京。",
+          "why": "parents 是复数，所以用复数定冠词 les。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est ___ de Lina.",
+          "answer": "l'ami",
+          "options": [
+            "le ami",
+            "l'ami",
+            "la ami"
+          ],
+          "fa": "他是丽娜的朋友。",
+          "why": "在元音前，le 和 la 都变成 l'。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ont deux ___.",
+          "answer": "filles",
+          "options": [
+            "fille",
+            "filles",
+            "la fille"
+          ],
+          "fa": "他们有两个女儿。",
+          "why": "数字大于一时，名词要用复数：deux filles。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes frères sont ___.",
+          "answer": "grands",
+          "options": [
+            "grand",
+            "grande",
+            "grands"
+          ],
+          "fa": "我的哥哥们个子很高。",
+          "why": "形容词也要像名词一样变复数：阳性复数 → grands。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "J'ai frère.",
+            "J'ai un frère.",
+            "J'ai une frère."
+          ],
+          "answer": 1,
+          "why": "名词不能没有冠词，frère 是阳性，所以说 un frère。"
+        },
+        {
+          "type": "choice",
+          "q": "“丽娜的哥哥”用法语怎么说？",
+          "options": [
+            "le frère Lina",
+            "Lina frère",
+            "le frère de Lina"
+          ],
+          "answer": 2,
+          "why": "中文的“……的”在法语里用 de 表达，而且顺序相反：le frère de Lina。"
+        },
+        {
+          "type": "order",
+          "fr": "Le mari de ma sœur est médecin.",
+          "fa": "我姐姐的丈夫是医生。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "La photo de famille",
+      "fa": "全家福"
+    },
+    "context": "课间休息时，丽娜在手机上给雨果看她的全家福。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "C'est ta famille sur la photo ?",
+        "fa": "照片上是你的家人吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui. Voici mes parents, mon frère et ma sœur.",
+        "fa": "是啊。这是我父母、我哥哥和我妹妹。"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Ton frère est très grand ! Il a quel âge ?",
+        "fa": "你哥哥个子好高！他多大了？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Jun a trente-cinq ans. Il est marié et il a deux enfants.",
+        "fa": "俊三十五岁。他结婚了，有两个孩子。"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Et ta sœur ? Elle est mariée aussi ?",
+        "fa": "你妹妹呢？她也结婚了吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Non, Jing est célibataire. Elle est étudiante à Pékin.",
+        "fa": "没有，静是单身。她在北京上大学。"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Elle a les yeux de ta mère !",
+        "fa": "她的眼睛像你妈妈！"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui, c'est vrai ! Et moi, j'ai les cheveux de mon père.",
+        "fa": "对，没错！我呢，头发像我爸爸。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "丽娜的哥哥多大了？",
+        "options": [
+          "25",
+          "35",
+          "45"
+        ],
+        "answer": 1,
+        "why": "丽娜说：“Jun a trente-cinq ans”。"
+      },
+      {
+        "q": "丽娜的哥哥有几个孩子？",
+        "options": [
+          "两个",
+          "三个",
+          "四个"
+        ],
+        "answer": 0,
+        "why": "她说：“il a deux enfants”。"
+      },
+      {
+        "q": "关于丽娜的妹妹，哪一项是正确的？",
+        "options": [
+          "已经结婚了",
+          "有两个孩子",
+          "单身，是大学生"
+        ],
+        "answer": 2,
+        "why": "丽娜说：“Jing est célibataire. Elle est étudiante à Pékin.”"
+      },
+      {
+        "q": "静的眼睛像谁？",
+        "options": [
+          "她爸爸",
+          "她妈妈",
+          "她哥哥"
+        ],
+        "answer": 1,
+        "why": "雨果说：“Elle a les yeux de ta mère”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Un message pour Lina",
+      "fa": "给丽娜的消息"
+    },
+    "kind": "message",
+    "fr": "Salut Lina !\nVoici une photo de ma famille. Mes parents s'appellent Louise et Pierre. Ils sont à Québec. Mon père est grand et brun. Ma mère est petite et blonde.\nJ'ai une sœur, Chloé. Elle a vingt-six ans et elle est infirmière. Son mari s'appelle Karim. Ils ont un fils, Léo. Il a deux ans et il a les yeux de sa mère !\nÀ bientôt,\nHugo",
+    "fa": "嗨，丽娜！\n这是我家的一张照片。我父母叫路易丝和皮埃尔，他们住在魁北克市。我爸爸个子高，头发是深色的。我妈妈个子矮，是金发。\n我有一个姐姐，叫克洛埃。她二十六岁，是护士。她丈夫叫卡里姆。他们有一个儿子，叫莱奥。他两岁，眼睛像他妈妈！\n回头见，\n雨果",
+    "questions": [
+      {
+        "q": "雨果的父母在哪里？",
+        "options": [
+          "蒙特利尔",
+          "魁北克市",
+          "多伦多"
+        ],
+        "answer": 1,
+        "why": "他写道：“Ils sont à Québec”。"
+      },
+      {
+        "q": "雨果的妈妈长什么样？",
+        "options": [
+          "个子高，深色头发",
+          "个子高，金发",
+          "个子矮，金发"
+        ],
+        "answer": 2,
+        "why": "“Ma mère est petite et blonde”。个子高、深色头发（grand et brun）的是他爸爸。"
+      },
+      {
+        "q": "卡里姆是谁？",
+        "options": [
+          "克洛埃的丈夫",
+          "雨果的哥哥",
+          "克洛埃的儿子"
+        ],
+        "answer": 0,
+        "why": "介绍完克洛埃后，他写道：“Son mari s'appelle Karim”。"
+      },
+      {
+        "q": "莱奥几岁？",
+        "options": [
+          "二十六岁",
+          "两岁",
+          "十二岁"
+        ],
+        "answer": 1,
+        "why": "“Il a deux ans”。二十六岁（vingt-six）是克洛埃的年龄。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "u（如 tu）和 ou（如 tout）",
+    "explain": "法语有两个不同的音，拼写很容易误导中国学生：\n• **ou** 读 [u]，就是拼音的 u（如“乌”）：vous、tout、nous。\n• **u** 读 [y]，就是拼音的 ü（如“鱼”）：tu、rue、salut。\n中国学生会发 ü，难点在于看到字母 u 就习惯性地读成拼音的 u。记住：法语的 u = 拼音 ü，法语的 ou = 拼音 u。读错会改变意思：tu（你）会变成 tout（全部），rue（街）会变成 roue（轮子）。也不要读成英语的 [ju]。",
+    "examples": [
+      {
+        "fr": "tu / tout",
+        "fa": "你 / 全部：前一个读 ü，后一个读 u"
+      },
+      {
+        "fr": "rue / roue",
+        "fa": "街 / 轮子"
+      },
+      {
+        "fr": "vu / vous",
+        "fa": "看见（过去分词）/ 您"
+      },
+      {
+        "fr": "Tu as une sœur ?",
+        "fa": "你有姐妹吗？tu 和 une 里的 u 都读 ü"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 4～5 句话介绍你的家人：父亲或母亲的名字和年龄、兄弟姐妹，以及其中一个人的外貌。",
+    "minWords": 20,
+    "model": "Voici ma famille. Mon père s'appelle Ming, il a soixante ans. Ma mère s'appelle Mei, elle est petite et brune. J'ai un frère, Jun. Il est marié et il a deux enfants.",
+    "checklist": [
+      "我正确使用了 mon / ma / mes",
+      "J'ai 后面我加了冠词 un / une / des",
+      "形容词和名词的阴阳性一致",
+      "我用 avoir 说年龄"
+    ]
+  },
+  "speaking": {
+    "prompt": "描述一位家人：名字、年龄、外貌，以及婚姻状况或职业。",
+    "model": "Ma sœur s'appelle Jing. Elle a vingt-sept ans. Elle est grande et brune. Elle est célibataire et elle est étudiante.",
+    "hints": [
+      "Mon frère / Ma sœur s'appelle ...",
+      "Il a ... ans. / Elle a ... ans.",
+      "Il est ... / Elle est ...",
+      "Il a les yeux de ..."
+    ]
+  },
+  "tefTip": "考试的写作和口语中，有两个错误考官一眼就能发现：漏掉冠词（J'ai frère），以及按拥有者的性别选择 son / sa。中文没有冠词，也不用按名词区分“他的 / 她的”，所以每次谈到家人时，都要特别注意这两点。"
+}

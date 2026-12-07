@@ -1,0 +1,872 @@
+{
+  "id": "a1-01",
+  "level": "A1",
+  "order": 1,
+  "emoji": "👋",
+  "title": {
+    "fr": "Bonjour !",
+    "fa": "Greetings and introductions",
+    "en": "Hello & introductions"
+  },
+  "goals": [
+    "Say hello and goodbye, formally and informally",
+    "Say my name and ask someone else's",
+    "Know when to use tu and when to use vous"
+  ],
+  "vocab": [
+    {
+      "fr": "bonjour",
+      "fa": "hello; good morning; good day",
+      "en": "hello; good morning",
+      "pos": "expr",
+      "ex": {
+        "fr": "Bonjour, madame !",
+        "fa": "Hello, madam!"
+      },
+      "note": "Use it from morning until late afternoon, in any situation, formal or casual. It is the safe default greeting."
+    },
+    {
+      "fr": "bonsoir",
+      "fa": "good evening (as a greeting)",
+      "en": "good evening",
+      "pos": "expr",
+      "ex": {
+        "fr": "Bonsoir, monsieur !",
+        "fa": "Good evening, sir!"
+      }
+    },
+    {
+      "fr": "salut",
+      "fa": "hi; bye (informal)",
+      "en": "hi; bye",
+      "pos": "expr",
+      "ex": {
+        "fr": "Salut, Léa !",
+        "fa": "Hi, Léa!"
+      },
+      "note": "Only with friends and family. The final t is silent: say \"sa-lu\"."
+    },
+    {
+      "fr": "au revoir",
+      "fa": "goodbye",
+      "en": "goodbye",
+      "pos": "expr",
+      "ex": {
+        "fr": "Au revoir, à demain !",
+        "fa": "Goodbye, see you tomorrow!"
+      }
+    },
+    {
+      "fr": "à bientôt",
+      "fa": "see you soon",
+      "en": "see you soon",
+      "pos": "expr",
+      "ex": {
+        "fr": "Merci et à bientôt !",
+        "fa": "Thanks, and see you soon!"
+      }
+    },
+    {
+      "fr": "bonne journée",
+      "fa": "have a nice day",
+      "en": "have a nice day",
+      "pos": "expr",
+      "ex": {
+        "fr": "Au revoir et bonne journée !",
+        "fa": "Goodbye and have a nice day!"
+      }
+    },
+    {
+      "fr": "merci",
+      "fa": "thank you; thanks",
+      "en": "thank you",
+      "pos": "expr",
+      "ex": {
+        "fr": "Merci beaucoup !",
+        "fa": "Thank you very much!"
+      },
+      "note": "Careful with the vowel: it is \"mair-see\", not \"mur-see\". Merci beaucoup = thanks a lot."
+    },
+    {
+      "fr": "s'il vous plaît",
+      "fa": "please (formal)",
+      "en": "please (formal)",
+      "pos": "expr",
+      "ex": {
+        "fr": "Un café, s'il vous plaît.",
+        "fa": "A coffee, please."
+      }
+    },
+    {
+      "fr": "pardon",
+      "fa": "sorry; excuse me",
+      "en": "sorry; excuse me",
+      "pos": "expr",
+      "ex": {
+        "fr": "Pardon, monsieur.",
+        "fa": "Excuse me, sir."
+      }
+    },
+    {
+      "fr": "oui",
+      "fa": "yes",
+      "en": "yes",
+      "pos": "adv",
+      "ex": {
+        "fr": "Oui, merci.",
+        "fa": "Yes, thank you."
+      }
+    },
+    {
+      "fr": "non",
+      "fa": "no",
+      "en": "no",
+      "pos": "adv",
+      "ex": {
+        "fr": "Non, merci.",
+        "fa": "No, thank you."
+      }
+    },
+    {
+      "fr": "monsieur",
+      "fa": "sir; Mr.",
+      "en": "sir; Mr.",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Bonjour, monsieur Martin.",
+        "fa": "Hello, Mr. Martin."
+      },
+      "note": "Pronounced roughly \"muh-syuh\": the first syllable is a short \"muh\" and the final r is silent. In French you add monsieur or madame to bonjour; a bare \"Bonjour\" can sound a little curt."
+    },
+    {
+      "fr": "madame",
+      "fa": "madam; Mrs.; Ms.",
+      "en": "madam; Mrs.",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Merci, madame.",
+        "fa": "Thank you, madam."
+      },
+      "note": "Used for any adult woman, married or not, like Ms. in English."
+    },
+    {
+      "fr": "je",
+      "fa": "I",
+      "en": "I",
+      "pos": "pron",
+      "ex": {
+        "fr": "Je m'appelle Sarah.",
+        "fa": "My name is Sarah."
+      },
+      "note": "Unlike English I, je has no capital letter in the middle of a sentence."
+    },
+    {
+      "fr": "tu",
+      "fa": "you (informal, one person)",
+      "en": "you (informal)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Tu t'appelles comment ?",
+        "fa": "What's your name?"
+      }
+    },
+    {
+      "fr": "vous",
+      "fa": "you (formal, or more than one person)",
+      "en": "you (formal / plural)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Vous vous appelez comment ?",
+        "fa": "What is your name?"
+      }
+    },
+    {
+      "fr": "il",
+      "fa": "he; it (masculine)",
+      "en": "he",
+      "pos": "pron",
+      "ex": {
+        "fr": "Il s'appelle Paul.",
+        "fa": "His name is Paul."
+      }
+    },
+    {
+      "fr": "elle",
+      "fa": "she; it (feminine)",
+      "en": "she",
+      "pos": "pron",
+      "ex": {
+        "fr": "Elle s'appelle Marie.",
+        "fa": "Her name is Marie."
+      }
+    },
+    {
+      "fr": "le prénom",
+      "fa": "first name",
+      "en": "first name",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon prénom, c'est James.",
+        "fa": "My first name is James."
+      },
+      "note": "Not \"pronoun\"! Le prénom is your first (given) name."
+    },
+    {
+      "fr": "le nom",
+      "fa": "last name; name",
+      "en": "last name; name",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Votre nom, s'il vous plaît ?",
+        "fa": "Your last name, please?"
+      },
+      "note": "On forms, nom means surname (family name) and prénom means first name."
+    },
+    {
+      "fr": "comment",
+      "fa": "how",
+      "en": "how",
+      "pos": "adv",
+      "ex": {
+        "fr": "Comment ça va ?",
+        "fa": "How's it going?"
+      },
+      "note": "Looks like English \"comment\", but it means how. The final t is silent: \"ko-mahn\"."
+    },
+    {
+      "fr": "ça va",
+      "fa": "I'm fine; how's it going?",
+      "en": "I'm fine; how's it going?",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ça va bien, merci.",
+        "fa": "I'm fine, thanks."
+      },
+      "note": "It is both the question (Ça va ?) and the answer (Ça va.). Only your intonation changes."
+    },
+    {
+      "fr": "bien",
+      "fa": "well; good",
+      "en": "well; good",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je vais bien.",
+        "fa": "I'm well."
+      }
+    },
+    {
+      "fr": "enchanté",
+      "fa": "nice to meet you",
+      "en": "nice to meet you",
+      "pos": "adj",
+      "ex": {
+        "fr": "Enchanté, madame.",
+        "fa": "Nice to meet you, madam."
+      },
+      "note": "A woman writes enchantée; both sound exactly the same. It is the everyday phrase, not as old-fashioned as English \"enchanted\"."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je m'appelle Sarah.",
+      "fa": "My name is Sarah.",
+      "en": "My name is Sarah."
+    },
+    {
+      "fr": "Comment vous appelez-vous ?",
+      "fa": "What is your name? (formal)",
+      "en": "What is your name? (formal)"
+    },
+    {
+      "fr": "Tu t'appelles comment ?",
+      "fa": "What's your name? (informal)",
+      "en": "What's your name? (informal)"
+    },
+    {
+      "fr": "Comment allez-vous ?",
+      "fa": "How are you? (formal)",
+      "en": "How are you? (formal)"
+    },
+    {
+      "fr": "Ça va bien, merci. Et vous ?",
+      "fa": "I'm fine, thanks. And you?",
+      "en": "I'm fine, thanks. And you?"
+    },
+    {
+      "fr": "Enchanté, monsieur.",
+      "fa": "Nice to meet you, sir.",
+      "en": "Nice to meet you, sir."
+    },
+    {
+      "fr": "Au revoir et bonne journée !",
+      "fa": "Goodbye and have a nice day!",
+      "en": "Goodbye and have a nice day!"
+    },
+    {
+      "fr": "Pardon, vous êtes madame Dubois ?",
+      "fa": "Excuse me, are you Mrs. Dubois?",
+      "en": "Excuse me, are you Mrs. Dubois?"
+    },
+    {
+      "fr": "Salut, ça va ?",
+      "fa": "Hi, how's it going?",
+      "en": "Hi, how's it going?"
+    },
+    {
+      "fr": "Elle s'appelle Marie.",
+      "fa": "Her name is Marie.",
+      "en": "Her name is Marie."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "S'appeler",
+        "fa": "Saying your name with s'appeler"
+      },
+      "explain": "**Saying your name with s'appeler**\nTo give their name, French speakers use the verb **s'appeler**. Word for word it means \"to call oneself\": instead of \"My name is James\" you say \"I call myself James\": Je m'appelle James. In French every verb changes its form for each person; this is called conjugation. So first learn the subject pronouns: **je** = I, **tu** = you (informal), **il** = he, **elle** = she, **vous** = you (formal or plural).\n\n**Building the sentence, step by step**\n1. Start with the subject pronoun: je, tu, il, elle or vous.\n2. Add a small second pronoun that points back to the same person (like \"myself\", \"yourself\"): me for je, te for tu, se for il and elle, vous for vous.\n3. Because appelle starts with a vowel, the e of that small pronoun drops and an apostrophe takes its place: je m'appelle, tu t'appelles, il s'appelle, elle s'appelle.\n4. With vous nothing drops, so vous appears twice in a row: vous vous appelez. That is correct, not a typo.\n\n**Verb endings, sounds and questions**\nThe end of the verb also changes: with je and il/elle it ends in **e**, with tu it adds an **s** (t'appelles), and with vous it ends in **ez** (vous appelez). Good news: appelle and appelles sound exactly the same, roughly \"a-pel\", because the final s is silent. Appelez has one l and sounds like \"a-pleh\". To ask a name, say Tu t'appelles comment ? to a friend and Comment vous appelez-vous ? formally; in the formal question the verb and pronoun swap places, joined by a hyphen. The table also shows nous (we) and ils/elles (they).\n\n**The classic English-speaker mistake**\nEnglish says \"My name is\", so learners often forget the little pronoun: J'appelle James. But that means \"I am calling James\" (on the phone, or shouting for him), not \"My name is James\"! The second trap is using s'appelle for everyone: Je s'appelle is wrong, because se belongs only to il and elle. Remember the pairs: je → m', tu → t', il and elle → s', vous → vous.",
+      "table": [
+        [
+          "je",
+          "m'appelle",
+          "my name is ..."
+        ],
+        [
+          "tu",
+          "t'appelles",
+          "your name is ... (informal)"
+        ],
+        [
+          "il / elle",
+          "s'appelle",
+          "his / her name is ..."
+        ],
+        [
+          "nous",
+          "nous appelons",
+          "our names are ..."
+        ],
+        [
+          "vous",
+          "vous appelez",
+          "your name is ... (formal / plural)"
+        ],
+        [
+          "ils / elles",
+          "s'appellent",
+          "their names are ..."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je m'appelle James.",
+          "fa": "My name is James."
+        },
+        {
+          "fr": "Tu t'appelles Léa ?",
+          "fa": "Is your name Léa?"
+        },
+        {
+          "fr": "Il s'appelle Thomas.",
+          "fa": "His name is Thomas."
+        },
+        {
+          "fr": "Elle s'appelle Camille.",
+          "fa": "Her name is Camille."
+        },
+        {
+          "fr": "Vous vous appelez comment ?",
+          "fa": "What is your name?"
+        },
+        {
+          "fr": "Bonjour, comment vous appelez-vous ?",
+          "fa": "Hello, what is your name? (formal)"
+        },
+        {
+          "fr": "Je m'appelle Sarah, et vous ?",
+          "fa": "My name is Sarah, and yours?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je s'appelle James.",
+          "right": "Je m'appelle James.",
+          "why": "Se goes only with il and elle; with je you need me, which becomes m' before a vowel."
+        },
+        {
+          "wrong": "Tu t'appelle Léa ?",
+          "right": "Tu t'appelles Léa ?",
+          "why": "With tu the verb ends in s; you don't hear it, but you must write it."
+        },
+        {
+          "wrong": "Vous appelez comment ?",
+          "right": "Vous vous appelez comment ?",
+          "why": "Don't drop the second pronoun; with vous it is vous again, so vous appears twice."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ Olivia.",
+          "answer": "m'appelle",
+          "options": [
+            "m'appelle",
+            "t'appelles",
+            "s'appelle",
+            "vous appelez"
+          ],
+          "fa": "My name is Olivia.",
+          "why": "With je the small pronoun is me, which becomes m' before a vowel: m'appelle."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il ___ Thomas.",
+          "answer": "s'appelle",
+          "options": [
+            "m'appelle",
+            "t'appelles",
+            "s'appelle",
+            "vous appelez"
+          ],
+          "fa": "His name is Thomas.",
+          "why": "With il and elle the small pronoun is se, which becomes s' before a vowel: s'appelle."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ comment ?",
+          "answer": "t'appelles",
+          "options": [
+            "m'appelle",
+            "t'appelles",
+            "s'appelle",
+            "vous appelez"
+          ],
+          "fa": "What's your name?",
+          "why": "With tu the small pronoun is t' and the verb ends in s: t'appelles."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ madame Roy ?",
+          "answer": "vous appelez",
+          "options": [
+            "m'appelle",
+            "t'appelles",
+            "s'appelle",
+            "vous appelez"
+          ],
+          "fa": "Is your name Mrs. Roy?",
+          "why": "With vous the small pronoun is vous too, and the verb ends in ez: vous appelez."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ Camille.",
+          "answer": "s'appelle",
+          "options": [
+            "s'appelle",
+            "m'appelle",
+            "t'appelles"
+          ],
+          "fa": "Her name is Camille.",
+          "why": "Elle is conjugated like il: s'appelle."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je m'appelle Liam.",
+            "Je s'appelle Liam.",
+            "J'appelle Liam."
+          ],
+          "answer": 0,
+          "why": "Je needs the small pronoun me, which becomes m' before a vowel; J'appelle Liam means \"I'm calling Liam\"."
+        },
+        {
+          "type": "order",
+          "fr": "Je m'appelle Sarah, et vous ?",
+          "fa": "My name is Sarah, and yours?"
+        },
+        {
+          "type": "order",
+          "fr": "Comment vous appelez-vous ?",
+          "fa": "What is your name?"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Tu ou vous ?",
+        "fa": "Tu or vous?"
+      },
+      "explain": "**Two kinds of \"you\"**\nEnglish has just one \"you\", but French has two. **tu** is the friendly you: for friends, family, children and people your age in relaxed settings. **vous** is the polite you: for strangers, older people, shop staff, office workers and at work. Vous has a second job too: whenever you talk to more than one person, even close friends, you must say vous. When in doubt, say vous; it is always polite. In the TEF speaking test, section A is formal (vous) and section B is with a friend (tu).\n\n**Everything must match**\nOnce you pick tu or vous, the rest of the sentence has to match it. With tu the verb takes its tu form: tu t'appelles, tu vas bien. With vous it takes its vous form: vous vous appelez, vous allez bien. To find the right answer, look for clues in the sentence: Salut is informal, so what follows is tu. If you call someone monsieur or madame, the situation is formal and you need vous. The verb form is a clue too: t'appelles only goes with tu, and appelez only with vous.\n\n**Phrases that come in pairs**\nSome expressions have two versions; learn them together. Informal: Salut, Ça va ?, Tu vas bien ?, s'il te plaît, Et toi ?. Formal: Bonjour, Comment allez-vous ?, Vous allez bien ?, s'il vous plaît, Et vous ?. You can say Bonjour to friends too, but never Salut to a stranger. Notice \"Et toi ?\": when the pronoun stands alone without a verb, tu becomes **toi** (just as English says \"me\", not \"I\", in \"Who, me?\"). Vous always stays vous: Et vous ?\n\n**The classic English-speaker mistake**\nBecause English has only one \"you\", learners switch between tu and vous in the same conversation, for example Bonjour madame, tu vas bien ? to a stranger, or s'il te plaît to a shop assistant. In French that sounds rude or overly familiar. Another frequent slip is Et tu ? (like \"And you?\") instead of Et toi ?, which is never correct. Simple rule: decide once, tu or vous, and keep it for the whole conversation; the verb, the \"please\" and the \"and you?\" must all come from the same set.",
+      "table": [
+        [
+          "tu (informal)",
+          "vous (formal)",
+          "meaning"
+        ],
+        [
+          "Salut !",
+          "Bonjour !",
+          "hi / hello"
+        ],
+        [
+          "Ça va ?",
+          "Comment allez-vous ?",
+          "how's it going? / how are you?"
+        ],
+        [
+          "Tu vas bien ?",
+          "Vous allez bien ?",
+          "are you well?"
+        ],
+        [
+          "Tu t'appelles comment ?",
+          "Comment vous appelez-vous ?",
+          "what's your name?"
+        ],
+        [
+          "s'il te plaît",
+          "s'il vous plaît",
+          "please"
+        ],
+        [
+          "Et toi ?",
+          "Et vous ?",
+          "and you?"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Salut Léa, tu vas bien ?",
+          "fa": "Hi Léa, are you OK?"
+        },
+        {
+          "fr": "Bonjour madame, vous allez bien ?",
+          "fa": "Hello madam, are you well?"
+        },
+        {
+          "fr": "Ça va bien, merci. Et toi ?",
+          "fa": "I'm fine, thanks. And you? (informal)"
+        },
+        {
+          "fr": "Bien, merci. Et vous, monsieur ?",
+          "fa": "Fine, thanks. And you, sir?"
+        },
+        {
+          "fr": "Pardon madame, comment vous appelez-vous ?",
+          "fa": "Excuse me, madam, what is your name?"
+        },
+        {
+          "fr": "Salut ! Tu t'appelles comment ?",
+          "fa": "Hi! What's your name?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Bonjour madame, tu vas bien ?",
+          "right": "Bonjour madame, vous allez bien ?",
+          "why": "Madame and monsieur signal a formal situation, so use vous and the vous form of the verb."
+        },
+        {
+          "wrong": "Ça va, merci. Et tu ?",
+          "right": "Ça va, merci. Et toi ?",
+          "why": "When the pronoun stands alone without a verb, tu becomes toi."
+        },
+        {
+          "wrong": "Tu vous appelez comment ?",
+          "right": "Tu t'appelles comment ?",
+          "why": "Don't mix tu and vous in one sentence; tu goes with t'appelles."
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "What do you say to a hotel receptionist?",
+          "options": [
+            "Bonjour, comment allez-vous ?",
+            "Salut, ça va ?"
+          ],
+          "answer": 0,
+          "why": "With strangers and in formal situations you use Bonjour and vous."
+        },
+        {
+          "type": "choice",
+          "q": "What do you say to your best friend?",
+          "options": [
+            "Bonjour monsieur, comment allez-vous ?",
+            "Salut, ça va ?"
+          ],
+          "answer": 1,
+          "why": "With friends you use Salut and tu."
+        },
+        {
+          "type": "cloze",
+          "fr": "Bonjour madame, comment ___ appelez-vous ?",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "tu",
+            "te"
+          ],
+          "fa": "Hello madam, what is your name?",
+          "why": "Madame signals a formal situation, so vous: comment vous appelez-vous ?"
+        },
+        {
+          "type": "cloze",
+          "fr": "Salut ! ___ t'appelles comment ?",
+          "answer": "Tu",
+          "options": [
+            "Tu",
+            "Vous",
+            "Il"
+          ],
+          "fa": "Hi! What's your name?",
+          "why": "Salut is informal, and t'appelles only goes with tu."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ça va bien, merci. Et ___, monsieur ?",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "toi",
+            "tu"
+          ],
+          "fa": "I'm fine, thanks. And you, sir?",
+          "why": "With monsieur we speak formally, so Et vous ?"
+        },
+        {
+          "type": "choice",
+          "q": "\"Please\" to a stranger:",
+          "options": [
+            "s'il vous plaît",
+            "s'il te plaît"
+          ],
+          "answer": 0,
+          "why": "S'il vous plaît is for strangers; s'il te plaît only for someone you call tu."
+        },
+        {
+          "type": "order",
+          "fr": "Bonjour madame, comment allez-vous ?",
+          "fa": "Hello madam, how are you?"
+        },
+        {
+          "type": "choice",
+          "q": "Tell your friend \"I'm fine, and you?\"",
+          "options": [
+            "Ça va, et tu ?",
+            "Ça va, et toi ?"
+          ],
+          "answer": 1,
+          "why": "When the pronoun stands alone without a verb, tu becomes toi: Et toi ?"
+        },
+        {
+          "type": "cloze",
+          "fr": "Pardon madame, s'il ___ plaît.",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "te",
+            "tu"
+          ],
+          "fa": "Excuse me, madam, please.",
+          "why": "Madame means a formal situation, so s'il vous plaît."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Premier jour au cours de français",
+      "fa": "First day of French class"
+    },
+    "context": "Sarah has just arrived in Montréal and it is her first day of French class. The teacher, Mr. Laurent, greets her, and then a classmate, Hugo, starts chatting with her.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "M. Laurent",
+        "fr": "Bonjour madame ! Comment vous appelez-vous ?",
+        "fa": "Hello, madam! What is your name?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Bonjour monsieur. Je m'appelle Sarah Miller.",
+        "fa": "Hello, sir. My name is Sarah Miller."
+      },
+      {
+        "s": "A",
+        "name": "M. Laurent",
+        "fr": "Enchanté, Sarah. Comment allez-vous ?",
+        "fa": "Nice to meet you, Sarah. How are you?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Ça va bien, merci. Et vous ?",
+        "fa": "I'm fine, thank you. And you?"
+      },
+      {
+        "s": "A",
+        "name": "M. Laurent",
+        "fr": "Très bien, merci.",
+        "fa": "Very well, thank you."
+      },
+      {
+        "s": "C",
+        "name": "Hugo",
+        "fr": "Salut ! Moi, c'est Hugo. Tu t'appelles comment ?",
+        "fa": "Hi! I'm Hugo. What's your name?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Salut Hugo ! Je m'appelle Sarah. Ça va ?",
+        "fa": "Hi Hugo! My name is Sarah. How's it going?"
+      },
+      {
+        "s": "C",
+        "name": "Hugo",
+        "fr": "Oui, ça va. À bientôt, Sarah !",
+        "fa": "Yeah, fine. See you soon, Sarah!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the teacher's name?",
+        "options": [
+          "Mr. Laurent",
+          "Hugo",
+          "Mr. Miller"
+        ],
+        "answer": 0,
+        "why": "Sarah calls him monsieur, and his name is M. Laurent."
+      },
+      {
+        "q": "How does Sarah speak to the teacher?",
+        "options": [
+          "Formally, with vous",
+          "Informally, with tu"
+        ],
+        "answer": 0,
+        "why": "She says \"Et vous ?\"."
+      },
+      {
+        "q": "How does Hugo speak to Sarah?",
+        "options": [
+          "Formally, with vous",
+          "Informally, with tu"
+        ],
+        "answer": 1,
+        "why": "He says \"Salut\" and \"Tu t'appelles comment ?\"."
+      },
+      {
+        "q": "How is Sarah feeling?",
+        "options": [
+          "She is fine",
+          "She is not well",
+          "She doesn't say"
+        ],
+        "answer": 0,
+        "why": "She says \"Ça va bien, merci\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Un message de bienvenue",
+      "fa": "A welcome message"
+    },
+    "kind": "message",
+    "fr": "Bonjour Sarah !\nJe m'appelle Julie Tremblay. Je suis votre professeure de français. Le cours est le lundi et le mercredi.\nBienvenue à Montréal et à bientôt !\nJulie",
+    "fa": "Hello Sarah!\nMy name is Julie Tremblay. I am your French teacher. The class is on Mondays and Wednesdays.\nWelcome to Montréal, and see you soon!\nJulie",
+    "questions": [
+      {
+        "q": "Who wrote this message?",
+        "options": [
+          "Julie",
+          "Sarah",
+          "Hugo"
+        ],
+        "answer": 0,
+        "why": "\"Je m'appelle Julie Tremblay\" and the signature at the end."
+      },
+      {
+        "q": "Who is Julie?",
+        "options": [
+          "The French teacher",
+          "Sarah's classmate",
+          "Sarah's friend"
+        ],
+        "answer": 0,
+        "why": "She says so herself: \"Je suis votre professeure de français\"."
+      },
+      {
+        "q": "What is Tremblay?",
+        "options": [
+          "A last name (le nom)",
+          "A first name (le prénom)",
+          "A city"
+        ],
+        "answer": 0,
+        "why": "In \"Julie Tremblay\", Julie is the first name and Tremblay the last name."
+      },
+      {
+        "q": "What does \"à bientôt\" mean?",
+        "options": [
+          "See you soon",
+          "Welcome",
+          "Good night"
+        ],
+        "answer": 0,
+        "why": "À bientôt = see you soon."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Silent final letters",
+    "explain": "In French the final consonant of a word is usually not pronounced, especially s, t, d, x, p, and an e without an accent. So in salut the t is silent, and in vous the s is silent. English speakers tend to pronounce every letter they see, which immediately sounds foreign.\nThe well-known exception: c, r, f and l (think of the English word CaReFuL) are often pronounced at the end: bonjour, bonsoir. Also, French has no strong stressed syllable: say each syllable evenly, with a slight lift on the last one.",
+    "examples": [
+      {
+        "fr": "salut",
+        "fa": "\"sa-lu\": the t is silent"
+      },
+      {
+        "fr": "vous",
+        "fa": "\"voo\": the s is silent"
+      },
+      {
+        "fr": "comment",
+        "fa": "\"ko-mahn\": the t is silent"
+      },
+      {
+        "fr": "bonjour",
+        "fa": "\"bon-zhoor\": the r is pronounced"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "In 2 or 3 sentences, introduce yourself to a new classmate: say hello, give your name and ask how they are.",
+    "minWords": 8,
+    "model": "Salut ! Je m'appelle Sarah. Et toi, tu t'appelles comment ? Ça va ?",
+    "checklist": [
+      "I said hello (Salut / Bonjour)",
+      "I used Je m'appelle",
+      "I asked a question and put a space before the question mark"
+    ]
+  },
+  "speaking": {
+    "prompt": "Greet your new teacher, say your name and ask how they are (formally).",
+    "model": "Bonjour monsieur. Je m'appelle Sarah. Comment allez-vous ?",
+    "hints": [
+      "Bonjour monsieur / madame",
+      "Je m'appelle ...",
+      "Comment allez-vous ?"
+    ]
+  },
+  "tefTip": "In the TEF Canada speaking test, the first thing the examiner hears is your greeting and how you open the conversation. A smooth, polite opening (Bonjour madame/monsieur ...) with vous makes a good impression from the very start."
+}

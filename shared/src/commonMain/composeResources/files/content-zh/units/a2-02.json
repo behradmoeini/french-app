@@ -1,0 +1,914 @@
+{
+  "id": "a2-02",
+  "level": "A2",
+  "order": 2,
+  "emoji": "😮",
+  "title": {
+    "fr": "Anecdotes",
+    "fa": "讲一件事",
+    "en": "Telling a story"
+  },
+  "goals": [
+    "能从头到尾讲述一件小事",
+    "能正确选择 passé composé（事件）和 imparfait（背景）",
+    "能用 d'abord、ensuite、soudain 和 enfin 把故事讲得有条理"
+  ],
+  "vocab": [
+    {
+      "fr": "d'abord",
+      "fa": "首先；先",
+      "en": "first (of all)",
+      "pos": "adv",
+      "ex": {
+        "fr": "D'abord, j'ai pris un café.",
+        "fa": "我先喝了一杯咖啡。"
+      }
+    },
+    {
+      "fr": "ensuite",
+      "fa": "然后；接着",
+      "en": "then; next",
+      "pos": "adv",
+      "ex": {
+        "fr": "Ensuite, je suis allée au travail.",
+        "fa": "然后我去上班了。"
+      }
+    },
+    {
+      "fr": "soudain",
+      "fa": "突然",
+      "en": "suddenly",
+      "pos": "adv",
+      "ex": {
+        "fr": "Soudain, le téléphone a sonné.",
+        "fa": "突然电话响了。"
+      }
+    },
+    {
+      "fr": "tout à coup",
+      "fa": "突然；一下子",
+      "en": "all of a sudden",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tout à coup, il a commencé à neiger.",
+        "fa": "一下子开始下雪了。"
+      },
+      "note": "和 soudain 同义，口语里更常用。coup 末尾的 p 不发音。"
+    },
+    {
+      "fr": "enfin",
+      "fa": "终于；最后",
+      "en": "finally; at last",
+      "pos": "adv",
+      "ex": {
+        "fr": "Enfin, l'autobus est arrivé !",
+        "fa": "公交车终于来了！"
+      }
+    },
+    {
+      "fr": "heureusement",
+      "fa": "幸好；幸亏",
+      "en": "fortunately; luckily",
+      "pos": "adv",
+      "ex": {
+        "fr": "Heureusement, j'avais mon téléphone.",
+        "fa": "幸好我带着手机。"
+      }
+    },
+    {
+      "fr": "malheureusement",
+      "fa": "可惜；不幸的是",
+      "en": "unfortunately",
+      "pos": "adv",
+      "ex": {
+        "fr": "Malheureusement, le magasin était fermé.",
+        "fa": "可惜商店关门了。"
+      }
+    },
+    {
+      "fr": "raconter",
+      "fa": "讲述；讲（故事）",
+      "en": "to tell (a story)",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon grand-père raconte des histoires drôles.",
+        "fa": "我爷爷常讲有趣的故事。"
+      }
+    },
+    {
+      "fr": "retrouver",
+      "fa": "找回；重新找到",
+      "en": "to find (again)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai retrouvé mon sac au bureau.",
+        "fa": "我在办公室找回了我的包。"
+      },
+      "note": "trouver = 找到；retrouver = 找回丢失的东西。"
+    },
+    {
+      "fr": "casser",
+      "fa": "打破；弄坏",
+      "en": "to break",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon fils a cassé une fenêtre.",
+        "fa": "我儿子打破了一扇窗户。"
+      }
+    },
+    {
+      "fr": "renverser",
+      "fa": "打翻；弄洒",
+      "en": "to spill; to knock over",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai renversé mon café sur la table.",
+        "fa": "我把咖啡洒在桌子上了。"
+      }
+    },
+    {
+      "fr": "glisser",
+      "fa": "滑；滑倒",
+      "en": "to slip",
+      "pos": "v",
+      "ex": {
+        "fr": "Attention, tu vas glisser sur la glace !",
+        "fa": "小心，你会在冰上滑倒的！"
+      },
+      "note": "形容词是 glissant：Le trottoir est glissant = 人行道很滑。"
+    },
+    {
+      "fr": "ramasser",
+      "fa": "捡起；收拾起",
+      "en": "to pick up",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a ramassé ses clés dans la neige.",
+        "fa": "她从雪里捡起了钥匙。"
+      }
+    },
+    {
+      "fr": "courir",
+      "fa": "跑",
+      "en": "to run",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai couru jusqu'à l'arrêt d'autobus.",
+        "fa": "我一直跑到了公交车站。"
+      },
+      "note": "现在时：je cours, nous courons。过去分词：couru。"
+    },
+    {
+      "fr": "sonner",
+      "fa": "（铃）响",
+      "en": "to ring",
+      "pos": "v",
+      "ex": {
+        "fr": "Mon réveil sonne à six heures.",
+        "fa": "我的闹钟六点响。"
+      },
+      "note": "用于电话、门铃和闹钟。「给某人打电话」要说 téléphoner 或 appeler。"
+    },
+    {
+      "fr": "manquer",
+      "fa": "错过（公交车、火车）",
+      "en": "to miss",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai manqué l'autobus de huit heures.",
+        "fa": "我错过了八点的公交车。"
+      },
+      "note": "在法国也说 rater：J'ai raté le bus。"
+    },
+    {
+      "fr": "remarquer",
+      "fa": "注意到；发现",
+      "en": "to notice",
+      "pos": "v",
+      "ex": {
+        "fr": "Je n'ai pas remarqué la voiture.",
+        "fa": "我没注意到那辆车。"
+      },
+      "note": "主要意思是「看到并注意到」，像英语的 notice。"
+    },
+    {
+      "fr": "le portefeuille",
+      "fa": "钱包",
+      "en": "wallet",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon portefeuille est dans mon sac.",
+        "fa": "我的钱包在我的包里。"
+      },
+      "note": "读音 [pɔʁtəfœj]；结尾的 ill 读 [j]，像「耶」的开头。"
+    },
+    {
+      "fr": "la clé",
+      "fa": "钥匙",
+      "en": "key",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai perdu les clés de la maison.",
+        "fa": "我把家里的钥匙丢了。"
+      },
+      "note": "旧写法是 la clef；两种写法读音都是 [kle]。"
+    },
+    {
+      "fr": "la poche",
+      "fa": "口袋",
+      "en": "pocket",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mes clés étaient dans ma poche.",
+        "fa": "我的钥匙在口袋里。"
+      }
+    },
+    {
+      "fr": "le trottoir",
+      "fa": "人行道",
+      "en": "sidewalk",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a de la glace sur le trottoir.",
+        "fa": "人行道上有冰。"
+      }
+    },
+    {
+      "fr": "le bruit",
+      "fa": "声音；噪音",
+      "en": "noise",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai entendu un bruit bizarre.",
+        "fa": "我听到一个奇怪的声音。"
+      },
+      "note": "末尾的 t 不发音。"
+    },
+    {
+      "fr": "en retard",
+      "fa": "迟到；晚了",
+      "en": "late",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je suis arrivée en retard au travail.",
+        "fa": "我上班迟到了。"
+      },
+      "note": "tard = 时间晚（Il est tard）；en retard = 比约定时间晚，迟到（Je suis en retard = 我迟到了）。"
+    },
+    {
+      "fr": "avoir de la chance",
+      "fa": "运气好",
+      "en": "to be lucky",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tu as de la chance : il fait beau !",
+        "fa": "你运气真好：天气很好！"
+      },
+      "note": "字面是「有运气」，用 avoir，不用 être。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Qu'est-ce qui s'est passé ?",
+      "fa": "发生什么事了？",
+      "en": "What happened?"
+    },
+    {
+      "fr": "Tu ne vas pas croire mon histoire !",
+      "fa": "你肯定不会相信我的经历！",
+      "en": "You won't believe my story!"
+    },
+    {
+      "fr": "Il faisait froid et il neigeait.",
+      "fa": "那时天很冷，还在下雪。",
+      "en": "It was cold and it was snowing."
+    },
+    {
+      "fr": "J'attendais l'autobus quand j'ai glissé.",
+      "fa": "我正在等公交车，突然滑倒了。",
+      "en": "I was waiting for the bus when I slipped."
+    },
+    {
+      "fr": "Soudain, j'ai entendu un grand bruit.",
+      "fa": "突然，我听到一声巨响。",
+      "en": "Suddenly, I heard a loud noise."
+    },
+    {
+      "fr": "D'abord, j'ai cherché dans mon sac.",
+      "fa": "我先在包里找了找。",
+      "en": "First, I looked in my bag."
+    },
+    {
+      "fr": "Ensuite, j'ai appelé ma voisine.",
+      "fa": "然后我给女邻居打了电话。",
+      "en": "Then I called my neighbour."
+    },
+    {
+      "fr": "Heureusement, ce n'était pas grave.",
+      "fa": "幸好不严重。",
+      "en": "Fortunately, it wasn't serious."
+    },
+    {
+      "fr": "Enfin, j'ai retrouvé mon portefeuille.",
+      "fa": "最后我找回了钱包。",
+      "en": "Finally, I found my wallet."
+    },
+    {
+      "fr": "J'ai eu de la chance !",
+      "fa": "我运气真好！",
+      "en": "I was lucky!"
+    },
+    {
+      "fr": "Oh là là, quelle histoire !",
+      "fa": "哎呀，真是一段经历！",
+      "en": "Oh dear, what a story!"
+    },
+    {
+      "fr": "Et après, qu'est-ce que tu as fait ?",
+      "fa": "那后来你做了什么？",
+      "en": "And then, what did you do?"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Passé composé ou imparfait ?",
+        "fa": "passé composé 还是 imparfait？"
+      },
+      "explain": "**两种时态，两种角色**\n讲一件过去的事，两种时态都要用，而且分工明确。把它想成一部电影：**imparfait 是布景和画面**，**passé composé 是推动情节的事件**。中文其实也有类似的区分：「我正在睡觉」「那时在下雨」相当于 imparfait；「电话响了」「我滑倒了」相当于 passé composé。区别在于中文靠「在」「了」这些小词，动词本身不变；法语必须改变动词形式。所以每说一句话之前都问自己：这句是在描述场景，还是在说发生了什么？\n\n**imparfait：背景**\n以下情况用 imparfait：\n天气：Il **pleuvait**. Il **neigeait** très fort.\n状态和感受：J'**étais** malade.\n描述地点和东西：Mon portefeuille **était** dans ma poche.\n当时正在进行的动作（正在……）：Je **dormais**. Nous **marchions** dans le parc.\n习惯：Avant, nous **prenions** le métro tous les jours.\n这些句子回答的是「当时情况怎么样？」，而不是「发生了什么？」。所以故事通常先用 imparfait 开头，把场景搭好。\n\n**passé composé：事件**\n只发生**一次**、已经结束的动作用 passé composé：Le téléphone **a sonné**. Léa **est tombée** sur la glace. Hier, nous **avons pris** un taxi.\n黄金句型：一个动作正在进行，被另一件事打断：imparfait + **quand** + passé composé：\nJe **dormais** quand le réveil **a sonné**.（我正在睡觉，闹钟响了。）\n在 **soudain** 和 **tout à coup**（突然）后面，几乎总是用 passé composé。**hier** 和 **ce jour-là** 指具体某一次时，也用 passé composé。\n\n**中国学生的常见错误**\n中文说「我那时病了」「钱包在口袋里」时动词不变，所以中国学生讲故事时常常要么全用现在时，要么全用 passé composé：「j'ai été malade」「il a été dans ma poche」。但故事里的状态和描述几乎总是用 imparfait：j'**étais** malade，il **était** dans ma poche。第二个错误正相反：用 imparfait 说事件，比如「Soudain, Léa tombait」。突然发生的事要用 passé composé：Léa **est tombée**。简单的检验：如果中文能说「正在……」「那时……」，或者句子是描述，就用 imparfait；如果是一下子发生的动作（摔倒了、响了），就用 passé composé。",
+      "table": [
+        [
+          "imparfait",
+          "背景、描述、状态、正在进行的动作",
+          "Il neigeait. / J'étais malade."
+        ],
+        [
+          "passé composé",
+          "事件、一次性且已完成的动作",
+          "Léa est tombée. / Nous avons pris un taxi."
+        ],
+        [
+          "imparfait + quand + passé composé",
+          "正在进行的动作被一件事打断",
+          "Je dormais quand le réveil a sonné."
+        ],
+        [
+          "soudain / tout à coup + passé composé",
+          "突然发生的事",
+          "Soudain, le téléphone a sonné."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je dormais quand le réveil a sonné.",
+          "fa": "我正在睡觉，闹钟响了。"
+        },
+        {
+          "fr": "Il pleuvait quand je suis arrivé.",
+          "fa": "我到的时候正在下雨。"
+        },
+        {
+          "fr": "Je marchais dans la rue quand j'ai vu mon voisin.",
+          "fa": "我正在街上走，看见了我的邻居。"
+        },
+        {
+          "fr": "Nous marchions dans le parc quand Léa est tombée.",
+          "fa": "我们正在公园散步，Léa 摔倒了。"
+        },
+        {
+          "fr": "Il faisait beau, mais tout à coup, il a commencé à pleuvoir.",
+          "fa": "天气本来很好，可是一下子开始下雨了。"
+        },
+        {
+          "fr": "Mon portefeuille était dans ma poche.",
+          "fa": "我的钱包当时在口袋里。"
+        },
+        {
+          "fr": "J'étais en retard : j'ai couru jusqu'au métro.",
+          "fa": "我要迟到了：一路跑到了地铁站。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ quand le réveil a sonné.",
+          "answer": "dormais",
+          "options": [
+            "dormais",
+            "ai dormi",
+            "dors"
+          ],
+          "fa": "我正在睡觉，闹钟响了。",
+          "why": "睡觉是正在进行的动作，是背景，所以用 imparfait；闹钟响是事件。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je regardais un film quand le téléphone ___.",
+          "answer": "a sonné",
+          "options": [
+            "sonnait",
+            "a sonné",
+            "sonne"
+          ],
+          "fa": "我正在看电影，电话响了。",
+          "why": "电话响是在另一个动作进行中发生的事件，所以用 passé composé。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis rentrée tôt hier soir : j'___ très fatiguée.",
+          "answer": "étais",
+          "options": [
+            "ai été",
+            "avais",
+            "étais"
+          ],
+          "fa": "昨晚我很早就回家了：我太累了。",
+          "why": "累是一种状态，解释事情的原因，所以用 imparfait：j'étais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous marchions dans le parc. Soudain, Léa ___ sur la glace.",
+          "answer": "est tombée",
+          "options": [
+            "tombait",
+            "est tombée",
+            "tombe"
+          ],
+          "fa": "我们正在公园散步。突然，Léa 在冰上摔倒了。",
+          "why": "soudain 后面是突然发生的事件，用 passé composé；tomber 用 être，主语是阴性：est tombée。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Quand je suis sortie de la maison, il ___ très fort.",
+          "answer": "neigeait",
+          "options": [
+            "neigeait",
+            "a neigé",
+            "va neiger"
+          ],
+          "fa": "我出门的时候，雪下得很大。",
+          "why": "天气是故事的背景，所以用 imparfait：il neigeait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Avant, nous prenions le métro tous les jours, mais hier, nous ___ un taxi.",
+          "answer": "avons pris",
+          "options": [
+            "prenions",
+            "prenons",
+            "avons pris"
+          ],
+          "fa": "以前我们每天坐地铁，但昨天我们打了车。",
+          "why": "hier 说的是具体的一次，不是习惯，所以用 passé composé：avons pris。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Hier soir, j'ai perdu mon portefeuille : il ___ dans la poche de mon manteau.",
+          "answer": "était",
+          "options": [
+            "a été",
+            "était",
+            "est"
+          ],
+          "fa": "昨晚我把钱包丢了：它当时在我大衣的口袋里。",
+          "why": "钱包在哪里是对状态的描述，不是事件，所以用 imparfait：était。"
+        },
+        {
+          "type": "choice",
+          "q": "在「Il pleuvait quand je suis arrivé.」这句话里，哪个动词是背景？",
+          "options": [
+            "pleuvait",
+            "suis arrivé"
+          ],
+          "answer": 0,
+          "why": "pleuvait（imparfait）描述场景；suis arrivé（passé composé）是事件。"
+        },
+        {
+          "type": "choice",
+          "q": "「我正在喝咖啡，邻居进来了。」用法语怎么说？",
+          "options": [
+            "J'ai bu un café quand mon voisin entrait.",
+            "Je buvais un café quand mon voisin entrait.",
+            "Je buvais un café quand mon voisin est entré."
+          ],
+          "answer": 2,
+          "why": "正在进行的动作用 imparfait（je buvais），打断它的事件用 passé composé（est entré）。"
+        },
+        {
+          "type": "order",
+          "fr": "Il pleuvait quand je suis sortie.",
+          "fa": "我出门的时候正在下雨。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis rentrée tôt : j'ai été malade.",
+          "right": "Je suis rentrée tôt : j'étais malade.",
+          "why": "解释事件原因的状态是背景，要用 imparfait。"
+        },
+        {
+          "wrong": "Soudain, Léa tombait.",
+          "right": "Soudain, Léa est tombée.",
+          "why": "soudain 后面是突然发生的事件，要用 passé composé。"
+        },
+        {
+          "wrong": "Je dormais quand le réveil sonnait.",
+          "right": "Je dormais quand le réveil a sonné.",
+          "why": "打断正在进行的动作的事件要用 passé composé。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les mots du récit : d'abord, ensuite, soudain, enfin",
+        "fa": "讲故事的顺序词"
+      },
+      "explain": "**故事的路标**\n一个好故事要有顺序，听的人要明白什么先发生、什么后发生。在 TEF 的口语和写作中，这些词能让你的叙述清楚、有条理：\n**d'abord**（首先）→ 故事开始\n**ensuite / puis / après**（然后、接着）→ 后面的步骤\n**soudain / tout à coup**（突然）→ 意外的事\n**enfin**（最后、终于）→ 故事结束\nsoudain 和 tout à coup 同义，都是「突然」。ensuite 和 puis 也差不多一样。\n\n**表达评价和词的位置**\n要说一件事是好是坏：好消息用 **heureusement**（幸好），坏消息用 **malheureusement**（可惜）：Heureusement, mon voisin a trouvé mon portefeuille. Malheureusement, j'étais en retard.\n这些词通常放在句首，后面加逗号：**D'abord,** j'ai cherché mes clés. **Ensuite,** j'ai appelé ma voisine. 也可以放在句中，这时前后都有逗号：..., **enfin**, j'ai retrouvé mes clés.\n\n**这些词和哪种时态搭配？**\n顺序词（d'abord、ensuite、soudain、enfin）把事件一件接一件排起来，所以通常和 **passé composé** 连用：D'abord, j'ai pris ma douche. Tout à coup, quelqu'un a crié. 而表示习惯的词，如 **d'habitude**、**chaque soir**、**autrefois**，要和 imparfait 连用，不适合用于突发事件。\n故事的结构：先用 imparfait 搭好场景（什么时候、在哪里、天气）；再用 passé composé 和这些顺序词把事件一件件说出来；最后用一句话收尾：Quelle journée !\n\n**中国学生的常见错误**\n中文口语讲故事时常常「然后……然后……然后……」。法语里，特别是在考试中，一直重复 puis 显得很弱：用 d'abord 开头，用 ensuite 或 puis 接着，用 enfin 结尾。第二个错误是混淆 **avant** 和 **d'abord**：avant 是「以前」，用于过去的习惯；d'abord 是「首先」，是故事的第一步。第三个错误是把 heureusement 和 malheureusement 用反了；记住 **mal** 是「坏」的意思。",
+      "examples": [
+        {
+          "fr": "D'abord, j'ai manqué l'autobus. Ensuite, j'ai oublié mon sac.",
+          "fa": "我先是错过了公交车，然后又把包落下了。"
+        },
+        {
+          "fr": "Il pleuvait. Soudain, j'ai glissé sur le trottoir.",
+          "fa": "当时在下雨。突然，我在人行道上滑倒了。"
+        },
+        {
+          "fr": "Tout à coup, j'ai entendu un grand bruit.",
+          "fa": "一下子，我听到一声巨响。"
+        },
+        {
+          "fr": "Heureusement, mon voisin a trouvé mon portefeuille.",
+          "fa": "幸好，我的邻居找到了我的钱包。"
+        },
+        {
+          "fr": "Malheureusement, j'étais en retard.",
+          "fa": "可惜，我当时已经迟到了。"
+        },
+        {
+          "fr": "Enfin, je suis arrivée au bureau à dix heures.",
+          "fa": "最后，我十点才到办公室。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "___, j'ai pris ma douche. Ensuite, j'ai préparé le café.",
+          "answer": "D'abord",
+          "options": [
+            "Enfin",
+            "D'abord",
+            "Soudain"
+          ],
+          "fa": "我先洗了个澡，然后煮了咖啡。",
+          "why": "故事的第一件事用 d'abord，下一句用 Ensuite 接着。"
+        },
+        {
+          "type": "cloze",
+          "fr": "D'abord, j'ai cherché dans mon sac, ensuite dans la voiture et, ___, j'ai retrouvé mes clés dans ma poche.",
+          "answer": "enfin",
+          "options": [
+            "enfin",
+            "d'abord",
+            "avant"
+          ],
+          "fa": "我先在包里找，又在车里找，最后在口袋里找到了钥匙。",
+          "why": "故事的最后一步和结果用 enfin。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous mangions tranquillement. ___, quelqu'un a crié dans la rue.",
+          "answer": "Tout à coup",
+          "options": [
+            "D'habitude",
+            "Chaque soir",
+            "Tout à coup"
+          ],
+          "fa": "我们正在安静地吃饭。一下子，有人在街上大喊。",
+          "why": "a crié 是突然发生的事，所以用 Tout à coup；另外两个选项表示习惯。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai oublié mon sac dans l'autobus. ___, le chauffeur a trouvé mon sac.",
+          "answer": "Heureusement",
+          "options": [
+            "Malheureusement",
+            "Heureusement",
+            "Autrefois"
+          ],
+          "fa": "我把包落在公交车上了。幸好司机找到了我的包。",
+          "why": "包找到了是好消息，所以用 Heureusement。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je voulais acheter du pain. ___, la boulangerie était fermée.",
+          "answer": "Malheureusement",
+          "options": [
+            "Malheureusement",
+            "Heureusement",
+            "D'abord"
+          ],
+          "fa": "我想买面包。可惜面包店关门了。",
+          "why": "面包店关门是坏消息，所以用 Malheureusement。"
+        },
+        {
+          "type": "choice",
+          "q": "故事里这些词的正确顺序是哪个？",
+          "options": [
+            "enfin → ensuite → d'abord",
+            "d'abord → ensuite → enfin",
+            "ensuite → enfin → d'abord"
+          ],
+          "answer": 1,
+          "why": "d'abord 是开始，ensuite 是接着，enfin 是结束。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个词和 soudain 意思相同？",
+          "options": [
+            "d'habitude",
+            "enfin",
+            "tout à coup"
+          ],
+          "answer": 2,
+          "why": "soudain 和 tout à coup 都是「突然」。"
+        },
+        {
+          "type": "order",
+          "fr": "Ensuite, j'ai appelé ma voisine.",
+          "fa": "然后我给女邻居打了电话。"
+        },
+        {
+          "type": "order",
+          "fr": "Tout à coup, j'ai entendu un grand bruit.",
+          "fa": "一下子，我听到一声巨响。"
+        }
+      ],
+      "table": [
+        [
+          "d'abord",
+          "首先",
+          "故事开始"
+        ],
+        [
+          "ensuite / puis / après",
+          "然后、接着",
+          "后面的步骤"
+        ],
+        [
+          "soudain / tout à coup",
+          "突然",
+          "意外的事（passé composé）"
+        ],
+        [
+          "enfin",
+          "最后、终于",
+          "故事结束"
+        ],
+        [
+          "heureusement",
+          "幸好",
+          "好消息"
+        ],
+        [
+          "malheureusement",
+          "可惜",
+          "坏消息"
+        ],
+        [
+          "d'habitude / chaque soir / autrefois",
+          "通常／每天晚上／从前",
+          "习惯（imparfait）"
+        ]
+      ],
+      "mistakes": [
+        {
+          "wrong": "Avant, j'ai cherché mes clés. Ensuite, j'ai appelé ma voisine.",
+          "right": "D'abord, j'ai cherché mes clés. Ensuite, j'ai appelé ma voisine.",
+          "why": "故事的第一步用 d'abord；avant 是「以前」。"
+        },
+        {
+          "wrong": "Malheureusement, j'ai retrouvé mes clés dans ma poche !",
+          "right": "Heureusement, j'ai retrouvé mes clés dans ma poche !",
+          "why": "钥匙找到了是好消息，所以用 heureusement。"
+        },
+        {
+          "wrong": "D'habitude, quelqu'un a crié dans la rue.",
+          "right": "Tout à coup, quelqu'un a crié dans la rue.",
+          "why": "突然发生的事用 tout à coup 或 soudain；d'habitude 表示习惯。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une mauvaise matinée",
+      "fa": "糟糕的早晨"
+    },
+    "context": "Lina 今天上班迟到了。同事 Marc 问她怎么了，Lina 讲了今天早上的经历。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Lina, tu arrives tard ce matin ! Qu'est-ce qui s'est passé ?",
+        "fa": "Lina，你今天早上来晚了！发生什么事了？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oh là là, quelle histoire ! Ce matin, il neigeait et il y avait de la glace sur le trottoir.",
+        "fa": "哎呀，别提了！今天早上下着雪，人行道上都是冰。"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Et tu es tombée ?",
+        "fa": "那你摔倒了？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui ! Je courais vers l'arrêt d'autobus quand j'ai glissé. Mon sac est tombé, et mon téléphone aussi.",
+        "fa": "是啊！我正往公交车站跑，结果滑倒了。我的包掉了，手机也掉了。"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Oh non ! Il est cassé ?",
+        "fa": "哎呀！摔坏了吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Heureusement, non. Un monsieur a ramassé mes affaires. Il était très gentil.",
+        "fa": "幸好没有。一位先生帮我把东西捡了起来。他人很好。"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Et l'autobus ?",
+        "fa": "那公交车呢？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Malheureusement, j'ai manqué l'autobus. J'ai attendu vingt minutes dans le froid !",
+        "fa": "可惜我错过了公交车。我在寒风里等了二十分钟！"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Pauvre Lina ! Tu veux un café chaud ?",
+        "fa": "可怜的 Lina！要来杯热咖啡吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui, merci. Mais attention : hier, j'ai renversé mon café sur mon clavier !",
+        "fa": "好，谢谢。不过小心：昨天我把咖啡洒在键盘上了！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 为什么摔倒了？",
+        "options": [
+          "因为人行道上有冰，她又在跑",
+          "因为一位先生撞到了她",
+          "因为她的包太重了"
+        ],
+        "answer": 0,
+        "why": "她说：「il y avait de la glace sur le trottoir」和「Je courais … quand j'ai glissé」。"
+      },
+      {
+        "q": "Lina 的手机怎么样了？",
+        "options": [
+          "摔坏了",
+          "掉了，但没坏",
+          "落在公交车上了"
+        ],
+        "answer": 1,
+        "why": "手机掉了（「mon téléphone aussi」），Marc 问「Il est cassé ?」时，Lina 回答：「Heureusement, non」。"
+      },
+      {
+        "q": "Lina 等下一班公交车等了多久？",
+        "options": [
+          "十分钟",
+          "十二分钟",
+          "二十分钟"
+        ],
+        "answer": 2,
+        "why": "她说：「J'ai attendu vingt minutes dans le froid」。"
+      },
+      {
+        "q": "昨天 Lina 发生了什么事？",
+        "options": [
+          "把咖啡洒在了键盘上",
+          "错过了公交车",
+          "把包丢了"
+        ],
+        "answer": 0,
+        "why": "最后她说：「hier, j'ai renversé mon café sur mon clavier」。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Une histoire incroyable",
+      "fa": "一段难以置信的经历"
+    },
+    "kind": "courriel",
+    "fr": "Objet : Une histoire incroyable !\n\nSalut Mei,\nTu ne vas pas croire mon histoire ! Samedi après-midi, je faisais mes courses au marché Jean-Talon. Il faisait froid et il y avait beaucoup de monde. D'abord, j'ai acheté des légumes. Ensuite, j'ai voulu payer un café, mais mon portefeuille n'était pas dans ma poche ! J'ai cherché partout. J'étais très inquiète : mes cartes et mon argent étaient dans ce portefeuille. Soudain, quelqu'un a crié : « Madame ! Madame ! » C'était le vendeur de légumes : il avait mon portefeuille dans la main ! Heureusement, mon argent était toujours là. Enfin, j'ai payé mon café et j'ai offert un café au vendeur. J'ai eu de la chance, non ?\nÀ bientôt,\nLina",
+    "fa": "主题：一段难以置信的经历！\n\n你好，Mei：\n你肯定不会相信我的经历！星期六下午，我在让-塔隆市场（marché Jean-Talon）买东西。天很冷，人很多。我先买了蔬菜。然后我想买杯咖啡，可是钱包不在口袋里！我到处找。我很着急：我的卡和钱都在那个钱包里。突然，有人喊：「女士！女士！」是卖菜的摊主：他手里拿着我的钱包！幸好我的钱都还在。最后，我付了咖啡钱，还请摊主喝了一杯咖啡。我运气不错吧？\n回头见，\nLina",
+    "questions": [
+      {
+        "q": "Lina 星期六下午在哪里？",
+        "options": [
+          "在她家附近的一家咖啡馆",
+          "在让-塔隆市场",
+          "在公交车上"
+        ],
+        "answer": 1,
+        "why": "她写道：「je faisais mes courses au marché Jean-Talon」。"
+      },
+      {
+        "q": "Lina 什么时候发现钱包不见了？",
+        "options": [
+          "她想付咖啡钱的时候",
+          "她买蔬菜的时候",
+          "她回到家的时候"
+        ],
+        "answer": 0,
+        "why": "文中写道：「j'ai voulu payer un café, mais mon portefeuille n'était pas dans ma poche」。"
+      },
+      {
+        "q": "钱包在谁手里？",
+        "options": [
+          "她的朋友 Mei",
+          "市场里的一位女士",
+          "卖菜的摊主"
+        ],
+        "answer": 2,
+        "why": "文中写道：「C'était le vendeur de légumes : il avait mon portefeuille dans la main」。"
+      },
+      {
+        "q": "Lina 最后做了什么？",
+        "options": [
+          "报了警",
+          "请摊主喝了一杯咖啡",
+          "没喝咖啡就回家了"
+        ],
+        "answer": 1,
+        "why": "文中写道：「j'ai payé mon café et j'ai offert un café au vendeur」。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "讲故事的语调：节奏组",
+    "explain": "法语没有声调，这一点和中文完全不同。中文每个字都有自己的声调，法语却不是一个词一个词地强调。句子被分成几个小的「节奏组」，只有每组的最后一个音节稍微拉长。在句子中间，每组末尾的声音往上扬；到句子结尾，声音往下降。在 d'abord、soudain 这类词后面，还要稍微停顿一下。\n\n中国学生容易给每个音节都加上「声调」，或者每个词都一样重，听起来一顿一顿的。试着把每个节奏组当成一个长词，一口气平稳地说出来，只在组末变化音高。例句中的 / 表示节奏组的界限。",
+    "examples": [
+      {
+        "fr": "Hier soir, / je regardais un film / quand le téléphone a sonné.",
+        "fa": "三个组：soir 和 film 处声音上扬，sonné 处下降。"
+      },
+      {
+        "fr": "D'abord, / j'ai cherché mes clés.",
+        "fa": "d'abord 后面稍作停顿。"
+      },
+      {
+        "fr": "Soudain, / j'ai entendu un grand bruit.",
+        "fa": "soudain 后面稍作停顿；bruit 处声音下降。"
+      },
+      {
+        "fr": "Il faisait froid / et il neigeait.",
+        "fa": "两个组：froid 处上扬，neigeait 处下降。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 5 到 6 句话讲一件这周发生在你身上的小事（真实的或虚构的都可以）：先交代场景，再按顺序讲发生了什么。",
+    "minWords": 45,
+    "model": "Hier matin, il pleuvait et j'étais en retard. D'abord, j'ai couru jusqu'à l'arrêt, mais j'ai manqué l'autobus. Ensuite, j'ai pris un taxi. Dans le taxi, j'ai cherché mon portefeuille : il n'était pas dans mon sac ! Heureusement, j'avais un peu d'argent dans ma poche. Enfin, je suis arrivée au bureau à neuf heures et demie. Quelle matinée !",
+    "checklist": [
+      "用 imparfait 写了场景（天气、自己的状态）",
+      "用 passé composé 写了事件",
+      "用了 d'abord、ensuite 和 enfin",
+      "有一句用了 heureusement 或 malheureusement"
+    ]
+  },
+  "speaking": {
+    "prompt": "给朋友讲一次你把东西落下或弄丢的经历：你当时在哪里，发生了什么，最后结果怎样。",
+    "model": "La semaine dernière, j'étais au café avec une amie. Il y avait beaucoup de monde. Quand je suis partie, j'ai oublié mon téléphone sur la table. Dans le métro, j'ai cherché dans mon sac : pas de téléphone ! Je suis retournée au café. Heureusement, le serveur avait mon téléphone.",
+    "hints": [
+      "La semaine dernière, j'étais ...",
+      "D'abord, ... Ensuite, ...",
+      "Soudain, ...",
+      "Heureusement, ..."
+    ]
+  },
+  "tefTip": "TEF Canada 写作 A 部分要你续写一则社会新闻，考的正是这个能力：背景用 imparfait，事件用 passé composé，顺序用 d'abord、ensuite、soudain、enfin。每天用三句话写一件你当天的小事。"
+}

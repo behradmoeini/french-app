@@ -1,0 +1,1091 @@
+{
+  "id": "b1-10",
+  "level": "B1",
+  "order": 10,
+  "emoji": "♻️",
+  "title": {
+    "fr": "Consommation et environnement",
+    "fa": "消费与环境",
+    "en": "Consumption and environment"
+  },
+  "goals": [
+    "能说明一个问题的原因和结果（comme、puisque、à cause de、grâce à、c'est pourquoi、par conséquent）",
+    "能用 pour que + subjonctif 表达目的",
+    "能谈论回收、能源和消费习惯，并发表看法"
+  ],
+  "vocab": [
+    {
+      "fr": "l'environnement",
+      "fa": "环境",
+      "en": "environment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce produit est mauvais pour l'environnement.",
+        "fa": "这个产品对环境不好。"
+      },
+      "note": "有两个鼻化元音（en 和 ment），但中间的 onn 不是鼻化音。"
+    },
+    {
+      "fr": "la consommation",
+      "fa": "消费；消耗",
+      "en": "consumption",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Notre consommation d'eau a beaucoup baissé.",
+        "fa": "我们的用水量大大减少了。"
+      },
+      "note": "动词：consommer。消费者：le consommateur。"
+    },
+    {
+      "fr": "gaspiller",
+      "fa": "浪费",
+      "en": "to waste",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne gaspille pas l'eau chaude !",
+        "fa": "别浪费热水！"
+      },
+      "note": "名词：le gaspillage（浪费）。"
+    },
+    {
+      "fr": "le déchet",
+      "fa": "垃圾；废物",
+      "en": "waste; rubbish",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous produisons trop de déchets.",
+        "fa": "我们产生的垃圾太多了。"
+      },
+      "note": "通常用复数：les déchets。t 不发音。"
+    },
+    {
+      "fr": "le bac",
+      "fa": "（回收）桶；箱",
+      "en": "bin",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mets les bouteilles dans le bac bleu.",
+        "fa": "把瓶子放进蓝色的桶里。"
+      },
+      "note": "在魁北克：le bac de recyclage（一般是蓝色）和放堆肥的 le bac brun。c 要发音。"
+    },
+    {
+      "fr": "recycler",
+      "fa": "回收利用",
+      "en": "to recycle",
+      "pos": "v",
+      "ex": {
+        "fr": "On peut recycler le papier et le verre.",
+        "fa": "纸和玻璃都可以回收。"
+      },
+      "note": "名词：le recyclage。y 读 [i]：[ʁəsikle]。"
+    },
+    {
+      "fr": "trier",
+      "fa": "分类；挑拣",
+      "en": "to sort",
+      "pos": "v",
+      "ex": {
+        "fr": "Je trie mes déchets chaque soir.",
+        "fa": "我每天晚上给垃圾分类。"
+      },
+      "note": "名词：le tri（分类）。“垃圾分类”就是 le tri des déchets。"
+    },
+    {
+      "fr": "jetable",
+      "fa": "一次性的",
+      "en": "disposable",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'évite les verres jetables.",
+        "fa": "我尽量不用一次性杯子。"
+      },
+      "note": "来自 jeter（扔掉）+ -able（可……的）。"
+    },
+    {
+      "fr": "réutilisable",
+      "fa": "可重复使用的",
+      "en": "reusable",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'apporte toujours un sac réutilisable.",
+        "fa": "我总是带一个可重复使用的袋子。"
+      }
+    },
+    {
+      "fr": "l'emballage",
+      "fa": "包装",
+      "en": "packaging",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce produit a trop d'emballage.",
+        "fa": "这个产品的包装太多了。"
+      },
+      "note": "以 -age 结尾的名词是阳性。开头的 em 是鼻化音。"
+    },
+    {
+      "fr": "les changements climatiques",
+      "fa": "气候变化",
+      "en": "climate change",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les changements climatiques touchent tout le Canada.",
+        "fa": "气候变化影响着整个加拿大。"
+      },
+      "note": "在加拿大一般用复数；在法国更常说 le réchauffement climatique（全球变暖）。"
+    },
+    {
+      "fr": "polluer",
+      "fa": "污染",
+      "en": "to pollute",
+      "pos": "v",
+      "ex": {
+        "fr": "Les vieilles voitures polluent beaucoup.",
+        "fa": "旧汽车污染很严重。"
+      },
+      "note": "名词：la pollution（污染）。形容词：pollué（被污染的）。"
+    },
+    {
+      "fr": "réduire",
+      "fa": "减少；降低",
+      "en": "to reduce",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous devons réduire nos déchets.",
+        "fa": "我们必须减少垃圾。"
+      },
+      "note": "变位和 conduire 一样：je réduis、nous réduisons。过去分词：réduit。"
+    },
+    {
+      "fr": "protéger",
+      "fa": "保护",
+      "en": "to protect",
+      "pos": "v",
+      "ex": {
+        "fr": "Ces lois protègent les forêts.",
+        "fa": "这些法律保护森林。"
+      },
+      "note": "直接接宾语（不加 de）：protéger la nature。名词：la protection。"
+    },
+    {
+      "fr": "la ressource",
+      "fa": "（自然）资源",
+      "en": "resource",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'eau est une ressource précieuse.",
+        "fa": "水是一种宝贵的资源。"
+      },
+      "note": "拼写有两个 s。les ressources naturelles = 自然资源。"
+    },
+    {
+      "fr": "durable",
+      "fa": "可持续的；耐用的",
+      "en": "sustainable; long-lasting",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'achète des vêtements durables.",
+        "fa": "我买耐穿的衣服。"
+      },
+      "note": "来自动词 durer（持续）。le développement durable = 可持续发展。"
+    },
+    {
+      "fr": "le compost",
+      "fa": "堆肥",
+      "en": "compost",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je mets les restes de légumes au compost.",
+        "fa": "我把剩菜叶放进堆肥里。"
+      },
+      "note": "例外：词尾的 s 和 t 都发音；om 是鼻化音。"
+    },
+    {
+      "fr": "usagé",
+      "fa": "二手的；用过的",
+      "en": "used; second-hand",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'ai acheté un vélo usagé.",
+        "fa": "我买了一辆二手自行车。"
+      },
+      "note": "魁北克常用；在法国更多说 d'occasion。"
+    },
+    {
+      "fr": "réparer",
+      "fa": "修理",
+      "en": "to repair",
+      "pos": "v",
+      "ex": {
+        "fr": "Je préfère réparer mon vieux téléphone.",
+        "fa": "我宁愿修我的旧手机。"
+      },
+      "note": "名词：la réparation。"
+    },
+    {
+      "fr": "la conséquence",
+      "fa": "后果；结果",
+      "en": "consequence",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La pollution a des conséquences sur la santé.",
+        "fa": "污染会对健康造成影响。"
+      },
+      "note": "反义词：la cause（原因）。搭配 sur：des conséquences sur…（对……的影响）。"
+    },
+    {
+      "fr": "à cause de",
+      "fa": "因为；由于（多指坏事或中性）",
+      "en": "because of",
+      "pos": "prep",
+      "ex": {
+        "fr": "Le parc est fermé à cause de la tempête.",
+        "fa": "公园因为暴风雨关闭了。"
+      },
+      "note": "后面接名词，不接句子。缩合：à cause du bruit、à cause des voitures。"
+    },
+    {
+      "fr": "grâce à",
+      "fa": "多亏；幸亏（好事）",
+      "en": "thanks to",
+      "pos": "prep",
+      "ex": {
+        "fr": "Grâce à toi, je recycle mieux.",
+        "fa": "多亏了你，我回收做得更好了。"
+      },
+      "note": "只用于好的结果。缩合：grâce au compost、grâce aux bénévoles。"
+    },
+    {
+      "fr": "puisque",
+      "fa": "既然",
+      "en": "since; seeing that",
+      "pos": "conj",
+      "ex": {
+        "fr": "Puisque tu es là, aide-moi à trier.",
+        "fa": "既然你在这儿，帮我分一下垃圾吧。"
+      },
+      "note": "引出对方也知道的原因，和中文“既然”很像。元音前：puisqu'il。"
+    },
+    {
+      "fr": "car",
+      "fa": "因为（书面）",
+      "en": "for; because",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je marche, car c'est bon pour la santé.",
+        "fa": "我走路，因为这对健康有好处。"
+      },
+      "note": "偏书面，永远不放在句首。和英语的 car（汽车）毫无关系！"
+    },
+    {
+      "fr": "c'est pourquoi",
+      "fa": "所以；正因为如此",
+      "en": "that's why",
+      "pos": "expr",
+      "ex": {
+        "fr": "L'autobus est gratuit, c'est pourquoi je le prends.",
+        "fa": "公交车是免费的，所以我坐公交。"
+      },
+      "note": "口语里也常听到 c'est pour ça que。"
+    },
+    {
+      "fr": "par conséquent",
+      "fa": "因此",
+      "en": "consequently",
+      "pos": "adv",
+      "ex": {
+        "fr": "Il n'a pas neigé ; par conséquent, la piste est fermée.",
+        "fa": "没下雪，因此滑雪道关闭了。"
+      },
+      "note": "比 donc 正式，写信和议论文里很好用。"
+    },
+    {
+      "fr": "pour que",
+      "fa": "为了让；以便",
+      "en": "so that",
+      "pos": "conj",
+      "ex": {
+        "fr": "Je parle lentement pour que tu comprennes.",
+        "fa": "我说慢一点，好让你听懂。"
+      },
+      "note": "后面一定用 subjonctif（虚拟式）。"
+    },
+    {
+      "fr": "entraîner",
+      "fa": "导致；带来",
+      "en": "to lead to; to cause",
+      "pos": "v",
+      "ex": {
+        "fr": "Ce choix entraîne des coûts importants.",
+        "fa": "这个选择会带来很大的开支。"
+      },
+      "note": "另一个意思是“训练”：s'entraîner = 练习、训练。"
+    },
+    {
+      "fr": "le geste",
+      "fa": "（小的）举动；行为；手势",
+      "en": "action; gesture",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Fermer le robinet est un geste simple.",
+        "fa": "关水龙头是一个简单的举动。"
+      },
+      "note": "les gestes écologiques = 日常生活中保护环境的小举动。"
+    },
+    {
+      "fr": "renouvelable",
+      "fa": "可再生的",
+      "en": "renewable",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le vent est une énergie renouvelable.",
+        "fa": "风能是一种可再生能源。"
+      },
+      "note": "来自 renouveler（更新）。阴阳性同形。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je trie mes déchets tous les jours.",
+      "fa": "我每天都给垃圾分类。",
+      "en": "I sort my waste every day."
+    },
+    {
+      "fr": "Il faut réduire notre consommation d'énergie.",
+      "fa": "我们得减少能源消耗。",
+      "en": "We must reduce our energy consumption."
+    },
+    {
+      "fr": "Grâce au recyclage, on gaspille moins.",
+      "fa": "多亏了回收，我们浪费得少了。",
+      "en": "Thanks to recycling, we waste less."
+    },
+    {
+      "fr": "À cause du plastique, les rivières sont polluées.",
+      "fa": "因为塑料，河流被污染了。",
+      "en": "Because of plastic, the rivers are polluted."
+    },
+    {
+      "fr": "Éteins la lumière pour économiser l'électricité.",
+      "fa": "关灯省电。",
+      "en": "Turn off the light to save electricity."
+    },
+    {
+      "fr": "J'achète souvent des vêtements usagés.",
+      "fa": "我经常买二手衣服。",
+      "en": "I often buy second-hand clothes."
+    },
+    {
+      "fr": "Apporte ton sac pour qu'on évite le plastique.",
+      "fa": "带上你的袋子，这样我们就不用塑料袋了。",
+      "en": "Bring your bag so that we avoid plastic."
+    },
+    {
+      "fr": "Comme il pleut, je prends l'autobus.",
+      "fa": "因为下雨，我坐公交车。",
+      "en": "As it's raining, I'm taking the bus."
+    },
+    {
+      "fr": "C'est pourquoi je fais du covoiturage.",
+      "fa": "所以我拼车。",
+      "en": "That's why I carpool."
+    },
+    {
+      "fr": "Chaque petit geste compte.",
+      "fa": "每一个小举动都很重要。",
+      "en": "Every little action counts."
+    },
+    {
+      "fr": "Ça entraîne beaucoup de gaspillage.",
+      "fa": "这会造成很多浪费。",
+      "en": "That leads to a lot of waste."
+    },
+    {
+      "fr": "Qu'est-ce qu'on peut faire, concrètement ?",
+      "fa": "具体来说，我们能做些什么？",
+      "en": "What can we do, in practical terms?"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "La cause et la conséquence",
+        "fa": "表达原因和结果"
+      },
+      "explain": "**写作和口语中的因果**\n在 TEF 的写作和口语部分，你要不断说明“为什么”和“结果怎样”。到目前为止，你用 parce que（因为）表示原因，用 donc 和 alors（所以）表示结果。先记住一条规则：有的连接词后面接**句子**（主语 + 动词），有的只接**名词**。parce que、comme、puisque 和 car 接句子：parce qu'il pleut。而 à cause de 和 grâce à 只接名词：à cause de la pluie。在 il、elle、on 前面，e 要省音：parce qu'il、puisqu'on。\n\n**接句子的原因：comme、puisque、car**\n• **comme**（由于）总是放在**句首**，原因在前、结果在后：Comme il fait froid, je reste à la maison.\n• **puisque**（既然）引出对方也知道的原因：Puisque tu es là, aide-moi à trier les bouteilles.\n• **car**（因为）意思和 parce que 一样，但更书面，而且只能放在**句子中间**、结果之后：Je trie mes déchets, car je veux protéger l'environnement。不要用 car 开头。\n\n**接名词的原因：à cause de 和 grâce à**\n• **à cause de** + 名词 = 因为、由于；用于坏的或中性的原因：L'air est mauvais à cause des voitures.\n• **grâce à** + 名词 = 多亏、幸亏；用于好的原因：Grâce au compost, nous jetons moins de déchets.\nde 和 à 遇到 le、les 要缩合：à cause **du** bruit、à cause **des** voitures、grâce **au** recyclage、grâce **aux** bénévoles；遇到 la 和 l' 不缩合：grâce à la Ville、grâce à l'aide de mes voisins。动词 **entraîner** 也表示“导致、带来”：Le gaspillage entraîne des factures élevées.\n\n**结果：donc、c'est pourquoi、par conséquent**\n• **donc**（所以）：简单、到处都能用，一般放在句子中间。\n• **c'est pourquoi**（正因为如此、所以）放在逗号后或下一句句首，本身后面不加逗号：Le plastique pollue, c'est pourquoi j'apporte un sac réutilisable.\n• **par conséquent**（因此）更正式，写信和议论文里很好用；一般放在句号或分号后面，后面加逗号。\n别把原因和结果弄反：car 和 puisque 后面是**原因**，c'est pourquoi 和 par conséquent 后面是**结果**。\n\n**中国学生的陷阱**\n中文的“因为”后面名词、句子都能接（“因为下雪”“因为天在下雪”），所以中国学生常写 « à cause de il neige » 或 « parce que la neige »。两个都错：要么 à cause de la neige，要么 parce qu'il neige。第二个陷阱：中文习惯“因为……所以……”成对使用，但法语不说 « Parce que…, donc… »，一个连接词就够了；句首的“因为”用 comme，不要用 car。第三：好事不用 à cause de，要说 grâce à votre aide。",
+      "table": [
+        [
+          "comme + phrase (au début)",
+          "Comme il neige, l'école est fermée.",
+          "由于下雪，学校停课了。"
+        ],
+        [
+          "puisque + phrase",
+          "Puisque tu es là, aide-moi.",
+          "既然你在这儿，帮帮我。"
+        ],
+        [
+          "car + phrase (au milieu)",
+          "Je trie mes déchets, car je veux protéger l'environnement.",
+          "我给垃圾分类，因为我想保护环境。"
+        ],
+        [
+          "à cause de + nom",
+          "à cause du bruit / à cause des voitures",
+          "因为噪音 / 因为汽车（负面）"
+        ],
+        [
+          "grâce à + nom",
+          "grâce au recyclage / grâce aux bénévoles",
+          "多亏了回收 / 多亏了志愿者（正面）"
+        ],
+        [
+          "donc / c'est pourquoi",
+          "Il pleut, c'est pourquoi je reste ici.",
+          "在下雨，所以我留在这里。"
+        ],
+        [
+          "par conséquent (écrit)",
+          "Les étés sont plus chauds ; par conséquent, on consomme plus d'électricité.",
+          "夏天越来越热，因此我们用电更多了。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Comme les emballages coûtent cher, plusieurs magasins encouragent les sacs réutilisables.",
+          "fa": "由于包装成本很高，好几家商店鼓励顾客用可重复使用的袋子。"
+        },
+        {
+          "fr": "Puisque tu ne répares plus ce vieux vélo, donne-le à ton voisin.",
+          "fa": "既然你不再修这辆旧自行车了，就把它送给你的邻居吧。"
+        },
+        {
+          "fr": "J'achète des produits locaux, car ils voyagent moins.",
+          "fa": "我买本地产品，因为它们的运输距离更短。"
+        },
+        {
+          "fr": "L'air est mauvais à cause des voitures.",
+          "fa": "因为汽车，空气很差。"
+        },
+        {
+          "fr": "Grâce au compost, nous jetons deux fois moins de déchets.",
+          "fa": "多亏了堆肥，我们扔的垃圾少了一半。"
+        },
+        {
+          "fr": "Le plastique jetable pollue les rivières, c'est pourquoi j'apporte un sac réutilisable.",
+          "fa": "一次性塑料污染河流，所以我带可重复使用的袋子。"
+        },
+        {
+          "fr": "Les étés sont plus chauds ; par conséquent, on consomme plus d'électricité.",
+          "fa": "夏天越来越热，因此我们用电更多了。"
+        },
+        {
+          "fr": "Gaspiller l'énergie entraîne des factures élevées.",
+          "fa": "浪费能源会导致账单很高。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je reste à la maison à cause de il neige.",
+          "right": "Je reste à la maison parce qu'il neige.",
+          "why": "à cause de 后面只能接名词（à cause de la neige）；要接句子得用 parce que。"
+        },
+        {
+          "wrong": "Car il fait froid, je reste à la maison.",
+          "right": "Comme il fait froid, je reste à la maison.",
+          "why": "car 永远不放在句首；句首的原因用 comme 表达。"
+        },
+        {
+          "wrong": "Grâce à le recyclage, on jette moins.",
+          "right": "Grâce au recyclage, on jette moins de déchets.",
+          "why": "à 和 le 要缩合成 au。"
+        },
+        {
+          "wrong": "J'ai réussi à cause de votre aide.",
+          "right": "J'ai réussi grâce à votre aide.",
+          "why": "好的原因用 grâce à；à cause de 带有负面或中性色彩。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "___ il fait très froid, on consomme plus d'énergie.",
+          "answer": "Comme",
+          "options": [
+            "Car",
+            "Comme",
+            "Donc",
+            "À cause de"
+          ],
+          "fa": "由于天气很冷，我们消耗的能源更多。",
+          "why": "放在句首、结果之前的原因用 comme；car 不能放句首，à cause de 后面要接名词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ transport en commun, il y a moins de voitures au centre-ville.",
+          "answer": "Grâce au",
+          "options": [
+            "Grâce à",
+            "Grâce au",
+            "Parce que",
+            "Comme"
+          ],
+          "fa": "多亏了公共交通，市中心的汽车少了。",
+          "why": "结果是好的，后面又是名词：grâce à + le transport → grâce au。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les sacs en plastique polluent les rivières ; ___, plusieurs villes les ont interdits.",
+          "answer": "par conséquent",
+          "options": [
+            "parce que",
+            "par conséquent",
+            "puisque",
+            "à cause de"
+          ],
+          "fa": "塑料袋污染河流；因此好几个城市禁止使用塑料袋。",
+          "why": "第二句是第一句的结果，所以需要表示结果的词：par conséquent。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous prenons le métro pour aller au travail, ___ il est plus rapide que l'auto.",
+          "answer": "car",
+          "options": [
+            "donc",
+            "car",
+            "c'est pourquoi",
+            "à cause de"
+          ],
+          "fa": "我们坐地铁上班，因为地铁比汽车快。",
+          "why": "第二句是第一句的原因，不是结果；car = 因为，后面接句子。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y avait trop de déchets dans le parc, ___ les résidents ont organisé une journée de nettoyage.",
+          "answer": "c'est pourquoi",
+          "options": [
+            "parce que",
+            "car",
+            "c'est pourquoi",
+            "puisque"
+          ],
+          "fa": "公园里垃圾太多了，所以居民们组织了一次清洁日。",
+          "why": "清洁日是垃圾太多的结果，所以用 c'est pourquoi；其他三个选项都引出原因。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ tu ne te sers plus de ce vélo, donne-le à quelqu'un !",
+          "answer": "Puisque",
+          "options": [
+            "Car",
+            "Donc",
+            "Puisque",
+            "À cause de"
+          ],
+          "fa": "既然你不再用这辆自行车了，就把它送人吧！",
+          "why": "双方都知道的原因，放在句首：puisque（既然）。"
+        },
+        {
+          "type": "choice",
+          "q": "“多亏您的帮助”（好的结果）用法语怎么说？",
+          "options": [
+            "à cause de votre aide",
+            "grâce à votre aide",
+            "parce que votre aide"
+          ],
+          "answer": 1,
+          "why": "好的原因用 grâce à + 名词；à cause de 带负面色彩，parce que 后面要接句子。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je reste à la maison parce que la neige.",
+            "Je reste à la maison à cause de il neige.",
+            "Je reste à la maison à cause de la neige."
+          ],
+          "answer": 2,
+          "why": "à cause de + 名词（la neige）。如果想接句子，要说 parce qu'il neige。"
+        },
+        {
+          "type": "order",
+          "fr": "Comme il pleut, je prends l'autobus.",
+          "fa": "因为下雨，我坐公交车。"
+        },
+        {
+          "type": "order",
+          "fr": "Grâce au recyclage, on jette moins de déchets.",
+          "fa": "多亏了回收，我们扔的垃圾少了。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Pour que + subjonctif",
+        "fa": "表达目的：pour que + subjonctif"
+      },
+      "explain": "**目的：pour + 动词原形，还是 pour que + subjonctif？**\n表达目的（“为了……”“好让……”）有两种结构，选哪个取决于**主语**。如果两个动词的主语相同，用 **pour + 动词原形**（A2 学过）：Je prends mon vélo **pour moins polluer**（骑车的是我，少污染的也是我）。如果主语不同，用 **pour que + subjonctif**：Je t'explique **pour que tu comprennes**（我解释，你听懂）。在信件和正式文章里，**afin de** + 动词原形和 **afin que** + subjonctif 意思相同。在 il、elle、on、ils 前 e 要省音：pour qu'il、pour qu'on。\n\n**subjonctif 的构成（复习）**\n规则动词：取现在时 ils 的词根，加上词尾 e、es、e、ions、iez、ent：ils comprennent → qu'il comprenne；ils entendent → que tu entendes；ils durent → qu'ils durent。几个常用动词不规则：\nêtre → que je sois、qu'il soit、qu'ils soient\navoir → que j'aie、qu'il ait、qu'ils aient\nfaire → que je fasse、que vous fassiez\npouvoir → que je puisse、qu'ils puissent\nsavoir → qu'il sache；aller → qu'il aille\n\n**中文不变，法语要变**\n中文说“我解释，好让你**听懂**”“放桶是为了让居民**能**做堆肥”，动词本身没有任何变化。法语却要求 pour que 后面的动词换成 subjonctif 形式。所以只要中文里有“为了让 / 好让 + 另一个人做某事”，法语就用 pour que + subjonctif：pour que les résidents **puissent** composter。再比如：On affiche les règles en trois langues pour que tout le monde comprenne.（主语不同：on / tout le monde。）否定也简单，ne … pas 放在 subjonctif 动词两边：pour que vous ne **fassiez** pas d'erreur。pour que 后面绝对不能用将来时（pourront）或动词原形（pouvoir）。\n\n**两个常见错误**\n第一：pour que 后面用直陈式，比如 « pour que tu comprends »；正确的是 pour que tu **comprennes**。第二：主语相同还用 pour que，比如 « Je travaille pour que je gagne ma vie »。工作的人和挣钱的人是同一个人，就要说 Je travaille **pour gagner** ma vie。动笔前问自己一个关键问题：“第二个动词的主语和第一个一样吗？”一样，用 pour + 动词原形；不一样，用 pour que + subjonctif。",
+      "table": [
+        [
+          "même sujet : pour + infinitif",
+          "Je prends mon vélo pour moins polluer.",
+          "我骑自行车，为了少污染。"
+        ],
+        [
+          "sujets différents : pour que + subjonctif",
+          "Je t'explique pour que tu comprennes.",
+          "我给你解释，好让你听懂。"
+        ],
+        [
+          "être",
+          "pour que je sois / qu'il soit / qu'ils soient",
+          "为了让我 / 他 / 他们是……"
+        ],
+        [
+          "avoir",
+          "pour que j'aie / qu'il ait / qu'ils aient",
+          "为了让我 / 他 / 他们有……"
+        ],
+        [
+          "faire",
+          "pour que je fasse / que vous fassiez",
+          "为了让我 / 你们做……"
+        ],
+        [
+          "pouvoir",
+          "pour que je puisse / qu'ils puissent",
+          "为了让我 / 他们能……"
+        ],
+        [
+          "verbes réguliers",
+          "qu'il comprenne / qu'il entende / qu'ils durent",
+          "为了让他明白 / 听见 / 让它们用得久"
+        ],
+        [
+          "à l'écrit",
+          "afin de + infinitif / afin que + subjonctif",
+          "= pour / pour que"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "La Ville distribue des bacs pour que les résidents puissent composter.",
+          "fa": "市政府发放垃圾桶，让居民可以做堆肥。"
+        },
+        {
+          "fr": "Parlez plus fort pour que tout le monde vous entende.",
+          "fa": "请大声一点，好让大家都能听见您。"
+        },
+        {
+          "fr": "Nous réparons nos appareils pour qu'ils durent plus longtemps.",
+          "fa": "我们修理电器，让它们用得更久。"
+        },
+        {
+          "fr": "Les écoles enseignent le tri pour que les élèves aient de bonnes habitudes.",
+          "fa": "学校教垃圾分类，让学生养成好习惯。"
+        },
+        {
+          "fr": "Je vous montre le bac brun pour que vous ne fassiez pas d'erreur.",
+          "fa": "我给您看看棕色的桶，免得您弄错。"
+        },
+        {
+          "fr": "La Ville publie un guide afin que tout le monde sache trier ses déchets.",
+          "fa": "市政府发布了一份指南，让每个人都知道怎么给垃圾分类。"
+        },
+        {
+          "fr": "Je débranche mes appareils pour consommer moins d'énergie.",
+          "fa": "我拔掉电器插头，为了少用电。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je t'explique pour que tu comprends.",
+          "right": "Je t'explique pour que tu comprennes.",
+          "why": "pour que 后面一定用 subjonctif，不用直陈式。"
+        },
+        {
+          "wrong": "Je travaille pour que je gagne ma vie.",
+          "right": "Je travaille pour gagner ma vie.",
+          "why": "两个动词主语相同时，用 pour + 动词原形，不用 pour que。"
+        },
+        {
+          "wrong": "On répare ce vélo pour que les enfants peuvent l'utiliser.",
+          "right": "On répare ce vélo pour que les enfants puissent l'utiliser.",
+          "why": "pouvoir 的 subjonctif 不规则：qu'ils puissent。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "La Ville installe des bacs pour que les gens ___ recycler plus facilement.",
+          "answer": "puissent",
+          "options": [
+            "peuvent",
+            "puissent",
+            "pourront",
+            "pouvoir"
+          ],
+          "fa": "市政府安装垃圾桶，让大家能更方便地回收。",
+          "why": "pour que 后面一定用 subjonctif：pouvoir → ils puissent。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'éteins le chauffage la nuit pour que la facture ___ moins élevée.",
+          "answer": "soit",
+          "options": [
+            "est",
+            "sera",
+            "soit",
+            "être"
+          ],
+          "fa": "我晚上关掉暖气，好让账单少一点。",
+          "why": "pour que 后面用 subjonctif；être 变成 elle soit。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut agir maintenant pour que nos enfants ___ un avenir.",
+          "answer": "aient",
+          "options": [
+            "aient",
+            "ont",
+            "auront",
+            "avoir"
+          ],
+          "fa": "必须现在就行动，让我们的孩子有未来。",
+          "why": "pour que 后面用 subjonctif；avoir 变成 ils aient。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je prends l'autobus ___ réduire ma consommation d'essence.",
+          "answer": "pour",
+          "options": [
+            "pour que",
+            "pour",
+            "parce que",
+            "grâce à"
+          ],
+          "fa": "我坐公交车，为了减少汽油消耗。",
+          "why": "两个动词的主语都是“我”，后面是动词原形，所以用 pour + 动词原形，不用 pour que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Explique-moi les règles du tri pour que je ne ___ pas d'erreur.",
+          "answer": "fasse",
+          "options": [
+            "fais",
+            "ferai",
+            "faire",
+            "fasse"
+          ],
+          "fa": "给我讲讲分类规则，免得我弄错。",
+          "why": "pour que 后面用 subjonctif；faire 变成 je fasse。"
+        },
+        {
+          "type": "cloze",
+          "fr": "On affiche les règles en trois langues ___ tout le monde comprenne.",
+          "answer": "pour que",
+          "options": [
+            "pour",
+            "parce que",
+            "pour que",
+            "comme"
+          ],
+          "fa": "规则用三种语言张贴出来，好让大家都看得懂。",
+          "why": "comprenne 是 subjonctif，而且主语不同（on / tout le monde）；只有 pour que 后面接 subjonctif。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je travaille pour que je gagne ma vie.",
+            "Je travaille pour gagner ma vie.",
+            "Je travaille pour que gagner ma vie."
+          ],
+          "answer": 1,
+          "why": "两个动词主语相同时，用 pour + 动词原形。"
+        },
+        {
+          "type": "choice",
+          "q": "“好让孩子们能玩”用法语怎么说？",
+          "options": [
+            "pour que les enfants peuvent jouer",
+            "pour les enfants pouvoir jouer",
+            "pour que les enfants puissent jouer"
+          ],
+          "answer": 2,
+          "why": "pour que + subjonctif：pouvoir → puissent；中文“能”不变，法语动词要变。"
+        },
+        {
+          "type": "order",
+          "fr": "Parle plus fort pour que je t'entende.",
+          "fa": "大声点说，好让我听见你。"
+        },
+        {
+          "type": "order",
+          "fr": "Je recycle pour protéger l'environnement.",
+          "fa": "我回收是为了保护环境。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Trois bacs derrière l'immeuble",
+      "fa": "楼后面的三个垃圾桶"
+    },
+    "context": "Wei 刚到蒙特利尔，还不知道垃圾分类的规则。他去问邻居 Julie。注意听 Julie 说的原因和结果。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Wei",
+        "fr": "Julie, j'ai une question. Pourquoi est-ce qu'il y a trois bacs derrière l'immeuble ?",
+        "fa": "Julie，我有个问题。楼后面为什么有三个垃圾桶？"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Parce qu'ici, on trie les déchets. Le bac bleu, c'est pour le recyclage : le papier, le verre, le plastique. Le brun, c'est pour le compost, et le dernier, pour le reste.",
+        "fa": "因为这里要给垃圾分类。蓝色的桶是回收用的：纸、玻璃、塑料。棕色的放堆肥，最后一个放其他垃圾。"
+      },
+      {
+        "s": "A",
+        "name": "Wei",
+        "fr": "Je ne savais pas ! Comme je viens d'arriver, je mets tout dans le même sac. Est-ce grave ?",
+        "fa": "我都不知道！因为我刚来，我把所有东西都扔在同一个袋子里。严重吗？"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Un peu, oui. À cause des erreurs de tri, une partie du recyclage finit à la poubelle. C'est pourquoi la Ville a envoyé un guide à tous les résidents.",
+        "fa": "有一点，是的。因为分错了，一部分可回收物最后进了垃圾堆。所以市政府给所有居民寄了一份指南。"
+      },
+      {
+        "s": "A",
+        "name": "Wei",
+        "fr": "Je ne l'ai pas reçu. Tu peux m'expliquer les règles ?",
+        "fa": "我没收到。你能给我讲讲规则吗？"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Bien sûr. Les restes de nourriture vont dans le bac brun. Grâce au compost, notre immeuble jette deux fois moins de déchets qu'avant.",
+        "fa": "当然。剩饭剩菜放进棕色的桶。多亏了堆肥，我们楼扔的垃圾比以前少了一半。"
+      },
+      {
+        "s": "A",
+        "name": "Wei",
+        "fr": "Deux fois moins ? C'est impressionnant. Et les sacs en plastique ?",
+        "fa": "少了一半？真厉害。那塑料袋呢？"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "On ne peut pas les recycler facilement, donc j'apporte toujours mes sacs réutilisables à l'épicerie.",
+        "fa": "塑料袋不容易回收，所以我去杂货店总是带自己的环保袋。"
+      },
+      {
+        "s": "A",
+        "name": "Wei",
+        "fr": "Bonne idée. Moi, j'achète souvent des produits jetables, parce que c'est pratique.",
+        "fa": "好主意。我呢，经常买一次性的东西，因为方便。"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Je comprends, mais ça coûte cher et ça pollue. Puisque tu aimes le café, je vais te prêter une tasse réutilisable pour que tu n'achètes plus de verres en carton.",
+        "fa": "我理解，但这样既贵又污染环境。既然你喜欢喝咖啡，我借你一个可重复使用的杯子，这样你就不用再买纸杯了。"
+      },
+      {
+        "s": "A",
+        "name": "Wei",
+        "fr": "Merci ! Je vais aussi demander le guide à la Ville et le coller sur le frigo pour que mes colocataires le voient.",
+        "fa": "谢谢！我也去向市政府要一份指南，贴在冰箱上，让我的室友们也能看到。"
+      },
+      {
+        "s": "B",
+        "name": "Julie",
+        "fr": "Parfait. Tu vois, chaque petit geste compte.",
+        "fa": "太好了。你看，每一个小举动都很重要。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Pourquoi Wei pose-t-il des questions à Julie ?",
+        "options": [
+          "Il veut déménager dans un autre immeuble.",
+          "Il ne connaît pas encore les règles du tri.",
+          "Il a perdu le guide de la Ville.",
+          "Il cherche un bac pour son appartement."
+        ],
+        "answer": 1,
+        "why": "他问 « Pourquoi est-ce qu'il y a trois bacs ? »，然后说 « Je ne savais pas ! Comme je viens d'arriver… »。"
+      },
+      {
+        "q": "Selon Julie, quelle est la conséquence des erreurs de tri ?",
+        "options": [
+          "Une partie des matières recyclables est jetée.",
+          "La Ville donne des amendes aux résidents.",
+          "Les bacs sont retirés de l'immeuble.",
+          "Le loyer augmente."
+        ],
+        "answer": 0,
+        "why": "Julie 说：« À cause des erreurs de tri, une partie du recyclage finit à la poubelle »。"
+      },
+      {
+        "q": "Quel résultat l'immeuble a-t-il obtenu grâce au compost ?",
+        "options": [
+          "Il paie moins de taxes.",
+          "Il a reçu un prix de la Ville.",
+          "Il jette deux fois moins de déchets.",
+          "Il a obtenu un troisième bac."
+        ],
+        "answer": 2,
+        "why": "Julie 说：« Grâce au compost, notre immeuble jette deux fois moins de déchets qu'avant »。"
+      },
+      {
+        "q": "Pourquoi Julie va-t-elle prêter une tasse à Wei ?",
+        "options": [
+          "Parce qu'il a cassé la sienne.",
+          "Pour qu'il boive moins de café.",
+          "Parce qu'elle en a trop chez elle.",
+          "Pour qu'il arrête d'acheter des verres jetables."
+        ],
+        "answer": 3,
+        "why": "« je vais te prêter une tasse réutilisable pour que tu n'achètes plus de verres en carton »；目的就在 pour que 后面。"
+      },
+      {
+        "q": "Que peut-on dire de l'attitude de Wei à la fin de la conversation ?",
+        "options": [
+          "Il est prêt à changer ses habitudes.",
+          "Il trouve les règles trop compliquées.",
+          "Il se moque des conseils de Julie.",
+          "Il préfère continuer comme avant."
+        ],
+        "answer": 0,
+        "why": "他道谢，并说要去拿指南贴在冰箱上 « pour que mes colocataires le voient »，说明他想让自己和室友都遵守规则。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Réparer plutôt que jeter : le succès des cafés-réparation",
+      "fa": "修理而不是扔掉：“修理咖啡馆”大受欢迎"
+    },
+    "kind": "article",
+    "fr": "Réparer plutôt que jeter : le succès des cafés-réparation\n\nUn samedi par mois, le sous-sol de la bibliothèque de Sherbrooke se transforme en atelier. Des bénévoles y réparent gratuitement grille-pains, lampes, vélos et vêtements. L'an dernier, grâce à eux, plus de deux tonnes d'objets ont évité la poubelle.\n\nPourquoi un tel succès ? D'abord, à cause de la hausse des prix, beaucoup de familles ne peuvent plus remplacer un appareil à la première panne. Ensuite, les gens sont de plus en plus conscients de la quantité de déchets qu'ils produisent. Comme les appareils modernes sont difficiles à ouvrir, on a souvent besoin d'aide ; c'est pourquoi ces ateliers attirent autant de monde.\n\nLes organisateurs veulent aller plus loin : ils demandent une loi pour que les fabricants soient obligés de vendre des pièces de rechange.\n\nIls ont raison. Un objet réparé, c'est de l'argent économisé et une ressource protégée. Puisque la solution existe, pourquoi continuer à gaspiller ?",
+    "fa": "修理而不是扔掉：“修理咖啡馆”大受欢迎\n\n每月有一个星期六，舍布鲁克图书馆的地下室会变成一个工作坊。志愿者在这里免费修理烤面包机、台灯、自行车和衣服。去年，多亏了他们，两吨多的物品免于被扔进垃圾桶。\n\n为什么这么受欢迎？首先，因为物价上涨，很多家庭已经无法在电器第一次出故障时就换新的。其次，人们越来越意识到自己产生的垃圾有多少。由于现代电器很难拆开，人们常常需要帮助；正因为如此，这些工作坊吸引了这么多人。\n\n组织者想更进一步：他们要求立法，让生产商必须出售备用零件。\n\n他们说得对。修好一件东西，就是省下一笔钱、保护一份资源。既然解决办法已经有了，为什么还要继续浪费呢？",
+    "questions": [
+      {
+        "q": "Que font les bénévoles à la bibliothèque de Sherbrooke ?",
+        "options": [
+          "Ils vendent des appareils usagés.",
+          "Ils réparent des objets sans faire payer.",
+          "Ils recyclent de vieux livres.",
+          "Ils donnent des cours de bricolage payants."
+        ],
+        "answer": 1,
+        "why": "文中写道：« Des bénévoles y réparent gratuitement grille-pains, lampes, vélos et vêtements »；gratuitement 就是“免费”。"
+      },
+      {
+        "q": "Quelle est une des causes du succès de ces ateliers ?",
+        "options": [
+          "L'augmentation du coût de la vie.",
+          "La fermeture de plusieurs magasins.",
+          "Une nouvelle loi sur les déchets.",
+          "Une campagne de publicité à la télévision."
+        ],
+        "answer": 0,
+        "why": "« à cause de la hausse des prix, beaucoup de familles ne peuvent plus remplacer un appareil »，也就是说物价上涨是原因之一。"
+      },
+      {
+        "q": "Pourquoi a-t-on souvent besoin d'aide pour réparer un appareil moderne ?",
+        "options": [
+          "Parce que les pièces coûtent trop cher.",
+          "Parce que les bénévoles l'exigent.",
+          "Parce qu'il est difficile à ouvrir.",
+          "Parce qu'il tombe rarement en panne."
+        ],
+        "answer": 2,
+        "why": "原因在 comme 后面：« Comme les appareils modernes sont difficiles à ouvrir, on a souvent besoin d'aide »。"
+      },
+      {
+        "q": "Que peut-on comprendre de la demande des organisateurs ?",
+        "options": [
+          "Les fabricants soutiennent déjà les ateliers.",
+          "La loi interdit de réparer ses appareils soi-même.",
+          "Les ateliers vont bientôt fermer.",
+          "Aujourd'hui, il n'est pas toujours possible d'acheter des pièces de rechange."
+        ],
+        "answer": 3,
+        "why": "他们要求立法 « pour que les fabricants soient obligés de vendre des pièces de rechange »，可见现在生产商并不总是出售零件。"
+      },
+      {
+        "q": "Quelle est la position de l'auteur de l'article ?",
+        "options": [
+          "Il reste neutre et ne donne pas son avis.",
+          "Il pense que réparer coûte plus cher qu'acheter.",
+          "Il approuve ces ateliers et critique le gaspillage.",
+          "Il préfère le recyclage à la réparation."
+        ],
+        "answer": 2,
+        "why": "作者写道 « Ils ont raison »，最后用一个问题结尾：« pourquoi continuer à gaspiller ? »。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "长单词里的鼻化元音",
+    "explain": "这一课的单词里满是鼻化元音：environnement、consommation、changement、emballage、conséquence。注意两点：\n\n1. 鼻化元音里的 n 或 m **不发音**，只是让气流同时从鼻子出来，舌头不要碰上颚。中国学生常把它读成汉语的 -n 或 -ng 韵尾（比如把 con 读成“空”，把 an 读成“昂”）；不要收这个尾音，元音鼻化后直接结束。\n\n2. 元音 + n/m 只有在后面跟**另一个辅音**或在词尾时才鼻化。如果后面是元音，或者 n/m 是双写的，就不鼻化：consommation 里 con 是鼻化音，somm 不是；environnement 里 en 和 ment 是鼻化音，ronne 不是。\n\n长单词先一个音节一个音节慢慢练，再加快速度。",
+    "examples": [
+      {
+        "fr": "l'environnement",
+        "fa": "en 和 ment 是鼻化音；中间的 ron 是普通音"
+      },
+      {
+        "fr": "la consommation",
+        "fa": "con 和 tion 是鼻化音；中间的 somma 是普通音"
+      },
+      {
+        "fr": "les changements climatiques",
+        "fa": "chan 和 ments 是鼻化音；climatiques 里没有鼻化音"
+      },
+      {
+        "fr": "un emballage important",
+        "fa": "四个鼻化元音：un、em、im、ant"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "仿照 TEF 写作 B 部分（篇幅缩小）：你在街区报纸上读到一句话：« Trier ses déchets ne sert à rien. » 用 90 到 120 个词给报纸写一封短信，说出你的看法：给出两个带因果关系的理由（grâce à、comme、par conséquent、à cause de…），举一个例子，并用 pour que 提一个建议。",
+    "minWords": 90,
+    "model": "Madame, Monsieur,\n\nJ'ai lu dans votre journal que trier ses déchets ne servait à rien. Je ne suis pas d'accord.\n\nD'abord, grâce au tri, on peut recycler le papier, le verre et le métal ; par conséquent, on utilise moins de ressources naturelles. Ensuite, comme les restes de nourriture vont au compost, nos poubelles sont deux fois moins lourdes. Dans mon immeuble, par exemple, on jette beaucoup moins qu'avant.\n\nBien sûr, certaines personnes font des erreurs à cause du manque d'information. C'est pourquoi la Ville devrait mieux expliquer les règles, pour que chacun sache quoi mettre dans chaque bac.\n\nChaque petit geste compte !\n\nMei Chen",
+    "checklist": [
+      "第一句就说明我在回应什么、我的观点是什么",
+      "我给出了两个理由，每个都有清楚的原因或结果",
+      "我至少用了三个不同的连接词（grâce à、comme、par conséquent、à cause de、c'est pourquoi）",
+      "我有一个 pour que + subjonctif 的句子",
+      "我写了一个真实的例子和一句结尾"
+    ]
+  },
+  "speaking": {
+    "prompt": "说一分钟左右：自从你住在加拿大以后（或者在你自己的城市），你为了环境改变了哪些习惯？为什么？每个习惯都说出原因或结果，承认一件你还做得不够好的事，最后用一个目的（pour que…）结尾。",
+    "model": "Depuis que j'habite à Montréal, j'ai changé plusieurs habitudes. D'abord, je trie mes déchets, parce que mon immeuble a trois bacs. Ensuite, comme le métro est près de chez moi, je n'ai pas acheté d'auto ; par conséquent, j'économise beaucoup d'argent. J'achète aussi des meubles usagés : grâce aux sites de petites annonces, c'est facile et ce n'est pas cher. Par contre, je consomme encore trop d'emballages à cause des repas à emporter. C'est pourquoi j'ai décidé de cuisiner plus souvent. Je fais ces efforts pour que mes enfants vivent sur une planète plus propre.",
+    "hints": [
+      "Depuis que j'habite ici, j'ai changé ...",
+      "Comme ..., je ...",
+      "Grâce à ..., c'est plus facile.",
+      "Par contre, à cause de ..., je ...",
+      "Je fais ces efforts pour que ..."
+    ]
+  },
+  "tefTip": "在 TEF Canada 写作 B 部分和口语里，一个好的论据 = 原因 + 结果 + 例子。不要一直重复 parce que，换用 comme、puisque、grâce à、à cause de、c'est pourquoi 和 par conséquent，文章会更连贯，语言也显得更丰富。环境和消费这个话题在阅读的新闻文章和听力材料里都经常出现。"
+}

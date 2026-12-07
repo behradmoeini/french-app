@@ -1,0 +1,984 @@
+{
+  "id": "a2-12",
+  "level": "A2",
+  "order": 12,
+  "emoji": "📝",
+  "title": {
+    "fr": "Les démarches",
+    "fa": "办手续与提问",
+    "en": "Paperwork, asking for information"
+  },
+  "goals": [
+    "在办事处或电话里，正式、礼貌地询问信息",
+    "针对一则广告提出多个不同的问题（TEF 口语 A 部分的基础）",
+    "用主谓倒装构成正式疑问句，并正确使用 tout / tous"
+  ],
+  "vocab": [
+    {
+      "fr": "la démarche",
+      "fa": "手续；办事步骤",
+      "en": "(administrative) step; procedure",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les démarches sont longues, mais simples.",
+        "fa": "手续很长，但不复杂。"
+      },
+      "note": "常用复数：faire des démarches（办手续）。"
+    },
+    {
+      "fr": "le formulaire",
+      "fa": "表格",
+      "en": "form",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Où puis-je trouver le formulaire ?",
+        "fa": "我在哪里能找到这张表格？"
+      },
+      "note": "别和 la forme 混淆：la forme 是「形状」，要填的表格是 le formulaire。"
+    },
+    {
+      "fr": "remplir",
+      "fa": "填写；装满",
+      "en": "to fill in",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai déjà rempli le formulaire.",
+        "fa": "我已经把表格填好了。"
+      },
+      "note": "变位同 finir：je remplis，nous remplissons。"
+    },
+    {
+      "fr": "signer",
+      "fa": "签名；签字",
+      "en": "to sign",
+      "pos": "v",
+      "ex": {
+        "fr": "Signez ici, en bas de la page.",
+        "fa": "请在这里签字，页面下方。"
+      },
+      "note": "gn 读作类似「尼」的音（像 nier 的开头），g 不单独发音：signer 读近似 [si-nié]。"
+    },
+    {
+      "fr": "la pièce d'identité",
+      "fa": "身份证件",
+      "en": "piece of ID",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Avez-vous une pièce d'identité avec photo ?",
+        "fa": "您有带照片的身份证件吗？"
+      }
+    },
+    {
+      "fr": "le permis de conduire",
+      "fa": "驾照",
+      "en": "driver's licence",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il faut un permis de conduire du Québec.",
+        "fa": "需要一本魁北克驾照。"
+      },
+      "note": "permis 词尾的 s 不发音。"
+    },
+    {
+      "fr": "le permis de travail",
+      "fa": "工作许可",
+      "en": "work permit",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai reçu mon permis de travail hier.",
+        "fa": "我昨天收到了工作许可。"
+      }
+    },
+    {
+      "fr": "la date de naissance",
+      "fa": "出生日期",
+      "en": "date of birth",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle est votre date de naissance ?",
+        "fa": "您的出生日期是哪天？"
+      }
+    },
+    {
+      "fr": "le document",
+      "fa": "文件；材料",
+      "en": "document",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quels documents dois-je apporter ?",
+        "fa": "我需要带哪些材料？"
+      },
+      "note": "以 -ment 结尾的名词基本都是阳性。词尾的 t 不发音。"
+    },
+    {
+      "fr": "la photocopie",
+      "fa": "复印件",
+      "en": "photocopy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il faut une photocopie de votre passeport.",
+        "fa": "需要一份您护照的复印件。"
+      }
+    },
+    {
+      "fr": "le dossier",
+      "fa": "档案；材料（一整套）",
+      "en": "file",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Votre dossier est complet, madame.",
+        "fa": "女士，您的材料齐全了。"
+      }
+    },
+    {
+      "fr": "la demande",
+      "fa": "申请",
+      "en": "application; request",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai envoyé ma demande la semaine dernière.",
+        "fa": "我上周把申请寄出去了。"
+      }
+    },
+    {
+      "fr": "le renseignement",
+      "fa": "信息；咨询",
+      "en": "(piece of) information",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais un renseignement, s'il vous plaît.",
+        "fa": "我想咨询一下，谢谢。"
+      }
+    },
+    {
+      "fr": "demander",
+      "fa": "问；请求；要求",
+      "en": "to ask (for)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai demandé un rendez-vous pour lundi.",
+        "fa": "我预约了周一。"
+      },
+      "note": "假朋友：demander 是「问、请求」，语气平和，不是英语 demand 那种强硬的「要求」。"
+    },
+    {
+      "fr": "obligatoire",
+      "fa": "必须的；强制的",
+      "en": "mandatory",
+      "pos": "adj",
+      "ex": {
+        "fr": "La photo est-elle obligatoire ?",
+        "fa": "照片是必须的吗？"
+      }
+    },
+    {
+      "fr": "valide",
+      "fa": "有效的",
+      "en": "valid",
+      "pos": "adj",
+      "ex": {
+        "fr": "Votre passeport est-il encore valide ?",
+        "fa": "您的护照还有效吗？"
+      }
+    },
+    {
+      "fr": "l'accueil",
+      "fa": "接待处；前台",
+      "en": "reception desk",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Prenez un numéro à l'accueil.",
+        "fa": "请在前台取号。"
+      },
+      "note": "读音近似 [a-keuy]，拼写很特别：-ueil（c 后面先写 u 再写 e）。"
+    },
+    {
+      "fr": "la signature",
+      "fa": "签名（名词）",
+      "en": "signature",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Votre signature est obligatoire sur ce document.",
+        "fa": "这份文件上必须有您的签名。"
+      }
+    },
+    {
+      "fr": "la petite annonce",
+      "fa": "（分类）广告；启事",
+      "en": "classified ad",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai lu votre petite annonce sur Internet.",
+        "fa": "我在网上看到了您的广告。"
+      }
+    },
+    {
+      "fr": "le tarif",
+      "fa": "价格；收费标准",
+      "en": "rate; price",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quel est le tarif pour les étudiants ?",
+        "fa": "学生的价格是多少？"
+      },
+      "note": "词尾的 f 要发音。"
+    },
+    {
+      "fr": "les heures d'ouverture",
+      "fa": "营业时间；办公时间",
+      "en": "opening hours",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelles sont vos heures d'ouverture ?",
+        "fa": "您的营业时间是什么时候？"
+      }
+    },
+    {
+      "fr": "fournir",
+      "fa": "提供；提交",
+      "en": "to provide",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous devez fournir deux photos récentes.",
+        "fa": "您必须提交两张近期照片。"
+      },
+      "note": "变位同 finir：je fournis，vous fournissez。"
+    },
+    {
+      "fr": "la preuve de résidence",
+      "fa": "住址证明",
+      "en": "proof of address",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Une facture est une preuve de résidence.",
+        "fa": "账单可以作为住址证明。"
+      }
+    },
+    {
+      "fr": "gratuit",
+      "fa": "免费的",
+      "en": "free (of charge)",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le service est gratuit pour tous les résidents.",
+        "fa": "这项服务对所有居民免费。"
+      },
+      "note": "阴性：gratuite（t 要发音）。别和 libre（自由的；有空的）混淆。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je vous appelle au sujet de votre annonce.",
+      "fa": "我打电话是想问一下您的广告。",
+      "en": "I'm calling about your ad."
+    },
+    {
+      "fr": "Pourriez-vous me donner quelques renseignements ?",
+      "fa": "您能给我提供一些信息吗？",
+      "en": "Could you give me some information?"
+    },
+    {
+      "fr": "Quels documents dois-je apporter ?",
+      "fa": "我需要带哪些材料？",
+      "en": "Which documents must I bring?"
+    },
+    {
+      "fr": "Faut-il prendre rendez-vous ?",
+      "fa": "需要预约吗？",
+      "en": "Is an appointment required?"
+    },
+    {
+      "fr": "Combien de temps faut-il attendre ?",
+      "fa": "要等多久？",
+      "en": "How long does one have to wait?"
+    },
+    {
+      "fr": "Y a-t-il des frais ?",
+      "fa": "收费吗？",
+      "en": "Are there any fees?"
+    },
+    {
+      "fr": "Où puis-je trouver le formulaire ?",
+      "fa": "我在哪里能找到表格？",
+      "en": "Where can I find the form?"
+    },
+    {
+      "fr": "Le bureau est-il ouvert le samedi ?",
+      "fa": "办事处周六开门吗？",
+      "en": "Is the office open on Saturdays?"
+    },
+    {
+      "fr": "Quelles sont vos heures d'ouverture ?",
+      "fa": "您的营业时间是什么时候？",
+      "en": "What are your opening hours?"
+    },
+    {
+      "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+      "fa": "请您再说一遍好吗？",
+      "en": "Could you repeat that, please?"
+    },
+    {
+      "fr": "J'ai rempli tous les formulaires.",
+      "fa": "我把所有表格都填好了。",
+      "en": "I have filled in all the forms."
+    },
+    {
+      "fr": "Tout est clair, merci beaucoup.",
+      "fa": "全都清楚了，非常感谢。",
+      "en": "Everything is clear, thank you very much."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "La question avec inversion",
+        "fa": "正式疑问句：主语和动词倒装"
+      },
+      "explain": "**三种问法**\n同一个问题，法语可以用三种方式问：\n口语（只靠语调上扬）：Vous avez un rendez-vous ?\n普通：**Est-ce que** vous avez un rendez-vous ?\n正式：**Avez-vous** un rendez-vous ?\n在办事处、柜台前，以及正式信件和邮件里，第三种非常常见，听起来更礼貌。中文的正式和随便主要靠用词（「您」还是「你」，加不加「请问」），句子顺序不变；但法语正式问句连**词序**都要变。好消息是：三种问法意思完全一样。再看一组：Tu parles français ? → Est-ce que vous parlez français ? → Parlez-vous français ?\n\n**构成：动词-代词**\n正式问法里，主语代词放到**动词后面**，中间用连字符连起来：vous avez → **Avez-vous** … ? 疑问词（où、quand、à quelle heure、quels）仍然放在句首：\nOù **habitez-vous** ?\nÀ quelle heure **fermez-vous** ?\nQuels documents **dois-je** apporter ?\n动词照常按主语变位：vous fermez → fermez-vous。主语是 je 时很少倒装，只有几个常用动词例外：je dois → **dois-je**；je peux 要变成特殊形式 **puis-je**：Où **puis**-je trouver le formulaire ? Puis-je payer par carte ? Dois-je prendre rendez-vous ? 其他常见例子：Pouvez-vous répéter, s'il vous plaît ? Faut-il une photo ? Acceptez-vous les cartes de crédit ?\n\n**加 -t- 和名词作主语**\n如果动词以元音结尾（a 或 e），后面跟 il、elle 或 on，为了好读，中间要加一个 **-t-**：A**-t-**il … ? Parle**-t-**elle français ? Y **a-t-il** des frais ?（不能写 Y a-il，也不能写 a-t'il）\n如果主语是**名词**，名词仍留在句首，然后在动词后面再用代词重复一次：**Le bureau** est**-il** ouvert ? **La photo** est**-elle** obligatoire ? 这个代词要和名词的性数一致：le bureau → il，la photo → elle，les documents → ils：Les documents sont-ils prêts ? Votre fils parle-t-il anglais ?这一点中文里完全没有，要特别留意名词的阴阳性。\n\n**复合过去时和常见错误**\n复合过去时（passé composé）里，只有**助动词和代词**倒装，过去分词留在后面：**Avez-vous reçu** ma demande ?（不是 Avez reçu-vous）。同样：A-t-elle signé le formulaire ? Êtes-vous allé à l'accueil ? Avez-vous rempli le formulaire ?最常见的错误是把两种问法混在一起：Est-ce que avez-vous ✗。要么用 est-ce que 加正常语序（Est-ce que vous avez … ?），要么用倒装（Avez-vous … ?），绝不能两个一起用。也别忘了连字符：Avez-vous，不是 Avez vous。",
+      "table": [
+        [
+          "Vous avez une pièce d'identité ?",
+          "Avez-vous une pièce d'identité ?"
+        ],
+        [
+          "Il y a des frais ?",
+          "Y a-t-il des frais ?"
+        ],
+        [
+          "Je peux venir demain ?",
+          "Puis-je venir demain ?"
+        ],
+        [
+          "Où est-ce que je dois envoyer le formulaire ?",
+          "Où dois-je envoyer le formulaire ?"
+        ],
+        [
+          "À quelle heure est-ce que vous fermez ?",
+          "À quelle heure fermez-vous ?"
+        ],
+        [
+          "Elle parle français ?",
+          "Parle-t-elle français ?"
+        ],
+        [
+          "Le bureau est ouvert ?",
+          "Le bureau est-il ouvert ?"
+        ],
+        [
+          "La photo est obligatoire ?",
+          "La photo est-elle obligatoire ?"
+        ],
+        [
+          "Vous avez reçu ma demande ?",
+          "Avez-vous reçu ma demande ?"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Où dois-je envoyer le formulaire ?",
+          "fa": "我应该把表格寄到哪里？"
+        },
+        {
+          "fr": "À quelle heure fermez-vous ?",
+          "fa": "您几点关门？"
+        },
+        {
+          "fr": "Où puis-je signer ?",
+          "fa": "我在哪里签字？"
+        },
+        {
+          "fr": "Y a-t-il des frais pour cette demande ?",
+          "fa": "这项申请要收费吗？"
+        },
+        {
+          "fr": "Votre permis est-il encore valide ?",
+          "fa": "您的许可证还有效吗？"
+        },
+        {
+          "fr": "La photo est-elle obligatoire ?",
+          "fa": "照片是必须的吗？"
+        },
+        {
+          "fr": "Avez-vous reçu mon dossier ?",
+          "fa": "您收到我的材料了吗？"
+        },
+        {
+          "fr": "Pourriez-vous m'expliquer les démarches ?",
+          "fa": "您能给我解释一下办理步骤吗？"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "___-vous une pièce d'identité ?",
+          "answer": "Avez",
+          "options": [
+            "As",
+            "Avez",
+            "Ont",
+            "Avoir"
+          ],
+          "fa": "您有身份证件吗？",
+          "why": "主语是 vous，动词用 avez；正式问句里动词放在代词前面：Avez-vous。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一种写法是正确的？",
+          "options": [
+            "Y a-il des frais ?",
+            "Y a-t-il des frais ?",
+            "Y-a-t'il des frais ?"
+          ],
+          "answer": 1,
+          "why": "a 和 il 之间要加 -t-，两边各一个连字符，不用撇号。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Où ___-je trouver le formulaire ?",
+          "answer": "puis",
+          "options": [
+            "peux",
+            "peut",
+            "puis",
+            "pouvez"
+          ],
+          "fa": "我在哪里能找到表格？",
+          "why": "je peux 在倒装疑问句里要变成 puis-je。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Le bureau est-il ouvert le samedi ?",
+            "Est le bureau ouvert le samedi ?",
+            "Est-il le bureau ouvert le samedi ?"
+          ],
+          "answer": 0,
+          "why": "名词作主语时，名词留在句首，动词后面再用 il 重复。"
+        },
+        {
+          "type": "cloze",
+          "fr": "À quelle heure ___-vous le samedi ?",
+          "answer": "fermez",
+          "options": [
+            "ferme",
+            "fermer",
+            "fermez",
+            "ferment"
+          ],
+          "fa": "您周六几点关门？",
+          "why": "动词按 vous 变位，疑问词留在句首：À quelle heure fermez-vous ?"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Avez reçu-vous ma demande ?",
+            "Vous avez-reçu ma demande ?",
+            "Avez-vous reçu ma demande ?"
+          ],
+          "answer": 2,
+          "why": "复合过去时里只倒装助动词和代词：Avez-vous reçu。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La photo est-___ obligatoire ?",
+          "answer": "elle",
+          "options": [
+            "il",
+            "elle",
+            "ils",
+            "la"
+          ],
+          "fa": "照片是必须的吗？",
+          "why": "photo 是阴性单数，所以重复的代词用 elle。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Est-ce que avez-vous un rendez-vous ?",
+            "Avez-vous un rendez-vous ?",
+            "Vous avez-vous un rendez-vous ?"
+          ],
+          "answer": 1,
+          "why": "est-ce que 和倒装不能同时使用，用其中一种就够了。"
+        },
+        {
+          "type": "order",
+          "fr": "Quels documents dois-je apporter ?",
+          "fa": "我需要带哪些材料？"
+        },
+        {
+          "type": "order",
+          "fr": "Pourriez-vous me donner votre adresse ?",
+          "fa": "您能把您的地址给我吗？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Est-ce que avez-vous un rendez-vous ?",
+          "right": "Avez-vous un rendez-vous ?",
+          "why": "est-ce que 和倒装不能同时使用，用其中一种就够了。"
+        },
+        {
+          "wrong": "Y a-il des frais ?",
+          "right": "Y a-t-il des frais ?",
+          "why": "以元音结尾的动词和 il 之间必须加 -t-。"
+        },
+        {
+          "wrong": "Avez reçu-vous ma demande ?",
+          "right": "Avez-vous reçu ma demande ?",
+          "why": "复合过去时里只有助动词和代词倒装。"
+        },
+        {
+          "wrong": "Où peux-je trouver le formulaire ?",
+          "right": "Où puis-je trouver le formulaire ?",
+          "why": "je peux 在倒装疑问句里用特殊形式 puis-je。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Tout, toute, tous, toutes",
+        "fa": "「所有」和「整个」：tout、toute、tous、toutes"
+      },
+      "explain": "**tout + 冠词 + 名词**\n**tout** 的意思是「所有的」或「整个」，放在冠词（le、la、les）或 mon、ce 这类词前面。它像形容词一样，要和名词**性数一致**，所以有四种形式：\n**tout le** dossier = 整份材料（阳性单数）\n**toute la** journée = 一整天（阴性单数）\n**tous les** documents = 所有文件（阳性复数）\n**toutes les** questions = 所有问题（阴性复数）\n怎么选？看后面的名词：document 是阳性，question 是阴性。中文说「所有」不管名词是什么都一样，法语却要跟着名词变。\n\n**每天还是一整天？**\n复数形式通常表示「每一个」，单数形式表示「整个」：\n**tous les jours** = 每天\n**toute la journée** = 一整天（从早到晚）\nLe bureau est ouvert **tous les jours**.（办事处每天都开。）\nJ'ai attendu **toute la journée**.（我等了一整天。）\n同理：toutes les semaines（每周），toute la semaine（一整周）；tous les matins（每天早上），tout le matin（整个上午）。\n发音：放在名词前的 tout 和 tous 都读 [tou]，toute 和 toutes 都读 [tout]。耳朵分辨不出单复数，所以写的时候一定要看名词的性和数。\n\n**单独用的 tout 和 tout le monde**\n**tout** 单独使用表示「一切、所有事情」，动词用单数：**Tout** est prêt. Merci, **tout** est clair. 在复合过去时里，这个 tout 像短副词一样放在**助动词和过去分词之间**：J'ai **tout** compris.（不是 J'ai compris tout）\n**tout le monde** 意思是「大家、所有人」。中文说「大家都在等」，听起来是复数，但法语的动词要用**第三人称单数**：Tout le monde **attend**. Tout le monde **doit** prendre un numéro. Tout le monde est d'accord ? Tout le monde parle français ici. Tout le monde a reçu le formulaire.\n\n**常见错误**\n第一，漏掉冠词，因为中文「所有文件」没有冠词：tous documents ✗ → tous **les** documents ✓。第二，tout le monde 后面用复数动词：Tout le monde doivent ✗ → Tout le monde **doit** ✓。第三，把 tous les jours（每天）和 toute la journée（一整天）弄混。第四，忘了阴阳性：journée 是阴性，所以是 toute la journée；而 formulaire 是阳性，所以是 tout le formulaire。",
+      "table": [
+        [
+          "tout le",
+          "tout le formulaire",
+          "整张表格"
+        ],
+        [
+          "toute la",
+          "toute la journée",
+          "一整天"
+        ],
+        [
+          "tous les",
+          "tous les documents",
+          "所有文件"
+        ],
+        [
+          "toutes les",
+          "toutes les questions",
+          "所有问题"
+        ],
+        [
+          "tous les jours",
+          "Le bureau est ouvert tous les jours.",
+          "每天"
+        ],
+        [
+          "tout",
+          "Tout est prêt.",
+          "一切都准备好了。"
+        ],
+        [
+          "avoir + tout + 过去分词",
+          "J'ai tout compris.",
+          "我全都明白了。"
+        ],
+        [
+          "tout le monde + 单数动词",
+          "Tout le monde attend.",
+          "大家都在等。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Il faut remplir tout le formulaire.",
+          "fa": "必须把整张表格填完。"
+        },
+        {
+          "fr": "Le bureau est ouvert tous les jours.",
+          "fa": "办事处每天都开。"
+        },
+        {
+          "fr": "Je travaille toute la journée.",
+          "fa": "我工作一整天。"
+        },
+        {
+          "fr": "J'ai apporté toutes les photocopies.",
+          "fa": "我把所有复印件都带来了。"
+        },
+        {
+          "fr": "Toutes les signatures sont obligatoires.",
+          "fa": "所有签名都是必须的。"
+        },
+        {
+          "fr": "Tout le monde doit prendre un numéro.",
+          "fa": "每个人都必须取号。"
+        },
+        {
+          "fr": "Tout est prêt : vous pouvez signer.",
+          "fa": "一切都准备好了：您可以签字了。"
+        },
+        {
+          "fr": "Merci, j'ai tout compris.",
+          "fa": "谢谢，我全都明白了。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Vous devez apporter ___ les documents.",
+          "answer": "tous",
+          "options": [
+            "tout",
+            "toute",
+            "tous",
+            "toutes"
+          ],
+          "fa": "您必须带上所有文件。",
+          "why": "documents 是阳性复数 → tous les。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai attendu ___ la journée à l'accueil.",
+          "answer": "toute",
+          "options": [
+            "toute",
+            "tout",
+            "tous",
+            "toutes"
+          ],
+          "fa": "我在前台等了一整天。",
+          "why": "journée 是阴性单数 → toute la。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Répondez à ___ les questions du formulaire.",
+          "answer": "toutes",
+          "options": [
+            "tous",
+            "toutes",
+            "tout",
+            "toute"
+          ],
+          "fa": "请回答表格上的所有问题。",
+          "why": "questions 是阴性复数 → toutes les。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut lire ___ le document, puis signer.",
+          "answer": "tout",
+          "options": [
+            "tous",
+            "toute",
+            "toutes",
+            "tout"
+          ],
+          "fa": "要先把整份文件读完，然后再签字。",
+          "why": "document 是阳性单数 → tout le。"
+        },
+        {
+          "type": "choice",
+          "q": "「办事处每天都开。」",
+          "options": [
+            "Le bureau est ouvert tous les jours.",
+            "Le bureau est ouvert toute la journée.",
+            "Le bureau est ouvert tout le jour."
+          ],
+          "answer": 0,
+          "why": "tous les jours = 每天；toute la journée 的意思是「一整天」。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tout le monde ___ remplir ce formulaire.",
+          "answer": "doit",
+          "options": [
+            "doivent",
+            "doit",
+            "devons",
+            "devez"
+          ],
+          "fa": "每个人都必须填这张表。",
+          "why": "tout le monde 后面的动词用单数：doit。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "J'ai compris tout.",
+            "J'ai tout compris.",
+            "J'ai tous compris."
+          ],
+          "answer": 1,
+          "why": "tout（= 一切）在复合过去时里放在助动词和过去分词之间。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Merci, ___ est clair maintenant.",
+          "answer": "tout",
+          "options": [
+            "tous",
+            "toute",
+            "tout",
+            "toutes"
+          ],
+          "fa": "谢谢，现在一切都清楚了。",
+          "why": "单独使用的 tout 表示「一切」，动词用单数。"
+        },
+        {
+          "type": "order",
+          "fr": "Le bureau est ouvert tous les jours.",
+          "fa": "办事处每天都开。"
+        },
+        {
+          "type": "order",
+          "fr": "J'ai apporté toutes les photocopies.",
+          "fa": "我把所有复印件都带来了。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Vous devez apporter tous documents.",
+          "right": "Vous devez apporter tous les documents.",
+          "why": "tout 后面需要冠词：tous les。"
+        },
+        {
+          "wrong": "Tout le monde doivent attendre.",
+          "right": "Tout le monde doit attendre.",
+          "why": "tout le monde 后面的动词用单数。"
+        },
+        {
+          "wrong": "J'ai compris tout.",
+          "right": "J'ai tout compris.",
+          "why": "复合过去时里 tout 放在助动词和过去分词之间。"
+        },
+        {
+          "wrong": "J'ai attendu tout la journée.",
+          "right": "J'ai attendu toute la journée.",
+          "why": "journée 是阴性，所以要用 toute la。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un appel au sujet d'une annonce",
+      "fa": "打电话询问一则广告"
+    },
+    "context": "Lina 看到一家正式文件翻译公司的广告。她想翻译自己的中国驾照，于是打电话用正式的语气咨询。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "L'employé",
+        "fr": "Traductions Laurier, bonjour ! Comment puis-je vous aider ?",
+        "fa": "Laurier 翻译社，您好！有什么可以帮您？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bonjour monsieur. Je vous appelle au sujet de votre petite annonce. Traduisez-vous les documents du chinois au français ?",
+        "fa": "先生您好。我打电话是想问一下您的广告。你们做中译法的文件翻译吗？"
+      },
+      {
+        "s": "A",
+        "name": "L'employé",
+        "fr": "Oui, madame. Nous traduisons tous les documents officiels : permis de conduire, diplômes, actes de naissance.",
+        "fa": "是的，女士。我们翻译所有正式文件：驾照、毕业证书、出生证明。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Très bien. J'ai un permis de conduire chinois. Quel est le tarif et combien de temps faut-il attendre ?",
+        "fa": "很好。我有一本中国驾照。价格是多少？要等多久？"
+      },
+      {
+        "s": "A",
+        "name": "L'employé",
+        "fr": "C'est quarante dollars par page. Votre traduction sera prête dans trois jours.",
+        "fa": "每页四十加元。您的译件三天后就好。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Dois-je apporter le document original ? Et faut-il prendre rendez-vous ?",
+        "fa": "我需要带原件吗？还有，需要预约吗？"
+      },
+      {
+        "s": "A",
+        "name": "L'employé",
+        "fr": "Apportez l'original et une pièce d'identité. Le rendez-vous n'est pas obligatoire : nous sommes ouverts du lundi au samedi, de neuf heures à dix-sept heures.",
+        "fa": "请带上原件和一份身份证件。不需要预约：我们周一到周六营业，上午九点到下午五点。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Parfait. Puis-je payer par carte ? Et où se trouve votre bureau exactement ?",
+        "fa": "太好了。可以刷卡吗？你们办公室具体在哪里？"
+      },
+      {
+        "s": "A",
+        "name": "L'employé",
+        "fr": "Oui, nous acceptons toutes les cartes. Nous sommes au deux cent cinquante, rue Laurier, près du métro.",
+        "fa": "可以，所有的卡我们都收。我们在 Laurier 街二百五十号，靠近地铁站。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Tout est clair. Merci beaucoup, monsieur, et bonne journée !",
+        "fa": "全都清楚了。非常感谢您，先生，祝您一天愉快！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 打电话是为了什么？",
+        "options": [
+          "为了考魁北克驾照",
+          "为了翻译她的中国驾照",
+          "为了续签护照"
+        ],
+        "answer": 1,
+        "why": "她问「Traduisez-vous les documents du chinois au français ?」，又说「J'ai un permis de conduire chinois」。"
+      },
+      {
+        "q": "翻译费用是多少？",
+        "options": [
+          "每页四十加元",
+          "每页十四加元",
+          "总共二百五十加元"
+        ],
+        "answer": 0,
+        "why": "「C'est quarante dollars par page」。250 是办公室的门牌号。注意 quarante（40）和 quatorze（14）发音很像。"
+      },
+      {
+        "q": "Lina 需要带什么？",
+        "options": [
+          "两张照片和一份复印件",
+          "只要驾照复印件",
+          "原件和一份身份证件"
+        ],
+        "answer": 2,
+        "why": "对话里说：「Apportez l'original et une pièce d'identité」。"
+      },
+      {
+        "q": "Lina 需要预约吗？",
+        "options": [
+          "需要，打电话预约",
+          "不需要",
+          "需要，只限周六"
+        ],
+        "answer": 1,
+        "why": "对话里说：「Le rendez-vous n'est pas obligatoire」。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "La carte de citoyen",
+      "fa": "市民卡"
+    },
+    "kind": "affiche",
+    "fr": "VILLE DE BELMONT\nLa carte de citoyen\n\nLa carte de citoyen est gratuite pour tous les résidents. Avec cette carte, vous pouvez emprunter des livres à la bibliothèque et aller à la piscine municipale à prix réduit.\n\nComment obtenir la carte ?\n1. Remplissez le formulaire à l'accueil de l'hôtel de ville ou en ligne.\n2. Apportez une pièce d'identité avec photo et une preuve de résidence récente (facture d'électricité ou bail).\n3. Signez votre demande. Vous recevrez votre carte par la poste dans dix jours.\n\nHeures d'ouverture : du lundi au vendredi, de 8 h 30 à 16 h 30. Il n'est pas nécessaire de prendre rendez-vous.\nAttention : la carte est valide deux ans.",
+    "fa": "Belmont 市\n市民卡\n\n市民卡对所有居民免费。持这张卡，您可以在图书馆借书，还可以以优惠价格去市立游泳池。\n\n如何办卡？\n1. 在市政厅前台或网上填写表格。\n2. 带上一份带照片的身份证件和一份近期的住址证明（电费账单或租约）。\n3. 在申请上签字。十天后您会通过邮寄收到卡。\n\n办公时间：周一至周五，8:30 至 16:30。无需预约。\n注意：此卡有效期两年。",
+    "questions": [
+      {
+        "q": "市民卡对本市居民收费多少？",
+        "options": [
+          "十加元",
+          "不收费，是免费的",
+          "游泳池收费，图书馆免费"
+        ],
+        "answer": 1,
+        "why": "文中写道：「La carte de citoyen est gratuite pour tous les résidents」。"
+      },
+      {
+        "q": "哪一项可以作为住址证明？",
+        "options": [
+          "电费账单",
+          "护照",
+          "图书馆卡"
+        ],
+        "answer": 0,
+        "why": "文中写道：「une preuve de résidence récente (facture d'électricité ou bail)」。"
+      },
+      {
+        "q": "您怎样拿到卡？",
+        "options": [
+          "当天在前台领取",
+          "通过电子邮件",
+          "十天后通过邮寄"
+        ],
+        "answer": 2,
+        "why": "文中写道：「Vous recevrez votre carte par la poste dans dix jours」。"
+      },
+      {
+        "q": "根据文章，哪一句是正确的？",
+        "options": [
+          "去办理不需要预约",
+          "办事处周六也开",
+          "卡的有效期是十年"
+        ],
+        "answer": 0,
+        "why": "「Il n'est pas nécessaire de prendre rendez-vous」。办事处只在周一到周五开放，卡的有效期是两年。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "a-t-il 的读法和正式问句里的连读",
+    "explain": "倒装疑问句里，动词和代词要像**一个词**一样连起来读，中间不要停顿。\n\n1）如果动词以 t 或 d 结尾，这个平时不发音的字母会和 il / elle / on 连读，发 [t] 的音：est-il 读 [è-til]，ont-ils 读 [on-til]，peut-on 读 [peu-ton]，prend-elle 读 [pran-tel]（d 在连读中读成 t）。\n\n2）如果动词以元音结尾，写出来的 -t- 要读出来，避免两个元音碰在一起：a-t-il 读 [a-til]，y a-t-il 读 [ya-til]，parle-t-elle 读 [par-le-tel]。\n\n3）vous 和 je 没有特别的连读，但动词和代词之间同样不要停：avez-vous 读 [a-vé-vou]，puis-je 读 [pui-j]。注意法语没有声调，问句只是句尾语调上扬。",
+    "examples": [
+      {
+        "fr": "Y a-t-il des frais ?",
+        "fa": "读作 [ya-til dé frè]：有费用吗？"
+      },
+      {
+        "fr": "Le bureau est-il ouvert ?",
+        "fa": "读作 [è-til ou-vèr]：办事处开着吗？est 的 t 要读出来"
+      },
+      {
+        "fr": "Quand ouvre-t-il ?",
+        "fa": "读作 [kan ou-vre-til]：它几点开门？"
+      },
+      {
+        "fr": "Que peut-on faire ?",
+        "fa": "读作 [keu peu-ton fèr]：能做什么？peut 的 t 要读出来"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你在网上看到一家文件翻译公司的广告。写一封正式邮件，至少提出四个问题（例如关于价格、所需时间、需要的材料和营业时间）。其中至少两个问题要用主谓倒装。",
+    "minWords": 45,
+    "model": "Bonjour,\nJ'ai lu votre petite annonce sur Internet et je voudrais quelques renseignements. Traduisez-vous les diplômes du chinois au français ? Quel est le tarif par page ? Combien de temps faut-il attendre ? Dois-je apporter les documents originaux ? Enfin, quelles sont vos heures d'ouverture ?\nMerci de votre réponse.\nCordialement,\nLina Wang",
+    "checklist": [
+      "说明了我在哪里看到广告、为什么写信",
+      "提出了至少四个不同的问题",
+      "至少两个问题用了倒装（Traduisez-vous、Dois-je、Faut-il …）",
+      "每个问号前都空了一格，并用 Cordialement 结尾"
+    ]
+  },
+  "speaking": {
+    "prompt": "你读到这则广告：「École de conduite Laurier : cours de conduite pour adultes. Nouveaux groupes en mars.」给驾校打电话，用正式的语气（用 vous）提出至少八个不同的问题：时间、地点、价格、材料、条件。",
+    "model": "Bonjour madame. Je vous appelle au sujet de votre annonce pour les cours de conduite. Pourriez-vous me donner quelques renseignements ? Quand commencent les cours ? Ont-ils lieu le soir ou la fin de semaine ? Combien d'élèves y a-t-il dans un groupe ? Quel est le tarif ? Peut-on payer en plusieurs fois ? Quels documents dois-je apporter ? Faut-il une pièce d'identité avec photo ? Les professeurs parlent-ils anglais ? Où se trouve l'école exactement ? Y a-t-il une date limite ? Merci beaucoup, madame.",
+    "hints": [
+      "Je vous appelle au sujet de ...",
+      "Pourriez-vous me dire ... ?",
+      "Quel est ... ? / Quels sont ... ?",
+      "Faut-il ... ?",
+      "Y a-t-il ... ?",
+      "Où se trouve ... ?"
+    ]
+  },
+  "tefTip": "TEF Canada 口语考试 A 部分正是这样：你看到一则广告，要在电话里问大约十个问题。为了不冷场，脑子里先过一遍各个角度：什么？什么时候？在哪里？多少钱？怎么办？要哪些材料？有什么条件？并且每个问题换一种开头（Quel …、Faut-il …、Y a-t-il …、Pourriez-vous …）。"
+}

@@ -1,0 +1,1003 @@
+{
+  "id": "a1-13",
+  "level": "A1",
+  "order": 13,
+  "emoji": "⏪",
+  "title": {
+    "fr": "Hier",
+    "fa": "昨天做了什么",
+    "en": "Yesterday"
+  },
+  "goals": [
+    "能说出昨天和周末做了哪些事",
+    "会用 avoir 构成 passé composé（复合过去时）",
+    "会用 hier、la semaine dernière 和 il y a 表示过去的时间"
+  ],
+  "vocab": [
+    {
+      "fr": "hier",
+      "fa": "昨天",
+      "en": "yesterday",
+      "pos": "adv",
+      "ex": {
+        "fr": "Hier, j'ai travaillé à la maison.",
+        "fa": "昨天我在家工作了。"
+      },
+      "note": "h 不发音，r 要发出来：[jɛʁ]。hier soir = 昨晚，hier matin = 昨天上午。"
+    },
+    {
+      "fr": "avant-hier",
+      "fa": "前天",
+      "en": "the day before yesterday",
+      "pos": "adv",
+      "ex": {
+        "fr": "Avant-hier, nous avons mangé au restaurant.",
+        "fa": "前天我们在餐馆吃了饭。"
+      },
+      "note": "t 和 hier 连读：「avan-tier」。"
+    },
+    {
+      "fr": "la semaine dernière",
+      "fa": "上周",
+      "en": "last week",
+      "pos": "expr",
+      "ex": {
+        "fr": "La semaine dernière, j'ai visité Ottawa.",
+        "fa": "上周我去渥太华参观了。"
+      },
+      "note": "反义：la semaine prochaine = 下周。"
+    },
+    {
+      "fr": "dernier",
+      "fa": "上一个的；最后的",
+      "en": "last",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'été dernier, nous avons voyagé au Mexique.",
+        "fa": "去年夏天我们去墨西哥旅行了。"
+      },
+      "note": "阴性：dernière。放在时间名词后面表示「上一个」：lundi dernier、le mois dernier、l'année dernière。"
+    },
+    {
+      "fr": "la fin de semaine",
+      "fa": "周末",
+      "en": "weekend",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai passé la fin de semaine à Québec.",
+        "fa": "我在魁北克城过了周末。"
+      },
+      "note": "魁北克说 la fin de semaine，法国说 le week-end。"
+    },
+    {
+      "fr": "la soirée",
+      "fa": "晚上（整个晚上）；晚会",
+      "en": "evening; party",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Merci pour la soirée, j'ai adoré !",
+        "fa": "谢谢你的晚会，我太喜欢了！"
+      },
+      "note": "le soir 指「晚上」这个时间点；la soirée 指整个晚上的时段，或一场晚会。"
+    },
+    {
+      "fr": "le mois",
+      "fa": "月",
+      "en": "month",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le mois dernier, il a beaucoup neigé.",
+        "fa": "上个月下了很多雪。"
+      },
+      "note": "s 不发音：[mwa]。复数形式一样：deux mois。il y a un mois = 一个月前。"
+    },
+    {
+      "fr": "le ménage",
+      "fa": "打扫（家务）",
+      "en": "housework",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Samedi matin, j'ai fait le ménage.",
+        "fa": "星期六上午我打扫了房子。"
+      },
+      "note": "总是和 faire 搭配：faire le ménage = 打扫房间、做家务。"
+    },
+    {
+      "fr": "visiter",
+      "fa": "参观（某地）",
+      "en": "to visit (a place)",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous avons visité le Vieux-Québec.",
+        "fa": "我们参观了魁北克老城。"
+      },
+      "note": "只用于地方！「去看望某人」要说 aller voir（Je vais voir ma mère）。"
+    },
+    {
+      "fr": "rencontrer",
+      "fa": "遇见；结识",
+      "en": "to meet",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai rencontré Hugo au cours de français.",
+        "fa": "我是在法语课上认识 Hugo 的。"
+      },
+      "note": "直接加人，不用介词：rencontrer quelqu'un，不说 rencontrer avec（不要照搬中文的「和……见面」）。"
+    },
+    {
+      "fr": "ranger",
+      "fa": "整理；收拾",
+      "en": "to tidy up",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu as rangé ta chambre ?",
+        "fa": "你收拾房间了吗？"
+      },
+      "note": "和 nous 搭配时要加一个 e：nous rangeons（和 manger 一样）。"
+    },
+    {
+      "fr": "inviter",
+      "fa": "邀请",
+      "en": "to invite",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a invité des amis samedi soir.",
+        "fa": "她星期六晚上请了几个朋友。"
+      }
+    },
+    {
+      "fr": "passer",
+      "fa": "度过（时间）",
+      "en": "to spend (time)",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous avons passé la journée au parc.",
+        "fa": "我们在公园度过了一天。"
+      },
+      "note": "注意：passer un examen 是「参加考试」，不是「通过考试」。"
+    },
+    {
+      "fr": "oublier",
+      "fa": "忘记；落下（东西）",
+      "en": "to forget",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai oublié mon téléphone au café.",
+        "fa": "我把手机落在咖啡馆了。"
+      }
+    },
+    {
+      "fr": "trouver",
+      "fa": "找到",
+      "en": "to find",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai trouvé un appartement à Laval.",
+        "fa": "我在拉瓦尔找到了一套公寓。"
+      }
+    },
+    {
+      "fr": "perdre",
+      "fa": "丢失；输掉",
+      "en": "to lose",
+      "pos": "v",
+      "ex": {
+        "fr": "Notre équipe a perdu le match hier.",
+        "fa": "我们队昨天输了比赛。"
+      },
+      "note": "过去分词：perdu。现在时：je perds, tu perds, il perd, nous perdons。"
+    },
+    {
+      "fr": "dormir",
+      "fa": "睡觉",
+      "en": "to sleep",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette nuit, j'ai très bien dormi.",
+        "fa": "昨晚我睡得很好。"
+      },
+      "note": "过去分词：dormi。现在时：je dors, tu dors, il dort, nous dormons。"
+    },
+    {
+      "fr": "écrire",
+      "fa": "写",
+      "en": "to write",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai écrit un courriel à ma sœur.",
+        "fa": "我给姐姐写了一封电子邮件。"
+      },
+      "note": "过去分词：écrit。现在时：j'écris, tu écris, il écrit, nous écrivons。"
+    },
+    {
+      "fr": "voir",
+      "fa": "看见",
+      "en": "to see",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu as vu la neige ce matin ?",
+        "fa": "你今天早上看到雪了吗？"
+      },
+      "note": "过去分词：vu。现在时：je vois, tu vois, il voit, nous voyons。"
+    },
+    {
+      "fr": "finir",
+      "fa": "完成；结束",
+      "en": "to finish",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai fini mon travail à six heures.",
+        "fa": "我六点做完了工作。"
+      },
+      "note": "过去分词：fini。现在时：je finis, tu finis, il finit, nous finissons。"
+    },
+    {
+      "fr": "attendre",
+      "fa": "等待",
+      "en": "to wait (for)",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai attendu Hugo devant le cinéma.",
+        "fa": "我在电影院门口等了 Hugo。"
+      },
+      "note": "假朋友！它不是英语的 attend（参加），意思是「等」，后面直接加宾语，不用介词。过去分词：attendu。"
+    },
+    {
+      "fr": "après",
+      "fa": "在……之后；以后",
+      "en": "after; afterwards",
+      "pos": "prep",
+      "ex": {
+        "fr": "Après le cours, nous avons pris un café.",
+        "fa": "下课后我们去喝了杯咖啡。"
+      },
+      "note": "s 不发音：[apʁɛ]。"
+    },
+    {
+      "fr": "puis",
+      "fa": "然后；接着",
+      "en": "then",
+      "pos": "adv",
+      "ex": {
+        "fr": "J'ai mangé, puis j'ai regardé la télé.",
+        "fa": "我吃了饭，然后看了电视。"
+      },
+      "note": "s 不发音：[pɥi]。用来按顺序串起几件事。"
+    },
+    {
+      "fr": "déjà",
+      "fa": "已经；曾经",
+      "en": "already",
+      "pos": "adv",
+      "ex": {
+        "fr": "J'ai déjà visité Toronto.",
+        "fa": "我已经去过多伦多了。"
+      },
+      "note": "放在 avoir 和过去分词之间：j'ai déjà mangé。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Qu'est-ce que tu as fait hier ?",
+      "fa": "你昨天做了什么？",
+      "en": "What did you do yesterday?"
+    },
+    {
+      "fr": "Hier soir, j'ai regardé un film.",
+      "fa": "昨晚我看了一部电影。",
+      "en": "Last night I watched a film."
+    },
+    {
+      "fr": "J'ai passé une bonne fin de semaine.",
+      "fa": "我周末过得很好。",
+      "en": "I had a good weekend."
+    },
+    {
+      "fr": "Nous avons mangé au restaurant.",
+      "fa": "我们在餐馆吃了饭。",
+      "en": "We ate at the restaurant."
+    },
+    {
+      "fr": "Je n'ai pas bien dormi.",
+      "fa": "我没睡好。",
+      "en": "I didn't sleep well."
+    },
+    {
+      "fr": "Tu as vu ce film ?",
+      "fa": "你看过这部电影吗？",
+      "en": "Have you seen this film?"
+    },
+    {
+      "fr": "Tu as déjà fini ?",
+      "fa": "你已经做完了？",
+      "en": "Have you finished already?"
+    },
+    {
+      "fr": "J'ai perdu mes clés.",
+      "fa": "我把钥匙丢了。",
+      "en": "I've lost my keys."
+    },
+    {
+      "fr": "Il a fait très froid hier.",
+      "fa": "昨天天气很冷。",
+      "en": "It was very cold yesterday."
+    },
+    {
+      "fr": "J'ai pris le métro ce matin.",
+      "fa": "今天早上我坐了地铁。",
+      "en": "I took the metro this morning."
+    },
+    {
+      "fr": "Samedi, j'ai fait le ménage.",
+      "fa": "星期六我打扫了房子。",
+      "en": "On Saturday I did the housework."
+    },
+    {
+      "fr": "J'ai trouvé du travail il y a un mois.",
+      "fa": "我一个月前找到了工作。",
+      "en": "I found a job a month ago."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le passé composé avec avoir",
+        "fa": "用 avoir 构成复合过去时 passé composé"
+      },
+      "explain": "**什么时候用**\n说过去已经做完的事（吃了、看了、找到了），用 **passé composé**。这是日常生活中最重要的过去时，TEF 考试里会不停地听到。中文用「了」「过」表示完成，动词本身不变；法语却要改变动词形式：J'**ai mangé** = 我吃了。它常和 hier（昨天）、samedi、la semaine dernière（上周）、déjà（已经）等时间词一起出现。注意：光有「昨天」这个词还不够，动词也必须变成过去时。例如：Hier, j'ai travaillé à la maison.（昨天我在家工作了。）Samedi, nous avons visité Québec.（星期六我们参观了魁北克城。）\n\n**构成：avoir 的现在时 + 过去分词**\n① 按主语变位 avoir：j'**ai**、tu **as**、il / elle / on **a**、nous **avons**、vous **avez**、ils / elles **ont**。\n② 构成过去分词：以 **er** 结尾的动词，去掉 er 换成 **é**：manger → mang**é**，inviter → invit**é**，passer → pass**é**，trouver → trouv**é**。\n用 avoir 时，过去分词不随主语变化：Elle a mang**é**、Ils ont mang**é**（不加 e，也不加 s）。passé、passer、passez 读音一样，但 avoir 后面只能写带 é 的过去分词。\n\n**否定和疑问**\n否定时，ne 和 pas 只夹住 avoir，过去分词放在外面：Je **n'**ai **pas** mangé. Elle **n'**a **pas** regardé la télé. avoir 的所有形式都以元音开头，所以 ne 总是省音成 **n'**。\n口语中，疑问句只要把语调升高：Tu as travaillé ? Vous avez déjà mangé ? 或者用疑问词：Qu'est-ce que tu as fait ? 再如：Tu as regardé le film ? Vous avez trouvé un appartement ? Ils n'ont pas invité Léa.\n大多数动词都用 avoir；只有几个表示移动的动词，如 aller、venir、partir，用 être（下一课学）。visiter、trouver、regarder 永远用 avoir。\n\n**中国学生的常见错误**\n第一个错误是漏掉 avoir：「Je mangé」，因为中文只需要在动词后加「了」。passé composé 永远有两部分：J'**ai** mangé。第二个错误是用原形代替过去分词：「Elle a inviter」。两者读音相同，但写出来就是错的。简单规则：在 j'ai、tu as、il a 等 avoir 形式后面，一律写 **é**；在 je vais、je veux、je peux 后面，一律写 **er**（原形）。对比一下：Je vais manger.（我要去吃。）/ J'ai mangé.（我吃了。）Je peux inviter Hugo.（我可以请 Hugo。）/ J'ai invité Hugo.（我请了 Hugo。）第三个错误是把 avoir 换成 être：「Ils sont trouvé」，正确的是 Ils ont trouvé un appartement。",
+      "table": [
+        [
+          "j'ai",
+          "mangé",
+          "我吃了"
+        ],
+        [
+          "tu as",
+          "travaillé",
+          "你工作了"
+        ],
+        [
+          "il / elle / on a",
+          "regardé",
+          "他／她看了；我们看了"
+        ],
+        [
+          "elle a",
+          "invité",
+          "她邀请了"
+        ],
+        [
+          "nous avons",
+          "visité",
+          "我们参观了"
+        ],
+        [
+          "vous avez",
+          "passé",
+          "你们度过了"
+        ],
+        [
+          "ils / elles ont",
+          "trouvé",
+          "他们找到了"
+        ],
+        [
+          "vous avez",
+          "oublié",
+          "您／你们忘了"
+        ],
+        [
+          "je n'ai pas",
+          "mangé",
+          "我没吃"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Hier, j'ai travaillé chez moi.",
+          "fa": "昨天我在家工作了。"
+        },
+        {
+          "fr": "Nous avons visité Québec samedi.",
+          "fa": "星期六我们参观了魁北克城。"
+        },
+        {
+          "fr": "Samedi, nous avons invité nos amis.",
+          "fa": "星期六我们请了朋友。"
+        },
+        {
+          "fr": "Tu as passé une bonne soirée ?",
+          "fa": "你晚上过得好吗？"
+        },
+        {
+          "fr": "Ils ont rencontré Hugo au café.",
+          "fa": "他们在咖啡馆遇到了 Hugo。"
+        },
+        {
+          "fr": "Elle n'a pas regardé la télé.",
+          "fa": "她没看电视。"
+        },
+        {
+          "fr": "Vous avez déjà mangé ?",
+          "fa": "你们已经吃过饭了吗？"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Hier, tu ___ travaillé ?",
+          "answer": "as",
+          "options": [
+            "as",
+            "a",
+            "es",
+            "ai"
+          ],
+          "fa": "你昨天工作了吗？",
+          "why": "在 passé composé 中，avoir 和 tu 搭配变成 as。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ visité Ottawa la semaine dernière.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "avez",
+            "ont",
+            "sommes"
+          ],
+          "fa": "上周我们参观了渥太华。",
+          "why": "visiter 用 avoir 变位，avoir 和 nous 搭配是 avons。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes amis ___ regardé un film.",
+          "answer": "ont",
+          "options": [
+            "ont",
+            "sont",
+            "a",
+            "avez"
+          ],
+          "fa": "我的朋友们看了一部电影。",
+          "why": "mes amis 就是 ils，avoir 和 ils 搭配是 ont；regarder 不用 être。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Samedi, elle a ___ ses parents.",
+          "answer": "invité",
+          "options": [
+            "invité",
+            "inviter",
+            "invite",
+            "invitez"
+          ],
+          "fa": "星期六她请了她父母。",
+          "why": "avoir 后面接过去分词，inviter（er 动词）变成 invité，不能用原形。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous avez ___ la fin de semaine à Québec ?",
+          "answer": "passé",
+          "options": [
+            "passé",
+            "passer",
+            "passez",
+            "passe"
+          ],
+          "fa": "你们在魁北克城过的周末吗？",
+          "why": "avoir 后面接过去分词：passé 带 é；读音和 passer、passez 一样，但拼写不同。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是对的？",
+          "options": [
+            "Je mangé une pizza.",
+            "J'ai mangé une pizza.",
+            "J'ai manger une pizza."
+          ],
+          "answer": 1,
+          "why": "passé composé 有两部分：avoir + 过去分词（mangé）。"
+        },
+        {
+          "type": "choice",
+          "q": "「J'ai regardé la télé」的否定式是哪个？",
+          "options": [
+            "Je n'ai pas regardé la télé.",
+            "Je n'ai regardé pas la télé.",
+            "J'ai ne pas regardé la télé."
+          ],
+          "answer": 0,
+          "why": "否定时，ne 和 pas 只夹住 avoir，不夹过去分词。"
+        },
+        {
+          "type": "choice",
+          "q": "「他们找到了一套公寓」用法语怎么说？",
+          "options": [
+            "Ils sont trouvé un appartement.",
+            "Ils ont trouver un appartement.",
+            "Ils ont trouvé un appartement."
+          ],
+          "answer": 2,
+          "why": "trouver 用 avoir 变位，过去分词是 trouvé。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle a oublié son manteau au café.",
+          "fa": "她把大衣落在咖啡馆了。"
+        },
+        {
+          "type": "order",
+          "fr": "Je n'ai pas regardé la télé hier.",
+          "fa": "我昨天没看电视。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je mangé au restaurant.",
+          "right": "J'ai mangé au restaurant.",
+          "why": "passé composé 永远有两部分：avoir + 过去分词，不能像中文那样只加个「了」。"
+        },
+        {
+          "wrong": "Elle a inviter ses parents.",
+          "right": "Elle a invité ses parents.",
+          "why": "avoir 后面接过去分词（é），不接原形（er）。"
+        },
+        {
+          "wrong": "Je n'ai regardé pas la télé.",
+          "right": "Je n'ai pas regardé la télé.",
+          "why": "ne 和 pas 只夹住 avoir，过去分词放在 pas 后面。"
+        },
+        {
+          "wrong": "Ils sont trouvé un appartement.",
+          "right": "Ils ont trouvé un appartement.",
+          "why": "trouver 和大多数动词一样用 avoir，不用 être。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les participes irréguliers ; hier, il y a",
+        "fa": "不规则过去分词和过去时间词"
+      },
+      "explain": "**不规则过去分词**\n以 er 结尾的动词总是变 **é**，但最常用的动词过去分词不规则，必须背下来。好消息是：它们大多以 **u**、**i** 或 **t / s** 结尾：\n以 u 结尾：voir → **vu**，lire → **lu**，boire → **bu**，attendre → **attendu**，perdre → **perdu**，avoir → **eu**\n以 i 结尾：finir → **fini**，dormir → **dormi**\n以 t 或 s 结尾：faire → **fait**，écrire → **écrit**，prendre → **pris**\n一个很特别：être → **été**\n以 re 结尾的动词（attendre、perdre）绝不变 é：「attendé」是错的。\n\n**avoir 和 être 本身也用 avoir**\n结构不变：avoir 的现在时 + 过去分词：J'ai **fait** le ménage. Nous avons **pris** le métro. Tu as **vu** ce film ? Elle a **lu** ce livre.\n注意，avoir 和 être 自己也用 avoir 构成过去时：J'ai **eu** un rendez-vous（我有过一个约会）。J'ai **été** très occupé（我当时很忙）。eu 只读一个音，和 tu 里的 u 一样。\n否定和前面一样：Je n'ai pas **dormi**. Il n'a pas **fini** son travail. 过去分词总是放在 pas 后面。\n\n**过去时间词**\nhier（昨天）、hier soir（昨晚）、avant-hier（前天）、ce matin（今天早上）。\n**dernier / dernière** 表示「上一个」，放在时间名词**后面**，并和名词配合：lundi **dernier**、le mois **dernier**、la semaine **dernière**、l'année **dernière**。这和中文「上周」的语序相反。如果把 dernière 放在名词前（la dernière semaine），意思就成了「最后一周」。dernier 的反义词是 **prochain / prochaine**（下一个）：la semaine **prochaine** 是下周，所以不能和 passé composé 连用。\n\n**il y a = 「……以前」**\n**il y a + 时间段** 表示「……以前」：il y a deux jours（两天前）、il y a un an（一年前）、il y a une heure（一小时前）。它和表示「有」的 il y a 不同，看句子就知道是哪个意思。中国学生常犯的错误是语序：中文说「三天前」，「前」在后面，但 il y a 总是放在时间段**前面**：不说「trois jours il y a」，要说 **il y a trois jours**。别混淆：**dans** trois jours 是「三天后」，用于将来。",
+      "table": [
+        [
+          "faire",
+          "fait",
+          "j'ai fait"
+        ],
+        [
+          "prendre",
+          "pris",
+          "j'ai pris"
+        ],
+        [
+          "avoir",
+          "eu",
+          "j'ai eu"
+        ],
+        [
+          "être",
+          "été",
+          "j'ai été"
+        ],
+        [
+          "voir",
+          "vu",
+          "j'ai vu"
+        ],
+        [
+          "lire",
+          "lu",
+          "j'ai lu"
+        ],
+        [
+          "écrire",
+          "écrit",
+          "j'ai écrit"
+        ],
+        [
+          "boire",
+          "bu",
+          "j'ai bu"
+        ],
+        [
+          "finir",
+          "fini",
+          "j'ai fini"
+        ],
+        [
+          "dormir",
+          "dormi",
+          "j'ai dormi"
+        ],
+        [
+          "attendre",
+          "attendu",
+          "j'ai attendu"
+        ],
+        [
+          "perdre",
+          "perdu",
+          "j'ai perdu"
+        ],
+        [
+          "dernier / dernière",
+          "la semaine dernière",
+          "上周"
+        ],
+        [
+          "il y a + 时间段",
+          "il y a trois jours",
+          "三天前"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Hier, j'ai fait les courses et j'ai pris l'autobus.",
+          "fa": "昨天我买了东西，还坐了公交车。"
+        },
+        {
+          "fr": "Tu as vu Hugo la semaine dernière ?",
+          "fa": "你上周见到 Hugo 了吗？"
+        },
+        {
+          "fr": "Hier soir, j'ai lu et j'ai bien dormi.",
+          "fa": "昨晚我看了书，睡得很好。"
+        },
+        {
+          "fr": "Il a perdu son téléphone lundi dernier.",
+          "fa": "上星期一他把手机丢了。"
+        },
+        {
+          "fr": "Elle a écrit un message il y a une heure.",
+          "fa": "她一小时前写了一条消息。"
+        },
+        {
+          "fr": "J'ai trouvé cet appartement il y a trois mois.",
+          "fa": "我三个月前找到了这套公寓。"
+        },
+        {
+          "fr": "Nous avons eu un rendez-vous avant-hier.",
+          "fa": "前天我们有一个约会。"
+        },
+        {
+          "fr": "J'ai été très occupé le mois dernier.",
+          "fa": "上个月我很忙。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Hier, j'ai ___ le ménage.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faire",
+            "fais",
+            "font"
+          ],
+          "fa": "昨天我打扫了房子。",
+          "why": "faire 的过去分词不规则：fait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce matin, nous avons ___ le métro.",
+          "answer": "pris",
+          "options": [
+            "pris",
+            "prendre",
+            "prend",
+            "prenons"
+          ],
+          "fa": "今天早上我们坐了地铁。",
+          "why": "prendre 的过去分词不规则：pris。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu as ___ ce film ?",
+          "answer": "vu",
+          "options": [
+            "vu",
+            "voir",
+            "vois",
+            "voit"
+          ],
+          "fa": "你看过这部电影吗？",
+          "why": "voir 的过去分词不规则，以 u 结尾：vu。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a ___ ce livre en deux jours.",
+          "answer": "lu",
+          "options": [
+            "lu",
+            "lire",
+            "lit",
+            "lis"
+          ],
+          "fa": "她两天就读完了这本书。",
+          "why": "lire 的过去分词不规则，以 u 结尾：lu。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai ___ l'autobus vingt minutes.",
+          "answer": "attendu",
+          "options": [
+            "attendu",
+            "attendre",
+            "attends",
+            "attendé"
+          ],
+          "fa": "我等公交车等了二十分钟。",
+          "why": "attendre 以 re 结尾，过去分词是 attendu，用 u 而不是 é。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai visité Toronto ___ deux ans.",
+          "answer": "il y a",
+          "options": [
+            "il y a",
+            "dernier",
+            "hier",
+            "déjà"
+          ],
+          "fa": "我两年前去过多伦多。",
+          "why": "「……以前」= il y a + 时间段，il y a 放在时间段前面。"
+        },
+        {
+          "type": "choice",
+          "q": "「上周」用法语怎么说？",
+          "options": [
+            "la semaine prochaine",
+            "la semaine dernière",
+            "la dernière semaine"
+          ],
+          "answer": 1,
+          "why": "表示「上一个」时，dernière 放在时间名词后面：la semaine dernière；prochaine 是「下一个」。"
+        },
+        {
+          "type": "choice",
+          "q": "「三天前」用法语怎么说？",
+          "options": [
+            "trois jours il y a",
+            "dans trois jours",
+            "il y a trois jours"
+          ],
+          "answer": 2,
+          "why": "il y a 放在时间段前面；dans trois jours 是「三天后」。"
+        },
+        {
+          "type": "order",
+          "fr": "J'ai fini mon travail il y a une heure.",
+          "fa": "我一小时前完成了工作。"
+        },
+        {
+          "type": "order",
+          "fr": "Qu'est-ce que vous avez fait hier soir ?",
+          "fa": "你们昨晚做了什么？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai attendé l'autobus.",
+          "right": "J'ai attendu l'autobus.",
+          "why": "attendre 以 re 结尾，过去分词用 u，不用 é。"
+        },
+        {
+          "wrong": "J'ai prendu le métro.",
+          "right": "J'ai pris le métro.",
+          "why": "prendre 的过去分词不规则：pris。"
+        },
+        {
+          "wrong": "J'ai visité Toronto deux ans il y a.",
+          "right": "J'ai visité Toronto il y a deux ans.",
+          "why": "il y a 总是放在时间段前面，不能照搬中文「两年前」的语序。"
+        },
+        {
+          "wrong": "J'ai vu Hugo la dernière semaine.",
+          "right": "J'ai vu Hugo la semaine dernière.",
+          "why": "表示「上周」时，dernière 放在时间名词后面。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Lundi matin au cours de français",
+      "fa": "星期一上午的法语课"
+    },
+    "context": "星期一上午，上课之前，Lina 和 Hugo 聊起各自的周末。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Salut Lina ! Tu as passé une bonne fin de semaine ?",
+        "fa": "你好，Lina！周末过得好吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui, très bonne ! Samedi, j'ai visité le Vieux-Montréal avec Nadia.",
+        "fa": "好，非常好！星期六我和 Nadia 去逛了蒙特利尔老城。"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Super ! Vous avez mangé au restaurant ?",
+        "fa": "太棒了！你们在餐馆吃的饭吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Non, on a fait un pique-nique au parc. Et toi, qu'est-ce que tu as fait ?",
+        "fa": "没有，我们在公园野餐了。你呢，你做了什么？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Samedi, j'ai fait le ménage. Et dimanche, j'ai dormi jusqu'à midi !",
+        "fa": "星期六我打扫了房子。星期天我一直睡到中午！"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Et tu as fait les exercices de français ?",
+        "fa": "那你做法语练习了吗？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Oh non ! J'ai oublié mon livre chez Léa vendredi soir.",
+        "fa": "哎呀，没有！星期五晚上我把书落在 Léa 家了。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Ce n'est pas grave. Tu peux regarder avec moi.",
+        "fa": "没关系，你可以跟我一起看。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 星期六做了什么？",
+        "options": [
+          "参观了蒙特利尔老城",
+          "打扫了房子",
+          "去了餐馆"
+        ],
+        "answer": 0,
+        "why": "Lina 说「Samedi, j'ai visité le Vieux-Montréal avec Nadia」。"
+      },
+      {
+        "q": "Lina 和 Nadia 在哪里吃的饭？",
+        "options": [
+          "在餐馆",
+          "在公园",
+          "在 Léa 家"
+        ],
+        "answer": 1,
+        "why": "Lina 说「Non, on a fait un pique-nique au parc」。"
+      },
+      {
+        "q": "Hugo 星期天做了什么？",
+        "options": [
+          "打扫了房子",
+          "做了法语练习",
+          "睡到了中午"
+        ],
+        "answer": 2,
+        "why": "「dimanche, j'ai dormi jusqu'à midi」；打扫房子（le ménage）是星期六。"
+      },
+      {
+        "q": "Hugo 为什么没做练习？",
+        "options": [
+          "因为他把书落在 Léa 家了",
+          "因为他整个周末都在工作",
+          "因为他把书弄丢了"
+        ],
+        "answer": 0,
+        "why": "Hugo 说「J'ai oublié mon livre chez Léa」：oublié 是「落下了」，不是「丢了」（perdu）。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Un courriel à une amie",
+      "fa": "写给朋友的电子邮件"
+    },
+    "kind": "courriel",
+    "fr": "Bonjour Mei,\nJ'ai passé une très bonne fin de semaine ! Samedi, j'ai fait les courses, puis j'ai rencontré Hugo et Léa au café. Le soir, nous avons regardé un film québécois : j'ai adoré ! Dimanche, il a neigé. J'ai lu, j'ai rangé ma chambre et j'ai téléphoné à mes parents.\nEt toi, qu'est-ce que tu as fait ?\nLina",
+    "fa": "你好，Mei：\n我周末过得非常好！星期六我去买了东西，然后在咖啡馆见了 Hugo 和 Léa。晚上我们看了一部魁北克电影：我太喜欢了！星期天下雪了。我看了书，收拾了房间，还给父母打了电话。\n你呢，你做了什么？\nLina",
+    "questions": [
+      {
+        "q": "Lina 星期六见了谁？",
+        "options": [
+          "Hugo 和 Léa",
+          "Mei",
+          "她的父母"
+        ],
+        "answer": 0,
+        "why": "文中写道：「j'ai rencontré Hugo et Léa au café」。"
+      },
+      {
+        "q": "星期六晚上他们做了什么？",
+        "options": [
+          "去了餐馆",
+          "看了电影",
+          "买了东西"
+        ],
+        "answer": 1,
+        "why": "「Le soir, nous avons regardé un film québécois」；买东西是在那之前。"
+      },
+      {
+        "q": "星期天天气怎么样？",
+        "options": [
+          "晴天",
+          "下雨了",
+          "下雪了"
+        ],
+        "answer": 2,
+        "why": "「Dimanche, il a neigé」：这是 il neige 的过去时，意思是下雪了。"
+      },
+      {
+        "q": "下面哪件事 Lina 星期天没有做？",
+        "options": [
+          "收拾房间",
+          "看电影",
+          "给父母打电话"
+        ],
+        "answer": 1,
+        "why": "星期天：「J'ai lu, j'ai rangé ma chambre et j'ai téléphoné à mes parents」；看电影是星期六晚上。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "区分 je mange 和 j'ai mangé",
+    "explain": "口语里，现在时和过去时只差两个小小的音。如果说不清楚，对方就会听错时间。中文靠「了」区分，法语却靠这两个音。\n\n**je mange：** je 里的 e 又弱又短（嘴唇稍圆），动词结尾不发音。\n**j'ai mangé：** j'ai 是清楚的 [e]（嘴角向两边拉），动词结尾有一个清楚的 é。\n\n所以有两个信号：**je ≠ j'ai**，**mange ≠ mangé**。两个都要说清楚。\n\n用 il 和 elle 时，一定要听出、说出 **a**：il mange / il **a** mangé。\n\n听力时也要抓这两个信号；句子里不一定总有 hier 这样的词来帮你。\n\n练习：把下面每组连着说，故意夸张：je regarde / j'ai regardé；je travaille / j'ai travaillé。",
+    "examples": [
+      {
+        "fr": "je mange / j'ai mangé",
+        "fa": "我吃／我吃了"
+      },
+      {
+        "fr": "je travaille / j'ai travaillé",
+        "fa": "我工作／我工作了"
+      },
+      {
+        "fr": "il regarde / il a regardé",
+        "fa": "他看／他看了——a 要发清楚"
+      },
+      {
+        "fr": "je parle français / j'ai parlé français",
+        "fa": "我说法语／我说了法语"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 4 到 5 个句子写写你上周末做了什么。只用以 avoir 变位的动词（manger、faire、voir、visiter……）。",
+    "minWords": 25,
+    "model": "Samedi dernier, j'ai fait le ménage et j'ai fait les courses. L'après-midi, j'ai rencontré une amie et nous avons pris un café. Le soir, j'ai regardé un film. Dimanche, j'ai dormi tard, puis j'ai lu un livre.",
+    "checklist": [
+      "每个动词都有两部分：avoir + 过去分词",
+      "不规则过去分词写对了（fait、pris、vu、écrit）",
+      "用了时间词（hier、samedi dernier、puis）",
+      "至少写了四件不同的事"
+    ]
+  },
+  "speaking": {
+    "prompt": "讲讲你昨天做了什么：上午、下午和晚上（3 到 4 句）。",
+    "model": "Hier matin, j'ai travaillé. L'après-midi, j'ai fait les courses et j'ai pris l'autobus. Le soir, j'ai mangé avec ma famille, puis j'ai regardé la télé.",
+    "hints": [
+      "Hier matin, j'ai ...",
+      "L'après-midi, j'ai ...",
+      "Le soir, j'ai ..., puis j'ai ..."
+    ]
+  },
+  "tefTip": "TEF Canada 写作 A 部分要求你用过去时续写一则新闻，passé composé 是这类文章的骨架。从现在起，每天晚上用 j'ai + 过去分词写三句话记录你的一天。"
+}

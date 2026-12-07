@@ -1,0 +1,981 @@
+{
+  "id": "a1-09",
+  "level": "A1",
+  "order": 9,
+  "emoji": "🛒",
+  "title": {
+    "fr": "Les courses",
+    "fa": "Shopping",
+    "en": "Shopping"
+  },
+  "goals": [
+    "Shop at a grocery store or market and say how much you want (a kilo, a bottle, a little, a lot)",
+    "Point to things with ce, cet, cette and ces",
+    "Ask about the price, colour and size of clothes"
+  ],
+  "vocab": [
+    {
+      "fr": "l'épicerie",
+      "fa": "grocery store",
+      "en": "grocery store",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je fais les courses à l'épicerie.",
+        "fa": "I do my shopping at the grocery store."
+      },
+      "note": "In Quebec a supermarket is also l'épicerie. The small corner shop that stays open late is le dépanneur."
+    },
+    {
+      "fr": "le marché",
+      "fa": "market (fruit and vegetables)",
+      "en": "market",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le samedi, nous allons au marché.",
+        "fa": "On Saturdays we go to the market."
+      },
+      "note": "Montreal's best-known market is le marché Jean-Talon. bon marché means \"cheap\"."
+    },
+    {
+      "fr": "le prix",
+      "fa": "price",
+      "en": "price",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quel est le prix de ce manteau ?",
+        "fa": "What is the price of this coat?"
+      },
+      "note": "The x is silent: \"pree\". Plural is the same: les prix. Also means \"prize\"."
+    },
+    {
+      "fr": "la caisse",
+      "fa": "checkout; cash register; till",
+      "en": "checkout; cash register",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Vous payez à la caisse, madame.",
+        "fa": "You pay at the checkout, madam."
+      }
+    },
+    {
+      "fr": "cher",
+      "fa": "expensive; dear",
+      "en": "expensive",
+      "pos": "adj",
+      "ex": {
+        "fr": "Cette robe est trop chère pour moi.",
+        "fa": "This dress is too expensive for me."
+      },
+      "note": "Feminine: chère (same sound). Like English \"dear\", it also means dear in letters: Chère Emma. Cheap = pas cher or bon marché."
+    },
+    {
+      "fr": "combien",
+      "fa": "how much; how many",
+      "en": "how much; how many",
+      "pos": "adv",
+      "ex": {
+        "fr": "Ça coûte combien, s'il vous plaît ?",
+        "fa": "How much does it cost, please?"
+      },
+      "note": "On its own for prices; for quantities: combien de + noun."
+    },
+    {
+      "fr": "acheter",
+      "fa": "to buy",
+      "en": "to buy",
+      "pos": "v",
+      "ex": {
+        "fr": "J'achète du pain et du lait.",
+        "fa": "I'm buying bread and milk."
+      },
+      "note": "The e takes an accent in some forms: j'achète, tu achètes, il achète, ils achètent; but nous achetons, vous achetez."
+    },
+    {
+      "fr": "coûter",
+      "fa": "to cost",
+      "en": "to cost",
+      "pos": "v",
+      "ex": {
+        "fr": "Ces chaussures coûtent cent dollars.",
+        "fa": "These shoes cost a hundred dollars."
+      },
+      "note": "Usually only with il / elle / ça and ils / elles: ça coûte, ils coûtent."
+    },
+    {
+      "fr": "le kilo",
+      "fa": "kilo; kilogram",
+      "en": "kilo",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un kilo de tomates, s'il vous plaît.",
+        "fa": "A kilo of tomatoes, please."
+      },
+      "note": "In Canada, price labels also show la livre (the pound, about 450 g)."
+    },
+    {
+      "fr": "le litre",
+      "fa": "litre; liter",
+      "en": "litre",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'achète deux litres de lait.",
+        "fa": "I'm buying two litres of milk."
+      }
+    },
+    {
+      "fr": "la bouteille",
+      "fa": "bottle",
+      "en": "bottle",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Une bouteille d'eau, s'il vous plaît.",
+        "fa": "A bottle of water, please."
+      },
+      "note": "ill after ei sounds like y: \"boo-tey\"."
+    },
+    {
+      "fr": "le paquet",
+      "fa": "packet; pack; package",
+      "en": "packet; pack",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle achète un paquet de riz.",
+        "fa": "She's buying a packet of rice."
+      },
+      "note": "The t is silent: \"pa-keh\"."
+    },
+    {
+      "fr": "beaucoup de",
+      "fa": "a lot of; lots of; many; much",
+      "en": "a lot of; many",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il y a beaucoup de clients au marché.",
+        "fa": "There are a lot of customers at the market."
+      },
+      "note": "Always de, even with a plural noun: beaucoup de fruits, not beaucoup des fruits. One phrase covers English \"much\" and \"many\"."
+    },
+    {
+      "fr": "un peu de",
+      "fa": "a little (of); a bit of",
+      "en": "a little (of)",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je prends un peu de lait dans mon thé.",
+        "fa": "I take a little milk in my tea."
+      },
+      "note": "Only for things you don't count: un peu de sucre. For countable things: quelques pommes (a few apples)."
+    },
+    {
+      "fr": "le vêtement",
+      "fa": "item of clothing; clothes",
+      "en": "garment; clothes",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'achète des vêtements pour l'hiver.",
+        "fa": "I'm buying clothes for the winter."
+      },
+      "note": "Usually plural: les vêtements = clothes. The ê is an old s: think of English \"vestment\"."
+    },
+    {
+      "fr": "le manteau",
+      "fa": "coat; winter coat",
+      "en": "coat",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce manteau noir est très beau.",
+        "fa": "This black coat is very nice."
+      },
+      "note": "Think of English \"mantle\". Plural: les manteaux."
+    },
+    {
+      "fr": "le pantalon",
+      "fa": "trousers; pants",
+      "en": "trousers; pants",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce pantalon est trop petit pour moi.",
+        "fa": "These trousers are too small for me."
+      },
+      "note": "Singular in French where English is plural: un pantalon = a pair of trousers, ce pantalon = these pants."
+    },
+    {
+      "fr": "la robe",
+      "fa": "dress",
+      "en": "dress",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle achète cette robe rouge.",
+        "fa": "She's buying this red dress."
+      },
+      "note": "Not a bathrobe (that's un peignoir): la robe is a dress."
+    },
+    {
+      "fr": "les chaussures",
+      "fa": "shoes",
+      "en": "shoes",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ces chaussures sont trop petites.",
+        "fa": "These shoes are too small."
+      },
+      "note": "Singular: une chaussure (one shoe). For winter: les bottes (boots)."
+    },
+    {
+      "fr": "la taille",
+      "fa": "size (clothes); height",
+      "en": "size",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ce n'est pas ma taille.",
+        "fa": "It's not my size."
+      },
+      "note": "Say \"tie\" (the ill sounds like y). For shoe size, French uses la pointure."
+    },
+    {
+      "fr": "rouge",
+      "fa": "red",
+      "en": "red",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'adore les pommes rouges.",
+        "fa": "I love red apples."
+      },
+      "note": "Same form for masculine and feminine. Unlike English, colours come after the noun: une robe rouge = a red dress."
+    },
+    {
+      "fr": "bleu",
+      "fa": "blue",
+      "en": "blue",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il achète un pantalon bleu.",
+        "fa": "He's buying blue trousers."
+      },
+      "note": "Feminine: bleue; same sound. The eu has rounded lips, nothing like English \"blue\"."
+    },
+    {
+      "fr": "noir",
+      "fa": "black",
+      "en": "black",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous avez ces chaussures en noir ?",
+        "fa": "Do you have these shoes in black?"
+      },
+      "note": "Feminine: noire; same sound. Think of \"film noir\"."
+    },
+    {
+      "fr": "blanc",
+      "fa": "white",
+      "en": "white",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je voudrais du pain blanc, s'il vous plaît.",
+        "fa": "I'd like white bread, please."
+      },
+      "note": "The final c is silent. Irregular feminine: blanche (\"blansh\"), as in English \"carte blanche\"."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Ça coûte combien ?",
+      "fa": "How much does it cost?",
+      "en": "How much does it cost?"
+    },
+    {
+      "fr": "Combien coûte ce manteau ?",
+      "fa": "How much is this coat?",
+      "en": "How much is this coat?"
+    },
+    {
+      "fr": "Je voudrais un kilo de pommes.",
+      "fa": "I would like a kilo of apples.",
+      "en": "I would like a kilo of apples."
+    },
+    {
+      "fr": "C'est trop cher pour moi.",
+      "fa": "It's too expensive for me.",
+      "en": "It's too expensive for me."
+    },
+    {
+      "fr": "Je cherche un pantalon noir.",
+      "fa": "I'm looking for black trousers.",
+      "en": "I'm looking for black trousers."
+    },
+    {
+      "fr": "Vous avez cette robe en bleu ?",
+      "fa": "Do you have this dress in blue?",
+      "en": "Do you have this dress in blue?"
+    },
+    {
+      "fr": "Quelle est votre taille ?",
+      "fa": "What is your size?",
+      "en": "What is your size?"
+    },
+    {
+      "fr": "Je prends ces chaussures.",
+      "fa": "I'll take these shoes.",
+      "en": "I'll take these shoes."
+    },
+    {
+      "fr": "Et avec ça ?",
+      "fa": "Anything else?",
+      "en": "Anything else?"
+    },
+    {
+      "fr": "C'est tout, merci.",
+      "fa": "That's all, thank you.",
+      "en": "That's all, thank you."
+    },
+    {
+      "fr": "Vous payez comment ?",
+      "fa": "How are you paying?",
+      "en": "How are you paying?"
+    },
+    {
+      "fr": "Par carte, s'il vous plaît.",
+      "fa": "By card, please.",
+      "en": "By card, please."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "La quantité : un kilo de, beaucoup de, combien de",
+        "fa": "Saying how much: after a quantity, just de"
+      },
+      "explain": "**Quantities when shopping**\nIn a shop or at the market you need to say how much you want. Here are the quantity words: **un kilo de** (a kilo of), **un litre de** (a litre of), **une bouteille de** (a bottle of), **un paquet de** (a packet of), **beaucoup de** (a lot of), **un peu de** (a little), **trop de** (too much / too many) and **assez de** (enough). A few new words appear in the examples: les tomates (tomatoes), les pommes (apples), les fruits (fruit), les biscuits (cookies, biscuits).\n\n**The golden rule: after a quantity, just de**\nAfter any word that expresses a quantity, use only **de**, or **d'** before a vowel; never du, de la, des or les: un kilo de tomates, une bouteille d'eau, beaucoup de fruits, un peu de lait, un paquet de biscuits, assez de pain. Good news: this works just like English \"of\" in \"a kilo of apples\", \"a bottle of water\". And as in English, countable nouns stay plural: un kilo de pommes, beaucoup d'amis. Uncountable nouns like lait and eau stay singular.\n\n**Asking with combien**\nTo ask how many or how much, say **combien de** + noun: Combien de pommes ? Vous achetez combien de bouteilles ? Combien d'eau ? One word covers both \"how much\" and \"how many\". To ask the price, use combien on its own with coûter: Ça coûte combien ? Combien coûte ce manteau ? In the plural: Combien coûtent ces chaussures ? Acheter changes its e: j'achète, elle achète, ils achètent, but nous achetons and vous achetez. Très (very) only goes before an adjective (très cher); trop goes before an adjective (trop cher) or, with de, before a noun (trop de sucre).\n\n**The classic English-speaker mistakes**\nAfter learning du and des, learners put them after quantities too: beaucoup des fruits, une bouteille de l'eau. Both are wrong: after a quantity, only de or d'. English \"very much\" also tempts people into très beaucoup or très de sucre: say beaucoup de or trop de. And watch combien (how much) versus comment (how): Comment coûte ce manteau ? is wrong. Price and quantity are always asked with combien.",
+      "table": [
+        [
+          "un kilo de",
+          "un kilo de pommes",
+          "a kilo of apples"
+        ],
+        [
+          "un litre de",
+          "un litre de lait",
+          "a litre of milk"
+        ],
+        [
+          "une bouteille de",
+          "une bouteille d'eau",
+          "a bottle of water"
+        ],
+        [
+          "un paquet de",
+          "un paquet de biscuits",
+          "a packet of cookies"
+        ],
+        [
+          "un peu de",
+          "un peu de lait",
+          "a little milk"
+        ],
+        [
+          "beaucoup de",
+          "beaucoup de fruits",
+          "a lot of fruit"
+        ],
+        [
+          "trop de",
+          "trop de sucre",
+          "too much sugar"
+        ],
+        [
+          "assez de",
+          "assez de pain",
+          "enough bread"
+        ],
+        [
+          "combien de",
+          "Combien de pommes ?",
+          "How many apples?"
+        ],
+        [
+          "combien (price)",
+          "Combien coûte ce manteau ?",
+          "How much is this coat?"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je voudrais un kilo de tomates et un litre de lait.",
+          "fa": "I'd like a kilo of tomatoes and a litre of milk."
+        },
+        {
+          "fr": "J'achète un paquet de biscuits et une bouteille d'eau.",
+          "fa": "I'm buying a packet of cookies and a bottle of water."
+        },
+        {
+          "fr": "Elle mange beaucoup de fruits.",
+          "fa": "She eats a lot of fruit."
+        },
+        {
+          "fr": "Un peu de sucre, s'il vous plaît.",
+          "fa": "A little sugar, please."
+        },
+        {
+          "fr": "Tu prends trop de sucre !",
+          "fa": "You take too much sugar!"
+        },
+        {
+          "fr": "Nous n'avons pas assez de pain.",
+          "fa": "We don't have enough bread."
+        },
+        {
+          "fr": "Vous achetez combien de bouteilles ?",
+          "fa": "How many bottles are you buying?"
+        },
+        {
+          "fr": "Ça coûte combien ?",
+          "fa": "How much does it cost?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai beaucoup des amis.",
+          "right": "J'ai beaucoup d'amis.",
+          "why": "After beaucoup only de is used, and it becomes d' before a vowel."
+        },
+        {
+          "wrong": "une bouteille de l'eau",
+          "right": "une bouteille d'eau",
+          "why": "After a quantity there is no de l'; just d'."
+        },
+        {
+          "wrong": "un kilo de pomme",
+          "right": "un kilo de pommes",
+          "why": "A countable noun stays plural after a quantity, just like \"a kilo of apples\"."
+        },
+        {
+          "wrong": "Comment coûte ce manteau ?",
+          "right": "Combien coûte ce manteau ?",
+          "why": "Prices are asked with combien; comment means \"how\" (in what way)."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je voudrais un kilo ___ tomates.",
+          "answer": "de",
+          "options": [
+            "de",
+            "des",
+            "du",
+            "les"
+          ],
+          "fa": "I'd like a kilo of tomatoes.",
+          "why": "After a quantity (un kilo) only de is used."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle achète beaucoup ___ fruits.",
+          "answer": "de",
+          "options": [
+            "de",
+            "des",
+            "du",
+            "de la"
+          ],
+          "fa": "She buys a lot of fruit.",
+          "why": "After beaucoup it is always de, even with a plural noun."
+        },
+        {
+          "type": "choice",
+          "q": "Which is correct?",
+          "options": [
+            "une bouteille de eau",
+            "une bouteille d'eau",
+            "une bouteille de l'eau"
+          ],
+          "answer": 1,
+          "why": "After a quantity you use de, which becomes d' before a vowel."
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous achetez ___ de pommes ?",
+          "answer": "combien",
+          "options": [
+            "combien",
+            "comment",
+            "quel",
+            "cher"
+          ],
+          "fa": "How many apples are you buying?",
+          "why": "To ask how many, we use combien de + noun."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a ___ de sucre dans ce café !",
+          "answer": "trop",
+          "options": [
+            "trop",
+            "très",
+            "cher"
+          ],
+          "fa": "There's too much sugar in this coffee!",
+          "why": "trop de + noun means \"too much\"; très only goes before an adjective, never before de and a noun."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je prends un ___ de biscuits.",
+          "answer": "paquet",
+          "options": [
+            "paquet",
+            "bouteille",
+            "litre",
+            "taille"
+          ],
+          "fa": "I'll take a packet of cookies.",
+          "why": "Cookies come in a packet: un paquet de biscuits."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "J'ai beaucoup des amis.",
+            "J'ai beaucoup d'amis.",
+            "J'ai beaucoup amis."
+          ],
+          "answer": 1,
+          "why": "beaucoup de becomes beaucoup d' before a vowel."
+        },
+        {
+          "type": "choice",
+          "q": "How do you ask the price?",
+          "options": [
+            "Comment coûte ce manteau ?",
+            "Combien de ce manteau ?",
+            "Combien coûte ce manteau ?"
+          ],
+          "answer": 2,
+          "why": "Prices are asked with Combien coûte + noun; comment means \"how\"."
+        },
+        {
+          "type": "order",
+          "fr": "Je voudrais un peu de fromage.",
+          "fa": "I'd like a little cheese."
+        },
+        {
+          "type": "order",
+          "fr": "Vous prenez combien de bouteilles ?",
+          "fa": "How many bottles are you taking?"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Ce, cet, cette, ces",
+        "fa": "Demonstratives: this / that / these"
+      },
+      "explain": "**Demonstratives: \"this\" and \"that\"**\nIn a shop, to point at something in front of you, you use a demonstrative: Je prends ce manteau (I'll take this coat). English has this/that and these/those; French changes the form with the gender and number of the noun instead. On the other hand, everyday French makes no difference between \"this\" and \"that\": ce manteau is both \"this coat\" and \"that coat\". Like an article, the demonstrative always comes before the noun.\n\n**Four forms, step by step**\n1. Find the gender and number of the noun (le pantalon, la robe, les chaussures).\n2. Masculine noun starting with a consonant → **ce**: ce pantalon, ce manteau.\n3. Masculine noun starting with a vowel or silent h → **cet**: cet hôtel (this hotel), cet ordinateur (this computer).\n4. Any feminine noun → **cette**: cette robe, cette bouteille, even before a vowel.\n5. Any plural noun, masculine or feminine → **ces**: ces chaussures, ces robes.\n\n**Pronunciation and time expressions**\ncet and cette sound the same, \"set\", and the t links to the next word: cet hôtel sounds like \"say-to-tel\". ces sounds like \"say\" and links with a z sound before a vowel. These words are very common in time expressions: ce matin (this morning), cet après-midi (this afternoon), ce soir (this evening, tonight), cette semaine (this week). And when asking prices: Combien coûte ce manteau ? In the plural the verb is plural too: Combien coûtent ces chaussures ?\n\n**The classic English-speaker mistakes**\nEnglish \"this\" has one form, so learners tend to use ce for everything. Three typical mistakes: ce hôtel or ce ordinateur instead of cet; cette soir instead of ce soir (soir is masculine); and inventing a plural form like cettes robes. There is only one plural: ces. Don't confuse ces (these) with ses (his/her): same sound, different meaning. The lasting fix: learn every noun with le or la. le + consonant → ce; masculine l' → cet; la → cette; plural → ces.",
+      "table": [
+        [
+          "ce",
+          "ce manteau",
+          "this coat"
+        ],
+        [
+          "cet",
+          "cet hôtel",
+          "this hotel"
+        ],
+        [
+          "cette",
+          "cette robe",
+          "this dress"
+        ],
+        [
+          "ces",
+          "ces chaussures",
+          "these shoes"
+        ],
+        [
+          "ce",
+          "ce soir",
+          "this evening, tonight"
+        ],
+        [
+          "cet",
+          "cet après-midi",
+          "this afternoon"
+        ],
+        [
+          "cette",
+          "cette semaine",
+          "this week"
+        ],
+        [
+          "ces",
+          "ces robes",
+          "these dresses"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Ce pantalon coûte soixante-dix dollars.",
+          "fa": "These trousers cost seventy dollars."
+        },
+        {
+          "fr": "Cette robe est trop chère.",
+          "fa": "This dress is too expensive."
+        },
+        {
+          "fr": "Cet hôtel est très grand.",
+          "fa": "This hotel is very big."
+        },
+        {
+          "fr": "J'aime bien ces chaussures noires.",
+          "fa": "I really like these black shoes."
+        },
+        {
+          "fr": "Ces chaussures coûtent cent dollars.",
+          "fa": "These shoes cost a hundred dollars."
+        },
+        {
+          "fr": "Cet après-midi, je vais au marché.",
+          "fa": "This afternoon I'm going to the market."
+        },
+        {
+          "fr": "Je prends ce manteau noir.",
+          "fa": "I'll take this black coat."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "ce hôtel",
+          "right": "cet hôtel",
+          "why": "Before a masculine noun starting with a vowel or silent h, use cet."
+        },
+        {
+          "wrong": "cettes robes",
+          "right": "ces robes",
+          "why": "All plural nouns take ces; cettes does not exist."
+        },
+        {
+          "wrong": "cette soir",
+          "right": "ce soir",
+          "why": "Soir is masculine and starts with a consonant, so ce."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je prends ___ pantalon.",
+          "answer": "ce",
+          "options": [
+            "ce",
+            "cet",
+            "cette",
+            "ces"
+          ],
+          "fa": "I'll take these trousers.",
+          "why": "Pantalon is masculine (and singular in French) and starts with a consonant: ce."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ robe est très chère.",
+          "answer": "Cette",
+          "options": [
+            "Cette",
+            "Ce",
+            "Cet",
+            "Ces"
+          ],
+          "fa": "This dress is very expensive.",
+          "why": "Robe is feminine: cette robe."
+        },
+        {
+          "type": "cloze",
+          "fr": "Combien coûtent ___ chaussures ?",
+          "answer": "ces",
+          "options": [
+            "ces",
+            "ce",
+            "cette",
+            "cet"
+          ],
+          "fa": "How much are these shoes?",
+          "why": "Chaussures is plural, so ces."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ hôtel est à côté du marché.",
+          "answer": "Cet",
+          "options": [
+            "Cet",
+            "Ce",
+            "Cette",
+            "Ces"
+          ],
+          "fa": "This hotel is next to the market.",
+          "why": "Hôtel is masculine and starts with a silent h: cet hôtel."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne prends pas ___ bouteille.",
+          "answer": "cette",
+          "options": [
+            "cette",
+            "ce",
+            "cet",
+            "ces"
+          ],
+          "fa": "I'm not taking this bottle.",
+          "why": "Bouteille is feminine, so cette bouteille."
+        },
+        {
+          "type": "choice",
+          "q": "Which is correct?",
+          "options": [
+            "ce ordinateur",
+            "cet ordinateur",
+            "cette ordinateur"
+          ],
+          "answer": 1,
+          "why": "Ordinateur is masculine and starts with a vowel: cet."
+        },
+        {
+          "type": "choice",
+          "q": "\"These dresses\" in French?",
+          "options": [
+            "ces robes",
+            "cette robes",
+            "cettes robes"
+          ],
+          "answer": 0,
+          "why": "All plural nouns, masculine or feminine, take ces."
+        },
+        {
+          "type": "choice",
+          "q": "\"Tonight\" (this evening) in French?",
+          "options": [
+            "cette soir",
+            "cet soir",
+            "ce soir"
+          ],
+          "answer": 2,
+          "why": "Soir is masculine and starts with a consonant: ce soir."
+        },
+        {
+          "type": "order",
+          "fr": "Cette robe rouge est trop chère.",
+          "fa": "This red dress is too expensive."
+        },
+        {
+          "type": "order",
+          "fr": "Combien coûte ce manteau bleu ?",
+          "fa": "How much is this blue coat?"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un manteau pour l'hiver",
+      "fa": "A coat for the winter"
+    },
+    "context": "Montreal's winter is coming. Sarah goes into a clothes shop and talks to the sales assistant.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Bonjour madame ! Qu'est-ce que vous cherchez ?",
+        "fa": "Hello, madam! What are you looking for?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Bonjour. Je cherche un manteau pour l'hiver.",
+        "fa": "Hello. I'm looking for a winter coat."
+      },
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Nous avons ce manteau noir et ce manteau rouge. Quelle est votre taille ?",
+        "fa": "We have this black coat and this red coat. What's your size?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Médium. J'aime bien le rouge. Il coûte combien ?",
+        "fa": "Medium. I like the red one. How much is it?"
+      },
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Cent quatre-vingt-dix dollars.",
+        "fa": "A hundred and ninety dollars."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "C'est un peu cher. Et le noir ?",
+        "fa": "That's a bit expensive. And the black one?"
+      },
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Le noir coûte cent vingt dollars.",
+        "fa": "The black one is a hundred and twenty dollars."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Parfait ! Je prends le noir. Je paie par carte.",
+        "fa": "Perfect! I'll take the black one. I'll pay by card."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is Sarah looking for?",
+        "options": [
+          "A winter coat",
+          "A dress",
+          "A pair of shoes"
+        ],
+        "answer": 0,
+        "why": "She says \"Je cherche un manteau pour l'hiver\"."
+      },
+      {
+        "q": "How much is the red coat?",
+        "options": [
+          "$120",
+          "$180",
+          "$190"
+        ],
+        "answer": 2,
+        "why": "The assistant says \"Cent quatre-vingt-dix dollars\": quatre-vingt-dix is 90."
+      },
+      {
+        "q": "What does Sarah think of the red coat?",
+        "options": [
+          "She doesn't like the colour",
+          "It's a bit expensive",
+          "It's too small"
+        ],
+        "answer": 1,
+        "why": "She likes the colour (\"J'aime bien le rouge\") but says \"C'est un peu cher\"."
+      },
+      {
+        "q": "Which coat does Sarah buy, and how does she pay?",
+        "options": [
+          "The black one, by card",
+          "The red one, by card",
+          "The black one, in cash"
+        ],
+        "answer": 0,
+        "why": "She says \"Je prends le noir. Je paie par carte\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Les prix de la semaine",
+      "fa": "This week's prices"
+    },
+    "kind": "annonce",
+    "fr": "Épicerie Chez Marco\nLes prix de cette semaine\n\nPommes du Québec : 4 $ le kilo\nLait : 5 $ les deux litres\nFromage : 7 $ le paquet\nEau : 1 $ la bouteille\n\nCe samedi, il y a beaucoup de fruits à 2 $ le kilo !\nL'épicerie est ouverte tous les jours, de 8 h à 21 h.",
+    "fa": "Chez Marco Grocery\nThis week's prices\n\nQuebec apples: $4 a kilo\nMilk: $5 for two litres\nCheese: $7 a packet\nWater: $1 a bottle\n\nThis Saturday, lots of fruit at $2 a kilo!\nThe store is open every day, from 8 a.m. to 9 p.m.",
+    "questions": [
+      {
+        "q": "What is this text?",
+        "options": [
+          "A grocery store's price list",
+          "A restaurant menu",
+          "A message from a friend"
+        ],
+        "answer": 0,
+        "why": "The shop's name is \"Épicerie Chez Marco\", followed by \"Les prix de cette semaine\"."
+      },
+      {
+        "q": "How much is a kilo of apples?",
+        "options": [
+          "$2",
+          "$4",
+          "$7"
+        ],
+        "answer": 1,
+        "why": "The text says: \"Pommes du Québec : 4 $ le kilo\"."
+      },
+      {
+        "q": "What is cheap on Saturday?",
+        "options": [
+          "Cheese",
+          "Milk",
+          "Fruit"
+        ],
+        "answer": 2,
+        "why": "\"Ce samedi, il y a beaucoup de fruits à 2 $ le kilo\": on Saturday, fruit is $2 a kilo."
+      },
+      {
+        "q": "Which days is the store open?",
+        "options": [
+          "Every day",
+          "Only on Saturdays",
+          "Monday to Friday"
+        ],
+        "answer": 0,
+        "why": "\"ouverte tous les jours\" means open every day."
+      }
+    ]
+  },
+  "pron": {
+    "title": "The nasal vowel in / ain, and all three nasals together",
+    "explain": "The third nasal vowel is /ɛ̃/, spelled **in, im, ain, ein**: vin, pain, matin, cinq, vingt, plein. Spread your lips a little, as for the a in \"bag\" or \"sang\", and send it through your nose; **don't pronounce the n** and don't add an English ng.\n\nNow put all three side by side:\n/ɛ̃/ spread lips: vin (wine)\n/ɑ̃/ open mouth: vent (wind)\n/ɔ̃/ rounded lips: vont (they go)\n\nA famous practice phrase: **un bon vin blanc**. In France, un is usually said like in; in Quebec it keeps a separate sound.\n\nRemember: if a vowel follows the n or m, it is no longer nasal and the n is pronounced: le vin but le vinaigre; américain but américaine.",
+    "examples": [
+      {
+        "fr": "le pain / le vin",
+        "fa": "bread / wine: ain and in make the same sound"
+      },
+      {
+        "fr": "cinq / vingt",
+        "fa": "5 / 20: in vingt neither the g nor the t is pronounced"
+      },
+      {
+        "fr": "vin / vent / vont",
+        "fa": "spread lips / open mouth / rounded lips"
+      },
+      {
+        "fr": "un bon vin blanc",
+        "fa": "a good white wine: all the nasal vowels in one phrase"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write your shopping list for the weekend: say where you shop and write at least four items with their quantities (a kilo, a bottle, a little ...).",
+    "minWords": 15,
+    "model": "Samedi, je fais les courses au marché. J'achète un kilo de pommes, deux litres de lait, un paquet de biscuits et un peu de fromage. Je voudrais aussi une bouteille d'eau.",
+    "checklist": [
+      "I wrote de or d' after every quantity",
+      "I made countable nouns plural (un kilo de pommes)",
+      "I wrote at least four food items",
+      "I said where I do my shopping"
+    ]
+  },
+  "speaking": {
+    "prompt": "You're in a clothes shop: say what you're looking for (with a colour), ask the price and say you'll take it.",
+    "model": "Bonjour madame. Je cherche un pantalon noir. Combien coûte ce pantalon ? Très bien, je prends ce pantalon.",
+    "hints": [
+      "Je cherche ...",
+      "Combien coûte ce / cette ... ?",
+      "Je prends ..."
+    ]
+  },
+  "tefTip": "The first TEF Canada reading questions are everyday documents: ads, signs and short messages. In a shopping ad, look first for the numbers, the units (le kilo, la bouteille) and the days; the answer is usually right there."
+}

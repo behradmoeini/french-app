@@ -1,0 +1,1121 @@
+{
+  "id": "b2-05",
+  "level": "B2",
+  "order": 5,
+  "emoji": "🎙️",
+  "title": {
+    "fr": "Rapporter et synthétiser",
+    "fa": "Reporting and summarising",
+    "en": "Reporting and summarising"
+  },
+  "goals": [
+    "I can report what someone said using a reporting verb in the past and shift the tenses correctly",
+    "I can show the speaker's stance by choosing the right reporting verb (affirmer, nier, souligner, prétendre…)",
+    "I can summarise a radio interview in a few well-ordered sentences and give my own reading of it"
+  ],
+  "vocab": [
+    {
+      "fr": "affirmer",
+      "fa": "to state; to assert; to declare firmly",
+      "en": "to state; to assert",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle affirme que le projet est utile.",
+        "fa": "She states that the project is useful."
+      },
+      "note": "Stronger than dire: the speaker is sure of what they say. Not English 'affirm' in the sense of encouraging someone."
+    },
+    {
+      "fr": "nier",
+      "fa": "to deny",
+      "en": "to deny",
+      "pos": "v",
+      "ex": {
+        "fr": "Il nie avoir reçu cette lettre.",
+        "fa": "He denies having received this letter."
+      },
+      "note": "nier + past infinitive (avoir reçu) with no de, like English 'deny having'; or nier que + subjunctive."
+    },
+    {
+      "fr": "souligner",
+      "fa": "to stress; to underline; to emphasise",
+      "en": "to stress; to underline",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a souligné l'urgence de la situation.",
+        "fa": "She stressed the urgency of the situation."
+      }
+    },
+    {
+      "fr": "prétendre",
+      "fa": "to claim (with doubt implied)",
+      "en": "to claim",
+      "pos": "v",
+      "ex": {
+        "fr": "Il prétend qu'il n'était pas au courant.",
+        "fa": "He claims he didn't know about it."
+      },
+      "note": "False friend! It does not mean 'pretend' (that is faire semblant). It shows the narrator doubts the claim."
+    },
+    {
+      "fr": "préciser",
+      "fa": "to specify; to clarify; to add a detail",
+      "en": "to specify; to clarify",
+      "pos": "v",
+      "ex": {
+        "fr": "Le ministre a précisé la date du vote.",
+        "fa": "The minister specified the date of the vote."
+      },
+      "note": "Not 'to make precise' in a vague sense: it means giving a specific detail (date, figure, duration)."
+    },
+    {
+      "fr": "reconnaître",
+      "fa": "to admit; to acknowledge",
+      "en": "to admit; to acknowledge",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle reconnaît qu'elle a fait une erreur.",
+        "fa": "She admits she made a mistake."
+      },
+      "note": "Its first meaning is 'to recognise'; in reported speech it means admitting something that doesn't help the speaker."
+    },
+    {
+      "fr": "assurer",
+      "fa": "to assure; to maintain; to insist that",
+      "en": "to assure; to maintain",
+      "pos": "v",
+      "ex": {
+        "fr": "Il a assuré que tout serait prêt.",
+        "fa": "He assured us everything would be ready."
+      },
+      "note": "assurer que = to say confidently, to reassure the listener. Also means 'to insure' (une assurance = insurance)."
+    },
+    {
+      "fr": "laisser entendre",
+      "fa": "to imply; to hint",
+      "en": "to imply; to hint",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle a laissé entendre qu'elle démissionnerait.",
+        "fa": "She hinted that she would resign."
+      }
+    },
+    {
+      "fr": "démentir",
+      "fa": "to deny (officially); to refute (a report or rumour)",
+      "en": "to deny (officially)",
+      "pos": "v",
+      "ex": {
+        "fr": "Le ministère a démenti cette information.",
+        "fa": "The ministry denied this report."
+      },
+      "note": "Conjugated like mentir: il dément, ils démentent. Mostly for officially denying a news report or rumour. Nothing to do with 'demented'."
+    },
+    {
+      "fr": "le communiqué",
+      "fa": "press release; official statement",
+      "en": "press release; statement",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le parti a publié un communiqué ce matin.",
+        "fa": "The party issued a press release this morning."
+      }
+    },
+    {
+      "fr": "déplorer",
+      "fa": "to deplore; to regret; to lament",
+      "en": "to deplore; to regret",
+      "pos": "v",
+      "ex": {
+        "fr": "L'opposition déplore le manque de transparence.",
+        "fa": "The opposition deplores the lack of transparency."
+      }
+    },
+    {
+      "fr": "esquiver",
+      "fa": "to dodge; to evade",
+      "en": "to dodge; to evade",
+      "pos": "v",
+      "ex": {
+        "fr": "Le candidat a esquivé la question.",
+        "fa": "The candidate dodged the question."
+      }
+    },
+    {
+      "fr": "les propos",
+      "fa": "remarks; words; statements",
+      "en": "remarks; words",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ses propos ont surpris tout le monde.",
+        "fa": "His remarks surprised everyone."
+      },
+      "note": "Almost always plural; the final s is silent. Not 'proposals' (that is des propositions)."
+    },
+    {
+      "fr": "la déclaration",
+      "fa": "statement; declaration",
+      "en": "statement",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Sa déclaration a provoqué de vives réactions.",
+        "fa": "Her statement sparked strong reactions."
+      }
+    },
+    {
+      "fr": "le porte-parole",
+      "fa": "spokesperson",
+      "en": "spokesperson",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Le porte-parole a répondu aux journalistes.",
+        "fa": "The spokesperson answered the journalists."
+      },
+      "note": "Same form for men and women: le / la porte-parole. Literally 'word-carrier'."
+    },
+    {
+      "fr": "la mairesse",
+      "fa": "mayor (woman)",
+      "en": "mayor (woman)",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La mairesse présentera son budget demain.",
+        "fa": "The mayor will present her budget tomorrow."
+      },
+      "note": "In Quebec a woman mayor is la mairesse; in France la maire. Masculine: le maire."
+    },
+    {
+      "fr": "l'élu",
+      "fa": "elected official; elected representative",
+      "en": "elected official",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les élus ont voté contre le projet.",
+        "fa": "The elected officials voted against the project."
+      },
+      "note": "Feminine: l'élue. From the verb élire (to elect)."
+    },
+    {
+      "fr": "le conseil municipal",
+      "fa": "city council; municipal council",
+      "en": "city council",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le conseil municipal se réunit lundi soir.",
+        "fa": "City council meets on Monday evening."
+      }
+    },
+    {
+      "fr": "le mandat",
+      "fa": "term of office; mandate",
+      "en": "term of office; mandate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Son mandat se termine dans un an.",
+        "fa": "Her term ends in a year."
+      }
+    },
+    {
+      "fr": "la campagne électorale",
+      "fa": "election campaign",
+      "en": "election campaign",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La campagne électorale commence en septembre.",
+        "fa": "The election campaign starts in September."
+      },
+      "note": "On its own, la campagne also means 'the countryside'."
+    },
+    {
+      "fr": "le scrutin",
+      "fa": "vote; ballot; election",
+      "en": "vote; ballot",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le scrutin aura lieu le 2 novembre.",
+        "fa": "The vote will take place on November 2."
+      },
+      "note": "The final in is a nasal vowel; the n is not pronounced separately. Related to English 'scrutiny' only by origin."
+    },
+    {
+      "fr": "l'opposition",
+      "fa": "the opposition",
+      "en": "the opposition",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'opposition réclame un débat public.",
+        "fa": "The opposition is calling for a public debate."
+      }
+    },
+    {
+      "fr": "l'électeur",
+      "fa": "voter",
+      "en": "voter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les électeurs attendent des réponses claires.",
+        "fa": "Voters are waiting for clear answers."
+      },
+      "note": "Feminine: l'électrice. Same root as élire and élection (cf. English 'electorate')."
+    },
+    {
+      "fr": "l'enjeu",
+      "fa": "issue; what is at stake",
+      "en": "issue; what is at stake",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le logement est l'enjeu principal du scrutin.",
+        "fa": "Housing is the main issue in the election."
+      }
+    },
+    {
+      "fr": "le bilan",
+      "fa": "record; assessment; overview",
+      "en": "record; assessment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La mairesse défend le bilan de son équipe.",
+        "fa": "The mayor defends her team's record."
+      },
+      "note": "dresser / faire le bilan = to take stock, to present one's record. Also 'toll' in accidents: le bilan des victimes."
+    },
+    {
+      "fr": "l'auditeur",
+      "fa": "listener (radio)",
+      "en": "listener",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les auditeurs peuvent poser leurs questions.",
+        "fa": "Listeners can ask their questions."
+      },
+      "note": "Feminine: l'auditrice. Not a financial 'auditor'."
+    },
+    {
+      "fr": "l'animateur",
+      "fa": "host; presenter (of a show)",
+      "en": "host; presenter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'animateur a relancé son invité deux fois.",
+        "fa": "The host pressed his guest twice."
+      },
+      "note": "Feminine: l'animatrice. Not an 'animator' of cartoons."
+    },
+    {
+      "fr": "la synthèse",
+      "fa": "summary; synthesis",
+      "en": "summary; synthesis",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Faites une synthèse de cet entretien.",
+        "fa": "Summarise this interview."
+      },
+      "note": "It means restating the main points briefly and in order, in your own words."
+    },
+    {
+      "fr": "en substance",
+      "fa": "in essence; basically",
+      "en": "in essence",
+      "pos": "expr",
+      "ex": {
+        "fr": "Elle a dit, en substance, qu'elle resterait.",
+        "fa": "She said, in essence, that she would stay."
+      }
+    },
+    {
+      "fr": "relancer",
+      "fa": "to press (with a question); to follow up with",
+      "en": "to press; to follow up with",
+      "pos": "v",
+      "ex": {
+        "fr": "La journaliste l'a relancé sur les taxes.",
+        "fa": "The journalist pressed him on taxes."
+      },
+      "note": "When a guest doesn't answer, the host relance them: brings the question up again."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Elle a affirmé qu'elle tiendrait ses promesses.",
+      "fa": "She stated that she would keep her promises.",
+      "en": "She stated that she would keep her promises."
+    },
+    {
+      "fr": "Il a nié avoir dit cela.",
+      "fa": "He denied having said that.",
+      "en": "He denied having said that."
+    },
+    {
+      "fr": "Selon lui, la situation s'était améliorée.",
+      "fa": "According to him, the situation had improved.",
+      "en": "According to him, the situation had improved."
+    },
+    {
+      "fr": "Elle a souligné que le budget était limité.",
+      "fa": "She stressed that the budget was limited.",
+      "en": "She stressed that the budget was limited."
+    },
+    {
+      "fr": "Il prétend que tout va bien.",
+      "fa": "He claims everything is fine.",
+      "en": "He claims that everything is fine."
+    },
+    {
+      "fr": "Elle a reconnu qu'il y avait eu des retards.",
+      "fa": "She admitted there had been delays.",
+      "en": "She admitted that there had been delays."
+    },
+    {
+      "fr": "Il a demandé si la mesure serait maintenue.",
+      "fa": "He asked whether the measure would be kept.",
+      "en": "He asked whether the measure would be kept."
+    },
+    {
+      "fr": "Elle a laissé entendre qu'elle se représenterait.",
+      "fa": "She hinted that she would run again.",
+      "en": "She hinted that she would run again."
+    },
+    {
+      "fr": "Pour résumer, deux idées se dégagent.",
+      "fa": "To sum up, two ideas stand out.",
+      "en": "To sum up, two ideas stand out."
+    },
+    {
+      "fr": "Quant à l'opposition, elle reste sceptique.",
+      "fa": "As for the opposition, it remains sceptical.",
+      "en": "As for the opposition, it remains sceptical."
+    },
+    {
+      "fr": "Elle a précisé que les travaux commenceraient au printemps.",
+      "fa": "She specified that the work would begin in spring.",
+      "en": "She specified that the work would begin in spring."
+    },
+    {
+      "fr": "En substance, elle défend son bilan.",
+      "fa": "In essence, she is defending her record.",
+      "en": "In essence, she is defending her record."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le discours rapporté au passé",
+        "fa": "Reported speech in the past"
+      },
+      "explain": "**Use: reporting what others said**\nWhen you summarise an interview or a news report, and in the TEF writing and speaking sections, you constantly report what others said: 'the mayor said that…'. If the reporting verb is in the **present** (Il dit que…), the tense of the reported sentence does not change: Il dit qu'il **viendra**. But if the reporting verb is in the **past** (il a dit, elle a affirmé, il a promis), the verb inside the report moves **one step back**. This is the concordance des temps, and it works almost exactly like English backshift ('I am ready' → she said she **was** ready). Pronouns and possessives also change to the narrator's point of view: «Je suis fière de mon bilan.» → Elle a dit qu'**elle** était fière de **son** bilan.\n\n**The three main shifts, step by step**\nFirst check whether the reporting verb is past. Then find the tense of the original sentence and shift it:\n• présent → imparfait: «Je suis prête.» → Elle a dit qu'elle **était** prête.\n• passé composé → plus-que-parfait (avait or était + past participle): «J'ai rencontré les résidents.» → Elle a expliqué qu'elle **avait** rencontré les résidents.\n• futur → conditionnel (will → would): «Les travaux se termineront.» → Il a assuré que les travaux **se termineraient**.\nThe imparfait, plus-que-parfait and conditionnel stay as they are. After affirmer que, assurer que or promettre que, never use the subjunctive.\n\n**Questions and commands**\nA yes/no question is reported with **si** (English 'if / whether') and est-ce que disappears: «Est-ce que vous serez candidate ?» → Il lui a demandé **si** elle serait candidate. qu'est-ce que (what, object) becomes **ce que** and qu'est-ce qui (what, subject) becomes **ce qui**: English 'what' is never quoi or qu'est-ce que here. Question words où, quand, pourquoi and comment stay the same. No inversion and no question mark in indirect speech. A command becomes **de + infinitive**, like English 'asked them to wait': «Patientez !» → Le maire a demandé aux citoyens **de** patienter (demander à quelqu'un de faire quelque chose).\n\n**Time words and the classic slip**\nWhen the day of reporting differs from the day of speaking, time words change too: demain → **le lendemain**, hier → **la veille**, aujourd'hui → **ce jour-là**, l'année prochaine → **l'année suivante**. The common slip: in casual English you can say 'she said she's coming', so learners write il a dit qu'il vient. In standard French write il a dit qu'il **venait** (or qu'il **viendrait** for the future). One more point: with the same subject, affirmer can take an infinitive without de: Il a affirmé **avoir baissé** les taxes.",
+      "table": [
+        [
+          "présent → imparfait",
+          "Je suis prête. → … qu'elle était prête.",
+          "present → imperfect"
+        ],
+        [
+          "passé composé → plus-que-parfait",
+          "J'ai voté. → … qu'elle avait voté.",
+          "perfect → pluperfect (has done → had done)"
+        ],
+        [
+          "futur → conditionnel",
+          "Le pont sera prêt. → … que le pont serait prêt.",
+          "will → would"
+        ],
+        [
+          "imparfait, plus-que-parfait, conditionnel",
+          "→ sans changement",
+          "no change"
+        ],
+        [
+          "question oui/non",
+          "Est-ce que… ? → … si…",
+          "yes/no question → si (if / whether)"
+        ],
+        [
+          "qu'est-ce que / qu'est-ce qui",
+          "→ ce que / ce qui",
+          "'what' → ce que / ce qui"
+        ],
+        [
+          "impératif → de + infinitif",
+          "Patientez ! → … de patienter.",
+          "command → de + infinitive (told / asked to…)"
+        ],
+        [
+          "demain / hier / aujourd'hui",
+          "→ le lendemain / la veille / ce jour-là",
+          "tomorrow / yesterday / today → the next day / the day before / that day"
+        ],
+        [
+          "l'année prochaine",
+          "→ l'année suivante",
+          "next year → the following year"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Elle a déclaré qu'elle était fière de son bilan.",
+          "fa": "She declared that she was proud of her record."
+        },
+        {
+          "fr": "Il a affirmé qu'ils avaient baissé les taxes.",
+          "fa": "He stated that they had lowered taxes."
+        },
+        {
+          "fr": "Il a assuré que les travaux se termineraient avant l'hiver.",
+          "fa": "He assured us the work would be finished before winter."
+        },
+        {
+          "fr": "Le journaliste lui a demandé si elle serait candidate.",
+          "fa": "The journalist asked her whether she would be a candidate."
+        },
+        {
+          "fr": "L'animateur a voulu savoir ce que les électeurs pensaient du projet.",
+          "fa": "The host wanted to know what voters thought of the project."
+        },
+        {
+          "fr": "La mairesse a demandé aux résidents de patienter jusqu'au lendemain.",
+          "fa": "The mayor asked residents to be patient until the next day."
+        },
+        {
+          "fr": "Le porte-parole dit que le ministre répondra demain.",
+          "fa": "The spokesperson says the minister will answer tomorrow."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Elle a dit qu'elle est prête.",
+          "right": "Elle a dit qu'elle était prête.",
+          "why": "The reporting verb is past, so the present shifts to the imparfait, as in careful English 'she said she was ready'."
+        },
+        {
+          "wrong": "Il m'a demandé est-ce que je viendrais.",
+          "right": "Il m'a demandé si je viendrais.",
+          "why": "In a reported question est-ce que disappears, and a yes/no question takes si."
+        },
+        {
+          "wrong": "Elle a voulu savoir qu'est-ce que je pensais.",
+          "right": "Elle a voulu savoir ce que je pensais.",
+          "why": "In indirect speech qu'est-ce que becomes ce que."
+        },
+        {
+          "wrong": "Il a affirmé qu'ils aient baissé les taxes.",
+          "right": "Il a affirmé qu'ils avaient baissé les taxes.",
+          "why": "No subjunctive after affirmer que; the passé composé just moves back one step to the plus-que-parfait."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "En 2019, le maire avait promis que le pont ___ prêt l'année suivante.",
+          "answer": "serait",
+          "options": [
+            "serait",
+            "sera",
+            "soit",
+            "a été"
+          ],
+          "fa": "In 2019, the mayor had promised the bridge would be ready the following year.",
+          "why": "A future inside a report with a past reporting verb becomes the conditional: sera → serait."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce jour-là, la mairesse a expliqué qu'elle ___ rencontré les résidents la veille.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "a",
+            "aura",
+            "ait"
+          ],
+          "fa": "That day, the mayor explained that she had met the residents the day before.",
+          "why": "In a past report the passé composé becomes the plus-que-parfait: a rencontré → avait rencontré."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le journaliste lui a demandé ___ elle comptait se représenter.",
+          "answer": "si",
+          "options": [
+            "si",
+            "est-ce que",
+            "que",
+            "ce que"
+          ],
+          "fa": "The journalist asked her whether she intended to run again.",
+          "why": "A yes/no question in indirect speech takes si; est-ce que disappears."
+        },
+        {
+          "type": "choice",
+          "q": "Original sentence (said a month ago): Je donnerai ma réponse demain. Which report is correct?",
+          "options": [
+            "Elle a dit qu'elle donnera sa réponse demain.",
+            "Elle a dit qu'elle donnait sa réponse la veille.",
+            "Elle a dit qu'elle donnerait sa réponse le lendemain."
+          ],
+          "answer": 2,
+          "why": "The future becomes the conditional (donnerait) and demain becomes le lendemain."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le maire a demandé aux citoyens ___ patienter encore quelques mois.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "que",
+            "pour"
+          ],
+          "fa": "The mayor asked citizens to be patient for a few more months.",
+          "why": "A command in reported speech becomes de + infinitive: demander à quelqu'un de faire."
+        },
+        {
+          "type": "choice",
+          "q": "Original sentence: Nous avons baissé les taxes. Which report is correct?",
+          "options": [
+            "Il a affirmé qu'ils aient baissé les taxes.",
+            "Il a affirmé qu'ils avaient baissé les taxes.",
+            "Il a affirmé qu'ils baisseraient les taxes.",
+            "Il a affirmé d'avoir baissé les taxes."
+          ],
+          "answer": 1,
+          "why": "passé composé → plus-que-parfait (avaient baissé); no subjunctive after affirmer, and affirmer + infinitive takes no de (affirmer avoir baissé)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle a voulu savoir ___ les citoyens pensaient du projet.",
+          "answer": "ce que",
+          "options": [
+            "ce que",
+            "qu'est-ce que",
+            "que",
+            "quoi"
+          ],
+          "fa": "She wanted to know what citizens thought of the project.",
+          "why": "In indirect speech qu'est-ce que becomes ce que."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a trois ans, il avait assuré que les travaux ___ avant l'hiver suivant.",
+          "answer": "se termineraient",
+          "options": [
+            "se termineraient",
+            "se terminent",
+            "se termineront",
+            "se terminer"
+          ],
+          "fa": "Three years ago, he had assured us the work would be finished before the following winter.",
+          "why": "The reporting verb is past (avait assuré), so the future becomes the conditional: se termineront → se termineraient."
+        },
+        {
+          "type": "order",
+          "fr": "Elle a affirmé qu'elle avait tenu parole.",
+          "fa": "She stated that she had kept her word."
+        },
+        {
+          "type": "order",
+          "fr": "Il a demandé si le projet serait abandonné.",
+          "fa": "He asked whether the project would be abandoned."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Choisir le verbe introducteur",
+        "fa": "Choosing the reporting verb: affirmer, nier, souligner, prétendre…"
+      },
+      "explain": "**Why the reporting verb matters**\nThe verb **dire** is neutral. In a summary of an interview, especially in the TEF, writing il a dit ten times makes your text look weak. Choosing the reporting verb shows two things: **how** the speaker spoke (confidently, emphatically, reluctantly, indirectly) and how far you, as narrator, believe them. These verbs (except nier) take que + indicative and, in the past, follow the same tense shifts: Elle a reconnu que le projet **avait pris** du retard.\n\n**The verbs and their meaning**\n• **affirmer / assurer**: to state confidently. **souligner**: to stress a point (souligner ce point). **insister sur**: to insist on something.\n• **préciser**: to add a detail, such as a date or duration: il a précisé que…\n• **reconnaître / admettre**: to finally admit something that goes against the speaker.\n• **nier**: to deny. **démentir**: to officially deny a news report or rumour; its opposite is **confirmer**.\n• **laisser entendre**: to imply, to hint, without saying it clearly.\n• **prétendre**: to claim, meaning the narrator has doubts.\n\n**Structure: que or infinitive?**\nAll these verbs can take que + clause. If the subject of both verbs is **the same**, affirmer, nier, prétendre and reconnaître take an infinitive **without de**: Il affirme **avoir** raison. Il prétend **être** innocent. For something already done, use the past infinitive: avoir or être + past participle: Elle nie **avoir menti** (she denies having lied). Elle a nié **avoir été** au courant. Where English uses '-ing' (denies having), French uses the infinitive, never the -ant form. In formal French nier que is usually followed by the subjunctive: Il nie que ce **soit** vrai. In the passé composé: il a reconnu, il a démenti, il a précisé, il a insisté, il a laissé entendre.\n\n**The English speaker's traps**\nFirst, prétendre is not English 'pretend'; 'to pretend' is **faire semblant de**. Second, no de after affirmer and nier: nier avoir menti, not nier d'avoir menti. Third, souligner takes a direct object, while insister takes **sur**, like English 'insist on': elle a souligné ce point / elle a insisté sur ce point. Fourth, don't mix up démentir and nier: you démentir a report or rumour, but you nier an accusation made against you.",
+      "table": [
+        [
+          "affirmer / assurer",
+          "to state firmly",
+          "Il affirme avoir raison."
+        ],
+        [
+          "souligner + chose",
+          "to stress",
+          "Elle a souligné ce point."
+        ],
+        [
+          "insister sur + chose",
+          "to insist on",
+          "Elle a insisté sur ce point."
+        ],
+        [
+          "préciser que",
+          "to add details",
+          "Il a précisé que…"
+        ],
+        [
+          "reconnaître / admettre que",
+          "to admit (against oneself)",
+          "Elle a reconnu que…"
+        ],
+        [
+          "nier + infinitif / nier que + subjonctif",
+          "to deny",
+          "Il nie avoir menti."
+        ],
+        [
+          "démentir ≠ confirmer",
+          "to deny officially ≠ to confirm",
+          "Il a démenti la rumeur."
+        ],
+        [
+          "laisser entendre que",
+          "to imply",
+          "Elle a laissé entendre que…"
+        ],
+        [
+          "prétendre (≠ faire semblant)",
+          "to claim (the narrator doubts it)",
+          "Il prétend être innocent."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le maire affirme avoir tenu toutes ses promesses.",
+          "fa": "The mayor states that he has kept all his promises."
+        },
+        {
+          "fr": "Elle a reconnu que le projet avait pris du retard.",
+          "fa": "She admitted that the project had fallen behind schedule."
+        },
+        {
+          "fr": "Il nie avoir menti aux citoyens.",
+          "fa": "He denies having lied to citizens."
+        },
+        {
+          "fr": "L'opposition prétend que les chiffres sont faux.",
+          "fa": "The opposition claims the figures are wrong."
+        },
+        {
+          "fr": "Le porte-parole a démenti la rumeur : le ministre n'a pas démissionné.",
+          "fa": "The spokesperson denied the rumour: the minister has not resigned."
+        },
+        {
+          "fr": "Le ministre a laissé entendre qu'il serait candidat.",
+          "fa": "The minister hinted that he would be a candidate."
+        },
+        {
+          "fr": "L'élue a insisté sur la sécurité des enfants.",
+          "fa": "The councillor insisted on children's safety."
+        },
+        {
+          "fr": "Le porte-parole a précisé que le communiqué serait publié le lendemain.",
+          "fa": "The spokesperson specified that the press release would be published the next day."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il affirme d'avoir raison.",
+          "right": "Il affirme avoir raison.",
+          "why": "affirmer, nier and prétendre take an infinitive without de when the subject is the same."
+        },
+        {
+          "wrong": "Elle a souligné sur ce point.",
+          "right": "Elle a insisté sur ce point.",
+          "why": "souligner takes a direct object (souligner ce point); only insister takes sur."
+        },
+        {
+          "wrong": "Il prétend dormir quand sa mère entre.",
+          "right": "Il fait semblant de dormir quand sa mère entre.",
+          "why": "'To pretend' is faire semblant de; prétendre means 'to claim'."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le ministre ___ avoir reçu de l'argent : selon lui, tout est faux.",
+          "answer": "nie",
+          "options": [
+            "nie",
+            "souligne",
+            "reconnaît",
+            "précise"
+          ],
+          "fa": "The minister denies having received money: according to him, it's all false.",
+          "why": "«tout est faux» means he denies it: nier + past infinitive without de (nier avoir reçu)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Après avoir longtemps refusé de l'admettre, la mairesse ___ enfin que le déficit avait augmenté.",
+          "answer": "a reconnu",
+          "options": [
+            "a reconnu",
+            "a nié",
+            "a prétendu",
+            "a démenti"
+          ],
+          "fa": "After refusing to admit it for a long time, the mayor finally acknowledged that the deficit had grown.",
+          "why": "reconnaître means finally accepting something unpleasant; «refusé de l'admettre … enfin» shows exactly that."
+        },
+        {
+          "type": "choice",
+          "q": "A journalist writes: Il prétend être innocent. What does this sentence convey?",
+          "options": [
+            "He is pretending to be innocent.",
+            "The journalist is sure he is innocent.",
+            "He says he is innocent, but the journalist has doubts."
+          ],
+          "answer": 2,
+          "why": "prétendre = to claim, with the nuance that the narrator does not vouch for it. 'To pretend' is faire semblant."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle n'a rien dit clairement, mais elle a ___ qu'elle quitterait la politique.",
+          "answer": "laissé entendre",
+          "options": [
+            "laissé entendre",
+            "démenti",
+            "nié",
+            "juré"
+          ],
+          "fa": "She said nothing clearly, but she hinted that she would leave politics.",
+          "why": "When someone conveys something indirectly: laisser entendre que."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le porte-parole a ___ la rumeur d'une démission : le ministre reste en poste.",
+          "answer": "démenti",
+          "options": [
+            "démenti",
+            "confirmé",
+            "reconnu",
+            "souligné"
+          ],
+          "fa": "The spokesperson denied the rumour of a resignation: the minister is staying in office.",
+          "why": "The minister is staying, so the rumour was false: démentir une rumeur."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'élue a ___ deux fois sur ce point : pour elle, c'est la priorité.",
+          "answer": "insisté",
+          "options": [
+            "insisté",
+            "souligné",
+            "affirmé",
+            "précisé"
+          ],
+          "fa": "The councillor insisted on this point twice: for her, it's the priority.",
+          "why": "Only insister takes sur; souligner takes a direct object (souligner ce point)."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il affirme ___ toujours respecté la loi.",
+          "answer": "avoir",
+          "options": [
+            "avoir",
+            "d'avoir",
+            "qu'il",
+            "être"
+          ],
+          "fa": "He states that he has always obeyed the law.",
+          "why": "With the same subject, affirmer takes a past infinitive without de: affirmer avoir respecté."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Elle a nié d'être au courant.",
+            "Elle a nié avoir été au courant.",
+            "Elle a nié qu'elle soit pas au courant."
+          ],
+          "answer": 1,
+          "why": "With the same subject, nier takes an infinitive without de: nier avoir été."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il a annoncé des travaux, puis il a ___ qu'ils dureraient six mois.",
+          "answer": "précisé",
+          "options": [
+            "précisé",
+            "nié",
+            "démenti",
+            "esquivé"
+          ],
+          "fa": "He announced roadworks, then specified that they would last six months.",
+          "why": "He is adding a detail to his announcement: préciser que."
+        },
+        {
+          "type": "order",
+          "fr": "Il a nié avoir menti aux électeurs.",
+          "fa": "He denied having lied to voters."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "L'invitée du matin : la mairesse fait son bilan",
+      "fa": "The morning guest: the mayor takes stock"
+    },
+    "context": "On a Quebec morning radio show, host Émilie talks to Hélène Bouchard, mayor of the fictional town of Rivière-aux-Pins. The municipal election is a year away.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Bonjour à tous. Ce matin, je reçois Hélène Bouchard, mairesse de Rivière-aux-Pins. Madame Bouchard, il reste un an avant le scrutin. Quel bilan faites-vous de votre mandat ?",
+        "fa": "Good morning, everyone. This morning my guest is Hélène Bouchard, mayor of Rivière-aux-Pins. Madame Bouchard, the election is a year away. How do you assess your term?"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "Bonjour. Écoutez, je suis fière de ce bilan. Nous avons rénové trois écoles et, surtout, nous avons lancé la nouvelle ligne d'autobus rapide que j'avais promise.",
+        "fa": "Good morning. Look, I'm proud of this record. We've renovated three schools and, above all, we've launched the new rapid bus line I had promised."
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "L'opposition affirme pourtant que ce projet a coûté deux fois plus cher que prévu.",
+        "fa": "And yet the opposition says this project cost twice as much as planned."
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "C'est faux. Les coûts ont augmenté de quinze pour cent, pas de cent pour cent. Et, euh, je le reconnais, il y a eu des retards sur le chantier.",
+        "fa": "That's not true. Costs went up by fifteen percent, not a hundred percent. And, um, I admit, there were delays on the construction site."
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Des retards de combien de temps ?",
+        "fa": "Delays of how long?"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "De huit mois. Mais la ligne sera en service dès le mois de mars, je m'y engage.",
+        "fa": "Eight months. But the line will be running from March, I give you my word."
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Parlons des taxes. Allez-vous les augmenter l'an prochain ?",
+        "fa": "Let's talk about taxes. Are you going to raise them next year?"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "Ben, vous savez, rien n'est décidé. Le conseil municipal votera le budget en décembre. Ce que je peux dire, c'est que le logement restera notre priorité.",
+        "fa": "Well, you know, nothing's been decided. City council will vote on the budget in December. What I can say is that housing will remain our priority."
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Vous ne répondez pas vraiment à ma question.",
+        "fa": "You're not really answering my question."
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "Je vous réponds honnêtement : je ne peux pas promettre ce qui ne dépend pas seulement de moi.",
+        "fa": "I'm answering you honestly: I can't promise something that doesn't depend on me alone."
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Dernière question : serez-vous candidate l'an prochain ?",
+        "fa": "Last question: will you be a candidate next year?"
+      },
+      {
+        "s": "B",
+        "name": "Hélène Bouchard",
+        "fr": "Disons que j'ai encore beaucoup de projets pour cette ville. Je l'annoncerai en temps voulu.",
+        "fa": "Let's say I still have a lot of plans for this town. I'll announce it in due course."
+      },
+      {
+        "s": "A",
+        "name": "Émilie, animatrice",
+        "fr": "Merci, madame la mairesse. Chers auditeurs, on se retrouve après les nouvelles.",
+        "fa": "Thank you, Madam Mayor. Dear listeners, we'll be back after the news."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quel est le sujet principal de cet entretien ?",
+        "options": [
+          "L'ouverture officielle d'une ligne d'autobus",
+          "Le bilan de la mairesse à un an des élections",
+          "Le vote du budget par le conseil municipal",
+          "La candidature d'une élue de l'opposition"
+        ],
+        "answer": 1,
+        "why": "The host asks right at the start: «il reste un an avant le scrutin. Quel bilan faites-vous de votre mandat ?». The bus and the budget are only parts of that record."
+      },
+      {
+        "q": "Que dit la mairesse au sujet du coût du projet d'autobus ?",
+        "options": [
+          "Il a doublé à cause des retards du chantier.",
+          "Il est resté conforme à ce qui était prévu.",
+          "Il sera voté en décembre par le conseil.",
+          "Il a dépassé les prévisions, mais bien moins que ne le dit l'opposition."
+        ],
+        "answer": 3,
+        "why": "She says: «Les coûts ont augmenté de quinze pour cent, pas de cent pour cent»; so costs rose, but did not double."
+      },
+      {
+        "q": "Que reconnaît madame Bouchard ?",
+        "options": [
+          "Que les travaux ont pris du retard",
+          "Que les taxes augmenteront l'an prochain",
+          "Que le projet a coûté deux fois plus cher",
+          "Que trois écoles n'ont pas été rénovées"
+        ],
+        "answer": 0,
+        "why": "«je le reconnais, il y a eu des retards sur le chantier»; then she says eight months."
+      },
+      {
+        "q": "Comment la mairesse réagit-elle à la question sur les taxes ?",
+        "options": [
+          "Elle promet qu'elles n'augmenteront pas.",
+          "Elle annonce une hausse pour financer le logement.",
+          "Elle évite de s'engager et renvoie au vote du conseil.",
+          "Elle refuse d'en parler avant le scrutin."
+        ],
+        "answer": 2,
+        "why": "She says «rien n'est décidé» and «Le conseil municipal votera le budget en décembre»; the host even says «Vous ne répondez pas vraiment à ma question»."
+      },
+      {
+        "q": "Que peut-on déduire de la dernière réponse de la mairesse ?",
+        "options": [
+          "Elle a décidé de quitter la politique municipale.",
+          "Elle envisage sans doute de se représenter, sans le dire ouvertement.",
+          "Elle annoncera sa candidature après les nouvelles.",
+          "Elle n'a plus de projets pour la ville."
+        ],
+        "answer": 1,
+        "why": "«j'ai encore beaucoup de projets pour cette ville» and «Je l'annoncerai en temps voulu»: she says neither yes nor no, but clearly wants to stay."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "La mairesse Bouchard défend son bilan, mais esquive la question des taxes",
+      "fa": "Mayor Bouchard defends her record but dodges the question of taxes"
+    },
+    "kind": "article",
+    "fr": "RIVIÈRE-AUX-PINS — Invitée hier matin à l'émission « Le Grand Entretien », la mairesse Hélène Bouchard a dressé un bilan flatteur de son mandat, à un an du scrutin municipal.\n\nElle a d'abord rappelé que trois écoles avaient été rénovées et que la ligne d'autobus rapide, promise pendant sa campagne électorale, était enfin lancée. À l'opposition, qui prétend que le projet a coûté deux fois plus cher que prévu, elle a répondu que c'était faux : selon elle, la hausse des coûts se limiterait à quinze pour cent. Elle a toutefois reconnu que le chantier avait pris huit mois de retard et s'est engagée à ce que la ligne soit en service dès le mois de mars.\n\nSur les taxes, en revanche, l'élue s'est montrée beaucoup moins précise. Relancée par l'animatrice, elle a seulement indiqué que rien n'était décidé et que le conseil municipal voterait le budget en décembre. Elle a souligné que le logement resterait la priorité de son équipe, sans expliquer comment elle comptait la financer.\n\nQuant à son avenir politique, madame Bouchard a laissé entendre qu'elle pourrait être candidate, en ajoutant qu'elle l'annoncerait « en temps voulu ».\n\nJoint par téléphone, le porte-parole de l'opposition a déploré « un exercice de communication » et a affirmé que les citoyens attendaient des réponses claires. Difficile de lui donner tort : on retiendra de cet entretien une mairesse sûre de son bilan, mais étonnamment discrète dès qu'il s'agit de l'avenir.",
+    "fa": "RIVIÈRE-AUX-PINS — A guest on the programme 'Le Grand Entretien' yesterday morning, Mayor Hélène Bouchard painted a flattering picture of her term, one year before the municipal election.\n\nShe first pointed out that three schools had been renovated and that the rapid bus line, promised during her election campaign, had finally been launched. To the opposition, which claims the project cost twice as much as planned, she replied that this was false: according to her, the cost increase was limited to fifteen percent. She did, however, admit that construction was eight months behind schedule and committed to having the line running from March.\n\nOn taxes, on the other hand, the mayor was much less precise. Pressed by the host, she only said that nothing had been decided and that city council would vote on the budget in December. She stressed that housing would remain her team's priority, without explaining how she intended to pay for it.\n\nAs for her political future, Ms. Bouchard hinted that she might run, adding that she would announce it 'in due course'.\n\nReached by phone, the opposition spokesperson deplored 'a PR exercise' and said that citizens expected clear answers. Hard to disagree: what we will remember from this interview is a mayor confident in her record, but surprisingly discreet as soon as the future comes up.",
+    "questions": [
+      {
+        "q": "Quel est le but principal de cet article ?",
+        "options": [
+          "Annoncer la candidature de la mairesse au prochain scrutin",
+          "Présenter le budget voté par le conseil municipal",
+          "Résumer une entrevue radiophonique et en proposer une lecture critique",
+          "Publier la réponse officielle de l'opposition"
+        ],
+        "answer": 2,
+        "why": "The text reports the mayor's words on the radio show (elle a rappelé que…, elle a reconnu que…) and ends with a judgement: «Difficile de lui donner tort»."
+      },
+      {
+        "q": "D'après l'article, qu'a admis la mairesse ?",
+        "options": [
+          "Le chantier n'a pas respecté le calendrier prévu.",
+          "Le projet a coûté le double du montant prévu.",
+          "Les taxes seront augmentées en décembre.",
+          "Le logement n'est plus sa priorité."
+        ],
+        "answer": 0,
+        "why": "«Elle a toutefois reconnu que le chantier avait pris huit mois de retard». She denied that the cost had doubled (c'était faux)."
+      },
+      {
+        "q": "Pourquoi le journaliste emploie-t-il le verbe « prétend » à propos de l'opposition ?",
+        "options": [
+          "Pour montrer que l'opposition fait semblant de critiquer",
+          "Pour indiquer qu'il partage l'avis de l'opposition",
+          "Pour rappeler que l'opposition a présenté ses excuses",
+          "Pour signaler que cette affirmation n'est pas vérifiée"
+        ],
+        "answer": 3,
+        "why": "prétendre = to claim; with this verb the narrator signals he does not vouch for the statement. It does not mean 'pretend' (faire semblant)."
+      },
+      {
+        "q": "Que sait-on de l'avenir politique de madame Bouchard ?",
+        "options": [
+          "Elle a annoncé sa candidature pendant l'émission.",
+          "Sa candidature est probable, mais elle n'est pas confirmée.",
+          "Elle renoncera à se présenter en temps voulu.",
+          "Elle attend le vote du budget pour se décider."
+        ],
+        "answer": 1,
+        "why": "«a laissé entendre qu'elle pourrait être candidate» and «elle l'annoncerait en temps voulu»: only an indirect hint, not an official announcement."
+      },
+      {
+        "q": "Quelle est l'attitude de l'auteur envers la mairesse ?",
+        "options": [
+          "Il admire la clarté de ses réponses sur les taxes.",
+          "Il lui reproche d'avoir un mauvais bilan.",
+          "Il juge qu'elle est restée trop vague sur ses intentions.",
+          "Il reste neutre et ne donne aucun avis."
+        ],
+        "answer": 2,
+        "why": "«beaucoup moins précise», «sans expliquer comment», «Difficile de lui donner tort» and «étonnamment discrète dès qu'il s'agit de l'avenir» show the author finds her vague."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Spoken fillers: euh, ben, du coup, genre, tu sais",
+    "explain": "In real conversation (and in the exam's listening files) people pause and use words with no real meaning, just like English 'um', 'well', 'so', 'like', 'you know'. You don't need to translate them; you just need to recognise them so they don't distract you from the message.\n\n• **euh** = 'um…', 'uh…': the speaker is thinking. Note it is not 'er' with an r.\n• **ben** (short for bien; pronounced with the nasal vowel of in) = 'well…'.\n• **du coup** = 'so', 'as a result'. Very common in France.\n• **genre** = 'like', 'something like'.\n• **tu sais / vous savez** (in Quebec: t'sais) = 'you know…'.\n\nDon't use them much yourself in the speaking test; instead of a long euh, say «Eh bien…» or «Disons que…».",
+    "examples": [
+      {
+        "fr": "Euh, je ne sais pas trop.",
+        "fa": "'Um, I'm not really sure.' euh is just a pause."
+      },
+      {
+        "fr": "Ben, ça dépend des jours.",
+        "fa": "'Well, it depends on the day.' ben is pronounced with a nasal vowel."
+      },
+      {
+        "fr": "Il était en retard, du coup on a commencé sans lui.",
+        "fa": "'He was late, so we started without him.' du coup = so, as a result."
+      },
+      {
+        "fr": "Il y avait, genre, deux cents personnes.",
+        "fa": "'There were, like, two hundred people.' genre doesn't mean 'type' here."
+      },
+      {
+        "fr": "C'est compliqué, tu sais.",
+        "fa": "'It's complicated, you know.' tu sais isn't a question and needs no answer."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Your friend Ryan didn't hear the mayor's radio interview. In an email of 120 to 160 words, summarise for him what the mayor said: her record, taxes, whether she'll run. Report everything in the past, use at least four different reporting verbs and end with your own impression in one sentence.",
+    "minWords": 120,
+    "model": "Bonjour Ryan,\n\nTu m'as demandé ce que la mairesse avait dit hier à la radio. Voici l'essentiel.\n\nD'abord, elle a défendu son bilan : elle a rappelé que trois écoles avaient été rénovées et que la ligne d'autobus rapide était lancée. Elle a nié que le projet ait coûté deux fois plus cher que prévu, mais elle a reconnu que le chantier avait pris huit mois de retard. Elle a promis que la ligne serait en service en mars.\n\nEnsuite, l'animatrice lui a demandé si elle augmenterait les taxes. Là, elle est restée vague : elle a simplement répondu que le conseil municipal voterait le budget en décembre.\n\nEnfin, elle a laissé entendre qu'elle serait candidate l'an prochain, sans le confirmer.\n\nBref, elle semblait sûre d'elle, mais j'aurais aimé des réponses plus claires.\n\nÀ bientôt,\nLiam",
+    "checklist": [
+      "After a past reporting verb, I shifted the tenses back one step (était, avaient été, serait…)",
+      "I used at least four different reporting verbs (rappeler, nier, reconnaître, laisser entendre…)",
+      "I reported the question with si, without a question mark",
+      "I ordered the text with D'abord / Ensuite / Enfin and gave my own impression at the end"
+    ]
+  },
+  "speaking": {
+    "prompt": "Your colleague didn't hear the mayor's interview. In about one minute, tell them about it: three main points and your own impression. Use a variety of reporting verbs and keep the tenses in the past.",
+    "model": "Hier matin, la mairesse était l'invitée de la radio. En gros, elle a dit trois choses. Premièrement, elle a défendu son bilan : elle a rappelé qu'elle avait lancé la ligne d'autobus rapide, mais elle a reconnu qu'il y avait eu huit mois de retard. Deuxièmement, quand l'animatrice lui a demandé si elle augmenterait les taxes, elle a esquivé la question en disant que le conseil municipal déciderait en décembre. Enfin, elle a laissé entendre qu'elle se représenterait. Personnellement, j'ai trouvé qu'elle était sûre d'elle, mais pas très claire.",
+    "hints": [
+      "Elle a d'abord rappelé que…",
+      "Elle a reconnu que…",
+      "Quand on lui a demandé si…, elle a répondu que…",
+      "Elle a laissé entendre que…",
+      "En résumé, …"
+    ]
+  },
+  "tefTip": "In the interviews and radio reports of the TEF listening section, questions often ask what the guest 'confirms', 'denies' or 'admits'. While listening, note the speaker's stance next to each point (+ / − / ?). In the reading section too, verbs like prétendre and reconnaître are the key to 'author's opinion' questions."
+}

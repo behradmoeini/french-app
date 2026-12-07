@@ -1,0 +1,1091 @@
+{
+  "id": "b2-09",
+  "level": "B2",
+  "order": 9,
+  "emoji": "🌡️",
+  "title": {
+    "fr": "Climat, science et numérique",
+    "fa": "Climate, science and technology",
+    "en": "Climate, science, digital"
+  },
+  "goals": [
+    "Explain a scientific or technical process step by step",
+    "Weigh the benefits and risks of a technology and take a balanced position",
+    "Use the participe présent and the gérondif, and avoid the passive with on, se faire and pronominal verbs"
+  ],
+  "vocab": [
+    {
+      "fr": "le dérèglement climatique",
+      "fa": "climate disruption; climate breakdown",
+      "en": "climate disruption",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le dérèglement climatique touche déjà le Nord.",
+        "fa": "Climate disruption is already affecting the North."
+      },
+      "note": "Heard in the media alongside changement climatique. dérégler means \"to put out of order\"."
+    },
+    {
+      "fr": "les gaz à effet de serre",
+      "fa": "greenhouse gases",
+      "en": "greenhouse gases",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il faut réduire les gaz à effet de serre.",
+        "fa": "We need to reduce greenhouse gases."
+      },
+      "note": "The z of gaz is pronounced. Common abbreviation in the news: les GES (GHGs). la serre = the greenhouse."
+    },
+    {
+      "fr": "l'empreinte carbone",
+      "fa": "carbon footprint",
+      "en": "carbon footprint",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le train réduit notre empreinte carbone.",
+        "fa": "The train reduces our carbon footprint."
+      }
+    },
+    {
+      "fr": "la canicule",
+      "fa": "heat wave",
+      "en": "heat wave",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La canicule a duré dix jours.",
+        "fa": "The heat wave lasted ten days."
+      }
+    },
+    {
+      "fr": "la sécheresse",
+      "fa": "drought",
+      "en": "drought",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La sécheresse menace les récoltes de la région.",
+        "fa": "The drought is threatening the region's harvests."
+      },
+      "note": "From sec / sèche (dry)."
+    },
+    {
+      "fr": "la fonte des glaces",
+      "fa": "melting of the ice",
+      "en": "melting of the ice",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La fonte des glaces s'accélère dans l'Arctique.",
+        "fa": "Ice melt is speeding up in the Arctic."
+      },
+      "note": "From the verb fondre (to melt), as in English \"fondue\"."
+    },
+    {
+      "fr": "le feu de forêt",
+      "fa": "forest fire; wildfire",
+      "en": "forest fire; wildfire",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un feu de forêt a détruit plusieurs chalets.",
+        "fa": "A forest fire destroyed several cottages."
+      },
+      "note": "The usual term in Canada; in France incendie de forêt is also common. Plural: des feux de forêt. In Québec un chalet is a cottage in the country."
+    },
+    {
+      "fr": "la transition énergétique",
+      "fa": "energy transition",
+      "en": "energy transition",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La transition énergétique coûtera cher, mais elle est nécessaire.",
+        "fa": "The energy transition will be expensive, but it's necessary."
+      }
+    },
+    {
+      "fr": "les combustibles fossiles",
+      "fa": "fossil fuels",
+      "en": "fossil fuels",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous dépendons encore des combustibles fossiles.",
+        "fa": "We still depend on fossil fuels."
+      },
+      "note": "Not le fuel; in French, \"fuel\" in general is le combustible or le carburant (for engines)."
+    },
+    {
+      "fr": "l'éolienne",
+      "fa": "wind turbine",
+      "en": "wind turbine",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "On installe des éoliennes le long du fleuve.",
+        "fa": "They're putting up wind turbines along the river."
+      },
+      "note": "Also an adjective: l'énergie éolienne = wind power (from Aeolus, god of the winds)."
+    },
+    {
+      "fr": "la sobriété",
+      "fa": "restraint; using less (energy sobriety)",
+      "en": "restraint; (energy) sobriety",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La sobriété énergétique commence à la maison.",
+        "fa": "Using less energy starts at home."
+      },
+      "note": "Here it has nothing to do with alcohol: it means consuming less, not just more efficiently."
+    },
+    {
+      "fr": "énergivore",
+      "fa": "energy-hungry; energy-intensive",
+      "en": "energy-hungry",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce vieux réfrigérateur est très énergivore.",
+        "fa": "This old fridge uses a lot of energy."
+      },
+      "note": "The suffix -vore means \"eating\", as in carnivore."
+    },
+    {
+      "fr": "atténuer",
+      "fa": "to mitigate; to lessen; to ease",
+      "en": "to mitigate; to lessen",
+      "pos": "v",
+      "ex": {
+        "fr": "Les arbres atténuent la chaleur en ville.",
+        "fa": "Trees ease the heat in the city."
+      },
+      "note": "Cognate with English \"attenuate\"."
+    },
+    {
+      "fr": "aggraver",
+      "fa": "to worsen; to make worse",
+      "en": "to worsen; to aggravate",
+      "pos": "v",
+      "ex": {
+        "fr": "La pollution aggrave les maladies respiratoires.",
+        "fa": "Pollution makes respiratory diseases worse."
+      },
+      "note": "Means \"to make worse\" only, never \"to annoy\" as in informal English \"aggravating\"."
+    },
+    {
+      "fr": "émettre",
+      "fa": "to emit; to give off (gas, sound)",
+      "en": "to emit",
+      "pos": "v",
+      "ex": {
+        "fr": "Un avion émet beaucoup de gaz.",
+        "fa": "A plane emits a lot of gas."
+      },
+      "note": "Conjugated like mettre: il émet, ils émettent, émis. Noun: une émission (also a TV or radio show)."
+    },
+    {
+      "fr": "la biodiversité",
+      "fa": "biodiversity",
+      "en": "biodiversity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La biodiversité recule un peu partout.",
+        "fa": "Biodiversity is declining almost everywhere."
+      }
+    },
+    {
+      "fr": "le seuil",
+      "fa": "threshold",
+      "en": "threshold",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous avons dépassé un seuil critique.",
+        "fa": "We have crossed a critical threshold."
+      },
+      "note": "Pronounced roughly \"suhy\", rhyming with œil; the l is not pronounced as a clear l."
+    },
+    {
+      "fr": "les données",
+      "fa": "data",
+      "en": "data",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ces données viennent de trois satellites.",
+        "fa": "This data comes from three satellites."
+      },
+      "note": "Always plural in French, so the verb is plural: les données montrent (the data shows)."
+    },
+    {
+      "fr": "l'intelligence artificielle",
+      "fa": "artificial intelligence",
+      "en": "artificial intelligence",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'intelligence artificielle transforme la médecine.",
+        "fa": "Artificial intelligence is transforming medicine."
+      },
+      "note": "The French abbreviation is IA, not AI."
+    },
+    {
+      "fr": "l'algorithme",
+      "fa": "algorithm",
+      "en": "algorithm",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet algorithme classe les images médicales.",
+        "fa": "This algorithm sorts medical images."
+      },
+      "note": "Masculine. th is pronounced t, and the stress falls on the last syllable: al-go-RITHM, not AL-go-rithm."
+    },
+    {
+      "fr": "le biais",
+      "fa": "bias",
+      "en": "bias",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un algorithme peut reproduire nos biais.",
+        "fa": "An algorithm can reproduce our biases."
+      },
+      "note": "The final s is silent: \"bee-ay\". The plural is the same: des biais."
+    },
+    {
+      "fr": "automatiser",
+      "fa": "to automate",
+      "en": "to automate",
+      "pos": "v",
+      "ex": {
+        "fr": "L'usine a automatisé une partie des tâches.",
+        "fa": "The factory has automated some of the tasks."
+      }
+    },
+    {
+      "fr": "encadrer",
+      "fa": "to regulate; to set a framework for",
+      "en": "to regulate; to set a framework for",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut encadrer l'usage de ces outils.",
+        "fa": "The use of these tools needs to be regulated."
+      },
+      "note": "Literally \"to frame\" (un cadre = a frame). In the news it means to put rules around something."
+    },
+    {
+      "fr": "la vie privée",
+      "fa": "privacy",
+      "en": "privacy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette application menace notre vie privée.",
+        "fa": "This app threatens our privacy."
+      },
+      "note": "Literally \"private life\". There is no French word \"privacité\" in standard use."
+    },
+    {
+      "fr": "la percée",
+      "fa": "breakthrough",
+      "en": "breakthrough",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "C'est une percée majeure contre le cancer.",
+        "fa": "It's a major breakthrough against cancer."
+      },
+      "note": "From percer (to pierce, to break through)."
+    },
+    {
+      "fr": "l'essai clinique",
+      "fa": "clinical trial",
+      "en": "clinical trial",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'essai clinique durera encore deux ans.",
+        "fa": "The clinical trial will last another two years."
+      },
+      "note": "essai comes from essayer (to try); not an \"essay\" here. Plural: des essais cliniques."
+    },
+    {
+      "fr": "le diagnostic",
+      "fa": "diagnosis",
+      "en": "diagnosis",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le médecin a confirmé le diagnostic.",
+        "fa": "The doctor confirmed the diagnosis."
+      },
+      "note": "Note the form: le diagnostic, not \"diagnose\". Exceptionally, g and n are pronounced separately: dee-ag-nos-TIK."
+    },
+    {
+      "fr": "l'effet secondaire",
+      "fa": "side effect",
+      "en": "side effect",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce traitement a peu d'effets secondaires.",
+        "fa": "This treatment has few side effects."
+      },
+      "note": "In secondaire the c sounds like a g: \"suh-gon-DAIR\"."
+    },
+    {
+      "fr": "fiable",
+      "fa": "reliable",
+      "en": "reliable",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ces résultats ne sont pas encore fiables.",
+        "fa": "These results aren't reliable yet."
+      },
+      "note": "From se fier à (to trust). The noun is la fiabilité (reliability)."
+    },
+    {
+      "fr": "le principe de précaution",
+      "fa": "precautionary principle",
+      "en": "precautionary principle",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le principe de précaution s'applique ici.",
+        "fa": "The precautionary principle applies here."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Comment ça fonctionne, concrètement ?",
+      "fa": "How does it actually work?",
+      "en": "How does it work, concretely?"
+    },
+    {
+      "fr": "Il faut peser le pour et le contre.",
+      "fa": "You have to weigh the pros and cons.",
+      "en": "You have to weigh the pros and cons."
+    },
+    {
+      "fr": "Les risques l'emportent sur les avantages.",
+      "fa": "The risks outweigh the benefits.",
+      "en": "The risks outweigh the benefits."
+    },
+    {
+      "fr": "À long terme, tout le monde y gagne.",
+      "fa": "In the long run, everyone wins.",
+      "en": "In the long run, everyone wins."
+    },
+    {
+      "fr": "Cela risque de nuire à la santé.",
+      "fa": "This could harm people's health.",
+      "en": "This may harm health."
+    },
+    {
+      "fr": "Les experts tirent la sonnette d'alarme.",
+      "fa": "Experts are sounding the alarm.",
+      "en": "Experts are sounding the alarm."
+    },
+    {
+      "fr": "Tout dépend de l'usage qu'on en fait.",
+      "fa": "It all depends on how we use it.",
+      "en": "It all depends on how we use it."
+    },
+    {
+      "fr": "On ne peut pas tout prévoir.",
+      "fa": "You can't foresee everything.",
+      "en": "You can't foresee everything."
+    },
+    {
+      "fr": "Les résultats restent à confirmer.",
+      "fa": "The results have yet to be confirmed.",
+      "en": "The results remain to be confirmed."
+    },
+    {
+      "fr": "Mieux vaut prévenir que guérir.",
+      "fa": "Prevention is better than cure.",
+      "en": "Prevention is better than cure."
+    },
+    {
+      "fr": "Le jeu en vaut la chandelle.",
+      "fa": "It's worth the effort.",
+      "en": "It's worth the effort."
+    },
+    {
+      "fr": "Cette technologie se développe à toute vitesse.",
+      "fa": "This technology is developing at full speed.",
+      "en": "This technology is developing at full speed."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Participe présent et gérondif",
+        "fa": "The participe présent and the gérondif: \"by doing…\", \"while…\", \"since…\""
+      },
+      "explain": "**What they are for**\nIn scientific and news texts, and when you explain a process in the TEF (\"by insulating your home…\", \"as the drought was getting worse…\"), two compact structures are very useful: the **participe présent** (the -ant form, mostly in formal writing) and the **gérondif** (en + the -ant form). Both are **invariable**: no gender, no plural. They shorten a full clause with qui, parce que or si, much like English \"-ing\": \"by analysing\", \"people living here\".\n\n**Building the -ant form**\nTake the nous form of the present tense, drop -ons and add -ant: nous isolons → **isolant**, nous analysons → **analysant**, nous finissons → **finissant**, nous prenons → **prenant**. Three exceptions: **étant** (être), **ayant** (avoir), **sachant** (savoir; savant means \"scientist, learned\"). Pronominal verbs keep their pronoun: **s'aggravant**. Negative: **n'ayant pas**. For something done **before**, use the compound form, ayant or étant + past participle: **N'ayant pas reçu** de réponse, elle a relancé le laboratoire (\"Not having received…\").\n\n**The participe présent alone (no en)**\nIt does two jobs. 1) It replaces **qui + verb**: les personnes **habitant** près du fleuve (= qui habitent), like \"people living near the river\". 2) It gives a **cause**, even with its own subject placed first: La sécheresse **s'aggravant**, les agriculteurs ont demandé de l'aide (= as the drought was getting worse). **Sachant** que la glace fond, les chercheurs s'inquiètent. When the two parts have different subjects, only this structure works, never the gérondif.\n\n**The gérondif and the subject trap**\nen + -ant expresses **how** (On réduit sa facture **en isolant** son logement; L'algorithme apprend **en analysant** des images), **at the same time** (en sortant, \"on the way out\") or a **condition** (En prenant le train = si vous prenez le train). **tout en** + -ant means \"while (also), even as\": **tout en reconnaissant** ses limites. After en, always the -ant form, never a past participle (en analysé ✗). The golden rule, as with English dangling participles: the subject of the gérondif is the subject of the main clause. En sortant, la pluie a commencé ✗: the rain didn't walk out!",
+      "table": [
+        [
+          "isoler / analyser",
+          "isolant / analysant",
+          "en isolant / en analysant"
+        ],
+        [
+          "finir / prendre",
+          "finissant / prenant",
+          "en finissant / en prenant"
+        ],
+        [
+          "être / avoir / savoir",
+          "étant / ayant / sachant",
+          "en étant / en ayant / en sachant"
+        ],
+        [
+          "s'aggraver",
+          "s'aggravant",
+          "en s'aggravant"
+        ],
+        [
+          "habiter (= qui habitent)",
+          "habitant",
+          "les personnes habitant ici"
+        ],
+        [
+          "forme composée / négation",
+          "ayant reçu / n'ayant pas reçu",
+          "having (not) received…"
+        ],
+        [
+          "tout en + -ant",
+          "tout en reconnaissant",
+          "while (also) acknowledging"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "En isolant sa maison, on consomme moins d'énergie.",
+          "fa": "By insulating your home, you use less energy."
+        },
+        {
+          "fr": "Les chercheurs progressent en analysant les données.",
+          "fa": "The researchers make progress by analysing the data."
+        },
+        {
+          "fr": "Les entreprises utilisant ces données doivent le dire.",
+          "fa": "Companies using this data must say so."
+        },
+        {
+          "fr": "La sécheresse s'aggravant, les feux de forêt se multiplient.",
+          "fa": "As the drought gets worse, forest fires are multiplying."
+        },
+        {
+          "fr": "N'ayant pas reçu les résultats, il a rappelé le laboratoire.",
+          "fa": "Not having received the results, he called the lab back."
+        },
+        {
+          "fr": "En prenant le train, vous polluez moins.",
+          "fa": "If you take the train, you pollute less."
+        },
+        {
+          "fr": "Elle défend ce projet tout en reconnaissant ses limites.",
+          "fa": "She defends the project while acknowledging its limits."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "En arrivant au bureau, le téléphone a sonné.",
+          "right": "Quand je suis arrivé au bureau, le téléphone a sonné.",
+          "why": "The subject of the gérondif must be the subject of the main clause; the phone didn't arrive at the office, so use quand (it's a dangling participle, as in English)."
+        },
+        {
+          "wrong": "Il apprend en analysé les données.",
+          "right": "Il apprend en analysant les données.",
+          "why": "After en, always the -ant form, never the past participle."
+        },
+        {
+          "wrong": "Savant que la glace fond plus vite, ils s'inquiètent.",
+          "right": "Sachant que la glace fond plus vite, ils s'inquiètent.",
+          "why": "The participe présent of savoir is irregular: sachant; savant means \"scientist\"."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "On réduit sa facture de chauffage ___ mieux son logement.",
+          "answer": "en isolant",
+          "options": [
+            "en isolant",
+            "isolé",
+            "en isolé",
+            "isoler"
+          ],
+          "fa": "You cut your heating bill by insulating your home better.",
+          "why": "How something is done is expressed with the gérondif: en + isolant."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les personnes ___ près du fleuve ont été évacuées.",
+          "answer": "habitant",
+          "options": [
+            "habitant",
+            "en habitant",
+            "habitent",
+            "habitées"
+          ],
+          "fa": "People living near the river were evacuated.",
+          "why": "The participe présent without en replaces \"qui habitent\" and never changes form."
+        },
+        {
+          "type": "cloze",
+          "fr": "___ que la glace fond plus vite, les chercheurs s'inquiètent.",
+          "answer": "Sachant",
+          "options": [
+            "Sachant",
+            "Savant",
+            "En su",
+            "Savoir"
+          ],
+          "fa": "Knowing that the ice is melting faster, researchers are worried.",
+          "why": "The participe présent of savoir is irregular: sachant (not savant, which means \"scientist\")."
+        },
+        {
+          "type": "cloze",
+          "fr": "L'algorithme apprend ___ des millions d'images.",
+          "answer": "en analysant",
+          "options": [
+            "en analysant",
+            "en analysé",
+            "analysé",
+            "à analysant"
+          ],
+          "fa": "The algorithm learns by analysing millions of images.",
+          "why": "How something is done takes the gérondif, and after en always comes the -ant form, never a past participle: en analysant."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "En sortant du laboratoire, la pluie a commencé.",
+            "En sortant du laboratoire, j'ai vu qu'il pleuvait."
+          ],
+          "answer": 1,
+          "why": "The subject of the gérondif must match the main subject: \"I\" left and \"I\" saw; the rain didn't leave the lab."
+        },
+        {
+          "type": "cloze",
+          "fr": "La sécheresse ___, les agriculteurs ont demandé de l'aide.",
+          "answer": "s'aggravant",
+          "options": [
+            "s'aggravant",
+            "en s'aggravant",
+            "s'aggraver",
+            "s'aggravé"
+          ],
+          "fa": "As the drought was getting worse, farmers asked for help.",
+          "why": "The subjects differ (la sécheresse / les agriculteurs), so the gérondif is impossible; the participe présent with its own subject gives the cause, and the pronominal verb keeps its pronoun: s'aggravant."
+        },
+        {
+          "type": "cloze",
+          "fr": "N'___ pas reçu de réponse, elle a relancé le laboratoire.",
+          "answer": "ayant",
+          "options": [
+            "ayant",
+            "étant",
+            "avoir",
+            "eu"
+          ],
+          "fa": "Not having received an answer, she followed up with the lab.",
+          "why": "The compound participe présent shows a completed action, and recevoir takes avoir: n'ayant pas reçu = not having received."
+        },
+        {
+          "type": "choice",
+          "q": "In «En prenant le train, vous polluez moins.», what does the first part mean?",
+          "options": [
+            "Si vous prenez le train",
+            "Bien que vous preniez le train",
+            "Avant de prendre le train"
+          ],
+          "answer": 0,
+          "why": "Here the gérondif expresses a condition: if you take the train, you pollute less."
+        },
+        {
+          "type": "order",
+          "fr": "Elle a trouvé la solution en changeant de méthode.",
+          "fa": "She found the solution by changing her method."
+        },
+        {
+          "type": "cloze",
+          "fr": "Tout ___ les progrès de la médecine, il reste prudent.",
+          "answer": "en reconnaissant",
+          "options": [
+            "en reconnaissant",
+            "reconnu",
+            "à reconnaître",
+            "en reconnu"
+          ],
+          "fa": "While acknowledging medical progress, he remains cautious.",
+          "why": "tout + gérondif means \"while (also)\": tout en reconnaissant."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Éviter le passif : on, se faire, verbe pronominal",
+        "fa": "Avoiding the passive: on, se faire and pronominal verbs"
+      },
+      "explain": "**Why: French speakers avoid the passive**\nEnglish uses the passive constantly: \"I was told\", \"it is diagnosed\", \"my account got hacked\". French has a passive too (être + past participle: Les données ont été piratées), but French speakers, especially when speaking, usually prefer three other options: **on**, a **pronominal verb**, or **se faire + infinitive**. In the TEF speaking and writing tests, these structures make your French sound natural and show that you are not translating from English.\n\n**1) on + active verb**\nWhen the doer is unknown or unimportant, **on** becomes the subject and the verb is third person singular: **On a piraté** les données. Au Québec, **on produit** beaucoup d'électricité. With verbs that take a person with **à** (dire à, demander à, conseiller à) a passive is simply impossible, so \"I was told\" can only be **On m'a dit**; likewise on m'a demandé (I was asked) and on m'a conseillé (I was advised). J'ai été dit ✗ is the classic English-speaker mistake.\n\n**2) Pronominal verbs with a passive meaning**\nFor **things** and general truths, use the verb with se; the meaning is passive: Ce médicament **se vend** sans ordonnance (is sold). Ce mot **s'emploie** surtout au Québec (= est employé). Cette maladie **se soigne** de mieux en mieux. The verb agrees with its subject: Les maladies rares **se détectent** souvent trop tard (plural). Compare English \"this book reads well\", \"it sells fast\".\n\n**3) se faire + infinitive**\nFor **people**, when something is done to them (wanted or not), like English \"get + past participle\": se faire vacciner (get vaccinated), se faire opérer, se faire voler (get robbed), se faire pirater (get hacked). After se faire, always an **infinitive**, even where English uses a past participle: Il s'est fait **voler** son mot de passe. In the passé composé the auxiliary is être, but **fait never agrees**: Elle s'est **fait** vacciner (not faite, not vaccinée).",
+      "table": [
+        [
+          "Les données ont été piratées.",
+          "On a piraté les données.",
+          "on + active verb"
+        ],
+        [
+          "J'ai été dit… ✗",
+          "On m'a dit… / On m'a demandé de…",
+          "dire à, demander à: I was told / asked"
+        ],
+        [
+          "Ce mot est employé…",
+          "Ce mot s'emploie…",
+          "pronominal verb (singular)"
+        ],
+        [
+          "Les maladies sont détectées…",
+          "Les maladies se détectent…",
+          "pronominal verb (plural)"
+        ],
+        [
+          "Elle a été vaccinée.",
+          "Elle s'est fait vacciner.",
+          "se faire + infinitive: got vaccinated"
+        ],
+        [
+          "Son mot de passe a été volé.",
+          "Il s'est fait voler son mot de passe.",
+          "se faire + infinitive: got … stolen"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "On a mis au point un nouveau test de dépistage.",
+          "fa": "A new screening test has been developed."
+        },
+        {
+          "fr": "On m'a conseillé de me faire vacciner.",
+          "fa": "I was advised to get vaccinated."
+        },
+        {
+          "fr": "Cette expression s'emploie surtout à l'oral.",
+          "fa": "This expression is used mostly in speech."
+        },
+        {
+          "fr": "Ces erreurs se détectent facilement.",
+          "fa": "These errors are easy to detect."
+        },
+        {
+          "fr": "Cette maladie se soigne de mieux en mieux.",
+          "fa": "This disease is being treated better and better."
+        },
+        {
+          "fr": "Je me suis fait vacciner à la pharmacie.",
+          "fa": "I got vaccinated at the pharmacy."
+        },
+        {
+          "fr": "Elle s'est fait pirater son compte.",
+          "fa": "Her account got hacked."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai été dit d'attendre.",
+          "right": "On m'a dit d'attendre.",
+          "why": "dire à quelqu'un has no passive; English \"I was told\" becomes on m'a dit."
+        },
+        {
+          "wrong": "Elle s'est faite vaccinée.",
+          "right": "Elle s'est fait vacciner.",
+          "why": "In se faire + infinitive, fait never changes and the second verb is an infinitive."
+        },
+        {
+          "wrong": "Il s'est fait volé son vélo.",
+          "right": "Il s'est fait voler son vélo.",
+          "why": "After se faire, always an infinitive, never a past participle (even though English says \"got his bike stolen\")."
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "\"I've been told the results will come out tomorrow.\" Which translation is correct?",
+          "options": [
+            "J'ai été dit que les résultats sortiraient demain.",
+            "On m'a dit que les résultats sortiraient demain.",
+            "Je me suis dit que les résultats sortiraient demain."
+          ],
+          "answer": 1,
+          "why": "dire takes \"à quelqu'un\" and has no passive; use on: On m'a dit. The third sentence means \"I told myself\"."
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle s'est ___ vacciner contre la grippe hier.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faite",
+            "faire",
+            "fais"
+          ],
+          "fa": "She got her flu shot yesterday.",
+          "why": "In se faire + infinitive, fait never changes, even with a feminine subject."
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce mot ___ surtout au Québec.",
+          "answer": "s'emploie",
+          "options": [
+            "s'emploie",
+            "emploie",
+            "est employant",
+            "s'employé"
+          ],
+          "fa": "This word is used mainly in Québec.",
+          "why": "A pronominal verb with a passive meaning for things: s'emploie = est employé."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il s'est fait ___ son mot de passe par un faux courriel.",
+          "answer": "voler",
+          "options": [
+            "voler",
+            "volé",
+            "volant",
+            "vole"
+          ],
+          "fa": "He got his password stolen through a fake email.",
+          "why": "After se faire, always an infinitive: se faire voler."
+        },
+        {
+          "type": "choice",
+          "q": "Say «Les données ont été piratées.» without the passive.",
+          "options": [
+            "On a piraté les données.",
+            "Les données ont piraté.",
+            "On a été piraté les données."
+          ],
+          "answer": 0,
+          "why": "When we don't know who did it, we use on + an active verb."
+        },
+        {
+          "type": "cloze",
+          "fr": "Au Québec, ___ produit beaucoup d'électricité grâce aux barrages.",
+          "answer": "on",
+          "options": [
+            "on",
+            "se",
+            "ils",
+            "nous"
+          ],
+          "fa": "In Québec, a lot of electricity is produced thanks to dams.",
+          "why": "produit is third person singular and needs an unspecified subject: on."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les maladies rares ___ souvent trop tard.",
+          "answer": "se détectent",
+          "options": [
+            "se détectent",
+            "se détecte",
+            "détectent",
+            "est détecté"
+          ],
+          "fa": "Rare diseases are often detected too late.",
+          "why": "A pronominal verb with a passive meaning, plural because the subject is les maladies: se détectent."
+        },
+        {
+          "type": "order",
+          "fr": "On m'a demandé de remplir un formulaire.",
+          "fa": "I was asked to fill out a form."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je me suis faite opérée du genou.",
+            "J'ai fait m'opérer du genou.",
+            "Je me suis fait opérer du genou."
+          ],
+          "answer": 2,
+          "why": "se faire + infinitive: fait does not agree and the second verb is an infinitive (opérer)."
+        },
+        {
+          "type": "order",
+          "fr": "Cette maladie se soigne de mieux en mieux.",
+          "fa": "This disease is being treated better and better."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une intelligence artificielle contre les feux de forêt",
+      "fa": "Artificial intelligence against forest fires"
+    },
+    "context": "A science programme on the radio. The host talks with a researcher about a tool that uses artificial intelligence to predict the risk of forest fires.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Bonjour et bienvenue à Science en tête. Chaque été, les feux de forêt reviennent dans l'actualité. Mon invitée, la chercheuse Olivia Grant, tente de les prévoir grâce à l'intelligence artificielle. Bonjour, madame Grant.",
+        "fa": "Hello and welcome to Science en tête. Every summer, forest fires are back in the news. My guest, the researcher Olivia Grant, is trying to predict them using artificial intelligence. Hello, Ms. Grant."
+      },
+      {
+        "s": "B",
+        "name": "Olivia Grant",
+        "fr": "Bonjour, et merci de l'invitation.",
+        "fa": "Hello, and thank you for having me."
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Concrètement, comment fonctionne votre outil ?",
+        "fa": "In practical terms, how does your tool work?"
+      },
+      {
+        "s": "B",
+        "name": "Olivia Grant",
+        "fr": "C'est assez simple à expliquer. En croisant des données sur la température, le vent et l'humidité des sols, l'algorithme calcule chaque matin le risque d'incendie, secteur par secteur.",
+        "fa": "It's fairly simple to explain. By cross-referencing data on temperature, wind and soil moisture, the algorithm calculates the fire risk every morning, area by area."
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Et ces prévisions sont-elles fiables ?",
+        "fa": "And are these forecasts reliable?"
+      },
+      {
+        "s": "B",
+        "name": "Olivia Grant",
+        "fr": "De plus en plus. L'été dernier, l'outil a signalé trois départs de feu sur quatre avec deux jours d'avance. Cela dit, il se trompe encore, surtout dans les régions où l'on manque de données.",
+        "fa": "More and more. Last summer, the tool flagged three out of four fire outbreaks two days in advance. That said, it still makes mistakes, especially in regions where we lack data."
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Certains pompiers disent qu'ils n'ont pas besoin d'une machine pour savoir qu'une forêt sèche brûle facilement.",
+        "fa": "Some firefighters say they don't need a machine to know that a dry forest burns easily."
+      },
+      {
+        "s": "B",
+        "name": "Olivia Grant",
+        "fr": "Ils ont raison, et je ne prétends pas le contraire. L'outil ne remplace personne. Il permet simplement de décider plus tôt où envoyer les équipes, tout en laissant le dernier mot aux gens de terrain.",
+        "fa": "They're right, and I'm not claiming otherwise. The tool doesn't replace anyone. It simply helps decide earlier where to send the crews, while leaving the final say to the people on the ground."
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Vos calculs demandent beaucoup d'énergie. N'est-ce pas contradictoire quand on travaille sur le climat ?",
+        "fa": "Your calculations use a lot of energy. Isn't that a contradiction when you work on the climate?"
+      },
+      {
+        "s": "B",
+        "name": "Olivia Grant",
+        "fr": "La question se pose, en effet. Nos serveurs sont énergivores, je ne vais pas le nier. Mais nous les faisons tourner la nuit, avec de l'électricité d'origine hydraulique, et nous publions notre consommation chaque année.",
+        "fa": "It's a fair question. Our servers are energy-hungry, I won't deny it. But we run them at night on hydroelectric power, and we publish our consumption every year."
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Dernière question : qu'est-ce qui vous inquiète le plus ?",
+        "fa": "Last question: what worries you most?"
+      },
+      {
+        "s": "B",
+        "name": "Olivia Grant",
+        "fr": "Qu'on se croie protégé par la technologie. Prévoir un feu, ce n'est pas l'empêcher. Si l'on continue à émettre autant de gaz à effet de serre, aucun algorithme ne suffira.",
+        "fa": "That people will think technology protects them. Predicting a fire isn't preventing it. If we keep emitting this much greenhouse gas, no algorithm will be enough."
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Olivia Grant, merci beaucoup.",
+        "fa": "Olivia Grant, thank you very much."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Que fait l'outil présenté par l'invitée ?",
+        "options": [
+          "Il mesure en temps réel la température des sols.",
+          "Il évalue chaque jour le danger d'incendie, zone par zone.",
+          "Il envoie automatiquement les équipes de pompiers.",
+          "Il éteint les départs de feu en deux jours."
+        ],
+        "answer": 1,
+        "why": "She says: \"l'algorithme calcule chaque matin le risque d'incendie, secteur par secteur\". Temperature is only one of the inputs, and people decide where to send crews."
+      },
+      {
+        "q": "Que dit la chercheuse de la fiabilité de son outil ?",
+        "options": [
+          "Elle est totale depuis l'été dernier.",
+          "Elle est meilleure dans les régions sans données.",
+          "Elle progresse, mais des erreurs subsistent là où l'information manque.",
+          "Elle reste trop faible pour que l'outil soit utile."
+        ],
+        "answer": 2,
+        "why": "\"De plus en plus\" means it is improving, but \"il se trompe encore, surtout dans les régions où l'on manque de données\"."
+      },
+      {
+        "q": "Comment réagit-elle à la remarque des pompiers ?",
+        "options": [
+          "Elle leur donne raison et précise le rôle limité de l'outil.",
+          "Elle prétend que la machine en sait plus qu'eux.",
+          "Elle annonce que l'outil les remplacera bientôt.",
+          "Elle évite de répondre et change de sujet."
+        ],
+        "answer": 0,
+        "why": "\"Ils ont raison… L'outil ne remplace personne\"; it only helps decide earlier. Careful: je ne prétends pas means \"I'm not claiming\" (false friend: prétendre = to claim, not to pretend)."
+      },
+      {
+        "q": "Quelle attitude adopte-t-elle sur la consommation d'énergie de ses serveurs ?",
+        "options": [
+          "Elle nie que ses calculs soient énergivores.",
+          "Elle juge la question contradictoire et refuse d'y répondre.",
+          "Elle promet d'arrêter les serveurs la nuit.",
+          "Elle admet le problème et explique comment son équipe le limite."
+        ],
+        "answer": 3,
+        "why": "\"je ne vais pas le nier\" means she admits the problem; then she gives the solutions: running at night, hydroelectric power, publishing consumption."
+      },
+      {
+        "q": "Que veut-elle faire comprendre à la fin de l'entrevue ?",
+        "options": [
+          "Les algorithmes suffiront bientôt à empêcher les feux.",
+          "Il faut cesser de se fier aux prévisions.",
+          "La technologie ne dispense pas de réduire les émissions.",
+          "Les gaz à effet de serre n'ont aucun lien avec les incendies."
+        ],
+        "answer": 2,
+        "why": "An inference from her last words: \"Prévoir un feu, ce n'est pas l'empêcher… aucun algorithme ne suffira\". Technology doesn't replace cutting emissions."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Intelligence artificielle : alliée ou fardeau pour le climat ?",
+      "fa": "Artificial intelligence: ally or burden for the climate?"
+    },
+    "kind": "article",
+    "fr": "Intelligence artificielle : alliée ou fardeau pour le climat ?\n\nOn nous le répète sur tous les tons : l'intelligence artificielle sauvera la planète. En optimisant les réseaux électriques, en prévoyant les canicules ou en réduisant le gaspillage dans les usines, elle permettrait de diminuer sensiblement nos émissions. L'argument est séduisant, et il n'est pas faux.\n\nSeulement, on oublie souvent le revers de la médaille. Les centres de données faisant tourner ces programmes sont extrêmement énergivores, et il faut d'énormes quantités d'eau pour les refroidir. Une question posée à un robot conversationnel consommerait, selon plusieurs études, nettement plus d'électricité qu'une simple recherche en ligne. La demande explosant, certaines entreprises du secteur voient leur empreinte carbone repartir à la hausse, tout en promettant la neutralité pour demain.\n\nFaut-il pour autant renoncer à ces outils ? Ce serait absurde. Un algorithme qui aide un médecin à repérer une tumeur plus tôt ou un agriculteur à économiser l'eau rend un service réel. Mais produire des images amusantes par millions ne relève pas de la même urgence. La question n'est donc pas de savoir si l'on est pour ou contre la technologie, mais à quoi l'on choisit de la consacrer.\n\nTant que les entreprises ne publieront pas de chiffres vérifiables sur leur consommation, le débat restera faussé. Avant de se faire dicter ses choix par des promesses publicitaires, le citoyen a le droit de savoir ce que coûte réellement chaque clic. La sobriété, elle, ne se programme pas : elle se décide.\n\nClaire Vaillancourt, chroniqueuse",
+    "fa": "Artificial intelligence: ally or burden for the climate?\n\nWe hear it said in every possible way: artificial intelligence will save the planet. By optimising power grids, predicting heat waves or reducing waste in factories, it could significantly cut our emissions, we are told. The argument is appealing, and it isn't wrong.\n\nThe trouble is, we often forget the other side of the coin. The data centres running these programs are extremely energy-hungry, and huge amounts of water are needed to cool them. According to several studies, a question put to a chatbot uses considerably more electricity than a simple online search. With demand exploding, some companies in the sector are seeing their carbon footprint rise again, even as they promise to be carbon-neutral tomorrow.\n\nShould we give up these tools, then? That would be absurd. An algorithm that helps a doctor spot a tumour earlier, or a farmer save water, provides a real service. But producing funny images by the million is not equally urgent. So the question is not whether we are for or against technology, but what we choose to use it for.\n\nAs long as companies don't publish verifiable figures on their consumption, the debate will remain distorted. Before letting advertising promises dictate their choices, citizens have the right to know what each click really costs. Restraint can't be programmed: it has to be decided.\n\nClaire Vaillancourt, columnist",
+    "questions": [
+      {
+        "q": "Dans le premier paragraphe, que pense l'auteure de l'idée que l'intelligence artificielle aidera le climat ?",
+        "options": [
+          "Qu'elle est entièrement fausse.",
+          "Qu'elle contient une part de vérité.",
+          "Qu'elle est prouvée et indiscutable.",
+          "Qu'elle ne séduit plus personne."
+        ],
+        "answer": 1,
+        "why": "\"L'argument est séduisant, et il n'est pas faux\": it is partly true; but the conditional in \"permettrait\" and the rest of the text show she doesn't consider it certain."
+      },
+      {
+        "q": "Quel problème l'auteure souligne-t-elle à propos des centres de données ?",
+        "options": [
+          "Ils gaspillent l'eau des usines.",
+          "Ils tombent en panne pendant les canicules.",
+          "Ils servent à refroidir les réseaux électriques.",
+          "Ils exigent beaucoup d'électricité et d'eau."
+        ],
+        "answer": 3,
+        "why": "\"extrêmement énergivores\" (lots of electricity) and \"d'énormes quantités d'eau pour les refroidir\" (lots of water). The other options just reshuffle words from the text."
+      },
+      {
+        "q": "Que sous-entend l'auteure en évoquant des entreprises « promettant la neutralité pour demain » ?",
+        "options": [
+          "Que leurs engagements contredisent leurs résultats actuels.",
+          "Qu'elles atteindront bientôt la neutralité.",
+          "Que leur empreinte carbone diminue déjà.",
+          "Qu'elles refusent de faire des promesses."
+        ],
+        "answer": 0,
+        "why": "An inference: their footprint is \"repartir à la hausse\", \"tout en promettant\" (even as they promise). That contrast shows the author's critical tone."
+      },
+      {
+        "q": "Pourquoi l'auteure oppose-t-elle le médecin aux « images amusantes » ?",
+        "options": [
+          "Pour prouver que les médecins se trompent moins que les algorithmes.",
+          "Pour demander l'interdiction des images produites par ordinateur.",
+          "Pour montrer que tous les usages ne se valent pas.",
+          "Pour affirmer que la technologie est inutile en agriculture."
+        ],
+        "answer": 2,
+        "why": "One \"rend un service réel\", the other \"ne relève pas de la même urgence\"; her conclusion: the question is \"à quoi l'on choisit de la consacrer\"."
+      },
+      {
+        "q": "Quel est le but principal de ce texte ?",
+        "options": [
+          "Convaincre les lecteurs de renoncer à ces outils.",
+          "Réclamer de la transparence et un usage réfléchi de cette technologie.",
+          "Faire la publicité d'une technologie plus sobre.",
+          "Expliquer le fonctionnement technique d'un algorithme."
+        ],
+        "answer": 1,
+        "why": "She calls giving up the tools \"absurde\", but demands \"chiffres vérifiables\" and says restraint \"se décide\": transparency and deliberate choices."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Stress in scientific words shared with English",
+    "explain": "French and English scientific words are spelled almost the same, but their rhythm is completely different. In English, the stress falls somewhere in the middle of the word and the other syllables get swallowed (techNOlogy, ALgorithm, diagNOsis). In French, every syllable is clear and roughly the same length, and only the **last syllable** is slightly longer: tech-no-lo-**gie**.\n\nThis is the number one accent marker for English speakers. Three rules: don't punch a syllable in the middle; don't reduce any vowel to \"uh\" (each vowel keeps its full sound); and don't pronounce silent final consonants (the t of climat). Practise by tapping the table evenly on each syllable, with a slightly longer tap on the last one.",
+    "examples": [
+      {
+        "fr": "la technologie",
+        "fa": "tek-no-lo-ZHEE: four even syllables, stress on the last (not techNOlogy)."
+      },
+      {
+        "fr": "le diagnostic",
+        "fa": "dee-ag-nos-TEEK: stress on the last syllable; g and n are pronounced separately."
+      },
+      {
+        "fr": "un algorithme",
+        "fa": "al-go-REETM: th sounds like t; stress at the end (not ALgorithm)."
+      },
+      {
+        "fr": "le climat, climatique",
+        "fa": "klee-MA, klee-ma-TEEK: the t of climat is silent; the stress is always on the last syllable."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Your town council plans to install several wind turbines near your neighbourhood and has asked residents for their opinion. Write a letter of about 150 words to the council: say what the project would change, weigh its benefits and risks, and finish with your conditions. Use at least one gérondif, one participe présent and one alternative to the passive (on, se faire or a pronominal verb).",
+    "minWords": 150,
+    "model": "Madame la Mairesse, Mesdames et Messieurs les membres du conseil,\n\nAyant pris connaissance du projet d'éoliennes au nord de notre quartier, je souhaite vous faire part de mon avis.\n\nSur le principe, j'y suis favorable. En produisant une électricité propre à proximité, la ville réduirait son empreinte carbone tout en créant des emplois locaux. Les revenus tirés du parc pourraient en outre financer l'isolation des bâtiments publics, ce qui ferait baisser nos dépenses à long terme.\n\nJe ne veux pas pour autant minimiser les risques. Le bruit inquiète les familles vivant près du site, et on connaît encore mal les effets de ces installations sur les oiseaux migrateurs. Un projet imposé sans discussion se ferait rejeter par une partie de la population, ce qui serait regrettable.\n\nC'est pourquoi je vous demande trois choses : qu'une étude indépendante soit menée sur le bruit, que ses résultats se discutent en assemblée publique et que les éoliennes soient installées à une distance suffisante des habitations.\n\nÀ ces conditions, ce projet me paraît être une chance pour notre ville.\n\nVeuillez agréer, Madame la Mairesse, mes salutations distinguées.\n\nDaniel Walsh",
+    "checklist": [
+      "I stated my position clearly in the first or second paragraph",
+      "I gave both benefits and risks and linked them with connectors like pour autant or c'est pourquoi",
+      "I used at least one gérondif (en produisant) and one participe présent (ayant, vivant)",
+      "I used on, se faire or a pronominal verb instead of the passive",
+      "I opened and closed the letter with formal formulas"
+    ]
+  },
+  "speaking": {
+    "prompt": "Your friend says individual actions do nothing for the climate. In one to two minutes, persuade them to join your neighbourhood's \"one month without a car\" challenge: explain how it works, acknowledge the difficulties and risks, and answer them. Speak with tu.",
+    "model": "Je sais que tu penses que les gestes individuels ne changent rien, et tu n'as pas complètement tort : une seule personne ne va pas arrêter le dérèglement climatique. Mais regarde comment ça marche. Pendant un mois, on laisse la voiture à la maison et on se déplace en autobus, à vélo ou en covoiturage. En participant à trente, on évite des centaines de trajets et, surtout, on se fait entendre par la ville, qui promet d'ajouter une ligne d'autobus si le défi fonctionne. Bien sûr, il y a des risques : arriver en retard, ou se faire surprendre par la pluie. Mais on s'organise en s'entraidant, et tu économiseras de l'essence. Franchement, en essayant un mois, qu'est-ce que tu risques ?",
+    "hints": [
+      "Tu n'as pas complètement tort, mais...",
+      "Regarde comment ça marche : ...",
+      "En participant, on...",
+      "Bien sûr, il y a des risques : ...",
+      "Franchement, qu'est-ce que tu risques ?"
+    ]
+  },
+  "tefTip": "In advanced press articles you will see the participe présent a lot; in your head, turn it into \"qui + verb\" or \"comme / puisque\" and the sentence becomes clear. For \"what is the author's opinion?\" questions, look for words like seulement, pour autant and mais: the real opinion usually comes after them, not in the first sentence."
+}

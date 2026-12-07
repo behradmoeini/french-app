@@ -1,0 +1,1083 @@
+{
+  "id": "b2-09",
+  "level": "B2",
+  "order": 9,
+  "emoji": "🌡️",
+  "title": {
+    "fr": "Climat, science et numérique",
+    "fa": "气候、科学与数字技术",
+    "en": "Climate, science, digital"
+  },
+  "goals": [
+    "能一步一步地解释一个科学或技术过程",
+    "能权衡一项技术的好处和风险，提出平衡的观点",
+    "能使用 participe présent 和 gérondif，并用 on、se faire 和代动词代替被动语态"
+  ],
+  "vocab": [
+    {
+      "fr": "le dérèglement climatique",
+      "fa": "气候失调；气候紊乱",
+      "en": "climate disruption",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le dérèglement climatique touche déjà le Nord.",
+        "fa": "气候失调已经影响到北部地区。"
+      },
+      "note": "媒体上常和 changement climatique 一起出现。dérégler 意思是“使失调”。"
+    },
+    {
+      "fr": "les gaz à effet de serre",
+      "fa": "温室气体",
+      "en": "greenhouse gases",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il faut réduire les gaz à effet de serre.",
+        "fa": "必须减少温室气体。"
+      },
+      "note": "gaz 的 z 要发音 [gaz]。新闻里常用缩写：les GES。"
+    },
+    {
+      "fr": "l'empreinte carbone",
+      "fa": "碳足迹",
+      "en": "carbon footprint",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le train réduit notre empreinte carbone.",
+        "fa": "坐火车能减少我们的碳足迹。"
+      }
+    },
+    {
+      "fr": "la canicule",
+      "fa": "热浪；酷暑",
+      "en": "heat wave",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La canicule a duré dix jours.",
+        "fa": "热浪持续了十天。"
+      }
+    },
+    {
+      "fr": "la sécheresse",
+      "fa": "干旱",
+      "en": "drought",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La sécheresse menace les récoltes de la région.",
+        "fa": "干旱威胁着这个地区的收成。"
+      }
+    },
+    {
+      "fr": "la fonte des glaces",
+      "fa": "冰川融化；冰层融化",
+      "en": "melting of the ice",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La fonte des glaces s'accélère dans l'Arctique.",
+        "fa": "北极的冰层融化正在加速。"
+      },
+      "note": "来自动词 fondre（融化）。"
+    },
+    {
+      "fr": "le feu de forêt",
+      "fa": "森林火灾；山火",
+      "en": "forest fire; wildfire",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un feu de forêt a détruit plusieurs chalets.",
+        "fa": "一场山火烧毁了好几座木屋。"
+      },
+      "note": "加拿大就这么说；法国也常说 incendie de forêt。复数：des feux de forêt。"
+    },
+    {
+      "fr": "la transition énergétique",
+      "fa": "能源转型",
+      "en": "energy transition",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La transition énergétique coûtera cher, mais elle est nécessaire.",
+        "fa": "能源转型代价会很高，但它是必要的。"
+      }
+    },
+    {
+      "fr": "les combustibles fossiles",
+      "fa": "化石燃料",
+      "en": "fossil fuels",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous dépendons encore des combustibles fossiles.",
+        "fa": "我们仍然依赖化石燃料。"
+      }
+    },
+    {
+      "fr": "l'éolienne",
+      "fa": "风力发电机",
+      "en": "wind turbine",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "On installe des éoliennes le long du fleuve.",
+        "fa": "人们在河边安装风力发电机。"
+      },
+      "note": "它也是形容词：l'énergie éolienne = 风能。"
+    },
+    {
+      "fr": "la sobriété",
+      "fa": "节制消费；适度",
+      "en": "restraint; (energy) sobriety",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La sobriété énergétique commence à la maison.",
+        "fa": "节约能源从家里做起。"
+      },
+      "note": "意思是“少用”，不只是“高效地用”。"
+    },
+    {
+      "fr": "énergivore",
+      "fa": "耗能高的",
+      "en": "energy-hungry",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ce vieux réfrigérateur est très énergivore.",
+        "fa": "这台旧冰箱非常耗电。"
+      },
+      "note": "后缀 -vore 意思是“吃……的”，比如 carnivore（食肉的）。"
+    },
+    {
+      "fr": "atténuer",
+      "fa": "减轻；缓解",
+      "en": "to mitigate; to lessen",
+      "pos": "v",
+      "ex": {
+        "fr": "Les arbres atténuent la chaleur en ville.",
+        "fa": "树木能缓解城市里的炎热。"
+      }
+    },
+    {
+      "fr": "aggraver",
+      "fa": "加重；使恶化",
+      "en": "to worsen; to aggravate",
+      "pos": "v",
+      "ex": {
+        "fr": "La pollution aggrave les maladies respiratoires.",
+        "fa": "污染加重了呼吸道疾病。"
+      }
+    },
+    {
+      "fr": "émettre",
+      "fa": "排放（气体）；发出（声音）",
+      "en": "to emit",
+      "pos": "v",
+      "ex": {
+        "fr": "Un avion émet beaucoup de gaz.",
+        "fa": "飞机排放大量气体。"
+      },
+      "note": "变位和 mettre 一样：il émet、ils émettent、émis。名词：une émission。"
+    },
+    {
+      "fr": "la biodiversité",
+      "fa": "生物多样性",
+      "en": "biodiversity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La biodiversité recule un peu partout.",
+        "fa": "生物多样性几乎在各地都在减少。"
+      }
+    },
+    {
+      "fr": "le seuil",
+      "fa": "门槛；临界点",
+      "en": "threshold",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous avons dépassé un seuil critique.",
+        "fa": "我们已经越过了一个临界点。"
+      },
+      "note": "发音 [sœj]；结尾的 l 不单独发音，听起来像“瑟伊”。"
+    },
+    {
+      "fr": "les données",
+      "fa": "数据",
+      "en": "data",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ces données viennent de trois satellites.",
+        "fa": "这些数据来自三颗卫星。"
+      }
+    },
+    {
+      "fr": "l'intelligence artificielle",
+      "fa": "人工智能",
+      "en": "artificial intelligence",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'intelligence artificielle transforme la médecine.",
+        "fa": "人工智能正在改变医学。"
+      },
+      "note": "法语缩写是 IA，不是 AI。"
+    },
+    {
+      "fr": "l'algorithme",
+      "fa": "算法",
+      "en": "algorithm",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet algorithme classe les images médicales.",
+        "fa": "这个算法给医学影像分类。"
+      },
+      "note": "th 读作 t，重音在最后一个音节：[al-go-ʁitm]。"
+    },
+    {
+      "fr": "le biais",
+      "fa": "偏见；偏差",
+      "en": "bias",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un algorithme peut reproduire nos biais.",
+        "fa": "算法可能复制我们的偏见。"
+      },
+      "note": "词尾 s 不发音：[bjɛ]。"
+    },
+    {
+      "fr": "automatiser",
+      "fa": "使自动化",
+      "en": "to automate",
+      "pos": "v",
+      "ex": {
+        "fr": "L'usine a automatisé une partie des tâches.",
+        "fa": "工厂把一部分工作自动化了。"
+      }
+    },
+    {
+      "fr": "encadrer",
+      "fa": "规范；用法规管理",
+      "en": "to regulate; to set a framework for",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut encadrer l'usage de ces outils.",
+        "fa": "必须规范这些工具的使用。"
+      },
+      "note": "本义是“装框”（un cadre = 框）。新闻里指“给某事设定法律框架”。"
+    },
+    {
+      "fr": "la vie privée",
+      "fa": "隐私",
+      "en": "privacy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette application menace notre vie privée.",
+        "fa": "这个应用威胁到我们的隐私。"
+      }
+    },
+    {
+      "fr": "la percée",
+      "fa": "重大突破",
+      "en": "breakthrough",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "C'est une percée majeure contre le cancer.",
+        "fa": "这是抗癌的一项重大突破。"
+      }
+    },
+    {
+      "fr": "l'essai clinique",
+      "fa": "临床试验",
+      "en": "clinical trial",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'essai clinique durera encore deux ans.",
+        "fa": "临床试验还要持续两年。"
+      },
+      "note": "essai 来自动词 essayer（尝试）；复数是 des essais cliniques。"
+    },
+    {
+      "fr": "le diagnostic",
+      "fa": "（疾病）诊断",
+      "en": "diagnosis",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le médecin a confirmé le diagnostic.",
+        "fa": "医生确认了诊断。"
+      },
+      "note": "这里 gn 是例外，要分开读：[djag-nɔs-tik]，重音在最后一个音节。"
+    },
+    {
+      "fr": "l'effet secondaire",
+      "fa": "副作用",
+      "en": "side effect",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce traitement a peu d'effets secondaires.",
+        "fa": "这种治疗副作用很少。"
+      },
+      "note": "secondaire 里的 c 读作 [g]：[sə-gɔ̃-dɛʁ]。"
+    },
+    {
+      "fr": "fiable",
+      "fa": "可靠的",
+      "en": "reliable",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ces résultats ne sont pas encore fiables.",
+        "fa": "这些结果还不可靠。"
+      }
+    },
+    {
+      "fr": "le principe de précaution",
+      "fa": "预防原则",
+      "en": "precautionary principle",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le principe de précaution s'applique ici.",
+        "fa": "这里适用预防原则。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Comment ça fonctionne, concrètement ?",
+      "fa": "具体来说，它是怎么运作的？",
+      "en": "How does it work, concretely?"
+    },
+    {
+      "fr": "Il faut peser le pour et le contre.",
+      "fa": "必须权衡利弊。",
+      "en": "You have to weigh the pros and cons."
+    },
+    {
+      "fr": "Les risques l'emportent sur les avantages.",
+      "fa": "风险大于好处。",
+      "en": "The risks outweigh the benefits."
+    },
+    {
+      "fr": "À long terme, tout le monde y gagne.",
+      "fa": "从长远看，大家都能受益。",
+      "en": "In the long run, everyone wins."
+    },
+    {
+      "fr": "Cela risque de nuire à la santé.",
+      "fa": "这可能会损害健康。",
+      "en": "This may harm health."
+    },
+    {
+      "fr": "Les experts tirent la sonnette d'alarme.",
+      "fa": "专家们敲响了警钟。",
+      "en": "Experts are sounding the alarm."
+    },
+    {
+      "fr": "Tout dépend de l'usage qu'on en fait.",
+      "fa": "一切取决于我们怎么用它。",
+      "en": "It all depends on how we use it."
+    },
+    {
+      "fr": "On ne peut pas tout prévoir.",
+      "fa": "不可能预见一切。",
+      "en": "You can't foresee everything."
+    },
+    {
+      "fr": "Les résultats restent à confirmer.",
+      "fa": "结果还有待证实。",
+      "en": "The results remain to be confirmed."
+    },
+    {
+      "fr": "Mieux vaut prévenir que guérir.",
+      "fa": "预防胜于治疗。",
+      "en": "Prevention is better than cure."
+    },
+    {
+      "fr": "Le jeu en vaut la chandelle.",
+      "fa": "这值得一试。",
+      "en": "It's worth the effort."
+    },
+    {
+      "fr": "Cette technologie se développe à toute vitesse.",
+      "fa": "这项技术正在飞速发展。",
+      "en": "This technology is developing at full speed."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Participe présent et gérondif",
+        "fa": "participe présent 和 gérondif：“通过……”“由于……”“一边……一边……”"
+      },
+      "explain": "**用途**\n在科学和新闻文章里，以及在 TEF 中解释一个过程时（“通过给房子做保温……”、“由于干旱加剧……”），有两个紧凑的结构很有用：**participe présent**（-ant 形式，多用于正式书面语）和 **gérondif**（en + -ant 形式）。两者都**不变化**：没有阴阳性，也没有单复数。用它们可以把带 qui、parce que 或 si 的完整从句缩短，相当于中文的“通过……”、“由于……”、“一边……一边……”。\n\n**怎样构成 -ant 形式**\n从现在时 nous 的变位去掉 -ons，换上 -ant：nous isolons → **isolant**，nous analysons → **analysant**，nous finissons → **finissant**，nous prenons → **prenant**。三个例外：**étant**（être）、**ayant**（avoir）、**sachant**（savoir；savant 是“学者”的意思）。代动词保留代词：**s'aggravant**。否定：**n'ayant pas**。表示**已经完成**的动作，用复合形式：ayant 或 étant + 过去分词：**N'ayant pas reçu** de réponse, elle a relancé le laboratoire（因为没收到回复，她又联系了实验室）。\n\n**单独使用 participe présent（不带 en）**\n它有两个作用。1）代替 **qui + 动词**：les personnes **habitant** près du fleuve（= qui habitent）。2）表示**原因**，甚至可以有自己的主语，放在句首：La sécheresse **s'aggravant**, les agriculteurs ont demandé de l'aide（= 由于干旱加剧）。**Sachant** que la glace fond, les chercheurs s'inquiètent。当两部分的主语不同时，只能用这个结构，不能用 gérondif。\n\n**gérondif 和主语陷阱**\nen + -ant 表示**方式**（On réduit sa facture **en isolant** son logement；L'algorithme apprend **en analysant** des images）、**同时**（en sortant，“出去的时候”）或**条件**（En prenant le train = si vous prenez le train）。**tout en** + -ant 意思是“虽然……同时却……”：**tout en reconnaissant** ses limites。en 后面永远接 -ant，绝不接过去分词（en analysé ✗）。黄金规则：gérondif 的主语必须是主句的主语。中文说“出门的时候，下雨了”完全没问题，但法语 En sortant, la pluie a commencé ✗ 是错的，因为出门的不是雨！",
+      "table": [
+        [
+          "isoler / analyser",
+          "isolant / analysant",
+          "en isolant / en analysant"
+        ],
+        [
+          "finir / prendre",
+          "finissant / prenant",
+          "en finissant / en prenant"
+        ],
+        [
+          "être / avoir / savoir",
+          "étant / ayant / sachant",
+          "en étant / en ayant / en sachant"
+        ],
+        [
+          "s'aggraver",
+          "s'aggravant",
+          "en s'aggravant"
+        ],
+        [
+          "habiter (= qui habitent)",
+          "habitant",
+          "les personnes habitant ici"
+        ],
+        [
+          "forme composée / négation",
+          "ayant reçu / n'ayant pas reçu",
+          "因为已经…… / 因为没有……"
+        ],
+        [
+          "tout en + -ant",
+          "tout en reconnaissant",
+          "虽然……同时却……"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "En isolant sa maison, on consomme moins d'énergie.",
+          "fa": "给房子做保温，就能少用能源。"
+        },
+        {
+          "fr": "Les chercheurs progressent en analysant les données.",
+          "fa": "研究人员通过分析数据取得进展。"
+        },
+        {
+          "fr": "Les entreprises utilisant ces données doivent le dire.",
+          "fa": "使用这些数据的企业必须说明。"
+        },
+        {
+          "fr": "La sécheresse s'aggravant, les feux de forêt se multiplient.",
+          "fa": "由于干旱加剧，山火越来越多。"
+        },
+        {
+          "fr": "N'ayant pas reçu les résultats, il a rappelé le laboratoire.",
+          "fa": "因为没收到结果，他又给实验室打了电话。"
+        },
+        {
+          "fr": "En prenant le train, vous polluez moins.",
+          "fa": "如果坐火车，您造成的污染会更少。"
+        },
+        {
+          "fr": "Elle défend ce projet tout en reconnaissant ses limites.",
+          "fa": "她为这个项目辩护，同时也承认它的局限。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "En arrivant au bureau, le téléphone a sonné.",
+          "right": "Quand je suis arrivé au bureau, le téléphone a sonné.",
+          "why": "gérondif 的主语必须和主句主语一致；到办公室的不是电话，所以要用 quand 从句。"
+        },
+        {
+          "wrong": "Il apprend en analysé les données.",
+          "right": "Il apprend en analysant les données.",
+          "why": "en 后面永远接 -ant 形式，不接过去分词。"
+        },
+        {
+          "wrong": "Savant que la glace fond plus vite, ils s'inquiètent.",
+          "right": "Sachant que la glace fond plus vite, ils s'inquiètent.",
+          "why": "savoir 的 participe présent 不规则：sachant；savant 是“学者”。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "On réduit sa facture de chauffage ___ mieux son logement.",
+          "answer": "en isolant",
+          "options": [
+            "en isolant",
+            "isolé",
+            "en isolé",
+            "isoler"
+          ],
+          "fa": "把房子保温做得更好，取暖费就能降下来。",
+          "why": "做事的方式用 gérondif 表达：en + isolant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les personnes ___ près du fleuve ont été évacuées.",
+          "answer": "habitant",
+          "options": [
+            "habitant",
+            "en habitant",
+            "habitent",
+            "habitées"
+          ],
+          "fa": "住在河边的人已经被疏散了。",
+          "why": "不带 en 的 participe présent 代替 « qui habitent »，而且不变化。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ que la glace fond plus vite, les chercheurs s'inquiètent.",
+          "answer": "Sachant",
+          "options": [
+            "Sachant",
+            "Savant",
+            "En su",
+            "Savoir"
+          ],
+          "fa": "研究人员知道冰融化得更快了，所以很担心。",
+          "why": "savoir 的 participe présent 不规则：sachant（savant 是“学者”）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'algorithme apprend ___ des millions d'images.",
+          "answer": "en analysant",
+          "options": [
+            "en analysant",
+            "en analysé",
+            "analysé",
+            "à analysant"
+          ],
+          "fa": "算法通过分析数百万张图片来学习。",
+          "why": "方式用 gérondif 表达，en 后面永远接 -ant，不接过去分词：en analysant。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "En sortant du laboratoire, la pluie a commencé.",
+            "En sortant du laboratoire, j'ai vu qu'il pleuvait."
+          ],
+          "answer": 1,
+          "why": "gérondif 的主语必须和主句主语一致：是“我”出来，“我”看到；雨可没有从实验室出来。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La sécheresse ___, les agriculteurs ont demandé de l'aide.",
+          "answer": "s'aggravant",
+          "options": [
+            "s'aggravant",
+            "en s'aggravant",
+            "s'aggraver",
+            "s'aggravé"
+          ],
+          "fa": "由于干旱加剧，农民们请求援助。",
+          "why": "两部分主语不同（la sécheresse / les agriculteurs），所以不能用 gérondif；带自己主语的 participe présent 表示原因，代动词保留代词：s'aggravant。"
+        },
+        {
+          "type": "cloze",
+          "fr": "N'___ pas reçu de réponse, elle a relancé le laboratoire.",
+          "answer": "ayant",
+          "options": [
+            "ayant",
+            "étant",
+            "avoir",
+            "eu"
+          ],
+          "fa": "因为没收到回复，她又联系了实验室。",
+          "why": "participe présent 的复合形式表示已完成的动作，recevoir 用 avoir 变位：n'ayant pas reçu = 因为没收到。"
+        },
+        {
+          "type": "choice",
+          "q": "在 « En prenant le train, vous polluez moins. » 这句话里，前半部分是什么意思？",
+          "options": [
+            "Si vous prenez le train",
+            "Bien que vous preniez le train",
+            "Avant de prendre le train"
+          ],
+          "answer": 0,
+          "why": "这里 gérondif 表示条件：如果坐火车，污染就更少。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle a trouvé la solution en changeant de méthode.",
+          "fa": "她通过改变方法找到了解决办法。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tout ___ les progrès de la médecine, il reste prudent.",
+          "answer": "en reconnaissant",
+          "options": [
+            "en reconnaissant",
+            "reconnu",
+            "à reconnaître",
+            "en reconnu"
+          ],
+          "fa": "虽然承认医学的进步，他仍然保持谨慎。",
+          "why": "tout + gérondif 意思是“虽然……同时却……”：tout en reconnaissant。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Éviter le passif : on, se faire, verbe pronominal",
+        "fa": "避开被动语态：on、se faire 和代动词"
+      },
+      "explain": "**用途：法国人不爱用被动语态**\n英语书面语里被动语态很多（it was said、it is diagnosed）。法语也有被动语态（être + 过去分词：Les données ont été piratées），但说法语的人，特别是在口语中，往往更喜欢另外三种说法：**on**、**代动词**和 **se faire + 不定式**。中文其实也很少用“被”字句，常说“有人告诉我”、“这个词主要在魁北克用”，所以这些结构对你来说其实很自然。在 TEF 口语和写作中用上它们，句子更地道，也说明你不是在从英语翻译。\n\n**1）on + 主动动词**\n不知道或不重要是谁做的时候，用 **on** 作主语，动词用第三人称单数：**On a piraté** les données。Au Québec, **on produit** beaucoup d'électricité。对于用 **à** 引出人的动词（dire à、demander à、conseiller à），根本不能用被动，所以“有人告诉我 / 我被告知”只能说 **On m'a dit**；同样 on m'a demandé、on m'a conseillé。J'ai été dit ✗ 是受英语 I was told 影响的典型错误。\n\n**2）有被动意义的代动词**\n对于**事物**和普遍事实，动词前加 se，意思是被动的：Ce médicament **se vend** sans ordonnance（这种药不需处方就能买到）。Ce mot **s'emploie** surtout au Québec（= est employé）。Cette maladie **se soigne** de mieux en mieux。动词和主语配合：Les maladies rares **se détectent** souvent trop tard（复数）。这就相当于中文的“（被）使用”、“（被）发现”，但不用“被”。\n\n**3）se faire + 不定式**\n用于**人**，表示某事发生在他身上（主动安排的或被动遭遇的）：se faire vacciner（去打疫苗）、se faire opérer（做手术）、se faire voler（被偷）、se faire pirater（被黑）。se faire 后面一定接**不定式**：Il s'est fait **voler** son mot de passe。复合过去时助动词是 être，但 **fait 永远不配合**：Elle s'est **fait** vacciner（不是 faite，也不是 vaccinée）。",
+      "table": [
+        [
+          "Les données ont été piratées.",
+          "On a piraté les données.",
+          "on + 主动动词"
+        ],
+        [
+          "J'ai été dit… ✗",
+          "On m'a dit… / On m'a demandé de…",
+          "dire à、demander à（不能变被动）"
+        ],
+        [
+          "Ce mot est employé…",
+          "Ce mot s'emploie…",
+          "代动词（单数）"
+        ],
+        [
+          "Les maladies sont détectées…",
+          "Les maladies se détectent…",
+          "代动词（复数）"
+        ],
+        [
+          "Elle a été vaccinée.",
+          "Elle s'est fait vacciner.",
+          "se faire + 不定式"
+        ],
+        [
+          "Son mot de passe a été volé.",
+          "Il s'est fait voler son mot de passe.",
+          "se faire + 不定式"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "On a mis au point un nouveau test de dépistage.",
+          "fa": "人们研制出了一种新的筛查检测。"
+        },
+        {
+          "fr": "On m'a conseillé de me faire vacciner.",
+          "fa": "有人建议我去打疫苗。"
+        },
+        {
+          "fr": "Cette expression s'emploie surtout à l'oral.",
+          "fa": "这个说法主要用在口语里。"
+        },
+        {
+          "fr": "Ces erreurs se détectent facilement.",
+          "fa": "这些错误很容易发现。"
+        },
+        {
+          "fr": "Cette maladie se soigne de mieux en mieux.",
+          "fa": "这种病越来越能治好了。"
+        },
+        {
+          "fr": "Je me suis fait vacciner à la pharmacie.",
+          "fa": "我在药店打了疫苗。"
+        },
+        {
+          "fr": "Elle s'est fait pirater son compte.",
+          "fa": "她的账号被黑了。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai été dit d'attendre.",
+          "right": "On m'a dit d'attendre.",
+          "why": "dire à quelqu'un 不能变被动；“有人告诉我”要用 on。"
+        },
+        {
+          "wrong": "Elle s'est faite vaccinée.",
+          "right": "Elle s'est fait vacciner.",
+          "why": "在 se faire + 不定式里，fait 不变，第二个动词用不定式。"
+        },
+        {
+          "wrong": "Il s'est fait volé son vélo.",
+          "right": "Il s'est fait voler son vélo.",
+          "why": "se faire 后面永远接不定式，不接过去分词。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "“有人告诉我结果明天公布。”哪个翻译是正确的？",
+          "options": [
+            "J'ai été dit que les résultats sortiraient demain.",
+            "On m'a dit que les résultats sortiraient demain.",
+            "Je me suis dit que les résultats sortiraient demain."
+          ],
+          "answer": 1,
+          "why": "dire 要求 « à quelqu'un »，不能变被动；要用 on：On m'a dit。第三句的意思是“我心里想”。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle s'est ___ vacciner contre la grippe hier.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faite",
+            "faire",
+            "fais"
+          ],
+          "fa": "她昨天打了流感疫苗。",
+          "why": "在 se faire + 不定式里，fait 永远不变，即使主语是阴性。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce mot ___ surtout au Québec.",
+          "answer": "s'emploie",
+          "options": [
+            "s'emploie",
+            "emploie",
+            "est employant",
+            "s'employé"
+          ],
+          "fa": "这个词主要在魁北克使用。",
+          "why": "有被动意义的代动词用于事物：s'emploie = est employé。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il s'est fait ___ son mot de passe par un faux courriel.",
+          "answer": "voler",
+          "options": [
+            "voler",
+            "volé",
+            "volant",
+            "vole"
+          ],
+          "fa": "他的密码通过一封假邮件被盗了。",
+          "why": "se faire 后面永远接不定式：se faire voler。"
+        },
+        {
+          "type": "choice",
+          "q": "不用被动语态说 « Les données ont été piratées. »。",
+          "options": [
+            "On a piraté les données.",
+            "Les données ont piraté.",
+            "On a été piraté les données."
+          ],
+          "answer": 0,
+          "why": "不知道是谁做的时候，用 on + 主动动词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Au Québec, ___ produit beaucoup d'électricité grâce aux barrages.",
+          "answer": "on",
+          "options": [
+            "on",
+            "se",
+            "ils",
+            "nous"
+          ],
+          "fa": "魁北克靠水坝生产大量电力。",
+          "why": "produit 是第三人称单数，需要一个不确定的主语：on。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les maladies rares ___ souvent trop tard.",
+          "answer": "se détectent",
+          "options": [
+            "se détectent",
+            "se détecte",
+            "détectent",
+            "est détecté"
+          ],
+          "fa": "罕见病常常发现得太晚。",
+          "why": "有被动意义的代动词，主语 les maladies 是复数：se détectent。"
+        },
+        {
+          "type": "order",
+          "fr": "On m'a demandé de remplir un formulaire.",
+          "fa": "有人让我填一张表。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je me suis faite opérée du genou.",
+            "J'ai fait m'opérer du genou.",
+            "Je me suis fait opérer du genou."
+          ],
+          "answer": 2,
+          "why": "se faire + 不定式：fait 不配合，第二个动词用不定式（opérer）。"
+        },
+        {
+          "type": "order",
+          "fr": "Cette maladie se soigne de mieux en mieux.",
+          "fa": "这种病越来越能治好了。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une intelligence artificielle contre les feux de forêt",
+      "fa": "用人工智能对抗山火"
+    },
+    "context": "电台科学节目。主持人和一位研究人员谈论一种用人工智能预测山火风险的工具。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Bonjour et bienvenue à Science en tête. Chaque été, les feux de forêt reviennent dans l'actualité. Mon invitée, la chercheuse Yan Zhao, tente de les prévoir grâce à l'intelligence artificielle. Bonjour, madame Zhao.",
+        "fa": "您好，欢迎收听《科学在脑》。每年夏天，山火都会重新登上新闻。我的嘉宾，研究员赵燕（Yan Zhao），正尝试借助人工智能来预测山火。您好，赵女士。"
+      },
+      {
+        "s": "B",
+        "name": "Yan Zhao",
+        "fr": "Bonjour, et merci de l'invitation.",
+        "fa": "您好，谢谢邀请。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Concrètement, comment fonctionne votre outil ?",
+        "fa": "具体来说，您的工具是怎么运作的？"
+      },
+      {
+        "s": "B",
+        "name": "Yan Zhao",
+        "fr": "C'est assez simple à expliquer. En croisant des données sur la température, le vent et l'humidité des sols, l'algorithme calcule chaque matin le risque d'incendie, secteur par secteur.",
+        "fa": "解释起来挺简单。算法把气温、风和土壤湿度的数据交叉分析，每天早上逐个区域计算火灾风险。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Et ces prévisions sont-elles fiables ?",
+        "fa": "这些预测可靠吗？"
+      },
+      {
+        "s": "B",
+        "name": "Yan Zhao",
+        "fr": "De plus en plus. L'été dernier, l'outil a signalé trois départs de feu sur quatre avec deux jours d'avance. Cela dit, il se trompe encore, surtout dans les régions où l'on manque de données.",
+        "fa": "越来越可靠。去年夏天，每四起火灾中有三起，这个工具提前两天就发出了预警。不过它还是会出错，尤其是在缺少数据的地区。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Certains pompiers disent qu'ils n'ont pas besoin d'une machine pour savoir qu'une forêt sèche brûle facilement.",
+        "fa": "有些消防员说，他们不需要机器也知道干燥的森林容易着火。"
+      },
+      {
+        "s": "B",
+        "name": "Yan Zhao",
+        "fr": "Ils ont raison, et je ne prétends pas le contraire. L'outil ne remplace personne. Il permet simplement de décider plus tôt où envoyer les équipes, tout en laissant le dernier mot aux gens de terrain.",
+        "fa": "他们说得对，我也没有说相反的话。这个工具不取代任何人。它只是帮助我们更早决定把队伍派到哪里，最终的决定权仍然留给一线人员。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Vos calculs demandent beaucoup d'énergie. N'est-ce pas contradictoire quand on travaille sur le climat ?",
+        "fa": "您的计算需要大量能源。研究气候的人这样做，不矛盾吗？"
+      },
+      {
+        "s": "B",
+        "name": "Yan Zhao",
+        "fr": "La question se pose, en effet. Nos serveurs sont énergivores, je ne vais pas le nier. Mais nous les faisons tourner la nuit, avec de l'électricité d'origine hydraulique, et nous publions notre consommation chaque année.",
+        "fa": "这个问题确实存在。我们的服务器很耗能，我不否认。但我们在夜里用水电来运行它们，而且每年公布我们的用电量。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Dernière question : qu'est-ce qui vous inquiète le plus ?",
+        "fa": "最后一个问题：您最担心的是什么？"
+      },
+      {
+        "s": "B",
+        "name": "Yan Zhao",
+        "fr": "Qu'on se croie protégé par la technologie. Prévoir un feu, ce n'est pas l'empêcher. Si l'on continue à émettre autant de gaz à effet de serre, aucun algorithme ne suffira.",
+        "fa": "担心人们以为有了技术就安全了。预测火灾不等于阻止火灾。如果我们继续排放这么多温室气体，任何算法都不够用。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Yan Zhao, merci beaucoup.",
+        "fa": "赵燕，非常感谢。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Que fait l'outil présenté par l'invitée ?",
+        "options": [
+          "Il mesure en temps réel la température des sols.",
+          "Il évalue chaque jour le danger d'incendie, zone par zone.",
+          "Il envoie automatiquement les équipes de pompiers.",
+          "Il éteint les départs de feu en deux jours."
+        ],
+        "answer": 1,
+        "why": "她说：« l'algorithme calcule chaque matin le risque d'incendie, secteur par secteur »。气温只是数据之一，派不派队伍由人来决定。"
+      },
+      {
+        "q": "Que dit la chercheuse de la fiabilité de son outil ?",
+        "options": [
+          "Elle est totale depuis l'été dernier.",
+          "Elle est meilleure dans les régions sans données.",
+          "Elle progresse, mais des erreurs subsistent là où l'information manque.",
+          "Elle reste trop faible pour que l'outil soit utile."
+        ],
+        "answer": 2,
+        "why": "« De plus en plus » 说明在进步，但 « il se trompe encore, surtout dans les régions où l'on manque de données »。"
+      },
+      {
+        "q": "Comment réagit-elle à la remarque des pompiers ?",
+        "options": [
+          "Elle leur donne raison et précise le rôle limité de l'outil.",
+          "Elle prétend que la machine en sait plus qu'eux.",
+          "Elle annonce que l'outil les remplacera bientôt.",
+          "Elle évite de répondre et change de sujet."
+        ],
+        "answer": 0,
+        "why": "« Ils ont raison… L'outil ne remplace personne »；工具只是帮助更早做决定。注意：je ne prétends pas 意思是“我并不声称”。"
+      },
+      {
+        "q": "Quelle attitude adopte-t-elle sur la consommation d'énergie de ses serveurs ?",
+        "options": [
+          "Elle nie que ses calculs soient énergivores.",
+          "Elle juge la question contradictoire et refuse d'y répondre.",
+          "Elle promet d'arrêter les serveurs la nuit.",
+          "Elle admet le problème et explique comment son équipe le limite."
+        ],
+        "answer": 3,
+        "why": "« je ne vais pas le nier » 表示她承认问题；接着说明解决办法：夜间运行、使用水电、公布用电量。"
+      },
+      {
+        "q": "Que veut-elle faire comprendre à la fin de l'entrevue ?",
+        "options": [
+          "Les algorithmes suffiront bientôt à empêcher les feux.",
+          "Il faut cesser de se fier aux prévisions.",
+          "La technologie ne dispense pas de réduire les émissions.",
+          "Les gaz à effet de serre n'ont aucun lien avec les incendies."
+        ],
+        "answer": 2,
+        "why": "从最后一句推断：« Prévoir un feu, ce n'est pas l'empêcher… aucun algorithme ne suffira »。也就是说，技术不能代替减排。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Intelligence artificielle : alliée ou fardeau pour le climat ?",
+      "fa": "人工智能：是气候的盟友还是负担？"
+    },
+    "kind": "article",
+    "fr": "Intelligence artificielle : alliée ou fardeau pour le climat ?\n\nOn nous le répète sur tous les tons : l'intelligence artificielle sauvera la planète. En optimisant les réseaux électriques, en prévoyant les canicules ou en réduisant le gaspillage dans les usines, elle permettrait de diminuer sensiblement nos émissions. L'argument est séduisant, et il n'est pas faux.\n\nSeulement, on oublie souvent le revers de la médaille. Les centres de données faisant tourner ces programmes sont extrêmement énergivores, et il faut d'énormes quantités d'eau pour les refroidir. Une question posée à un robot conversationnel consommerait, selon plusieurs études, nettement plus d'électricité qu'une simple recherche en ligne. La demande explosant, certaines entreprises du secteur voient leur empreinte carbone repartir à la hausse, tout en promettant la neutralité pour demain.\n\nFaut-il pour autant renoncer à ces outils ? Ce serait absurde. Un algorithme qui aide un médecin à repérer une tumeur plus tôt ou un agriculteur à économiser l'eau rend un service réel. Mais produire des images amusantes par millions ne relève pas de la même urgence. La question n'est donc pas de savoir si l'on est pour ou contre la technologie, mais à quoi l'on choisit de la consacrer.\n\nTant que les entreprises ne publieront pas de chiffres vérifiables sur leur consommation, le débat restera faussé. Avant de se faire dicter ses choix par des promesses publicitaires, le citoyen a le droit de savoir ce que coûte réellement chaque clic. La sobriété, elle, ne se programme pas : elle se décide.\n\nClaire Vaillancourt, chroniqueuse",
+    "fa": "人工智能：是气候的盟友还是负担？\n\n人们用各种语气反复告诉我们：人工智能将拯救地球。据说通过优化电网、预测热浪或减少工厂浪费，它能明显降低我们的排放。这个论点很诱人，而且也没错。\n\n只是，人们常常忘了硬币的另一面。运行这些程序的数据中心极其耗能，还需要大量的水来冷却。据几项研究称，向聊天机器人提一个问题，耗电量明显多于一次普通的网络搜索。随着需求爆炸式增长，这个行业的一些企业眼看着自己的碳足迹重新上升，同时却承诺明天实现碳中和。\n\n那么，是否就该放弃这些工具？那太荒唐了。一个帮助医生更早发现肿瘤、或帮助农民节约用水的算法，提供的是实实在在的服务。但成百万地生成搞笑图片，就不属于同样紧迫的需求了。所以问题不在于我们支持还是反对技术，而在于我们选择把它用在什么地方。\n\n只要企业不公布可核实的用电数据，这场辩论就会一直被扭曲。在让广告承诺替自己做选择之前，公民有权知道每一次点击的真实代价。节制，是编不出程序的：它要靠我们自己决定。\n\n专栏作家 Claire Vaillancourt",
+    "questions": [
+      {
+        "q": "Dans le premier paragraphe, que pense l'auteure de l'idée que l'intelligence artificielle aidera le climat ?",
+        "options": [
+          "Qu'elle est entièrement fausse.",
+          "Qu'elle contient une part de vérité.",
+          "Qu'elle est prouvée et indiscutable.",
+          "Qu'elle ne séduit plus personne."
+        ],
+        "answer": 1,
+        "why": "« L'argument est séduisant, et il n'est pas faux »：说明有一部分道理；但 « permettrait » 用的条件式和后文都表明她并不认为这是确定的。"
+      },
+      {
+        "q": "Quel problème l'auteure souligne-t-elle à propos des centres de données ?",
+        "options": [
+          "Ils gaspillent l'eau des usines.",
+          "Ils tombent en panne pendant les canicules.",
+          "Ils servent à refroidir les réseaux électriques.",
+          "Ils exigent beaucoup d'électricité et d'eau."
+        ],
+        "answer": 3,
+        "why": "« extrêmement énergivores »（耗电多）和 « d'énormes quantités d'eau pour les refroidir »（耗水多）。其他选项只是把原文的词重新拼凑。"
+      },
+      {
+        "q": "Que sous-entend l'auteure en évoquant des entreprises « promettant la neutralité pour demain » ?",
+        "options": [
+          "Que leurs engagements contredisent leurs résultats actuels.",
+          "Qu'elles atteindront bientôt la neutralité.",
+          "Que leur empreinte carbone diminue déjà.",
+          "Qu'elles refusent de faire des promesses."
+        ],
+        "answer": 0,
+        "why": "推断：它们的碳足迹在 « repartir à la hausse »，« tout en promettant »（同时却承诺）。这种矛盾体现了作者的批评语气。"
+      },
+      {
+        "q": "Pourquoi l'auteure oppose-t-elle le médecin aux « images amusantes » ?",
+        "options": [
+          "Pour prouver que les médecins se trompent moins que les algorithmes.",
+          "Pour demander l'interdiction des images produites par ordinateur.",
+          "Pour montrer que tous les usages ne se valent pas.",
+          "Pour affirmer que la technologie est inutile en agriculture."
+        ],
+        "answer": 2,
+        "why": "一个 « rend un service réel »，另一个 « ne relève pas de la même urgence »；结论是：要问的是 « à quoi l'on choisit de la consacrer »。"
+      },
+      {
+        "q": "Quel est le but principal de ce texte ?",
+        "options": [
+          "Convaincre les lecteurs de renoncer à ces outils.",
+          "Réclamer de la transparence et un usage réfléchi de cette technologie.",
+          "Faire la publicité d'une technologie plus sobre.",
+          "Expliquer le fonctionnement technique d'un algorithme."
+        ],
+        "answer": 1,
+        "why": "作者认为放弃这些工具是 « absurde »，但要求 « chiffres vérifiables »，并说节制要 « se décide »：要透明，也要有意识地选择。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "与英语同形的科学词汇的重音",
+    "explain": "法语和英语的科学词汇拼写很像，但节奏完全不同。英语的重音落在词中间，其他音节被“吞掉”（techNOlogy）。法语每个音节都清楚、长短差不多，只有**最后一个音节**稍微拉长一点：tech-no-lo-**gie**。\n\n对中国学生来说，要注意两点。第一，法语没有声调：不要给每个音节加上中文的声调，也不要模仿英语的重读，而是平稳地念，只在词尾（或意群末尾）稍稍拉长、语调略微上扬或下降。第二，不要省略任何元音，也不要在辅音后面加元音：algorithme 的结尾是 [itm]，不是“瑞特么”。同时注意词尾不发音的辅音（比如 climat 里的 t）。",
+    "examples": [
+      {
+        "fr": "la technologie",
+        "fa": "[tɛk-nɔ-lɔ-ʒi]：四个音节一样长，重音在最后的 [ʒi]（不像英语 techNOlogy）"
+      },
+      {
+        "fr": "le diagnostic",
+        "fa": "[djag-nɔs-tik]：重音在 [tik]；g 和 n 分开读"
+      },
+      {
+        "fr": "un algorithme",
+        "fa": "[al-gɔ-ʁitm]：th 读作 t；重音在最后（不像英语 ALgorithm）"
+      },
+      {
+        "fr": "le climat, climatique",
+        "fa": "[kli-ma]、[kli-ma-tik]：climat 的 t 不发音；重音总在最后一个音节"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你所在城市的市政府打算在你们社区附近安装几台风力发电机，并征求居民意见。给市议会写一封大约 150 词的信：说明这个项目会带来什么变化，权衡它的好处和风险，最后提出你的条件。至少用一个 gérondif、一个 participe présent 和一个被动语态的替代说法（on、se faire 或代动词）。",
+    "minWords": 150,
+    "model": "Madame la Mairesse, Mesdames et Messieurs les membres du conseil,\n\nAyant pris connaissance du projet d'éoliennes au nord de notre quartier, je souhaite vous faire part de mon avis.\n\nSur le principe, j'y suis favorable. En produisant une électricité propre à proximité, la ville réduirait son empreinte carbone tout en créant des emplois locaux. Les revenus tirés du parc pourraient en outre financer l'isolation des bâtiments publics, ce qui ferait baisser nos dépenses à long terme.\n\nJe ne veux pas pour autant minimiser les risques. Le bruit inquiète les familles vivant près du site, et on connaît encore mal les effets de ces installations sur les oiseaux migrateurs. Un projet imposé sans discussion se ferait rejeter par une partie de la population, ce qui serait regrettable.\n\nC'est pourquoi je vous demande trois choses : qu'une étude indépendante soit menée sur le bruit, que ses résultats se discutent en assemblée publique et que les éoliennes soient installées à une distance suffisante des habitations.\n\nÀ ces conditions, ce projet me paraît être une chance pour notre ville.\n\nVeuillez agréer, Madame la Mairesse, mes salutations distinguées.\n\nHao Liu",
+    "checklist": [
+      "在第一或第二段就清楚表明了自己的立场",
+      "既写了好处也写了风险，并用 pour autant 或 c'est pourquoi 等连接词连起来",
+      "至少用了一个 gérondif（en produisant）和一个 participe présent（ayant、vivant）",
+      "用 on、se faire 或代动词代替了被动语态",
+      "信的开头和结尾都用了正式套语"
+    ]
+  },
+  "speaking": {
+    "prompt": "你的朋友说个人为气候做的事毫无用处。用一到两分钟说服他参加社区的“一个月不开车”挑战：解释怎么参加，承认其中的困难和风险，并作出回应。用 tu 说话。",
+    "model": "Je sais que tu penses que les gestes individuels ne changent rien, et tu n'as pas complètement tort : une seule personne ne va pas arrêter le dérèglement climatique. Mais regarde comment ça marche. Pendant un mois, on laisse la voiture à la maison et on se déplace en autobus, à vélo ou en covoiturage. En participant à trente, on évite des centaines de trajets et, surtout, on se fait entendre par la ville, qui promet d'ajouter une ligne d'autobus si le défi fonctionne. Bien sûr, il y a des risques : arriver en retard, ou se faire surprendre par la pluie. Mais on s'organise en s'entraidant, et tu économiseras de l'essence. Franchement, en essayant un mois, qu'est-ce que tu risques ?",
+    "hints": [
+      "Tu n'as pas complètement tort, mais...",
+      "Regarde comment ça marche : ...",
+      "En participant, on...",
+      "Bien sûr, il y a des risques : ...",
+      "Franchement, qu'est-ce que tu risques ?"
+    ]
+  },
+  "tefTip": "高水平的报刊文章里经常出现 participe présent；在脑子里把它换成 « qui + 动词 » 或 « comme / puisque »，句子就清楚了。遇到“作者的观点是什么？”这类题，要找 seulement、pour autant、mais 这样的词：真正的观点通常在它们后面，而不在第一句。"
+}

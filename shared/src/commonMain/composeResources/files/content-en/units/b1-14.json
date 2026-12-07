@@ -1,0 +1,1073 @@
+{
+  "id": "b1-14",
+  "level": "B1",
+  "order": 14,
+  "emoji": "🗣️",
+  "title": {
+    "fr": "Mon point de vue",
+    "fa": "Writing an opinion (TEF writing section B)",
+    "en": "My opinion (TEF writing B)"
+  },
+  "goals": [
+    "Write an opinion letter (TEF writing section B) with at least three arguments and examples",
+    "Structure my text with logical connectors: tout d'abord, de plus, cependant, en conclusion",
+    "Choose the right verb mood after opinion phrases (indicatif, subjonctif, conditionnel)"
+  ],
+  "vocab": [
+    {
+      "fr": "le télétravail",
+      "fa": "remote work; working from home",
+      "en": "remote work; telework",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le télétravail me fait gagner deux heures.",
+        "fa": "Working from home saves me two hours."
+      },
+      "note": "être en télétravail = to be working remotely. Verb: télétravailler."
+    },
+    {
+      "fr": "à distance",
+      "fa": "remotely; at a distance",
+      "en": "remotely",
+      "pos": "adv",
+      "ex": {
+        "fr": "Elle suit ses cours à distance.",
+        "fa": "She takes her courses online (remotely)."
+      },
+      "note": "For both work and study: travailler à distance, les cours à distance."
+    },
+    {
+      "fr": "en présentiel",
+      "fa": "in person; on site",
+      "en": "in person; on site",
+      "pos": "adv",
+      "ex": {
+        "fr": "Nous travaillons en présentiel deux jours par semaine.",
+        "fa": "We work on site two days a week."
+      },
+      "note": "The opposite of à distance. In Québec people also say en personne."
+    },
+    {
+      "fr": "la productivité",
+      "fa": "productivity",
+      "en": "productivity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La productivité a augmenté cette année.",
+        "fa": "Productivity has gone up this year."
+      },
+      "note": "Nouns in -té are feminine. Adjective: productif / productive."
+    },
+    {
+      "fr": "l'isolement",
+      "fa": "isolation; loneliness",
+      "en": "isolation",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'isolement est le grand risque du télétravail.",
+        "fa": "Isolation is the big risk of working from home."
+      },
+      "note": "Adjective: isolé. An s between two vowels sounds like z: 'ee-zol-mahn'."
+    },
+    {
+      "fr": "concilier",
+      "fa": "to reconcile; to balance (two things)",
+      "en": "to reconcile; to balance",
+      "pos": "v",
+      "ex": {
+        "fr": "Il est difficile de concilier travail et famille.",
+        "fa": "It's hard to balance work and family."
+      },
+      "note": "la conciliation travail-famille (work-life balance) is a very common phrase in Québec."
+    },
+    {
+      "fr": "l'équilibre",
+      "fa": "balance",
+      "en": "balance",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un meilleur équilibre de vie.",
+        "fa": "I'm looking for a better work-life balance."
+      },
+      "note": "Masculine despite the final e: un équilibre. Adjective: équilibré."
+    },
+    {
+      "fr": "le déplacement",
+      "fa": "travel; commute; trip",
+      "en": "travel; commute; trip",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mes déplacements me coûtent très cher.",
+        "fa": "My commuting costs me a lot."
+      },
+      "note": "Verb: se déplacer (to get around). être en déplacement = to be on a business trip."
+    },
+    {
+      "fr": "le transport en commun",
+      "fa": "public transit; public transport",
+      "en": "public transit",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends le transport en commun chaque matin.",
+        "fa": "I take public transit every morning."
+      },
+      "note": "Singular is common in Canada; in France it is plural: les transports en commun."
+    },
+    {
+      "fr": "l'embouteillage",
+      "fa": "traffic jam",
+      "en": "traffic jam",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je perds une heure dans les embouteillages.",
+        "fa": "I waste an hour in traffic jams."
+      },
+      "note": "From bouteille (bottle), like a 'bottleneck'! Informal: le bouchon; in Québec also la congestion."
+    },
+    {
+      "fr": "les heures de pointe",
+      "fa": "rush hour",
+      "en": "rush hour",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le métro est plein aux heures de pointe.",
+        "fa": "The metro is packed at rush hour."
+      },
+      "note": "Always plural, and used with aux: aux heures de pointe ('at the peak hours')."
+    },
+    {
+      "fr": "le covoiturage",
+      "fa": "carpooling; ride-sharing",
+      "en": "carpooling",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le covoiturage réduit le nombre de voitures.",
+        "fa": "Carpooling reduces the number of cars."
+      },
+      "note": "faire du covoiturage. Nouns in -age are masculine."
+    },
+    {
+      "fr": "la piste cyclable",
+      "fa": "bike path; bike lane",
+      "en": "bike path",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La ville a construit une nouvelle piste cyclable.",
+        "fa": "The city has built a new bike path."
+      },
+      "note": "A cyclist is le cycliste or la cycliste."
+    },
+    {
+      "fr": "la gratuité",
+      "fa": "free access; being free of charge",
+      "en": "free access; being free of charge",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La gratuité du transport aiderait les familles.",
+        "fa": "Free public transit would help families."
+      },
+      "note": "The noun from gratuit (free). It doesn't mean 'gratuity' (a tip = un pourboire). Nouns in -té are feminine."
+    },
+    {
+      "fr": "l'automobiliste",
+      "fa": "motorist; driver",
+      "en": "motorist; driver",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Les automobilistes paient déjà beaucoup de taxes.",
+        "fa": "Drivers already pay a lot of taxes."
+      },
+      "note": "Same form for masculine and feminine: un automobiliste / une automobiliste."
+    },
+    {
+      "fr": "l'écran",
+      "fa": "screen",
+      "en": "screen",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les enfants passent trop de temps devant les écrans.",
+        "fa": "Children spend too much time in front of screens."
+      },
+      "note": "le temps d'écran = screen time."
+    },
+    {
+      "fr": "la dépendance",
+      "fa": "dependence; addiction",
+      "en": "dependence; addiction",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La dépendance aux écrans touche aussi les adultes.",
+        "fa": "Screen addiction affects adults too."
+      },
+      "note": "It takes à: la dépendance à + noun ('addiction to'). Adjective: dépendant de ('dependent on')."
+    },
+    {
+      "fr": "la concentration",
+      "fa": "concentration; focus",
+      "en": "concentration",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le bruit nuit à la concentration des élèves.",
+        "fa": "Noise harms students' concentration."
+      },
+      "note": "Verb: se concentrer sur (to concentrate on)."
+    },
+    {
+      "fr": "néfaste",
+      "fa": "harmful; damaging",
+      "en": "harmful",
+      "pos": "adj",
+      "ex": {
+        "fr": "Cette habitude est néfaste pour le sommeil.",
+        "fa": "This habit is harmful to sleep."
+      },
+      "note": "Means the same as nocif, but used more for effects and consequences: des effets néfastes."
+    },
+    {
+      "fr": "surveiller",
+      "fa": "to monitor; to supervise; to keep an eye on",
+      "en": "to monitor; to supervise",
+      "pos": "v",
+      "ex": {
+        "fr": "Les parents doivent surveiller le temps d'écran.",
+        "fa": "Parents should keep an eye on screen time."
+      },
+      "note": "False friend: it doesn't mean 'to survey'. A survey (poll) is le sondage. Think 'surveillance'."
+    },
+    {
+      "fr": "le point de vue",
+      "fa": "point of view; viewpoint",
+      "en": "point of view",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je ne partage pas votre point de vue.",
+        "fa": "I don't share your point of view."
+      },
+      "note": "Plural: les points de vue. partager un point de vue = to share a view, to agree."
+    },
+    {
+      "fr": "l'affirmation",
+      "fa": "statement; claim",
+      "en": "statement; claim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette affirmation me semble exagérée.",
+        "fa": "This statement seems exaggerated to me."
+      },
+      "note": "In writing section B you react to an affirmation. Verb: affirmer (to state, to claim). Not 'affirmation' in the self-help sense."
+    },
+    {
+      "fr": "être favorable à",
+      "fa": "to be in favour of",
+      "en": "to be in favour of",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je suis favorable à cette mesure.",
+        "fa": "I am in favour of this measure."
+      },
+      "note": "More formal than être pour, and better suited to a letter to a newspaper."
+    },
+    {
+      "fr": "s'opposer à",
+      "fa": "to oppose; to be against",
+      "en": "to oppose",
+      "pos": "v",
+      "ex": {
+        "fr": "Plusieurs citoyens s'opposent à ce projet.",
+        "fa": "Several citizens oppose this project."
+      },
+      "note": "More formal than être contre. Unlike English 'oppose', it is reflexive and takes à. Noun: l'opposition."
+    },
+    {
+      "fr": "estimer",
+      "fa": "to consider; to believe; to reckon",
+      "en": "to consider; to reckon",
+      "pos": "v",
+      "ex": {
+        "fr": "J'estime que cette idée est dangereuse.",
+        "fa": "I consider this idea dangerous."
+      },
+      "note": "estimer que + indicatif; more formal than penser que. Also 'to estimate'."
+    },
+    {
+      "fr": "convaincu",
+      "fa": "convinced",
+      "en": "convinced",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis convaincue que c'est possible.",
+        "fa": "I am convinced it's possible."
+      },
+      "note": "From the verb convaincre (to convince). être convaincu que + indicatif."
+    },
+    {
+      "fr": "il me semble que",
+      "fa": "it seems to me that",
+      "en": "it seems to me that",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il me semble que vous oubliez un point.",
+        "fa": "It seems to me that you're forgetting one point."
+      },
+      "note": "Takes the indicative. But il semble que (without me) usually takes the subjonctif."
+    },
+    {
+      "fr": "la mesure",
+      "fa": "measure (policy, step)",
+      "en": "measure",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le gouvernement a pris des mesures sévères.",
+        "fa": "The government has taken strict measures."
+      },
+      "note": "prendre des mesures = to take measures. It also means 'measurement'."
+    },
+    {
+      "fr": "inciter à",
+      "fa": "to encourage to; to prompt to",
+      "en": "to encourage to; to prompt to",
+      "pos": "v",
+      "ex": {
+        "fr": "Des prix bas incitent à prendre l'autobus.",
+        "fa": "Low fares encourage people to take the bus."
+      },
+      "note": "inciter quelqu'un à + infinitive. More formal than encourager, and neutral, unlike English 'incite'."
+    },
+    {
+      "fr": "la qualité de vie",
+      "fa": "quality of life",
+      "en": "quality of life",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le télétravail améliore ma qualité de vie.",
+        "fa": "Working from home improves my quality of life."
+      },
+      "note": "An all-purpose argument for an opinion letter: améliorer la qualité de vie."
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je vous écris pour réagir à votre article.",
+      "fa": "I am writing in response to your article.",
+      "en": "I am writing to react to your article."
+    },
+    {
+      "fr": "Je ne partage pas ce point de vue.",
+      "fa": "I do not share this point of view.",
+      "en": "I do not share this point of view."
+    },
+    {
+      "fr": "À mon avis, cette affirmation est exagérée.",
+      "fa": "In my opinion, this statement is exaggerated.",
+      "en": "In my opinion, this statement is exaggerated."
+    },
+    {
+      "fr": "Je suis tout à fait favorable à cette mesure.",
+      "fa": "I am entirely in favour of this measure.",
+      "en": "I am entirely in favour of this measure."
+    },
+    {
+      "fr": "Tout d'abord, le télétravail fait gagner du temps.",
+      "fa": "First of all, remote work saves time.",
+      "en": "First of all, remote work saves time."
+    },
+    {
+      "fr": "De plus, on dépense moins d'argent.",
+      "fa": "Moreover, you spend less money.",
+      "en": "Moreover, you spend less money."
+    },
+    {
+      "fr": "Cependant, il faut penser à l'isolement.",
+      "fa": "However, we must think about isolation.",
+      "en": "However, we must think about isolation."
+    },
+    {
+      "fr": "Prenons l'exemple de ma ville.",
+      "fa": "Let's take the example of my city.",
+      "en": "Let's take the example of my city."
+    },
+    {
+      "fr": "C'est pourquoi je m'oppose à cette idée.",
+      "fa": "That is why I oppose this idea.",
+      "en": "That is why I oppose this idea."
+    },
+    {
+      "fr": "Il me semble que c'est une erreur.",
+      "fa": "It seems to me that this is a mistake.",
+      "en": "It seems to me that this is a mistake."
+    },
+    {
+      "fr": "Il faudrait que la ville agisse rapidement.",
+      "fa": "The city ought to act quickly.",
+      "en": "The city should act quickly."
+    },
+    {
+      "fr": "En conclusion, je reste convaincu de son utilité.",
+      "fa": "In conclusion, I remain convinced of its usefulness.",
+      "en": "In conclusion, I remain convinced of its usefulness."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les connecteurs logiques",
+        "fa": "Logical connectors for building a text"
+      },
+      "explain": "**Why connectors matter**\nIn TEF writing section B you write a text of about 200 words defending an opinion. The examiner marks its **cohesion**: whether the reader can tell which sentence is your first argument, which is an example, which is an objection and which is the conclusion. Logical connectors are the signposts. They are the written versions of what you learned for speaking (d'abord, en plus, par contre, donc). They usually go **at the start of the sentence**, followed by a comma: Cependant, je ne suis pas d'accord. Only c'est pourquoi takes no comma.\n\n**Order, adding, examples**\n**Ordering arguments:** tout d'abord (first of all) → ensuite (next) → enfin (finally). tout d'abord is only for the **first** argument.\n**Adding an argument in the same direction:** de plus (moreover, what's more); both sentences point the same way, two advantages or two drawbacks: Le covoiturage est économique. De plus, il réduit la pollution.\n**Example:** par exemple, a concrete case after a general statement: Le télétravail se développe. Par exemple, mon frère travaille à distance trois jours par semaine.\n\n**Explanation, result, contrast, conclusion**\n**Explanation:** en effet = 'indeed, the reason is'; it explains or confirms the previous sentence: Je suis favorable au télétravail. En effet, je gagne deux heures par jour.\n**Result:** par conséquent (consequently) and c'est pourquoi (that's why): Il y a moins de déplacements. Par conséquent, l'air est plus propre.\n**Contrast:** cependant (however; a formal mais), plus two you know: pourtant (yet) and par contre (on the other hand).\n**Conclusion:** en conclusion or pour conclure, only in the last paragraph.\n\n**English-speaker traps and exam advice**\n1. en effet is not 'in effect' or 'as a result'; for a result use par conséquent. 2. en fait (actually, in fact) is different from en effet. And never write actuellement for 'actually': it means 'currently'. 3. cependant and pourtant introduce a contrast; if the second sentence continues in the same direction, you need de plus. English speakers love starting with 'Also,'; at the start of a written sentence, de plus is better than aussi. In a 200-word text, five or six connectors are enough: open each paragraph with one and don't repeat any.",
+      "table": [
+        [
+          "tout d'abord / ensuite / enfin",
+          "first of all / next / finally"
+        ],
+        [
+          "de plus",
+          "moreover (argument in the same direction)"
+        ],
+        [
+          "par exemple",
+          "for example"
+        ],
+        [
+          "en effet",
+          "indeed; the reason is (explanation)"
+        ],
+        [
+          "c'est pourquoi / par conséquent",
+          "that's why / consequently"
+        ],
+        [
+          "cependant / pourtant / par contre",
+          "however / yet / on the other hand"
+        ],
+        [
+          "en conclusion / pour conclure",
+          "in conclusion; to conclude"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Tout d'abord, le télétravail réduit les déplacements.",
+          "fa": "First of all, remote work reduces commuting."
+        },
+        {
+          "fr": "En effet, je gagne deux heures par jour.",
+          "fa": "Indeed, I save two hours a day."
+        },
+        {
+          "fr": "Cependant, certains employés souffrent d'isolement.",
+          "fa": "However, some employees suffer from isolation."
+        },
+        {
+          "fr": "C'est pourquoi je propose une solution mixte.",
+          "fa": "That's why I'm proposing a hybrid solution."
+        },
+        {
+          "fr": "Ensuite, les transports en commun coûtent moins cher que la voiture.",
+          "fa": "Next, public transit costs less than a car."
+        },
+        {
+          "fr": "De plus, le vélo ne pollue pas.",
+          "fa": "What's more, cycling doesn't pollute."
+        },
+        {
+          "fr": "Par exemple, mon frère travaille à distance trois jours par semaine.",
+          "fa": "For example, my brother works remotely three days a week."
+        },
+        {
+          "fr": "Pour conclure, je pense que les écrans doivent être limités à l'école.",
+          "fa": "To conclude, I think screens should be limited at school."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il pleut beaucoup. En effet, je prends l'autobus.",
+          "right": "Il pleut beaucoup. Par conséquent, je prends l'autobus.",
+          "why": "The second sentence is a result, not an explanation; en effet explains, par conséquent gives a result."
+        },
+        {
+          "wrong": "Le vélo est économique. Cependant, il est bon pour la santé.",
+          "right": "Le vélo est économique. De plus, il est bon pour la santé.",
+          "why": "Both sentences are advantages; to add an argument in the same direction use de plus, not a contrast word."
+        },
+        {
+          "wrong": "C'est pourquoi, je m'oppose à cette mesure.",
+          "right": "C'est pourquoi je m'oppose à cette mesure.",
+          "why": "No comma after c'est pourquoi, just as there is none after 'that's why'."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'ai trois arguments. ___, le télétravail fait gagner du temps.",
+          "answer": "Tout d'abord",
+          "options": [
+            "Enfin",
+            "Tout d'abord",
+            "Cependant",
+            "Par conséquent"
+          ],
+          "fa": "I have three arguments. First of all, remote work saves time.",
+          "why": "The first argument in a list starts with tout d'abord."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le télétravail réduit les déplacements. ___, il y a moins d'embouteillages.",
+          "answer": "Par conséquent",
+          "options": [
+            "Par conséquent",
+            "Cependant",
+            "Pourtant",
+            "Tout d'abord"
+          ],
+          "fa": "Remote work reduces commuting. Consequently, there are fewer traffic jams.",
+          "why": "The second sentence is a result of the first, so par conséquent; cependant and pourtant show contrast."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les écrans sont utiles à l'école. ___, ils peuvent nuire à la concentration.",
+          "answer": "Cependant",
+          "options": [
+            "En effet",
+            "C'est pourquoi",
+            "Cependant",
+            "De plus"
+          ],
+          "fa": "Screens are useful at school. However, they can harm concentration.",
+          "why": "The second sentence contrasts with the first (useful vs harmful), so cependant."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis favorable à cette mesure. ___, elle améliorerait la qualité de vie de tous.",
+          "answer": "En effet",
+          "options": [
+            "Cependant",
+            "Par contre",
+            "Pourtant",
+            "En effet"
+          ],
+          "fa": "I am in favour of this measure. Indeed, it would improve everyone's quality of life.",
+          "why": "The second sentence explains why the writer agrees; en effet explains and confirms the previous sentence."
+        },
+        {
+          "type": "cloze",
+          "fr": "Le vélo est bon pour la santé. ___, il ne coûte presque rien.",
+          "answer": "De plus",
+          "options": [
+            "De plus",
+            "Cependant",
+            "C'est pourquoi",
+            "En conclusion"
+          ],
+          "fa": "Cycling is good for your health. What's more, it costs almost nothing.",
+          "why": "A second advantage is added to the first; an argument in the same direction takes de plus."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les villes font des efforts pour les cyclistes. ___, ma ville a construit trois pistes cyclables cette année.",
+          "answer": "Par exemple",
+          "options": [
+            "Cependant",
+            "Par exemple",
+            "Pourtant",
+            "En conclusion"
+          ],
+          "fa": "Cities are making efforts for cyclists. For example, my city built three bike paths this year.",
+          "why": "The second sentence is a concrete case of the general statement in the first, so par exemple."
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai présenté mes trois arguments. ___, je pense que le télétravail doit rester un choix.",
+          "answer": "En conclusion",
+          "options": [
+            "Tout d'abord",
+            "Par exemple",
+            "En conclusion"
+          ],
+          "fa": "I have presented my three arguments. In conclusion, I think remote work should remain a choice.",
+          "why": "The arguments are finished and it's time to sum up; a conclusion starts with en conclusion."
+        },
+        {
+          "type": "choice",
+          "q": "Which connector introduces an opposing idea?",
+          "options": [
+            "en effet",
+            "de plus",
+            "cependant",
+            "par conséquent"
+          ],
+          "answer": 2,
+          "why": "cependant means 'however' and shows contrast; the others explain, add or give a result."
+        },
+        {
+          "type": "order",
+          "fr": "C'est pourquoi je m'oppose à cette mesure.",
+          "fa": "That's why I oppose this measure."
+        },
+        {
+          "type": "order",
+          "fr": "En conclusion, je reste favorable au télétravail.",
+          "fa": "In conclusion, I remain in favour of remote work."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Indicatif, subjonctif ou conditionnel ?",
+        "fa": "Review of verb moods after opinion phrases"
+      },
+      "explain": "**Three moods, three jobs**\nIn an opinion text you constantly switch between three moods, and the TEF examiner looks precisely at this.\n**indicatif** for facts and opinions stated with confidence: je pense que, je crois que, j'estime que, il me semble que, je suis convaincu(e) que, il est vrai que, même si, parce que.\n**subjonctif** for doubt, necessity, wishes, purpose and concession: je ne pense pas que, je ne crois pas que, il faut que, il est important que, je voudrais que, pour que, bien que.\n**conditionnel** for polite suggestions and hypotheses: il faudrait, on pourrait, ce serait, and the result of si + imparfait.\n\n**Forms you must know**\nsubjonctif: the ils stem of the present + -e, -es, -e, -ions, -iez, -ent: ils construisent → qu'elle **construise**; ils prennent → qu'il prenne. Irregulars: être → soit, avoir → ait, faire → fasse, savoir → **sache**, pouvoir → puisse.\nconditionnel présent: future stem + imparfait endings (-ais, -ais, -ait, -ions, -iez, -aient): laisser → je **laisserais**, il laisserait; pouvoir → on pourrait; être → ce serait; falloir → il faudrait. Je laisserai (futur, 'I will leave') and je laisserais (conditionnel, 'I would leave') differ by one s, but the meaning changes completely.\n\n**Positive or negative opinion?**\nThe key point of this lesson: an opinion verb in the **positive** takes the indicative, and in the **negative** the subjonctif, because the negative expresses doubt:\nJe crois que cette mesure **est** utile. → Je ne crois pas que cette mesure **soit** utile.\nbien que always takes the subjonctif: Bien que le covoiturage **ait** des avantages, peu de gens le pratiquent. But même si always takes the indicative. And never put the conditionnel after si: Si le métro **était** gratuit, je le **prendrais** tous les jours.\n\n**English-speaker traps**\nEnglish never changes the verb after 'I don't think that…' or 'it's important that…', so English speakers write « je ne pense pas que c'est possible » and « il faut que les parents savent ». Both need the subjonctif. Second trap: English says 'if it **would be** free', so English speakers write « si le métro serait gratuit »; after si, use the imparfait. Third trap: after on pourrait, il faudrait and any helper verb, the second verb stays an **infinitive**: On pourrait **réduire** les heures de pointe. Exam trick: before every que, ask yourself 'is this a fact, or doubt, necessity or a wish?'",
+      "table": [
+        [
+          "je pense que / il me semble que",
+          "+ indicatif",
+          "… c'est juste."
+        ],
+        [
+          "je ne pense pas que / bien que",
+          "+ subjonctif",
+          "… ce soit juste."
+        ],
+        [
+          "il faut que / il est important que",
+          "+ subjonctif",
+          "… qu'elle construise / qu'il sache"
+        ],
+        [
+          "on pourrait / il faudrait",
+          "+ infinitif",
+          "On pourrait réduire le trafic."
+        ],
+        [
+          "si + imparfait",
+          "+ conditionnel",
+          "… ce serait juste. / … je laisserais ma voiture."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je suis convaincu que cette mesure est nécessaire.",
+          "fa": "I am convinced this measure is necessary."
+        },
+        {
+          "fr": "Il faut que les employeurs fassent confiance à leurs équipes.",
+          "fa": "Employers need to trust their teams."
+        },
+        {
+          "fr": "Si j'habitais plus près, j'irais au travail à vélo.",
+          "fa": "If I lived closer, I would cycle to work."
+        },
+        {
+          "fr": "Je ne crois pas que l'interdiction soit la meilleure solution.",
+          "fa": "I don't think a ban is the best solution."
+        },
+        {
+          "fr": "Il est important que chaque élève sache utiliser un ordinateur.",
+          "fa": "It's important that every student knows how to use a computer."
+        },
+        {
+          "fr": "Bien que la voiture soit pratique, elle pollue beaucoup.",
+          "fa": "Although the car is convenient, it pollutes a lot."
+        },
+        {
+          "fr": "On pourrait encourager le covoiturage aux heures de pointe.",
+          "fa": "We could encourage carpooling at rush hour."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je pense que ce soit utile.",
+          "right": "Je pense que c'est utile.",
+          "why": "A positive je pense que takes the indicative."
+        },
+        {
+          "wrong": "Je ne pense pas que c'est possible.",
+          "right": "Je ne pense pas que ce soit possible.",
+          "why": "A negative opinion verb expresses doubt and takes the subjonctif, even though English doesn't change the verb."
+        },
+        {
+          "wrong": "Si le métro serait gratuit, je le prendrais.",
+          "right": "Si le métro était gratuit, je le prendrais.",
+          "why": "Never use the conditionnel after si ('if it would be'): si + imparfait, then the conditionnel."
+        },
+        {
+          "wrong": "Il faut que les parents savent ce que font leurs enfants.",
+          "right": "Il faut que les parents sachent ce que font leurs enfants.",
+          "why": "il faut que always takes the subjonctif, and the subjonctif of savoir is irregular: sachent."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je pense que le télétravail ___ une bonne solution.",
+          "answer": "est",
+          "options": [
+            "soit",
+            "est",
+            "être",
+            "sois"
+          ],
+          "fa": "I think remote work is a good solution.",
+          "why": "After a positive je pense que, the verb is in the indicative: est."
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne pense pas que la gratuité ___ possible partout.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "être"
+          ],
+          "fa": "I don't think free transit is possible everywhere.",
+          "why": "je ne pense pas que expresses doubt and takes the subjonctif: soit."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il faut que la ville ___ plus de pistes cyclables.",
+          "answer": "construise",
+          "options": [
+            "construit",
+            "construira",
+            "construise",
+            "construire"
+          ],
+          "fa": "The city needs to build more bike paths.",
+          "why": "il faut que always takes the subjonctif: qu'elle construise."
+        },
+        {
+          "type": "cloze",
+          "fr": "Si le transport en commun était gratuit, je ___ ma voiture à la maison.",
+          "answer": "laisserais",
+          "options": [
+            "laisserai",
+            "laisse",
+            "laisserait",
+            "laisserais"
+          ],
+          "fa": "If public transit were free, I would leave my car at home.",
+          "why": "si + imparfait is completed by the conditionnel présent, with the -ais ending for je: laisserais."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il est important que chaque parent ___ ce que font ses enfants en ligne.",
+          "answer": "sache",
+          "options": [
+            "sait",
+            "sache",
+            "saura",
+            "savoir"
+          ],
+          "fa": "It's important that every parent knows what their children do online.",
+          "why": "il est important que expresses necessity and takes the subjonctif; the subjonctif of savoir is sache."
+        },
+        {
+          "type": "cloze",
+          "fr": "Bien que le télétravail ___ des avantages, il ne convient pas à tout le monde.",
+          "answer": "ait",
+          "options": [
+            "a",
+            "aura",
+            "ait",
+            "avait"
+          ],
+          "fa": "Although remote work has advantages, it doesn't suit everyone.",
+          "why": "bien que always takes the subjonctif, and the subjonctif of avoir is ait."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je pense que ce soit une bonne idée.",
+            "Je pense que c'est une bonne idée.",
+            "Je pense que ce être une bonne idée."
+          ],
+          "answer": 1,
+          "why": "A positive je pense que takes the indicative: c'est."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is a correct polite suggestion?",
+          "options": [
+            "On pourrait limité les écrans à l'école.",
+            "On pourra limitant les écrans à l'école.",
+            "On pourrait limiter les écrans à l'école."
+          ],
+          "answer": 2,
+          "why": "A polite suggestion uses the conditionnel (on pourrait), and after pouvoir the verb stays in the infinitive: limiter."
+        },
+        {
+          "type": "order",
+          "fr": "Je ne crois pas que ce soit utile.",
+          "fa": "I don't think it's useful."
+        },
+        {
+          "type": "order",
+          "fr": "Il me semble que cette mesure est nécessaire.",
+          "fa": "It seems to me that this measure is necessary."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Tribune téléphonique : les cellulaires à l'école",
+      "fa": "Radio phone-in: cell phones at school"
+    },
+    "context": "On a radio phone-in, listeners call to give their opinion on banning cell phones in high schools. The host (Isabelle) talks with two listeners: Ryan and Sylvie.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Bonsoir à tous. Notre question du jour : faut-il interdire les cellulaires dans les écoles secondaires ? Nous avons un premier auditeur en ligne. Ryan, bonsoir.",
+        "fa": "Good evening, everyone. Our question of the day: should cell phones be banned in high schools? We have our first listener on the line. Ryan, good evening."
+      },
+      {
+        "s": "B",
+        "name": "Ryan",
+        "fr": "Bonsoir, Isabelle. Moi, je suis tout à fait favorable à l'interdiction.",
+        "fa": "Good evening, Isabelle. I'm completely in favour of a ban."
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Pour quelles raisons ?",
+        "fa": "For what reasons?"
+      },
+      {
+        "s": "B",
+        "name": "Ryan",
+        "fr": "Tout d'abord, les écrans nuisent à la concentration. Mon fils me dit que la moitié de sa classe regarde des vidéos pendant les cours.",
+        "fa": "First of all, screens harm concentration. My son tells me half his class watches videos during lessons."
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Et ensuite ?",
+        "fa": "And next?"
+      },
+      {
+        "s": "B",
+        "name": "Ryan",
+        "fr": "Ensuite, les jeunes ne se parlent plus pendant les pauses. Je suis convaincu qu'ils seraient plus heureux sans leur téléphone.",
+        "fa": "Next, young people don't talk to each other at break any more. I'm convinced they'd be happier without their phones."
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Merci, Ryan. Nous avons maintenant Sylvie, qui est enseignante à Gatineau. Sylvie, partagez-vous ce point de vue ?",
+        "fa": "Thank you, Ryan. We now have Sylvie, a teacher in Gatineau. Sylvie, do you share this point of view?"
+      },
+      {
+        "s": "C",
+        "name": "Sylvie",
+        "fr": "Pas complètement. Il est vrai que le cellulaire dérange souvent. Cependant, je ne pense pas qu'une interdiction totale soit la solution.",
+        "fa": "Not entirely. It's true that phones are often disruptive. However, I don't think a total ban is the solution."
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Que proposez-vous, alors ?",
+        "fa": "So what do you suggest?"
+      },
+      {
+        "s": "C",
+        "name": "Sylvie",
+        "fr": "Dans ma classe, les élèves déposent leur appareil dans une boîte au début du cours. Par contre, ils peuvent le reprendre pour certaines activités, par exemple une recherche.",
+        "fa": "In my class, students put their device in a box at the start of the lesson. On the other hand, they can take it back for certain activities, for example research."
+      },
+      {
+        "s": "A",
+        "name": "Isabelle",
+        "fr": "Donc, vous préférez des règles claires plutôt qu'une interdiction.",
+        "fa": "So you prefer clear rules rather than a ban."
+      },
+      {
+        "s": "C",
+        "name": "Sylvie",
+        "fr": "Exactement. Il faut que les jeunes apprennent à utiliser cet outil, parce qu'ils en auront besoin toute leur vie.",
+        "fa": "Exactly. Young people need to learn how to use this tool, because they'll need it all their lives."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quel est le sujet de l'émission ?",
+        "options": [
+          "Le prix des cellulaires pour les jeunes",
+          "L'interdiction des cellulaires à l'école secondaire",
+          "Les cours à distance au secondaire",
+          "La dépendance des adultes aux écrans"
+        ],
+        "answer": 1,
+        "why": "The host asks: « faut-il interdire les cellulaires dans les écoles secondaires ? »."
+      },
+      {
+        "q": "Quelle est la position de Ryan sur l'interdiction ?",
+        "options": [
+          "Totalement pour",
+          "Pour, à certaines conditions",
+          "Totalement contre",
+          "Ne se prononce pas"
+        ],
+        "answer": 0,
+        "why": "Ryan says: « je suis tout à fait favorable à l'interdiction »; tout à fait means completely."
+      },
+      {
+        "q": "Quel argument Ryan donne-t-il en premier ?",
+        "options": [
+          "Les téléphones coûtent trop cher aux familles.",
+          "Les jeunes dorment mal à cause des écrans.",
+          "Les élèves sont moins concentrés en classe."
+        ],
+        "answer": 2,
+        "why": "« Tout d'abord, les écrans nuisent à la concentration »: his first argument is students' concentration."
+      },
+      {
+        "q": "Que pense Sylvie d'une interdiction totale ?",
+        "options": [
+          "Elle l'applique déjà dans sa classe.",
+          "Elle pense que ce n'est pas la bonne solution.",
+          "Elle la trouve nécessaire au secondaire."
+        ],
+        "answer": 1,
+        "why": "« je ne pense pas qu'une interdiction totale soit la solution »; she has rules in her class, not a total ban."
+      },
+      {
+        "q": "Que laisse entendre Sylvie à la fin de l'appel ?",
+        "options": [
+          "Les jeunes n'auront bientôt plus besoin de téléphone.",
+          "Les parents sont responsables du problème.",
+          "L'école doit apprendre aux jeunes à bien utiliser le téléphone."
+        ],
+        "answer": 2,
+        "why": "She says « Il faut que les jeunes apprennent à utiliser cet outil »: school should teach proper use rather than simply ban it."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Courrier des lecteurs : le télétravail pour tous ?",
+      "fa": "Letters to the editor: remote work for everyone?"
+    },
+    "kind": "lettre",
+    "fr": "Bonjour,\n\nJ'ai lu dans votre journal que « le télétravail devrait devenir la règle pour tous les employés de bureau ». Je ne partage pas entièrement ce point de vue : à mon avis, le télétravail doit rester un choix.\n\nTout d'abord, il est vrai que travailler à distance fait gagner du temps. Moi-même, j'évite deux heures d'embouteillages par jour et je peux enfin souper avec mes enfants.\n\nCependant, tout le monde n'a pas un bureau tranquille à la maison. Ma collègue, par exemple, travaille sur la table de sa cuisine, dans un petit appartement qu'elle partage avec deux colocataires.\n\nDe plus, l'isolement est un vrai danger. Bien que les réunions en ligne soient pratiques, elles ne remplacent pas les discussions autour d'un café. Plusieurs membres de mon équipe se sentent seuls et moins motivés.\n\nEn conclusion, il me semble qu'une formule mixte, avec deux ou trois jours en présentiel, serait la meilleure solution. Il faudrait surtout que chaque employé puisse choisir.\n\nPriya Sharma, Montréal",
+    "fa": "Hello,\n\nI read in your newspaper that 'remote work should become the rule for all office employees'. I don't entirely share this point of view: in my opinion, remote work should remain a choice.\n\nFirst of all, it's true that working remotely saves time. I myself avoid two hours of traffic jams a day and can finally have dinner with my children.\n\nHowever, not everyone has a quiet office at home. My colleague, for example, works at her kitchen table, in a small apartment she shares with two roommates.\n\nMoreover, isolation is a real danger. Although online meetings are convenient, they don't replace conversations over a coffee. Several members of my team feel lonely and less motivated.\n\nIn conclusion, it seems to me that a hybrid arrangement, with two or three days in the office, would be the best solution. Above all, each employee should be able to choose.\n\nPriya Sharma, Montréal",
+    "questions": [
+      {
+        "q": "Pourquoi Priya Sharma écrit-elle au journal ?",
+        "options": [
+          "Pour réagir à une affirmation qu'elle y a lue",
+          "Pour chercher un emploi en télétravail",
+          "Pour se plaindre de son employeur",
+          "Pour remercier un journaliste"
+        ],
+        "answer": 0,
+        "why": "The letter opens with « J'ai lu dans votre journal que… » and immediately gives her opinion on that statement."
+      },
+      {
+        "q": "Quelle est sa position sur le télétravail obligatoire pour tous ?",
+        "options": [
+          "Elle y est totalement favorable.",
+          "Elle est contre toute forme de télétravail.",
+          "Elle accepte le télétravail, mais refuse qu'il soit imposé à tous."
+        ],
+        "answer": 2,
+        "why": "« Je ne partage pas entièrement ce point de vue : à mon avis, le télétravail doit rester un choix »: she isn't against remote work, only against making it compulsory."
+      },
+      {
+        "q": "Quel avantage du télétravail reconnaît-elle ?",
+        "options": [
+          "On dépense moins pour le logement.",
+          "On perd moins de temps dans les déplacements.",
+          "On travaille mieux en équipe."
+        ],
+        "answer": 1,
+        "why": "« travailler à distance fait gagner du temps », with her example: « j'évite deux heures d'embouteillages par jour »."
+      },
+      {
+        "q": "Que montre l'exemple de sa collègue ?",
+        "options": [
+          "Tous les logements ne sont pas adaptés au travail à la maison.",
+          "Les colocataires travaillent tous à distance.",
+          "Les loyers sont trop élevés à Montréal."
+        ],
+        "answer": 0,
+        "why": "The example follows « tout le monde n'a pas un bureau tranquille à la maison » and illustrates it; nothing is said about rents."
+      },
+      {
+        "q": "Quelle solution propose-t-elle à la fin ?",
+        "options": [
+          "Le retour au bureau cinq jours par semaine",
+          "Des réunions en ligne plus courtes",
+          "Quelques jours au bureau et le reste à la maison"
+        ],
+        "answer": 2,
+        "why": "« une formule mixte, avec deux ou trois jours en présentiel »: a few days in the office and the rest at home."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Reading aloud: pauses and breath groups",
+    "explain": "When you read a text aloud or present an argument, split each sentence into meaning groups of three to seven syllables. Inside a group the words run together (enchaînement and liaison), and only the last syllable of the group is slightly longer.\n\nWhere to pause?\n1) After a connector at the start: Tout d'abord / …\n2) Between a long subject and its verb: Les employés de mon bureau / travaillent à distance.\n3) Before que, qui, parce que and mais.\n4) At a comma, a short pause with the voice staying up (↗); at a full stop, a longer pause with the voice going down (↘).\n\nWhere not to pause? Between an article and its noun, a pronoun and its verb, or a noun and its adjective (les écrans, nous avons).\n\nThe classic English-speaker habit is to stress the first syllable of words (TÉ-lé-tra-vail) and swallow the others. In French, every syllable gets the same weight; only the end of each group is stressed. Practice: mark the text with slashes (/) first, then read it.",
+    "examples": [
+      {
+        "fr": "À mon avis, le télétravail doit rester un choix.",
+        "fa": "two groups: À mon avis ↗ / le télétravail doit rester un choix ↘"
+      },
+      {
+        "fr": "Tout d'abord, travailler à distance fait gagner du temps.",
+        "fa": "three groups: Tout d'abord ↗ / travailler à distance ↗ / fait gagner du temps ↘"
+      },
+      {
+        "fr": "Les réunions en ligne ne remplacent pas les discussions autour d'un café.",
+        "fa": "pause between subject and verb: Les réunions en ligne ↗ / ne remplacent pas ↗ / les discussions autour d'un café ↘"
+      },
+      {
+        "fr": "Je pense que cette mesure est utile, mais qu'elle coûte trop cher.",
+        "fa": "breathe before que and mais: Je pense ↗ / que cette mesure est utile ↗ / mais qu'elle coûte trop cher ↘"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "TEF Canada writing, section B (35 minutes, at least 200 words). You read this statement in a newspaper:\n« Le transport en commun devrait être gratuit pour tous. »\nWrite a letter to the newspaper giving your opinion. Give at least three arguments and develop each one with an explanation or a personal example. A short greeting is enough; no letterhead or address is needed.",
+    "minWords": 200,
+    "model": "Bonjour,\n\nJ'ai lu dans votre journal que « le transport en commun devrait être gratuit pour tous ». Je suis tout à fait favorable à cette idée, et voici pourquoi.\n\nTout d'abord, la gratuité aiderait les familles qui ont un petit budget. Dans ma ville, une famille de quatre personnes doit acheter quatre cartes mensuelles : c'est une dépense très lourde. Si l'autobus était gratuit, ces familles pourraient utiliser cet argent pour se nourrir ou se loger.\n\nEnsuite, cette mesure serait bénéfique pour l'environnement et pour la circulation. En effet, beaucoup d'automobilistes prennent leur voiture parce que le métro leur coûte presque aussi cher que l'essence. Quand je vivais à Londres, je perdais deux heures par jour dans les embouteillages. Je suis convaincu que la gratuité inciterait des milliers de personnes à laisser leur voiture à la maison.\n\nEnfin, le transport gratuit améliorerait la qualité de vie de tous. Les étudiants, les personnes âgées et les nouveaux arrivants pourraient se déplacer librement pour étudier, se faire soigner ou chercher un emploi. Par exemple, mon voisin a déjà refusé un travail parce que les déplacements lui coûtaient trop cher.\n\nCertains diront que cette mesure coûterait trop cher à la ville. Cependant, il me semble que les routes et les stationnements coûtent encore plus cher à tout le monde.\n\nEn conclusion, bien que la gratuité demande un effort financier important, je pense que c'est un excellent investissement pour l'avenir. Il faudrait que nos villes aient le courage d'essayer.\n\nMichael Brown",
+    "checklist": [
+      "I opened with a short greeting and said in the first two sentences whether I agree or disagree",
+      "I wrote three separate arguments, each with an explanation or a personal example",
+      "Each paragraph starts with a connector (Tout d'abord, Ensuite, Enfin, En conclusion)",
+      "I checked my moods: je pense que + indicatif, il faudrait que + subjonctif, si + imparfait → conditionnel (never si + would)",
+      "My text has at least 200 words and no long, generic introduction"
+    ]
+  },
+  "speaking": {
+    "prompt": "Your friend drives to work alone every day and complains about traffic and the cost of gas. Convince them to try carpooling (covoiturage): give three reasons, order them with connectors and answer one of their objections. Use tu, as in TEF speaking section B.",
+    "model": "Écoute, tu te plains tous les jours des embouteillages et du prix de l'essence. Pourquoi tu n'essaies pas le covoiturage ? D'abord, tu partagerais les frais, donc tu dépenserais beaucoup moins chaque mois. Ensuite, à plusieurs dans la voiture, on peut prendre la voie réservée et arriver plus vite au bureau. En plus, c'est beaucoup moins stressant : un jour tu conduis, le lendemain tu te reposes ou tu discutes avec les autres. Je sais que tu aimes être libre de tes horaires. Pourtant, tu pars déjà à la même heure chaque matin ! Et même si ça ne te plaît pas, tu pourras toujours arrêter. Il faut vraiment que tu essaies, au moins une semaine.",
+    "hints": [
+      "D'abord, ... Ensuite, ... En plus, ...",
+      "Je sais que ..., pourtant ...",
+      "Si tu essayais, tu ...",
+      "Il faut vraiment que tu ..."
+    ]
+  },
+  "tefTip": "TEF Canada writing section B: 35 minutes and at least 200 words. A short greeting (Bonjour,) is enough; no letterhead is needed. State your position right away and spend your time on three personal arguments with examples, not on a long, generic introduction that could fit any topic. Keep the last few minutes for proofreading: agreements, verb moods and homophones."
+}

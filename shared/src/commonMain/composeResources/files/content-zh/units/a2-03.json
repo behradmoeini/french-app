@@ -1,0 +1,956 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "order": 3,
+  "emoji": "🏢",
+  "title": {
+    "fr": "Se loger",
+    "fa": "找房子",
+    "en": "Finding housing"
+  },
+  "goals": [
+    "能读懂租房广告，找出关键信息",
+    "能比较两套公寓（更大、更便宜、最好）",
+    "能用 qui、que 和 où 补充说明一套房子"
+  ],
+  "vocab": [
+    {
+      "fr": "le logement",
+      "fa": "住房；住处",
+      "en": "housing; dwelling",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un logement près du métro.",
+        "fa": "我在找一个离地铁近的住处。"
+      },
+      "note": "在魁北克，出租的公寓通常叫 logement。"
+    },
+    {
+      "fr": "le loyer",
+      "fa": "房租；租金",
+      "en": "rent",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le loyer est de 1 200 dollars par mois.",
+        "fa": "房租是每月 1200 加元。"
+      },
+      "note": "读音：[lwaje]。"
+    },
+    {
+      "fr": "le bail",
+      "fa": "租约；租赁合同",
+      "en": "lease",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous signons le bail demain matin.",
+        "fa": "我们明天上午签租约。"
+      },
+      "note": "读音：[baj]。复数：les baux。在魁北克，很多租约为期一年，从 7 月 1 日开始。"
+    },
+    {
+      "fr": "le locataire",
+      "fa": "租客；房客",
+      "en": "tenant",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a dix locataires dans l'immeuble.",
+        "fa": "这栋楼里有十个租客。"
+      },
+      "note": "阴性：la locataire。"
+    },
+    {
+      "fr": "le propriétaire",
+      "fa": "房东；业主",
+      "en": "landlord; owner",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le propriétaire habite au premier étage.",
+        "fa": "房东住在一楼。"
+      },
+      "note": "阴性：la propriétaire。口语：le proprio。"
+    },
+    {
+      "fr": "le colocataire",
+      "fa": "合租室友",
+      "en": "roommate; flatmate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon colocataire fait bien la cuisine.",
+        "fa": "我的室友很会做饭。"
+      },
+      "note": "阴性：la colocataire。魁北克口语：le coloc。"
+    },
+    {
+      "fr": "louer",
+      "fa": "租（租入或租出）",
+      "en": "to rent",
+      "pos": "v",
+      "ex": {
+        "fr": "Je loue un petit appartement à Verdun.",
+        "fa": "我在 Verdun 租了一套小公寓。"
+      },
+      "note": "租客和房东都可以用。招牌上的 À louer = 出租。"
+    },
+    {
+      "fr": "l'annonce",
+      "fa": "广告；启事",
+      "en": "ad; advertisement",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai vu votre annonce sur Internet.",
+        "fa": "我在网上看到了您的广告。"
+      }
+    },
+    {
+      "fr": "l'immeuble",
+      "fa": "楼房；公寓楼",
+      "en": "apartment building",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Notre immeuble a six étages.",
+        "fa": "我们的楼有六层。"
+      },
+      "note": "指有多个单元的多层楼房；la maison 是独栋房子。"
+    },
+    {
+      "fr": "disponible",
+      "fa": "空着的；可入住的；有空的",
+      "en": "available",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'appartement est disponible en juillet.",
+        "fa": "这套公寓七月可以入住。"
+      }
+    },
+    {
+      "fr": "le quatre et demie",
+      "fa": "两居室公寓（4½）",
+      "en": "two-bedroom apartment (4½)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous cherchons un quatre et demie à Rosemont.",
+        "fa": "我们在找 Rosemont 的一套两居室。"
+      },
+      "note": "魁北克按房间数算：厨房 + 客厅 + 两间卧室 = 4，卫生间算 ½。所以 3½ 是一居室。广告上写作 4½。"
+    },
+    {
+      "fr": "chauffé",
+      "fa": "含暖气（暖气费包含在房租里）",
+      "en": "heated (heating included)",
+      "pos": "adj",
+      "ex": {
+        "fr": "C'est un logement chauffé, près du parc.",
+        "fa": "这是一个含暖气的住处，离公园很近。"
+      },
+      "note": "在魁北克的广告里，表示暖气费由房东出；加拿大的冬天，这一点很重要！"
+    },
+    {
+      "fr": "meublé",
+      "fa": "带家具的",
+      "en": "furnished",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je loue un studio meublé.",
+        "fa": "我租了一间带家具的单间公寓。"
+      },
+      "note": "来自 le meuble（家具），指所有家具（桌子、床、衣柜），不只是沙发。"
+    },
+    {
+      "fr": "rénové",
+      "fa": "翻新过的；装修过的",
+      "en": "renovated",
+      "pos": "adj",
+      "ex": {
+        "fr": "La cuisine est rénovée et très moderne.",
+        "fa": "厨房是翻新过的，很现代。"
+      }
+    },
+    {
+      "fr": "inclus",
+      "fa": "包括在内的；含",
+      "en": "included",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'eau chaude est incluse dans le loyer.",
+        "fa": "热水包含在房租里。"
+      },
+      "note": "阴性：incluse（s 读 [z]：[ɛ̃klyz]）。"
+    },
+    {
+      "fr": "l'électricité",
+      "fa": "电；电费",
+      "en": "electricity",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'électricité n'est pas incluse.",
+        "fa": "电费不包括在内。"
+      }
+    },
+    {
+      "fr": "la laveuse",
+      "fa": "洗衣机",
+      "en": "washing machine",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a une laveuse dans la cuisine.",
+        "fa": "厨房里有一台洗衣机。"
+      },
+      "note": "魁北克用词；法国说 la machine à laver。烘干机：la sécheuse。"
+    },
+    {
+      "fr": "le stationnement",
+      "fa": "停车；停车位",
+      "en": "parking",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le stationnement est derrière l'immeuble.",
+        "fa": "停车场在楼后面。"
+      },
+      "note": "魁北克用词；法国说 le parking。"
+    },
+    {
+      "fr": "le sous-sol",
+      "fa": "地下室",
+      "en": "basement",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le logement au sous-sol est moins cher.",
+        "fa": "地下室的住处便宜一些。"
+      }
+    },
+    {
+      "fr": "le voisin",
+      "fa": "邻居",
+      "en": "neighbour",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mes voisins sont très gentils.",
+        "fa": "我的邻居们人很好。"
+      },
+      "note": "阴性：la voisine。"
+    },
+    {
+      "fr": "bruyant",
+      "fa": "吵闹的",
+      "en": "noisy",
+      "pos": "adj",
+      "ex": {
+        "fr": "La rue est bruyante le soir.",
+        "fa": "这条街晚上很吵。"
+      },
+      "note": "来自 le bruit（噪音）。"
+    },
+    {
+      "fr": "tranquille",
+      "fa": "安静的",
+      "en": "quiet; peaceful",
+      "pos": "adj",
+      "ex": {
+        "fr": "C'est un quartier tranquille.",
+        "fa": "这是个安静的街区。"
+      },
+      "note": "这里 ll 读 [l]：[tʁɑ̃kil]。"
+    },
+    {
+      "fr": "lumineux",
+      "fa": "明亮的；采光好的",
+      "en": "bright; full of light",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le salon est grand et lumineux.",
+        "fa": "客厅又大又亮。"
+      },
+      "note": "阴性：lumineuse。"
+    },
+    {
+      "fr": "le quartier",
+      "fa": "街区；社区",
+      "en": "neighbourhood",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'aime beaucoup mon nouveau quartier.",
+        "fa": "我很喜欢我的新街区。"
+      },
+      "note": "末尾的 r 不发音：[kaʁtje]。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je cherche un quatre et demie.",
+      "fa": "我在找一套两居室。",
+      "en": "I'm looking for a two-bedroom apartment."
+    },
+    {
+      "fr": "Le loyer est de combien par mois ?",
+      "fa": "房租每月多少钱？",
+      "en": "How much is the rent per month?"
+    },
+    {
+      "fr": "Est-ce que le chauffage est inclus ?",
+      "fa": "暖气费包括在内吗？",
+      "en": "Is heating included?"
+    },
+    {
+      "fr": "Le logement est disponible le premier juillet.",
+      "fa": "这个住处 7 月 1 日可以入住。",
+      "en": "The apartment is available on July 1st."
+    },
+    {
+      "fr": "Est-ce que je peux visiter l'appartement ?",
+      "fa": "我可以看看这套公寓吗？",
+      "en": "Can I view the apartment?"
+    },
+    {
+      "fr": "C'est plus cher que mon ancien logement.",
+      "fa": "这比我以前的住处贵。",
+      "en": "It's more expensive than my old place."
+    },
+    {
+      "fr": "Ce quartier est moins bruyant.",
+      "fa": "这个街区没那么吵。",
+      "en": "This neighbourhood is less noisy."
+    },
+    {
+      "fr": "C'est le logement le plus tranquille.",
+      "fa": "这是最安静的住处。",
+      "en": "It's the quietest apartment."
+    },
+    {
+      "fr": "J'ai un voisin qui joue du piano.",
+      "fa": "我有个邻居会弹钢琴。",
+      "en": "I have a neighbour who plays the piano."
+    },
+    {
+      "fr": "C'est le quartier où je travaille.",
+      "fa": "这是我工作的街区。",
+      "en": "It's the neighbourhood where I work."
+    },
+    {
+      "fr": "L'appartement que je préfère est au sous-sol.",
+      "fa": "我更喜欢的那套公寓在地下室。",
+      "en": "The apartment I prefer is in the basement."
+    },
+    {
+      "fr": "J'appelle pour l'annonce du logement à louer.",
+      "fa": "我打电话是为了那则出租广告。",
+      "en": "I'm calling about the ad for the apartment for rent."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le comparatif et le superlatif",
+        "fa": "比较级和最高级：「更……」和「最……」"
+      },
+      "explain": "**形容词比较：plus、moins、aussi**\n中文说「A 比 B 大」，「比 B」放在形容词前面；法语的语序是「A 更大 que B」：比较词放在形容词**前面**，被比较的对象放在后面，用 **que** 引出：\n**plus** + 形容词 + **que** = 比……更……：plus grand que\n**moins** + 形容词 + **que** = 没有……那么……：moins cher que（比……便宜）\n**aussi** + 形容词 + **que** = 和……一样……：aussi tranquille que\nLe studio est **moins cher que** le quatre et demie. 形容词照样要和名词配合：Cette rue est plus bruyant**e** que l'autre. 如果比较对象已经清楚，可以省掉 que 和后面的部分：Le studio est moins cher.\n\n**名词和动词的比较**\n比较名词的**数量**时，plus、moins、autant 后面要加 **de**：\n**plus de** + 名词：Il y a **plus de** parcs ici.\n**moins de** + 名词：Il y a **moins de** bruit ici **que** dans mon ancien quartier.\n**autant de** + 名词：Il y a **autant de** chambres **que** chez toi.\n注意：形容词用 **aussi**，名词用 **autant de**；所以「aussi de bruit」和「autant cher」都是错的。比较动词时，plus、moins、autant 放在动词后面：Je travaille **plus que** toi.\n\n**两个例外：meilleur 和 mieux**\n**bon**（好，形容词）→ **meilleur**（更好）：un **meilleur** quartier，une **meilleure** chambre。绝不说「plus bon」。meilleur 和普通形容词一样要配合：meilleur、meilleure、meilleurs、meilleures。\n**bien**（好，副词，修饰动词）→ **mieux**（更好）：Je dors **mieux** ici. 绝不说「plus bien」。\n判断方法：「更好」修饰名词（更好的房间），用 meilleur；修饰动词（睡得更好），用 mieux。mieux 永远不放在名词前面。\n\n**「最……」：最高级**\n「最……」在 plus 或 moins 前加冠词（le、la、les）：le **plus** grand，la **plus** lumineuse，le **moins** cher。如果形容词在名词后面，冠词要出现两次：le quartier **le plus tranquille**，l'appartement **le moins cher**。放在名词前的短形容词位置不变：le plus grand appartement，**la meilleure** chambre。范围（「……里最……」）用 **de**，不用 dans：le plus tranquille **de** la ville。中国学生的常见错误：照搬中文「比」的语序，说成「plus que mon studio grand」，或者把「比」译成 de：「plus grand de」是错的，应该说 plus grand **que**。",
+      "table": [
+        [
+          "plus … que",
+          "比……更……",
+          "plus grand que"
+        ],
+        [
+          "moins … que",
+          "没有……那么……",
+          "moins cher que"
+        ],
+        [
+          "aussi … que",
+          "和……一样……",
+          "aussi tranquille que"
+        ],
+        [
+          "plus de / moins de / autant de + 名词",
+          "数量更多／更少／一样多",
+          "moins de bruit que"
+        ],
+        [
+          "bon → meilleur / meilleure",
+          "更好（形容词）",
+          "un meilleur quartier, la meilleure chambre"
+        ],
+        [
+          "bien → mieux",
+          "更好（副词）",
+          "je dors mieux"
+        ],
+        [
+          "le / la / les plus … de",
+          "……里最……的",
+          "le quartier le plus tranquille de la ville"
+        ],
+        [
+          "le / la / les moins … de",
+          "……里最不……的",
+          "l'appartement le moins cher de l'immeuble"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le studio est moins cher que le quatre et demie.",
+          "fa": "单间公寓比两居室便宜。"
+        },
+        {
+          "fr": "Mon nouveau logement est plus grand que l'ancien.",
+          "fa": "我的新住处比以前的大。"
+        },
+        {
+          "fr": "Le quartier est aussi tranquille que mon village.",
+          "fa": "这个街区和我的村子一样安静。"
+        },
+        {
+          "fr": "Cette rue est aussi bruyante que l'autre.",
+          "fa": "这条街和那条街一样吵。"
+        },
+        {
+          "fr": "Ici, je dors mieux : il y a moins de bruit.",
+          "fa": "在这里我睡得更好：噪音少一些。"
+        },
+        {
+          "fr": "Ce quartier est meilleur pour les enfants.",
+          "fa": "这个街区对孩子来说更好。"
+        },
+        {
+          "fr": "C'est la chambre la plus lumineuse de l'appartement.",
+          "fa": "这是公寓里最亮的房间。"
+        },
+        {
+          "fr": "C'est le logement le moins cher du quartier.",
+          "fa": "这是这个街区最便宜的住处。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le studio coûte 800 $ et le quatre et demie coûte 1 400 $. Le studio est ___ cher.",
+          "answer": "moins",
+          "options": [
+            "plus",
+            "moins",
+            "aussi"
+          ],
+          "fa": "单间公寓 800 加元，两居室 1400 加元。单间更便宜。",
+          "why": "800 比 1400 少，所以用 moins cher（更便宜）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Cet appartement est plus grand ___ mon studio.",
+          "answer": "que",
+          "options": [
+            "de",
+            "que",
+            "comme"
+          ],
+          "fa": "这套公寓比我的单间大。",
+          "why": "比较时，「比」永远用 que，不用 de。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est le quartier le plus tranquille ___ la ville.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "comme"
+          ],
+          "fa": "这是城里最安静的街区。",
+          "why": "最高级后面的范围用 de：le plus tranquille de la ville。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est la ___ chambre de l'appartement : elle est grande et tranquille.",
+          "answer": "meilleure",
+          "options": [
+            "mieux",
+            "plus bonne",
+            "meilleure"
+          ],
+          "fa": "这是公寓里最好的房间：又大又安静。",
+          "why": "bon 的比较形式是 meilleur，和阴性的 chambre 配合是 meilleure；mieux 是副词，不能放在名词前。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je dors ___ dans mon nouveau logement.",
+          "answer": "mieux",
+          "options": [
+            "mieux",
+            "meilleur",
+            "plus bien"
+          ],
+          "fa": "我在新家睡得更好。",
+          "why": "修饰动词（dormir）要用副词，bien 的比较形式是 mieux。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a ___ bruit ici que dans mon ancien quartier.",
+          "answer": "moins de",
+          "options": [
+            "moins",
+            "moins de",
+            "moins que"
+          ],
+          "fa": "这里的噪音比我以前的街区少。",
+          "why": "名词（bruit）前面，moins 后要加 de：moins de bruit。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous payons 950 $ tous les deux : mon loyer est ___ cher que ton loyer.",
+          "answer": "aussi",
+          "options": [
+            "plus",
+            "autant",
+            "aussi"
+          ],
+          "fa": "我们俩都付 950 加元：我的房租和你的一样贵。",
+          "why": "价格相同，形容词前用 aussi；autant 只用于名词（autant de）。"
+        },
+        {
+          "type": "choice",
+          "q": "「这是楼里最便宜的公寓。」用法语怎么说？",
+          "options": [
+            "C'est l'appartement moins cher que l'immeuble.",
+            "C'est l'appartement le moins cher de l'immeuble.",
+            "C'est le moins appartement cher dans l'immeuble."
+          ],
+          "answer": 1,
+          "why": "「最……」= le moins + 形容词，范围用 de：le moins cher de l'immeuble。"
+        },
+        {
+          "type": "order",
+          "fr": "Cet appartement est plus grand que ma chambre.",
+          "fa": "这套公寓比我的房间大。"
+        },
+        {
+          "type": "order",
+          "fr": "C'est le quartier le plus tranquille de Montréal.",
+          "fa": "这是蒙特利尔最安静的街区。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Cet appartement est plus grand de mon studio.",
+          "right": "Cet appartement est plus grand que mon studio.",
+          "why": "比较时「比」永远用 que，不用 de。"
+        },
+        {
+          "wrong": "Ici, je dors plus bien.",
+          "right": "Ici, je dors mieux.",
+          "why": "bien 不和 plus 连用；它的比较形式是 mieux。"
+        },
+        {
+          "wrong": "C'est la plus bonne chambre.",
+          "right": "C'est la meilleure chambre.",
+          "why": "bon 不和 plus 连用；修饰阴性名词时比较形式是 meilleure。"
+        },
+        {
+          "wrong": "C'est le quartier le plus tranquille dans la ville.",
+          "right": "C'est le quartier le plus tranquille de la ville.",
+          "why": "最高级后面的范围用 de，不用 dans。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les pronoms relatifs qui, que, où",
+        "fa": "关系代词 qui、que、où"
+      },
+      "explain": "**中文的「的」，法语的三个词**\n用 qui、que 和 où 可以把两个句子连起来，补充说明一个名词：J'ai un voisin. Il joue du piano. → J'ai un voisin **qui** joue du piano. 中文把说明部分放在名词**前面**，用「的」连接：「一个会弹钢琴**的**邻居」；法语正好相反，说明部分放在名词**后面**，用 qui、que 或 où 引出。选哪一个，要看这个名词在后半句里的作用。这种结构在租房广告里非常常见：un appartement **qui** est près du métro，un quartier **où** il y a des parcs，le logement **que** je préfère。\n\n**qui 和 que**\n**qui** 是后半句的主语：这个名词自己做动作，qui 后面紧接**动词**：un appartement **qui est** près du métro，un colocataire **qui fait** la cuisine。\n**que** 是后半句的宾语：别人对这个名词做动作，que 后面接**主语**：le logement **que je** visite，le quatre et demie **que nous** louons。\n在元音前，que 省音成 **qu'**：le studio **qu'il** loue。但 qui 永远不省音：un voisin **qui est** gentil。\n\n**où：表示地点和时间**\n**où** 用于地点，也就是中文可以说「在那里……的」的时候：C'est l'immeuble **où** je travaille（这是我工作的楼）。Je cherche un quartier **où** il y a un grand parc.\noù 也可以用于时间：le jour **où** je suis arrivé（我到的那一天）。\n快速判断：空格后面是动词？→ **qui**。空格后面是主语（je、nous、elle、mon ami……）？如果前面的名词是地点或时间，→ **où**；否则 → **que**。\n\n**中国学生的常见错误**\n第一个错误是照搬中文语序，把说明放在名词前，或者在后半句里多加一个代词：「l'appartement que je l'aime」。que 本身已经是宾语，不需要再加 le / la：l'appartement **que j'aime**。同样，où 后面也不需要再说「在那里」：la maison **où** j'ai grandi。第二个错误是在动词前用 que：「un appartement que est près du métro」；动词前只能用 qui。第三个错误是把 qui 省音：「un voisin qu'est gentil」是错的。",
+      "examples": [
+        {
+          "fr": "C'est un appartement qui est près du métro.",
+          "fa": "这是一套离地铁很近的公寓。"
+        },
+        {
+          "fr": "J'ai un colocataire qui est très gentil.",
+          "fa": "我有个人很好的室友。"
+        },
+        {
+          "fr": "Voici le logement que je préfère.",
+          "fa": "这就是我更喜欢的住处。"
+        },
+        {
+          "fr": "Le studio qu'il loue est meublé.",
+          "fa": "他租的那间单间公寓带家具。"
+        },
+        {
+          "fr": "Je cherche un quartier où il y a des parcs.",
+          "fa": "我在找一个有公园的街区。"
+        },
+        {
+          "fr": "C'est l'immeuble où j'habite.",
+          "fa": "这是我住的那栋楼。"
+        },
+        {
+          "fr": "Le jour où je suis arrivé, il neigeait.",
+          "fa": "我到的那天，正在下雪。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "C'est un appartement ___ est près du métro.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "où"
+          ],
+          "fa": "这是一套离地铁很近的公寓。",
+          "why": "空格后面是动词（est），需要主语：qui。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le logement ___ je visite demain est à Rosemont.",
+          "answer": "que",
+          "options": [
+            "qui",
+            "où",
+            "que"
+          ],
+          "fa": "我明天要看的那套住处在 Rosemont。",
+          "why": "空格后面是主语（je），logement 是 visite 的宾语，所以用 que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est l'immeuble ___ je travaille.",
+          "answer": "où",
+          "options": [
+            "que",
+            "où",
+            "qui"
+          ],
+          "fa": "这是我工作的楼。",
+          "why": "楼是工作的地点（「在那里工作」），所以用 où。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je cherche un quartier ___ il y a un grand parc.",
+          "answer": "où",
+          "options": [
+            "où",
+            "qui",
+            "que"
+          ],
+          "fa": "我在找一个有大公园的街区。",
+          "why": "街区是地点（「那里有公园」），所以用 où。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le quatre et demie ___ nous louons est chauffé.",
+          "answer": "que",
+          "options": [
+            "qui",
+            "que",
+            "où"
+          ],
+          "fa": "我们租的那套两居室含暖气。",
+          "why": "空格后面是主语（nous），公寓是 louons 的宾语，所以用 que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai un colocataire ___ fait très bien la cuisine.",
+          "answer": "qui",
+          "options": [
+            "que",
+            "où",
+            "qui"
+          ],
+          "fa": "我有个很会做饭的室友。",
+          "why": "空格后面是动词（fait），需要主语：qui。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是对的？",
+          "options": [
+            "C'est l'appartement que je l'aime.",
+            "C'est l'appartement qui j'aime.",
+            "C'est l'appartement que j'aime."
+          ],
+          "answer": 2,
+          "why": "宾语用 que，que 后面不能再加代词 le / la。"
+        },
+        {
+          "type": "choice",
+          "q": "「我长大的那栋房子很小。」用法语怎么说？",
+          "options": [
+            "La maison où j'ai grandi était petite.",
+            "La maison que j'ai grandi était petite.",
+            "La maison qui j'ai grandi était petite."
+          ],
+          "answer": 0,
+          "why": "「在那里长大」表示地点，所以用 où。"
+        },
+        {
+          "type": "order",
+          "fr": "J'ai un voisin qui joue du piano.",
+          "fa": "我有个会弹钢琴的邻居。"
+        },
+        {
+          "type": "order",
+          "fr": "C'est le logement que je préfère.",
+          "fa": "这是我更喜欢的住处。"
+        }
+      ],
+      "table": [
+        [
+          "qui + 动词",
+          "主语",
+          "un voisin qui joue du piano"
+        ],
+        [
+          "que + 主语",
+          "宾语",
+          "le logement que je préfère"
+        ],
+        [
+          "qu' + 元音",
+          "宾语",
+          "le studio qu'il loue"
+        ],
+        [
+          "où",
+          "地点或时间（「在那里／那时」）",
+          "le quartier où je travaille"
+        ]
+      ],
+      "mistakes": [
+        {
+          "wrong": "C'est l'appartement que je l'aime.",
+          "right": "C'est l'appartement que j'aime.",
+          "why": "que 本身就是宾语，后面不能再加代词。"
+        },
+        {
+          "wrong": "C'est un appartement que est près du métro.",
+          "right": "C'est un appartement qui est près du métro.",
+          "why": "空格后面是动词，需要主语：qui。"
+        },
+        {
+          "wrong": "La maison que j'ai grandi était petite.",
+          "right": "La maison où j'ai grandi était petite.",
+          "why": "「在那里长大」表示地点，所以用 où。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un appel pour un logement",
+      "fa": "打电话问房子"
+    },
+    "context": "Lina 看到一则两居室的出租广告，给房东 Gagnon 先生打电话了解更多情况。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Bonjour monsieur, j'appelle pour le quatre et demie de la rue Saint-Denis. Est-ce qu'il est disponible ?",
+        "fa": "先生您好，我打电话是为了 Saint-Denis 街的那套两居室。还空着吗？"
+      },
+      {
+        "s": "B",
+        "name": "M. Gagnon",
+        "fr": "Oui madame, il est libre le premier juillet. C'est un logement rénové, au deuxième étage.",
+        "fa": "是的，女士，7 月 1 日可以入住。房子翻新过，在二楼。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Le loyer est de combien par mois ?",
+        "fa": "房租每月多少钱？"
+      },
+      {
+        "s": "B",
+        "name": "M. Gagnon",
+        "fr": "Mille deux cent cinquante dollars par mois, chauffé. L'électricité n'est pas incluse.",
+        "fa": "每月一千二百五十加元，含暖气。电费不包括在内。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "C'est un peu plus cher que mon studio, mais c'est plus grand. Est-ce que le quartier est tranquille ?",
+        "fa": "比我的单间贵一点，不过更大。街区安静吗？"
+      },
+      {
+        "s": "B",
+        "name": "M. Gagnon",
+        "fr": "Oui, c'est la rue la plus tranquille du quartier. Et le métro est à cinq minutes à pied.",
+        "fa": "安静，这是街区里最安静的一条街。走路五分钟就到地铁。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Parfait. Est-ce qu'il y a une laveuse dans l'appartement ?",
+        "fa": "太好了。公寓里有洗衣机吗？"
+      },
+      {
+        "s": "B",
+        "name": "M. Gagnon",
+        "fr": "Non, mais il y a une laveuse et une sécheuse au sous-sol, pour les locataires.",
+        "fa": "没有，不过地下室有一台洗衣机和一台烘干机，供租客使用。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Très bien. Est-ce que je peux visiter le logement demain soir ?",
+        "fa": "很好。我明天晚上可以去看房吗？"
+      },
+      {
+        "s": "B",
+        "name": "M. Gagnon",
+        "fr": "Bien sûr. Demain à dix-huit heures, à l'adresse qui est dans l'annonce.",
+        "fa": "当然可以。明天晚上六点，就在广告上写的地址。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "这套公寓什么时候可以入住？",
+        "options": [
+          "6 月 1 日起",
+          "7 月 1 日起",
+          "明天晚上起"
+        ],
+        "answer": 1,
+        "why": "Gagnon 先生说：「il est libre le premier juillet」。"
+      },
+      {
+        "q": "哪项费用不包括在房租里？",
+        "options": [
+          "暖气",
+          "都包括在内",
+          "电费"
+        ],
+        "answer": 2,
+        "why": "房租是 chauffé（含暖气），但「L'électricité n'est pas incluse」。"
+      },
+      {
+        "q": "洗衣机在哪里？",
+        "options": [
+          "在楼的地下室",
+          "在公寓里",
+          "这栋楼没有洗衣机"
+        ],
+        "answer": 0,
+        "why": "Gagnon 先生说：「il y a une laveuse et une sécheuse au sous-sol, pour les locataires」。"
+      },
+      {
+        "q": "Lina 怎么比较她现在的单间和这套公寓？",
+        "options": [
+          "她的单间更贵、更大",
+          "两者价格一样",
+          "她的单间更便宜，但更小"
+        ],
+        "answer": 2,
+        "why": "她说新公寓「un peu plus cher que mon studio, mais … plus grand」；所以单间更便宜、更小。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Deux logements à louer",
+      "fa": "两则出租广告"
+    },
+    "kind": "annonce",
+    "fr": "À LOUER — Plateau-Mont-Royal\nBeau 4½ rénové au 3e étage d'un immeuble tranquille qui est près du parc. Deux chambres, cuisine moderne, grand balcon. Chauffé, eau chaude incluse. Laveuse et sécheuse au sous-sol. Métro à 5 minutes à pied. Chats acceptés. Loyer : 1 480 $ par mois. Bail de 12 mois. Libre le 1er juillet. Appelez Marc au 514 555-0188.\n\nÀ LOUER — Verdun\nGrand 3½ meublé au sous-sol d'une maison. Une chambre. Électricité et Internet inclus. Stationnement dans la rue. Quartier agréable où il y a beaucoup de commerces. Métro à 15 minutes à pied. Loyer : 1 050 $ par mois. Disponible maintenant. Visites le samedi : appelez Lucie au 514 555-0142.",
+    "fa": "出租——Plateau-Mont-Royal 区\n漂亮的翻新两居室（4½），位于一栋靠近公园的安静楼房的三楼。两间卧室，现代化厨房，大阳台。含暖气和热水。地下室有洗衣机和烘干机。步行 5 分钟到地铁。可以养猫。房租：每月 1480 加元。租约 12 个月。7 月 1 日起可入住。请致电 Marc：514 555-0188。\n\n出租——Verdun 区\n宽敞的带家具一居室（3½），位于一栋独立房屋的地下室。一间卧室。含电费和网费。街边停车。街区宜人，商店很多。步行 15 分钟到地铁。房租：每月 1050 加元。现在即可入住。星期六看房：请致电 Lucie：514 555-0142。",
+    "questions": [
+      {
+        "q": "哪套公寓更便宜？",
+        "options": [
+          "Plateau 的公寓",
+          "Verdun 的公寓",
+          "两套价格一样"
+        ],
+        "answer": 1,
+        "why": "Verdun 是 1 050 $，Plateau 是 1 480 $；所以 Verdun 的公寓 moins cher。"
+      },
+      {
+        "q": "Plateau 的广告里，房租包含什么？",
+        "options": [
+          "电费和网费",
+          "停车位",
+          "暖气和热水"
+        ],
+        "answer": 2,
+        "why": "第一则广告写着：「Chauffé, eau chaude incluse」。电费和网费是 Verdun 广告里的。"
+      },
+      {
+        "q": "哪套公寓离地铁更近？",
+        "options": [
+          "Plateau 的公寓",
+          "Verdun 的公寓",
+          "两套一样近"
+        ],
+        "answer": 0,
+        "why": "Plateau 的广告写着：「Métro à 5 minutes à pied」；Verdun 的广告写着「à 15 minutes」。"
+      },
+      {
+        "q": "Verdun 的公寓什么时候可以租？",
+        "options": [
+          "7 月 1 日起",
+          "星期六起",
+          "现在就可以"
+        ],
+        "answer": 2,
+        "why": "「Disponible maintenant」。星期六只是看房日，7 月 1 日是 Plateau 广告里的。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "lui 还是 Louis？两个相似的半元音",
+    "explain": "法语有两个容易混淆的「半元音」：\n\n[w] 和普通话「我、外」（wo、wai）开头的音一样，写作 ou 或 oi：oui、Louis、louer、moi。\n\n[ɥ] 写作 u + 元音（ui、ué、ua）：lui、huit、nuit、bruit、cuisine、juillet。好消息：普通话里就有这个音！拼音「月 yue」「元 yuan」开头的就是 [ɥ]。发音时嘴唇像发「ü」（法语 tu 里的 u）一样撮圆，舌头靠前，然后迅速滑向后面的元音。\n\n很多学生把 lui 说成 Louis（[lwi]）。可以这样练：tu → tu-i → lui，或者想着「月」的开头来发 huit。",
+    "examples": [
+      {
+        "fr": "lui / Louis",
+        "fa": "他／Louis（人名）——前者是 [ɥ]，后者是 [w]"
+      },
+      {
+        "fr": "huit / oui",
+        "fa": "八／是的"
+      },
+      {
+        "fr": "le bruit, la nuit, en juillet",
+        "fa": "噪音、夜晚、在七月——三个都是 [ɥ]"
+      },
+      {
+        "fr": "Louis loue un logement en juillet.",
+        "fa": "Louis 七月租了一套房子——Louis 和 loue 是 [w]；juillet 是 [ɥ]"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给朋友写几句话，说你看了两套房子。用 5 到 6 句话比较它们，并说说你更喜欢哪一套。",
+    "minWords": 45,
+    "model": "J'ai visité deux logements cette semaine. Le premier est un quatre et demie qui est près du métro. Il est plus grand et plus tranquille, mais le loyer est plus cher. Le deuxième est un studio meublé au sous-sol. Il est moins cher, mais il est moins lumineux. Le logement que je préfère, c'est le premier : c'est le meilleur pour ma famille.",
+    "checklist": [
+      "用了 plus … que 或 moins … que",
+      "用了一个最高级或 meilleur",
+      "至少有一句用了 qui、que 或 où",
+      "形容词和名词做了配合"
+    ]
+  },
+  "speaking": {
+    "prompt": "你给房东打电话。说明你是为哪则广告打来的，并问四个问题：是否空着、房租、费用和看房。",
+    "model": "Bonjour madame, j'appelle pour l'annonce du quatre et demie. Est-ce qu'il est disponible ? Le loyer est de combien par mois ? Est-ce que le chauffage et l'électricité sont inclus ? Est-ce que je peux visiter le logement samedi ?",
+    "hints": [
+      "J'appelle pour l'annonce ...",
+      "Le loyer est de combien ?",
+      "Est-ce que ... est inclus ?",
+      "Est-ce que je peux visiter ... ?"
+    ]
+  },
+  "tefTip": "TEF Canada 口语 A 部分会给你一则广告（比如出租广告），你要打电话正式地询问。把本课的词（loyer、bail、chauffé、inclus、disponible）准备好，用 Est-ce que 和 vous 来提问。"
+}

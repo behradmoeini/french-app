@@ -1,0 +1,997 @@
+{
+  "id": "a1-10",
+  "level": "A1",
+  "order": 10,
+  "emoji": "🏠",
+  "title": {
+    "fr": "Chez moi",
+    "fa": "我的家",
+    "en": "My home"
+  },
+  "goals": [
+    "能描述自己的家或公寓（房间和家具）",
+    "能说出东西在哪里（sur、sous、dans、à côté de……）",
+    "能把形容词放在正确的位置，并用对阴阳性和单复数"
+  ],
+  "vocab": [
+    {
+      "fr": "l'appartement",
+      "fa": "公寓",
+      "en": "apartment",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon appartement est près du métro.",
+        "fa": "我的公寓离地铁很近。"
+      },
+      "note": "阳性：un appartement。末尾的 t 不发音，en 是鼻化元音。"
+    },
+    {
+      "fr": "la pièce",
+      "fa": "房间（家里任何一间）",
+      "en": "room",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon appartement a trois pièces.",
+        "fa": "我的公寓有三个房间。"
+      },
+      "note": "家里每个空间都叫 pièce；la chambre 只指卧室。中文“三室一厅”在法语里常说 trois pièces。"
+    },
+    {
+      "fr": "la chambre",
+      "fa": "卧室",
+      "en": "bedroom",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma chambre est petite mais claire.",
+        "fa": "我的卧室很小，但很亮。"
+      },
+      "note": "只指睡觉的房间；泛指“房间”要说 la pièce。"
+    },
+    {
+      "fr": "le salon",
+      "fa": "客厅",
+      "en": "living room",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous regardons la télé dans le salon.",
+        "fa": "我们在客厅看电视。"
+      },
+      "note": "on 是鼻化元音，n 不单独发音，不要读成拼音的 long。"
+    },
+    {
+      "fr": "la cuisine",
+      "fa": "厨房",
+      "en": "kitchen",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a une grande table dans la cuisine.",
+        "fa": "厨房里有一张大桌子。"
+      },
+      "note": "也有“做饭、菜肴”的意思：faire la cuisine = 做饭。"
+    },
+    {
+      "fr": "la salle de bain",
+      "fa": "浴室；卫生间",
+      "en": "bathroom",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La salle de bain est à côté de la chambre.",
+        "fa": "浴室在卧室旁边。"
+      },
+      "note": "厕所 = les toilettes（永远用复数）。"
+    },
+    {
+      "fr": "la douche",
+      "fa": "淋浴",
+      "en": "shower",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a une douche, mais pas de bain.",
+        "fa": "有淋浴，但没有浴缸。"
+      },
+      "note": "ch 在法语里发 /ʃ/，接近拼音的 sh，但嘴唇要撅圆。"
+    },
+    {
+      "fr": "l'étage",
+      "fa": "楼层",
+      "en": "floor; storey",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon appartement est au deuxième étage.",
+        "fa": "我的公寓在二楼。"
+      },
+      "note": "阳性。premier、deuxième、troisième = 第一、第二、第三。注意楼层算法：在法国，地面层叫 le rez-de-chaussée，所以 le premier étage 是中国说的“二楼”；在魁北克，le premier étage 通常就是地面层，和中国的“一楼”一样。"
+    },
+    {
+      "fr": "l'escalier",
+      "fa": "楼梯",
+      "en": "stairs; staircase",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends l'escalier, pas l'ascenseur.",
+        "fa": "我走楼梯，不坐电梯。"
+      },
+      "note": "末尾的 r 不发音。蒙特利尔的房子以室外楼梯出名。"
+    },
+    {
+      "fr": "l'ascenseur",
+      "fa": "电梯",
+      "en": "elevator",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il n'y a pas d'ascenseur ici.",
+        "fa": "这里没有电梯。"
+      },
+      "note": "sc 在这里读 /s/。eu 要撅嘴发，见本课发音部分。"
+    },
+    {
+      "fr": "le balcon",
+      "fa": "阳台",
+      "en": "balcony",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le dimanche, nous mangeons sur le balcon.",
+        "fa": "星期天我们在阳台上吃饭。"
+      },
+      "note": "和英语 balcony 很像，但 on 是鼻化元音，n 不单独发音。"
+    },
+    {
+      "fr": "la porte",
+      "fa": "门",
+      "en": "door",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La porte de ma chambre est blanche.",
+        "fa": "我卧室的门是白色的。"
+      }
+    },
+    {
+      "fr": "la fenêtre",
+      "fa": "窗户",
+      "en": "window",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a deux grandes fenêtres dans le salon.",
+        "fa": "客厅有两扇大窗户。"
+      }
+    },
+    {
+      "fr": "le meuble",
+      "fa": "一件家具",
+      "en": "piece of furniture",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je voudrais acheter des meubles.",
+        "fa": "我想买些家具。"
+      },
+      "note": "中文“家具”是总称，法语可以数：un meuble（一件家具）、des meubles（家具）。沙发 = le canapé。"
+    },
+    {
+      "fr": "le lit",
+      "fa": "床",
+      "en": "bed",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon lit est sous la fenêtre.",
+        "fa": "我的床在窗户下面。"
+      },
+      "note": "t 不发音，读作 /li/。"
+    },
+    {
+      "fr": "la table",
+      "fa": "桌子",
+      "en": "table",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le pain est sur la table.",
+        "fa": "面包在桌子上。"
+      }
+    },
+    {
+      "fr": "la chaise",
+      "fa": "椅子",
+      "en": "chair",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a quatre chaises dans la cuisine.",
+        "fa": "厨房里有四把椅子。"
+      },
+      "note": "两个元音之间的 s 读浊音 /z/，不是 /s/。"
+    },
+    {
+      "fr": "le canapé",
+      "fa": "沙发",
+      "en": "sofa",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le chat est sous le canapé.",
+        "fa": "猫在沙发下面。"
+      },
+      "note": "在魁北克也说 le divan 或 le sofa。"
+    },
+    {
+      "fr": "le frigo",
+      "fa": "冰箱",
+      "en": "fridge",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a du lait dans le frigo.",
+        "fa": "冰箱里有牛奶。"
+      },
+      "note": "le réfrigérateur 的口语简称。"
+    },
+    {
+      "fr": "le chauffage",
+      "fa": "暖气；供暖",
+      "en": "heating",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il n'y a pas de chauffage dans le garage.",
+        "fa": "车库里没有暖气。"
+      },
+      "note": "以 -age 结尾的词通常是阳性。在加拿大租房，房租是否 avec le chauffage（含暖气费）很重要。"
+    },
+    {
+      "fr": "sur",
+      "fa": "在……上面",
+      "en": "on",
+      "pos": "prep",
+      "ex": {
+        "fr": "Il y a un livre sur la chaise.",
+        "fa": "椅子上有一本书。"
+      },
+      "note": "u 是法语的 /y/，像拼音的 ü（“鱼”）。别和 sous（下面）混淆！"
+    },
+    {
+      "fr": "sous",
+      "fa": "在……下面",
+      "en": "under",
+      "pos": "prep",
+      "ex": {
+        "fr": "Les chaussures sont sous la chaise.",
+        "fa": "鞋子在椅子下面。"
+      },
+      "note": "末尾的 s 不发音，ou 像拼音的 u（“苏”su）。sur 是 ü，sous 是 u，一定要分清。"
+    },
+    {
+      "fr": "nouveau",
+      "fa": "新的",
+      "en": "new",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'adore mon nouvel appartement.",
+        "fa": "我非常喜欢我的新公寓。"
+      },
+      "note": "放在名词前面。阴性：nouvelle。在以元音开头的阳性名词前：nouvel。复数：nouveaux。"
+    },
+    {
+      "fr": "clair",
+      "fa": "明亮的",
+      "en": "bright; light",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le salon est grand et très clair.",
+        "fa": "客厅又大又亮。"
+      },
+      "note": "阴性：claire。反义词：sombre（暗的）。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "J'habite dans un petit appartement.",
+      "fa": "我住在一套小公寓里。",
+      "en": "I live in a small apartment."
+    },
+    {
+      "fr": "Il y a deux chambres et un salon.",
+      "fa": "有两间卧室和一个客厅。",
+      "en": "There are two bedrooms and a living room."
+    },
+    {
+      "fr": "La cuisine est à côté du salon.",
+      "fa": "厨房在客厅旁边。",
+      "en": "The kitchen is next to the living room."
+    },
+    {
+      "fr": "Ma chambre est grande et claire.",
+      "fa": "我的卧室又大又亮。",
+      "en": "My bedroom is big and bright."
+    },
+    {
+      "fr": "Où sont les toilettes ?",
+      "fa": "厕所在哪里？",
+      "en": "Where is the toilet?"
+    },
+    {
+      "fr": "Le chat est sous la table.",
+      "fa": "猫在桌子下面。",
+      "en": "The cat is under the table."
+    },
+    {
+      "fr": "Mon téléphone est sur le lit.",
+      "fa": "我的手机在床上。",
+      "en": "My phone is on the bed."
+    },
+    {
+      "fr": "C'est au deuxième étage.",
+      "fa": "在二楼。",
+      "en": "It's on the second floor."
+    },
+    {
+      "fr": "Il n'y a pas d'ascenseur.",
+      "fa": "没有电梯。",
+      "en": "There is no elevator."
+    },
+    {
+      "fr": "J'ai un nouveau canapé.",
+      "fa": "我有一张新沙发。",
+      "en": "I have a new sofa."
+    },
+    {
+      "fr": "C'est un bel appartement.",
+      "fa": "这是一套漂亮的公寓。",
+      "en": "It's a beautiful apartment."
+    },
+    {
+      "fr": "Bienvenue chez moi !",
+      "fa": "欢迎来我家！",
+      "en": "Welcome to my place!"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les prépositions de lieu",
+        "fa": "表示位置的介词"
+      },
+      "explain": "**用途**\n要说人或东西在家里的什么位置，就用表示位置的介词，比如回答 **Où est le lit ?**（床在哪里？）或复数 **Où sont les chaises ?**（椅子在哪里？）。句子结构很简单：东西 + être + 介词 + 冠词 + 名词：Le frigo est **dans** la cuisine。注意和中文的区别：中文说“在冰箱**里**”“在桌子**上**”，方位词放在名词**后面**；法语的介词放在名词**前面**：dans le frigo（里 + 冰箱）。另外，介词后面的名词几乎总要带冠词（le、la、l'、les）或物主形容词（mon、ma、mes）：sur **la** table，不能说 sur table。\n\n**简单介词（不带 de）**\n下面六个介词直接接冠词，不加 de：\n**dans** = 在……里 · **sur** = 在……上 · **sous** = 在……下 · **devant** = 在……前 · **derrière** = 在……后 · **entre** = 在……之间\n例如：dans le frigo、sur la table、sous le lit、devant la porte、derrière le canapé。entre 连接两样东西，中间用 et：entre le lit **et** la fenêtre（床和窗户之间）。sur 和 sous 要一起练，别弄反：sur 是“上面”，sous 是“下面”：Le livre est sur la table. Le chat est sous la table.\n\n**多词介词（带 de）**\n有四个介词以 **de** 结尾：**à côté de**（在……旁边）、**en face de**（在……对面）、**au-dessus de**（在……上方）、**au milieu de**（在……中间）。这个 de 会和后面的冠词合并：\nde + le = **du** → à côté **du** lit\nde + les = **des** → à côté **des** chambres\nde + la = **de la**（不变）→ en face **de la** fenêtre\nde + l' = **de l'**（不变）→ en face **de l'**ascenseur\n永远不说 de le 或 de les，它们一定变成 du 和 des。所以先确定名词的阴阳性和单复数，再选 de 的正确形式：le salon → à côté du salon；la fenêtre → en face de la fenêtre；les chambres → à côté des chambres。\n\n**中国学生的常见错误**\n第一，丢掉冠词：因为中文没有冠词，很多人说“sur table”“dans cuisine”。第二，把 de 用错地方：有人在 sur 或 dans 后面也加 de（“sur de la table”），这是错的；只有上面那四个多词介词带 de，dans、sur、sous、devant、derrière、entre 永远不带 de。第三，反过来漏掉 de：“à côté la fenêtre”。第四，按中文语序把位置词放到名词后面。说之前先问自己：这个介词带不带 de？名词是阳性、阴性还是复数？",
+      "table": [
+        [
+          "dans",
+          "dans le frigo",
+          "在冰箱里"
+        ],
+        [
+          "sur",
+          "sur la table",
+          "在桌子上"
+        ],
+        [
+          "sous",
+          "sous le lit",
+          "在床下"
+        ],
+        [
+          "devant",
+          "devant la porte",
+          "在门前"
+        ],
+        [
+          "derrière",
+          "derrière le canapé",
+          "在沙发后面"
+        ],
+        [
+          "entre ... et ...",
+          "entre le lit et la fenêtre",
+          "在床和窗户之间"
+        ],
+        [
+          "à côté de + le = du",
+          "à côté du salon",
+          "在客厅旁边"
+        ],
+        [
+          "à côté de + les = des",
+          "à côté des chambres",
+          "在卧室（复数）旁边"
+        ],
+        [
+          "en face de + la",
+          "en face de la fenêtre",
+          "在窗户对面"
+        ],
+        [
+          "en face de + l'",
+          "en face de l'ascenseur",
+          "在电梯对面"
+        ],
+        [
+          "au-dessus de",
+          "au-dessus du lit",
+          "在床的上方"
+        ],
+        [
+          "au milieu de",
+          "au milieu de la pièce",
+          "在房间中间"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le lait est dans le frigo.",
+          "fa": "牛奶在冰箱里。"
+        },
+        {
+          "fr": "Mon téléphone est sur la table.",
+          "fa": "我的手机在桌子上。"
+        },
+        {
+          "fr": "La salle de bain est entre la chambre et la cuisine.",
+          "fa": "浴室在卧室和厨房之间。"
+        },
+        {
+          "fr": "La cuisine est à côté du salon.",
+          "fa": "厨房在客厅旁边。"
+        },
+        {
+          "fr": "Le canapé est en face de la fenêtre.",
+          "fa": "沙发在窗户对面。"
+        },
+        {
+          "fr": "Les toilettes sont à côté des chambres.",
+          "fa": "厕所在卧室旁边。"
+        },
+        {
+          "fr": "La table est au milieu de la pièce.",
+          "fa": "桌子在房间中间。"
+        },
+        {
+          "fr": "Où sont mes chaussures ? Sous le lit !",
+          "fa": "我的鞋在哪儿？在床底下！"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le lait est ___ le frigo.",
+          "answer": "dans",
+          "options": [
+            "dans",
+            "à côté",
+            "en face",
+            "au-dessus"
+          ],
+          "fa": "牛奶在冰箱里。",
+          "why": "dans（在……里）是简单介词，直接接冠词；其他三个选项缺了 de，不完整。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La cuisine est à côté ___ salon.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de la",
+            "de",
+            "des"
+          ],
+          "fa": "厨房在客厅旁边。",
+          "why": "salon 是阳性，de + le 一定变成 du。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le canapé est en face ___ fenêtre.",
+          "answer": "de la",
+          "options": [
+            "de la",
+            "du",
+            "des",
+            "la"
+          ],
+          "fa": "沙发在窗户对面。",
+          "why": "fenêtre 是阴性，de + la 保持不变：de la。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les toilettes sont à côté ___ chambres.",
+          "answer": "des",
+          "options": [
+            "des",
+            "du",
+            "de la",
+            "les"
+          ],
+          "fa": "厕所在卧室旁边。",
+          "why": "chambres 是复数，de + les 一定变成 des。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mon téléphone est ___ la table.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "en face",
+            "au milieu",
+            "à côté"
+          ],
+          "fa": "我的手机在桌子上。",
+          "why": "“在……上”= sur，是直接接冠词的简单介词；其他选项都需要 de。"
+        },
+        {
+          "type": "choice",
+          "q": "“猫在床下面”用法语怎么说？",
+          "options": [
+            "Le chat est sur le lit.",
+            "Le chat est sous le lit.",
+            "Le chat est dans le lit."
+          ],
+          "answer": 1,
+          "why": "sous 是“下面”；sur 是“上面”，dans 是“里面”。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个是正确的？",
+          "options": [
+            "sur table",
+            "sur de la table",
+            "sur la table"
+          ],
+          "answer": 2,
+          "why": "sur 后面直接接冠词和名词：不加 de，也不能省掉冠词。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个是正确的？",
+          "options": [
+            "à côté du lit",
+            "à côté de le lit",
+            "à côté le lit"
+          ],
+          "answer": 0,
+          "why": "在多词介词里，de + le 一定变成 du：à côté du lit。"
+        },
+        {
+          "type": "order",
+          "fr": "Les toilettes sont à côté de la cuisine.",
+          "fa": "厕所在厨房旁边。"
+        },
+        {
+          "type": "order",
+          "fr": "Mes chaussures sont sous le lit.",
+          "fa": "我的鞋在床底下。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Mon téléphone est sur de la table.",
+          "right": "Mon téléphone est sur la table.",
+          "why": "sur 是简单介词，从不带 de。"
+        },
+        {
+          "wrong": "La cuisine est à côté de le salon.",
+          "right": "La cuisine est à côté du salon.",
+          "why": "de + le 一定合并成 du。"
+        },
+        {
+          "wrong": "Le lit est à côté la fenêtre.",
+          "right": "Le lit est à côté de la fenêtre.",
+          "why": "à côté 不带 de 不完整：à côté de + 名词。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La place et l'accord de l'adjectif",
+        "fa": "形容词的位置和配合"
+      },
+      "explain": "**形容词放在哪里？**\n形容词用来描述名词：大的、亮的、新的。中文的形容词总在名词**前面**（“大房间”“白桌子”），法语却正好相反：大多数形容词放在名词**后面**，特别是颜色、国籍和较长的形容词：un canapé **noir**（黑沙发）、une table **blanche**（白桌子）、une cuisine **moderne**（现代厨房）、une ville **chinoise**（中国城市）。但有几个短小常用的形容词放在名词**前面**：**petit、grand、bon、mauvais、beau、joli、nouveau、vieux、jeune**。例如 un **petit** salon（小客厅）、une **grande** cuisine（大厨房）、un **nouveau** canapé（新沙发）、un **vieux** lit（旧床）。把这个短名单背下来；不在名单里的形容词都放在名词后面。\n\n**配合：阴阳性和单复数**\n法语形容词要和名词的性、数一致。基本规则：\n阳性单数：原形 → un salon **clair**\n阴性：加 **e** → une chambre **claire**\n复数：加 **s** → deux canapés **noirs**\n阴性复数：两个都加 → deux chaises **noires**\n如果形容词本身以 e 结尾，阴性不变：un salon **moderne**、une cuisine **moderne**。阴性的 e 常常让末尾原本不发音的辅音发出来：grand 的 d 不发音，grande 的 d 要发音；petit 的 t 不发音，petite 的 t 要发音。所以每个名词都要连同冠词一起记，才知道它的性别：le lit、la table、les chaises。\n\n**不规则形容词**\n几个常用形容词不按普通规则变化：\nblanc → **blanche**\nbeau → **belle**（复数：beaux、belles）\nnouveau → **nouvelle**（复数：nouveaux、nouvelles）\nvieux → **vieille**（复数：vieux、vieilles）\n特别注意：beau、nouveau、vieux 放在以元音（或哑音 h）开头的阳性单数名词**前面**时，要换成 **bel**、**nouvel**、**vieil**，这样读起来更顺，因为两个元音连在一起不好读：un **bel** appartement、un **nouvel** ascenseur、un **vieil** escalier。bel、nouvel、vieil 的发音和 belle、nouvelle、vieille 完全一样。\n\n**中国学生的常见错误**\n中文形容词永远不变（大房间、几个大房间），所以中国学生常常一律用阳性单数，说成 deux chaises noir；正确的是 deux chaises **noires**。说形容词之前先问两个问题：名词是阳性还是阴性？单数还是复数？比如 les fenêtres 是阴性复数，所以是 les fenêtres blanches；le canapé 是阳性单数，所以是 le canapé blanc。第二个错误是位置：受中文影响，把颜色放到前面，说成 un noir canapé；颜色要放在名词后面：un canapé **noir**。反过来，petit 属于放在前面的短形容词：une **petite** chambre，不说 une chambre petite。第三个错误是 un beau appartement，应该说 un **bel** appartement；同样，un nouvel ascenseur 和 un vieil escalier 也不能说成 nouveau 或 vieux。",
+      "table": [
+        [
+          "petit · petits",
+          "petite · petites",
+          "小的"
+        ],
+        [
+          "grand · grands",
+          "grande · grandes",
+          "大的"
+        ],
+        [
+          "noir · noirs",
+          "noire · noires",
+          "黑色的"
+        ],
+        [
+          "clair · clairs",
+          "claire · claires",
+          "明亮的"
+        ],
+        [
+          "moderne · modernes",
+          "moderne · modernes",
+          "现代的"
+        ],
+        [
+          "blanc · blancs",
+          "blanche · blanches",
+          "白色的"
+        ],
+        [
+          "beau (bel) · beaux",
+          "belle · belles",
+          "漂亮的"
+        ],
+        [
+          "nouveau (nouvel) · nouveaux",
+          "nouvelle · nouvelles",
+          "新的"
+        ],
+        [
+          "vieux (vieil) · vieux",
+          "vieille · vieilles",
+          "旧的；老的"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'ai une grande chambre et un petit salon.",
+          "fa": "我有一间大卧室和一个小客厅。"
+        },
+        {
+          "fr": "C'est une cuisine moderne et claire.",
+          "fa": "这是一间现代又明亮的厨房。"
+        },
+        {
+          "fr": "Il y a deux chaises noires sur le balcon.",
+          "fa": "阳台上有两把黑色的椅子。"
+        },
+        {
+          "fr": "La table blanche est dans la cuisine.",
+          "fa": "白色的桌子在厨房里。"
+        },
+        {
+          "fr": "J'adore ma nouvelle table.",
+          "fa": "我非常喜欢我的新桌子。"
+        },
+        {
+          "fr": "C'est un bel appartement.",
+          "fa": "这是一套漂亮的公寓。"
+        },
+        {
+          "fr": "Nous habitons dans un vieil appartement.",
+          "fa": "我们住在一套老公寓里。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'ai une ___ cuisine.",
+          "answer": "grande",
+          "options": [
+            "grande",
+            "grand",
+            "grands",
+            "grandes"
+          ],
+          "fa": "我有一间大厨房。",
+          "why": "grand 放在名词前面；cuisine 是阴性单数，所以加 e：grande。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a deux chaises ___ dans le salon.",
+          "answer": "noires",
+          "options": [
+            "noires",
+            "noir",
+            "noire",
+            "noirs"
+          ],
+          "fa": "客厅里有两把黑色的椅子。",
+          "why": "颜色放在名词后面；chaises 是阴性复数，所以加 e 和 s：noires。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est un ___ appartement.",
+          "answer": "bel",
+          "options": [
+            "bel",
+            "beau",
+            "belle",
+            "beaux"
+          ],
+          "fa": "这是一套漂亮的公寓。",
+          "why": "appartement 是阳性单数，以元音开头，所以 beau 变成 bel。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ma chambre est ___.",
+          "answer": "claire",
+          "options": [
+            "claire",
+            "clair",
+            "clairs",
+            "claires"
+          ],
+          "fa": "我的卧室很亮。",
+          "why": "chambre 是阴性单数，所以 clair 加 e：claire。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'adore ma ___ table.",
+          "answer": "nouvelle",
+          "options": [
+            "nouvelle",
+            "nouveau",
+            "nouvel",
+            "nouveaux"
+          ],
+          "fa": "我非常喜欢我的新桌子。",
+          "why": "table 是阴性，nouveau 的不规则阴性形式是 nouvelle。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个是正确的？",
+          "options": [
+            "un noir canapé",
+            "un canapé noire",
+            "un canapé noir"
+          ],
+          "answer": 2,
+          "why": "颜色放在名词后面，canapé 是阳性，所以 noir 不加 e。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个是正确的？",
+          "options": [
+            "une chambre petite",
+            "une petite chambre",
+            "une petit chambre"
+          ],
+          "answer": 1,
+          "why": "petit 是放在名词前面的短形容词，配阴性的 chambre 要变成 petite。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个是正确的？",
+          "options": [
+            "un vieil escalier",
+            "un vieux escalier",
+            "une vieille escalier"
+          ],
+          "answer": 0,
+          "why": "escalier 是阳性单数，以元音开头，所以 vieux 变成 vieil。"
+        },
+        {
+          "type": "order",
+          "fr": "Il y a un grand lit dans la chambre.",
+          "fa": "卧室里有一张大床。"
+        },
+        {
+          "type": "order",
+          "fr": "C'est un bel appartement très clair.",
+          "fa": "这是一套非常明亮的漂亮公寓。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai une chambre petit.",
+          "right": "J'ai une petite chambre.",
+          "why": "petit 是放在名词前面的短形容词，配阴性的 chambre 要变成 petite。"
+        },
+        {
+          "wrong": "Il y a deux chaises noir.",
+          "right": "Il y a deux chaises noires.",
+          "why": "chaises 是阴性复数，形容词要同时加 e 和 s。"
+        },
+        {
+          "wrong": "C'est un beau appartement.",
+          "right": "C'est un bel appartement.",
+          "why": "在以元音开头的阳性单数名词前，beau 要变成 bel。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Le nouvel appartement de Lina",
+      "fa": "Lina 的新公寓"
+    },
+    "context": "Lina 刚在蒙特利尔租了一套公寓。Hugo 第一次来看她，Lina 带他参观。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Salut Lina ! C'est ton nouvel appartement ?",
+        "fa": "嗨，Lina！这是你的新公寓吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui ! Entre ! Voici le salon : il est petit, mais très clair.",
+        "fa": "对！进来吧！这是客厅：不大，但是很亮。"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "J'aime bien ce canapé bleu. Et la cuisine, elle est où ?",
+        "fa": "我挺喜欢这张蓝色沙发。那厨房在哪儿？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Elle est à côté du salon. Il y a une table et quatre chaises.",
+        "fa": "在客厅旁边。有一张桌子和四把椅子。"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Il y a combien de chambres ?",
+        "fa": "有几间卧室？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Une chambre seulement, avec un grand lit sous la fenêtre.",
+        "fa": "只有一间卧室，窗户下面有一张大床。"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Et tu as un balcon ?",
+        "fa": "你有阳台吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Non, pas de balcon. Et il n'y a pas d'ascenseur : j'habite au troisième étage !",
+        "fa": "没有，没有阳台。也没有电梯：我住在三楼！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 的客厅怎么样？",
+        "options": [
+          "小，但是很亮",
+          "又大又亮",
+          "又小又暗"
+        ],
+        "answer": 0,
+        "why": "Lina 说“il est petit, mais très clair”。"
+      },
+      {
+        "q": "厨房在哪里？",
+        "options": [
+          "在卧室对面",
+          "在客厅旁边",
+          "在浴室旁边"
+        ],
+        "answer": 1,
+        "why": "Lina 说“Elle est à côté du salon”。"
+      },
+      {
+        "q": "床在哪里？",
+        "options": [
+          "在门旁边",
+          "在窗户对面",
+          "在窗户下面"
+        ],
+        "answer": 2,
+        "why": "“un grand lit sous la fenêtre”：sous 是“下面”。"
+      },
+      {
+        "q": "关于 Lina 的公寓，哪一句是对的？",
+        "options": [
+          "有阳台",
+          "没有电梯",
+          "在一楼"
+        ],
+        "answer": 1,
+        "why": "Lina 说“pas de balcon”“il n'y a pas d'ascenseur”和“au troisième étage”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Appartement à louer",
+      "fa": "公寓出租"
+    },
+    "kind": "annonce",
+    "fr": "À louer : bel appartement à Montréal\n\nGrand appartement très clair, au deuxième étage. Il y a deux chambres, un salon, une cuisine moderne avec un frigo et une salle de bain avec douche. Petit balcon. Il n'y a pas d'ascenseur.\nL'appartement est à côté du métro et en face d'un parc.\nPrix : 1 450 $ par mois, avec le chauffage.\nTéléphone : 514 555-0142",
+    "fa": "出租：蒙特利尔漂亮公寓\n\n公寓宽敞、非常明亮，位于二楼。有两间卧室、一个客厅、一个带冰箱的现代厨房和一个带淋浴的浴室。小阳台。没有电梯。\n公寓在地铁旁边，对面是一个公园。\n价格：每月 1450 加元，含暖气费。\n电话：514 555-0142",
+    "questions": [
+      {
+        "q": "这篇文字是什么？",
+        "options": [
+          "公寓出租广告",
+          "写给房东的信",
+          "家具出售广告"
+        ],
+        "answer": 0,
+        "why": "文章开头是“À louer”，意思是“出租”。"
+      },
+      {
+        "q": "公寓有几间卧室？",
+        "options": [
+          "一间",
+          "两间",
+          "三间"
+        ],
+        "answer": 1,
+        "why": "文中写着：“Il y a deux chambres”。"
+      },
+      {
+        "q": "公寓没有什么？",
+        "options": [
+          "阳台",
+          "淋浴",
+          "电梯"
+        ],
+        "answer": 2,
+        "why": "“Il n'y a pas d'ascenseur”；但有“Petit balcon”和“douche”。"
+      },
+      {
+        "q": "公寓在哪里？",
+        "options": [
+          "在地铁旁边，公园对面",
+          "在地铁对面",
+          "在一所学校旁边"
+        ],
+        "answer": 0,
+        "why": "“à côté du métro et en face d'un parc”：在地铁旁边，在一个公园对面。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "deux 和 heure 里的 eu",
+    "explain": "普通话里没有这两个音，中国学生常把 eu 读成 ou、e 或者英语的 “er”。\n\n**闭口 eu /ø/：** 舌头保持发 e（“鹅”的口型偏前，像拼音 ê）的位置，同时把嘴唇撅圆，像发 ü 那样：deux、bleu、peu、vieux、monsieur。通常出现在音节末尾。\n**开口 eu /œ/：** 动作一样，但嘴张得更大：heure、sœur、neuf、meuble、ascenseur。通常出现在一个发音的辅音之前。\n\n两种音的拼写都是 **eu** 或 **œu**。注意：不能加卷舌，heure 不是“厄儿”。\n\n小心别把 deux（2）读成 douze（12）的 ou：douze 是拼音 u，deux 是撅嘴的 eu。同样，bleu 也不是“不录”。",
+    "examples": [
+      {
+        "fr": "deux / douze",
+        "fa": "2 / 12：前者是 eu，后者是 ou（拼音 u）"
+      },
+      {
+        "fr": "un peu bleu",
+        "fa": "有点蓝：闭口 eu，嘴唇撅圆"
+      },
+      {
+        "fr": "une heure / ma sœur",
+        "fa": "一个小时 / 我的姐妹：开口 eu"
+      },
+      {
+        "fr": "un vieux meuble",
+        "fa": "一件旧家具：先闭口 eu，再开口 eu"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 4 到 5 句话描述你的家或公寓：有几个房间，有哪些家具，分别在什么位置。",
+    "minWords": 25,
+    "model": "J'habite dans un petit appartement à Montréal. Il y a une chambre, un salon et une cuisine. Dans le salon, il y a un canapé bleu et une grande fenêtre. Mon lit est à côté de la porte. J'aime mon appartement : il est très clair.",
+    "checklist": [
+      "我用了 il y a",
+      "我至少写了两个位置介词（dans、sur、à côté de……）",
+      "形容词和名词做了配合（une grande fenêtre）",
+      "我把 petit、grand 这类短形容词放在了名词前面"
+    ]
+  },
+  "speaking": {
+    "prompt": "描述你自己的房间：有哪些家具，分别在哪里？（3 到 4 句）",
+    "model": "Ma chambre est petite mais claire. Il y a un lit, une table et une chaise. La table est devant la fenêtre. Mon téléphone est sur la table.",
+    "hints": [
+      "Dans ma chambre, il y a ...",
+      "... est à côté de ...",
+      "... est sur / sous ..."
+    ]
+  },
+  "tefTip": "TEF Canada 口语 A 部分要你就一则广告（比如公寓出租）提问。本课词汇正好用得上：Il y a un ascenseur ? C'est à quel étage ? Il y a combien de pièces ? 记得问清 étage 的算法，加拿大和中国的楼层叫法不一样。"
+}

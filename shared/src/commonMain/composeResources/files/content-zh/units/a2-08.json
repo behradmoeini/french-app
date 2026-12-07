@@ -1,0 +1,971 @@
+{
+  "id": "a2-08",
+  "level": "A2",
+  "order": 8,
+  "emoji": "✈️",
+  "title": {
+    "fr": "Voyager",
+    "fa": "旅行与预订",
+    "en": "Travelling"
+  },
+  "goals": [
+    "能订票、订酒店房间，询问发车时间和站台",
+    "能说明旅途中的问题（晚点、取消、误车），并请求解决办法",
+    "会用代词 y 和副词 déjà、jamais、encore 谈自己的旅行经历"
+  ],
+  "vocab": [
+    {
+      "fr": "le billet",
+      "fa": "票",
+      "en": "ticket",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai acheté mon billet sur Internet.",
+        "fa": "我在网上买了票。"
+      },
+      "note": "词尾 t 不发音：读作 [bijɛ]。"
+    },
+    {
+      "fr": "l'aller-retour",
+      "fa": "往返票",
+      "en": "round trip",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un aller-retour pour Québec, s'il vous plaît.",
+        "fa": "请给我一张去魁北克城的往返票。"
+      }
+    },
+    {
+      "fr": "l'aller simple",
+      "fa": "单程票",
+      "en": "one-way ticket",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends un aller simple pour Ottawa.",
+        "fa": "我买一张去渥太华的单程票。"
+      }
+    },
+    {
+      "fr": "réserver",
+      "fa": "预订",
+      "en": "to book",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous avons réservé une chambre à Québec.",
+        "fa": "我们在魁北克城订了一个房间。"
+      },
+      "note": "名词是 la réservation（阴性，所有 -tion 结尾的词都是阴性）。"
+    },
+    {
+      "fr": "annuler",
+      "fa": "取消",
+      "en": "to cancel",
+      "pos": "v",
+      "ex": {
+        "fr": "Je dois annuler ma réservation.",
+        "fa": "我得取消我的预订。"
+      }
+    },
+    {
+      "fr": "le vol",
+      "fa": "航班",
+      "en": "flight",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vol pour Vancouver est très long.",
+        "fa": "去温哥华的航班很长。"
+      },
+      "note": "le vol 也有“偷窃”的意思，看上下文就知道是哪个。"
+    },
+    {
+      "fr": "l'aéroport",
+      "fa": "机场",
+      "en": "airport",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je vais à l'aéroport en taxi.",
+        "fa": "我坐出租车去机场。"
+      }
+    },
+    {
+      "fr": "la gare",
+      "fa": "火车站",
+      "en": "train station",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La gare est près du centre-ville.",
+        "fa": "火车站在市中心附近。"
+      },
+      "note": "火车站是 la gare，地铁站是 la station，公交车站是 l'arrêt。"
+    },
+    {
+      "fr": "le train",
+      "fa": "火车",
+      "en": "train",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le train pour Québec part à midi.",
+        "fa": "去魁北克城的火车中午出发。"
+      },
+      "note": "t 和 r 之间不要加元音：读 [tʁɛ̃]，一个音节，结尾是鼻化元音，不要读成“特兰”。"
+    },
+    {
+      "fr": "le quai",
+      "fa": "站台",
+      "en": "platform",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le train part du quai numéro trois.",
+        "fa": "火车从三号站台出发。"
+      },
+      "note": "发音：[ke]，qu 读 k，ai 读 [e]。"
+    },
+    {
+      "fr": "le départ",
+      "fa": "出发；发车",
+      "en": "departure",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le départ est à sept heures.",
+        "fa": "七点出发。"
+      }
+    },
+    {
+      "fr": "l'arrivée",
+      "fa": "到达",
+      "en": "arrival",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "À l'arrivée, nous avons pris un taxi.",
+        "fa": "到了以后，我们打了一辆出租车。"
+      }
+    },
+    {
+      "fr": "le retard",
+      "fa": "晚点；延误",
+      "en": "delay",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le train a vingt minutes de retard.",
+        "fa": "火车晚点二十分钟。"
+      },
+      "note": "en retard 表示“迟到”（Je suis en retard）；avoir du retard 表示“晚点、延误”。"
+    },
+    {
+      "fr": "à l'heure",
+      "fa": "准时",
+      "en": "on time",
+      "pos": "expr",
+      "ex": {
+        "fr": "L'avion est parti à l'heure.",
+        "fa": "飞机准时起飞了。"
+      }
+    },
+    {
+      "fr": "la correspondance",
+      "fa": "转机；换乘",
+      "en": "connection",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai une correspondance à Toronto.",
+        "fa": "我要在多伦多转机。"
+      }
+    },
+    {
+      "fr": "les bagages",
+      "fa": "行李",
+      "en": "luggage",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez combien de bagages, madame ?",
+        "fa": "女士，您有几件行李？"
+      },
+      "note": "-age 结尾的词一般是阳性。通常用复数。"
+    },
+    {
+      "fr": "le passeport",
+      "fa": "护照",
+      "en": "passport",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "N'oubliez pas votre passeport !",
+        "fa": "别忘了带护照！"
+      }
+    },
+    {
+      "fr": "le guichet",
+      "fa": "售票窗口；柜台",
+      "en": "ticket counter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le guichet ouvre à six heures.",
+        "fa": "售票窗口六点开门。"
+      },
+      "note": "gu 读 [g]，词尾 t 不发音：读作 [giʃɛ]。"
+    },
+    {
+      "fr": "l'hôtel",
+      "fa": "酒店；旅馆",
+      "en": "hotel",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'hôtel est en face de la gare.",
+        "fa": "酒店在火车站对面。"
+      },
+      "note": "h 不发音，要省音：l'hôtel，读 [lotɛl]。"
+    },
+    {
+      "fr": "complet",
+      "fa": "满的；客满",
+      "en": "full; fully booked",
+      "pos": "adj",
+      "ex": {
+        "fr": "Désolé, l'hôtel est complet ce soir.",
+        "fa": "抱歉，酒店今晚客满。"
+      },
+      "note": "阴性：complète。"
+    },
+    {
+      "fr": "le séjour",
+      "fa": "逗留；住宿期间",
+      "en": "stay",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Bon séjour à Montréal, madame !",
+        "fa": "女士，祝您在蒙特利尔过得愉快！"
+      }
+    },
+    {
+      "fr": "la nuit",
+      "fa": "夜；晚（住宿天数）",
+      "en": "night",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je voudrais une chambre pour trois nuits.",
+        "fa": "我想订一个房间，住三晚。"
+      },
+      "note": "le soir 是傍晚、晚上；la nuit 是睡觉的夜里，也是酒店算“几晚”的单位。"
+    },
+    {
+      "fr": "l'hébergement",
+      "fa": "住处；住宿",
+      "en": "accommodation",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un hébergement pas cher à Québec.",
+        "fa": "我在魁北克城找便宜的住处。"
+      },
+      "note": "h 不发音：读 [ebɛʁʒəmɑ̃]。-ment 结尾的名词是阳性。"
+    },
+    {
+      "fr": "le siège",
+      "fa": "座位",
+      "en": "seat",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon siège est à côté de la fenêtre.",
+        "fa": "我的座位靠窗。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je voudrais réserver une chambre.",
+      "fa": "我想订一个房间。",
+      "en": "I would like to book a room."
+    },
+    {
+      "fr": "Un aller-retour pour Québec, s'il vous plaît.",
+      "fa": "请给我一张去魁北克城的往返票。",
+      "en": "A round trip to Québec, please."
+    },
+    {
+      "fr": "À quelle heure part le prochain train ?",
+      "fa": "下一班火车几点开？",
+      "en": "What time does the next train leave?"
+    },
+    {
+      "fr": "Le train part de quel quai ?",
+      "fa": "火车从哪个站台出发？",
+      "en": "Which platform does the train leave from?"
+    },
+    {
+      "fr": "Mon vol est annulé.",
+      "fa": "我的航班取消了。",
+      "en": "My flight is cancelled."
+    },
+    {
+      "fr": "J'ai manqué ma correspondance.",
+      "fa": "我没赶上转机。",
+      "en": "I missed my connection."
+    },
+    {
+      "fr": "Vous y allez comment ?",
+      "fa": "您怎么去那儿？",
+      "en": "How are you getting there?"
+    },
+    {
+      "fr": "J'y vais en train.",
+      "fa": "我坐火车去那儿。",
+      "en": "I'm going there by train."
+    },
+    {
+      "fr": "Vous avez déjà visité Québec ?",
+      "fa": "您去过魁北克城吗？",
+      "en": "Have you ever visited Québec?"
+    },
+    {
+      "fr": "Je n'ai jamais pris le train ici.",
+      "fa": "我在这儿从来没坐过火车。",
+      "en": "I have never taken the train here."
+    },
+    {
+      "fr": "Je n'ai pas encore réservé l'hôtel.",
+      "fa": "我还没订酒店。",
+      "en": "I haven't booked the hotel yet."
+    },
+    {
+      "fr": "Le petit déjeuner est compris ?",
+      "fa": "含早餐吗？",
+      "en": "Is breakfast included?"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le pronom y",
+        "fa": "代词 y =“那儿”"
+      },
+      "explain": "**y =“那儿”**\n一个地点已经说过，再提到时就不重复，而是用 **y** 代替。 y 代替的是由 **à 、 en 、 dans 、 chez 或 sur** 引出的地点，大致相当于中文的“那儿、去那儿、在那儿”：\nTu vas **à la gare** ? — Oui, j'**y** vais.\nVous habitez **à Montréal** ? — Oui, nous **y** habitons.\nElle habite **en Chine**. → Elle **y** habite.\ny 既可以表示“在那儿”，也可以表示“去那儿”；不管动词是 aller 、 habiter 还是 rester 都一样。\n\n**y 放在哪里？**\ny 和其他代词一样，放在 **变位动词前面**， je 在它前面要省音成 **j'y** 。 J'**y** vais demain. 否定句里 ne 放在 y 前面，变成 **n'y** ： Je **n'y** vais **pas**. 有两个动词时（ aller 、 vouloir 、 pouvoir + 不定式）， y 放在 **不定式前面**，因为它是这个不定式的地点： Nous allons **y** rester une semaine. Je vais **y** dormir. 这和你学过的 le 、 la 、 lui 的规则一样。\n\n**passé composé 里的 y**\n在 passé composé 里， y 放在 **助动词**（ avoir 或 être ）前面，不放在过去分词前面：\nJe suis allé à ce restaurant. → J'**y** suis allé hier.\nNous **y** sommes allés l'an dernier.\n否定句中， ne 和 y 一起放在助动词前面， pas 或 jamais 放在助动词后面： Je **n'y** suis **pas** allé. Elle **n'y** est **jamais** allée. （她从来没去过那儿。）记住顺序： ne + y + 助动词 + pas / jamais + 过去分词。\n\n**常见错误，以及和 en 的区别**\n中国学生常把 y 放在句末，就像中文“我明天去那儿”或英语 there 的位置（ Je vais y demain ✗ ），或者干脆不说。中文“我去”可以单说，法语 Je vais. 却是不完整的句子，要说 **J'y vais** 。也不要写 Je y ，永远是 j'y 。别把 y 和 **en** 混淆： en 代替数量（ du café → J'**en** veux bien ）， y 代替地点（ à la gare → J'**y** vais ）。",
+      "table": [
+        [
+          "Je vais à Québec.",
+          "J'y vais.",
+          "我去那儿。"
+        ],
+        [
+          "Elle habite en Chine.",
+          "Elle y habite.",
+          "她住在那儿。"
+        ],
+        [
+          "Il ne va pas à la gare.",
+          "Il n'y va pas.",
+          "他不去那儿。"
+        ],
+        [
+          "Je vais dormir à l'hôtel.",
+          "Je vais y dormir.",
+          "我打算在那儿睡。"
+        ],
+        [
+          "Nous sommes allés chez Marc.",
+          "Nous y sommes allés.",
+          "我们去了那儿。"
+        ],
+        [
+          "Elle n'est jamais allée à Québec.",
+          "Elle n'y est jamais allée.",
+          "她从来没去过那儿。"
+        ],
+        [
+          "Je veux du café.（数量，不是地点）",
+          "J'en veux.",
+          "我想要一些。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Tu connais Québec ? Oui, j'y vais souvent.",
+          "fa": "你了解魁北克城吗？了解，我常去那儿。"
+        },
+        {
+          "fr": "L'hôtel est très calme ; nous y restons trois nuits.",
+          "fa": "酒店很安静，我们在那儿住三晚。"
+        },
+        {
+          "fr": "Vous allez à l'aéroport ? Oui, on y va en taxi.",
+          "fa": "你们去机场吗？对，我们坐出租车去。"
+        },
+        {
+          "fr": "La gare ? Je n'y vais pas aujourd'hui.",
+          "fa": "火车站吗？我今天不去那儿。"
+        },
+        {
+          "fr": "Cet hôtel est complet ; nous ne pouvons pas y dormir.",
+          "fa": "这家酒店客满了，我们没法在那儿住。"
+        },
+        {
+          "fr": "Mon frère habite à Toronto ; j'y suis allé l'été dernier.",
+          "fa": "我哥哥住在多伦多，去年夏天我去过那儿。"
+        },
+        {
+          "fr": "Vancouver ? Ma sœur n'y est jamais allée.",
+          "fa": "温哥华吗？我姐姐从来没去过。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Tu vas à la gare ? Oui, j'___ vais maintenant.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "la",
+            "lui"
+          ],
+          "fa": "你去火车站吗？去，我现在就去。",
+          "why": "à la gare 是地点，所以用 y 代替。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous habitez à Montréal ? Oui, nous ___ habitons depuis deux ans.",
+          "answer": "y",
+          "options": [
+            "en",
+            "y",
+            "le",
+            "leur"
+          ],
+          "fa": "你们住在蒙特利尔吗？是的，我们在那儿住了两年了。",
+          "why": "à Montréal 是地点 → y，放在动词前面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu veux du café ? Oui, j'___ veux bien.",
+          "answer": "en",
+          "options": [
+            "y",
+            "le",
+            "en"
+          ],
+          "fa": "你要咖啡吗？好，我要。",
+          "why": "du café 是数量，不是地点，所以用 en，不用 y。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Je vais y demain.",
+            "J'y vais demain.",
+            "Je y vais demain."
+          ],
+          "answer": 1,
+          "why": "y 放在动词前面，je 在它前面省音成 j'。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个否定句是正确的？",
+          "options": [
+            "Je n'y vais pas.",
+            "Je ne vais y pas.",
+            "Je n'y pas vais."
+          ],
+          "answer": 0,
+          "why": "ne 放在 y 前面，pas 放在动词后面：n'y vais pas。"
+        },
+        {
+          "type": "choice",
+          "q": "“我们去年去过那儿。”",
+          "options": [
+            "Nous sommes y allés l'an dernier.",
+            "Nous sommes allés y l'an dernier.",
+            "Nous y sommes allés l'an dernier."
+          ],
+          "answer": 2,
+          "why": "passé composé 里，代词 y 放在助动词（sommes）前面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'hôtel est bien ? Oui, nous allons ___ rester une semaine.",
+          "answer": "y",
+          "options": [
+            "la",
+            "lui",
+            "y",
+            "leur"
+          ],
+          "fa": "酒店好吗？好，我们打算在那儿住一个星期。",
+          "why": "有两个动词时，y 放在不定式（rester）前面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu connais ce restaurant ? Oui, j'___ suis allé hier.",
+          "answer": "y",
+          "options": [
+            "en",
+            "y",
+            "lui",
+            "le"
+          ],
+          "fa": "你知道这家餐馆吗？知道，我昨天去过。",
+          "why": "“去那家餐馆”是地点 → y，passé composé 里放在助动词（suis）前面。"
+        },
+        {
+          "type": "order",
+          "fr": "J'y vais avec ma sœur.",
+          "fa": "我和姐姐一起去那儿。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle n'y est jamais allée.",
+          "fa": "她从来没去过那儿。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je vais y demain.",
+          "right": "J'y vais demain.",
+          "why": "y 放在变位动词前面，不放在后面。"
+        },
+        {
+          "wrong": "Je y vais en train.",
+          "right": "J'y vais en train.",
+          "why": "je 在 y 前面要省音：j'y。"
+        },
+        {
+          "wrong": "Nous sommes y allés l'an dernier.",
+          "right": "Nous y sommes allés l'an dernier.",
+          "why": "passé composé 里，y 放在助动词前面。"
+        },
+        {
+          "wrong": "Tu veux du café ? Oui, j'y veux bien.",
+          "right": "Tu veux du café ? Oui, j'en veux bien.",
+          "why": "数量用 en；y 只代替地点。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La place de déjà, jamais, encore",
+        "fa": "déjà、jamais、encore 的位置"
+      },
+      "explain": "**谈经历的三个副词**\n询问或谈论经历（比如旅行）时，这三个副词非常常用：\n**déjà** = 已经；曾经……过： Vous avez **déjà** pris le train ?\n**ne … jamais** = 从来没有、从不： Je **n'**ai **jamais** pris l'avion.\n**ne … pas encore** = 还没有： Je **n'**ai **pas encore** réservé.\n**encore** 用在肯定句里（没有 ne ），意思是“还、仍然”或“又、再”： Il dort **encore**. （他还在睡。）规范法语里， jamais 和 pas encore 一定要和 ne 一起用。\n\n**简单时态里副词的位置**\n在只有一个词的时态里（现在时、 futur simple ），副词放在 **动词后面**，不像中文那样放在动词前面：\nJe prends **souvent** le train. （ souvent = 经常）\nIl est **encore** à l'aéroport.\nJe **ne** prends **jamais** l'avion.\n否定句里 ne 放在动词前面， jamais 或 pas encore 放在动词后面： Le vol **n'**est **pas encore** complet. 中文说“我经常坐火车”，副词在动词前；法语说 Je souvent prends 就错了。\n\n**passé composé 里副词的位置**\n在 passé composé 里，这些短副词放在 **助动词和过去分词之间**：\nJ'ai **déjà** réservé. （我已经订好了。）\nJe n'ai **jamais** pris le train.\nLe train n'est **pas encore** arrivé.\n否定句的顺序： ne + 助动词 + jamais / pas encore + 过去分词。和 y 一起用也是这样： Elle **n'y** est **jamais** allée. 回答 “Tu as déjà … ?” 的简短说法： Oui, déjà. / Non, jamais. / Non, pas encore.\n\n**两个常见错误**\n第一，把副词放在句末或过去分词后面，像英语那样： J'ai visité déjà Toronto ✗ → J'ai **déjà** visité Toronto ✓。也别按中文“我已经去过”的语序放到最前面： Déjà j'ai visité ✗。第二，中文“从来没”里有“没”，学生就把 pas 和 jamais 一起用： Je n'ai pas jamais ✗。 jamais 本身就代替了 pas ： Je n'ai **jamais** pris l'avion ✓。但 pas encore 要一起用，因为 encore 本身不是否定词。",
+      "table": [
+        [
+          "déjà",
+          "J'ai déjà visité Québec.",
+          "我已经去过魁北克城。"
+        ],
+        [
+          "ne … jamais",
+          "Je n'ai jamais pris le train.",
+          "我从来没坐过火车。"
+        ],
+        [
+          "ne … pas encore",
+          "Je n'ai pas encore réservé.",
+          "我还没预订。"
+        ],
+        [
+          "encore（肯定句）",
+          "Il est encore à l'aéroport.",
+          "他还在机场。"
+        ],
+        [
+          "souvent（简单时态）",
+          "Je prends souvent le train.",
+          "我经常坐火车。"
+        ],
+        [
+          "ne … jamais（简单时态）",
+          "Je ne prends jamais l'avion.",
+          "我从来不坐飞机。"
+        ],
+        [
+          "ne + y + … jamais",
+          "Elle n'y est jamais allée.",
+          "她从来没去过那儿。"
+        ],
+        [
+          "简短回答",
+          "Oui, déjà. / Non, jamais. / Non, pas encore."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Vous avez déjà pris le train au Canada ?",
+          "fa": "您在加拿大坐过火车吗？"
+        },
+        {
+          "fr": "Non, je n'ai jamais pris le train ici.",
+          "fa": "没有，我在这儿从来没坐过火车。"
+        },
+        {
+          "fr": "Nous n'avons pas encore acheté les billets.",
+          "fa": "我们还没买票。"
+        },
+        {
+          "fr": "Le train n'est pas encore arrivé.",
+          "fa": "火车还没到。"
+        },
+        {
+          "fr": "Je prends souvent le train le soir.",
+          "fa": "我晚上经常坐火车。"
+        },
+        {
+          "fr": "Mon vol a du retard : je suis encore à l'aéroport.",
+          "fa": "我的航班晚点了：我还在机场。"
+        },
+        {
+          "fr": "Tu as déjà réservé l'hôtel ? — Non, pas encore.",
+          "fa": "你订好酒店了吗？——还没有。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "J'ai visité déjà Toronto.",
+            "J'ai déjà visité Toronto.",
+            "Déjà j'ai visité Toronto."
+          ],
+          "answer": 1,
+          "why": "passé composé 里，déjà 放在 ai 和 visité 之间。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu connais Vancouver ? Non, je n'ai ___ visité cette ville.",
+          "answer": "jamais",
+          "options": [
+            "déjà",
+            "souvent",
+            "jamais"
+          ],
+          "fa": "你了解温哥华吗？不了解，我从来没去过这座城市。",
+          "why": "和 ne 搭配构成否定的只有 jamais：ne … jamais = 从来没有。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le train n'est pas ___ arrivé : il a vingt minutes de retard.",
+          "answer": "encore",
+          "options": [
+            "encore",
+            "déjà",
+            "jamais"
+          ],
+          "fa": "火车还没到：晚点二十分钟。",
+          "why": "ne … pas encore = 还没有。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai ___ acheté mon billet : je pars demain !",
+          "answer": "déjà",
+          "options": [
+            "jamais",
+            "pas encore",
+            "déjà",
+            "pas"
+          ],
+          "fa": "我已经买好票了：明天出发！",
+          "why": "句子里没有 ne，所以不是否定句；只有 déjà（已经）是对的。"
+        },
+        {
+          "type": "choice",
+          "q": "“我还没买票。”",
+          "options": [
+            "Je n'ai pas encore acheté le billet.",
+            "Je n'ai encore acheté pas le billet.",
+            "Je ne pas encore ai acheté le billet."
+          ],
+          "answer": 0,
+          "why": "正确顺序：ne + 助动词 + pas encore + 过去分词。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Je n'ai pas jamais pris l'avion.",
+            "Je n'ai pris jamais l'avion.",
+            "Je n'ai jamais pris l'avion."
+          ],
+          "answer": 2,
+          "why": "jamais 代替 pas，放在 ai 和 pris 之间。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Je prends souvent le train.",
+            "Je souvent prends le train.",
+            "Je prends le souvent train."
+          ],
+          "answer": 0,
+          "why": "简单时态里，副词紧跟在动词后面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il est midi et Paul dort ___ !",
+          "answer": "encore",
+          "options": [
+            "jamais",
+            "encore",
+            "pas encore"
+          ],
+          "fa": "已经中午了，Paul 还在睡！",
+          "why": "句子是肯定句（没有 ne）；encore 表示“还、仍然”。"
+        },
+        {
+          "type": "order",
+          "fr": "Je n'ai jamais pris le train.",
+          "fa": "我从来没坐过火车。"
+        },
+        {
+          "type": "order",
+          "fr": "Nous avons déjà réservé la chambre.",
+          "fa": "我们已经订好房间了。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai visité déjà Toronto.",
+          "right": "J'ai déjà visité Toronto.",
+          "why": "passé composé 里，déjà 放在助动词和过去分词之间。"
+        },
+        {
+          "wrong": "Je n'ai pas jamais pris l'avion.",
+          "right": "Je n'ai jamais pris l'avion.",
+          "why": "jamais 本身就代替了 pas，两者不能一起用。"
+        },
+        {
+          "wrong": "Je souvent prends le train.",
+          "right": "Je prends souvent le train.",
+          "why": "简单时态里，副词放在动词后面，不像中文放在动词前面。"
+        },
+        {
+          "wrong": "Je n'ai encore pas réservé.",
+          "right": "Je n'ai pas encore réservé.",
+          "why": "顺序是固定的：ne … pas encore。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un train annulé",
+      "fa": "取消的火车"
+    },
+    "context": "Lina 在蒙特利尔中央火车站，要去魁北克城，可是她的火车取消了。她和售票窗口的工作人员交谈。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Bonjour monsieur. Mon train pour Québec est annulé. Qu'est-ce que je peux faire ?",
+        "fa": "先生您好。我去魁北克城的火车取消了。我该怎么办？"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Bonjour madame. Oui, il y a beaucoup de neige ce matin. Le prochain train part à treize heures dix.",
+        "fa": "女士您好。是的，今天早上雪很大。下一班火车十三点十分出发。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Il y a encore des places ? Je dois y être avant ce soir.",
+        "fa": "还有座位吗？我今晚之前必须到那儿。"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Oui, il y a encore des places. Vous avez déjà votre billet ?",
+        "fa": "有，还有座位。您已经有票了吗？"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Oui, je l'ai acheté hier sur Internet. Je dois payer quelque chose ?",
+        "fa": "有，我昨天在网上买的。要付钱吗？"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Non, c'est gratuit. Je change votre billet tout de suite. Voilà : voiture quatre, siège douze.",
+        "fa": "不用，免费的。我马上给您换票。好了：四号车厢，十二号座位。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Merci beaucoup. Le train part de quel quai ?",
+        "fa": "非常感谢。火车从哪个站台出发？"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Du quai seize. Vous arriverez à Québec à seize heures trente.",
+        "fa": "十六号站台。您十六点三十分到达魁北克城。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Parfait. J'ai réservé une chambre à l'hôtel du Vieux-Port, mais je n'y suis jamais allée. C'est loin de la gare ?",
+        "fa": "太好了。我在老港酒店订了房间，可是从来没去过。离火车站远吗？"
+      },
+      {
+        "s": "B",
+        "name": "L'agent",
+        "fr": "Non, vous y serez en dix minutes à pied. Bon voyage, madame !",
+        "fa": "不远，走路十分钟就到。女士，一路顺风！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 的火车为什么取消了？",
+        "options": [
+          "因为技术故障",
+          "因为雪很大",
+          "因为火车满了"
+        ],
+        "answer": 1,
+        "why": "工作人员说：“il y a beaucoup de neige ce matin”。"
+      },
+      {
+        "q": "下一班火车几点出发？",
+        "options": [
+          "13:10",
+          "13:16",
+          "16:30"
+        ],
+        "answer": 0,
+        "why": "“Le prochain train part à treize heures dix”。16:30 是到达魁北克城的时间，16 是站台号。"
+      },
+      {
+        "q": "Lina 换票要付多少钱？",
+        "options": [
+          "十二加元",
+          "一张新票的钱",
+          "不用付钱"
+        ],
+        "answer": 2,
+        "why": "工作人员说：“Non, c'est gratuit”。"
+      },
+      {
+        "q": "Lina 的酒店离魁北克城火车站多远？",
+        "options": [
+          "坐出租车十分钟",
+          "走路十分钟",
+          "走路十六分钟"
+        ],
+        "answer": 1,
+        "why": "“vous y serez en dix minutes à pied”：走路十分钟。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Confirmation de réservation",
+      "fa": "酒店预订确认"
+    },
+    "kind": "courriel",
+    "fr": "Objet : Confirmation de votre réservation\n\nBonjour madame Wang,\nNous avons bien reçu votre réservation à l'hôtel du Vieux-Port, à Québec. Vous avez une chambre pour une personne, du vendredi 14 au dimanche 16 février (deux nuits). Le prix est de 120 $ par nuit. Le petit déjeuner est compris : nous le servons de 7 h à 10 h.\nVous pouvez arriver à partir de 15 h. Le dimanche, il faut quitter la chambre avant 11 h.\nVous pouvez annuler gratuitement jusqu'au mercredi 12 février. Après cette date, nous gardons le prix de la première nuit.\nL'hôtel est à dix minutes à pied de la gare. Il n'y a pas de stationnement.\nBon voyage et à bientôt !\nJulien Roy, réception",
+    "fa": "主题：您的预订确认\n\nWang 女士您好：\n我们已收到您在魁北克城老港酒店的预订。您预订了一间单人房，2 月 14 日星期五至 2 月 16 日星期日（两晚）。每晚 120 加元。含早餐：供应时间为 7 点至 10 点。\n您可以在 15 点以后入住。星期日须在 11 点前退房。\n2 月 12 日星期三之前可以免费取消。此日期之后，我们将收取第一晚的房费。\n酒店距离火车站步行十分钟。酒店没有停车场。\n祝您旅途愉快，期待您的光临！\n前台 Julien Roy",
+    "questions": [
+      {
+        "q": "Lina 在酒店住几晚？",
+        "options": [
+          "一晚",
+          "两晚",
+          "三晚"
+        ],
+        "answer": 1,
+        "why": "文中写道：“du vendredi 14 au dimanche 16 février (deux nuits)”。"
+      },
+      {
+        "q": "关于早餐，我们知道什么？",
+        "options": [
+          "已经包含在房费里",
+          "酒店不提供早餐",
+          "供应时间是 7 点到 11 点"
+        ],
+        "answer": 0,
+        "why": "“Le petit déjeuner est compris”，供应时间是 7 点到 10 点，不是 11 点。"
+      },
+      {
+        "q": "如果 Lina 在 2 月 13 日星期四取消预订，会怎样？",
+        "options": [
+          "不用付钱",
+          "要付两晚的钱",
+          "要付第一晚的钱"
+        ],
+        "answer": 2,
+        "why": "免费取消只到 2 月 12 日星期三；“Après cette date, nous gardons le prix de la première nuit”。"
+      },
+      {
+        "q": "星期日 Lina 最晚几点要退房？",
+        "options": [
+          "11 点以前",
+          "10 点以前",
+          "15 点以前"
+        ],
+        "answer": 0,
+        "why": "文中写道：“il faut quitter la chambre avant 11 h”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "三种问句和语调",
+    "explain": "法语的一般疑问句（回答“是／不是”）有三种问法：\n1）只靠语调（口语、随意）：句子和陈述句一样，但句末语调**上扬**。\n2）用 est-ce que（普通，相当于“吗”）：句末语调稍微上扬。\n3）主语和动词倒装（正式）：句末语调上扬。\n但以疑问词开头的问句（où、quand、à quelle heure、combien），疑问词上语调高，句末语调**下降**。\n中文靠句末的“吗、呢”提问，法语第一种问法没有任何疑问词，全靠语调。如果句末不上扬，对方会以为你在陈述，而不是在提问。另外，法语没有声调，只看整句的语调。",
+    "examples": [
+      {
+        "fr": "Vous partez demain ?",
+        "fa": "只靠语调——在 demain 上语调上扬 ↗"
+      },
+      {
+        "fr": "Est-ce que vous partez demain ?",
+        "fa": "用 est-ce que（读作 [ɛskə]）——句末稍微上扬 ↗"
+      },
+      {
+        "fr": "Partez-vous demain ?",
+        "fa": "正式，动词在代词前——句末上扬 ↗"
+      },
+      {
+        "fr": "À quelle heure part le train ?",
+        "fa": "有疑问词——句末下降 ↘"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给一家酒店写一封简短的邮件：说明你要什么样的房间、哪几天，怎么来、什么时候到，再问两个问题（比如早餐和离火车站的距离）。",
+    "minWords": 40,
+    "model": "Bonjour,\nJe voudrais réserver une chambre pour deux personnes du 3 au 6 juillet (trois nuits). Nous arriverons en train vers 18 heures. Est-ce que le petit déjeuner est compris dans le prix ? Est-ce que l'hôtel est loin de la gare ? Je n'ai jamais visité votre ville.\nMerci et bonne journée,\nLina Wang",
+    "checklist": [
+      "我写了日期和住几晚",
+      "我用了 Je voudrais réserver",
+      "我至少问了两个问题，问号前加了空格",
+      "我把 déjà、jamais 或 pas encore 这类副词放在了正确的位置"
+    ]
+  },
+  "speaking": {
+    "prompt": "你在火车站，没赶上火车。向售票窗口的工作人员说明情况，问下一班车几点开，再问能不能换票。",
+    "model": "Bonjour monsieur. J'ai manqué mon train pour Ottawa. À quelle heure part le prochain train ? Est-ce que je peux changer mon billet ? Je dois y être avant dix-huit heures. Le train part de quel quai ?",
+    "hints": [
+      "J'ai manqué mon train pour ...",
+      "À quelle heure part ... ?",
+      "Est-ce que je peux changer ... ?",
+      "Je dois y être avant ..."
+    ]
+  },
+  "tefTip": "TEF Canada 听力部分常有火车站和机场的广播。annulé、en retard、quai、correspondance 这些词通常直接告诉你广播的目的；听的时候先抓这些词，再听时间和号码。"
+}

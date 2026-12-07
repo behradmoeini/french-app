@@ -1,0 +1,1420 @@
+{
+  "prompts": [
+    {
+      "id": "eo-a-01",
+      "section": "A",
+      "title": "Emploi d'été dans un café",
+      "document": "CAFÉ-TERRASSE LES TROIS ÉRABLES (Vieux-Québec)\nRecherche serveurs et serveuses pour la saison d'été\nTemps plein ou temps partiel\nExpérience souhaitée, bonne humeur indispensable\nSalaire intéressant + pourboires\nAppelez Mme Fortin : 418 555-0142",
+      "prompt": "Vous avez lu cette annonce pour un emploi d'été dans un café et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你看到魁北克老城一家咖啡馆夏季招聘服务员的广告，很感兴趣。你打电话给 Fortin 女士，考官扮演她，回答往往简短、不完整。请用 vous 和正式语气提出十个左右的问题（vous 相当于中文的「您」，整段对话都不能换成 tu）。广告没说清的地方很多：开始和结束日期、工作时间、具体工资、小费怎么分、是否需要经验或英语、怎么申请。只要回答含糊（「salaire intéressant」到底是多少？），就追问细节。提醒：中文问句靠「吗」和语序不变，法语则要么用 est-ce que，要么把主语和动词倒装（Pourriez-vous ...），别只把陈述句音调抬高就算了。",
+      "minutes": 5,
+      "model": [
+        "Bonjour madame, je vous appelle au sujet de votre annonce : le poste de serveur est-il toujours disponible ?",
+        "Pourriez-vous me dire à quelle date commence la saison et jusqu'à quand elle dure ?",
+        "Combien d'heures par semaine représente le temps partiel ?",
+        "Est-ce que les horaires sont fixes ou est-ce qu'ils changent d'une semaine à l'autre ?",
+        "Faut-il travailler les soirs et les fins de semaine ?",
+        "Vous indiquez que l'expérience est souhaitée : est-ce qu'une formation est prévue pour les débutants ?",
+        "J'aimerais savoir quel est le salaire horaire, sans compter les pourboires.",
+        "Vous parlez de pourboires : sont-ils partagés entre tous les employés ?",
+        "Est-il nécessaire de parler anglais pour servir les touristes ?",
+        "Y a-t-il une tenue obligatoire, et est-elle fournie par le café ?",
+        "Comment dois-je poser ma candidature : faut-il vous envoyer un CV ou me présenter sur place ?",
+        "Si ma candidature vous intéresse, quand pourrais-je passer une entrevue ?"
+      ],
+      "useful": [
+        {
+          "fr": "Je vous appelle au sujet de votre annonce.",
+          "fa": "我是为您的广告打电话来的。"
+        },
+        {
+          "fr": "Le poste est-il toujours disponible ?",
+          "fa": "这个职位还空着吗？"
+        },
+        {
+          "fr": "Pourriez-vous me dire ... ?",
+          "fa": "您能告诉我……吗？"
+        },
+        {
+          "fr": "Qu'entendez-vous par salaire intéressant ?",
+          "fa": "您说的「工资可观」是指多少？"
+        },
+        {
+          "fr": "le salaire horaire",
+          "fa": "时薪"
+        },
+        {
+          "fr": "poser sa candidature",
+          "fa": "申请工作；投简历"
+        },
+        {
+          "fr": "passer une entrevue",
+          "fa": "参加面试（魁北克常用说法）"
+        },
+        {
+          "fr": "Je vous remercie de ces précisions.",
+          "fa": "谢谢您的详细说明。"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-02",
+      "section": "A",
+      "title": "Appartement à louer",
+      "document": "À LOUER : beau 4 ½ dans Rosemont (Montréal)\nLumineux, 2e étage, près du métro\nLibre bientôt\nLoyer raisonnable, certains services inclus\nIdéal pour couple ou petite famille\nPropriétaire : M. Gauthier, 514 555-0178",
+      "prompt": "Vous avez lu cette annonce pour un appartement à louer et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你看到蒙特利尔 Rosemont 区一套「4 ½」公寓的出租广告。你打电话给房东 Gauthier 先生，考官扮演他。请用 vous 提出十个左右的问题。广告里含糊的词很多：「libre bientôt」（具体哪天？）、「loyer raisonnable」（多少钱？）、「certains services inclus」（包括哪些？）、「près du métro」（走几分钟？）。还可以问家具、宠物、租约和看房时间。",
+      "minutes": 5,
+      "model": [
+        "Bonjour monsieur, j'ai vu votre annonce pour le quatre et demie : est-il encore libre ?",
+        "À partir de quelle date exactement le logement sera-t-il disponible ?",
+        "Quel est le montant du loyer par mois ?",
+        "Vous écrivez que certains services sont inclus : s'agit-il du chauffage, de l'électricité ou d'Internet ?",
+        "Pouvez-vous me dire si la cuisinière et le réfrigérateur sont fournis ?",
+        "À combien de minutes à pied se trouve la station de métro ?",
+        "Est-ce qu'il y a une laveuse et une sécheuse dans l'appartement ou dans l'immeuble ?",
+        "Le quartier est-il calme, et y a-t-il des écoles et des commerces à proximité ?",
+        "J'aimerais savoir si les animaux sont acceptés, car nous avons un chat.",
+        "Y a-t-il un stationnement ou un espace de rangement avec le logement ?",
+        "Quelle est la durée du bail, et quels documents demandez-vous pour le dossier ?",
+        "Serait-il possible de visiter l'appartement cette semaine, en fin de journée par exemple ?"
+      ],
+      "useful": [
+        {
+          "fr": "Le logement est-il encore libre ?",
+          "fa": "房子还空着吗？"
+        },
+        {
+          "fr": "Quel est le montant du loyer ?",
+          "fa": "房租是多少？"
+        },
+        {
+          "fr": "Qu'est-ce qui est inclus exactement ?",
+          "fa": "具体包括哪些？"
+        },
+        {
+          "fr": "un quatre et demie",
+          "fa": "「四个半」公寓（魁北克说法：两间卧室、客厅、厨房和浴室）"
+        },
+        {
+          "fr": "signer un bail",
+          "fa": "签租约"
+        },
+        {
+          "fr": "à proximité",
+          "fa": "在附近"
+        },
+        {
+          "fr": "Serait-il possible de visiter l'appartement ?",
+          "fa": "可以去看看公寓吗？"
+        },
+        {
+          "fr": "Je vous rappelle pour confirmer la visite.",
+          "fa": "我再打电话给您确认看房时间。"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-03",
+      "section": "A",
+      "title": "Ateliers de pâtisserie",
+      "document": "ATELIERS DE PÂTISSERIE POUR ADULTES\nApprenez à réussir croissants, tartes et macarons avec une chef pâtissière\nPetits groupes, ambiance conviviale\nSessions d'automne : inscrivez-vous dès maintenant\nÉcole culinaire La Cuillère d'or, Sherbrooke\nRenseignements : 819 555-0126",
+      "prompt": "Vous avez lu cette annonce pour des ateliers de pâtisserie et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你看到 Sherbrooke 一所烹饪学校面向成人的甜点课广告，想报名。你打电话给学校，考官扮演报名负责人。请用 vous 提出十个左右的问题：开课日期和课程次数、星期几几点上课、每次多长时间、需要什么水平、一班几个人（「petits groupes」是几个人？）、价格和材料费是否包含、怎么报名、缺课能否补。",
+      "minutes": 5,
+      "model": [
+        "Bonjour, je vous téléphone à propos de vos ateliers de pâtisserie : reste-t-il des places pour l'automne ?",
+        "Quand la session commence-t-elle, et combien de séances comprend-elle ?",
+        "Quel jour et à quelle heure les ateliers ont-ils lieu ?",
+        "Combien de temps dure chaque séance ?",
+        "Je n'ai jamais fait de pâtisserie : est-ce que les cours conviennent aux débutants ?",
+        "Vous parlez de petits groupes : combien de participants y a-t-il au maximum ?",
+        "Pourriez-vous me dire quel est le prix de la session complète ?",
+        "Est-ce que les ingrédients et le matériel sont compris dans ce prix, ou faut-il apporter quelque chose ?",
+        "Peut-on rapporter à la maison ce qu'on a préparé ?",
+        "J'aimerais savoir s'il est possible de s'inscrire à une seule séance pour essayer.",
+        "Comment se fait l'inscription : en ligne, par téléphone ou sur place ?",
+        "Que se passe-t-il si je dois manquer un cours : est-il possible de le reprendre plus tard ?"
+      ],
+      "useful": [
+        {
+          "fr": "Reste-t-il des places ?",
+          "fa": "还有名额吗？"
+        },
+        {
+          "fr": "Les cours conviennent-ils aux débutants ?",
+          "fa": "这些课适合初学者吗？"
+        },
+        {
+          "fr": "Est-ce compris dans le prix ?",
+          "fa": "这个包含在价格里吗？"
+        },
+        {
+          "fr": "Faut-il apporter quelque chose ?",
+          "fa": "需要带什么东西吗？"
+        },
+        {
+          "fr": "s'inscrire à une séance d'essai",
+          "fa": "报名参加一次试听课"
+        },
+        {
+          "fr": "Vous parlez de petits groupes : c'est-à-dire ?",
+          "fa": "您说小班，具体是多少人？"
+        },
+        {
+          "fr": "reprendre un cours manqué",
+          "fa": "补上缺的课"
+        },
+        {
+          "fr": "Parfait, c'est noté.",
+          "fa": "好的，我记下了。"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-04",
+      "section": "A",
+      "title": "Croisière aux baleines",
+      "document": "CROISIÈRES AUX BALEINES - TADOUSSAC\nVivez une rencontre inoubliable avec les géants du Saint-Laurent !\nDéparts tous les jours en saison\nBateau confortable ou canot pneumatique\nTarifs réduits pour les familles et les groupes\nRéservations : Croisières du Fjord, 418 555-0193",
+      "prompt": "Vous avez lu cette annonce pour des croisières d'observation des baleines et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你看到 Tadoussac 观鲸游船的广告，想和家人一起去。你打电话给公司，考官扮演预订员。请用 vous 提出十个左右的问题：季节和出发时间、游船时长、大船和充气艇有什么区别、价格和家庭优惠、看不到鲸鱼或天气不好怎么办、要穿什么、有没有导游、在哪里上船、怎么预订。「en saison」和「tarifs réduits」都很含糊，要问清楚具体内容。",
+      "minutes": 5,
+      "model": [
+        "Bonjour, je souhaiterais des renseignements sur vos croisières : de quel mois à quel mois la saison dure-t-elle ?",
+        "À quelles heures les départs ont-ils lieu, et combien de temps dure la sortie ?",
+        "Quelle différence y a-t-il entre le bateau et le canot pneumatique ?",
+        "Est-ce que le canot pneumatique convient à de jeunes enfants ?",
+        "Pourriez-vous m'indiquer le prix d'un billet pour un adulte ?",
+        "Vous annoncez des tarifs réduits pour les familles : à partir de combien de personnes s'appliquent-ils ?",
+        "Est-on certain de voir des baleines, et que proposez-vous si l'on n'en voit aucune ?",
+        "Que se passe-t-il en cas de mauvais temps : la sortie est-elle reportée ou remboursée ?",
+        "Faut-il apporter des vêtements chauds, ou est-ce que vous fournissez des imperméables ?",
+        "Y a-t-il un guide à bord, et les explications sont-elles données en français ?",
+        "J'aimerais savoir où se trouve le quai d'embarquement et si l'on peut stationner à proximité.",
+        "Doit-on réserver longtemps à l'avance, et peut-on payer par carte au téléphone ?"
+      ],
+      "useful": [
+        {
+          "fr": "Je souhaiterais des renseignements sur vos croisières.",
+          "fa": "我想了解一下你们的游船项目。"
+        },
+        {
+          "fr": "Combien de temps dure la sortie ?",
+          "fa": "游船要多长时间？"
+        },
+        {
+          "fr": "Quelle différence y a-t-il entre ... et ... ?",
+          "fa": "……和……有什么区别？"
+        },
+        {
+          "fr": "en cas de mauvais temps",
+          "fa": "如果天气不好"
+        },
+        {
+          "fr": "être reporté ou remboursé",
+          "fa": "改期或退款"
+        },
+        {
+          "fr": "À partir de combien de personnes ... ?",
+          "fa": "多少人起……？"
+        },
+        {
+          "fr": "le quai d'embarquement",
+          "fa": "登船码头"
+        },
+        {
+          "fr": "Si je comprends bien, ...",
+          "fa": "如果我没理解错的话，……"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-05",
+      "section": "A",
+      "title": "Service de déménagement",
+      "document": "DÉMÉNAGEMENT EXPRESS\nÉquipe rapide et soignée, camions de toutes tailles\nLocal et longue distance\nEstimation gratuite\nService d'emballage offert en option\nOuvert 7 jours sur 7 - Tél. : 450 555-0111",
+      "prompt": "Vous avez lu cette annonce pour un service de déménagement et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你下个月要搬家，看到一家搬家公司的广告。你打电话过去，考官扮演公司职员。请用 vous 提出十个左右的问题：你要的日期有没有空、价格怎么算（按小时还是按距离）、免费估价怎么做、派几个工人、打包服务和价格、保险和损坏赔偿、额外费用、定金和取消条件。如果对方回答太笼统，就再追问一个更具体的问题。",
+      "minutes": 5,
+      "model": [
+        "Bonjour, je dois déménager bientôt et j'aurais quelques questions : êtes-vous disponibles à la fin du mois prochain ?",
+        "Comment calculez-vous vos tarifs : à l'heure ou selon la distance ?",
+        "Combien coûterait environ le déménagement d'un quatre et demie situé au troisième étage sans ascenseur ?",
+        "Vous mentionnez une estimation gratuite : est-ce que quelqu'un se déplace à domicile pour la faire ?",
+        "Combien de déménageurs envoyez-vous pour un logement de cette taille ?",
+        "En quoi consiste exactement le service d'emballage, et quel est son prix ?",
+        "Est-ce que vous fournissez les boîtes et les couvertures de protection ?",
+        "Mes meubles sont-ils assurés pendant le transport ?",
+        "Que se passe-t-il si un objet est cassé ou abîmé : comment se fait le remboursement ?",
+        "Y a-t-il des frais supplémentaires pour les objets lourds, comme un piano ou un réfrigérateur ?",
+        "Faut-il verser un dépôt pour réserver, et quels modes de paiement acceptez-vous ?",
+        "Si je devais changer la date, jusqu'à quand pourrais-je annuler sans frais ?"
+      ],
+      "useful": [
+        {
+          "fr": "J'aurais quelques questions à vous poser.",
+          "fa": "我有几个问题想问您。"
+        },
+        {
+          "fr": "Comment calculez-vous vos tarifs ?",
+          "fa": "你们的价格是怎么算的？"
+        },
+        {
+          "fr": "obtenir une estimation",
+          "fa": "拿到估价"
+        },
+        {
+          "fr": "En quoi consiste exactement ce service ?",
+          "fa": "这项服务具体包括什么？"
+        },
+        {
+          "fr": "des frais supplémentaires",
+          "fa": "额外费用"
+        },
+        {
+          "fr": "verser un dépôt",
+          "fa": "付定金"
+        },
+        {
+          "fr": "annuler sans frais",
+          "fa": "免费取消"
+        },
+        {
+          "fr": "Pourriez-vous m'envoyer tout cela par courriel ?",
+          "fa": "您能把这些都用电子邮件发给我吗？"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-06",
+      "section": "A",
+      "title": "Bénévoles pour un festival",
+      "document": "BÉNÉVOLES RECHERCHÉS\nFestival Les Nuits du court métrage, Moncton\nJoignez-vous à une équipe dynamique : accueil, billetterie, logistique\nAucune expérience nécessaire\nNombreux avantages pour nos bénévoles\nContact : Sylvie Arsenault, 506 555-0157",
+      "prompt": "Vous avez lu cette annonce pour devenir bénévole dans un festival de cinéma et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "Moncton 的一个短片电影节在招志愿者，你有兴趣。你打电话给 Arsenault 女士，考官扮演她。请用 vous 提出十个左右的问题：电影节的日期、每天几个小时、能否自己选时间、具体做什么（「logistique」指什么？）、事先有没有培训、「nombreux avantages」是哪些好处、餐饮和交通、年龄或语言要求、怎么报名。抓住广告里含糊的词，请对方举例。",
+      "minutes": 5,
+      "model": [
+        "Bonjour madame, j'ai lu que vous recherchiez des bénévoles pour le festival : est-ce encore le cas ?",
+        "Quelles sont les dates exactes du festival ?",
+        "Combien d'heures par jour demandez-vous aux bénévoles ?",
+        "Est-ce que je peux choisir mes horaires, par exemple seulement le soir ou la fin de semaine ?",
+        "Pourriez-vous m'expliquer en quoi consiste le travail à la billetterie ?",
+        "Vous parlez de logistique : de quelles tâches s'agit-il concrètement ?",
+        "Y a-t-il une séance de formation avant le début du festival ?",
+        "Vous mentionnez de nombreux avantages : pourriez-vous me donner des exemples ?",
+        "Est-ce que les bénévoles peuvent assister gratuitement aux projections ?",
+        "Les repas et les frais de transport sont-ils pris en charge ?",
+        "J'aimerais savoir s'il faut avoir un certain âge ou parler anglais pour participer.",
+        "Comment puis-je m'inscrire, et quand saurai-je si ma candidature est retenue ?"
+      ],
+      "useful": [
+        {
+          "fr": "J'ai lu que vous recherchiez des bénévoles.",
+          "fa": "我看到你们在招志愿者。"
+        },
+        {
+          "fr": "De quelles tâches s'agit-il concrètement ?",
+          "fa": "具体是哪些工作？"
+        },
+        {
+          "fr": "Pourriez-vous me donner des exemples ?",
+          "fa": "您能举几个例子吗？"
+        },
+        {
+          "fr": "être pris en charge",
+          "fa": "（费用）由主办方承担"
+        },
+        {
+          "fr": "assister aux projections",
+          "fa": "观看放映"
+        },
+        {
+          "fr": "Est-ce que je peux choisir mes horaires ?",
+          "fa": "我可以自己选时间吗？"
+        },
+        {
+          "fr": "Ma candidature est-elle retenue ?",
+          "fa": "我的申请通过了吗？"
+        },
+        {
+          "fr": "Je suis disponible dès maintenant.",
+          "fa": "我现在就有空。"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-07",
+      "section": "A",
+      "title": "Voiture d'occasion à vendre",
+      "document": "À VENDRE : voiture compacte, 2017\nFaible kilométrage, très propre\nPneus d'hiver inclus\nEntretien régulier\nPrix à discuter\nAppelez Luc après 17 h : 613 555-0164",
+      "prompt": "Vous avez lu cette annonce pour une voiture d'occasion et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你看到一则出售 2017 年二手车的广告。你打电话给卖家 Luc，考官扮演他。虽然卖家是普通个人，A 部分你仍要保持正式，用 vous。请提出十个左右的问题：品牌和型号、具体里程（「faible kilométrage」是多少公里？）、有没有出过事故、手动还是自动挡、保养记录和发票、冬季轮胎的状况、为什么卖、价格、能否试驾和请修车师傅检查、什么时候在哪里看车。",
+      "minutes": 5,
+      "model": [
+        "Bonjour monsieur, je vous appelle pour la voiture que vous vendez : est-elle toujours disponible ?",
+        "De quelle marque et de quel modèle s'agit-il ?",
+        "Vous indiquez un faible kilométrage : combien de kilomètres a-t-elle exactement ?",
+        "Est-ce que vous êtes le premier propriétaire ?",
+        "La voiture a-t-elle déjà eu un accident ?",
+        "Est-elle manuelle ou automatique, et combien consomme-t-elle ?",
+        "Pourriez-vous me dire quand le dernier entretien a été fait et si vous avez gardé les factures ?",
+        "Les pneus d'hiver sont-ils en bon état, et sont-ils montés sur des jantes ?",
+        "Puis-je vous demander pourquoi vous vendez cette voiture ?",
+        "Quel prix en demandez-vous, et dans quelle mesure est-il négociable ?",
+        "Serait-il possible de l'essayer et de la faire examiner par un mécanicien avant de me décider ?",
+        "Où et quand pourrais-je venir la voir ?"
+      ],
+      "useful": [
+        {
+          "fr": "Est-elle toujours à vendre ?",
+          "fa": "车还在卖吗？"
+        },
+        {
+          "fr": "le kilométrage",
+          "fa": "（汽车的）里程数"
+        },
+        {
+          "fr": "le premier propriétaire",
+          "fa": "第一任车主"
+        },
+        {
+          "fr": "Puis-je vous demander pourquoi ... ?",
+          "fa": "我可以问一下为什么……吗？"
+        },
+        {
+          "fr": "Le prix est-il négociable ?",
+          "fa": "价格可以商量吗？"
+        },
+        {
+          "fr": "essayer la voiture",
+          "fa": "试驾"
+        },
+        {
+          "fr": "faire examiner la voiture par un mécanicien",
+          "fa": "请修车师傅检查车子"
+        },
+        {
+          "fr": "Je vous rappelle demain pour vous donner ma réponse.",
+          "fa": "我明天再打给您，告诉您我的决定。"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-08",
+      "section": "A",
+      "title": "Fin de semaine nordique",
+      "document": "FIN DE SEMAINE NORDIQUE AU LAC-SAINT-JEAN\nChalet en bois rond, traîneau à chiens et pêche sur glace\nDeux nuits, de janvier à mars\nForfait par personne, plusieurs activités comprises\nPlaces limitées\nAventures Boréales : 418 555-0135",
+      "prompt": "Vous avez lu cette annonce pour une fin de semaine d'hiver en chalet et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你看到一则广告：在 Lac-Saint-Jean 的圆木小屋度过一个冬季周末，有狗拉雪橇和冰上钓鱼。你打电话给旅行社，考官扮演职员。请用 vous 提出十个左右的问题：还有哪些日期、套餐价格、「plusieurs activités comprises」具体是哪些活动、餐饮、小屋能住几个人和有什么设施、需不需要经验、防寒衣物、怎么去、孩子的年龄要求、取消条件。",
+      "minutes": 5,
+      "model": [
+        "Bonjour, votre fin de semaine nordique m'intéresse : pour quelles dates reste-t-il des places ?",
+        "Quel est le prix du forfait par personne ?",
+        "Vous dites que plusieurs activités sont comprises : lesquelles exactement, et lesquelles sont en supplément ?",
+        "Est-ce que les repas sont inclus dans le forfait ?",
+        "Combien de personnes le chalet peut-il accueillir, et le partage-t-on avec d'autres voyageurs ?",
+        "Le chalet est-il chauffé, et y a-t-il l'eau courante et l'électricité ?",
+        "Faut-il déjà avoir fait du traîneau à chiens, ou est-ce accessible aux débutants ?",
+        "Combien de temps dure la sortie en traîneau, et conduit-on soi-même l'attelage ?",
+        "Pourriez-vous me dire si vous prêtez des vêtements adaptés au grand froid ?",
+        "Comment se rend-on au chalet : est-ce que vous organisez un transport depuis Québec ?",
+        "J'aimerais savoir à partir de quel âge les enfants sont acceptés.",
+        "Si je devais annuler à cause d'une tempête, est-ce que vous me rembourseriez ?"
+      ],
+      "useful": [
+        {
+          "fr": "Votre offre m'intéresse beaucoup.",
+          "fa": "你们的活动我很感兴趣。"
+        },
+        {
+          "fr": "Qu'est-ce qui est compris dans le forfait ?",
+          "fa": "套餐里包括什么？"
+        },
+        {
+          "fr": "en supplément",
+          "fa": "另外收费"
+        },
+        {
+          "fr": "Lesquelles exactement ?",
+          "fa": "具体是哪些？"
+        },
+        {
+          "fr": "Est-ce accessible aux débutants ?",
+          "fa": "初学者也可以参加吗？"
+        },
+        {
+          "fr": "Comment se rend-on au chalet ?",
+          "fa": "怎么去小屋？"
+        },
+        {
+          "fr": "À partir de quel âge ... ?",
+          "fa": "从几岁开始……？"
+        },
+        {
+          "fr": "réserver une place",
+          "fa": "预订一个名额"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-09",
+      "section": "A",
+      "title": "Centre d'escalade",
+      "document": "CENTRE D'ESCALADE LE SOMMET (Gatineau)\nMurs pour tous les niveaux, de 6 à 77 ans\nCours d'initiation et abonnements\nLocation d'équipement sur place\nOffre spéciale de la rentrée\nInfos : 819 555-0188",
+      "prompt": "Vous avez lu cette annonce pour un centre d'escalade et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你看到 Gatineau 一家攀岩馆的广告，想开始这项运动。你打电话过去，考官扮演前台职员。请用 vous 提出十个左右的问题：营业时间、入门课（多长、多少钱、是否必须上）、有哪些会员卡、「offre spéciale de la rentrée」是什么、有效期到什么时候、租装备、安全和教练、儿童课程、能否暂停会员卡、设施（更衣室、停车场）。",
+      "minutes": 5,
+      "model": [
+        "Bonjour, j'aimerais avoir des renseignements sur votre centre d'escalade : quelles sont vos heures d'ouverture ?",
+        "Je n'ai jamais grimpé : comment se déroule le cours d'initiation ?",
+        "Combien de temps dure ce cours, et combien coûte-t-il ?",
+        "Est-il obligatoire de suivre l'initiation avant de prendre un abonnement ?",
+        "Quels types d'abonnements proposez-vous : au mois, à l'année, à la séance ?",
+        "Vous annoncez une offre spéciale de la rentrée : en quoi consiste-t-elle, et jusqu'à quand est-elle valable ?",
+        "Est-ce que la location des chaussons et du baudrier est comprise dans l'abonnement ?",
+        "Peut-on venir grimper sans partenaire, ou faut-il obligatoirement être deux ?",
+        "Y a-t-il des moniteurs sur place pour assurer la sécurité ?",
+        "Pourriez-vous me dire s'il existe des cours pour les enfants le samedi ?",
+        "Est-ce qu'il est possible de suspendre l'abonnement en cas de blessure ou de voyage ?",
+        "Y a-t-il des vestiaires et des douches, et peut-on stationner facilement ?"
+      ],
+      "useful": [
+        {
+          "fr": "Comment se déroule le cours d'initiation ?",
+          "fa": "入门课是怎么上的？"
+        },
+        {
+          "fr": "Quels types d'abonnements proposez-vous ?",
+          "fa": "你们有哪些会员卡？"
+        },
+        {
+          "fr": "En quoi consiste cette offre ?",
+          "fa": "这个优惠具体是什么？"
+        },
+        {
+          "fr": "Jusqu'à quand est-elle valable ?",
+          "fa": "有效期到什么时候？"
+        },
+        {
+          "fr": "Est-il obligatoire de ... ?",
+          "fa": "一定要……吗？"
+        },
+        {
+          "fr": "la location d'équipement",
+          "fa": "装备租赁"
+        },
+        {
+          "fr": "suspendre son abonnement",
+          "fa": "暂停会员卡"
+        },
+        {
+          "fr": "Je passerai vous voir cette semaine.",
+          "fa": "我这周会过去看看。"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-10",
+      "section": "A",
+      "title": "Garderie en milieu familial",
+      "document": "GARDERIE EN MILIEU FAMILIAL LES PETITS LOUPS\nDeux places disponibles\nÉducatrice d'expérience, maison avec cour clôturée\nRepas maison et activités éducatives\nQuartier Limoilou, Québec\nMme Bélanger : 418 555-0119",
+      "prompt": "Vous avez lu cette annonce pour une garderie en milieu familial et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你在给两岁的孩子找托儿所，看到 Limoilou 区一家家庭式托儿所（garderie en milieu familial）的广告。你打电话给 Bélanger 女士，考官扮演保育员。请用 vous 提出十个左右的问题：什么时候可以开始、开放时间、孩子的人数和年龄、一天怎么安排、「activités éducatives」指什么、会不会带孩子出去、饮食和过敏、价格、孩子生病或保育员请假怎么办、假期安排、能否参观。",
+      "minutes": 5,
+      "model": [
+        "Bonjour madame, je cherche une garderie pour ma fille de deux ans : vos deux places sont-elles toujours libres ?",
+        "À partir de quelle date pourriez-vous l'accueillir ?",
+        "Quelles sont vos heures d'ouverture, le matin et le soir ?",
+        "Combien d'enfants gardez-vous en tout, et quel âge ont-ils ?",
+        "Pourriez-vous me décrire une journée type ?",
+        "Vous parlez d'activités éducatives : de quel genre d'activités s'agit-il ?",
+        "Est-ce que les enfants sortent dehors tous les jours, même en hiver ?",
+        "Les repas et les collations sont-ils compris, et pouvez-vous tenir compte des allergies ?",
+        "Quel est le tarif par jour ?",
+        "J'aimerais savoir ce qui se passe quand un enfant est malade ou quand vous devez vous absenter.",
+        "La garderie ferme-t-elle pendant les vacances d'été ou les jours fériés ?",
+        "Serait-il possible de venir visiter les lieux avec ma fille avant de prendre une décision ?"
+      ],
+      "useful": [
+        {
+          "fr": "Je cherche une place pour ma fille.",
+          "fa": "我在给我女儿找一个名额。"
+        },
+        {
+          "fr": "une journée type",
+          "fa": "典型的一天安排"
+        },
+        {
+          "fr": "De quel genre d'activités s'agit-il ?",
+          "fa": "是哪一类活动？"
+        },
+        {
+          "fr": "tenir compte des allergies",
+          "fa": "考虑到过敏情况"
+        },
+        {
+          "fr": "Que se passe-t-il quand un enfant est malade ?",
+          "fa": "孩子生病的时候怎么办？"
+        },
+        {
+          "fr": "les jours fériés",
+          "fa": "法定节假日"
+        },
+        {
+          "fr": "visiter les lieux",
+          "fa": "参观场地"
+        },
+        {
+          "fr": "Cela me rassure, merci.",
+          "fa": "这样我就放心了，谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-11",
+      "section": "A",
+      "title": "École de conduite",
+      "document": "ÉCOLE DE CONDUITE HORIZON\nCours théoriques et pratiques pour obtenir votre permis\nMoniteurs patients et bilingues\nHoraires flexibles, soirs et fins de semaine\nPaiement en plusieurs versements possible\nLongueuil - 450 555-0102",
+      "prompt": "Vous avez lu cette annonce pour une école de conduite et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "你想考驾照，看到 Longueuil 一家驾校的广告。你打电话过去，考官扮演驾校负责人。请用 vous 提出十个左右的问题：下一期什么时候开始、理论课和实践课各多少小时、整个课程多长、总价和分几期付、课是线下还是网上、「horaires flexibles」指什么、用什么车、在哪里开始上车、考试当天用哪辆车、需要带哪些证件。关于法规只提问，不要自己把某件事当成事实说出来。",
+      "minutes": 5,
+      "model": [
+        "Bonjour, je voudrais apprendre à conduire et j'ai vu votre annonce : quand le prochain cours commence-t-il ?",
+        "Combien d'heures de théorie et combien d'heures de pratique la formation comprend-elle ?",
+        "Sur combien de mois la formation s'étale-t-elle en général ?",
+        "Quel est le prix total du cours ?",
+        "Vous proposez un paiement en plusieurs versements : en combien de fois peut-on payer ?",
+        "Est-ce que les cours théoriques se donnent en classe ou en ligne ?",
+        "Vous parlez d'horaires flexibles : peut-on choisir soi-même les heures des leçons pratiques ?",
+        "Les leçons de conduite se font-elles sur une voiture automatique ou manuelle ?",
+        "Est-ce que le moniteur vient me chercher à la maison, ou dois-je me rendre à l'école ?",
+        "J'ai déjà conduit dans mon pays d'origine : savez-vous si je dois quand même suivre toute la formation ?",
+        "Pourriez-vous me dire si la voiture de l'école est fournie le jour de l'examen pratique ?",
+        "Quels documents faut-il apporter pour s'inscrire ?"
+      ],
+      "useful": [
+        {
+          "fr": "Quand le prochain cours commence-t-il ?",
+          "fa": "下一期课程什么时候开始？"
+        },
+        {
+          "fr": "les cours théoriques et pratiques",
+          "fa": "理论课和实践课"
+        },
+        {
+          "fr": "payer en plusieurs versements",
+          "fa": "分期付款"
+        },
+        {
+          "fr": "En combien de fois peut-on payer ?",
+          "fa": "可以分几次付清？"
+        },
+        {
+          "fr": "Savez-vous si ... ?",
+          "fa": "您知道……吗？"
+        },
+        {
+          "fr": "l'examen pratique",
+          "fa": "路考（驾驶实践考试）"
+        },
+        {
+          "fr": "Quels documents faut-il apporter ?",
+          "fa": "需要带哪些证件？"
+        },
+        {
+          "fr": "Pouvez-vous répéter, s'il vous plaît ? Je n'ai pas bien saisi.",
+          "fa": "请您再说一遍好吗？我没太听清楚。"
+        }
+      ]
+    },
+    {
+      "id": "eo-a-12",
+      "section": "A",
+      "title": "Jardin communautaire",
+      "document": "JARDIN COMMUNAUTAIRE DES TOURNESOLS\nParcelles à louer pour la saison\nCultivez vos légumes au cœur du quartier !\nOutils et conseils sur place\nNombre de parcelles limité\nComité du jardin, Verdun : 514 555-0147",
+      "prompt": "Vous avez lu cette annonce pour la location d'une parcelle dans un jardin communautaire et vous êtes intéressé(e). Vous téléphonez pour avoir plus d'informations. Posez une dizaine de questions.",
+      "fa": "Verdun 的一个社区菜园（jardin communautaire）这一季出租小块菜地，你想自己种菜。你打电话给菜园委员会，考官扮演其中一位委员。请用 vous 提出十个左右的问题：还有没有地、面积和价格、这一季从什么时候到什么时候、是否必须住在本区、用水和工具、几点可以进去、「conseils sur place」由谁什么时候提供、种植规则、公共劳动、夏天出门不在怎么办、怎么报名。",
+      "minutes": 5,
+      "model": [
+        "Bonjour, j'ai vu que vous louiez des parcelles au jardin des Tournesols : en reste-t-il pour cette saison ?",
+        "Quelle est la superficie d'une parcelle ?",
+        "Combien coûte la location pour toute la saison ?",
+        "De quelle date à quelle date peut-on cultiver sa parcelle ?",
+        "Faut-il habiter le quartier pour avoir le droit de s'inscrire ?",
+        "Vous mentionnez des outils sur place : est-ce que l'eau et le compost sont aussi fournis ?",
+        "À quelles heures le jardin est-il accessible ?",
+        "Je débute en jardinage : qui donne les conseils dont vous parlez, et à quel moment ?",
+        "Est-ce qu'on peut planter ce qu'on veut, ou y a-t-il des règles à respecter ?",
+        "Les membres doivent-ils participer à des tâches communes, comme l'entretien des allées ?",
+        "J'aimerais savoir ce qui se passe si je m'absente deux ou trois semaines pendant l'été.",
+        "Comment se fait l'inscription, et y a-t-il une liste d'attente ?"
+      ],
+      "useful": [
+        {
+          "fr": "En reste-t-il pour cette saison ?",
+          "fa": "这一季还有剩的吗？"
+        },
+        {
+          "fr": "une parcelle",
+          "fa": "一小块地；菜地"
+        },
+        {
+          "fr": "Faut-il habiter le quartier ?",
+          "fa": "必须住在这个区吗？"
+        },
+        {
+          "fr": "Y a-t-il des règles à respecter ?",
+          "fa": "有什么规定要遵守吗？"
+        },
+        {
+          "fr": "les tâches communes",
+          "fa": "公共劳动"
+        },
+        {
+          "fr": "une liste d'attente",
+          "fa": "候补名单"
+        },
+        {
+          "fr": "Qui s'en occupe, au juste ?",
+          "fa": "具体是谁负责这件事？"
+        },
+        {
+          "fr": "Merci, c'est très clair maintenant.",
+          "fa": "谢谢，现在完全清楚了。"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-01",
+      "section": "B",
+      "title": "Service de covoiturage",
+      "document": "COVOITURAGE BORÉAL\nPartagez vos trajets entre la Rive-Sud et le centre-ville de Montréal\nConducteurs : réduisez vos frais d'essence et de stationnement\nPassagers : voyagez pour quelques dollars\nProfils vérifiés, accès aux voies réservées\nInscription gratuite sur l'application",
+      "prompt": "Vous avez lu cette annonce pour un service de covoiturage. Vous en parlez à un(e) ami(e) qui se rend au travail en voiture tous les jours, sans passager, et qui se plaint du prix de l'essence. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire.",
+      "fa": "你看到一则拼车服务（covoiturage）的广告，路线是 Rive-Sud 到蒙特利尔市中心。你的朋友每天一个人开车上班，总抱怨油价太贵。考官扮演这位朋友，他不知道这则广告，而且会不停地反驳。先给他简单介绍广告（是什么、给谁用、有什么好处），再用 tu 和朋友间的语气说服他注册。每个反对意见都要回应：先部分认同（「你说得对，不过……」），再给出自己的理由。提醒：说服时多用条件式（tu économiserais、ce serait），听起来像建议而不是命令；这正是很多中国考生容易忽略的语气。",
+      "minutes": 10,
+      "model": [
+        "Tu te plains toujours du prix de l'essence : avec deux ou trois passagers, tu partagerais les frais et tu économiserais facilement une centaine de dollars par mois.",
+        "Tu pourrais aussi diviser le coût du stationnement au centre-ville, qui te coûte une fortune.",
+        "Grâce aux voies réservées au covoiturage, tu éviterais une bonne partie des bouchons sur le pont et tu arriverais plus tôt au bureau.",
+        "L'inscription est gratuite, alors tu ne risques rien à essayer pendant une semaine ou deux.",
+        "Les profils sont vérifiés, et tu peux lire les commentaires des autres membres avant d'accepter quelqu'un dans ta voiture.",
+        "C'est toi qui choisis tes jours et tes horaires : rien ne t'oblige à prendre des passagers tous les matins.",
+        "Toi qui trouves la route longue et ennuyeuse, tu aurais enfin de la compagnie, et tu rencontrerais peut-être des gens qui travaillent près de ton bureau.",
+        "En plus, moins de voitures sur la route, c'est moins de pollution : tu ferais un geste pour l'environnement sans changer tes habitudes."
+      ],
+      "objections": [
+        "Je n'ai pas envie de faire la conversation à des inconnus à sept heures du matin.",
+        "Et si un passager est en retard ? C'est moi qui vais arriver en retard au travail.",
+        "Mes horaires changent souvent, je ne peux pas m'engager.",
+        "Je n'aime pas l'idée de laisser monter n'importe qui dans ma voiture.",
+        "Pour quelques dollars, ça ne vaut pas la peine de faire des détours.",
+        "Ma voiture, c'est le seul moment de la journée où j'ai la paix."
+      ],
+      "useful": [
+        {
+          "fr": "Tiens, j'ai vu une annonce qui pourrait t'intéresser.",
+          "fa": "对了，我看到一则广告，你可能会感兴趣。"
+        },
+        {
+          "fr": "Il s'agit d'un service de covoiturage.",
+          "fa": "是一个拼车服务（几个人合乘一辆车）。"
+        },
+        {
+          "fr": "partager les frais d'essence",
+          "fa": "分摊油费"
+        },
+        {
+          "fr": "Je comprends, mais rien ne t'oblige à ...",
+          "fa": "我理解，不过没有什么逼你……"
+        },
+        {
+          "fr": "Fais le calcul !",
+          "fa": "你自己算一算！"
+        },
+        {
+          "fr": "Tu n'as rien à perdre.",
+          "fa": "你又没什么损失。"
+        },
+        {
+          "fr": "Essaie au moins une semaine.",
+          "fa": "至少试一个星期吧。"
+        },
+        {
+          "fr": "Alors, je t'envoie le lien ?",
+          "fa": "那么，我把链接发给你？"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-02",
+      "section": "B",
+      "title": "Chorale amateur",
+      "document": "LA CHORALE DU QUARTIER RECRUTE !\nChanteurs et chanteuses de tous âges, débutants bienvenus\nRépertoire varié : chanson francophone, pop, gospel\nRépétitions le mardi soir au centre communautaire\nConcert de fin d'année\nPremière répétition gratuite",
+      "prompt": "Vous avez lu cette annonce pour une chorale amateur. Vous en parlez à un(e) ami(e) qui vient de s'installer dans votre ville, qui ne connaît presque personne et qui aime chanter. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire à la chorale avec vous.",
+      "fa": "你看到社区一个业余合唱团的招募广告。你的朋友刚搬到你们城市，几乎谁也不认识，又喜欢唱歌。考官扮演这位朋友，他会找借口（我嗓子不好、我太累了、我会不好意思……）。介绍这则广告，用 tu 说服他和你一起报名。把理由和他本人的情况联系起来：孤单、喜欢唱歌、练习法语。",
+      "minutes": 10,
+      "model": [
+        "Tu me disais que tu ne connaissais presque personne ici : dans une chorale, tu rencontrerais d'un seul coup trente ou quarante personnes du quartier.",
+        "Tu chantes tout le temps chez toi, alors autant le faire avec d'autres et en profiter pour progresser.",
+        "Les débutants sont les bienvenus, donc personne ne te demandera de lire une partition ni de passer une audition.",
+        "La première répétition est gratuite : tu peux venir voir comment ça se passe sans t'engager.",
+        "Les répétitions n'ont lieu qu'un soir par semaine, le mardi, ce qui te laisse tout le reste de ton temps libre.",
+        "Le répertoire est varié, avec de la chanson francophone : ce serait aussi une excellente façon d'améliorer ton français et ta prononciation.",
+        "Chanter en groupe, ça détend énormément ; après une journée de travail, tu rentrerais chez toi de bien meilleure humeur.",
+        "Je m'inscris moi aussi, alors on irait ensemble et tu connaîtrais déjà quelqu'un dès le premier soir."
+      ],
+      "objections": [
+        "Je chante faux, je vais avoir honte devant tout le monde.",
+        "Le mardi soir, je n'ai plus d'énergie après le travail.",
+        "Je ne connais aucune chanson en français.",
+        "Un concert devant un public ? Jamais de la vie, j'ai trop le trac.",
+        "Ça doit coûter cher, une inscription pour toute l'année.",
+        "Je ne sais pas si je vais rester longtemps dans cette ville, alors à quoi bon ?"
+      ],
+      "useful": [
+        {
+          "fr": "Devine ce que j'ai trouvé !",
+          "fa": "你猜我发现了什么！"
+        },
+        {
+          "fr": "C'est fait pour toi.",
+          "fa": "这简直就是为你准备的。"
+        },
+        {
+          "fr": "Justement, les débutants sont les bienvenus.",
+          "fa": "正好，他们欢迎初学者。"
+        },
+        {
+          "fr": "Personne ne te demandera de ...",
+          "fa": "没有人会要求你……"
+        },
+        {
+          "fr": "Tu dis ça parce que tu n'as jamais essayé.",
+          "fa": "你这么说是因为你从来没试过。"
+        },
+        {
+          "fr": "avoir le trac",
+          "fa": "怯场（上台前紧张）"
+        },
+        {
+          "fr": "On irait ensemble.",
+          "fa": "我们一起去。"
+        },
+        {
+          "fr": "Allez, viens au moins à la première répétition !",
+          "fa": "来吧，至少来参加第一次排练！"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-03",
+      "section": "B",
+      "title": "Formation en programmation web",
+      "document": "DEVENEZ DÉVELOPPEUR WEB EN 12 SEMAINES\nFormation intensive pour adultes en reconversion\nAucun diplôme en informatique exigé\nProjets concrets et accompagnement vers l'emploi\nCours du soir ou de jour, à Montréal ou à distance\nSéance d'information gratuite chaque mois",
+      "prompt": "Vous avez lu cette annonce pour une formation en programmation web. Vous en parlez à un(e) ami(e) qui s'ennuie dans son travail depuis des années et qui rêve de changer de métier. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire à la formation.",
+      "fa": "你看到一则十二周网页编程速成班的广告，面向想转行的成年人。你的朋友对自己的工作厌倦多年，一直梦想转行，但又害怕。考官扮演这位朋友，他会提出反对意见（我年纪太大了、太贵了、没时间、找不到工作怎么办？）。介绍这则广告，用 tu 说服他；用广告里的细节（晚班、不要求文凭、免费说明会）来回应他的顾虑。",
+      "minutes": 10,
+      "model": [
+        "Ça fait des années que tu me répètes que tu t'ennuies au bureau : cette formation est justement conçue pour les adultes qui veulent changer de métier.",
+        "Elle ne dure que douze semaines, donc dans trois mois tu pourrais déjà chercher un nouvel emploi au lieu d'attendre encore des années.",
+        "Aucun diplôme en informatique n'est exigé, et toi qui adores résoudre des problèmes, tu as exactement le bon profil.",
+        "Il y a des cours du soir : tu pourrais garder ton poste actuel pendant la formation et ne prendre aucun risque financier.",
+        "Tu travaillerais sur des projets concrets, que tu pourrais ensuite montrer aux employeurs pendant tes entrevues.",
+        "L'école accompagne ses étudiants vers l'emploi, alors on t'aiderait à préparer ton CV et tes entrevues après le dernier cours.",
+        "Les développeurs peuvent souvent travailler de la maison, ce qui te permettrait enfin d'éviter tes deux heures de transport.",
+        "Il y a une séance d'information gratuite chaque mois : viens au moins écouter, ça ne t'engage à rien, et je t'accompagne si tu veux."
+      ],
+      "objections": [
+        "À mon âge, c'est trop tard pour retourner à l'école.",
+        "Je n'ai jamais rien compris aux ordinateurs.",
+        "Douze semaines, ça me paraît trop court pour apprendre un vrai métier.",
+        "Une formation comme ça doit coûter une fortune.",
+        "Avec le travail et les enfants, je n'aurai jamais le temps d'étudier le soir.",
+        "Et si je ne trouve pas d'emploi après ? J'aurai perdu mon temps et mon argent."
+      ],
+      "useful": [
+        {
+          "fr": "Ça fait des années que tu me dis que ...",
+          "fa": "你跟我说……已经好几年了。"
+        },
+        {
+          "fr": "changer de métier",
+          "fa": "转行；换职业"
+        },
+        {
+          "fr": "Il n'est jamais trop tard pour apprendre.",
+          "fa": "学习永远不嫌晚。"
+        },
+        {
+          "fr": "Tu as exactement le bon profil.",
+          "fa": "你的条件正合适。"
+        },
+        {
+          "fr": "D'accord, ce n'est pas donné, mais c'est un investissement.",
+          "fa": "没错，是不便宜，但这是一种投资。"
+        },
+        {
+          "fr": "Ça ne t'engage à rien.",
+          "fa": "这不会让你承担任何义务。"
+        },
+        {
+          "fr": "Qu'est-ce qui te retient, au fond ?",
+          "fa": "说到底，是什么让你下不了决心？"
+        },
+        {
+          "fr": "Je t'accompagne à la séance d'information, si tu veux.",
+          "fa": "你要是愿意，我陪你去说明会。"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-04",
+      "section": "B",
+      "title": "Cohabitation entre générations",
+      "document": "UN TOIT, DEUX GÉNÉRATIONS\nÉtudiants : logez chez une personne aînée à petit prix\nChambre meublée dans une maison ou un grand appartement\nEn échange : un peu de présence et quelques services\nJumelage soigné selon vos goûts et vos horaires\nProgramme offert à Québec et à Trois-Rivières",
+      "prompt": "Vous avez lu cette annonce pour un programme de cohabitation entre étudiants et personnes aînées. Vous en parlez à un(e) ami(e) étudiant(e) qui cherche un logement et qui trouve les loyers beaucoup trop chers. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire au programme.",
+      "fa": "你看到一个让大学生和老人同住的项目广告：便宜的带家具房间，条件是多陪伴老人、帮点小忙。你的大学生朋友正在找房子，觉得房租太贵。考官扮演这位朋友，他担心失去独立（不能带朋友回家、我常常很晚回来、合不来怎么办？）。解释这则广告，用 tu 说服他报名；重点讲省钱、安静的学习环境和细致的配对（jumelage）。",
+      "minutes": 10,
+      "model": [
+        "Tu cherches un logement depuis un mois et tout est hors de prix : avec ce programme, tu aurais une chambre meublée pour une fraction d'un loyer normal.",
+        "La chambre est déjà meublée, alors tu n'aurais ni lit ni bureau à acheter, et ton déménagement tiendrait dans deux valises.",
+        "Tu vivrais dans une vraie maison, au calme, ce qui est bien mieux pour étudier qu'une colocation où l'on fait la fête tous les soirs.",
+        "On te demande seulement un peu de présence et quelques services, comme faire des courses ou sortir les poubelles : ce n'est pas un travail.",
+        "Le jumelage tient compte de tes goûts et de tes horaires, donc on ne te placerait pas avec n'importe qui.",
+        "Toi qui es loin de ta famille, tu aurais quelqu'un avec qui parler le soir, et tu souffrirais moins de la solitude.",
+        "Ce serait aussi l'occasion de pratiquer ton français tous les jours avec une personne qui a mille histoires à raconter sur le Québec.",
+        "Avec l'argent économisé, tu pourrais travailler moins d'heures au restaurant et te concentrer sur tes examens."
+      ],
+      "objections": [
+        "Vivre avec une personne âgée ? Je ne pourrai jamais inviter mes amis.",
+        "Je rentre souvent tard, je vais la déranger.",
+        "Et si on ne s'entend pas du tout ?",
+        "Quelques services, ça veut dire quoi ? Je ne veux pas passer mes soirées à m'occuper de quelqu'un.",
+        "J'ai besoin de mon indépendance, moi.",
+        "Je préfère habiter avec des gens de mon âge."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai peut-être la solution à ton problème de logement.",
+          "fa": "我也许找到了解决你住房问题的办法。"
+        },
+        {
+          "fr": "Le principe est simple : ...",
+          "fa": "原理很简单：……"
+        },
+        {
+          "fr": "en échange de quelques services",
+          "fa": "换来帮几个小忙"
+        },
+        {
+          "fr": "Je te comprends, mais regarde le bon côté.",
+          "fa": "我理解你，不过往好的方面想想。"
+        },
+        {
+          "fr": "On ne te placerait pas avec n'importe qui.",
+          "fa": "他们不会随便给你安排一个人。"
+        },
+        {
+          "fr": "Rien ne t'empêche de voir tes amis ailleurs.",
+          "fa": "没有什么妨碍你在别的地方见朋友。"
+        },
+        {
+          "fr": "Pense à tout l'argent que tu économiserais.",
+          "fa": "想想你能省下多少钱。"
+        },
+        {
+          "fr": "Renseigne-toi, au moins.",
+          "fa": "至少去了解一下吧。"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-05",
+      "section": "B",
+      "title": "Club de course pour débutants",
+      "document": "CLUB DE COURSE LES LÈVE-TÔT\nProgramme pour débutants : de zéro à cinq kilomètres en dix semaines\nSorties en groupe le mardi et le jeudi à 6 h 30, le samedi à 9 h\nEntraîneur certifié, ambiance amicale\nParc La Fontaine, Montréal\nPremière sortie d'essai gratuite",
+      "prompt": "Vous avez lu cette annonce pour un club de course à pied. Vous en parlez à un(e) ami(e) qui veut se remettre en forme depuis longtemps, mais qui manque de motivation. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire au club avec vous.",
+      "fa": "你看到蒙特利尔 La Fontaine 公园一个跑步俱乐部的初学者广告：十周从零跑到五公里。你的朋友很久以来一直想恢复体能，但没有动力。考官扮演这位朋友，他会找借口（太早了、膝盖疼、天冷、以前坚持不下来）。介绍这则广告，用 tu 说服他和你一起报名；每个借口都要用广告里的信息或你自己的经验给出具体回答。",
+      "minutes": 10,
+      "model": [
+        "Tu me dis depuis un an que tu veux te remettre en forme : ce programme part vraiment de zéro, donc il est fait pour toi.",
+        "L'objectif est raisonnable, cinq kilomètres en dix semaines, et on avance petit à petit en alternant la marche et la course.",
+        "Tu dis que tu manques de motivation, mais quand tout un groupe t'attend au parc, c'est beaucoup plus difficile de rester au lit.",
+        "Il y a un entraîneur certifié qui te montrerait comment courir sans te blesser, ce qui est rassurant quand on débute.",
+        "Les sorties ont lieu au parc La Fontaine, à cinq minutes de chez toi : tu n'aurais même pas besoin de prendre le métro.",
+        "La première sortie est gratuite, alors viens essayer samedi, et si ça ne te plaît pas, on ira prendre un café à la place.",
+        "La course, ça ne coûte presque rien : une bonne paire de chaussures suffit, contrairement à un abonnement dans une salle de sport.",
+        "Après quelques semaines, tu dormirais mieux et tu aurais beaucoup plus d'énergie au travail ; moi, ça m'a complètement changé la vie."
+      ],
+      "objections": [
+        "Six heures et demie du matin ? Tu plaisantes, je ne me lève jamais aussi tôt.",
+        "Je vais traîner derrière tout le monde, c'est gênant.",
+        "J'ai mal aux genoux, la course, ce n'est pas pour moi.",
+        "L'hiver, courir dehors par moins vingt, non merci.",
+        "J'ai déjà essayé de courir et j'ai abandonné au bout de deux semaines.",
+        "Je préfère faire du sport à mon rythme, sans horaire fixe."
+      ],
+      "useful": [
+        {
+          "fr": "Ça te dirait de courir avec moi ?",
+          "fa": "你想不想跟我一起跑步？"
+        },
+        {
+          "fr": "se remettre en forme",
+          "fa": "恢复体能；重新练好身体"
+        },
+        {
+          "fr": "On avance petit à petit.",
+          "fa": "我们一点一点来。"
+        },
+        {
+          "fr": "Justement, c'est prévu pour les débutants.",
+          "fa": "正好，这就是为初学者设计的。"
+        },
+        {
+          "fr": "Tu trouves toujours une excuse !",
+          "fa": "你总能找到借口！"
+        },
+        {
+          "fr": "Je te promets que tu ne le regretteras pas.",
+          "fa": "我保证你不会后悔。"
+        },
+        {
+          "fr": "Si ça ne te plaît pas, on arrête.",
+          "fa": "要是你不喜欢，我们就不跑了。"
+        },
+        {
+          "fr": "Rendez-vous samedi à neuf heures, d'accord ?",
+          "fa": "星期六九点见，好吗？"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-06",
+      "section": "B",
+      "title": "Emploi d'été dans un camp de jour",
+      "document": "CAMP DE JOUR LES EXPLORATEURS\nNous recrutons des animateurs et animatrices pour l'été\nEnfants de 5 à 12 ans : sports, bricolage, sorties, baignade\nFormation payée avant le début du camp\nDu lundi au vendredi, de la fin juin à la mi-août\nEnvoyez votre candidature à la Ville de Drummondville",
+      "prompt": "Vous avez lu cette offre d'emploi pour des animateurs de camp de jour. Vous en parlez à un(e) ami(e) étudiant(e) qui cherche un emploi d'été et qui s'entend très bien avec les enfants. Présentez-lui ce document et essayez de le (la) convaincre de poser sa candidature.",
+      "fa": "Drummondville 市政府在为暑期儿童日间营（camp de jour）招辅导员。你的大学生朋友在找暑期工，和孩子们很合得来。考官扮演这位朋友，他会犹豫（很累、我没经验、工资低、我本来想去旅行）。介绍这则广告，用 tu 说服他投申请；用广告里的细节（带薪培训、周一到周五、八月中旬结束）来回应。",
+      "minutes": 10,
+      "model": [
+        "Tu cherches un emploi pour l'été et tu adores les enfants : franchement, ce poste est fait pour toi.",
+        "Tu passerais tes journées dehors à faire du sport et des sorties, au lieu de rester derrière une caisse dans un magasin.",
+        "Le travail est du lundi au vendredi, donc tu aurais tes soirées et toutes tes fins de semaine libres pour voir tes amis.",
+        "Le camp se termine à la mi-août, ce qui te laisserait deux semaines de vraies vacances avant la rentrée.",
+        "La formation est payée et elle a lieu avant le début du camp, alors tu ne commencerais pas sans savoir quoi faire.",
+        "Toi qui veux travailler dans l'enseignement, cette expérience avec des groupes d'enfants serait excellente sur ton CV.",
+        "C'est la Ville qui embauche, donc le salaire est versé régulièrement et les conditions sont sérieuses.",
+        "Tu travaillerais en équipe avec d'autres jeunes de ton âge, et l'ambiance dans ces camps est généralement formidable."
+      ],
+      "objections": [
+        "S'occuper de vingt enfants toute la journée, c'est épuisant.",
+        "Je n'ai jamais fait d'animation, ils ne me prendront pas.",
+        "Ce genre d'emploi est mal payé, non ?",
+        "Et s'il arrive un accident pendant la baignade ? C'est une grosse responsabilité.",
+        "Je voulais plutôt un travail en lien avec mes études.",
+        "Je comptais partir en voyage en juillet."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai pensé à toi en lisant cette annonce.",
+          "fa": "看到这则广告，我就想到了你。"
+        },
+        {
+          "fr": "Ce poste est fait pour toi.",
+          "fa": "这份工作简直是为你量身定做的。"
+        },
+        {
+          "fr": "poser sa candidature",
+          "fa": "申请工作；投简历"
+        },
+        {
+          "fr": "Toi qui adores les enfants, ...",
+          "fa": "你那么喜欢孩子，……"
+        },
+        {
+          "fr": "C'est vrai que c'est fatigant, mais ...",
+          "fa": "累是累，不过……"
+        },
+        {
+          "fr": "Ça ferait très bien sur ton CV.",
+          "fa": "写在你的简历上会很好看。"
+        },
+        {
+          "fr": "Tu peux toujours partir en voyage à la fin du mois d'août.",
+          "fa": "八月底你照样可以去旅行。"
+        },
+        {
+          "fr": "Envoie ta candidature ce soir, avant qu'il soit trop tard.",
+          "fa": "今晚就把申请发出去，别等太晚了。"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-07",
+      "section": "B",
+      "title": "Escapade en canot-camping",
+      "document": "ESCAPADE EN CANOT-CAMPING\nTrois jours sur les lacs du parc de la Mauricie\nGuide expérimenté, groupes de huit personnes maximum\nCanots, tentes et repas fournis\nAucune expérience requise\nDéparts chaque vendredi de juin à septembre",
+      "prompt": "Vous avez lu cette annonce pour une escapade en canot-camping. Vous en parlez à un(e) ami(e) qui travaille trop, qui ne quitte jamais la ville et qui passe ses journées devant un écran. Présentez-lui ce document et essayez de le (la) convaincre de partir avec vous.",
+      "fa": "你看到一则广告：在 Mauricie 国家公园的湖上进行三天的划独木舟露营（canot-camping）。你的朋友工作太多，从来不出城，整天对着屏幕。考官扮演这位朋友，他会挑毛病（帐篷、蚊子、我不会游泳、没有网络可不行、下雨）。介绍这则广告，用 tu 说服他和你一起去；说明一切都已准备好，也不需要经验。",
+      "minutes": 10,
+      "model": [
+        "Tu travailles sans arrêt et tu ne sors jamais de la ville : trois jours sur un lac, sans courriels ni réunions, te feraient le plus grand bien.",
+        "Ce n'est que trois jours, du vendredi au dimanche, donc tu n'aurais qu'une seule journée de congé à prendre.",
+        "Aucune expérience n'est requise, et le guide t'apprendrait à pagayer dès la première heure.",
+        "Tout est fourni, les canots, les tentes et même les repas : tu n'aurais qu'à apporter tes vêtements et ton sac de couchage.",
+        "Les groupes sont limités à huit personnes, alors l'ambiance est tranquille, rien à voir avec un voyage en autobus avec cinquante touristes.",
+        "Imagine le silence, les couchers de soleil sur le lac et peut-être un orignal au bord de l'eau : tu ne verras jamais ça depuis ton bureau.",
+        "Le parc n'est qu'à deux ou trois heures de route ; on partirait dans ma voiture et on partagerait l'essence.",
+        "Là-bas, il n'y a presque pas de réseau, alors pour une fois tu décrocherais vraiment de ton téléphone et tu reviendrais en pleine forme le lundi."
+      ],
+      "objections": [
+        "Dormir sous la tente ? J'ai mal au dos rien que d'y penser.",
+        "Et les moustiques ? En juin, c'est l'enfer dans le bois.",
+        "Je ne sais pas très bien nager, j'ai peur que le canot se renverse.",
+        "Trois jours sans Internet, c'est impossible avec mon travail.",
+        "S'il pleut tout le temps, on va passer une fin de semaine horrible.",
+        "Je ne fais jamais de sport, je ne tiendrai pas le rythme."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai une proposition à te faire.",
+          "fa": "我有个提议给你。"
+        },
+        {
+          "fr": "Ça te ferait le plus grand bien.",
+          "fa": "这对你大有好处。"
+        },
+        {
+          "fr": "décrocher du travail",
+          "fa": "从工作中抽离出来"
+        },
+        {
+          "fr": "Tout est fourni.",
+          "fa": "所有东西都由他们提供。"
+        },
+        {
+          "fr": "Ne t'inquiète pas pour ça.",
+          "fa": "这个你别担心。"
+        },
+        {
+          "fr": "Au pire, on rentre un jour plus tôt.",
+          "fa": "最坏的情况，我们提前一天回来。"
+        },
+        {
+          "fr": "Tu exagères un peu, non ?",
+          "fa": "你是不是有点夸张了？"
+        },
+        {
+          "fr": "Allez, dis oui, on réserve ce soir !",
+          "fa": "来吧，答应吧，我们今晚就预订！"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-08",
+      "section": "B",
+      "title": "Vélo électrique d'occasion",
+      "document": "À VENDRE : VÉLO ÉLECTRIQUE\nAcheté il y a un an, très peu utilisé\nAutonomie d'environ 60 km, batterie amovible\nVendu avec casque, cadenas et sacoches\nMoitié du prix d'un vélo neuf\nEssai possible - Camille, quartier Saint-Roch, Québec",
+      "prompt": "Vous avez lu cette annonce pour un vélo électrique d'occasion. Vous en parlez à un(e) ami(e) qui arrive souvent en retard au travail à cause des embouteillages et qui dépense beaucoup pour sa voiture. Présentez-lui ce document et essayez de le (la) convaincre d'acheter ce vélo.",
+      "fa": "你看到魁北克市一则出售二手电动自行车的广告：买了一年、很少骑、新车价格的一半，附送头盔、车锁和挂包。你的朋友因为堵车上班老是迟到，养车的花费又大。考官扮演这位朋友，他会反驳（冬天怎么办、会被偷、价格、二手电池、危险、下雨）。介绍这则广告，用 tu 说服他买下这辆车，或者至少去试一试。",
+      "minutes": 10,
+      "model": [
+        "Tu arrives en retard une fois sur deux à cause des bouchons : à vélo, tu passerais à côté des voitures et ton trajet durerait toujours le même temps.",
+        "Avec l'assistance électrique, tu monterais les côtes sans effort et tu n'arriverais pas en sueur au bureau.",
+        "Il est vendu à la moitié du prix d'un vélo neuf alors qu'il n'a qu'un an et qu'il a très peu roulé : c'est une vraie occasion.",
+        "Le casque, le cadenas et les sacoches sont compris, donc tu n'aurais absolument rien d'autre à acheter.",
+        "Pense à tout ce que tu dépenses en essence et en stationnement : en quelques mois, le vélo serait remboursé.",
+        "Tu habites à huit kilomètres de ton travail et la batterie a une autonomie de soixante kilomètres : tu ne la rechargerais que deux fois par semaine.",
+        "La batterie est amovible, alors tu pourrais la monter chez toi pour la recharger et laisser le vélo en bas.",
+        "Un essai est possible : allons-y ensemble samedi, tu verras bien si ça te plaît avant de te décider."
+      ],
+      "objections": [
+        "Et l'hiver ? Je ne vais quand même pas rouler dans la neige.",
+        "Un vélo électrique, ça se fait voler en deux minutes.",
+        "Même à moitié prix, ça reste une grosse somme.",
+        "Une batterie d'occasion, ça ne dure pas longtemps.",
+        "Rouler au milieu des voitures, je trouve ça dangereux.",
+        "Et les jours de pluie, je fais comment pour arriver au sec ?"
+      ],
+      "useful": [
+        {
+          "fr": "Regarde ce que je viens de trouver.",
+          "fa": "你看我刚找到了什么。"
+        },
+        {
+          "fr": "C'est une vraie occasion.",
+          "fa": "这真是个好机会，很划算。"
+        },
+        {
+          "fr": "Fini les embouteillages !",
+          "fa": "再也不用堵车了！"
+        },
+        {
+          "fr": "Le vélo serait vite remboursé.",
+          "fa": "买车的钱很快就能省回来。"
+        },
+        {
+          "fr": "Je sais bien que l'hiver est long, mais ...",
+          "fa": "我知道冬天很长，不过……"
+        },
+        {
+          "fr": "L'hiver, tu peux toujours reprendre l'autobus.",
+          "fa": "冬天你还可以照样坐公交车。"
+        },
+        {
+          "fr": "Ça ne coûte rien d'aller l'essayer.",
+          "fa": "去试一下又不花钱。"
+        },
+        {
+          "fr": "Dépêche-toi, il va partir vite à ce prix-là.",
+          "fa": "快点，这个价格很快就会被人买走。"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-09",
+      "section": "B",
+      "title": "Paniers de légumes biologiques",
+      "document": "PANIERS BIO DE LA FERME DES QUATRE VENTS\nLégumes frais cueillis la veille, de juin à octobre\nPetit ou grand panier chaque semaine\nLivraison dans plusieurs points de chute à Gatineau\nRecettes simples incluses\nAbonnez-vous avant le 1er mai !",
+      "prompt": "Vous avez lu cette annonce pour des paniers de légumes biologiques. Vous en parlez à un(e) ami(e) qui mange souvent des plats préparés et qui dit ne jamais avoir le temps de faire l'épicerie. Présentez-lui ce document et essayez de le (la) convaincre de s'abonner.",
+      "fa": "你看到一个农场的广告：从六月到十月，每周把有机蔬菜篮送到 Gatineau 的几个取货点。你的朋友主要吃现成食品，说自己从来没时间买菜。考官扮演这位朋友，他会反驳（我不会做饭、不能自己挑菜、太贵了、夏天我要出门）。介绍这则广告，用 tu 说服他订购；对每个反对意见都给出实际的办法（小篮子、附带的食谱、两人合订一个篮子）。",
+      "minutes": 10,
+      "model": [
+        "Tu dis que tu n'as jamais le temps de faire l'épicerie : là, ton panier t'attendrait chaque semaine, déjà préparé, à un point de chute près de chez toi.",
+        "Les légumes sont cueillis la veille, alors ils sont beaucoup plus frais et plus savoureux que ceux qui traînent une semaine au supermarché.",
+        "Tu manges des plats préparés presque tous les soirs ; avec des légumes sous la main, tu cuisinerais plus souvent et tu te sentirais mieux.",
+        "Il y a des recettes simples dans chaque panier, donc même si tu ne sais pas quoi faire d'un légume, on t'explique tout.",
+        "Il existe un petit panier, parfait pour une personne, donc tu ne gaspillerais rien.",
+        "À la fin du mois, ça te reviendrait moins cher que tous les repas que tu te fais livrer.",
+        "Tu ferais vivre une ferme de la région au lieu d'acheter des légumes qui ont traversé le continent en camion.",
+        "Il faut s'abonner avant le premier mai : si tu veux, on prend un grand panier à deux pour commencer et on le partage."
+      ],
+      "objections": [
+        "Je ne sais pas cuisiner, les légumes vont pourrir dans mon frigo.",
+        "On ne choisit pas ce qu'il y a dans le panier, et il y a plein de légumes que je n'aime pas.",
+        "Le bio, c'est toujours plus cher.",
+        "Je pars trois semaines en vacances cet été, je vais payer pour rien.",
+        "Aller chercher le panier à heure fixe, c'est une contrainte de plus.",
+        "Le soir, quand je rentre, je n'ai aucune envie d'éplucher des carottes."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai trouvé quelque chose qui te simplifierait la vie.",
+          "fa": "我找到了一个能让你生活更简单的东西。"
+        },
+        {
+          "fr": "un point de chute",
+          "fa": "取货点（你去那里拿菜篮）"
+        },
+        {
+          "fr": "Tu n'aurais qu'à passer le prendre.",
+          "fa": "你只要顺路去拿就行。"
+        },
+        {
+          "fr": "Même si tu ne sais pas cuisiner, ...",
+          "fa": "就算你不会做饭，……"
+        },
+        {
+          "fr": "Ça te reviendrait moins cher.",
+          "fa": "这样对你来说更便宜。"
+        },
+        {
+          "fr": "On pourrait partager un panier.",
+          "fa": "我们可以合订一个篮子。"
+        },
+        {
+          "fr": "Tu vois, il y a une solution à tout.",
+          "fa": "你看，什么事都有办法。"
+        },
+        {
+          "fr": "On s'abonne avant le premier mai ?",
+          "fa": "我们五月一号之前订吧？"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-10",
+      "section": "B",
+      "title": "Coopérative de garde entre parents",
+      "document": "COOPÉRATIVE DE GARDE LES PARENTS SOLIDAIRES\nÉchangez des heures de garde avec d'autres familles du quartier\nVous gardez les enfants d'un voisin, on garde les vôtres en retour\nSans argent : tout fonctionne avec des points\nRencontre de bienvenue pour faire connaissance\nPlateau-Mont-Royal, Montréal",
+      "prompt": "Vous avez lu cette annonce pour une coopérative de garde entre parents. Vous en parlez à un(e) ami(e) qui a deux jeunes enfants, qui ne sort plus jamais et qui trouve les gardiennes trop chères. Présentez-lui ce document et essayez de le (la) convaincre de rejoindre la coopérative.",
+      "fa": "你看到一则社区家长互助看孩子合作社的广告：你帮邻居看孩子，邻居也帮你看孩子；不用钱，用积分。你的朋友有两个小孩，哪儿也去不了，请保姆（gardienne）又太贵。考官扮演这位朋友，他很担心（我不信任陌生人、我家太小、孩子受伤怎么办？）。解释这则广告，用 tu 说服他加入；先认真对待他的担心，再回应。",
+      "minutes": 10,
+      "model": [
+        "Tu me disais que tu n'avais pas mis les pieds au cinéma depuis deux ans : avec cette coopérative, tu pourrais enfin sortir un soir de temps en temps.",
+        "Ça ne coûte rien, puisque tout fonctionne avec des points : fini les soirées à quatre-vingts dollars de gardienne.",
+        "Ce sont des parents du quartier qui garderaient tes enfants, des gens qui ont eux-mêmes des petits et qui savent s'en occuper.",
+        "Il y a une rencontre de bienvenue, donc tu ferais connaissance avec les autres familles avant de leur confier tes enfants.",
+        "Tes enfants se feraient des amis de leur âge juste à côté de chez vous, et ils seraient ravis d'aller jouer chez eux.",
+        "Garder deux enfants de plus un samedi après-midi, ce n'est pas beaucoup plus de travail quand les tiens sont déjà là, et ils s'amusent ensemble.",
+        "Tu rencontrerais d'autres parents du Plateau, avec qui tu pourrais échanger des conseils, des vêtements ou même partager les trajets vers l'école.",
+        "Tu utilises le système seulement quand tu en as besoin : il n'y a aucune obligation de garder chaque semaine."
+      ],
+      "objections": [
+        "Je ne confie pas mes enfants à des gens que je connais à peine.",
+        "J'ai déjà du mal avec mes deux enfants, alors garder ceux des autres, non merci.",
+        "Et si un enfant se blesse chez moi ? Ce serait ma faute.",
+        "Mon plus jeune pleure dès que je m'en vais, ça ne marchera jamais.",
+        "Mon appartement est trop petit pour accueillir d'autres enfants.",
+        "Il y a sûrement des parents qui profitent du système sans jamais rien donner."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai entendu parler d'une coopérative de garde.",
+          "fa": "我听说有一个互助看孩子的合作社。"
+        },
+        {
+          "fr": "Voilà comment ça marche : ...",
+          "fa": "是这样运作的：……"
+        },
+        {
+          "fr": "confier ses enfants à quelqu'un",
+          "fa": "把孩子托付给别人"
+        },
+        {
+          "fr": "C'est normal d'hésiter, mais ...",
+          "fa": "犹豫是正常的，不过……"
+        },
+        {
+          "fr": "Tu ferais d'abord connaissance avec les familles.",
+          "fa": "你会先和这些家庭认识一下。"
+        },
+        {
+          "fr": "Tu as bien le droit de souffler un peu.",
+          "fa": "你也有权利喘口气。"
+        },
+        {
+          "fr": "Il n'y a aucune obligation.",
+          "fa": "没有任何义务。"
+        },
+        {
+          "fr": "Viens au moins à la rencontre de bienvenue.",
+          "fa": "至少来参加一下欢迎见面会吧。"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-11",
+      "section": "B",
+      "title": "Ateliers d'improvisation théâtrale",
+      "document": "ATELIERS D'IMPROVISATION THÉÂTRALE POUR ADULTES\nOsez prendre la parole et amusez-vous !\nAucune expérience de la scène nécessaire\nDix séances le jeudi soir, groupe de douze personnes\nAnimés par une comédienne professionnelle\nMaison de la culture de Sherbrooke - soirée portes ouvertes en septembre",
+      "prompt": "Vous avez lu cette annonce pour des ateliers d'improvisation théâtrale. Vous en parlez à un(e) ami(e) timide qui apprend le français et qui a peur de prendre la parole en public. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire.",
+      "fa": "你看到 Sherbrooke 一则成人即兴戏剧工作坊的广告：十次课，每周四晚上，十二人一组。你的朋友性格害羞，正在学法语，很怕在众人面前说话。考官扮演这位朋友，他会抗拒（我的法语不好、别人会笑我的口音、我不喜欢被人盯着看）。介绍这则广告，用 tu 说服他报名；说明这个工作坊正好能解决他的这些恐惧。",
+      "minutes": 10,
+      "model": [
+        "Tu me disais que tu perdais tes moyens dès que tu devais parler devant des gens : ces ateliers sont justement faits pour apprendre à oser.",
+        "Aucune expérience n'est nécessaire et tout le monde débute, donc personne ne te jugera.",
+        "Le groupe ne compte que douze personnes : c'est beaucoup moins intimidant qu'une grande classe.",
+        "En improvisation, on parle sans préparer ses phrases ; pour ton français, c'est le meilleur entraînement possible, bien plus efficace qu'un manuel.",
+        "Les erreurs font partie du jeu et font rire tout le monde, alors tu apprendrais à ne plus en avoir peur.",
+        "Ce n'est que dix jeudis soir : c'est un petit engagement, et tu verrais vite des résultats.",
+        "Pense à ton entrevue d'embauche ou à ton examen oral : avec plus d'assurance, tu serais beaucoup plus à l'aise le jour venu.",
+        "Il y a une soirée portes ouvertes en septembre : viens juste regarder avec moi, et tu décideras ensuite."
+      ],
+      "objections": [
+        "Moi, sur une scène ? Je vais rester sans voix.",
+        "Mon français n'est pas assez bon, je ne comprendrai pas les blagues.",
+        "Les autres vont se moquer de mon accent.",
+        "Je déteste qu'on me regarde.",
+        "Le jeudi soir, j'ai déjà mon cours de français.",
+        "Je ne vois pas à quoi ça me servirait dans la vraie vie."
+      ],
+      "useful": [
+        {
+          "fr": "J'ai une idée pour t'aider à prendre confiance en toi.",
+          "fa": "我有个主意，能帮你建立自信。"
+        },
+        {
+          "fr": "prendre la parole en public",
+          "fa": "当众发言"
+        },
+        {
+          "fr": "Personne ne te jugera.",
+          "fa": "没有人会评判你。"
+        },
+        {
+          "fr": "Les erreurs font partie du jeu.",
+          "fa": "犯错也是游戏的一部分。"
+        },
+        {
+          "fr": "Au contraire, ton accent a du charme.",
+          "fa": "正相反，你的口音很有魅力。"
+        },
+        {
+          "fr": "C'est en parlant qu'on apprend à parler.",
+          "fa": "说得多了，自然就会说了。"
+        },
+        {
+          "fr": "Tu te sous-estimes.",
+          "fa": "你太低估自己了。"
+        },
+        {
+          "fr": "Viens juste regarder, tu décideras après.",
+          "fa": "你就来看看，看完再决定。"
+        }
+      ]
+    },
+    {
+      "id": "eo-b-12",
+      "section": "B",
+      "title": "Échange de maisons pour les vacances",
+      "document": "ÉCHANGE DE MAISONS ENTRE PARTICULIERS\nPartez en vacances sans payer l'hébergement !\nVous prêtez votre logement, vous habitez celui d'une autre famille\nDes milliers d'offres au Canada et dans le monde\nMembres vérifiés, assurance comprise dans l'adhésion\nAdhésion annuelle - essai gratuit de 30 jours",
+      "prompt": "Vous avez lu cette annonce pour un site d'échange de maisons. Vous en parlez à un(e) ami(e) qui rêve de voyager avec sa famille, mais qui trouve les hôtels beaucoup trop chers. Présentez-lui ce document et essayez de le (la) convaincre de s'inscrire.",
+      "fa": "你看到一个度假换房网站的广告：你把房子借给另一家人，你住他们家，不用付住宿费。你的朋友梦想带全家去旅行，但觉得酒店太贵。考官扮演这位朋友，他很怀疑（陌生人住我家？他们弄坏东西怎么办？我家很小、还要交会费）。解释这则广告，用 tu 说服他注册；用「membres vérifiés」、保险和免费试用期来回应。",
+      "minutes": 10,
+      "model": [
+        "Tu répètes que vous ne partez jamais parce que l'hôtel coûte trop cher pour quatre : avec un échange, l'hébergement ne vous coûterait rien du tout.",
+        "Vous auriez une maison entière, avec une cuisine et des chambres pour les enfants, au lieu d'une seule pièce à l'hôtel.",
+        "En cuisinant sur place, tu économiserais aussi sur les restaurants, qui représentent une grosse partie du budget des vacances.",
+        "Les membres sont vérifiés et une assurance est comprise dans l'adhésion, donc ta maison serait protégée en cas de problème.",
+        "Pendant ton absence, quelqu'un habiterait chez toi, arroserait les plantes et nourrirait même ton chat : c'est plus sûr qu'une maison vide.",
+        "Il y a des milliers d'offres, au Canada comme à l'étranger : tu pourrais commencer par une semaine à Vancouver ou en Gaspésie avant de partir plus loin.",
+        "Tu vivrais dans un vrai quartier, comme les gens de l'endroit, et la famille te laisserait sûrement ses bonnes adresses.",
+        "L'essai est gratuit pendant trente jours : crée ton profil ce soir, regarde les offres, et tu verras bien si quelque chose te tente."
+      ],
+      "objections": [
+        "Laisser des inconnus dormir dans mon lit ? Non merci.",
+        "Et s'ils cassent ou volent quelque chose ?",
+        "Mon appartement est petit et ordinaire, personne n'en voudra.",
+        "Il faut faire un grand ménage avant de partir, c'est beaucoup de travail.",
+        "Avec le calendrier scolaire des enfants, on ne trouvera jamais une famille libre en même temps que nous.",
+        "Une adhésion annuelle, ça veut dire payer même si on ne part pas."
+      ],
+      "useful": [
+        {
+          "fr": "Et si vous partiez enfin en vacances cet été ?",
+          "fa": "要不你们今年夏天终于去度个假？"
+        },
+        {
+          "fr": "Le principe, c'est que chacun prête son logement.",
+          "fa": "原理就是每家都把自己的房子借出去。"
+        },
+        {
+          "fr": "L'hébergement ne vous coûterait rien.",
+          "fa": "住宿一分钱都不用花。"
+        },
+        {
+          "fr": "Je comprends que ça te fasse peur, mais ...",
+          "fa": "我理解这让你担心，不过……"
+        },
+        {
+          "fr": "en cas de problème",
+          "fa": "万一出了问题"
+        },
+        {
+          "fr": "Détrompe-toi !",
+          "fa": "你想错了，根本不是这样！"
+        },
+        {
+          "fr": "Tu peux annuler pendant l'essai gratuit.",
+          "fa": "在免费试用期内可以取消。"
+        },
+        {
+          "fr": "Crée ton profil, tu verras bien.",
+          "fa": "先建个个人资料，你就知道了。"
+        }
+      ]
+    }
+  ]
+}

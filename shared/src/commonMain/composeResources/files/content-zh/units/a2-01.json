@@ -1,0 +1,998 @@
+{
+  "id": "a2-01",
+  "level": "A2",
+  "order": 1,
+  "emoji": "🧒",
+  "title": {
+    "fr": "Souvenirs",
+    "fa": "回忆与过去的习惯",
+    "en": "Memories"
+  },
+  "goals": [
+    "能谈论自己过去的习惯和常做的事",
+    "能描述自己的童年和学校生活",
+    "会变位未完成过去时 imparfait"
+  ],
+  "vocab": [
+    {
+      "fr": "l'enfance",
+      "fa": "童年",
+      "en": "childhood",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai passé mon enfance à Canton.",
+        "fa": "我的童年是在广州度过的。"
+      }
+    },
+    {
+      "fr": "le souvenir",
+      "fa": "回忆；纪念品",
+      "en": "memory",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai de beaux souvenirs de mon école.",
+        "fa": "我对我的学校有很多美好的回忆。"
+      },
+      "note": "另一个意思是「纪念品」，和英语的 souvenir 一样。"
+    },
+    {
+      "fr": "se souvenir de",
+      "fa": "记得；回想起",
+      "en": "to remember",
+      "pos": "v",
+      "ex": {
+        "fr": "Je me souviens de mon premier professeur.",
+        "fa": "我记得我的第一位老师。"
+      },
+      "note": "变位和 venir 一样：je me souviens, tu te souviens, il se souvient。魁北克的官方格言就是 Je me souviens。"
+    },
+    {
+      "fr": "autrefois",
+      "fa": "从前；过去",
+      "en": "in the past; formerly",
+      "pos": "adv",
+      "ex": {
+        "fr": "Autrefois, les familles étaient très grandes.",
+        "fa": "从前家庭都很大。"
+      }
+    },
+    {
+      "fr": "avant",
+      "fa": "以前",
+      "en": "before; previously",
+      "pos": "adv",
+      "ex": {
+        "fr": "Avant, j'habitais chez mes parents.",
+        "fa": "以前我和父母住在一起。"
+      },
+      "note": "单独放在句首时表示「以前」，后面通常用 imparfait。"
+    },
+    {
+      "fr": "à l'époque",
+      "fa": "那时候；当年",
+      "en": "back then; at the time",
+      "pos": "expr",
+      "ex": {
+        "fr": "À l'époque, nous n'avions pas Internet.",
+        "fa": "那时候我们没有互联网。"
+      }
+    },
+    {
+      "fr": "d'habitude",
+      "fa": "通常；平常",
+      "en": "usually",
+      "pos": "adv",
+      "ex": {
+        "fr": "D'habitude, je rentrais à pied.",
+        "fa": "平常我走路回家。"
+      }
+    },
+    {
+      "fr": "grandir",
+      "fa": "长大",
+      "en": "to grow up",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai grandi dans une petite ville.",
+        "fa": "我是在一个小城市长大的。"
+      },
+      "note": "变位和 finir 一样：nous grandissons → je grandissais。"
+    },
+    {
+      "fr": "l'école primaire",
+      "fa": "小学",
+      "en": "primary school",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon fils va à l'école primaire en autobus.",
+        "fa": "我儿子坐公交车去上小学。"
+      }
+    },
+    {
+      "fr": "l'élève",
+      "fa": "学生（中小学）",
+      "en": "pupil; student",
+      "pos": "n",
+      "g": "mf",
+      "ex": {
+        "fr": "Il y avait trente élèves dans ma classe.",
+        "fa": "我们班有三十个学生。"
+      },
+      "note": "élève 指中小学生；大学生叫 étudiant。"
+    },
+    {
+      "fr": "le camarade de classe",
+      "fa": "同班同学",
+      "en": "classmate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je jouais avec mes camarades de classe.",
+        "fa": "我常和同学们一起玩。"
+      },
+      "note": "阴性：la camarade de classe。"
+    },
+    {
+      "fr": "la cour",
+      "fa": "院子；（学校的）操场",
+      "en": "schoolyard; courtyard",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les enfants jouent dans la cour.",
+        "fa": "孩子们在操场上玩。"
+      },
+      "note": "别和 le cours（课）混淆；两个词读音完全一样。"
+    },
+    {
+      "fr": "la récréation",
+      "fa": "课间休息",
+      "en": "recess; break",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "À la récréation, nous jouions au ballon.",
+        "fa": "课间我们踢球。"
+      }
+    },
+    {
+      "fr": "les devoirs",
+      "fa": "作业（学校）",
+      "en": "homework",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je faisais mes devoirs après l'école.",
+        "fa": "放学后我做作业。"
+      },
+      "note": "表示「作业」时总用复数：faire ses devoirs。"
+    },
+    {
+      "fr": "la matière",
+      "fa": "科目；学科",
+      "en": "school subject",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma matière préférée était l'histoire.",
+        "fa": "我最喜欢的科目是历史。"
+      }
+    },
+    {
+      "fr": "la note",
+      "fa": "分数；成绩",
+      "en": "grade; mark",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'avais de bonnes notes en français.",
+        "fa": "我的法语成绩很好。"
+      },
+      "note": "另一个意思是「笔记」。"
+    },
+    {
+      "fr": "le bulletin",
+      "fa": "成绩单",
+      "en": "report card",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'avais toujours un bon bulletin.",
+        "fa": "我的成绩单一直很好。"
+      },
+      "note": "完整说法：le bulletin scolaire。"
+    },
+    {
+      "fr": "apprendre par cœur",
+      "fa": "背诵；背下来",
+      "en": "to learn by heart",
+      "pos": "expr",
+      "ex": {
+        "fr": "Nous apprenions des poèmes par cœur.",
+        "fa": "我们那时要背诗。"
+      }
+    },
+    {
+      "fr": "sévère",
+      "fa": "严格的",
+      "en": "strict",
+      "pos": "adj",
+      "ex": {
+        "fr": "Notre professeur de mathématiques était sévère.",
+        "fa": "我们的数学老师很严格。"
+      }
+    },
+    {
+      "fr": "sage",
+      "fa": "乖的；听话的（指孩子）",
+      "en": "well-behaved; good",
+      "pos": "adj",
+      "ex": {
+        "fr": "Ma sœur était sage, mais pas moi !",
+        "fa": "我姐姐很乖，我可不是！"
+      }
+    },
+    {
+      "fr": "la bêtise",
+      "fa": "调皮事；蠢事",
+      "en": "silly thing; mischief",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon frère faisait souvent des bêtises.",
+        "fa": "我弟弟经常调皮捣蛋。"
+      },
+      "note": "常和 faire 连用：faire des bêtises。"
+    },
+    {
+      "fr": "punir",
+      "fa": "惩罚",
+      "en": "to punish",
+      "pos": "v",
+      "ex": {
+        "fr": "Le directeur punissait les élèves en retard.",
+        "fa": "校长那时会惩罚迟到的学生。"
+      },
+      "note": "变位和 finir 一样。"
+    },
+    {
+      "fr": "le jouet",
+      "fa": "玩具",
+      "en": "toy",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon jouet préféré était un petit train.",
+        "fa": "我最喜欢的玩具是一列小火车。"
+      },
+      "note": "来自动词 jouer（玩）。末尾的 t 不发音。"
+    },
+    {
+      "fr": "le dessin animé",
+      "fa": "动画片",
+      "en": "cartoon",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le samedi matin, je regardais des dessins animés.",
+        "fa": "星期六上午我常看动画片。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Quand j'étais petit, j'habitais à Pékin.",
+      "fa": "我小时候住在北京。",
+      "en": "When I was little, I lived in Beijing."
+    },
+    {
+      "fr": "Tu étais comment à l'école ?",
+      "fa": "你上学时是个什么样的孩子？",
+      "en": "What were you like at school?"
+    },
+    {
+      "fr": "J'avais de bonnes notes en mathématiques.",
+      "fa": "我数学成绩很好。",
+      "en": "I had good grades in maths."
+    },
+    {
+      "fr": "Avant, je jouais dehors tous les jours.",
+      "fa": "以前我每天都在外面玩。",
+      "en": "Before, I used to play outside every day."
+    },
+    {
+      "fr": "Qu'est-ce que tu faisais après l'école ?",
+      "fa": "你放学后常做什么？",
+      "en": "What did you use to do after school?"
+    },
+    {
+      "fr": "Nous allions chez mes grands-parents chaque été.",
+      "fa": "每年夏天我们都去爷爷奶奶家。",
+      "en": "We used to go to my grandparents' every summer."
+    },
+    {
+      "fr": "Il y avait un grand jardin.",
+      "fa": "那里有一个大花园。",
+      "en": "There was a big garden."
+    },
+    {
+      "fr": "Je me souviens de mon premier professeur.",
+      "fa": "我记得我的第一位老师。",
+      "en": "I remember my first teacher."
+    },
+    {
+      "fr": "À l'époque, la vie était simple.",
+      "fa": "那时候生活很简单。",
+      "en": "Back then, life was simple."
+    },
+    {
+      "fr": "C'était le bon temps !",
+      "fa": "那真是好时光！",
+      "en": "Those were the days!"
+    },
+    {
+      "fr": "Mon école n'était pas loin de la maison.",
+      "fa": "我的学校离家不远。",
+      "en": "My school wasn't far from home."
+    },
+    {
+      "fr": "Je faisais souvent des bêtises.",
+      "fa": "我以前常调皮捣蛋。",
+      "en": "I often got up to mischief."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "L'imparfait : la formation",
+        "fa": "未完成过去时 imparfait 的构成"
+      },
+      "explain": "**imparfait 是什么？**\n**imparfait** 用来表示过去「经常做的事」和「当时的状态」，相当于中文的「以前常……」「那时……」「当时正在……」。比如「我小时候常在街上玩」：Je **jouais** dans la rue. 中文只用「以前」「常」这些词，动词不变；法语却必须把动词变成 imparfait。具体用法下一个语法点讲。好消息是：几乎所有动词的构成方法都一样，只有一个例外。词尾永远是这六个：\nje **-ais** · tu **-ais** · il / elle / on **-ait** · nous **-ions** · vous **-iez** · ils / elles **-aient**\n-ais、-ait、-aient 三个词尾读音相同，所以写的时候要看主语。\n\n**三步构成**\n① 先把动词变成现在时的 **nous** 形式：nous jou**ons**、nous habit**ons**、nous finiss**ons**、nous pren**ons**、nous av**ons**、nous fais**ons**。\n② 去掉 **-ons**，得到词根：jou-、habit-、finiss-、pren-、av-、fais-。\n③ 加上词尾：je **jouais**、nous **habitions**、ils **finissaient**、je **prenais**、ils **avaient**、vous **faisiez**。\n像 finir 这样现在时有 -iss- 的动词，imparfait 里也保留它：nous finissons → ils **finissaient**。faire 也按这个规则：nous faisons → je **faisais**。完整的例子：Je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient. Avec habiter : j'habitais, nous habitions.\n\n**例外和拼写要点**\n唯一不规则的动词是 **être**，因为它的 nous 形式（sommes）不以 -ons 结尾。它的词根是 **ét-**：j'**étais**、tu **étais**、il **était**、nous **étions**、vous **étiez**、ils **étaient**。\n**il y a** 的 imparfait 是 **il y avait**（那时有），即使后面是复数名词也不变：Il y **avait** beaucoup d'enfants.\n以 -ger 结尾的动词要保留一个 e，让 g 继续读 [ʒ]：nous mang**e**ons → je mang**e**ais。以 -cer 结尾的动词用 ç：nous commen**ç**ons → je commen**ç**ais。在 -ions 和 -iez 前不需要这样改：nous mangions。\n\n**中国学生的常见错误**\n第一个错误是词尾混用，因为 -ais、-ait、-aient 听起来一样：「je jouait」或「ils avait」。规则：je 和 tu 用 **s**，il / elle / on 用 **t**，ils / elles 用 **ent**。第二个错误是从原形构成词根：写成「nous finions」，正确是 nous **finissions**；一定要从 nous 形式出发。第三个错误是拼写「je mangais」，正确是 je **mangeais**。还有，中文说「我那时是学生」「我那时有一辆车」时没有任何时态标志，但法语里这些状态都要用 imparfait：j'**étais** étudiant、j'**avais** une voiture。",
+      "table": [
+        [
+          "je",
+          "parlais",
+          "我（那时）说"
+        ],
+        [
+          "tu",
+          "parlais",
+          "你（那时）说"
+        ],
+        [
+          "il / elle / on",
+          "parlait",
+          "他／她（那时）说"
+        ],
+        [
+          "nous",
+          "parlions",
+          "我们（那时）说"
+        ],
+        [
+          "vous",
+          "parliez",
+          "你们（那时）说"
+        ],
+        [
+          "ils / elles",
+          "parlaient",
+          "他们（那时）说"
+        ],
+        [
+          "jouer (nous jouons)",
+          "je jouais",
+          "我以前常玩"
+        ],
+        [
+          "habiter (nous habitons)",
+          "nous habitions",
+          "我们以前住"
+        ],
+        [
+          "finir (nous finissons)",
+          "ils finissaient",
+          "他们（那时）常结束"
+        ],
+        [
+          "prendre (nous prenons)",
+          "je prenais",
+          "我以前常拿／常坐"
+        ],
+        [
+          "faire (nous faisons)",
+          "je faisais, vous faisiez",
+          "我以前常做；你们以前常做"
+        ],
+        [
+          "avoir (nous avons)",
+          "j'avais, ils avaient",
+          "我那时有；他们那时有"
+        ],
+        [
+          "être（例外）",
+          "j'étais, tu étais, nous étions",
+          "我那时是；你那时是；我们那时是"
+        ],
+        [
+          "il y a",
+          "il y avait",
+          "那时有"
+        ],
+        [
+          "manger (nous mangeons)",
+          "je mangeais, nous mangions",
+          "我以前常吃；我们以前常吃"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Quand j'étais petit, je jouais dans la rue.",
+          "fa": "我小时候常在街上玩。"
+        },
+        {
+          "fr": "Avant, nous habitions à Canton.",
+          "fa": "我们以前住在广州。"
+        },
+        {
+          "fr": "Les élèves finissaient leurs devoirs à l'école.",
+          "fa": "学生们以前在学校做完作业。"
+        },
+        {
+          "fr": "Mes parents avaient une petite voiture.",
+          "fa": "我父母那时有一辆小汽车。"
+        },
+        {
+          "fr": "Il y avait un grand parc dans ma ville.",
+          "fa": "我的城市那时有一个大公园。"
+        },
+        {
+          "fr": "Je mangeais à l'école à midi.",
+          "fa": "我以前中午在学校吃饭。"
+        },
+        {
+          "fr": "Je parlais chinois à la maison.",
+          "fa": "我以前在家说中文。"
+        },
+        {
+          "fr": "C'était une belle époque.",
+          "fa": "那是一个美好的年代。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Quand j'étais petit, je ___ au ballon dans la rue.",
+          "answer": "jouais",
+          "options": [
+            "jouait",
+            "jouais",
+            "jouions",
+            "jouiez"
+          ],
+          "fa": "我小时候常在街上踢球。",
+          "why": "je 的词尾是 -ais：je jouais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Avant, nous ___ à Xi'an.",
+          "answer": "habitions",
+          "options": [
+            "habitais",
+            "habitiez",
+            "habitions",
+            "habitaient"
+          ],
+          "fa": "我们以前住在西安。",
+          "why": "nous 的词尾是 -ions：nous habitions。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes parents ___ une vieille voiture rouge.",
+          "answer": "avaient",
+          "options": [
+            "avait",
+            "avions",
+            "avais",
+            "avaient"
+          ],
+          "fa": "我父母那时有一辆红色的旧车。",
+          "why": "mes parents 就是 ils，ils 的词尾是 -aient：ils avaient。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ sage à l'école ?",
+          "answer": "étais",
+          "options": [
+            "étais",
+            "était",
+            "étiez",
+            "étaient"
+          ],
+          "fa": "你上学时乖吗？",
+          "why": "être 是 imparfait 里唯一不规则的动词，词根是 ét-：tu étais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les cours ___ à quinze heures.",
+          "answer": "finissaient",
+          "options": [
+            "finissait",
+            "finissions",
+            "finissaient",
+            "finissiez"
+          ],
+          "fa": "那时下午三点下课。",
+          "why": "像 finir 这样的动词在 imparfait 里保留 -iss-：nous finissons → ils finissaient。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Dans mon village, il y ___ une seule école.",
+          "answer": "avait",
+          "options": [
+            "était",
+            "avait",
+            "avaient"
+          ],
+          "fa": "我们村那时只有一所学校。",
+          "why": "il y a 的 imparfait 是 il y avait，永远用单数。"
+        },
+        {
+          "type": "choice",
+          "q": "哪种拼写是对的？",
+          "options": [
+            "je mangais",
+            "je mangeais",
+            "je mangeai"
+          ],
+          "answer": 1,
+          "why": "-ger 动词在 a 前保留一个 e，让 g 读 [ʒ]：nous mangeons → je mangeais。"
+        },
+        {
+          "type": "choice",
+          "q": "faire 和 vous 搭配的 imparfait 形式是哪个？",
+          "options": [
+            "vous faisiez",
+            "vous faitiez",
+            "vous fassiez"
+          ],
+          "answer": 0,
+          "why": "imparfait 从 nous 形式构成：nous faisons → vous faisiez。"
+        },
+        {
+          "type": "order",
+          "fr": "Nous habitions dans une petite maison.",
+          "fa": "我们以前住在一栋小房子里。"
+        },
+        {
+          "type": "order",
+          "fr": "Mon père travaillait dans une banque.",
+          "fa": "我父亲以前在一家银行工作。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ils avait une voiture.",
+          "right": "Ils avaient une voiture.",
+          "why": "ils / elles 的词尾是 -aient，尽管读音和 -ait 一样。"
+        },
+        {
+          "wrong": "Je mangais à l'école.",
+          "right": "Je mangeais à l'école.",
+          "why": "-ger 动词在 a 前要保留一个 e，让 g 读 [ʒ]。"
+        },
+        {
+          "wrong": "Nous finions à midi.",
+          "right": "Nous finissions à midi.",
+          "why": "imparfait 的词根来自现在时的 nous 形式：nous finissons。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "L'imparfait : habitudes et descriptions",
+        "fa": "imparfait 的用法：过去的习惯和描述"
+      },
+      "explain": "**用法一：过去的习惯**\nimparfait 用于过去**反复发生**的事，相当于中文的「以前常……」「那时每天……」：Je **jouais** dans la rue tous les jours.（我以前每天在街上玩。）Chaque été, nous **allions** à Xi'an.（每年夏天我们都去西安。）\n常和 imparfait 一起出现的标志词：**avant**（以前）、**autrefois**（从前）、**à l'époque**（那时候）、**d'habitude**（通常）、**souvent**（经常）、**tous les jours**（每天）、**chaque été**（每年夏天）、**quand j'étais petit(e)**（我小时候）。看到这些词，动词很可能要用 imparfait。\n\n**用法二：描述过去的情景**\nimparfait 用来描绘过去的场景和状态：人、地方、天气、年龄、感受。这些不是「做了一件事」，而是「当时的样子」：\n地方：La maison **était** grande.\n天气：Il **faisait** froid et il y **avait** de la neige.\n年龄（用 avoir，不用 être）：J'**avais** dix ans. Mon père **avait** quarante ans.\n感受：J'**étais** heureux.\n中文说「我那时十岁」「房子很大」不需要任何变化，但法语描述过去时一定要用 imparfait：j'**étais**、j'**avais**、c'**était**。\n\n**用法三：以前和现在对比**\n对比过去和现在时，过去的部分用 imparfait，现在的部分用现在时：\n**Avant**, j'**habitais** à Shanghai ; **maintenant**, j'**habite** à Laval.\n**À l'époque**, je **prenais** l'autobus ; **aujourd'hui**, je **prends** le métro.\n**Autrefois**, je **regardais** des dessins animés ; maintenant, je lis beaucoup.\n注意时间词：maintenant 和 aujourd'hui 要用现在时；avant、autrefois、à l'époque 要用 imparfait。demain 和 bientôt 指将来，不能和 imparfait 一起用。\n\n**中国学生的常见错误**\n最大的错误是用 passé composé 来说「我那时是……」：「Quand j'ai été petit」。描述过去的状态要说：Quand j'**étais** petit。第二个错误是停留在现在时，因为中文动词没有时态：「Quand j'étais enfant, je regarde des dessins animés」。句子以 quand j'étais、avant 或 autrefois 开头时，后面的动词也要用 imparfait：je **regardais**。第三个错误是用 être 说年龄：「Elle était soixante ans」。年龄永远用 avoir：Elle **avait** soixante ans。再看一个完整的小段落：Quand j'avais dix ans, j'habitais à Canton. Il faisait chaud. Tous les jours, je jouais avec mes cousins. C'était le bon temps !",
+      "examples": [
+        {
+          "fr": "Quand j'étais petite, j'adorais les dessins animés.",
+          "fa": "我小时候特别喜欢动画片。"
+        },
+        {
+          "fr": "Le soir, je regardais des dessins animés avec mon frère.",
+          "fa": "晚上我常和弟弟一起看动画片。"
+        },
+        {
+          "fr": "Chaque été, nous allions à Xi'an.",
+          "fa": "每年夏天我们都去西安。"
+        },
+        {
+          "fr": "D'habitude, nous mangions à midi.",
+          "fa": "我们通常中午吃饭。"
+        },
+        {
+          "fr": "Mon père avait quarante ans et il travaillait beaucoup.",
+          "fa": "我父亲那时四十岁，工作很忙。"
+        },
+        {
+          "fr": "En hiver, il faisait très froid dans ma ville.",
+          "fa": "冬天我们城市那时非常冷。"
+        },
+        {
+          "fr": "Avant, je travaillais à Pékin ; maintenant, je travaille à Montréal.",
+          "fa": "以前我在北京工作；现在我在蒙特利尔工作。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Quand j'étais enfant, je ___ beaucoup de dessins animés.",
+          "answer": "regardais",
+          "options": [
+            "regarde",
+            "regardais",
+            "vais regarder"
+          ],
+          "fa": "我小时候常看很多动画片。",
+          "why": "「我小时候」谈的是过去的习惯，所以要用 imparfait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Maintenant, j'habite à Montréal, mais avant, j'___ à Canton.",
+          "answer": "habitais",
+          "options": [
+            "habitais",
+            "habite",
+            "habiter"
+          ],
+          "fa": "现在我住在蒙特利尔，但以前我住在广州。",
+          "why": "avant 和 maintenant 对比，表示过去的状态，所以用 imparfait：j'habitais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Aujourd'hui, je ___ le métro, mais à l'époque, je prenais l'autobus.",
+          "answer": "prends",
+          "options": [
+            "prenais",
+            "prenait",
+            "prends"
+          ],
+          "fa": "现在我坐地铁，但那时候我坐公交车。",
+          "why": "aujourd'hui 要用现在时；imparfait 只用于「那时候」的部分。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Quand nous étions petits, nous ___ chez nos grands-parents chaque été.",
+          "answer": "allions",
+          "options": [
+            "allons",
+            "allaient",
+            "allions"
+          ],
+          "fa": "我们小时候，每年夏天都去爷爷奶奶家。",
+          "why": "chaque été 是过去反复习惯的标志，nous 的形式是 nous allions。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ma grand-mère ___ soixante ans et elle était très active.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "était",
+            "a"
+          ],
+          "fa": "我奶奶那时六十岁，非常活跃。",
+          "why": "年龄用 avoir 表达，描述过去用 imparfait：elle avait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___, les gens écrivaient des lettres ; aujourd'hui, ils envoient des messages.",
+          "answer": "Autrefois",
+          "options": [
+            "Demain",
+            "Autrefois",
+            "Bientôt"
+          ],
+          "fa": "从前人们写信；今天人们发消息。",
+          "why": "écrivaient 是 imparfait，autrefois 表示过去；demain 和 bientôt 指将来。"
+        },
+        {
+          "type": "choice",
+          "q": "「那时候我们每年夏天都去北方。」用法语怎么说？",
+          "options": [
+            "À l'époque, nous allons dans le Nord chaque été.",
+            "À l'époque, nous allions dans le Nord chaque été.",
+            "À l'époque, nous allons aller dans le Nord chaque été."
+          ],
+          "answer": 1,
+          "why": "「每年夏天都去」是过去的习惯，所以用 imparfait：nous allions。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是在描述过去？",
+          "options": [
+            "Il fait froid aujourd'hui.",
+            "Il va faire froid demain.",
+            "Il faisait froid et il y avait de la neige."
+          ],
+          "answer": 2,
+          "why": "faisait 和 il y avait 都是 imparfait，描述过去的天气。"
+        },
+        {
+          "type": "order",
+          "fr": "Quand j'étais petite, j'adorais l'école.",
+          "fa": "我小时候特别喜欢上学。"
+        },
+        {
+          "type": "order",
+          "fr": "Il y avait beaucoup d'enfants dans ma rue.",
+          "fa": "我家那条街那时有很多孩子。"
+        }
+      ],
+      "table": [
+        [
+          "习惯",
+          "Je jouais dans la rue tous les jours.",
+          "我以前每天在街上玩。"
+        ],
+        [
+          "描述地方",
+          "La maison était grande.",
+          "房子那时很大。"
+        ],
+        [
+          "天气",
+          "Il faisait froid.",
+          "那时天很冷。"
+        ],
+        [
+          "年龄",
+          "J'avais dix ans.",
+          "我那时十岁。"
+        ],
+        [
+          "感受",
+          "J'étais heureux.",
+          "我那时很幸福。"
+        ],
+        [
+          "以前／现在",
+          "Avant, j'habitais à Shanghai ; maintenant, j'habite à Laval.",
+          "以前我住在上海；现在我住在拉瓦尔。"
+        ],
+        [
+          "imparfait 的标志词",
+          "avant, autrefois, à l'époque, d'habitude, souvent, tous les jours, chaque été",
+          "以前、从前、那时候、通常、经常、每天、每年夏天"
+        ]
+      ],
+      "mistakes": [
+        {
+          "wrong": "Quand j'ai été petit, je jouais dans la rue.",
+          "right": "Quand j'étais petit, je jouais dans la rue.",
+          "why": "描述过去的状态要用 imparfait，不用 passé composé。"
+        },
+        {
+          "wrong": "Quand j'étais enfant, je regarde des dessins animés.",
+          "right": "Quand j'étais enfant, je regardais des dessins animés.",
+          "why": "过去的习惯要用 imparfait，不能用现在时。"
+        },
+        {
+          "wrong": "Elle était soixante ans.",
+          "right": "Elle avait soixante ans.",
+          "why": "年龄永远用 avoir 表达，不能照搬中文的「她六十岁」。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Souvenirs d'enfance",
+      "fa": "童年回忆"
+    },
+    "context": "休息时，Lina 和同事 Julien 聊起各自的童年。Lina 在广州长大，Julien 在魁北克东部的城市里穆斯基（Rimouski）长大。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Lina, tu habitais où quand tu étais petite ?",
+        "fa": "Lina，你小时候住在哪里？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "J'habitais à Canton, dans le sud de la Chine. Nous avions une maison avec un grand jardin.",
+        "fa": "我住在广州，在中国南方。我们家有一栋带大花园的房子。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Et qu'est-ce que tu faisais après l'école ?",
+        "fa": "那你放学后常做什么？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Je faisais mes devoirs, puis je jouais dans la rue avec mes cousins. Et toi, tu étais comment à l'école ?",
+        "fa": "我先做作业，然后和表兄弟们在街上玩。你呢，你上学时是个什么样的孩子？"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Moi, je n'étais pas très sage ! Je parlais beaucoup en classe et je faisais souvent des bêtises.",
+        "fa": "我啊，可不太乖！上课老说话，还经常调皮捣蛋。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Vraiment ? Moi, j'étais une élève sérieuse. J'avais de bonnes notes, surtout en mathématiques.",
+        "fa": "真的吗？我那时是个认真的学生，成绩很好，特别是数学。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Et l'hiver, il neigeait à Canton ?",
+        "fa": "那冬天广州下雪吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Non, il ne neigeait pas souvent. Il faisait doux.",
+        "fa": "不，不常下雪。天气很温和。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Chez nous, à Rimouski, il y avait de la neige de novembre à avril. Je jouais au hockey sur le lac tous les samedis.",
+        "fa": "我们那里，在里穆斯基，从十一月到四月都有雪。我每个星期六都在湖上打冰球。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Quelle chance ! Moi, à l'époque, je voyais la neige seulement à la télévision.",
+        "fa": "真幸运！我那时候只在电视上见过雪。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 小时候住在哪里？",
+        "options": [
+          "北京",
+          "广州",
+          "里穆斯基"
+        ],
+        "answer": 1,
+        "why": "Lina 说：「J'habitais à Canton, dans le sud de la Chine」。"
+      },
+      {
+        "q": "Julien 上学时是个什么样的孩子？",
+        "options": [
+          "话多又调皮",
+          "安静又用功",
+          "害羞又沉默"
+        ],
+        "answer": 0,
+        "why": "他自己说：「je n'étais pas très sage」「Je parlais beaucoup en classe」「je faisais souvent des bêtises」。"
+      },
+      {
+        "q": "Lina 哪一科成绩特别好？",
+        "options": [
+          "法语",
+          "历史",
+          "数学"
+        ],
+        "answer": 2,
+        "why": "她说：「J'avais de bonnes notes, surtout en mathématiques」。"
+      },
+      {
+        "q": "Julien 每个星期六做什么？",
+        "options": [
+          "在电视上看雪",
+          "在湖上打冰球",
+          "和表兄弟在街上玩"
+        ],
+        "answer": 1,
+        "why": "他说：「Je jouais au hockey sur le lac tous les samedis」。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Votre école primaire, c'était comment ?",
+      "fa": "你的小学是什么样的？"
+    },
+    "kind": "forum",
+    "fr": "Sujet : Votre école primaire, c'était comment ?\n\nLouise, 62 ans, Trois-Rivières\nQuand j'étais petite, j'habitais à la campagne, près de Trois-Rivières. Mon école était très petite : il y avait seulement quarante élèves. Le matin, je marchais deux kilomètres avec mon frère, même en hiver ! Notre professeure, madame Gagnon, était sévère mais juste. Nous apprenions des poèmes par cœur et nous avions des devoirs tous les soirs. À la récréation, les garçons jouaient au ballon et les filles sautaient à la corde dans la cour. Nous n'avions pas d'ordinateur, pas de téléphone, mais nous étions heureux. Aujourd'hui, mes petits-enfants prennent l'autobus scolaire et font leurs devoirs sur une tablette. La vie change !",
+    "fa": "主题：你的小学是什么样的？\n\nLouise，62 岁，三河城（Trois-Rivières）\n我小时候住在乡下，离三河城不远。我的学校很小：只有四十个学生。每天早上我和哥哥走两公里路去上学，冬天也一样！我们的老师 Gagnon 女士很严格，但很公正。我们要背诗，每天晚上都有作业。课间，男孩子在操场上踢球，女孩子跳绳。我们没有电脑，也没有电话，但我们很快乐。今天，我的孙子孙女坐校车上学，在平板电脑上做作业。生活变了！",
+    "questions": [
+      {
+        "q": "Louise 以前怎么去上学？",
+        "options": [
+          "坐校车",
+          "坐父亲的车",
+          "和哥哥一起走路"
+        ],
+        "answer": 2,
+        "why": "她写道：「je marchais deux kilomètres avec mon frère」。校车（l'autobus scolaire）是她孙子孙女坐的。"
+      },
+      {
+        "q": "Gagnon 女士是个什么样的老师？",
+        "options": [
+          "严格但公正",
+          "和善又宽松",
+          "年轻又幽默"
+        ],
+        "answer": 0,
+        "why": "文中写道：「était sévère mais juste」。"
+      },
+      {
+        "q": "课间女孩子们做什么？",
+        "options": [
+          "踢球",
+          "跳绳",
+          "背诗"
+        ],
+        "answer": 1,
+        "why": "「les filles sautaient à la corde dans la cour」；踢球的是男孩子。"
+      },
+      {
+        "q": "关于 Louise 的孙子孙女，哪句话是对的？",
+        "options": [
+          "他们每天走两公里路",
+          "他们在平板电脑上做作业",
+          "他们没有电脑和电话"
+        ],
+        "answer": 1,
+        "why": "文中写道：「mes petits-enfants prennent l'autobus scolaire et font leurs devoirs sur une tablette」。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "j'ai parlé 还是 je parlais？区分 é 和 ais",
+    "explain": "passé composé 的词尾 é 是闭口的 [e]：嘴角向两边拉，舌位高，音要短而稳。注意别发成普通话「诶」（ei）那样的滑动复元音，嘴型从头到尾不动。imparfait 的词尾 -ais、-ait、-aient 是开口的 [ɛ]：嘴张得更大，像英语 bed 里的 e。魁北克法语里这个区别听得非常清楚。\n\n还有一个更可靠的线索：passé composé 的动词前面能听到 ai / as / a（j'ai parlé）；imparfait 前面没有（je parlais）。",
+    "examples": [
+      {
+        "fr": "j'ai parlé / je parlais",
+        "fa": "我说了／我（那时）常说——前者是闭口 é，后者是开口 ais"
+      },
+      {
+        "fr": "j'ai mangé / je mangeais",
+        "fa": "我吃了／我（那时）常吃"
+      },
+      {
+        "fr": "il a habité / il habitait",
+        "fa": "他住过／他（那时）住在"
+      },
+      {
+        "fr": "J'ai joué au hockey. / Je jouais au hockey.",
+        "fa": "我打了冰球（一次）／我以前常打冰球（习惯）"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 4 到 5 句话写写你的童年：你住在哪里，你的学校是什么样的，放学后你常做什么。",
+    "minWords": 40,
+    "model": "Quand j'étais petite, j'habitais à Canton avec mes parents et mon frère. Notre maison était petite, mais il y avait un beau jardin. J'allais à l'école à pied. J'aimais beaucoup les mathématiques et j'avais de bonnes notes. Après l'école, je faisais mes devoirs, puis je jouais dans la rue avec mes camarades.",
+    "checklist": [
+      "以 Quand j'étais petit(e) 开头",
+      "习惯和描述的动词用了 imparfait",
+      "至少用了一个时间标志词，如 avant、d'habitude 或 tous les jours",
+      "检查了词尾：je 用 -ais，nous 用 -ions"
+    ]
+  },
+  "speaking": {
+    "prompt": "用大约一分钟谈谈你的小学：学校是什么样的，老师怎么样，你喜欢哪一科。",
+    "model": "Mon école primaire était près de la maison. Il y avait trente élèves dans ma classe. Notre professeure était sévère, mais elle expliquait bien. Ma matière préférée était le dessin. À la récréation, je jouais dans la cour avec mes camarades.",
+    "hints": [
+      "Mon école était ...",
+      "Il y avait ...",
+      "Ma matière préférée était ...",
+      "À la récréation, je ..."
+    ]
+  },
+  "tefTip": "TEF Canada 写作 A 部分要你续写一则社会新闻。场景和描述（天气、人物、气氛）总是用 imparfait 写，所以现在就要把 il y avait、c'était、il faisait 练得脱口而出。"
+}

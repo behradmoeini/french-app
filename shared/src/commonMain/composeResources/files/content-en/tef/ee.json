@@ -1,0 +1,1212 @@
+{
+  "prompts": [
+    {
+      "id": "ee-a-01",
+      "section": "A",
+      "title": "Un orignal s'offre une baignade à la piscine municipale",
+      "prompt": "Les employés de la piscine extérieure de Rimouski ont eu une surprise de taille en arrivant au travail, mardi matin. Un jeune orignal se tenait au bord du grand bassin et ne semblait pas du tout pressé de repartir.",
+      "fa": "The opening of a short news story (a fait divers): on Tuesday morning, staff at the outdoor pool in Rimouski found a young moose (un orignal, careful: not \"original\") standing by the big pool, in no hurry to leave. Your job is to continue the story: how the animal got in, who was called, what they did and how it all ended. Do not repeat or rephrase the opening sentences; write only new events, in a neutral newspaper tone and in the third person, in several paragraphs and at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Selon le responsable de la piscine, l'animal avait sauté par-dessus la clôture pendant la nuit, sans doute attiré par l'eau. Lorsque les employés se sont approchés, il est entré tranquillement dans le bassin, où il a nagé pendant près d'une heure.\n\nLes agents de protection de la faune ont été appelés vers huit heures. Ils ont expliqué que l'orignal, âgé d'environ deux ans, cherchait probablement à se rafraîchir, car il faisait très chaud depuis plusieurs jours. Par précaution, l'ouverture au public a été retardée.\n\nFinalement, l'animal a été endormi, puis transporté dans une forêt située à trente kilomètres de la ville. Personne n'a été blessé, et la piscine a rouvert ses portes en début d'après-midi, après avoir été entièrement nettoyée.",
+      "plan": [
+        "Paragraph 1: say how the animal got in (plus-que-parfait: il avait sauté, \"it had jumped\") and what it did when the staff came closer.",
+        "Paragraph 2: who was called and what they explained; include one piece of reported speech (Ils ont expliqué que ...) and one passive sentence (ont été appelés).",
+        "Paragraph 3: the ending: where the animal was taken, whether anyone was hurt, when the pool reopened.",
+        "Finally, check your tenses: passé composé for the events, imparfait to describe the weather and the situation (English \"was doing\" / \"it was hot\")."
+      ],
+      "useful": [
+        {
+          "fr": "sans doute attiré par l'eau",
+          "fa": "probably drawn by the water"
+        },
+        {
+          "fr": "les agents de protection de la faune",
+          "fa": "wildlife officers"
+        },
+        {
+          "fr": "Ils ont expliqué que ...",
+          "fa": "They explained that ..."
+        },
+        {
+          "fr": "par précaution",
+          "fa": "as a precaution"
+        },
+        {
+          "fr": "être endormi, puis transporté",
+          "fa": "to be sedated, then moved"
+        },
+        {
+          "fr": "Personne n'a été blessé.",
+          "fa": "No one was hurt."
+        },
+        {
+          "fr": "rouvrir ses portes",
+          "fa": "to reopen (to the public)"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-02",
+      "section": "A",
+      "title": "Un chauffeur d'autobus trouve 12 000 dollars sous un siège",
+      "prompt": "Vendredi soir, à la fin de son service, un chauffeur d'autobus de Montréal a découvert une enveloppe épaisse sous un siège de son véhicule. À l'intérieur se trouvaient 12 000 dollars en billets, mais aucun nom ni aucune adresse.",
+      "fa": "The opening: at the end of his Friday night shift, a Montréal bus driver found an envelope under a seat holding 12,000 dollars in cash, with no name or address on it. Continue the story: what the driver did with the money, how the owner was found and how it ended. Do not rewrite the opening; only new information, in a newspaper tone and in the third person, in several paragraphs (at least 80 words).",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Sans hésiter, le chauffeur, Marc Tremblay, a remis l'enveloppe au bureau des objets perdus. Il a déclaré qu'il n'avait jamais pensé à garder cet argent, parce que quelqu'un devait en avoir grand besoin.\n\nGrâce aux caméras de l'autobus, la propriétaire a été retrouvée dès le lendemain. Il s'agissait d'une retraitée de 71 ans qui venait de retirer ses économies pour payer la réparation de son toit. Elle avait posé l'enveloppe à côté d'elle et l'avait oubliée en descendant.\n\nTrès émue, la dame a voulu offrir une récompense au chauffeur, qui l'a refusée. Elle l'a donc invité à souper avec sa famille. De son côté, la société de transport a annoncé qu'il recevrait une médaille pour son honnêteté.",
+      "plan": [
+        "Paragraph 1: the driver's reaction (he handed in the envelope) and his words as reported speech: Il a déclaré que ...",
+        "Paragraph 2: how the owner was found (passive: a été retrouvée) and why she had so much money on her (plus-que-parfait: elle avait posé / oubliée).",
+        "Paragraph 3: the outcome: the owner's thanks and the transit company's decision.",
+        "Give your characters a name, an age or a job so the text reads like a real news item."
+      ],
+      "useful": [
+        {
+          "fr": "sans hésiter",
+          "fa": "without hesitation"
+        },
+        {
+          "fr": "le bureau des objets perdus",
+          "fa": "the lost and found office"
+        },
+        {
+          "fr": "Il a déclaré que ...",
+          "fa": "He stated that ..."
+        },
+        {
+          "fr": "grâce aux caméras",
+          "fa": "thanks to the cameras"
+        },
+        {
+          "fr": "Il s'agissait d'une retraitée.",
+          "fa": "She was a retired woman."
+        },
+        {
+          "fr": "retirer ses économies",
+          "fa": "to withdraw one's savings"
+        },
+        {
+          "fr": "offrir une récompense",
+          "fa": "to offer a reward"
+        },
+        {
+          "fr": "pour son honnêteté",
+          "fa": "for his honesty"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-03",
+      "section": "A",
+      "title": "Six voisins restent coincés cinq heures dans un ascenseur",
+      "prompt": "Dimanche après-midi, six habitants d'un immeuble du centre-ville de Québec sont restés bloqués dans l'ascenseur, entre le quatrième et le cinquième étage. Avant ce jour-là, la plupart d'entre eux ne s'étaient jamais adressé la parole.",
+      "fa": "The opening: on Sunday afternoon, six residents of a building in downtown Québec City got stuck in the elevator between the fourth and fifth floors; most of them had never spoken a word to each other before that day. You write the rest of the story: when help arrived, what happened during those hours and what came next. Do not repeat the opening, keep a neutral third-person tone and write at least 80 words in several paragraphs.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "L'alarme a été déclenchée immédiatement, mais le technicien, qui se trouvait à l'autre bout de la ville, n'est arrivé que cinq heures plus tard. Pendant ce temps, il faisait de plus en plus chaud dans la cabine, et un enfant de huit ans commençait à avoir peur.\n\nPour le rassurer, une voisine a proposé un jeu, puis chacun a partagé ce qu'il avait dans son sac : de l'eau, des biscuits et même un gâteau qu'un étudiant venait d'acheter. Un passager a raconté que tout le monde avait fini par rire et par chanter.\n\nLes six voisins ont été libérés vers vingt heures, fatigués mais en bonne santé. Depuis, ils ont décidé d'organiser un repas dans la cour de l'immeuble chaque premier dimanche du mois.",
+      "plan": [
+        "Paragraph 1: who was alerted and why help came late; describe the atmosphere in the elevator with the imparfait (il faisait chaud).",
+        "Paragraph 2: what the neighbours did to pass the time; quote a witness indirectly (Un passager a raconté que ...).",
+        "Paragraph 3: their release (passive: ont été libérés) and the unexpected effect on the neighbours' relationship.",
+        "Make the time order clear with pendant ce temps, puis and depuis (careful: depuis + present = \"have been ... since\", but here Depuis, ... means \"Since then, ...\")."
+      ],
+      "useful": [
+        {
+          "fr": "déclencher l'alarme",
+          "fa": "to set off the alarm"
+        },
+        {
+          "fr": "pendant ce temps",
+          "fa": "meanwhile"
+        },
+        {
+          "fr": "de plus en plus chaud",
+          "fa": "hotter and hotter"
+        },
+        {
+          "fr": "pour le rassurer",
+          "fa": "to reassure him"
+        },
+        {
+          "fr": "Un passager a raconté que ...",
+          "fa": "One passenger said that ..."
+        },
+        {
+          "fr": "finir par rire",
+          "fa": "to end up laughing"
+        },
+        {
+          "fr": "être libéré",
+          "fa": "to be freed"
+        },
+        {
+          "fr": "depuis, ...",
+          "fa": "since then, ..."
+        }
+      ]
+    },
+    {
+      "id": "ee-a-04",
+      "section": "A",
+      "title": "Un perroquet trop bavard fait arrêter deux cambrioleurs",
+      "prompt": "Dans la nuit de lundi à mardi, un homme s'est introduit dans une maison de Sherbrooke pendant que les propriétaires étaient en vacances. Il n'avait pas prévu que le perroquet de la famille, lui, était resté sur place.",
+      "fa": "The opening: on Monday night a man broke into a house in Sherbrooke while the owners were away on vacation, but he had not counted on the family parrot, which had stayed at home. Continue the story: what the burglar did, what part the parrot played and how the police solved the case. Do not copy the opening; write new events and details, in a newspaper tone and in the third person, in several paragraphs and at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Le cambrioleur a pris des bijoux et un ordinateur, puis il a téléphoné à un complice pour lui demander de venir le chercher. Pendant la conversation, il a répété plusieurs fois le prénom de cet ami ainsi que le nom d'une rue.\n\nÀ leur retour, les propriétaires ont constaté que la porte arrière avait été forcée. Ils ont aussi remarqué que leur perroquet, Coco, répétait sans arrêt des mots qu'ils ne lui avaient jamais appris. Ils en ont parlé aux policiers, qui ont d'abord souri avant de vérifier cette piste.\n\nGrâce à ces indices, les deux hommes ont été arrêtés trois jours plus tard. Selon la police, ils ont reconnu les faits, et les objets volés ont été rendus à la famille.",
+      "plan": [
+        "Paragraph 1: list the burglar's actions in order with the passé composé and say what the parrot heard.",
+        "Paragraph 2: the owners come home: what they saw (passive in the plus-que-parfait: avait été forcée) and the strange words they heard from the parrot.",
+        "Paragraph 3: the result of the police investigation: arrest, confession, stolen items returned; name your source (Selon la police, ...).",
+        "Watch past-participle agreement in passive sentences: ont été arrêtés, ont été rendus (English never changes \"arrested\", French does)."
+      ],
+      "useful": [
+        {
+          "fr": "s'introduire dans une maison",
+          "fa": "to break into a house"
+        },
+        {
+          "fr": "un complice",
+          "fa": "an accomplice"
+        },
+        {
+          "fr": "à leur retour",
+          "fa": "when they got back"
+        },
+        {
+          "fr": "constater que ...",
+          "fa": "to notice that ..."
+        },
+        {
+          "fr": "La porte avait été forcée.",
+          "fa": "The door had been forced."
+        },
+        {
+          "fr": "grâce à ces indices",
+          "fa": "thanks to these clues"
+        },
+        {
+          "fr": "reconnaître les faits",
+          "fa": "to admit the facts"
+        },
+        {
+          "fr": "être rendu à la famille",
+          "fa": "to be returned to the family"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-05",
+      "section": "A",
+      "title": "Une bouteille à la mer retrouvée trente-deux ans plus tard",
+      "prompt": "En se promenant sur une plage des Îles-de-la-Madeleine, samedi dernier, une adolescente a ramassé une vieille bouteille en verre à moitié enfouie dans le sable. Elle contenait une lettre écrite à la main, datée de l'été 1994.",
+      "fa": "The opening: last Saturday, a teenage girl on a beach in the Îles-de-la-Madeleine picked up an old glass bottle half buried in the sand, with a handwritten letter inside dated summer 1994. The rest is up to you: who wrote the letter, what it said, how the writer was found and what happened next. Do not repeat the opening; newspaper tone, third person, several paragraphs, at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "La lettre avait été rédigée par un garçon de dix ans, prénommé Julien, qui passait alors ses vacances en Gaspésie. Il y racontait sa journée de pêche avec son père et demandait à la personne qui trouverait la bouteille de lui répondre. Une adresse était encore lisible au bas de la page.\n\nCurieuse, la jeune fille a publié une photo du message sur Internet. En quelques heures, l'image a été partagée des milliers de fois, et un homme de 42 ans s'est reconnu. Il a expliqué qu'il avait complètement oublié cette bouteille jetée à l'eau.\n\nLes deux correspondants se sont parlé par téléphone dès le lendemain. Julien a promis de venir aux Îles cet été pour remercier l'adolescente en personne.",
+      "plan": [
+        "Paragraph 1: what the letter said and who wrote it; since this goes far back in time, use the plus-que-parfait and the imparfait (avait été rédigée, il y racontait).",
+        "Paragraph 2: what the girl did to find the writer and what he said (Il a expliqué que ...).",
+        "Paragraph 3: a happy ending: a phone call and a plan to meet.",
+        "Check your ages and dates so the story adds up (a 10-year-old in 1994 is in his forties now)."
+      ],
+      "useful": [
+        {
+          "fr": "avoir été rédigé par ...",
+          "fa": "to have been written by ..."
+        },
+        {
+          "fr": "prénommé Julien",
+          "fa": "named Julien"
+        },
+        {
+          "fr": "Il y racontait sa journée.",
+          "fa": "In it, he described his day."
+        },
+        {
+          "fr": "encore lisible",
+          "fa": "still legible"
+        },
+        {
+          "fr": "être partagé des milliers de fois",
+          "fa": "to be shared thousands of times"
+        },
+        {
+          "fr": "Il a expliqué que ...",
+          "fa": "He explained that ..."
+        },
+        {
+          "fr": "dès le lendemain",
+          "fa": "the very next day"
+        },
+        {
+          "fr": "en personne",
+          "fa": "in person"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-06",
+      "section": "A",
+      "title": "Guidé par son GPS, un touriste se retrouve sur une piste de motoneige",
+      "prompt": "Un touriste européen qui se rendait à son hôtel, près de Mont-Tremblant, a suivi les indications de son GPS sans se poser de questions, mercredi soir. Quelques minutes plus tard, sa voiture de location roulait au milieu d'une piste de motoneige.",
+      "fa": "The opening: on Wednesday evening, a European tourist near Mont-Tremblant blindly followed his GPS, and a few minutes later his rental car was driving down a snowmobile trail (une piste de motoneige). Continue the story: what went wrong, who helped him and how it ended. Do not rewrite the opening; new events, a neutral third-person tone, several paragraphs, at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Il neigeait fort et la nuit était déjà tombée lorsque le conducteur a compris son erreur. Il a tenté de faire demi-tour, mais sa voiture s'est enfoncée dans la neige. Comme son téléphone ne captait aucun réseau, il a dû attendre dans le froid.\n\nVers vingt-deux heures, il a été découvert par deux motoneigistes qui rentraient chez eux. L'un d'eux a raconté qu'ils avaient d'abord cru à une plaisanterie en apercevant des phares au milieu de la forêt. Ils ont conduit le touriste jusqu'à son hôtel.\n\nLa voiture a été remorquée le lendemain matin, sans aucun dégât. L'homme, qui n'avait jamais conduit en hiver, a déclaré qu'il regarderait désormais les panneaux avant d'écouter son GPS.",
+      "plan": [
+        "Paragraph 1: set the scene with the imparfait (Il neigeait, la nuit était tombée) and say what the driver did and why he got stuck.",
+        "Paragraph 2: who found him (passive: il a été découvert par ...) and what they said (reported speech).",
+        "Paragraph 3: what happened to the car and the lesson the driver learned (a déclaré qu'il regarderait ...: after a past verb, English \"would\" becomes the French conditional).",
+        "Use comme (\"since, as\" at the start of a sentence) and mais to link causes and sentences."
+      ],
+      "useful": [
+        {
+          "fr": "La nuit était déjà tombée.",
+          "fa": "Night had already fallen."
+        },
+        {
+          "fr": "faire demi-tour",
+          "fa": "to turn around"
+        },
+        {
+          "fr": "s'enfoncer dans la neige",
+          "fa": "to sink into the snow"
+        },
+        {
+          "fr": "ne capter aucun réseau",
+          "fa": "to have no signal at all"
+        },
+        {
+          "fr": "L'un d'eux a raconté que ...",
+          "fa": "One of them said that ..."
+        },
+        {
+          "fr": "croire à une plaisanterie",
+          "fa": "to think it is a joke"
+        },
+        {
+          "fr": "être remorqué",
+          "fa": "to be towed"
+        },
+        {
+          "fr": "sans aucun dégât",
+          "fa": "without any damage"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-07",
+      "section": "A",
+      "title": "À neuf ans, elle sauve son grand-père grâce à un atelier suivi à l'école",
+      "prompt": "Samedi matin, à Trois-Rivières, Léa, neuf ans, jouait aux cartes avec son grand-père quand celui-ci s'est soudainement effondré sur le plancher de la cuisine. La fillette était seule avec lui dans la maison.",
+      "fa": "The opening: on Saturday morning in Trois-Rivières, nine-year-old Léa was playing cards with her grandfather when he suddenly collapsed on the kitchen floor; she was alone in the house with him. Write what happens next: what Léa did, how help arrived and how her grandfather is doing. Do not repeat the opening; only new information, in a newspaper tone and the third person, in several paragraphs and at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Sans paniquer, Léa a composé le 911 et a décrit calmement la situation. Elle a précisé que son grand-père respirait mal et qu'il ne répondait plus. Deux semaines plus tôt, elle avait suivi un atelier de premiers soins à l'école.\n\nGuidée par la répartitrice, elle a placé le vieil homme sur le côté, puis elle est allée ouvrir la porte aux ambulanciers, qui sont arrivés en sept minutes. L'homme de 74 ans a été transporté à l'hôpital, où les médecins ont confirmé qu'il avait fait un malaise cardiaque.\n\nIl est aujourd'hui hors de danger et devrait rentrer chez lui dans quelques jours. La direction de l'école, très fière, a annoncé que l'atelier serait désormais offert à tous les élèves.",
+      "plan": [
+        "Paragraph 1: Léa's reaction and what she told the 911 operator (Elle a précisé que ...); explain where she had learned what to do (plus-que-parfait).",
+        "Paragraph 2: the ambulance arrives and he is taken to hospital (passive: a été transporté), plus the doctors' diagnosis.",
+        "Paragraph 3: how the grandfather is today and how the school reacted.",
+        "Numbers (age, minutes, weeks) make the text sound like real news."
+      ],
+      "useful": [
+        {
+          "fr": "sans paniquer",
+          "fa": "without panicking"
+        },
+        {
+          "fr": "composer le 911",
+          "fa": "to dial 911"
+        },
+        {
+          "fr": "Elle a précisé que ...",
+          "fa": "She specified that ..."
+        },
+        {
+          "fr": "un atelier de premiers soins",
+          "fa": "a first-aid workshop"
+        },
+        {
+          "fr": "guidée par la répartitrice",
+          "fa": "guided by the dispatcher"
+        },
+        {
+          "fr": "être transporté à l'hôpital",
+          "fa": "to be taken to hospital"
+        },
+        {
+          "fr": "faire un malaise cardiaque",
+          "fa": "to have a heart problem"
+        },
+        {
+          "fr": "être hors de danger",
+          "fa": "to be out of danger"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-08",
+      "section": "A",
+      "title": "Bloqués par la tempête, cinquante clients passent la nuit à l'épicerie",
+      "prompt": "Jeudi soir, une violente tempête de neige a paralysé la région du Saguenay en moins d'une heure. Une cinquantaine de clients qui faisaient leurs courses dans une épicerie du centre-ville n'ont pas pu rentrer chez eux.",
+      "fa": "The opening: on Thursday night a violent snowstorm paralysed the Saguenay region in less than an hour, and about fifty customers shopping in a downtown grocery store could not get home. Continue the story: what the manager decided, how the night went and what happened in the morning. Do not copy the opening; new events, a neutral third-person tone, several paragraphs, at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Les routes avaient été fermées par la police vers dix-neuf heures, et plus aucun autobus ne circulait. Le gérant du magasin a donc décidé de garder tout le monde à l'intérieur. Il a affirmé qu'il ne pouvait pas laisser ses clients dehors par un froid pareil.\n\nLes employés ont distribué des couvertures et préparé de la soupe avec les produits du magasin. Des lits ont été improvisés entre les rayons, tandis que les enfants regardaient un film sur l'ordinateur du bureau. Malgré l'inquiétude, l'ambiance était plutôt joyeuse.\n\nLes routes ont été dégagées vers six heures du matin, et chacun a pu repartir. Plusieurs clients sont revenus le jour même pour remercier l'équipe avec des fleurs et des chocolats.",
+      "plan": [
+        "Paragraph 1: the state of the roads (passive plus-que-parfait: avaient été fermées) and the manager's decision as reported speech (Il a affirmé que ...).",
+        "Paragraph 2: the night in the store: what the staff did (passé composé) and what the mood was like (imparfait).",
+        "Paragraph 3: the next morning: the roads reopen and the customers say thank you.",
+        "Use tandis que (\"while\", for two things at the same time) and malgré (\"despite\", followed by a noun) to build richer sentences."
+      ],
+      "useful": [
+        {
+          "fr": "Les routes avaient été fermées.",
+          "fa": "The roads had been closed."
+        },
+        {
+          "fr": "Plus aucun autobus ne circulait.",
+          "fa": "No buses were running any more."
+        },
+        {
+          "fr": "Le gérant a affirmé que ...",
+          "fa": "The manager stated that ..."
+        },
+        {
+          "fr": "par un froid pareil",
+          "fa": "in such cold weather"
+        },
+        {
+          "fr": "distribuer des couvertures",
+          "fa": "to hand out blankets"
+        },
+        {
+          "fr": "tandis que",
+          "fa": "while (at the same time)"
+        },
+        {
+          "fr": "malgré l'inquiétude",
+          "fa": "despite the worry"
+        },
+        {
+          "fr": "être dégagé",
+          "fa": "to be cleared (of a road)"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-09",
+      "section": "A",
+      "title": "Un tableau payé cinq dollars dans une vente de garage pourrait valoir une fortune",
+      "prompt": "Il y a trois semaines, une enseignante de Gatineau a acheté un petit paysage pour cinq dollars dans une vente de garage, simplement parce que le cadre lui plaisait. En le nettoyant, elle a remarqué une signature presque effacée dans un coin de la toile.",
+      "fa": "The opening: three weeks ago a teacher in Gatineau bought a small landscape painting for five dollars at a garage sale (une vente de garage), just because she liked the frame; while cleaning it, she noticed an almost faded signature in a corner of the canvas. Continue the story: what she did, what the experts said and what became of the painting. Do not repeat the opening; newspaper tone, third person, several paragraphs, at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Intriguée, elle a envoyé des photos du tableau à un musée de la région. Une spécialiste lui a répondu dès le lendemain et lui a demandé d'apporter l'œuvre le plus vite possible.\n\nAprès plusieurs jours d'analyses, le paysage a été attribué à un peintre québécois du début du vingtième siècle. Selon le musée, cette toile avait disparu depuis plus de soixante ans et pourrait valoir environ 80 000 dollars. Le vendeur, lui, a avoué qu'il l'avait trouvée dans le grenier de ses parents et qu'il la croyait sans valeur.\n\nL'enseignante a finalement décidé de ne pas vendre le tableau. Elle l'a prêté au musée, où il sera exposé à partir du mois prochain.",
+      "plan": [
+        "Paragraph 1: the buyer's first step (sending photos) and the expert's reply.",
+        "Paragraph 2: the result of the analysis (passive: a été attribué à ...), its possible value in the conditional (pourrait valoir) and what the seller said (a avoué que ...).",
+        "Paragraph 3: the teacher's final decision and the painting's future.",
+        "For information that is not certain, use selon ... and the conditional: this is a hallmark of French press style (English uses \"could be worth\", \"reportedly\")."
+      ],
+      "useful": [
+        {
+          "fr": "intriguée",
+          "fa": "curious, intrigued"
+        },
+        {
+          "fr": "après plusieurs jours d'analyses",
+          "fa": "after several days of analysis"
+        },
+        {
+          "fr": "être attribué à un peintre",
+          "fa": "to be attributed to a painter"
+        },
+        {
+          "fr": "selon le musée",
+          "fa": "according to the museum"
+        },
+        {
+          "fr": "pourrait valoir environ ...",
+          "fa": "could be worth about ..."
+        },
+        {
+          "fr": "Il a avoué que ...",
+          "fa": "He admitted that ..."
+        },
+        {
+          "fr": "sans valeur",
+          "fa": "worthless"
+        },
+        {
+          "fr": "être exposé",
+          "fa": "to be exhibited"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-10",
+      "section": "A",
+      "title": "Il se trompe de départ et remporte une course qu'il ne voulait pas faire",
+      "prompt": "Dimanche matin, à Ottawa, un coureur amateur inscrit à l'épreuve de dix kilomètres s'est trompé de ligne de départ. Sans le savoir, il s'est élancé avec les participants du demi-marathon.",
+      "fa": "The opening: on Sunday morning in Ottawa, an amateur runner registered for the 10 km race went to the wrong starting line and, without knowing it, set off with the half-marathon runners. Continue the story: when he realised his mistake, what he decided and how it turned out. Do not rewrite the opening; new events, a neutral third-person tone, several paragraphs, at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Le coureur, un infirmier de 29 ans, s'est rendu compte de son erreur au douzième kilomètre, lorsqu'il a vu un panneau qu'il ne comprenait pas. Il était trop tard pour revenir en arrière, et il se sentait en forme. Il a donc continué.\n\nÀ la surprise générale, il a franchi la ligne d'arrivée en première position, avec deux minutes d'avance sur le favori. Il a confié aux journalistes qu'il n'avait jamais couru une telle distance et qu'il avait simplement suivi les autres.\n\nAprès une courte discussion, sa victoire a été confirmée par les organisateurs, puisqu'il avait parcouru tout le trajet. Le vainqueur a reçu un trophée et une inscription gratuite pour l'an prochain.",
+      "plan": [
+        "Paragraph 1: the moment the runner realised his mistake and why he kept going (imparfait for feelings and states: il se sentait en forme).",
+        "Paragraph 2: the surprise ending of the race and what he told reporters (Il a confié que ... + plus-que-parfait).",
+        "Paragraph 3: the organisers' decision (passive: a été confirmée par ...) and the prize.",
+        "Each paragraph should move the story to a new stage, not repeat the one before."
+      ],
+      "useful": [
+        {
+          "fr": "se rendre compte de son erreur",
+          "fa": "to realise one's mistake"
+        },
+        {
+          "fr": "revenir en arrière",
+          "fa": "to turn back"
+        },
+        {
+          "fr": "à la surprise générale",
+          "fa": "to everyone's surprise"
+        },
+        {
+          "fr": "franchir la ligne d'arrivée",
+          "fa": "to cross the finish line"
+        },
+        {
+          "fr": "avec deux minutes d'avance sur le favori",
+          "fa": "two minutes ahead of the favourite"
+        },
+        {
+          "fr": "Il a confié aux journalistes que ...",
+          "fa": "He told reporters that ..."
+        },
+        {
+          "fr": "être confirmé par les organisateurs",
+          "fa": "to be confirmed by the organisers"
+        },
+        {
+          "fr": "le vainqueur",
+          "fa": "the winner"
+        }
+      ]
+    },
+    {
+      "id": "ee-a-11",
+      "section": "A",
+      "title": "Caché dans un camion de déménagement, un chat parcourt 800 kilomètres",
+      "prompt": "Une famille de Québec cherchait son chat, Biscuit, depuis dix jours et avait collé des affiches dans tout le quartier. Mardi, elle a reçu un appel inattendu d'une clinique vétérinaire de Toronto, à environ 800 kilomètres de là.",
+      "fa": "The opening: a family in Québec City had been looking for their cat, Biscuit, for ten days and had put up posters all over the neighbourhood; on Tuesday they got an unexpected call from a vet clinic in Toronto, about 800 km away. Continue the story: how the cat ended up there, how it was identified and how it is getting home. Do not repeat the opening; newspaper tone, third person, several paragraphs, at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "Le vétérinaire a expliqué que l'animal avait été identifié grâce à sa micropuce. Il avait été amené la veille par un couple qui venait d'emménager à Toronto.\n\nEn ouvrant leurs boîtes, les nouveaux arrivants avaient entendu des miaulements au fond du camion. Biscuit s'y était glissé pendant le chargement, car ce couple habitait auparavant à deux rues de chez lui. Le chat avait passé tout le voyage caché derrière un canapé, sans eau ni nourriture.\n\nAmaigri mais en bonne santé, il a été soigné pendant quelques jours à la clinique. Samedi, toute la famille a pris la route pour aller le chercher. Les enfants ont affirmé qu'ils ne le laisseraient plus jamais sortir un jour de déménagement.",
+      "plan": [
+        "Paragraph 1: the vet's explanation on the phone as reported speech (a expliqué que ... avait été identifié).",
+        "Paragraph 2: go back in time with the plus-que-parfait: how the cat had got into the truck and how it had spent the trip.",
+        "Paragraph 3: the cat's condition, the family's trip to fetch it and a closing line from the children.",
+        "Keep the order clear: first the call, then the explanation of the past, then the outcome."
+      ],
+      "useful": [
+        {
+          "fr": "être identifié grâce à sa micropuce",
+          "fa": "to be identified by its microchip"
+        },
+        {
+          "fr": "la veille",
+          "fa": "the day before"
+        },
+        {
+          "fr": "venir d'emménager",
+          "fa": "to have just moved in"
+        },
+        {
+          "fr": "se glisser dans le camion",
+          "fa": "to slip into the truck"
+        },
+        {
+          "fr": "sans eau ni nourriture",
+          "fa": "without food or water"
+        },
+        {
+          "fr": "amaigri mais en bonne santé",
+          "fa": "thinner but healthy"
+        },
+        {
+          "fr": "prendre la route",
+          "fa": "to hit the road"
+        },
+        {
+          "fr": "Les enfants ont affirmé que ...",
+          "fa": "The children said that ..."
+        }
+      ]
+    },
+    {
+      "id": "ee-a-12",
+      "section": "A",
+      "title": "Erreur de commande : 2 000 croissants livrés au lieu de 200",
+      "prompt": "Lundi matin, la directrice d'une école primaire de Laval attendait 200 croissants pour le déjeuner de fin d'année de ses élèves. À sept heures, un camion s'est garé devant l'école et le livreur a commencé à décharger 2 000 croissants encore chauds.",
+      "fa": "The opening: on Monday morning the principal of a primary school in Laval was expecting 200 croissants for her students' end-of-year breakfast (in Québec, le déjeuner is breakfast, not lunch as in France), but at seven o'clock a truck pulled up and delivered 2,000 warm croissants. Continue the story: where the mistake came from, what they did with all those croissants and how it ended. Do not copy the opening; new events, a neutral third-person tone, several paragraphs, at least 80 words.",
+      "minWords": 80,
+      "minutes": 25,
+      "model": "La directrice a d'abord cru à une blague. En vérifiant le bon de commande, elle a toutefois découvert qu'un zéro avait été ajouté par erreur au moment de la saisie en ligne. Le boulanger, joint par téléphone, a répondu qu'il avait travaillé toute la nuit et qu'il ne pouvait pas reprendre la marchandise.\n\nLes élèves ont mangé à leur faim, mais il restait plus de 1 500 croissants. Les enseignants ont alors eu une idée : les enfants les ont vendus aux passants devant l'école, au profit de la bibliothèque.\n\nÀ midi, tout avait été vendu ou offert à un organisme d'aide alimentaire du quartier. Touché par ce geste, le boulanger a finalement réduit sa facture de moitié.",
+      "plan": [
+        "Paragraph 1: the cause of the mistake (passive plus-que-parfait: un zéro avait été ajouté) and the baker's answer as reported speech.",
+        "Paragraph 2: the solution: what the children and teachers did with the extra croissants.",
+        "Paragraph 3: the outcome: everything gone by noon, and the baker's reaction.",
+        "Use toutefois (\"however\"), alors (\"so, then\") and finalement (\"in the end\", \"eventually\"; careful, éventuellement is a false friend meaning \"possibly\") to mark the twists in the story."
+      ],
+      "useful": [
+        {
+          "fr": "croire à une blague",
+          "fa": "to think it is a joke"
+        },
+        {
+          "fr": "le bon de commande",
+          "fa": "the order form"
+        },
+        {
+          "fr": "par erreur",
+          "fa": "by mistake"
+        },
+        {
+          "fr": "joint par téléphone",
+          "fa": "reached by phone"
+        },
+        {
+          "fr": "Il a répondu que ...",
+          "fa": "He replied that ..."
+        },
+        {
+          "fr": "au profit de la bibliothèque",
+          "fa": "to raise money for the library"
+        },
+        {
+          "fr": "un organisme d'aide alimentaire",
+          "fa": "a food bank (food aid organisation)"
+        },
+        {
+          "fr": "réduire la facture de moitié",
+          "fa": "to cut the bill in half"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-01",
+      "section": "B",
+      "title": "Le télétravail pour tous",
+      "prompt": "Le télétravail devrait devenir la règle pour tous les employés de bureau.",
+      "fa": "You read in a newspaper that remote work should become the rule for all office employees. Write a letter to the newspaper giving your opinion (at least 200 words). A short greeting is enough; make your position clear in the first lines and give at least three arguments backed by specific, personal examples. The model below takes a middle position: remote work is good, but it should not be imposed on everyone.",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJ'ai lu avec intérêt votre article sur le télétravail. Je travaille moi-même à distance trois jours par semaine et, à mon avis, il serait excessif d'en faire une règle pour tous.\n\nJe reconnais d'abord que le télétravail présente de réels avantages. Depuis que je ne passe plus deux heures par jour dans les transports, je dors mieux et je vois davantage mes enfants. Mon entreprise, de son côté, a réduit ses frais de bureau.\n\nCependant, tout le monde ne dispose pas d'un logement adapté. Une de mes collègues, qui vit dans un petit appartement avec deux colocataires, travaille assise sur son lit, faute de place. Pour elle, le bureau reste le seul endroit où elle peut se concentrer.\n\nDe plus, le travail à distance affaiblit les liens entre collègues. Bien que les réunions en ligne soient pratiques, elles ne remplacent pas une conversation autour d'un café. Les nouveaux employés, en particulier, apprennent beaucoup moins vite lorsqu'ils sont seuls devant leur écran, sans personne à qui poser leurs questions.\n\nEnfin, certaines personnes ont du mal à séparer leur vie professionnelle de leur vie privée et finissent par répondre à leurs courriels jusqu'à tard le soir.\n\nPour toutes ces raisons, je pense qu'il vaudrait mieux laisser le choix aux employés. Les entreprises pourraient, par exemple, proposer deux ou trois jours de télétravail par semaine à ceux qui le souhaitent, tout en gardant des journées communes au bureau.\n\nCordialement,\nJames Carter",
+      "plan": [
+        "Short greeting (Madame, Monsieur,) and your position straight away: remote work yes, but not as a compulsory rule for everyone.",
+        "Argument 1 (a concession to the other side): the real advantages of remote work, with an example from your own life (commuting time, family).",
+        "Argument 2: not everyone has a home suited to working; give the example of a specific colleague.",
+        "Argument 3: relationships between colleagues weaken and new hires learn more slowly (bien que + subjunctive: bien que ... soient, never bien que ... sont).",
+        "A short conclusion with a practical suggestion (conditional: pourraient proposer) and a simple sign-off."
+      ],
+      "useful": [
+        {
+          "fr": "Il serait excessif d'en faire une règle.",
+          "fa": "Making it a rule would go too far."
+        },
+        {
+          "fr": "Je reconnais que ...",
+          "fa": "I admit that ..."
+        },
+        {
+          "fr": "travailler à distance",
+          "fa": "to work remotely"
+        },
+        {
+          "fr": "disposer d'un logement adapté",
+          "fa": "to have suitable housing"
+        },
+        {
+          "fr": "faute de place",
+          "fa": "for lack of space"
+        },
+        {
+          "fr": "Bien que les réunions en ligne soient pratiques, ...",
+          "fa": "Although online meetings are convenient, ..."
+        },
+        {
+          "fr": "affaiblir les liens entre collègues",
+          "fa": "to weaken the bonds between colleagues"
+        },
+        {
+          "fr": "Il vaudrait mieux laisser le choix aux employés.",
+          "fa": "It would be better to let employees choose."
+        }
+      ]
+    },
+    {
+      "id": "ee-b-02",
+      "section": "B",
+      "title": "Des centres-villes sans voitures",
+      "prompt": "Il faudrait interdire complètement les voitures dans le centre des grandes villes.",
+      "fa": "A statement you read in the newspaper: cars should be completely banned from the centre of large cities. Write a letter to the newspaper saying what you think (at least 200 words, at least three arguments). A formal heading and a long introduction earn you nothing; specific personal examples do. The model below agrees, but with conditions.",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nVotre article sur la place de la voiture en ville m'a beaucoup intéressée. J'habite au centre de Montréal depuis cinq ans et je suis tout à fait favorable à cette interdiction, à condition qu'elle soit bien préparée.\n\nTout d'abord, il s'agit d'une question de santé. Dans ma rue, la circulation est si dense que je n'ouvre presque jamais mes fenêtres. Mon fils, qui est asthmatique, tousse beaucoup plus les jours de forte pollution. Le bruit, lui aussi, nous empêche souvent de dormir avant minuit. Moins de voitures, c'est un air plus propre pour tous.\n\nEnsuite, les rues sans voitures sont plus agréables et plus sûres. L'été dernier, l'avenue voisine a été réservée aux piétons pendant trois mois : les enfants jouaient dehors, les terrasses étaient pleines et, contrairement à ce qu'ils craignaient, les commerçants ont vu leurs ventes augmenter. Beaucoup d'entre eux demandent maintenant que l'expérience soit renouvelée chaque été.\n\nCertes, certaines personnes ne peuvent pas se passer d'un véhicule. Je pense aux personnes âgées ou handicapées, aux livreurs et aux artisans. Il faudrait donc prévoir des exceptions pour eux, ainsi que de grands stationnements à l'entrée de la ville.\n\nEn conclusion, je crois que cette mesure améliorerait notre qualité de vie, pourvu que les transports en commun deviennent plus fréquents et moins chers. Pourquoi ne pas commencer par quelques rues, afin de convaincre les habitants peu à peu ?\n\nCordialement,\nEmma Wilson",
+      "plan": [
+        "Short greeting, a reference to the article and a clear position: I agree, provided it is well prepared (à condition que + subjunctive).",
+        "Argument 1: health; an example from your own street and your child.",
+        "Argument 2: car-free streets are more pleasant and safer; the example of the street that became pedestrian for the summer.",
+        "Argument 3 (concession): some people need a car, so exceptions and parking are needed (Certes ..., il faudrait donc ...).",
+        "Conclusion with a condition (pourvu que, \"provided that\") and a suggestion: start with a few streets."
+      ],
+      "useful": [
+        {
+          "fr": "Je suis tout à fait favorable à cette interdiction.",
+          "fa": "I fully support this ban."
+        },
+        {
+          "fr": "à condition qu'elle soit bien préparée",
+          "fa": "provided it is well prepared"
+        },
+        {
+          "fr": "Il s'agit d'une question de santé.",
+          "fa": "It is a matter of health."
+        },
+        {
+          "fr": "contrairement à ce qu'ils craignaient",
+          "fa": "contrary to what they feared"
+        },
+        {
+          "fr": "se passer d'un véhicule",
+          "fa": "to do without a vehicle"
+        },
+        {
+          "fr": "prévoir des exceptions",
+          "fa": "to allow for exceptions"
+        },
+        {
+          "fr": "pourvu que les transports en commun deviennent plus fréquents",
+          "fa": "provided that public transit becomes more frequent"
+        },
+        {
+          "fr": "améliorer la qualité de vie",
+          "fa": "to improve quality of life"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-03",
+      "section": "B",
+      "title": "Les devoirs à la maison",
+      "prompt": "Les devoirs à la maison sont inutiles et devraient être supprimés à l'école primaire.",
+      "fa": "The newspaper says that homework is useless and should be abolished in primary school. In a letter to the newspaper (at least 200 words), give your opinion and develop at least three arguments with examples. You do not have to be 100% for or against; a middle position is fine as long as it is clear from the start. In the model below, the writer says homework should be reduced, not abolished.",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJe me permets de réagir à l'affirmation publiée dans votre journal au sujet des devoirs. Mère de deux enfants de sept et dix ans, je ne partage pas entièrement ce point de vue : selon moi, il faut alléger les devoirs, mais non les supprimer.\n\nPremièrement, les devoirs permettent aux parents de suivre ce que leurs enfants apprennent. C'est en faisant lire ma fille chaque soir que j'ai remarqué ses difficultés. J'ai pu en parler rapidement à son enseignante, et elle a rattrapé son retard en quelques mois.\n\nDeuxièmement, un petit travail quotidien donne de bonnes habitudes. Un enfant qui apprend à s'organiser dix minutes par jour sera mieux préparé pour le secondaire, où le travail personnel est beaucoup plus important. Mon aîné, par exemple, prépare désormais son sac et révise ses leçons sans que je le lui demande.\n\nIl est vrai, toutefois, que les devoirs trop longs fatiguent les élèves et créent des tensions dans les familles. Mon fils rentre parfois à dix-huit heures après le service de garde ; lui imposer encore une heure d'exercices n'aurait aucun sens. Par ailleurs, tous les parents ne peuvent pas aider leurs enfants, ce qui est injuste.\n\nC'est pourquoi je propose une solution intermédiaire : que les devoirs soient limités à quinze minutes de lecture ou de révision, et qu'une aide gratuite soit offerte à l'école à ceux qui en ont besoin.\n\nCordialement,\nSarah Mitchell",
+      "plan": [
+        "Short greeting, introduce yourself in one phrase (mother/father of two) and your position: reduce it yes, abolish it no.",
+        "Argument 1: homework shows parents what their child is learning; the example of your daughter.",
+        "Argument 2: a short daily task builds habits of organisation and planning.",
+        "Argument 3 (concession): too much homework is tiring and unfair (Il est vrai, toutefois, que ...).",
+        "A specific proposal with the subjunctive: que les devoirs soient limités à ..."
+      ],
+      "useful": [
+        {
+          "fr": "Je me permets de réagir à ...",
+          "fa": "I would like to respond to ..."
+        },
+        {
+          "fr": "Je ne partage pas entièrement ce point de vue.",
+          "fa": "I do not entirely share this view."
+        },
+        {
+          "fr": "alléger les devoirs",
+          "fa": "to lighten the homework load"
+        },
+        {
+          "fr": "rattraper son retard",
+          "fa": "to catch up"
+        },
+        {
+          "fr": "donner de bonnes habitudes",
+          "fa": "to build good habits"
+        },
+        {
+          "fr": "Il est vrai, toutefois, que ...",
+          "fa": "It is true, however, that ..."
+        },
+        {
+          "fr": "n'avoir aucun sens",
+          "fa": "to make no sense at all"
+        },
+        {
+          "fr": "une solution intermédiaire",
+          "fa": "a middle-ground solution"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-04",
+      "section": "B",
+      "title": "Traducteurs automatiques et langues étrangères",
+      "prompt": "Grâce aux traducteurs automatiques, il n'est plus nécessaire d'apprendre des langues étrangères.",
+      "fa": "The newspaper statement: thanks to machine translation, it is no longer necessary to learn foreign languages. Write a letter to the newspaper (at least 200 words) defending your opinion with at least three arguments. As someone learning French, you have plenty of personal examples on this topic; use your own experience. The model below disagrees.",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Bonjour,\n\nDans votre dernier numéro, j'ai lu qu'il ne serait plus nécessaire d'apprendre des langues grâce aux traducteurs automatiques. Je ne suis absolument pas d'accord, et mon expérience me l'a prouvé.\n\nD'abord, une langue ne se limite pas à des mots. Quand je suis arrivé au Québec, j'utilisais une application pour tout traduire. Je comprenais les phrases, mais ni l'humour, ni les expressions, ni le ton de mes collègues. Ce n'est qu'en apprenant le français que j'ai vraiment commencé à me faire des amis.\n\nEnsuite, les machines font encore des erreurs, parfois graves. Un ami a traduit automatiquement un courriel destiné à un client : le message était si maladroit que le client s'est senti insulté, et mon ami a failli perdre un contrat important. Dans le domaine médical ou juridique, je doute qu'on puisse se fier entièrement à un logiciel.\n\nEnfin, parler la langue de l'autre est une marque de respect. Lorsque je dis quelques mots dans la langue de quelqu'un, son visage s'éclaire aussitôt. Je l'ai constaté avec mes voisins portugais, à qui je dis simplement bonjour et merci dans leur langue. Aucun téléphone ne peut créer ce lien.\n\nBien sûr, ces outils rendent de grands services en voyage ou pour lire rapidement un document. Ils devraient cependant rester une aide, et non remplacer l'apprentissage.\n\nJe souhaiterais donc que les écoles continuent d'enseigner au moins deux langues, tout en montrant aux élèves comment utiliser intelligemment ces applications.\n\nCordialement,\nRyan Cooper",
+      "plan": [
+        "Short greeting and a firm position in two sentences: I disagree, and my experience proves it.",
+        "Argument 1: a language is more than words (humour, tone, friendship); an example from your own first days in Québec.",
+        "Argument 2: machines make mistakes; a friend's e-mail as an example + je doute que + subjunctive.",
+        "Argument 3: speaking other people's language is a sign of respect and builds relationships.",
+        "A short concession to the other side (Bien sûr ...) and a closing suggestion in the conditional."
+      ],
+      "useful": [
+        {
+          "fr": "Je ne suis absolument pas d'accord.",
+          "fa": "I completely disagree."
+        },
+        {
+          "fr": "Une langue ne se limite pas à des mots.",
+          "fa": "A language is more than just words."
+        },
+        {
+          "fr": "Ce n'est qu'en apprenant le français que ...",
+          "fa": "It was only by learning French that ..."
+        },
+        {
+          "fr": "Je doute qu'on puisse se fier à un logiciel.",
+          "fa": "I doubt we can rely on software."
+        },
+        {
+          "fr": "une marque de respect",
+          "fa": "a sign of respect"
+        },
+        {
+          "fr": "rendre de grands services",
+          "fa": "to be very useful"
+        },
+        {
+          "fr": "rester une aide, et non remplacer l'apprentissage",
+          "fa": "to remain an aid, not replace learning"
+        },
+        {
+          "fr": "un traducteur automatique",
+          "fa": "a machine translator"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-05",
+      "section": "B",
+      "title": "Des animaux en appartement",
+      "prompt": "Les animaux de compagnie n'ont pas leur place dans un appartement en ville.",
+      "fa": "You read in the newspaper that pets have no place in a city apartment. Write a letter to the newspaper giving your opinion with at least three well-developed arguments (at least 200 words). Your examples can come from your own life, your neighbours or your friends. The model below disagrees with the statement but accepts that not every animal suits every home. (Note: un trois et demie is the Québec name for a one-bedroom apartment.)",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nVotre article affirmant que les animaux n'ont pas leur place en appartement m'a fait réagir. Je vis avec un chien dans un trois et demie à Québec, et je trouve ce jugement trop sévère.\n\nEn premier lieu, le bien-être d'un animal dépend moins de la taille du logement que du temps qu'on lui consacre. Mon chien sort trois fois par jour et court au parc chaque matin. Le soir, je joue encore avec lui pendant une demi-heure. Il est certainement plus heureux qu'un chien laissé seul toute la journée dans le jardin d'une grande maison.\n\nEn deuxième lieu, les animaux font beaucoup de bien aux citadins. Ma voisine de quatre-vingts ans, qui vit seule, m'a confié que son chat était sa principale compagnie. Quant à moi, je marche davantage et j'ai rencontré la plupart de mes voisins grâce à mes promenades.\n\nJ'admets néanmoins que tous les animaux ne conviennent pas à la vie en ville. Il serait cruel d'enfermer un grand chien très actif dans un studio, et certains propriétaires ne pensent ni au bruit ni à la propreté des trottoirs. Avant d'adopter, il faut que chacun réfléchisse honnêtement à son mode de vie.\n\nPlutôt que de critiquer, on pourrait mieux informer les futurs propriétaires et créer davantage de parcs à chiens dans les quartiers. Ainsi, les animaux et les voisins vivraient mieux ensemble.\n\nBien cordialement,\nJulie Bergeron",
+      "plan": [
+        "Short greeting, your own situation (I live with a dog in an apartment) and your position: this judgement is too harsh.",
+        "Argument 1: what matters is the time you give the animal, not the size of the home; compare with a dog left alone in a yard.",
+        "Argument 2: animals do city dwellers good; the example of an elderly neighbour and yourself.",
+        "Argument 3 (concession): not every animal suits the city (J'admets néanmoins que ... / il faut que chacun réfléchisse).",
+        "Suggestion: inform future owners and build dog parks (conditional)."
+      ],
+      "useful": [
+        {
+          "fr": "Je trouve ce jugement trop sévère.",
+          "fa": "I find this judgement too harsh."
+        },
+        {
+          "fr": "dépendre moins de la taille que du temps",
+          "fa": "to depend less on size than on time"
+        },
+        {
+          "fr": "le temps qu'on lui consacre",
+          "fa": "the time you devote to it"
+        },
+        {
+          "fr": "faire du bien aux citadins",
+          "fa": "to do city dwellers good"
+        },
+        {
+          "fr": "J'admets néanmoins que ...",
+          "fa": "I nevertheless admit that ..."
+        },
+        {
+          "fr": "Il serait cruel d'enfermer un chien dans un studio.",
+          "fa": "It would be cruel to shut a dog up in a studio."
+        },
+        {
+          "fr": "Il faut que chacun réfléchisse à son mode de vie.",
+          "fa": "Everyone should think about their lifestyle."
+        },
+        {
+          "fr": "plutôt que de critiquer",
+          "fa": "rather than criticising"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-06",
+      "section": "B",
+      "title": "Renoncer à l'avion",
+      "prompt": "Pour protéger la planète, chacun devrait renoncer à prendre l'avion pour ses vacances.",
+      "fa": "The newspaper statement: to protect the planet, everyone should give up flying for their holidays. In a letter to the newspaper (at least 200 words), say whether you agree and give at least three arguments with examples. For anyone whose family lives in another country, this topic offers strong personal examples. The model below says: let us fly less, but a complete ban is not realistic.",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJ'ai lu dans votre journal que chacun devrait renoncer à l'avion pour ses vacances. Je comprends cette inquiétude pour la planète, mais une telle règle me paraît irréaliste et, pour certains, injuste.\n\nJe pense d'abord à tous ceux dont la famille vit à l'étranger. Mes parents habitent à dix mille kilomètres d'ici. Si je ne prenais plus l'avion, je ne les verrais plus jamais, et mes enfants grandiraient sans connaître leurs grands-parents. Pour nous, voyager n'est pas un luxe.\n\nPar ailleurs, dans un pays aussi vaste que le Canada, les autres moyens de transport ne sont pas toujours une solution. Traverser le pays en train prend plusieurs jours et coûte souvent plus cher que l'avion. Quant à la voiture, elle pollue elle aussi et demande des journées entières de route, ce qui est impossible quand on ne dispose que de deux semaines de congé.\n\nCela dit, je suis convaincu que nous volons trop. Il n'est pas raisonnable de partir trois jours au soleil à l'autre bout du monde. L'année dernière, j'ai passé mes vacances en Gaspésie plutôt que dans le Sud : j'ai découvert des paysages magnifiques tout en polluant beaucoup moins.\n\nÀ mon sens, il ne s'agit donc pas d'interdire, mais de voyager moins souvent et plus longtemps. Il faudrait aussi que les gouvernements rendent le train plus rapide et plus abordable, afin que nous ayons un véritable choix.\n\nCordialement,\nLiam O'Brien",
+      "plan": [
+        "Short greeting and your position: I understand the concern, but this rule is unrealistic and, for some, unfair.",
+        "Argument 1: families who live far apart; a personal example with a conditional sentence (Si je ne prenais plus l'avion, je ne les verrais plus: si + imparfait, then the conditional, like English \"if I stopped..., I would...\").",
+        "Argument 2: in a country as vast as Canada, the alternatives are not always practical.",
+        "Argument 3 (concession): still, we fly too much; the example of a holiday in the Gaspésie.",
+        "Conclusion and suggestion: travel less often and for longer + afin que nous ayons ..."
+      ],
+      "useful": [
+        {
+          "fr": "renoncer à l'avion",
+          "fa": "to give up flying"
+        },
+        {
+          "fr": "Une telle règle me paraît irréaliste.",
+          "fa": "Such a rule seems unrealistic to me."
+        },
+        {
+          "fr": "Si je ne prenais plus l'avion, je ne les verrais plus.",
+          "fa": "If I stopped flying, I would never see them again."
+        },
+        {
+          "fr": "Ce n'est pas un luxe.",
+          "fa": "It is not a luxury."
+        },
+        {
+          "fr": "Cela dit, ...",
+          "fa": "That said, ..."
+        },
+        {
+          "fr": "Il ne s'agit pas d'interdire, mais de voyager moins.",
+          "fa": "It is not about banning, but about travelling less."
+        },
+        {
+          "fr": "afin que nous ayons un véritable choix",
+          "fa": "so that we have a real choice"
+        },
+        {
+          "fr": "plus abordable",
+          "fa": "more affordable"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-07",
+      "section": "B",
+      "title": "Le cellulaire à l'école",
+      "prompt": "Les téléphones cellulaires devraient être totalement interdits dans les écoles secondaires.",
+      "fa": "The newspaper says that cell phones should be completely banned in high schools. (In Québec a cell phone is un cellulaire; in France it is un portable.) Write a letter to the newspaper, state your position early and develop at least three arguments with examples (at least 200 words). You can write as a parent, a former student or a teacher. The model below is written by a teacher who agrees, but not \"completely\".",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nEnseignant au secondaire depuis douze ans, j'ai lu avec attention votre article sur l'interdiction des cellulaires à l'école. Je suis globalement favorable à cette mesure, même si le mot « totalement » me semble exagéré.\n\nTout d'abord, le téléphone nuit à la concentration. Dans mes classes, un élève qui reçoit un message perd le fil de la leçon pendant plusieurs minutes. Depuis que mon école exige que les appareils soient rangés à l'entrée du cours, les résultats se sont améliorés et l'ambiance est plus calme. Les élèves eux-mêmes reconnaissent qu'ils suivent mieux.\n\nDe plus, les écrans isolent les jeunes. Autrefois, la cafétéria était bruyante ; il y a deux ans, la moitié des élèves y mangeaient en silence, les yeux baissés. Sans téléphone, ils recommencent à discuter et à jouer dehors. Plusieurs parents m'ont d'ailleurs dit que leurs enfants leur paraissaient moins anxieux le soir.\n\nIl ne faudrait pourtant pas tout interdire. Le cellulaire peut être un outil utile, par exemple pour filmer une expérience de sciences ou chercher un mot dans un dictionnaire. En outre, certains élèves en ont besoin pour des raisons médicales, et les parents veulent pouvoir joindre leurs enfants après les cours.\n\nJe proposerais donc que les téléphones restent dans les casiers pendant la journée, sauf lorsque l'enseignant autorise leur usage. Encore faut-il que cette règle soit expliquée aux élèves plutôt qu'imposée sans discussion.\n\nCordialement,\nPhilippe Gagnon",
+      "plan": [
+        "Short greeting, one phrase about yourself (teacher/parent) and your position: broadly in favour, but \"completely\" goes too far.",
+        "Argument 1: phones destroy concentration; an example from your class and your school's rule (exige que + subjunctive).",
+        "Argument 2: screens isolate young people; compare the cafeteria before and after.",
+        "Argument 3 (concession): not everything should be banned; educational use, medical reasons, parents needing to reach their children.",
+        "A specific proposal in the conditional (Je proposerais que ...) and a closing sentence with Encore faut-il que ... (\"still, it must be ...\")."
+      ],
+      "useful": [
+        {
+          "fr": "Je suis globalement favorable à cette mesure.",
+          "fa": "I am broadly in favour of this measure."
+        },
+        {
+          "fr": "nuire à la concentration",
+          "fa": "to harm concentration"
+        },
+        {
+          "fr": "perdre le fil de la leçon",
+          "fa": "to lose the thread of the lesson"
+        },
+        {
+          "fr": "exiger que les appareils soient rangés",
+          "fa": "to require that devices be put away"
+        },
+        {
+          "fr": "Il ne faudrait pourtant pas tout interdire.",
+          "fa": "Still, we should not ban everything."
+        },
+        {
+          "fr": "en outre",
+          "fa": "moreover, in addition"
+        },
+        {
+          "fr": "sauf lorsque l'enseignant autorise leur usage",
+          "fa": "except when the teacher allows their use"
+        },
+        {
+          "fr": "Encore faut-il que cette règle soit expliquée.",
+          "fa": "Still, this rule must be explained."
+        }
+      ]
+    },
+    {
+      "id": "ee-b-08",
+      "section": "B",
+      "title": "Acheter local",
+      "prompt": "Acheter des produits locaux coûte trop cher et ne sert à rien.",
+      "fa": "The newspaper statement: buying local products costs too much and is pointless. Write a letter to the newspaper (at least 200 words) giving your opinion with at least three arguments. The statement makes two claims (it is expensive / it is pointless); it is a good idea to answer both. The model below disagrees and draws on the experience of shopping at a local market.",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Bonjour,\n\nJe souhaite répondre à l'affirmation parue dans votre journal selon laquelle acheter local serait cher et inutile. Cliente d'un marché public depuis des années, je pense exactement le contraire.\n\nPremièrement, les produits locaux ne sont pas toujours plus chers. En saison, je paie mes tomates et mes fraises moins cher au marché qu'à l'épicerie, car il n'y a ni long transport ni intermédiaire. Il suffit d'acheter les fruits et les légumes au bon moment de l'année et, si possible, d'en congeler une partie pour l'hiver.\n\nDeuxièmement, acheter local fait vivre notre région. La ferme où je me procure mes œufs emploie six personnes du village. Si tout le monde achetait des produits importés, ces emplois disparaîtraient et nos campagnes se videraient. Je préfère que mon argent reste dans la région plutôt qu'il parte à l'étranger.\n\nTroisièmement, c'est un geste concret pour l'environnement. Un fruit cueilli à trente kilomètres de chez moi n'a pas besoin de traverser un océan en avion. Il est aussi plus frais et, franchement, bien meilleur.\n\nJe reconnais toutefois que certains produits, comme la viande ou le fromage, restent coûteux pour les familles à petit budget. Il serait donc souhaitable que les municipalités soutiennent les marchés de quartier et que l'origine des aliments soit clairement indiquée dans les épiceries.\n\nSans tout changer, chacun peut remplacer deux ou trois produits par semaine : c'est déjà un bon début.\n\nCordialement,\nOlivia Bennett",
+      "plan": [
+        "Short greeting, a reference to the newspaper's statement with selon laquelle and your position: I think exactly the opposite.",
+        "Argument 1 (answering \"expensive\"): in season it is cheaper; the example of tomatoes and strawberries at the market.",
+        "Argument 2 (answering \"pointless\"): the local economy and jobs; the example of a farm + a conditional sentence.",
+        "Argument 3: the environment and freshness.",
+        "A short concession (some products really are expensive) + a proposal with the subjunctive and a practical closing sentence."
+      ],
+      "useful": [
+        {
+          "fr": "l'affirmation selon laquelle ...",
+          "fa": "the claim that ..."
+        },
+        {
+          "fr": "Je pense exactement le contraire.",
+          "fa": "I think exactly the opposite."
+        },
+        {
+          "fr": "en saison",
+          "fa": "in season"
+        },
+        {
+          "fr": "ni long transport ni intermédiaire",
+          "fa": "neither long transport nor middlemen"
+        },
+        {
+          "fr": "faire vivre notre région",
+          "fa": "to keep our region alive"
+        },
+        {
+          "fr": "un geste concret pour l'environnement",
+          "fa": "a concrete step for the environment"
+        },
+        {
+          "fr": "les familles à petit budget",
+          "fa": "families on a tight budget"
+        },
+        {
+          "fr": "Il serait souhaitable que l'origine soit indiquée.",
+          "fa": "It would be desirable for the origin to be shown."
+        }
+      ]
+    },
+    {
+      "id": "ee-b-09",
+      "section": "B",
+      "title": "Ville ou campagne pour élever des enfants",
+      "prompt": "Pour élever des enfants, il vaut mieux vivre à la campagne qu'en ville.",
+      "fa": "You read in the newspaper that, to raise children, it is better to live in the countryside than in the city. Write a letter to the newspaper saying what you think (at least 200 words, at least three arguments with examples). Comparing city and country is a good chance to show comparative structures and your ability to qualify an opinion (nuancer). The model below mostly sides with the city but acknowledges the good sides of the countryside.",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nVous avez publié récemment une affirmation selon laquelle la campagne serait préférable à la ville pour élever des enfants. Ayant grandi dans un village et vivant aujourd'hui à Ottawa avec mes deux filles, je voudrais nuancer cette idée.\n\nBien que la campagne ait beaucoup de charme, avec son calme et ses grands espaces, la ville propose bien plus d'activités. Mes filles suivent des cours de natation et de musique à dix minutes à pied de chez nous. Dans mon village, il fallait rouler quarante minutes pour trouver une piscine, si bien que la plupart des enfants n'apprenaient pas à nager.\n\nEn outre, les services essentiels sont plus proches. Quand ma cadette s'est cassé le bras, nous étions à l'hôpital en un quart d'heure. À la campagne, les familles doivent parfois faire une heure de route pour voir un médecin, et bien davantage pour consulter un spécialiste.\n\nEnfin, les enfants des villes deviennent autonomes plus tôt grâce aux transports en commun, et ils côtoient des camarades de toutes origines, ce qui les ouvre au monde. À douze ans, mon aînée se rend seule à l'école en autobus, et cette liberté lui donne confiance en elle.\n\nEn somme, je ne crois pas qu'il y ait un lieu idéal : tout dépend de la famille. L'essentiel serait que les villes créent davantage de parcs et que les villages conservent leurs écoles et leurs médecins.\n\nCordialement,\nAnne Lavoie",
+      "plan": [
+        "Short greeting, your own experience of both places and your position: I would like to qualify this idea.",
+        "Argument 1: although the countryside is charming (Bien que + subjunctive), the city offers far more activities; the example of swimming lessons.",
+        "Argument 2: essential services (hospital, doctor) are closer; the example of your daughter's broken arm.",
+        "Argument 3: city children become independent earlier and meet all kinds of people.",
+        "Conclusion: there is no ideal place (je ne crois pas qu'il y ait ...: a negative opinion verb takes the subjunctive) + a suggestion for cities and villages."
+      ],
+      "useful": [
+        {
+          "fr": "Je voudrais nuancer cette idée.",
+          "fa": "I would like to qualify this idea."
+        },
+        {
+          "fr": "Bien que la campagne ait beaucoup de charme, ...",
+          "fa": "Although the countryside has a lot of charm, ..."
+        },
+        {
+          "fr": "à dix minutes à pied de chez nous",
+          "fa": "a ten-minute walk from our home"
+        },
+        {
+          "fr": "si bien que ...",
+          "fa": "so that, with the result that ..."
+        },
+        {
+          "fr": "devenir autonome plus tôt",
+          "fa": "to become independent earlier"
+        },
+        {
+          "fr": "côtoyer des camarades de toutes origines",
+          "fa": "to mix with classmates from all backgrounds"
+        },
+        {
+          "fr": "Je ne crois pas qu'il y ait un lieu idéal.",
+          "fa": "I do not think there is an ideal place."
+        },
+        {
+          "fr": "en somme",
+          "fa": "in short, all in all"
+        }
+      ]
+    },
+    {
+      "id": "ee-b-10",
+      "section": "B",
+      "title": "Les commerces le dimanche",
+      "prompt": "Tous les commerces devraient être fermés le dimanche.",
+      "fa": "The newspaper statement: all shops should be closed on Sundays. Write a letter to the newspaper (at least 200 words), state your position in the first lines and give at least three arguments with specific examples. Think about both sides: customers and staff. The model below opposes a complete closure and ends by proposing a compromise.",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJ'ai été surpris de lire dans vos pages que tous les commerces devraient fermer le dimanche. Ayant travaillé pendant quatre ans dans une épicerie, je connais bien le sujet et je ne partage pas cet avis.\n\nEn premier lieu, beaucoup de gens n'ont pas d'autre moment pour faire leurs achats. Ma sœur est infirmière et travaille souvent six jours de suite, y compris le samedi. Si les magasins étaient fermés le dimanche, elle devrait faire ses courses le soir, épuisée, après douze heures de service. Il en va de même pour les parents seuls, qui profitent du dimanche pour faire leurs achats avec leurs enfants.\n\nEn deuxième lieu, le travail du dimanche est une source de revenus importante pour les étudiants. C'est grâce à ces heures-là que j'ai pu payer mes études sans m'endetter. De nombreux jeunes seraient pénalisés par une fermeture générale.\n\nJe comprends cependant ceux qui défendent un jour de repos commun. Les employés ont eux aussi une famille, et il est regrettable que certains soient obligés de travailler toutes les fins de semaine. Les petits commerçants, eux, n'ont pas toujours les moyens d'ouvrir sept jours sur sept.\n\nPlutôt qu'une interdiction, je proposerais donc un compromis : que le travail du dimanche reste volontaire et mieux payé, et que les magasins ferment plus tôt ce jour-là, à dix-sept heures par exemple. Chacun y trouverait son compte.\n\nCordialement,\nMichael Hughes",
+      "plan": [
+        "Short greeting, your experience (four years working in a grocery store) and your position: I do not share this view.",
+        "Argument 1: many people have no other time to shop; the example of a sister who is a nurse + a conditional sentence (Si les magasins étaient fermés, elle devrait ...).",
+        "Argument 2: Sunday work is an important source of income for students; your own example.",
+        "Argument 3 (concession): employees' right to rest and the problem for small shops (il est regrettable que + subjunctive).",
+        "A compromise: voluntary, better-paid work and earlier closing."
+      ],
+      "useful": [
+        {
+          "fr": "Je ne partage pas cet avis.",
+          "fa": "I do not share this view."
+        },
+        {
+          "fr": "y compris le samedi",
+          "fa": "including Saturdays"
+        },
+        {
+          "fr": "une source de revenus",
+          "fa": "a source of income"
+        },
+        {
+          "fr": "payer ses études sans s'endetter",
+          "fa": "to pay for one's studies without going into debt"
+        },
+        {
+          "fr": "Il est regrettable que certains soient obligés de ...",
+          "fa": "It is a pity that some people have to ..."
+        },
+        {
+          "fr": "un jour de repos commun",
+          "fa": "a common day of rest"
+        },
+        {
+          "fr": "proposer un compromis",
+          "fa": "to propose a compromise"
+        },
+        {
+          "fr": "Chacun y trouverait son compte.",
+          "fa": "Everyone would benefit."
+        }
+      ]
+    },
+    {
+      "id": "ee-b-11",
+      "section": "B",
+      "title": "Les jeux vidéo et les adolescents",
+      "prompt": "Les jeux vidéo sont une perte de temps pour les adolescents.",
+      "fa": "The newspaper says that video games are a waste of time for teenagers. Write a letter to the newspaper giving your opinion (at least 200 words, at least three arguments). Specific examples from your child, your brothers and sisters or your own teenage years are far better than general statements. The model below is written by a father who finds this opinion unfair but accepts the danger of overdoing it.",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Bonjour,\n\nVotre article présentait les jeux vidéo comme une simple perte de temps pour les adolescents. Père d'un garçon de quinze ans et ancien joueur moi-même, je trouve cette opinion injuste.\n\nD'abord, certains jeux développent de vraies compétences. Mon fils joue à des jeux de stratégie dans lesquels il doit gérer un budget, planifier et prendre des décisions rapidement. Comme il y joue en anglais avec des jeunes de plusieurs pays, il a aussi fait d'énormes progrès dans cette langue. Son professeur me l'a d'ailleurs confirmé lors de la dernière rencontre de parents.\n\nEnsuite, jouer est une activité sociale, contrairement à ce que l'on croit. Le samedi soir, il retrouve en ligne ses cousins qui vivent à Vancouver. Ils rient, ils collaborent, et ce lien n'existerait pas sans les jeux.\n\nEnfin, tout loisir a le droit d'être simplement un plaisir. Personne ne reproche à un adolescent de regarder un match de hockey pendant trois heures. Pourquoi serait-on plus sévère avec les jeux ?\n\nJe ne nie pas les risques pour autant. Lorsqu'un jeune joue jusqu'à deux heures du matin, son sommeil et ses résultats scolaires en souffrent. Chez nous, les écrans sont donc éteints à vingt et une heures en semaine.\n\nÀ mon avis, le problème n'est pas le jeu, mais l'excès. Il vaudrait mieux que les parents sachent à quoi jouent leurs enfants et fixent des limites claires avec eux.\n\nCordialement,\nDaniel Roy",
+      "plan": [
+        "Short greeting, one phrase about yourself and your position: this opinion is unfair.",
+        "Argument 1: some games build real skills (planning, a foreign language); the example of your son.",
+        "Argument 2: gaming is a social activity; the example of playing online with cousins in Vancouver.",
+        "Argument 3: a pastime has the right to be just fun; a comparison with watching hockey and a rhetorical question.",
+        "A short concession (the risk of excess) and advice to parents with Il vaudrait mieux que + subjunctive."
+      ],
+      "useful": [
+        {
+          "fr": "Je trouve cette opinion injuste.",
+          "fa": "I find this opinion unfair."
+        },
+        {
+          "fr": "développer de vraies compétences",
+          "fa": "to develop real skills"
+        },
+        {
+          "fr": "contrairement à ce que l'on croit",
+          "fa": "contrary to popular belief"
+        },
+        {
+          "fr": "Je ne nie pas les risques pour autant.",
+          "fa": "That said, I do not deny the risks."
+        },
+        {
+          "fr": "Ses résultats scolaires en souffrent.",
+          "fa": "His grades suffer from it."
+        },
+        {
+          "fr": "Le problème n'est pas le jeu, mais l'excès.",
+          "fa": "The problem is not gaming, but excess."
+        },
+        {
+          "fr": "fixer des limites claires",
+          "fa": "to set clear limits"
+        },
+        {
+          "fr": "Il vaudrait mieux que les parents sachent ...",
+          "fa": "It would be better for parents to know ..."
+        }
+      ]
+    },
+    {
+      "id": "ee-b-12",
+      "section": "B",
+      "title": "Les bibliothèques à l'ère d'Internet",
+      "prompt": "Avec Internet, les bibliothèques publiques ne servent plus à rien.",
+      "fa": "The newspaper statement: with the Internet, public libraries are no longer of any use. Write a letter to the newspaper (at least 200 words) giving your opinion with at least three well-developed arguments. If you use your local library yourself (books, French conversation workshops, computers), those are your best examples. The model below disagrees and ends with a suggestion for modernising libraries. (Careful with the false friend: a library is une bibliothèque; une librairie is a bookshop.)",
+      "minWords": 200,
+      "minutes": 35,
+      "model": "Madame, Monsieur,\n\nJ'ai lu avec étonnement, dans votre édition de samedi, que les bibliothèques publiques ne serviraient plus à rien à l'ère d'Internet. Je fréquente celle de mon quartier chaque semaine et je peux vous assurer du contraire.\n\nPremièrement, tout n'est pas gratuit en ligne. Les livres récents, les journaux et les revues sont payants sur Internet, alors qu'on peut les emprunter sans frais à la bibliothèque. Pour une famille comme la mienne, qui lit beaucoup, cela représente des centaines de dollars économisés chaque année.\n\nDeuxièmement, la bibliothèque est bien plus qu'un lieu où l'on prête des livres. La mienne offre des ateliers de conversation en français, de l'aide aux devoirs et des ordinateurs en accès libre. C'est là que j'ai préparé mon CV et rencontré mes premiers amis à mon arrivée au Canada.\n\nTroisièmement, on y trouve le calme et les conseils qui manquent sur Internet. Devant des millions de résultats, comment savoir quelles informations sont fiables ? Les bibliothécaires, eux, orientent les lecteurs vers des sources sérieuses.\n\nCertes, les habitudes ont changé, et beaucoup de recherches se font désormais à la maison. Les bibliothèques doivent donc continuer à se moderniser.\n\nAu lieu de les fermer, il faudrait qu'elles soient ouvertes plus tard le soir et qu'elles prêtent davantage de livres numériques. Ce serait un excellent investissement pour toute la population.\n\nBien cordialement,\nPriya Sharma",
+      "plan": [
+        "Short greeting, your own connection to the library and your position: I can prove the opposite.",
+        "Argument 1: not everything is free online; free borrowing and the savings for your family.",
+        "Argument 2: a library is more than a place for books (conversation workshops, homework help, computers); a personal example from your first days in Canada.",
+        "Argument 3: the calm and the librarians' guidance, compared with the mass of unreliable information online.",
+        "A short concession (Certes ...) and a suggestion: longer opening hours and e-books (il faudrait qu'elles soient ...)."
+      ],
+      "useful": [
+        {
+          "fr": "Je peux vous assurer du contraire.",
+          "fa": "I can assure you of the opposite."
+        },
+        {
+          "fr": "emprunter sans frais",
+          "fa": "to borrow free of charge"
+        },
+        {
+          "fr": "bien plus qu'un lieu où l'on prête des livres",
+          "fa": "much more than a place that lends books"
+        },
+        {
+          "fr": "des ordinateurs en accès libre",
+          "fa": "freely available computers"
+        },
+        {
+          "fr": "des sources sérieuses",
+          "fa": "reliable sources"
+        },
+        {
+          "fr": "Certes, les habitudes ont changé.",
+          "fa": "Admittedly, habits have changed."
+        },
+        {
+          "fr": "au lieu de les fermer",
+          "fa": "instead of closing them"
+        },
+        {
+          "fr": "Il faudrait qu'elles soient ouvertes plus tard.",
+          "fa": "They should stay open later."
+        }
+      ]
+    }
+  ]
+}

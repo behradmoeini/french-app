@@ -1,0 +1,248 @@
+{
+"id": "a1-10", "level": "A1", "order": 10, "emoji": "🏠",
+"title": {"fr": "Chez moi", "fa": "My home", "en": "My home"},
+"goals": [
+  "Describe my house or apartment (rooms and furniture)",
+  "Say where things are (sur, sous, dans, à côté de ...)",
+  "Put adjectives in the right place and in the right form"
+],
+"vocab": [
+  {"fr": "l'appartement", "fa": "apartment; flat", "en": "apartment", "pos": "n", "g": "m",
+   "ex": {"fr": "Mon appartement est près du métro.", "fa": "My apartment is near the metro."},
+   "note": "Masculine: un appartement. Note the double p. The final t is silent and en is nasal."},
+  {"fr": "la pièce", "fa": "room (any room in a home)", "en": "room", "pos": "n", "g": "f",
+   "ex": {"fr": "Mon appartement a trois pièces.", "fa": "My apartment has three rooms."},
+   "note": "Any room is une pièce; la chambre is only a bedroom. Also means \"piece\" or \"coin\"."},
+  {"fr": "la chambre", "fa": "bedroom", "en": "bedroom", "pos": "n", "g": "f",
+   "ex": {"fr": "Ma chambre est petite mais claire.", "fa": "My bedroom is small but bright."},
+   "note": "False friend: not \"chamber\" in general, it is the room you sleep in. For \"room\" in general, say la pièce."},
+  {"fr": "le salon", "fa": "living room; lounge", "en": "living room", "pos": "n", "g": "m",
+   "ex": {"fr": "Nous regardons la télé dans le salon.", "fa": "We watch TV in the living room."},
+   "note": "Not a hair salon (that's le salon de coiffure). The on is nasal and the n is silent."},
+  {"fr": "la cuisine", "fa": "kitchen; cooking", "en": "kitchen", "pos": "n", "g": "f",
+   "ex": {"fr": "Il y a une grande table dans la cuisine.", "fa": "There's a big table in the kitchen."},
+   "note": "Also means cooking, as in English \"cuisine\": faire la cuisine = to cook."},
+  {"fr": "la salle de bain", "fa": "bathroom", "en": "bathroom", "pos": "n", "g": "f",
+   "ex": {"fr": "La salle de bain est à côté de la chambre.", "fa": "The bathroom is next to the bedroom."},
+   "note": "A room to wash in. If you need the toilet, ask for les toilettes (always plural), not la salle de bain."},
+  {"fr": "la douche", "fa": "shower", "en": "shower", "pos": "n", "g": "f",
+   "ex": {"fr": "Il y a une douche, mais pas de bain.", "fa": "There's a shower, but no bath."},
+   "note": "ch in French is always \"sh\": \"doosh\"."},
+  {"fr": "l'étage", "fa": "floor; storey", "en": "floor; storey", "pos": "n", "g": "m",
+   "ex": {"fr": "Mon appartement est au deuxième étage.", "fa": "My apartment is on the second floor."},
+   "note": "Masculine. premier, deuxième, troisième = first, second, third. In France the ground floor is le rez-de-chaussée and le premier étage is one floor up (British style); in Quebec le premier étage is often the ground floor (North American style)."},
+  {"fr": "l'escalier", "fa": "stairs; staircase", "en": "stairs; staircase", "pos": "n", "g": "m",
+   "ex": {"fr": "Je prends l'escalier, pas l'ascenseur.", "fa": "I take the stairs, not the elevator."},
+   "note": "Singular in French where English says \"stairs\". The final r is silent. Montreal houses are famous for their outdoor staircases."},
+  {"fr": "l'ascenseur", "fa": "elevator; lift", "en": "elevator", "pos": "n", "g": "m",
+   "ex": {"fr": "Il n'y a pas d'ascenseur ici.", "fa": "There's no elevator here."},
+   "note": "Related to \"ascend\". The sc sounds like s: \"a-san-seur\"."},
+  {"fr": "le balcon", "fa": "balcony", "en": "balcony", "pos": "n", "g": "m",
+   "ex": {"fr": "Le dimanche, nous mangeons sur le balcon.", "fa": "On Sundays we eat on the balcony."},
+   "note": "Almost the English word, but the on is nasal and the n is silent; stress on -CON."},
+  {"fr": "la porte", "fa": "door", "en": "door", "pos": "n", "g": "f",
+   "ex": {"fr": "La porte de ma chambre est blanche.", "fa": "My bedroom door is white."},
+   "note": "Think of English \"portal\". Not a harbour (that's le port)."},
+  {"fr": "la fenêtre", "fa": "window", "en": "window", "pos": "n", "g": "f",
+   "ex": {"fr": "Il y a deux grandes fenêtres dans le salon.", "fa": "There are two big windows in the living room."},
+   "note": "The ê is an old s: think of English \"defenestrate\" (throw out of a window)."},
+  {"fr": "le meuble", "fa": "piece of furniture", "en": "piece of furniture", "pos": "n", "g": "m",
+   "ex": {"fr": "Je voudrais acheter des meubles.", "fa": "I'd like to buy some furniture."},
+   "note": "Countable, unlike English \"furniture\": un meuble = one piece of furniture, des meubles = furniture. Think of \"movable\"."},
+  {"fr": "le lit", "fa": "bed", "en": "bed", "pos": "n", "g": "m",
+   "ex": {"fr": "Mon lit est sous la fenêtre.", "fa": "My bed is under the window."},
+   "note": "The t is silent: \"lee\"."},
+  {"fr": "la table", "fa": "table", "en": "table", "pos": "n", "g": "f",
+   "ex": {"fr": "Le pain est sur la table.", "fa": "The bread is on the table."},
+   "note": "Same spelling as English, but say \"tabl\" in one syllable, with no English \"-bul\"."},
+  {"fr": "la chaise", "fa": "chair", "en": "chair", "pos": "n", "g": "f",
+   "ex": {"fr": "Il y a quatre chaises dans la cuisine.", "fa": "There are four chairs in the kitchen."},
+   "note": "An s between two vowels sounds like z: \"shez\"."},
+  {"fr": "le canapé", "fa": "sofa; couch", "en": "sofa", "pos": "n", "g": "m",
+   "ex": {"fr": "Le chat est sous le canapé.", "fa": "The cat is under the sofa."},
+   "note": "Also the party snack, as in English \"canapé\". In Quebec you also hear le divan and le sofa."},
+  {"fr": "le frigo", "fa": "fridge; refrigerator", "en": "fridge", "pos": "n", "g": "m",
+   "ex": {"fr": "Il y a du lait dans le frigo.", "fa": "There's milk in the fridge."},
+   "note": "Everyday short form of le réfrigérateur, just like English \"fridge\"."},
+  {"fr": "le chauffage", "fa": "heating", "en": "heating", "pos": "n", "g": "m",
+   "ex": {"fr": "Il n'y a pas de chauffage dans le garage.", "fa": "There's no heating in the garage."},
+   "note": "From chauffer (to heat); English \"chauffeur\" comes from the same verb. Nouns in -age are usually masculine."},
+  {"fr": "sur", "fa": "on; on top of", "en": "on", "pos": "prep",
+   "ex": {"fr": "Il y a un livre sur la chaise.", "fa": "There's a book on the chair."},
+   "note": "French u: lips rounded, tongue forward. Don't mix it up with sous (under)!"},
+  {"fr": "sous", "fa": "under; underneath", "en": "under", "pos": "prep",
+   "ex": {"fr": "Les chaussures sont sous la chaise.", "fa": "The shoes are under the chair."},
+   "note": "The final s is silent: \"soo\", with a plain ou. Think of a \"sous-chef\", the one under the chef."},
+  {"fr": "nouveau", "fa": "new", "en": "new", "pos": "adj",
+   "ex": {"fr": "J'adore mon nouvel appartement.", "fa": "I love my new apartment."},
+   "note": "Goes before the noun. Feminine: nouvelle. Before a masculine noun starting with a vowel: nouvel. Plural: nouveaux."},
+  {"fr": "clair", "fa": "bright; light; clear", "en": "bright; light", "pos": "adj",
+   "ex": {"fr": "Le salon est grand et très clair.", "fa": "The living room is big and very bright."},
+   "note": "Feminine: claire. Opposite: sombre (dark)."}
+],
+"phrases": [
+  {"fr": "J'habite dans un petit appartement.", "fa": "I live in a small apartment.", "en": "I live in a small apartment."},
+  {"fr": "Il y a deux chambres et un salon.", "fa": "There are two bedrooms and a living room.", "en": "There are two bedrooms and a living room."},
+  {"fr": "La cuisine est à côté du salon.", "fa": "The kitchen is next to the living room.", "en": "The kitchen is next to the living room."},
+  {"fr": "Ma chambre est grande et claire.", "fa": "My bedroom is big and bright.", "en": "My bedroom is big and bright."},
+  {"fr": "Où sont les toilettes ?", "fa": "Where is the toilet?", "en": "Where is the toilet?"},
+  {"fr": "Le chat est sous la table.", "fa": "The cat is under the table.", "en": "The cat is under the table."},
+  {"fr": "Mon téléphone est sur le lit.", "fa": "My phone is on the bed.", "en": "My phone is on the bed."},
+  {"fr": "C'est au deuxième étage.", "fa": "It's on the second floor.", "en": "It's on the second floor."},
+  {"fr": "Il n'y a pas d'ascenseur.", "fa": "There is no elevator.", "en": "There is no elevator."},
+  {"fr": "J'ai un nouveau canapé.", "fa": "I have a new sofa.", "en": "I have a new sofa."},
+  {"fr": "C'est un bel appartement.", "fa": "It's a beautiful apartment.", "en": "It's a beautiful apartment."},
+  {"fr": "Bienvenue chez moi !", "fa": "Welcome to my place!", "en": "Welcome to my place!"}
+],
+"grammar": [
+  {
+    "title": {"fr": "Les prépositions de lieu", "fa": "Prepositions of place in the home"},
+    "explain": "**What they are for**\nTo say where people and things are in the home, we use prepositions of place, for example to answer **Où est le lit ?** (Where is the bed?) or, in the plural, **Où sont les chaises ?** (Where are the chairs?). The sentence is simple: thing + être + preposition + article + noun: Le frigo est **dans** la cuisine. As in English, the preposition comes **before** the noun. One key point: after a preposition, the French noun almost always needs an article (le, la, l', les) or a possessive (mon, ma, mes): sur **la** table, never sur table, even where English might drop it (\"in bed\" = dans le lit).\n\n**Simple prepositions (no de)**\nThese six attach directly to the article, with no de:\n**dans** = in, inside · **sur** = on · **sous** = under · **devant** = in front of · **derrière** = behind · **entre** = between\nExamples: dans le frigo, sur la table, sous le lit, devant la porte, derrière le canapé. Entre links two things with et: entre le lit **et** la fenêtre. Practise sur and sous together so you don't swap them: sur is on top, sous is underneath.\n\n**Multi-word prepositions (with de)**\nFour prepositions end in **de**: **à côté de** (next to), **en face de** (opposite), **au-dessus de** (above), **au milieu de** (in the middle of). This de merges with the next article:\nde + le = **du** → à côté **du** lit\nde + les = **des** → à côté **des** chambres\nde + la = **de la** (no change) → en face **de la** fenêtre\nde + l' = **de l'** (no change) → en face **de l'**ascenseur\nNever say \"de le\" or \"de les\": they always become du and des. So first find the gender and number of the noun, then choose the right form of de.\n\n**The classic English-speaker mistakes**\nEnglish \"in front of\" and \"on top of\" contain \"of\", so learners add de where French has none: devant de la porte, sur de la table. Both are wrong: dans, sur, sous, devant, derrière and entre never take de. The opposite mistake is dropping the de of à côté de or en face de because English says \"next to\" and \"opposite\": à côté la fenêtre is wrong. And watch \"in front of\" (devant) versus \"opposite\" (en face de). Before you speak, ask: does this preposition take de? Is the noun masculine, feminine or plural?",
+    "table": [
+      ["dans", "dans le frigo", "in the fridge"],
+      ["sur", "sur la table", "on the table"],
+      ["sous", "sous le lit", "under the bed"],
+      ["devant", "devant la porte", "in front of the door"],
+      ["derrière", "derrière le canapé", "behind the sofa"],
+      ["entre ... et ...", "entre le lit et la fenêtre", "between the bed and the window"],
+      ["à côté de + le = du", "à côté du salon", "next to the living room"],
+      ["à côté de + les = des", "à côté des chambres", "next to the bedrooms"],
+      ["en face de + la", "en face de la fenêtre", "opposite the window"],
+      ["en face de + l'", "en face de l'ascenseur", "opposite the elevator"],
+      ["au-dessus de", "au-dessus du lit", "above the bed"],
+      ["au milieu de", "au milieu de la pièce", "in the middle of the room"]
+    ],
+    "examples": [
+      {"fr": "Le lait est dans le frigo.", "fa": "The milk is in the fridge."},
+      {"fr": "Mon téléphone est sur la table.", "fa": "My phone is on the table."},
+      {"fr": "La salle de bain est entre la chambre et la cuisine.", "fa": "The bathroom is between the bedroom and the kitchen."},
+      {"fr": "La cuisine est à côté du salon.", "fa": "The kitchen is next to the living room."},
+      {"fr": "Le canapé est en face de la fenêtre.", "fa": "The sofa is opposite the window."},
+      {"fr": "Les toilettes sont à côté des chambres.", "fa": "The toilet is next to the bedrooms."},
+      {"fr": "La table est au milieu de la pièce.", "fa": "The table is in the middle of the room."},
+      {"fr": "Où sont mes chaussures ? Sous le lit !", "fa": "Where are my shoes? Under the bed!"}
+    ],
+    "drills": [
+      {"type": "cloze", "fr": "Le lait est ___ le frigo.", "answer": "dans", "options": ["dans", "à côté", "en face", "au-dessus"], "fa": "The milk is in the fridge.", "why": "Dans (in) is a simple preposition that takes the article directly; the other three are incomplete without de."},
+      {"type": "cloze", "fr": "La cuisine est à côté ___ salon.", "answer": "du", "options": ["du", "de la", "de", "des"], "fa": "The kitchen is next to the living room.", "why": "Salon is masculine, and de + le always becomes du."},
+      {"type": "cloze", "fr": "Le canapé est en face ___ fenêtre.", "answer": "de la", "options": ["de la", "du", "des", "la"], "fa": "The sofa is opposite the window.", "why": "Fenêtre is feminine, and de + la stays de la."},
+      {"type": "cloze", "fr": "Les toilettes sont à côté ___ chambres.", "answer": "des", "options": ["des", "du", "de la", "les"], "fa": "The toilet is next to the bedrooms.", "why": "Chambres is plural, and de + les always becomes des."},
+      {"type": "cloze", "fr": "Mon téléphone est ___ la table.", "answer": "sur", "options": ["sur", "en face", "au milieu", "à côté"], "fa": "My phone is on the table.", "why": "\"On\" = sur, a simple preposition that takes the article directly; the others need de."},
+      {"type": "choice", "q": "\"The cat is under the bed\" in French?", "options": ["Le chat est sur le lit.", "Le chat est sous le lit.", "Le chat est dans le lit."], "answer": 1, "why": "Sous means \"under\"; sur means \"on\" and dans means \"in\"."},
+      {"type": "choice", "q": "Which is correct?", "options": ["sur table", "sur de la table", "sur la table"], "answer": 2, "why": "After sur comes the article and noun directly: no de, and the article can't be dropped."},
+      {"type": "choice", "q": "Which is correct?", "options": ["à côté du lit", "à côté de le lit", "à côté le lit"], "answer": 0, "why": "In multi-word prepositions, de + le always becomes du: à côté du lit."},
+      {"type": "order", "fr": "Les toilettes sont à côté de la cuisine.", "fa": "The toilet is next to the kitchen."},
+      {"type": "order", "fr": "Mes chaussures sont sous le lit.", "fa": "My shoes are under the bed."}
+    ],
+    "mistakes": [
+      {"wrong": "Mon téléphone est sur de la table.", "right": "Mon téléphone est sur la table.", "why": "Sur is a simple preposition and never takes de, even though English says \"on top of\"."},
+      {"wrong": "La cuisine est à côté de le salon.", "right": "La cuisine est à côté du salon.", "why": "de + le always becomes du."},
+      {"wrong": "Le lit est à côté la fenêtre.", "right": "Le lit est à côté de la fenêtre.", "why": "À côté is incomplete without de: à côté de + noun, even though English just says \"next to\"."}
+    ]
+  },
+  {
+    "title": {"fr": "La place et l'accord de l'adjectif", "fa": "Where adjectives go and how they agree"},
+    "explain": "**Where does the adjective go?**\nAn adjective describes a noun: big, bright, new. In English it always comes before the noun (\"a black sofa\"), but in French most adjectives come **after** it, especially colours, nationalities and longer adjectives: un canapé **noir**, une table **blanche**, une cuisine **moderne**. A handful of short, very common adjectives go **before** the noun: **petit, grand, bon, mauvais, beau, joli, nouveau, vieux, jeune**. For example un **petit** salon, une **grande** cuisine, un **nouveau** canapé. Memorise this short list; any adjective not on it goes after the noun.\n\n**Agreement: gender and number**\nIn French, the adjective matches its noun in gender and number. The general rule:\nmasculine singular: base form → un salon **clair**\nfeminine: add **e** → une chambre **claire**\nplural: add **s** → deux canapés **noirs**\nfeminine plural: both → deux chaises **noires**\nIf the adjective already ends in e, the feminine doesn't change: un salon **moderne**, une cuisine **moderne**. The feminine e often makes a silent final consonant audible: grand (\"gran\") but grande (\"grand\"). So always learn every noun with its article to know its gender.\n\n**Irregular adjectives**\nA few common adjectives break the general rule:\nblanc → **blanche**\nbeau → **belle** (plural: beaux, belles)\nnouveau → **nouvelle** (plural: nouveaux, nouvelles)\nvieux → **vieille** (plural: vieux, vieilles)\nSpecial point: when beau, nouveau and vieux come **before** a masculine singular noun starting with a vowel (or silent h), they take another form so the sounds flow, a bit like English \"a\" → \"an\": **bel**, **nouvel**, **vieil**. For example un **bel** appartement, un **nouvel** ascenseur, un **vieil** escalier. Bel, nouvel and vieil sound exactly like belle, nouvelle and vieille.\n\n**The classic English-speaker mistakes**\nEnglish adjectives never change (a big room, big rooms), so learners tend to leave French adjectives in the masculine singular: deux chaises noir. Before saying an adjective, ask two questions: is the noun masculine or feminine? Singular or plural? The second mistake is word order: English habit puts every adjective first (un noir canapé), but colours go after the noun: un canapé noir. And the reverse trap: petit is one of the short adjectives that go before, so une petite chambre, not une chambre petite. The third mistake is un beau appartement, which must be un **bel** appartement.",
+    "table": [
+      ["petit · petits", "petite · petites", "small"],
+      ["grand · grands", "grande · grandes", "big, tall"],
+      ["noir · noirs", "noire · noires", "black"],
+      ["clair · clairs", "claire · claires", "bright, light"],
+      ["moderne · modernes", "moderne · modernes", "modern"],
+      ["blanc · blancs", "blanche · blanches", "white"],
+      ["beau (bel) · beaux", "belle · belles", "beautiful"],
+      ["nouveau (nouvel) · nouveaux", "nouvelle · nouvelles", "new"],
+      ["vieux (vieil) · vieux", "vieille · vieilles", "old"]
+    ],
+    "examples": [
+      {"fr": "J'ai une grande chambre et un petit salon.", "fa": "I have a big bedroom and a small living room."},
+      {"fr": "C'est une cuisine moderne et claire.", "fa": "It's a modern, bright kitchen."},
+      {"fr": "Il y a deux chaises noires sur le balcon.", "fa": "There are two black chairs on the balcony."},
+      {"fr": "La table blanche est dans la cuisine.", "fa": "The white table is in the kitchen."},
+      {"fr": "J'adore ma nouvelle table.", "fa": "I love my new table."},
+      {"fr": "C'est un bel appartement.", "fa": "It's a beautiful apartment."},
+      {"fr": "Nous habitons dans un vieil appartement.", "fa": "We live in an old apartment."}
+    ],
+    "drills": [
+      {"type": "cloze", "fr": "J'ai une ___ cuisine.", "answer": "grande", "options": ["grande", "grand", "grands", "grandes"], "fa": "I have a big kitchen.", "why": "Grand goes before the noun, and since cuisine is feminine singular it adds an e: grande."},
+      {"type": "cloze", "fr": "Il y a deux chaises ___ dans le salon.", "answer": "noires", "options": ["noires", "noir", "noire", "noirs"], "fa": "There are two black chairs in the living room.", "why": "Colours go after the noun, and since chaises is feminine plural, add e and s: noires."},
+      {"type": "cloze", "fr": "C'est un ___ appartement.", "answer": "bel", "options": ["bel", "beau", "belle", "beaux"], "fa": "It's a beautiful apartment.", "why": "Appartement is masculine singular and starts with a vowel, so beau becomes bel."},
+      {"type": "cloze", "fr": "Ma chambre est ___.", "answer": "claire", "options": ["claire", "clair", "clairs", "claires"], "fa": "My bedroom is bright.", "why": "Chambre is feminine singular, so clair adds an e: claire."},
+      {"type": "cloze", "fr": "J'adore ma ___ table.", "answer": "nouvelle", "options": ["nouvelle", "nouveau", "nouvel", "nouveaux"], "fa": "I love my new table.", "why": "Table is feminine, and the irregular feminine of nouveau is nouvelle."},
+      {"type": "choice", "q": "Which is correct?", "options": ["un noir canapé", "un canapé noire", "un canapé noir"], "answer": 2, "why": "Colours go after the noun, and canapé is masculine, so noir with no e."},
+      {"type": "choice", "q": "Which is correct?", "options": ["une chambre petite", "une petite chambre", "une petit chambre"], "answer": 1, "why": "Petit is one of the short adjectives that go before the noun, and with feminine chambre it becomes petite."},
+      {"type": "choice", "q": "Which is correct?", "options": ["un vieil escalier", "un vieux escalier", "une vieille escalier"], "answer": 0, "why": "Escalier is masculine singular and starts with a vowel, so vieux becomes vieil."},
+      {"type": "order", "fr": "Il y a un grand lit dans la chambre.", "fa": "There's a big bed in the bedroom."},
+      {"type": "order", "fr": "C'est un bel appartement très clair.", "fa": "It's a beautiful, very bright apartment."}
+    ],
+    "mistakes": [
+      {"wrong": "J'ai une chambre petit.", "right": "J'ai une petite chambre.", "why": "Petit is a short adjective that goes before the noun, and with feminine chambre it becomes petite."},
+      {"wrong": "Il y a deux chaises noir.", "right": "Il y a deux chaises noires.", "why": "Chaises is feminine plural, so the adjective takes both e and s."},
+      {"wrong": "C'est un beau appartement.", "right": "C'est un bel appartement.", "why": "Before a masculine singular noun starting with a vowel, beau becomes bel."}
+    ]
+  }
+],
+"dialogue": {
+  "title": {"fr": "Le nouvel appartement de Sarah", "fa": "Sarah's new apartment"},
+  "context": "Sarah has just rented an apartment in Montreal. Hugo visits for the first time and she shows him around.",
+  "lines": [
+    {"s": "A", "name": "Hugo", "fr": "Salut Sarah ! C'est ton nouvel appartement ?", "fa": "Hi Sarah! Is this your new apartment?"},
+    {"s": "B", "name": "Sarah", "fr": "Oui ! Entre ! Voici le salon : il est petit, mais très clair.", "fa": "Yes! Come in! Here's the living room: it's small, but very bright."},
+    {"s": "A", "name": "Hugo", "fr": "J'aime bien ce canapé bleu. Et la cuisine, elle est où ?", "fa": "I like this blue sofa. And where's the kitchen?"},
+    {"s": "B", "name": "Sarah", "fr": "Elle est à côté du salon. Il y a une table et quatre chaises.", "fa": "It's next to the living room. There's a table and four chairs."},
+    {"s": "A", "name": "Hugo", "fr": "Il y a combien de chambres ?", "fa": "How many bedrooms are there?"},
+    {"s": "B", "name": "Sarah", "fr": "Une chambre seulement, avec un grand lit sous la fenêtre.", "fa": "Just one bedroom, with a big bed under the window."},
+    {"s": "A", "name": "Hugo", "fr": "Et tu as un balcon ?", "fa": "And do you have a balcony?"},
+    {"s": "B", "name": "Sarah", "fr": "Non, pas de balcon. Et il n'y a pas d'ascenseur : j'habite au troisième étage !", "fa": "No, no balcony. And there's no elevator: I live on the third floor!"}
+  ],
+  "questions": [
+    {"q": "What is Sarah's living room like?", "options": ["Small but bright", "Big and bright", "Small and dark"], "answer": 0, "why": "Sarah says \"il est petit, mais très clair\"."},
+    {"q": "Where is the kitchen?", "options": ["Opposite the bedroom", "Next to the living room", "Next to the bathroom"], "answer": 1, "why": "Sarah says \"Elle est à côté du salon\"."},
+    {"q": "Where is the bed?", "options": ["Next to the door", "Opposite the window", "Under the window"], "answer": 2, "why": "\"un grand lit sous la fenêtre\": sous means under."},
+    {"q": "Which statement about Sarah's apartment is true?", "options": ["It has a balcony", "It has no elevator", "It's on the first floor"], "answer": 1, "why": "Sarah says \"pas de balcon\", \"il n'y a pas d'ascenseur\" and \"au troisième étage\"."}
+  ]
+},
+"reading": {
+  "title": {"fr": "Appartement à louer", "fa": "Apartment for rent"},
+  "kind": "annonce",
+  "fr": "À louer : bel appartement à Montréal\n\nGrand appartement très clair, au deuxième étage. Il y a deux chambres, un salon, une cuisine moderne avec un frigo et une salle de bain avec douche. Petit balcon. Il n'y a pas d'ascenseur.\nL'appartement est à côté du métro et en face d'un parc.\nPrix : 1 450 $ par mois, avec le chauffage.\nTéléphone : 514 555-0142",
+  "fa": "For rent: beautiful apartment in Montreal\n\nLarge, very bright apartment on the second floor. Two bedrooms, a living room, a modern kitchen with a fridge and a bathroom with a shower. Small balcony. No elevator.\nThe apartment is next to the metro and across from a park.\nRent: $1,450 a month, heating included.\nPhone: 514 555-0142",
+  "questions": [
+    {"q": "What is this text?", "options": ["An ad for an apartment to rent", "A letter to a landlord", "An ad selling furniture"], "answer": 0, "why": "The text starts with \"À louer\", which means \"for rent\"."},
+    {"q": "How many bedrooms does the apartment have?", "options": ["One", "Two", "Three"], "answer": 1, "why": "The text says: \"Il y a deux chambres\"."},
+    {"q": "What doesn't the apartment have?", "options": ["A balcony", "A shower", "An elevator"], "answer": 2, "why": "\"Il n'y a pas d'ascenseur\"; but it has a \"Petit balcon\" and a \"douche\"."},
+    {"q": "Where is the apartment?", "options": ["Next to the metro and across from a park", "Across from the metro", "Next to a school"], "answer": 0, "why": "\"à côté du métro et en face d'un parc\": next to the metro and across from a park."}
+  ]
+},
+"pron": {
+  "title": "The eu sound in deux and heure",
+  "explain": "English has no exact match for these two sounds, so English speakers often replace them with \"oo\" or \"uh\".\n\n**Closed eu /ø/:** hold your tongue as for \"ay\" (without the glide) and round your lips as for \"oo\": deux, bleu, peu, vieux, monsieur. It usually ends a syllable.\n**Open eu /œ/:** the same movement with a more open mouth, a bit like the vowel in British \"her\" with rounded lips: heure, sœur, neuf, meuble, ascenseur. It usually comes before a pronounced consonant.\n\nBoth are spelled **eu** or **œu**.\n\nDon't let deux (2) turn into \"doo\": douze (12) has ou, deux has eu. Likewise, bleu is not English \"blue\".",
+  "examples": [
+    {"fr": "deux / douze", "fa": "2 / 12: the first has eu, the second ou"},
+    {"fr": "un peu bleu", "fa": "a bit blue: closed eu, lips rounded"},
+    {"fr": "une heure / ma sœur", "fa": "an hour / my sister: open eu"},
+    {"fr": "un vieux meuble", "fa": "an old piece of furniture: first closed eu, then open eu"}
+  ]
+},
+"writing": {
+  "prompt": "Describe your house or apartment in 4 or 5 sentences: how many rooms it has, what furniture there is and where each piece is.",
+  "minWords": 25,
+  "model": "J'habite dans un petit appartement à Montréal. Il y a une chambre, un salon et une cuisine. Dans le salon, il y a un canapé bleu et une grande fenêtre. Mon lit est à côté de la porte. J'aime mon appartement : il est très clair.",
+  "checklist": [
+    "I used il y a",
+    "I wrote at least two prepositions of place (dans, sur, à côté de ...)",
+    "I made the adjectives agree with their nouns (une grande fenêtre)",
+    "I put short adjectives like petit and grand before the noun, and colours after"
+  ]
+},
+"speaking": {
+  "prompt": "Describe your bedroom: what furniture is in it and where is each thing? (3 or 4 sentences)",
+  "model": "Ma chambre est petite mais claire. Il y a un lit, une table et une chaise. La table est devant la fenêtre. Mon téléphone est sur la table.",
+  "hints": [
+    "Dans ma chambre, il y a ...",
+    "... est à côté de ...",
+    "... est sur / sous ..."
+  ]
+},
+"tefTip": "In Section A of the TEF Canada speaking test you have to ask questions about an ad (for example an apartment for rent). This unit's words are exactly what you need: Il y a un ascenseur ? C'est à quel étage ? Il y a combien de pièces ?"
+}

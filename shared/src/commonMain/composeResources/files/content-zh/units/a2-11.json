@@ -1,0 +1,966 @@
+{
+  "id": "a2-11",
+  "level": "A2",
+  "order": 11,
+  "emoji": "🎬",
+  "title": {
+    "fr": "Les sorties",
+    "fa": "娱乐活动与发表看法",
+    "en": "Going out, opinions"
+  },
+  "goals": [
+    "能约朋友出去玩，也能回应朋友的邀请",
+    "能对一部电影或一场演出发表简单的看法（je trouve que、à mon avis）",
+    "能用 -ment 副词说明一件事是“怎么”做的"
+  ],
+  "vocab": [
+    {
+      "fr": "le spectacle",
+      "fa": "演出；表演",
+      "en": "show",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le spectacle commence à vingt heures.",
+        "fa": "演出晚上八点开始。"
+      },
+      "note": "sp 连在一起读，中间不要加元音：不是“斯-佩”，而是 [spɛk-takl]；结尾的 cle 只轻轻带过。"
+    },
+    {
+      "fr": "la pièce de théâtre",
+      "fa": "话剧；戏剧",
+      "en": "play",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai vu une pièce de théâtre très drôle.",
+        "fa": "我看了一出很好笑的话剧。"
+      },
+      "note": "la pièce 单独用常指“房间”；这里加 de théâtre 才是“一出戏”。"
+    },
+    {
+      "fr": "le concert",
+      "fa": "音乐会；演唱会",
+      "en": "concert",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a un concert gratuit au parc.",
+        "fa": "公园里有一场免费音乐会。"
+      },
+      "note": "词尾 t 不发音：[kɔ̃-sɛʁ]；con 是鼻化元音，不要读成“康”。"
+    },
+    {
+      "fr": "l'exposition",
+      "fa": "展览",
+      "en": "exhibition",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'exposition est ouverte jusqu'à dimanche.",
+        "fa": "展览开放到星期天。"
+      }
+    },
+    {
+      "fr": "le musée",
+      "fa": "博物馆",
+      "en": "museum",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le musée est fermé le lundi.",
+        "fa": "博物馆每周一闭馆。"
+      },
+      "note": "虽然以 -ée 结尾，却是阳性：le musée。"
+    },
+    {
+      "fr": "le festival",
+      "fa": "节；艺术节",
+      "en": "festival",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le festival de jazz commence en juin.",
+        "fa": "爵士音乐节六月开始。"
+      }
+    },
+    {
+      "fr": "la séance",
+      "fa": "（电影的）场次",
+      "en": "showing; screening",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La prochaine séance est à dix-neuf heures.",
+        "fa": "下一场是晚上七点。"
+      },
+      "note": "问“几点那场”就说 la séance de 19 h；和中文“场次”用法很像。"
+    },
+    {
+      "fr": "la salle",
+      "fa": "厅；放映厅；剧场",
+      "en": "hall; theatre",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La salle était pleine hier soir.",
+        "fa": "昨晚放映厅坐满了。"
+      }
+    },
+    {
+      "fr": "l'acteur",
+      "fa": "（男）演员",
+      "en": "actor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet acteur joue dans beaucoup de films.",
+        "fa": "这位演员演过很多电影。"
+      },
+      "note": "阴性：l'actrice（女演员）。中文不分男女，法语要分。"
+    },
+    {
+      "fr": "l'histoire",
+      "fa": "故事；历史",
+      "en": "story; history",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'histoire se passe à Montréal en hiver.",
+        "fa": "故事发生在冬天的蒙特利尔。"
+      }
+    },
+    {
+      "fr": "la fin",
+      "fa": "结尾；结局",
+      "en": "end; ending",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je n'ai pas aimé la fin du film.",
+        "fa": "我不喜欢电影的结局。"
+      },
+      "note": "in 是鼻化元音，和 vin 一样；不要在后面加上 n 的音。"
+    },
+    {
+      "fr": "drôle",
+      "fa": "好笑的；有趣的",
+      "en": "funny",
+      "pos": "adj",
+      "ex": {
+        "fr": "Cette comédie est très drôle.",
+        "fa": "这部喜剧非常好笑。"
+      }
+    },
+    {
+      "fr": "ennuyeux",
+      "fa": "无聊的；乏味的",
+      "en": "boring",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le film était long et ennuyeux.",
+        "fa": "电影又长又无聊。"
+      },
+      "note": "阴性：ennuyeuse。"
+    },
+    {
+      "fr": "génial",
+      "fa": "棒极了；超赞",
+      "en": "great; awesome",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le concert d'hier était génial !",
+        "fa": "昨天的音乐会棒极了！"
+      }
+    },
+    {
+      "fr": "émouvant",
+      "fa": "感人的",
+      "en": "moving",
+      "pos": "adj",
+      "ex": {
+        "fr": "C'est une histoire vraie et très émouvante.",
+        "fa": "这是一个真实而且非常感人的故事。"
+      }
+    },
+    {
+      "fr": "nul",
+      "fa": "很烂；差劲（口语）",
+      "en": "rubbish; awful (informal)",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le début est bien, mais la fin est nulle.",
+        "fa": "开头还不错，但结尾很烂。"
+      },
+      "note": "阴性：nulle。很口语；正式场合说 mauvais。"
+    },
+    {
+      "fr": "les sous-titres",
+      "fa": "字幕",
+      "en": "subtitles",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je regarde les films avec des sous-titres.",
+        "fa": "我看电影时开字幕。"
+      }
+    },
+    {
+      "fr": "la critique",
+      "fa": "评论；影评",
+      "en": "review",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les critiques du spectacle sont excellentes.",
+        "fa": "这场演出的评论都非常好。"
+      }
+    },
+    {
+      "fr": "l'avis",
+      "fa": "看法；意见",
+      "en": "opinion",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "À mon avis, c'est son meilleur film.",
+        "fa": "在我看来，这是他最好的电影。"
+      },
+      "note": "词尾 s 不发音：[a-vi]。"
+    },
+    {
+      "fr": "penser",
+      "fa": "想；认为",
+      "en": "to think",
+      "pos": "v",
+      "ex": {
+        "fr": "Je pense que tu vas adorer ce spectacle.",
+        "fa": "我觉得你会爱上这场演出。"
+      }
+    },
+    {
+      "fr": "proposer",
+      "fa": "提议；建议",
+      "en": "to suggest",
+      "pos": "v",
+      "ex": {
+        "fr": "Hugo propose un film québécois ce soir.",
+        "fa": "Hugo 提议今晚看一部魁北克电影。"
+      }
+    },
+    {
+      "fr": "avoir envie de",
+      "fa": "想要；有兴致做……",
+      "en": "to feel like",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai envie de voir une comédie.",
+        "fa": "我想看一部喜剧。"
+      }
+    },
+    {
+      "fr": "vraiment",
+      "fa": "真的；确实",
+      "en": "really",
+      "pos": "adv",
+      "ex": {
+        "fr": "Les acteurs jouent vraiment bien.",
+        "fa": "演员们演得真好。"
+      }
+    },
+    {
+      "fr": "recommander",
+      "fa": "推荐",
+      "en": "to recommend",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vous recommande cette exposition.",
+        "fa": "我向您推荐这个展览。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Ça te dit d'aller au cinéma ?",
+      "fa": "想不想去看电影？",
+      "en": "Do you feel like going to the movies?"
+    },
+    {
+      "fr": "Qu'est-ce que tu penses de ce film ?",
+      "fa": "你觉得这部电影怎么样？",
+      "en": "What do you think of this film?"
+    },
+    {
+      "fr": "Je trouve que c'est génial.",
+      "fa": "我觉得很棒。",
+      "en": "I think it's great."
+    },
+    {
+      "fr": "Je pense que tu vas aimer.",
+      "fa": "我想你会喜欢的。",
+      "en": "I think you'll like it."
+    },
+    {
+      "fr": "À mon avis, c'est trop long.",
+      "fa": "在我看来，太长了。",
+      "en": "In my opinion, it's too long."
+    },
+    {
+      "fr": "Je suis d'accord avec toi.",
+      "fa": "我同意你的看法。",
+      "en": "I agree with you."
+    },
+    {
+      "fr": "Je ne suis pas d'accord.",
+      "fa": "我不同意。",
+      "en": "I don't agree."
+    },
+    {
+      "fr": "Bonne idée, j'ai envie de sortir !",
+      "fa": "好主意，我正想出去走走！",
+      "en": "Good idea, I feel like going out!"
+    },
+    {
+      "fr": "J'ai vraiment adoré ce spectacle.",
+      "fa": "我真的超爱这场演出。",
+      "en": "I really loved this show."
+    },
+    {
+      "fr": "C'était drôle, mais un peu long.",
+      "fa": "挺好笑的，就是有点长。",
+      "en": "It was funny, but a bit long."
+    },
+    {
+      "fr": "Quelle belle soirée !",
+      "fa": "多美好的夜晚啊！",
+      "en": "What a lovely evening!"
+    },
+    {
+      "fr": "On se retrouve à quelle heure ?",
+      "fa": "我们几点见？",
+      "en": "What time shall we meet?"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Donner son avis : je trouve que, je pense que",
+        "fa": "发表看法：je trouve que、je pense que"
+      },
+      "explain": "**三种表达看法的方式**\n聊电影、演出或音乐会时，最常用的开头有三个：\n**Je trouve que** … = 我觉得……\n**Je pense que** … = 我认为……\n**À mon avis,** … = 在我看来，……\nje trouve que 和 je pense que 后面要接一个**完整的句子**（主语 + 动词）：Je trouve que **la fin est** nulle. 而 à mon avis 是固定短语，后面加逗号再接句子：À mon avis, c'est le meilleur spectacle de l'année.\n\n**que 不能省**\n和 dire que 一样，这里的 **que** 绝对不能省。中文说“我觉得很好”，中间不需要任何连接词，英语也可以说 I think it's good；但法语 Je pense ce film est bon 是错的。que 遇到元音开头要省音成 **qu'**：Je pense **qu'elle** adore ce chanteur. Je trouve **qu'il** est drôle. 遇到辅音开头保持完整：Je trouve **que** ce film est génial. 想表达否定的看法，目前先把后半句变成否定：Je pense que ce film **n'**est **pas** drôle.\n\n**短结构：trouver + 名词 + 形容词**\n这里的 trouver 意思是“觉得”，不是“找到”。它还有一个更短的结构，**不要 que，也不要第二个动词**：trouver + 名词 + 形容词。\nJe trouve **ce film** ennuyeux.（我觉得这部电影很无聊。）\n如果用代词替换名词，要用**直接宾语代词** le / la / les，放在 trouve 前面，不能用 lui 或 leur：\nCette actrice ? Je **la** trouve excellente.\nCes acteurs ? Je **les** trouve drôles.\n形容词也要和名词配合：excellente（阴性）、drôles（复数）。中文形容词不变形，这一点特别容易忘。\n\n**常见错误与表示同意**\n两种结构不要混用：Je trouve que ce film ennuyeux ✗（缺动词，像中文“我觉得这部电影无聊”直接照搬）；Je trouve ce film est ennuyeux ✗（缺 que）。正确的是 **Je trouve que ce film est ennuyeux**，或者 **Je trouve ce film ennuyeux**。回应别人的看法：Je suis d'accord（我同意）/ Je ne suis pas d'accord（我不同意）。Je ne pense pas que … 后面要用一种特殊的动词形式，以后再学，现在先别用。",
+      "table": [
+        [
+          "Je trouve que …",
+          "我觉得……",
+          "Je trouve que la fin est nulle."
+        ],
+        [
+          "Je pense que …",
+          "我认为……",
+          "Je pense que tu vas aimer."
+        ],
+        [
+          "Je pense qu'il / qu'elle …",
+          "元音前省音",
+          "Je pense qu'elle adore le théâtre."
+        ],
+        [
+          "À mon avis, …",
+          "在我看来，……",
+          "À mon avis, c'est trop long."
+        ],
+        [
+          "Je trouve + 名词 + 形容词",
+          "我觉得……很……",
+          "Je trouve ce festival génial."
+        ],
+        [
+          "Je le / la / les trouve …",
+          "我觉得他 / 她 / 他们……",
+          "Je la trouve très drôle."
+        ],
+        [
+          "Je suis d'accord. / Je ne suis pas d'accord.",
+          "我同意。/ 我不同意。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je trouve que les acteurs jouent très bien.",
+          "fa": "我觉得演员们演得很好。"
+        },
+        {
+          "fr": "Je pense que ce film est trop long.",
+          "fa": "我认为这部电影太长了。"
+        },
+        {
+          "fr": "Je pense qu'elle adore le théâtre.",
+          "fa": "我想她很喜欢戏剧。"
+        },
+        {
+          "fr": "À mon avis, la musique est magnifique.",
+          "fa": "在我看来，它的音乐太棒了。"
+        },
+        {
+          "fr": "Je trouve ce festival génial.",
+          "fa": "我觉得这个艺术节很棒。"
+        },
+        {
+          "fr": "Cette pièce ? Je la trouve un peu ennuyeuse.",
+          "fa": "这场演出？我觉得有点无聊。"
+        },
+        {
+          "fr": "Les sous-titres ? Je les trouve trop petits.",
+          "fa": "字幕？我觉得字太小了。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je trouve ___ ce film est génial.",
+          "answer": "que",
+          "options": [
+            "qu'",
+            "que",
+            "qui",
+            "de"
+          ],
+          "fa": "我觉得这部电影很棒。",
+          "why": "trouver que + 句子；ce 是辅音开头，que 保持完整。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je pense ___ adore ce chanteur.",
+          "answer": "qu'elle",
+          "options": [
+            "que elle",
+            "elle",
+            "qu'elle",
+            "qui elle"
+          ],
+          "fa": "我想她很喜欢这位歌手。",
+          "why": "que 不能省，在 elle 前省音成 qu'elle。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je pense que ce film n'est pas drôle.",
+            "Je pense ce film n'est pas drôle.",
+            "Je pense que ce film ne pas est drôle."
+          ],
+          "answer": 0,
+          "why": "que 不能少，而 ne … pas 要包在动词 est 两边。"
+        },
+        {
+          "type": "cloze",
+          "fr": "À mon ___, c'est le meilleur spectacle de l'année.",
+          "answer": "avis",
+          "options": [
+            "pense",
+            "trouve",
+            "avis"
+          ],
+          "fa": "在我看来，这是今年最好的演出。",
+          "why": "表达看法的固定短语：à mon avis。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Cette actrice ? Je ___ trouve excellente.",
+          "answer": "la",
+          "options": [
+            "le",
+            "la",
+            "lui",
+            "les"
+          ],
+          "fa": "这位女演员？我觉得她非常出色。",
+          "why": "actrice 是阴性单数 → 直接宾语代词 la。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ces acteurs ? Je ___ trouve vraiment drôles.",
+          "answer": "les",
+          "options": [
+            "leur",
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "这些演员？我觉得他们真的很逗。",
+          "why": "acteurs 是复数 → les（trouver 要直接宾语，不用 leur）。"
+        },
+        {
+          "type": "choice",
+          "q": "在 «Je trouve que ce musée est intéressant» 这句话里，trouver 是什么意思？",
+          "options": [
+            "我找到",
+            "我觉得",
+            "我在找"
+          ],
+          "answer": 1,
+          "why": "trouver que 用来表达看法：我觉得这个博物馆很有意思。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je trouve que ce film ennuyeux.",
+            "Je trouve ce film est ennuyeux.",
+            "Je trouve ce film ennuyeux."
+          ],
+          "answer": 2,
+          "why": "要么 trouver + 名词 + 形容词（不要 que 和动词），要么 trouver que + 完整句子。"
+        },
+        {
+          "type": "order",
+          "fr": "Je trouve que la fin est géniale.",
+          "fa": "我觉得结局很棒。"
+        },
+        {
+          "type": "order",
+          "fr": "Je pense que tu vas aimer ce concert.",
+          "fa": "我想你会喜欢这场音乐会的。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je pense ce film est drôle.",
+          "right": "Je pense que ce film est drôle.",
+          "why": "penser 和 trouver 后面的 que 是必须的，不能像中文那样省掉。"
+        },
+        {
+          "wrong": "Je pense que elle adore ce concert.",
+          "right": "Je pense qu'elle adore ce concert.",
+          "why": "que 在元音前要省音：qu'elle。"
+        },
+        {
+          "wrong": "Je trouve que ce film ennuyeux.",
+          "right": "Je trouve ce film ennuyeux.",
+          "why": "用 que 就要接带动词的完整句子；不想用动词，就用短结构 trouver + 名词 + 形容词。"
+        },
+        {
+          "wrong": "Cette actrice ? Je lui trouve excellente.",
+          "right": "Cette actrice ? Je la trouve excellente.",
+          "why": "trouver 要直接宾语，所以用 la，不用 lui。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Les adverbes en -ment",
+        "fa": "-ment 副词：“怎么样地？”"
+      },
+      "explain": "**副词：回答“怎么做？”**\n副词说明一个动作**怎么样**进行，相当于中文动词前的“慢慢地”“轻松地”，或英语的 -ly。中文常常用“地”把形容词变成副词，法语则大多在形容词后加 **-ment**。\n基本规则：**阴性形容词 + ment**\nlent → lente → **lentement**（慢慢地）\nheureux → heureuse → **heureusement**（幸好）\nsérieux → sérieuse → **sérieusement**（认真地）\nparfait → parfaite → **parfaitement**（完美地）\n所以先变出阴性形式，再加 ment。例如：Elle répond **sérieusement** à toutes les questions. Parlez **lentement**, s'il vous plaît.\n\n**特殊情况**\n**1）** 阳性形容词以元音结尾（e 除外），直接加 -ment：vrai → **vraiment**（不是 vraiement）。\n**2）** 本身以 e 结尾的形容词只加 ment：facile → **facilement**，rapide → **rapidement**。\n**3）** 以 **-ent**、**-ant** 结尾的形容词变成 **-emment**、**-amment**，两者都读 [amɑ̃]：récent → **récemment**，courant → couramment。重要例外：lent → **lentement**。例句：Le film est sorti **récemment**. Elle parle **couramment** le chinois. J'ai trouvé la salle **facilement**. Les acteurs parlent **vraiment** vite.\n**4）** 不规则：bon → **bien**，mauvais → **mal**。\n\n**副词在句中的位置**\n中文副词放在动词**前面**（“慢慢地说”），法语简单时态里副词放在动词**后面**：Il parle **lentement**. Elle chante très **bien**. 修饰形容词时放在形容词前：**vraiment** génial。复合过去时里，bien、vraiment 这类短小常用的副词一般放在**助动词和过去分词之间**：J'ai **vraiment** aimé ce spectacle. 较长的副词多放在**过去分词后面**：J'ai compris **facilement** l'histoire. heureusement 这种表达说话人态度的副词，通常放在句首加逗号：**Heureusement**, il y avait des sous-titres. 再比较：Il a **bien** joué. Nous avons **vraiment** ri. Le spectacle commence **rapidement**.\n\n**形容词还是副词？**\n中文“好”既能说“好电影”，也能说“唱得好”，所以中国学生常把形容词当副词用。法语分得很清楚：un **bon** film（形容词，修饰名词）；elle chante **bien**（副词，修饰动词）。所以 Elle chante bon ✗ → Elle chante **bien** ✓。简单判断法：如果这个词回答的是动作“怎么样”，就要用副词。副词没有阴阳性和单复数变化。对比：C'est un **bon** acteur : il joue **bien**. C'est un **mauvais** film : les acteurs jouent **mal**. Elle est **lente** : elle marche **lentement**.",
+      "table": [
+        [
+          "lent → lente",
+          "lentement",
+          "慢慢地（-ent 的例外）"
+        ],
+        [
+          "heureux → heureuse",
+          "heureusement",
+          "幸好；幸运地"
+        ],
+        [
+          "sérieux → sérieuse",
+          "sérieusement",
+          "认真地"
+        ],
+        [
+          "parfait → parfaite",
+          "parfaitement",
+          "完美地；完全"
+        ],
+        [
+          "vrai",
+          "vraiment",
+          "真的；确实"
+        ],
+        [
+          "facile / rapide",
+          "facilement / rapidement",
+          "轻松地 / 快速地"
+        ],
+        [
+          "récent / courant",
+          "récemment / couramment",
+          "最近 / 流利地"
+        ],
+        [
+          "bon / mauvais",
+          "bien / mal",
+          "好 / 差（怎么样？）"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Les acteurs parlent trop rapidement pour moi.",
+          "fa": "对我来说，演员们说话太快了。"
+        },
+        {
+          "fr": "Heureusement, il y avait des sous-titres.",
+          "fa": "幸好有字幕。"
+        },
+        {
+          "fr": "J'ai vraiment aimé ce spectacle.",
+          "fa": "我真的很喜欢这场演出。"
+        },
+        {
+          "fr": "Elle chante bien et elle danse parfaitement.",
+          "fa": "她唱得好，跳得也完美。"
+        },
+        {
+          "fr": "Cet acteur parle lentement : je comprends tout.",
+          "fa": "这位演员说话很慢：我全都听得懂。"
+        },
+        {
+          "fr": "Avec les sous-titres, on comprend facilement.",
+          "fa": "有字幕的话，很容易就能看懂。"
+        },
+        {
+          "fr": "J'ai vu ce film récemment.",
+          "fa": "我最近看了这部电影。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Parlez plus ___, s'il vous plaît.",
+          "answer": "lentement",
+          "options": [
+            "lent",
+            "lente",
+            "lentement",
+            "lentment"
+          ],
+          "fa": "请您说慢一点。",
+          "why": "副词由阴性形容词构成：lente + ment（lent 是 -ent 规则的例外）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___, il restait deux billets pour le concert.",
+          "answer": "Heureusement",
+          "options": [
+            "Heureusement",
+            "Heureux",
+            "Heureuse",
+            "Heureuxment"
+          ],
+          "fa": "幸好音乐会还剩两张票。",
+          "why": "副词由阴性形容词构成：heureux → heureuse → heureusement。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce film est ___ génial, tu dois le voir !",
+          "answer": "vraiment",
+          "options": [
+            "vrai",
+            "vraiment",
+            "vraiement",
+            "vraie"
+          ],
+          "fa": "这部电影真的太棒了，你一定要看！",
+          "why": "vrai 以元音结尾，直接在阳性形式后加 -ment。"
+        },
+        {
+          "type": "choice",
+          "q": "形容词 sérieux 的副词是哪个？",
+          "options": [
+            "sérieuxment",
+            "sérieusement",
+            "sérieument"
+          ],
+          "answer": 1,
+          "why": "sérieux → 阴性 sérieuse → sérieusement。"
+        },
+        {
+          "type": "choice",
+          "q": "形容词 facile 的副词是哪个？",
+          "options": [
+            "facilement",
+            "facilment",
+            "facilemment"
+          ],
+          "answer": 0,
+          "why": "facile 本身以 e 结尾：facile + ment。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Cette chanteuse chante très ___.",
+          "answer": "bien",
+          "options": [
+            "bon",
+            "bonne",
+            "bien",
+            "bons"
+          ],
+          "fa": "这位歌手唱得非常好。",
+          "why": "修饰动词要用副词 bien，不能用形容词 bon。"
+        },
+        {
+          "type": "choice",
+          "q": "形容词 récent 的副词是哪个？",
+          "options": [
+            "récentement",
+            "récentment",
+            "récemment"
+          ],
+          "answer": 2,
+          "why": "-ent 结尾的形容词变成 -emment：récemment。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai compris ___ l'histoire : les acteurs parlaient lentement.",
+          "answer": "facilement",
+          "options": [
+            "facile",
+            "facilement",
+            "faciles"
+          ],
+          "fa": "我很轻松就看懂了故事：演员们说话很慢。",
+          "why": "修饰动词（j'ai compris）要用副词：facilement。"
+        },
+        {
+          "type": "order",
+          "fr": "J'ai vraiment adoré ce spectacle.",
+          "fa": "我真的超爱这场演出。"
+        },
+        {
+          "type": "order",
+          "fr": "Les acteurs parlent trop rapidement.",
+          "fa": "演员们说话太快了。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Elle chante bon.",
+          "right": "Elle chante bien.",
+          "why": "修饰动词要用副词 bien，不能用形容词 bon（中文都说“好”）。"
+        },
+        {
+          "wrong": "Il parle lent.",
+          "right": "Il parle lentement.",
+          "why": "动词旁边要用副词：lente + ment。"
+        },
+        {
+          "wrong": "Heureuxment, il reste des billets.",
+          "right": "Heureusement, il reste des billets.",
+          "why": "副词由阴性形容词构成：heureuse + ment。"
+        },
+        {
+          "wrong": "J'ai vu ce film récentment.",
+          "right": "J'ai vu ce film récemment.",
+          "why": "-ent 结尾的形容词变成 -emment。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "On sort samedi ?",
+      "fa": "星期六出去玩？"
+    },
+    "context": "Hugo 约 Lina 星期六晚上一起去看电影。Lina 一开始有点犹豫。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Salut Lina ! Tu es libre samedi soir ? Ça te dit d'aller au cinéma ?",
+        "fa": "嗨，Lina！星期六晚上有空吗？想不想去看电影？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bonne idée ! Qu'est-ce que tu proposes ?",
+        "fa": "好主意！你有什么推荐？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Il y a un nouveau film québécois, une comédie. Les critiques disent qu'il est vraiment drôle.",
+        "fa": "有一部新的魁北克电影，是喜剧。影评人说真的很好笑。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Une comédie ? Je pense que c'est trop difficile pour moi : les acteurs parlent tellement vite !",
+        "fa": "喜剧？我觉得对我来说太难了：演员们说话那么快！"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Ne t'inquiète pas, il y a une séance avec des sous-titres français à dix-neuf heures.",
+        "fa": "别担心，晚上七点有一场带法语字幕的。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Ah, parfait ! Avec les sous-titres, je comprends facilement. Et après, on mange quelque part ?",
+        "fa": "啊，太好了！有字幕我就能轻松看懂。看完找个地方吃饭？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Oui ! Je connais un petit restaurant libanais juste à côté. À mon avis, c'est le meilleur du quartier.",
+        "fa": "好啊！我知道旁边有一家黎巴嫩小餐馆。在我看来，是这一带最好的。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Génial ! Les billets coûtent combien ?",
+        "fa": "太棒了！票多少钱？"
+      },
+      {
+        "s": "A",
+        "name": "Hugo",
+        "fr": "Douze dollars. Je les achète ce soir sur Internet. On se retrouve devant le cinéma à dix-huit heures trente ?",
+        "fa": "十二加元。我今晚在网上买。我们六点半在电影院门口见？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "D'accord, à samedi ! J'ai vraiment hâte !",
+        "fa": "好的，星期六见！我真的很期待！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hugo 提议做什么？",
+        "options": [
+          "星期六晚上去看电影",
+          "星期六晚上去看话剧",
+          "星期天去听音乐会"
+        ],
+        "answer": 0,
+        "why": "对话里说：«Tu es libre samedi soir ? Ça te dit d'aller au cinéma ?»。"
+      },
+      {
+        "q": "Lina 一开始为什么犹豫？",
+        "options": [
+          "因为票太贵",
+          "因为她不喜欢喜剧",
+          "因为她觉得电影可能很难听懂"
+        ],
+        "answer": 2,
+        "why": "她说 «c'est trop difficile pour moi : les acteurs parlent tellement vite»。"
+      },
+      {
+        "q": "带字幕的那一场是几点？",
+        "options": [
+          "18:30",
+          "19:00",
+          "12:00"
+        ],
+        "answer": 1,
+        "why": "«une séance avec des sous-titres français à dix-neuf heures»。18:30 是他们在电影院门口见面的时间。"
+      },
+      {
+        "q": "看完电影他们要做什么？",
+        "options": [
+          "去 Hugo 家",
+          "在一家黎巴嫩餐馆吃饭",
+          "去买票"
+        ],
+        "answer": 1,
+        "why": "Lina 问 «on mange quelque part ?»，Hugo 推荐了一家 «restaurant libanais juste à côté»。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Vos avis sur le film",
+      "fa": "大家对这部电影的看法"
+    },
+    "kind": "forum",
+    "fr": "FORUM « Sorties à Montréal » : vos avis sur le film Un hiver à Rimouski\n\nCamille_MTL : J'ai vraiment adoré ! L'histoire est simple, mais émouvante, et les acteurs jouent parfaitement. J'ai ri et j'ai pleuré. Je trouve que c'est le meilleur film québécois de l'année.\n\nMarco88 : Je ne suis pas d'accord. Les paysages sont magnifiques, mais le film dure presque trois heures et il ne se passe rien pendant la première heure. Honnêtement, je l'ai trouvé ennuyeux.\n\nLina_W : J'apprends le français depuis un an. Heureusement, il y avait des sous-titres ! Les acteurs parlent rapidement, mais j'ai compris l'histoire. À mon avis, la fin est un peu triste, mais je recommande ce film.",
+    "fa": "论坛「蒙特利尔休闲活动」：大家对电影《里穆斯基的冬天》的看法\n\nCamille_MTL：我真的超爱！故事简单却感人，演员们演得无可挑剔。我又笑又哭。我觉得这是今年最好的魁北克电影。\n\nMarco88：我不同意。风景很美，但电影将近三个小时，第一个小时什么都没发生。说实话，我觉得很无聊。\n\nLina_W：我学法语一年了。幸好有字幕！演员们说话很快，但我看懂了故事。在我看来，结局有点伤感，但我推荐这部电影。",
+    "questions": [
+      {
+        "q": "Camille 对这部电影的看法是什么？",
+        "options": [
+          "太长了",
+          "是今年最好的魁北克电影",
+          "结局不好"
+        ],
+        "answer": 1,
+        "why": "文中写道：«Je trouve que c'est le meilleur film québécois de l'année»。"
+      },
+      {
+        "q": "Marco 为什么不喜欢这部电影？",
+        "options": [
+          "因为太长，而且开头什么都没发生",
+          "因为演员演得不好",
+          "因为没有字幕"
+        ],
+        "answer": 0,
+        "why": "文中写道：«le film dure presque trois heures et il ne se passe rien pendant la première heure»。"
+      },
+      {
+        "q": "Marco 称赞了电影的哪一方面？",
+        "options": [
+          "故事",
+          "音乐",
+          "风景"
+        ],
+        "answer": 2,
+        "why": "«Les paysages sont magnifiques, mais …»：他只称赞了风景。"
+      },
+      {
+        "q": "是什么帮助 Lina 看懂了电影？",
+        "options": [
+          "朋友给她翻译",
+          "字幕",
+          "她以前看过这部电影"
+        ],
+        "answer": 1,
+        "why": "文中写道：«Heureusement, il y avait des sous-titres !»。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "感叹句的重音和语调",
+    "explain": "法语没有声调，一个词里的每个音节音高基本平稳；普通情况下，重音总是落在每个意群的**最后一个音节**上。但想表达激动或强调时，会把关键词的**第一个音节**说得更重、更长：C'est **MA**gnifique ! C'est **VRAI**ment drôle !\n\n感叹句的语调是一开始高，到句末**降下来**（和疑问句相反）。注意别把每个音节都读出中文的“声调”，整句话是一条起伏的线。\n\n两个常用句型：**Quel / Quelle** + 名词 !（Quelle belle soirée !）和 **C'est / C'était** + 形容词 !（C'était génial !）\n\n书写时，感叹号前面要空一格。",
+    "examples": [
+      {
+        "fr": "C'est génial !",
+        "fa": "重音在 gé 上：[se ʒe-njal] —— 句末语调下降 ↘"
+      },
+      {
+        "fr": "Quelle belle soirée !",
+        "fa": "Quelle 处音调高，然后一路下降 ↘"
+      },
+      {
+        "fr": "C'était vraiment magnifique !",
+        "fa": "vraiment 和 magnifique 的第一个音节加重：[VRƐ-mɑ̃]、[MA-ɲi-fik]"
+      },
+      {
+        "fr": "Quel film ennuyeux !",
+        "fa": "否定的感叹 —— 同样的语调，句末下降 ↘"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给一个网络论坛写一段简短评论，谈谈你最近看的一部电影或一场演出：看了什么、和谁一起看的，你对故事和演员的看法，以及你是否推荐？",
+    "minWords": 45,
+    "model": "Samedi dernier, j'ai vu une comédie québécoise au cinéma avec mon ami Hugo. Je trouve que l'histoire est simple, mais vraiment drôle. Les acteurs jouent très bien. Ils parlent rapidement, mais heureusement il y avait des sous-titres. À mon avis, le film est un peu long. Je pense que c'est un bon film et je le recommande.",
+    "checklist": [
+      "我说了看了什么、什么时候、和谁一起（用复合过去时）",
+      "我用了 Je trouve que 或 Je pense que，并且没有漏掉 que",
+      "我至少用了两个 -ment 副词",
+      "我说了推荐还是不推荐"
+    ]
+  },
+  "speaking": {
+    "prompt": "约一位朋友（用 tu）周末一起出去玩：说出去哪里、什么时候，谈谈你对这个活动的看法，并尽量让他 / 她感兴趣。",
+    "model": "Salut Léa ! Tu es libre vendredi soir ? Ça te dit d'aller au festival de jazz ? Il y a un concert gratuit à vingt heures. Je trouve que ce groupe est génial. À mon avis, tu vas vraiment aimer !",
+    "hints": [
+      "Tu es libre ... ?",
+      "Ça te dit de ... ?",
+      "Je trouve que ...",
+      "À mon avis, tu vas ..."
+    ]
+  },
+  "tefTip": "TEF Canada 口语 B 部分要你说服一位朋友和你一起参加某个活动。本课的表达（Ça te dit … ?、Je trouve que …、À mon avis …）正是那时需要的工具；现在就用 tu 多练习。"
+}

@@ -1,0 +1,943 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "order": 10,
+  "emoji": "📞",
+  "title": {
+    "fr": "Au téléphone",
+    "fa": "Phone calls and simple e-mails",
+    "en": "Phone and e-mail"
+  },
+  "goals": [
+    "Ask for someone on the phone, leave a message and spell out my name and number",
+    "Write a simple, polite e-mail",
+    "Make negatives with ne … plus / rien / personne and report what others say with il dit que"
+  ],
+  "vocab": [
+    {
+      "fr": "appeler",
+      "fa": "to call; to phone",
+      "en": "to call",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vous appelle au sujet de l'annonce.",
+        "fa": "I'm calling you about the ad."
+      },
+      "note": "Takes a direct object, like English \"call someone\": Je l'appelle, not Je lui appelle."
+    },
+    {
+      "fr": "rappeler",
+      "fa": "to call back",
+      "en": "to call back",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous me rappeler demain matin ?",
+        "fa": "Could you call me back tomorrow morning?"
+      },
+      "note": "Also \"to remind\": Rappelle-moi d'acheter du lait."
+    },
+    {
+      "fr": "l'appel",
+      "fa": "(phone) call",
+      "en": "call",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai manqué trois appels ce matin.",
+        "fa": "I missed three calls this morning."
+      },
+      "note": "Not \"appeal\" in the everyday sense: un appel is a call."
+    },
+    {
+      "fr": "le message",
+      "fa": "message",
+      "en": "message",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Vous avez deux nouveaux messages.",
+        "fa": "You have two new messages."
+      },
+      "note": "Nouns ending in -age are usually masculine. Stress the last syllable: \"meh-SAZH\"."
+    },
+    {
+      "fr": "la réponse",
+      "fa": "answer; reply",
+      "en": "answer; reply",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Merci de votre réponse rapide.",
+        "fa": "Thank you for your quick reply."
+      }
+    },
+    {
+      "fr": "la boîte vocale",
+      "fa": "voicemail",
+      "en": "voicemail",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Laissez un message sur ma boîte vocale.",
+        "fa": "Leave a message on my voicemail."
+      },
+      "note": "The Canadian word; in France people say le répondeur."
+    },
+    {
+      "fr": "répondre",
+      "fa": "to answer; to reply",
+      "en": "to answer",
+      "pos": "v",
+      "ex": {
+        "fr": "Il ne répond jamais au téléphone.",
+        "fa": "He never answers the phone."
+      },
+      "note": "Unlike English, it takes à: répondre à quelqu'un / au téléphone / à un courriel."
+    },
+    {
+      "fr": "raccrocher",
+      "fa": "to hang up",
+      "en": "to hang up",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne raccrochez pas, s'il vous plaît.",
+        "fa": "Please don't hang up."
+      }
+    },
+    {
+      "fr": "la ligne",
+      "fa": "line",
+      "en": "line",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Désolé, la ligne est occupée.",
+        "fa": "Sorry, the line is busy."
+      }
+    },
+    {
+      "fr": "le mauvais numéro",
+      "fa": "wrong number",
+      "en": "wrong number",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Désolé, vous avez le mauvais numéro.",
+        "fa": "Sorry, you have the wrong number."
+      }
+    },
+    {
+      "fr": "ne quittez pas",
+      "fa": "hold on; please hold",
+      "en": "hold on, please",
+      "pos": "expr",
+      "ex": {
+        "fr": "Un instant, ne quittez pas.",
+        "fa": "One moment, please hold."
+      },
+      "note": "Literally \"don't leave\", but on the phone it just means \"hold the line\"."
+    },
+    {
+      "fr": "de la part de",
+      "fa": "on behalf of; from",
+      "en": "on behalf of; from",
+      "pos": "expr",
+      "ex": {
+        "fr": "C'est de la part de qui ?",
+        "fa": "Who's calling, please?"
+      }
+    },
+    {
+      "fr": "patienter",
+      "fa": "to hold; to wait",
+      "en": "to hold; to wait",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous patienter un instant ?",
+        "fa": "Could you hold for a moment?"
+      },
+      "note": "Related to English \"patient\", but it's a verb: \"to be patient, to wait\"."
+    },
+    {
+      "fr": "noter",
+      "fa": "to write down; to note",
+      "en": "to write down",
+      "pos": "v",
+      "ex": {
+        "fr": "Je note votre numéro de téléphone.",
+        "fa": "I'm writing down your phone number."
+      },
+      "note": "C'est noté = \"Got it, I've written it down\": you hear it a lot on the phone."
+    },
+    {
+      "fr": "absent",
+      "fa": "absent; away; out",
+      "en": "absent; away",
+      "pos": "adj",
+      "ex": {
+        "fr": "Madame Gagnon est absente cette semaine.",
+        "fa": "Mrs. Gagnon is away this week."
+      },
+      "note": "Feminine: absente (the t is pronounced). The masculine ends in a nasal vowel, t silent."
+    },
+    {
+      "fr": "le courriel",
+      "fa": "e-mail",
+      "en": "e-mail",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je vous envoie un courriel ce soir.",
+        "fa": "I'll send you an e-mail tonight."
+      },
+      "note": "A Québec word (courrier + électronique). In France people mostly say un mail or un e-mail."
+    },
+    {
+      "fr": "l'objet",
+      "fa": "subject (of an e-mail)",
+      "en": "subject (of an e-mail)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "N'oubliez pas d'écrire l'objet du courriel.",
+        "fa": "Don't forget to write the subject of the e-mail."
+      },
+      "note": "Careful: the e-mail \"subject\" is l'objet, not le sujet."
+    },
+    {
+      "fr": "la pièce jointe",
+      "fa": "attachment",
+      "en": "attachment",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Mon CV est en pièce jointe.",
+        "fa": "My CV is attached."
+      }
+    },
+    {
+      "fr": "cordialement",
+      "fa": "kind regards; best regards",
+      "en": "kind regards",
+      "pos": "adv",
+      "ex": {
+        "fr": "Merci de votre réponse. Cordialement.",
+        "fa": "Thank you for your reply. Kind regards."
+      },
+      "note": "The standard e-mail sign-off, much more common than \"cordially\" is in English."
+    },
+    {
+      "fr": "transférer",
+      "fa": "to transfer (a call); to forward",
+      "en": "to transfer; to forward",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais transférer votre courriel à mon collègue.",
+        "fa": "I'll forward your e-mail to my colleague."
+      }
+    },
+    {
+      "fr": "épeler",
+      "fa": "to spell",
+      "en": "to spell",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous épeler votre nom, s'il vous plaît ?",
+        "fa": "Could you spell your name, please?"
+      }
+    },
+    {
+      "fr": "dire",
+      "fa": "to say; to tell",
+      "en": "to say; to tell",
+      "pos": "v",
+      "ex": {
+        "fr": "Il dit qu'il rappellera demain.",
+        "fa": "He says he'll call back tomorrow."
+      },
+      "note": "Irregular: je dis, il dit, nous disons, vous dites (not *disez*), ils disent. Past participle: dit."
+    },
+    {
+      "fr": "urgent",
+      "fa": "urgent",
+      "en": "urgent",
+      "pos": "adj",
+      "ex": {
+        "fr": "C'est urgent, je dois lui parler aujourd'hui.",
+        "fa": "It's urgent, I have to speak to him today."
+      },
+      "note": "Same as English, but pronounced \"ur-ZHAHN\" with a nasal ending and silent t."
+    },
+    {
+      "fr": "composer",
+      "fa": "to dial (a number)",
+      "en": "to dial",
+      "pos": "v",
+      "ex": {
+        "fr": "Composez le zéro, puis attendez un instant.",
+        "fa": "Dial zero, then wait a moment."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Allô, bonjour, c'est Sarah Miller.",
+      "fa": "Hello, this is Sarah Miller.",
+      "en": "Hello, this is Sarah Miller."
+    },
+    {
+      "fr": "Je voudrais parler à madame Roy.",
+      "fa": "I'd like to speak to Mrs. Roy.",
+      "en": "I would like to speak to Mrs. Roy."
+    },
+    {
+      "fr": "C'est de la part de qui ?",
+      "fa": "Who's calling, please?",
+      "en": "Who's calling, please?"
+    },
+    {
+      "fr": "Ne quittez pas, s'il vous plaît.",
+      "fa": "Hold on, please.",
+      "en": "Hold on, please."
+    },
+    {
+      "fr": "Elle n'est plus au bureau.",
+      "fa": "She's no longer at the office.",
+      "en": "She is no longer at the office."
+    },
+    {
+      "fr": "Voulez-vous laisser un message ?",
+      "fa": "Would you like to leave a message?",
+      "en": "Would you like to leave a message?"
+    },
+    {
+      "fr": "Pouvez-vous lui dire que j'ai appelé ?",
+      "fa": "Could you tell him/her that I called?",
+      "en": "Can you tell him/her that I called?"
+    },
+    {
+      "fr": "Je n'entends rien.",
+      "fa": "I can't hear anything.",
+      "en": "I can't hear anything."
+    },
+    {
+      "fr": "Personne ne répond.",
+      "fa": "Nobody's answering.",
+      "en": "Nobody is answering."
+    },
+    {
+      "fr": "Pouvez-vous épeler votre nom ?",
+      "fa": "Could you spell your name?",
+      "en": "Can you spell your name?"
+    },
+    {
+      "fr": "Je vous rappelle demain matin.",
+      "fa": "I'll call you back tomorrow morning.",
+      "en": "I'll call you back tomorrow morning."
+    },
+    {
+      "fr": "Vous trouverez le document en pièce jointe.",
+      "fa": "Please find the document attached.",
+      "en": "You will find the document attached."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Ne … plus, ne … rien, ne … personne",
+        "fa": "\"No longer\", \"nothing\", \"nobody\""
+      },
+      "explain": "**Three new negatives**\nYou already know ne … pas and ne … jamais. Three more negatives sit exactly **where pas goes**, and never together with pas:\n**ne … plus** = no longer, not any more (the opposite of encore): Il **ne** travaille **plus** ici.\n**ne … rien** = nothing, not anything (the opposite of quelque chose): Je **n'**entends **rien**.\n**ne … personne** = nobody, not anybody (the opposite of quelqu'un): Je **ne** connais **personne**.\nAs always, ne becomes n' before a vowel: Il **n'**y a **personne**. Je **n'**ai **plus** de batterie.\n\n**The English trap: an extra pas**\nEnglish splits these negatives in two: \"I did**n't** understand **anything**\", \"I did**n't** see **anybody**\". So English speakers map \"not\" to pas and \"anything\" to rien and say Je n'ai pas rien compris ✗. In French, ne stays but **pas disappears**, because rien, personne and plus already replace it: Je n'ai **rien** compris ✓. And remember, personne here means \"nobody\", not \"a person\". After plus, just like after pas, du / de la / des become plain **de**: Je n'ai plus **de** batterie.\n\n**Position in the passé composé**\nIn the passé composé, **plus** and **rien** sit between the auxiliary and the past participle, just like pas:\nJe n'ai **rien** dit. Je n'ai **rien** entendu.\nIl n'a **plus** appelé.\nBut **personne** goes **after the past participle**:\nJe n'ai vu **personne**. (not Je n'ai personne vu)\nLearn this as an exception: personne behaves like an object noun and comes after the full verb, much like \"I saw nobody\" in English.\n\n**personne and rien as subjects**\npersonne and rien can also be the **subject** and start the sentence, like \"Nobody…\" and \"Nothing…\". Then ne comes straight after them, before the verb, and still no pas:\n**Personne ne** répond. (Nobody's answering.)\n**Personne n'**a laissé de message.\n**Rien ne** fonctionne. (Nothing works.)\nThe verb is always singular. Personne ne répond pas ✗ and Personne répond ✗ are both wrong in correct French.",
+      "table": [
+        [
+          "encore",
+          "ne … plus",
+          "Il ne travaille plus ici."
+        ],
+        [
+          "quelque chose",
+          "ne … rien",
+          "Je n'entends rien."
+        ],
+        [
+          "quelqu'un",
+          "ne … personne",
+          "Je ne connais personne."
+        ],
+        [
+          "passé composé + rien / plus",
+          "ne + auxiliary + rien + past participle",
+          "Je n'ai rien dit."
+        ],
+        [
+          "passé composé + personne",
+          "ne + auxiliary + past participle + personne",
+          "Je n'ai vu personne."
+        ],
+        [
+          "quelqu'un (subject)",
+          "Personne ne …",
+          "Personne ne répond."
+        ],
+        [
+          "quelque chose (subject)",
+          "Rien ne …",
+          "Rien ne fonctionne."
+        ],
+        [
+          "encore du / de la / des",
+          "ne … plus de",
+          "Je n'ai plus de batterie."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Madame Roy ne travaille plus ici.",
+          "fa": "Mrs. Roy doesn't work here any more."
+        },
+        {
+          "fr": "Je n'ai rien compris, pouvez-vous répéter ?",
+          "fa": "I didn't understand anything, could you repeat?"
+        },
+        {
+          "fr": "Il n'y a personne au bureau aujourd'hui.",
+          "fa": "There's nobody at the office today."
+        },
+        {
+          "fr": "Je n'ai vu personne ce matin.",
+          "fa": "I didn't see anybody this morning."
+        },
+        {
+          "fr": "Personne n'a laissé de message.",
+          "fa": "Nobody left a message."
+        },
+        {
+          "fr": "Rien ne fonctionne sur mon téléphone.",
+          "fa": "Nothing works on my phone."
+        },
+        {
+          "fr": "Je n'ai plus de batterie ; je te rappelle ce soir.",
+          "fa": "My battery's dead; I'll call you back tonight."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Vous avez dit quelque chose ? Non, je n'ai ___ dit.",
+          "answer": "rien",
+          "options": [
+            "personne",
+            "rien",
+            "quelque chose"
+          ],
+          "fa": "Did you say something? No, I didn't say anything.",
+          "why": "The opposite of quelque chose is rien, placed between ai and dit."
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a quelqu'un au bureau ? Non, il n'y a ___.",
+          "answer": "personne",
+          "options": [
+            "personne",
+            "quelqu'un",
+            "pas"
+          ],
+          "fa": "Is there anyone at the office? No, there's nobody.",
+          "why": "The opposite of quelqu'un is ne … personne."
+        },
+        {
+          "type": "cloze",
+          "fr": "Monsieur Lavoie a changé de travail : il ne travaille ___ ici.",
+          "answer": "plus",
+          "options": [
+            "rien",
+            "personne",
+            "plus"
+          ],
+          "fa": "Mr. Lavoie changed jobs: he doesn't work here any more.",
+          "why": "Ne … plus means \"no longer\": he used to work here, now he doesn't."
+        },
+        {
+          "type": "choice",
+          "q": "\"Nobody is answering.\"",
+          "options": [
+            "Personne ne répond pas.",
+            "Personne répond.",
+            "Personne ne répond."
+          ],
+          "answer": 2,
+          "why": "When personne is the subject it takes ne but no pas."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je n'ai vu personne.",
+            "Je n'ai personne vu.",
+            "Je n'ai pas vu personne."
+          ],
+          "answer": 0,
+          "why": "In the passé composé personne comes after the past participle, and there is no pas."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Je n'ai compris rien.",
+            "Je n'ai rien compris.",
+            "Je n'ai pas rien compris."
+          ],
+          "answer": 1,
+          "why": "Rien goes between the auxiliary and the past participle, with no pas."
+        },
+        {
+          "type": "cloze",
+          "fr": "Désolé, je n'ai ___ de batterie, je te rappelle ce soir.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "rien",
+            "personne"
+          ],
+          "fa": "Sorry, my battery's dead, I'll call you back tonight.",
+          "why": "Ne … plus de + noun = no more…, not any more…"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ n'a laissé de message aujourd'hui.",
+          "answer": "Personne",
+          "options": [
+            "Quelqu'un",
+            "Personne",
+            "Jamais"
+          ],
+          "fa": "Nobody left a message today.",
+          "why": "The negative subject for people is Personne ne …"
+        },
+        {
+          "type": "order",
+          "fr": "Elle ne travaille plus ici.",
+          "fa": "She doesn't work here any more."
+        },
+        {
+          "type": "order",
+          "fr": "Je n'ai rien entendu.",
+          "fa": "I didn't hear anything."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je n'ai pas rien compris.",
+          "right": "Je n'ai rien compris.",
+          "why": "Rien replaces pas; \"not…anything\" is just ne…rien, the two never go together."
+        },
+        {
+          "wrong": "Je n'ai personne vu.",
+          "right": "Je n'ai vu personne.",
+          "why": "In the passé composé, personne comes after the past participle."
+        },
+        {
+          "wrong": "Personne ne répond pas.",
+          "right": "Personne ne répond.",
+          "why": "When personne is the subject you only need ne, no pas."
+        },
+        {
+          "wrong": "Je n'ai plus de la batterie.",
+          "right": "Je n'ai plus de batterie.",
+          "why": "After ne … plus, as after pas, you use plain de."
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Rapporter des paroles : il dit que …",
+        "fa": "Reporting what people say: il dit que …"
+      },
+      "explain": "**Reporting someone's words**\nTo pass on a message or report what someone said, use **dire que** (to say that) or **répondre que** (to reply that) + a full clause. Very handy on the phone and in e-mails:\nSarah : « J'arriverai à neuf heures. » → Sarah **dit qu'**elle arrivera à neuf heures.\nPouvez-vous lui **dire que** j'ai appelé ?\nConjugate the verb with its subject: singular → il / elle **dit**, il / elle **répond**; plural → ils / elles **disent**, ils / elles **répondent**.\n\n**Never drop que**\nIn English you can drop \"that\": \"He says (that) he's ill.\" In French **que is compulsory**: Il dit **qu'**il est malade, never Il dit il est malade. que shortens before a vowel: **qu'il**, **qu'elle**, **qu'ils**, qu'on. Before a consonant it stays whole: que j'ai appelé, que le docteur est absent. Don't confuse que with qui: after dire and répondre it is always que.\n\n**Change the pronouns and the verb**\nWhen you report someone's words, adjust pronouns and possessives to your point of view, and conjugate the verb with the new subject, exactly as in English (\"I'm looking for my phone\" → \"he says he's looking for his phone\"):\nPaul : « **Je** cherche **mon** téléphone. » → Paul dit qu'**il** cherche **son** téléphone.\nJulie : « Je **suis** malade. » → Elle dit qu'elle **est** malade.\nLes clients : « Nous **n'avons** rien reçu. » → Ils disent qu'ils **n'ont** rien reçu.\nne also becomes n' before a vowel: qu'ils n'ont, qu'il n'a.\n\n**Tenses and a common mistake**\nWhen the reporting verb is in the present (il dit, elle répond), **the tense of the second verb doesn't change**: present stays present, passé composé stays passé composé, future stays future:\n« J'ai envoyé le courriel. » → Elle dit qu'elle **a envoyé** le courriel.\n« Je rappellerai demain. » → Léa dit qu'elle **rappellera** demain.\nThe classic mistake is keeping the speaker's \"I\" or \"my\": Paul dit que j'ai perdu son téléphone ✗. Always ask \"who?\" and make the pronoun match that person.",
+      "table": [
+        [
+          "« Je suis malade. »",
+          "Il dit qu'il est malade."
+        ],
+        [
+          "« J'ai envoyé le courriel. »",
+          "Elle dit qu'elle a envoyé le courriel."
+        ],
+        [
+          "« Nous n'avons rien reçu. »",
+          "Ils disent qu'ils n'ont rien reçu."
+        ],
+        [
+          "« Nous rappellerons demain. »",
+          "Ils disent qu'ils rappelleront demain."
+        ],
+        [
+          "« Mon téléphone ne fonctionne plus. »",
+          "Il dit que son téléphone ne fonctionne plus."
+        ],
+        [
+          "dire / répondre",
+          "il dit, ils disent / il répond, ils répondent"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Sarah dit qu'elle arrivera à neuf heures.",
+          "fa": "Sarah says she'll arrive at nine."
+        },
+        {
+          "fr": "Le médecin répond qu'il n'est pas disponible lundi.",
+          "fa": "The doctor replies that he isn't available on Monday."
+        },
+        {
+          "fr": "Pouvez-vous lui dire que j'ai appelé ?",
+          "fa": "Could you tell him that I called?"
+        },
+        {
+          "fr": "Mes collègues disent qu'ils n'ont pas reçu la pièce jointe.",
+          "fa": "My colleagues say they didn't get the attachment."
+        },
+        {
+          "fr": "Paul dit qu'il cherche son téléphone.",
+          "fa": "Paul says he's looking for his phone."
+        },
+        {
+          "fr": "La secrétaire dit que madame Roy est absente.",
+          "fa": "The secretary says Mrs. Roy is out."
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Marc dit ___ est en retard.",
+          "answer": "qu'il",
+          "options": [
+            "que il",
+            "qu'il",
+            "il",
+            "qui il"
+          ],
+          "fa": "Marc says he's late.",
+          "why": "After dire you need que, and before il it becomes qu'il."
+        },
+        {
+          "type": "cloze",
+          "fr": "Julie est restée à la maison. Elle dit qu'elle ___ malade.",
+          "answer": "est",
+          "options": [
+            "suis",
+            "es",
+            "est",
+            "êtes"
+          ],
+          "fa": "Julie stayed home. She says she's ill.",
+          "why": "\"Je suis malade\" reported becomes elle est malade: the verb agrees with elle."
+        },
+        {
+          "type": "choice",
+          "q": "Paul says: \"J'ai perdu mon téléphone.\" Which report is correct?",
+          "options": [
+            "Paul dit qu'il a perdu mon téléphone.",
+            "Paul dit qu'il a perdu son téléphone.",
+            "Paul dit que j'ai perdu son téléphone."
+          ],
+          "answer": 1,
+          "why": "Je → il and mon → son, because it's Paul's own phone."
+        },
+        {
+          "type": "choice",
+          "q": "Léa says: \"Je rappellerai demain.\" Which report is correct?",
+          "options": [
+            "Léa dit qu'elle rappellera demain.",
+            "Léa dit que je rappellerai demain.",
+            "Léa dit elle rappellera demain."
+          ],
+          "answer": 0,
+          "why": "Je → elle, the verb agrees with elle, and que is required."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Il dit il n'a rien reçu.",
+            "Il dit que il n'a rien reçu.",
+            "Il dit qu'il n'a rien reçu."
+          ],
+          "answer": 2,
+          "why": "Que can't be dropped and it shortens before il: qu'il."
+        },
+        {
+          "type": "cloze",
+          "fr": "Pouvez-vous lui dire ___ j'ai appelé ?",
+          "answer": "que",
+          "options": [
+            "qu'",
+            "que",
+            "qui",
+            "de"
+          ],
+          "fa": "Could you tell him that I called?",
+          "why": "Dire que + clause; j'ai starts with the consonant j, so que stays whole."
+        },
+        {
+          "type": "cloze",
+          "fr": "Les clients disent qu'ils ___ rien reçu.",
+          "answer": "n'ont",
+          "options": [
+            "n'a",
+            "n'ont",
+            "n'avez",
+            "ne sont"
+          ],
+          "fa": "The customers say they haven't received anything.",
+          "why": "\"Nous n'avons\" reported becomes ils n'ont: the verb agrees with the new subject (ils)."
+        },
+        {
+          "type": "cloze",
+          "fr": "La secrétaire ___ que le docteur est absent.",
+          "answer": "répond",
+          "options": [
+            "répondre",
+            "répondent",
+            "répond"
+          ],
+          "fa": "The secretary replies that the doctor is out.",
+          "why": "The subject (la secrétaire) is singular, so répond."
+        },
+        {
+          "type": "order",
+          "fr": "Elle dit qu'elle est occupée.",
+          "fa": "She says she's busy."
+        },
+        {
+          "type": "order",
+          "fr": "Il répond qu'il n'a pas le temps.",
+          "fa": "He replies that he doesn't have time."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il dit il est malade.",
+          "right": "Il dit qu'il est malade.",
+          "why": "English can drop \"that\", but French que after dire is compulsory."
+        },
+        {
+          "wrong": "Elle dit que elle est occupée.",
+          "right": "Elle dit qu'elle est occupée.",
+          "why": "Que shortens before a vowel: qu'elle."
+        },
+        {
+          "wrong": "Paul dit qu'il a perdu mon téléphone.",
+          "right": "Paul dit qu'il a perdu son téléphone.",
+          "why": "It's Paul's own phone, so mon becomes son in the report."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un message pour madame Gagnon",
+      "fa": "A message for Mrs. Gagnon"
+    },
+    "context": "Sarah calls a job centre to speak to her adviser, Mrs. Gagnon. The receptionist answers.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "Centre Horizon, bonjour !",
+        "fa": "Centre Horizon, good morning!"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Bonjour madame. Je voudrais parler à madame Gagnon, s'il vous plaît.",
+        "fa": "Hello. I'd like to speak to Mrs. Gagnon, please."
+      },
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "C'est de la part de qui ?",
+        "fa": "Who's calling, please?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "De Sarah Miller. J'ai appelé ce matin, mais personne n'a répondu.",
+        "fa": "Sarah Miller. I called this morning, but nobody answered."
+      },
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "Un instant, ne quittez pas. Je suis désolée, elle n'est plus au bureau aujourd'hui. Voulez-vous laisser un message ?",
+        "fa": "One moment, please hold. I'm sorry, she's no longer in the office today. Would you like to leave a message?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Oui, merci. Pouvez-vous lui dire que je ne peux plus venir jeudi ? Je voudrais un autre rendez-vous.",
+        "fa": "Yes, thank you. Could you tell her I can no longer come on Thursday? I'd like another appointment."
+      },
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "C'est noté. Pouvez-vous épeler votre nom et me donner votre numéro ?",
+        "fa": "Got it. Could you spell your name and give me your number?"
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Bien sûr. Miller : M, I, deux L, E, R. Mon numéro est le cinq, un, quatre, cinq, cinq, cinq, zéro, un, quatre, deux.",
+        "fa": "Of course. Miller: M, I, double L, E, R. My number is 514 555-0142."
+      },
+      {
+        "s": "A",
+        "name": "La réceptionniste",
+        "fr": "Merci, madame Miller. Madame Gagnon vous rappellera demain matin.",
+        "fa": "Thank you, Ms. Miller. Mrs. Gagnon will call you back tomorrow morning."
+      },
+      {
+        "s": "B",
+        "name": "Sarah",
+        "fr": "Parfait. Merci beaucoup et bonne journée !",
+        "fa": "Perfect. Thanks a lot and have a nice day!"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why can't Sarah speak to Mrs. Gagnon?",
+        "options": [
+          "The line is busy",
+          "She's no longer in the office today",
+          "She no longer works at the centre"
+        ],
+        "answer": 1,
+        "why": "\"elle n'est plus au bureau aujourd'hui\": she's gone for today, not changed jobs."
+      },
+      {
+        "q": "What is Sarah's message?",
+        "options": [
+          "She can't come on Thursday and wants another appointment",
+          "She'll be a little late on Thursday",
+          "She no longer needs advice"
+        ],
+        "answer": 0,
+        "why": "\"je ne peux plus venir jeudi\" and \"Je voudrais un autre rendez-vous\"."
+      },
+      {
+        "q": "What does the receptionist ask Sarah for?",
+        "options": [
+          "Her address and date of birth",
+          "To call back later",
+          "To spell her name and give her number"
+        ],
+        "answer": 2,
+        "why": "In the dialogue we hear: \"Pouvez-vous épeler votre nom et me donner votre numéro ?\"."
+      },
+      {
+        "q": "When will Mrs. Gagnon call Sarah?",
+        "options": [
+          "This evening",
+          "On Thursday",
+          "Tomorrow morning"
+        ],
+        "answer": 2,
+        "why": "In the dialogue we hear: \"Madame Gagnon vous rappellera demain matin\"."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Un courriel à la professeure",
+      "fa": "An e-mail to the teacher"
+    },
+    "kind": "courriel",
+    "fr": "Objet : Absence au cours de jeudi\n\nBonjour madame Tremblay,\nJe ne pourrai pas venir au cours de français jeudi soir : j'ai un rendez-vous important au travail. J'ai téléphoné à l'école ce matin, mais personne n'a répondu et je n'ai rien trouvé sur le site Internet.\nMon ami Hugo dit que nous avons un examen la semaine prochaine. Est-ce que c'est vrai ? Il dit aussi que vous donnerez des exercices jeudi. Pouvez-vous m'envoyer ces exercices par courriel ?\nVous trouverez mon devoir de la semaine dernière en pièce jointe.\nMerci beaucoup de votre aide.\nCordialement,\nSarah Miller",
+    "fa": "Subject: Absence from Thursday's class\n\nDear Mrs. Tremblay,\nI won't be able to come to French class on Thursday evening: I have an important appointment at work. I phoned the school this morning, but nobody answered and I didn't find anything on the website.\nMy friend Hugo says we have a test next week. Is that true? He also says you'll be handing out exercises on Thursday. Could you send me those exercises by e-mail?\nPlease find last week's homework attached.\nThank you very much for your help.\nKind regards,\nSarah Miller",
+    "questions": [
+      {
+        "q": "Why did Sarah write this e-mail?",
+        "options": [
+          "To sign up for a new class",
+          "To say she'll miss Thursday's class",
+          "To complain about the school website"
+        ],
+        "answer": 1,
+        "why": "The subject is \"Absence au cours de jeudi\" and she writes \"Je ne pourrai pas venir au cours\"."
+      },
+      {
+        "q": "Why won't Sarah come to class on Thursday?",
+        "options": [
+          "She has an important work appointment",
+          "She's ill",
+          "She has an exam"
+        ],
+        "answer": 0,
+        "why": "The text says: \"j'ai un rendez-vous important au travail\"."
+      },
+      {
+        "q": "What does Hugo say about next week?",
+        "options": [
+          "There's no class",
+          "The teacher will be away",
+          "They have a test"
+        ],
+        "answer": 2,
+        "why": "The text says: \"Hugo dit que nous avons un examen la semaine prochaine\"."
+      },
+      {
+        "q": "What is attached to the e-mail?",
+        "options": [
+          "Thursday's exercises",
+          "Sarah's homework from last week",
+          "The exam schedule"
+        ],
+        "answer": 1,
+        "why": "The text says: \"Vous trouverez mon devoir de la semaine dernière en pièce jointe\"."
+      }
+    ]
+  },
+  "pron": {
+    "title": "Saying phone numbers and spelling your name",
+    "explain": "On the phone you will always have to spell your name, so learn the French letter names precisely. The big traps for English speakers:\n**E** sounds like \"uh\" and **I** like \"ee\": almost the reverse of English, where I is \"eye\" and E is \"ee\".\n**G** = \"zhay\" and **J** = \"zhee\": again the reverse of English G \"jee\" and J \"jay\"!\n**H** = \"ash\", **W** = \"double vé\", **Y** = \"ee grec\". **R** is \"air\" with a French r.\nDouble letters: deux L, deux S. Accents: é = e accent aigu.\nIn e-mail addresses: @ = arobas, . = point, - = trait d'union.\n\nCanadian phone numbers have ten digits and are usually said digit by digit, in three groups (3-3-4) with a short pause between them. Afterwards, ask the other person to read it back: Pouvez-vous répéter ?",
+    "examples": [
+      {
+        "fr": "G comme Gabriel, J comme Julie.",
+        "fa": "G = \"zhay\", J = \"zhee\""
+      },
+      {
+        "fr": "Miller : M, I, deux L, E, R.",
+        "fa": "\"em, ee, duh el, uh, air\""
+      },
+      {
+        "fr": "cinq, un, quatre, cinq, cinq, cinq, zéro, un, quatre, deux",
+        "fa": "514 555-0142: digit by digit, pausing between groups"
+      },
+      {
+        "fr": "sarah point miller, arobas, courriel point ca",
+        "fa": "e-mail address: sarah.miller@courriel.ca"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short, polite e-mail to change your appointment: write a subject line, say why you can't come, suggest another day and leave your number.",
+    "minWords": 40,
+    "model": "Objet : Changement de rendez-vous\n\nBonjour madame Gagnon,\nJ'ai un rendez-vous avec vous jeudi à 10 heures, mais je ne peux plus venir : je travaille ce jour-là. Est-ce que vous êtes disponible vendredi matin ? Mon numéro de téléphone est le 514 555-0142.\nMerci de votre réponse.\nCordialement,\nSarah Miller",
+    "checklist": [
+      "I wrote a subject line (Objet)",
+      "I started with Bonjour madame / monsieur and ended with Cordialement",
+      "I used ne … plus (je ne peux plus venir)",
+      "I suggested another day and gave my number"
+    ]
+  },
+  "speaking": {
+    "prompt": "Nobody answers and you have to leave a voicemail: introduce yourself, say why you're calling, give your number digit by digit and ask them to call you back.",
+    "model": "Bonjour, c'est Sarah Miller. J'appelle au sujet de mon rendez-vous de jeudi. Je ne peux plus venir et je voudrais un autre rendez-vous. Pouvez-vous me rappeler au cinq, un, quatre, cinq, cinq, cinq, zéro, un, quatre, deux ? Merci et bonne journée.",
+    "hints": [
+      "Bonjour, c'est ...",
+      "J'appelle au sujet de ...",
+      "Je ne peux plus ...",
+      "Pouvez-vous me rappeler au ... ?"
+    ]
+  },
+  "tefTip": "The TEF Canada listening test includes voicemail messages, and the question is usually \"why is this person calling?\". The answer almost always comes right after the caller introduces themselves: listen closely to the sentence starting with J'appelle … or Je vous appelle …"
+}

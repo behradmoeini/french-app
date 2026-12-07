@@ -1,0 +1,976 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "order": 5,
+  "emoji": "🩺",
+  "title": {
+    "fr": "La santé",
+    "fa": "健康与看病",
+    "en": "Health"
+  },
+  "goals": [
+    "能向医生或药剂师说明自己的症状",
+    "能预约看医生，听懂医生的建议",
+    "会用 le、la、les 代替名词，避免重复；会用 il faut 说“必须做什么”"
+  ],
+  "vocab": [
+    {
+      "fr": "le symptôme",
+      "fa": "症状",
+      "en": "symptom",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quels sont vos symptômes ?",
+        "fa": "您有哪些症状？"
+      },
+      "note": "p 要发音：symptôme 读作 [sɛ̃ptom]，sym 是鼻化元音。"
+    },
+    {
+      "fr": "le rhume",
+      "fa": "感冒",
+      "en": "cold",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai un rhume, ce n'est pas grave.",
+        "fa": "我感冒了，不严重。"
+      },
+      "note": "h 不发音；u 是法语的 u（撮口，像汉语拼音 ü），不是 ou。"
+    },
+    {
+      "fr": "la grippe",
+      "fa": "流感",
+      "en": "flu",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle a la grippe et elle reste au lit.",
+        "fa": "她得了流感，卧床休息。"
+      }
+    },
+    {
+      "fr": "tousser",
+      "fa": "咳嗽",
+      "en": "to cough",
+      "pos": "v",
+      "ex": {
+        "fr": "Je tousse beaucoup la nuit.",
+        "fa": "我晚上咳得很厉害。"
+      },
+      "note": "名词是 la toux（咳嗽），词尾 x 不发音。"
+    },
+    {
+      "fr": "la douleur",
+      "fa": "疼痛",
+      "en": "pain",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai une douleur dans le dos.",
+        "fa": "我背疼。"
+      }
+    },
+    {
+      "fr": "l'allergie",
+      "fa": "过敏",
+      "en": "allergy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai une allergie au pollen.",
+        "fa": "我对花粉过敏。"
+      },
+      "note": "和英语 allergy 同源。形容词：allergique à（对……过敏）。"
+    },
+    {
+      "fr": "le vaccin",
+      "fa": "疫苗",
+      "en": "vaccine",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vaccin contre la grippe est important.",
+        "fa": "流感疫苗很重要。"
+      },
+      "note": "词尾 -in 是鼻化元音，n 不单独发音，不要读成 vaccine。"
+    },
+    {
+      "fr": "se sentir",
+      "fa": "感觉（身体状况）",
+      "en": "to feel",
+      "pos": "v",
+      "ex": {
+        "fr": "Je me sens mal ce matin.",
+        "fa": "今天早上我觉得不舒服。"
+      },
+      "note": "代词式动词：je me sens, il se sent, nous nous sentons。"
+    },
+    {
+      "fr": "guérir",
+      "fa": "痊愈；治好",
+      "en": "to recover; to cure",
+      "pos": "v",
+      "ex": {
+        "fr": "Avec du repos, vous allez guérir vite.",
+        "fa": "好好休息，您很快就会好的。"
+      },
+      "note": "变位和 finir 一样。"
+    },
+    {
+      "fr": "examiner",
+      "fa": "检查（身体）",
+      "en": "to examine",
+      "pos": "v",
+      "ex": {
+        "fr": "Le médecin examine mon genou.",
+        "fa": "医生检查我的膝盖。"
+      }
+    },
+    {
+      "fr": "avaler",
+      "fa": "吞咽",
+      "en": "to swallow",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai mal à la gorge quand j'avale.",
+        "fa": "我咽东西的时候嗓子疼。"
+      }
+    },
+    {
+      "fr": "respirer",
+      "fa": "呼吸",
+      "en": "to breathe",
+      "pos": "v",
+      "ex": {
+        "fr": "Respirez fort, s'il vous plaît.",
+        "fa": "请用力吸气。"
+      }
+    },
+    {
+      "fr": "le médecin de famille",
+      "fa": "家庭医生",
+      "en": "family doctor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je cherche un médecin de famille.",
+        "fa": "我在找家庭医生。"
+      }
+    },
+    {
+      "fr": "la clinique",
+      "fa": "诊所",
+      "en": "clinic",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La clinique ouvre à huit heures.",
+        "fa": "诊所八点开门。"
+      },
+      "note": "在魁北克，clinique sans rendez-vous 指不用预约、直接排队就诊的诊所。"
+    },
+    {
+      "fr": "l'urgence",
+      "fa": "急诊",
+      "en": "emergency (room)",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il est allé à l'urgence hier soir.",
+        "fa": "他昨晚去了急诊。"
+      },
+      "note": "魁北克说单数 l'urgence；法国多用复数 les urgences。"
+    },
+    {
+      "fr": "prendre rendez-vous",
+      "fa": "预约（看病、办事）",
+      "en": "to make an appointment",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je voudrais prendre rendez-vous avec le médecin.",
+        "fa": "我想预约看医生。"
+      }
+    },
+    {
+      "fr": "la carte d'assurance maladie",
+      "fa": "医保卡",
+      "en": "health insurance card",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Apportez votre carte d'assurance maladie.",
+        "fa": "请带上您的医保卡。"
+      },
+      "note": "在魁北克就是 RAMQ 卡，口语里也叫 la carte soleil（“太阳卡”）。"
+    },
+    {
+      "fr": "l'ordonnance",
+      "fa": "处方",
+      "en": "prescription",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La pharmacienne lit mon ordonnance.",
+        "fa": "药剂师在看我的处方。"
+      },
+      "note": "在魁北克也常听到 la prescription。"
+    },
+    {
+      "fr": "le médicament",
+      "fa": "药",
+      "en": "medicine; drug",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends ce médicament le matin.",
+        "fa": "我早上吃这个药。"
+      },
+      "note": "“吃药”法语说 prendre un médicament，不说 manger。"
+    },
+    {
+      "fr": "le comprimé",
+      "fa": "药片",
+      "en": "tablet; pill",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Prenez un comprimé après le repas.",
+        "fa": "饭后吃一片药。"
+      }
+    },
+    {
+      "fr": "le pharmacien",
+      "fa": "药剂师",
+      "en": "pharmacist",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le pharmacien explique l'ordonnance.",
+        "fa": "药剂师解释处方。"
+      },
+      "note": "阴性：la pharmacienne。"
+    },
+    {
+      "fr": "grave",
+      "fa": "严重的",
+      "en": "serious",
+      "pos": "adj",
+      "ex": {
+        "fr": "Heureusement, ce n'est pas grave.",
+        "fa": "幸好不严重。"
+      },
+      "note": "口语里 Ce n'est pas grave 也常表示“没关系”。"
+    },
+    {
+      "fr": "le genou",
+      "fa": "膝盖",
+      "en": "knee",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai mal au genou gauche.",
+        "fa": "我左膝盖疼。"
+      },
+      "note": "复数：les genoux。"
+    },
+    {
+      "fr": "l'épaule",
+      "fa": "肩膀",
+      "en": "shoulder",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il a une douleur à l'épaule.",
+        "fa": "他肩膀疼。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je ne me sens pas bien.",
+      "fa": "我不太舒服。",
+      "en": "I don't feel well."
+    },
+    {
+      "fr": "Je tousse et j'ai de la fièvre.",
+      "fa": "我咳嗽，还发烧。",
+      "en": "I'm coughing and I have a fever."
+    },
+    {
+      "fr": "Quels sont vos symptômes ?",
+      "fa": "您有哪些症状？",
+      "en": "What are your symptoms?"
+    },
+    {
+      "fr": "Je voudrais prendre rendez-vous, s'il vous plaît.",
+      "fa": "我想预约，谢谢。",
+      "en": "I'd like to make an appointment, please."
+    },
+    {
+      "fr": "Vous avez votre carte d'assurance maladie ?",
+      "fa": "您带医保卡了吗？",
+      "en": "Do you have your health insurance card?"
+    },
+    {
+      "fr": "Oui, je l'ai. La voici.",
+      "fa": "带了，给您。",
+      "en": "Yes, I have it. Here it is."
+    },
+    {
+      "fr": "Il faut prendre ce médicament le soir.",
+      "fa": "这个药要晚上吃。",
+      "en": "You have to take this medicine in the evening."
+    },
+    {
+      "fr": "Prenez-le après le repas.",
+      "fa": "饭后吃。",
+      "en": "Take it after the meal."
+    },
+    {
+      "fr": "Ne le prenez pas avec du café.",
+      "fa": "不要和咖啡一起吃。",
+      "en": "Don't take it with coffee."
+    },
+    {
+      "fr": "Il faut rester au lit trois jours.",
+      "fa": "要卧床休息三天。",
+      "en": "You have to stay in bed for three days."
+    },
+    {
+      "fr": "Ce n'est pas grave.",
+      "fa": "不严重。",
+      "en": "It's not serious."
+    },
+    {
+      "fr": "J'ai une allergie à ce médicament.",
+      "fa": "我对这个药过敏。",
+      "en": "I'm allergic to this medicine."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les pronoms le, la, l', les",
+        "fa": "直接宾语代词 le、la、l'、les"
+      },
+      "explain": "**宾语代词有什么用？**\n一个名词已经说过一次，再提到它时，法语用一个短小的代词来代替，避免重复。 **le, la, l', les** 代替的是动词的直接宾语，也就是不带介词、直接跟在动词后面的那个名词。中文常常直接省略宾语（“药你吃了吗？——吃了”），法语却不能省，必须用代词：\nJe prends **le médicament**. → Je **le** prends.\nJe connais **la pharmacienne**. → Je **la** connais.\nJ'achète **les comprimés**. → Je **les** achète.\n\n**怎么选代词？什么时候省音？**\n看被代替名词的阴阳性和单复数：阳性单数用 **le**；阴性单数用 **la**；复数不分阴阳性，一律用 **les**。这些代词也可以指人：“他”用 le，“她”用 la，例如 Je connais **Lina**. → Je **la** connais.注意：动词以元音或哑音 h 开头时， le 和 la 都要省音，变成 **l'** ： Je **l'**ai. Le médecin **l'**examine. Ses patients **l'**aiment. 所以永远不写 la ai 或 le aime。 les 不变，只和后面的动词联诵： Je les avale （ s 读 z ）。\n\n**代词放在哪里？**\n法语的宾语代词放在 **变位动词前面**： Je **le** prends. 否定句里， ne … pas 把代词和动词一起包住： Je **ne le** prends **pas**. Je **ne les** trouve **pas**. 有两个动词时（ aller 、 pouvoir 、 vouloir + 不定式），代词是不定式的宾语，放在 **不定式前面**： Je vais **la** donner. Tu peux **l'**appeler. me 、 te 、 nous 、 vous 也放在同样的位置： Le médecin **vous** examine.\n\n**中国学生的常见错误，以及和 en 的区别**\n最常见的错误是按照中文语序把代词放在动词后面（ Je prends le ✗ ），或者在两个动词的句子里把代词放到第一个动词前面（ Tu le peux appeler ✗ ）。另一个错误是像中文一样干脆省掉宾语（ Tu prends ce sirop ? — Oui, je prends ✗ ），正确的说法是 Oui, je le prends 。规则很简单：代词放在它作宾语的那个动词前面。还要分清： en （上一课）代替不确定的数量（ du sirop → j'en prends ），而 le / la / les 代替确定的东西（ ce sirop, mon sirop → je le prends ）。",
+      "table": [
+        [
+          "le",
+          "阳性单数",
+          "Ce médicament ? Je le prends."
+        ],
+        [
+          "la",
+          "阴性单数",
+          "L'ordonnance ? Je la donne."
+        ],
+        [
+          "l'",
+          "元音或哑音 h 前的 le 或 la",
+          "Ma carte ? Je l'ai."
+        ],
+        [
+          "les",
+          "复数（阳性和阴性）",
+          "Les comprimés ? Je les avale."
+        ],
+        [
+          "否定",
+          "ne + 代词 + 动词 + pas",
+          "Je ne les trouve pas."
+        ],
+        [
+          "两个动词",
+          "第一个动词 + 代词 + 不定式",
+          "Je vais la donner."
+        ],
+        [
+          "me, te, nous, vous",
+          "我、你、我们、您／你们（作宾语）",
+          "Le médecin vous examine."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Tu connais la docteure Roy ? — Oui, je la connais bien.",
+          "fa": "你认识 Roy 医生吗？——认识，我和她很熟。"
+        },
+        {
+          "fr": "Ce sirop est bon ; je le prends tous les soirs.",
+          "fa": "这个糖浆很好，我每天晚上都喝。"
+        },
+        {
+          "fr": "Votre carte d'assurance maladie ? — Oui, je l'ai.",
+          "fa": "您的医保卡呢？——带了，在我这儿。"
+        },
+        {
+          "fr": "La docteure Roy est gentille ; ses patients l'aiment beaucoup.",
+          "fa": "Roy 医生人很好，她的病人都很喜欢她。"
+        },
+        {
+          "fr": "Mes médicaments ? Je ne les trouve pas !",
+          "fa": "我的药呢？我找不到了！"
+        },
+        {
+          "fr": "L'ordonnance, je vais la donner au pharmacien.",
+          "fa": "处方我要交给药剂师。"
+        },
+        {
+          "fr": "Le médecin est là ; tu peux l'appeler maintenant.",
+          "fa": "医生在这儿，你现在可以叫他。"
+        },
+        {
+          "fr": "Le médecin vous examine dans cinq minutes.",
+          "fa": "医生五分钟后给您检查。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Tu prends ce médicament ? — Oui, je ___ prends le soir.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "你吃这个药吗？——吃，我晚上吃。",
+          "why": "médicament 是阳性单数 → le，放在动词前面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous avez votre carte d'assurance maladie ? — Oui, je ___ dans mon sac.",
+          "answer": "l'ai",
+          "options": [
+            "la ai",
+            "les ai",
+            "l'ai"
+          ],
+          "fa": "您带医保卡了吗？——带了，在我包里。",
+          "why": "carte 是阴性单数 → la，在元音开头的 ai 前省音成 l'。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ces comprimés, vous ___ avalez avec un verre d'eau.",
+          "answer": "les",
+          "options": [
+            "le",
+            "les",
+            "la"
+          ],
+          "fa": "这些药片，您用一杯水吞下去。",
+          "why": "comprimés 是复数 → les。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'ordonnance ? Je vais ___ donner au pharmacien.",
+          "answer": "la",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "fa": "处方吗？我要把它交给药剂师。",
+          "why": "ordonnance 是阴性 → la；有两个动词时，代词放在不定式前面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne connais pas ce médecin. Et toi, tu ___ connais ?",
+          "answer": "le",
+          "options": [
+            "les",
+            "la",
+            "le"
+          ],
+          "fa": "我不认识这位医生。你认识他吗？",
+          "why": "ce médecin 是男性，“他”作宾语 = le。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La docteure Roy est très gentille. Ses patients ___ beaucoup.",
+          "answer": "l'aiment",
+          "options": [
+            "l'aiment",
+            "la aiment",
+            "les aiment"
+          ],
+          "fa": "Roy 医生人很好。她的病人都很喜欢她。",
+          "why": "“她”作宾语是 la，在元音开头的 aiment 前省音成 l'。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个否定句是正确的？",
+          "options": [
+            "Je ne prends la pas.",
+            "Je la ne prends pas.",
+            "Je ne la prends pas."
+          ],
+          "answer": 2,
+          "why": "代词紧贴动词， ne … pas 把两者一起包住： Je ne la prends pas。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是正确的？",
+          "options": [
+            "Tu peux l'appeler demain.",
+            "Tu le peux appeler demain.",
+            "Tu peux appeler le demain."
+          ],
+          "answer": 0,
+          "why": "有两个动词时，代词放在不定式前面： Tu peux l'appeler。"
+        },
+        {
+          "type": "order",
+          "fr": "Je le prends trois fois par jour.",
+          "fa": "我一天吃三次。"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne les trouve pas.",
+          "fa": "我找不到它们。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je prends le tous les soirs.",
+          "right": "Je le prends tous les soirs.",
+          "why": "法语的宾语代词放在动词前面，不能像中文“吃它”那样放在后面。"
+        },
+        {
+          "wrong": "Je la ai dans mon sac.",
+          "right": "Je l'ai dans mon sac.",
+          "why": "动词以元音开头时， la 和 le 要省音成 l'。"
+        },
+        {
+          "wrong": "Tu le peux appeler demain.",
+          "right": "Tu peux l'appeler demain.",
+          "why": "有两个动词时，代词是不定式的宾语，所以放在不定式前面。"
+        },
+        {
+          "wrong": "Je ne prends le pas.",
+          "right": "Je ne le prends pas.",
+          "why": "否定句中， ne … pas 把代词和动词一起包住。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Il faut + infinitif ; l'impératif avec un pronom",
+        "fa": "il faut 和带代词的命令式"
+      },
+      "explain": "**Il faut + 不定式：“必须、应该”**\n表示必须做或应该做的事，法语说 **il faut + 不定式**。这里的 il 不指任何人（和 il y a 里的 il 一样），所以 faut 永远是这个形式，不随主语变化。后面的动词 **永远用不定式**：\n**Il faut** boire beaucoup d'eau. （要多喝水。）\n**Il faut** prendre rendez-vous. （要先预约。）\n中文的“要、得、必须”后面动词不变，这一点和法语一样；但要记住法语后面必须是原形，不能说 Il faut buvez ，只能说 Il faut boire 。\n\n**否定： il ne faut pas**\n表示“不要、不可以”， ne … pas 包住 faut ，不定式留在后面：\n**Il ne faut pas** sortir.\n**Il ne faut pas** oublier votre carte.\n注意： il ne faut pas 的意思是“不可以、不要”，不是“不必”。这种句子没有明确的主语，靠语境知道说的是谁；医生和药剂师经常这样说。别把 faut 和 fait （ faire 的变位）、 faux （错的）搞混：三个词发音相同，意思完全不同。\n\n**肯定命令式 + 代词**\n在 **肯定** 命令式里，宾语代词一反常态，放在 **动词后面**，用连字符（-）连接。选 le 、 la 还是 les ，和上一个语法点一样看名词的阴阳性和单复数：\nPrenez **ce comprimé**. → **Prenez-le**.\nApportez **l'ordonnance**. → **Apportez-la**.\nPrenez **les comprimés**. → **Prenez-les**.\n特别注意：肯定命令式里 **me** 变成 **moi** ， te 变成 toi ：\n**Appelez-moi** demain. （明天给我打电话。）\n\n**否定命令式和常见错误**\n在 **否定** 命令式里，代词回到平常的位置，放在 **动词前面**，去掉连字符： ne + 代词 + 动词 + pas 。\nNe **le** prenez pas. Ne **les** prenez pas le matin.\nNe **l'**appelle pas. （ le 在元音前省音成 l' 。）\n常见错误：把肯定形式直接塞进 ne … pas 里（ N'appelle-le pas ✗ ），或者在肯定命令式里把代词放到前面（ La apportez ✗ ）。总结：肯定 → 动词-代词；否定 → ne + 代词 + 动词 + pas 。永远不要说 Appelez-me ，要说 Appelez-moi ；同样，不说 Aide-me ，要说 Aide-moi 。",
+      "examples": [
+        {
+          "fr": "Il faut prendre rendez-vous à la clinique.",
+          "fa": "要在诊所预约。"
+        },
+        {
+          "fr": "Avec un rhume, il faut boire beaucoup d'eau.",
+          "fa": "感冒了要多喝水。"
+        },
+        {
+          "fr": "Il ne faut pas oublier votre carte.",
+          "fa": "别忘了带您的卡。"
+        },
+        {
+          "fr": "Voici votre ordonnance : apportez-la à la pharmacie.",
+          "fa": "这是您的处方：请拿到药店去。"
+        },
+        {
+          "fr": "Votre médicament ? Prenez-le après le repas.",
+          "fa": "您的药吗？饭后吃。"
+        },
+        {
+          "fr": "Ce médicament est fort : ne le prenez pas le matin.",
+          "fa": "这个药很猛：不要早上吃。"
+        },
+        {
+          "fr": "J'ai vos résultats. Appelez-moi demain, s'il vous plaît.",
+          "fa": "您的检查结果出来了。请明天给我打电话。"
+        },
+        {
+          "fr": "La clinique est fermée : ne l'appelle pas maintenant.",
+          "fa": "诊所关门了：现在别给它打电话。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Vous avez la grippe : il faut ___ beaucoup d'eau.",
+          "answer": "boire",
+          "options": [
+            "buvez",
+            "boire",
+            "bois"
+          ],
+          "fa": "您得了流感：要多喝水。",
+          "why": "il faut 后面永远用不定式： il faut boire。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il ne ___ pas prendre ce médicament avec de l'alcool.",
+          "answer": "faut",
+          "options": [
+            "faut",
+            "fait",
+            "faux"
+          ],
+          "fa": "这个药不能和酒一起吃。",
+          "why": "“不可以” = il ne faut pas + 不定式；别把 faut 和 fait 、 faux 搞混。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Voici votre ordonnance. ___ à la pharmacie.",
+          "answer": "Apportez-la",
+          "options": [
+            "La apportez",
+            "Apportez-la",
+            "Apportez-le"
+          ],
+          "fa": "这是您的处方。请拿到药店去。",
+          "why": "肯定命令式里代词放在动词后面； ordonnance 是阴性 → Apportez-la。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ce sirop est pour la toux. ___ le soir.",
+          "answer": "Prenez-le",
+          "options": [
+            "Prenez-le",
+            "Le prenez",
+            "Prenez-la"
+          ],
+          "fa": "这个糖浆是治咳嗽的。晚上喝。",
+          "why": "sirop 是阳性 → le，肯定命令式里放在动词后面： Prenez-le。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ces comprimés sont forts. Ne ___ pas le matin.",
+          "answer": "les prenez",
+          "options": [
+            "prenez-les",
+            "le prenez",
+            "les prenez"
+          ],
+          "fa": "这些药片很猛。不要早上吃。",
+          "why": "否定命令式里代词回到动词前面， comprimés 是复数： Ne les prenez pas。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'ai les résultats de vos examens. ___ demain matin, s'il vous plaît.",
+          "answer": "Appelez-moi",
+          "options": [
+            "Appelez-moi",
+            "Appelez-me",
+            "Me appelez"
+          ],
+          "fa": "您的化验结果在我这儿。请明天上午给我打电话。",
+          "why": "肯定命令式里 me 变成 moi，放在动词后面： Appelez-moi。"
+        },
+        {
+          "type": "choice",
+          "q": "“Appelle-le !” 的否定形式是哪个？",
+          "options": [
+            "N'appelle-le pas !",
+            "Ne l'appelle pas !",
+            "Ne appelle pas le !"
+          ],
+          "answer": 1,
+          "why": "否定命令式里代词放在动词前面： Ne l'appelle pas。"
+        },
+        {
+          "type": "choice",
+          "q": "“Il faut prendre rendez-vous.” 是什么意思？",
+          "options": [
+            "要先预约。",
+            "他在预约。",
+            "不能预约。"
+          ],
+          "answer": 0,
+          "why": "il faut + 不定式 = “必须、要”；这里的 il 不指任何人，不是“他”。"
+        },
+        {
+          "type": "order",
+          "fr": "Il faut prendre rendez-vous à la clinique.",
+          "fa": "要在诊所预约。"
+        },
+        {
+          "type": "order",
+          "fr": "Ne les prenez pas le matin.",
+          "fa": "不要早上吃（这些药）。"
+        }
+      ],
+      "table": [
+        [
+          "il faut + 不定式",
+          "要……；必须……",
+          "Il faut boire beaucoup d'eau."
+        ],
+        [
+          "il ne faut pas + 不定式",
+          "不要……；不可以……",
+          "Il ne faut pas sortir."
+        ],
+        [
+          "肯定命令式 + le",
+          "动词-le",
+          "Prenez-le."
+        ],
+        [
+          "肯定命令式 + la",
+          "动词-la",
+          "Apportez-la."
+        ],
+        [
+          "肯定命令式 + les",
+          "动词-les",
+          "Prenez-les."
+        ],
+        [
+          "肯定命令式 + me",
+          "动词-moi",
+          "Appelez-moi."
+        ],
+        [
+          "否定命令式",
+          "ne + 代词 + 动词 + pas",
+          "Ne les prenez pas."
+        ],
+        [
+          "元音前的否定命令式",
+          "ne + l' + 动词 + pas",
+          "Ne l'appelle pas."
+        ]
+      ],
+      "mistakes": [
+        {
+          "wrong": "Il faut buvez beaucoup d'eau.",
+          "right": "Il faut boire beaucoup d'eau.",
+          "why": "il faut 后面的动词不变位，永远用不定式。"
+        },
+        {
+          "wrong": "La apportez à la pharmacie.",
+          "right": "Apportez-la à la pharmacie.",
+          "why": "肯定命令式里代词放在动词后面，用连字符连接。"
+        },
+        {
+          "wrong": "N'appelle-le pas !",
+          "right": "Ne l'appelle pas !",
+          "why": "否定命令式里代词回到动词前面，去掉连字符。"
+        },
+        {
+          "wrong": "Appelez-me demain.",
+          "right": "Appelez-moi demain.",
+          "why": "肯定命令式里 me 要变成 moi。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "À la clinique sans rendez-vous",
+      "fa": "在免预约诊所"
+    },
+    "context": "Lina 病了好几天，去了蒙特利尔一家免预约诊所。Roy 医生给她检查。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Bonjour madame Wang. Vous avez votre carte d'assurance maladie ?",
+        "fa": "您好，Wang 女士。您带医保卡了吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui, je l'ai. La voici.",
+        "fa": "带了，给您。"
+      },
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Merci. Quels sont vos symptômes ?",
+        "fa": "谢谢。您有哪些症状？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Je tousse beaucoup et j'ai de la fièvre. Ça a commencé lundi.",
+        "fa": "我咳得很厉害，还发烧。从星期一开始的。"
+      },
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Je vais vous examiner. Respirez fort, s'il vous plaît. Bien. Ce n'est pas grave : c'est une grippe.",
+        "fa": "我给您检查一下。请用力吸气。好。不严重：是流感。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Est-ce qu'il faut prendre des médicaments ?",
+        "fa": "要吃药吗？"
+      },
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Oui. Voici votre ordonnance. Ces comprimés, prenez-les matin et soir, après le repas.",
+        "fa": "要。这是您的处方。这些药片早晚各吃一次，饭后吃。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "D'accord. Est-ce que je peux aller au travail demain ?",
+        "fa": "好的。我明天可以去上班吗？"
+      },
+      {
+        "s": "A",
+        "name": "Dre Roy",
+        "fr": "Non, ne sortez pas. Il faut rester à la maison trois jours et boire beaucoup d'eau.",
+        "fa": "不行，不要出门。要在家待三天，多喝水。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Très bien. Merci, docteure. Bonne journée !",
+        "fa": "好的。谢谢医生。祝您一天愉快！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 有什么症状？",
+        "options": [
+          "咳嗽和发烧",
+          "膝盖和肩膀疼",
+          "对某种药过敏"
+        ],
+        "answer": 0,
+        "why": "她说：“Je tousse beaucoup et j'ai de la fièvre”。"
+      },
+      {
+        "q": "Lina 的病是从什么时候开始的？",
+        "options": [
+          "从昨天",
+          "从星期一",
+          "从三天前"
+        ],
+        "answer": 1,
+        "why": "她说：“Ça a commencé lundi”。trois 说的是要休息的天数。"
+      },
+      {
+        "q": "Lina 什么时候吃药片？",
+        "options": [
+          "只在晚上睡觉前",
+          "早晚各一次，饭前",
+          "早晚各一次，饭后"
+        ],
+        "answer": 2,
+        "why": "医生说：“prenez-les matin et soir, après le repas”。"
+      },
+      {
+        "q": "Lina 要在家待几天？",
+        "options": [
+          "三天",
+          "两天",
+          "一个星期"
+        ],
+        "answer": 0,
+        "why": "医生说：“Il faut rester à la maison trois jours”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Avis aux patients",
+      "fa": "患者须知"
+    },
+    "kind": "affiche",
+    "fr": "CLINIQUE MÉDICALE DU PARC\nAvis aux patients\n\nPour un rendez-vous : téléphonez à la clinique ou prenez rendez-vous en ligne.\nSans rendez-vous : il faut arriver avant 8 h. Les places sont limitées.\nVotre carte d'assurance maladie : apportez-la et présentez-la à l'accueil.\nVous toussez ou vous avez de la fièvre ? Mettez un masque. Il y en a à l'entrée.\nVotre ordonnance : ne la perdez pas ! Le pharmacien va la demander.\nIl ne faut pas téléphoner à la clinique pour une urgence grave : appelez le 911.\n\nMerci et bonne santé !",
+    "fa": "公园医疗诊所\n患者须知\n\n预约：请致电诊所或在网上预约。\n免预约就诊：须在 8 点前到达。名额有限。\n医保卡：请带上，并在前台出示。\n您咳嗽或发烧吗？请戴口罩。入口处有口罩。\n处方：请不要弄丢！药剂师会向您要。\n严重紧急情况请勿致电诊所：请拨打 911。\n\n谢谢，祝您健康！",
+    "questions": [
+      {
+        "q": "不预约的话，要几点前到诊所？",
+        "options": [
+          "8 点以前",
+          "8 点以后",
+          "什么时间都可以"
+        ],
+        "answer": 0,
+        "why": "文中写道：“Sans rendez-vous : il faut arriver avant 8 h”。"
+      },
+      {
+        "q": "医保卡要出示给谁？",
+        "options": [
+          "药剂师",
+          "诊所前台",
+          "急诊室"
+        ],
+        "answer": 1,
+        "why": "“apportez-la et présentez-la à l'accueil”；la 指的就是医保卡。"
+      },
+      {
+        "q": "哪些人要戴口罩？",
+        "options": [
+          "所有患者",
+          "只有没预约的人",
+          "咳嗽或发烧的人"
+        ],
+        "answer": 2,
+        "why": "文中写道：“Vous toussez ou vous avez de la fièvre ? Mettez un masque”。"
+      },
+      {
+        "q": "遇到严重紧急情况该怎么办？",
+        "options": [
+          "给诊所打电话",
+          "拨打 911",
+          "在网上预约"
+        ],
+        "answer": 1,
+        "why": "文中写道：“Il ne faut pas téléphoner à la clinique pour une urgence grave : appelez le 911”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "联诵：什么时候必须连，什么时候不能连？",
+    "explain": "联诵（liaison）就是把一个词末尾本来不发音的辅音，和下一个词开头的元音连起来读。A1 阶段你已经见过 vous avez（读作“vu-za-ve”）。\n\n**必须联诵：** 冠词或形容词与名词之间（les enfants、un ami、mon ordonnance），代词与动词之间（vous avez、ils ont、je les ai、il y en a），以及 très、dans、chez、en 之后。\n\n**禁止联诵：** et 之后；作主语的名词和动词之间（le patient | attend）；单数名词和后面的形容词之间（un médicament | efficace）。\n\n联诵时 s 和 x 读 [z]，d 读 [t]。法语没有声调，联诵后整组词要连成一口气读出来。",
+    "examples": [
+      {
+        "fr": "Vous avez mal ?",
+        "fa": "读作“vu-za-ve”——代词和动词之间必须联诵"
+      },
+      {
+        "fr": "Je les ai dans mon sac.",
+        "fa": "读作“le-ze”——les 和动词之间必须联诵"
+      },
+      {
+        "fr": "Le patient attend.",
+        "fa": "不联诵——patient 末尾的 t 不和 attend 连读"
+      },
+      {
+        "fr": "un médecin et une infirmière",
+        "fa": "et 之后永远不联诵：读“e un”，不读“et-un”"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给你的上司写一条简短的消息：说你病了、有什么症状、医生怎么说、你什么时候回来上班。",
+    "minWords": 40,
+    "model": "Bonjour madame Lavoie,\nJe suis malade aujourd'hui. J'ai de la fièvre, je tousse beaucoup et j'ai mal à la tête. Ce matin, j'ai vu le médecin à la clinique : c'est la grippe. Il faut rester au lit trois jours. J'ai des médicaments : je les prends matin et soir. Je vais revenir au travail lundi.\nMerci et bonne journée,\nLina",
+    "checklist": [
+      "我写了自己的症状（j'ai de la fièvre, je tousse, j'ai mal à …）",
+      "我写了一个带 il faut 的句子",
+      "我至少用了一次 le / la / les 代替名词",
+      "我用了礼貌的问候和结尾"
+    ]
+  },
+  "speaking": {
+    "prompt": "你在药店。告诉药剂师你哪里不舒服、从什么时候开始的，再问问药该怎么吃。",
+    "model": "Bonjour monsieur. Je ne me sens pas bien : j'ai un rhume et je tousse beaucoup, surtout la nuit. Ça a commencé samedi. Est-ce que vous avez un sirop pour la toux ? Est-ce qu'il faut le prendre avant ou après le repas ? Merci beaucoup !",
+    "hints": [
+      "Je ne me sens pas bien : ...",
+      "Ça a commencé ...",
+      "Est-ce que vous avez ... ?",
+      "Est-ce qu'il faut le prendre ... ?"
+    ]
+  },
+  "tefTip": "TEF Canada 听力部分常有简短的录音，比如电话留言和通知。关键就在这些词：il faut、il ne faut pas 和命令式（apportez-la, ne le prenez pas）。一听到它们，就知道主要的指示或建议就在这里。"
+}

@@ -1,0 +1,959 @@
+{
+  "id": "a2-14",
+  "level": "A2",
+  "order": 14,
+  "emoji": "🧭",
+  "title": {
+    "fr": "Mes projets",
+    "fa": "未来计划与移民",
+    "en": "Plans and immigration"
+  },
+  "goals": [
+    "能说明自己的移民计划，并说出为什么选择某个城市或省份",
+    "能用 si + 现在时，将来时 谈条件和可能性",
+    "能用 pour + 动词原形 说出自己的目的"
+  ],
+  "vocab": [
+    {
+      "fr": "immigrer",
+      "fa": "移民（到某地）",
+      "en": "to immigrate",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous voulons immigrer au Canada l'an prochain.",
+        "fa": "我们想明年移民到加拿大。"
+      },
+      "note": "这里的 im 不发鼻化音，因为后面又跟了一个 m：读作 i-mi-gré。"
+    },
+    {
+      "fr": "l'immigration",
+      "fa": "移民（名词）",
+      "en": "immigration",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai rendez-vous au bureau d'immigration lundi.",
+        "fa": "我周一在移民局有预约。"
+      }
+    },
+    {
+      "fr": "la résidence permanente",
+      "fa": "永久居留（枫叶卡）",
+      "en": "permanent residence",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai demandé la résidence permanente en mars.",
+        "fa": "我三月申请了永久居留。"
+      }
+    },
+    {
+      "fr": "le visa",
+      "fa": "签证",
+      "en": "visa",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon visa est valide jusqu'en décembre.",
+        "fa": "我的签证到十二月有效。"
+      }
+    },
+    {
+      "fr": "la citoyenneté",
+      "fa": "国籍；公民身份",
+      "en": "citizenship",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Un jour, je demanderai la citoyenneté canadienne.",
+        "fa": "总有一天，我会申请加拿大国籍。"
+      },
+      "note": "以 -té 结尾的名词基本都是阴性：la citoyenneté、la qualité。"
+    },
+    {
+      "fr": "la province",
+      "fa": "省",
+      "en": "province",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Le Québec est la plus grande province.",
+        "fa": "魁北克是面积最大的省。"
+      }
+    },
+    {
+      "fr": "la région",
+      "fa": "地区；地方",
+      "en": "region; area",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je cherche un emploi dans la région de Québec.",
+        "fa": "我在魁北克市地区找工作。"
+      }
+    },
+    {
+      "fr": "s'installer",
+      "fa": "定居；安顿下来",
+      "en": "to settle; to move in",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous nous sommes installés à Sherbrooke en janvier.",
+        "fa": "我们一月在舍布鲁克安顿下来了。"
+      }
+    },
+    {
+      "fr": "le projet",
+      "fa": "计划；打算；项目",
+      "en": "plan; project",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon projet est de vivre au Québec.",
+        "fa": "我的计划是在魁北克生活。"
+      },
+      "note": "词尾 t 不发音：读作 pro-jè。"
+    },
+    {
+      "fr": "le choix",
+      "fa": "选择（名词）",
+      "en": "choice",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "C'est un choix difficile pour ma famille.",
+        "fa": "对我的家庭来说，这是一个艰难的选择。"
+      },
+      "note": "词尾 x 不发音：读作 choi（[ʃwa]）。"
+    },
+    {
+      "fr": "choisir",
+      "fa": "选择（动词）",
+      "en": "to choose",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai choisi Montréal pour étudier en français.",
+        "fa": "我选择了蒙特利尔，为了用法语读书。"
+      },
+      "note": "变位跟 finir 一样：je choisis、nous choisissons。"
+    },
+    {
+      "fr": "la raison",
+      "fa": "理由；原因",
+      "en": "reason",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai trois raisons de partir.",
+        "fa": "我有三个离开的理由。"
+      },
+      "note": "avoir raison 意思是“有道理；说得对”：Tu as raison."
+    },
+    {
+      "fr": "le but",
+      "fa": "目标；目的",
+      "en": "goal; aim",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon but est de parler français couramment.",
+        "fa": "我的目标是能流利地说法语。"
+      },
+      "note": "u 是法语的 u（像汉语拼音的 ü）。词尾 t 有人读，有人不读。"
+    },
+    {
+      "fr": "espérer",
+      "fa": "希望",
+      "en": "to hope",
+      "pos": "v",
+      "ex": {
+        "fr": "J'espère trouver un emploi rapidement.",
+        "fa": "我希望能很快找到工作。"
+      }
+    },
+    {
+      "fr": "le test",
+      "fa": "考试；测试",
+      "en": "test",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je passe le test de français en juin.",
+        "fa": "我六月参加法语考试。"
+      },
+      "note": "注意：passer un test 是“参加考试”，不是“通过考试”（通过是 réussir）。中国学生常把 passer 理解成“通过”，英语 pass 也会误导你。"
+    },
+    {
+      "fr": "améliorer",
+      "fa": "提高；改善",
+      "en": "to improve",
+      "pos": "v",
+      "ex": {
+        "fr": "Je veux améliorer mon français pour travailler ici.",
+        "fa": "我想提高法语水平，好在这里工作。"
+      }
+    },
+    {
+      "fr": "accueillant",
+      "fa": "热情好客的",
+      "en": "welcoming",
+      "pos": "adj",
+      "ex": {
+        "fr": "Les gens de ce quartier sont très accueillants.",
+        "fa": "这个街区的人非常热情。"
+      },
+      "note": "阴性：accueillante。和 l'accueil（接待）是同一个词族。"
+    },
+    {
+      "fr": "la qualité de vie",
+      "fa": "生活质量",
+      "en": "quality of life",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La qualité de vie est excellente ici.",
+        "fa": "这里的生活质量非常好。"
+      }
+    },
+    {
+      "fr": "le coût de la vie",
+      "fa": "生活成本；生活费用",
+      "en": "cost of living",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le coût de la vie augmente chaque année.",
+        "fa": "生活成本每年都在上涨。"
+      },
+      "note": "coût 的 t 不发音：读作 cou。"
+    },
+    {
+      "fr": "le climat",
+      "fa": "气候",
+      "en": "climate",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je n'ai pas peur du climat canadien.",
+        "fa": "我不怕加拿大的气候。"
+      },
+      "note": "la météo 是今天、明天的天气；le climat 是一个地区长期的气候。"
+    },
+    {
+      "fr": "la tempête de neige",
+      "fa": "暴风雪",
+      "en": "snowstorm",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a une tempête de neige ce soir.",
+        "fa": "今晚有暴风雪。"
+      }
+    },
+    {
+      "fr": "doux",
+      "fa": "温和的；柔软的",
+      "en": "mild; soft",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'hiver est plus doux à Vancouver qu'à Montréal.",
+        "fa": "温哥华的冬天比蒙特利尔温和。"
+      },
+      "note": "阴性：douce。别和 deux 混淆：doux 的 ou 像汉语“乌”，deux 的 eu 要圆唇发 [ø]，嘴形像发“鹅”时把嘴唇撮圆。"
+    },
+    {
+      "fr": "francophone",
+      "fa": "说法语的；法语区的",
+      "en": "French-speaking",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je veux vivre dans une ville francophone.",
+        "fa": "我想住在一个说法语的城市。"
+      }
+    },
+    {
+      "fr": "le nouvel arrivant",
+      "fa": "新移民；新来的人",
+      "en": "newcomer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce cours est gratuit pour les nouveaux arrivants.",
+        "fa": "这门课对新移民免费。"
+      },
+      "note": "阴性：la nouvelle arrivante。在加拿大非常常用。注意 nouvel 用在元音开头的阳性名词前。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "J'ai un projet : immigrer au Canada.",
+      "fa": "我有一个计划：移民加拿大。",
+      "en": "I have a plan: to immigrate to Canada."
+    },
+    {
+      "fr": "Je veux m'installer au Québec.",
+      "fa": "我想在魁北克定居。",
+      "en": "I want to settle in Québec."
+    },
+    {
+      "fr": "J'apprends le français pour travailler ici.",
+      "fa": "我学法语是为了在这里工作。",
+      "en": "I'm learning French in order to work here."
+    },
+    {
+      "fr": "Si j'obtiens mon visa, je partirai.",
+      "fa": "如果我拿到签证，我就走。",
+      "en": "If I get my visa, I will leave."
+    },
+    {
+      "fr": "Si tu viens, je t'aiderai.",
+      "fa": "如果你来，我会帮你。",
+      "en": "If you come, I will help you."
+    },
+    {
+      "fr": "Pourquoi avez-vous choisi le Canada ?",
+      "fa": "您为什么选择了加拿大？",
+      "en": "Why did you choose Canada?"
+    },
+    {
+      "fr": "J'ai choisi cette ville pour sa qualité de vie.",
+      "fa": "我选择这座城市是因为它的生活质量。",
+      "en": "I chose this city for its quality of life."
+    },
+    {
+      "fr": "Qu'est-ce que vous ferez dans cinq ans ?",
+      "fa": "五年后您会做什么？",
+      "en": "What will you do in five years?"
+    },
+    {
+      "fr": "J'espère trouver un emploi rapidement.",
+      "fa": "我希望能很快找到工作。",
+      "en": "I hope to find a job quickly."
+    },
+    {
+      "fr": "L'hiver est long, mais j'aime la neige.",
+      "fa": "冬天很长，但我喜欢雪。",
+      "en": "Winter is long, but I like snow."
+    },
+    {
+      "fr": "C'est un choix important pour ma famille.",
+      "fa": "对我的家庭来说，这是一个重要的选择。",
+      "en": "It's an important choice for my family."
+    },
+    {
+      "fr": "Je suis ici pour améliorer mon français.",
+      "fa": "我来这里是为了提高法语。",
+      "en": "I'm here to improve my French."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Si + présent, futur",
+        "fa": "真实条件句：si + 现在时，将来时"
+      },
+      "explain": "**真实条件：si + 现在时，futur**\n谈论将来**有可能**发生的事和它的结果时，用这个句型：\n**Si** + **现在时**，…… + **简单将来时（futur simple）**\nSi j'**obtiens** mon visa, je **partirai** en septembre.\nSi tu **viens** à Montréal, je te **montrerai** la ville.\nsi 就是“如果”。前半句是条件，后半句是结果。介绍移民计划时这个句型特别好用：如果……，我就会……。\n更多例子：Si je réussis le test, je déposerai ma demande cet été. Si nous trouvons un appartement, nous resterons à Sherbrooke. Si elle a le temps, elle viendra avec nous au cinéma ce soir.\n\n**黄金规则：si 后面不用 futur**\nsi（如果）后面**永远不用将来时**，哪怕说的是明天的事。汉语说“如果我**明天**拿到签证”，动词本身不变，时间靠“明天”表示，所以很多中国学生会把将来的意思直接搬进动词：Si j'obtiendrai ✗。这是错的。si 后面一律用**现在时**：Si j'**obtiens**、S'il **neige** demain、Si vous **avez** des questions。将来时只出现在结果部分：nous **achèterons**、je **viendrai**。对比：Demain, j'**obtiendrai** mon visa（没有 si，可以用将来时）↔ **Si** demain j'**obtiens** mon visa, je partirai（有 si，用现在时）。这和 quand 正好相反：quand 谈将来时后面要用 futur。\n\n**语序、省音和命令式**\n两部分的顺序可以互换。si 放在句首时，条件后面加逗号；放在句中就不用逗号：Je partirai **si** j'obtiens mon visa.\nsi 只在 **il** 和 **ils** 前面省音：**s'il**、**s'ils**。在 elle 和 on 前面不省音：**si elle** vient、si on part（S'elle 是错的）。\n结果部分除了 futur，也可以用**命令式**：Si vous avez des questions, **appelez-moi**.\n\n**si 还是 quand？**\n两者都能指将来，但意思不同：\n**Quand** j'arriverai à Québec, … = 等我到了（我确定会到）→ 后面用 futur。\n**Si** je trouve un emploi, … = 如果我找到工作（不确定）→ 后面用现在时。\n常见错误是把 quand 的规则套到 si 上（Si elle viendra ✗），或者反过来。记住：si + 现在时，quand + futur。简单判断法：汉语里能说“如果”的地方，si 后面就用现在时；能说“等……的时候”的地方，用 quand + futur。",
+      "table": [
+        [
+          "Si j'obtiens mon visa,",
+          "je partirai en septembre.",
+          "如果我拿到签证，我九月就走。"
+        ],
+        [
+          "S'il fait trop froid,",
+          "nous resterons à la maison.",
+          "如果天太冷，我们就待在家里。"
+        ],
+        [
+          "Si elle vient,",
+          "nous irons au restaurant.",
+          "如果她来，我们就去餐馆。"
+        ],
+        [
+          "Si tu viens à Montréal,",
+          "je te montrerai la ville.",
+          "如果你来蒙特利尔，我带你看看这座城市。"
+        ],
+        [
+          "Si vous avez des questions,",
+          "appelez-moi.",
+          "如果您有问题，请给我打电话。"
+        ],
+        [
+          "Je t'appellerai",
+          "si j'ai des nouvelles.",
+          "如果我有消息，就给你打电话。"
+        ],
+        [
+          "Quand j'arriverai,",
+          "je t'appellerai.",
+          "等我到了，就给你打电话（确定会到）。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Si je trouve un emploi à Québec, je m'y installerai.",
+          "fa": "如果我在魁北克市找到工作，我就在那里定居。"
+        },
+        {
+          "fr": "S'il neige demain, les écoles seront fermées.",
+          "fa": "如果明天下雪，学校就会停课。"
+        },
+        {
+          "fr": "S'ils trouvent un emploi, ils resteront à Montréal.",
+          "fa": "如果他们找到工作，就会留在蒙特利尔。"
+        },
+        {
+          "fr": "Si elle a la résidence permanente, elle pourra travailler partout.",
+          "fa": "如果她有了永久居留，就能在任何地方工作。"
+        },
+        {
+          "fr": "Si vous avez des questions, appelez-moi.",
+          "fa": "如果您有问题，请给我打电话。"
+        },
+        {
+          "fr": "Nous achèterons une maison si nous restons ici.",
+          "fa": "如果我们留在这里，就买一套房子。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Si j'___ mon visa, je partirai en septembre.",
+          "answer": "obtiens",
+          "options": [
+            "obtiendrai",
+            "obtiens",
+            "obtenir",
+            "obtenu"
+          ],
+          "fa": "如果我拿到签证，我九月就走。",
+          "why": "si 后面用现在时，不用 futur：si j'obtiens。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Si tu viens à Montréal, je te ___ la ville.",
+          "answer": "montrerai",
+          "options": [
+            "montrer",
+            "montré",
+            "montrerai",
+            "montrais"
+          ],
+          "fa": "如果你来蒙特利尔，我带你看看这座城市。",
+          "why": "结果部分用简单将来时：je montrerai。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ fait beau demain, nous irons au parc.",
+          "answer": "S'il",
+          "options": [
+            "Si il",
+            "S'il",
+            "Si"
+          ],
+          "fa": "如果明天天气好，我们就去公园。",
+          "why": "si 在 il 前面要省音：s'il。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Si j'aurai le temps, je viendrai.",
+            "Si j'ai le temps, je viendrai.",
+            "Si j'ai le temps, je venir."
+          ],
+          "answer": 1,
+          "why": "si + 现在时（j'ai），结果部分用将来时（je viendrai）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "S'il ___ demain, les écoles seront fermées.",
+          "answer": "neige",
+          "options": [
+            "neigera",
+            "neiger",
+            "neigé",
+            "neige"
+          ],
+          "fa": "如果明天下雪，学校就会停课。",
+          "why": "虽然说的是明天，si 后面仍然用现在时。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ une maison si nous restons ici.",
+          "answer": "achèterons",
+          "options": [
+            "achèterons",
+            "acheter",
+            "acheté",
+            "achetions"
+          ],
+          "fa": "如果我们留在这里，就买一套房子。",
+          "why": "结果部分用将来时：nous achèterons。"
+        },
+        {
+          "type": "choice",
+          "q": "“如果她来，我们就去餐馆。”",
+          "options": [
+            "S'elle vient, nous irons au restaurant.",
+            "Si elle viendra, nous irons au restaurant.",
+            "Si elle vient, nous irons au restaurant."
+          ],
+          "answer": 2,
+          "why": "si 在 elle 前面不省音，后面用现在时。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Si vous ___ des questions, appelez-moi.",
+          "answer": "avez",
+          "options": [
+            "aurez",
+            "avez",
+            "avoir"
+          ],
+          "fa": "如果您有问题，请给我打电话。",
+          "why": "si 后面用现在时：vous avez（不是 aurez）。"
+        },
+        {
+          "type": "order",
+          "fr": "Si tu viens, je t'aiderai.",
+          "fa": "如果你来，我会帮你。"
+        },
+        {
+          "type": "order",
+          "fr": "Je t'appellerai si j'ai des nouvelles.",
+          "fa": "如果我有消息，就给你打电话。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Si j'obtiendrai mon visa, je partirai.",
+          "right": "Si j'obtiens mon visa, je partirai.",
+          "why": "si（如果）后面用现在时，不用将来时；汉语靠“明天、以后”表示将来，法语的 si 句也一样，动词保持现在时。"
+        },
+        {
+          "wrong": "Si il fait beau, nous irons au parc.",
+          "right": "S'il fait beau, nous irons au parc.",
+          "why": "si 在 il 前面要省音：s'il。"
+        },
+        {
+          "wrong": "S'elle vient, nous irons au restaurant.",
+          "right": "Si elle vient, nous irons au restaurant.",
+          "why": "si 只在 il 和 ils 前面省音，在 elle 前面不省。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Pour + infinitif",
+        "fa": "表达目的：pour + 动词原形"
+      },
+      "explain": "**pour + 动词原形：表示目的**\n要说**目的**（“为了……”“好……”）时，用 **pour + 动词原形**：\nJ'apprends le français **pour travailler** au Québec.\nElle économise **pour acheter** une voiture.\nJ'étudie le soir **pour améliorer** mon français.\n这是说明动机和计划最简单的方法，比如别人问你为什么移民、为什么学法语。pour 后面也可以接名词，意思是“为了；给”：pour mon travail、pour ma famille。再看两个例子：Il travaille beaucoup **pour aider** sa famille. Nous partons tôt **pour visiter** la vieille ville de Québec.\n\n**用原形，不用变位动词**\n汉语说“我学法语是为了**工作**”，“工作”本来就没有变化，所以中国学生一般不会变位，但常常会多加一个主语：pour je travaille ✗。主语相同时，pour 后面只放**动词原形**，不重复主语：Je vais à la bibliothèque **pour étudier**（不是 pour j'étudie，也不是 pour étudie）。如果是代词式动词，代词要跟句子的主语一致，放在原形前面：Je pars **pour m'installer** à Québec. Nous déménageons **pour nous installer** ici.\n\n**否定：pour ne pas + 原形**\n表示否定的目的（“免得……”“为了不……”），**ne pas** 两个词连在一起，**放在原形前面**；这和变位动词不同，变位动词是 ne 和 pas 夹住动词：\nJe pars tôt **pour ne pas** être en retard.（我早点出发，免得迟到。）\nJe prends des notes **pour ne pas** oublier.\n所以 pour n'oublier pas 和 pour pas ne oublier 都是错的。宾语代词也放在原形前面：pour **le** voir、pour **lui** parler。\n\n**pour 还是 parce que？**\n回答“Pourquoi … ?”有两种方式：\n**Pour** + 原形 → 目的：Pour vivre en français.\n**Parce que** + 完整的句子（主语 + 变位动词）→ 原因：Parce que j'ai trouvé un emploi.\n汉语“为了”和“因为”分得很清楚，法语也一样。简单判断法：看后面一个词。如果是原形（vivre、travailler），用 pour；如果是主语加变位动词（j'ai、elle aime），用 parce que。所以 Pour j'ai trouvé ✗ 和 Parce que vivre ✗ 都错。donc 表示结果（所以），不表示目的。",
+      "table": [
+        [
+          "Pourquoi apprenez-vous le français ?",
+          "Pour travailler au Québec.",
+          "为了在魁北克工作（目的）。"
+        ],
+        [
+          "Pourquoi pars-tu ?",
+          "Parce que j'ai trouvé un emploi.",
+          "因为我找到了工作（原因）。"
+        ],
+        [
+          "J'économise",
+          "pour acheter un billet.",
+          "我存钱是为了买票。"
+        ],
+        [
+          "Je pars tôt",
+          "pour ne pas être en retard.",
+          "我早点出发，免得迟到。"
+        ],
+        [
+          "Je pars",
+          "pour m'installer à Québec.",
+          "我出发去魁北克市定居。"
+        ],
+        [
+          "Nous partons",
+          "pour nous installer à Québec.",
+          "我们出发去魁北克市定居。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'étudie tous les soirs pour réussir le test.",
+          "fa": "我每天晚上学习，为了通过考试。"
+        },
+        {
+          "fr": "Elle économise pour acheter une voiture.",
+          "fa": "她存钱是为了买车。"
+        },
+        {
+          "fr": "Elle a choisi Ottawa pour être près de sa sœur.",
+          "fa": "她选择了渥太华，为了离姐姐近一些。"
+        },
+        {
+          "fr": "Je vais à Montréal pour m'installer près de mon frère.",
+          "fa": "我去蒙特利尔，为了在我哥哥附近定居。"
+        },
+        {
+          "fr": "Je prends des notes pour ne pas oublier.",
+          "fa": "我记笔记，免得忘记。"
+        },
+        {
+          "fr": "Pourquoi choisissez-vous le Québec ? — Pour vivre en français.",
+          "fa": "您为什么选择魁北克？——为了用法语生活。"
+        },
+        {
+          "fr": "Il faut un dossier complet pour déposer une demande.",
+          "fa": "提交申请需要一份完整的材料。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'apprends le français pour ___ au Québec.",
+          "answer": "travailler",
+          "options": [
+            "travaille",
+            "travailler",
+            "travaillé",
+            "je travaille"
+          ],
+          "fa": "我学法语是为了在魁北克工作。",
+          "why": "pour 后面用动词原形，不用变位动词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle économise ___ acheter une voiture.",
+          "answer": "pour",
+          "options": [
+            "parce que",
+            "par",
+            "pour",
+            "donc"
+          ],
+          "fa": "她存钱是为了买车。",
+          "why": "目的用 pour + 动词原形表示。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je vais à la bibliothèque pour j'étudie.",
+            "Je vais à la bibliothèque pour étudier.",
+            "Je vais à la bibliothèque pour étudie."
+          ],
+          "answer": 1,
+          "why": "pour + 动词原形（étudier），不重复主语。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je pars tôt pour ne ___ être en retard.",
+          "answer": "pas",
+          "options": [
+            "pas",
+            "rien",
+            "personne"
+          ],
+          "fa": "我早点出发，免得迟到。",
+          "why": "原形的否定：ne pas 连在一起放在原形前面。"
+        },
+        {
+          "type": "choice",
+          "q": "“免得忘记”怎么说？",
+          "options": [
+            "pour ne pas oublier",
+            "pour n'oublier pas",
+            "pour pas ne oublier"
+          ],
+          "answer": 0,
+          "why": "ne pas 连在一起，放在原形前面：pour ne pas oublier。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Pourquoi as-tu choisi Québec ? ___ vivre en français.",
+          "answer": "Pour",
+          "options": [
+            "Parce que",
+            "Si",
+            "Pour",
+            "Donc"
+          ],
+          "fa": "你为什么选择魁北克市？为了用法语生活。",
+          "why": "后面是原形（vivre），所以用 pour；parce que 后面必须是完整的句子。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Pourquoi pars-tu ? ___ j'ai trouvé un emploi à Gatineau.",
+          "answer": "Parce que",
+          "options": [
+            "Pour",
+            "Parce que",
+            "Par"
+          ],
+          "fa": "你为什么要走？因为我在加蒂诺找到了工作。",
+          "why": "后面是有主语和变位动词的完整句子，所以用 parce que。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous déménageons pour ___ installer près de l'école.",
+          "answer": "nous",
+          "options": [
+            "se",
+            "nous",
+            "s'",
+            "nos"
+          ],
+          "fa": "我们搬家是为了住在学校附近。",
+          "why": "代词式动词的代词要和主语（nous）一致：pour nous installer。"
+        },
+        {
+          "type": "order",
+          "fr": "J'étudie le soir pour améliorer mon français.",
+          "fa": "我晚上学习，为了提高法语。"
+        },
+        {
+          "type": "order",
+          "fr": "Il travaille beaucoup pour aider sa famille.",
+          "fa": "他努力工作，为了帮助家人。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'apprends le français pour je travaille au Québec.",
+          "right": "J'apprends le français pour travailler au Québec.",
+          "why": "pour 后面用动词原形，不重复主语。"
+        },
+        {
+          "wrong": "Je prends des notes pour n'oublier pas.",
+          "right": "Je prends des notes pour ne pas oublier.",
+          "why": "原形的否定：ne pas 连在一起放在原形前面。"
+        },
+        {
+          "wrong": "Pourquoi tu pars ? Pour j'ai trouvé un emploi.",
+          "right": "Pourquoi tu pars ? Parce que j'ai trouvé un emploi.",
+          "why": "完整的句子（主语 + 动词）前面用 parce que，不用 pour。"
+        },
+        {
+          "wrong": "Nous déménageons pour s'installer ici.",
+          "right": "Nous déménageons pour nous installer ici.",
+          "why": "代词式动词的代词要跟句子主语一致：nous。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Parlez-moi de vos projets",
+      "fa": "谈谈您的计划"
+    },
+    "context": "在新移民服务中心，Lina 和她的顾问 Gagnon 女士谈自己的移民和工作计划。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Mme Gagnon",
+        "fr": "Bonjour madame Wang. Parlez-moi de vos projets. Pourquoi avez-vous choisi le Québec ?",
+        "fa": "您好，王女士。谈谈您的计划吧。您为什么选择了魁北克？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bonjour. J'ai choisi le Québec pour vivre en français et pour travailler comme ingénieure.",
+        "fa": "您好。我选择魁北克是为了用法语生活，并且当工程师。"
+      },
+      {
+        "s": "A",
+        "name": "Mme Gagnon",
+        "fr": "Très bien. Qu'est-ce que vous ferez si vous ne trouvez pas d'emploi tout de suite ?",
+        "fa": "很好。如果您没能马上找到工作，您会怎么做？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Si je ne trouve rien à Montréal, je chercherai dans une autre région, à Sherbrooke ou à Québec.",
+        "fa": "如果在蒙特利尔找不到，我就去别的地区找，舍布鲁克或者魁北克市。"
+      },
+      {
+        "s": "A",
+        "name": "Mme Gagnon",
+        "fr": "Et l'hiver ? Le climat ne vous fait pas peur ?",
+        "fa": "冬天呢？这里的气候不让您害怕吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Non ! Le premier hiver était difficile, mais maintenant, j'adore la neige. Et s'il y a une tempête, je resterai chez moi avec un bon thé !",
+        "fa": "不怕！第一个冬天很难熬，但现在我很喜欢雪。如果有暴风雪，我就泡杯好茶待在家里！"
+      },
+      {
+        "s": "A",
+        "name": "Mme Gagnon",
+        "fr": "Parlons de vos démarches. Avez-vous déjà demandé la résidence permanente ?",
+        "fa": "说说您的手续吧。您已经申请永久居留了吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Pas encore. Je dois d'abord passer un test de français. Si j'obtiens un bon résultat en juin, je déposerai ma demande cet été.",
+        "fa": "还没有。我得先参加法语考试。如果六月成绩好，我今年夏天就递交申请。"
+      },
+      {
+        "s": "A",
+        "name": "Mme Gagnon",
+        "fr": "Parfait. Pour vous préparer, nous offrons un atelier gratuit tous les mardis soir. Voulez-vous vous inscrire ?",
+        "fa": "太好了。为了帮您准备，我们每周二晚上有免费工作坊。您想报名吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui, avec plaisir ! Je ferai tout pour réussir.",
+        "fa": "想，非常乐意！为了成功，我什么都愿意做。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 为什么选择了魁北克？",
+        "options": [
+          "因为她的家人住在那里",
+          "为了用法语生活并当工程师",
+          "因为那里气候温和"
+        ],
+        "answer": 1,
+        "why": "对话里说：“pour vivre en français et pour travailler comme ingénieure”。"
+      },
+      {
+        "q": "如果 Lina 在蒙特利尔找不到工作，她会怎么做？",
+        "options": [
+          "去别的地区找工作",
+          "回中国",
+          "换一个职业"
+        ],
+        "answer": 0,
+        "why": "对话里说：“Si je ne trouve rien à Montréal, je chercherai dans une autre région”。"
+      },
+      {
+        "q": "Lina 什么时候递交永久居留申请？",
+        "options": [
+          "她已经递交了",
+          "六月，考试之前",
+          "夏天，如果考试成绩好的话"
+        ],
+        "answer": 2,
+        "why": "对话里说：“Si j'obtiens un bon résultat en juin, je déposerai ma demande cet été”。"
+      },
+      {
+        "q": "Gagnon 女士向 Lina 推荐了什么？",
+        "options": [
+          "一门周末的收费课程",
+          "每周二晚上的免费工作坊",
+          "一份在舍布鲁克的工作"
+        ],
+        "answer": 1,
+        "why": "对话里说：“nous offrons un atelier gratuit tous les mardis soir”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Quelle ville choisir ?",
+      "fa": "该选哪座城市？"
+    },
+    "kind": "forum",
+    "fr": "FORUM DES NOUVEAUX ARRIVANTS\n\nQuestion de Wei : Je suis informaticien à Shanghai et je veux immigrer au Canada. Quelle ville choisir ?\n\nRéponse de Lina_W : Bonjour Wei ! Tout dépend de vos projets. Si vous voulez vivre en français, vous aimerez Montréal ou Québec. Montréal est une grande ville avec beaucoup d'emplois en informatique, mais, à mon avis, la vie y est plus chère. Québec est plus petite et plus tranquille, mais l'hiver y est plus long. Si vous préférez un climat doux, vous serez plus heureux à Vancouver : il y pleut souvent, mais il neige rarement. Là-bas, il faut bien parler anglais pour travailler. Pour bien choisir, venez d'abord visiter le pays !",
+    "fa": "新移民论坛\n\nWei 的问题：我在上海做计算机工程师，想移民加拿大。该选哪座城市？\n\nLina_W 的回答：你好，Wei！一切都取决于你的计划。如果你想用法语生活，你会喜欢蒙特利尔或魁北克市。蒙特利尔是大城市，计算机领域的工作很多，不过在我看来，那里的生活更贵。魁北克市更小、更安静，但冬天更长。如果你更喜欢温和的气候，在温哥华你会更开心：那里经常下雨，但很少下雪。在那里，要工作就得说好英语。为了选对城市，先来这个国家看看吧！",
+    "questions": [
+      {
+        "q": "Wei 想知道什么？",
+        "options": [
+          "怎么拿签证",
+          "住在哪座城市",
+          "怎么学法语"
+        ],
+        "answer": 1,
+        "why": "他问：“Quelle ville choisir ?”。"
+      },
+      {
+        "q": "在 Lina 看来，蒙特利尔对 Wei 有什么好处？",
+        "options": [
+          "计算机领域的工作很多",
+          "生活便宜",
+          "冬天短"
+        ],
+        "answer": 0,
+        "why": "原文是“une grande ville avec beaucoup d'emplois en informatique”。Lina 还说那里的生活更贵。"
+      },
+      {
+        "q": "关于温哥华，哪一句是对的？",
+        "options": [
+          "冬天比魁北克市更长",
+          "是一座说法语的城市",
+          "经常下雨，但很少下雪"
+        ],
+        "answer": 2,
+        "why": "原文是：“il y pleut souvent, mais il neige rarement”。"
+      },
+      {
+        "q": "Lina 最后的建议是什么？",
+        "options": [
+          "先学英语",
+          "先来这个国家看看",
+          "马上去温哥华"
+        ],
+        "answer": 1,
+        "why": "原文是：“Pour bien choisir, venez d'abord visiter le pays !”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "复习：鼻化元音和 u / ou / eu",
+    "explain": "这两组音最让中国学生头疼：\n\n**1）三个鼻化元音。** 气流同时从鼻子出来，n 或 m **不发音**，也不像汉语的 an、ang 那样收一个 -n 或 -ng 的尾巴：\n**an / en** → blanc、temps（嘴张大，接近“昂”但不收 ng）\n**on** → bon、projet important（嘴唇撮圆）\n**in / ain / un** → vin、demain、un（嘴角向两边拉）\n如果 n 或 m 后面跟着元音，或者又跟一个 n / m，就不再是鼻化音：i**mm**igrer、a**nn**ée、u**ne**。\n\n**2）u / ou / eu。**\n**ou** = 汉语的“乌”：vous、doux\n**u** = 汉语拼音的 ü（“鱼”）：tu、rue\n**eu** = 发“鹅”的舌位，再把嘴唇撮圆：deux、heureux\n成对连着练：tu / tout、vu / vous、deux / doux。",
+    "examples": [
+      {
+        "fr": "un bon vin blanc",
+        "fa": "连续四个鼻化元音；一个 n 都听不到"
+      },
+      {
+        "fr": "Mon projet est important.",
+        "fa": "mon 里的 on，important 里的 im / an 都是鼻化音"
+      },
+      {
+        "fr": "immigrer, une année",
+        "fa": "不是鼻化音：immigrer 读 i-mi-gré，une 读 u-ne，année 读 a-né"
+      },
+      {
+        "fr": "Tu as vu la rue ? Et vous ?",
+        "fa": "tu、vu、rue 是 u（像 ü）——vous 是 ou（像“乌”）"
+      },
+      {
+        "fr": "deux hivers très doux",
+        "fa": "deux 是 eu（圆唇的“鹅”），doux 是 ou（“乌”）"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "介绍你移民或在加拿大生活的计划：想住在哪里、为什么选那里、下一步打算做什么。至少写两个带 si 的句子，并用两次 pour + 动词原形。",
+    "minWords": 55,
+    "model": "Mon projet est d'immigrer au Canada avec ma famille. J'ai choisi le Québec pour vivre en français et pour offrir un bel avenir à mes enfants. J'étudie le français tous les soirs pour réussir le test. Si j'obtiens un bon résultat, je déposerai ma demande de résidence permanente. Si tout va bien, nous nous installerons à Québec dans deux ans. L'hiver est long, mais la qualité de vie est excellente.",
+    "checklist": [
+      "我说了想住在哪里以及原因",
+      "我至少用了两次 pour + 动词原形",
+      "我至少写了两个 si + 现在时，将来时 的句子（si 后面没有用将来时）",
+      "我写了一句关于气候或生活质量的话"
+    ]
+  },
+  "speaking": {
+    "prompt": "回答这个问题：“Pourquoi voulez-vous vivre au Canada et quels sont vos projets ?”说出你的理由、选择的城市和接下来的计划。",
+    "model": "Je veux m'installer au Canada pour travailler comme infirmière et pour vivre dans un pays tranquille. J'ai choisi Montréal parce que c'est une ville francophone. Si je réussis mon test de français cette année, je déposerai ma demande. Si je trouve un emploi, j'achèterai un appartement. J'espère obtenir la citoyenneté un jour.",
+    "hints": [
+      "Je veux m'installer à ... pour ...",
+      "J'ai choisi ... parce que ...",
+      "Si je réussis ..., je ...",
+      "J'espère ..."
+    ]
+  },
+  "tefTip": "si + 现在时，将来时 这个句型在 TEF Canada 口试 B 部分（说服朋友）里特别有用：“Si tu viens, tu verras …”。pour + 动词原形则是写作里表达目的最简单的方法。只要记住：si 后面绝不用将来时。"
+}

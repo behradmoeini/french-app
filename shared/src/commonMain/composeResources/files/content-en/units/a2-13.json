@@ -1,0 +1,249 @@
+{
+  "id": "a2-13",
+  "level": "A2",
+  "order": 13,
+  "emoji": "💬",
+  "title": {
+    "fr": "Les relations",
+    "fa": "Relationships: character and feelings",
+    "en": "Character and feelings"
+  },
+  "goals": [
+    "Describe someone's personality and my own feelings",
+    "Tell how I met someone, argued or made up (reflexive verbs in the passé composé)",
+    "Add emphasis with moi, lui, eux and give causes and results with parce que, donc and alors"
+  ],
+  "vocab": [
+    {"fr": "le caractère", "fa": "personality; temperament", "en": "personality; temperament", "pos": "n", "g": "m",
+     "ex": {"fr": "Mon père a un caractère difficile.", "fa": "My father has a difficult temperament."},
+     "note": "False friend: a character in a film or book is un personnage, not un caractère."},
+    {"fr": "gentil", "fa": "kind; nice", "en": "kind; nice", "pos": "adj",
+     "ex": {"fr": "Mes voisins sont très gentils avec moi.", "fa": "My neighbours are very kind to me."},
+     "note": "Not \"gentle\": it means kind. Final l silent: \"zhan-TEE\". Feminine: gentille (\"zhan-TEE-y\")."},
+    {"fr": "sympathique", "fa": "nice; friendly; likeable", "en": "nice; friendly", "pos": "adj",
+     "ex": {"fr": "Notre nouvelle collègue est très sympathique.", "fa": "Our new colleague is very nice."},
+     "note": "False friend: it means likeable, not \"sympathetic\" (that is compréhensif). Informal: sympa."},
+    {"fr": "timide", "fa": "shy", "en": "shy", "pos": "adj",
+     "ex": {"fr": "Au début, j'étais timide en classe.", "fa": "At first, I was shy in class."}},
+    {"fr": "généreux", "fa": "generous", "en": "generous", "pos": "adj",
+     "ex": {"fr": "Ma grand-mère est généreuse avec tout le monde.", "fa": "My grandmother is generous with everyone."},
+     "note": "Feminine: généreuse."},
+    {"fr": "têtu", "fa": "stubborn", "en": "stubborn", "pos": "adj",
+     "ex": {"fr": "Mon fils est têtu comme son père.", "fa": "My son is stubborn like his father."}},
+    {"fr": "bavard", "fa": "talkative; chatty", "en": "talkative", "pos": "adj",
+     "ex": {"fr": "Léa est bavarde : elle parle tout le temps.", "fa": "Léa is chatty: she talks all the time."},
+     "note": "Feminine: bavarde (the d is then pronounced)."},
+    {"fr": "heureux", "fa": "happy", "en": "happy", "pos": "adj",
+     "ex": {"fr": "Je suis heureuse de vivre à Montréal.", "fa": "I'm happy to live in Montreal."},
+     "note": "Feminine: heureuse. The eu sound is the one in deux: round your lips and say \"uh\"."},
+    {"fr": "triste", "fa": "sad", "en": "sad", "pos": "adj",
+     "ex": {"fr": "Il est triste parce que son ami est parti.", "fa": "He's sad because his friend has left."}},
+    {"fr": "fâché", "fa": "angry; upset", "en": "angry; upset", "pos": "adj",
+     "ex": {"fr": "Tu es encore fâché contre moi ?", "fa": "Are you still angry with me?"},
+     "note": "Angry with someone = fâché contre quelqu'un (not avec)."},
+    {"fr": "inquiet", "fa": "worried", "en": "worried", "pos": "adj",
+     "ex": {"fr": "Ma mère est inquiète quand je voyage seule.", "fa": "My mother is worried when I travel alone."},
+     "note": "Feminine: inquiète (the t is then pronounced). Not \"quiet\": it means worried."},
+    {"fr": "déçu", "fa": "disappointed", "en": "disappointed", "pos": "adj",
+     "ex": {"fr": "Je suis déçu, le film était nul.", "fa": "I'm disappointed, the film was rubbish."},
+     "note": "False friend: déçu is not \"deceived\", and la déception means disappointment, not deception (that is la tromperie)."},
+    {"fr": "fier", "fa": "proud", "en": "proud", "pos": "adj",
+     "ex": {"fr": "Mes parents sont fiers de moi.", "fa": "My parents are proud of me."},
+     "note": "Final r pronounced: \"fyair\". Feminine: fière. Proud of = fier de."},
+    {"fr": "jaloux", "fa": "jealous", "en": "jealous", "pos": "adj",
+     "ex": {"fr": "Son copain est un peu jaloux.", "fa": "Her boyfriend is a bit jealous."},
+     "note": "Feminine: jalouse."},
+    {"fr": "le copain", "fa": "friend; boyfriend", "en": "friend; boyfriend", "pos": "n", "g": "m",
+     "ex": {"fr": "Elle habite avec son copain depuis un an.", "fa": "She has lived with her boyfriend for a year."},
+     "note": "Feminine: la copine. With mon / ma it usually means boyfriend / girlfriend; un copain is just a friend."},
+    {"fr": "s'entendre", "fa": "to get along", "en": "to get along", "pos": "v",
+     "ex": {"fr": "Je m'entends bien avec mes collègues.", "fa": "I get along well with my colleagues."},
+     "note": "Not \"to attend\" or \"to hear oneself\" here: s'entendre bien avec = to get on well with."},
+    {"fr": "se disputer", "fa": "to argue; to quarrel", "en": "to argue", "pos": "v",
+     "ex": {"fr": "Ils se sont disputés hier soir.", "fa": "They argued last night."}},
+    {"fr": "s'excuser", "fa": "to apologize", "en": "to apologize", "pos": "v",
+     "ex": {"fr": "Je me suis excusé tout de suite.", "fa": "I apologized right away."}},
+    {"fr": "se réconcilier", "fa": "to make up; to reconcile", "en": "to make up", "pos": "v",
+     "ex": {"fr": "Heureusement, nous nous sommes réconciliés.", "fa": "Fortunately, we made up."}},
+    {"fr": "tomber amoureux", "fa": "to fall in love", "en": "to fall in love", "pos": "expr",
+     "ex": {"fr": "Il est tombé amoureux d'une collègue.", "fa": "He fell in love with a colleague."},
+     "note": "Feminine: tomber amoureuse. In love with = amoureux de (not avec). Conjugated with être."},
+    {"fr": "honnête", "fa": "honest", "en": "honest", "pos": "adj",
+     "ex": {"fr": "C'est une personne honnête et très gentille.", "fa": "She's an honest and very kind person."},
+     "note": "Silent h, as in English \"honest\": \"o-NET\"."},
+    {"fr": "parce que", "fa": "because", "en": "because", "pos": "conj",
+     "ex": {"fr": "Je suis content parce que tu es là.", "fa": "I'm happy because you're here."},
+     "note": "Before a vowel: parce qu'il, parce qu'elle."},
+    {"fr": "donc", "fa": "so; therefore", "en": "so; therefore", "pos": "conj",
+     "ex": {"fr": "Il était fatigué, donc il est resté chez lui.", "fa": "He was tired, so he stayed home."},
+     "note": "Final c pronounced: \"donk\"."},
+    {"fr": "alors", "fa": "so; then", "en": "so; then", "pos": "adv",
+     "ex": {"fr": "Elle ne répondait pas, alors je suis parti.", "fa": "She wasn't answering, so I left."},
+     "note": "More common than donc in speech. Final s silent: \"a-LOR\"."}
+  ],
+  "phrases": [
+    {"fr": "Je m'entends bien avec lui.", "fa": "I get along well with him.", "en": "I get along well with him."},
+    {"fr": "On s'est rencontrés au travail.", "fa": "We met at work.", "en": "We met at work."},
+    {"fr": "Nous nous sommes disputés hier.", "fa": "We argued yesterday.", "en": "We argued yesterday."},
+    {"fr": "Je me suis excusé tout de suite.", "fa": "I apologized right away.", "en": "I apologized right away."},
+    {"fr": "Tu es fâché contre moi ?", "fa": "Are you angry with me?", "en": "Are you angry with me?"},
+    {"fr": "Ce n'est pas grave.", "fa": "It doesn't matter. / No worries.", "en": "It doesn't matter."},
+    {"fr": "Moi aussi, je suis triste.", "fa": "I'm sad too.", "en": "I'm sad too."},
+    {"fr": "Moi non plus, je ne comprends pas.", "fa": "I don't understand either.", "en": "I don't understand either."},
+    {"fr": "Je suis fier de toi.", "fa": "I'm proud of you.", "en": "I'm proud of you."},
+    {"fr": "Elle est triste parce qu'il est parti.", "fa": "She is sad because he left.", "en": "She is sad because he left."},
+    {"fr": "Qu'est-ce qu'il y a ?", "fa": "What's the matter?", "en": "What's the matter?"},
+    {"fr": "Je me sens bien ici.", "fa": "I feel good here.", "en": "I feel good here."}
+  ],
+  "grammar": [
+    {
+      "title": {"fr": "Les verbes pronominaux au passé composé", "fa": "Reflexive (pronominal) verbs in the passé composé"},
+      "explain": "**Reflexive verbs always take être**\nVerbs with se (se lever, se disputer, s'excuser, se réconcilier, s'entendre) are **always conjugated with être** in the passé composé, never with avoir. Even a verb like rencontrer, which takes avoir on its own (j'ai rencontré Paul), switches to être when it gets se: nous nous sommes rencontrés. The order is:\nsubject + **pronoun** (me / te / se / nous / vous / se) + **être** + past participle\nJe **me suis** levé. Il **s'est** levé.\nNous **nous sommes** mariés. Ils **se sont** disputés.\nEnglish often has no pronoun here (\"we argued\", \"they met\"), but French needs it every time.\n\n**Elision and pronoun position**\nme, te and se shorten before a vowel. Since es and est begin with a vowel, you write: tu **t'es** entendu, il **s'est** excusé, elle **s'est** fâchée. But they don't shorten before suis and sommes: je **me suis**, nous **nous sommes**. The pronoun always comes **before the auxiliary**, never after it: Je suis me levé ✗ → Je **me suis** levé ✓. So it's tu t'es, not tu t'as and not tu te suis.\n\n**Agreement of the past participle**\nBecause the auxiliary is être, the past participle usually **agrees** with the subject, like an adjective:\nfeminine singular subject → **-e**: Elle s'est **fâchée**.\nmasculine or mixed plural → **-s**: Mes parents se sont **rencontrés**.\nfeminine plural → **-es**: Léa et Marie se sont **réconciliées**.\nWith je, tu, nous and vous, the ending depends on who is meant: Je me suis levé (a man) / Je me suis levée (a woman). These letters are usually silent, but you must write them.\n\n**Negatives, \"each other\" and the classic mistake**\nIn the negative, ne goes before the pronoun and pas after the auxiliary: Je **ne** me suis **pas** excusé. Nous **ne** nous sommes **pas** disputés. With a plural subject many of these verbs mean \"each other\": Ils se sont rencontrés (they met each other). The classic English-speaker mistake is using avoir because English says \"I have apologized\" (J'ai me excusé ✗), or dropping the second pronoun because English has none (Nous sommes disputés ✗). Both pronouns are needed: **Nous nous** sommes disputés ✓.",
+      "table": [
+        ["je me suis excusé(e)", "I apologized"],
+        ["tu t'es excusé(e)", "you apologized"],
+        ["il s'est excusé / elle s'est excusée", "he / she apologized"],
+        ["nous nous sommes excusé(e)s", "we apologized"],
+        ["vous vous êtes excusé(e)(s)", "you apologized"],
+        ["ils se sont excusés / elles se sont excusées", "they apologized"],
+        ["elle s'est fâchée", "she got angry (woman: -e)"],
+        ["Léa et Marie se sont réconciliées", "they made up (several women: -es)"],
+        ["je ne me suis pas excusé(e)", "I didn't apologize"]
+      ],
+      "examples": [
+        {"fr": "Sarah et Hugo se sont rencontrés au cours de français.", "fa": "Sarah and Hugo met in French class."},
+        {"fr": "Ce matin, je me suis levée à six heures.", "fa": "This morning I got up at six (a woman speaking)."},
+        {"fr": "Elle s'est fâchée contre son frère.", "fa": "She got angry with her brother."},
+        {"fr": "Tu t'es bien entendue avec ta nouvelle collègue ?", "fa": "Did you get along well with your new colleague? (to a woman)"},
+        {"fr": "Léa et Marie se sont réconciliées hier.", "fa": "Léa and Marie made up yesterday."},
+        {"fr": "Mes parents se sont mariés à Dublin.", "fa": "My parents got married in Dublin."},
+        {"fr": "Je ne me suis pas disputé avec lui.", "fa": "I didn't argue with him."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Hier, je me ___ levé très tard.", "answer": "suis", "options": ["ai", "suis", "es", "est"], "fa": "Yesterday I got up very late.", "why": "Reflexive verbs take être: je me suis."},
+        {"type": "cloze", "fr": "Elle s'est ___ contre son copain.", "answer": "fâchée", "options": ["fâché", "fâchés", "fâchée", "fâcher"], "fa": "She got angry with her boyfriend.", "why": "The subject is elle, so the past participle adds -e: fâchée."},
+        {"type": "cloze", "fr": "Mes parents se ___ rencontrés à l'université.", "answer": "sont", "options": ["ont", "est", "sont", "sommes"], "fa": "My parents met at university.", "why": "être with a plural subject (ils): se sont."},
+        {"type": "choice", "q": "Which sentence is correct?", "options": ["J'ai me excusé.", "Je me suis excusé.", "Je suis me excusé."], "answer": 1, "why": "The order is je + me + suis + past participle."},
+        {"type": "choice", "q": "Which negative is correct?", "options": ["Nous ne nous sommes pas disputés.", "Nous nous ne sommes pas disputés.", "Nous ne sommes pas nous disputés."], "answer": 0, "why": "ne goes before the pronoun nous and pas after sommes."},
+        {"type": "cloze", "fr": "Léa et Marie se sont ___ après la dispute.", "answer": "réconciliées", "options": ["réconcilié", "réconciliés", "réconciliée", "réconciliées"], "fa": "Léa and Marie made up after the argument.", "why": "The subject is two women (feminine plural), so the participle takes -es: réconciliées."},
+        {"type": "cloze", "fr": "Tu ___ bien entendu avec tes nouveaux collègues ?", "answer": "t'es", "options": ["t'as", "te suis", "t'es", "s'est"], "fa": "Did you get along well with your new colleagues?", "why": "s'entendre takes être, and te shortens before es: tu t'es entendu."},
+        {"type": "cloze", "fr": "Nous nous ___ mariés il y a trois ans.", "answer": "sommes", "options": ["avons", "sommes", "sont", "êtes"], "fa": "We got married three years ago.", "why": "With nous and a reflexive verb: nous nous sommes."},
+        {"type": "order", "fr": "Ils se sont disputés hier soir.", "fa": "They argued last night."},
+        {"type": "order", "fr": "Je ne me suis pas excusé.", "fa": "I didn't apologize."}
+      ],
+      "mistakes": [
+        {"wrong": "J'ai me excusé.", "right": "Je me suis excusé.", "why": "English uses \"have\", but French reflexive verbs take être in the passé composé, with the pronoun before the auxiliary."},
+        {"wrong": "Elle s'est fâché.", "right": "Elle s'est fâchée.", "why": "With être the past participle agrees: a feminine subject adds -e."},
+        {"wrong": "Nous sommes disputés hier.", "right": "Nous nous sommes disputés hier.", "why": "The second pronoun can't be dropped: nous nous sommes."},
+        {"wrong": "Je me ne suis pas excusé.", "right": "Je ne me suis pas excusé.", "why": "ne goes before the pronoun and pas after the auxiliary."}
+      ]
+    },
+    {
+      "title": {"fr": "Moi, toi, lui, eux ; parce que, donc, alors", "fa": "Stressed pronouns; parce que, donc, alors"},
+      "explain": "**moi, toi, lui, eux: stressed pronouns**\nEnglish has \"I\" and \"me\". French separates **je** (the subject, glued to the verb) from **moi** (the free, stressed form). The stressed forms are:\nje → **moi**, tu → **toi**, il → **lui**, elle → **elle**\nnous → **nous**, vous → **vous**, ils → **eux**, elles → **elles**\nHere lui is only for a man; for a woman say elle. These pronouns are never the subject of a verb on their own: Moi suis triste ✗ → Je suis triste ✓.\n\n**Where do stressed pronouns go?**\nFour main places:\n1) **After a preposition**: avec **lui**, chez **eux**, pour **toi** (never avec il or chez ils), just like English \"with him\", not \"with he\".\n2) **For emphasis**, before the subject, where English would stress the word with your voice: **Moi**, je préfère rester (I'd rather stay). **Lui**, il part.\n3) **Without a verb**, alone or with et, aussi and non plus: Et **toi** ? **Moi** aussi.\n4) **After c'est**: C'est **lui**. C'est **elle**. (It's him. It's her.)\n**Moi aussi** (me too) agrees with a positive sentence and **Moi non plus** (me neither) with a negative one: Je n'aime pas les disputes. — Moi non plus.\n\n**parce que: the cause**\nTo give a **reason** use **parce que** (because). A full clause follows it, answering \"why?\":\nJe suis fatigué **parce que** j'ai mal dormi.\nElle est fâchée **parce que** tu n'as pas appelé.\nLike que, it shortens before a vowel: **parce qu'**il est parti, parce qu'elle est malade. The answer to Pourquoi … ? usually starts with Parce que: Pourquoi tu es triste ? — Parce que mon ami est parti.\n\n**donc and alors: the result**\nTo give a **result** use **donc** or **alors** (so, therefore):\nJe suis fatigué, **donc** je reste à la maison.\nIl ne m'a pas invité, **alors** je ne suis pas allé à sa fête.\nThe order is reversed: after parce que comes the **cause**, after donc and alors the **result**. Simple test: if the next clause answers \"why?\" → parce que; if it answers \"so what happened?\" → donc or alors. alors is more common in speech; donc is slightly more formal.",
+      "table": [
+        ["je → moi", "avec moi", "with me"],
+        ["tu → toi", "pour toi", "for you"],
+        ["il → lui", "chez lui", "at his place"],
+        ["elle → elle", "sans elle", "without her"],
+        ["nous → nous", "avec nous", "with us"],
+        ["vous → vous", "chez vous", "at your place"],
+        ["ils → eux", "chez eux", "at their place"],
+        ["elles → elles", "avec elles", "with them (women)"],
+        ["Moi aussi. / Moi non plus.", "Me too. / Me neither."],
+        ["parce que / parce qu'", "cause (because)", "Je reste parce que je suis fatigué."],
+        ["donc / alors", "result (so)", "Je suis fatigué, donc je reste."]
+      ],
+      "examples": [
+        {"fr": "Moi, je suis calme, mais lui, il est très bavard.", "fa": "I'm calm, but he is very talkative."},
+        {"fr": "Tu viens chez moi ce soir ?", "fa": "Are you coming to my place tonight?"},
+        {"fr": "Mes parents sont gentils ; je m'entends bien avec eux.", "fa": "My parents are kind; I get along well with them."},
+        {"fr": "Je ne suis pas jaloux. — Moi non plus.", "fa": "I'm not jealous. — Me neither."},
+        {"fr": "Elle est fâchée parce que tu n'as pas appelé.", "fa": "She's angry because you didn't call."},
+        {"fr": "Je suis déçue parce qu'il n'a pas appelé.", "fa": "I'm disappointed because he didn't call."},
+        {"fr": "Il pleuvait, donc nous sommes restés chez nous.", "fa": "It was raining, so we stayed at home."},
+        {"fr": "Il était fatigué, alors il est resté à la maison.", "fa": "He was tired, so he stayed home."}
+      ],
+      "drills": [
+        {"type": "cloze", "fr": "Paul est très gentil. Je m'entends bien avec ___.", "answer": "lui", "options": ["il", "lui", "le", "se"], "fa": "Paul is very kind. I get along well with him.", "why": "After a preposition (avec) use the stressed pronoun: lui, not il."},
+        {"type": "cloze", "fr": "Mes parents habitent à Londres. Je vais chez ___ cet été.", "answer": "eux", "options": ["ils", "leur", "eux", "les"], "fa": "My parents live in London. I'm going to their place this summer.", "why": "After chez use a stressed pronoun; for ils it is eux."},
+        {"type": "cloze", "fr": "___, je préfère rester à la maison.", "answer": "Moi", "options": ["Je", "Me", "Moi", "Mon"], "fa": "As for me, I'd rather stay at home.", "why": "For emphasis, the stressed pronoun moi goes before je: Moi, je …"},
+        {"type": "cloze", "fr": "J'adore ce film. Et ___, tu l'aimes ?", "answer": "toi", "options": ["toi", "tu", "te", "ton"], "fa": "I love this film. And you, do you like it?", "why": "After et, with no verb, use the stressed pronoun toi."},
+        {"type": "choice", "q": "Your friend says «Je n'aime pas les disputes». You feel the same. What do you say?", "options": ["Moi aussi.", "Moi non plus.", "Je non plus."], "answer": 1, "why": "After a negative sentence, \"me neither\" is Moi non plus."},
+        {"type": "cloze", "fr": "C'est Julie au téléphone ? Oui, c'est ___.", "answer": "elle", "options": ["la", "il", "elle"], "fa": "Is that Julie on the phone? Yes, it's her.", "why": "After c'est use a stressed pronoun, and Julie is feminine: elle."},
+        {"type": "cloze", "fr": "Je suis fatigué ___ j'ai mal dormi.", "answer": "parce que", "options": ["donc", "parce que", "alors"], "fa": "I'm tired because I slept badly.", "why": "\"I slept badly\" is the cause; parce que introduces the cause."},
+        {"type": "cloze", "fr": "Elle était malade, ___ elle est restée chez elle.", "answer": "donc", "options": ["parce que", "avec", "donc"], "fa": "She was ill, so she stayed home.", "why": "\"She stayed home\" is the result; donc introduces the result."},
+        {"type": "cloze", "fr": "Il ne m'a pas invité, ___ je ne suis pas allé à sa fête.", "answer": "alors", "options": ["alors", "parce que", "chez"], "fa": "He didn't invite me, so I didn't go to his party.", "why": "\"I didn't go\" is the result; alors (or donc) introduces the result."},
+        {"type": "order", "fr": "Elle est triste parce qu'il est parti.", "fa": "She is sad because he left."},
+        {"type": "order", "fr": "Moi aussi, je suis fier de toi.", "fa": "I'm proud of you too."}
+      ],
+      "mistakes": [
+        {"wrong": "Je m'entends bien avec il.", "right": "Je m'entends bien avec lui.", "why": "After a preposition use the stressed pronoun: lui, not il (like \"with him\", not \"with he\")."},
+        {"wrong": "Je vais chez ils.", "right": "Je vais chez eux.", "why": "The stressed form of ils is eux."},
+        {"wrong": "Je n'aime pas les disputes. — Moi aussi.", "right": "Je n'aime pas les disputes. — Moi non plus.", "why": "To agree with a negative sentence say Moi non plus (me neither)."},
+        {"wrong": "Je suis fatigué donc j'ai mal dormi.", "right": "Je suis fatigué parce que j'ai mal dormi.", "why": "\"I slept badly\" is the cause, so you need parce que, not donc."}
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {"fr": "Une dispute entre colocataires", "fa": "An argument between roommates"},
+    "context": "Léa notices that Sarah is a bit down. Sarah tells her she had an argument with her roommate, Chloé, last night.",
+    "lines": [
+      {"s": "A", "name": "Léa", "fr": "Salut Sarah ! Ça va ? Tu as l'air triste aujourd'hui.", "fa": "Hi Sarah! Are you OK? You look sad today."},
+      {"s": "B", "name": "Sarah", "fr": "Bof. Je me suis disputée avec ma colocataire hier soir.", "fa": "Meh. I argued with my roommate last night."},
+      {"s": "A", "name": "Léa", "fr": "Avec Chloé ? Mais vous vous entendez bien, d'habitude ! Qu'est-ce qui s'est passé ?", "fa": "With Chloé? But you usually get along well! What happened?"},
+      {"s": "B", "name": "Sarah", "fr": "Elle a invité six amis à la maison, et moi, je devais étudier. Je me suis fâchée parce qu'ils faisaient trop de bruit.", "fa": "She invited six friends over, and I had to study. I got angry because they were making too much noise."},
+      {"s": "A", "name": "Léa", "fr": "Je te comprends. Et elle, qu'est-ce qu'elle a dit ?", "fa": "I understand. And what did she say?"},
+      {"s": "B", "name": "Sarah", "fr": "Rien ! Elle est allée dans sa chambre, donc je me suis sentie encore plus mal.", "fa": "Nothing! She went to her room, so I felt even worse."},
+      {"s": "A", "name": "Léa", "fr": "Et ce matin, c'était comment ?", "fa": "And how was it this morning?"},
+      {"s": "B", "name": "Sarah", "fr": "Ce matin, elle s'est excusée, et moi aussi. Nous nous sommes réconciliées devant un café.", "fa": "This morning she apologized, and so did I. We made up over a coffee."},
+      {"s": "A", "name": "Léa", "fr": "Tant mieux ! Chloé est un peu têtue, mais elle est très gentille.", "fa": "Good! Chloé is a bit stubborn, but she's very kind."},
+      {"s": "B", "name": "Sarah", "fr": "Oui, c'est vrai. Alors ce soir, je cuisine pour elle !", "fa": "Yes, that's true. So tonight I'm cooking for her!"}
+    ],
+    "questions": [
+      {"q": "Who did Sarah argue with?", "options": ["With Léa", "With her roommate", "With a colleague"], "answer": 1, "why": "We hear: «Je me suis disputée avec ma colocataire hier soir»."},
+      {"q": "Why did Sarah get angry?", "options": ["Because the guests were noisy and she had to study", "Because Chloé didn't invite her to the party", "Because Chloé hadn't cleaned the flat"], "answer": 0, "why": "We hear: «je devais étudier. Je me suis fâchée parce qu'ils faisaient trop de bruit»."},
+      {"q": "Last night, after the argument, what did Chloé do?", "options": ["She apologized", "She left the flat", "She went to her room without a word"], "answer": 2, "why": "Sarah says «Rien ! Elle est allée dans sa chambre». The apology came this morning."},
+      {"q": "What happened this morning?", "options": ["Only Sarah apologized", "They both apologized and made up", "They still aren't speaking"], "answer": 1, "why": "We hear: «elle s'est excusée, et moi aussi. Nous nous sommes réconciliées»."}
+    ]
+  },
+  "reading": {
+    "title": {"fr": "Mon voisin et moi", "fa": "My neighbour and me"},
+    "kind": "forum",
+    "fr": "Sujet : Mon voisin et moi, une belle amitié\n\nQuand je suis arrivée à Montréal, je ne connaissais personne et je me sentais très seule. Un jour, je me suis trompée de porte et j'ai sonné chez mon voisin, Gilles, un retraité de soixante-dix ans. Il a ri, puis il m'a invitée à boire un thé chez lui.\nGilles est bavard et un peu têtu, mais il est très généreux. Moi, je suis plutôt timide, donc il parle pour deux !\nNous nous sommes disputés une seule fois, parce que je ne voulais pas goûter sa poutine. Je me suis excusée, j'ai goûté et j'ai adoré !\nAujourd'hui, nous nous entendons très bien. Grâce à lui, je me sens chez moi ici.\nSarah",
+    "fa": "Topic: My neighbour and me, a lovely friendship\n\nWhen I arrived in Montreal, I didn't know anyone and I felt very lonely. One day I knocked on the wrong door and rang my neighbour's bell: Gilles, a seventy-year-old retiree. He laughed, then invited me in for a cup of tea.\nGilles is chatty and a bit stubborn, but he's very generous. I'm rather shy, so he talks for two!\nWe've argued only once, because I didn't want to taste his poutine. I apologized, I tasted it and I loved it!\nToday we get along very well. Thanks to him, I feel at home here.\nSarah",
+    "questions": [
+      {"q": "How did Sarah meet Gilles?", "options": ["In French class", "She rang his bell by mistake", "Gilles saw her in the street"], "answer": 1, "why": "The text says: «je me suis trompée de porte et j'ai sonné chez mon voisin»."},
+      {"q": "What is Gilles like?", "options": ["Chatty, a bit stubborn, but generous", "Shy and quiet", "Jealous and a bit stubborn"], "answer": 0, "why": "«Gilles est bavard et un peu têtu, mais il est très généreux». The shy one is Sarah herself."},
+      {"q": "Why did they argue once?", "options": ["Because Gilles talked too much", "Because Sarah came home late", "Because Sarah didn't want to taste his poutine"], "answer": 2, "why": "The text says: «parce que je ne voulais pas goûter sa poutine»."},
+      {"q": "How does Sarah feel today?", "options": ["Still very lonely", "She feels at home here", "Annoyed with Gilles"], "answer": 1, "why": "The text says: «Grâce à lui, je me sens chez moi ici»."}
+    ]
+  },
+  "pron": {
+    "title": "Shortened words in speech: y'a, t'es, j'suis",
+    "explain": "In fast, casual speech French speakers swallow some sounds, a bit like English \"gonna\" or \"dunno\". You don't have to speak like this, but you need to **recognize it**:\n\nil y a → **y'a** (\"ya\")\ntu es → **t'es** (\"tay\") / tu as → **t'as** (\"ta\")\nje suis → **j'suis** (\"shwee\") / je sais pas → **j'sais pas** (\"shay pa\")\nThe ne of the negative disappears: c'est pas grave, j'ai pas le temps.\n\nYou may see these forms in friendly text messages, but in writing and in formal situations always use the full form: il y a, tu es, je ne sais pas.",
+    "examples": [
+      {"fr": "Y'a pas de problème.", "fa": "No problem."},
+      {"fr": "T'es fâché ?", "fa": "Are you angry?"},
+      {"fr": "J'suis fatigué.", "fa": "I'm tired."},
+      {"fr": "T'as raison.", "fa": "You're right."}
+    ]
+  },
+  "writing": {
+    "prompt": "Write about a friend or a family member: what their personality is like, how you met or a memory you share (an argument and making up, for example). Use parce que and donc or alors.",
+    "minWords": 50,
+    "model": "Ma meilleure amie s'appelle Emma. Nous nous sommes rencontrées à l'université, à Manchester. Elle est drôle, généreuse et un peu bavarde. Moi, je suis plus timide, donc nous sommes très différentes. Un jour, nous nous sommes disputées parce que j'ai oublié son anniversaire. Je me suis excusée et nous nous sommes réconciliées. Aujourd'hui, nous nous appelons toutes les semaines.",
+    "checklist": [
+      "I used at least three personality adjectives with correct masculine / feminine forms",
+      "I used at least two reflexive verbs in the passé composé with être",
+      "I used parce que and donc or alors",
+      "I used a stressed pronoun (Moi, je … / avec elle / chez lui)"
+    ]
+  },
+  "speaking": {
+    "prompt": "Talk about your brother, sister or best friend: what they're like, why you get along well and what happened the last time you argued.",
+    "model": "Mon frère s'appelle James. Il est gentil et très drôle, mais un peu têtu. Moi, je suis plus calme que lui. Nous nous entendons bien parce que nous aimons les mêmes choses. Hier, nous nous sommes disputés au téléphone, alors je l'ai rappelé et je me suis excusé.",
+    "hints": ["Il / Elle est ..., mais un peu ...", "Moi, je suis plus ... que lui / qu'elle.", "Nous nous entendons bien parce que ...", "Nous nous sommes disputés, alors ..."]
+  },
+  "tefTip": "In the TEF Canada listening test, casual conversations are played at natural speed and are full of short forms like y'a and t'es, so get your ear used to them now. In the writing test, connectors like parce que and donc make your text more coherent."
+}

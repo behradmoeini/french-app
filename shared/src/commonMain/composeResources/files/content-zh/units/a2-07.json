@@ -1,0 +1,997 @@
+{
+  "id": "a2-07",
+  "level": "A2",
+  "order": 7,
+  "emoji": "🎓",
+  "title": {
+    "fr": "Les études",
+    "fa": "学业与未来",
+    "en": "Studies and the future"
+  },
+  "goals": [
+    "能介绍自己的学习经历，询问报名事宜",
+    "能用 futur simple 谈自己的未来计划",
+    "了解魁北克和法国的 cégep、baccalauréat 有什么不同"
+  ],
+  "vocab": [
+    {
+      "fr": "les études",
+      "fa": "学业；（大学）学习",
+      "en": "studies",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je fais mes études à Montréal.",
+        "fa": "我在蒙特利尔读书。"
+      },
+      "note": "表示“学业”时总用复数：faire des études。"
+    },
+    {
+      "fr": "l'école secondaire",
+      "fa": "中学",
+      "en": "high school; secondary school",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma fille est à l'école secondaire.",
+        "fa": "我女儿在上中学。"
+      },
+      "note": "在魁北克中学读五年。法国先读 le collège（初中），再读 le lycée（高中）。假朋友：法国的 collège 是初中，不是英语的 college（大学）！"
+    },
+    {
+      "fr": "le cégep",
+      "fa": "cégep（魁北克大专）",
+      "en": "CEGEP (Québec college)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Après le secondaire, il va aller au cégep.",
+        "fa": "中学毕业后，他要去读 cégep。"
+      },
+      "note": "只有魁北克有：介于中学和大学之间。大学预科两年，职业技术课程三年。"
+    },
+    {
+      "fr": "le baccalauréat",
+      "fa": "学士学位（魁北克）；高中会考文凭（法国）",
+      "en": "bachelor's degree (Québec); high-school diploma (France)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle a un baccalauréat en biologie.",
+        "fa": "她有生物学学士学位。"
+      },
+      "note": "在魁北克是大学学位（口语：le bac）。在法国 le bac 是高中毕业会考，学士学位叫 la licence。"
+    },
+    {
+      "fr": "la maîtrise",
+      "fa": "硕士学位",
+      "en": "master's degree",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je fais une maîtrise en informatique.",
+        "fa": "我在读计算机硕士。"
+      },
+      "note": "魁北克说法；法国叫 le master。"
+    },
+    {
+      "fr": "le doctorat",
+      "fa": "博士学位",
+      "en": "doctorate; PhD",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Son frère fait un doctorat à Québec.",
+        "fa": "他哥哥在魁北克城读博士。"
+      }
+    },
+    {
+      "fr": "le diplôme",
+      "fa": "文凭；学历证书",
+      "en": "diploma; degree",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai un diplôme en comptabilité.",
+        "fa": "我有会计专业文凭。"
+      },
+      "note": "和英语 diploma 同源，但法语里任何学历证书（包括大学学位）都可以叫 diplôme。"
+    },
+    {
+      "fr": "le programme",
+      "fa": "专业；课程项目",
+      "en": "program (of study)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce programme dure trois ans.",
+        "fa": "这个专业要读三年。"
+      }
+    },
+    {
+      "fr": "la session",
+      "fa": "学期",
+      "en": "term; semester",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La session d'hiver commence en janvier.",
+        "fa": "冬季学期一月开始。"
+      },
+      "note": "魁北克说法；法国说 le semestre。"
+    },
+    {
+      "fr": "la formation",
+      "fa": "培训；培训课程",
+      "en": "training; course",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cette formation dure six mois.",
+        "fa": "这个培训为期六个月。"
+      }
+    },
+    {
+      "fr": "le domaine",
+      "fa": "领域",
+      "en": "field; area",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je veux travailler dans le domaine de la santé.",
+        "fa": "我想在医疗领域工作。"
+      }
+    },
+    {
+      "fr": "s'inscrire",
+      "fa": "报名；注册",
+      "en": "to enrol; to register",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais m'inscrire à un cours de français.",
+        "fa": "我要报一个法语班。"
+      },
+      "note": "变位：je m'inscris, nous nous inscrivons。将来时：je m'inscrirai。"
+    },
+    {
+      "fr": "l'inscription",
+      "fa": "报名；注册",
+      "en": "enrolment; registration",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'inscription au cégep commence lundi.",
+        "fa": "cégep 的报名从周一开始。"
+      }
+    },
+    {
+      "fr": "la demande d'admission",
+      "fa": "入学申请",
+      "en": "application for admission",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai envoyé ma demande d'admission hier.",
+        "fa": "我昨天寄出了入学申请。"
+      }
+    },
+    {
+      "fr": "la date limite",
+      "fa": "截止日期",
+      "en": "deadline",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La date limite est le premier mars.",
+        "fa": "截止日期是三月一日。"
+      }
+    },
+    {
+      "fr": "les frais de scolarité",
+      "fa": "学费",
+      "en": "tuition fees",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je paie mes frais de scolarité en septembre.",
+        "fa": "我九月交学费。"
+      },
+      "note": "总是用复数。"
+    },
+    {
+      "fr": "la bourse",
+      "fa": "奖学金；助学金",
+      "en": "scholarship; grant",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle a une bourse pour ses études.",
+        "fa": "她读书有奖学金。"
+      }
+    },
+    {
+      "fr": "le relevé de notes",
+      "fa": "成绩单",
+      "en": "transcript",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il faut envoyer votre relevé de notes.",
+        "fa": "您需要寄送成绩单。"
+      }
+    },
+    {
+      "fr": "passer un examen",
+      "fa": "参加考试",
+      "en": "to take an exam",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je passe un examen de français demain.",
+        "fa": "我明天考法语。"
+      },
+      "note": "假朋友：意思是“参加考试”，不是“通过考试”（英语 pass）。通过考试 = réussir。"
+    },
+    {
+      "fr": "réussir",
+      "fa": "通过（考试）；成功",
+      "en": "to pass; to succeed",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a réussi son examen de français.",
+        "fa": "她通过了法语考试。"
+      },
+      "note": "变位和 finir 一样。"
+    },
+    {
+      "fr": "échouer",
+      "fa": "（考试）没通过；失败",
+      "en": "to fail",
+      "pos": "v",
+      "ex": {
+        "fr": "Il a échoué à l'examen de conduite.",
+        "fa": "他驾照考试没通过。"
+      },
+      "note": "要加 à：échouer à un examen。"
+    },
+    {
+      "fr": "obtenir",
+      "fa": "获得；取得",
+      "en": "to get; to obtain",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai obtenu mon diplôme en 2018.",
+        "fa": "我 2018 年拿到了文凭。"
+      },
+      "note": "变位和 venir 一样：j'obtiens。将来时：j'obtiendrai。"
+    },
+    {
+      "fr": "suivre",
+      "fa": "上（课）；跟随",
+      "en": "to take (a course); to follow",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous suivons un cours du soir.",
+        "fa": "我们在上夜校课程。"
+      },
+      "note": "je suis 既是“我是”，也是“我上（课）”！Je suis un cours de français = 我在上法语课。"
+    },
+    {
+      "fr": "l'avenir",
+      "fa": "未来；前途",
+      "en": "future",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je pense à l'avenir de mes enfants.",
+        "fa": "我在考虑孩子们的未来。"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je voudrais m'inscrire à ce programme.",
+      "fa": "我想报这个专业。",
+      "en": "I'd like to enrol in this program."
+    },
+    {
+      "fr": "Quelle est la date limite ?",
+      "fa": "截止日期是哪天？",
+      "en": "What is the deadline?"
+    },
+    {
+      "fr": "J'ai un diplôme en comptabilité.",
+      "fa": "我有会计专业文凭。",
+      "en": "I have a diploma in accounting."
+    },
+    {
+      "fr": "Je commencerai le cégep en août.",
+      "fa": "我八月开始读 cégep。",
+      "en": "I'll start CEGEP in August."
+    },
+    {
+      "fr": "Quand j'aurai mon diplôme, je chercherai un emploi.",
+      "fa": "等我拿到文凭，我就找工作。",
+      "en": "When I have my diploma, I'll look for a job."
+    },
+    {
+      "fr": "Un jour, je parlerai très bien français.",
+      "fa": "总有一天，我的法语会说得很好。",
+      "en": "One day, I'll speak French very well."
+    },
+    {
+      "fr": "Les cours commenceront dans deux semaines.",
+      "fa": "两周后开课。",
+      "en": "Classes will start in two weeks."
+    },
+    {
+      "fr": "Je passerai l'examen en juin.",
+      "fa": "我六月参加考试。",
+      "en": "I'll take the exam in June."
+    },
+    {
+      "fr": "Qu'est-ce que tu feras l'année prochaine ?",
+      "fa": "你明年打算做什么？",
+      "en": "What will you do next year?"
+    },
+    {
+      "fr": "Vous aurez une réponse en avril.",
+      "fa": "您四月会收到答复。",
+      "en": "You'll have an answer in April."
+    },
+    {
+      "fr": "Je dois envoyer mon relevé de notes ?",
+      "fa": "我需要寄成绩单吗？",
+      "en": "Do I have to send my transcript?"
+    },
+    {
+      "fr": "Bonne chance pour tes examens !",
+      "fa": "祝你考试顺利！",
+      "en": "Good luck with your exams!"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le futur simple : la formation",
+        "fa": "简单将来时 futur simple 的构成"
+      },
+      "explain": "**futur simple 有什么用？**\n到目前为止，你用 **futur proche** 表达将来： Je vais étudier. 现在学 **futur simple** ：一个词就表示将来。中文没有时态，只在动词前加“会、将、要”，动词本身不变；法语却要改变动词词尾。 futur simple 用来说比较远的计划、预测和承诺： L'année prochaine, j'étudierai au cégep. 它在书面语和日常口语里都很常用，在公文、通知和 TEF 考试中更是随处可见。\n\n**构成：不定式 + 词尾**\n规则很简单： **完整的不定式** + 词尾 **-ai 、 -as 、 -a 、 -ons 、 -ez 、 -ont** 。这些词尾几乎就是 avoir 的现在时变位。\nparler → je parler**ai** ， tu parler**as**\ncommencer → je **commencerai**\nfinir → nous **finirons**\n以 **-re** 结尾的动词去掉最后的 e ： prendre → je **prendrai** ； s'inscrire → il **s'inscrira** 。 étudier 这样的动词保留整个不定式： j'**étudierai** （这个 e 要写，但几乎不发音）。将来时的标志永远是词尾前面的那个 **r** 。\n\n**不规则词根**\n几个常用动词有特殊的词根，但词尾不变：\nêtre → **ser-** ： je serai ， tu **seras** ， elle **sera**\navoir → **aur-** ： j'aurai ， tu **auras** ， vous **aurez**\naller → **ir-** ： j'irai ， nous **irons** ， ils **iront**\nfaire → **fer-** ： je ferai ， elle **fera**\npouvoir → **pourr-** ： vous **pourrez** （两个 r ）\nvenir → **viendr-** ， voir → **verr-** ， vouloir → **voudr-** ， devoir → **devr-**\n把这些词根当生词来背，它们非常常用，例如 Je **viendrai** demain. On **verra** bien.\n\n**常见错误**\n第一，词尾要和主语一致： je → -ai ， nous → -ons ， ils → -ont ；所以说 Mes enfants **iront** ，不说 Mes enfants ira 。中文“会去”不分人称，所以中国学生最容易在这里出错。第二，不要把不定式截短： j'étudirai ✗ → j'**étudierai** ✓。第三，不规则动词不能按规则变： vous pouvrez ✗ → vous **pourrez** ✓； j'allerai ✗ → j'**irai** ✓。第四，听和说都要注意： je parlerai （将来，词尾前有 r 音）和 je parlais （过去）不一样。",
+      "table": [
+        [
+          "je",
+          "parlerai",
+          "我将要说"
+        ],
+        [
+          "tu",
+          "parleras",
+          "你将要说"
+        ],
+        [
+          "il / elle / on",
+          "parlera",
+          "他／她／我们将要说"
+        ],
+        [
+          "nous",
+          "parlerons",
+          "我们将要说"
+        ],
+        [
+          "vous",
+          "parlerez",
+          "您／你们将要说"
+        ],
+        [
+          "ils / elles",
+          "parleront",
+          "他们／她们将要说"
+        ],
+        [
+          "-er / -ir：完整的不定式",
+          "je commencerai, j'étudierai, nous finirons"
+        ],
+        [
+          "-re：去掉最后的 e",
+          "je prendrai, il s'inscrira"
+        ],
+        [
+          "être → ser-",
+          "je serai, tu seras, elle sera"
+        ],
+        [
+          "avoir → aur-",
+          "j'aurai, tu auras, vous aurez"
+        ],
+        [
+          "aller → ir-",
+          "j'irai, nous irons, ils iront"
+        ],
+        [
+          "faire → fer-",
+          "je ferai, elle fera"
+        ],
+        [
+          "pouvoir → pourr-",
+          "je pourrai, vous pourrez"
+        ],
+        [
+          "venir / voir / vouloir / devoir",
+          "je viendrai, je verrai, je voudrai, je devrai"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "L'année prochaine, j'étudierai au cégep.",
+          "fa": "明年我将在 cégep 读书。"
+        },
+        {
+          "fr": "Je commencerai ma formation en septembre.",
+          "fa": "我九月开始我的培训。"
+        },
+        {
+          "fr": "Nous finirons nos études en juin.",
+          "fa": "我们六月完成学业。"
+        },
+        {
+          "fr": "Je prendrai un cours de français le soir.",
+          "fa": "我晚上要去上法语课。"
+        },
+        {
+          "fr": "Tu seras un excellent infirmier.",
+          "fa": "你会成为一名出色的护士。"
+        },
+        {
+          "fr": "Vous aurez votre relevé de notes en juillet.",
+          "fa": "您七月会拿到成绩单。"
+        },
+        {
+          "fr": "Mes amis iront à Québec en mai.",
+          "fa": "我的朋友们五月会去魁北克城。"
+        },
+        {
+          "fr": "Demain, il fera froid : prends ton manteau !",
+          "fa": "明天会很冷：带上你的大衣！"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "L'année prochaine, je ___ le cégep.",
+          "answer": "commencerai",
+          "options": [
+            "commenceras",
+            "commencerai",
+            "commencera",
+            "commencerez"
+          ],
+          "fa": "明年我开始读 cégep。",
+          "why": "je 的词尾是 -ai：不定式 + ai → je commencerai。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ nos études en juin.",
+          "answer": "finirons",
+          "options": [
+            "finirons",
+            "finirez",
+            "finiront",
+            "finirai"
+          ],
+          "fa": "我们六月完成学业。",
+          "why": "nous 的词尾是 -ons：nous finirons。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ à l'université en septembre ?",
+          "answer": "seras",
+          "options": [
+            "sera",
+            "serai",
+            "seras",
+            "serez"
+          ],
+          "fa": "你九月会在大学吗？",
+          "why": "être 的将来时词根是 ser-，tu 的词尾是 -as：tu seras。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes enfants ___ à l'école secondaire dans deux ans.",
+          "answer": "iront",
+          "options": [
+            "ira",
+            "irons",
+            "irez",
+            "iront"
+          ],
+          "fa": "我的孩子们两年后上中学。",
+          "why": "aller 的词根是 ir-，mes enfants = ils → ils iront。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ une réponse dans trois semaines.",
+          "answer": "aurez",
+          "options": [
+            "aurez",
+            "aurai",
+            "auront",
+            "aura"
+          ],
+          "fa": "您三周后会收到答复。",
+          "why": "avoir 的词根是 aur-，vous 的词尾是 -ez：vous aurez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ un stage après ses études.",
+          "answer": "fera",
+          "options": [
+            "ferai",
+            "fera",
+            "feront",
+            "feras"
+          ],
+          "fa": "她毕业后会去实习。",
+          "why": "faire 的词根是 fer-，elle 的词尾是 -a：elle fera。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ___ le cours de français du soir.",
+          "answer": "prendrai",
+          "options": [
+            "prendra",
+            "prendrez",
+            "prendrai",
+            "prendront"
+          ],
+          "fa": "我要上晚上的法语课。",
+          "why": "prendre 去掉 e：prendr- + ai → je prendrai。"
+        },
+        {
+          "type": "choice",
+          "q": "pouvoir 的 vous 将来时是哪个？",
+          "options": [
+            "vous pouvrez",
+            "vous pourrez",
+            "vous pouverez"
+          ],
+          "answer": 1,
+          "why": "pouvoir 的不规则词根是 pourr-（两个 r）：vous pourrez。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个拼写是正确的？",
+          "options": [
+            "j'étudirai",
+            "j'étuderai",
+            "j'étudierai"
+          ],
+          "answer": 2,
+          "why": "保留完整的不定式：étudier + ai。这个 e 要写，但几乎不发音。"
+        },
+        {
+          "type": "order",
+          "fr": "Je passerai mon examen en décembre.",
+          "fa": "我十二月参加考试。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'étudirai au cégep.",
+          "right": "J'étudierai au cégep.",
+          "why": "将来时保留完整的不定式：étudier + ai。"
+        },
+        {
+          "wrong": "Vous pouvrez vous inscrire en mai.",
+          "right": "Vous pourrez vous inscrire en mai.",
+          "why": "pouvoir 的将来时词根不规则：pourr-。"
+        },
+        {
+          "wrong": "Mes enfants ira à l'école secondaire.",
+          "right": "Mes enfants iront à l'école secondaire.",
+          "why": "复数主语（ils）要用词尾 -ont；中文“会去”不分单复数，法语要分。"
+        },
+        {
+          "wrong": "J'allerai au cégep l'année prochaine.",
+          "right": "J'irai au cégep l'année prochaine.",
+          "why": "aller 的将来时词根不规则：ir-。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Quand + futur",
+        "fa": "quand + 将来时"
+      },
+      "explain": "**quand + futur ：两边都用将来时**\n谈将来的事时， **quand** （当……的时候）后面的动词也要用 **futur** ，也就是句子两部分都是将来时：\n**Quand j'aurai** mon diplôme, **je chercherai** un emploi.\n（等我拿到文凭，我就找工作。）\n**Quand nous serons** en vacances, **nous irons** à la campagne.\n法语的逻辑很简单：拿文凭这件事还没发生，是将来的事，所以动词也用将来时。两部分的顺序可以互换： Je te téléphonerai **quand j'aurai** les résultats.\n\n**中文和英语的陷阱**\n中文说“等我拿到文凭”，动词没有时态；英语说 when I **get** （现在时）。所以中国学生常在 quand 后面用现在时：\nQuand j'ai mon diplôme, je chercherai un emploi ✗\nQuand j'**aurai** mon diplôme, je chercherai un emploi ✓\nQuand elle **habitera** à Québec, elle s'inscrira à l'université ✓\n简单判断：如果 quand 说的是将来的事，后面的动词就用 futur 。 quand + 现在时只用于习惯： Quand il fait froid, je reste à la maison.\n\n**表示将来的时间词**\n这些词告诉你句子说的是将来： demain 、 bientôt 、 plus tard 、 **un jour** （总有一天）、 **la semaine prochaine** 、 l'année prochaine ，以及 **dans + 时长** ：\n**Dans** deux ans, je finirai ma maîtrise. （ **再过** 两年）\n注意： dans + 时长 = “……之后”（将来）； il y a + 时长 = “……以前”（过去）； depuis + 时长 = “……了”（还在继续）。 la semaine dernière （上周）要和过去时连用，不能配 futur 。\n\n**futur proche 还是 futur simple ？**\n两者都表示将来。很近、几乎确定的事，口语里多用 futur proche ： Je vais m'inscrire demain. 比较远的计划、预测和承诺，用 futur simple 更自然： Un jour, mon frère **sera** médecin. 在表示将来的 quand 后面，一律用 futur simple ： Quand je **serai** grande, je **serai** médecin. 信件和表格里也多用 futur simple ： Vous aurez une réponse bientôt.",
+      "examples": [
+        {
+          "fr": "Quand je serai grande, je serai médecin.",
+          "fa": "等我长大了，我要当医生。"
+        },
+        {
+          "fr": "Je te téléphonerai quand j'aurai les résultats.",
+          "fa": "等我拿到结果，就给你打电话。"
+        },
+        {
+          "fr": "Quand tu auras ton diplôme, tu pourras travailler ici.",
+          "fa": "等你拿到文凭，就可以在这里工作了。"
+        },
+        {
+          "fr": "Quand mes parents arriveront, nous irons au restaurant.",
+          "fa": "等我父母到了，我们就去餐馆。"
+        },
+        {
+          "fr": "Dans deux ans, elle finira sa maîtrise.",
+          "fa": "再过两年，她就读完硕士了。"
+        },
+        {
+          "fr": "Un jour, mon frère sera médecin.",
+          "fa": "总有一天，我哥哥会成为医生。"
+        },
+        {
+          "fr": "Je passerai mon examen la semaine prochaine.",
+          "fa": "我下周参加考试。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Quand tu ___ ton diplôme, tu chercheras un emploi ?",
+          "answer": "auras",
+          "options": [
+            "as",
+            "auras",
+            "avais"
+          ],
+          "fa": "等你拿到文凭，你会找工作吗？",
+          "why": "quand 说的是将来，后面用 futur：quand tu auras。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Quand elle ___ à Québec, elle s'inscrira à l'université.",
+          "answer": "habitera",
+          "options": [
+            "habitera",
+            "habite",
+            "habitait"
+          ],
+          "fa": "等她住到魁北克城，她就去大学报名。",
+          "why": "主句是将来时（s'inscrira），所以 quand 后面也用将来时：habitera。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Quand nous serons en vacances, nous ___ à la campagne.",
+          "answer": "irons",
+          "options": [
+            "allons",
+            "allions",
+            "irons"
+          ],
+          "fa": "等我们放假了，我们就去乡下。",
+          "why": "句子两部分都是将来：quand nous serons … nous irons。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je te téléphonerai quand j'___ les résultats.",
+          "answer": "aurai",
+          "options": [
+            "ai",
+            "aurai",
+            "avais"
+          ],
+          "fa": "等我拿到结果，就给你打电话。",
+          "why": "quand + 将来 → futur：quand j'aurai（不是 j'ai）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ deux ans, je finirai ma maîtrise.",
+          "answer": "Dans",
+          "options": [
+            "Il y a",
+            "Depuis",
+            "Dans"
+          ],
+          "fa": "再过两年，我就读完硕士了。",
+          "why": "“再过……”（将来）= dans + 时长。il y a 表示过去，depuis 表示还在继续的事。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je passerai l'examen ___.",
+          "answer": "la semaine prochaine",
+          "options": [
+            "la semaine dernière",
+            "la semaine prochaine",
+            "hier"
+          ],
+          "fa": "我下周参加考试。",
+          "why": "passerai 是将来时，所以要用表示将来的时间词：la semaine prochaine。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Un jour, mon fils ___ médecin.",
+          "answer": "sera",
+          "options": [
+            "sera",
+            "était",
+            "a été"
+          ],
+          "fa": "总有一天，我儿子会成为医生。",
+          "why": "这里的 Un jour 指将来 → futur：il sera。"
+        },
+        {
+          "type": "choice",
+          "q": "“等我到了加拿大，我就报名上法语课。”法语怎么说？",
+          "options": [
+            "Quand j'arrive au Canada, je m'inscrirai à un cours de français.",
+            "Quand j'arriverai au Canada, je m'inscrirai à un cours de français.",
+            "Quand j'arriverai au Canada, je m'inscris à un cours de français."
+          ],
+          "answer": 1,
+          "why": "法语里两个动词都用 futur：Quand j'arriverai …, je m'inscrirai …"
+        },
+        {
+          "type": "order",
+          "fr": "Quand je serai grande, je serai professeure.",
+          "fa": "等我长大了，我要当老师。"
+        },
+        {
+          "type": "order",
+          "fr": "Dans un an, nous parlerons bien français.",
+          "fa": "再过一年，我们的法语会说得很好。"
+        }
+      ],
+      "table": [
+        [
+          "Quand + futur, futur",
+          "Quand j'aurai mon diplôme, je chercherai un emploi."
+        ],
+        [
+          "futur + quand + futur",
+          "Je te téléphonerai quand j'aurai les résultats."
+        ],
+        [
+          "dans + 时长",
+          "……之后（将来）",
+          "Dans deux ans, je finirai ma maîtrise."
+        ],
+        [
+          "il y a + 时长",
+          "……以前（过去）",
+          "J'ai fini le cégep il y a deux ans."
+        ],
+        [
+          "表示将来的时间词",
+          "demain, bientôt, plus tard, un jour, la semaine prochaine, l'année prochaine"
+        ],
+        [
+          "习惯（不是将来）",
+          "quand + 现在时",
+          "Quand il fait froid, je reste à la maison."
+        ]
+      ],
+      "mistakes": [
+        {
+          "wrong": "Quand j'ai mon diplôme, je chercherai un emploi.",
+          "right": "Quand j'aurai mon diplôme, je chercherai un emploi.",
+          "why": "quand 说的是将来时，后面要用 futur，不能用现在时。"
+        },
+        {
+          "wrong": "Quand j'arriverai au Canada, je m'inscris à un cours de français.",
+          "right": "Quand j'arriverai au Canada, je m'inscrirai à un cours de français.",
+          "why": "句子两部分都是将来的事，所以两个动词都用 futur。"
+        },
+        {
+          "wrong": "Il y a deux ans, je finirai ma maîtrise.",
+          "right": "Dans deux ans, je finirai ma maîtrise.",
+          "why": "“再过……”是 dans + 时长；il y a 是“……以前”。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Au bureau des admissions",
+      "fa": "在招生办公室"
+    },
+    "context": "Lina 想在魁北克重新读书。她来到蒙特利尔一所 cégep 的招生办公室，和顾问谈话。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Bonjour madame. Je voudrais m'inscrire au programme de comptabilité. Qu'est-ce que je dois faire ?",
+        "fa": "您好，女士。我想报会计专业。我该怎么做？"
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "Bonjour. Est-ce que vous avez un diplôme de votre pays ?",
+        "fa": "您好。您有本国的文凭吗？"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Oui, j'ai un baccalauréat en gestion de l'Université de Pékin.",
+        "fa": "有，我有北京大学的管理学学士学位。"
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "Très bien. Vous remplirez la demande d'admission en ligne et vous ajouterez votre relevé de notes.",
+        "fa": "很好。您在网上填写入学申请，再附上成绩单。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "D'accord. Quelle est la date limite ?",
+        "fa": "好的。截止日期是哪天？"
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "Le premier mars. Vous aurez une réponse en avril.",
+        "fa": "三月一日。您四月会收到答复。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Et quand est-ce que les cours commenceront ?",
+        "fa": "那什么时候开课？"
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "La session d'automne commencera à la fin du mois d'août. Quand vous aurez votre réponse, vous choisirez vos cours.",
+        "fa": "秋季学期八月底开始。等您收到答复，就可以选课了。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Parfait. Est-ce que je pourrai suivre des cours du soir ?",
+        "fa": "太好了。我可以上夜间课程吗？"
+      },
+      {
+        "s": "B",
+        "name": "Conseillère",
+        "fr": "Oui, ce programme existe aussi le soir. Bonne chance, madame !",
+        "fa": "可以，这个专业晚上也开。祝您好运，女士！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 想报什么专业？",
+        "options": [
+          "会计",
+          "管理",
+          "法语"
+        ],
+        "answer": 0,
+        "why": "她说：“Je voudrais m'inscrire au programme de comptabilité”。管理（gestion）是她以前的学士专业。"
+      },
+      {
+        "q": "Lina 要在入学申请里附上什么？",
+        "options": [
+          "护照照片",
+          "雇主的信",
+          "成绩单"
+        ],
+        "answer": 2,
+        "why": "顾问说：“vous ajouterez votre relevé de notes”。"
+      },
+      {
+        "q": "什么时候会收到答复？",
+        "options": [
+          "三月一日",
+          "四月",
+          "八月底"
+        ],
+        "answer": 1,
+        "why": "“Vous aurez une réponse en avril”。三月一日是申请截止日期，八月底是开学时间。"
+      },
+      {
+        "q": "Lina 最后问了什么？",
+        "options": [
+          "能不能上夜间课程",
+          "学费是多少",
+          "能不能申请奖学金"
+        ],
+        "answer": 0,
+        "why": "她问：“Est-ce que je pourrai suivre des cours du soir ?”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Portes ouvertes au cégep",
+      "fa": "cégep 开放日"
+    },
+    "kind": "affiche",
+    "fr": "PORTES OUVERTES AU CÉGEP DES ÉRABLES\nSamedi 14 novembre, de 10 h à 15 h\n\nVous finirez bientôt l'école secondaire ? Vous voulez reprendre vos études ? Venez découvrir nos 25 programmes !\n\nPendant la journée, vous pourrez :\n- visiter les classes et les laboratoires ;\n- rencontrer les enseignants et les étudiants ;\n- assister à un cours d'essai à 11 h ou à 13 h.\n\nNos conseillers vous expliqueront la demande d'admission et les bourses. La date limite pour la session d'automne sera le 1er mars.\n\nVous êtes un nouvel arrivant ? Une conseillère vous aidera pour l'équivalence de vos diplômes.\n\nL'entrée est gratuite. Quand vous arriverez, présentez-vous à l'accueil. Nous vous attendrons !",
+    "fa": "枫树 cégep 开放日\n11 月 14 日星期六，10 点至 15 点\n\n您快要中学毕业了吗？您想重返校园吗？欢迎来了解我们的 25 个专业！\n\n当天您可以：\n- 参观教室和实验室；\n- 与老师和学生见面；\n- 在 11 点或 13 点旁听一节体验课。\n\n我们的顾问会为您讲解入学申请和奖学金。秋季学期的申请截止日期为 3 月 1 日。\n\n您是新移民吗？一位顾问会帮助您办理学历认证。\n\n免费入场。到达后请到前台报到。我们等着您！",
+    "questions": [
+      {
+        "q": "这个活动在哪天、几点举行？",
+        "options": [
+          "星期六，10 点到 15 点",
+          "星期日，11 点到 13 点",
+          "3 月 1 日，10 点到 15 点"
+        ],
+        "answer": 0,
+        "why": "“Samedi 14 novembre, de 10 h à 15 h”。3 月 1 日是入学申请的截止日期。"
+      },
+      {
+        "q": "体验课几点开始？",
+        "options": [
+          "10 点和 15 点",
+          "11 点或 13 点",
+          "只有 14 点"
+        ],
+        "answer": 1,
+        "why": "“assister à un cours d'essai à 11 h ou à 13 h”；assister à 意思是“参加、出席”。"
+      },
+      {
+        "q": "顾问会讲解什么？",
+        "options": [
+          "夜间课程的时间表",
+          "门票价格",
+          "入学申请和奖学金"
+        ],
+        "answer": 2,
+        "why": "文中写道：“Nos conseillers vous expliqueront la demande d'admission et les bourses”。"
+      },
+      {
+        "q": "为新移民提供什么帮助？",
+        "options": [
+          "免费法语课",
+          "学历认证方面的帮助",
+          "找工作方面的帮助"
+        ],
+        "answer": 1,
+        "why": "文中写道：“Une conseillère vous aidera pour l'équivalence de vos diplômes”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "je parlerai 还是 je parlais？注意听 r",
+    "explain": "futur simple 和 imparfait 听起来很像，因为词尾相近：je parlerai / je parlais。区分的关键是词尾前的 **r** 音（法语的小舌音，有点像轻轻的 h 加摩擦）：\nje parlais = [paʁlɛ]\nje parlerai = [paʁləʁe]（词尾前多一个 r）\n\n在 -er 动词里，r 前面的 e 很短，甚至不发音：je parlerai 几乎读成 [paʁlʁe]。\n\n不规则动词更容易分，因为词根也变了：j'étais / je serai，j'avais / j'aurai，j'allais / j'irai。\n\n中文靠“会”和“过、了”来区分将来和过去；法语全靠这个 r。听不出 r，就会把“以前常去”和“将要去”搞混！",
+    "examples": [
+      {
+        "fr": "je parlais / je parlerai",
+        "fa": "我（以前）说 / 我将要说"
+      },
+      {
+        "fr": "il mangeait / il mangera",
+        "fa": "他（以前）吃 / 他将要吃"
+      },
+      {
+        "fr": "nous habitions / nous habiterons",
+        "fa": "我们（以前）住 / 我们将要住"
+      },
+      {
+        "fr": "J'étais étudiant. / Je serai étudiant.",
+        "fa": "我以前是学生。/ 我将会是学生。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给一位朋友写 5 到 6 个句子，说说你未来两年的学习和工作计划。用 futur simple，并写一个带 quand 的句子。",
+    "minWords": 45,
+    "model": "Salut Mei,\nJ'ai un grand projet ! En septembre, je commencerai un programme de comptabilité au cégep. Je suivrai des cours du soir et je travaillerai à temps partiel. Les études dureront deux ans. Quand j'aurai mon diplôme, je chercherai un poste dans une banque. Un jour, j'aurai peut-être mon entreprise ! Et toi, qu'est-ce que tu feras l'année prochaine ?\nÀ bientôt,\nLina",
+    "checklist": [
+      "将来的动作我都用了 futur simple",
+      "我有一个 Quand + 将来时的句子（Quand j'aurai …）",
+      "我至少用了一个不规则动词（serai, aurai, irai, ferai）",
+      "我用了一个时间词，比如 en septembre 或 dans deux ans"
+    ]
+  },
+  "speaking": {
+    "prompt": "你来到一所学院的招生办公室。说说你有什么文凭、想报什么专业，再问两三个关于截止日期和开课时间的问题。",
+    "model": "Bonjour madame. J'ai un diplôme en comptabilité de mon pays et je voudrais m'inscrire au programme de gestion. Quelle est la date limite pour la demande d'admission ? Quand est-ce que les cours commenceront ? Est-ce que je pourrai suivre des cours du soir ? Merci beaucoup.",
+    "hints": [
+      "J'ai un diplôme en ...",
+      "Je voudrais m'inscrire à ...",
+      "Quelle est la date limite ?",
+      "Quand est-ce que ... commenceront ?"
+    ]
+  },
+  "tefTip": "TEF Canada 口语 A 部分要你就一则广告（比如一个培训课程）提问。带 futur simple 的问题听起来自然、水平高：Quand est-ce que les cours commenceront ? 或 Est-ce que je pourrai payer en ligne ? 提前准备几个这样的问题。"
+}

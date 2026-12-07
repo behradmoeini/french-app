@@ -1,0 +1,867 @@
+{
+  "id": "a1-01",
+  "level": "A1",
+  "order": 1,
+  "emoji": "👋",
+  "title": {
+    "fr": "Bonjour !",
+    "fa": "打招呼和自我介绍",
+    "en": "Hello & introductions"
+  },
+  "goals": [
+    "会打招呼、说再见（正式和非正式）",
+    "会说自己的名字，也会问对方的名字",
+    "分清 tu 和 vous 的用法"
+  ],
+  "vocab": [
+    {
+      "fr": "bonjour",
+      "fa": "你好；早上好；白天好",
+      "en": "hello; good morning",
+      "pos": "expr",
+      "ex": {
+        "fr": "Bonjour, madame !",
+        "fa": "您好，女士！"
+      },
+      "note": "从早上到傍晚都可以用，正式、非正式场合都行。"
+    },
+    {
+      "fr": "bonsoir",
+      "fa": "晚上好（见面时说）",
+      "en": "good evening",
+      "pos": "expr",
+      "ex": {
+        "fr": "Bonsoir, monsieur !",
+        "fa": "晚上好，先生！"
+      }
+    },
+    {
+      "fr": "salut",
+      "fa": "嗨（熟人之间）；再见（熟人之间）",
+      "en": "hi; bye",
+      "pos": "expr",
+      "ex": {
+        "fr": "Salut, Léa !",
+        "fa": "嗨，莱娅！"
+      },
+      "note": "只对朋友和家人说。词尾的 t 不发音。"
+    },
+    {
+      "fr": "au revoir",
+      "fa": "再见",
+      "en": "goodbye",
+      "pos": "expr",
+      "ex": {
+        "fr": "Au revoir, à demain !",
+        "fa": "再见，明天见！"
+      }
+    },
+    {
+      "fr": "à bientôt",
+      "fa": "回头见；待会儿见",
+      "en": "see you soon",
+      "pos": "expr",
+      "ex": {
+        "fr": "Merci et à bientôt !",
+        "fa": "谢谢，回头见！"
+      }
+    },
+    {
+      "fr": "bonne journée",
+      "fa": "祝你（您）今天愉快",
+      "en": "have a nice day",
+      "pos": "expr",
+      "ex": {
+        "fr": "Au revoir et bonne journée !",
+        "fa": "再见，祝您今天愉快！"
+      }
+    },
+    {
+      "fr": "merci",
+      "fa": "谢谢",
+      "en": "thank you",
+      "pos": "expr",
+      "ex": {
+        "fr": "Merci beaucoup !",
+        "fa": "非常感谢！"
+      },
+      "note": "读音接近“梅尔西”，r 在喉咙后部轻轻摩擦，不要卷舌。"
+    },
+    {
+      "fr": "s'il vous plaît",
+      "fa": "请（对“您”说，正式）",
+      "en": "please (formal)",
+      "pos": "expr",
+      "ex": {
+        "fr": "Un café, s'il vous plaît.",
+        "fa": "请给我一杯咖啡。"
+      }
+    },
+    {
+      "fr": "pardon",
+      "fa": "对不起；打扰一下",
+      "en": "sorry; excuse me",
+      "pos": "expr",
+      "ex": {
+        "fr": "Pardon, monsieur.",
+        "fa": "打扰一下，先生。"
+      }
+    },
+    {
+      "fr": "oui",
+      "fa": "是；对",
+      "en": "yes",
+      "pos": "adv",
+      "ex": {
+        "fr": "Oui, merci.",
+        "fa": "好的，谢谢。"
+      }
+    },
+    {
+      "fr": "non",
+      "fa": "不；不是",
+      "en": "no",
+      "pos": "adv",
+      "ex": {
+        "fr": "Non, merci.",
+        "fa": "不用了，谢谢。"
+      }
+    },
+    {
+      "fr": "monsieur",
+      "fa": "先生",
+      "en": "sir; Mr.",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Bonjour, monsieur Martin.",
+        "fa": "您好，马丁先生。"
+      },
+      "note": "读音约为 [məsjø]：on 在这里不读鼻音，词尾 r 不发音。拼写和读音差别很大，要单独记。"
+    },
+    {
+      "fr": "madame",
+      "fa": "女士；太太",
+      "en": "madam; Mrs.",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Merci, madame.",
+        "fa": "谢谢您，女士。"
+      }
+    },
+    {
+      "fr": "je",
+      "fa": "我",
+      "en": "I",
+      "pos": "pron",
+      "ex": {
+        "fr": "Je m'appelle Lina.",
+        "fa": "我叫丽娜。"
+      }
+    },
+    {
+      "fr": "tu",
+      "fa": "你",
+      "en": "you (informal)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Tu t'appelles comment ?",
+        "fa": "你叫什么名字？"
+      }
+    },
+    {
+      "fr": "vous",
+      "fa": "您；你们",
+      "en": "you (formal / plural)",
+      "pos": "pron",
+      "ex": {
+        "fr": "Vous vous appelez comment ?",
+        "fa": "您叫什么名字？"
+      }
+    },
+    {
+      "fr": "il",
+      "fa": "他",
+      "en": "he",
+      "pos": "pron",
+      "ex": {
+        "fr": "Il s'appelle Paul.",
+        "fa": "他叫保罗。"
+      }
+    },
+    {
+      "fr": "elle",
+      "fa": "她",
+      "en": "she",
+      "pos": "pron",
+      "ex": {
+        "fr": "Elle s'appelle Marie.",
+        "fa": "她叫玛丽。"
+      }
+    },
+    {
+      "fr": "le prénom",
+      "fa": "名字（不含姓）",
+      "en": "first name",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon prénom, c'est Hao.",
+        "fa": "我的名字是浩。"
+      }
+    },
+    {
+      "fr": "le nom",
+      "fa": "姓；名字",
+      "en": "last name; name",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Votre nom, s'il vous plaît ?",
+        "fa": "请问您贵姓？"
+      }
+    },
+    {
+      "fr": "comment",
+      "fa": "怎么；如何",
+      "en": "how",
+      "pos": "adv",
+      "ex": {
+        "fr": "Comment ça va ?",
+        "fa": "你好吗？"
+      }
+    },
+    {
+      "fr": "ça va",
+      "fa": "还好；你好吗？",
+      "en": "I'm fine; how's it going?",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ça va bien, merci.",
+        "fa": "挺好的，谢谢。"
+      },
+      "note": "既可以是问句（Ça va ?，语调上扬），也可以是回答（Ça va.，语调下降）。"
+    },
+    {
+      "fr": "bien",
+      "fa": "好；很好地",
+      "en": "well; good",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je vais bien.",
+        "fa": "我很好。"
+      }
+    },
+    {
+      "fr": "enchanté",
+      "fa": "幸会；很高兴认识你（您）",
+      "en": "nice to meet you",
+      "pos": "adj",
+      "ex": {
+        "fr": "Enchanté, madame.",
+        "fa": "幸会，女士。"
+      },
+      "note": "女性说话时写成 enchantée，读音完全一样。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je m'appelle Lina.",
+      "fa": "我叫丽娜。",
+      "en": "My name is Lina."
+    },
+    {
+      "fr": "Comment vous appelez-vous ?",
+      "fa": "您叫什么名字？（正式）",
+      "en": "What is your name? (formal)"
+    },
+    {
+      "fr": "Tu t'appelles comment ?",
+      "fa": "你叫什么名字？（非正式）",
+      "en": "What's your name? (informal)"
+    },
+    {
+      "fr": "Comment allez-vous ?",
+      "fa": "您好吗？（正式）",
+      "en": "How are you? (formal)"
+    },
+    {
+      "fr": "Ça va bien, merci. Et vous ?",
+      "fa": "挺好的，谢谢。您呢？",
+      "en": "I'm fine, thanks. And you?"
+    },
+    {
+      "fr": "Enchanté, monsieur.",
+      "fa": "幸会，先生。",
+      "en": "Nice to meet you, sir."
+    },
+    {
+      "fr": "Au revoir et bonne journée !",
+      "fa": "再见，祝您今天愉快！",
+      "en": "Goodbye and have a nice day!"
+    },
+    {
+      "fr": "Pardon, vous êtes madame Dubois ?",
+      "fa": "打扰一下，您是迪布瓦女士吗？",
+      "en": "Excuse me, are you Mrs. Dubois?"
+    },
+    {
+      "fr": "Salut, ça va ?",
+      "fa": "嗨，你好吗？",
+      "en": "Hi, how's it going?"
+    },
+    {
+      "fr": "Elle s'appelle Marie.",
+      "fa": "她叫玛丽。",
+      "en": "Her name is Marie."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "S'appeler",
+        "fa": "用动词 s'appeler 说名字"
+      },
+      "explain": "**用 s'appeler 说名字**\n法语说名字时用动词 **s'appeler**，字面意思是“把自己叫作……”。所以“我叫王伟”在法语里说成 **Je m'appelle Wei.** 法语的动词会随着主语改变形式，这叫“动词变位”。中文没有这个现象：“我叫、你叫、他叫”里的“叫”永远不变，而法语的 appeler 要跟着 je、tu、il 变。所以先记住主语代词：**je** 是“我”，**tu** 是“你”，**il** 是“他”，**elle** 是“她”，**vous** 是“您”或“你们”。注意：中文口语里“他”和“她”读音相同，但法语的 il 和 elle 读音完全不同，开口时就必须分清。\n\n**一步一步造句**\n1. 先放主语代词：je、tu、il、elle 或 vous。\n2. 后面紧跟一个小代词，指的就是主语自己：je 配 **me**，tu 配 **te**，il 和 elle 配 **se**，vous 配 **vous**。\n3. 因为 appelle 以元音字母 a 开头，小代词的 e 要省掉，换成撇号（'），这叫“省音”：je m'appelle，tu t'appelles，il s'appelle，elle s'appelle。\n4. 和 vous 连用时什么都不省，vous 连着出现两次：vous vous appelez。这不是写错了，而是正确形式。\n\n**词尾、读音和提问**\n动词的词尾也随主语变化：je 和 il / elle 后面是 **-e** （m'appelle），tu 后面多一个 **-s** （t'appelles），vous 后面是 **-ez** （vous appelez）。好消息是 appelle 和 appelles 读音完全一样，大约读 [apɛl]，因为词尾的 s 不发音。appelez 只有一个 l，读 [aple]。问别人的名字，对朋友说 **Tu t'appelles comment ?**，正式场合说 **Comment vous appelez-vous ?**，这里主语和动词调换了位置，中间加连字符。表格里还列出了 nous （我们）和 ils / elles （他们 / 她们）的形式，比如 nous nous appelons、ils s'appellent。\n\n**中国学生的常见错误**\n中文说“我叫丽娜”，没有“自己”这个成分，所以中国学生很容易把小代词漏掉。但 **J'appelle Wei** 的意思是“我叫王伟过来”或“我给王伟打电话”，而不是“我叫王伟”！第二个常见错误是不管主语是谁都用 s'appelle：**Je s'appelle** 是错的，因为 se 只配 il 和 elle。第三，别受中文影响省略主语：中文可以只说“叫丽娜”，法语必须说 Je m'appelle Lina。记住简单的对应规则：je → m'，tu → t'，il / elle → s'，vous → vous。",
+      "table": [
+        [
+          "je",
+          "m'appelle",
+          "我叫……"
+        ],
+        [
+          "tu",
+          "t'appelles",
+          "你叫……"
+        ],
+        [
+          "il / elle",
+          "s'appelle",
+          "他 / 她叫……"
+        ],
+        [
+          "nous",
+          "nous appelons",
+          "我们叫……"
+        ],
+        [
+          "vous",
+          "vous appelez",
+          "您 / 你们叫……"
+        ],
+        [
+          "ils / elles",
+          "s'appellent",
+          "他们 / 她们叫……"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je m'appelle Wei.",
+          "fa": "我叫王伟。"
+        },
+        {
+          "fr": "Tu t'appelles Léa ?",
+          "fa": "你叫莱娅吗？"
+        },
+        {
+          "fr": "Il s'appelle Thomas.",
+          "fa": "他叫托马。"
+        },
+        {
+          "fr": "Elle s'appelle Camille.",
+          "fa": "她叫卡米耶。"
+        },
+        {
+          "fr": "Vous vous appelez comment ?",
+          "fa": "您叫什么名字？"
+        },
+        {
+          "fr": "Bonjour, comment vous appelez-vous ?",
+          "fa": "您好，请问您叫什么名字？（正式）"
+        },
+        {
+          "fr": "Je m'appelle Lina, et vous ?",
+          "fa": "我叫丽娜，您呢？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je s'appelle Wei.",
+          "right": "Je m'appelle Wei.",
+          "why": "se 只和 il、elle 搭配；主语是 je 时要用 me，在元音前省音成 m'。"
+        },
+        {
+          "wrong": "Tu t'appelle Léa ?",
+          "right": "Tu t'appelles Léa ?",
+          "why": "主语是 tu 时动词词尾要加 s；这个 s 不发音，但必须写出来。"
+        },
+        {
+          "wrong": "Vous appelez comment ?",
+          "right": "Vous vous appelez comment ?",
+          "why": "别漏掉第二个小代词；和 vous 搭配的小代词也是 vous，所以 vous 要出现两次。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ Nadia.",
+          "answer": "m'appelle",
+          "options": [
+            "m'appelle",
+            "t'appelles",
+            "s'appelle",
+            "vous appelez"
+          ],
+          "fa": "我叫娜迪娅。",
+          "why": "主语是 je，小代词用 me，在元音前省音为 m'：m'appelle。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il ___ Thomas.",
+          "answer": "s'appelle",
+          "options": [
+            "m'appelle",
+            "t'appelles",
+            "s'appelle",
+            "vous appelez"
+          ],
+          "fa": "他叫托马。",
+          "why": "主语是 il 或 elle，小代词用 se，在元音前省音为 s'：s'appelle。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ comment ?",
+          "answer": "t'appelles",
+          "options": [
+            "m'appelle",
+            "t'appelles",
+            "s'appelle",
+            "vous appelez"
+          ],
+          "fa": "你叫什么名字？",
+          "why": "主语是 tu，小代词用 t'，动词词尾加 s：t'appelles。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ madame Roy ?",
+          "answer": "vous appelez",
+          "options": [
+            "m'appelle",
+            "t'appelles",
+            "s'appelle",
+            "vous appelez"
+          ],
+          "fa": "您是鲁瓦女士吗？",
+          "why": "主语是 vous，小代词也是 vous，动词以 -ez 结尾：vous appelez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ Camille.",
+          "answer": "s'appelle",
+          "options": [
+            "s'appelle",
+            "m'appelle",
+            "t'appelles"
+          ],
+          "fa": "她叫卡米耶。",
+          "why": "elle 的变位和 il 一样：s'appelle。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je m'appelle Jun.",
+            "Je s'appelle Jun.",
+            "Je appelle Jun."
+          ],
+          "answer": 0,
+          "why": "主语是 je 时需要小代词 me，在元音前省音为 m'。"
+        },
+        {
+          "type": "order",
+          "fr": "Je m'appelle Lina, et vous ?",
+          "fa": "我叫丽娜，您呢？"
+        },
+        {
+          "type": "order",
+          "fr": "Comment vous appelez-vous ?",
+          "fa": "您叫什么名字？"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Tu ou vous ?",
+        "fa": "用 tu 还是 vous？"
+      },
+      "explain": "**两种“你”**\n法语称呼一个人有两种方式，和中文的“你”与“您”很像。**tu** 就是“你”，用于朋友、家人、孩子和关系亲近的同龄人。**vous** 就是“您”，用于陌生人、长辈、店员、办事员和工作场合。但 vous 比中文的“您”用得多得多：在法语国家，对任何不熟悉的成年人都说 vous，哪怕对方很年轻。vous 还有第二个用法：同时对几个人说话时，哪怕都是好朋友，也要用 vous，相当于“你们”。拿不准时就说 vous，更礼貌。TEF 口语考试中，A 部分是正式场合（vous），B 部分是和朋友对话（tu）。\n\n**整句话要保持一致**\n选定了 tu 或 vous，句子其他部分也要跟着配套。用 tu 时动词用 tu 的形式：tu t'appelles、tu vas bien。用 vous 时动词用 vous 的形式：vous vous appelez、vous allez bien。做题时看句子里的线索：**Salut** 是熟人用语，后面就接 tu；称呼对方 **monsieur** 或 **madame** 是正式场合，要用 vous。动词形式本身也是线索：t'appelles 只能和 tu 搭配，appelez 只能和 vous 搭配。\n\n**成对的表达**\n有些表达有两个版本，要成对记。非正式：Salut、Ça va ?、Tu vas bien ?、s'il te plaît、Et toi ?。正式：Bonjour、Comment allez-vous ?、Vous allez bien ?、s'il vous plaît、Et vous ?。Bonjour 对朋友也可以说，但 Salut 不能对陌生人说。注意 **Et toi ?**：代词单独出现、后面没有动词时，tu 要变成 **toi**。而 vous 永远不变：Et vous ?。比如朋友问你 Ça va ?，你回答 Ça va bien, merci. Et toi ?；老师问你 Comment allez-vous ?，你回答 Très bien, merci. Et vous ?。\n\n**中国学生的常见错误**\n中文里“你”和“您”混着用很常见，也不算失礼，所以中国学生常在一句话里混用 tu 和 vous，比如对陌生女士说 Bonjour madame, tu vas bien ?，或者对店员说 s'il te plaît。在法语里这会显得不礼貌。另一个错误是说 Et tu ?，正确的是 Et toi ?。简单的规则：一开口就决定用 tu 还是 vous，然后整段对话都保持不变；动词、“请”和“你呢？”都要用同一套形式。",
+      "table": [
+        [
+          "tu（非正式）",
+          "vous（正式）",
+          "意思"
+        ],
+        [
+          "Salut !",
+          "Bonjour !",
+          "你好"
+        ],
+        [
+          "Ça va ?",
+          "Comment allez-vous ?",
+          "你好吗？/ 您好吗？"
+        ],
+        [
+          "Tu vas bien ?",
+          "Vous allez bien ?",
+          "你还好吗？/ 您还好吗？"
+        ],
+        [
+          "Tu t'appelles comment ?",
+          "Comment vous appelez-vous ?",
+          "你叫什么名字？/ 您叫什么名字？"
+        ],
+        [
+          "s'il te plaît",
+          "s'il vous plaît",
+          "请"
+        ],
+        [
+          "Et toi ?",
+          "Et vous ?",
+          "你呢？/ 您呢？"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Salut Léa, tu vas bien ?",
+          "fa": "嗨，莱娅，你好吗？"
+        },
+        {
+          "fr": "Bonjour madame, vous allez bien ?",
+          "fa": "您好，女士，您还好吗？"
+        },
+        {
+          "fr": "Ça va bien, merci. Et toi ?",
+          "fa": "挺好的，谢谢。你呢？"
+        },
+        {
+          "fr": "Bien, merci. Et vous, monsieur ?",
+          "fa": "很好，谢谢。您呢，先生？"
+        },
+        {
+          "fr": "Pardon madame, comment vous appelez-vous ?",
+          "fa": "打扰一下，女士，请问您叫什么名字？"
+        },
+        {
+          "fr": "Salut ! Tu t'appelles comment ?",
+          "fa": "嗨！你叫什么名字？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Bonjour madame, tu vas bien ?",
+          "right": "Bonjour madame, vous allez bien ?",
+          "why": "称呼 madame、monsieur 表示正式场合，要用 vous 和 vous 的动词形式。"
+        },
+        {
+          "wrong": "Ça va, merci. Et tu ?",
+          "right": "Ça va, merci. Et toi ?",
+          "why": "代词后面没有动词、单独使用时，tu 要变成 toi。"
+        },
+        {
+          "wrong": "Tu vous appelez comment ?",
+          "right": "Tu t'appelles comment ?",
+          "why": "不要在同一句里混用 tu 和 vous；主语是 tu 时用 t'appelles。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "你对酒店前台的工作人员说什么？",
+          "options": [
+            "Bonjour, comment allez-vous ?",
+            "Salut, ça va ?"
+          ],
+          "answer": 0,
+          "why": "对陌生人、在正式场合要用 Bonjour 和 vous。"
+        },
+        {
+          "type": "choice",
+          "q": "你对好朋友说什么？",
+          "options": [
+            "Bonjour monsieur, comment allez-vous ?",
+            "Salut, ça va ?"
+          ],
+          "answer": 1,
+          "why": "对朋友用 Salut 和 tu。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Bonjour madame, comment ___ appelez-vous ?",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "tu",
+            "te"
+          ],
+          "fa": "您好，女士，请问您叫什么名字？",
+          "why": "madame 表示正式场合，所以用 vous：comment vous appelez-vous ?"
+        },
+        {
+          "type": "cloze",
+          "fr": "Salut ! ___ t'appelles comment ?",
+          "answer": "Tu",
+          "options": [
+            "Tu",
+            "Vous",
+            "Il"
+          ],
+          "fa": "嗨！你叫什么名字？",
+          "why": "Salut 是熟人用语，而且 t'appelles 只和 tu 搭配。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ça va bien, merci. Et ___, monsieur ?",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "toi",
+            "tu"
+          ],
+          "fa": "挺好的，谢谢。您呢，先生？",
+          "why": "对 monsieur 说话是正式场合，所以说 Et vous ?"
+        },
+        {
+          "type": "choice",
+          "q": "对陌生人说“请”：",
+          "options": [
+            "s'il vous plaît",
+            "s'il te plaît"
+          ],
+          "answer": 0,
+          "why": "s'il vous plaît 用于陌生人；s'il te plaît 只用于你以 tu 相称的人。"
+        },
+        {
+          "type": "order",
+          "fr": "Bonjour madame, comment allez-vous ?",
+          "fa": "您好，女士，您好吗？"
+        },
+        {
+          "type": "choice",
+          "q": "对朋友说“我挺好的，你呢？”",
+          "options": [
+            "Ça va, et tu ?",
+            "Ça va, et toi ?"
+          ],
+          "answer": 1,
+          "why": "代词后面没有动词时，tu 要变成 toi：Et toi ?"
+        },
+        {
+          "type": "cloze",
+          "fr": "Pardon madame, s'il ___ plaît.",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "te",
+            "tu"
+          ],
+          "fa": "打扰一下，女士，劳驾。",
+          "why": "对 madame 说话是正式场合，所以用 s'il vous plaît。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Premier jour au cours de français",
+      "fa": "法语课第一天"
+    },
+    "context": "丽娜刚到蒙特利尔，今天是她上语言课的第一天。老师洛朗先生先和她打招呼，然后一位同学雨果过来和她聊天。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "M. Laurent",
+        "fr": "Bonjour madame ! Comment vous appelez-vous ?",
+        "fa": "您好，女士！请问您叫什么名字？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bonjour monsieur. Je m'appelle Lina Wang.",
+        "fa": "您好，先生。我叫王丽娜（Lina Wang）。"
+      },
+      {
+        "s": "A",
+        "name": "M. Laurent",
+        "fr": "Enchanté, Lina. Comment allez-vous ?",
+        "fa": "幸会，丽娜。您好吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Ça va bien, merci. Et vous ?",
+        "fa": "挺好的，谢谢。您呢？"
+      },
+      {
+        "s": "A",
+        "name": "M. Laurent",
+        "fr": "Très bien, merci.",
+        "fa": "很好，谢谢。"
+      },
+      {
+        "s": "C",
+        "name": "Hugo",
+        "fr": "Salut ! Moi, c'est Hugo. Tu t'appelles comment ?",
+        "fa": "嗨！我是雨果。你叫什么名字？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Salut Hugo ! Je m'appelle Lina. Ça va ?",
+        "fa": "嗨，雨果！我叫丽娜。你好吗？"
+      },
+      {
+        "s": "C",
+        "name": "Hugo",
+        "fr": "Oui, ça va. À bientôt, Lina !",
+        "fa": "嗯，挺好的。回头见，丽娜！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "老师叫什么名字？",
+        "options": [
+          "洛朗先生",
+          "雨果",
+          "王先生"
+        ],
+        "answer": 0,
+        "why": "丽娜对他说 Bonjour monsieur，他的名字是 M. Laurent。"
+      },
+      {
+        "q": "丽娜和老师怎么说话？",
+        "options": [
+          "正式地，用 vous",
+          "随意地，用 tu"
+        ],
+        "answer": 0,
+        "why": "她说的是“Et vous ?”。"
+      },
+      {
+        "q": "雨果和丽娜怎么说话？",
+        "options": [
+          "正式地，用 vous",
+          "随意地，用 tu"
+        ],
+        "answer": 1,
+        "why": "他说的是“Salut”和“Tu t'appelles comment ?”。"
+      },
+      {
+        "q": "丽娜状态怎么样？",
+        "options": [
+          "挺好的",
+          "不太好",
+          "她没说"
+        ],
+        "answer": 0,
+        "why": "她说：“Ça va bien, merci”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Un message de bienvenue",
+      "fa": "一条欢迎消息"
+    },
+    "kind": "message",
+    "fr": "Bonjour Lina !\nJe m'appelle Julie Tremblay. Je suis votre professeure de français. Le cours est le lundi et le mercredi.\nBienvenue à Montréal et à bientôt !\nJulie",
+    "fa": "你好，丽娜！\n我叫朱莉·特朗布莱，是你们的法语老师。课在每周一和周三。\n欢迎来到蒙特利尔，回头见！\n朱莉",
+    "questions": [
+      {
+        "q": "这条消息是谁写的？",
+        "options": [
+          "朱莉",
+          "丽娜",
+          "雨果"
+        ],
+        "answer": 0,
+        "why": "“Je m'appelle Julie Tremblay”，以及消息末尾的署名。"
+      },
+      {
+        "q": "朱莉是谁？",
+        "options": [
+          "法语老师",
+          "丽娜的同学",
+          "丽娜的朋友"
+        ],
+        "answer": 0,
+        "why": "她自己说：“Je suis votre professeure de français”。"
+      },
+      {
+        "q": "Tremblay 是什么？",
+        "options": [
+          "姓（le nom）",
+          "名字（le prénom）",
+          "城市名"
+        ],
+        "answer": 0,
+        "why": "在“Julie Tremblay”中，Julie 是名字，Tremblay 是姓。法语和英语一样，名在前、姓在后，和中文顺序相反。"
+      },
+      {
+        "q": "“à bientôt”是什么意思？",
+        "options": [
+          "回头见",
+          "欢迎",
+          "晚上好"
+        ],
+        "answer": 0,
+        "why": "à bientôt = 回头见 / 待会儿见。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "词尾不发音的字母",
+    "explain": "法语词尾的辅音字母通常不发音，尤其是 s、t、d、x、p 以及不带重音符号的 e。例如 salut 的 t、vous 的 s 都不读。\n有名的例外：c、r、f、l（记住英语单词 CaReFuL）在词尾往往要读出来，比如 bonjour、bonsoir 的 r。\n普通话音节只能以 n 或 ng 收尾，所以中国学生容易在词尾辅音后面加一个“额”音（bonjour 读成“bonjou-re”）。要读的辅音就短促、干净地收住，不要拖出元音。",
+    "examples": [
+      {
+        "fr": "salut",
+        "fa": "[saly]：t 不发音；u 就是拼音的 ü（如“鱼”），嘴唇撮圆"
+      },
+      {
+        "fr": "vous",
+        "fa": "[vu]：s 不发音；ou 就是拼音的 u（如“乌”）"
+      },
+      {
+        "fr": "comment",
+        "fa": "[kɔmɑ̃]：t 不发音；词尾是鼻化元音，不要读成 -ng"
+      },
+      {
+        "fr": "bonjour",
+        "fa": "[bɔ̃ʒuʁ]：r 要读出来，在喉咙后部摩擦，不卷舌"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 2～3 句话向一位新同学介绍自己：打个招呼，说出你的名字，再问问对方好不好。",
+    "minWords": 8,
+    "model": "Salut ! Je m'appelle Lina. Et toi, tu t'appelles comment ? Ça va ?",
+    "checklist": [
+      "我打了招呼（Salut / Bonjour）",
+      "我用了 Je m'appelle",
+      "我问了一个问题，并且在问号前加了空格"
+    ]
+  },
+  "speaking": {
+    "prompt": "向你的新老师打招呼，说出你的名字，并问候他（正式场合）。",
+    "model": "Bonjour monsieur. Je m'appelle Lina. Comment allez-vous ?",
+    "hints": [
+      "Bonjour monsieur / madame",
+      "Je m'appelle ...",
+      "Comment allez-vous ?"
+    ]
+  },
+  "tefTip": "在 TEF Canada 口语考试中，考官最先听到的就是你的问候和开场白。一个流利又礼貌的开头（Bonjour madame / monsieur……）能从一开始就留下好印象。"
+}

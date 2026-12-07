@@ -1,0 +1,2892 @@
+{
+  "items": [
+    {
+      "id": "co-c-01",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Au marché",
+      "script": [
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Bonjour, je voudrais un kilo de pommes, s'il vous plaît.",
+          "fa": "Hello, I'd like a kilo of apples, please."
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "Voilà. Les poires sont en promotion aujourd'hui, vous en voulez ?",
+          "fa": "Here you go. The pears are on special today, would you like some?"
+        },
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Non merci, seulement les pommes. Ça fait combien ?",
+          "fa": "No thanks, just the apples. How much is that?"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "Trois dollars cinquante, madame.",
+          "fa": "Three dollars fifty, madam."
+        },
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Tenez. Bonne journée !",
+          "fa": "Here you are. Have a nice day!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une femme achète des pommes et des poires au marché.",
+            "Une femme cueille des pommes dans un verger.",
+            "Une femme paie des pommes à un marchand de fruits.",
+            "Un marchand pèse des poires pour une cliente."
+          ],
+          "answer": 2,
+          "why": "She only buys apples (\"Non merci, seulement les pommes\") and hands over the money (\"Tenez\" = here you are). The seller offers pears, but she turns them down, so every option with \"poires\" is wrong. Note: \"en promotion\" means on sale, not a job promotion."
+        }
+      ]
+    },
+    {
+      "id": "co-c-02",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Un mal de gorge",
+      "script": [
+        {
+          "s": "A",
+          "name": "Pharmacienne",
+          "fr": "Bonjour monsieur, je peux vous aider ?",
+          "fa": "Hello sir, can I help you?"
+        },
+        {
+          "s": "B",
+          "name": "Client",
+          "fr": "Oui, j'ai mal à la gorge depuis hier. Vous avez quelque chose ?",
+          "fa": "Yes, I've had a sore throat since yesterday. Do you have anything for it?"
+        },
+        {
+          "s": "A",
+          "name": "Pharmacienne",
+          "fr": "Vous avez de la fièvre ?",
+          "fa": "Do you have a fever?"
+        },
+        {
+          "s": "B",
+          "name": "Client",
+          "fr": "Non, pas de fièvre, mais je tousse un peu.",
+          "fa": "No, no fever, but I'm coughing a bit."
+        },
+        {
+          "s": "A",
+          "name": "Pharmacienne",
+          "fr": "Alors prenez ces pastilles, une toutes les trois heures. Si ça continue, allez voir un médecin.",
+          "fa": "Then take these lozenges, one every three hours. If it keeps up, go and see a doctor."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Un homme demande conseil dans une pharmacie.",
+            "Un médecin examine la gorge d'un patient.",
+            "Un homme téléphone pour prendre rendez-vous chez le médecin.",
+            "Un homme qui a de la fièvre est couché dans son lit."
+          ],
+          "answer": 0,
+          "why": "The man wants something for his throat and is given \"pastilles\" (lozenges). The woman says \"Si ça continue, allez voir un médecin\", so she isn't a doctor herself: this is a pharmacy. He has no fever either (\"pas de fièvre\"). Watch the structure: \"j'ai mal à la gorge depuis hier\" uses the present tense where English says \"I've had\"."
+        }
+      ]
+    },
+    {
+      "id": "co-c-03",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Dans l'autobus",
+      "script": [
+        {
+          "s": "A",
+          "name": "Passagère",
+          "fr": "Excusez-moi, monsieur, est-ce que cet autobus va au centre-ville ?",
+          "fa": "Excuse me, sir, does this bus go downtown?"
+        },
+        {
+          "s": "B",
+          "name": "Chauffeur",
+          "fr": "Non, madame. Celui-ci va à l'aéroport. Pour le centre-ville, c'est le vingt-quatre, de l'autre côté de la rue.",
+          "fa": "No, madam. This one goes to the airport. For downtown, it's the twenty-four, on the other side of the street."
+        },
+        {
+          "s": "A",
+          "name": "Passagère",
+          "fr": "Ah, je me suis trompée ! Il passe à quelle heure ?",
+          "fa": "Oh, I got it wrong! What time does it come?"
+        },
+        {
+          "s": "B",
+          "name": "Chauffeur",
+          "fr": "Dans dix minutes à peu près.",
+          "fa": "In about ten minutes."
+        },
+        {
+          "s": "A",
+          "name": "Passagère",
+          "fr": "Merci beaucoup, je descends alors.",
+          "fa": "Thanks a lot, I'll get off then."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une femme prend l'autobus pour aller à l'aéroport.",
+            "Une femme attend l'autobus vingt-quatre depuis dix minutes.",
+            "Une femme est montée dans le mauvais autobus et se renseigne auprès du chauffeur.",
+            "Une femme achète un billet pour le centre-ville."
+          ],
+          "answer": 2,
+          "why": "She says \"je me suis trompée\" (I made a mistake) and \"je descends alors\" (I'll get off then): she boarded the wrong bus and is asking the driver. This bus goes to the \"aéroport\", but she wants the \"centre-ville\"; \"dix minutes\" is when the next bus comes, not how long she has waited."
+        }
+      ]
+    },
+    {
+      "id": "co-c-04",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Au restaurant",
+      "script": [
+        {
+          "s": "A",
+          "name": "Serveur",
+          "fr": "Vous avez choisi, madame ?",
+          "fa": "Have you decided, madam?"
+        },
+        {
+          "s": "B",
+          "name": "Cliente",
+          "fr": "Oui, je vais prendre la soupe du jour et ensuite le poisson.",
+          "fa": "Yes, I'll have the soup of the day and then the fish."
+        },
+        {
+          "s": "A",
+          "name": "Serveur",
+          "fr": "Je suis désolé, il n'y a plus de poisson ce soir. Je peux vous proposer le poulet rôti.",
+          "fa": "I'm sorry, there's no fish left tonight. I can offer you the roast chicken."
+        },
+        {
+          "s": "B",
+          "name": "Cliente",
+          "fr": "D'accord pour le poulet. Et une carafe d'eau, s'il vous plaît.",
+          "fa": "The chicken is fine. And a jug of water, please."
+        },
+        {
+          "s": "A",
+          "name": "Serveur",
+          "fr": "Très bien, je vous apporte ça tout de suite.",
+          "fa": "Very good, I'll bring that right away."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une cliente mange du poisson au restaurant.",
+            "Une cliente demande l'addition au serveur.",
+            "Une femme prépare une soupe et du poulet dans sa cuisine.",
+            "Une cliente commande un repas et doit changer de plat."
+          ],
+          "answer": 3,
+          "why": "She orders fish, but the waiter says \"il n'y a plus de poisson ce soir\" (\"ne ... plus\" = no more, none left) and she accepts the chicken (\"D'accord pour le poulet\"). So she doesn't eat fish, and she is still ordering, not asking for the bill (\"l'addition\")."
+        }
+      ]
+    },
+    {
+      "id": "co-c-05",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Un colis pour la France",
+      "script": [
+        {
+          "s": "A",
+          "name": "Client",
+          "fr": "Bonjour, je voudrais envoyer ce colis en France.",
+          "fa": "Hello, I'd like to send this parcel to France."
+        },
+        {
+          "s": "B",
+          "name": "Employée",
+          "fr": "Par avion ou par bateau ? Par avion, il arrive en une semaine.",
+          "fa": "By air or by sea? By air, it arrives in a week."
+        },
+        {
+          "s": "A",
+          "name": "Client",
+          "fr": "Par avion, alors. C'est un cadeau pour l'anniversaire de ma mère.",
+          "fa": "By air, then. It's a birthday present for my mother."
+        },
+        {
+          "s": "B",
+          "name": "Employée",
+          "fr": "Posez-le sur la balance, s'il vous plaît. Deux kilos. Ça fait trente-deux dollars.",
+          "fa": "Put it on the scale, please. Two kilos. That's thirty-two dollars."
+        },
+        {
+          "s": "A",
+          "name": "Client",
+          "fr": "Je peux payer par carte ?",
+          "fa": "Can I pay by card?"
+        },
+        {
+          "s": "B",
+          "name": "Employée",
+          "fr": "Bien sûr.",
+          "fa": "Of course."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Un homme reçoit chez lui un colis venu de France.",
+            "Un homme achète un cadeau d'anniversaire dans un magasin.",
+            "Un homme expédie un paquet au bureau de poste.",
+            "Un homme fait peser sa valise à l'aéroport."
+          ],
+          "answer": 2,
+          "why": "He says \"je voudrais envoyer ce colis en France\": he is mailing a parcel. The words \"avion\" and \"balance\" (scale, not balance) might make you think of an airport, but they are talking about sending a \"colis\", not a suitcase, and the present was already bought."
+        }
+      ]
+    },
+    {
+      "id": "co-c-06",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Changement de programme",
+      "script": [
+        {
+          "s": "A",
+          "name": "Hugo",
+          "fr": "Allô, Camille ? Tu viens toujours courir avec moi au parc ?",
+          "fa": "Hello, Camille? Are you still coming running with me in the park?"
+        },
+        {
+          "s": "B",
+          "name": "Camille",
+          "fr": "Oui, mais regarde dehors, il commence à neiger !",
+          "fa": "Yes, but look outside, it's starting to snow!"
+        },
+        {
+          "s": "A",
+          "name": "Hugo",
+          "fr": "Ah oui, tu as raison. On va à la piscine à la place ?",
+          "fa": "Oh yes, you're right. Shall we go to the pool instead?"
+        },
+        {
+          "s": "B",
+          "name": "Camille",
+          "fr": "Bonne idée. Je prends mon maillot et je te rejoins là-bas dans une demi-heure.",
+          "fa": "Good idea. I'll grab my swimsuit and meet you there in half an hour."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Deux amis courent ensemble dans un parc.",
+            "Deux amis se promènent sous la neige.",
+            "Deux amis décident au téléphone d'aller nager.",
+            "Deux amis se rencontrent par hasard à la piscine."
+          ],
+          "answer": 2,
+          "why": "It's a phone call (\"Allô\") and, because of the snow, they decide to go \"à la piscine à la place\" (to the pool instead). Running in the park was the original plan, and they haven't reached the pool yet (\"je te rejoins là-bas dans une demi-heure\")."
+        }
+      ]
+    },
+    {
+      "id": "co-c-07",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "La photocopieuse",
+      "script": [
+        {
+          "s": "A",
+          "name": "Julie",
+          "fr": "Marc, la photocopieuse est encore en panne. Tu sais comment la réparer ?",
+          "fa": "Marc, the photocopier is broken again. Do you know how to fix it?"
+        },
+        {
+          "s": "B",
+          "name": "Marc",
+          "fr": "Non, pas du tout. Il faut appeler le technicien.",
+          "fa": "No, not at all. We have to call the technician."
+        },
+        {
+          "s": "A",
+          "name": "Julie",
+          "fr": "J'ai déjà appelé, il ne vient que demain matin. Et j'ai besoin de vingt copies pour la réunion de quatorze heures !",
+          "fa": "I've already called, he's only coming tomorrow morning. And I need twenty copies for the two o'clock meeting!"
+        },
+        {
+          "s": "B",
+          "name": "Marc",
+          "fr": "Va au troisième étage, leur machine fonctionne.",
+          "fa": "Go to the third floor, their machine works."
+        },
+        {
+          "s": "A",
+          "name": "Julie",
+          "fr": "Bonne idée, merci !",
+          "fa": "Good idea, thanks!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une employée cherche une solution parce qu'une machine ne fonctionne pas.",
+            "Un technicien répare la photocopieuse du bureau.",
+            "Deux collègues distribuent des copies pendant une réunion.",
+            "Un employé apporte une nouvelle machine au troisième étage."
+          ],
+          "answer": 0,
+          "why": "The machine is \"en panne\" (broken down) and Julie is looking for a solution; her colleague sends her to the third floor. The technician hasn't come (\"il ne vient que demain matin\": \"ne ... que\" means only, not a negative) and the meeting hasn't started yet."
+        }
+      ]
+    },
+    {
+      "id": "co-c-08",
+      "level": "A2",
+      "kind": "conversation",
+      "title": "Au magasin de vêtements",
+      "script": [
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Excusez-moi, vous avez ce manteau en taille moyenne ?",
+          "fa": "Excuse me, do you have this coat in a medium?"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "En noir, non, il ne me reste que le grand. Mais je l'ai en bleu, en taille moyenne.",
+          "fa": "Not in black, I only have the large left. But I have it in blue, in medium."
+        },
+        {
+          "s": "A",
+          "name": "Cliente",
+          "fr": "Le bleu est joli aussi. Je peux l'essayer ?",
+          "fa": "The blue is nice too. Can I try it on?"
+        },
+        {
+          "s": "B",
+          "name": "Vendeur",
+          "fr": "Bien sûr, les cabines sont au fond, à droite.",
+          "fa": "Of course, the fitting rooms are at the back, on the right."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle scène correspond à cette conversation ?",
+          "options": [
+            "Une cliente achète un manteau noir en taille moyenne.",
+            "Une cliente rapporte au magasin un manteau trop grand.",
+            "Une cliente va essayer un manteau bleu dans un magasin.",
+            "Un vendeur range des manteaux dans une cabine."
+          ],
+          "answer": 2,
+          "why": "There is no black one in medium (\"il ne me reste que le grand\": I only have the large left), so she tries the blue one (\"Je peux l'essayer ?\"). She hasn't bought anything yet and isn't bringing anything back."
+        }
+      ]
+    },
+    {
+      "id": "co-a-01",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "À la gare",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Mesdames et messieurs, votre attention, s'il vous plaît.",
+          "fa": "Ladies and gentlemen, your attention, please."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Le train numéro soixante-huit à destination de Toronto, dont le départ était prévu à seize heures dix, partira avec un retard d'environ quarante minutes en raison d'un problème technique.",
+          "fa": "Train number sixty-eight to Toronto, scheduled to leave at four ten p.m., will depart about forty minutes late because of a technical problem."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Il partira de la voie trois au lieu de la voie cinq.",
+          "fa": "It will leave from track three instead of track five."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous vous prions de nous excuser pour ce désagrément.",
+          "fa": "We apologize for the inconvenience."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'annonce ce message ?",
+          "options": [
+            "Un train pour Toronto est annulé.",
+            "Un train arrivera de Toronto avec quarante minutes de retard.",
+            "Un train partira de la voie cinq à seize heures dix.",
+            "Un train partira plus tard et d'un autre quai."
+          ],
+          "answer": 3,
+          "why": "The train \"partira avec un retard d'environ quarante minutes\" and \"de la voie trois au lieu de la voie cinq\": it leaves later and from another track. \"À destination de Toronto\" means it is going to Toronto, not arriving from it. Remember French uses the 24-hour clock in announcements: \"seize heures dix\" = 4:10 p.m."
+        }
+      ]
+    },
+    {
+      "id": "co-a-02",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "Au supermarché",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Chers clients, bonsoir.",
+          "fa": "Good evening, dear customers."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Votre magasin fermera ses portes dans quinze minutes. Nous vous invitons à vous diriger vers les caisses.",
+          "fa": "Your store will close in fifteen minutes. Please make your way to the checkouts."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous vous rappelons que demain, dimanche, le magasin sera ouvert de neuf heures à dix-sept heures.",
+          "fa": "We remind you that tomorrow, Sunday, the store will be open from nine a.m. to five p.m."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Merci de votre visite et bonne soirée.",
+          "fa": "Thank you for shopping with us and have a good evening."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi diffuse-t-on cette annonce ?",
+          "options": [
+            "Pour annoncer que le magasin sera fermé dimanche.",
+            "Pour demander aux clients de terminer leurs achats.",
+            "Pour annoncer l'ouverture de nouvelles caisses.",
+            "Pour présenter les promotions de la soirée."
+          ],
+          "answer": 1,
+          "why": "\"Votre magasin fermera ses portes dans quinze minutes. Nous vous invitons à vous diriger vers les caisses\": the store is closing and customers must finish their shopping. On Sunday the store is open (\"sera ouvert de neuf heures à dix-sept heures\"). Note: \"les caisses\" are the checkouts, not cases or boxes."
+        }
+      ]
+    },
+    {
+      "id": "co-a-03",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "À l'aéroport",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Dernier appel pour les passagers du vol Air Boréal quatre cent douze à destination de Vancouver.",
+          "fa": "Final call for passengers on Air Boréal flight four twelve to Vancouver."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Madame Sylvie Côté et monsieur Paul Côté sont priés de se présenter immédiatement à la porte B douze.",
+          "fa": "Mrs. Sylvie Côté and Mr. Paul Côté are requested to go immediately to gate B twelve."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "La fermeture des portes aura lieu dans cinq minutes.",
+          "fa": "The gate will close in five minutes."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que doivent faire les deux personnes nommées dans l'annonce ?",
+          "options": [
+            "Aller chercher leurs bagages.",
+            "Changer de vol pour Vancouver.",
+            "Patienter cinq minutes avant de se présenter à la porte.",
+            "Se dépêcher d'aller embarquer."
+          ],
+          "answer": 3,
+          "why": "\"Dernier appel\" (final call) and \"sont priés de se présenter immédiatement à la porte B douze\" mean they must go and board right away. \"Cinq minutes\" is the time left before the doors close, not a wait. In airports, \"la porte\" is the gate."
+        }
+      ]
+    },
+    {
+      "id": "co-a-04",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "À l'école",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Attention, à tous les élèves.",
+          "fa": "Attention, all students."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "En raison de la tempête de neige, les cours de cet après-midi sont annulés. Les autobus scolaires partiront à midi et demi au lieu de quinze heures trente.",
+          "fa": "Because of the snowstorm, this afternoon's classes are cancelled. The school buses will leave at twelve thirty instead of three thirty."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Les élèves qui rentrent à pied doivent d'abord téléphoner à leurs parents depuis le secrétariat.",
+          "fa": "Students who walk home must first phone their parents from the school office."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Les cours reprendront normalement demain matin, sauf avis contraire.",
+          "fa": "Classes will resume as usual tomorrow morning, unless you hear otherwise."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'annonce la direction de l'école ?",
+          "options": [
+            "L'école sera fermée demain matin.",
+            "Les élèves rentreront chez eux plus tôt que d'habitude.",
+            "Les autobus scolaires ne circuleront pas aujourd'hui.",
+            "Tous les élèves doivent attendre leurs parents au secrétariat."
+          ],
+          "answer": 1,
+          "why": "Afternoon classes are cancelled and the buses leave \"à midi et demi au lieu de quinze heures trente\": the children go home early. Tomorrow classes \"reprendront normalement\", and only those walking home must phone. Careful: \"le secrétariat\" is the school office, not a secretary's job."
+        }
+      ]
+    },
+    {
+      "id": "co-a-05",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "Dans le métro",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Votre attention, s'il vous plaît.",
+          "fa": "Your attention, please."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "À la suite d'une panne d'électricité, le service est interrompu sur la ligne orange entre les stations Berri et Laurier, pour une durée indéterminée.",
+          "fa": "Following a power failure, service is interrupted on the orange line between Berri and Laurier stations, for an indefinite period."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Des autobus de remplacement sont à votre disposition à la sortie de la station.",
+          "fa": "Replacement buses are available at the station exit."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Le service se poursuit normalement sur les autres lignes. Merci de votre patience.",
+          "fa": "Service continues normally on the other lines. Thank you for your patience."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que propose cette annonce aux voyageurs de la ligne orange ?",
+          "options": [
+            "D'attendre quelques minutes sur le quai.",
+            "De poursuivre leur trajet en autobus.",
+            "De prendre la ligne orange dans l'autre direction.",
+            "De se faire rembourser leur billet à la sortie."
+          ],
+          "answer": 1,
+          "why": "\"Des autobus de remplacement sont à votre disposition à la sortie de la station\": passengers can continue by bus. The stoppage is \"pour une durée indéterminée\" (indefinite), so \"wait a few minutes\" is wrong, and nothing is said about refunds."
+        }
+      ]
+    },
+    {
+      "id": "co-a-06",
+      "level": "A2",
+      "kind": "annonce",
+      "title": "Au centre commercial",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Votre attention, s'il vous plaît.",
+          "fa": "Your attention, please."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Le petit Noah, cinq ans, attend sa maman au comptoir d'information, au rez-de-chaussée, près de l'entrée principale.",
+          "fa": "Little Noah, five years old, is waiting for his mom at the information desk, on the ground floor, near the main entrance."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Il porte un manteau rouge et une tuque bleue.",
+          "fa": "He is wearing a red coat and a blue toque."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous répétons : le petit Noah attend sa maman au comptoir d'information.",
+          "fa": "We repeat: little Noah is waiting for his mom at the information desk."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi fait-on cette annonce ?",
+          "options": [
+            "Un enfant a été séparé de sa mère.",
+            "Une mère a oublié son manteau au comptoir d'information.",
+            "Un enfant a perdu sa tuque près de l'entrée.",
+            "Un magasin de vêtements pour enfants vient d'ouvrir."
+          ],
+          "answer": 0,
+          "why": "\"Le petit Noah, cinq ans, attend sa maman au comptoir d'information\": a child has lost his mother and is waiting for her. The \"manteau rouge\" and \"tuque bleue\" (a Canadian knitted winter hat) only describe what he is wearing. Note \"attend\" = is waiting, not attending."
+        }
+      ]
+    },
+    {
+      "id": "co-a-07",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "Avis à la population",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Avis à la population du secteur nord de la ville.",
+          "fa": "Notice to residents of the north end of the city."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "À la suite du bris d'une conduite d'eau, il est demandé aux résidents de faire bouillir l'eau du robinet pendant au moins une minute avant de la boire ou de s'en servir pour cuisiner.",
+          "fa": "Following a water main break, residents are asked to boil tap water for at least one minute before drinking it or using it for cooking."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Il n'est pas nécessaire de faire bouillir l'eau pour se laver ou pour faire la lessive.",
+          "fa": "It is not necessary to boil water for washing or doing laundry."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Cet avis reste en vigueur jusqu'à nouvel ordre.",
+          "fa": "This notice remains in effect until further notice."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que demande-t-on aux habitants ?",
+          "options": [
+            "De ne plus utiliser l'eau pour se laver.",
+            "D'acheter de l'eau en bouteille pour cuisiner.",
+            "De fermer le robinet pendant une minute.",
+            "De ne pas boire l'eau du robinet telle quelle."
+          ],
+          "answer": 3,
+          "why": "The water must be boiled \"avant de la boire\" (before drinking it), so you shouldn't drink it as it is. Boiling isn't needed for washing (\"Il n'est pas nécessaire ... pour se laver\"), and \"une minute\" is how long to boil it, not a time to turn off the tap."
+        }
+      ]
+    },
+    {
+      "id": "co-a-08",
+      "level": "B1",
+      "kind": "annonce",
+      "title": "Au théâtre",
+      "script": [
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Mesdames et messieurs, le spectacle va commencer dans cinq minutes. Nous vous prions de regagner vos places et d'éteindre vos téléphones.",
+          "fa": "Ladies and gentlemen, the show will begin in five minutes. Please return to your seats and switch off your phones."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Nous vous rappelons qu'il est interdit de prendre des photos pendant la représentation.",
+          "fa": "We remind you that taking photos during the performance is not allowed."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "La pièce dure une heure quarante, sans entracte.",
+          "fa": "The play lasts one hour forty minutes, with no intermission."
+        },
+        {
+          "s": "A",
+          "name": "Annonce",
+          "fr": "Les spectateurs retardataires ne pourront entrer dans la salle qu'à la fin de la première scène.",
+          "fa": "Latecomers will only be admitted at the end of the first scene."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'apprend-on dans cette annonce ?",
+          "options": [
+            "Les photos sont permises sans flash.",
+            "Il n'y aura pas de pause pendant la pièce.",
+            "Les retardataires ne pourront pas entrer du tout.",
+            "Le spectacle commencera avec cinq minutes de retard."
+          ],
+          "answer": 1,
+          "why": "\"Sans entracte\" means with no intermission. Latecomers \"ne pourront entrer ... qu'à la fin de la première scène\": \"ne ... que\" means only, so they can come in, but only after the first scene. English speakers often hear \"ne\" and think \"not\": listen for the \"que\". \"Dans cinq minutes\" is the start time, not a delay."
+        }
+      ]
+    },
+    {
+      "id": "co-r-01",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Le cabinet du dentiste",
+      "script": [
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Bonjour madame Leclerc, ici le cabinet du docteur Simard.",
+          "fa": "Hello Mrs. Leclerc, this is Dr. Simard's office."
+        },
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Votre rendez-vous de jeudi à dix heures doit être déplacé, car le docteur sera absent ce jour-là.",
+          "fa": "Your Thursday appointment at ten o'clock has to be moved, because the doctor will be away that day."
+        },
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Nous pouvons vous recevoir vendredi à la même heure.",
+          "fa": "We can see you on Friday at the same time."
+        },
+        {
+          "s": "A",
+          "name": "Secrétaire",
+          "fr": "Merci de nous rappeler pour confirmer.",
+          "fa": "Please call us back to confirm."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi le cabinet appelle-t-il madame Leclerc ?",
+          "options": [
+            "Pour lui rappeler son rendez-vous de jeudi.",
+            "Pour annuler définitivement son rendez-vous.",
+            "Pour lui dire que le docteur la recevra jeudi à dix heures.",
+            "Pour lui proposer un autre jour de rendez-vous."
+          ],
+          "answer": 3,
+          "why": "\"Votre rendez-vous de jeudi ... doit être déplacé\" and \"Nous pouvons vous recevoir vendredi à la même heure\": the appointment is being moved to another day. It is not a simple reminder, and it isn't cancelled for good. \"Déplacer\" here means to reschedule, not to move house."
+        }
+      ]
+    },
+    {
+      "id": "co-r-02",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Un service à demander",
+      "script": [
+        {
+          "s": "A",
+          "name": "Ryan",
+          "fr": "Salut Antoine, c'est Ryan.",
+          "fa": "Hi Antoine, it's Ryan."
+        },
+        {
+          "s": "A",
+          "name": "Ryan",
+          "fr": "J'ai un problème : ma voiture ne démarre pas ce matin.",
+          "fa": "I've got a problem: my car won't start this morning."
+        },
+        {
+          "s": "A",
+          "name": "Ryan",
+          "fr": "Est-ce que tu peux passer me prendre pour aller au travail ? Je t'attends devant chez moi à sept heures et demie.",
+          "fa": "Can you come and pick me up to go to work? I'll be waiting in front of my place at seven thirty."
+        },
+        {
+          "s": "A",
+          "name": "Ryan",
+          "fr": "Rappelle-moi vite, s'il te plaît !",
+          "fa": "Call me back quickly, please!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Ryan appelle-t-il Antoine ?",
+          "options": [
+            "Pour lui prêter sa voiture.",
+            "Pour le prévenir qu'il n'ira pas travailler.",
+            "Pour lui demander de réparer sa voiture.",
+            "Pour lui demander de l'emmener au travail."
+          ],
+          "answer": 3,
+          "why": "\"Est-ce que tu peux passer me prendre pour aller au travail ?\" means \"can you come by and pick me up?\". His car won't start, but he isn't asking Antoine to fix it, and he does plan to go to work. False friend alert: \"prévenir\" (option 2) means to warn or let someone know, not to prevent."
+        }
+      ]
+    },
+    {
+      "id": "co-r-03",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Le garage",
+      "script": [
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "Bonjour monsieur Bélanger, c'est le garage Lafleur.",
+          "fa": "Hello Mr. Bélanger, this is Lafleur Garage."
+        },
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "Votre voiture est prête : nous avons changé les quatre pneus et vérifié les freins.",
+          "fa": "Your car is ready: we changed all four tires and checked the brakes."
+        },
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "Vous pouvez venir la chercher aujourd'hui avant dix-huit heures, ou demain à partir de huit heures.",
+          "fa": "You can come and pick it up today before six p.m., or tomorrow from eight a.m."
+        },
+        {
+          "s": "A",
+          "name": "Garagiste",
+          "fr": "La facture est de quatre cent vingt dollars. Bonne journée !",
+          "fa": "The bill comes to four hundred and twenty dollars. Have a good day!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel est le but de cet appel ?",
+          "options": [
+            "Proposer au client de changer ses freins.",
+            "Dire au client que le travail sur sa voiture est terminé.",
+            "Demander au client d'apporter sa voiture demain à huit heures.",
+            "Annoncer au client que la réparation prendra plus de temps."
+          ],
+          "answer": 1,
+          "why": "\"Votre voiture est prête\" means the work is done and he can collect it (\"venir la chercher\"). The brakes were only checked (\"vérifié les freins\"), and \"demain à partir de huit heures\" is when he can pick it up, not bring it in. \"La facture\" = the bill, not a factory."
+        }
+      ]
+    },
+    {
+      "id": "co-r-04",
+      "level": "A2",
+      "kind": "repondeur",
+      "title": "Message de maman",
+      "script": [
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "Allô Julie, c'est maman.",
+          "fa": "Hello Julie, it's Mom."
+        },
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "Je t'appelle pour dimanche : finalement, on fête l'anniversaire de ton père au restaurant, pas à la maison.",
+          "fa": "I'm calling about Sunday: in the end, we're celebrating your father's birthday at a restaurant, not at home."
+        },
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "J'ai réservé pour midi au restaurant italien, à côté de la gare.",
+          "fa": "I've booked for noon at the Italian restaurant next to the train station."
+        },
+        {
+          "s": "A",
+          "name": "Maman",
+          "fr": "Peux-tu apporter le gâteau ? Je t'embrasse.",
+          "fa": "Can you bring the cake? Love you."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi la mère de Julie laisse-t-elle ce message ?",
+          "options": [
+            "Pour l'inviter à dîner à la maison dimanche.",
+            "Pour lui demander de réserver un restaurant.",
+            "Pour l'avertir que le repas d'anniversaire se fera ailleurs que prévu.",
+            "Pour lui souhaiter un bon anniversaire."
+          ],
+          "answer": 2,
+          "why": "\"Finalement, on fête l'anniversaire de ton père au restaurant, pas à la maison\": the place has changed. Note that \"finalement\" here means \"in the end / after all\", not \"at last\". The mother booked it herself (\"J'ai réservé\") and it's the father's birthday, not Julie's."
+        }
+      ]
+    },
+    {
+      "id": "co-r-05",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "Le propriétaire",
+      "script": [
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "Bonjour madame Diallo, ici Robert Giguère, votre propriétaire. J'ai bien reçu votre message au sujet du chauffage.",
+          "fa": "Hello Mrs. Diallo, this is Robert Giguère, your landlord. I got your message about the heating."
+        },
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "Le réparateur ne peut pas venir avant lundi, malheureusement.",
+          "fa": "Unfortunately, the repairman can't come before Monday."
+        },
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "En attendant, je vais vous déposer deux radiateurs électriques ce soir, vers dix-neuf heures.",
+          "fa": "In the meantime, I'll drop off two electric heaters tonight, around seven p.m."
+        },
+        {
+          "s": "A",
+          "name": "Propriétaire",
+          "fr": "Si vous n'êtes pas là, je les laisserai chez votre voisine du dessous.",
+          "fa": "If you're not in, I'll leave them with your downstairs neighbour."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi le propriétaire appelle-t-il ?",
+          "options": [
+            "Pour annoncer la visite du réparateur ce soir à dix-neuf heures.",
+            "Pour proposer une solution provisoire à un problème de chauffage.",
+            "Pour se plaindre de la voisine du dessous.",
+            "Pour demander à la locataire d'acheter des radiateurs électriques."
+          ],
+          "answer": 1,
+          "why": "The repairman \"ne peut pas venir avant lundi\", so \"En attendant\" (in the meantime) the landlord brings two electric heaters: a temporary fix. The person coming at seven p.m. is the landlord himself, not the repairman. Watch out: \"un radiateur électrique\" is a space heater, and \"le propriétaire\" here is the landlord."
+        }
+      ]
+    },
+    {
+      "id": "co-r-06",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "Une candidature",
+      "script": [
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Bonjour monsieur Collins, ici Isabelle Roy, de l'entreprise Transport Laval.",
+          "fa": "Hello Mr. Collins, this is Isabelle Roy, from Transport Laval."
+        },
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Nous avons bien reçu votre candidature pour le poste de chauffeur-livreur.",
+          "fa": "We have received your application for the delivery driver position."
+        },
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Avant de fixer un entretien, j'aurais besoin de savoir si vous possédez un permis de conduire valide au Québec.",
+          "fa": "Before scheduling an interview, I need to know whether you hold a valid Quebec driver's licence."
+        },
+        {
+          "s": "A",
+          "name": "Isabelle Roy",
+          "fr": "Pourriez-vous me rappeler au bureau avant vendredi ? Merci et bonne journée.",
+          "fa": "Could you call me back at the office before Friday? Thank you and have a good day."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Isabelle Roy téléphone-t-elle à monsieur Collins ?",
+          "options": [
+            "Pour fixer la date de son entretien d'embauche.",
+            "Pour lui annoncer qu'il a obtenu le poste.",
+            "Pour lui demander d'envoyer sa candidature avant vendredi.",
+            "Pour obtenir un renseignement qui manque à son dossier."
+          ],
+          "answer": 3,
+          "why": "\"Avant de fixer un entretien, j'aurais besoin de savoir si vous possédez un permis de conduire valide\": she first needs a piece of information. The interview hasn't been set yet, and the application has already arrived (\"Nous avons bien reçu votre candidature\"). Note: \"candidature\" = job application, \"entretien\" = interview."
+        }
+      ]
+    },
+    {
+      "id": "co-r-07",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "La garderie",
+      "script": [
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Bonjour, ce message s'adresse aux parents de Zoé Martin. Ici Karine, de la garderie Les Petits Loups.",
+          "fa": "Hello, this message is for Zoé Martin's parents. This is Karine, from Les Petits Loups daycare."
+        },
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Rien de grave, rassurez-vous, mais Zoé a un peu de fièvre depuis la sieste et elle se plaint d'avoir mal à l'oreille.",
+          "fa": "Nothing serious, don't worry, but Zoé has had a bit of a fever since nap time and she says her ear hurts."
+        },
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Selon notre règlement, nous ne pouvons pas la garder dans cet état.",
+          "fa": "Under our rules, we can't keep her here in this condition."
+        },
+        {
+          "s": "A",
+          "name": "Éducatrice",
+          "fr": "Pourriez-vous venir la chercher dès que possible ? Merci.",
+          "fa": "Could you come and pick her up as soon as possible? Thank you."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi la garderie appelle-t-elle ?",
+          "options": [
+            "Pour que les parents viennent récupérer leur fille, qui est souffrante.",
+            "Pour informer les parents d'un changement au règlement.",
+            "Pour annoncer que Zoé a eu un accident grave.",
+            "Pour demander aux parents d'apporter un médicament."
+          ],
+          "answer": 0,
+          "why": "\"Pourriez-vous venir la chercher dès que possible ?\": they want the parents to come and collect their daughter, who has a fever and an earache. The educator says \"Rien de grave\", and the \"règlement\" (rules) is only the reason for the request, not news of a change."
+        }
+      ]
+    },
+    {
+      "id": "co-r-08",
+      "level": "B1",
+      "kind": "repondeur",
+      "title": "Un lave-vaisselle qui fuit",
+      "script": [
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "Bonjour, je m'appelle Laurent Perron. J'ai acheté un lave-vaisselle chez vous il y a trois semaines et il a été installé samedi dernier.",
+          "fa": "Hello, my name is Laurent Perron. I bought a dishwasher from you three weeks ago and it was installed last Saturday."
+        },
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "Depuis, il fuit à chaque lavage et j'ai de l'eau partout sur le plancher.",
+          "fa": "Since then, it leaks every time I run it and there's water all over the floor."
+        },
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "L'appareil est encore sous garantie, alors j'aimerais qu'un technicien passe le plus tôt possible.",
+          "fa": "The appliance is still under warranty, so I'd like a technician to come as soon as possible."
+        },
+        {
+          "s": "A",
+          "name": "Laurent Perron",
+          "fr": "Vous pouvez me joindre sur mon cellulaire toute la journée. Merci.",
+          "fa": "You can reach me on my cell all day. Thank you."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que veut Laurent Perron ?",
+          "options": [
+            "Se faire rembourser son lave-vaisselle.",
+            "Commander un nouveau lave-vaisselle.",
+            "Faire installer son lave-vaisselle samedi.",
+            "Faire réparer un appareil qui fonctionne mal."
+          ],
+          "answer": 3,
+          "why": "\"J'aimerais qu'un technicien passe le plus tôt possible\": he wants a technician to come and fix the leaking machine (\"il fuit\"). He doesn't ask for his money back, and it was already installed (\"il a été installé samedi dernier\"). Note \"il y a trois semaines\" = three weeks ago: \"il y a\" + time is how French says \"ago\"."
+        }
+      ]
+    },
+    {
+      "id": "co-m-01",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Les voitures au centre-ville",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Faut-il interdire les voitures au centre-ville ?",
+          "fa": "Hello, madam. Should cars be banned from downtown?"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Écoutez, moi, je n'ai rien contre l'idée. Moins de bruit, moins de pollution, ce serait agréable. Mais il faudrait d'abord plus d'autobus, et des stationnements à l'entrée de la ville. Sinon, comment font les gens qui habitent en banlieue ? Si on règle ça, alors oui, je suis d'accord.",
+          "fa": "Look, personally, I have nothing against the idea. Less noise, less pollution, it would be nice. But first we'd need more buses, and parking lots at the edge of the city. Otherwise, what are people who live in the suburbs supposed to do? If that gets sorted out, then yes, I'm in favour."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'interdiction des voitures au centre-ville ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 1,
+          "why": "She says \"je n'ai rien contre l'idée\" but sets conditions: \"Mais il faudrait d'abord plus d'autobus\" and \"Si on règle ça, alors oui, je suis d'accord\". Agreement that depends on conditions = \"Pour, à certaines conditions\". In micro-trottoir items, listen for \"si\", \"à condition que\", \"mais il faudrait\": they signal a conditional yes."
+        }
+      ]
+    },
+    {
+      "id": "co-m-02",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Le télétravail",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Le télétravail, vous êtes pour ou contre ?",
+          "fa": "Hello, sir. Working from home: are you for or against it?"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Ah, moi, j'adore ça ! On dit souvent que les gens se sentent isolés à la maison, mais franchement, ce n'est pas mon cas. Je gagne deux heures de transport par jour, je vois davantage mes enfants et je travaille mieux. Je ne vois vraiment aucune raison de revenir en arrière.",
+          "fa": "Oh, I love it! People often say you feel isolated at home, but honestly, that's not the case for me. I save two hours of commuting a day, I see more of my kids and I work better. I really see no reason to go back."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne du télétravail ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 0,
+          "why": "\"J'adore ça\" and \"Je ne vois vraiment aucune raison de revenir en arrière\" show he is completely in favour. He only quotes the objection about feeling \"isolés\" and immediately rejects it (\"ce n'est pas mon cas\"): that is not a condition."
+        }
+      ]
+    },
+    {
+      "id": "co-m-03",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Le vote obligatoire",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il rendre le vote obligatoire ?",
+          "fa": "Hello, sir. Should voting be made compulsory?"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Obligatoire ? Ah non, pas question. Voter, c'est un droit, pas une corvée. Si on force les gens, ils vont cocher n'importe quoi, juste pour éviter l'amende. Et puis, ne pas voter, c'est aussi une façon de s'exprimer. Non, vraiment, c'est une mauvaise idée, peu importe comment on l'applique.",
+          "fa": "Compulsory? Oh no, no way. Voting is a right, not a chore. If you force people, they'll tick any old box just to avoid the fine. And besides, not voting is also a way of expressing yourself. No, really, it's a bad idea, however you apply it."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne du vote obligatoire ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 2,
+          "why": "\"Ah non, pas question\" and \"c'est une mauvaise idée, peu importe comment on l'applique\" mean he rejects it in any form: \"Totalement contre\". \"Peu importe comment\" (no matter how) rules out any condition."
+        }
+      ]
+    },
+    {
+      "id": "co-m-04",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "L'uniforme à l'école",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Êtes-vous pour ou contre l'uniforme à l'école ?",
+          "fa": "Hello, madam. Are you for or against school uniforms?"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Oh là là, vous me posez une colle. Je n'ai pas d'enfants, alors je ne me suis jamais posé la question. Certains disent que ça réduit les différences entre les élèves, d'autres que ça ne change rien. Je n'en sais rien, moi. Demandez plutôt à des parents, ils auront sûrement un avis.",
+          "fa": "Oh dear, you've got me there. I don't have children, so I've never really thought about it. Some say it reduces differences between students, others that it changes nothing. I really don't know. Ask some parents instead, I'm sure they'll have an opinion."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'uniforme à l'école ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 3,
+          "why": "She says \"je ne me suis jamais posé la question\" and \"Je n'en sais rien, moi\", and sends the question to others. She quotes both sides but takes no position herself: \"Ne se prononce pas\". (\"Vous me posez une colle\" is an idiom for \"that's a tough one\".)"
+        }
+      ]
+    },
+    {
+      "id": "co-m-05",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des magasins ouverts toute la nuit",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Les magasins devraient-ils pouvoir ouvrir toute la nuit ?",
+          "fa": "Hello, madam. Should stores be allowed to stay open all night?"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Je comprends que ce soit pratique pour ceux qui finissent tard. Mais non, je ne peux pas être d'accord. Derrière la caisse, il y a des employés qui ont une famille, eux aussi. On a déjà les soirs et les dimanches, ça suffit largement. Même avec un meilleur salaire pour eux, je dirais non.",
+          "fa": "I understand it's convenient for people who finish work late. But no, I can't agree. Behind the checkout there are employees who have families too. We already have evenings and Sundays, that's more than enough. Even with better pay for them, I'd say no."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'ouverture des magasins toute la nuit ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 2,
+          "why": "She starts with \"Je comprends que ce soit pratique\", but straight away says \"Mais non, je ne peux pas être d'accord\" and ends with \"Même avec un meilleur salaire pour eux, je dirais non\": even with a condition met she refuses, so it's \"Totalement contre\", not a conditional yes. Don't let a polite opening fool you; listen for what comes after \"mais\"."
+        }
+      ]
+    },
+    {
+      "id": "co-m-06",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Une taxe sur les boissons sucrées",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il taxer les boissons sucrées ?",
+          "fa": "Hello, sir. Should sugary drinks be taxed?"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Une taxe de plus, ça ne fait jamais plaisir. Cela dit, si l'argent sert vraiment à la prévention, dans les écoles par exemple, je veux bien. Par contre, si c'est seulement pour remplir les caisses du gouvernement, c'est non. Donc oui, mais qu'on nous dise clairement où va l'argent.",
+          "fa": "One more tax is never welcome. That said, if the money really goes to prevention, in schools for example, I'm fine with it. But if it's just to fill the government's coffers, then no. So yes, but they have to tell us clearly where the money goes."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne d'une taxe sur les boissons sucrées ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 1,
+          "why": "\"Si l'argent sert vraiment à la prévention ... je veux bien\" and \"Donc oui, mais qu'on nous dise clairement où va l'argent\": he agrees provided the money goes to prevention. The first sentence (\"ça ne fait jamais plaisir\") is just an opener, not opposition. Note \"je veux bien\" = I'm happy to / fine by me, a mild yes."
+        }
+      ]
+    },
+    {
+      "id": "co-m-07",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des transports en commun gratuits",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Les transports en commun devraient-ils être gratuits ?",
+          "fa": "Hello, madam. Should public transit be free?"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Oui, cent fois oui ! Ça aiderait les familles, les étudiants, les personnes âgées, tout le monde. Et il y aurait moins de voitures sur les routes. On me répond toujours que ça coûte cher, mais on trouve bien de l'argent pour construire des autoroutes, non ? Pour moi, il n'y a pas à hésiter.",
+          "fa": "Yes, a hundred times yes! It would help families, students, seniors, everyone. And there would be fewer cars on the roads. People always tell me it costs too much, but we manage to find money to build highways, don't we? For me, there's no question about it."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de la gratuité des transports en commun ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 0,
+          "why": "\"Oui, cent fois oui !\" and \"il n'y a pas à hésiter\" mean she agrees without any conditions. The cost objection (\"ça coûte cher\") comes from other people, and she rejects it."
+        }
+      ]
+    },
+    {
+      "id": "co-m-08",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Les trottinettes électriques",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il autoriser les trottinettes électriques en libre-service dans notre ville ?",
+          "fa": "Hello, sir. Should shared electric scooters be allowed in our city?"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Surtout pas ! J'en ai vu dans d'autres villes : elles traînent partout sur les trottoirs, les gens roulent trop vite et sans casque. Ma mère est en fauteuil roulant, imaginez-la au milieu de tout ça. On me dit que c'est écologique, mais je n'y crois pas une seconde. Pour moi, c'est non, un point c'est tout.",
+          "fa": "Absolutely not! I've seen them in other cities: they're left lying all over the sidewalks, people ride too fast and without helmets. My mother is in a wheelchair, imagine her in the middle of all that. They tell me it's green, but I don't believe it for a second. For me it's no, period."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne des trottinettes électriques en libre-service ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 2,
+          "why": "\"Surtout pas !\" (absolutely not, not \"especially not\" here) and \"c'est non, un point c'est tout\" show total opposition. He even rejects the only argument in favour (\"c'est écologique\"): \"je n'y crois pas une seconde\"."
+        }
+      ]
+    },
+    {
+      "id": "co-m-09",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des tablettes à la place des manuels",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour madame. Faut-il remplacer les manuels scolaires par des tablettes ?",
+          "fa": "Hello, madam. Should textbooks be replaced by tablets?"
+        },
+        {
+          "s": "B",
+          "name": "Passante",
+          "fr": "Pourquoi pas ? Les sacs des enfants sont beaucoup trop lourds, et une tablette, ça se met à jour facilement. Mais pas pour les tout-petits : au primaire, il faut apprendre à écrire à la main. Et il faudrait que l'école fournisse l'appareil, parce que toutes les familles n'ont pas les moyens. Dans ces conditions-là, je suis d'accord.",
+          "fa": "Why not? Kids' backpacks are far too heavy, and a tablet is easy to update. But not for the very young: in elementary school, you have to learn to write by hand. And the school would have to provide the device, because not every family can afford one. On those conditions, I agree."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne du remplacement des manuels scolaires par des tablettes ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 1,
+          "why": "\"Pourquoi pas ?\" shows a positive view, but she sets two conditions: \"pas pour les tout-petits\" and \"il faudrait que l'école fournisse l'appareil\". She even says \"Dans ces conditions-là, je suis d'accord\": \"Pour, à certaines conditions\"."
+        }
+      ]
+    },
+    {
+      "id": "co-m-10",
+      "level": "B1",
+      "kind": "micro-trottoir",
+      "title": "Des caméras dans les parcs",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Bonjour monsieur. Faut-il installer des caméras de surveillance dans les parcs ?",
+          "fa": "Hello, sir. Should surveillance cameras be installed in parks?"
+        },
+        {
+          "s": "B",
+          "name": "Passant",
+          "fr": "Hum, c'est difficile à dire. D'un côté, je me sentirais peut-être plus en sécurité le soir. De l'autre, je n'aime pas trop l'idée d'être filmé quand je me promène. Honnêtement, je n'arrive pas à trancher. Il faudrait que j'y réfléchisse plus longtemps avant de vous donner une réponse.",
+          "fa": "Hmm, it's hard to say. On the one hand, I'd maybe feel safer in the evening. On the other, I don't really like the idea of being filmed when I go for a walk. Honestly, I can't make up my mind. I'd need to think about it longer before giving you an answer."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense cette personne de l'installation de caméras de surveillance dans les parcs ?",
+          "options": [
+            "Totalement pour",
+            "Pour, à certaines conditions",
+            "Totalement contre",
+            "Ne se prononce pas"
+          ],
+          "answer": 3,
+          "why": "He gives one argument for and one against (\"D'un côté ... De l'autre ...\") and then says \"je n'arrive pas à trancher\" (I can't decide). He sets no condition either, so it's \"Ne se prononce pas\"."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-01",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Le vrai prix de la livraison gratuite",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Bonjour à tous. Ce matin, parlons de la livraison gratuite. Gratuite ? Pas vraiment.",
+          "fa": "Hello everyone. This morning, let's talk about free delivery. Free? Not really."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Quelqu'un paie toujours : le commerçant, qui réduit sa marge ou augmente discrètement ses prix ; le livreur, souvent mal payé ; et la planète, puisque des camionnettes à moitié vides sillonnent nos rues pour nous apporter un seul tube de dentifrice.",
+          "fa": "Somebody always pays: the retailer, who cuts their margin or quietly raises prices; the delivery driver, often badly paid; and the planet, since half-empty vans criss-cross our streets to bring us a single tube of toothpaste."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Je ne vous demande pas de renoncer aux achats en ligne. Mais on peut regrouper ses commandes, accepter d'attendre trois jours au lieu d'un, ou aller chercher son colis à pied dans un point de dépôt.",
+          "fa": "I'm not asking you to give up online shopping. But you can group your orders, accept waiting three days instead of one, or walk to a pickup point to collect your parcel."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "La livraison la plus écologique, finalement, c'est celle dont on peut se passer.",
+          "fa": "In the end, the greenest delivery is the one you can do without."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que recommande la chroniqueuse ?",
+          "options": [
+            "De ne plus rien acheter en ligne.",
+            "De commander en ligne de manière plus réfléchie.",
+            "De toujours choisir la livraison la plus rapide.",
+            "De donner un pourboire aux livreurs mal payés."
+          ],
+          "answer": 1,
+          "why": "She says \"Je ne vous demande pas de renoncer aux achats en ligne. Mais on peut regrouper ses commandes, accepter d'attendre trois jours ...\": keep shopping online, but more thoughtfully. \"Never buy anything\" and \"always the fastest delivery\" both contradict her. (\"Renoncer à\" = to give up, not to renounce in the formal English sense.)"
+        }
+      ]
+    },
+    {
+      "id": "co-ch-02",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Éloge de la sieste",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Vous arrive-t-il de piquer du nez devant votre écran vers quatorze heures ? Rassurez-vous, c'est tout à fait normal : notre corps est programmé pour une baisse d'énergie en début d'après-midi.",
+          "fa": "Do you ever find yourself nodding off in front of your screen around two p.m.? Don't worry, it's completely normal: our bodies are programmed for an energy dip in the early afternoon."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Plutôt que de lutter à coups de café, certaines entreprises ont choisi d'installer une salle de repos. Vingt minutes suffisent, pas davantage, sinon on se réveille encore plus fatigué.",
+          "fa": "Rather than fighting it with cup after cup of coffee, some companies have chosen to set up a rest room. Twenty minutes is enough, no more, otherwise you wake up even more tired."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Les études sont formelles : après une courte sieste, on fait moins d'erreurs et on est de meilleure humeur.",
+          "fa": "Studies are clear: after a short nap, you make fewer mistakes and you're in a better mood."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Pourtant, chez nous, dormir au bureau reste mal vu, comme si se reposer était un signe de paresse. Il serait temps de changer de regard.",
+          "fa": "And yet, here, sleeping at the office is still frowned upon, as if resting were a sign of laziness. It's time we changed the way we see it."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle idée le chroniqueur défend-il ?",
+          "options": [
+            "La sieste au travail est utile et devrait être mieux acceptée.",
+            "Les employés qui dorment au bureau manquent de sérieux.",
+            "Il faut boire du café pour rester efficace l'après-midi.",
+            "Une longue sieste est plus bénéfique qu'une courte."
+          ],
+          "answer": 0,
+          "why": "He lists the benefits of a short nap (\"on fait moins d'erreurs\") and ends with \"Il serait temps de changer de regard\": we should accept it. The idea that napping is \"paresse\" (laziness) is society's view, which he disagrees with, and a nap shouldn't go beyond twenty minutes. A chronicle's opinion is usually in its last sentence."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-03",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Un deux trois quatre cinq six",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Parlons sécurité. Savez-vous quel est encore l'un des mots de passe les plus utilisés ? Un deux trois quatre cinq six. Eh oui.",
+          "fa": "Let's talk security. Do you know what is still one of the most common passwords? One two three four five six. Yep."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "On nous répète de choisir des codes compliqués, avec des chiffres et des symboles, et de les changer souvent. Résultat : on les oublie, ou bien on les note sur un bout de papier collé à l'écran.",
+          "fa": "We keep being told to pick complicated codes, with numbers and symbols, and to change them often. Result: we forget them, or we write them on a scrap of paper stuck to the screen."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Les spécialistes ont changé de discours. Aujourd'hui, ils conseillent plutôt une longue phrase facile à retenir, différente pour chaque site, et un gestionnaire de mots de passe pour s'y retrouver.",
+          "fa": "The experts have changed their tune. Today they recommend instead a long phrase that's easy to remember, different for each site, plus a password manager to keep track."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Autrement dit, la longueur compte plus que la complexité. Et pitié, oubliez la date de naissance de votre chat.",
+          "fa": "In other words, length matters more than complexity. And please, forget your cat's birthday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Selon cette chronique, que conseillent maintenant les spécialistes ?",
+          "options": [
+            "De changer de mot de passe le plus souvent possible.",
+            "D'utiliser des mots de passe longs, mais simples à mémoriser.",
+            "D'écrire ses mots de passe sur un papier près de l'écran.",
+            "D'employer partout le même mot de passe compliqué."
+          ],
+          "answer": 1,
+          "why": "\"Ils conseillent plutôt une longue phrase facile à retenir, différente pour chaque site\" and \"la longueur compte plus que la complexité\": a long but easy-to-remember password. Changing it often is the old advice (\"ont changé de discours\"), and it must be different for each site. Note \"retenir\" = to remember here."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-04",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Laissez vos feuilles tranquilles",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Chaque automne, c'est le même rituel : on ratisse, on remplit des dizaines de sacs et on les aligne au bord du trottoir. Et si on arrêtait ?",
+          "fa": "Every fall, it's the same ritual: we rake, we fill dozens of bags and line them up along the curb. What if we stopped?"
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Les feuilles mortes ne sont pas des déchets. Déchiquetées par la tondeuse et laissées sur la pelouse, elles nourrissent le sol gratuitement. Au pied des arbustes, elles protègent les racines du gel et abritent des insectes utiles.",
+          "fa": "Dead leaves aren't garbage. Shredded by the lawnmower and left on the lawn, they feed the soil for free. At the foot of shrubs, they protect the roots from frost and shelter useful insects."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Attention, je ne dis pas de tout laisser en place : une couche trop épaisse étouffe le gazon, et il faut évidemment dégager les trottoirs et les égouts.",
+          "fa": "Mind you, I'm not saying leave everything where it is: too thick a layer smothers the grass, and of course sidewalks and storm drains have to be cleared."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Mais pour le reste, la paresse est ici une vertu. Votre dos et votre jardin vous diront merci.",
+          "fa": "But for the rest, laziness is a virtue here. Your back and your garden will thank you."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que conseille la chroniqueuse à propos des feuilles mortes ?",
+          "options": [
+            "De les ramasser toutes pour protéger le gazon.",
+            "De les laisser partout, y compris sur les trottoirs.",
+            "D'en garder une partie sur le terrain pour enrichir le sol.",
+            "De les mettre dans des sacs au bord de la rue."
+          ],
+          "answer": 2,
+          "why": "The leaves \"nourrissent le sol gratuitement\", but she says \"je ne dis pas de tout laisser en place\" and \"il faut évidemment dégager les trottoirs\": so leave only part of them, not all, and not on sidewalks. Bagging them is the very habit she wants us to drop. Careful: \"le trottoir\" is the sidewalk, not something you trot on."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-05",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Trop vieux pour apprendre ?",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "On entend souvent dire qu'après un certain âge, il est trop tard pour apprendre une langue. C'est faux.",
+          "fa": "You often hear that after a certain age, it's too late to learn a language. That's not true."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Certes, un enfant acquiert plus facilement un bon accent. Mais l'adulte a d'autres atouts : il sait comment il apprend, il comprend la grammaire et, surtout, il sait pourquoi il le fait.",
+          "fa": "Admittedly, a child picks up a good accent more easily. But adults have other strengths: they know how they learn, they understand grammar and, above all, they know why they're doing it."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Ce qui lui manque, ce n'est pas la mémoire, c'est le temps, et parfois le courage de faire des fautes devant les autres.",
+          "fa": "What they lack isn't memory, it's time, and sometimes the courage to make mistakes in front of others."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueuse",
+          "fr": "Quinze minutes chaque jour valent mieux que trois heures le dimanche. Alors parlez, trompez-vous, recommencez. Personne ne s'est jamais noyé dans un verbe irrégulier.",
+          "fa": "Fifteen minutes every day are worth more than three hours on Sunday. So speak, make mistakes, start again. Nobody ever drowned in an irregular verb."
+        }
+      ],
+      "questions": [
+        {
+          "q": "D'après la chroniqueuse, qu'est-ce qui freine surtout un adulte qui apprend une langue ?",
+          "options": [
+            "Une mémoire moins bonne que celle des enfants.",
+            "La difficulté de comprendre la grammaire.",
+            "L'impossibilité d'apprendre sans professeur.",
+            "Le manque de disponibilité et la peur de se tromper."
+          ],
+          "answer": 3,
+          "why": "\"Ce qui lui manque, ce n'est pas la mémoire, c'est le temps, et parfois le courage de faire des fautes devant les autres\": the problem is lack of time and fear of making mistakes. She says outright it isn't memory, and adults understand grammar well (\"il comprend la grammaire\"). The pattern \"ce n'est pas X, c'est Y\" always points you to Y."
+        }
+      ]
+    },
+    {
+      "id": "co-ch-06",
+      "level": "B2",
+      "kind": "chronique",
+      "title": "Ces abonnements qu'on oublie",
+      "script": [
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Faites le test ce soir : ouvrez votre relevé bancaire et comptez vos abonnements. Musique, films, application de sport, stockage de photos, journal en ligne.",
+          "fa": "Try this tonight: open your bank statement and count your subscriptions. Music, movies, a fitness app, photo storage, an online newspaper."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Pris un par un, ils ne coûtent presque rien. Additionnés, ils représentent parfois plus que la facture d'électricité.",
+          "fa": "Taken one by one, they cost almost nothing. Added up, they sometimes come to more than the electricity bill."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Les entreprises le savent bien : s'abonner se fait en un clic, se désabonner demande cinq étapes et beaucoup de patience. Et le fameux mois d'essai gratuit ? On oublie presque toujours de l'annuler.",
+          "fa": "Companies know this very well: subscribing takes one click, unsubscribing takes five steps and a lot of patience. And that famous free trial month? We almost always forget to cancel it."
+        },
+        {
+          "s": "A",
+          "name": "Chroniqueur",
+          "fr": "Mon conseil : une fois par saison, passez vos abonnements en revue et demandez-vous lesquels vous avez réellement utilisés. Vous serez surpris de ce que vous payez pour rien.",
+          "fa": "My advice: once a season, go through your subscriptions and ask yourself which ones you actually used. You'll be surprised at what you're paying for nothing."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel est le message principal de cette chronique ?",
+          "options": [
+            "Chaque abonnement en ligne coûte très cher.",
+            "Il faut vérifier régulièrement ses abonnements, car leur coût total passe inaperçu.",
+            "Il vaut mieux profiter des mois d'essai gratuits.",
+            "Il est devenu très facile de se désabonner."
+          ],
+          "answer": 1,
+          "why": "His advice is \"une fois par saison, passez vos abonnements en revue\", because \"Additionnés, ils représentent parfois plus que la facture d'électricité\". Each one alone is cheap (\"Pris un par un, ils ne coûtent presque rien\") and cancelling takes \"cinq étapes\", so it isn't easy. Note: \"réellement\" = actually, while French \"actuellement\" would mean currently."
+        }
+      ]
+    },
+    {
+      "id": "co-i-01",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Une épicerie sans emballage",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Aujourd'hui, nous recevons Maude Therrien, qui a ouvert il y a quatre ans une épicerie sans emballage à Trois-Rivières. Maude, comment vous est venue cette idée ?",
+          "fa": "Today our guest is Maude Therrien, who opened a zero-waste grocery store in Trois-Rivières four years ago. Maude, how did you come up with the idea?"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "En sortant mes poubelles, tout simplement. Je me suis rendu compte que la moitié de mon bac, c'étaient des emballages que j'avais payés et que je jetais aussitôt.",
+          "fa": "Quite simply, while taking out my garbage. I realized that half of my bin was packaging I had paid for and was throwing away right away."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Concrètement, comment ça fonctionne chez vous ?",
+          "fa": "In practice, how does it work at your store?"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "Les clients apportent leurs propres contenants, on les pèse à l'entrée, et ils se servent : farine, riz, huile, savon. Ils achètent exactement la quantité qu'il leur faut.",
+          "fa": "Customers bring their own containers, we weigh them at the door, and they help themselves: flour, rice, oil, soap. They buy exactly the amount they need."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "On dit souvent que ces commerces sont réservés aux gens aisés.",
+          "fa": "People often say these stores are only for the well-off."
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "C'est une idée reçue. Certains produits sont plus chers, c'est vrai, parce que je choisis des producteurs locaux. Mais comme on n'achète que ce dont on a besoin, on gaspille moins, et au bout du mois, la facture est souvent la même.",
+          "fa": "That's a misconception. Some products are more expensive, it's true, because I choose local producers. But since you only buy what you need, you waste less, and at the end of the month the bill is often the same."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Quel a été le plus difficile ?",
+          "fa": "What was the hardest part?"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "Changer les habitudes. Les gens sont convaincus, mais ils oublient leurs bocaux à la maison ! Alors j'ai mis en place un système de contenants consignés.",
+          "fa": "Changing habits. People are convinced, but they leave their jars at home! So I set up a system of deposit containers."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Et l'avenir, comment le voyez-vous ?",
+          "fa": "And the future, how do you see it?"
+        },
+        {
+          "s": "B",
+          "name": "Maude Therrien",
+          "fr": "Je n'ai pas envie d'ouvrir dix magasins. Je préférerais que les supermarchés s'y mettent : le jour où ils auront tous un rayon de vrac, j'aurai gagné mon pari.",
+          "fa": "I don't want to open ten stores. I'd rather the supermarkets got on board: the day they all have a bulk aisle, I'll have won my bet."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que répond Maude Therrien à ceux qui trouvent ce type d'épicerie trop cher ?",
+          "options": [
+            "La dépense totale est comparable, parce qu'on y gaspille moins.",
+            "Tous ses produits sont moins chers qu'au supermarché.",
+            "Ses clients sont surtout des personnes aisées.",
+            "Les producteurs locaux lui font des prix réduits."
+          ],
+          "answer": 0,
+          "why": "She says \"C'est une idée reçue\" (a misconception) and explains: \"comme on n'achète que ce dont on a besoin, on gaspille moins, et au bout du mois, la facture est souvent la même\". Some products are \"plus chers\", so \"everything is cheaper\" is wrong."
+        },
+        {
+          "q": "Que souhaite-t-elle pour l'avenir ?",
+          "options": [
+            "Ouvrir une dizaine de magasins.",
+            "Que la grande distribution adopte la vente en vrac.",
+            "Vendre son épicerie à un supermarché.",
+            "Que les supermarchés ferment leur rayon de vrac."
+          ],
+          "answer": 1,
+          "why": "\"Je préférerais que les supermarchés s'y mettent : le jour où ils auront tous un rayon de vrac, j'aurai gagné mon pari\": she wants supermarkets to start selling in bulk too. \"Je n'ai pas envie d'ouvrir dix magasins\" rules out option 1. Vocabulary: \"la grande distribution\" = big supermarket chains, \"le vrac\" = bulk, \"un rayon\" = an aisle or section."
+        }
+      ]
+    },
+    {
+      "id": "co-i-02",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Médecin sur la Côte-Nord",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Docteur Daniel Murphy, vous avez quitté Montréal pour exercer sur la Côte-Nord. Pourquoi ce choix ?",
+          "fa": "Dr. Daniel Murphy, you left Montreal to practise on the Côte-Nord. Why that choice?"
+        },
+        {
+          "s": "B",
+          "name": "Daniel Murphy",
+          "fr": "Au départ, c'était pour un remplacement de trois mois. Ça fait maintenant huit ans que j'y suis.",
+          "fa": "At first it was for a three-month locum. I've now been there eight years."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Qu'est-ce qui vous a retenu ?",
+          "fa": "What made you stay?"
+        },
+        {
+          "s": "B",
+          "name": "Daniel Murphy",
+          "fr": "La variété du travail. En ville, je voyais surtout des rhumes et des renouvellements d'ordonnances. Ici, dans la même journée, je fais un accouchement, je soigne une fracture et je suis mes patients âgés à domicile.",
+          "fa": "The variety of the work. In the city, I mostly saw colds and prescription renewals. Here, in the same day, I deliver a baby, treat a fracture and follow my elderly patients at home."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "N'est-ce pas épuisant ?",
+          "fa": "Isn't it exhausting?"
+        },
+        {
+          "s": "B",
+          "name": "Daniel Murphy",
+          "fr": "Si, parfois. Nous sommes quatre médecins pour un territoire immense, et quand un collègue s'en va, les gardes s'accumulent. C'est d'ailleurs le manque de relève qui m'inquiète, bien plus que la charge de travail.",
+          "fa": "Yes, sometimes. There are four of us doctors for a huge territory, and when a colleague leaves, the on-call shifts pile up. In fact, it's the lack of new doctors to take over that worries me, much more than the workload."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Que faudrait-il faire pour attirer de jeunes médecins ?",
+          "fa": "What should be done to attract young doctors?"
+        },
+        {
+          "s": "B",
+          "name": "Daniel Murphy",
+          "fr": "Les primes, ça ne suffit pas : ceux qui viennent pour l'argent repartent au bout de deux ans. Il faut leur faire découvrir la région pendant leurs études, grâce à des stages. Ceux qui restent sont presque toujours ceux qui y ont déjà mis les pieds.",
+          "fa": "Bonuses aren't enough: the ones who come for the money leave after two years. They need to discover the region during their training, through internships. The ones who stay are almost always the ones who have already set foot here."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Vous ne regrettez donc rien ?",
+          "fa": "So you have no regrets?"
+        },
+        {
+          "s": "B",
+          "name": "Daniel Murphy",
+          "fr": "Les théâtres me manquent, je l'avoue. Mais je connais mes patients par leur prénom, et ça, je ne l'échangerais contre rien au monde.",
+          "fa": "I miss the theatres, I admit. But I know my patients by their first name, and I wouldn't trade that for anything in the world."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'est-ce qui a convaincu le docteur Murphy de rester sur la Côte-Nord ?",
+          "options": [
+            "Les primes offertes aux médecins.",
+            "Le faible nombre de gardes.",
+            "La diversité des soins qu'il y pratique.",
+            "La vie culturelle de la région."
+          ],
+          "answer": 2,
+          "why": "Answering \"Qu'est-ce qui vous a retenu ?\" (what kept you there?) he says \"La variété du travail\": births, fractures, home visits. He says the \"primes\" (bonuses, not \"premiums\") aren't enough, the on-call shifts pile up (\"les gardes s'accumulent\"), and he misses the theatres."
+        },
+        {
+          "q": "Selon lui, quel est le meilleur moyen d'attirer de jeunes médecins ?",
+          "options": [
+            "Leur permettre de connaître la région pendant leur formation.",
+            "Augmenter fortement les primes.",
+            "Les obliger à y travailler deux ans.",
+            "Réduire la taille du territoire à couvrir."
+          ],
+          "answer": 0,
+          "why": "\"Il faut leur faire découvrir la région pendant leurs études, grâce à des stages\": internships during their studies. He says \"Les primes, ça ne suffit pas\", and \"deux ans\" is how long the money-seekers stay, not a proposal. Note \"un stage\" = an internship or placement, not a theatre stage."
+        }
+      ]
+    },
+    {
+      "id": "co-i-03",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Enseigner le français aux adultes",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Sophie Marchand, vous enseignez le français à des adultes depuis quinze ans. Qu'est-ce qui a changé dans vos classes ?",
+          "fa": "Sophie Marchand, you've been teaching French to adults for fifteen years. What has changed in your classes?"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Le profil des élèves. Autrefois, j'avais surtout des gens qui pouvaient étudier à plein temps. Aujourd'hui, la plupart travaillent déjà et viennent en classe le soir, fatigués.",
+          "fa": "The students' profile. In the past, I mostly had people who could study full-time. Today, most of them already work and come to class in the evening, tired."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Cela modifie-t-il votre façon d'enseigner ?",
+          "fa": "Does that change the way you teach?"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Complètement. Je pars de leur quotidien : le courriel du propriétaire, le message de l'école, la conversation avec le patron. La grammaire vient après, quand ils en ont besoin.",
+          "fa": "Completely. I start from their daily life: the landlord's email, the message from the school, the conversation with the boss. Grammar comes afterwards, when they need it."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Certains disent qu'on peut tout apprendre avec une application.",
+          "fa": "Some people say you can learn everything with an app."
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Les applications sont formidables pour le vocabulaire, et je les recommande. Mais aucune ne vous regarde dans les yeux en attendant votre réponse. Parler, ça s'apprend avec des humains.",
+          "fa": "Apps are great for vocabulary, and I recommend them. But none of them looks you in the eye while waiting for your answer. Speaking is something you learn with humans."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Quelle est la plus grande difficulté de vos élèves ?",
+          "fa": "What is your students' biggest difficulty?"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "Ce n'est pas le subjonctif ! C'est d'oser. Beaucoup comprennent très bien, mais se taisent par peur d'être jugés.",
+          "fa": "It's not the subjunctive! It's daring to speak. Many understand very well but stay silent for fear of being judged."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Et comment les aidez-vous ?",
+          "fa": "And how do you help them?"
+        },
+        {
+          "s": "B",
+          "name": "Sophie Marchand",
+          "fr": "J'organise des sorties : au marché, à la bibliothèque. Dès qu'ils réussissent une vraie conversation dehors, quelque chose se débloque.",
+          "fa": "I organize outings: to the market, to the library. As soon as they manage a real conversation outside, something clicks."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que pense Sophie Marchand des applications pour apprendre le français ?",
+          "options": [
+            "Elles sont inutiles et elle les déconseille.",
+            "Elles sont utiles, mais ne remplacent pas les échanges avec des personnes.",
+            "Elles suffisent pour apprendre à parler.",
+            "Elles enseignent mieux la grammaire qu'un professeur."
+          ],
+          "answer": 1,
+          "why": "\"Les applications sont formidables pour le vocabulaire, et je les recommande. Mais ... Parler, ça s'apprend avec des humains\": useful, but no substitute for talking to people. She recommends them, so \"déconseille\" (advises against) is wrong. Note \"formidable\" = great, not frightening."
+        },
+        {
+          "q": "D'après elle, qu'est-ce qui gêne le plus ses élèves ?",
+          "options": [
+            "La crainte de prendre la parole.",
+            "La complexité du subjonctif.",
+            "Une mauvaise compréhension du français.",
+            "Le manque de temps pour faire des sorties."
+          ],
+          "answer": 0,
+          "why": "\"Ce n'est pas le subjonctif ! C'est d'oser. Beaucoup comprennent très bien, mais se taisent par peur d'être jugés\": the main problem is fear of speaking up. She herself says it isn't the subjunctive, and the students understand well."
+        }
+      ]
+    },
+    {
+      "id": "co-i-04",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Les enfants et les écrans",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Nous recevons la psychologue Annie Dufresne. Madame Dufresne, les parents s'inquiètent beaucoup du temps que leurs enfants passent devant les écrans. Ont-ils raison ?",
+          "fa": "Our guest is psychologist Annie Dufresne. Ms. Dufresne, parents worry a lot about how much time their children spend in front of screens. Are they right to?"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Ils ont raison de se poser la question, mais ils se trompent souvent de cible. On compte les minutes, alors que l'essentiel, c'est ce que l'enfant fait à l'écran et avec qui.",
+          "fa": "They're right to ask the question, but they often aim at the wrong target. We count the minutes, whereas what really matters is what the child does on the screen and with whom."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "C'est-à-dire ?",
+          "fa": "Meaning?"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Regarder un documentaire avec un parent et en discuter, ce n'est pas la même chose que faire défiler des vidéos seul dans sa chambre pendant une heure. Le temps est identique, l'effet est totalement différent.",
+          "fa": "Watching a documentary with a parent and talking about it is not the same as scrolling through videos alone in your room for an hour. The time is identical, the effect is completely different."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Y a-t-il quand même des règles à respecter ?",
+          "fa": "Are there still some rules to follow?"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Deux, surtout. Pas d'écran pendant les repas et pas d'écran dans l'heure qui précède le coucher. Là-dessus, les études sont unanimes : le sommeil en souffre.",
+          "fa": "Two, mainly. No screens during meals and no screens in the hour before bedtime. On that, the studies agree: sleep suffers."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Que dire aux parents qui se sentent coupables ?",
+          "fa": "What should we tell parents who feel guilty?"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Qu'ils commencent par regarder leur propre téléphone ! Un enfant imite ce qu'il voit. Si le parent consulte ses messages à table, aucune règle ne tiendra.",
+          "fa": "That they should start by looking at their own phone! A child imitates what they see. If the parent checks messages at the table, no rule will hold."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Faut-il interdire complètement les écrans aux enfants ?",
+          "fa": "Should screens be banned completely for children?"
+        },
+        {
+          "s": "B",
+          "name": "Annie Dufresne",
+          "fr": "Avant deux ans, oui, je le recommande : à cet âge, les écrans n'apportent rien. Ensuite, interdire totalement me paraît irréaliste et même contre-productif : mieux vaut accompagner que priver.",
+          "fa": "Before age two, yes, I recommend it: at that age, screens bring nothing. After that, a total ban seems unrealistic and even counterproductive to me: it's better to guide than to deprive."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Selon Annie Dufresne, à quoi les parents devraient-ils surtout faire attention ?",
+          "options": [
+            "Au nombre exact de minutes passées devant l'écran.",
+            "À la taille de l'écran utilisé.",
+            "À l'âge auquel l'enfant reçoit son premier téléphone.",
+            "Au contenu regardé et à la présence d'un adulte."
+          ],
+          "answer": 3,
+          "why": "\"On compte les minutes, alors que l'essentiel, c'est ce que l'enfant fait à l'écran et avec qui\": content and adult company matter, not counting minutes. \"Alors que\" (whereas) marks a contrast, so counting minutes is exactly the parents' mistake."
+        },
+        {
+          "q": "Que pense-t-elle d'une interdiction totale des écrans ?",
+          "options": [
+            "Elle la recommande à tous les âges.",
+            "Elle la trouve irréaliste, même pour les bébés.",
+            "Elle pense qu'elle améliore le sommeil des adolescents.",
+            "Elle ne la conseille que pour les enfants de moins de deux ans."
+          ],
+          "answer": 3,
+          "why": "\"Avant deux ans, oui, je le recommande ... Ensuite, interdire totalement me paraît irréaliste et même contre-productif\": she recommends a total ban only for children under two. In the right option, \"ne ... que\" means only, it isn't a negative."
+        }
+      ]
+    },
+    {
+      "id": "co-i-05",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Vivre en coopérative d'habitation",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Jean-François Paquette, vous dirigez une coopérative d'habitation à Québec. En quoi est-ce différent d'un immeuble locatif ordinaire ?",
+          "fa": "Jean-François Paquette, you run a housing co-op in Quebec City. How is it different from an ordinary rental building?"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Chez nous, il n'y a pas de propriétaire qui cherche à faire du profit. L'immeuble appartient à la coopérative, et les résidents en sont les membres. Ils paient un loyer, mais ils décident ensemble de tout : le budget, les travaux, les règles de vie.",
+          "fa": "With us, there's no landlord trying to make a profit. The building belongs to the co-op, and the residents are its members. They pay rent, but they decide everything together: the budget, the repairs, the house rules."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Les loyers sont donc plus bas ?",
+          "fa": "So rents are lower?"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Nettement, oui, puisqu'ils couvrent seulement les coûts réels. Mais il y a une contrepartie : chaque membre doit donner quelques heures par mois. L'un tient la comptabilité, l'autre tond le gazon, un troisième organise les réunions.",
+          "fa": "Much lower, yes, since they only cover actual costs. But there's a trade-off: every member has to give a few hours a month. One does the bookkeeping, another mows the lawn, a third organizes the meetings."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Tout le monde joue le jeu ?",
+          "fa": "Does everyone play along?"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Pas toujours, soyons francs. Il y a des gens qui veulent le loyer sans la participation. C'est notre principale source de conflits, bien avant le bruit ou les poubelles.",
+          "fa": "Not always, let's be frank. Some people want the low rent without the participation. That's our main source of conflict, well ahead of noise or garbage."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Malgré cela, la demande est forte ?",
+          "fa": "Despite that, is demand high?"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Énorme. Notre liste d'attente est de plusieurs années. Le problème, ce n'est pas le manque de candidats, c'est le manque de terrains et de financement pour construire.",
+          "fa": "Huge. Our waiting list is several years long. The problem isn't a lack of applicants, it's a lack of land and funding to build."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Qu'attendez-vous des pouvoirs publics ?",
+          "fa": "What do you expect from the authorities?"
+        },
+        {
+          "s": "B",
+          "name": "J.-F. Paquette",
+          "fr": "Qu'ils nous réservent des terrains municipaux plutôt que de les vendre au plus offrant. On ne demande pas la charité, on demande une chance de bâtir.",
+          "fa": "That they set aside municipal land for us instead of selling it to the highest bidder. We're not asking for charity, we're asking for a chance to build."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Qu'est-ce qui provoque le plus de tensions dans la coopérative ?",
+          "options": [
+            "Le fait que certains membres ne font pas leur part de travail.",
+            "Le bruit entre voisins.",
+            "Le montant trop élevé des loyers.",
+            "La gestion des poubelles."
+          ],
+          "answer": 0,
+          "why": "\"Il y a des gens qui veulent le loyer sans la participation. C'est notre principale source de conflits, bien avant le bruit ou les poubelles\": the main problem is members who don't do their share. \"Bien avant\" means this matters far more than noise or garbage."
+        },
+        {
+          "q": "Que demande Jean-François Paquette aux autorités ?",
+          "options": [
+            "De verser une aide financière aux locataires.",
+            "De vendre les terrains municipaux au plus offrant.",
+            "De raccourcir la liste d'attente.",
+            "De mettre des terrains publics à la disposition des coopératives."
+          ],
+          "answer": 3,
+          "why": "\"Qu'ils nous réservent des terrains municipaux plutôt que de les vendre au plus offrant\": he wants municipal land set aside for co-ops. \"Plutôt que\" means instead of, so selling to the highest bidder is exactly what he doesn't want. Note \"un terrain\" = a plot of land."
+        }
+      ]
+    },
+    {
+      "id": "co-i-06",
+      "level": "B2",
+      "kind": "interview",
+      "title": "Un musée qui s'ouvre",
+      "script": [
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Geneviève Caron, vous dirigez un musée régional dans Charlevoix. Depuis votre arrivée, la fréquentation a doublé. Quel est votre secret ?",
+          "fa": "Geneviève Caron, you run a regional museum in Charlevoix. Since you arrived, attendance has doubled. What's your secret?"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "Il n'y a pas de secret ! J'ai simplement arrêté de considérer le musée comme un endroit où l'on vient admirer des objets en silence.",
+          "fa": "There's no secret! I simply stopped thinking of the museum as a place where you come to admire objects in silence."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Qu'avez-vous changé, concrètement ?",
+          "fa": "What have you changed, in concrete terms?"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "D'abord les horaires : nous ouvrons le jeudi soir jusqu'à vingt-deux heures, avec de la musique. Ensuite, nous avons demandé aux habitants de prêter des objets et de raconter leur histoire. L'exposition sur les métiers de la forêt a été montée presque entièrement avec eux.",
+          "fa": "First the opening hours: we're open on Thursday evenings until ten p.m., with music. Then we asked local residents to lend objects and tell their stories. The exhibition on forestry trades was put together almost entirely with them."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Certains de vos collègues trouvent que c'est du divertissement, pas de la culture.",
+          "fa": "Some of your colleagues think this is entertainment, not culture."
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "Je connais la critique. Mais un musée vide ne transmet rien à personne. Je n'ai pas baissé le niveau des expositions ; j'ai baissé la hauteur de la marche à l'entrée.",
+          "fa": "I know that criticism. But an empty museum passes nothing on to anyone. I haven't lowered the standard of the exhibitions; I've lowered the height of the step at the entrance."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Les touristes sont-ils votre public principal ?",
+          "fa": "Are tourists your main audience?"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "L'été, oui. Mais ma vraie fierté, ce sont les gens d'ici, ceux qui n'étaient jamais entrés et qui reviennent maintenant avec leurs petits-enfants.",
+          "fa": "In summer, yes. But my real pride is the people from here, the ones who had never come in and who now come back with their grandchildren."
+        },
+        {
+          "s": "A",
+          "name": "Journaliste",
+          "fr": "Un projet pour l'an prochain ?",
+          "fa": "Any plans for next year?"
+        },
+        {
+          "s": "B",
+          "name": "Geneviève Caron",
+          "fr": "Sortir du musée, justement : une exposition itinérante dans les villages qui n'ont ni bibliothèque ni salle de spectacle.",
+          "fa": "Getting out of the museum, actually: a travelling exhibition in villages that have neither a library nor a performance hall."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Comment Geneviève Caron répond-elle aux critiques de ses collègues ?",
+          "options": [
+            "Elle reconnaît que ses expositions sont surtout du divertissement.",
+            "Elle dit que la culture n'intéresse plus personne.",
+            "Elle explique qu'elle a dû simplifier les expositions pour les touristes.",
+            "Elle affirme avoir rendu le musée plus accessible sans en diminuer la qualité."
+          ],
+          "answer": 3,
+          "why": "\"Je n'ai pas baissé le niveau des expositions ; j'ai baissé la hauteur de la marche à l'entrée\": a metaphor meaning the quality is the same, but the museum is easier for people to walk into. So she neither admits it's just entertainment nor says she simplified the exhibitions. Note \"la fréquentation\" = attendance, number of visitors."
+        },
+        {
+          "q": "De quoi est-elle le plus fière ?",
+          "options": [
+            "D'avoir fait venir des habitants de la région qui ne fréquentaient pas le musée.",
+            "Du nombre de touristes en été.",
+            "Des soirées musicales du jeudi.",
+            "De l'exposition itinérante dans les villages."
+          ],
+          "answer": 0,
+          "why": "\"Ma vraie fierté, ce sont les gens d'ici, ceux qui n'étaient jamais entrés\": she is proudest of local people who never used to come. Tourists are only her summer audience, and the travelling exhibition is next year's plan, not an achievement."
+        }
+      ]
+    },
+    {
+      "id": "co-rp-01",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "Un potager sur le toit",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Nous sommes sur le toit d'un supermarché de Montréal. Ici, pas de climatiseurs ni de gravier, mais des rangées de tomates, de fines herbes et de poivrons. Ce potager grand comme une patinoire appartient au magasin, qui vend la récolte directement, deux étages plus bas.",
+          "fa": "We're on the roof of a supermarket in Montreal. Here there are no air conditioners or gravel, but rows of tomatoes, fresh herbs and peppers. This vegetable garden, as big as a skating rink, belongs to the store, which sells the harvest directly, two floors down."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Marie-Ève Gauthier, la maraîchère responsable, nous explique l'intérêt du projet.",
+          "fa": "Marie-Ève Gauthier, the market gardener in charge, explains what the project is good for."
+        },
+        {
+          "s": "B",
+          "name": "Marie-Ève Gauthier",
+          "fr": "Les légumes sont cueillis le matin et ils sont sur les tablettes avant midi. Zéro transport, zéro emballage. Et le toit vert garde le magasin plus frais l'été : la facture de climatisation a baissé.",
+          "fa": "The vegetables are picked in the morning and they're on the shelves before noon. Zero transport, zero packaging. And the green roof keeps the store cooler in summer: the air-conditioning bill has gone down."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Les clients apprécient, même si les prix sont un peu plus élevés que ceux des légumes importés. Mais tout n'est pas simple.",
+          "fa": "Customers like it, even though prices are a bit higher than for imported vegetables. But not everything is simple."
+        },
+        {
+          "s": "B",
+          "name": "Marie-Ève Gauthier",
+          "fr": "Le vent, là-haut, est notre pire ennemi, bien plus que les insectes. Et la saison est courte : de mai à octobre. L'hiver, le toit ne produit rien.",
+          "fa": "The wind up there is our worst enemy, much more than insects. And the season is short: from May to October. In winter, the roof produces nothing."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Malgré ces limites, l'expérience intéresse d'autres commerces. Reste un obstacle de taille : la plupart des toits existants ne sont pas assez solides pour supporter le poids de la terre. Pour l'instant, cette agriculture en hauteur demeure donc l'exception plutôt que la règle.",
+          "fa": "Despite these limits, the experiment is attracting interest from other stores. One big obstacle remains: most existing roofs aren't strong enough to bear the weight of the soil. For now, this rooftop farming remains the exception rather than the rule."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel avantage du potager la maraîchère mentionne-t-elle ?",
+          "options": [
+            "Il permet de vendre des légumes moins chers que les légumes importés.",
+            "Il fait baisser les dépenses de climatisation du magasin.",
+            "Il produit des légumes toute l'année.",
+            "Il protège le magasin du vent."
+          ],
+          "answer": 1,
+          "why": "She says \"le toit vert garde le magasin plus frais l'été : la facture de climatisation a baissé\". Prices are \"un peu plus élevés\", the roof \"ne produit rien\" in winter, and the wind is \"notre pire ennemi\". Québec note: \"les tablettes\" here means store shelves, not tablets."
+        },
+        {
+          "q": "Pourquoi ce type de projet reste-t-il rare ?",
+          "options": [
+            "Les clients refusent de payer plus cher.",
+            "Les insectes détruisent les récoltes.",
+            "Peu de bâtiments peuvent porter une telle charge.",
+            "Les autres commerces ne s'y intéressent pas."
+          ],
+          "answer": 2,
+          "why": "\"La plupart des toits existants ne sont pas assez solides pour supporter le poids de la terre\": most roofs can't bear the weight of the soil. Customers are happy (\"Les clients apprécient\") and other stores are interested (\"l'expérience intéresse d'autres commerces\"). Here \"supporter\" really does mean to bear a weight; when talking about people it means to tolerate, not to support."
+        }
+      ]
+    },
+    {
+      "id": "co-rp-02",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "Des retraités au volant",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Il est six heures trente à Drummondville, et Gilles Hamel, soixante-sept ans, fait le tour de son autobus jaune avec une lampe de poche. Ancien comptable, il a pris le volant il y a deux ans, comme beaucoup de retraités de la région.",
+          "fa": "It's six thirty in the morning in Drummondville, and Gilles Hamel, sixty-seven, is walking around his yellow bus with a flashlight. A former accountant, he took the wheel two years ago, like many retirees in the region."
+        },
+        {
+          "s": "B",
+          "name": "Gilles Hamel",
+          "fr": "Je m'ennuyais à la maison. Ici, je travaille le matin et en fin d'après-midi, j'ai mes journées libres et mes étés aussi. Et les enfants, ça garde jeune !",
+          "fa": "I was bored at home. Here I work in the morning and late afternoon, my days are free and so are my summers. And the kids keep you young!"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Sans ces retraités, plusieurs trajets auraient été supprimés à la rentrée. La directrice du transporteur, Lucie Bernier, ne s'en cache pas.",
+          "fa": "Without these retirees, several routes would have been cut at the start of the school year. The head of the bus company, Lucie Bernier, makes no secret of it."
+        },
+        {
+          "s": "C",
+          "name": "Lucie Bernier",
+          "fr": "Plus de la moitié de mes chauffeurs ont plus de soixante ans. Les jeunes ne veulent pas d'un horaire coupé en deux, avec un salaire à temps partiel. Je les comprends, mais ça m'inquiète : dans cinq ans, qui va conduire ?",
+          "fa": "More than half my drivers are over sixty. Young people don't want a schedule split in two, with a part-time wage. I understand them, but it worries me: in five years, who's going to drive?"
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Pour attirer de nouveaux candidats, l'entreprise paie désormais la formation et propose aux chauffeurs des heures supplémentaires à l'entretien des véhicules. Résultat encourageant : une dizaine de personnes se sont inscrites, dont plusieurs parents d'élèves.",
+          "fa": "To attract new applicants, the company now pays for training and offers drivers extra hours maintaining the vehicles. An encouraging result: about ten people have signed up, including several students' parents."
+        },
+        {
+          "s": "B",
+          "name": "Gilles Hamel",
+          "fr": "Tant que la santé est là, je reste. Mais ne comptez pas sur moi à quatre-vingts ans !",
+          "fa": "As long as my health holds, I'm staying. But don't count on me at eighty!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi les jeunes sont-ils peu attirés par ce métier, selon la directrice ?",
+          "options": [
+            "Parce que la formation coûte trop cher.",
+            "Parce qu'ils n'aiment pas travailler avec des enfants.",
+            "À cause d'un horaire morcelé et d'un revenu insuffisant.",
+            "Parce qu'il faut travailler pendant l'été."
+          ],
+          "answer": 2,
+          "why": "The director says \"Les jeunes ne veulent pas d'un horaire coupé en deux, avec un salaire à temps partiel\": a split schedule and part-time pay. The company pays for training, and summers are actually free (\"mes étés aussi\")."
+        },
+        {
+          "q": "Que fait l'entreprise pour recruter ?",
+          "options": [
+            "Elle prend en charge la formation et offre du travail complémentaire.",
+            "Elle n'embauche plus que des retraités.",
+            "Elle supprime certains trajets.",
+            "Elle verse une prime aux parents d'élèves."
+          ],
+          "answer": 0,
+          "why": "\"L'entreprise paie désormais la formation et propose aux chauffeurs des heures supplémentaires à l'entretien des véhicules\": training paid for plus extra hours. Students' parents are just among the people who signed up, and no routes were cut (\"auraient été supprimés\" is conditional: they would have been). Note \"la formation\" = training, \"désormais\" = from now on."
+        }
+      ]
+    },
+    {
+      "id": "co-rp-03",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "La classe dehors",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Ce matin, il fait moins huit degrés à Saint-Jérôme, et pourtant la classe de troisième année de l'école des Hauteurs n'est pas à l'intérieur. Les vingt-deux élèves sont assis sur des bûches, dans le petit bois derrière la cour. Leur enseignante, Valérie Roy, donne ainsi un cours dehors chaque jour, beau temps, mauvais temps.",
+          "fa": "This morning it's minus eight degrees in Saint-Jérôme, and yet the grade three class at École des Hauteurs isn't indoors. The twenty-two students are sitting on logs in the little wood behind the schoolyard. Their teacher, Valérie Roy, gives one lesson outside like this every day, rain or shine."
+        },
+        {
+          "s": "B",
+          "name": "Valérie Roy",
+          "fr": "Aujourd'hui, on fait des mathématiques : ils mesurent le tour des arbres et calculent des moyennes. Dehors, ceux qui ont du mal à rester assis participent enfin. Je fais moins de discipline et plus d'enseignement.",
+          "fa": "Today we're doing math: they measure around the tree trunks and calculate averages. Outside, the ones who have trouble sitting still finally take part. I spend less time on discipline and more on teaching."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Les parents étaient sceptiques au début, surtout à cause du froid. L'école a donc constitué une réserve de mitaines et de bottes pour les enfants mal équipés.",
+          "fa": "Parents were skeptical at first, mainly because of the cold. So the school built up a stock of mittens and boots for children without the right gear."
+        },
+        {
+          "s": "C",
+          "name": "Un père",
+          "fr": "Moi, je craignais qu'ils prennent du retard dans le programme. Finalement, mon fils me raconte ses journées, ce qu'il ne faisait jamais avant.",
+          "fa": "I was afraid they'd fall behind in the curriculum. In the end, my son tells me about his days, something he never used to do."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Les résultats scolaires, eux, ne sont ni meilleurs ni moins bons que dans les autres classes. Mais la direction note une baisse des absences et des conflits dans la cour. Trois autres enseignants de l'école se préparent à suivre l'exemple l'an prochain, à condition d'obtenir la formation nécessaire.",
+          "fa": "Academic results, for their part, are neither better nor worse than in the other classes. But the administration has noted fewer absences and fewer fights in the schoolyard. Three other teachers at the school are getting ready to follow suit next year, provided they get the necessary training."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel changement l'enseignante observe-t-elle quand elle enseigne dehors ?",
+          "options": [
+            "Les élèves obtiennent de meilleures notes en mathématiques.",
+            "Elle doit consacrer plus de temps à la discipline.",
+            "Les élèves agités s'impliquent davantage.",
+            "Les élèves se plaignent moins du froid."
+          ],
+          "answer": 2,
+          "why": "\"Dehors, ceux qui ont du mal à rester assis participent enfin. Je fais moins de discipline et plus d'enseignement\": restless children take part more, and she spends less time on discipline, not more. False friend: \"rester\" means to stay, not to rest."
+        },
+        {
+          "q": "Que constate la direction de l'école ?",
+          "options": [
+            "Les résultats scolaires se sont nettement améliorés.",
+            "Les élèves manquent moins souvent l'école et se disputent moins.",
+            "Les parents restent opposés au projet.",
+            "Tous les enseignants donneront des cours dehors l'an prochain."
+          ],
+          "answer": 1,
+          "why": "\"La direction note une baisse des absences et des conflits dans la cour\": fewer absences and fewer fights. Results are \"ni meilleurs ni moins bons\", and only \"Trois autres enseignants\" will join, \"à condition d'obtenir la formation\", not every teacher. Note \"la direction\" = the school administration, not a direction."
+        }
+      ]
+    },
+    {
+      "id": "co-rp-04",
+      "level": "B2",
+      "kind": "reportage",
+      "title": "La friperie a la cote",
+      "script": [
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Un samedi après-midi dans une friperie du quartier Limoilou, à Québec. Il faut jouer des coudes pour atteindre les présentoirs. La clientèle a changé : ce ne sont plus seulement des gens au budget serré, mais beaucoup d'adolescents et de jeunes adultes.",
+          "fa": "A Saturday afternoon in a thrift store in the Limoilou neighbourhood of Quebec City. You have to elbow your way to the racks. The customers have changed: it's no longer only people on a tight budget, but lots of teenagers and young adults."
+        },
+        {
+          "s": "B",
+          "name": "Jeanne",
+          "fr": "Moi, je n'achète presque plus de neuf. C'est moins cher, bien sûr, mais surtout, je trouve des pièces que personne d'autre ne porte. Et je sais que je ne fais pas fabriquer un vêtement de plus.",
+          "fa": "Me, I hardly buy anything new anymore. It's cheaper, of course, but above all, I find pieces nobody else is wearing. And I know I'm not causing one more garment to be made."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "La gérante, Nathalie Poirier, confirme : ses ventes ont augmenté de moitié en trois ans. Mais ce succès a un revers.",
+          "fa": "The manager, Nathalie Poirier, confirms it: her sales have gone up by half in three years. But this success has a downside."
+        },
+        {
+          "s": "C",
+          "name": "Nathalie Poirier",
+          "fr": "On reçoit de plus en plus de dons, mais la qualité baisse. Beaucoup de vêtements bon marché se déforment après trois lavages : on ne peut pas les revendre. On en jette presque un tiers.",
+          "fa": "We're getting more and more donations, but the quality is dropping. A lot of cheap clothes lose their shape after three washes: we can't resell them. We throw out almost a third."
+        },
+        {
+          "s": "A",
+          "name": "Reporter",
+          "fr": "Autre effet inattendu : la demande fait monter les prix, au point que certains clients de longue date peinent à s'habiller ici.",
+          "fa": "Another unexpected effect: demand is pushing prices up, to the point that some long-time customers struggle to afford clothes here."
+        },
+        {
+          "s": "C",
+          "name": "Nathalie Poirier",
+          "fr": "C'est notre dilemme. On veut rester accessibles à ceux qui en ont vraiment besoin. Alors on garde un rayon à prix fixe, très bas, pour les vêtements d'enfants et les manteaux d'hiver.",
+          "fa": "That's our dilemma. We want to stay affordable for those who really need it. So we keep a section with a fixed, very low price for children's clothes and winter coats."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Jeanne achète-t-elle surtout des vêtements d'occasion ?",
+          "options": [
+            "Uniquement parce qu'ils coûtent moins cher.",
+            "Parce que les vêtements neufs se déforment au lavage.",
+            "Parce qu'elle a un budget très serré.",
+            "Avant tout pour porter des vêtements originaux."
+          ],
+          "answer": 3,
+          "why": "\"C'est moins cher, bien sûr, mais surtout, je trouve des pièces que personne d'autre ne porte\": \"mais surtout\" signals her main reason, original, one-of-a-kind clothes. Price is only one reason, so \"Uniquement\" is wrong. (\"D'occasion\" = second-hand.)"
+        },
+        {
+          "q": "Quel problème la gérante veut-elle limiter avec son rayon à prix fixe ?",
+          "options": [
+            "La mauvaise qualité des dons reçus.",
+            "La hausse des prix, qui pénalise les clients les plus modestes.",
+            "La baisse des ventes depuis trois ans.",
+            "Le manque de vêtements pour les adolescents."
+          ],
+          "answer": 1,
+          "why": "Prices have gone up (\"la demande fait monter les prix\") and long-time customers \"peinent à s'habiller ici\"; the \"rayon à prix fixe, très bas\" is there so the store stays \"accessibles à ceux qui en ont vraiment besoin\". Sales have gone up, not down. Note \"modeste\" here means low-income, not humble."
+        }
+      ]
+    },
+    {
+      "id": "co-d-01",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Les titres de midi",
+      "script": [
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "Bonjour, voici les titres de midi. La Ville de Belle-Rive renonce à son projet de tramway.",
+          "fa": "Hello, here are the noon headlines. The City of Belle-Rive is dropping its tramway project."
+        },
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "Le maire l'a confirmé ce matin : les coûts estimés ont presque triplé en quatre ans, et la municipalité n'a plus les moyens de poursuivre.",
+          "fa": "The mayor confirmed it this morning: estimated costs have nearly tripled in four years, and the municipality can no longer afford to go ahead."
+        },
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "À la place, la Ville promet des voies réservées aux autobus dès l'an prochain.",
+          "fa": "Instead, the City is promising bus lanes starting next year."
+        },
+        {
+          "s": "A",
+          "name": "Présentateur",
+          "fr": "L'opposition dénonce des années d'études pour rien, tandis que les commerçants du boulevard, qui redoutaient les travaux, se disent soulagés.",
+          "fa": "The opposition is denouncing years of studies for nothing, while merchants on the boulevard, who were dreading the construction work, say they're relieved."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quelle est l'information principale de ce bulletin ?",
+          "options": [
+            "Un projet de transport est abandonné pour des raisons financières.",
+            "Les travaux du tramway commenceront l'an prochain.",
+            "Les commerçants protestent contre l'abandon du tramway.",
+            "L'opposition réclame des voies réservées aux autobus."
+          ],
+          "answer": 0,
+          "why": "\"La Ville de Belle-Rive renonce à son projet de tramway\" because \"les coûts estimés ont presque triplé\": the project is dropped for financial reasons. The merchants are \"soulagés\" (relieved), not protesting, and the bus lanes are the City's promise, not the opposition's demand. Note \"les travaux\" = construction work."
+        }
+      ]
+    },
+    {
+      "id": "co-d-02",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Tribune des auditeurs",
+      "script": [
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "Moi, ce qui m'agace, c'est qu'on nous demande maintenant un pourboire partout : au comptoir de la boulangerie, au café où je me sers moi-même.",
+          "fa": "What gets on my nerves is that now we're asked for a tip everywhere: at the bakery counter, at the café where I serve myself."
+        },
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "Je n'ai rien contre le pourboire au restaurant, le serveur le mérite.",
+          "fa": "I have nothing against tipping at a restaurant, the server deserves it."
+        },
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "Mais quand la machine me propose dix-huit, vingt ou vingt-cinq pour cent pour un muffin qu'on m'a tendu par-dessus le comptoir, je me sens piégé.",
+          "fa": "But when the machine suggests eighteen, twenty or twenty-five percent for a muffin someone handed me over the counter, I feel trapped."
+        },
+        {
+          "s": "A",
+          "name": "Auditeur",
+          "fr": "On culpabilise le client au lieu de payer correctement les employés.",
+          "fa": "They make the customer feel guilty instead of paying employees properly."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que critique cet auditeur ?",
+          "options": [
+            "Le pourboire laissé aux serveurs dans les restaurants.",
+            "Le prix trop élevé des muffins.",
+            "L'extension du pourboire à des situations où il n'y a presque pas de service.",
+            "Le salaire trop élevé des employés de café."
+          ],
+          "answer": 2,
+          "why": "He's annoyed that \"on nous demande maintenant un pourboire partout\", even where he serves himself. He accepts restaurant tips (\"Je n'ai rien contre le pourboire au restaurant\") and thinks employees should be paid \"correctement\", meaning their pay is too low, not too high."
+        }
+      ]
+    },
+    {
+      "id": "co-d-03",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Déclaration de la mairesse",
+      "script": [
+        {
+          "s": "A",
+          "name": "Mairesse",
+          "fr": "Je veux d'abord dire aux familles évacuées que nous ne les laisserons pas tomber.",
+          "fa": "First, I want to tell the evacuated families that we will not let them down."
+        },
+        {
+          "s": "A",
+          "name": "Mairesse",
+          "fr": "Le niveau de la rivière a commencé à baisser cette nuit, mais il est trop tôt pour rentrer : tant que les ingénieurs n'auront pas inspecté chaque rue, personne ne sera autorisé à regagner son domicile.",
+          "fa": "The river level began to drop overnight, but it's too early to go back: until the engineers have inspected every street, no one will be allowed to return home."
+        },
+        {
+          "s": "A",
+          "name": "Mairesse",
+          "fr": "Je sais que l'attente est pénible. Le centre sportif restera ouvert aussi longtemps qu'il le faudra, et une aide financière d'urgence sera versée dès lundi.",
+          "fa": "I know the wait is hard. The sports centre will stay open as long as necessary, and emergency financial aid will be paid out starting Monday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que dit la mairesse aux sinistrés ?",
+          "options": [
+            "Ils peuvent rentrer, puisque l'eau a baissé.",
+            "Le centre sportif fermera lundi.",
+            "Ils doivent patienter avant de retourner chez eux.",
+            "Les ingénieurs ont déjà inspecté toutes les rues."
+          ],
+          "answer": 2,
+          "why": "\"Il est trop tôt pour rentrer : tant que les ingénieurs n'auront pas inspecté chaque rue, personne ne sera autorisé à regagner son domicile\": \"tant que ... ne ... pas\" means \"until\" (literally, as long as ... not), so they must wait. The water has dropped but that isn't enough, and Monday is when financial aid starts. (\"Les sinistrés\" = disaster victims; nothing sinister.)"
+        }
+      ]
+    },
+    {
+      "id": "co-d-04",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Discussion entre voisins",
+      "script": [
+        {
+          "s": "A",
+          "name": "Martine",
+          "fr": "Franchement, ces logements loués aux touristes, ça vide nos quartiers. Dans mon immeuble, il ne reste que trois vrais voisins.",
+          "fa": "Honestly, these places rented out to tourists are emptying our neighbourhoods. In my building, there are only three real neighbours left."
+        },
+        {
+          "s": "B",
+          "name": "Denis",
+          "fr": "Je comprends, mais pour beaucoup de propriétaires, c'est ce qui permet de payer l'hypothèque. Et les touristes font vivre les restaurants du coin.",
+          "fa": "I get it, but for a lot of owners, that's what lets them pay the mortgage. And tourists keep the local restaurants going."
+        },
+        {
+          "s": "A",
+          "name": "Martine",
+          "fr": "Peut-être, mais pendant ce temps, les familles ne trouvent plus à se loger. Qu'on loue sa propre maison pendant ses vacances, d'accord. Qu'on achète dix appartements pour en faire un hôtel déguisé, non.",
+          "fa": "Maybe, but meanwhile, families can't find anywhere to live. Renting out your own home while you're on vacation, fine. Buying ten apartments to turn them into a disguised hotel, no."
+        },
+        {
+          "s": "B",
+          "name": "Denis",
+          "fr": "Là-dessus, on se rejoint : il faut distinguer les deux cas.",
+          "fa": "On that, we agree: you have to distinguish between the two cases."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Sur quel point les deux personnes sont-elles d'accord ?",
+          "options": [
+            "Il ne faut pas confondre la location occasionnelle de son logement et la location à grande échelle.",
+            "Il faut interdire toute location aux touristes.",
+            "Les touristes n'apportent rien à l'économie du quartier.",
+            "Un propriétaire doit pouvoir louer autant d'appartements qu'il le souhaite."
+          ],
+          "answer": 0,
+          "why": "Martine distinguishes renting out your own home (\"d'accord\") from buying ten apartments (\"non\"), and Denis says \"Là-dessus, on se rejoint : il faut distinguer les deux cas\". So both agree the two situations are different; neither wants a total ban. False friend: \"la location\" means renting, not a location."
+        }
+      ]
+    },
+    {
+      "id": "co-d-05",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Publicité à la radio",
+      "script": [
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Vous rêvez de rénover votre cuisine, mais votre budget vous retient ?",
+          "fa": "Dreaming of renovating your kitchen, but your budget is holding you back?"
+        },
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Chez Rénovation Dumas, jusqu'au trente novembre, ne payez rien avant six mois sur tout projet de plus de cinq mille dollars.",
+          "fa": "At Rénovation Dumas, until November thirtieth, pay nothing for six months on any project over five thousand dollars."
+        },
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Attention : cette offre ne s'applique pas aux électroménagers, et l'installation doit être faite par nos équipes.",
+          "fa": "Please note: this offer does not apply to appliances, and installation must be done by our crews."
+        },
+        {
+          "s": "A",
+          "name": "Publicité",
+          "fr": "Rénovation Dumas : on s'occupe de tout, sauf de la vaisselle !",
+          "fa": "Rénovation Dumas: we take care of everything, except the dishes!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "À quelle condition peut-on profiter de cette offre ?",
+          "options": [
+            "Il faut acheter des électroménagers.",
+            "Il faut payer dans les six premiers mois.",
+            "Il faut confier les travaux à l'entreprise.",
+            "Il faut dépenser moins de cinq mille dollars."
+          ],
+          "answer": 2,
+          "why": "\"L'installation doit être faite par nos équipes\": the company's own crews must do the work. The offer excludes \"électroménagers\" (appliances), the project must be \"de plus de cinq mille dollars\" (more, not less), and \"ne payez rien avant six mois\" means no payment at all for six months."
+        }
+      ]
+    },
+    {
+      "id": "co-d-06",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Témoignage",
+      "script": [
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "J'ai été avocate pendant douze ans. Un bon salaire, un beau bureau, et le dimanche soir, une boule dans le ventre.",
+          "fa": "I was a lawyer for twelve years. A good salary, a nice office, and on Sunday evenings, a knot in my stomach."
+        },
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "Le jour où j'ai annoncé que je partais pour devenir ébéniste, mes collègues ont cru à une blague.",
+          "fa": "The day I announced I was leaving to become a cabinetmaker, my colleagues thought it was a joke."
+        },
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "Je ne vais pas vous mentir : je gagne aujourd'hui trois fois moins, et les premières années ont été dures.",
+          "fa": "I won't lie to you: today I earn a third of what I used to, and the first years were hard."
+        },
+        {
+          "s": "A",
+          "name": "Catherine",
+          "fr": "Mais quand je livre une table que j'ai fabriquée de mes mains, je sais pourquoi je me lève le matin. Si c'était à refaire, je n'attendrais pas aussi longtemps.",
+          "fa": "But when I deliver a table I've made with my own hands, I know why I get up in the morning. If I had to do it again, I wouldn't wait so long."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel regard cette femme porte-t-elle sur son changement de carrière ?",
+          "options": [
+            "Elle l'assume pleinement et regrette seulement de l'avoir fait si tard.",
+            "Elle le regrette à cause de la baisse de ses revenus.",
+            "Elle envisage de retourner à son ancien métier.",
+            "Elle estime que ses collègues avaient raison de ne pas la croire."
+          ],
+          "answer": 0,
+          "why": "\"Je sais pourquoi je me lève le matin\" shows her satisfaction, and \"Si c'était à refaire, je n'attendrais pas aussi longtemps\" means her only regret is not doing it sooner. She accepts the drop in income (\"trois fois moins\") but doesn't regret the change."
+        }
+      ]
+    },
+    {
+      "id": "co-d-07",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Bulletin météo",
+      "script": [
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Et maintenant, les prévisions. Profitez bien de la journée d'aujourd'hui, car ça ne durera pas.",
+          "fa": "And now, the forecast. Make the most of today, because it won't last."
+        },
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Le soleil dominera jusqu'en fin d'après-midi sur l'ensemble de la province, avec des températures très douces pour la saison.",
+          "fa": "Sunshine will dominate until late afternoon across the province, with very mild temperatures for the season."
+        },
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Mais dès cette nuit, un front froid arrivera par l'ouest : la pluie se changera en neige sur l'Outaouais et les Laurentides, et on attend une dizaine de centimètres d'ici demain midi.",
+          "fa": "But starting tonight, a cold front will move in from the west: rain will turn to snow over the Outaouais and the Laurentians, and about ten centimetres are expected by noon tomorrow."
+        },
+        {
+          "s": "A",
+          "name": "Présentatrice",
+          "fr": "Sur l'est de la province, en revanche, il ne tombera que de la pluie. Prudence sur les routes demain matin.",
+          "fa": "In the east of the province, on the other hand, there will only be rain. Be careful on the roads tomorrow morning."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Que prévoit ce bulletin pour demain ?",
+          "options": [
+            "De la neige dans l'ouest et seulement de la pluie dans l'est.",
+            "Du soleil et de la douceur sur toute la province.",
+            "De la neige partout, y compris dans l'est.",
+            "De la pluie dans l'ouest et de la neige dans l'est."
+          ],
+          "answer": 0,
+          "why": "The cold front arrives \"par l'ouest\" and it snows in the Outaouais and the Laurentides (the west); but \"Sur l'est de la province, en revanche, il ne tombera que de la pluie\": \"ne ... que\" means only rain. The sunshine and mild weather are for today, not tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "co-d-08",
+      "level": "B2",
+      "kind": "divers",
+      "title": "Critique de cinéma",
+      "script": [
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "Je suis allé voir Le Dernier Hiver avec beaucoup d'attentes : le réalisateur nous avait offert un premier film magnifique.",
+          "fa": "I went to see Le Dernier Hiver with high expectations: the director had given us a magnificent first film."
+        },
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "Cette fois, les images sont toujours aussi belles, et la jeune actrice principale est une révélation.",
+          "fa": "This time, the images are just as beautiful, and the young lead actress is a revelation."
+        },
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "Mais quelle lenteur ! Le scénario tient en trois lignes et s'étire sur deux heures et demie. Au bout d'une heure, je regardais ma montre.",
+          "fa": "But it's so slow! The plot fits in three lines and is stretched over two and a half hours. After an hour, I was looking at my watch."
+        },
+        {
+          "s": "A",
+          "name": "Critique",
+          "fr": "C'est dommage, parce qu'avec quarante minutes de moins, on tenait un grand film. À voir, à la rigueur, pour la photographie.",
+          "fa": "It's a shame, because with forty minutes less, we'd have had a great film. Worth seeing, at a pinch, for the cinematography."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Quel est l'avis du critique sur ce film ?",
+          "options": [
+            "Il est enthousiaste et le trouve meilleur que le premier.",
+            "Il est déçu : malgré de belles images, le film est beaucoup trop long.",
+            "Il le déconseille à cause du jeu de l'actrice principale.",
+            "Il le juge trop court pour développer son histoire."
+          ],
+          "answer": 1,
+          "why": "He praises the images and the actress, but says \"Mais quelle lenteur !\" and \"avec quarante minutes de moins, on tenait un grand film\": the film is far too long and he is disappointed (\"C'est dommage\"). The actress is \"une révélation\", a strong point. False friend: \"déçu\" means disappointed, not deceived."
+        }
+      ]
+    }
+  ]
+}

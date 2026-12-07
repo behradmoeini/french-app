@@ -1,0 +1,1084 @@
+{
+  "id": "b1-11",
+  "level": "B1",
+  "order": 11,
+  "emoji": "✉️",
+  "title": {
+    "fr": "La lettre formelle",
+    "fa": "正式信函与投诉",
+    "en": "Formal letters"
+  },
+  "goals": [
+    "能写一封正式的投诉或申请信／邮件（主题、问题说明、要求、结束语）",
+    "能正确连用两个代词：Je vous l'envoie、Il me l'a promis",
+    "能用 conditionnel passé 礼貌地表达不满：Vous auriez dû me prévenir"
+  ],
+  "vocab": [
+    {
+      "fr": "la réclamation",
+      "fa": "（正式）投诉；索赔",
+      "en": "complaint; claim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai envoyé une réclamation au magasin.",
+        "fa": "我给商店寄了一封投诉信。"
+      },
+      "note": "faire une réclamation = 正式投诉（针对商品或服务）。-tion 结尾的名词都是阴性。"
+    },
+    {
+      "fr": "le remboursement",
+      "fa": "退款；偿还",
+      "en": "refund",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je demande le remboursement de ma commande.",
+        "fa": "我要求退还我订单的钱。"
+      },
+      "note": "-ment 结尾 → 阳性。"
+    },
+    {
+      "fr": "rembourser",
+      "fa": "退款；偿还",
+      "en": "to refund; to reimburse",
+      "pos": "v",
+      "ex": {
+        "fr": "Le magasin m'a remboursé hier.",
+        "fa": "商店昨天给我退款了。"
+      },
+      "note": "两种结构：rembourser quelqu'un（给某人退款）和 rembourser quelque chose à quelqu'un（把某物的钱退给某人）。"
+    },
+    {
+      "fr": "le service à la clientèle",
+      "fa": "客户服务；客服",
+      "en": "customer service",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai appelé le service à la clientèle.",
+        "fa": "我给客服打了电话。"
+      },
+      "note": "这是加拿大的常见说法；在法国更多说 le service client。"
+    },
+    {
+      "fr": "la commande",
+      "fa": "订单；订购",
+      "en": "order",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma commande n'est pas encore arrivée.",
+        "fa": "我的订单还没到。"
+      },
+      "note": "passer une commande = 下单。le numéro de commande = 订单号。"
+    },
+    {
+      "fr": "la livraison",
+      "fa": "送货；配送",
+      "en": "delivery",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La livraison a pris trois semaines.",
+        "fa": "送货花了三个星期。"
+      },
+      "note": "动词是 livrer（送货）。le délai de livraison = 送货期限；注意 délai 是“期限”，不是“延误”（延误是 le retard）。"
+    },
+    {
+      "fr": "défectueux",
+      "fa": "有缺陷的；有毛病的",
+      "en": "defective; faulty",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'appareil que j'ai reçu est défectueux.",
+        "fa": "我收到的机器有毛病。"
+      },
+      "note": "阴性：défectueuse。"
+    },
+    {
+      "fr": "endommagé",
+      "fa": "损坏的；受损的",
+      "en": "damaged",
+      "pos": "adj",
+      "ex": {
+        "fr": "La boîte est arrivée endommagée.",
+        "fa": "箱子到的时候已经坏了。"
+      },
+      "note": "défectueux = 出厂就有问题；endommagé = 运输途中或之后被弄坏的。"
+    },
+    {
+      "fr": "la garantie",
+      "fa": "保修；保证",
+      "en": "warranty; guarantee",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Cet ordinateur est encore sous garantie.",
+        "fa": "这台电脑还在保修期内。"
+      },
+      "note": "sous garantie = 在保修期内。"
+    },
+    {
+      "fr": "la succursale",
+      "fa": "分店；分行",
+      "en": "branch (of a store or bank)",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai rapporté l'article à la succursale de Laval.",
+        "fa": "我把商品退到了拉瓦尔分店。"
+      },
+      "note": "在加拿大，商店和银行的分店都这么说。在法国，银行分行多用 l'agence。"
+    },
+    {
+      "fr": "le dédommagement",
+      "fa": "赔偿；补偿",
+      "en": "compensation",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je demande un dédommagement pour ce retard.",
+        "fa": "我要求为这次延误获得赔偿。"
+      },
+      "note": "来自 dommage（损失）。动词：dédommager quelqu'un。"
+    },
+    {
+      "fr": "ci-joint",
+      "fa": "附上；随信附上",
+      "en": "enclosed; attached",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous trouverez ci-joint une copie du contrat.",
+        "fa": "随信附上一份合同复印件。"
+      },
+      "note": "用于正式信件和邮件。放在名词前时不变：Ci-joint la facture。"
+    },
+    {
+      "fr": "la preuve d'achat",
+      "fa": "购买凭证（收据或发票）",
+      "en": "proof of purchase",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Gardez toujours votre preuve d'achat.",
+        "fa": "请一定保留好您的购买凭证。"
+      }
+    },
+    {
+      "fr": "le montant",
+      "fa": "金额",
+      "en": "amount",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le montant de la facture est incorrect.",
+        "fa": "账单金额不对。"
+      },
+      "note": "词尾 t 不发音。"
+    },
+    {
+      "fr": "facturer",
+      "fa": "开账单；收费",
+      "en": "to bill; to charge",
+      "pos": "v",
+      "ex": {
+        "fr": "On m'a facturé deux fois le même article.",
+        "fa": "同一件商品向我收了两次钱。"
+      },
+      "note": "来自 la facture（账单、发票）。"
+    },
+    {
+      "fr": "résilier",
+      "fa": "解除（合同）；取消（订阅）",
+      "en": "to cancel; to terminate (a contract)",
+      "pos": "v",
+      "ex": {
+        "fr": "Je souhaite résilier mon contrat de téléphone.",
+        "fa": "我想解除我的手机合同。"
+      },
+      "note": "只用于合同和订阅。取消票、预约或订单用 annuler。"
+    },
+    {
+      "fr": "le malentendu",
+      "fa": "误会",
+      "en": "misunderstanding",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "C'est sûrement un simple malentendu.",
+        "fa": "这肯定只是个简单的误会。"
+      },
+      "note": "mal + entendu = “听错了”，和中文“误会”的构词思路很像。"
+    },
+    {
+      "fr": "constater",
+      "fa": "发现；注意到",
+      "en": "to notice; to observe",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai constaté une erreur sur ma facture.",
+        "fa": "我发现账单上有一个错误。"
+      },
+      "note": "比 voir 和 remarquer 正式；投诉信里很常用：J'ai constaté que…"
+    },
+    {
+      "fr": "signaler",
+      "fa": "告知；报告；指出",
+      "en": "to report; to point out",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vous signale un problème de livraison.",
+        "fa": "我向您反映一个送货问题。"
+      },
+      "note": "结构：signaler quelque chose à quelqu'un（向某人报告某事）。"
+    },
+    {
+      "fr": "réclamer",
+      "fa": "要求（应得的）；索要",
+      "en": "to demand; to claim",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle réclame un remboursement complet.",
+        "fa": "她要求全额退款。"
+      },
+      "note": "语气比 demander 强：要求的是属于你的权利。"
+    },
+    {
+      "fr": "s'engager à",
+      "fa": "承诺；保证（做某事）",
+      "en": "to commit to; to undertake to",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous vous étiez engagés à me rappeler.",
+        "fa": "你们曾承诺给我回电话。"
+      },
+      "note": "后面接动词原形：s'engager à + infinitif。"
+    },
+    {
+      "fr": "le geste commercial",
+      "fa": "（商家给的）补偿；优惠",
+      "en": "goodwill gesture",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le magasin a fait un geste commercial.",
+        "fa": "商店给了一些补偿。"
+      },
+      "note": "比如出错之后给的折扣、免运费或小礼品。faire un geste commercial。"
+    },
+    {
+      "fr": "veuillez",
+      "fa": "请（非常正式）",
+      "en": "please (formal)",
+      "pos": "expr",
+      "ex": {
+        "fr": "Veuillez me rappeler avant vendredi.",
+        "fa": "请在星期五之前给我回电话。"
+      },
+      "note": "vouloir 的命令式；只用于正式信件和通知。后面接动词原形。"
+    },
+    {
+      "fr": "les salutations",
+      "fa": "敬意；问候",
+      "en": "regards; greetings",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Veuillez agréer mes salutations distinguées.",
+        "fa": "请接受我诚挚的敬意。"
+      },
+      "note": "正式信件的结束语，相当于中文的“此致敬礼”。邮件里可以简短地写：Cordialement。"
+    },
+    {
+      "fr": "à la suite de",
+      "fa": "继……之后；根据……",
+      "en": "following; further to",
+      "pos": "prep",
+      "ex": {
+        "fr": "Je vous écris à la suite de notre conversation.",
+        "fa": "继我们的通话之后，我给您写信。"
+      }
+    },
+    {
+      "fr": "dans les meilleurs délais",
+      "fa": "尽快",
+      "en": "as soon as possible",
+      "pos": "expr",
+      "ex": {
+        "fr": "Merci de me répondre dans les meilleurs délais.",
+        "fa": "请您尽快回复我，谢谢。"
+      },
+      "note": "le plus vite possible 的正式、礼貌说法。"
+    },
+    {
+      "fr": "mécontent",
+      "fa": "不满意的",
+      "en": "dissatisfied; unhappy",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis très mécontente de ce service.",
+        "fa": "我对这个服务非常不满意。"
+      },
+      "note": "mécontent de + 名词。名词：le mécontentement（不满）。"
+    },
+    {
+      "fr": "l'appareil",
+      "fa": "仪器；设备；电器",
+      "en": "device; appliance",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet appareil ne fonctionne plus.",
+        "fa": "这台机器不能用了。"
+      },
+      "note": "用于电器和电子设备。接电话时：Julien à l'appareil = 我是 Julien。"
+    },
+    {
+      "fr": "le désagrément",
+      "fa": "不便；麻烦",
+      "en": "inconvenience",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous nous excusons pour ce désagrément.",
+        "fa": "对于给您带来的不便，我们深表歉意。"
+      },
+      "note": "公司回复投诉时总会写这句。"
+    },
+    {
+      "fr": "remplacer",
+      "fa": "更换；替换",
+      "en": "to replace",
+      "pos": "v",
+      "ex": {
+        "fr": "Pouvez-vous remplacer l'article endommagé ?",
+        "fa": "你们能更换这件损坏的商品吗？"
+      },
+      "note": "nous remplaçons 要写 ç。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je vous écris au sujet de ma commande.",
+      "fa": "我写信是关于我的订单。",
+      "en": "I am writing to you about my order."
+    },
+    {
+      "fr": "Je vous l'ai envoyé la semaine dernière.",
+      "fa": "我上个星期把它寄给您了。",
+      "en": "I sent it to you last week."
+    },
+    {
+      "fr": "Vous auriez dû me prévenir.",
+      "fa": "您本应该提前通知我。",
+      "en": "You should have let me know."
+    },
+    {
+      "fr": "Je souhaite obtenir un remboursement complet.",
+      "fa": "我希望得到全额退款。",
+      "en": "I would like to get a full refund."
+    },
+    {
+      "fr": "Veuillez trouver ci-joint ma preuve d'achat.",
+      "fa": "随信附上我的购买凭证。",
+      "en": "Please find my proof of purchase attached."
+    },
+    {
+      "fr": "L'appareil est tombé en panne après deux jours.",
+      "fa": "机器两天后就坏了。",
+      "en": "The device broke down after two days."
+    },
+    {
+      "fr": "Pourriez-vous me le confirmer par écrit ?",
+      "fa": "您能书面向我确认一下吗？",
+      "en": "Could you confirm it to me in writing?"
+    },
+    {
+      "fr": "J'aurais aimé recevoir une réponse plus rapide.",
+      "fa": "我本希望能更快得到答复。",
+      "en": "I would have liked to get a quicker answer."
+    },
+    {
+      "fr": "Je vous demande de régler ce problème rapidement.",
+      "fa": "请您尽快解决这个问题。",
+      "en": "I ask you to solve this problem quickly."
+    },
+    {
+      "fr": "Je reste dans l'attente de votre réponse.",
+      "fa": "我等待您的答复。",
+      "en": "I look forward to your reply."
+    },
+    {
+      "fr": "Je vous remercie de votre compréhension.",
+      "fa": "感谢您的理解。",
+      "en": "Thank you for your understanding."
+    },
+    {
+      "fr": "Je vous prie d'agréer mes salutations distinguées.",
+      "fa": "此致敬礼。",
+      "en": "Yours faithfully."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les doubles pronoms",
+        "fa": "双宾语代词连用"
+      },
+      "explain": "**一个句子里的两个代词**\n在正式信件和与客服的对话中，我们经常说“我把它寄给您”“我把这件事告诉了他”。在法语里，当直接宾语代词（le、la、les = 它、它们）和间接宾语代词（me、vous、lui、leur = 给我、给您、给他、给他们）一起出现时，**两个都放在变位动词前面**。中文一般说“寄给您”“告诉他”，代词在动词后，只有用“把”字句时宾语才提到动词前。法语的顺序是固定的，要背下来：\n**me / te / se / nous / vous** → **le / la / les** → **lui / leur** → **y** → **en**\n\n**两种主要情况**\n1. me、te、nous、vous 放在 le、la、les **前面**：Je **vous le** donne. Il **me l'**envoie（le 和 la 在元音前变成 l'）。\n2. lui 和 leur 放在 le、la、les **后面**：Je **le lui** donne. La preuve d'achat ? Je **la lui** montre. Ces factures ? Nous **les leur** envoyons.\n记住代词 leur 永远不加 s。**en** 永远是最后一个代词：Je vous **en** envoie deux. Personne ne **m'en** a parlé（me 在 en 前变成 m'）。**y** 放在 en 前面、其他代词后面：Je vous y attends.\n\n**过去时、否定和命令式**\n在 passé composé 里，两个代词都放在**助动词**前：Il **me l'**a promis。否定时，ne 放在代词前，pas 放在助动词后：Vous **ne me l'**avez **pas** envoyé. Un échange ? Le magasin **ne m'en** a **pas** proposé。如果 le、la、les 放在 avoir 前，过去分词要和它配合：La facture ? Le vendeur me **l'a** envoyé**e**。只有在**肯定命令式**里，代词才放到动词后面，用连字符连接，并且 me 变成 moi：Envoyez-**le-moi**. Donnez-**la-lui**.\n\n**中国学生的陷阱**\n受中文“寄给您它”这种语序影响，中国学生常把法语代词放到动词后面，或者干脆省略宾语代词（中文可以说“我明天寄给您”，不说“它”）。法语不能省：除了肯定命令式，代词一律在动词前。第二个陷阱是 lui 和 leur 的顺序：和 vous 连用说 vous le，和 lui 连用却说 **le lui**，不是 lui le。第三个陷阱在否定句：ne 绝不能插在两个代词中间。再看几个例子：Ces documents, je les lui ai remis hier. Votre numéro de commande ? Donnez-le-moi, s'il vous plaît. 给正式信件背一句现成的：Je vous le confirme par écrit.",
+      "table": [
+        [
+          "me / te / nous / vous + le / la / les",
+          "Il me le donne.",
+          "他把它给我。"
+        ],
+        [
+          "le / la / les + lui",
+          "Je la lui montre.",
+          "我把它给他看。"
+        ],
+        [
+          "le / la / les + leur",
+          "Nous les leur envoyons.",
+          "我们把它们寄给他们。"
+        ],
+        [
+          "me / vous / lui / leur + en",
+          "Je vous en envoie deux.",
+          "我给您寄两个。"
+        ],
+        [
+          "passé composé",
+          "Il me l'a promis.",
+          "他向我承诺过这件事。"
+        ],
+        [
+          "négation",
+          "Vous ne me l'avez pas envoyé.",
+          "您没有把它寄给我。"
+        ],
+        [
+          "impératif positif",
+          "Envoyez-le-moi. / Donnez-la-lui.",
+          "请把它寄给我。/ 请把它交给他。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Votre facture ? Je vous l'envoie aujourd'hui.",
+          "fa": "您的账单？我今天寄给您。"
+        },
+        {
+          "fr": "Le vendeur ne me l'a pas dit.",
+          "fa": "售货员没有告诉我这件事。"
+        },
+        {
+          "fr": "Ces documents, je les lui ai remis hier.",
+          "fa": "这些文件，我昨天交给他了。"
+        },
+        {
+          "fr": "Des excuses ? Personne ne m'en a présenté.",
+          "fa": "道歉？没有人向我道过歉。"
+        },
+        {
+          "fr": "La preuve d'achat ? Je la lui ai montrée hier.",
+          "fa": "购买凭证？我昨天给他看过了。"
+        },
+        {
+          "fr": "Ces informations sont importantes : je les leur explique tout de suite.",
+          "fa": "这些信息很重要：我马上给他们解释。"
+        },
+        {
+          "fr": "Le remboursement ? Veuillez me le confirmer par courriel.",
+          "fa": "退款？请通过邮件向我确认。"
+        },
+        {
+          "fr": "Votre numéro de commande ? Donnez-le-moi, s'il vous plaît.",
+          "fa": "您的订单号？请告诉我。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je le vous envoie.",
+          "right": "Je vous l'envoie.",
+          "why": "me、te、nous、vous 永远放在 le、la、les 前面。"
+        },
+        {
+          "wrong": "Je lui la donne demain.",
+          "right": "Je la lui donne demain.",
+          "why": "lui 和 leur 放在 le、la、les 后面：la lui、les leur。"
+        },
+        {
+          "wrong": "Envoyez-moi-le.",
+          "right": "Envoyez-le-moi.",
+          "why": "肯定命令式里，le、la、les 放在 moi 和 lui 前面。"
+        },
+        {
+          "wrong": "Il ne me pas l'a dit.",
+          "right": "Il ne me l'a pas dit.",
+          "why": "ne 放在两个代词前面，pas 放在助动词后面。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le reçu ? Je ___ donne tout de suite, madame.",
+          "answer": "vous le",
+          "options": [
+            "vous le",
+            "le vous",
+            "vous lui",
+            "lui vous"
+          ],
+          "fa": "收据？我马上给您，女士。",
+          "why": "vous（给您）放在 le（它）前：me/te/nous/vous 永远在 le/la/les 前面。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Cette lettre est pour le directeur : je ___ donne demain.",
+          "answer": "la lui",
+          "options": [
+            "lui la",
+            "la lui",
+            "le lui",
+            "la leur"
+          ],
+          "fa": "这封信是给经理的：我明天交给他。",
+          "why": "lettre 是阴性（la），经理是一个人（lui）；顺序永远是 le/la/les + lui/leur。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les clients veulent leurs factures ? Nous ___ envoyons ce soir.",
+          "answer": "les leur",
+          "options": [
+            "leur les",
+            "les lui",
+            "les leur",
+            "leurs les"
+          ],
+          "fa": "客户们要他们的账单？我们今晚寄给他们。",
+          "why": "factures 是复数（les），客户也是复数（leur，不加 s）；les 放在 leur 前。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La garantie ? Le vendeur me ___ expliquée.",
+          "answer": "l'a",
+          "options": [
+            "l'a",
+            "la a",
+            "lui a",
+            "les a"
+          ],
+          "fa": "保修？售货员给我解释过了。",
+          "why": "la 在助动词 a 前变成 l'，放在 a 前面；expliquée 和 la garantie 配合。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je le vous envoie.",
+            "Je vous l'envoie.",
+            "Je vous envoie le."
+          ],
+          "answer": 1,
+          "why": "两个代词都在动词前，vous 在 le 前：Je vous l'envoie。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一个否定形式是正确的？",
+          "options": [
+            "Il ne me pas l'a dit.",
+            "Il me ne l'a pas dit.",
+            "Il ne me l'a pas dit."
+          ],
+          "answer": 2,
+          "why": "ne 放在两个代词前，pas 放在助动词后：ne me l'a pas dit。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Des excuses ? Le magasin ne ___ a pas présenté.",
+          "answer": "m'en",
+          "options": [
+            "en me",
+            "m'en",
+            "me le",
+            "m'y"
+          ],
+          "fa": "道歉？商店没有向我道歉。",
+          "why": "des excuses 用 en 代替，en 永远是最后一个代词：m'en。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一个命令式是正确的？（请把它寄给我。）",
+          "options": [
+            "Envoyez-le-moi.",
+            "Envoyez-moi-le.",
+            "Me l'envoyez."
+          ],
+          "answer": 0,
+          "why": "肯定命令式里代词放在动词后，用连字符连接，le/la/les 在 moi 前。"
+        },
+        {
+          "type": "order",
+          "fr": "Je vous le confirme par courriel.",
+          "fa": "我通过邮件向您确认这件事。"
+        },
+        {
+          "type": "order",
+          "fr": "Vous ne me l'avez pas remboursé.",
+          "fa": "您还没有把这笔钱退给我。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le conditionnel passé : j'aurais dû, vous auriez pu",
+        "fa": "conditionnel passé：表达不满和遗憾"
+      },
+      "explain": "**对过去的不满和遗憾**\nconditionnel passé 说的是过去“本应该做”或“本可以做”、但**没有做**的事。所以它是投诉信的主要工具：用它表达不满，但很有礼貌。比较一下：Vous ne m'avez pas prévenu（您没有通知我；直接、生硬）和 Vous **auriez dû** me prévenir（您本应该通知我；礼貌、正式）。中文用“本应该……”“本来可以……”来表达，动词本身不变；法语则要换成专门的动词形式。注意：Vous deviez me prévenir 意思是“您原定要通知我”，不是责备。\n\n**conditionnel passé 的构成**\n分两步：1. 把 passé composé 的助动词（avoir 或 être）变成 conditionnel présent；2. 后面加过去分词。\navoir：j'aurais、tu aurais、il aurait、nous aurions、vous auriez、ils auraient\nêtre：je serais、tu serais、il serait、nous serions、vous seriez、ils seraient\n例如：nous aurions aimé、vous auriez pu、je serais allé。助动词后面只接过去分词（dû、pu、aimé、fallu），再后面的动词用**原形**：Il aurait fallu **vérifier** la commande.\n\n**投诉信的黄金句型**\n**vous auriez dû** + 动词原形 = 您本应该……：Vous auriez dû me rembourser.\n**vous auriez pu** + 动词原形 = 您本可以……：Vous auriez pu me proposer un échange.\n**j'aurais aimé / préféré** + 动词原形 = 我本希望 / 我更希望……\n**il aurait fallu** + 动词原形 = 本来需要……：Il aurait fallu remplacer l'appareil tout de suite. Nous aurions aimé recevoir un dédommagement.\n它也用于没有发生的结果：Sans ce malentendu, nous serions arrivés à l'heure（要不是这个误会，我们本来能准时到）。À votre place, je serais allé voir le responsable（换作是我，我就去找负责人了）。\n\n**配合和陷阱**\n在 passé composé 里用 être 的动词（aller、venir、arriver、partir…）在这里也用 être，过去分词要和主语配合：la livraison serait **arrivée**、elle serait **venue**、nous serions **allés**。中国学生的两个常见错误：1. 把第二个动词也变位：« vous auriez dû remplacé » 是错的，dû 后面用动词原形。2. 混淆 avoir 和 être：« j'aurais allé » 是错的，应该是 je serais allé。还要记住 je 在 aurais 前变成 j'aurais。",
+      "table": [
+        [
+          "avoir au conditionnel",
+          "j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient",
+          "+ participe passé"
+        ],
+        [
+          "être au conditionnel",
+          "je serais, tu serais, il serait, nous serions, vous seriez, ils seraient",
+          "+ participe passé (accord avec le sujet)"
+        ],
+        [
+          "vous auriez dû + infinitif",
+          "Vous auriez dû me prévenir.",
+          "您本应该通知我。"
+        ],
+        [
+          "vous auriez pu + infinitif",
+          "Vous auriez pu me répondre.",
+          "您本可以回复我。"
+        ],
+        [
+          "j'aurais aimé / préféré + infinitif",
+          "J'aurais préféré un remboursement.",
+          "我本来更希望退款。"
+        ],
+        [
+          "il aurait fallu + infinitif",
+          "Il aurait fallu vérifier la commande.",
+          "本来需要核对订单。"
+        ],
+        [
+          "être + accord",
+          "Elle serait arrivée à l'heure.",
+          "她本来能准时到。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Vous auriez dû m'informer du retard.",
+          "fa": "您本应该告诉我延误的事。"
+        },
+        {
+          "fr": "J'aurais aimé recevoir une réponse.",
+          "fa": "我本希望能收到答复。"
+        },
+        {
+          "fr": "Vous auriez pu me proposer un échange.",
+          "fa": "您本可以给我提供换货。"
+        },
+        {
+          "fr": "À votre place, je serais allée voir le responsable.",
+          "fa": "换作是我，我就去找负责人了。"
+        },
+        {
+          "fr": "Nous aurions aimé recevoir un dédommagement.",
+          "fa": "我们本希望得到赔偿。"
+        },
+        {
+          "fr": "Sans ce malentendu, nous serions arrivés à l'heure.",
+          "fa": "要不是这个误会，我们本来能准时到。"
+        },
+        {
+          "fr": "Il aurait fallu remplacer l'appareil tout de suite.",
+          "fa": "本来应该马上更换这台机器。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Vous auriez dû remplacé l'appareil.",
+          "right": "Vous auriez dû remplacer l'appareil.",
+          "why": "在 dû、pu、aimé、fallu 后面，第二个动词保持原形。"
+        },
+        {
+          "wrong": "J'aurais allé au magasin.",
+          "right": "Je serais allé au magasin.",
+          "why": "aller 用 être 变位，所以 conditionnel passé 也用 être。"
+        },
+        {
+          "wrong": "La livraison serait arrivé hier.",
+          "right": "La livraison serait arrivée hier.",
+          "why": "用助动词 être 时，过去分词要和阴性主语配合。"
+        },
+        {
+          "wrong": "Vous auriez dû de me rembourser.",
+          "right": "Vous auriez dû me rembourser.",
+          "why": "devoir 直接接动词原形，不需要 de。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Vous ___ dû me prévenir du retard.",
+          "answer": "auriez",
+          "options": [
+            "auriez",
+            "seriez",
+            "aviez eu",
+            "auraient"
+          ],
+          "fa": "您本应该告诉我延误的事。",
+          "why": "devoir 用 avoir 变位，vous 的 conditionnel 形式是 auriez：vous auriez dû。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ aimé recevoir une réponse plus rapide.",
+          "answer": "aurions",
+          "options": [
+            "serions",
+            "aurions",
+            "aurait",
+            "avoir"
+          ],
+          "fa": "我们本希望更快得到答复。",
+          "why": "aimer 用 avoir，nous 的形式是 aurions：nous aurions aimé。"
+        },
+        {
+          "type": "cloze",
+          "fr": "À votre place, je ___ allé directement au magasin.",
+          "answer": "serais",
+          "options": [
+            "aurais",
+            "serait",
+            "serais",
+            "avais"
+          ],
+          "fa": "换作是我，我就直接去商店了。",
+          "why": "aller 用 être 变位，je 的 conditionnel 形式是 serais：je serais allé。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le technicien aurait ___ venir lundi, mais personne n'est venu.",
+          "answer": "dû",
+          "options": [
+            "devoir",
+            "devait",
+            "doit",
+            "dû"
+          ],
+          "fa": "技术员本应该星期一来，但谁也没来。",
+          "why": "助动词（aurait）后面只能接过去分词：dû。"
+        },
+        {
+          "type": "choice",
+          "q": "« J'aurais dû garder la facture. » 是什么意思？",
+          "options": [
+            "我本应该保留发票的（但我没有保留）。",
+            "我应该保留发票。",
+            "我之前已经保留了发票。"
+          ],
+          "answer": 0,
+          "why": "j'aurais dû + 动词原形表示过去应该做而没做的事（遗憾）。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是对过去的礼貌抱怨？",
+          "options": [
+            "Vous pourrez m'avertir.",
+            "Vous pouvez m'avertir.",
+            "Vous auriez pu m'avertir."
+          ],
+          "answer": 2,
+          "why": "vous auriez pu = “您本可以（但没有做）”；另外两句说的是现在和将来。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Sans votre erreur, la commande serait ___ à temps.",
+          "answer": "arrivée",
+          "options": [
+            "arrivé",
+            "arrivée",
+            "arriver",
+            "arrivait"
+          ],
+          "fa": "要不是您的错误，订单本来能按时到。",
+          "why": "用助动词 être 时，过去分词和主语配合：la commande 是阴性 → arrivée。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Il aurait fallu vérifié l'adresse.",
+            "Il aurait fallu vérifier l'adresse.",
+            "Il aurait falloir vérifier l'adresse."
+          ],
+          "answer": 1,
+          "why": "il aurait fallu + 动词原形：fallu 本身是过去分词，后面的动词保持原形。"
+        },
+        {
+          "type": "order",
+          "fr": "Vous auriez dû me rembourser plus tôt.",
+          "fa": "您本应该早点给我退款。"
+        },
+        {
+          "type": "order",
+          "fr": "J'aurais préféré recevoir une réponse écrite.",
+          "fa": "我本来更希望收到书面答复。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un appel au service à la clientèle",
+      "fa": "打给客服的电话"
+    },
+    "context": "两个星期前，Ying 在一家魁北克商店的网站上订了一台咖啡机。机器昨天到了，但是不能用。她打电话给客服。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Boutique Érable, service à la clientèle, bonjour. Julien à l'appareil. Comment puis-je vous aider ?",
+        "fa": "Érable 精品店客服，您好。我是 Julien。有什么可以帮您？"
+      },
+      {
+        "s": "B",
+        "name": "Ying",
+        "fr": "Bonjour, monsieur. Je vous appelle au sujet d'une cafetière que j'ai commandée sur votre site il y a deux semaines.",
+        "fa": "您好，先生。我打电话是关于两个星期前在你们网站上订的一台咖啡机。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Très bien. Avez-vous votre numéro de commande ?",
+        "fa": "好的。您有订单号吗？"
+      },
+      {
+        "s": "B",
+        "name": "Ying",
+        "fr": "Oui, je vous le donne : c'est le quatre, huit, deux, sept. La cafetière est arrivée hier, mais elle est défectueuse : elle ne chauffe pas du tout.",
+        "fa": "有，我告诉您：四、八、二、七。咖啡机昨天到了，但是有毛病：完全不加热。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Je suis désolé pour ce désagrément, madame. L'appareil est sous garantie. Nous pouvons vous le remplacer ou vous le rembourser.",
+        "fa": "给您带来不便，非常抱歉，女士。这台机器在保修期内。我们可以给您换一台，或者给您退款。"
+      },
+      {
+        "s": "B",
+        "name": "Ying",
+        "fr": "Honnêtement, j'aurais préféré recevoir un appareil qui fonctionne. La livraison a déjà pris deux semaines, alors je préfère un remboursement.",
+        "fa": "说实话，我本来更希望收到一台能用的机器。送货已经花了两个星期，所以我选择退款。"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Je comprends. Pour cela, il me faut une photo de l'appareil et votre preuve d'achat. Pouvez-vous me les envoyer par courriel ?",
+        "fa": "我理解。为此，我需要一张机器的照片和您的购买凭证。您能通过邮件发给我吗？"
+      },
+      {
+        "s": "B",
+        "name": "Ying",
+        "fr": "Oui, je vous les envoie ce soir. Et qui paie le retour de la cafetière ?",
+        "fa": "可以，我今晚发给您。那咖啡机寄回去的费用谁来付？"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "C'est nous, bien sûr. Je vous envoie une étiquette de retour gratuite. Il suffit de la coller sur la boîte.",
+        "fa": "当然是我们。我给您寄一张免费的退货标签，贴在箱子上就行了。"
+      },
+      {
+        "s": "B",
+        "name": "Ying",
+        "fr": "Parfait. Et le remboursement, quand est-ce que je le recevrai ? Pourriez-vous me le confirmer par écrit ?",
+        "fa": "太好了。那退款我什么时候能收到？您能书面向我确认吗？"
+      },
+      {
+        "s": "A",
+        "name": "Julien",
+        "fr": "Bien sûr. Comptez cinq à sept jours ouvrables après la réception de l'appareil. Je vous envoie la confirmation par courriel tout de suite.",
+        "fa": "当然。从我们收到机器起，大约五到七个工作日。我马上把确认信通过邮件发给您。"
+      },
+      {
+        "s": "B",
+        "name": "Ying",
+        "fr": "Merci beaucoup, monsieur. Bonne journée !",
+        "fa": "非常感谢，先生。祝您一天愉快！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Pourquoi Ying appelle-t-elle la boutique ?",
+        "options": [
+          "Sa cafetière n'est jamais arrivée.",
+          "Sa cafetière ne fonctionne pas.",
+          "Elle veut commander une deuxième cafetière.",
+          "Elle a reçu un mauvais modèle."
+        ],
+        "answer": 1,
+        "why": "Ying 说：« elle est défectueuse : elle ne chauffe pas du tout »；机器到了，但不能用。"
+      },
+      {
+        "q": "Quelles solutions l'agent propose-t-il ?",
+        "options": [
+          "Une réparation ou un rabais",
+          "Un bon d'achat ou un échange en magasin",
+          "Un remplacement ou un remboursement"
+        ],
+        "answer": 2,
+        "why": "Julien 说：« Nous pouvons vous le remplacer ou vous le rembourser »。"
+      },
+      {
+        "q": "Pourquoi Ying choisit-elle le remboursement ?",
+        "options": [
+          "Elle ne veut pas attendre une nouvelle livraison.",
+          "Elle a trouvé une cafetière moins chère ailleurs.",
+          "L'agent lui conseille cette solution."
+        ],
+        "answer": 0,
+        "why": "她说 « La livraison a déjà pris deux semaines, alors je préfère un remboursement »，也就是不想再等一次送货。"
+      },
+      {
+        "q": "Que doit-elle envoyer par courriel ?",
+        "options": [
+          "Son numéro de commande et son adresse",
+          "Une lettre de réclamation signée",
+          "Une photo de l'appareil et sa preuve d'achat"
+        ],
+        "answer": 2,
+        "why": "Julien 说：« il me faut une photo de l'appareil et votre preuve d'achat »。"
+      },
+      {
+        "q": "Quand Ying recevra-t-elle son argent ?",
+        "options": [
+          "Le soir même",
+          "Deux semaines après son appel",
+          "Avant de renvoyer la cafetière",
+          "Cinq à sept jours ouvrables après le retour de l'appareil"
+        ],
+        "answer": 3,
+        "why": "« Comptez cinq à sept jours ouvrables après la réception de l'appareil »：也就是机器寄回商店之后。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Une lettre de réclamation",
+      "fa": "一封投诉信"
+    },
+    "kind": "lettre",
+    "fr": "Objet : Double facturation – demande de remboursement\n\nMadame, Monsieur,\n\nJe suis cliente de votre entreprise depuis trois ans (numéro de client 58214). En vérifiant mon relevé bancaire, j'ai constaté que mon forfait Internet du mois d'octobre m'avait été facturé deux fois. Le montant de 65 dollars a donc été prélevé en trop sur mon compte.\n\nJ'ai déjà signalé cette erreur à votre service à la clientèle, par téléphone, les 4 et 12 novembre. Chaque fois, on m'a promis un remboursement « dans les dix jours ». Un mois plus tard, je n'ai toujours rien reçu. Vous auriez pu, au moins, m'envoyer une confirmation écrite.\n\nJe vous demande donc de me rembourser cette somme dans un délai de quinze jours. Sans réponse de votre part, je me verrai obligée de résilier mon contrat et de m'adresser à l'Office de la protection du consommateur.\n\nVous trouverez ci-joint une copie de mon relevé bancaire.\n\nDans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nXiu Liu",
+    "fa": "主题：重复收费——申请退款\n\n女士、先生：\n\n我是贵公司三年的老客户（客户编号 58214）。在核对银行对账单时，我发现我十月份的网络套餐被收了两次费。因此，我的账户被多扣了 65 加元。\n\n我已经在 11 月 4 日和 12 日两次打电话向贵公司客服反映这个错误。每次都有人向我承诺“十天之内”退款。一个月过去了，我仍然什么都没有收到。你们至少本可以给我寄一份书面确认。\n\n因此，我要求你们在十五天内把这笔钱退给我。如果收不到你们的答复，我将不得不解除合同，并向消费者保护局投诉。\n\n随信附上一份我的银行对账单复印件。\n\n静候您的答复。此致敬礼。\n\nXiu Liu",
+    "questions": [
+      {
+        "q": "Quel est le problème de madame Liu ?",
+        "options": [
+          "Sa connexion Internet ne fonctionne plus depuis octobre.",
+          "Elle a payé deux fois le même mois.",
+          "Le prix de son forfait a augmenté sans avertissement.",
+          "Elle n'a pas reçu sa facture d'octobre."
+        ],
+        "answer": 1,
+        "why": "« mon forfait Internet du mois d'octobre m'avait été facturé deux fois »：同一个月的费用被扣了两次。"
+      },
+      {
+        "q": "Qu'a-t-elle déjà fait pour régler ce problème ?",
+        "options": [
+          "Elle a écrit deux lettres.",
+          "Elle s'est rendue au magasin.",
+          "Elle a téléphoné deux fois."
+        ],
+        "answer": 2,
+        "why": "« J'ai déjà signalé cette erreur […] par téléphone, les 4 et 12 novembre »：打了两次电话。"
+      },
+      {
+        "q": "Que demande-t-elle dans cette lettre ?",
+        "options": [
+          "Le remboursement de 65 dollars dans les quinze jours",
+          "Une réduction sur son prochain forfait",
+          "La résiliation immédiate de son contrat"
+        ],
+        "answer": 0,
+        "why": "« Je vous demande donc de me rembourser cette somme dans un délai de quinze jours »。解除合同只是警告，不是她现在的要求。"
+      },
+      {
+        "q": "Que peut-on déduire à propos du service à la clientèle ?",
+        "options": [
+          "Il a refusé de rembourser la cliente.",
+          "Il n'a pas tenu sa promesse.",
+          "Il n'a jamais répondu au téléphone."
+        ],
+        "answer": 1,
+        "why": "两次 « on m'a promis un remboursement »，但 « je n'ai toujours rien reçu »；说明他们答应了却没做到（并没有拒绝）。"
+      },
+      {
+        "q": "Pourquoi madame Liu mentionne-t-elle l'Office de la protection du consommateur ?",
+        "options": [
+          "Pour demander un conseil juridique à l'entreprise",
+          "Parce qu'elle y travaille depuis trois ans",
+          "Pour remercier l'entreprise de son aide",
+          "Pour faire pression sur l'entreprise"
+        ],
+        "answer": 3,
+        "why": "« Sans réponse de votre part, je me verrai obligée de… » 是一个礼貌的警告，目的是让公司尽快处理。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "听写里的同音词：a/à、et/est、ces/ses、ou/où",
+    "explain": "这几对词发音相同（或几乎相同），所以听写和写作时只能靠意思来区分，就像中文的同音字“在/再”“的/得”。\n\na（avoir 的变位：“有”）/ à（介词：“到、在”）：如果能换成 avait，就不加重音符号。\net（“和”）/ est（être 的变位：“是”）：如果能换成 était，就是 est。\nces（“这些”）/ ses（“他的、她的……”）：如果东西属于某人，用 ses。\nou（“或者”）/ où（“哪里；……的地方”）：如果能换成 ou bien，就不加重音符号。\n\n严格来说，et 的开口更小（[e]），est 稍微开一点，但在快速口语中两者非常接近。正式信件里这些错误很显眼；最后检查时一定要逐个核对。",
+    "examples": [
+      {
+        "fr": "Elle a envoyé une lettre à la directrice.",
+        "fa": "第一个 a = 动词 avoir（可以说 avait envoyé）；第二个 à = “给、到”"
+      },
+      {
+        "fr": "Le colis est arrivé et il est endommagé.",
+        "fa": "est = “是”（可以说 était）；et = “和”"
+      },
+      {
+        "fr": "Ces clients attendent ses excuses.",
+        "fa": "ces = “这些”客户；ses = “他的”道歉"
+      },
+      {
+        "fr": "Où voulez-vous être livré, à la maison ou au bureau ?",
+        "fa": "où = “哪里”；ou = “或者”（可以说 ou bien）"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给网店 Sport Boréal 写一封正式邮件：三个星期前你订了一件冬季外套；到货晚了十天，而且拉链是坏的。说明问题，礼貌地表达不满（用 conditionnel passé），并要求退款或换货。别忘了主题（Objet）、称呼和结束语。（大约 100 到 120 个词）",
+    "minWords": 100,
+    "model": "Objet : Réclamation – commande numéro 7731\n\nMadame, Monsieur,\n\nLe 3 novembre, j'ai commandé un manteau d'hiver sur votre site. Vous vous étiez engagés à me le livrer en cinq jours, mais il est arrivé avec dix jours de retard. De plus, j'ai constaté que la fermeture éclair était défectueuse : il est impossible de fermer le manteau.\n\nJe suis très mécontent de ce service. Vous auriez dû m'informer du retard, et j'aurais aimé recevoir un article en bon état.\n\nJe vous demande donc de me rembourser le montant de ma commande ou de remplacer le manteau dans les meilleurs délais. Vous trouverez ci-joint ma preuve d'achat ainsi qu'une photo de l'article.\n\nDans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nMing Zhao",
+    "checklist": [
+      "我写了邮件主题（Objet）和称呼 Madame, Monsieur",
+      "我用日期和细节说明了问题",
+      "我至少用了一个 conditionnel passé（vous auriez dû / j'aurais aimé）",
+      "我清楚地提出了要求（rembourser 或 remplacer）",
+      "我用正式的结束语结尾，并且通篇用 vous"
+    ]
+  },
+  "speaking": {
+    "prompt": "你打电话给网络公司的客服，在语音信箱里留言：网络已经断了三天；技术员本来昨天要来，却没来。介绍你自己，说明问题，礼貌地表达不满，并请他们给你回电话。",
+    "model": "Bonjour, ici Ming Zhao. Je vous appelle parce que ma connexion Internet ne fonctionne plus depuis trois jours. Un technicien devait passer hier après-midi, mais personne n'est venu et personne ne m'a prévenu. Vous auriez pu m'appeler pour me le dire. J'aimerais obtenir un nouveau rendez-vous dans les meilleurs délais, ainsi qu'un dédommagement pour ces jours sans service. Pourriez-vous me rappeler aujourd'hui, s'il vous plaît ? Je vous remercie.",
+    "hints": [
+      "Je vous appelle au sujet de ...",
+      "Un technicien devait passer, mais ...",
+      "Vous auriez pu / Vous auriez dû ...",
+      "Pourriez-vous me rappeler ... ?"
+    ]
+  },
+  "tefTip": "TEF Canada 不要求你写完整的公文信，但正式的语气、vous 以及 Je vous écris au sujet de… 这样的表达，在写作 B 部分给报纸写信时和阅读部分理解公文信件、邮件时都直接用得上。最后检查时，别忘了核对 a/à 和 et/est 这些同音词。"
+}

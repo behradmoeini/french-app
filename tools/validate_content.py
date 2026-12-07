@@ -105,8 +105,14 @@ def check_question(where, q, level, lang_free=False):
             warn(where, "A1/A2 comprehension questions should be in Persian")
 
 
+CJK = re.compile(r"[\u3400-\u9fff]")
+
+
 def words(s):
-    return [w for w in re.split(r"\s+", s.strip()) if re.search(r"\w", w)]
+    """Words of s. Chinese has no spaces: about 1.7 Han characters make one word."""
+    latin = [w for w in re.split(r"\s+", CJK.sub(" ", s).strip()) if re.search(r"\w", w)]
+    n_cjk = round(len(CJK.findall(s)) / 1.7)
+    return latin + ["\u4e00"] * n_cjk
 
 
 def check_unit(path, seen_vocab):

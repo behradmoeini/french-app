@@ -1,0 +1,971 @@
+{
+  "id": "a1-06",
+  "level": "A1",
+  "order": 6,
+  "emoji": "⏰",
+  "title": {
+    "fr": "Ma journée",
+    "fa": "我的一天和时间",
+    "en": "My day and the time"
+  },
+  "goals": [
+    "会讲述自己一天的安排",
+    "会问时间、说时间",
+    "会说星期几，以及每天做什么",
+    "会用代词式动词，以及 faire、aller、prendre"
+  ],
+  "vocab": [
+    {
+      "fr": "se lever",
+      "fa": "起床",
+      "en": "to get up",
+      "pos": "v",
+      "ex": {
+        "fr": "Je me lève à six heures.",
+        "fa": "我六点起床。"
+      },
+      "note": "要加重音符号：je me lève、tu te lèves、il se lève、ils se lèvent；但 nous nous levons、vous vous levez。"
+    },
+    {
+      "fr": "se doucher",
+      "fa": "洗澡；淋浴",
+      "en": "to take a shower",
+      "pos": "v",
+      "ex": {
+        "fr": "Il se douche le matin.",
+        "fa": "他早上洗澡。"
+      },
+      "note": "也可以说 prendre une douche。中文“洗澡”只用一个动词，法语这里要加代词：je me douche。"
+    },
+    {
+      "fr": "s'habiller",
+      "fa": "穿衣服",
+      "en": "to get dressed",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'habille et je prends le métro.",
+        "fa": "我穿好衣服，然后坐地铁。"
+      },
+      "note": "h 不发音，所以写 je m'habille，读 [ʒəmabij]。"
+    },
+    {
+      "fr": "se coucher",
+      "fa": "上床睡觉",
+      "en": "to go to bed",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu te couches à quelle heure ?",
+        "fa": "你几点睡觉？"
+      }
+    },
+    {
+      "fr": "travailler",
+      "fa": "工作；上班",
+      "en": "to work",
+      "pos": "v",
+      "ex": {
+        "fr": "Vous travaillez le samedi ?",
+        "fa": "您星期六上班吗？"
+      },
+      "note": "读 [tʁavaje]。和英语 travel 很像，但意思不是“旅行”。"
+    },
+    {
+      "fr": "faire",
+      "fa": "做；干",
+      "en": "to do; to make",
+      "pos": "v",
+      "ex": {
+        "fr": "Je fais la cuisine le soir.",
+        "fa": "我晚上做饭。"
+      },
+      "note": "常用问句：Qu'est-ce que tu fais ?（你在做什么？/ 你做什么？）目前先整句记住。"
+    },
+    {
+      "fr": "aller",
+      "fa": "去",
+      "en": "to go",
+      "pos": "v",
+      "ex": {
+        "fr": "Je vais à l'université à huit heures.",
+        "fa": "我八点去大学。"
+      },
+      "note": "唯一一个完全不规则的 -er 动词：je vais、tu vas、il va……"
+    },
+    {
+      "fr": "prendre",
+      "fa": "拿；取；乘坐",
+      "en": "to take",
+      "pos": "v",
+      "ex": {
+        "fr": "Nous prenons le métro le matin.",
+        "fa": "我们早上坐地铁。"
+      },
+      "note": "用于交通工具、饮食和洗澡：prendre le métro、le petit déjeuner、une douche。"
+    },
+    {
+      "fr": "le petit déjeuner",
+      "fa": "早餐",
+      "en": "breakfast",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Je prends le petit déjeuner à sept heures.",
+        "fa": "我七点吃早餐。"
+      },
+      "note": "和 prendre 搭配，不用 manger。在魁北克，早餐叫 le déjeuner。"
+    },
+    {
+      "fr": "l'heure",
+      "fa": "小时；钟点",
+      "en": "hour; time",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il est quelle heure, s'il vous plaît ?",
+        "fa": "请问现在几点？"
+      },
+      "note": "Il est sept heures（7:00）、sept heures et quart（7:15，七点一刻）、sept heures et demie（7:30，七点半）、huit heures moins le quart（7:45，差一刻八点）。midi = 中午十二点，minuit = 午夜十二点。书面写法：7 h 30。"
+    },
+    {
+      "fr": "le matin",
+      "fa": "早上；上午",
+      "en": "morning",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le matin, je me lève tôt.",
+        "fa": "早上我起得很早。"
+      },
+      "note": "le matin 前面不加任何介词，意思是“每天早上”。词尾 in 是鼻化元音。"
+    },
+    {
+      "fr": "l'après-midi",
+      "fa": "下午",
+      "en": "afternoon",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'après-midi, j'ai un cours de français.",
+        "fa": "下午我有法语课。"
+      }
+    },
+    {
+      "fr": "le soir",
+      "fa": "傍晚；晚上",
+      "en": "evening",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le soir, nous regardons un film.",
+        "fa": "晚上我们看电影。"
+      },
+      "note": "指从傍晚到睡觉前。再晚就是 la nuit（夜里）。"
+    },
+    {
+      "fr": "la journée",
+      "fa": "一天；白天",
+      "en": "day; daytime",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ma journée commence à six heures.",
+        "fa": "我的一天从六点开始。"
+      },
+      "note": "假朋友：journée 是“一天”，不是英语的 journey（旅行 = le voyage）。"
+    },
+    {
+      "fr": "le lundi",
+      "fa": "星期一",
+      "en": "Monday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le lundi, je travaille à Laval.",
+        "fa": "每周一我在拉瓦尔上班。"
+      },
+      "note": "le lundi = 每周一；不带 le 的 lundi = 这个周一。星期名称小写，一周从星期一开始，和中国一样。"
+    },
+    {
+      "fr": "le mardi",
+      "fa": "星期二",
+      "en": "Tuesday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mardi, je vais à Québec.",
+        "fa": "（这个）星期二我去魁北克市。"
+      }
+    },
+    {
+      "fr": "le mercredi",
+      "fa": "星期三",
+      "en": "Wednesday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le cours de français est le mercredi.",
+        "fa": "法语课在每周三。"
+      }
+    },
+    {
+      "fr": "le jeudi",
+      "fa": "星期四",
+      "en": "Thursday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le jeudi, je me lève tôt.",
+        "fa": "每周四我起得很早。"
+      }
+    },
+    {
+      "fr": "le vendredi",
+      "fa": "星期五",
+      "en": "Friday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le vendredi soir, je me couche tard.",
+        "fa": "每周五晚上我睡得很晚。"
+      },
+      "note": "在加拿大，周五是工作日，周末是周六和周日，和中国一样。"
+    },
+    {
+      "fr": "le samedi",
+      "fa": "星期六",
+      "en": "Saturday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le samedi, je fais les courses.",
+        "fa": "每周六我去买东西。"
+      }
+    },
+    {
+      "fr": "le dimanche",
+      "fa": "星期日",
+      "en": "Sunday",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le dimanche, je ne travaille pas.",
+        "fa": "每周日我不上班。"
+      }
+    },
+    {
+      "fr": "la semaine",
+      "fa": "星期；周",
+      "en": "week",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je travaille cinq jours par semaine.",
+        "fa": "我每周工作五天。"
+      },
+      "note": "par semaine = 每周。"
+    },
+    {
+      "fr": "tôt",
+      "fa": "早",
+      "en": "early",
+      "pos": "adv",
+      "ex": {
+        "fr": "Je me couche tôt le dimanche.",
+        "fa": "每周日我睡得很早。"
+      },
+      "note": "词尾 t 不发音，读 [to]。"
+    },
+    {
+      "fr": "tard",
+      "fa": "晚；迟",
+      "en": "late",
+      "pos": "adv",
+      "ex": {
+        "fr": "Le samedi, je me lève tard.",
+        "fa": "每周六我起得很晚。"
+      },
+      "note": "词尾 d 不发音，读 [taʁ]。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Il est quelle heure ?",
+      "fa": "现在几点？",
+      "en": "What time is it?"
+    },
+    {
+      "fr": "Il est sept heures et demie.",
+      "fa": "现在七点半。",
+      "en": "It is half past seven."
+    },
+    {
+      "fr": "Il est midi et quart.",
+      "fa": "现在中午十二点一刻。",
+      "en": "It is quarter past twelve (noon)."
+    },
+    {
+      "fr": "Je me lève à six heures.",
+      "fa": "我六点起床。",
+      "en": "I get up at six o'clock."
+    },
+    {
+      "fr": "Tu te couches à quelle heure ?",
+      "fa": "你几点睡觉？",
+      "en": "What time do you go to bed?"
+    },
+    {
+      "fr": "Je prends le métro le matin.",
+      "fa": "我早上坐地铁。",
+      "en": "I take the metro in the morning."
+    },
+    {
+      "fr": "Qu'est-ce que tu fais le samedi ?",
+      "fa": "你每周六做什么？",
+      "en": "What do you do on Saturdays?"
+    },
+    {
+      "fr": "Je vais à l'université.",
+      "fa": "我去大学。",
+      "en": "I am going to the university."
+    },
+    {
+      "fr": "Le dimanche, je ne travaille pas.",
+      "fa": "每周日我不上班。",
+      "en": "On Sundays I don't work."
+    },
+    {
+      "fr": "Elle se couche très tard.",
+      "fa": "她睡得很晚。",
+      "en": "She goes to bed very late."
+    },
+    {
+      "fr": "Nous faisons la cuisine ensemble.",
+      "fa": "我们一起做饭。",
+      "en": "We cook together."
+    },
+    {
+      "fr": "Je travaille de neuf heures à cinq heures.",
+      "fa": "我从九点工作到五点。",
+      "en": "I work from nine to five."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les verbes pronominaux",
+        "fa": "代词式动词（se lever、se coucher 等）"
+      },
+      "explain": "**什么是代词式动词？**\n讲日常活动时，比如起床、穿衣，法语用一类带额外代词的动词：**se lever**（起床）、**se doucher**（洗澡）、**s'habiller**（穿衣服）、**se coucher**（上床睡觉）。这个代词指的就是主语自己，有点像中文的“自己”：“我把自己叫醒”。你在 **je m'appelle** 里已经见过这种结构了。词典里这些动词总是带着 se 出现。中文“我起床”“我穿衣服”都不需要“自己”，所以中国学生特别容易漏掉这个代词。\n\n**一步一步造句**\n1. 先放主语。\n2. 在 **动词前** 放和主语对应的代词：je **me**，tu **te**，il / elle **se**，nous **nous**，vous **vous**，ils / elles **se**。\n3. 动词按普通 -er 动词变位：je me couche、tu te couches、elle se douche。\n在元音或哑音 h 前，me、te、se 变成 **m'、t'、s'**：je m'habille、ils s'habillent。和 nous、vous 搭配时，第二个代词还是 nous、vous：nous nous couchons、vous vous levez。重复出现是正确的。\n\n**se lever 的拼写变化和否定**\nse lever 的词尾不发音时（je、tu、il / elle、ils / elles），e 要变成 **è**：je me lève、tu te lèves、il se lève、ils se lèvent。而 nous、vous 的词尾要发音，e 保持不变：nous nous levons、vous vous levez。否定时，ne 放在代词前，pas 放在动词后，代词和动词不能分开：Je ne me couche pas tard. Elle ne se douche pas le soir.\n\n**中国学生的常见错误**\n中文“我六点起床”没有代词，所以中国学生常说 Je lève à six heures。这句话的意思是“我（把某物）举起来”，而不是“我起床”！第二个错误是代词和主语不一致，比如 Je se lève；代词必须和主语配合。第三个错误是把 ne 放在代词和动词中间：Je me ne couche pas。记住顺序：ne → 代词 → 动词 → pas。另外，中文“六点”放在动词前（“我六点起床”），法语时间一般放在后面：Je me lève à six heures。",
+      "table": [
+        [
+          "je me lève",
+          "je me couche",
+          "我起床 / 我睡觉"
+        ],
+        [
+          "tu te lèves",
+          "tu te couches",
+          "你起床 / 你睡觉"
+        ],
+        [
+          "il / elle se lève",
+          "il / elle se couche",
+          "他（她）起床 / 他（她）睡觉"
+        ],
+        [
+          "nous nous levons",
+          "nous nous couchons",
+          "我们起床 / 我们睡觉"
+        ],
+        [
+          "vous vous levez",
+          "vous vous couchez",
+          "您（你们）起床 / 您（你们）睡觉"
+        ],
+        [
+          "ils / elles se lèvent",
+          "ils / elles se couchent",
+          "他们起床 / 他们睡觉"
+        ],
+        [
+          "je m'habille",
+          "ils s'habillent",
+          "我穿衣服 / 他们穿衣服"
+        ],
+        [
+          "je ne me lève pas",
+          "je ne m'habille pas",
+          "我不起床 / 我不穿衣服"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je me lève à six heures.",
+          "fa": "我六点起床。"
+        },
+        {
+          "fr": "Tu te lèves tôt ?",
+          "fa": "你起得早吗？"
+        },
+        {
+          "fr": "Elle se douche le matin.",
+          "fa": "她早上洗澡。"
+        },
+        {
+          "fr": "Nous nous couchons tard.",
+          "fa": "我们睡得很晚。"
+        },
+        {
+          "fr": "Vous vous levez tôt le lundi ?",
+          "fa": "您每周一起得早吗？"
+        },
+        {
+          "fr": "Mes enfants s'habillent le matin.",
+          "fa": "我的孩子们早上穿衣服。"
+        },
+        {
+          "fr": "Tu ne t'habilles pas ?",
+          "fa": "你不穿衣服吗？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je lève à six heures.",
+          "right": "Je me lève à six heures.",
+          "why": "se lever 是代词式动词，没有 me 就变成别的意思了。"
+        },
+        {
+          "wrong": "Je me habille.",
+          "right": "Je m'habille.",
+          "why": "在哑音 h 前，me 要变成 m'。"
+        },
+        {
+          "wrong": "Je me ne couche pas tard.",
+          "right": "Je ne me couche pas tard.",
+          "why": "ne 放在代词前，pas 放在动词后。"
+        },
+        {
+          "wrong": "Tu te leves tôt ?",
+          "right": "Tu te lèves tôt ?",
+          "why": "se lever 的词尾不发音时，e 要变成 è。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ à sept heures.",
+          "answer": "me lève",
+          "options": [
+            "te lèves",
+            "me lève",
+            "se lève",
+            "nous levons"
+          ],
+          "fa": "我七点起床。",
+          "why": "主语 je 配代词 me，词尾不发音，所以 e 变成 è：je me lève。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ tard le samedi ?",
+          "answer": "te couches",
+          "options": [
+            "te couches",
+            "nous couchons",
+            "se couche",
+            "vous couchez"
+          ],
+          "fa": "你每周六睡得晚吗？",
+          "why": "主语 tu 配代词 te，词尾是 -es：tu te couches。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ le matin.",
+          "answer": "se douche",
+          "options": [
+            "te douches",
+            "nous douchons",
+            "se douche"
+          ],
+          "fa": "她早上洗澡。",
+          "why": "主语 il 和 elle 配代词 se：elle se douche。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ à onze heures.",
+          "answer": "nous couchons",
+          "options": [
+            "vous couchez",
+            "nous couchons",
+            "se couchent"
+          ],
+          "fa": "我们十一点睡觉。",
+          "why": "主语 nous 的代词也是 nous；两个 nous 连在一起是正确的。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ à quelle heure ?",
+          "answer": "vous levez",
+          "options": [
+            "nous levons",
+            "se lèvent",
+            "te lèves",
+            "vous levez"
+          ],
+          "fa": "您几点起床？",
+          "why": "主语 vous 的代词也是 vous，词尾 -ez 发音，所以 e 不变：vous vous levez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les enfants ___ pour l'école.",
+          "answer": "s'habillent",
+          "options": [
+            "s'habillent",
+            "s'habille",
+            "nous habillons"
+          ],
+          "fa": "孩子们穿好衣服去上学。",
+          "why": "les enfants 相当于 ils，所以用代词 se，在哑音 h 前变成 s'，词尾是 -ent。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je me habille.",
+            "Je m'habille.",
+            "Je s'habille."
+          ],
+          "answer": 1,
+          "why": "主语 je 配代词 me，在哑音 h 前变成 m'。"
+        },
+        {
+          "type": "choice",
+          "q": "“Je me couche tard.”的否定是哪一句？",
+          "options": [
+            "Je me ne couche pas tard.",
+            "Je ne couche me pas tard.",
+            "Je ne me couche pas tard."
+          ],
+          "answer": 2,
+          "why": "ne 放在代词前，pas 放在动词后：ne me couche pas。"
+        },
+        {
+          "type": "choice",
+          "q": "“我六点起床”是哪一句？",
+          "options": [
+            "Je lève à six heures.",
+            "Je me lève à six heures.",
+            "Je suis lève à six heures."
+          ],
+          "answer": 1,
+          "why": "se lever 是代词式动词，没有 me 就不表示“起床”。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle ne se douche pas le soir.",
+          "fa": "她晚上不洗澡。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Faire, aller, prendre",
+        "fa": "三个不规则动词：faire、aller、prendre"
+      },
+      "explain": "**三个常用的不规则动词**\n讲述日常生活，有三个非常重要的动词：**faire**（做、干）、**aller**（去）和 **prendre**（拿、取）。它们都不按 -er 动词的规律变位；aller 虽然以 -er 结尾，也是不规则的。所以它们的形式要单独背，表格里都列出来了。很多日常活动都用 faire 和 prendre 表达，就像中文的“做”“打”“坐”“吃”可以和很多名词搭配一样，但搭配方式和中文不同，要整体记住。\n\n**faire：做**\n变位：je fais、tu fais、il / elle fait、nous faisons、vous faites、ils / elles font。注意 vous 的形式是 **faites**，不是 faisez。nous faisons 读 [fəzɔ̃]。faire 可以和名词搭配表示各种活动：faire la cuisine（做饭）、faire le ménage（打扫卫生）、faire les courses（买东西、购物）。所以“我们去买东西”说 Nous faisons les courses。不要把 ils font（他们做）和 ils vont（他们去）弄混。\n\n**aller：去**\n变位：je vais、tu vas、il / elle va、nous allons、vous allez、ils / elles vont。Comment allez-vous ? 用的就是这个动词。说去哪里，aller 后面要加 **à**：Je vais à Québec、Elle va à l'université。中文说“去大学”，“去”后面直接接地点，所以中国学生常常漏掉 à。时间也用 à 表示：à huit heures 就是“在八点”。星期名称前加 le 表示“每周的那一天”：le samedi 就是“每周六”。\n\n**prendre：拿、乘坐、吃**\n变位：je prends、tu prends、il / elle prend、nous prenons、vous prenez、ils / elles prennent。il 和 elle 的形式以 d 结尾，不是 s。nous 和 vous 的形式去掉了 d，ils / elles 的形式要双写 n：prennent。prendre 还用于交通工具和用餐：prendre le métro（坐地铁）、prendre le petit déjeuner（吃早餐）。中国学生常常按中文逐字翻译，用 manger 说“吃早餐”、用 aller 说“坐地铁”。记住：买东西用 faire，坐地铁和吃早餐用 prendre。",
+      "table": [
+        [
+          "faire",
+          "je fais, tu fais, il fait",
+          "nous faisons, vous faites, ils font"
+        ],
+        [
+          "aller",
+          "je vais, tu vas, il va",
+          "nous allons, vous allez, ils vont"
+        ],
+        [
+          "prendre",
+          "je prends, tu prends, il prend",
+          "nous prenons, vous prenez, ils prennent"
+        ],
+        [
+          "faire la cuisine / le ménage / les courses",
+          "做饭 / 打扫卫生 / 买东西"
+        ],
+        [
+          "aller à Québec / à l'université",
+          "去魁北克市 / 去大学"
+        ],
+        [
+          "prendre le métro / le petit déjeuner",
+          "坐地铁 / 吃早餐"
+        ],
+        [
+          "à huit heures",
+          "在八点"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je fais la cuisine le soir.",
+          "fa": "我晚上做饭。"
+        },
+        {
+          "fr": "Le samedi, nous faisons les courses.",
+          "fa": "每周六我们去买东西。"
+        },
+        {
+          "fr": "Vous faites le ménage le dimanche ?",
+          "fa": "您每周日打扫卫生吗？"
+        },
+        {
+          "fr": "Elle va à l'université à huit heures.",
+          "fa": "她八点去大学。"
+        },
+        {
+          "fr": "Mes parents vont à Québec le vendredi.",
+          "fa": "我父母每周五去魁北克市。"
+        },
+        {
+          "fr": "Il prend le petit déjeuner tôt.",
+          "fa": "他早餐吃得很早。"
+        },
+        {
+          "fr": "Ils prennent le métro le matin.",
+          "fa": "他们早上坐地铁。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Vous faisez la cuisine ?",
+          "right": "Vous faites la cuisine ?",
+          "why": "faire 的 vous 形式不规则：faites。"
+        },
+        {
+          "wrong": "Ils prenent le métro.",
+          "right": "Ils prennent le métro.",
+          "why": "prendre 的 ils 形式要写两个 n，而且没有 d。"
+        },
+        {
+          "wrong": "Je vais l'université.",
+          "right": "Je vais à l'université.",
+          "why": "aller 后面说目的地，要加 à。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je ___ à l'université à huit heures.",
+          "answer": "vais",
+          "options": [
+            "vas",
+            "vais",
+            "va",
+            "allez"
+          ],
+          "fa": "我八点去大学。",
+          "why": "aller 和 je 搭配是 vais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous ___ la cuisine le soir ?",
+          "answer": "faites",
+          "options": [
+            "faisez",
+            "font",
+            "fais",
+            "faites"
+          ],
+          "fa": "您晚上做饭吗？",
+          "why": "vous 的形式不规则：faites（没有 faisez 这个形式）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ le métro.",
+          "answer": "prenons",
+          "options": [
+            "prenons",
+            "prenez",
+            "prennent",
+            "prends"
+          ],
+          "fa": "我们坐地铁。",
+          "why": "prendre 和 nous 搭配是 prenons（没有 d）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ils ___ à Québec le samedi.",
+          "answer": "vont",
+          "options": [
+            "va",
+            "allons",
+            "vont",
+            "font"
+          ],
+          "fa": "他们每周六去魁北克市。",
+          "why": "aller 和 ils 搭配是 vont；font 是 faire 的形式。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle ___ le petit déjeuner à sept heures.",
+          "answer": "prend",
+          "options": [
+            "prends",
+            "prend",
+            "prenez",
+            "va"
+          ],
+          "fa": "她七点吃早餐。",
+          "why": "吃早餐用 prendre，il / elle 的形式是 prend（以 d 结尾，没有 s）。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ les courses le samedi ?",
+          "answer": "fais",
+          "options": [
+            "fait",
+            "fais",
+            "faites",
+            "vas"
+          ],
+          "fa": "你每周六去买东西吗？",
+          "why": "“买东西”用 faire（faire les courses），faire 和 tu 搭配是 fais。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes parents ___ le ménage le dimanche.",
+          "answer": "font",
+          "options": [
+            "fait",
+            "faisons",
+            "vont",
+            "font"
+          ],
+          "fa": "我父母每周日打扫卫生。",
+          "why": "mes parents 相当于 ils，faire 和 ils 搭配是 font。"
+        },
+        {
+          "type": "choice",
+          "q": "“我们去买东西”用法语怎么说？",
+          "options": [
+            "Nous prenons les courses.",
+            "Nous faisons les courses.",
+            "Nous allons les courses."
+          ],
+          "answer": 1,
+          "why": "“买东西”用 faire 表达：faire les courses。"
+        },
+        {
+          "type": "choice",
+          "q": "“他们坐地铁”是哪一句？",
+          "options": [
+            "Ils prennent le métro.",
+            "Ils prenent le métro.",
+            "Ils prendent le métro."
+          ],
+          "answer": 0,
+          "why": "prendre 的 ils 形式要写两个 n，没有 d：prennent。"
+        },
+        {
+          "type": "order",
+          "fr": "Je prends le métro à huit heures.",
+          "fa": "我八点坐地铁。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une infirmière de nuit",
+      "fa": "上夜班的护士"
+    },
+    "context": "丽娜认识了雨果的姐姐克洛埃。克洛埃是护士，她的作息和别人不一样。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Chloé, tu te lèves à quelle heure le matin ?",
+        "fa": "克洛埃，你早上几点起床？"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Le matin ? Je me couche à huit heures ! Je travaille la nuit.",
+        "fa": "早上？我八点才睡觉呢！我上夜班。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Ah oui, tu es infirmière ! Tu travailles le samedi et le dimanche aussi ?",
+        "fa": "啊对，你是护士！你周六周日也上班吗？"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Non, je travaille quatre nuits par semaine.",
+        "fa": "不，我每周上四个夜班。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Et qu'est-ce que tu fais le vendredi ?",
+        "fa": "那你每周五做什么？"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Le vendredi, je fais les courses et je vais à la piscine.",
+        "fa": "每周五我去买东西，然后去游泳馆。"
+      },
+      {
+        "s": "A",
+        "name": "Lina",
+        "fr": "Moi, je me lève à six heures et je prends le métro à sept heures.",
+        "fa": "我呢，六点起床，七点坐地铁。"
+      },
+      {
+        "s": "B",
+        "name": "Chloé",
+        "fr": "Six heures ? C'est très tôt !",
+        "fa": "六点？太早了！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "克洛埃几点睡觉？",
+        "options": [
+          "早上八点",
+          "晚上八点",
+          "早上六点"
+        ],
+        "answer": 0,
+        "why": "她回答“le matin”时说：“Je me couche à huit heures ! Je travaille la nuit”。"
+      },
+      {
+        "q": "克洛埃每周上几个夜班？",
+        "options": [
+          "三个",
+          "四个",
+          "五个"
+        ],
+        "answer": 1,
+        "why": "她说：“je travaille quatre nuits par semaine”。"
+      },
+      {
+        "q": "克洛埃每周五做什么？",
+        "options": [
+          "上班",
+          "去大学",
+          "买东西，去游泳馆"
+        ],
+        "answer": 2,
+        "why": "克洛埃说：“je fais les courses et je vais à la piscine”。"
+      },
+      {
+        "q": "丽娜几点坐地铁？",
+        "options": [
+          "六点",
+          "七点",
+          "八点"
+        ],
+        "answer": 1,
+        "why": "“je me lève à six heures et je prends le métro à sept heures”：六点只是起床。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "La semaine de Lina",
+      "fa": "丽娜的一周"
+    },
+    "kind": "courriel",
+    "fr": "Bonjour Julie,\nVoici ma semaine. Le lundi, le mardi et le jeudi, je travaille de 9 h à 17 h. Le mercredi, je vais à l'université le matin et je fais les courses l'après-midi. Le soir, je fais la cuisine et je me couche tôt. Le vendredi, je ne travaille pas : je me lève tard !\nUn cours le vendredi après-midi, c'est parfait pour moi.\nÀ bientôt,\nLina",
+    "fa": "朱莉，你好：\n这是我一周的安排。每周一、周二和周四，我从 9 点工作到 17 点。每周三上午我去大学，下午去买东西。晚上我做饭，睡得很早。每周五我不上班：我起得很晚！\n周五下午的课对我来说再合适不过了。\n回头见，\n丽娜",
+    "questions": [
+      {
+        "q": "丽娜哪几天上班？",
+        "options": [
+          "周一到周五",
+          "周三和周五",
+          "周一、周二和周四"
+        ],
+        "answer": 2,
+        "why": "丽娜写道：“Le lundi, le mardi et le jeudi, je travaille de 9 h à 17 h”。"
+      },
+      {
+        "q": "丽娜每周三上午去哪里？",
+        "options": [
+          "大学",
+          "上班",
+          "买东西"
+        ],
+        "answer": 0,
+        "why": "“Le mercredi, je vais à l'université le matin”；买东西（les courses）是在下午。"
+      },
+      {
+        "q": "丽娜每周五……",
+        "options": [
+          "上班",
+          "起得很早",
+          "起得很晚"
+        ],
+        "answer": 2,
+        "why": "“Le vendredi, je ne travaille pas : je me lève tard”；tard 是“晚”。"
+      },
+      {
+        "q": "什么时间上课对丽娜最合适？",
+        "options": [
+          "周三上午",
+          "周五下午",
+          "周一晚上"
+        ],
+        "answer": 1,
+        "why": "消息最后她写道：“Un cours le vendredi après-midi, c'est parfait pour moi”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "je、le 的 e 和 j'ai、les 的 é",
+    "explain": "这两个音很接近，中国学生常常读成一样：\n• 短词里不带重音符号的 **e**（je、le、me、te、se、de）读 [ə]：短而轻，接近拼音轻声“的 de”里的 e，但嘴唇要稍微撮圆。\n• **é / ai / es**（j'ai、les、mes、tes、des）读 [e]：接近拼音 ei 的开头，但不要滑向 i，嘴角向两边拉开，像微笑。\n这个区别非常重要，因为单数和复数往往只靠这个音区分：le lundi（某个星期一）/ les lundis（每个星期一）。je 和 j'ai 也一样：“我”/“我有”。",
+    "examples": [
+      {
+        "fr": "je / j'ai",
+        "fa": "[ʒə]（短而轻）/ [ʒe]"
+      },
+      {
+        "fr": "le lundi / les lundis",
+        "fa": "[lə] / [le]：单数和复数只靠这个音区分"
+      },
+      {
+        "fr": "me / mes",
+        "fa": "[mə] / [me]：一个嘴唇撮圆，一个嘴角拉开"
+      },
+      {
+        "fr": "Je me lève et j'ai un cours.",
+        "fa": "我起床，然后有一节课。je 和 me 嘴唇撮圆，j'ai 嘴角拉开"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "用 5 句话写你普通的一天：几点起床、早餐、上班或上课，以及晚上做什么。",
+    "minWords": 25,
+    "model": "Je me lève à six heures et demie. Je me douche et je prends le petit déjeuner. Je prends le métro à sept heures et demie. Je travaille de neuf heures à cinq heures. Le soir, je fais la cuisine et je me couche à onze heures.",
+    "checklist": [
+      "代词式动词前我加了 me（je me lève）",
+      "我用 à 写了时间（à six heures）",
+      "我用了 faire、aller 或 prendre",
+      "le matin / le soir 前面我没有加介词"
+    ]
+  },
+  "speaking": {
+    "prompt": "说说你每周六通常做什么：几点起床，上午、下午和晚上做什么。",
+    "model": "Le samedi, je me lève tard. Le matin, je fais les courses. L'après-midi, je vais à la piscine. Le soir, je regarde un film avec mes amis.",
+    "hints": [
+      "Le samedi, je me lève ...",
+      "Le matin, je ...",
+      "L'après-midi, je vais ...",
+      "Le soir, je ..."
+    ]
+  },
+  "tefTip": "公共广播（车站、商店、学校）是听力部分的一种材料，里面的时间通常用 24 小时制：17 h 30 读作 dix-sept heures trente。要习惯听 13 到 24 加 heures 的说法，听的时候马上记下星期几和时间。"
+}

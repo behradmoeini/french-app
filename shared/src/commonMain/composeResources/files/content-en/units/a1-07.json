@@ -1,0 +1,243 @@
+{
+"id": "a1-07", "level": "A1", "order": 7, "emoji": "🏙️",
+"title": {"fr": "En ville", "fa": "In town: asking for directions", "en": "In town, directions"},
+"goals": [
+  "Ask where a place is and understand the answer",
+  "Give someone directions (straight on, left, right)",
+  "Say how you get somewhere (by metro, by car, on foot)",
+  "Use au / à la / aux, the imperative and il y a"
+],
+"vocab": [
+  {"fr": "la ville", "fa": "city; town", "en": "city; town", "pos": "n", "g": "f",
+   "ex": {"fr": "J'adore la ville de Québec.", "fa": "I love Quebec City."},
+   "note": "Say \"veel\": here the ll is a plain l sound (unlike fille, where ll sounds like y)."},
+  {"fr": "la banque", "fa": "bank", "en": "bank", "pos": "n", "g": "f",
+   "ex": {"fr": "La banque est à côté de la pharmacie.", "fa": "The bank is next to the pharmacy."},
+   "note": "Same word as English, but an is a nasal vowel: don't pronounce the n, and don't say \"bank\" with an English a."},
+  {"fr": "la pharmacie", "fa": "pharmacy; drugstore", "en": "pharmacy", "pos": "n", "g": "f",
+   "ex": {"fr": "Il y a une pharmacie près d'ici ?", "fa": "Is there a pharmacy near here?"},
+   "note": "Stress the last syllable: phar-ma-CIE, not PHAR-ma-cy."},
+  {"fr": "l'hôpital", "fa": "hospital", "en": "hospital", "pos": "n", "g": "m",
+   "ex": {"fr": "Chloé travaille à l'hôpital.", "fa": "Chloé works at the hospital."},
+   "note": "The h is silent: \"o-pee-tal\". Irregular plural: les hôpitaux."},
+  {"fr": "l'école", "fa": "school", "en": "school", "pos": "n", "g": "f",
+   "ex": {"fr": "Les enfants vont à l'école à pied.", "fa": "The children walk to school."}},
+  {"fr": "le parc", "fa": "park", "en": "park", "pos": "n", "g": "m",
+   "ex": {"fr": "Le dimanche, nous allons au parc.", "fa": "On Sundays we go to the park."}},
+  {"fr": "la bibliothèque", "fa": "library", "en": "library", "pos": "n", "g": "f",
+   "ex": {"fr": "Je vais à la bibliothèque le samedi.", "fa": "I go to the library on Saturdays."},
+   "note": "False friend: la librairie is a bookshop, not a library. The library is la bibliothèque."},
+  {"fr": "la station", "fa": "(metro) station", "en": "(metro) station", "pos": "n", "g": "f",
+   "ex": {"fr": "La station de métro est en face du parc.", "fa": "The metro station is across from the park."},
+   "note": "For the metro: la station; for the bus: l'arrêt. The t sounds like s: \"sta-SYON\" (nasal on)."},
+  {"fr": "l'arrêt", "fa": "(bus) stop; stop", "en": "(bus) stop", "pos": "n", "g": "m",
+   "ex": {"fr": "L'arrêt d'autobus est à droite.", "fa": "The bus stop is on the right."},
+   "note": "The final t is silent. Stop signs in Quebec say ARRÊT, not STOP."},
+  {"fr": "le métro", "fa": "metro; subway; the Underground", "en": "metro; subway", "pos": "n", "g": "m",
+   "ex": {"fr": "Je vais au travail en métro.", "fa": "I go to work by metro."},
+   "note": "Means of transport take en: en métro, en autobus, en voiture (English says \"by\")."},
+  {"fr": "l'autobus", "fa": "bus", "en": "bus", "pos": "n", "g": "m",
+   "ex": {"fr": "Prenez l'autobus 24.", "fa": "Take the number 24 bus."},
+   "note": "In speech often shortened to le bus. In both, the final s is pronounced."},
+  {"fr": "le vélo", "fa": "bicycle; bike", "en": "bicycle", "pos": "n", "g": "m",
+   "ex": {"fr": "Hugo va à l'université à vélo.", "fa": "Hugo cycles to university."},
+   "note": "Exception: à vélo (not en vélo), like à pied."},
+  {"fr": "la voiture", "fa": "car", "en": "car", "pos": "n", "g": "f",
+   "ex": {"fr": "Mon père va au travail en voiture.", "fa": "My father drives to work."},
+   "note": "In Quebec you will also hear le char in casual speech; la voiture is standard everywhere."},
+  {"fr": "à pied", "fa": "on foot", "en": "on foot", "pos": "expr",
+   "ex": {"fr": "C'est à dix minutes à pied.", "fa": "It's a ten-minute walk."},
+   "note": "The d is silent: \"a pyay\"."},
+  {"fr": "il y a", "fa": "there is; there are", "en": "there is; there are", "pos": "expr",
+   "ex": {"fr": "Il y a un parc à côté de l'école.", "fa": "There is a park next to the school."},
+   "note": "One form for singular and plural, unlike English is/are. Said fast: \"eel-ya\"."},
+  {"fr": "où", "fa": "where", "en": "where", "pos": "adv",
+   "ex": {"fr": "Où est la station de métro ?", "fa": "Where is the metro station?"},
+   "note": "With the accent = where; without (ou) = or. Both sound the same: \"oo\"."},
+  {"fr": "tourner", "fa": "to turn", "en": "to turn", "pos": "v",
+   "ex": {"fr": "Tournez à droite après la banque.", "fa": "Turn right after the bank."}},
+  {"fr": "traverser", "fa": "to cross", "en": "to cross", "pos": "v",
+   "ex": {"fr": "Traversez le parc.", "fa": "Cross the park."},
+   "note": "No preposition, just like English: traverser la rue = to cross the street."},
+  {"fr": "à droite", "fa": "on the right; to the right", "en": "on the right; to the right", "pos": "adv",
+   "ex": {"fr": "La pharmacie est à droite.", "fa": "The pharmacy is on the right."},
+   "note": "The final t is pronounced: \"drwat\". la première rue à droite = the first street on the right; la deuxième = the second."},
+  {"fr": "à gauche", "fa": "on the left; to the left", "en": "on the left; to the left", "pos": "adv",
+   "ex": {"fr": "Le parc est à gauche de l'école.", "fa": "The park is to the left of the school."}},
+  {"fr": "tout droit", "fa": "straight ahead; straight on", "en": "straight ahead", "pos": "adv",
+   "ex": {"fr": "Allez tout droit, c'est à cinq minutes.", "fa": "Go straight ahead, it's five minutes away."},
+   "note": "Listening trap: droit (straight, no t sound) ≠ droite (right, t sound). Tout droit never means \"right\"."},
+  {"fr": "à côté de", "fa": "next to; beside", "en": "next to", "pos": "prep",
+   "ex": {"fr": "J'habite à côté de la bibliothèque.", "fa": "I live next to the library."}},
+  {"fr": "en face de", "fa": "opposite; across from", "en": "opposite; across from", "pos": "prep",
+   "ex": {"fr": "L'arrêt est en face de l'hôpital.", "fa": "The stop is across from the hospital."},
+   "note": "Not \"in front of\": that is devant. En face de means facing, on the other side."},
+  {"fr": "près de", "fa": "near; close to", "en": "near", "pos": "prep",
+   "ex": {"fr": "L'école est près du parc.", "fa": "The school is near the park."},
+   "note": "Opposite: loin de (far from). près d'ici = near here, nearby."}
+],
+"phrases": [
+  {"fr": "Pardon, où est la station de métro ?", "fa": "Excuse me, where is the metro station?", "en": "Excuse me, where is the metro station?"},
+  {"fr": "Il y a une pharmacie près d'ici ?", "fa": "Is there a pharmacy near here?", "en": "Is there a pharmacy near here?"},
+  {"fr": "Allez tout droit.", "fa": "Go straight ahead.", "en": "Go straight ahead."},
+  {"fr": "Tournez à gauche.", "fa": "Turn left.", "en": "Turn left."},
+  {"fr": "Prenez la première rue à droite.", "fa": "Take the first street on the right.", "en": "Take the first street on the right."},
+  {"fr": "C'est à côté de la banque.", "fa": "It's next to the bank.", "en": "It's next to the bank."},
+  {"fr": "C'est loin d'ici ?", "fa": "Is it far from here?", "en": "Is it far from here?"},
+  {"fr": "Non, c'est à cinq minutes à pied.", "fa": "No, it's a five-minute walk.", "en": "No, it's a five-minute walk."},
+  {"fr": "Je vais au travail en métro.", "fa": "I go to work by metro.", "en": "I go to work by metro."},
+  {"fr": "Traversez le parc.", "fa": "Cross the park.", "en": "Cross the park."},
+  {"fr": "L'arrêt d'autobus est en face de l'école.", "fa": "The bus stop is opposite the school.", "en": "The bus stop is opposite the school."},
+  {"fr": "Je cherche la rue Cartier.", "fa": "I'm looking for Cartier Street.", "en": "I'm looking for Cartier Street."}
+],
+"grammar": [
+  {
+    "title": {"fr": "Au, à la, à l', aux", "fa": "à + article: au, à la, à l', aux"},
+    "explain": "**The preposition à: \"to\" and \"at / in\"**\nOne little word, **à**, covers both where you are going and where you are: Je vais à Montréal (I'm going to Montreal), J'habite à Montréal (I live in Montreal). City names have no article, so you just use à: Nous allons à Toronto. But most places in town, like le parc or la banque, do have an article. When à meets the article le or les, the two merge into a new word.\n\n**Four forms, step by step**\n1. Recall the noun with its article: le parc, la banque, l'hôpital, les enfants.\n2. Combine à with it: à + le = **au** (au parc), à + les = **aux** (aux enfants). But à la and à l' do not change: à la banque, à l'école.\n3. \"à le\" and \"à les\" simply do not exist in French. Before a vowel or a silent h, masculine or feminine, you use à l': à l'hôpital.\nThe verbs jouer à (to play a game or sport) and parler à (to talk to) follow the same rule: jouer au hockey, parler aux étudiants. Hockey is le hockey, so au hockey.\n\n**de after place expressions**\nTo say where something is, you have **à côté de** (next to), **en face de** (opposite), **près de** (near). They all end in de, and de merges with le and les just like à does: de + le = **du**, de + les = **des**. de la and de l' stay as they are: à côté du parc, en face de la bibliothèque, près de l'école, près des écoles. Before a city name or ici, just de or d': près de Montréal, près d'ici.\n\n**The classic English-speaker mistake**\nEnglish says \"to the park\", \"next to the park\", so learners build it word by word: à le parc, à côté de le métro. Both are wrong: the merge is compulsory, not optional style. Others drop the article because English sometimes does (\"go to school\"): Je vais à école. The fix: always learn a noun with its article, then apply the merge: le parc → au parc, à côté du parc. Also watch au hôpital: before a vowel it is always à l'.",
+    "table": [
+      ["à + le", "au", "au parc"],
+      ["à + la", "à la", "à la banque"],
+      ["à + l'", "à l'", "à l'école, à l'hôpital"],
+      ["à + les", "aux", "aux enfants"],
+      ["à + city", "à", "à Toronto"],
+      ["de + le", "du", "à côté du parc"],
+      ["de + la", "de la", "en face de la bibliothèque"],
+      ["de + l'", "de l'", "près de l'école"],
+      ["de + les", "des", "près des écoles"]
+    ],
+    "examples": [
+      {"fr": "Je vais au parc avec les enfants.", "fa": "I'm going to the park with the children."},
+      {"fr": "Elle travaille à l'hôpital.", "fa": "She works at the hospital."},
+      {"fr": "Nous allons à la bibliothèque.", "fa": "We're going to the library."},
+      {"fr": "Le professeur parle aux enfants.", "fa": "The teacher is talking to the children."},
+      {"fr": "Le samedi, nous jouons au football.", "fa": "On Saturdays we play soccer."},
+      {"fr": "La banque est à côté du métro.", "fa": "The bank is next to the metro."},
+      {"fr": "L'école est en face de la pharmacie.", "fa": "The school is across from the pharmacy."},
+      {"fr": "La station est près de l'hôpital.", "fa": "The station is near the hospital."}
+    ],
+    "mistakes": [
+      {"wrong": "Je vais à le parc.", "right": "Je vais au parc.", "why": "à + le always becomes au; \"à le\" does not exist."},
+      {"wrong": "Elle travaille au hôpital.", "right": "Elle travaille à l'hôpital.", "why": "Before a vowel or silent h you use à l', not au."},
+      {"wrong": "La banque est à côté de le métro.", "right": "La banque est à côté du métro.", "why": "de + le always becomes du; \"de le\" does not exist."}
+    ],
+    "drills": [
+      {"type": "cloze", "fr": "Je vais ___ parc.", "answer": "au", "options": ["à la", "au", "à l'", "aux"], "fa": "I'm going to the park.", "why": "Parc is masculine: à + le = au."},
+      {"type": "cloze", "fr": "Chloé travaille ___.", "answer": "à l'hôpital", "options": ["à l'hôpital", "au hôpital", "à la hôpital"], "fa": "Chloé works at the hospital.", "why": "Before a vowel or silent h, masculine or feminine, you use à l'."},
+      {"type": "cloze", "fr": "Le professeur parle ___ étudiants.", "answer": "aux", "options": ["au", "aux", "à la"], "fa": "The teacher is talking to the students.", "why": "Étudiants is plural: à + les = aux."},
+      {"type": "cloze", "fr": "La pharmacie est à côté ___ parc.", "answer": "du", "options": ["de la", "des", "de le", "du"], "fa": "The pharmacy is next to the park.", "why": "Parc is masculine: de + le = du; \"de le\" does not exist."},
+      {"type": "cloze", "fr": "L'arrêt est en face ___ bibliothèque.", "answer": "de la", "options": ["du", "de la", "des"], "fa": "The stop is opposite the library.", "why": "Bibliothèque is feminine, and de la does not change."},
+      {"type": "cloze", "fr": "Nous allons ___ Toronto.", "answer": "à", "options": ["au", "à la", "à"], "fa": "We're going to Toronto.", "why": "City names have no article, so just à."},
+      {"type": "cloze", "fr": "Je joue ___ hockey avec mes amis.", "answer": "au", "options": ["à la", "aux", "au", "à l'"], "fa": "I play hockey with my friends.", "why": "Games and sports take jouer à, and it is le hockey, so à + le = au hockey."},
+      {"type": "choice", "q": "Which sentence is correct?", "options": ["Je vais à le cinéma.", "Je vais au cinéma.", "Je vais à cinéma."], "answer": 1, "why": "à + le always becomes au, and the noun cannot lose its article."},
+      {"type": "choice", "q": "How do you say \"next to the school\" in French?", "options": ["à côté du école", "à côté l'école", "à côté de l'école"], "answer": 2, "why": "École starts with a vowel, so de l' stays unchanged."},
+      {"type": "order", "fr": "La banque est à côté du parc.", "fa": "The bank is next to the park."}
+    ]
+  },
+  {
+    "title": {"fr": "L'impératif et il y a", "fa": "The imperative (Tournez !) and il y a"},
+    "explain": "**The imperative: giving directions**\nTo give directions, instructions or suggestions, French uses the **imperative**, just like English \"Turn left!\" or \"Go!\": Tournez à gauche ! = Turn left! When you ask for directions in town, the answer is almost always in the imperative: Prenez la première rue à droite (Take the first street on the right), Traversez le parc, Allez tout droit. So you need to understand these forms and say them.\n\n**How to build it, step by step**\n1. Conjugate the verb in the present with vous or tu: vous tournez, tu tournes.\n2. Drop the subject pronoun, exactly as English drops \"you\": Tournez ! Prenez ! Allez ! Traversez !\n3. In the tu form of -er verbs and aller, also drop the final s: tu tournes → **Tourne !**, tu traverses → **Traverse !**, tu vas → **Va !**. But prendre keeps its s: **Prends !**\nWith strangers in the street, always use the vous form; tu is for friends and family. Don't use the infinitive (tourner) as an order.\n\n**Negative orders**\nTo say \"don't\", put the imperative between ne and pas as usual: Ne tournez pas à droite ! (Don't turn right!), Ne traversez pas la rue ici ! (Don't cross the street here!), Ne prends pas le métro ! (Don't take the metro!). Before a vowel ne becomes n': N'allez pas tout droit. There is no \"do\" in French and no subject pronoun: always ne + imperative + pas.\n\n**il y a: \"there is / there are\"**\nTo say that something exists somewhere, use **il y a**. This fixed expression comes from avoir and has one form for singular and plural, unlike English is/are: Il y a une banque, Il y a deux pharmacies. To ask, just raise your voice at the end: Il y a une pharmacie près d'ici ? English speakers sometimes translate \"there is\" with être (Il est une banque) or make it plural (Il y ont). Both are wrong: always il y a.",
+    "table": [
+      ["Infinitive", "tu form", "vous form"],
+      ["tourner", "Tourne !", "Tournez !"],
+      ["traverser", "Traverse !", "Traversez !"],
+      ["aller", "Va !", "Allez !"],
+      ["prendre", "Prends !", "Prenez !"],
+      ["Negative", "Ne tourne pas !", "Ne traversez pas !"],
+      ["il y a + singular", "Il y a une banque.", "There is a bank."],
+      ["il y a + plural", "Il y a deux parcs.", "There are two parks."]
+    ],
+    "examples": [
+      {"fr": "Prenez la rue Cartier et tournez à gauche.", "fa": "Take Cartier Street and turn left."},
+      {"fr": "Traversez le parc, c'est tout droit.", "fa": "Cross the park, it's straight ahead."},
+      {"fr": "Allez tout droit, monsieur.", "fa": "Go straight ahead, sir."},
+      {"fr": "Hugo, tourne à droite !", "fa": "Hugo, turn right!"},
+      {"fr": "Prends l'autobus, Sarah !", "fa": "Take the bus, Sarah!"},
+      {"fr": "Ne traversez pas ici !", "fa": "Don't cross here!"},
+      {"fr": "Il y a un arrêt d'autobus en face de la banque.", "fa": "There's a bus stop across from the bank."},
+      {"fr": "Il y a deux pharmacies près d'ici.", "fa": "There are two pharmacies near here."}
+    ],
+    "mistakes": [
+      {"wrong": "Tourner à gauche, madame.", "right": "Tournez à gauche, madame.", "why": "Don't use the infinitive as an order; use the vous form without the pronoun: Tournez."},
+      {"wrong": "Tournes à droite !", "right": "Tourne à droite !", "why": "In the tu imperative of -er verbs, the final s is dropped."},
+      {"wrong": "Il est une banque près d'ici ?", "right": "Il y a une banque près d'ici ?", "why": "\"There is\" is the fixed expression il y a, never être."},
+      {"wrong": "Prendez le métro.", "right": "Prenez le métro.", "why": "The vous form of prendre is prenez, so the imperative is Prenez."}
+    ],
+    "drills": [
+      {"type": "cloze", "fr": "___ à gauche, madame.", "answer": "Tournez", "options": ["Tourner", "Tournes", "Tournez"], "fa": "Turn left, madam.", "why": "Polite address (madame), so the vous form without the pronoun: Tournez."},
+      {"type": "cloze", "fr": "Hugo, ___ la rue Cartier !", "answer": "prends", "options": ["prends", "prend", "prendre"], "fa": "Hugo, take Cartier Street!", "why": "The tu imperative of prendre is prends, and it keeps its s."},
+      {"type": "cloze", "fr": "Sarah, ___ à droite !", "answer": "tourne", "options": ["tournes", "tourne", "tourner"], "fa": "Sarah, turn right!", "why": "In the tu imperative of -er verbs the final s is dropped: tourne."},
+      {"type": "cloze", "fr": "Ne ___ pas la rue ici !", "answer": "traversez", "options": ["traverser", "traverses", "traversez"], "fa": "Don't cross the street here!", "why": "Negative order: ne + imperative + pas; the vous imperative is traversez."},
+      {"type": "cloze", "fr": "Il y ___ une banque près d'ici ?", "answer": "a", "options": ["est", "a", "ont"], "fa": "Is there a bank near here?", "why": "The fixed expression il y a is built with avoir: a."},
+      {"type": "cloze", "fr": "___ deux pharmacies à côté du métro.", "answer": "Il y a", "options": ["Il y a", "Ils sont", "Il y ont"], "fa": "There are two pharmacies next to the metro.", "why": "Il y a does not change for the plural."},
+      {"type": "choice", "q": "You tell a stranger in the street \"Go straight ahead\":", "options": ["Va tout droit.", "Allez tout droit.", "Vous aller tout droit."], "answer": 1, "why": "With strangers we use the vous form: Allez. Va is the tu form."},
+      {"type": "choice", "q": "Which one means \"Take the metro\" (polite order)?", "options": ["Prendez le métro.", "Prends le métro.", "Prenez le métro."], "answer": 2, "why": "The vous form of prendre is prenez. Prends is the tu form, and \"prendez\" does not exist."},
+      {"type": "order", "fr": "Prenez la première rue à droite.", "fa": "Take the first street on the right."},
+      {"type": "order", "fr": "Il y a une pharmacie près d'ici ?", "fa": "Is there a pharmacy near here?"}
+    ]
+  }
+],
+"dialogue": {
+  "title": {"fr": "Où est la pharmacie ?", "fa": "Where is the pharmacy?"},
+  "context": "Sarah is looking for a pharmacy and asks a woman passing by for directions.",
+  "lines": [
+    {"s": "A", "name": "Sarah", "fr": "Pardon, madame. Il y a une pharmacie près d'ici ?", "fa": "Excuse me, madam. Is there a pharmacy near here?"},
+    {"s": "B", "name": "Passante", "fr": "Oui, il y a une pharmacie rue Cartier, à côté de la banque.", "fa": "Yes, there's a pharmacy on Cartier Street, next to the bank."},
+    {"s": "A", "name": "Sarah", "fr": "C'est loin ?", "fa": "Is it far?"},
+    {"s": "B", "name": "Passante", "fr": "Non, c'est à cinq minutes à pied. Allez tout droit et prenez la deuxième rue à gauche.", "fa": "No, it's a five-minute walk. Go straight ahead and take the second street on the left."},
+    {"s": "A", "name": "Sarah", "fr": "Tout droit, et la deuxième rue à gauche. D'accord.", "fa": "Straight ahead, and the second street on the left. OK."},
+    {"s": "B", "name": "Passante", "fr": "Ensuite, traversez la rue. La pharmacie est en face du parc.", "fa": "Then cross the street. The pharmacy is across from the park."},
+    {"s": "A", "name": "Sarah", "fr": "Merci beaucoup, madame !", "fa": "Thank you very much, madam!"},
+    {"s": "B", "name": "Passante", "fr": "De rien. Bonne journée !", "fa": "You're welcome. Have a nice day!"}
+  ],
+  "questions": [
+    {"q": "What is Sarah looking for?", "options": ["A bank", "A pharmacy", "A park"], "answer": 1, "why": "She asks: \"Il y a une pharmacie près d'ici ?\"."},
+    {"q": "How long is the walk?", "options": ["Five minutes", "Ten minutes", "Fifteen minutes"], "answer": 0, "why": "The woman says: \"c'est à cinq minutes à pied\"."},
+    {"q": "Which street should Sarah take?", "options": ["The first street on the left", "The second street on the right", "The second street on the left"], "answer": 2, "why": "\"prenez la deuxième rue à gauche\": the second street, on the left."},
+    {"q": "Where is the pharmacy?", "options": ["Across from the park", "Across from the bank", "Next to the park"], "answer": 0, "why": "\"La pharmacie est en face du parc\"; it is next to the bank (à côté de la banque), not across from it."}
+  ]
+},
+"reading": {
+  "title": {"fr": "Bibliothèque du Parc", "fa": "The Park Library"},
+  "kind": "affiche",
+  "fr": "Bibliothèque du Parc\nAdresse : 35, rue des Érables, en face du parc et à côté de l'école.\nEn métro : allez à la station Champlain. Tournez à droite et allez tout droit : c'est à cinq minutes à pied.\nEn autobus : prenez le 47. L'arrêt est en face de la bibliothèque.\nÀ vélo : il y a un stationnement pour les vélos.\nBienvenue !",
+  "fa": "The Park Library\nAddress: 35 Maple Street (rue des Érables), across from the park and next to the school.\nBy metro: go to Champlain station. Turn right and go straight ahead: it's a five-minute walk.\nBy bus: take the 47. The stop is across from the library.\nBy bike: there is bike parking.\nWelcome!",
+  "questions": [
+    {"q": "Where is the library?", "options": ["Next to the park and across from the school", "Across from the metro station", "Across from the park and next to the school"], "answer": 2, "why": "The address says: \"en face du parc et à côté de l'école\"."},
+    {"q": "How do you get there from the metro station?", "options": ["Turn left and go straight ahead", "Turn right and go straight ahead", "Cross the street"], "answer": 1, "why": "\"Tournez à droite et allez tout droit\": à droite means right."},
+    {"q": "Which bus goes to the library?", "options": ["47", "35", "5"], "answer": 0, "why": "\"prenez le 47\". 35 is the street number and 5 is the minutes on foot."},
+    {"q": "What is there for bicycles?", "options": ["A bus stop", "Parking", "Nothing"], "answer": 1, "why": "\"il y a un stationnement pour les vélos\"; in Quebec, stationnement means parking."}
+  ]
+},
+"pron": {
+  "title": "The nasal on (as in bon) vs plain o (as in beau)",
+  "explain": "**on** and **om** are a nasal vowel: round your lips as for \"oh\" and let air out through your nose at the same time. The n or m itself is not pronounced: your tongue must not touch the roof of your mouth.\nEnglish speakers tend to say \"bon\" like English \"bone\" or \"bonn\", with a full n; then bon sounds like bonne (the feminine).\nBy contrast, **o / au / eau** is a plain oral \"o\", and short: no English glide into \"oh-oo\". The difference changes the meaning: bon (good) / beau (beautiful).\nIf a vowel follows the n, it is no longer nasal: bonne.",
+  "examples": [
+    {"fr": "bon / beau", "fa": "good / beautiful: the first is nasal, the second a plain short o"},
+    {"fr": "mon / mot", "fa": "my / word"},
+    {"fr": "ton / tôt", "fa": "your / early"},
+    {"fr": "Nous allons au parc.", "fa": "We're going to the park: allons is nasal, au is oral"}
+  ]
+},
+"writing": {
+  "prompt": "Text a friend and explain how to get to your place from the metro station (3 or 4 sentences, imperative with tu).",
+  "minWords": 20,
+  "model": "Salut Hugo ! Prends le métro et va à la station Champlain. Tourne à gauche et va tout droit. Traverse le parc : j'habite en face de la pharmacie, à côté de la banque.",
+  "checklist": [
+    "I wrote the imperatives without the pronoun tu",
+    "I wrote Tourne and Va without an s",
+    "I used au / à la / du / de la correctly",
+    "I used at least two direction words (à gauche, tout droit …)"
+  ]
+},
+"speaking": {
+  "prompt": "A passer-by asks you \"Où est la banque ?\". Give directions politely (with vous).",
+  "model": "Allez tout droit et prenez la deuxième rue à droite. Traversez la rue. La banque est à côté de la pharmacie. C'est à cinq minutes à pied.",
+  "hints": [
+    "Allez tout droit ...",
+    "Prenez la première / la deuxième rue à ...",
+    "Traversez ...",
+    "C'est à côté de ... / en face de ..."
+  ]
+},
+"tefTip": "The short conversations at the start of the TEF listening test are everyday situations, and asking for directions is one of the most common. Train your ear to hear droite (with a t sound) versus tout droit (no t), and à côté de versus en face de: one small word can change the answer."
+}

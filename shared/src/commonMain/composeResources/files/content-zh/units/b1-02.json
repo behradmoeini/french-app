@@ -1,0 +1,1097 @@
+{
+  "id": "b1-02",
+  "level": "B1",
+  "order": 2,
+  "emoji": "📰",
+  "title": {
+    "fr": "Faits divers",
+    "fa": "社会新闻（TEF 写作 A 部分）",
+    "en": "News stories (TEF writing A)"
+  },
+  "goals": [
+    "看懂一则社会新闻（盗窃、火灾、事故），找出其中的关键信息",
+    "用被动句和动词名词化，写出报刊风格的句子",
+    "按 TEF Canada 写作 A 部分的格式续写一则新闻（至少 80 词）"
+  ],
+  "vocab": [
+    {
+      "fr": "le fait divers",
+      "fa": "社会新闻；一则社会新闻",
+      "en": "news item (accident, crime, odd event)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'ai lu ce fait divers dans le journal.",
+        "fa": "我在报纸上读到了这则社会新闻。"
+      },
+      "note": "复数：les faits divers。指关于盗窃、事故、火灾和各种离奇事件的短新闻，相当于中文报纸的「社会新闻」版块。"
+    },
+    {
+      "fr": "voler",
+      "fa": "偷；盗窃",
+      "en": "to steal",
+      "pos": "v",
+      "ex": {
+        "fr": "On m'a volé mon portefeuille dans le métro.",
+        "fa": "我的钱包在地铁里被偷了。"
+      },
+      "note": "另一个意思是「飞」。名词 le vol 也有两个意思：航班（你已经学过）和盗窃。结构：voler quelque chose à quelqu'un（偷某人的某物）。"
+    },
+    {
+      "fr": "le cambriolage",
+      "fa": "入室盗窃；（商店）失窃",
+      "en": "burglary; break-in",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a eu trois cambriolages dans le quartier.",
+        "fa": "这个街区已经有三户人家被盗了。"
+      },
+      "note": "动词：cambrioler（入室行窃）。入室盗贼：le cambrioleur。"
+    },
+    {
+      "fr": "le voleur",
+      "fa": "小偷；窃贼",
+      "en": "thief",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le voleur est entré par la fenêtre.",
+        "fa": "小偷是从窗户进来的。"
+      },
+      "note": "阴性：la voleuse。"
+    },
+    {
+      "fr": "dérober",
+      "fa": "盗走；窃取（新闻用语）",
+      "en": "to steal (press register)",
+      "pos": "v",
+      "ex": {
+        "fr": "Les voleurs ont dérobé des bijoux.",
+        "fa": "窃贼盗走了一些珠宝。"
+      },
+      "note": "voler 的正式同义词，新闻里非常常见。"
+    },
+    {
+      "fr": "l'incendie",
+      "fa": "火灾",
+      "en": "fire (blaze)",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un incendie a détruit trois maisons.",
+        "fa": "火灾烧毁了三栋房子。"
+      },
+      "note": "虽然以 e 结尾，却是阳性：un incendie。"
+    },
+    {
+      "fr": "le témoin",
+      "fa": "目击者；证人",
+      "en": "witness",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un témoin a vu deux hommes sortir.",
+        "fa": "一名目击者看到两个男人走了出来。"
+      },
+      "note": "指女性时也用阳性：Elle est le seul témoin."
+    },
+    {
+      "fr": "le témoignage",
+      "fa": "证词；目击者的陈述",
+      "en": "testimony; account",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La police a écouté son témoignage.",
+        "fa": "警方听取了她的证词。"
+      },
+      "note": "动词：témoigner（作证）。"
+    },
+    {
+      "fr": "l'enquête",
+      "fa": "调查",
+      "en": "investigation",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La police a ouvert une enquête.",
+        "fa": "警方展开了调查。"
+      },
+      "note": "ouvrir une enquête = 立案调查。调查员：un enquêteur。"
+    },
+    {
+      "fr": "le suspect",
+      "fa": "嫌疑人",
+      "en": "suspect",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le suspect a été arrêté hier soir.",
+        "fa": "嫌疑人昨晚被捕了。"
+      },
+      "note": "阳性词尾 ct 不发音，读作 [syspɛ]；阴性 la suspecte 中 ct 要发音。"
+    },
+    {
+      "fr": "la victime",
+      "fa": "受害者；伤者",
+      "en": "victim",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La victime a été transportée à l'hôpital.",
+        "fa": "受害者被送往医院。"
+      },
+      "note": "永远是阴性，即使指男性也说 la victime。"
+    },
+    {
+      "fr": "les dégâts",
+      "fa": "损失；损坏",
+      "en": "damage",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'orage a causé des dégâts importants.",
+        "fa": "暴风雨造成了很大损失。"
+      },
+      "note": "总是用复数；词尾 ts 不发音。"
+    },
+    {
+      "fr": "blesser",
+      "fa": "使受伤；弄伤",
+      "en": "to injure",
+      "pos": "v",
+      "ex": {
+        "fr": "Deux personnes ont été blessées dans l'accident.",
+        "fa": "两人在事故中受伤。"
+      },
+      "note": "注意别和英语 bless（祝福）混淆，意思完全不同！un blessé = 一名伤者。"
+    },
+    {
+      "fr": "interroger",
+      "fa": "询问；审问",
+      "en": "to question",
+      "pos": "v",
+      "ex": {
+        "fr": "Les policiers ont interrogé tous les voisins.",
+        "fa": "警察询问了所有邻居。"
+      }
+    },
+    {
+      "fr": "l'arrestation",
+      "fa": "逮捕",
+      "en": "arrest",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'arrestation du suspect a duré quelques minutes.",
+        "fa": "逮捕嫌疑人只用了几分钟。"
+      },
+      "note": "来自动词 arrêter，在新闻里意思是「逮捕」（不只是「停止」）。"
+    },
+    {
+      "fr": "s'enfuir",
+      "fa": "逃跑；逃走",
+      "en": "to run away; to flee",
+      "pos": "v",
+      "ex": {
+        "fr": "Le voleur s'est enfui à vélo.",
+        "fa": "小偷骑自行车逃走了。"
+      },
+      "note": "过去分词：enfui。名词：la fuite（逃跑）。"
+    },
+    {
+      "fr": "le pompier",
+      "fa": "消防员",
+      "en": "firefighter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les pompiers sont arrivés en dix minutes.",
+        "fa": "消防员十分钟就赶到了。"
+      },
+      "note": "阴性：la pompière。"
+    },
+    {
+      "fr": "les secours",
+      "fa": "救援人员；急救",
+      "en": "emergency services; rescuers",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un passant a appelé les secours.",
+        "fa": "一位路人打电话叫了救援。"
+      },
+      "note": "词尾 s 不发音。Au secours ! = 救命！"
+    },
+    {
+      "fr": "porter plainte",
+      "fa": "（向警方）报案；起诉",
+      "en": "to file a complaint; to press charges",
+      "pos": "expr",
+      "ex": {
+        "fr": "La propriétaire a porté plainte contre lui.",
+        "fa": "房东报警告了他。"
+      },
+      "note": "搭配 contre：porter plainte contre quelqu'un。名词：la plainte（投诉；报案）。"
+    },
+    {
+      "fr": "se produire",
+      "fa": "发生",
+      "en": "to occur; to happen",
+      "pos": "v",
+      "ex": {
+        "fr": "L'accident s'est produit vers minuit.",
+        "fa": "事故发生在午夜前后。"
+      },
+      "note": "比 se passer 和 arriver 更正式，新闻专用。"
+    },
+    {
+      "fr": "avoir lieu",
+      "fa": "发生；进行",
+      "en": "to take place",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le cambriolage a eu lieu pendant la nuit.",
+        "fa": "盗窃发生在夜里。"
+      }
+    },
+    {
+      "fr": "la veille",
+      "fa": "前一天",
+      "en": "the day before",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La veille, il avait neigé toute la journée.",
+        "fa": "前一天下了一整天的雪。"
+      },
+      "note": "讲过去的事时，用 la veille 代替 hier。"
+    },
+    {
+      "fr": "le lendemain",
+      "fa": "第二天；次日",
+      "en": "the next day",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le lendemain, tout le quartier parlait de l'incendie.",
+        "fa": "第二天，整个街区都在谈论这场火灾。"
+      },
+      "note": "讲过去的事时，用 le lendemain 代替 demain。"
+    },
+    {
+      "fr": "sain et sauf",
+      "fa": "安然无恙",
+      "en": "safe and sound",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'enfant a été retrouvé sain et sauf.",
+        "fa": "孩子被找到时安然无恙。"
+      },
+      "note": "阴性：saine et sauve；复数：sains et saufs。要配合性数，中文没有这种变化，要特别留意。"
+    },
+    {
+      "fr": "éteindre",
+      "fa": "扑灭；关掉",
+      "en": "to put out; to switch off",
+      "pos": "v",
+      "ex": {
+        "fr": "Les pompiers ont éteint le feu rapidement.",
+        "fa": "消防员很快扑灭了大火。"
+      },
+      "note": "过去分词：éteint。也用于关灯、关电视。反义词：allumer。"
+    },
+    {
+      "fr": "la disparition",
+      "fa": "失踪；消失",
+      "en": "disappearance",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "La disparition du tableau reste un mystère.",
+        "fa": "这幅画的失踪仍是个谜。"
+      },
+      "note": "来自动词 disparaître（消失）。"
+    },
+    {
+      "fr": "sur les lieux",
+      "fa": "在现场",
+      "en": "at the scene",
+      "pos": "expr",
+      "ex": {
+        "fr": "Les policiers sont arrivés rapidement sur les lieux.",
+        "fa": "警察很快赶到了现场。"
+      },
+      "note": "les lieux（复数）在新闻里指「事发现场」。"
+    },
+    {
+      "fr": "la piste",
+      "fa": "线索；踪迹",
+      "en": "lead; trail",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les enquêteurs suivent plusieurs pistes.",
+        "fa": "调查人员正在追查几条线索。"
+      },
+      "note": "另一个意思：道路（la piste cyclable = 自行车道）。"
+    },
+    {
+      "fr": "le passant",
+      "fa": "路人；行人",
+      "en": "passer-by",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un passant a tout vu.",
+        "fa": "一位路人目睹了一切。"
+      },
+      "note": "阴性：la passante。"
+    },
+    {
+      "fr": "selon",
+      "fa": "据……；根据",
+      "en": "according to",
+      "pos": "prep",
+      "ex": {
+        "fr": "Selon la police, personne n'a été blessé.",
+        "fa": "据警方称，无人受伤。"
+      },
+      "note": "写新闻的核心工具，相当于中文的「据……称」：selon un témoin, selon les pompiers。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Que s'est-il passé exactement ?",
+      "fa": "到底发生了什么？",
+      "en": "What exactly happened?"
+    },
+    {
+      "fr": "Un témoin a appelé la police.",
+      "fa": "一名目击者打电话报了警。",
+      "en": "A witness called the police."
+    },
+    {
+      "fr": "Personne n'a été blessé.",
+      "fa": "无人受伤。",
+      "en": "Nobody was injured."
+    },
+    {
+      "fr": "Le suspect a été arrêté le lendemain.",
+      "fa": "嫌疑人第二天被捕。",
+      "en": "The suspect was arrested the next day."
+    },
+    {
+      "fr": "Une enquête a été ouverte.",
+      "fa": "调查已经展开。",
+      "en": "An investigation has been opened."
+    },
+    {
+      "fr": "Les pompiers sont arrivés sur les lieux.",
+      "fa": "消防员赶到了现场。",
+      "en": "The firefighters arrived at the scene."
+    },
+    {
+      "fr": "Le voleur s'est enfui à pied.",
+      "fa": "小偷徒步逃走了。",
+      "en": "The thief fled on foot."
+    },
+    {
+      "fr": "L'incendie a causé d'importants dégâts.",
+      "fa": "火灾造成了巨大损失。",
+      "en": "The fire caused extensive damage."
+    },
+    {
+      "fr": "Selon la police, il s'agit d'un accident.",
+      "fa": "据警方称，这是一起意外。",
+      "en": "According to the police, it is an accident."
+    },
+    {
+      "fr": "La victime a porté plainte.",
+      "fa": "受害者报了案。",
+      "en": "The victim filed a complaint."
+    },
+    {
+      "fr": "Les faits se sont produits la veille.",
+      "fa": "事情发生在前一天。",
+      "en": "The events occurred the day before."
+    },
+    {
+      "fr": "Tout le monde est sain et sauf.",
+      "fa": "大家都安然无恙。",
+      "en": "Everyone is safe and sound."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "La voix passive",
+        "fa": "被动句"
+      },
+      "explain": "**为什么用被动句？**\n在新闻里，尤其是社会新闻（faits divers）里，事件本身和受害者比「谁干的」更重要；有时干这件事的人根本不知道是谁。所以 TEF 的新闻类文章里被动句特别多。中文用「被」表示被动（小偷**被**抓了，车**被**偷了），法语用 **être + 过去分词**：\nLa police a arrêté le voleur. → Le voleur **a été arrêté** (par la police).\n主动句的宾语（le voleur）变成被动句的主语。\n\n**各种时态的构成**\n时态只由 **être** 来体现，过去分词跟在后面：\n现在时：Une enquête **est** ouverte.\npassé composé：Une enquête **a été** ouverte. être 本身的 passé composé 用 avoir 做助动词：a été, ont été。\nimparfait：La porte **était** fermée.\nplus-que-parfait：La porte **avait été** ouverte.\n将来时：Le suspect **sera** interrogé. Les témoins **seront** interrogés.\n记住：été 本身永远不变，也根本不存在「est été」这种形式。\n\n**性数配合和 par**\n过去分词永远要和**被动句的主语**进行性数配合，就像形容词一样：La voiture a été vol**ée**. La victime a été transport**ée** à l'hôpital. Deux suspects ont été arrêt**és**. Trois personnes ont été bless**ées**. 但 personne（没有人）按阳性单数处理：Personne n'a été blessé.\n如果要说出动作的执行者，用 **par**（相当于「被……」里的施动者）：L'incendie a été éteint **par** les pompiers. 新闻里执行者常常省略，因为大家都知道或者不重要：Le magasin a été cambriolé.\n\n**常见错误：被动句还是 être 做助动词的主动句？**\n中文的「被」很显眼，可法语的被动和某些用 être 的 passé composé 长得很像，容易混。Il **est arrivé** = 他到了（主动，自己到的）。Il **a été arrêté** = 他被捕了（被动，别人抓了他）。判断方法：被动句里，être 的某个形式（如 a été、sera）后面跟的是一个能带宾语的动词的过去分词（arrêter, voler, blesser）。所以 Les pompiers sont arrivés 和 Le voleur s'est enfui 是主动句，而 Le magasin a été fermé par la police 是被动句。另外别忘了配合：中文「车被偷了」里「偷」不变，法语却要写 volée。",
+      "table": [
+        [
+          "On ouvre une enquête.",
+          "Une enquête est ouverte.",
+          "现在时"
+        ],
+        [
+          "On a ouvert une enquête.",
+          "Une enquête a été ouverte.",
+          "passé composé"
+        ],
+        [
+          "On fermait la porte.",
+          "La porte était fermée.",
+          "imparfait"
+        ],
+        [
+          "On avait ouvert la porte.",
+          "La porte avait été ouverte.",
+          "plus-que-parfait"
+        ],
+        [
+          "On interrogera les témoins.",
+          "Les témoins seront interrogés.",
+          "将来时"
+        ],
+        [
+          "On a volé la voiture.",
+          "La voiture a été volée.",
+          "配合：阴性加 -e"
+        ],
+        [
+          "On a arrêté deux suspects.",
+          "Deux suspects ont été arrêtés.",
+          "配合：复数加 -s"
+        ],
+        [
+          "Les pompiers ont éteint l'incendie.",
+          "L'incendie a été éteint par les pompiers.",
+          "用 par 引出执行者"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Le dépanneur a été cambriolé pendant la nuit.",
+          "fa": "街区的小超市夜里被盗了。"
+        },
+        {
+          "fr": "Trois personnes ont été blessées dans l'accident.",
+          "fa": "三人在事故中受伤。"
+        },
+        {
+          "fr": "Ma bicyclette a été volée hier soir.",
+          "fa": "我的自行车昨晚被偷了。"
+        },
+        {
+          "fr": "Les bijoux avaient été cachés dans une poubelle.",
+          "fa": "珠宝曾被藏在一个垃圾桶里。"
+        },
+        {
+          "fr": "Le suspect sera interrogé demain par les enquêteurs.",
+          "fa": "嫌疑人明天将接受调查人员的审问。"
+        },
+        {
+          "fr": "Les victimes ont été transportées à l'hôpital.",
+          "fa": "伤者们被送往了医院。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "La victime est été transportée à l'hôpital.",
+          "right": "La victime a été transportée à l'hôpital.",
+          "why": "être 的 passé composé 用 avoir 做助动词：a été，不是 est été。"
+        },
+        {
+          "wrong": "La voiture a été volé.",
+          "right": "La voiture a été volée.",
+          "why": "被动句中过去分词要和主语（la voiture，阴性单数）配合。"
+        },
+        {
+          "wrong": "Deux suspects ont étés arrêtés.",
+          "right": "Deux suspects ont été arrêtés.",
+          "why": "été 永远不变，只有最后的过去分词（arrêtés）需要配合。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "La voiture a été ___ devant la pharmacie.",
+          "answer": "volée",
+          "options": [
+            "volée",
+            "volé",
+            "volés",
+            "voler"
+          ],
+          "fa": "车在药店门前被偷了。",
+          "why": "被动句中过去分词要和主语（la voiture，阴性单数）配合：volée。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Deux suspects ont ___ arrêtés hier soir.",
+          "answer": "été",
+          "options": [
+            "étés",
+            "été",
+            "étaient",
+            "eu"
+          ],
+          "fa": "两名嫌疑人昨晚被捕。",
+          "why": "passé composé 的被动句：avoir + été + 过去分词，été 本身永远不变。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'incendie a été éteint ___ les pompiers.",
+          "answer": "par",
+          "options": [
+            "pour",
+            "chez",
+            "par",
+            "à"
+          ],
+          "fa": "大火被消防员扑灭了。",
+          "why": "被动句中动作的执行者用 par 引出。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Demain, les témoins ___ interrogés par la police.",
+          "answer": "seront",
+          "options": [
+            "sera",
+            "ont",
+            "sont été",
+            "seront"
+          ],
+          "fa": "明天警方将询问目击者。",
+          "why": "Demain 要求用将来时，主语是复数：seront interrogés。"
+        },
+        {
+          "type": "cloze",
+          "fr": "La victime ___ transportée à l'hôpital en ambulance.",
+          "answer": "a été",
+          "options": [
+            "a été",
+            "a",
+            "est été",
+            "ont été"
+          ],
+          "fa": "受害者被救护车送往医院。",
+          "why": "过去时的被动：a été + 过去分词；être 的 passé composé 用 avoir，不用 être。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Quand la police est arrivée, la porte avait été ___.",
+          "answer": "ouverte",
+          "options": [
+            "ouvert",
+            "ouverte",
+            "ouvrir",
+            "ouvertes"
+          ],
+          "fa": "警察到的时候，门已经被打开了。",
+          "why": "过去分词要和主语（la porte，阴性单数）配合：ouverte。"
+        },
+        {
+          "type": "choice",
+          "q": "「Un passant a retrouvé le sac.」变成被动句是哪一个？",
+          "options": [
+            "Le sac est retrouvé par un passant.",
+            "Le sac a été retrouvé par un passant.",
+            "Le sac a retrouvé un passant."
+          ],
+          "answer": 1,
+          "why": "原句是 passé composé，所以被动句也要用 a été + 过去分词。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是被动句？",
+          "options": [
+            "Les pompiers sont arrivés à minuit.",
+            "Le voleur s'est enfui.",
+            "Le magasin a été fermé par la police."
+          ],
+          "answer": 2,
+          "why": "只有这一句的主语（le magasin）不是动作的发出者：a été fermé。另外两句是用 être 做助动词的主动 passé composé。"
+        },
+        {
+          "type": "order",
+          "fr": "Personne n'a été blessé.",
+          "fa": "无人受伤。"
+        },
+        {
+          "type": "order",
+          "fr": "Une enquête a été ouverte ce matin.",
+          "fa": "今天早上调查已经展开。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "La nominalisation et les repères de temps du récit",
+        "fa": "动词名词化与叙事中的时间词"
+      },
+      "explain": "**没有动词的标题**\n报纸标题和简讯通常不用动词，而是把动词变成**名词**，这叫 nominalisation（名词化）：On a arrêté un suspect → **Arrestation** d'un suspect。标题里冠词也常常省略：**Vol** d'un tableau au musée。这和中文新闻标题很像：「嫌犯落网」「博物馆名画失窃」。在正文里，用这些名词还能避免重复动词：Le suspect a été arrêté mardi. **Cette arrestation** a surpris ses voisins. TEF 写作 A 部分要你续写新闻，这个技巧能让你的文字更有「报刊味」。\n\n**常用后缀**\n**-tion**（阴性）：arrêter → l'arrestation, disparaître → la disparition\n**-ment**（阳性）：changer → le changement, déménager → le déménagement\n**-age**（阳性）：cambrioler → le cambriolage，复数 les cambriolages\n**-ure**（阴性）：fermer → la fermeture, ouvrir → l'ouverture\n有些是不规则的，只能背：voler → le vol, s'enfuir → la fuite, mourir → la mort, partir → le départ。\n可以根据后缀猜名词的阴阳性，再让指示词和它配合：**cette** arrestation, **ce** changement, **ces** cambriolages。\n看两个真实风格的标题：**Fermeture** du pont Jacques-Cartier après un accident（大桥因事故封闭）；Trois **cambriolages** en une semaine dans le quartier（街区一周三起盗窃）。注意标题里的名词照样有阴阳性和单复数，复数要加 -s。\n\n**过去叙事中的时间**\n讲过去发生的事时，参照点不再是你说话的「今天」，而是事件发生的那一天。所以时间词要换：\nhier → **la veille**（前一天）\ndemain → **le lendemain**（第二天）\naujourd'hui → **ce jour-là**（那天）\nil y a deux jours → **deux jours plus tôt**\ndans deux jours → **deux jours plus tard**\n例子：L'accident s'est produit le 3 mai. La veille, il avait beaucoup plu. Le lendemain, la route a été fermée.\n\n**中国学生的常见错误**\n中文讲故事时，「明天」「昨天」常常可以相对于故事里的时间来用，或者干脆用「第二天」「前一天」而不讲究。但法语很严格：「Le voleur s'est enfui lundi. Demain, la police l'a retrouvé」是错的，必须说 **Le lendemain**。demain 和 hier 只能指相对于真实的今天。第二个错误：标题里用不定式或过去分词代替名词（「Voler un tableau」「Volé d'un tableau」）。在 le、la、cette、ces 后面一定要跟名词。",
+      "table": [
+        [
+          "arrêter",
+          "l'arrestation",
+          "逮捕"
+        ],
+        [
+          "disparaître",
+          "la disparition",
+          "失踪；消失"
+        ],
+        [
+          "changer",
+          "le changement",
+          "变化"
+        ],
+        [
+          "cambrioler",
+          "le cambriolage (des cambriolages)",
+          "入室盗窃"
+        ],
+        [
+          "fermer / ouvrir",
+          "la fermeture / l'ouverture",
+          "关闭 / 开放"
+        ],
+        [
+          "voler / s'enfuir",
+          "le vol / la fuite",
+          "盗窃 / 逃跑（不规则）"
+        ],
+        [
+          "hier → la veille",
+          "demain → le lendemain",
+          "前一天 / 第二天"
+        ],
+        [
+          "aujourd'hui → ce jour-là",
+          "il y a deux jours → deux jours plus tôt",
+          "那天 / 两天前"
+        ],
+        [
+          "dans deux jours",
+          "deux jours plus tard",
+          "两天后"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Fermeture du pont Jacques-Cartier après un accident",
+          "fa": "雅克-卡蒂埃大桥因事故封闭（新闻标题）"
+        },
+        {
+          "fr": "Trois cambriolages en une semaine dans le quartier",
+          "fa": "街区一周内发生三起入室盗窃（新闻标题）"
+        },
+        {
+          "fr": "Après la disparition du tableau, le musée a fermé ses portes.",
+          "fa": "画作失踪后，博物馆闭馆了。"
+        },
+        {
+          "fr": "Le suspect a été arrêté mardi ; cette arrestation a surpris le quartier.",
+          "fa": "嫌疑人周二被捕；这次逮捕让街区居民很吃惊。"
+        },
+        {
+          "fr": "Le vol a eu lieu lundi ; la veille, un homme avait visité le magasin.",
+          "fa": "盗窃发生在周一；前一天，有个男人来店里看过。"
+        },
+        {
+          "fr": "Le lendemain, la police a retrouvé la voiture à Laval.",
+          "fa": "第二天，警方在拉瓦勒找到了那辆车。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Le voleur s'est enfui lundi. Demain, la police l'a retrouvé.",
+          "right": "Le voleur s'est enfui lundi. Le lendemain, la police l'a retrouvé.",
+          "why": "过去叙事中「第二天」是 le lendemain；demain 只指真实今天的明天。"
+        },
+        {
+          "wrong": "Voler un tableau au musée",
+          "right": "Vol d'un tableau au musée",
+          "why": "标题要用名词，不用不定式：voler → le vol。"
+        },
+        {
+          "wrong": "La disparu du tableau reste un mystère.",
+          "right": "La disparition du tableau reste un mystère.",
+          "why": "disparu 是过去分词；disparaître 的名词是 la disparition。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le suspect a été arrêté mardi. Cette ___ a surpris ses voisins.",
+          "answer": "arrestation",
+          "options": [
+            "arrêt",
+            "arrêter",
+            "arrestation",
+            "arrêté"
+          ],
+          "fa": "嫌疑人周二被捕。这次逮捕让他的邻居们很吃惊。",
+          "why": "cette 后面要跟阴性名词；arrêter（逮捕）的名词是 l'arrestation。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le tableau a disparu dimanche. La ___ du tableau reste un mystère.",
+          "answer": "disparition",
+          "options": [
+            "disparu",
+            "disparaître",
+            "disparue",
+            "disparition"
+          ],
+          "fa": "画作周日失踪了。画作的失踪仍是个谜。",
+          "why": "la 后面要跟名词：disparaître → la disparition。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le pont sera fermé demain. La ___ du pont durera trois jours.",
+          "answer": "fermeture",
+          "options": [
+            "fermeture",
+            "fermé",
+            "fermer",
+            "fermée"
+          ],
+          "fa": "大桥明天封闭。封桥将持续三天。",
+          "why": "fermer 的名词用后缀 -ure 构成：la fermeture。"
+        },
+        {
+          "type": "cloze",
+          "fr": "On a cambriolé trois maisons. Ces ___ inquiètent les habitants.",
+          "answer": "cambriolages",
+          "options": [
+            "cambriolage",
+            "cambriolages",
+            "cambrioler",
+            "cambriolait"
+          ],
+          "fa": "三户人家被盗。这几起盗窃让居民很担心。",
+          "why": "ces 后面要跟复数名词：cambrioler → le cambriolage → ces cambriolages。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'accident s'est produit le 3 mai. ___, le 2 mai, il avait beaucoup plu.",
+          "answer": "La veille",
+          "options": [
+            "Le lendemain",
+            "Demain",
+            "La veille",
+            "Deux jours plus tard"
+          ],
+          "fa": "事故发生在 5 月 3 日。前一天，也就是 5 月 2 日，下了很大的雨。",
+          "why": "5 月 2 日是事故的前一天；过去叙事中说 la veille。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le voleur s'est enfui lundi soir. ___, mardi matin, la police l'a retrouvé.",
+          "answer": "Le lendemain",
+          "options": [
+            "La veille",
+            "Demain",
+            "Deux jours plus tôt",
+            "Le lendemain"
+          ],
+          "fa": "小偷周一晚上逃走了。第二天，也就是周二早上，警方找到了他。",
+          "why": "周二是周一的第二天；过去叙事中用 le lendemain 代替 demain。"
+        },
+        {
+          "type": "choice",
+          "q": "新闻「On a volé un tableau au musée.」用哪个标题合适？",
+          "options": [
+            "Vol d'un tableau au musée",
+            "Voler un tableau au musée",
+            "Volé d'un tableau au musée"
+          ],
+          "answer": 0,
+          "why": "标题用名词：voler → le vol；标题里冠词也省略。"
+        },
+        {
+          "type": "choice",
+          "q": "「s'enfuir」的名词是哪个？",
+          "options": [
+            "l'enfuite",
+            "la fuite",
+            "le fui"
+          ],
+          "answer": 1,
+          "why": "这是不规则的：s'enfuir → la fuite。"
+        },
+        {
+          "type": "choice",
+          "q": "讲过去的事时，「demain」要换成什么？",
+          "options": [
+            "la veille",
+            "ce jour-là",
+            "le lendemain"
+          ],
+          "answer": 2,
+          "why": "过去叙事中要换参照点：demain → le lendemain；hier → la veille；aujourd'hui → ce jour-là。"
+        },
+        {
+          "type": "order",
+          "fr": "La veille, il avait visité le magasin.",
+          "fa": "前一天，他来店里看过。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Incendie à Trois-Rivières",
+      "fa": "三河市的一场火灾"
+    },
+    "context": "魁北克一家电台的早间新闻。女主播与身在事发现场的记者连线，记者还采访了一位少年目击者。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "La présentatrice",
+        "fr": "Il est sept heures, voici les nouvelles. À Trois-Rivières, un incendie a détruit un immeuble de six logements la nuit dernière. Notre journaliste Mathieu Roy est sur les lieux. Bonjour, Mathieu.",
+        "fa": "现在是七点整，下面播报新闻。在三河市（Trois-Rivières），昨夜一场火灾烧毁了一栋有六套住宅的楼房。本台记者马蒂厄·鲁瓦正在现场。早上好，马蒂厄。"
+      },
+      {
+        "s": "B",
+        "name": "Mathieu Roy",
+        "fr": "Bonjour, Catherine. Oui, le feu s'est déclaré vers deux heures du matin, au deuxième étage de cet immeuble de la rue des Érables.",
+        "fa": "早上好，凯瑟琳。是的，大火大约在凌晨两点从这栋位于枫树街（rue des Érables）的楼房二层烧起来。"
+      },
+      {
+        "s": "B",
+        "name": "Mathieu Roy",
+        "fr": "Les douze locataires ont été évacués à temps. Personne n'a été blessé, mais deux personnes ont été conduites à l'hôpital par prudence, parce qu'elles avaient respiré de la fumée.",
+        "fa": "十二名租户都及时撤离了。无人受伤，但有两人因为吸入了烟雾，出于谨慎被送往医院。"
+      },
+      {
+        "s": "A",
+        "name": "La présentatrice",
+        "fr": "Comment les habitants ont-ils été réveillés ?",
+        "fa": "居民们是怎么被叫醒的？"
+      },
+      {
+        "s": "B",
+        "name": "Mathieu Roy",
+        "fr": "Par un jeune voisin de seize ans. Il est avec moi. Samuel, que s'est-il passé ?",
+        "fa": "是一位十六岁的邻居把他们叫醒的。他就在我旁边。萨米埃尔，发生了什么事？"
+      },
+      {
+        "s": "C",
+        "name": "Samuel",
+        "fr": "Je rentrais d'une fête et j'ai vu de la fumée qui sortait d'une fenêtre. J'ai appelé les secours, puis j'ai frappé à toutes les portes.",
+        "fa": "我参加完聚会回家，看到一扇窗户冒出烟来。我打电话叫了救援，然后挨家挨户敲门。"
+      },
+      {
+        "s": "C",
+        "name": "Samuel",
+        "fr": "Au début, personne ne répondait. Tout le monde dormait. Alors j'ai crié très fort.",
+        "fa": "一开始没人应门，大家都在睡觉。所以我就大声喊。"
+      },
+      {
+        "s": "B",
+        "name": "Mathieu Roy",
+        "fr": "Les pompiers sont arrivés en moins de dix minutes, mais ils ont mis trois heures à éteindre le feu.",
+        "fa": "消防员不到十分钟就赶到了，但花了三个小时才把火扑灭。"
+      },
+      {
+        "s": "A",
+        "name": "La présentatrice",
+        "fr": "Est-ce que la cause de l'incendie est connue ?",
+        "fa": "起火原因查明了吗？"
+      },
+      {
+        "s": "B",
+        "name": "Mathieu Roy",
+        "fr": "Pas encore. Selon les pompiers, il s'agit probablement d'un accident : un appareil de chauffage avait été laissé allumé. Une enquête a été ouverte.",
+        "fa": "还没有。据消防员称，这很可能是一起意外：一台取暖器一直开着。调查已经展开。"
+      },
+      {
+        "s": "A",
+        "name": "La présentatrice",
+        "fr": "Et les locataires, où vont-ils dormir ce soir ?",
+        "fa": "那租户们今晚住在哪里？"
+      },
+      {
+        "s": "B",
+        "name": "Mathieu Roy",
+        "fr": "Ils ont été accueillis par la Croix-Rouge dans un hôtel du centre-ville. L'immeuble, lui, devra être démoli.",
+        "fa": "红十字会把他们安置在市中心的一家酒店。这栋楼本身将不得不拆除。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quel est le sujet de ce reportage ?",
+        "options": [
+          "Un vol dans un immeuble",
+          "Un incendie dans un immeuble d'habitation",
+          "Un accident de la route",
+          "L'ouverture d'un nouvel hôtel"
+        ],
+        "answer": 1,
+        "why": "主播一开头就说：「un incendie a détruit un immeuble de six logements」。"
+      },
+      {
+        "q": "Comment vont les habitants de l'immeuble ?",
+        "options": [
+          "Deux personnes sont gravement blessées.",
+          "Douze personnes ont été blessées.",
+          "Un pompier a été blessé.",
+          "Personne n'est blessé, mais deux personnes ont été conduites à l'hôpital."
+        ],
+        "answer": 3,
+        "why": "记者说：「Personne n'a été blessé, mais deux personnes ont été conduites à l'hôpital par prudence」（只是出于谨慎）。"
+      },
+      {
+        "q": "Qu'a fait Samuel ?",
+        "options": [
+          "Il a appelé les secours et réveillé les voisins.",
+          "Il a éteint le feu lui-même.",
+          "Il a filmé l'incendie.",
+          "Il a conduit deux personnes à l'hôpital."
+        ],
+        "answer": 0,
+        "why": "他自己说：「J'ai appelé les secours, puis j'ai frappé à toutes les portes」。"
+      },
+      {
+        "q": "Que sait-on de la cause de l'incendie ?",
+        "options": [
+          "Un suspect a été arrêté.",
+          "Quelqu'un a mis le feu volontairement.",
+          "Elle est probablement accidentelle.",
+          "Les pompiers refusent d'en parler."
+        ],
+        "answer": 2,
+        "why": "「Selon les pompiers, il s'agit probablement d'un accident」：一台取暖器一直开着。"
+      },
+      {
+        "q": "Pourquoi les locataires vont-ils dormir à l'hôtel ?",
+        "options": [
+          "Parce que la police veut les interroger.",
+          "Parce que leur immeuble n'est plus habitable.",
+          "Parce qu'ils ont peur d'un nouveau vol.",
+          "Parce que l'hôtel appartient au propriétaire de l'immeuble."
+        ],
+        "answer": 1,
+        "why": "推断：大火烧毁了楼房（「un incendie a détruit un immeuble」），而且楼房「devra être démoli」，所以已经不能住人了。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Un cambrioleur trahi par la neige",
+      "fa": "被雪出卖的小偷"
+    },
+    "kind": "fait divers",
+    "fr": "SAGUENAY – Un homme de 34 ans a été arrêté mardi matin, quelques heures après le cambriolage d'un dépanneur de la rue Racine.\n\nSelon la police, le vol a eu lieu vers trois heures du matin. La porte arrière du commerce a été forcée, et environ 800 dollars ont été dérobés dans la caisse, ainsi que plusieurs cartouches de cigarettes. L'alarme, en panne depuis la veille, n'a pas sonné.\n\nLe propriétaire, Jean Bouchard, a découvert les dégâts à son arrivée, à six heures. Les policiers n'ont pas cherché longtemps : il avait neigé pendant la nuit, et des traces de pas menaient du dépanneur à un immeuble situé à deux rues de là. Le suspect dormait dans son appartement quand les agents ont frappé à sa porte. L'argent et les cigarettes ont été retrouvés sous son lit.\n\n« En trente ans de commerce, c'est mon premier cambriolage, a déclaré monsieur Bouchard. Mais je remercie la neige ! » Dès le lendemain, une nouvelle alarme a été installée.\n\nL'homme, déjà connu de la police, sera présenté à un juge jeudi.",
+    "fa": "萨格奈讯——周二早上，一名 34 岁男子在拉辛街一家便利店被盗几小时后被捕。\n\n据警方称，盗窃发生在凌晨三点左右。商店后门被撬开，收银机里约 800 加元以及几条香烟被盗。警报器从前一天起就坏了，没有响。\n\n店主让·布沙尔早上六点到店时发现了损失。警察没费多少工夫找小偷：夜里下过雪，一串脚印从便利店一直通到两条街外的一栋楼。警员敲门时，嫌疑人正在自己的公寓里睡觉。钱和香烟在他床底下被找到。\n\n「做了三十年生意，这是我的店第一次被盗。不过我要感谢这场雪！」布沙尔先生说。第二天店里就装上了新的警报器。\n\n这名男子早有案底，警方对他并不陌生。他将于周四出庭受审。",
+    "questions": [
+      {
+        "q": "Qu'est-ce qui a été volé ?",
+        "options": [
+          "De l'argent et des cigarettes",
+          "De l'argent et des bijoux",
+          "Des cigarettes et de l'alcool",
+          "La caisse du magasin"
+        ],
+        "answer": 0,
+        "why": "「environ 800 dollars ont été dérobés dans la caisse, ainsi que plusieurs cartouches de cigarettes」：被偷的是收银机里的钱，不是收银机本身。"
+      },
+      {
+        "q": "Pourquoi l'alarme n'a-t-elle pas sonné ?",
+        "options": [
+          "Le voleur l'avait coupée.",
+          "Le propriétaire avait oublié de l'allumer.",
+          "Elle ne fonctionnait plus depuis la veille.",
+          "Le dépanneur n'avait pas d'alarme."
+        ],
+        "answer": 2,
+        "why": "「L'alarme, en panne depuis la veille, n'a pas sonné」：警报器从前一天起就坏了。"
+      },
+      {
+        "q": "Comment la police a-t-elle retrouvé le suspect ?",
+        "options": [
+          "Un témoin l'avait reconnu.",
+          "Elle a suivi ses traces dans la neige.",
+          "Il avait été filmé par une caméra.",
+          "Il est revenu au dépanneur le matin."
+        ],
+        "answer": 1,
+        "why": "夜里下了雪，脚印把警察引到了他家：「il avait neigé pendant la nuit, et des traces de pas menaient du dépanneur à un immeuble」。"
+      },
+      {
+        "q": "Que peut-on comprendre au sujet du suspect ?",
+        "options": [
+          "Il travaillait pour monsieur Bouchard.",
+          "Il a agi avec un complice.",
+          "C'est la première fois qu'il a des problèmes avec la police.",
+          "Il habite tout près du dépanneur."
+        ],
+        "answer": 3,
+        "why": "推断：脚印通到「situé à deux rues de là」的一栋楼，他正在自己的公寓里睡觉。「déjà connu de la police」也排除了「第一次」这个选项。"
+      },
+      {
+        "q": "Quelle est l'attitude de monsieur Bouchard à la fin de l'article ?",
+        "options": [
+          "Il est furieux contre la police.",
+          "Il garde le sens de l'humour.",
+          "Il veut vendre son commerce.",
+          "Il a peur de retourner travailler."
+        ],
+        "answer": 1,
+        "why": "他开玩笑说：「Mais je remercie la neige !」，说明虽然被盗，他依然保持着好心态。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "新闻播报的节奏与 e muet",
+    "explain": "新闻主播会把句子切成一个个短的**节奏组**（3 到 7 个音节）。法语没有声调，也不给每个词加重音；只有**每个节奏组的最后一个音节**稍微拉长。每组末尾语调上扬，整句结尾语调下降。如果你像说中文那样每个字都咬得一样重、一样清楚，或者给音节加上声调，新闻的节奏就没了。\n\n**e muet（不发音的 e）：** 新闻里很多常用词中间没有重音符号的 e 不发音：le lend(e)main, sam(e)di, rapid(e)ment, la s(e)maine。只有去掉它会让三个辅音连在一起时才保留（如 appartement）。词尾的 e 也不发音，前面的辅音直接连到下一个词上（enchaînement）：la port(e) arrière → [la pɔʁ.ta.ʁjɛʁ]。中国学生常在辅音后面加个元音（「波尔特」），一定要避免。",
+    "examples": [
+      {
+        "fr": "Un homme de trente-quatre ans a été arrêté mardi matin.",
+        "fa": "三个节奏组：「Un homme de trente-quatre ans」/「a été arrêté」/「mardi matin」；只在 ans、-té 和 -tin 上稍微拉长。"
+      },
+      {
+        "fr": "le lendemain",
+        "fa": "读作 [lə lɑ̃d.mɛ̃]：中间的 e 不发音（lend'main）。"
+      },
+      {
+        "fr": "La porte arrière a été forcée.",
+        "fa": "porte 词尾的 e 不发音，t 连到 a 上：[pɔʁ.ta.ʁjɛʁ]。"
+      },
+      {
+        "fr": "Une enquête a été ouverte.",
+        "fa": "全部连在一起：[y.nɑ̃.kɛ.ta.e.te.u.vɛʁt]；词与词之间不要停顿。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "TEF Canada 写作 A 部分：你在报纸上读到了下面这则新闻的开头，请续写：至少 80 词，分几段，用第三人称和中立的新闻语气。加入新的情节（后来发生了什么？警方和目击者说了什么？结果如何？），不要重复开头的句子。\n\n新闻开头：\n「MONTRÉAL – Hier après-midi, une promeneuse a trouvé un sac à dos dans le parc La Fontaine. À l'intérieur, il y avait cinq mille dollars en billets. Elle a aussitôt apporté le sac au poste de police du quartier.」",
+    "minWords": 80,
+    "model": "Les policiers ont examiné le sac avec attention. Sous les billets, ils ont découvert une facture au nom d'un restaurant du Plateau. Une enquête a été ouverte pour retrouver le propriétaire de l'argent.\n\nLe lendemain matin, un homme de 62 ans s'est présenté au poste. Selon son témoignage, il avait retiré cette somme la veille pour payer ses employés, puis il avait oublié son sac sur un banc. Son identité a été vérifiée et l'argent lui a été rendu.\n\nLe restaurateur a voulu remercier la promeneuse, mais celle-ci a refusé toute récompense. « Cet argent n'était pas à moi », a-t-elle simplement déclaré. Elle a finalement accepté une invitation à souper dans son restaurant.",
+    "checklist": [
+      "我没有照抄开头，加入了新的情节",
+      "全文至少 80 词，分成 2 到 3 段",
+      "用第三人称、中立语气，没有用 je，也没有个人观点",
+      "过去时态用对了，至少有两个被动句（a été ouverte……），过去分词做了性数配合",
+      "用了 la veille / le lendemain 和 selon，新闻结尾清楚"
+    ]
+  },
+  "speaking": {
+    "prompt": "昨晚你家那条街上出了事（比如邻居的车被偷了）。讲给一位朋友听：什么时候、在哪里、谁看到了、警察做了什么、最后结果如何。",
+    "model": "Tu ne sais pas ? Il y a eu un vol dans ma rue hier soir ! La voiture de mon voisin a été volée vers onze heures. Il l'avait garée devant chez lui, comme d'habitude. Une voisine a tout vu de sa fenêtre : deux jeunes ont cassé la vitre et ils sont partis très vite. Elle a appelé la police tout de suite. Les policiers sont arrivés dix minutes plus tard et ils ont écouté son témoignage. Ce matin, bonne nouvelle : la voiture a été retrouvée à Laval, mais les voleurs se sont enfuis. Mon voisin a porté plainte.",
+    "hints": [
+      "Il y a eu ...",
+      "... a été volé(e) / retrouvé(e)",
+      "Un témoin a vu ...",
+      "La police a ouvert une enquête.",
+      "Finalement, ..."
+    ]
+  },
+  "tefTip": "TEF Canada 写作 A 部分会给你一则 fait divers 的开头，要你续写：至少 80 词，分几段，第三人称，新闻语气。重复开头的句子不得分；准备一个简单的思路：「后来怎样？→ 警方或目击者怎么说？→ 结果如何？」。用上一两个被动句和一个 selon，文章马上就有新闻味。"
+}

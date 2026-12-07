@@ -1,0 +1,1092 @@
+{
+  "id": "b2-03",
+  "level": "B2",
+  "order": 3,
+  "emoji": "🚨",
+  "title": {
+    "fr": "Récit de presse",
+    "fa": "新闻体续写社会新闻（TEF 写作 A 部分）",
+    "en": "Press narrative (TEF writing A)"
+  },
+  "goals": [
+    "能用中立的新闻语气，分几段续写一则社会新闻，加入新的情节（TEF 写作 A 部分）",
+    "能正确搭配叙事的几个过去时，并用条件式（aurait、serait）报道未经证实的消息",
+    "能在文章中认出简单过去时（passé simple），并听懂快速电台新闻里的日期和数字"
+  ],
+  "vocab": [
+    {
+      "fr": "un sinistré",
+      "fa": "灾民",
+      "en": "disaster victim",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les sinistrés ont été logés dans une école.",
+        "fa": "灾民被安置在一所学校里。"
+      },
+      "note": "阴性：une sinistrée。灾害本身叫 un sinistre。"
+    },
+    {
+      "fr": "une inondation",
+      "fa": "洪水；水灾",
+      "en": "flood",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les inondations ont touché trois cents maisons.",
+        "fa": "洪水波及了三百栋房屋。"
+      }
+    },
+    {
+      "fr": "le verglas",
+      "fa": "路面薄冰；冻雨",
+      "en": "black ice; freezing rain",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le verglas a rendu les routes dangereuses.",
+        "fa": "路面结冰，道路变得很危险。"
+      },
+      "note": "词尾 s 不发音：[vɛʁɡla]。魁北克冬天的新闻里经常听到。"
+    },
+    {
+      "fr": "une panne de courant",
+      "fa": "停电",
+      "en": "power outage",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Une panne de courant a touché tout le quartier.",
+        "fa": "整个街区都停电了。"
+      }
+    },
+    {
+      "fr": "les décombres",
+      "fa": "废墟；瓦砾",
+      "en": "rubble",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un chien a été retrouvé vivant sous les décombres.",
+        "fa": "一只狗在瓦砾下被找到，还活着。"
+      },
+      "note": "总是复数、阳性。"
+    },
+    {
+      "fr": "un rescapé",
+      "fa": "幸存者",
+      "en": "survivor",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les rescapés ont raconté leur nuit d'angoisse.",
+        "fa": "幸存者讲述了他们惊恐的一夜。"
+      },
+      "note": "阴性：une rescapée。"
+    },
+    {
+      "fr": "les lieux",
+      "fa": "现场",
+      "en": "the scene",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "La police est toujours sur les lieux.",
+        "fa": "警方仍在现场。"
+      },
+      "note": "在社会新闻里用复数：sur les lieux、quitter les lieux。"
+    },
+    {
+      "fr": "les circonstances",
+      "fa": "情况；经过",
+      "en": "circumstances",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les circonstances de l'accident restent inconnues.",
+        "fa": "事故的具体经过仍不清楚。"
+      }
+    },
+    {
+      "fr": "un malfaiteur",
+      "fa": "歹徒；犯罪分子",
+      "en": "criminal; wrongdoer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les malfaiteurs sont entrés par une fenêtre.",
+        "fa": "歹徒是从窗户进去的。"
+      }
+    },
+    {
+      "fr": "une effraction",
+      "fa": "破门而入；撬门",
+      "en": "break-in; forced entry",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il n'y a aucune trace d'effraction.",
+        "fa": "没有任何撬门的痕迹。"
+      },
+      "note": "常用搭配：entrer par effraction（破门闯入）。"
+    },
+    {
+      "fr": "un délit",
+      "fa": "违法行为；轻罪",
+      "en": "offence",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Conduire sans permis est un délit.",
+        "fa": "无证驾驶属于违法行为。"
+      },
+      "note": "词尾 t 不发音。un délit de fuite 指肇事逃逸。"
+    },
+    {
+      "fr": "un mobile",
+      "fa": "动机",
+      "en": "motive",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Les enquêteurs ignorent encore le mobile du crime.",
+        "fa": "调查人员还不知道作案动机。"
+      },
+      "note": "这里是“动机”，不是手机（魁北克说手机是 le cellulaire）。"
+    },
+    {
+      "fr": "un procès",
+      "fa": "审判；诉讼",
+      "en": "trial",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le procès s'ouvrira en janvier à Québec.",
+        "fa": "审判将于一月在魁北克市开庭。"
+      },
+      "note": "词尾 s 不发音：[pʁɔsɛ]。"
+    },
+    {
+      "fr": "un tribunal",
+      "fa": "法院；法庭",
+      "en": "court",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'affaire sera jugée par le tribunal.",
+        "fa": "此案将由法院审理。"
+      },
+      "note": "复数是 des tribunaux。"
+    },
+    {
+      "fr": "un accusé",
+      "fa": "被告",
+      "en": "defendant; accused",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'accusé a nié les faits devant le juge.",
+        "fa": "被告在法官面前否认了指控的事实。"
+      },
+      "note": "阴性：une accusée。"
+    },
+    {
+      "fr": "un verdict",
+      "fa": "判决；裁决",
+      "en": "verdict",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le jury rendra son verdict demain.",
+        "fa": "陪审团明天将作出裁决。"
+      },
+      "note": "词尾的 c 和 t 都要发音：[vɛʁdikt]。"
+    },
+    {
+      "fr": "une peine",
+      "fa": "刑罚；判刑",
+      "en": "sentence; penalty",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il risque une peine de cinq ans de prison.",
+        "fa": "他可能被判五年监禁。"
+      },
+      "note": "另一个意思是“辛苦；悲伤”：ça vaut la peine（值得）。"
+    },
+    {
+      "fr": "évacuer",
+      "fa": "疏散；撤离",
+      "en": "to evacuate",
+      "pos": "v",
+      "ex": {
+        "fr": "Les pompiers ont évacué tout l'immeuble.",
+        "fa": "消防员疏散了整栋楼。"
+      }
+    },
+    {
+      "fr": "s'effondrer",
+      "fa": "倒塌；坍塌",
+      "en": "to collapse",
+      "pos": "v",
+      "ex": {
+        "fr": "Le toit s'est effondré sous le poids de la neige.",
+        "fa": "屋顶被积雪压塌了。"
+      }
+    },
+    {
+      "fr": "se propager",
+      "fa": "蔓延；扩散",
+      "en": "to spread",
+      "pos": "v",
+      "ex": {
+        "fr": "Le feu s'est propagé aux maisons voisines.",
+        "fa": "火势蔓延到了邻近的房屋。"
+      }
+    },
+    {
+      "fr": "maîtriser",
+      "fa": "控制住（火势等）",
+      "en": "to bring under control",
+      "pos": "v",
+      "ex": {
+        "fr": "L'incendie a été maîtrisé vers minuit.",
+        "fa": "火势在午夜前后得到控制。"
+      }
+    },
+    {
+      "fr": "survenir",
+      "fa": "发生（突发事件）",
+      "en": "to occur",
+      "pos": "v",
+      "ex": {
+        "fr": "L'accident est survenu à l'heure de pointe.",
+        "fa": "事故发生在交通高峰时段。"
+      },
+      "note": "和 venir 一样，复合过去时用 être：il est survenu。"
+    },
+    {
+      "fr": "interpeller",
+      "fa": "（警方）拘捕；截获",
+      "en": "to arrest; to apprehend",
+      "pos": "v",
+      "ex": {
+        "fr": "Deux suspects ont été interpellés ce matin.",
+        "fa": "今天早上两名嫌疑人被警方控制。"
+      },
+      "note": "新闻里常用它代替 arrêter。"
+    },
+    {
+      "fr": "avouer",
+      "fa": "招认；承认",
+      "en": "to confess",
+      "pos": "v",
+      "ex": {
+        "fr": "L'homme a fini par tout avouer.",
+        "fa": "那名男子最后全都招认了。"
+      }
+    },
+    {
+      "fr": "comparaître",
+      "fa": "出庭",
+      "en": "to appear in court",
+      "pos": "v",
+      "ex": {
+        "fr": "Le suspect comparaîtra lundi au palais de justice.",
+        "fa": "嫌疑人将于周一在法院出庭。"
+      },
+      "note": "变位同 connaître：il comparaît、il a comparu。"
+    },
+    {
+      "fr": "condamner",
+      "fa": "判处；定罪",
+      "en": "to sentence; to convict",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle a été condamnée à six mois de prison.",
+        "fa": "她被判处六个月监禁。"
+      },
+      "note": "m 不发音：[kɔ̃dane]。"
+    },
+    {
+      "fr": "prendre la fuite",
+      "fa": "逃跑；逃逸",
+      "en": "to flee",
+      "pos": "expr",
+      "ex": {
+        "fr": "Le conducteur a pris la fuite après l'accident.",
+        "fa": "事故发生后，司机逃逸了。"
+      }
+    },
+    {
+      "fr": "présumé",
+      "fa": "涉嫌的；被指控的",
+      "en": "alleged",
+      "pos": "adj",
+      "ex": {
+        "fr": "L'auteur présumé du vol a dix-neuf ans.",
+        "fa": "涉嫌盗窃的人十九岁。"
+      },
+      "note": "法院判决之前，媒体一律写 présumé，相当于中文的“涉嫌”。"
+    },
+    {
+      "fr": "indemne",
+      "fa": "毫发无伤",
+      "en": "unharmed",
+      "pos": "adj",
+      "ex": {
+        "fr": "Le pilote est sorti indemne de l'accident.",
+        "fa": "飞行员在事故中毫发无伤。"
+      },
+      "note": "m 和 n 都发音：[ɛ̃dɛmn]。"
+    },
+    {
+      "fr": "grièvement",
+      "fa": "（受伤）严重地",
+      "en": "seriously (injured)",
+      "pos": "adv",
+      "ex": {
+        "fr": "Une passagère a été grièvement blessée.",
+        "fa": "一名女乘客受了重伤。"
+      },
+      "note": "只和 blessé、brûlé 搭配；其他情况用 gravement。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "L'incident est survenu vers vingt-deux heures.",
+      "fa": "事件发生在晚上十点左右。",
+      "en": "The incident occurred around ten p.m."
+    },
+    {
+      "fr": "Selon un témoin, le conducteur roulait vite.",
+      "fa": "据一名目击者说，司机当时车速很快。",
+      "en": "According to a witness, the driver was going fast."
+    },
+    {
+      "fr": "Une enquête a été ouverte.",
+      "fa": "警方已立案调查。",
+      "en": "An investigation has been opened."
+    },
+    {
+      "fr": "Le suspect aurait agi seul.",
+      "fa": "据称嫌疑人是单独作案。",
+      "en": "The suspect reportedly acted alone."
+    },
+    {
+      "fr": "Les causes du sinistre restent inconnues.",
+      "fa": "灾害原因仍不清楚。",
+      "en": "The causes of the disaster remain unknown."
+    },
+    {
+      "fr": "Personne n'a été blessé.",
+      "fa": "无人受伤。",
+      "en": "No one was injured."
+    },
+    {
+      "fr": "Les pompiers ont rapidement maîtrisé les flammes.",
+      "fa": "消防员很快控制住了火势。",
+      "en": "Firefighters quickly brought the flames under control."
+    },
+    {
+      "fr": "L'homme a été conduit au poste de police.",
+      "fa": "该男子被带到了警察局。",
+      "en": "The man was taken to the police station."
+    },
+    {
+      "fr": "Les habitants ont pu regagner leur domicile.",
+      "fa": "居民已经可以返回家中。",
+      "en": "Residents were able to return home."
+    },
+    {
+      "fr": "Il pourrait s'agir d'un acte volontaire.",
+      "fa": "这可能是一起蓄意行为。",
+      "en": "It could be a deliberate act."
+    },
+    {
+      "fr": "Le procès aura lieu le mois prochain.",
+      "fa": "审判将于下个月进行。",
+      "en": "The trial will take place next month."
+    },
+    {
+      "fr": "Les dégâts s'élèvent à plusieurs milliers de dollars.",
+      "fa": "损失达数千加元。",
+      "en": "The damage amounts to several thousand dollars."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Les temps du récit de presse",
+        "fa": "新闻叙事的时态"
+      },
+      "explain": "**新闻叙事用三个过去时**\nTEF 写作 A 部分要你续写一则社会新闻（fait divers）。法语讲过去的事，不像中文那样靠“了、过、正在”和时间词，而是靠动词本身的时态。新闻里主要用三个：\n**passé composé**：主要事件、突然发生的动作，一个接一个推动情节：Soudain, un camion **a percuté** un autobus. Les pompiers sont arrivés.\n**imparfait**：背景、状态、当时正在进行的事（相当于中文的“当时正在……”）：Il neigeait. Les habitants dormaient.\n**plus-que-parfait**：在事件**之前**就已经完成的事（相当于“之前已经……了”）：Le conducteur avait bu.\nplus-que-parfait 的构成：avoir 或 être 的 imparfait + 过去分词：ils **avaient** quitté、il **était sorti**。\n\n**看信号词：soudain、depuis … quand、la veille**\n• **soudain**、**tout à coup**、**à 22 h** → 主要事件，用 passé composé。\n• **depuis … quand / lorsque** → 某事一直在持续，直到被主要事件打断，用 imparfait：Il **neigeait** depuis le matin quand l'autobus a quitté la route. Les sinistrés **attendaient** depuis deux jours lorsque le courant est revenu.\n• **déjà**、**la veille**（事发前一天）、**quelques minutes plus tôt** → plus-que-parfait：Quand les pompiers sont arrivés, les habitants avaient déjà quitté l'immeuble.\n新闻里说 la veille，不说 hier，因为参照点是事发当天，而不是今天。\n\n**passé simple：认得就行**\n报纸和书里还会出现第四个时态：**passé simple**（il arriva、ils furent）。意思和 passé composé 完全一样，只是更书面、更文学。你自己不用写，TEF 里用 passé composé 就好，但要能**认出来**。第三人称的标志：-a / -èrent（arriva、arrivèrent），-it / -irent（prit、prirent），-ut / -urent（put、purent）。几个常用动词不规则：il fut（être）、il eut（avoir）、il fit（faire）、il vint（venir）。别把 fut 当成 faire 或 falloir：fut = a été。\n\n**中国学生最常犯的错**\n中文动词没有时态变化，“下了两个小时雪，屋顶塌了”两个动作看起来一样，所以很多中国学生把所有过去的事都写成 passé composé。动笔前问自己：主要事件发生时，这个动作**还在持续**吗？→ imparfait。它**完成了并推动情节**吗？→ passé composé。它在事件**之前就已完成**？→ plus-que-parfait。例如要写 Les habitants **dormaient** quand l'incendie a commencé，而不是 Les habitants ont dormi quand l'incendie a commencé。第二个陷阱：sortir、arriver、partir 这类动词在 plus-que-parfait 里也用 **être**：il était sorti、elles étaient parties。",
+      "table": [
+        [
+          "passé composé",
+          "événement principal",
+          "Soudain, un camion a percuté un autobus."
+        ],
+        [
+          "imparfait",
+          "décor, action en cours",
+          "Les sinistrés attendaient depuis deux jours."
+        ],
+        [
+          "plus-que-parfait",
+          "action antérieure",
+          "Ils avaient déjà quitté l'immeuble. / Il était sorti la veille."
+        ],
+        [
+          "il fut / ils furent",
+          "être",
+          "il a été"
+        ],
+        [
+          "il eut / ils eurent",
+          "avoir",
+          "il a eu"
+        ],
+        [
+          "il fit / ils firent",
+          "faire",
+          "il a fait"
+        ],
+        [
+          "il vint / ils vinrent",
+          "venir",
+          "il est venu"
+        ],
+        [
+          "il prit / ils prirent",
+          "prendre",
+          "il a pris"
+        ],
+        [
+          "il put / ils purent",
+          "pouvoir",
+          "il a pu"
+        ],
+        [
+          "il arriva / ils arrivèrent",
+          "arriver",
+          "il est arrivé"
+        ],
+        [
+          "il vit / ils virent",
+          "voir",
+          "il a vu"
+        ],
+        [
+          "il dit / ils dirent",
+          "dire",
+          "il a dit"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Il neigeait depuis le matin quand l'autobus a quitté la route.",
+          "fa": "从早上起就一直在下雪，这时大巴冲出了道路。"
+        },
+        {
+          "fr": "Le conducteur, qui avait remarqué la glace, roulait lentement.",
+          "fa": "司机之前注意到了路面结冰，所以开得很慢。"
+        },
+        {
+          "fr": "Les pompiers arrivèrent vers minuit et évacuèrent les passagers.",
+          "fa": "消防员在午夜前后赶到，疏散了乘客。"
+        },
+        {
+          "fr": "Le juge prit la parole, puis l'accusé fut conduit hors de la salle.",
+          "fa": "法官发言，随后被告被带出法庭。"
+        },
+        {
+          "fr": "Quand les pompiers sont arrivés, les habitants avaient déjà quitté l'immeuble.",
+          "fa": "消防员赶到时，居民已经撤离了大楼。"
+        },
+        {
+          "fr": "Le conducteur était sorti d'un restaurant quelques minutes plus tôt.",
+          "fa": "几分钟前，司机刚从一家餐馆出来。"
+        },
+        {
+          "fr": "L'accusé avoua le délit, puis le tribunal rendit son verdict.",
+          "fa": "被告招认了罪行，随后法院作出了判决。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Les habitants ont dormi quand l'incendie a commencé.",
+          "right": "Les habitants dormaient quand l'incendie a commencé.",
+          "why": "火灾开始时，居民“正在睡觉”，这是持续的状态，要用 imparfait。"
+        },
+        {
+          "wrong": "Le suspect a quitté la ville la veille.",
+          "right": "Le suspect avait quitté la ville la veille.",
+          "why": "la veille 指事发之前，所以用 plus-que-parfait。"
+        },
+        {
+          "wrong": "Le conducteur avait sorti du bar.",
+          "right": "Le conducteur était sorti du bar.",
+          "why": "sortir（出来）的复合时态用 être：il était sorti。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Quand la police est arrivée, les malfaiteurs ___ déjà pris la fuite.",
+          "answer": "avaient",
+          "options": [
+            "avaient",
+            "ont",
+            "auront",
+            "avoir"
+          ],
+          "fa": "警察赶到时，歹徒已经逃跑了。",
+          "why": "逃跑在警察到达之前就已完成，所以用 plus-que-parfait：avaient pris。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il ___ depuis deux heures quand le toit s'est effondré.",
+          "answer": "neigeait",
+          "options": [
+            "neigeait",
+            "a neigé",
+            "neigera",
+            "neige"
+          ],
+          "fa": "屋顶塌下来的时候，雪已经下了两个小时。",
+          "why": "主要事件发生时仍在持续的背景（depuis … quand）用 imparfait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Soudain, un camion ___ la voiture qui le précédait.",
+          "answer": "a percuté",
+          "options": [
+            "a percuté",
+            "percutait",
+            "percutera",
+            "percuter"
+          ],
+          "fa": "突然，一辆卡车撞上了前面的汽车。",
+          "why": "Soudain 引出一个突然、已完成的事件，所以用 passé composé。"
+        },
+        {
+          "type": "cloze",
+          "fr": "L'homme, qui ___ de prison la veille, a été interpellé dans un bar.",
+          "answer": "était sorti",
+          "options": [
+            "était sorti",
+            "sort",
+            "sortira",
+            "sortirait"
+          ],
+          "fa": "那名前一天刚出狱的男子在一家酒吧被拘捕。",
+          "why": "la veille 是“前一天”，在主要事件之前完成的事用 plus-que-parfait，sortir 要配 être。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les passagers ___ depuis une heure lorsque le train est enfin reparti.",
+          "answer": "attendaient",
+          "options": [
+            "attendaient",
+            "ont attendu",
+            "attendront",
+            "attendent"
+          ],
+          "fa": "乘客们已经等了一个小时，火车终于重新开动了。",
+          "why": "等待是过去持续的状态（depuis … lorsque），所以用 imparfait。"
+        },
+        {
+          "type": "choice",
+          "q": "“Les pompiers arrivèrent sur les lieux.” 在日常法语里相当于哪一句？",
+          "options": [
+            "Les pompiers sont arrivés sur les lieux.",
+            "Les pompiers arrivaient sur les lieux.",
+            "Les pompiers arriveront sur les lieux."
+          ],
+          "answer": 0,
+          "why": "arrivèrent 是 passé simple，意思和 passé composé 一样：sont arrivés。"
+        },
+        {
+          "type": "choice",
+          "q": "“Il fut condamné à deux ans de prison.” 句中的 fut 是哪个动词的 passé simple？",
+          "options": [
+            "faire",
+            "falloir",
+            "être",
+            "avoir"
+          ],
+          "answer": 2,
+          "why": "fut 是 être 的第三人称 passé simple：il fut = il a été。"
+        },
+        {
+          "type": "choice",
+          "q": "在 “Le suspect prit la fuite” 这句话里，prit 相当于：",
+          "options": [
+            "prenait",
+            "a pris",
+            "prendra"
+          ],
+          "answer": 1,
+          "why": "prit 是 prendre 的 passé simple，相当于 a pris。"
+        },
+        {
+          "type": "order",
+          "fr": "Le feu s'est propagé en quelques minutes.",
+          "fa": "火势几分钟内就蔓延开了。"
+        },
+        {
+          "type": "order",
+          "fr": "Les habitants dormaient quand l'alarme a sonné.",
+          "fa": "警报响起时，居民们正在睡觉。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le conditionnel de presse",
+        "fa": "新闻条件式"
+      },
+      "explain": "**未经证实的消息**\n记者从某个来源听到消息，但还没有得到证实时，会把动词改成**条件式（conditionnel）**，表示自己不为消息的真实性负责。这里的条件式和“如果”毫无关系，不要理解成英语的 would；它相当于中文新闻里的“据称”“据悉”“疑似”。常和 **selon** 或 **d'après** 连用。比较一下：Le feu **a pris** dans la cuisine（确定：火是从厨房烧起来的）和 Le feu **aurait pris** dans la cuisine（据称火是从厨房烧起来的，尚未证实）。\n\n**说现在：conditionnel présent**\n未证实的消息涉及**现在**的情况时，用 conditionnel présent：将来时词根 + 词尾 ais、ais、ait、ions、iez、aient。\nêtre → il serait、ils seraient：Le suspect **serait** à Toronto.\navoir → il aurait：La victime **aurait** une trentaine d'années.\nconnaître → elle **connaîtrait**：Selon un voisin, la victime connaîtrait bien le quartier.\ns'agir → il s'agirait de：Il s'agirait d'un incendie criminel.\nil y a → **il y aurait**，永远用单数，后面是复数名词也一样：Il y aurait deux blessés.\n\n**说过去：conditionnel passé**\n消息涉及**过去**发生的事时：avoir 或 être 的条件式 + 过去分词（助动词和 passé composé 一样）。\n用 avoir：Le feu **aurait pris** dans la cuisine. Le voleur aurait agi la nuit.\n用 être（aller、partir、entrer、sortir、arriver……）：Deux hommes **seraient entrés** par le garage. Les malfaiteurs **seraient sortis** par une fenêtre. 用 être 时，过去分词要和主语配合：Deux femmes seraient **sorties**.\n被动态也一样：Le suspect **aurait été** interpellé。il y a 的过去：il y aurait eu une explosion。\n\n**TEF 里怎么用，有哪些陷阱**\n续写新闻时（写作 A 部分），确定的事实（时间、地点、已证实的数字）用 passé composé，**原因、推测和目击者的说法**用条件式。正是这种区分让你的文章像真正的新闻。三个陷阱：1. 别把 aurait（他，条件式）和 aurai（我，将来时）、aurais（我或你）弄混；新闻的主语一般是第三人称：il aurait、ils auraient。2. 用 être 的动词不能换成 avoir：“ils auraient partis”是错的。3. il y aurait 不变复数。中文“据称”放在句首就够了，法语却必须改动词本身，这一点要特别注意。",
+      "table": [
+        [
+          "Le feu a pris dans la cuisine.",
+          "确定的事实",
+          "火是从厨房烧起来的。"
+        ],
+        [
+          "Le feu aurait pris dans la cuisine.",
+          "未经证实（过去）",
+          "据称火是从厨房烧起来的。"
+        ],
+        [
+          "Deux hommes seraient entrés par le garage.",
+          "未经证实（过去，用 être）",
+          "据称两名男子是从车库进入的。"
+        ],
+        [
+          "Le suspect serait à Toronto.",
+          "未经证实（现在）",
+          "据称嫌疑人目前在多伦多。"
+        ],
+        [
+          "Il y aurait trois blessés.",
+          "il y a → il y aurait (singulier)",
+          "据称有三人受伤。"
+        ],
+        [
+          "il serait / ils seraient · il aurait / ils auraient",
+          "conditionnel présent",
+          "être / avoir"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Selon un témoin, la voiture aurait grillé un feu rouge.",
+          "fa": "据一名目击者说，那辆车疑似闯了红灯。"
+        },
+        {
+          "fr": "Les malfaiteurs seraient repartis à bord d'une camionnette blanche.",
+          "fa": "据称歹徒乘一辆白色小货车离开。"
+        },
+        {
+          "fr": "D'après la police, il s'agirait d'un incendie criminel.",
+          "fa": "据警方称，这可能是一起人为纵火。"
+        },
+        {
+          "fr": "Le conducteur serait grièvement blessé.",
+          "fa": "据称司机伤势严重。"
+        },
+        {
+          "fr": "Selon des voisins, il y aurait eu une explosion vers trois heures.",
+          "fa": "据邻居说，三点左右似乎发生了爆炸。"
+        },
+        {
+          "fr": "Le malfaiteur aurait été interpellé à son domicile.",
+          "fa": "据称该歹徒已在家中被拘捕。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Les malfaiteurs auraient partis en voiture.",
+          "right": "Les malfaiteurs seraient partis en voiture.",
+          "why": "partir 的复合时态用 être，所以 conditionnel passé 也用 seraient。"
+        },
+        {
+          "wrong": "Il y auraient trois blessés.",
+          "right": "Il y aurait trois blessés.",
+          "why": "il y a 在任何时态下都保持单数：il y aurait。"
+        },
+        {
+          "wrong": "Selon la police, le feu aurai pris dans la cuisine.",
+          "right": "Selon la police, le feu aurait pris dans la cuisine.",
+          "why": "主语是第三人称单数，条件式词尾是 ait；aurai 是 je 的将来时。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Le feu ___ pris dans la cuisine, selon une source non confirmée.",
+          "answer": "aurait",
+          "options": [
+            "aurait",
+            "serait",
+            "aurai",
+            "auraient"
+          ],
+          "fa": "据未经证实的消息，火是从厨房烧起来的。",
+          "why": "prendre 的复合时态用 avoir，主语 le feu 是单数：aurait pris。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Les deux suspects ___ partis en direction de Toronto, d'après un témoin.",
+          "answer": "seraient",
+          "options": [
+            "seraient",
+            "auraient",
+            "serait",
+            "sera"
+          ],
+          "fa": "据一名目击者说，两名嫌疑人朝多伦多方向逃走了。",
+          "why": "partir 用 être，主语是复数：seraient partis。"
+        },
+        {
+          "type": "choice",
+          "q": "“Le conducteur aurait bu avant de prendre le volant.” 是什么意思？",
+          "options": [
+            "据称司机开车前喝了酒，但尚未证实。",
+            "司机开车前肯定喝了酒。",
+            "司机要是可以的话，开车前就会喝酒。"
+          ],
+          "answer": 0,
+          "why": "新闻里的 conditionnel passé 表示“据称”，记者不为消息的真实性负责。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le bilan est encore provisoire : il y ___ au moins trois blessés.",
+          "answer": "aurait",
+          "options": [
+            "aurait",
+            "auraient",
+            "aurai",
+            "ait"
+          ],
+          "fa": "伤亡统计仍是初步的：据称至少有三人受伤。",
+          "why": "il y a 的条件式是 il y aurait，后面的名词即使是复数，它也永远是单数。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句陈述的是已经证实的事实？",
+          "options": [
+            "Le suspect aurait été interpellé à son domicile.",
+            "Le suspect serait toujours en fuite.",
+            "Le suspect a été interpellé à son domicile."
+          ],
+          "answer": 2,
+          "why": "只有 passé composé（a été interpellé）表示确定；另外两句用条件式，表示不确定。"
+        },
+        {
+          "type": "cloze",
+          "fr": "D'après nos informations, la victime ___ le malfaiteur.",
+          "answer": "connaîtrait",
+          "options": [
+            "connaîtrait",
+            "connaîtrais",
+            "connaîtront",
+            "connaisse"
+          ],
+          "fa": "据我们了解，受害者可能认识那名歹徒。",
+          "why": "关于现在的未证实消息用 conditionnel présent，第三人称单数词尾是 ait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Le voleur ___ agi seul, mais la police n'exclut aucune piste.",
+          "answer": "aurait",
+          "options": [
+            "aurait",
+            "serait",
+            "aurais",
+            "auront"
+          ],
+          "fa": "据称窃贼是单独作案，但警方不排除任何线索。",
+          "why": "agir 的复合时态用 avoir，主语是第三人称单数：aurait agi。"
+        },
+        {
+          "type": "choice",
+          "q": "消息尚未得到证实。哪一句表达了这一点？",
+          "options": [
+            "Le feu a pris dans la cuisine.",
+            "Le feu aurait pris dans la cuisine.",
+            "Le feu prendra dans la cuisine."
+          ],
+          "answer": 1,
+          "why": "conditionnel passé（aurait pris）表明这只是一种推测。"
+        },
+        {
+          "type": "order",
+          "fr": "Le suspect aurait pris la fuite à pied.",
+          "fa": "据称嫌疑人是步行逃走的。"
+        },
+        {
+          "type": "order",
+          "fr": "Selon la police, il s'agirait d'un accident.",
+          "fa": "据警方称，这可能是一起事故。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Le journal de dix-huit heures",
+      "fa": "晚间六点新闻"
+    },
+    "context": "冬天的一个星期三，魁北克一家电台的新闻节目。主持人先连线冰暴现场的记者，然后播报一条法庭新闻。注意听数字和日期。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Bonsoir, il est dix-huit heures, voici le journal. La tempête de verglas qui frappe le sud du Québec depuis mardi prive encore d'électricité cent quatre-vingt mille foyers. Notre journaliste Julien Morin est sur place, à Saint-Hyacinthe. Julien, quelle est la situation ?",
+        "fa": "晚上好，现在是六点整，下面播报新闻。自周二起袭击魁北克南部的冰暴，仍让十八万户家庭断电。本台记者 Julien Morin 正在圣亚森特（Saint-Hyacinthe）现场。Julien，现在情况如何？"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "Elle s'améliore lentement, Claire. Hier soir, on comptait encore trois cent mille abonnés sans courant. Mais ici, plusieurs rues restent fermées : des dizaines d'arbres se sont effondrés sous le poids de la glace.",
+        "fa": "情况正在慢慢好转，Claire。昨晚仍有三十万用户没有电。但在这里，好几条街道仍然封闭：几十棵树被冰压倒了。"
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Y a-t-il des victimes ?",
+        "fa": "有人员伤亡吗？"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "Le bilan est heureusement léger : quatre blessés, dont un grièvement. Il s'agit d'un homme de soixante-douze ans, qui serait tombé de son toit en voulant enlever la glace.",
+        "fa": "所幸伤亡不大：四人受伤，其中一人伤势严重。伤者是一名七十二岁的男子，据称他在清除屋顶积冰时从屋顶摔了下来。"
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Et les sinistrés, où passent-ils la nuit ?",
+        "fa": "那些受灾的居民在哪里过夜呢？"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "La Ville a ouvert deux centres d'hébergement. Environ quatre cent cinquante personnes y ont dormi la nuit dernière. Les autres ont été accueillies par des proches.",
+        "fa": "市政府开放了两个临时安置中心。昨晚约有四百五十人在那里过夜，其他人则投靠了亲友。"
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Les écoles rouvriront-elles demain ?",
+        "fa": "学校明天会复课吗？"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "Pas toutes. Seize écoles sur vingt-trois resteront fermées jeudi, le temps de vérifier les toits et le chauffage.",
+        "fa": "不是全部。二十三所学校中有十六所周四将继续关闭，以便检查屋顶和供暖。"
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Et quand le courant sera-t-il rétabli ?",
+        "fa": "那么什么时候能恢复供电？"
+      },
+      {
+        "s": "B",
+        "name": "Julien Morin",
+        "fr": "D'après le porte-parole d'Hydro-Québec, quatre-vingt-dix pour cent des clients devraient retrouver l'électricité d'ici vendredi soir. Dans les secteurs isolés, en revanche, il faudra patienter jusqu'à dimanche.",
+        "fa": "据魁北克水电公司（Hydro-Québec）发言人说，百分之九十的用户应该能在周五晚上之前恢复供电。不过，偏远地区要等到周日。"
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "Merci, Julien. Un mot de justice, maintenant. Le procès de l'ancien maire de Val-des-Pins s'est ouvert ce matin à Québec. Accusé d'avoir détourné un million deux cent mille dollars entre deux mille dix-sept et deux mille vingt et un, il a plaidé non coupable. Le verdict est attendu le seize juin.",
+        "fa": "谢谢你，Julien。接下来是一条司法新闻。Val-des-Pins 前市长的案件今天上午在魁北克市开庭。他被控在二〇一七年至二〇二一年间挪用一百二十万加元，他表示不认罪。判决预计在六月十六日宣布。"
+      },
+      {
+        "s": "A",
+        "name": "Présentatrice",
+        "fr": "C'était l'essentiel de l'actualité. Prochain bulletin à dix-neuf heures.",
+        "fa": "以上是本时段的主要新闻。下一次新闻在晚上七点。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Combien de foyers sont encore privés d'électricité au moment du journal ?",
+        "options": [
+          "300 000",
+          "180 000",
+          "90 000",
+          "450"
+        ],
+        "answer": 1,
+        "why": "主持人说的是 «cent quatre-vingt mille foyers»，即 180 000 户。«trois cent mille» 是昨晚的数字，«quatre cent cinquante» 是安置中心里的人数。"
+      },
+      {
+        "q": "Qu'est-il arrivé à l'homme de soixante-douze ans ?",
+        "options": [
+          "Il aurait fait une chute en dégageant son toit.",
+          "Un arbre se serait effondré sur lui.",
+          "Il aurait glissé dans une rue fermée.",
+          "Il se serait blessé dans un centre d'hébergement."
+        ],
+        "answer": 0,
+        "why": "«qui serait tombé de son toit en voulant enlever la glace»：据称他在清除屋顶积冰时摔了下来。倒下的树和封闭的街道新闻里也提到了，但和他无关。"
+      },
+      {
+        "q": "Selon Hydro-Québec, quand la plupart des clients retrouveront-ils l'électricité ?",
+        "options": [
+          "Jeudi matin",
+          "Vendredi soir au plus tard",
+          "Dimanche",
+          "Mardi prochain"
+        ],
+        "answer": 1,
+        "why": "«quatre-vingt-dix pour cent des clients devraient retrouver l'électricité d'ici vendredi soir»。周日只是针对 «les secteurs isolés»。"
+      },
+      {
+        "q": "Combien d'écoles accueilleront leurs élèves jeudi ?",
+        "options": [
+          "Seize",
+          "Vingt-trois",
+          "Sept",
+          "Aucune"
+        ],
+        "answer": 2,
+        "why": "«Seize écoles sur vingt-trois resteront fermées»，也就是 23 − 16 = 7 所学校会开门。"
+      },
+      {
+        "q": "Que sait-on de l'ancien maire de Val-des-Pins ?",
+        "options": [
+          "Il a été condamné ce matin à Québec.",
+          "Il a reconnu avoir détourné de l'argent.",
+          "Il rejette les accusations portées contre lui.",
+          "Son procès commencera le seize juin."
+        ],
+        "answer": 2,
+        "why": "«il a plaidé non coupable» 意思是他不认罪。审判今天才开始，六月十六日是宣判的日子。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Sherbrooke : un cambrioleur présumé retrouvé endormi chez ses victimes",
+      "fa": "舍布鲁克：涉嫌入室盗窃者被发现睡在受害人家中"
+    },
+    "kind": "fait divers",
+    "fr": "Un homme de 34 ans a été interpellé dimanche matin dans une maison du quartier nord de Sherbrooke, où il s'était introduit pendant la nuit. Les propriétaires, qui rentraient d'une fin de semaine à Québec, l'ont découvert profondément endormi sur le canapé du salon.\n\nSelon la police, le suspect serait entré par effraction vers 2 h du matin en forçant la porte du garage. Il aurait ensuite rassemblé dans un sac de sport des bijoux, deux tablettes et une somme d'argent, avant de se servir dans le réfrigérateur. Plusieurs bouteilles vides ont été retrouvées près de lui.\n\n« J'ai d'abord cru que c'était mon beau-frère », a raconté la propriétaire, encore sous le choc. Son mari a aussitôt composé le 911 pendant que le couple attendait dehors. Arrivés sur les lieux en moins de dix minutes, les policiers ont dû secouer l'homme à plusieurs reprises pour le réveiller. Celui-ci n'a opposé aucune résistance.\n\nL'individu, déjà condamné en 2022 pour des faits semblables, aurait avoué qu'il comptait repartir avant l'aube. Il comparaîtra mardi au palais de justice de Sherbrooke, où il devra répondre d'introduction par effraction et de vol.\n\nAucun objet n'a disparu, mais la porte du garage a été sérieusement endommagée. Le porte-parole du Service de police rappelle qu'il vaut mieux ne jamais affronter soi-même un intrus et appeler immédiatement les secours.",
+    "fa": "周日上午，一名 34 岁男子在舍布鲁克北区的一栋房子里被警方控制，他是在夜里潜入这栋房子的。房主夫妇在魁北克市度完周末回家，发现他正睡在客厅的沙发上，睡得很沉。\n\n据警方称，嫌疑人疑似在凌晨 2 点左右撬开车库门闯入屋内。随后他据称把首饰、两台平板电脑和一笔现金装进了一个运动包，然后又打开冰箱自取食物。他身边发现了好几个空酒瓶。\n\n“我一开始还以为是我的妹夫。”仍惊魂未定的女房主说。她的丈夫立即拨打了 911，夫妇俩则在屋外等候。警察不到十分钟就赶到现场，摇了好几次才把这名男子叫醒。该男子没有任何反抗。\n\n此人曾在 2022 年因类似行为被判刑，据称他已承认原本打算在天亮前离开。他将于周二在舍布鲁克法院出庭，面临非法闯入和盗窃的指控。\n\n没有物品丢失，但车库门严重损坏。警察局发言人提醒大家，最好永远不要自己去对付闯入者，而应立即报警求助。",
+    "questions": [
+      {
+        "q": "Comment le suspect a-t-il été découvert ?",
+        "options": [
+          "Des voisins ont entendu du bruit dans le garage.",
+          "Des policiers faisaient une ronde dans le quartier.",
+          "Les occupants de la maison l'ont trouvé à leur retour.",
+          "Le beau-frère de la propriétaire l'a surpris au salon."
+        ],
+        "answer": 2,
+        "why": "«Les propriétaires, qui rentraient d'une fin de semaine à Québec, l'ont découvert»：是房主回家时发现了他。"
+      },
+      {
+        "q": "Parmi ces informations, laquelle est présentée comme non confirmée ?",
+        "options": [
+          "L'homme a été interpellé dimanche matin.",
+          "L'homme est entré vers 2 h en forçant la porte du garage.",
+          "Les policiers sont arrivés en moins de dix minutes.",
+          "La porte du garage a été endommagée."
+        ],
+        "answer": 1,
+        "why": "原文是 «le suspect serait entré par effraction vers 2 h»：动词用了条件式，说明尚未证实。其他三项都用 passé composé，是确定的事实。"
+      },
+      {
+        "q": "Comment l'interpellation s'est-elle déroulée ?",
+        "options": [
+          "Sans difficulté : une fois réveillé, l'homme s'est laissé arrêter.",
+          "L'homme a tenté de prendre la fuite par le garage.",
+          "Le couple a retenu l'homme jusqu'à l'arrivée des policiers.",
+          "Les policiers ont dû employer la force face à sa résistance."
+        ],
+        "answer": 0,
+        "why": "警察只需要摇醒他，而且 «Celui-ci n'a opposé aucune résistance»，也就是说他没有反抗就被带走了。"
+      },
+      {
+        "q": "Que peut-on déduire de la présence de bouteilles vides près du suspect ?",
+        "options": [
+          "Qu'il avait apporté sa propre nourriture.",
+          "Que les propriétaires avaient fait une fête avant de partir.",
+          "Que plusieurs malfaiteurs étaient présents.",
+          "Qu'il s'est probablement endormi après avoir bu."
+        ],
+        "answer": 3,
+        "why": "他 «s'est servi dans le réfrigérateur»，身边有空瓶，而且睡得很沉、很难叫醒；合理的推断是他喝了酒后睡着了。"
+      },
+      {
+        "q": "Pourquoi l'article se termine-t-il par les propos du porte-parole de la police ?",
+        "options": [
+          "Pour critiquer la réaction du couple.",
+          "Pour donner au public un conseil de prudence.",
+          "Pour annoncer de nouvelles arrestations.",
+          "Pour préciser la peine que risque le suspect."
+        ],
+        "answer": 1,
+        "why": "发言人 «rappelle qu'il vaut mieux ne jamais affronter soi-même un intrus»：这是给读者的安全提醒。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "快速新闻中的日期和数字",
+    "explain": "电台新闻里的数字和日期说得很快，而且只说一遍。下面几点能帮你听准：\n\n1. 70 到 99 要当“加法”来听：soixante-douze = 60 + 12，quatre-vingt-dix = 80 + 10。没听到 soixante 或 quatre-vingt 后面的词之前，别急着写数字。中文“七十二”是一口气说出来的，法语却要等后半截。\n\n2. six 和 dix 在辅音前读 [si]、[di]（dix blessés），在元音前读 [siz]、[diz]（dix heures），单独出现时读 [sis]、[dis]。\n\n3. 年份要完整地说：deux mille vingt et un。日期前用 le，不用 de：le seize juin；只有每月一号说 premier。注意法语是“日 + 月 + 年”，和中文“年月日”的顺序正好相反。\n\n4. mille 永远不加 s；cent 和 vingt（在 quatre-vingts 里）只有在后面不再跟数字时才加 s：trois cents，但 trois cent mille。另外，中文以“万”为单位，法语以“千”（mille）为单位：cent quatre-vingt mille 是十八万，听的时候要换算。",
+    "examples": [
+      {
+        "fr": "soixante-douze ans",
+        "fa": "七十二岁"
+      },
+      {
+        "fr": "quatre-vingt-dix pour cent",
+        "fa": "百分之九十"
+      },
+      {
+        "fr": "dix blessés, dix évacués",
+        "fa": "十人受伤，十人被疏散"
+      },
+      {
+        "fr": "le seize juin deux mille vingt et un",
+        "fa": "二〇二一年六月十六日"
+      },
+      {
+        "fr": "cent quatre-vingt mille foyers",
+        "fa": "十八万户家庭"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "TEF 写作 A 部分（25 分钟，至少 80 个词）。阅读下面这则新闻的开头，分几段续写下去。不要重抄开头，要加入新的情节，并保持中立的新闻语气（第三人称）：\n«Une résidente de Trois-Rivières a eu une étrange surprise, hier matin, en ouvrant la porte de son garage : sa voiture avait disparu, et une autre, beaucoup plus luxueuse, était stationnée à sa place.»",
+    "minWords": 80,
+    "model": "Inquiète, la propriétaire a immédiatement appelé la police. Les agents ont constaté que le véhicule de luxe, une berline noire, avait été déclaré volé trois jours plus tôt à Montréal.\n\nSelon les premiers éléments de l'enquête, les malfaiteurs auraient abandonné la berline pour repartir avec une voiture plus discrète. Une voisine affirme avoir entendu un bruit de moteur vers quatre heures du matin, sans y prêter attention.\n\nLa voiture de la résidente a finalement été retrouvée en fin de journée, intacte, dans le stationnement d'un centre commercial de Québec. Deux hommes d'une vingtaine d'années ont été interpellés à proximité. Ils devraient comparaître cette semaine.\n\n« Désormais, je verrouillerai mon garage », a confié la victime, soulagée.",
+    "checklist": [
+      "我没有重抄新闻开头，而是直接往下写",
+      "我至少加了三个新情节（反应、调查、结局），并分成了几段",
+      "我的语气是中立的：第三人称，不用 je，不发表个人看法",
+      "事件用 passé composé，背景用 imparfait，之前发生的事用 plus-que-parfait",
+      "推测用了条件式（auraient abandonné），还加了一句简短的引语",
+      "我的文章至少有 80 个词"
+    ]
+  },
+  "speaking": {
+    "prompt": "你是电台记者。用大约一分钟播报一则社会新闻（比如一栋楼发生火灾）：地点和时间、发生了什么、伤亡和损失数字，并用条件式说出可能的原因。",
+    "model": "Un incendie s'est déclaré la nuit dernière, vers deux heures du matin, dans un immeuble de trois étages du centre-ville de Gatineau. Les pompiers, arrivés rapidement sur les lieux, ont évacué une trentaine de locataires et ont maîtrisé les flammes en moins d'une heure. Deux personnes, légèrement intoxiquées par la fumée, ont été conduites à l'hôpital. Selon les premiers éléments de l'enquête, le feu aurait pris dans une cuisine du deuxième étage. Les dégâts sont importants : six logements sont inhabitables. Les sinistrés ont été hébergés pour la nuit dans un gymnase du quartier.",
+    "hints": [
+      "Un incendie s'est déclaré ...",
+      "Les pompiers ont évacué ...",
+      "Selon les premiers éléments de l'enquête, le feu aurait ...",
+      "Les sinistrés ont été ..."
+    ]
+  },
+  "tefTip": "TEF Canada 写作 A 部分：25 分钟，至少 80 个词。考题给出一则社会新闻的开头，你要分几段续写。千万不要重抄开头；要加入新的情节（反应、调查、结局），并保持中立的新闻语气：第三人称，不用 je，不发表个人看法。用一个条件式说明可能的原因，再加一句目击者的简短引语，文章就真正像一则新闻了。"
+}

@@ -1,0 +1,1098 @@
+{
+  "id": "b1-04",
+  "level": "B1",
+  "order": 4,
+  "emoji": "❤️",
+  "title": {
+    "fr": "Sentiments",
+    "fa": "情感与怀疑",
+    "en": "Feelings and doubt"
+  },
+  "goals": [
+    "能准确表达自己的感受，并对好消息和坏消息作出反应",
+    "能用正确的结构表达怀疑、希望和确信",
+    "知道什么时候用虚拟式（subjonctif），什么时候用直陈式（indicatif）（je pense que、je ne pense pas que、j'espère que）"
+  ],
+  "vocab": [
+    {
+      "fr": "le sentiment",
+      "fa": "感情；感受",
+      "en": "feeling",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle ne montre jamais ses sentiments.",
+        "fa": "她从不流露自己的感情。"
+      }
+    },
+    {
+      "fr": "la joie",
+      "fa": "快乐；喜悦",
+      "en": "joy",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Les enfants ont crié de joie.",
+        "fa": "孩子们高兴得大叫。"
+      },
+      "note": "发音：[ʒwa]。j 是法语的 [ʒ]，不是汉语拼音的 j。"
+    },
+    {
+      "fr": "la tristesse",
+      "fa": "悲伤；难过",
+      "en": "sadness",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai ressenti une grande tristesse à son départ.",
+        "fa": "他离开时，我感到非常难过。"
+      },
+      "note": "来自形容词 triste；后缀 -esse 构成的名词是阴性。"
+    },
+    {
+      "fr": "le bonheur",
+      "fa": "幸福",
+      "en": "happiness",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'argent ne fait pas le bonheur.",
+        "fa": "金钱买不来幸福。"
+      },
+      "note": "反义词：le malheur（不幸）。"
+    },
+    {
+      "fr": "la honte",
+      "fa": "羞耻；不好意思",
+      "en": "shame",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "J'ai honte de mon erreur.",
+        "fa": "我为自己的错误感到羞愧。"
+      },
+      "note": "avoir honte de = 为……感到羞愧。这里的 h 是“嘘音 h”（h aspiré）：说 la honte，不说 l'honte。"
+    },
+    {
+      "fr": "la fierté",
+      "fa": "自豪；骄傲",
+      "en": "pride",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle parle de ses enfants avec fierté.",
+        "fa": "她自豪地谈起自己的孩子。"
+      },
+      "note": "是你学过的形容词 fier / fière 的名词形式。和大多数以 -té 结尾的名词一样，是阴性。"
+    },
+    {
+      "fr": "soulagé",
+      "fa": "松了一口气的；放心的",
+      "en": "relieved",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis soulagé que tout aille bien.",
+        "fa": "一切顺利，我松了一口气。"
+      },
+      "note": "名词：le soulagement。Quel soulagement ! = 总算松了口气！"
+    },
+    {
+      "fr": "la déception",
+      "fa": "失望",
+      "en": "disappointment",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Quelle déception ! Le concert est annulé.",
+        "fa": "太失望了！音乐会取消了。"
+      },
+      "note": "假朋友！不是英语 deception（欺骗）的意思。形容词你已经学过：déçu（失望的）。"
+    },
+    {
+      "fr": "étonné",
+      "fa": "惊讶的",
+      "en": "surprised; astonished",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis étonné qu'il ne soit pas là.",
+        "fa": "他不在这儿，我很惊讶。"
+      },
+      "note": "Ça m'étonne = 我很惊讶。形容事物：étonnant（令人惊讶的）。"
+    },
+    {
+      "fr": "ravi",
+      "fa": "非常高兴的",
+      "en": "delighted",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis ravie de vous rencontrer.",
+        "fa": "很高兴认识您。"
+      },
+      "note": "比 content 更强烈、更正式。"
+    },
+    {
+      "fr": "ému",
+      "fa": "感动的；激动的",
+      "en": "moved; touched",
+      "pos": "adj",
+      "ex": {
+        "fr": "Elle était très émue pendant le mariage.",
+        "fa": "婚礼上她非常激动。"
+      },
+      "note": "形容让人感动的事物：émouvant（un film émouvant，一部感人的电影）。"
+    },
+    {
+      "fr": "bouleversé",
+      "fa": "极度震惊的；心潮翻腾的",
+      "en": "deeply shaken; overwhelmed",
+      "pos": "adj",
+      "ex": {
+        "fr": "Toute la famille est bouleversée par cette nouvelle.",
+        "fa": "全家人都被这个消息震住了。"
+      },
+      "note": "比 ému 强烈得多；用于非常坏或非常好的消息。"
+    },
+    {
+      "fr": "s'énerver",
+      "fa": "发火；不耐烦",
+      "en": "to get annoyed; to lose one's temper",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne t'énerve pas, ce n'est pas grave.",
+        "fa": "别生气，没什么大不了的。"
+      },
+      "note": "形容词：énervé（恼火的；烦躁的）。"
+    },
+    {
+      "fr": "l'angoisse",
+      "fa": "焦虑；极度不安",
+      "en": "anguish; anxiety",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "L'angoisse le réveille souvent la nuit.",
+        "fa": "焦虑常常让他半夜醒来。"
+      },
+      "note": "形容词：angoissé（焦虑的）。"
+    },
+    {
+      "fr": "s'inquiéter",
+      "fa": "担心",
+      "en": "to worry",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne vous inquiétez pas, tout va bien.",
+        "fa": "别担心，一切都好。"
+      },
+      "note": "s'inquiéter pour quelqu'un（为某人担心）/ de quelque chose（为某事担心）。形容词：inquiet, inquiète。"
+    },
+    {
+      "fr": "rassurer",
+      "fa": "使放心；安慰",
+      "en": "to reassure",
+      "pos": "v",
+      "ex": {
+        "fr": "Le médecin a rassuré toute la famille.",
+        "fa": "医生让全家人都放下心来。"
+      },
+      "note": "Ça me rassure = 这让我放心了。"
+    },
+    {
+      "fr": "ressentir",
+      "fa": "感到（某种情感）",
+      "en": "to feel (an emotion)",
+      "pos": "v",
+      "ex": {
+        "fr": "Qu'as-tu ressenti à ce moment-là ?",
+        "fa": "那一刻你有什么感受？"
+      },
+      "note": "变位同 sentir：je ressens, nous ressentons。"
+    },
+    {
+      "fr": "supporter",
+      "fa": "忍受；受得了",
+      "en": "to stand; to bear",
+      "pos": "v",
+      "ex": {
+        "fr": "Je ne supporte plus ce bruit.",
+        "fa": "我再也受不了这个噪音了。"
+      },
+      "note": "假朋友！不是英语 to support（支持）的意思（“支持”是 soutenir）。"
+    },
+    {
+      "fr": "regretter",
+      "fa": "遗憾；后悔",
+      "en": "to regret; to be sorry",
+      "pos": "v",
+      "ex": {
+        "fr": "Je regrette que vous partiez si tôt.",
+        "fa": "您这么早就走，我很遗憾。"
+      },
+      "note": "regretter que + 虚拟式；regretter de + 动词原形。"
+    },
+    {
+      "fr": "espérer",
+      "fa": "希望",
+      "en": "to hope",
+      "pos": "v",
+      "ex": {
+        "fr": "J'espère que tu viendras samedi.",
+        "fa": "希望你星期六能来。"
+      },
+      "note": "重要例外：espérer que 后面用直陈式（常用简单将来时），不用虚拟式。注意拼写：j'espère，但 nous espérons。"
+    },
+    {
+      "fr": "douter",
+      "fa": "怀疑",
+      "en": "to doubt",
+      "pos": "v",
+      "ex": {
+        "fr": "Je doute que ce soit une bonne idée.",
+        "fa": "我怀疑这是不是个好主意。"
+      },
+      "note": "douter que + 虚拟式。注意：sans doute 的意思是“大概；很可能”，不是“毫无疑问”。"
+    },
+    {
+      "fr": "croire",
+      "fa": "相信；认为",
+      "en": "to believe; to think",
+      "pos": "v",
+      "ex": {
+        "fr": "Je crois qu'elle a raison.",
+        "fa": "我觉得她说得对。"
+      },
+      "note": "je crois, nous croyons, ils croient；过去分词：cru。"
+    },
+    {
+      "fr": "certain",
+      "fa": "确定的；肯定的",
+      "en": "certain; sure",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je suis certain qu'il dit la vérité.",
+        "fa": "我肯定他说的是实话。"
+      },
+      "note": "阴性：certaine。être certain que 后面用直陈式。"
+    },
+    {
+      "fr": "l'humeur",
+      "fa": "心情；情绪",
+      "en": "mood",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ce matin, il est de bonne humeur.",
+        "fa": "今天早上他心情很好。"
+      },
+      "note": "别和 l'humour（幽默，阳性）混淆。être de bonne / mauvaise humeur（心情好 / 不好）。"
+    },
+    {
+      "fr": "avoir hâte",
+      "fa": "迫不及待；急切盼望",
+      "en": "to look forward to; can't wait",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai hâte de te revoir.",
+        "fa": "我好想快点再见到你。"
+      },
+      "note": "avoir hâte de + 动词原形；在魁北克非常常用。h 是嘘音 h，不连读。"
+    },
+    {
+      "fr": "en avoir assez",
+      "fa": "受够了；厌烦",
+      "en": "to be fed up",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'en ai assez de ce froid.",
+        "fa": "这种冷天我真受够了。"
+      },
+      "note": "更口语：j'en ai marre。"
+    },
+    {
+      "fr": "dommage",
+      "fa": "可惜",
+      "en": "a pity; a shame",
+      "pos": "expr",
+      "ex": {
+        "fr": "C'est dommage que tu ne puisses pas venir.",
+        "fa": "你来不了，真可惜。"
+      },
+      "note": "c'est dommage que + 虚拟式。也可以单独用：Dommage !（可惜！）"
+    },
+    {
+      "fr": "tant mieux",
+      "fa": "那更好；太好了",
+      "en": "so much the better; good",
+      "pos": "expr",
+      "ex": {
+        "fr": "Tu as trouvé un emploi ? Tant mieux !",
+        "fa": "你找到工作了？太好了！"
+      }
+    },
+    {
+      "fr": "tant pis",
+      "fa": "算了；没办法",
+      "en": "too bad; never mind",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il n'y a plus de billets ? Tant pis.",
+        "fa": "票卖完了？那就算了。"
+      },
+      "note": "末尾的 s 不发音：[tɑ̃ pi]。"
+    },
+    {
+      "fr": "faire plaisir",
+      "fa": "使高兴",
+      "en": "to please; to make happy",
+      "pos": "expr",
+      "ex": {
+        "fr": "Ta visite me fait vraiment plaisir.",
+        "fa": "你来看我，我真的很高兴。"
+      },
+      "note": "和 à 连用：faire plaisir à quelqu'un。Avec plaisir ! = 乐意之至！"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Je suis content que tu sois là.",
+      "fa": "你在这儿，我很高兴。",
+      "en": "I'm glad you're here."
+    },
+    {
+      "fr": "J'espère que tout ira bien.",
+      "fa": "希望一切顺利。",
+      "en": "I hope everything will go well."
+    },
+    {
+      "fr": "Je ne pense pas que ce soit vrai.",
+      "fa": "我不认为这是真的。",
+      "en": "I don't think it's true."
+    },
+    {
+      "fr": "C'est dommage que tu partes déjà.",
+      "fa": "你这么快就要走了，真可惜。",
+      "en": "It's a pity you're leaving already."
+    },
+    {
+      "fr": "Ça me fait vraiment plaisir.",
+      "fa": "这真让我高兴。",
+      "en": "That really makes me happy."
+    },
+    {
+      "fr": "Je n'en reviens pas !",
+      "fa": "我简直不敢相信！",
+      "en": "I can't believe it!"
+    },
+    {
+      "fr": "J'ai peur qu'il soit trop tard.",
+      "fa": "我怕已经太晚了。",
+      "en": "I'm afraid it's too late."
+    },
+    {
+      "fr": "Ne t'inquiète pas, ça va aller.",
+      "fa": "别担心，会好起来的。",
+      "en": "Don't worry, it'll be fine."
+    },
+    {
+      "fr": "Je doute qu'elle vienne ce soir.",
+      "fa": "我怀疑她今晚会不会来。",
+      "en": "I doubt she'll come tonight."
+    },
+    {
+      "fr": "Je suis sûr que tu vas réussir.",
+      "fa": "我相信你一定会成功。",
+      "en": "I'm sure you're going to succeed."
+    },
+    {
+      "fr": "Ça m'étonne qu'il ne réponde pas.",
+      "fa": "他不接电话，我很奇怪。",
+      "en": "I'm surprised he isn't answering."
+    },
+    {
+      "fr": "C'est incroyable, je suis ravi pour toi !",
+      "fa": "太不可思议了，我真为你高兴！",
+      "en": "That's incredible, I'm delighted for you!"
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le subjonctif après les sentiments",
+        "fa": "表达情感后用虚拟式"
+      },
+      "explain": "**情感 + que = 虚拟式**\n上一课你学了：在“必须”和“希望别人做”之后用虚拟式。下一条规则：在**表达情感 + que** 之后，也要用虚拟式。原因是：这里你不是在报告一个新消息，而是在表达你对某件事的**反应**：高兴、难过、害怕、惊讶或遗憾。在 TEF 里，尤其是回复一条消息、对一个事件发表看法时，这类句子非常有用：Je suis ravie que vous **veniez** à mon mariage.\n\n**表达情感的句型**\n把这些句型当成一个“家族”来记；它们后面都接 que + 虚拟式：\n**être** content / heureux / ravi / triste / déçu / étonné / soulagé **que**\n**avoir peur que**（害怕）、**regretter que**（遗憾）\n**c'est dommage que**（可惜……）、**ça m'étonne que**（……让我很惊讶）\n例句：Je suis content que tu **sois** là. C'est dommage qu'il **fasse** si froid. J'ai peur que les enfants **aient** froid. Je suis déçu que mes amis ne **viennent** pas. Ça m'étonne qu'elle ne **sache** pas la nouvelle.\n在元音前，que 要变成 qu'。\n\n**主语相同时：de + 动词原形**\n如果有这种情感的人和做这件事的人是同一个人，就不用 que，而用 **de + 动词原形**：Je suis ravi **de** vous rencontrer（很高兴认识您）。Je suis content **d'**être ici. Il est triste **de** quitter ses amis. Nous sommes heureux **d'**avoir une nouvelle maison. 所以“Je suis heureux que je sois ici”是错的；出现两个 je，就说明应该用动词原形。\n复习不规则虚拟式：être → que tu sois，avoir → que j'aie / qu'ils aient，faire → qu'il fasse，pouvoir → que vous puissiez，savoir → qu'elle sache，venir → qu'ils viennent。\n\n**中国学习者的常见错误**\n中文说“你在这儿我很高兴”，动词“在”没有任何变化，所以很多中国学生直接用现在时：“Je suis content que tu es là”。这是错的；正确的是 que tu **sois** là。也不能用将来时代替虚拟式：“Je suis triste que tu partiras”是错的，要说 que tu **partes**。简单的规则：只要 que 前面是一种情感，后面的动词就用虚拟式，即使意思是现在或将来。",
+      "table": [
+        [
+          "Je suis content que",
+          "tu sois là.",
+          "你在这儿，我很高兴。"
+        ],
+        [
+          "Nous sommes ravis que",
+          "vous veniez.",
+          "你们来，我们非常高兴。"
+        ],
+        [
+          "J'ai peur que",
+          "vous ayez froid.",
+          "我怕你们会冷。"
+        ],
+        [
+          "C'est dommage qu'",
+          "il fasse mauvais.",
+          "可惜天气不好。"
+        ],
+        [
+          "Je regrette que",
+          "tu ne puisses pas venir.",
+          "你来不了，我很遗憾。"
+        ],
+        [
+          "Ça m'étonne qu'",
+          "il ne sache pas.",
+          "他不知道，我很惊讶。"
+        ],
+        [
+          "Je suis triste que",
+          "tu partes.",
+          "你要走了，我很难过。"
+        ],
+        [
+          "Je suis ravi de",
+          "vous rencontrer.",
+          "很高兴认识您。（同一个主语）"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je suis ravie que vous veniez à mon mariage.",
+          "fa": "您来参加我的婚礼，我非常高兴。"
+        },
+        {
+          "fr": "Nous regrettons que tu ne sois pas avec nous.",
+          "fa": "你不能和我们在一起，我们很遗憾。"
+        },
+        {
+          "fr": "Ça m'étonne qu'elle ne sache pas la nouvelle.",
+          "fa": "她还不知道这个消息，我很惊讶。"
+        },
+        {
+          "fr": "J'ai peur que mes parents aient froid à Montréal.",
+          "fa": "我怕我父母在蒙特利尔会冷。"
+        },
+        {
+          "fr": "C'est dommage que vous ne puissiez pas rester.",
+          "fa": "您不能留下来，真可惜。"
+        },
+        {
+          "fr": "Je suis soulagée que tu sois là.",
+          "fa": "你在这儿，我就放心了。"
+        },
+        {
+          "fr": "Il est triste de quitter ses amis.",
+          "fa": "要离开朋友们，他很难过。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Je suis content que tu es là.",
+          "right": "Je suis content que tu sois là.",
+          "why": "表达情感 + que 后面要用虚拟式，即使中文动词没有任何变化。"
+        },
+        {
+          "wrong": "Nous sommes déçus que tu ne viendras pas.",
+          "right": "Nous sommes déçus que tu ne viennes pas.",
+          "why": "情感后面不能用将来时，要用虚拟式：que tu viennes。"
+        },
+        {
+          "wrong": "Je suis ravie que je vous rencontre.",
+          "right": "Je suis ravie de vous rencontrer.",
+          "why": "两部分主语相同时，用 de + 动词原形，不用 que。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je suis content que tu ___ avec nous ce soir.",
+          "answer": "sois",
+          "options": [
+            "sois",
+            "es",
+            "seras",
+            "être"
+          ],
+          "fa": "你今晚和我们在一起，我很高兴。",
+          "why": "être content que 后面用虚拟式：que tu sois。"
+        },
+        {
+          "type": "cloze",
+          "fr": "C'est dommage qu'il ___ si froid aujourd'hui.",
+          "answer": "fasse",
+          "options": [
+            "fait",
+            "fasse",
+            "fera",
+            "faire"
+          ],
+          "fa": "今天这么冷，真可惜。",
+          "why": "c'est dommage que 表达情感，所以用虚拟式：qu'il fasse。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ma mère a peur que les enfants ___ froid en hiver.",
+          "answer": "aient",
+          "options": [
+            "ont",
+            "auront",
+            "aient",
+            "avoir"
+          ],
+          "fa": "我妈妈怕孩子们冬天会冷。",
+          "why": "avoir peur que + 虚拟式；avoir 的 ils 虚拟式是 qu'ils aient。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous regrettons que vous ne ___ pas rester plus longtemps.",
+          "answer": "puissiez",
+          "options": [
+            "pouvez",
+            "pourrez",
+            "pouvoir",
+            "puissiez"
+          ],
+          "fa": "您不能多待一会儿，我们很遗憾。",
+          "why": "regretter que + 虚拟式；pouvoir → que vous puissiez。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Ça m'étonne que Léa ne ___ pas encore la nouvelle.",
+          "answer": "sache",
+          "options": [
+            "sache",
+            "sait",
+            "saura",
+            "savoir"
+          ],
+          "fa": "莱娅还不知道这个消息，我很惊讶。",
+          "why": "ça m'étonne que 表示惊讶，所以用虚拟式：qu'elle sache。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis déçu que mes amis ne ___ pas à la fête.",
+          "answer": "viennent",
+          "options": [
+            "viendront",
+            "viennent",
+            "venir",
+            "venus"
+          ],
+          "fa": "我的朋友们不来参加聚会，我很失望。",
+          "why": "être déçu que 后面用虚拟式，不用将来时：qu'ils viennent。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis ravi ___ vous rencontrer enfin.",
+          "answer": "de",
+          "options": [
+            "que",
+            "à",
+            "de",
+            "pour"
+          ],
+          "fa": "终于认识您了，我非常高兴。",
+          "why": "两个动词主语相同（je），所以用 de + 动词原形，不用 que。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "Je suis triste que tu pars.",
+            "Je suis triste que tu partes.",
+            "Je suis triste que tu partiras."
+          ],
+          "answer": 1,
+          "why": "表达情感（être triste que）之后必须用虚拟式：que tu partes。"
+        },
+        {
+          "type": "choice",
+          "q": "“我很高兴来到这里”（两个动词的主语都是“我”）：",
+          "options": [
+            "Je suis heureux que je sois ici.",
+            "Je suis heureux que je suis ici.",
+            "Je suis heureux d'être ici."
+          ],
+          "answer": 2,
+          "why": "主语相同时用 de + 动词原形：heureux d'être ici。"
+        },
+        {
+          "type": "order",
+          "fr": "Elle est ravie que nous venions.",
+          "fa": "我们要来，她非常高兴。"
+        },
+        {
+          "type": "order",
+          "fr": "C'est dommage qu'il pleuve aujourd'hui.",
+          "fa": "今天下雨，真可惜。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Indicatif ou subjonctif ? L'opinion, le doute et l'espoir",
+        "fa": "直陈式还是虚拟式？观点、怀疑和希望"
+      },
+      "explain": "**总规则：确定还是怀疑？**\n在 TEF 里，你要不断地发表观点、表示同意或提出怀疑。总规则很简单：如果你认为一件事是**真实的、确定的或很可能的**，que 后面的动词用**直陈式**（indicatif），也就是普通的时态（现在时、过去时、将来时）。如果你**怀疑**它、否定它，或者只觉得它“有可能”，就用**虚拟式**。比较：Je crois que Lina **a** raison. Je ne crois pas que Lina **ait** raison. 中文两句都用“是”（“我认为丽娜是对的 / 我不认为丽娜是对的”），动词不变；法语却要换形式，这一点要特别留意。\n\n**直陈式：肯定的观点和确信**\n这些句型后面用直陈式：je pense que、je crois que、je trouve que、je suis sûr(e) que、je suis certain(e) que、il est probable que，还有 **j'espère que**。\nJe pense que ce film **est** émouvant. Je suis certaine qu'elle **dit** la vérité. Il est probable que le vol **sera** annulé.\nespérer que 通常接**简单将来时**（futur），因为希望指向将来：J'espère que tu **viendras** bientôt nous voir. J'espère que tu **seras** heureux. J'espère qu'il **fera** beau demain.\n\n**虚拟式：否定的观点、怀疑和较小的可能**\n同样的观点动词一旦变成**否定**，就表示怀疑，要用虚拟式：je ne pense pas que、je ne crois pas que、je ne suis pas sûr(e) que。表示怀疑和较小可能的句型也一样：**je doute que**（我怀疑）、**il est possible que**（有可能）。\nJe ne pense pas que ce **soit** possible. Je doute qu'il **ait** le temps. Il est possible que nous **soyons** en retard.\n复习：être → qu'il soit、que nous soyons；avoir → qu'il ait；venir → qu'il vienne。\n\n**两个著名的陷阱**\n1. **espérer que** 虽然表示愿望，却用直陈式：J'espère que tu seras heureux，不是 que tu sois。但 souhaiter que 和 vouloir que 要用虚拟式。\n2. **il est probable que**（很可能）用直陈式，而 **il est possible que**（有可能）用虚拟式。\n中国学习者的常见错误：中文动词不分语式，所以很多人在 je ne pense pas que、je doute que 后面照样用直陈式（“Je ne pense pas que c'est vrai”）。另一类人刚学会虚拟式，就在 j'espère que 或肯定的 je pense que 后面也用虚拟式。两种都是错的：先判断“确定还是怀疑”，再选语式。",
+      "table": [
+        [
+          "Je pense que / Je crois que",
+          "c'est vrai.",
+          "直陈式"
+        ],
+        [
+          "Je suis sûr(e) / certain(e) que",
+          "elle dit la vérité.",
+          "直陈式"
+        ],
+        [
+          "Il est probable que",
+          "le vol sera annulé.",
+          "直陈式"
+        ],
+        [
+          "J'espère que",
+          "tu viendras.",
+          "直陈式（通常用简单将来时）"
+        ],
+        [
+          "Je ne pense pas que",
+          "ce soit vrai.",
+          "虚拟式"
+        ],
+        [
+          "Je ne crois pas que",
+          "Lina ait raison.",
+          "虚拟式"
+        ],
+        [
+          "Je doute",
+          "qu'il vienne.",
+          "虚拟式"
+        ],
+        [
+          "Il est possible que",
+          "nous soyons en retard.",
+          "虚拟式"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je crois que Lina a raison.",
+          "fa": "我认为丽娜是对的。"
+        },
+        {
+          "fr": "Je ne crois pas que Lina ait raison.",
+          "fa": "我不认为丽娜是对的。"
+        },
+        {
+          "fr": "Je suis sûre que mon frère dit la vérité.",
+          "fa": "我肯定我哥哥说的是实话。"
+        },
+        {
+          "fr": "J'espère que vous passerez de bonnes vacances.",
+          "fa": "祝您假期愉快。"
+        },
+        {
+          "fr": "Je doute que nous ayons le temps de tout visiter.",
+          "fa": "我怀疑我们没有时间把所有地方都参观完。"
+        },
+        {
+          "fr": "Il est possible que le vol soit annulé.",
+          "fa": "航班可能会被取消。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'espère qu'il fasse beau demain.",
+          "right": "J'espère qu'il fera beau demain.",
+          "why": "espérer que 后面用直陈式，通常是简单将来时，不用虚拟式。"
+        },
+        {
+          "wrong": "Je ne pense pas que c'est vrai.",
+          "right": "Je ne pense pas que ce soit vrai.",
+          "why": "观点动词变成否定时表示怀疑，要用虚拟式。"
+        },
+        {
+          "wrong": "Je pense qu'il soit malade.",
+          "right": "Je pense qu'il est malade.",
+          "why": "肯定的 je pense que 后面用直陈式。"
+        },
+        {
+          "wrong": "Il est possible que le vol est annulé.",
+          "right": "Il est possible que le vol soit annulé.",
+          "why": "il est possible que 表示较小的可能，要用虚拟式。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je pense que ce film ___ très émouvant.",
+          "answer": "est",
+          "options": [
+            "soit",
+            "être",
+            "sois",
+            "est"
+          ],
+          "fa": "我觉得这部电影很感人。",
+          "why": "肯定的 je pense que 后面用直陈式：est。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne pense pas que ce restaurant ___ ouvert le lundi.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "être",
+            "sois"
+          ],
+          "fa": "我不认为这家餐馆星期一开门。",
+          "why": "je ne pense pas que 表示怀疑，所以用虚拟式：soit。"
+        },
+        {
+          "type": "cloze",
+          "fr": "J'espère que tu ___ bientôt nous voir.",
+          "answer": "viendras",
+          "options": [
+            "viennes",
+            "viendras",
+            "venir",
+            "venu"
+          ],
+          "fa": "希望你很快来看我们。",
+          "why": "espérer que 后面用直陈式（这里是简单将来时），不用虚拟式。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je doute qu'il ___ le temps de nous aider.",
+          "answer": "ait",
+          "options": [
+            "a",
+            "aura",
+            "ait",
+            "avoir"
+          ],
+          "fa": "我怀疑他有没有时间帮我们。",
+          "why": "douter que 后面用虚拟式：qu'il ait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je suis certaine qu'elle ___ la vérité.",
+          "answer": "dit",
+          "options": [
+            "dise",
+            "dire",
+            "dites",
+            "dit"
+          ],
+          "fa": "我肯定她说的是实话。",
+          "why": "表示确信（être certain que）用直陈式：elle dit。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il est possible que nous ___ en retard.",
+          "answer": "soyons",
+          "options": [
+            "soyons",
+            "sommes",
+            "serons",
+            "être"
+          ],
+          "fa": "我们可能会迟到。",
+          "why": "il est possible que 后面用虚拟式：que nous soyons。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句是正确的？",
+          "options": [
+            "J'espère que tu sois heureux.",
+            "J'espère que tu seras heureux.",
+            "J'espère que tu être heureux."
+          ],
+          "answer": 1,
+          "why": "espérer que 永远用直陈式；这里用简单将来时：tu seras。"
+        },
+        {
+          "type": "choice",
+          "q": "把“Je crois qu'il a raison.”变成否定句：",
+          "options": [
+            "Je ne crois pas qu'il a raison.",
+            "Je ne crois pas qu'il aura raison.",
+            "Je ne crois pas qu'il ait raison."
+          ],
+          "answer": 2,
+          "why": "观点动词变成否定时表示怀疑，要用虚拟式：qu'il ait。"
+        },
+        {
+          "type": "order",
+          "fr": "Je ne pense pas que ce soit possible.",
+          "fa": "我不认为这是可能的。"
+        },
+        {
+          "type": "order",
+          "fr": "Je doute qu'elle ait le temps.",
+          "fa": "我怀疑她有没有时间。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Une grande nouvelle",
+      "fa": "一个大消息"
+    },
+    "context": "伟（Wei）住在蒙特利尔，刚刚收到一封重要的邮件。他的朋友梅拉妮（Mélanie）注意到他神色不对，就跟他聊了起来。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Wei, tu as l'air bizarre. Qu'est-ce qui se passe ?",
+        "fa": "伟，你看起来怪怪的。出什么事了？"
+      },
+      {
+        "s": "B",
+        "name": "Wei",
+        "fr": "Je viens de recevoir un courriel. On m'offre le poste d'ingénieur à Vancouver !",
+        "fa": "我刚收到一封邮件。他们给我温哥华的工程师职位！"
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Ce n'est pas vrai ! Je suis tellement contente pour toi ! Tu attendais cette réponse depuis des mois.",
+        "fa": "不会吧！我真替你高兴！这个答复你等了好几个月了。"
+      },
+      {
+        "s": "B",
+        "name": "Wei",
+        "fr": "Oui, je suis soulagé. Mais je suis aussi un peu angoissé. Il faut que je donne ma réponse avant vendredi.",
+        "fa": "是啊，我松了一口气。不过我也有点焦虑。我得在星期五之前给答复。"
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Et Camille, qu'est-ce qu'elle en pense ?",
+        "fa": "那卡米耶呢，她怎么想？"
+      },
+      {
+        "s": "B",
+        "name": "Wei",
+        "fr": "Elle est fière de moi, mais j'ai peur qu'elle refuse de quitter Montréal. Toute sa famille est ici.",
+        "fa": "她为我骄傲，但我怕她不愿意离开蒙特利尔。她全家都在这儿。"
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Tu crois qu'elle peut trouver du travail là-bas ?",
+        "fa": "你觉得她在那边能找到工作吗？"
+      },
+      {
+        "s": "B",
+        "name": "Wei",
+        "fr": "Je pense que oui, elle est infirmière. Mais je doute qu'elle soit heureuse loin de ses parents.",
+        "fa": "我想可以，她是护士。可是我怀疑她离开父母会不会开心。"
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Je comprends. En tout cas, je ne pense pas que tu puisses refuser une chance pareille.",
+        "fa": "我理解。不管怎样，我不认为你能拒绝这样的机会。"
+      },
+      {
+        "s": "B",
+        "name": "Wei",
+        "fr": "Tu as raison. C'est dommage que Vancouver soit si loin. Vous allez tous me manquer.",
+        "fa": "你说得对。可惜温哥华那么远。我会想你们所有人的。"
+      },
+      {
+        "s": "A",
+        "name": "Mélanie",
+        "fr": "Arrête, tu vas me faire pleurer ! J'espère que vous viendrez nous voir à Noël.",
+        "fa": "别说了，你要把我说哭了！希望你们圣诞节回来看我们。"
+      },
+      {
+        "s": "B",
+        "name": "Wei",
+        "fr": "Promis. Et si nous partons, je veux que tu viennes nous voir l'été prochain !",
+        "fa": "一定。而且如果我们走了，我希望你明年夏天来看我们！"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Quelle nouvelle Wei vient-il de recevoir ?",
+        "options": [
+          "Il a perdu son emploi.",
+          "On lui propose un poste à Vancouver.",
+          "Camille a trouvé un travail d'infirmière.",
+          "Il a réussi un examen."
+        ],
+        "answer": 1,
+        "why": "伟说：“On m'offre le poste d'ingénieur à Vancouver !”"
+      },
+      {
+        "q": "Comment Wei se sent-il ?",
+        "options": [
+          "À la fois soulagé et angoissé",
+          "Seulement heureux",
+          "Déçu et en colère",
+          "Complètement indifférent"
+        ],
+        "answer": 0,
+        "why": "“je suis soulagé. Mais je suis aussi un peu angoissé”：他同时有两种感受。"
+      },
+      {
+        "q": "De quoi Wei a-t-il peur ?",
+        "options": [
+          "Que le salaire soit trop bas",
+          "Que Mélanie soit fâchée contre lui",
+          "Que l'entreprise annule son offre",
+          "Que Camille refuse de quitter Montréal"
+        ],
+        "answer": 3,
+        "why": "伟说：“j'ai peur qu'elle refuse de quitter Montréal. Toute sa famille est ici”。"
+      },
+      {
+        "q": "Que pense Mélanie de cette offre d'emploi ?",
+        "options": [
+          "Wei doit la refuser pour rester près de ses amis.",
+          "Il faut attendre une meilleure offre.",
+          "C'est une chance qu'il faut accepter.",
+          "Elle n'est pas très intéressante."
+        ],
+        "answer": 2,
+        "why": "梅拉妮说：“je ne pense pas que tu puisses refuser une chance pareille”，意思是她认为他应该接受。"
+      },
+      {
+        "q": "Que comprend-on à la fin de la conversation ?",
+        "options": [
+          "Wei a déjà refusé le poste.",
+          "Wei va probablement accepter le poste.",
+          "Mélanie va déménager à Vancouver, elle aussi.",
+          "Camille a déjà trouvé un emploi à Vancouver."
+        ],
+        "answer": 1,
+        "why": "推断题：伟说“Tu as raison”“Vous allez tous me manquer”，还谈到明年夏天的见面；所以他倾向于去，虽然还没有正式答复。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Six mois au Québec : entre joie et doute",
+      "fa": "在魁北克的六个月：在快乐与怀疑之间"
+    },
+    "kind": "forum",
+    "fr": "Forum des nouveaux arrivants\nSujet : Six mois au Québec, et mon cœur fait des montagnes russes\n\nBonjour à tous,\n\nJe suis arrivée à Québec en septembre avec mon mari. Au début, j'étais ravie : la ville est magnifique et les gens sont accueillants. Mais depuis quelques semaines, mon humeur change tous les jours.\n\nLe matin, je suis fière de moi quand je comprends les nouvelles à la radio. Le soir, je suis déçue parce que je n'ai pas osé parler à mes collègues. J'ai peur qu'ils me trouvent froide, et je doute que mon français soit assez bon pour plaisanter avec eux.\n\nMon mari, lui, est sûr que tout ira bien. Ça l'étonne que je sois triste « sans raison ». Ma mère me manque, et j'ai honte de pleurer au téléphone avec elle.\n\nJe ne regrette pas notre décision, et je crois que nous avons fait le bon choix. Mais je ne pense pas que ce sentiment soit normal après six mois. Est-ce que d'autres personnes ont vécu la même chose ? J'espère que vous pourrez me rassurer.\n\nMerci d'avance pour vos réponses !\nMei",
+    "fa": "新移民论坛\n主题：来魁北克六个月，我的心像坐过山车\n\n大家好：\n\n我九月份和丈夫一起来到魁北克城。刚开始我非常高兴：城市很美，人们也很热情。但最近几个星期，我的心情每天都在变。\n\n早上，当我听懂电台新闻时，我为自己感到骄傲。晚上，我又很失望，因为我没敢和同事说话。我怕他们觉得我很冷淡，我也怀疑我的法语够不够好，能不能和他们开玩笑。\n\n我丈夫呢，他肯定一切都会好的。我“无缘无故”地难过，他觉得很奇怪。我想念妈妈，和她打电话时哭了，又觉得很不好意思。\n\n我不后悔我们的决定，我也相信我们做了正确的选择。但我不认为六个月后还有这种感觉是正常的。有没有人经历过同样的事？希望你们能让我安心一点。\n\n先谢谢大家的回复！\n梅",
+    "questions": [
+      {
+        "q": "Pourquoi Mei écrit-elle ce message ?",
+        "options": [
+          "Pour donner des conseils aux nouveaux arrivants",
+          "Pour savoir si d'autres ont vécu la même chose et être rassurée",
+          "Pour annoncer son retour en Chine",
+          "Pour critiquer ses collègues"
+        ],
+        "answer": 1,
+        "why": "作者的目的在文章结尾：“Est-ce que d'autres personnes ont vécu la même chose ? J'espère que vous pourrez me rassurer”。"
+      },
+      {
+        "q": "Qu'est-ce qui rend Mei fière ?",
+        "options": [
+          "Comprendre les nouvelles à la radio",
+          "Plaisanter avec ses collègues",
+          "Avoir trouvé un bon emploi",
+          "Parler au téléphone avec sa mère"
+        ],
+        "answer": 0,
+        "why": "她自己写道：“je suis fière de moi quand je comprends les nouvelles à la radio”。"
+      },
+      {
+        "q": "De quoi Mei doute-t-elle ?",
+        "options": [
+          "De l'amour de son mari",
+          "De la gentillesse des Québécois",
+          "De la décision de quitter son pays",
+          "De son niveau de français"
+        ],
+        "answer": 3,
+        "why": "“je doute que mon français soit assez bon”；关于移民的决定，她说的是“Je ne regrette pas notre décision”。"
+      },
+      {
+        "q": "Comment son mari réagit-il ?",
+        "options": [
+          "Il est aussi triste qu'elle.",
+          "Il veut rentrer au pays.",
+          "Il est optimiste et il s'étonne de sa tristesse.",
+          "Il est en colère contre elle."
+        ],
+        "answer": 2,
+        "why": "“est sûr que tout ira bien”（他很乐观）和“Ça l'étonne que je sois triste”（他对她的难过感到惊讶）。"
+      },
+      {
+        "q": "Que peut-on comprendre de la relation de Mei avec ses collègues ?",
+        "options": [
+          "Ses collègues refusent de lui parler.",
+          "Elle plaisante souvent avec eux.",
+          "Elle reste silencieuse par timidité, pas par froideur.",
+          "Elle ne les voit presque jamais."
+        ],
+        "answer": 2,
+        "why": "推断题：她“n'a pas osé parler”，又害怕“qu'ils me trouvent froide”；也就是说，她沉默是因为害羞和担心语言，而不是因为冷淡。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "惊讶和怀疑的语调",
+    "explain": "法语主要靠**整句的语调**来传达情感，而不是靠某个词的重音。\n\n**惊讶和不敢相信：**句末声音迅速上扬，最后一个音节拉长：Ah bon ? Ce n'est pas vrai !\n\n**怀疑：**句子说得慢一些，声音保持平稳，或者句末只稍微上扬，常常以停顿或“Euh”开头：Tu crois ? Je ne suis pas sûr.\n\n中国学习者要注意：法语没有声调，不要给每个音节加上中文的声调，那样句子会听起来一跳一跳的；但也不要把整句说得完全平板，否则会显得冷漠、无所谓。在口试中，用正确的语调表达你的反应；在听力中，这种语调也能告诉你说话人是同意、不确定还是很惊讶。",
+    "examples": [
+      {
+        "fr": "Ah bon ?",
+        "fa": "惊讶：声音在 bon 上迅速升高。"
+      },
+      {
+        "fr": "Ce n'est pas vrai !",
+        "fa": "不敢相信：最后一个音节（vrai）又高又长。"
+      },
+      {
+        "fr": "Tu crois ?",
+        "fa": "怀疑：慢，声音柔和地、拖长地上扬。"
+      },
+      {
+        "fr": "Je ne suis pas sûr.",
+        "fa": "怀疑：平稳、轻声；句末声音不要降得太低。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "你的朋友朱莉（Julie）写信告诉你，她在蒙特利尔找到了工作，但必须离开自己的城市，她不确定这个决定对不对。请写一封回信（至少 80 词）：对这个消息作出反应，说出你的感受，并表达你的怀疑或希望。",
+    "minWords": 80,
+    "model": "Chère Julie,\n\nQuelle bonne nouvelle ! Je suis vraiment ravie pour toi : tu as enfin trouvé un emploi à Montréal ! Je sais que tu attendais ce moment depuis longtemps et je suis fière de toi.\n\nJe comprends ton angoisse : quitter sa ville, ce n'est pas facile. Mais je ne pense pas que tu fasses une erreur. Je suis certaine que tu te feras vite des amis, et je doute que tu regrettes ton choix dans six mois !\n\nC'est dommage que nous habitions si loin l'une de l'autre. Tu vas me manquer. J'espère que je pourrai venir te voir au printemps.\n\nJe t'embrasse,\nJing",
+    "checklist": [
+      "对消息作出了反应（Quelle bonne nouvelle ! / Je suis ravie ...）",
+      "至少表达了两种不同的情感",
+      "在情感和怀疑之后用了虚拟式（je ne pense pas que tu fasses ...）",
+      "在 j'espère que 和 je suis certaine que 后面用了直陈式"
+    ]
+  },
+  "speaking": {
+    "prompt": "你的朋友打电话告诉你，他的法语考试考得很好，但他妹妹没通过。请作出反应：说出你的高兴、遗憾和希望（用 tu）。",
+    "model": "Ce n'est pas vrai ! Tu as réussi ? Je suis tellement content pour toi ! Je savais que tu étais prêt, mais ça me fait vraiment plaisir. Tu dois être soulagé, non ? Mais c'est dommage que ta sœur ne puisse pas fêter ça avec toi. Elle doit être très déçue. Dis-lui de ne pas s'inquiéter : je suis sûr qu'elle réussira la prochaine fois. Je ne pense pas que son niveau soit le problème, c'était seulement le stress. J'espère que vous allez quand même sortir ce soir !",
+    "hints": [
+      "Ce n'est pas vrai !",
+      "Je suis content(e) pour toi !",
+      "C'est dommage que ...",
+      "Je suis sûr(e) que ...",
+      "J'espère que ..."
+    ]
+  },
+  "tefTip": "在 TEF Canada 听力部分（例如街头采访），你要听出说话人是同意、反对还是犹豫。注意听 je doute que、je ne pense pas que、je suis sûr que 这类表达，也要注意语调。在写作和口语中，一个正确的“je ne pense pas que + 虚拟式”能显示你掌握了动词的语式。"
+}

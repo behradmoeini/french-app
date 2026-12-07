@@ -1,0 +1,998 @@
+{
+  "id": "a1-12",
+  "level": "A1",
+  "order": 12,
+  "emoji": "⛅",
+  "title": {
+    "fr": "Météo et voyages",
+    "fa": "天气与旅行",
+    "en": "Weather and travel"
+  },
+  "goals": [
+    "能谈论天气和季节（il fait froid、il neige）",
+    "能说出要去哪个城市、哪个国家，以及自己来自哪里（à、en、au、aux 和 venir de）",
+    "能介绍自己的旅行和假期计划"
+  ],
+  "vocab": [
+    {
+      "fr": "le temps",
+      "fa": "天气；时间",
+      "en": "weather; time",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quel temps fait-il à Montréal ?",
+        "fa": "蒙特利尔天气怎么样？"
+      },
+      "note": "一词两义：“天气”和“时间”。词尾 ps 不发音，em 是鼻化元音。"
+    },
+    {
+      "fr": "la météo",
+      "fa": "天气预报",
+      "en": "weather forecast",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je regarde la météo le matin.",
+        "fa": "我早上看天气预报。"
+      }
+    },
+    {
+      "fr": "le soleil",
+      "fa": "太阳；阳光",
+      "en": "sun",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a du soleil aujourd'hui.",
+        "fa": "今天有太阳（今天晴天）。"
+      },
+      "note": "eil 读作“诶伊”，整个词近似“索累伊”，词尾 l 不单独发音。"
+    },
+    {
+      "fr": "la pluie",
+      "fa": "雨",
+      "en": "rain",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je n'aime pas la pluie.",
+        "fa": "我不喜欢下雨。"
+      },
+      "note": "动词说法：il pleut = 下雨。la pluie 是名词“雨”。"
+    },
+    {
+      "fr": "la neige",
+      "fa": "雪",
+      "en": "snow",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a beaucoup de neige en janvier.",
+        "fa": "一月雪很多。"
+      },
+      "note": "动词说法：il neige = 下雪。"
+    },
+    {
+      "fr": "le vent",
+      "fa": "风",
+      "en": "wind",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a beaucoup de vent ce matin.",
+        "fa": "今天早上风很大。"
+      },
+      "note": "en 是鼻化元音，词尾 t 不发音。"
+    },
+    {
+      "fr": "le nuage",
+      "fa": "云",
+      "en": "cloud",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il y a des nuages, mais il fait chaud.",
+        "fa": "有云，但是天气很热。"
+      }
+    },
+    {
+      "fr": "le degré",
+      "fa": "度（温度）",
+      "en": "degree",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il fait moins vingt degrés à Montréal !",
+        "fa": "蒙特利尔零下二十度！"
+      },
+      "note": "加拿大用摄氏度，和中国一样。moins = 零下（“减”）。"
+    },
+    {
+      "fr": "chaud",
+      "fa": "热的；暖和的",
+      "en": "hot; warm",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il fait très chaud en juillet.",
+        "fa": "七月天气非常热。"
+      },
+      "note": "词尾 d 不发音。阴性：chaude。“我很热”要说 J'ai chaud，用 avoir。"
+    },
+    {
+      "fr": "froid",
+      "fa": "冷的",
+      "en": "cold",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il fait froid, je prends mon manteau.",
+        "fa": "天冷，我拿上大衣。"
+      },
+      "note": "词尾 d 不发音。“我冷”= J'ai froid，不能照中文说成 Je suis froid。"
+    },
+    {
+      "fr": "la saison",
+      "fa": "季节",
+      "en": "season",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Il y a quatre saisons au Canada.",
+        "fa": "加拿大有四个季节。"
+      },
+      "note": "两个元音之间的 s 读 [z]：sai-zon，on 是鼻化元音。"
+    },
+    {
+      "fr": "le printemps",
+      "fa": "春天",
+      "en": "spring",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Au printemps, il pleut beaucoup.",
+        "fa": "春天常下雨。"
+      },
+      "note": "唯一用 au 的季节：au printemps。其他三个用 en：en été、en automne、en hiver。"
+    },
+    {
+      "fr": "l'été",
+      "fa": "夏天",
+      "en": "summer",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "En été, nous allons à la plage.",
+        "fa": "夏天我们去海滩。"
+      }
+    },
+    {
+      "fr": "l'automne",
+      "fa": "秋天",
+      "en": "autumn; fall",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "En automne, les arbres sont rouges.",
+        "fa": "秋天树叶是红的。"
+      },
+      "note": "m 不发音，读作 [otɔn]。"
+    },
+    {
+      "fr": "l'hiver",
+      "fa": "冬天",
+      "en": "winter",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'hiver est très froid au Québec.",
+        "fa": "魁北克的冬天非常冷。"
+      },
+      "note": "h 不发音，词尾 r 要发音：[ivɛʁ]。"
+    },
+    {
+      "fr": "les vacances",
+      "fa": "假期；度假",
+      "en": "holidays; vacation",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je vais prendre des vacances en août.",
+        "fa": "我八月要去度假。"
+      },
+      "note": "永远用复数。en vacances = 在度假。"
+    },
+    {
+      "fr": "le voyage",
+      "fa": "旅行",
+      "en": "trip; journey",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Nous faisons un voyage au Mexique.",
+        "fa": "我们去墨西哥旅行。"
+      },
+      "note": "以 -age 结尾的词大多是阳性。Bon voyage ! = 一路顺风！"
+    },
+    {
+      "fr": "voyager",
+      "fa": "旅行（动词）",
+      "en": "to travel",
+      "pos": "v",
+      "ex": {
+        "fr": "J'adore voyager en train.",
+        "fa": "我特别喜欢坐火车旅行。"
+      },
+      "note": "nous 的形式要加 e：nous voyageons（和 manger 一样），保持 g 读软音。"
+    },
+    {
+      "fr": "partir",
+      "fa": "出发；离开",
+      "en": "to leave",
+      "pos": "v",
+      "ex": {
+        "fr": "Le train part à huit heures.",
+        "fa": "火车八点出发。"
+      },
+      "note": "不规则，和 sortir 同类：je pars, tu pars, il part, nous partons, vous partez, ils partent。"
+    },
+    {
+      "fr": "venir",
+      "fa": "来",
+      "en": "to come",
+      "pos": "v",
+      "ex": {
+        "fr": "Tu viens avec nous au cinéma ?",
+        "fa": "你跟我们一起去看电影吗？"
+      },
+      "note": "不规则：je viens, tu viens, il vient, nous venons, vous venez, ils viennent。"
+    },
+    {
+      "fr": "l'avion",
+      "fa": "飞机",
+      "en": "plane",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "L'avion pour Toronto part à midi.",
+        "fa": "去多伦多的飞机中午起飞。"
+      },
+      "note": "en avion = 坐飞机。"
+    },
+    {
+      "fr": "la valise",
+      "fa": "行李箱",
+      "en": "suitcase",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je vais faire ma valise ce soir.",
+        "fa": "我今晚要收拾行李。"
+      },
+      "note": "faire sa valise = 收拾行李。两个元音之间的 s 读 [z]。"
+    },
+    {
+      "fr": "les États-Unis",
+      "fa": "美国",
+      "en": "the United States",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon frère habite aux États-Unis.",
+        "fa": "我哥哥住在美国。"
+      },
+      "note": "法语里是复数，所以说 aux États-Unis、des États-Unis。连读时两个 s 都读 [z]。"
+    },
+    {
+      "fr": "le Mexique",
+      "fa": "墨西哥",
+      "en": "Mexico",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "En hiver, ils vont au Mexique.",
+        "fa": "冬天他们去墨西哥。"
+      },
+      "note": "虽然以 e 结尾，却是阳性（例外）：au Mexique。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Quel temps fait-il aujourd'hui ?",
+      "fa": "今天天气怎么样？",
+      "en": "What's the weather like today?"
+    },
+    {
+      "fr": "Il fait beau et chaud.",
+      "fa": "天气晴朗又暖和。",
+      "en": "The weather is nice and warm."
+    },
+    {
+      "fr": "Il fait très froid en hiver.",
+      "fa": "冬天非常冷。",
+      "en": "It's very cold in winter."
+    },
+    {
+      "fr": "Il neige beaucoup en janvier.",
+      "fa": "一月经常下雪。",
+      "en": "It snows a lot in January."
+    },
+    {
+      "fr": "Il pleut, prends ton parapluie !",
+      "fa": "下雨了，带上你的伞！",
+      "en": "It's raining, take your umbrella!"
+    },
+    {
+      "fr": "Je viens de Chine.",
+      "fa": "我来自中国。",
+      "en": "I come from China."
+    },
+    {
+      "fr": "Nous allons au Mexique en février.",
+      "fa": "我们二月去墨西哥。",
+      "en": "We're going to Mexico in February."
+    },
+    {
+      "fr": "Je pars en vacances demain.",
+      "fa": "我明天去度假。",
+      "en": "I'm leaving on holiday tomorrow."
+    },
+    {
+      "fr": "Tu viens de quel pays ?",
+      "fa": "你是哪个国家的？",
+      "en": "Which country do you come from?"
+    },
+    {
+      "fr": "Je vais à Toronto en train.",
+      "fa": "我坐火车去多伦多。",
+      "en": "I'm going to Toronto by train."
+    },
+    {
+      "fr": "Bon voyage et bonnes vacances !",
+      "fa": "一路顺风，假期愉快！",
+      "en": "Have a good trip and a nice holiday!"
+    },
+    {
+      "fr": "Il fait moins dix degrés.",
+      "fa": "零下十度。",
+      "en": "It's minus ten degrees."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Quel temps fait-il ?",
+        "fa": "说天气：il fait、il y a、il pleut"
+      },
+      "explain": "**没有主人的 il**\n法语谈天气时，总是用 **il** 开头。这个 il 不指任何人或东西（就像英语 It's cold 里的 it），而且不能省略。中文说“天气很冷”，但逐字翻成 Le temps est froid 在法语里很不自然。法语有三种基本结构，下一张卡片会讲：**il fait** + 形容词、**il y a** + 名词，以及两个专门的动词 **il pleut** 和 **il neige**。问天气就说：**Quel temps fait-il ?** 回答：Il fait beau. Il fait froid. Il y a du vent. Il neige.\n\n**三种结构**\n1）**Il fait** + 形容词或数字：Il fait **beau**（天气好）、Il fait **mauvais**（天气不好）、Il fait **chaud**、Il fait **froid**、Il fait vingt degrés、Il fait moins cinq（零下五度）。\n2）**Il y a** + du / de la / des + 名词：Il y a **du** soleil、**du** vent（阳性）、**de la** neige（阴性）、**des** nuages（复数），和咖啡馆那一课的部分冠词规则一样。\n3）天气专用动词：**Il pleut**（下雨；原形 pleuvoir）和 **Il neige**（下雪；原形 neiger）。这两个动词只和 il 一起用。la pluie 和 la neige 是名词，不是动词。\n\n**否定、将来和季节**\n否定照常套在变位动词两边：Il **ne** fait **pas** froid. Il **ne** pleut **pas**.\n预报明天的天气用最近将来时 il **va** + 动词原形：Il va **faire** beau、Il va **pleuvoir**、Il va **neiger**。va 后面不能放 fait 或 pleut，只能放原形。\n季节：**en** été、**en** automne、**en** hiver，但 **au** printemps。记法：été、automne、hiver 都以元音开头，用 en；printemps 以辅音开头，用 au。\n\n**中国学生的常见错误**\n第一，把“天气很冷”直译成 Le temps est très froid 或 Il est froid，正确的是 **Il fait froid**。第二，把天气和自己的感觉混在一起。中文“我很冷”是“主语 + 很 + 形容词”，于是很多人说 Je suis froid，这句话的意思其实是“我是个冷漠的人”！身体的冷热要用 **avoir**：**J'ai froid**（我冷）、**J'ai chaud**（我热）。同样，Il a froid 是“他觉得冷”，不是“天气冷”。第三，中文动词不变化，容易说成 Il va pleut，va 后面一定要用原形 pleuvoir。",
+      "table": [
+        [
+          "Il fait beau.",
+          "天气好。"
+        ],
+        [
+          "Il fait mauvais.",
+          "天气不好。"
+        ],
+        [
+          "Il fait chaud / froid.",
+          "天热 / 天冷。"
+        ],
+        [
+          "Il fait moins cinq.",
+          "零下五度。"
+        ],
+        [
+          "Il y a du soleil.",
+          "有太阳（晴天）。"
+        ],
+        [
+          "Il y a du vent.",
+          "刮风。"
+        ],
+        [
+          "Il y a des nuages.",
+          "有云（多云）。"
+        ],
+        [
+          "Il y a de la neige.",
+          "有雪。"
+        ],
+        [
+          "Il pleut.",
+          "下雨。"
+        ],
+        [
+          "Il neige.",
+          "下雪。"
+        ],
+        [
+          "Il ne fait pas froid.",
+          "天不冷。"
+        ],
+        [
+          "Il va faire beau. / Il va pleuvoir.",
+          "天气会变好。/ 要下雨了。"
+        ],
+        [
+          "en été · en automne · en hiver",
+          "在夏天 · 在秋天 · 在冬天"
+        ],
+        [
+          "au printemps",
+          "在春天"
+        ],
+        [
+          "J'ai froid. / J'ai chaud.",
+          "我冷。/ 我热。"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Aujourd'hui, il fait beau et il y a du soleil.",
+          "fa": "今天天气很好，有太阳。"
+        },
+        {
+          "fr": "Il y a des nuages et du vent.",
+          "fa": "多云，还刮风。"
+        },
+        {
+          "fr": "En hiver, il neige et il fait très froid.",
+          "fa": "冬天下雪，非常冷。"
+        },
+        {
+          "fr": "Au printemps, il fait beau à Montréal.",
+          "fa": "春天蒙特利尔天气很好。"
+        },
+        {
+          "fr": "Il ne pleut pas aujourd'hui.",
+          "fa": "今天不下雨。"
+        },
+        {
+          "fr": "Demain, il va pleuvoir.",
+          "fa": "明天要下雨。"
+        },
+        {
+          "fr": "Il fait moins quinze, mais je n'ai pas froid.",
+          "fa": "零下十五度，但我不冷。"
+        },
+        {
+          "fr": "Quel temps fait-il à Québec ?",
+          "fa": "魁北克市天气怎么样？"
+        }
+      ],
+      "drills": [
+        {
+          "type": "choice",
+          "q": "“天气冷”用法语怎么说？",
+          "options": [
+            "Il fait froid.",
+            "Il a froid.",
+            "Il est froid."
+          ],
+          "answer": 0,
+          "why": "说天气用 il fait + 形容词；Il a froid 的意思是“他觉得冷”。"
+        },
+        {
+          "type": "choice",
+          "q": "“我冷”用法语怎么说？",
+          "options": [
+            "Je suis froid.",
+            "Je fais froid.",
+            "J'ai froid."
+          ],
+          "answer": 2,
+          "why": "身体觉得冷或热要用 avoir：j'ai froid、j'ai chaud。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Regarde, il ___ ! Prends ton parapluie.",
+          "answer": "pleut",
+          "options": [
+            "pleut",
+            "pluie",
+            "pleuvoir",
+            "fait"
+          ],
+          "fa": "你看，下雨了！带上你的伞。",
+          "why": "“下雨”用专用动词 il pleut；la pluie 是名词，pleuvoir 是原形。"
+        },
+        {
+          "type": "cloze",
+          "fr": "En hiver, il ___ beaucoup à Québec.",
+          "answer": "neige",
+          "options": [
+            "neige",
+            "neiger",
+            "fait",
+            "froid"
+          ],
+          "fa": "魁北克市冬天经常下雪。",
+          "why": "“下雪”要用变位形式 il neige，不用原形 neiger。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a ___ nuages ce matin.",
+          "answer": "des",
+          "options": [
+            "des",
+            "du",
+            "de la",
+            "un"
+          ],
+          "fa": "今天早上多云。",
+          "why": "il y a 后面接复数名词用 des：des nuages。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Demain, il va ___ beau.",
+          "answer": "faire",
+          "options": [
+            "faire",
+            "fait",
+            "fais",
+            "font"
+          ],
+          "fa": "明天天气会很好。",
+          "why": "最近将来时里 va 后面接动词原形：il va faire beau。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ printemps, il pleut beaucoup.",
+          "answer": "Au",
+          "options": [
+            "Au",
+            "En",
+            "À",
+            "Dans"
+          ],
+          "fa": "春天常下雨。",
+          "why": "printemps 是唯一用 au 的季节，其他三个季节用 en。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个是正确的？",
+          "options": [
+            "au hiver",
+            "dans hiver",
+            "en hiver"
+          ],
+          "answer": 2,
+          "why": "été、automne 和 hiver 前面用 en：en hiver。"
+        },
+        {
+          "type": "order",
+          "fr": "Il ne fait pas froid aujourd'hui.",
+          "fa": "今天不冷。"
+        },
+        {
+          "type": "order",
+          "fr": "Demain, il va neiger à Montréal.",
+          "fa": "明天蒙特利尔要下雪。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Le temps est froid.",
+          "right": "Il fait froid.",
+          "why": "说天气法语用 il fait + 形容词，不能把“天气很冷”逐字翻译。"
+        },
+        {
+          "wrong": "Je suis froid.",
+          "right": "J'ai froid.",
+          "why": "中文“我很冷”是形容词谓语，但法语表达身体冷热要用 avoir。"
+        },
+        {
+          "wrong": "Demain, il va pleut.",
+          "right": "Demain, il va pleuvoir.",
+          "why": "最近将来时里 va 后面只能用原形：pleuvoir。"
+        },
+        {
+          "wrong": "En printemps, il pleut.",
+          "right": "Au printemps, il pleut.",
+          "why": "printemps 是唯一用 au 的季节。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "À, en, au, aux ; venir de",
+        "fa": "城市和国家：à、en、au、aux 和 venir de"
+      },
+      "explain": "**法语的“在”和“去”**\n中文说“在中国”“在加拿大”“在蒙特利尔”，介词永远是“在”；“去”也一样简单。法语的介词却取决于地点的类型：是城市还是国家？国家是阳性、阴性还是复数？好消息是：同一个介词既表示“在”，也表示“到、去”：J'habite **au** Canada（我住在加拿大），Je vais **au** Canada（我去加拿大）。所以和 habiter、travailler、aller、voyager 一起用时，规则完全一样。\n\n**完整规则**\n**à** + 城市：à Montréal、à Vancouver、à Pékin\n**en** + 阴性国家（大多以 e 结尾；le Mexique 是例外）：en France、en Chine\n**en** + 以元音开头的阳性国家：en Équateur（厄瓜多尔）\n**au** + 阳性国家：au Canada、au Japon、au Mexique\n**aux** + 复数国家：aux États-Unis\n加拿大的省也是同样的逻辑：**au** Québec（阳性），**en** Ontario（元音开头）。要知道一个国家的性别，就要连冠词一起记：le Canada、la France、la Chine、les États-Unis。\n\n**venir de：“来自”**\n说“来自哪里”用动词 **venir**（来）+ **de**，相当于中文的“来自”。venir 的变位：je viens、tu viens、il vient、nous venons、vous venez、ils viennent。de 也会像 à 一样变化：\n城市：Je viens **de** Shanghai.\n阴性国家：Je viens **de** Chine（不加冠词）。\n元音开头的国家：de 省音成 **d'**：Il vient **d'**Équateur.\n阳性国家：de + le = **du**：Il vient **du** Canada.\n复数国家：de + les = **des**：Il vient **des** États-Unis.\n\n**中国学生的常见错误**\n中文只有一个“在”，所以很多人什么都用 à，或者干脆不用介词：J'habite à Canada、J'habite Canada。说国家名之前，先在脑子里想好它的冠词：le Canada → au，la France / la Chine → en，les États-Unis → aux。第二个错误是 Je viens de le Canada：de + le 必须合成 du。第三个错误是 Je viens de la Chine：venir 后面接阴性国家或元音开头的国家时，不加冠词，直接说 de Chine、d'Équateur。另外别忘了 venir 要变位：不是 Je venir de Chine，而是 Je viens de Chine。\n\n**一组完整的例句**\nJe viens de Chine, mais j'habite au Canada, à Montréal. Ma sœur travaille aux États-Unis. Mes parents habitent à Pékin. Cet été, nous allons en France. Mon ami vient du Mexique. 注意每个地点前的介词各不相同。",
+      "table": [
+        [
+          "地点",
+          "在 / 去",
+          "来自（venir de）"
+        ],
+        [
+          "à + 城市",
+          "à Montréal",
+          "de Montréal"
+        ],
+        [
+          "en + 阴性国家",
+          "en France",
+          "de France"
+        ],
+        [
+          "en + 元音开头的阳性国家",
+          "en Équateur",
+          "d'Équateur"
+        ],
+        [
+          "au + 阳性国家",
+          "au Canada",
+          "du Canada"
+        ],
+        [
+          "aux + 复数国家",
+          "aux États-Unis",
+          "des États-Unis"
+        ],
+        [
+          "au + 阳性的省",
+          "au Québec",
+          "du Québec"
+        ],
+        [
+          "en + 元音开头的省",
+          "en Ontario",
+          "d'Ontario"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je viens de Chine et j'habite au Canada.",
+          "fa": "我来自中国，住在加拿大。"
+        },
+        {
+          "fr": "Mes parents habitent à Canton, en Chine.",
+          "fa": "我父母住在中国广州。"
+        },
+        {
+          "fr": "Nous allons à Vancouver en avion.",
+          "fa": "我们坐飞机去温哥华。"
+        },
+        {
+          "fr": "En mars, nous allons aux États-Unis.",
+          "fa": "三月我们去美国。"
+        },
+        {
+          "fr": "Elle vient du Mexique, mais elle travaille en France.",
+          "fa": "她来自墨西哥，但在法国工作。"
+        },
+        {
+          "fr": "Il vient des États-Unis.",
+          "fa": "他来自美国。"
+        },
+        {
+          "fr": "Vous venez de France ?",
+          "fa": "您是从法国来的吗？"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "J'habite ___ Canada.",
+          "answer": "au",
+          "options": [
+            "au",
+            "en",
+            "à",
+            "aux"
+          ],
+          "fa": "我住在加拿大。",
+          "why": "Canada 是阳性国家，用 au。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous allons ___ France en juillet.",
+          "answer": "en",
+          "options": [
+            "en",
+            "au",
+            "à",
+            "aux"
+          ],
+          "fa": "我们七月去法国。",
+          "why": "France 是阴性国家，用 en。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mon frère travaille ___ États-Unis.",
+          "answer": "aux",
+          "options": [
+            "aux",
+            "au",
+            "en",
+            "à"
+          ],
+          "fa": "我哥哥在美国工作。",
+          "why": "États-Unis 是复数国家，用 aux。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Mes parents habitent ___ Chine.",
+          "answer": "en",
+          "options": [
+            "en",
+            "au",
+            "à",
+            "aux"
+          ],
+          "fa": "我父母住在中国。",
+          "why": "Chine 是阴性国家（la Chine），用 en。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle va ___ Vancouver en avion.",
+          "answer": "à",
+          "options": [
+            "à",
+            "en",
+            "au",
+            "aux"
+          ],
+          "fa": "她坐飞机去温哥华。",
+          "why": "城市前面永远用 à。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je viens ___ Canada.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de",
+            "des",
+            "de la"
+          ],
+          "fa": "我来自加拿大。",
+          "why": "venir 后面接阳性国家，de + le = du：du Canada。"
+        },
+        {
+          "type": "choice",
+          "q": "“我来自中国”用法语怎么说？",
+          "options": [
+            "Je viens de la Chine.",
+            "Je viens de Chine.",
+            "Je viens du Chine."
+          ],
+          "answer": 1,
+          "why": "venir 后面接阴性国家时只用 de，不加冠词：de Chine。"
+        },
+        {
+          "type": "choice",
+          "q": "哪句是正确的？",
+          "options": [
+            "Il vient des États-Unis.",
+            "Il vient du États-Unis.",
+            "Il vient d'États-Unis."
+          ],
+          "answer": 0,
+          "why": "États-Unis 是复数，venir 后面 de + les = des。"
+        },
+        {
+          "type": "order",
+          "fr": "Je viens de Chine et j'habite à Montréal.",
+          "fa": "我来自中国，住在蒙特利尔。"
+        },
+        {
+          "type": "order",
+          "fr": "Ma sœur habite aux États-Unis.",
+          "fa": "我姐姐住在美国。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'habite à Canada.",
+          "right": "J'habite au Canada.",
+          "why": "Canada 是阳性国家，用 au；à 只用于城市。"
+        },
+        {
+          "wrong": "Je viens de la Chine.",
+          "right": "Je viens de Chine.",
+          "why": "venir 后面接阴性国家，只用 de，不加冠词。"
+        },
+        {
+          "wrong": "Je vais en États-Unis.",
+          "right": "Je vais aux États-Unis.",
+          "why": "复数国家用 aux。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Moins vingt !",
+      "fa": "零下二十度！"
+    },
+    "context": "一月蒙特利尔一个寒冷的早晨。Lina 和同事 Marc 在公司门口聊天气和假期计划。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Il fait moins vingt aujourd'hui ! Tu as froid, Lina ?",
+        "fa": "今天零下二十度！你冷吗，Lina？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui, très froid ! À Canton, il ne neige pas.",
+        "fa": "对，非常冷！广州不下雪。"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Tu viens de Canton ? Quel temps fait-il à Canton en hiver ?",
+        "fa": "你是广州人？广州冬天天气怎么样？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Il fait dix degrés et il y a du soleil. Et toi, tu vas prendre des vacances ?",
+        "fa": "十度左右，有太阳。你呢，你要去度假吗？"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Oui ! En février, je pars au Mexique avec ma famille. Je veux aller à la plage !",
+        "fa": "要！二月我和家人去墨西哥。我想去海滩！"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Tu as de la chance ! Moi, je ne pars pas : je dois travailler.",
+        "fa": "你真幸运！我不走：我得上班。"
+      },
+      {
+        "s": "A",
+        "name": "Marc",
+        "fr": "Et en été, tu vas voyager ?",
+        "fa": "那夏天呢，你要去旅行吗？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Oui ! En juillet, je vais aux États-Unis : je vais visiter New York.",
+        "fa": "要！七月我去美国：我要去看看纽约。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "今天蒙特利尔多少度？",
+        "options": [
+          "零下10度",
+          "零下20度",
+          "零上20度"
+        ],
+        "answer": 1,
+        "why": "Marc 说“Il fait moins vingt”：moins 是零下，vingt 是二十。"
+      },
+      {
+        "q": "广州冬天天气怎么样？",
+        "options": [
+          "十度左右，有太阳",
+          "下雪，非常冷",
+          "下雨"
+        ],
+        "answer": 0,
+        "why": "Lina 说“Il fait dix degrés et il y a du soleil”。"
+      },
+      {
+        "q": "Marc 二月去哪里？",
+        "options": [
+          "美国",
+          "中国",
+          "墨西哥"
+        ],
+        "answer": 2,
+        "why": "Marc 说“En février, je pars au Mexique avec ma famille”。"
+      },
+      {
+        "q": "Lina 七月有什么计划？",
+        "options": [
+          "在蒙特利尔上班",
+          "去美国旅行",
+          "去墨西哥"
+        ],
+        "answer": 1,
+        "why": "Lina 说“En juillet, je vais aux États-Unis : je vais visiter New York”。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "La météo de la fin de semaine",
+      "fa": "周末天气预报"
+    },
+    "kind": "bulletin météo",
+    "fr": "Météo du samedi 18 janvier\n\nMontréal : il neige ce matin. Cet après-midi, il va faire moins douze degrés, avec beaucoup de vent.\nQuébec : il fait très froid, moins vingt degrés, mais il y a du soleil.\nToronto : il pleut et il fait deux degrés.\nVancouver : il y a des nuages, il fait huit degrés.\n\nDemain, il va neiger à Montréal et à Québec. Prenez un manteau chaud !",
+    "fa": "1月18日星期六天气预报\n\n蒙特利尔：今天上午下雪。下午气温零下十二度，风很大。\n魁北克市：非常冷，零下二十度，但是有太阳。\n多伦多：下雨，气温两度。\n温哥华：多云，八度。\n\n明天蒙特利尔和魁北克市要下雪。请穿上厚大衣！",
+    "questions": [
+      {
+        "q": "这篇文字是什么？",
+        "options": [
+          "天气预报",
+          "一次旅行的行程",
+          "冬装促销广告"
+        ],
+        "answer": 0,
+        "why": "标题是“Météo du samedi 18 janvier”，介绍了四个城市的天气。"
+      },
+      {
+        "q": "哪个城市最冷？",
+        "options": [
+          "蒙特利尔",
+          "魁北克市",
+          "多伦多"
+        ],
+        "answer": 1,
+        "why": "魁北克是“moins vingt degrés”；蒙特利尔是“moins douze”，多伦多是“deux degrés”。"
+      },
+      {
+        "q": "多伦多天气怎么样？",
+        "options": [
+          "下雪",
+          "晴天",
+          "下雨"
+        ],
+        "answer": 2,
+        "why": "原文说“Toronto : il pleut”，意思是下雨。"
+      },
+      {
+        "q": "明天蒙特利尔天气会怎样？",
+        "options": [
+          "下雪",
+          "下雨",
+          "晴天"
+        ],
+        "answer": 0,
+        "why": "“Demain, il va neiger à Montréal et à Québec”：il va neiger 意思是“要下雪”。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "法语的 r：在词的各个位置",
+    "explain": "注意：法语的 r /ʁ/ 和汉语拼音的 r（“日”“人”）完全不同，也不是英语卷舌的 r。拼音 r 是舌尖卷起，法语 r 却在喉咙深处发音：舌尖抵住下齿背，舌后部抬向软腭，轻轻摩擦，有点像拼音 h（“喝”）但声带要振动，轻柔、不打嘟噜。也千万不要把它发成 l：rue 和 lu 是两个词。\n\n**词首：** rue、rouge、regarder\n**两个元音之间：** Paris、arriver、américain\n**辅音后面：** train、froid、printemps、quatre。中间不要加元音：不要读成“特-汉”，t 和 r 要连在一起发。\n**词尾：** hiver、partir、soir、voir。要发出来，但短而轻，不要吞掉，也不要加“儿”化音。\n\n记住：以 -er 结尾的动词原形（voyager、neiger）词尾 r 不发音，但以 -ir 结尾的（partir、venir）r 要发音。",
+    "examples": [
+      {
+        "fr": "la rue / rouge",
+        "fa": "词首 r，喉音，不是拼音的 r，也不是 l"
+      },
+      {
+        "fr": "partir en train",
+        "fa": "partir 词尾的 r 和 train 里 t 后面的 r"
+      },
+      {
+        "fr": "quatre degrés",
+        "fa": "tr 和 gr 中间不加元音"
+      },
+      {
+        "fr": "En hiver, il fait très froid.",
+        "fa": "一句话里三个 r：hiver、très、froid"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给朋友写几句话：今天你所在城市的天气怎么样，你来自哪里，下一个假期去哪里。（4到5句）",
+    "minWords": 25,
+    "model": "Aujourd'hui, à Montréal, il fait froid et il neige. Je viens de Chine : à Canton, il fait beau en hiver. En juillet, je vais prendre des vacances. Je vais aller aux États-Unis en train. J'adore voyager !",
+    "checklist": [
+      "我用 il fait / il y a / il neige 描述了天气",
+      "城市前用了 à，国家前用了 en / au / aux",
+      "用 Je viens de / d' / du 说了自己来自哪里",
+      "用 je vais + 动词原形写了计划"
+    ]
+  },
+  "speaking": {
+    "prompt": "说说你来自哪里、现在住在哪里、今天天气怎么样，以及你喜欢哪个季节。",
+    "model": "Je viens de Chine et j'habite au Canada, à Montréal. Aujourd'hui, il fait froid et il y a du vent. J'adore l'été : il fait chaud et il y a du soleil.",
+    "hints": [
+      "Je viens de / d' ...",
+      "J'habite à ..., au / en ...",
+      "Aujourd'hui, il fait ..."
+    ]
+  },
+  "tefTip": "TEF Canada 听力里的简短广播（车站、机场、城市通知）只播放一遍。听旅行和天气类广播时，抓住三样东西：城市名、数字（尤其是 moins = 零下）和主要动词（il neige、il part、il arrive）。"
+}

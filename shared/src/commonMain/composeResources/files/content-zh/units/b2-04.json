@@ -1,0 +1,1075 @@
+{
+  "id": "b2-04",
+  "level": "B2",
+  "order": 4,
+  "emoji": "😔",
+  "title": {
+    "fr": "Regrets et reproches",
+    "fa": "遗憾与责备",
+    "en": "Regrets and reproaches"
+  },
+  "goals": [
+    "能表达对过去的遗憾，说出自己当时本该做或本可以做的事",
+    "能用 si + plus-que-parfait 和 conditionnel passé 谈论“没有发生的过去”，并委婉地责备别人",
+    "会用 futur antérieur，并能分清 j'aurais dû 和 j'aurai dû"
+  ],
+  "vocab": [
+    {
+      "fr": "le regret",
+      "fa": "遗憾；后悔",
+      "en": "regret",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mon seul regret est d'avoir arrêté mes études.",
+        "fa": "我唯一的遗憾是当初停止了学业。"
+      },
+      "note": "词尾的 t 不发音，读作 [ʁəɡʁɛ]。"
+    },
+    {
+      "fr": "un reproche",
+      "fa": "责备；埋怨",
+      "en": "reproach",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle m'a fait des reproches toute la soirée.",
+        "fa": "她整个晚上都在埋怨我。"
+      },
+      "note": "常和 faire 搭配：faire un reproche à quelqu'un（责备某人）。"
+    },
+    {
+      "fr": "le remords",
+      "fa": "悔恨；内疚",
+      "en": "remorse",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Il est rongé par le remords.",
+        "fa": "他被悔恨折磨着。"
+      },
+      "note": "单数也写成带 s 的 remords，词尾 ds 不发音，读作 [ʁəmɔʁ]。"
+    },
+    {
+      "fr": "la culpabilité",
+      "fa": "罪恶感；内疚",
+      "en": "guilt",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Un sentiment de culpabilité l'empêche de dormir.",
+        "fa": "一种内疚感让他（她）睡不着觉。"
+      },
+      "note": "形容词是 coupable：se sentir coupable（感到内疚）。"
+    },
+    {
+      "fr": "la rancune",
+      "fa": "怨恨；记仇",
+      "en": "grudge; resentment",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je ne lui garde aucune rancune.",
+        "fa": "我一点也不记恨他（她）。"
+      },
+      "note": "常用说法：garder rancune à quelqu'un（对某人怀恨在心）。"
+    },
+    {
+      "fr": "la nostalgie",
+      "fa": "怀旧；乡愁",
+      "en": "nostalgia",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle parle de son pays avec nostalgie.",
+        "fa": "她带着乡愁谈起自己的祖国。"
+      },
+      "note": "和英语 nostalgia 同源，“乡愁”也可以用它表达。"
+    },
+    {
+      "fr": "un échec",
+      "fa": "失败",
+      "en": "failure",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Cet échec m'a beaucoup appris.",
+        "fa": "这次失败让我学到了很多。"
+      },
+      "note": "读作 [eʃɛk]，词尾 c 要发音。复数 les échecs 还有“国际象棋”的意思。"
+    },
+    {
+      "fr": "une maladresse",
+      "fa": "笨拙；失言；冒失之举",
+      "en": "blunder; clumsiness",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Pardonne-moi cette maladresse, je ne voulais pas te blesser.",
+        "fa": "原谅我说话冒失，我不是故意伤害你的。"
+      },
+      "note": "例句里的 blesser 意思是“伤害；使受伤”，和英语 bless（祝福）毫无关系。"
+    },
+    {
+      "fr": "un dilemme",
+      "fa": "两难；进退两难的处境",
+      "en": "dilemma",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Rester ou partir : c'est un vrai dilemme.",
+        "fa": "留下还是离开：这真是个两难的选择。"
+      },
+      "note": "虽然以 e 结尾，却是阳性名词；注意要写两个 m。"
+    },
+    {
+      "fr": "une reconversion",
+      "fa": "转行；职业转型",
+      "en": "career change",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "À quarante ans, il a réussi sa reconversion.",
+        "fa": "他四十岁时成功转了行。"
+      }
+    },
+    {
+      "fr": "le recul",
+      "fa": "（时间或心理上的）距离；事后回看",
+      "en": "hindsight; distance",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Avec le recul, je comprends mieux mes parents.",
+        "fa": "事后回头看，我更理解我的父母了。"
+      },
+      "note": "avec le recul 相当于“事后看来；如今回头看”；prendre du recul 是“退一步冷静看问题”。"
+    },
+    {
+      "fr": "un sacrifice",
+      "fa": "牺牲",
+      "en": "sacrifice",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Mes parents ont fait beaucoup de sacrifices.",
+        "fa": "我的父母做出了很多牺牲。"
+      }
+    },
+    {
+      "fr": "reprocher",
+      "fa": "责备；怪（某人做了某事）",
+      "en": "to reproach; to blame for",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle me reproche de ne jamais téléphoner.",
+        "fa": "她怪我从来不打电话。"
+      },
+      "note": "结构：reprocher quelque chose à quelqu'un，或 reprocher à quelqu'un de + 不定式。注意“被责备的人”前面要用 à。"
+    },
+    {
+      "fr": "s'en vouloir",
+      "fa": "怪自己；自责",
+      "en": "to be angry with oneself",
+      "pos": "v",
+      "ex": {
+        "fr": "Je m'en veux de ne pas t'avoir écouté.",
+        "fa": "我很自责当初没听你的话。"
+      },
+      "note": "结构：s'en vouloir de + 不定式。复合过去时：je m'en suis voulu。"
+    },
+    {
+      "fr": "renoncer à",
+      "fa": "放弃",
+      "en": "to give up",
+      "pos": "v",
+      "ex": {
+        "fr": "Il a renoncé à son rêve de devenir médecin.",
+        "fa": "他放弃了当医生的梦想。"
+      }
+    },
+    {
+      "fr": "assumer",
+      "fa": "承担（责任）；坦然接受",
+      "en": "to take responsibility for",
+      "pos": "v",
+      "ex": {
+        "fr": "J'assume entièrement ma décision.",
+        "fa": "我对自己的决定负全部责任。"
+      },
+      "note": "英语假朋友：英语 assume（假设）在法语里是 supposer。"
+    },
+    {
+      "fr": "commettre",
+      "fa": "犯（错误、罪行）",
+      "en": "to commit; to make (a mistake)",
+      "pos": "v",
+      "ex": {
+        "fr": "Tout le monde commet des erreurs.",
+        "fa": "人人都会犯错。"
+      },
+      "note": "变位和 mettre 一样：j'ai commis une erreur。"
+    },
+    {
+      "fr": "gâcher",
+      "fa": "浪费；糟蹋；搞砸",
+      "en": "to waste; to spoil",
+      "pos": "v",
+      "ex": {
+        "fr": "Ne gâche pas cette chance.",
+        "fa": "别浪费这次机会。"
+      }
+    },
+    {
+      "fr": "négliger",
+      "fa": "忽视；疏忽",
+      "en": "to neglect",
+      "pos": "v",
+      "ex": {
+        "fr": "J'ai trop négligé ma santé.",
+        "fa": "我太不注意自己的健康了。"
+      }
+    },
+    {
+      "fr": "saisir",
+      "fa": "抓住；理解",
+      "en": "to seize; to grasp",
+      "pos": "v",
+      "ex": {
+        "fr": "Il faut savoir saisir sa chance.",
+        "fa": "要懂得抓住机会。"
+      },
+      "note": "saisir une occasion：抓住一个机会。"
+    },
+    {
+      "fr": "décevoir",
+      "fa": "使失望",
+      "en": "to disappoint",
+      "pos": "v",
+      "ex": {
+        "fr": "Je ne voulais pas décevoir mes parents.",
+        "fa": "我不想让父母失望。"
+      },
+      "note": "假朋友：意思是“使失望”，不是“欺骗”（欺骗是 tromper）。名词是 la déception（失望）。"
+    },
+    {
+      "fr": "se résigner à",
+      "fa": "无奈接受；只好（做某事）",
+      "en": "to resign oneself to",
+      "pos": "v",
+      "ex": {
+        "fr": "Elle s'est résignée à vendre la maison.",
+        "fa": "她只好无奈地卖掉了房子。"
+      },
+      "note": "英语 resign 表示“辞职”时，法语要说 démissionner。"
+    },
+    {
+      "fr": "mûrir",
+      "fa": "成熟；（果实）成熟",
+      "en": "to mature; to ripen",
+      "pos": "v",
+      "ex": {
+        "fr": "Cette épreuve m'a fait mûrir.",
+        "fa": "这次磨难让我成熟了。"
+      },
+      "note": "也可以用于水果，表示“熟了”。"
+    },
+    {
+      "fr": "s'obstiner",
+      "fa": "固执；执意（做某事）",
+      "en": "to persist stubbornly",
+      "pos": "v",
+      "ex": {
+        "fr": "Il s'obstine à refuser toute aide.",
+        "fa": "他执意拒绝任何帮助。"
+      },
+      "note": "结构：s'obstiner à + 不定式。"
+    },
+    {
+      "fr": "tirer une leçon de",
+      "fa": "从……中吸取教训",
+      "en": "to learn a lesson from",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai tiré une leçon de cette expérience.",
+        "fa": "我从这次经历中吸取了教训。"
+      }
+    },
+    {
+      "fr": "tourner la page",
+      "fa": "翻篇；向前看",
+      "en": "to turn the page; to move on",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il est temps de tourner la page.",
+        "fa": "是时候翻篇了。"
+      }
+    },
+    {
+      "fr": "sur un coup de tête",
+      "fa": "一时冲动地",
+      "en": "on impulse",
+      "pos": "expr",
+      "ex": {
+        "fr": "J'ai démissionné sur un coup de tête.",
+        "fa": "我一时冲动就辞职了。"
+      }
+    },
+    {
+      "fr": "si seulement",
+      "fa": "要是……就好了",
+      "en": "if only",
+      "pos": "expr",
+      "ex": {
+        "fr": "Si seulement j'avais su !",
+        "fa": "要是我早知道就好了！"
+      },
+      "note": "表达对过去的遗憾时，后面接 plus-que-parfait。"
+    },
+    {
+      "fr": "remettre à plus tard",
+      "fa": "推迟；拖延",
+      "en": "to put off",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je remets toujours cette décision à plus tard.",
+        "fa": "这个决定我总是一拖再拖。"
+      }
+    },
+    {
+      "fr": "amer",
+      "fa": "苦的；苦涩的；心酸的",
+      "en": "bitter",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il garde un souvenir amer de cette époque.",
+        "fa": "他对那段时期留有苦涩的回忆。"
+      },
+      "note": "阴性：amère。词尾 r 要发音。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "J'aurais dû t'écouter.",
+      "fa": "我本该听你的。",
+      "en": "I should have listened to you."
+    },
+    {
+      "fr": "Si j'avais su, je serais resté.",
+      "fa": "早知道的话，我就留下来了。",
+      "en": "If I had known, I would have stayed."
+    },
+    {
+      "fr": "Tu aurais pu me prévenir !",
+      "fa": "你本可以提前告诉我的！",
+      "en": "You could have warned me!"
+    },
+    {
+      "fr": "Je m'en veux terriblement.",
+      "fa": "我非常自责。",
+      "en": "I am terribly angry with myself."
+    },
+    {
+      "fr": "Il ne fallait pas partir si vite.",
+      "fa": "当时不该走得那么急。",
+      "en": "You shouldn't have left so quickly."
+    },
+    {
+      "fr": "À ta place, j'aurais refusé.",
+      "fa": "换作是你，我就拒绝了。",
+      "en": "In your place, I would have refused."
+    },
+    {
+      "fr": "Je regrette de ne pas avoir insisté.",
+      "fa": "我后悔当时没有坚持。",
+      "en": "I regret not having insisted."
+    },
+    {
+      "fr": "Ce qui est fait est fait.",
+      "fa": "木已成舟，事已至此。",
+      "en": "What's done is done."
+    },
+    {
+      "fr": "J'aurais mieux fait de me taire.",
+      "fa": "我当时还不如闭嘴。",
+      "en": "I would have done better to keep quiet."
+    },
+    {
+      "fr": "Tu n'aurais pas dû lui dire ça.",
+      "fa": "你不该跟他说那些话。",
+      "en": "You shouldn't have told him that."
+    },
+    {
+      "fr": "Avec le recul, c'était une erreur.",
+      "fa": "事后看来，那是个错误。",
+      "en": "With hindsight, it was a mistake."
+    },
+    {
+      "fr": "Quand tu auras fini, appelle-moi.",
+      "fa": "你做完以后给我打电话。",
+      "en": "When you have finished, call me."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "Le conditionnel passé et si + plus-que-parfait",
+        "fa": "条件式过去时与 si + 愈过去时"
+      },
+      "explain": "**没有发生的过去**\n谈遗憾、责备，或者说“要是当时……”，需要两样工具：conditionnel passé（条件式过去时）和 si + plus-que-parfait（愈过去时）。中文靠“本来”“早知道”“要是……就好了”这些词来表达，动词本身不变；法语却必须改变动词形式。**conditionnel passé** = avoir 或 être 的条件式现在时 + 过去分词：\navoir：j'aurais、tu aurais、il aurait、nous **aurions**、vous auriez、ils auraient\nêtre：je serais、tu serais、il **serait**、nous **serions**、vous seriez、ils seraient\n复合过去时里用 être 的动词（partir、venir、rester、arriver……）这里也用 être，并且过去分词要配合：je serais venu(e)、nous serions partis。\n\n**遗憾、责备、设身处地**\n**遗憾：** J'**aurais dû** étudier（我本该好好学习的，可是没有）。J'**aurais aimé** venir（我真想来的）。J'aurais voulu te le dire plus tôt（我本想早点告诉你）。\n**责备：** Tu **aurais pu** m'appeler !（你本可以给我打个电话啊！）Tu aurais dû me dire la vérité.\n**换位思考：** À ta place, j'**aurais accepté** ce poste（换作是你，我就接受这份工作了）。Sans ton aide, j'aurais abandonné.\ndû、pu、aimé 后面的第二个动词用不定式。注意区分：je devrais（应该，对现在或将来的建议）和 j'aurais dû（本该……，对过去的遗憾）。\n\n**si + plus-que-parfait**\n假设过去的情况与事实相反时，si 后面用 **plus-que-parfait**（avoir 或 être 的未完成过去时 + 过去分词），主句用 conditionnel passé：Si j'**avais su**, je **serais venu**. Si j'**avais fini** mes études, j'aurais trouvé un meilleur emploi. Nous **serions** restés plus longtemps si tu nous avais invités. 如果结果落在**现在**（常有 aujourd'hui 或 maintenant），主句用条件式现在时：Si mon frère avait étudié, il **serait** médecin aujourd'hui.\n\n**大陷阱：si 后面绝不用条件式**\n“Si j'aurais su”是出了名的错误，连法国人自己也常犯。中文“要是早知道，我就来了”两半句的动词都不变形，所以中国学生容易两边用同一个时态，或者干脆都用现在时。法语要求两个不同的时态：si 后面 → plus-que-parfait，主句 → conditionnel。比如：Si tu m'avais appelé, je serais venu te chercher.（要是你给我打了电话，我就去接你了。）第二个陷阱：不要混用 avoir 和 être：nous **serions** partis，但 nous **aurions** refusé。第三个：si 在 il、ils 前面省音成 s'（s'il n'avait pas neigé），在 elle 前面不省音。",
+      "table": [
+        [
+          "avoir au conditionnel",
+          "j'aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient",
+          "+ participe passé"
+        ],
+        [
+          "être au conditionnel",
+          "je serais, tu serais, il serait, nous serions, vous seriez, ils seraient",
+          "+ participe passé (accord)"
+        ],
+        [
+          "j'aurais dû + infinitif",
+          "遗憾：本该……",
+          "J'aurais dû t'écouter."
+        ],
+        [
+          "tu aurais pu + infinitif",
+          "责备：你本可以……",
+          "Tu aurais pu m'appeler."
+        ],
+        [
+          "si + plus-que-parfait",
+          "conditionnel passé",
+          "Si j'avais su, je serais venu."
+        ],
+        [
+          "si + plus-que-parfait",
+          "conditionnel présent（结果在现在）",
+          "Si j'avais accepté, je serais riche aujourd'hui."
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "J'aurais aimé faire des études de médecine.",
+          "fa": "我真希望当初学了医。"
+        },
+        {
+          "fr": "Tu aurais dû me dire la vérité.",
+          "fa": "你本该跟我说实话的。"
+        },
+        {
+          "fr": "Si nous étions partis plus tôt, nous n'aurions pas raté l'avion.",
+          "fa": "要是我们早点出发，就不会错过飞机了。"
+        },
+        {
+          "fr": "Si elle avait appris l'anglais, elle travaillerait à Toronto aujourd'hui.",
+          "fa": "要是她当初学了英语，现在就在多伦多工作了。"
+        },
+        {
+          "fr": "À ta place, j'aurais accepté ce poste.",
+          "fa": "换作是你，我就接受这个职位了。"
+        },
+        {
+          "fr": "Si j'avais fini mes études, j'aurais trouvé un meilleur emploi.",
+          "fa": "要是我当初完成了学业，就能找到更好的工作了。"
+        },
+        {
+          "fr": "Si nous avions écouté nos parents, nous n'aurions pas gâché cette occasion.",
+          "fa": "要是我们当初听了父母的话，就不会白白错过这个机会了。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Si tu aurais demandé, je t'aurais aidé.",
+          "right": "Si tu avais demandé, je t'aurais aidé.",
+          "why": "si 后面绝不用条件式；与过去事实相反的假设要用 plus-que-parfait。"
+        },
+        {
+          "wrong": "Nous aurions partis plus tôt.",
+          "right": "Nous serions partis plus tôt.",
+          "why": "partir 的复合时态用 être，所以条件式过去时是 serions partis。"
+        },
+        {
+          "wrong": "Je devrais étudier davantage l'an dernier.",
+          "right": "J'aurais dû étudier davantage l'an dernier.",
+          "why": "对过去的遗憾要用 j'aurais dû；je devrais 只用于现在和将来。中文“去年本该多学点”里的“本该”要靠法语的时态来表达。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Si j'avais su, je ___ plus tôt.",
+          "answer": "serais venu",
+          "options": [
+            "serais venu",
+            "suis venu",
+            "viendrai",
+            "étais venu"
+          ],
+          "fa": "早知道的话，我就早点来了。",
+          "why": "si + plus-que-parfait 之后，与过去事实相反的结果用 conditionnel passé：serais venu。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Si tu ___ ton travail plus tôt, tu aurais pu sortir.",
+          "answer": "avais fini",
+          "options": [
+            "avais fini",
+            "aurais fini",
+            "as fini",
+            "finirais"
+          ],
+          "fa": "要是你早点做完工作，你本来可以出去的。",
+          "why": "si 后面绝不用条件式；与过去事实相反的假设用 plus-que-parfait：avais fini。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Tu ___ me prévenir que tu serais en retard !",
+          "answer": "aurais pu",
+          "options": [
+            "aurais pu",
+            "aurait pu",
+            "aurai pu",
+            "auriez pu"
+          ],
+          "fa": "你本可以提前告诉我你会迟到的！",
+          "why": "责备用 conditionnel passé，主语是 tu，词尾是 -ais：tu aurais pu。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Nous ___ partis plus tôt s'il n'avait pas neigé.",
+          "answer": "serions",
+          "options": [
+            "serions",
+            "aurions",
+            "serons",
+            "étions"
+          ],
+          "fa": "要不是下雪，我们早就出发了。",
+          "why": "partir 用 être 变位，与事实相反的结果用 conditionnel passé：nous serions partis。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Si elle avait accepté ce poste à Toronto, elle ___ aujourd'hui directrice.",
+          "answer": "serait",
+          "options": [
+            "serait",
+            "serais",
+            "sera",
+            "était"
+          ],
+          "fa": "要是她当初接受了多伦多的那个职位，现在就是总监了。",
+          "why": "aujourd'hui 说明结果落在现在，所以用条件式现在时：elle serait。"
+        },
+        {
+          "type": "cloze",
+          "fr": "À votre place, nous ___ refusé cette offre.",
+          "answer": "aurions",
+          "options": [
+            "aurions",
+            "avions",
+            "aurons",
+            "serions"
+          ],
+          "fa": "换作是您，我们就拒绝这个报价了。",
+          "why": "à votre place 是一个不真实的假设；refuser 用 avoir 变位：nous aurions refusé。"
+        },
+        {
+          "type": "choice",
+          "q": "你想说“我本该多学点（可是没有）”。哪一句正确？",
+          "options": [
+            "Je devrais étudier davantage.",
+            "J'aurais dû étudier davantage.",
+            "Je dois étudier davantage."
+          ],
+          "answer": 1,
+          "why": "对过去没做的事表示遗憾用 j'aurais dû + 不定式；je devrais 是对现在或将来的建议。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句正确？",
+          "options": [
+            "Si j'aurais su, je ne serais pas venu.",
+            "Si j'avais su, je ne suis pas venu.",
+            "Si j'avais su, je ne serais pas venu."
+          ],
+          "answer": 2,
+          "why": "固定搭配是：si + plus-que-parfait，主句用 conditionnel passé；si 后面永远不用条件式。"
+        },
+        {
+          "type": "order",
+          "fr": "Tu aurais dû m'en parler avant.",
+          "fa": "你本该早点跟我说这件事的。"
+        },
+        {
+          "type": "order",
+          "fr": "Sans ton aide, j'aurais abandonné.",
+          "fa": "没有你的帮助，我早就放弃了。"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Le futur antérieur",
+        "fa": "先将来时"
+      },
+      "explain": "**构成与第一种用法**\n**futur antérieur**（先将来时）= avoir 或 être 的简单将来时 + 过去分词：\navoir：j'aurai、tu **auras**、il aura、nous **aurons**、vous aurez、ils auront\nêtre：je serai、tu seras、elle **sera**、nous serons、vous serez、ils seront\n第一种用法：将来某个动作**在另一个动作之前**完成，常用在 **quand**、**lorsque**、**dès que**（一……就……）和 **une fois que**（一旦……）后面：Quand tu **auras rempli** ton dossier, appelle-moi. Dès qu'elle **sera arrivée**, nous mangerons. Une fois que nous **aurons** vendu la maison, nous déménagerons.\n\n**期限与推测**\n第二种用法，**期限**：到将来某个时间点某事已经完成，常和 d'ici（到……为止）或 dans（……以后）连用：D'ici juin, nous aurons **déposé** notre dossier. Dans un an, j'aurai terminé mes études.\n第三种用法，**对过去的推测**：Il n'est pas là ; il **aura oublié**（他肯定是忘了）。Elle aura raté son autobus.\n助动词后面永远是过去分词（déposé、fini、oublié），不是不定式。用 être 时别忘了配合：elle sera arrivée、ils seront partis。\n\n**和中文、英语的区别**\n中文说“你做完了给我打电话”，用一个“了”就表示完成，不管是过去还是将来；英语在 when 后面用现在完成时（when you have finished）。法语谈将来时，quand、dès que 后面一定要用将来时态：Quand tu **auras fini**, appelle-moi. 千万不要照中文的“了”写成复合过去时 Quand tu as fini。如果两个动作同时发生，用简单将来时就够了：Quand tu arriveras, je t'appellerai。如果一个动作先完成，另一个才发生，就用 futur antérieur：Lorsque nous aurons trouvé un appartement, nous vous inviterons.（等我们找到了公寓，就请你们来做客。）\n\n**aurai 还是 aurais？**\nj'**aurai** dû 和 j'**aurais** dû 读音几乎一样，拼写只差一个 s。要看句子的意思：**遗憾、责备、与事实相反的假设** → 条件式过去时，词尾 -ais：J'aurais dû partir plus tôt. Si nous avions su, nous **serions** restés à Montréal. **到将来某时会完成的事** → 先将来时，词尾 -ai、-as、-a、-ons：J'aurai fini avant midi. 所以 nous serons partis（先将来时）和 nous serions partis（条件式过去时）不是一回事。",
+      "table": [
+        [
+          "avoir au futur",
+          "j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront",
+          "+ participe passé"
+        ],
+        [
+          "être au futur",
+          "je serai, tu seras, elle sera, nous serons, vous serez, ils seront",
+          "+ participe passé (accord)"
+        ],
+        [
+          "quand / dès que + futur antérieur",
+          "futur simple",
+          "Dès que j'aurai fini, je t'appellerai."
+        ],
+        [
+          "d'ici + date",
+          "futur antérieur",
+          "D'ici lundi, il aura répondu."
+        ],
+        [
+          "对过去的推测",
+          "futur antérieur",
+          "Elle aura raté son train."
+        ],
+        [
+          "futur antérieur ≠ conditionnel passé",
+          "j'aurai fini ≠ j'aurais dû",
+          "nous serons partis ≠ nous serions partis"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Quand vous aurez lu le contrat, nous en discuterons.",
+          "fa": "等您读完合同，我们再讨论。"
+        },
+        {
+          "fr": "Dans un an, j'aurai terminé mes études.",
+          "fa": "一年后，我就完成学业了。"
+        },
+        {
+          "fr": "Elle n'est pas encore là : elle aura raté son autobus.",
+          "fa": "她还没到：她肯定是错过公交车了。"
+        },
+        {
+          "fr": "Dès que j'aurai reçu la réponse, je te l'annoncerai.",
+          "fa": "我一收到答复就告诉你。"
+        },
+        {
+          "fr": "Une fois que tu auras pris du recul, tu comprendras.",
+          "fa": "等你退一步冷静下来，你就明白了。"
+        },
+        {
+          "fr": "Il n'a pas répondu : il aura mal compris le message.",
+          "fa": "他没回复：他大概是误会了这条消息。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Quand tu as fini, appelle-moi.",
+          "right": "Quand tu auras fini, appelle-moi.",
+          "why": "“做完”发生在将来、在打电话之前，所以 quand 后面要用先将来时；中文的“了”不等于法语的过去时。"
+        },
+        {
+          "wrong": "D'ici lundi, j'aurai déposer mon dossier.",
+          "right": "D'ici lundi, j'aurai déposé mon dossier.",
+          "why": "助动词后面用过去分词，不用不定式。"
+        },
+        {
+          "wrong": "Dès qu'elle aura arrivée, nous partirons.",
+          "right": "Dès qu'elle sera arrivée, nous partirons.",
+          "why": "arriver 用 être 变位：elle sera arrivée。"
+        },
+        {
+          "wrong": "J'aurai dû partir plus tôt.",
+          "right": "J'aurais dû partir plus tôt.",
+          "why": "对过去的遗憾是条件式过去时，要写 -ais；aurai 是将来时的形式。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Quand tu ___ ce formulaire, envoie-le-moi.",
+          "answer": "auras rempli",
+          "options": [
+            "auras rempli",
+            "aurais rempli",
+            "avais rempli",
+            "remplirais"
+          ],
+          "fa": "你填完这张表就发给我。",
+          "why": "填表要在将来“发送”之前完成：quand 后面用先将来时。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Dans dix ans, nous ___ fini de payer la maison.",
+          "answer": "aurons",
+          "options": [
+            "aurons",
+            "aurions",
+            "avions",
+            "ayons"
+          ],
+          "fa": "十年后，我们就还清房贷了。",
+          "why": "到将来某个时间点已经完成的事用先将来时：nous aurons fini。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Dès qu'elle ___ arrivée, nous passerons à table.",
+          "answer": "sera",
+          "options": [
+            "sera",
+            "serait",
+            "aura",
+            "était"
+          ],
+          "fa": "她一到，我们就开饭。",
+          "why": "arriver 用 être 变位，谈将来时 dès que 后面用先将来时：elle sera arrivée。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je te rappellerai une fois que nous ___ pris une décision.",
+          "answer": "aurons",
+          "options": [
+            "aurons",
+            "aurions",
+            "avions",
+            "ayons"
+          ],
+          "fa": "我们一做出决定，我就给你回电话。",
+          "why": "une fois que + 先将来时：决定要在回电话之前、在将来做出。"
+        },
+        {
+          "type": "cloze",
+          "fr": "D'ici la fin du mois, j'aurai ___ ma demande de résidence permanente.",
+          "answer": "déposé",
+          "options": [
+            "déposé",
+            "déposer",
+            "déposais",
+            "déposerai"
+          ],
+          "fa": "到月底之前，我就会递交永久居民申请了。",
+          "why": "助动词（j'aurai）后面用过去分词：déposé，不是不定式。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Si nous avions eu le choix, nous ___ restés à Québec.",
+          "answer": "serions",
+          "options": [
+            "serions",
+            "serons",
+            "étions",
+            "sommes"
+          ],
+          "fa": "要是我们当初有选择，就留在魁北克城了。",
+          "why": "这里说的不是将来，而是与过去事实相反的假设，要用条件式过去时：serions restés，不是 serons。"
+        },
+        {
+          "type": "choice",
+          "q": "“Il n'est pas venu : il aura oublié le rendez-vous.” 这里的先将来时表示什么？",
+          "options": [
+            "对过去的一个几乎肯定的推测",
+            "一种遗憾",
+            "将来要做的事"
+          ],
+          "answer": 0,
+          "why": "先将来时可以表示对过去发生的事的推测：“他肯定是把约会忘了”。"
+        },
+        {
+          "type": "choice",
+          "q": "哪一句表达对过去的遗憾？",
+          "options": [
+            "J'aurai fini avant midi.",
+            "Je partirai plus tôt.",
+            "J'aurais dû partir plus tôt."
+          ],
+          "answer": 2,
+          "why": "j'aurais dû（带 s）是条件式过去时，表达遗憾；j'aurai fini 的意思是“中午前我会做完”。"
+        },
+        {
+          "type": "order",
+          "fr": "Je partirai quand j'aurai terminé.",
+          "fa": "我做完了就走。"
+        },
+        {
+          "type": "order",
+          "fr": "Dans un an, tu auras tout oublié.",
+          "fa": "一年后，你就全忘了。"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Si c'était à refaire",
+      "fa": "如果能重来"
+    },
+    "context": "魁北克的一档关于人生选择的电台节目。主持人采访陈伟（Wei Chen）：一位二十年前离开上海的工程师，如今在里穆斯基（Rimouski）开面包店。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Bonsoir et bienvenue à notre émission, Si c'était à refaire. Mon invité, Wei Chen, a quitté Shanghai il y a vingt ans. Ingénieur de formation, il est aujourd'hui boulanger à Rimouski. Wei, regrettez-vous d'avoir changé de métier ?",
+        "fa": "晚上好，欢迎收听我们的节目《如果能重来》。我的嘉宾陈伟二十年前离开了上海。他是工程师出身，如今在里穆斯基当面包师。陈伟，您后悔转行吗？"
+      },
+      {
+        "s": "B",
+        "name": "Wei Chen",
+        "fr": "Honnêtement, non. Mais je mentirais si je disais que tout a été facile. Les premières années, je m'en suis beaucoup voulu d'avoir entraîné ma famille dans cette aventure.",
+        "fa": "说实话，不后悔。不过要说一切都很容易，那是骗人的。头几年，我一直怪自己把全家拖进了这场冒险。"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Qu'est-ce que vous auriez fait autrement ?",
+        "fa": "如果重来一次，您会怎么做？"
+      },
+      {
+        "s": "B",
+        "name": "Wei Chen",
+        "fr": "J'aurais dû me renseigner avant de partir. Je pensais que mon diplôme serait reconnu tout de suite. Si j'avais su qu'il faudrait reprendre des études, j'aurais commencé les démarches depuis la Chine.",
+        "fa": "我出发前本该先打听清楚的。我以为我的文凭马上就能被认可。早知道还得重新读书，我在中国时就开始办手续了。"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Et vous n'avez jamais repris ces études ?",
+        "fa": "那您后来一直没有重新读书吗？"
+      },
+      {
+        "s": "B",
+        "name": "Wei Chen",
+        "fr": "J'ai essayé pendant un an, le soir, après le travail. Puis notre fille est née, et j'ai renoncé. Sur le moment, je l'ai vécu comme un échec.",
+        "fa": "我试过一年，每天下班后晚上去上课。后来我们的女儿出生了，我就放弃了。当时，我觉得那是一次失败。"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Et aujourd'hui ?",
+        "fa": "那现在呢？"
+      },
+      {
+        "s": "B",
+        "name": "Wei Chen",
+        "fr": "Avec le recul, je vois ce tournant comme une chance. Si j'étais resté ingénieur, je n'aurais jamais découvert ce métier. Et je n'aurais sans doute pas rencontré la moitié du quartier, qui passe chaque matin à la boulangerie !",
+        "fa": "如今回头看，我把这个转折看作一次机遇。要是我一直当工程师，就永远不会发现这门手艺。我大概也不会认识半个街区的人，他们每天早上都会来面包店！"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Votre famille vous a-t-elle fait des reproches ?",
+        "fa": "您的家人责怪过您吗？"
+      },
+      {
+        "s": "B",
+        "name": "Wei Chen",
+        "fr": "Ma femme, jamais. Mon père, en revanche, aurait voulu que je fasse une grande carrière. Il me l'a souvent reproché au téléphone. Il est décédé avant d'avoir pu venir ici, et c'est sans doute mon seul vrai regret : il n'aura jamais vu ce que j'ai construit.",
+        "fa": "我太太从来没有。我父亲倒是希望我能有一番大事业。他在电话里经常为此数落我。他还没来得及来这里就去世了，这大概是我唯一真正的遗憾：他永远看不到我建立起来的一切了。"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Que diriez-vous à quelqu'un qui hésite à tout recommencer ailleurs ?",
+        "fa": "对一个犹豫要不要去别处一切从头开始的人，您会说什么？"
+      },
+      {
+        "s": "B",
+        "name": "Wei Chen",
+        "fr": "De bien se préparer, mais de ne pas attendre le moment parfait. Dans dix ans, on aura oublié les difficultés. Ce qu'on n'oublie pas, ce sont les occasions qu'on n'a pas saisies.",
+        "fa": "要好好准备，但不要等待完美的时机。十年后，困难都会被忘掉。忘不掉的，是那些没有抓住的机会。"
+      },
+      {
+        "s": "A",
+        "name": "Animatrice",
+        "fr": "Merci, Wei Chen, et longue vie à votre boulangerie.",
+        "fa": "谢谢您，陈伟，祝您的面包店生意长青。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Qu'est-ce que Wei Chen se reproche à propos de son départ ?",
+        "options": [
+          "D'avoir choisi le Québec plutôt qu'un autre pays.",
+          "De ne pas s'être suffisamment informé avant de partir.",
+          "D'avoir quitté son emploi d'ingénieur à Shanghai.",
+          "D'être parti sans sa famille."
+        ],
+        "answer": 1,
+        "why": "“J'aurais dû me renseigner avant de partir”：他遗憾的是出发前没有好好打听清楚。"
+      },
+      {
+        "q": "Pourquoi a-t-il abandonné ses études au Québec ?",
+        "options": [
+          "Son diplôme a finalement été reconnu.",
+          "Les cours du soir ont été supprimés.",
+          "La naissance de sa fille l'a amené à y renoncer.",
+          "Il a trouvé un emploi d'ingénieur."
+        ],
+        "answer": 2,
+        "why": "“Puis notre fille est née, et j'ai renoncé”：女儿出生后，他放弃了继续读书。"
+      },
+      {
+        "q": "Comment considère-t-il aujourd'hui son changement de métier ?",
+        "options": [
+          "Comme un échec qu'il n'a jamais accepté.",
+          "Comme un sacrifice imposé par sa famille.",
+          "Comme une erreur de jeunesse.",
+          "Comme un événement finalement heureux."
+        ],
+        "answer": 3,
+        "why": "“Avec le recul, je vois ce tournant comme une chance”；échec 只是他当时的感受（“Sur le moment”）。"
+      },
+      {
+        "q": "Quelle était l'attitude de son père ?",
+        "options": [
+          "Il regrettait que son fils n'ait pas fait la carrière espérée.",
+          "Il était fier de la boulangerie de son fils.",
+          "Il refusait de lui parler au téléphone.",
+          "Il l'encourageait à tout recommencer ailleurs."
+        ],
+        "answer": 0,
+        "why": "“Mon père … aurait voulu que je fasse une grande carrière. Il me l'a souvent reproché”：父亲不满意他没有成就大事业，而且始终没能看到面包店。"
+      },
+      {
+        "q": "Que veut dire Wei Chen à la fin de l'entrevue ?",
+        "options": [
+          "Qu'il faut attendre le moment idéal pour partir.",
+          "Qu'on regrette moins ses efforts que les chances qu'on a laissé passer.",
+          "Que les difficultés ne s'oublient jamais.",
+          "Qu'il vaut mieux partir sans trop se préparer."
+        ],
+        "answer": 1,
+        "why": "“on aura oublié les difficultés. Ce qu'on n'oublie pas, ce sont les occasions qu'on n'a pas saisies”：困难会被忘记，错过的机会却不会。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Ce poste que j'ai refusé",
+      "fa": "我拒绝的那个职位"
+    },
+    "kind": "témoignage",
+    "fr": "Il y a quinze ans, j'ai refusé un poste à Vancouver. On me proposait de diriger une équipe, avec un salaire que je n'ai jamais retrouvé depuis. J'avais trente et un ans, un amoureux à Québec et une mère malade à Chicoutimi. J'ai dit non en deux jours, presque sur un coup de tête.\n\nLongtemps, je me suis reproché cette décision. Chaque fois qu'une promotion m'échappait, la même phrase revenait : si tu étais partie, tu serais directrice aujourd'hui. J'en voulais à mon patron, qui ne m'avait pas retenue, à mon conjoint, qui ne m'aurait pas suivie, et surtout à moi-même.\n\nPuis ma mère est morte, il y a six ans. J'étais près d'elle. Ce jour-là, j'ai compris que mon regret reposait sur un mensonge : je comparais ma vie réelle, avec ses fatigues, à une vie imaginaire où tout aurait été parfait. Or, rien ne dit que j'aurais été heureuse là-bas. J'aurais peut-être réussi ma carrière ; j'aurais certainement manqué les dernières années de ma mère.\n\nJe ne prétends pas avoir fait le bon choix. Je dis seulement qu'il n'existait pas de bon choix, et que j'ai dû apprendre à assumer le mien. Aujourd'hui, quand une jeune collègue hésite devant une offre, je ne lui donne aucun conseil. Je lui pose une seule question : dans vingt ans, quand tu auras oublié le salaire, de quoi voudras-tu te souvenir ?\n\nMarie-Ève, 46 ans, Québec",
+    "fa": "十五年前，我拒绝了温哥华的一个职位。他们请我去带一个团队，薪水是我此后再也没拿到过的。那年我三十一岁，男朋友在魁北克城，生病的母亲在希库蒂米（Chicoutimi）。我两天之内就说了不，几乎是一时冲动。\n\n很长一段时间里，我一直为这个决定自责。每次与升职擦肩而过，同一句话就会冒出来：要是你当初去了，现在已经是总监了。我怨我的老板，他没有挽留我；怨我的伴侣，他不会跟我走；最怨的是我自己。\n\n后来，六年前，我母亲去世了。我在她身边。那一天我明白了，我的遗憾建立在一个谎言之上：我拿自己真实的、充满疲惫的生活，去和一种想象中一切都完美的生活作比较。可是，谁也不能保证我在那边就会幸福。我也许会事业有成；但我肯定会错过母亲最后的那几年。\n\n我不敢说自己做了正确的选择。我只是说，当时根本不存在正确的选择，而我必须学会承担我自己的选择。如今，每当有年轻同事面对一个工作机会犹豫不决，我不给她任何建议。我只问她一个问题：二十年后，当你已经忘了薪水是多少，你会希望记住什么？\n\n玛丽-爱娃（Marie-Ève），46岁，魁北克城",
+    "questions": [
+      {
+        "q": "Pourquoi l'auteure a-t-elle refusé le poste à Vancouver ?",
+        "options": [
+          "Le salaire proposé était insuffisant.",
+          "Des attaches personnelles la retenaient au Québec.",
+          "Son patron lui a demandé de rester.",
+          "Elle ne voulait pas diriger une équipe."
+        ],
+        "answer": 1,
+        "why": "她有“un amoureux à Québec et une mère malade à Chicoutimi”；原因是个人的牵挂，不是薪水（薪水其实很高）。"
+      },
+      {
+        "q": "Que s'est-elle reproché pendant des années ?",
+        "options": [
+          "D'avoir quitté Québec trop vite.",
+          "De ne pas avoir assez soigné sa mère.",
+          "D'avoir mal conseillé une jeune collègue.",
+          "D'avoir laissé passer une chance professionnelle."
+        ],
+        "answer": 3,
+        "why": "“si tu étais partie, tu serais directrice aujourd'hui”：她责怪自己错过了一个职业机会。"
+      },
+      {
+        "q": "Qu'a-t-elle compris à la mort de sa mère ?",
+        "options": [
+          "Qu'elle idéalisait la vie qu'elle n'avait pas vécue.",
+          "Qu'elle aurait été plus heureuse à Vancouver.",
+          "Que son conjoint l'aurait finalement suivie.",
+          "Qu'elle avait menti à sa mère."
+        ],
+        "answer": 0,
+        "why": "“je comparais ma vie réelle … à une vie imaginaire où tout aurait été parfait”：她把没过上的生活想象得完美无缺。这里的 mensonge 是她对自己说的谎。"
+      },
+      {
+        "q": "Quel regard porte-t-elle aujourd'hui sur sa décision ?",
+        "options": [
+          "Elle est certaine d'avoir fait le meilleur choix.",
+          "Elle continue d'en vouloir à son entourage.",
+          "Elle l'accepte, sans prétendre qu'elle était la bonne.",
+          "Elle la regrette plus que jamais."
+        ],
+        "answer": 2,
+        "why": "“Je ne prétends pas avoir fait le bon choix … j'ai dû apprendre à assumer le mien”：她接受了自己的决定，但不声称它是对的。"
+      },
+      {
+        "q": "Que suggère la question qu'elle pose à ses jeunes collègues ?",
+        "options": [
+          "Que le salaire est le critère le plus durable.",
+          "Qu'à long terme, l'argent compte moins que ce que l'on aura vécu.",
+          "Qu'il faut toujours refuser de partir loin de sa famille.",
+          "Qu'il faut attendre vingt ans avant de juger une décision."
+        ],
+        "answer": 1,
+        "why": "“quand tu auras oublié le salaire, de quoi voudras-tu te souvenir ?”：薪水会被忘记，留下的是人生经历。她明确说自己不给建议，所以“永远拒绝远行”这个选项不对。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "j'aurais dû 还是 j'aurai dû？",
+    "explain": "在标准法语里，将来时词尾 -ai 读闭口的 [e]，条件式词尾 -ais 读开口的 [ɛ]：j'aurai 像 é（嘴角向两边拉，口型较闭），j'aurais 像 è（嘴张得更开）。中文普通话里没有这一对音的区别，所以要专门练耳朵。\n\n在魁北克，这个区别通常听得比较清楚，但很多法国人两个读得一样。所以听写和听力时要靠句意判断：遗憾、责备写 -ais；到将来某时会完成的事写 -ai。\n\n好消息：其他人称的区别非常明显：tu auras / tu aurais、il aura / il aurait、nous aurons / nous aurions。拿不准的时候，在脑子里把句子换成 il 说一遍。",
+    "examples": [
+      {
+        "fr": "J'aurai fini à midi.",
+        "fa": "我中午会做完。"
+      },
+      {
+        "fr": "J'aurais dû partir.",
+        "fa": "我本该走的。"
+      },
+      {
+        "fr": "Il aura oublié.",
+        "fa": "他（大概）是忘了。"
+      },
+      {
+        "fr": "Il aurait oublié.",
+        "fa": "他本来会忘的。"
+      },
+      {
+        "fr": "Nous aurons fini.",
+        "fa": "我们将会做完。"
+      },
+      {
+        "fr": "Nous aurions fini.",
+        "fa": "我们本来会做完的。"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "给一位已经离开你所在城市的朋友写一封邮件（约150词），为你没做的事表达歉意和遗憾：说说你本该做什么（j'aurais dû …），写一个与过去事实相反的假设（si j'avais … , j'aurais …），委婉地抱怨一句（tu aurais pu …），最后许下一个将来的承诺（dès que j'aurai …）。",
+    "minWords": 130,
+    "model": "Chère Yan,\n\nJe t'écris parce que je m'en veux depuis ton départ. Tu as vécu à Montréal pendant trois ans et, bêtement, j'ai toujours remis nos sorties à plus tard. J'aurais dû t'inviter plus souvent, t'emmener au chalet, te présenter mes amis. Si j'avais su que tu repartirais si vite à Vancouver, je n'aurais pas laissé le travail décider de tout.\n\nJe regrette surtout de ne pas être venue à ta fête d'adieu. J'aurais pu demander un congé ; j'ai préféré terminer un dossier dont personne ne se souvient aujourd'hui. Tu aurais eu raison de m'en vouloir. Cela dit, tu aurais pu me dire que tu étais triste : je n'ai rien deviné.\n\nJ'ai tiré une leçon de tout cela : l'amitié ne se remet pas à plus tard. Dès que j'aurai terminé mon contrat, en juin, je prendrai l'avion pour venir te voir. D'ici là, j'espère que tu m'auras pardonné.\n\nJe t'embrasse,\nNadia",
+    "checklist": [
+      "我至少用 j'aurais dû / j'aurais pu + 不定式写了两个遗憾",
+      "我写了一个 si + plus-que-parfait 加 conditionnel passé 的句子，si 后面没有用条件式",
+      "我用 tu aurais pu … 写了一句委婉的抱怨",
+      "我在 dès que 或 quand 后面用了一次先将来时",
+      "我检查了助动词（avoir 还是 être）和过去分词的配合"
+    ]
+  },
+  "speaking": {
+    "prompt": "你的朋友一时冲动辞了职，现在后悔了。和他（她）说一分钟左右：友善地指出他本该怎么做，说说换作是你会怎么做，最后给一个面向未来的建议。",
+    "model": "Franchement, tu aurais dû m'en parler avant de démissionner. Je ne te fais pas de reproches, mais à ta place, j'aurais attendu d'avoir signé un autre contrat. Si tu avais patienté deux mois, tu aurais touché ta prime et tu aurais eu le temps de chercher tranquillement. Moi aussi, j'ai fait cette erreur il y a cinq ans : j'ai quitté mon poste sur un coup de tête, et je l'ai regretté. Bon, ce qui est fait est fait. Quand tu auras mis ton CV à jour, envoie-le-moi : je le transmettrai à ma directrice.",
+    "hints": [
+      "Tu aurais dû ...",
+      "À ta place, j'aurais ...",
+      "Si tu avais ..., tu aurais ...",
+      "Quand tu auras ..., envoie-le-moi."
+    ]
+  },
+  "tefTip": "在 TEF Canada 口语 B 部分（说服朋友）和观点信里，一句“与过去事实相反”的句子能让论证更有力，例如：“Si j'avais connu ce programme plus tôt, j'aurais gagné deux ans.” 只要记住：si 后面绝不用条件式，要说 si j'avais su，不要说 si j'aurais su。"
+}

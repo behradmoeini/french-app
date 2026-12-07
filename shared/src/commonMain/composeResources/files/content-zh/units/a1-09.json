@@ -1,0 +1,980 @@
+{
+  "id": "a1-09",
+  "level": "A1",
+  "order": 9,
+  "emoji": "🛒",
+  "title": {
+    "fr": "Les courses",
+    "fa": "购物",
+    "en": "Shopping"
+  },
+  "goals": [
+    "能在杂货店和市场买东西，并说出数量（一公斤、一瓶、一点、很多）",
+    "能用 ce、cet、cette、ces 指着东西说「这个/这些」",
+    "能问衣服的价格、颜色和尺码"
+  ],
+  "vocab": [
+    {
+      "fr": "l'épicerie",
+      "fa": "杂货店；食品店",
+      "en": "grocery store",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Je fais les courses à l'épicerie.",
+        "fa": "我在杂货店买东西。"
+      },
+      "note": "在魁北克，超市也叫 l'épicerie。街角那种营业到很晚的小店叫 le dépanneur，有点像国内的便利店。"
+    },
+    {
+      "fr": "le marché",
+      "fa": "市场；集市（菜市场）",
+      "en": "market",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Le samedi, nous allons au marché.",
+        "fa": "每周六我们去市场。"
+      },
+      "note": "蒙特利尔最有名的市场是 le marché Jean-Talon。注意：bon marché 是「便宜」的意思。"
+    },
+    {
+      "fr": "le prix",
+      "fa": "价格",
+      "en": "price",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Quel est le prix de ce manteau ?",
+        "fa": "这件大衣多少钱？"
+      },
+      "note": "词尾 x 不发音，读作 [pʁi]。复数形式不变：les prix。"
+    },
+    {
+      "fr": "la caisse",
+      "fa": "收银台",
+      "en": "checkout; cash register",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Vous payez à la caisse, madame.",
+        "fa": "女士，请到收银台付款。"
+      }
+    },
+    {
+      "fr": "cher",
+      "fa": "贵的",
+      "en": "expensive",
+      "pos": "adj",
+      "ex": {
+        "fr": "Cette robe est trop chère pour moi.",
+        "fa": "这条连衣裙对我来说太贵了。"
+      },
+      "note": "阴性：chère（发音相同）。「便宜」= pas cher 或 bon marché。"
+    },
+    {
+      "fr": "combien",
+      "fa": "多少",
+      "en": "how much; how many",
+      "pos": "adv",
+      "ex": {
+        "fr": "Ça coûte combien, s'il vous plaît ?",
+        "fa": "请问，这个多少钱？"
+      },
+      "note": "问价格时单独用；问数量时用 combien de + 名词。"
+    },
+    {
+      "fr": "acheter",
+      "fa": "买",
+      "en": "to buy",
+      "pos": "v",
+      "ex": {
+        "fr": "J'achète du pain et du lait.",
+        "fa": "我买面包和牛奶。"
+      },
+      "note": "变位时 e 要加重音符：j'achète, tu achètes, il achète, ils achètent；但 nous achetons, vous achetez 不加。"
+    },
+    {
+      "fr": "coûter",
+      "fa": "值（多少钱）；花费",
+      "en": "to cost",
+      "pos": "v",
+      "ex": {
+        "fr": "Ces chaussures coûtent cent dollars.",
+        "fa": "这双鞋一百加元。"
+      },
+      "note": "通常只和 il / elle / ça、ils / elles 连用：ça coûte、ils coûtent。"
+    },
+    {
+      "fr": "le kilo",
+      "fa": "公斤",
+      "en": "kilo",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Un kilo de tomates, s'il vous plaît.",
+        "fa": "请给我一公斤西红柿。"
+      },
+      "note": "在加拿大的价签上还常看到 la livre（磅，约 450 克），有点像国内的「斤」。"
+    },
+    {
+      "fr": "le litre",
+      "fa": "升",
+      "en": "litre",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'achète deux litres de lait.",
+        "fa": "我买两升牛奶。"
+      }
+    },
+    {
+      "fr": "la bouteille",
+      "fa": "瓶子",
+      "en": "bottle",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Une bouteille d'eau, s'il vous plaît.",
+        "fa": "请给我一瓶水。"
+      },
+      "note": "-eille 读作 [ɛj]：先发「诶」，再轻轻带一个「伊」，整个词读作 [butɛj]。"
+    },
+    {
+      "fr": "le paquet",
+      "fa": "包；盒",
+      "en": "packet; pack",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Elle achète un paquet de riz.",
+        "fa": "她买一包米。"
+      },
+      "note": "词尾 t 不发音，读作 [pakɛ]。"
+    },
+    {
+      "fr": "beaucoup de",
+      "fa": "很多（+名词）",
+      "en": "a lot of; many",
+      "pos": "expr",
+      "ex": {
+        "fr": "Il y a beaucoup de clients au marché.",
+        "fa": "市场上有很多顾客。"
+      },
+      "note": "后面永远只用 de，即使名词是复数：beaucoup de fruits，不说 beaucoup des fruits。"
+    },
+    {
+      "fr": "un peu de",
+      "fa": "一点儿（+名词）",
+      "en": "a little (of)",
+      "pos": "expr",
+      "ex": {
+        "fr": "Je prends un peu de lait dans mon thé.",
+        "fa": "我在茶里加一点牛奶。"
+      },
+      "note": "只用于不可数的东西：un peu de sucre。可数的东西用 quelques：quelques pommes（几个苹果）。"
+    },
+    {
+      "fr": "le vêtement",
+      "fa": "衣服",
+      "en": "garment; clothes",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "J'achète des vêtements pour l'hiver.",
+        "fa": "我买过冬的衣服。"
+      },
+      "note": "通常用复数：les vêtements = 衣服（泛指）。"
+    },
+    {
+      "fr": "le manteau",
+      "fa": "大衣；外套",
+      "en": "coat",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce manteau noir est très beau.",
+        "fa": "这件黑大衣很漂亮。"
+      },
+      "note": "指冬天穿的大衣或厚外套。复数：les manteaux。"
+    },
+    {
+      "fr": "le pantalon",
+      "fa": "裤子",
+      "en": "trousers; pants",
+      "pos": "n",
+      "g": "m",
+      "ex": {
+        "fr": "Ce pantalon est trop petit pour moi.",
+        "fa": "这条裤子我穿太小了。"
+      },
+      "note": "法语用单数：un pantalon = 一条裤子（英语却说 trousers / pants）。"
+    },
+    {
+      "fr": "la robe",
+      "fa": "连衣裙",
+      "en": "dress",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Elle achète cette robe rouge.",
+        "fa": "她买这条红色连衣裙。"
+      }
+    },
+    {
+      "fr": "les chaussures",
+      "fa": "鞋子",
+      "en": "shoes",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ces chaussures sont trop petites.",
+        "fa": "这双鞋太小了。"
+      },
+      "note": "单数 une chaussure 是「一只鞋」。冬天穿的靴子叫 les bottes。"
+    },
+    {
+      "fr": "la taille",
+      "fa": "尺码（衣服）",
+      "en": "size",
+      "pos": "n",
+      "g": "f",
+      "ex": {
+        "fr": "Ce n'est pas ma taille.",
+        "fa": "这不是我的尺码。"
+      },
+      "note": "读作 [taj]，和拼音 tai 很像。鞋的尺码叫 la pointure。"
+    },
+    {
+      "fr": "rouge",
+      "fa": "红色的",
+      "en": "red",
+      "pos": "adj",
+      "ex": {
+        "fr": "J'adore les pommes rouges.",
+        "fa": "我特别喜欢红苹果。"
+      },
+      "note": "阴阳性同形。颜色要放在名词后面，和中文顺序相反：une robe rouge = 一条红色的连衣裙。"
+    },
+    {
+      "fr": "bleu",
+      "fa": "蓝色的",
+      "en": "blue",
+      "pos": "adj",
+      "ex": {
+        "fr": "Il achète un pantalon bleu.",
+        "fa": "他买一条蓝裤子。"
+      },
+      "note": "阴性：bleue，发音相同。"
+    },
+    {
+      "fr": "noir",
+      "fa": "黑色的",
+      "en": "black",
+      "pos": "adj",
+      "ex": {
+        "fr": "Vous avez ces chaussures en noir ?",
+        "fa": "这双鞋有黑色的吗？"
+      },
+      "note": "阴性：noire，发音相同。"
+    },
+    {
+      "fr": "blanc",
+      "fa": "白色的",
+      "en": "white",
+      "pos": "adj",
+      "ex": {
+        "fr": "Je voudrais du pain blanc, s'il vous plaît.",
+        "fa": "请给我白面包。"
+      },
+      "note": "词尾 c 不发音。阴性不规则：blanche，读作 [blɑ̃ʃ]。"
+    }
+  ],
+  "phrases": [
+    {
+      "fr": "Ça coûte combien ?",
+      "fa": "这个多少钱？",
+      "en": "How much does it cost?"
+    },
+    {
+      "fr": "Combien coûte ce manteau ?",
+      "fa": "这件大衣多少钱？",
+      "en": "How much is this coat?"
+    },
+    {
+      "fr": "Je voudrais un kilo de pommes.",
+      "fa": "我想要一公斤苹果。",
+      "en": "I would like a kilo of apples."
+    },
+    {
+      "fr": "C'est trop cher pour moi.",
+      "fa": "这对我来说太贵了。",
+      "en": "It's too expensive for me."
+    },
+    {
+      "fr": "Je cherche un pantalon noir.",
+      "fa": "我在找一条黑裤子。",
+      "en": "I'm looking for black trousers."
+    },
+    {
+      "fr": "Vous avez cette robe en bleu ?",
+      "fa": "这条连衣裙有蓝色的吗？",
+      "en": "Do you have this dress in blue?"
+    },
+    {
+      "fr": "Quelle est votre taille ?",
+      "fa": "您穿什么尺码？",
+      "en": "What is your size?"
+    },
+    {
+      "fr": "Je prends ces chaussures.",
+      "fa": "我要这双鞋。",
+      "en": "I'll take these shoes."
+    },
+    {
+      "fr": "Et avec ça ?",
+      "fa": "还要别的吗？",
+      "en": "Anything else?"
+    },
+    {
+      "fr": "C'est tout, merci.",
+      "fa": "就这些，谢谢。",
+      "en": "That's all, thank you."
+    },
+    {
+      "fr": "Vous payez comment ?",
+      "fa": "您怎么付款？",
+      "en": "How are you paying?"
+    },
+    {
+      "fr": "Par carte, s'il vous plaît.",
+      "fa": "刷卡，谢谢。",
+      "en": "By card, please."
+    }
+  ],
+  "grammar": [
+    {
+      "title": {
+        "fr": "La quantité : un kilo de, beaucoup de, combien de",
+        "fa": "表达数量：数量词后面只用 de"
+      },
+      "explain": "**购物时怎么说数量**\n在商店和市场里，你得说清楚要多少。法语里常用这些数量词：**un kilo de**（一公斤）、**un litre de**（一升）、**une bouteille de**（一瓶）、**un paquet de**（一包）、**beaucoup de**（很多）、**un peu de**（一点儿）、**trop de**（太多）和 **assez de**（足够）。例句里还有几个新词：les tomates（西红柿）、les pommes（苹果）、les fruits（水果）、les biscuits（饼干）。它们的作用很像中文的量词「一公斤」「一瓶」「一包」。比如在市场上你可以说：Je voudrais un kilo de tomates, s'il vous plaît.\n\n**黄金规则：数量词后面只用 de**\n中文说「一公斤苹果」，数量词和名词直接连在一起；法语中间一定要加 **de**，元音前写成 **d'**，而且绝不用 du、de la、des 或 les：un kilo de tomates、une bouteille d'eau、beaucoup de fruits、un peu de lait、un paquet de biscuits、assez de pain。第二点：中文名词没有单复数，但法语里可数名词要用复数：un kilo de pommes、beaucoup d'amis。不可数的东西，比如 lait、eau，保持单数。\n\n**用 combien 提问**\n问数量：**combien de** + 名词，相当于「多少/几个」：Combien de pommes ? Vous achetez combien de bouteilles ? Combien d'eau ? 问价格：combien 单独用，配动词 coûter：Ça coûte combien ? Combien coûte ce manteau ? 复数：Combien coûtent ces chaussures ? acheter 的变位和 se lever 一样：j'achète、elle achète、ils achètent，但 nous achetons、vous achetez。还要分清：très（很）只放在形容词前（très cher）；trop（太）可以放在形容词前（trop cher），也可以加 de 放在名词前（trop de sucre）。中文「很多糖」是 beaucoup de sucre，「太多糖」是 trop de sucre，不能说 très de sucre。\n\n**中国学习者的常见错误**\n第一，照中文直译，漏掉 de：un kilo pommes、beaucoup amis，应该说 un kilo de pommes、beaucoup d'amis。第二，刚学过 du 和 des，就在数量词后面也用：beaucoup des fruits、une bouteille de l'eau，都是错的，数量词后只用 de 或 d'。第三，因为中文不分单复数，写成 un kilo de pomme。第四，把 combien（多少）和 comment（怎么）搞混：Comment coûte ce manteau ? 是错的，要说 Combien coûte ce manteau ? 记住：问价格、问数量，一律用 combien：Ça coûte combien ? Combien de bouteilles ?",
+      "table": [
+        [
+          "un kilo de",
+          "un kilo de pommes",
+          "一公斤苹果"
+        ],
+        [
+          "un litre de",
+          "un litre de lait",
+          "一升牛奶"
+        ],
+        [
+          "une bouteille de",
+          "une bouteille d'eau",
+          "一瓶水"
+        ],
+        [
+          "un paquet de",
+          "un paquet de biscuits",
+          "一包饼干"
+        ],
+        [
+          "un peu de",
+          "un peu de lait",
+          "一点儿牛奶"
+        ],
+        [
+          "beaucoup de",
+          "beaucoup de fruits",
+          "很多水果"
+        ],
+        [
+          "trop de",
+          "trop de sucre",
+          "太多糖"
+        ],
+        [
+          "assez de",
+          "assez de pain",
+          "足够的面包"
+        ],
+        [
+          "combien de",
+          "Combien de pommes ?",
+          "几个苹果？"
+        ],
+        [
+          "combien（问价格）",
+          "Combien coûte ce manteau ?",
+          "这件大衣多少钱？"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Je voudrais un kilo de tomates et un litre de lait.",
+          "fa": "我想要一公斤西红柿和一升牛奶。"
+        },
+        {
+          "fr": "J'achète un paquet de biscuits et une bouteille d'eau.",
+          "fa": "我买一包饼干和一瓶水。"
+        },
+        {
+          "fr": "Elle mange beaucoup de fruits.",
+          "fa": "她吃很多水果。"
+        },
+        {
+          "fr": "Un peu de sucre, s'il vous plaît.",
+          "fa": "请给我一点糖。"
+        },
+        {
+          "fr": "Tu prends trop de sucre !",
+          "fa": "你放的糖太多了！"
+        },
+        {
+          "fr": "Nous n'avons pas assez de pain.",
+          "fa": "我们的面包不够。"
+        },
+        {
+          "fr": "Vous achetez combien de bouteilles ?",
+          "fa": "您买几瓶？"
+        },
+        {
+          "fr": "Ça coûte combien ?",
+          "fa": "这个多少钱？"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "J'ai beaucoup des amis.",
+          "right": "J'ai beaucoup d'amis.",
+          "why": "beaucoup 后面只用 de，元音前变成 d'；不能用 des。"
+        },
+        {
+          "wrong": "une bouteille de l'eau",
+          "right": "une bouteille d'eau",
+          "why": "数量词后面不用 de l'，只用 d'。"
+        },
+        {
+          "wrong": "un kilo de pomme",
+          "right": "un kilo de pommes",
+          "why": "中文名词不分单复数，但法语可数名词在数量词后要用复数。"
+        },
+        {
+          "wrong": "Comment coûte ce manteau ?",
+          "right": "Combien coûte ce manteau ?",
+          "why": "问价格用 combien（多少）；comment 是「怎么」。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je voudrais un kilo ___ tomates.",
+          "answer": "de",
+          "options": [
+            "de",
+            "des",
+            "du",
+            "les"
+          ],
+          "fa": "我想要一公斤西红柿。",
+          "why": "数量词（un kilo）后面只用 de。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Elle achète beaucoup ___ fruits.",
+          "answer": "de",
+          "options": [
+            "de",
+            "des",
+            "du",
+            "de la"
+          ],
+          "fa": "她买很多水果。",
+          "why": "beaucoup 后面永远用 de，即使名词是复数。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个是对的？",
+          "options": [
+            "une bouteille de eau",
+            "une bouteille d'eau",
+            "une bouteille de l'eau"
+          ],
+          "answer": 1,
+          "why": "数量词后用 de，元音前变成 d'。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Vous achetez ___ de pommes ?",
+          "answer": "combien",
+          "options": [
+            "combien",
+            "comment",
+            "quel",
+            "cher"
+          ],
+          "fa": "您买几个苹果？",
+          "why": "问数量用 combien de + 名词。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Il y a ___ de sucre dans ce café !",
+          "answer": "trop",
+          "options": [
+            "trop",
+            "très",
+            "cher"
+          ],
+          "fa": "这杯咖啡里的糖太多了！",
+          "why": "trop de + 名词表示「太多」；très 只能放在形容词前，不能放在 de 和名词前。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je prends un ___ de biscuits.",
+          "answer": "paquet",
+          "options": [
+            "paquet",
+            "bouteille",
+            "litre",
+            "taille"
+          ],
+          "fa": "我要一包饼干。",
+          "why": "饼干按「包」买：un paquet de biscuits。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个句子是对的？",
+          "options": [
+            "J'ai beaucoup des amis.",
+            "J'ai beaucoup d'amis.",
+            "J'ai beaucoup amis."
+          ],
+          "answer": 1,
+          "why": "beaucoup de 在元音前变成 beaucoup d'。"
+        },
+        {
+          "type": "choice",
+          "q": "怎么问价格？",
+          "options": [
+            "Comment coûte ce manteau ?",
+            "Combien de ce manteau ?",
+            "Combien coûte ce manteau ?"
+          ],
+          "answer": 2,
+          "why": "问价格用 Combien coûte + 名词；comment 是「怎么」。"
+        },
+        {
+          "type": "order",
+          "fr": "Je voudrais un peu de fromage.",
+          "fa": "我想要一点奶酪。"
+        },
+        {
+          "type": "order",
+          "fr": "Vous prenez combien de bouteilles ?",
+          "fa": "您要几瓶？"
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Ce, cet, cette, ces",
+        "fa": "指示形容词：这个 / 那个"
+      },
+      "explain": "**指示形容词：「这个」和「那个」**\n在商店里指着眼前的东西说话，要用指示形容词：Je prends ce manteau（我要这件大衣）。中文说「这件大衣」「这双鞋」，要换量词；法语没有量词，但指示词要随名词的阴阳性和单复数变化。另一方面，日常法语不太区分「这」和「那」：ce manteau 既是「这件大衣」，也是「那件大衣」。指示形容词和冠词一样，总是放在名词前面：le manteau → ce manteau，la robe → cette robe，les chaussures → ces chaussures。\n\n**四种形式，一步一步来**\n1. 先确定名词的阴阳性和单复数（le pantalon、la robe、les chaussures）。\n2. 以辅音开头的阳性名词 → **ce**：ce pantalon、ce manteau、ce prix。\n3. 以元音或哑音 h 开头的阳性名词 → **cet**：cet hôtel（这家酒店）、cet ordinateur（这台电脑）。\n4. 所有阴性名词 → **cette**：cette robe、cette bouteille，元音前也一样：cette école。\n5. 所有复数名词，不管阴阳性 → **ces**：ces chaussures、ces robes、ces manteaux。\n\n**发音和时间表达**\ncet 和 cette 发音一样，都读 [sɛt]，t 要和后面的词连读：cet hôtel 读作 [sɛtotɛl]。ces 读 [se]，在元音前连读出 [z] 音：ces amis。这些词在时间表达中也很常用，相当于中文的「今」「这」：ce matin（今天早上）、cet après-midi（今天下午）、ce soir（今晚）、cette semaine（这个星期）。例如：Cet après-midi, je vais au marché. Cette semaine, je fais les courses à l'épicerie. 问价格时也会用到：Combien coûte ce manteau ? 复数时动词也要变复数：Combien coûtent ces chaussures ?\n\n**中国学习者的常见错误**\n中文没有语法上的阴阳性，所以很多人一律用 ce，说成 Je prends ce robe，应该是 Je prends cette robe。另外三个典型错误：用 ce hôtel、ce ordinateur 代替 cet hôtel、cet ordinateur；把 ce soir 说成 cette soir（soir 是阳性）；自己造出不存在的形式，比如 cettes robes。复数只有 ces 一种。最有效的办法：背单词时连冠词一起背。前面是 le 且以辅音开头 → ce；是 l' 且为阳性 → cet；是 la → cette；是复数 → ces。\n\n**在商店里马上能用的句子**\n指着东西说话时，这几句最常用：Je prends ce pantalon.（我要这条裤子。）Vous avez cette robe en bleu ?（这条连衣裙有蓝色的吗？）Vous avez ces chaussures en noir ?（这双鞋有黑色的吗？）Cette robe est trop chère.（这条连衣裙太贵了。）Ce manteau coûte cent vingt dollars.（这件大衣一百二十加元。）注意：中文一个「这」就够了，法语每次都要先想名词的阴阳性和单复数，再选 ce、cet、cette 或 ces。",
+      "table": [
+        [
+          "ce",
+          "ce manteau",
+          "这件大衣"
+        ],
+        [
+          "cet",
+          "cet hôtel",
+          "这家酒店"
+        ],
+        [
+          "cette",
+          "cette robe",
+          "这条连衣裙"
+        ],
+        [
+          "ces",
+          "ces chaussures",
+          "这双鞋"
+        ],
+        [
+          "ce",
+          "ce soir",
+          "今晚"
+        ],
+        [
+          "cet",
+          "cet après-midi",
+          "今天下午"
+        ],
+        [
+          "cette",
+          "cette semaine",
+          "这个星期"
+        ],
+        [
+          "ces",
+          "ces robes",
+          "这些连衣裙"
+        ]
+      ],
+      "examples": [
+        {
+          "fr": "Ce pantalon coûte soixante-dix dollars.",
+          "fa": "这条裤子七十加元。"
+        },
+        {
+          "fr": "Cette robe est trop chère.",
+          "fa": "这条连衣裙太贵了。"
+        },
+        {
+          "fr": "Cet hôtel est très grand.",
+          "fa": "这家酒店很大。"
+        },
+        {
+          "fr": "J'aime bien ces chaussures noires.",
+          "fa": "我挺喜欢这双黑鞋。"
+        },
+        {
+          "fr": "Ces chaussures coûtent cent dollars.",
+          "fa": "这双鞋一百加元。"
+        },
+        {
+          "fr": "Cet après-midi, je vais au marché.",
+          "fa": "今天下午我去市场。"
+        },
+        {
+          "fr": "Je prends ce manteau noir.",
+          "fa": "我要这件黑大衣。"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "ce hôtel",
+          "right": "cet hôtel",
+          "why": "以元音或哑音 h 开头的阳性名词前用 cet。"
+        },
+        {
+          "wrong": "cettes robes",
+          "right": "ces robes",
+          "why": "所有复数名词只用 ces，没有 cettes 这个词。"
+        },
+        {
+          "wrong": "cette soir",
+          "right": "ce soir",
+          "why": "soir 是阳性，以辅音开头，所以用 ce。"
+        }
+      ],
+      "drills": [
+        {
+          "type": "cloze",
+          "fr": "Je prends ___ pantalon.",
+          "answer": "ce",
+          "options": [
+            "ce",
+            "cet",
+            "cette",
+            "ces"
+          ],
+          "fa": "我要这条裤子。",
+          "why": "pantalon 是阳性，以辅音开头：ce。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ robe est très chère.",
+          "answer": "Cette",
+          "options": [
+            "Cette",
+            "Ce",
+            "Cet",
+            "Ces"
+          ],
+          "fa": "这条连衣裙很贵。",
+          "why": "robe 是阴性：cette robe。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Combien coûtent ___ chaussures ?",
+          "answer": "ces",
+          "options": [
+            "ces",
+            "ce",
+            "cette",
+            "cet"
+          ],
+          "fa": "这双鞋多少钱？",
+          "why": "chaussures 是复数，所以用 ces。"
+        },
+        {
+          "type": "cloze",
+          "fr": "___ hôtel est à côté du marché.",
+          "answer": "Cet",
+          "options": [
+            "Cet",
+            "Ce",
+            "Cette",
+            "Ces"
+          ],
+          "fa": "这家酒店在市场旁边。",
+          "why": "hôtel 是阳性，以哑音 h 开头：cet hôtel。"
+        },
+        {
+          "type": "cloze",
+          "fr": "Je ne prends pas ___ bouteille.",
+          "answer": "cette",
+          "options": [
+            "cette",
+            "ce",
+            "cet",
+            "ces"
+          ],
+          "fa": "我不要这个瓶子。",
+          "why": "bouteille 是阴性，所以用 cette bouteille。"
+        },
+        {
+          "type": "choice",
+          "q": "哪个是对的？",
+          "options": [
+            "ce ordinateur",
+            "cet ordinateur",
+            "cette ordinateur"
+          ],
+          "answer": 1,
+          "why": "ordinateur 是阳性，以元音开头：cet。"
+        },
+        {
+          "type": "choice",
+          "q": "「这些连衣裙」用法语怎么说？",
+          "options": [
+            "ces robes",
+            "cette robes",
+            "cettes robes"
+          ],
+          "answer": 0,
+          "why": "所有复数名词，不论阴阳性，都只用 ces。"
+        },
+        {
+          "type": "choice",
+          "q": "「今晚」用法语怎么说？",
+          "options": [
+            "cette soir",
+            "cet soir",
+            "ce soir"
+          ],
+          "answer": 2,
+          "why": "soir 是阳性，以辅音开头：ce soir。"
+        },
+        {
+          "type": "order",
+          "fr": "Cette robe rouge est trop chère.",
+          "fa": "这条红色连衣裙太贵了。"
+        },
+        {
+          "type": "order",
+          "fr": "Combien coûte ce manteau bleu ?",
+          "fa": "这件蓝大衣多少钱？"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "fr": "Un manteau pour l'hiver",
+      "fa": "一件过冬的大衣"
+    },
+    "context": "蒙特利尔的冬天快到了。Lina 走进一家服装店，和女店员交谈。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Bonjour madame ! Qu'est-ce que vous cherchez ?",
+        "fa": "您好，女士！您想找什么？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Bonjour. Je cherche un manteau pour l'hiver.",
+        "fa": "您好。我想找一件过冬的大衣。"
+      },
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Nous avons ce manteau noir et ce manteau rouge. Quelle est votre taille ?",
+        "fa": "我们有这件黑大衣和这件红大衣。您穿什么尺码？"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Médium. J'aime bien le rouge. Il coûte combien ?",
+        "fa": "中号。我挺喜欢红的。多少钱？"
+      },
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Cent quatre-vingt-dix dollars.",
+        "fa": "一百九十加元。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "C'est un peu cher. Et le noir ?",
+        "fa": "有点贵。黑的呢？"
+      },
+      {
+        "s": "A",
+        "name": "Vendeuse",
+        "fr": "Le noir coûte cent vingt dollars.",
+        "fa": "黑的一百二十加元。"
+      },
+      {
+        "s": "B",
+        "name": "Lina",
+        "fr": "Parfait ! Je prends le noir. Je paie par carte.",
+        "fa": "太好了！我要黑的。我刷卡付款。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Lina 在找什么？",
+        "options": [
+          "一件冬季大衣",
+          "一条连衣裙",
+          "一双鞋"
+        ],
+        "answer": 0,
+        "why": "她说：「Je cherche un manteau pour l'hiver」。"
+      },
+      {
+        "q": "红大衣多少钱？",
+        "options": [
+          "120 加元",
+          "180 加元",
+          "190 加元"
+        ],
+        "answer": 2,
+        "why": "店员说「Cent quatre-vingt-dix dollars」：quatre-vingt-dix 是 90（4×20+10）。"
+      },
+      {
+        "q": "Lina 觉得红大衣怎么样？",
+        "options": [
+          "不喜欢它的颜色",
+          "有点贵",
+          "太小了"
+        ],
+        "answer": 1,
+        "why": "她喜欢这个颜色（「J'aime bien le rouge」），但说「C'est un peu cher」。"
+      },
+      {
+        "q": "Lina 最后买了哪件，怎么付款？",
+        "options": [
+          "黑大衣，刷卡",
+          "红大衣，刷卡",
+          "黑大衣，付现金"
+        ],
+        "answer": 0,
+        "why": "她说「Je prends le noir. Je paie par carte」。"
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "fr": "Les prix de la semaine",
+      "fa": "本周价格"
+    },
+    "kind": "annonce",
+    "fr": "Épicerie Chez Marco\nLes prix de cette semaine\n\nPommes du Québec : 4 $ le kilo\nLait : 5 $ les deux litres\nFromage : 7 $ le paquet\nEau : 1 $ la bouteille\n\nCe samedi, il y a beaucoup de fruits à 2 $ le kilo !\nL'épicerie est ouverte tous les jours, de 8 h à 21 h.",
+    "fa": "Marco 杂货店\n本周价格\n\n魁北克苹果：每公斤 4 加元\n牛奶：两升 5 加元\n奶酪：每包 7 加元\n水：每瓶 1 加元\n\n本周六，很多水果每公斤只要 2 加元！\n本店每天营业，早上 8 点到晚上 9 点。",
+    "questions": [
+      {
+        "q": "这是什么文本？",
+        "options": [
+          "一家杂货店的价格广告",
+          "一家餐馆的菜单",
+          "朋友发来的消息"
+        ],
+        "answer": 0,
+        "why": "店名是「Épicerie Chez Marco」，下面写着「Les prix de cette semaine」。"
+      },
+      {
+        "q": "一公斤苹果多少钱？",
+        "options": [
+          "2 加元",
+          "4 加元",
+          "7 加元"
+        ],
+        "answer": 1,
+        "why": "文中写着：「Pommes du Québec : 4 $ le kilo」。"
+      },
+      {
+        "q": "周六什么东西便宜？",
+        "options": [
+          "奶酪",
+          "牛奶",
+          "水果"
+        ],
+        "answer": 2,
+        "why": "「Ce samedi, il y a beaucoup de fruits à 2 $ le kilo」：周六很多水果每公斤 2 加元。"
+      },
+      {
+        "q": "杂货店哪几天营业？",
+        "options": [
+          "每天",
+          "只有周六",
+          "周一到周五"
+        ],
+        "answer": 0,
+        "why": "「ouverte tous les jours」意思是每天都营业。"
+      }
+    ]
+  },
+  "pron": {
+    "title": "鼻化元音 in / ain，复习三个鼻化元音",
+    "explain": "第三个鼻化元音是 /ɛ̃/，写作 **in、im、ain、ein**：vin、pain、matin、cinq、vingt、plein。嘴角向两边拉开，发「诶」的同时让气流从鼻子出来。**n 不发音**：和中文的「安」「因」不同，舌尖不要碰上齿龈，词尾也没有 n 或 ng 的收音。\n\n把三个鼻化元音放在一起练：\n/ɛ̃/ 嘴角拉开：vin（葡萄酒）\n/ɑ̃/ 嘴张大：vent（风）\n/ɔ̃/ 双唇收圆：vont（他们去）\n很多中国学生会把它们都读成带 n 或 ng 的「an、ang、ong」，要特别注意：气从鼻子出，但舌头不动。\n\n经典练习句：**un bon vin blanc**。在法国，un 一般也读成 in 的音；在魁北克，un 有自己单独的音。\n\n注意：如果 n 或 m 后面紧跟元音，就不再是鼻化元音，n 要读出来：le vin，但 le vinaigre；américain，但 américaine。",
+    "examples": [
+      {
+        "fr": "le pain / le vin",
+        "fa": "面包 / 葡萄酒：ain 和 in 同音"
+      },
+      {
+        "fr": "cinq / vingt",
+        "fa": "5 / 20：vingt 里的 g 和 t 都不发音"
+      },
+      {
+        "fr": "vin / vent / vont",
+        "fa": "嘴角拉开 / 嘴张大 / 双唇收圆"
+      },
+      {
+        "fr": "un bon vin blanc",
+        "fa": "一瓶好白葡萄酒：一句话练全部鼻化元音"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "写下你的周末购物清单：说明你去哪里买东西，并至少写出四样东西和它们的数量（一公斤、一瓶、一点……）。",
+    "minWords": 15,
+    "model": "Samedi, je fais les courses au marché. J'achète un kilo de pommes, deux litres de lait, un paquet de biscuits et un peu de fromage. Je voudrais aussi une bouteille d'eau.",
+    "checklist": [
+      "每个数量词后面都写了 de 或 d'",
+      "可数名词用了复数（un kilo de pommes）",
+      "至少写了四种食物",
+      "说明了在哪里买东西"
+    ]
+  },
+  "speaking": {
+    "prompt": "你在服装店里：说出你在找什么（带上颜色），问价格，然后说你要买。",
+    "model": "Bonjour madame. Je cherche un pantalon noir. Combien coûte ce pantalon ? Très bien, je prends ce pantalon.",
+    "hints": [
+      "Je cherche ...",
+      "Combien coûte ce / cette ... ?",
+      "Je prends ..."
+    ]
+  },
+  "tefTip": "TEF Canada 阅读理解的前几题是日常文件：广告、告示牌、短消息。看购物广告时，先找数字、单位（le kilo、la bouteille）和日期，答案通常就在那里。"
+}

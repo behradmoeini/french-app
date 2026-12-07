@@ -8,8 +8,7 @@ import androidx.compose.runtime.setValue
 enum class AppLang(val code: String, val label: String, val rtl: Boolean, val contentDir: String, val available: Boolean) {
     FA("fa", "فارسی", rtl = true, contentDir = "content", available = true),
     EN("en", "English", rtl = false, contentDir = "content-en", available = true),
-    // The Chinese course is not written yet; the interface already has its strings.
-    ZH("zh", "中文", rtl = false, contentDir = "content-zh", available = false);
+    ZH("zh", "中文", rtl = false, contentDir = "content-zh", available = true);
 
     companion object {
         fun of(code: String): AppLang? = entries.firstOrNull { it.code == code }
