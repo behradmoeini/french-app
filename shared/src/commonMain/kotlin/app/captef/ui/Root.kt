@@ -49,6 +49,7 @@ fun Root() {
     LaunchedEffect(p.settings.ttsRate, p.settings.accent) { app.tts.configure(p.settings.ttsRate, p.settings.accent) }
 
     fun check(manual: Boolean) {
+        if (!app.platform.selfUpdate) return
         val now = nowMillis()
         if (!manual && now - upd.lastCheck < 30 * 60_000L) return
         upd.lastCheck = now
@@ -77,6 +78,15 @@ fun Root() {
             upd.status = app.platform.applyUpdate(r, app.updater) { upd.progress = it }
             upd.progress = -1f
         }
+    }
+
+    // Leaving a lesson, review or simulator for a menu is a natural break: the only place a
+    // full-screen ad may appear (the platform rate-limits it). Never while an exercise is open.
+    val lastScreen = remember { arrayOfNulls<Screen>(1) }
+    LaunchedEffect(nav.current) {
+        val prev = lastScreen[0]
+        lastScreen[0] = nav.current
+        if (prev != null && prev.isActivity() && !nav.current.isActivity()) app.platform.ads.onNaturalBreak()
     }
 
     CompositionLocalProvider(LocalNav provides nav) {
@@ -132,6 +142,12 @@ fun Root() {
     }
 }
 
+/** Screens where the learner is doing an exercise, a recording or a timed simulator. */
+private fun Screen.isActivity(): Boolean = when (this) {
+    is Screen.Session, is Screen.TefExam, is Screen.TefWriting, is Screen.TefSpeaking, Screen.MatchGame, Screen.AiChat -> true
+    else -> false
+}
+
 @Composable
 private fun MainScaffold(upd: UpdateState, install: () -> Unit) {
     var tab by remember { mutableIntStateOf(0) }
@@ -152,6 +168,7 @@ private fun MainScaffold(upd: UpdateState, install: () -> Unit) {
                 else -> ProfileTab()
             }
         }
+        LocalApp.current.platform.ads.Banner(Modifier.fillMaxWidth())
         NavigationBar(containerColor = MaterialTheme.colorScheme.surface) {
             tabs.forEachIndexed { i, (emoji, label) ->
                 NavigationBarItem(selected = tab == i, onClick = { tab = i }, icon = { Text(emoji, fontSize = 20.sp) }, label = { Text(label, style = MaterialTheme.typography.labelSmall) })

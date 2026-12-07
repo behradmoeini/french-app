@@ -53,13 +53,15 @@ jobs:
           } >> "$GITHUB_ENV"
 
       - name: Unit tests
-        run: ./gradlew :app:testDebugUnitTest --console=plain
+        run: ./gradlew :app:testSideloadDebugUnitTest --console=plain
 
+      # The sideload flavor is the GitHub-release APK (self-updating, no ads); the "play" flavor is
+      # built locally for Google Play (see README).
       - name: Build release APK
-        run: ./gradlew :app:assembleRelease --console=plain
+        run: ./gradlew :app:assembleSideloadRelease --console=plain
 
       - name: Name the APK
-        run: cp app/build/outputs/apk/release/app-release.apk "cap-tef-$VERSION_NAME.apk"
+        run: cp app/build/outputs/apk/sideload/release/app-sideload-release.apk "cap-tef-$VERSION_NAME.apk"
 
       - uses: actions/upload-artifact@v4
         with:

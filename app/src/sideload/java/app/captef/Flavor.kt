@@ -1,0 +1,42 @@
+package app.captef
+
+import android.app.Application
+import android.content.Intent
+import android.net.Uri
+import android.os.Build
+import android.provider.Settings
+import androidx.core.content.FileProvider
+import app.captef.update.ReleaseInfo
+import app.captef.update.Updater
+import okio.Path.Companion.toPath
+import java.io.File
+
+/** The sideloaded build: updates itself from GitHub releases and shows no ads. */
+object Flavor {
+    fun ads(app: Application): Ads = NoAds
+
+    suspend fun applyUpdate(app: Application, release: ReleaseInfo, updater: Updater, onProgress: (Float) -> Unit): String {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !app.packageManager.canRequestPackageInstalls()) {
+            try {
+                app.startActivity(Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:${app.packageName}"))
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+            } catch (_: Exception) {
+            }
+            return "اول اجازه‌ی «نصب برنامه از این منبع» را به Cap TEF بده، بعد دوباره «به‌روزرسانی» را بزن."
+        }
+        val dest = File(app.cacheDir, "updates/cap-tef-${release.version}.apk")
+        return updater.download(release, dest.absolutePath.toPath(), onProgress).fold(
+            onSuccess = {
+                try {
+                    val uri = FileProvider.getUriForFile(app, app.packageName + ".files", dest)
+                    app.startActivity(Intent(Intent.ACTION_VIEW).setDataAndType(uri, "application/vnd.android.package-archive")
+                        .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK))
+                    "دانلود شد؛ نصب را تأیید کن."
+                } catch (_: Exception) {
+                    "باز کردن نصب‌کننده ناموفق بود."
+                }
+            },
+            onFailure = { "دانلود ناموفق بود: ${it.message}" },
+        )
+    }
+}

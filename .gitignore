@@ -11,3 +11,6 @@ iosApp/CapTef.xcodeproj/
 iosApp/build/
 iosApp/Payload/
 *.ipa
+
+# Google Play bundles (built locally, signed with the upload key kept outside the repo)
+release/play/*.aab

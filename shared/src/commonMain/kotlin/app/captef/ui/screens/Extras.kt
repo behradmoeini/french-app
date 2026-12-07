@@ -83,10 +83,19 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
 
         Text("به‌روزرسانی", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
         Text("نسخه‌ی نصب‌شده: ${app.version}", style = MaterialTheme.typography.bodyMedium)
-        Row(Modifier.padding(top = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-            SecondaryButton("بررسی نسخه‌ی جدید", onClick = onCheckUpdate)
-            Spacer(Modifier.width(10.dp))
-            Text(updateStatus, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (app.platform.selfUpdate) {
+            Row(Modifier.padding(top = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                SecondaryButton("بررسی نسخه‌ی جدید", onClick = onCheckUpdate)
+                Spacer(Modifier.width(10.dp))
+                Text(updateStatus, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        } else {
+            Text("به‌روزرسانی‌ها از Google Play می‌آیند.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+
+        if (app.platform.ads.privacyOptionsRequired) {
+            Text("حریم خصوصی", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)
+            SecondaryButton("Privacy options · تنظیمات حریم خصوصی تبلیغات", Modifier.padding(top = 6.dp)) { app.platform.ads.showPrivacyOptions() }
         }
 
         Text("پشتیبان پیشرفت", Modifier.padding(top = 16.dp), style = MaterialTheme.typography.titleMedium)

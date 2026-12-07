@@ -35,6 +35,10 @@ interface Platform {
     val tts: Tts
     val stt: Stt
     val recorder: Recorder
+    /** Ads shown by this build; none on iOS and in the sideloaded Android build. */
+    val ads: Ads get() = NoAds
+    /** False when the store delivers updates (Google Play): no GitHub release checks at all. */
+    val selfUpdate: Boolean get() = true
 
     fun openUrl(url: String): Boolean
     /** Opens the system screen where French voices are installed. */

@@ -49,9 +49,9 @@ Sideloadly. With a paid developer account the same CI job can be extended to upl
 ## Build
 
 ```
-./gradlew assembleDebug          # APK in app/build/outputs/apk/debug
-./gradlew testDebugUnitTest      # logic tests + content loading
-./gradlew recordRoborazziDebug   # screenshots in app/build/outputs/roborazzi
+./gradlew assembleSideloadDebug          # APK in app/build/outputs/apk/sideload/debug
+./gradlew testSideloadDebugUnitTest      # logic tests + content loading
+./gradlew recordRoborazziSideloadDebug   # screenshots in app/build/outputs/roborazzi
 python3 tools/validate_content.py
 ```
 
@@ -63,6 +63,30 @@ iOS (needs macOS with Xcode and `brew install xcodegen`):
 cd iosApp && xcodegen generate && open CapTef.xcodeproj   # the build compiles the Kotlin framework
 ./gradlew :shared:compileKotlinIosArm64                   # also works on Linux: checks the iOS Kotlin code
 ```
+
+Android has two flavors: `sideload` (the GitHub-release APK: updates itself, no ads) and `play`
+(Google Play: no self-update, no `REQUEST_INSTALL_PACKAGES`, AdMob ads).
+
+## Google Play build
+
+```
+./gradlew :app:bundlePlayRelease
+cp app/build/outputs/bundle/playRelease/app-play-release.aab release/play/CapTEF-play.aab
+```
+
+- **Upload key:** read from `~/.play-upload-keys/cap-tef-upload.properties` (`storeFile`,
+  `storePassword`, `keyAlias`, `keyPassword`; a relative `storeFile` is resolved next to it).
+  It is never in the repo; another path can be given with `PLAY_UPLOAD_PROPERTIES` or
+  `-PplayUploadProperties=`. The build stops if the file is missing.
+- **Version:** `versionCode` 100 (`-PplayVersionCode=101` for the next upload), `versionName` from
+  `-PplayVersionName=`, else `VERSION_NAME`, else `1.0`.
+- **Ad ids:** `admobAppId`, `admobBannerId`, `admobInterstitialId`. `gradle.properties` holds
+  Google's test ids; put the real ones in `~/.gradle/gradle.properties` (same names), pass them
+  with `-P`, or set `ADMOB_APP_ID`, `ADMOB_BANNER_ID`, `ADMOB_INTERSTITIAL_ID`.
+- **Ads:** consent (Google UMP) first; an adaptive banner under the main tabs (home, course map,
+  practice, TEF menu, profile); an interstitial at most every 4 minutes, only after a lesson,
+  review, game or simulator screen is closed. Settings shows "Privacy options" when consent rules
+  require it. iOS and the sideload build have no ads (`NoAds`).
 
 ## Content
 

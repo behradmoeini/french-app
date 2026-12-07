@@ -1,12 +1,12 @@
 package app.captef
 
 import android.Manifest
+import android.app.Application
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
-import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.runtime.Composable
@@ -15,18 +15,15 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.content.ContextCompat
-import androidx.core.content.FileProvider
 import app.captef.audio.AndroidStt
 import app.captef.audio.AndroidTts
 import app.captef.audio.WavRecorder
 import app.captef.notify.ReminderWorker
 import app.captef.update.ReleaseInfo
 import app.captef.update.Updater
-import okio.Path.Companion.toPath
-import java.io.File
 
 class AndroidPlatform(context: Context) : Platform {
-    private val app = context.applicationContext
+    private val app = context.applicationContext as Application
     override val os = "android"
     override val versionName: String = BuildConfig.VERSION_NAME
     override val githubRepo: String = BuildConfig.GITHUB_REPO
@@ -37,6 +34,8 @@ class AndroidPlatform(context: Context) : Platform {
     override val tts = AndroidTts(app)
     override val stt = AndroidStt(app)
     override val recorder = WavRecorder()
+    override val ads: Ads = Flavor.ads(app)
+    override val selfUpdate: Boolean = BuildConfig.SELF_UPDATE
 
     override fun openUrl(url: String): Boolean = try {
         app.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); true
@@ -48,30 +47,8 @@ class AndroidPlatform(context: Context) : Platform {
 
     override fun setReminders(enabled: Boolean) = ReminderWorker.schedule(app, enabled)
 
-    override suspend fun applyUpdate(release: ReleaseInfo, updater: Updater, onProgress: (Float) -> Unit): String {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !app.packageManager.canRequestPackageInstalls()) {
-            try {
-                app.startActivity(Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:${app.packageName}"))
-                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-            } catch (_: Exception) {
-            }
-            return "اول اجازه‌ی «نصب برنامه از این منبع» را به Cap TEF بده، بعد دوباره «به‌روزرسانی» را بزن."
-        }
-        val dest = File(app.cacheDir, "updates/cap-tef-${release.version}.apk")
-        return updater.download(release, dest.absolutePath.toPath(), onProgress).fold(
-            onSuccess = {
-                try {
-                    val uri = FileProvider.getUriForFile(app, app.packageName + ".files", dest)
-                    app.startActivity(Intent(Intent.ACTION_VIEW).setDataAndType(uri, "application/vnd.android.package-archive")
-                        .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK))
-                    "دانلود شد؛ نصب را تأیید کن."
-                } catch (_: Exception) {
-                    "باز کردن نصب‌کننده ناموفق بود."
-                }
-            },
-            onFailure = { "دانلود ناموفق بود: ${it.message}" },
-        )
-    }
+    override suspend fun applyUpdate(release: ReleaseInfo, updater: Updater, onProgress: (Float) -> Unit): String =
+        Flavor.applyUpdate(app, release, updater, onProgress)
 
     @Composable
     override fun rememberPermission(permission: Permission): ((Boolean) -> Unit) -> Unit {

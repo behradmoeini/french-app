@@ -13,6 +13,26 @@ val ciVersionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
 val ciVersionName = System.getenv("VERSION_NAME") ?: "0.0.0-dev"
 val githubRepo = System.getenv("GITHUB_REPOSITORY") ?: "behradmoeini/french-app"
 
+// Google Play build: its own version line (the store, not GitHub, delivers updates).
+val playVersionCode = (findProperty("playVersionCode") as String? ?: "100").toInt()
+val playVersionName = findProperty("playVersionName") as String? ?: System.getenv("VERSION_NAME") ?: "1.0"
+
+// AdMob ids: environment variable, else Gradle property (-P, ~/.gradle/gradle.properties, then
+// this project's gradle.properties, which holds Google's test ids).
+fun admob(name: String, env: String): String =
+    System.getenv(env)?.takeIf { it.isNotBlank() } ?: (findProperty(name) as String?)
+        ?: error("Missing AdMob setting $name")
+val admobAppId = admob("admobAppId", "ADMOB_APP_ID")
+val admobBannerId = admob("admobBannerId", "ADMOB_BANNER_ID")
+val admobInterstitialId = admob("admobInterstitialId", "ADMOB_INTERSTITIAL_ID")
+
+// The Play upload key lives outside the repository (never commit it):
+// ~/.play-upload-keys/cap-tef-upload.properties with storeFile, storePassword, keyAlias, keyPassword.
+val playUploadProps: File = file(
+    System.getenv("PLAY_UPLOAD_PROPERTIES") ?: (findProperty("playUploadProperties") as String?)
+        ?: "${System.getProperty("user.home")}/.play-upload-keys/cap-tef-upload.properties"
+)
+
 android {
     namespace = "app.captef"
     compileSdk = 36
@@ -20,7 +40,7 @@ android {
     defaultConfig {
         applicationId = "app.captef"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         versionCode = ciVersionCode
         versionName = ciVersionName
         buildConfigField("String", "GITHUB_REPO", "\"$githubRepo\"")
@@ -45,6 +65,37 @@ android {
                 keyPassword = "captef-release"
             }
         }
+        if (playUploadProps.isFile) {
+            val props = Properties().apply { playUploadProps.inputStream().use { load(it) } }
+            create("playUpload") {
+                val store = File(props.getProperty("storeFile"))
+                storeFile = if (store.isAbsolute) store else File(playUploadProps.parentFile, store.path)
+                storePassword = props.getProperty("storePassword")
+                keyAlias = props.getProperty("keyAlias")
+                keyPassword = props.getProperty("keyPassword")
+            }
+        }
+    }
+
+    flavorDimensions += "store"
+    productFlavors {
+        // The GitHub-release APK: updates itself from GitHub releases, no ads.
+        create("sideload") {
+            dimension = "store"
+            buildConfigField("boolean", "SELF_UPDATE", "true")
+            signingConfig = signingConfigs.getByName("release")
+        }
+        // Google Play: no self-update, AdMob ads, signed with the upload key.
+        create("play") {
+            dimension = "store"
+            versionCode = playVersionCode
+            versionName = playVersionName
+            buildConfigField("boolean", "SELF_UPDATE", "false")
+            buildConfigField("String", "ADMOB_BANNER_ID", "\"$admobBannerId\"")
+            buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"$admobInterstitialId\"")
+            manifestPlaceholders["admobAppId"] = admobAppId
+            signingConfig = signingConfigs.findByName("playUpload")
+        }
     }
 
     buildTypes {
@@ -52,7 +103,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            signingConfig = signingConfigs.getByName("release")
+            // Signing comes from the flavor: keystore/release.jks (sideload) or the Play upload key.
         }
         debug {
             // Same key as release so a debug build can be upgraded by a release build.
@@ -112,6 +163,8 @@ dependencies {
     implementation(libs.ktor.client.core)
     implementation(libs.okio)
     implementation(libs.jb.lifecycle.runtime.compose)
+    "playImplementation"(libs.play.services.ads)
+    "playImplementation"(libs.ump)
     debugImplementation(libs.compose.ui.tooling)
     debugImplementation(libs.compose.ui.test.manifest)
 
@@ -124,4 +177,11 @@ dependencies {
     testImplementation(libs.roborazzi.junit.rule)
     testImplementation(platform(libs.compose.bom))
     testImplementation(libs.compose.ui.test.junit4)
+}
+
+// A Play release must be signed with the upload key; fail early instead of producing an unsigned bundle.
+gradle.taskGraph.whenReady {
+    if (!playUploadProps.isFile && allTasks.any { it.project == project && it.name.contains("PlayRelease") }) {
+        throw GradleException("Play upload key not found: $playUploadProps (see README, \"Google Play build\").")
+    }
 }
