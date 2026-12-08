@@ -134,14 +134,26 @@ fun AiSettingsSection() {
             onDisconnect = { app.keys[id] = ""; revision++; messages[id] = tr("قطع شد.", "Disconnected.", "已断开。") },
         ) {
             when (id) {
-                ProviderId.GEMINI -> ModelField(s.geminiModel, tr("مدل (خالی = ${AiClient.GEMINI_MODELS.first()})", "Model (empty = ${AiClient.GEMINI_MODELS.first()})", "模型（留空 = ${AiClient.GEMINI_MODELS.first()}）")) { v -> set { it.copy(geminiModel = v) } }
+                ProviderId.GEMINI -> ModelDropdown(s.geminiModel, tr("مدل", "Model", "模型"),
+                    recommended = listOf("" to auto(AiClient.GEMINI_MODELS.first())) + AiClient.GEMINI_MODELS.drop(1).map { it to it },
+                    load = { app.ai.providerModels(ProviderId.GEMINI).map { l -> l.map { it to it } } }) { v -> set { it.copy(geminiModel = v) } }
                 ProviderId.OPENROUTER -> {
-                    ModelField(s.orModel, tr("مدل متن", "Text model", "文本模型"), onList = { picker = "text" }) { v -> set { it.copy(orModel = v) } }
-                    ModelField(s.audioModel, tr("مدل صوتی (خالی = رایگانِ خودکار)", "Audio model (empty = automatic free)", "语音模型（留空 = 自动选择免费模型）"), onList = { picker = "audio" }) { v -> set { it.copy(audioModel = v) } }
+                    ModelDropdown(s.orModel, tr("مدل متن", "Text model", "文本模型"),
+                        recommended = listOf(AiClient.OR_DEFAULT_MODEL to AiClient.OR_DEFAULT_MODEL, AiClient.OR_FREE_ROUTER to AiClient.OR_FREE_ROUTER),
+                        load = { app.ai.models().map { l -> l.filter { it.free }.map { it.id to it.id } } },
+                        onMore = { picker = "text" }) { v -> set { it.copy(orModel = v) } }
+                    ModelDropdown(s.audioModel, tr("مدل صوتی", "Audio model", "语音模型"),
+                        recommended = listOf("" to tr("خودکار (رایگان)", "Automatic (free)", "自动（免费）")),
+                        load = { app.ai.models().map { l -> l.filter { it.audio && it.free }.map { it.id to "🎧 " + it.id } } },
+                        onMore = { picker = "audio" }) { v -> set { it.copy(audioModel = v) } }
                 }
                 ProviderId.OPENAI -> {
-                    ModelField(s.openaiModel, tr("مدل متن (خالی = ${AiClient.OPENAI_TEXT_MODEL})", "Text model (empty = ${AiClient.OPENAI_TEXT_MODEL})", "文本模型（留空 = ${AiClient.OPENAI_TEXT_MODEL}）")) { v -> set { it.copy(openaiModel = v) } }
-                    ModelField(s.openaiAudioModel, tr("مدل صوتی (خالی = ${AiClient.OPENAI_AUDIO_MODELS.first()})", "Audio model (empty = ${AiClient.OPENAI_AUDIO_MODELS.first()})", "语音模型（留空 = ${AiClient.OPENAI_AUDIO_MODELS.first()}）")) { v -> set { it.copy(openaiAudioModel = v) } }
+                    ModelDropdown(s.openaiModel, tr("مدل متن", "Text model", "文本模型"),
+                        recommended = listOf("" to auto(AiClient.OPENAI_TEXT_MODEL)),
+                        load = { app.ai.providerModels(ProviderId.OPENAI).map { l -> l.filterNot { AiClient.isOpenAiAudio(it) }.map { it to it } } }) { v -> set { it.copy(openaiModel = v) } }
+                    ModelDropdown(s.openaiAudioModel, tr("مدل صوتی", "Audio model", "语音模型"),
+                        recommended = listOf("" to auto(AiClient.OPENAI_AUDIO_MODELS.first())) + AiClient.OPENAI_AUDIO_MODELS.drop(1).map { it to it },
+                        load = { app.ai.providerModels(ProviderId.OPENAI).map { l -> l.filter { AiClient.isOpenAiAudio(it) }.map { it to it } } }) { v -> set { it.copy(openaiAudioModel = v) } }
                 }
                 ProviderId.CLAUDE -> {
                     val current = AiClient.resolveClaudeModel(s.aiModel)
@@ -249,11 +261,67 @@ private fun ProviderCard(
     }
 }
 
+private fun auto(model: String) = tr("پیش‌فرض · $model", "Default · $model", "默认 · $model")
+
+/**
+ * Pick a model from a list instead of typing its id. [recommended] comes first (an empty value means the app's default);
+ * [load] adds the provider's own list when the menu opens. "Other model" still lets an id be typed by hand.
+ */
 @Composable
-private fun ModelField(value: String, label: String, onList: (() -> Unit)? = null, onChange: (String) -> Unit) {
-    OutlinedTextField(value = value, onValueChange = { onChange(it.trim()) }, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
-        singleLine = true, label = { Text(label) }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
-        trailingIcon = onList?.let { { TextButton(onClick = it) { Text(tr("فهرست", "List", "列表")) } } })
+private fun ModelDropdown(
+    value: String,
+    label: String,
+    recommended: List<Pair<String, String>>,
+    load: (suspend () -> Result<List<Pair<String, String>>>)? = null,
+    onMore: (() -> Unit)? = null,
+    onChange: (String) -> Unit,
+) {
+    var open by remember { mutableStateOf(false) }
+    var typing by remember { mutableStateOf(false) }
+    var typed by remember { mutableStateOf("") }
+    var live by remember { mutableStateOf<List<Pair<String, String>>?>(null) }
+    var loading by remember { mutableStateOf(false) }
+    var error by remember { mutableStateOf("") }
+    LaunchedEffect(open) {
+        if (open && live == null && load != null && !loading) {
+            loading = true
+            load().onSuccess { live = it; error = "" }.onFailure { error = it.message ?: "" }
+            loading = false
+        }
+    }
+    val shown = (recommended + live.orEmpty()).firstOrNull { it.first == value }?.second ?: value.ifBlank { recommended.firstOrNull()?.second ?: "" }
+    Box(Modifier.fillMaxWidth().padding(top = 6.dp)) {
+        OutlinedTextField(value = shown, onValueChange = {}, readOnly = true, modifier = Modifier.fillMaxWidth(), singleLine = true,
+            label = { Text(label) }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
+            trailingIcon = { Text(if (open) "▲" else "▼", Modifier.padding(end = 12.dp)) })
+        // The read-only field swallows taps, so a transparent layer on top opens the menu.
+        Box(Modifier.matchParentSize().clip(MaterialTheme.shapes.extraSmall).clickable { open = true })
+        DropdownMenu(expanded = open, onDismissRequest = { open = false }, modifier = Modifier.heightIn(max = 420.dp)) {
+            @Composable fun item(v: String, text: String) = DropdownMenuItem(
+                text = { Fr(text, Modifier.fillMaxWidth(), style = MaterialTheme.typography.bodyMedium, fontWeight = if (v == value) FontWeight.Bold else null) },
+                onClick = { onChange(v); open = false; typing = false })
+            val seen = mutableSetOf<String>()
+            recommended.forEach { (v, t) -> if (seen.add(v)) item(v, t) }
+            if (value.isNotBlank() && value !in seen && live.orEmpty().none { it.first == value }) { seen.add(value); item(value, value) }
+            val rest = live.orEmpty().filter { it.first !in seen && recommended.none { r -> r.first.isEmpty() && r.second.endsWith(" " + it.first) } }
+            if (rest.isNotEmpty()) HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+            rest.forEach { (v, t) -> item(v, t) }
+            if (loading) DropdownMenuItem(text = { Text(tr("در حال دریافت فهرست…", "Loading the list…", "正在获取列表…")) }, onClick = {}, enabled = false)
+            if (error.isNotBlank()) DropdownMenuItem(text = { Text(error, style = MaterialTheme.typography.bodySmall) }, onClick = {}, enabled = false)
+            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+            if (onMore != null) DropdownMenuItem(text = { Text(tr("همه‌ی مدل‌ها و جست‌وجو…", "All models and search…", "全部模型与搜索…")) }, onClick = { open = false; onMore() })
+            DropdownMenuItem(text = { Text(tr("مدل دیگر (نوشتن نام)…", "Other model (type its name)…", "其他模型（输入名称）…")) },
+                onClick = { open = false; typed = value; typing = true })
+        }
+    }
+    if (typing) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            OutlinedTextField(typed, { typed = it.trim() }, Modifier.weight(1f).padding(top = 4.dp), singleLine = true,
+                label = { Text(tr("نام مدل", "Model name", "模型名称")) }, textStyle = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr),
+                keyboardOptions = KeyboardOptions(autoCorrectEnabled = false))
+            TextButton(onClick = { onChange(typed); typing = false }) { Text(tr("ذخیره", "Save", "保存")) }
+        }
+    }
 }
 
 /** "1.25" style amount with two decimals, without platform formatting APIs. */

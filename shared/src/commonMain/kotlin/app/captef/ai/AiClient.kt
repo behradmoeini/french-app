@@ -191,6 +191,26 @@ class AiClient(
         }.recoverCatching { e -> throw if (e is AiException) e else AiException(tr("فهرست مدل‌ها دریافت نشد.", "Couldn't load the model list.", "无法获取模型列表。")) }
     }
 
+    private val providerModelCache = mutableMapOf<ProviderId, List<String>>()
+
+    /** Model ids the connected key can use, for the settings dropdowns. Gemini and OpenAI only; empty when no key. */
+    suspend fun providerModels(p: ProviderId): Result<List<String>> = withContext(Dispatchers.Default) {
+        providerModelCache[p]?.let { return@withContext Result.success(it) }
+        val apiKey = key(p).trim()
+        if (apiKey.isEmpty()) return@withContext Result.success(emptyList())
+        runCatching {
+            val resp = when (p) {
+                ProviderId.GEMINI -> http.get("$GEMINI_BASE/models?pageSize=1000") { header("x-goog-api-key", apiKey) }
+                ProviderId.OPENAI -> http.get("$OPENAI_BASE/models") { header("Authorization", "Bearer $apiKey") }
+                else -> return@runCatching emptyList()
+            }
+            if (resp.status.value in 400..403) throw AiException(tr("این کلید فهرست مدل‌ها را نداد؛ مدل‌های معمول بالا هستند.", "This key didn't return a model list. The usual models are above.", "此密钥未返回模型列表。上方是常用模型。"))
+            if (!resp.status.isSuccess()) throw AiException(tr("فهرست مدل‌ها دریافت نشد (${resp.status.value}).", "Couldn't load the model list (${resp.status.value}).", "无法获取模型列表（${resp.status.value}）。"))
+            val body = resp.bodyAsText()
+            (if (p == ProviderId.GEMINI) parseGeminiModels(body) else parseOpenAiModels(body)).also { providerModelCache[p] = it }
+        }.recoverCatching { e -> throw if (e is AiException) e else AiException(tr("فهرست مدل‌ها دریافت نشد.", "Couldn't load the model list.", "无法获取模型列表。")) }
+    }
+
     private suspend fun freeAudioModels(): List<String> =
         models().getOrNull().orEmpty().filter { it.audio && it.free && !it.id.startsWith("openrouter/") }
             .sortedByDescending { it.id in OR_AUDIO_PREFERRED }
@@ -419,6 +439,27 @@ class AiClient(
             }
             return if (detail.isNullOrBlank()) base else "$base\n$detail"
         }
+
+        /** Gemini models that write text (generateContent), without the "models/" prefix. */
+        fun parseGeminiModels(body: String): List<String> {
+            val list = AppJson.parseToJsonElement(body).jsonObject["models"]?.jsonArray ?: return emptyList()
+            return list.mapNotNull { el ->
+                val o = el as? JsonObject ?: return@mapNotNull null
+                val id = o["name"]?.jsonPrimitive?.content?.removePrefix("models/") ?: return@mapNotNull null
+                val methods = (o["supportedGenerationMethods"] as? JsonArray)?.map { it.jsonPrimitive.content }.orEmpty()
+                id.takeIf { it.startsWith("gemini") && "generateContent" in methods && listOf("tts", "image", "embedding", "live").none { w -> w in it } }
+            }.distinct().sorted()
+        }
+
+        /** OpenAI ids from /v1/models. Text models are the gpt and o-series chat models; audio models have "audio" in the id. */
+        fun parseOpenAiModels(body: String): List<String> {
+            val data = AppJson.parseToJsonElement(body).jsonObject["data"]?.jsonArray ?: return emptyList()
+            return data.mapNotNull { (it as? JsonObject)?.get("id")?.jsonPrimitive?.content }
+                .filter { (it.startsWith("gpt-") || Regex("^o\\d").containsMatchIn(it)) && listOf("realtime", "tts", "transcribe", "image", "search", "embedding", "instruct").none { w -> w in it } }
+                .distinct().sorted()
+        }
+
+        fun isOpenAiAudio(id: String) = "audio" in id
 
         fun parseModels(body: String): List<ModelInfo> {
             val data = AppJson.parseToJsonElement(body).jsonObject["data"]?.jsonArray ?: JsonArray(emptyList())
