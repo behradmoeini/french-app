@@ -65,7 +65,8 @@ fun SettingsScreen(onCheckUpdate: () -> Unit, updateStatus: String) {
             }
         }
         Text(tr("هدف روزانه", "Daily goal", "每日目标"), Modifier.padding(top = 12.dp), style = MaterialTheme.typography.titleMedium)
-        Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        @OptIn(ExperimentalLayoutApi::class)
+        FlowRow(Modifier.fillMaxWidth().padding(vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             listOf(30 to tr("سبک", "Light", "轻松"), 50 to tr("معمولی", "Regular", "常规"), 80 to tr("جدی", "Serious", "认真"), 120 to tr("فشرده", "Intense", "高强度")).forEach { (xp, label) ->
                 FilterChip(selected = s.dailyGoalXp == xp, onClick = { set { it.copy(dailyGoalXp = xp) } }, label = { Text("$label · ${faNum(xp)}") })
             }
@@ -262,7 +263,10 @@ fun Onboarding(onDone: () -> Unit) {
     )
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         Column(Modifier.fillMaxSize().safeDrawingPadding().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-            Spacer(Modifier.weight(1f))
+            // The page scrolls when it doesn't fit (short phones, landscape, large fonts); the dots and button stay at the bottom.
+            BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
+            Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = maxHeight),
+                horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
             if (page < pages.size) {
                 val (emoji, title, body) = pages[page]
                 Text(emoji, fontSize = 84.sp)
@@ -280,7 +284,9 @@ fun Onboarding(onDone: () -> Unit) {
                 Text(tr("برای رسیدن به B2 به‌طور معمول حدود ۶۰۰ ساعت یادگیری لازم است؛ هرچه هدف روزانه بالاتر، مسیر کوتاه‌تر.", "Reaching B2 usually takes about 600 hours of study. The higher your daily goal, the shorter the path.", "达到 B2 通常需要约 600 小时的学习；每日目标越高，路程越短。"), Modifier.padding(top = 8.dp),
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
             }
-            Spacer(Modifier.weight(1f))
+            }
+            }
+            Spacer(Modifier.height(12.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 repeat(pages.size + 1) { Box(Modifier.size(8.dp).clip(MaterialTheme.shapes.small).background(if (it == page) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outlineVariant)) }
             }

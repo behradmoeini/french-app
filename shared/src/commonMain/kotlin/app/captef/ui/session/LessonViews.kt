@@ -1,5 +1,9 @@
 package app.captef.ui.session
 
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -51,16 +55,37 @@ fun LessonSectionBody(text: String) {
 
 @Composable
 fun LessonTable(g: GrammarPoint) {
+    // Short columns (pronoun, verb form) take the width of their longest cell so a verb is never split mid-word;
+    // the last column (meaning) takes what is left and wraps. Each short column is capped at 40% of the row.
+    val measurer = rememberTextMeasurer()
+    val style = MaterialTheme.typography.bodyLarge.copy(fontSize = 17.sp)
+    val bold = style.copy(fontWeight = FontWeight.Bold)
+    val cols = g.table.maxOfOrNull { it.size } ?: 0
     SectionCard(padding = 4.dp) {
-        g.table.forEachIndexed { i, row ->
-            if (i > 0) HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-            Ltr {
-                Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-                    row.forEachIndexed { ci, cell ->
-                        val w = if (row.size == 3) (if (ci == 2) 1.3f else 1f) else 1f
-                        AutoText(cell, Modifier.weight(w), style = MaterialTheme.typography.bodyLarge.copy(fontSize = 17.sp),
-                            fontWeight = if (ci == 1 || (row.size == 2 && ci == 0)) FontWeight.Bold else null,
-                            color = if (ci == row.size - 1 && (if (I18n.lang.rtl) TextUtil.isRtl(cell) else row.size >= 3)) MaterialTheme.colorScheme.onSurfaceVariant else Color.Unspecified)
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            val density = LocalDensity.current
+            val inner = maxWidth - 24.dp
+            val gap = 10.dp
+            val widths: List<Dp> = remember(g, cols, inner, style, density) {
+                (0 until cols - 1).map { ci ->
+                    val widest = g.table.mapNotNull { it.getOrNull(ci) }
+                        .maxOfOrNull { w -> measurer.measure(w, if (ci == 1 || (cols == 2 && ci == 0)) bold else style).size.width } ?: 0
+                    with(density) { widest.toDp() }.coerceAtMost(inner * 0.4f)
+                }
+            }
+            Column {
+                g.table.forEachIndexed { i, row ->
+                    if (i > 0) HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                    Ltr {
+                        Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(gap)) {
+                            row.forEachIndexed { ci, cell ->
+                                val m = if (ci < row.size - 1 && ci < widths.size) Modifier.width(widths[ci]) else Modifier.weight(1f)
+                                AutoText(cell, m, style = style,
+                                    fontWeight = if (ci == 1 || (row.size == 2 && ci == 0)) FontWeight.Bold else null,
+                                    color = if (ci == row.size - 1 && (if (I18n.lang.rtl) TextUtil.isRtl(cell) else row.size >= 3)) MaterialTheme.colorScheme.onSurfaceVariant else Color.Unspecified)
+                            }
+                        }
                     }
                 }
             }

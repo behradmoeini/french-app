@@ -101,7 +101,7 @@ fun Root() {
     }
 
     CompositionLocalProvider(LocalNav provides nav) {
-        Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+        Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) { ReadableWidth {
             when {
                 lang == null -> LanguagePicker { chosen -> app.store.update { it.copy(settings = it.settings.copy(lang = chosen.code)) } }
                 !ready -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
@@ -133,7 +133,7 @@ fun Root() {
                     }
                 }
             }
-        }
+        } }
         val r = upd.release
         if (upd.dialog && r != null) {
             AlertDialog(

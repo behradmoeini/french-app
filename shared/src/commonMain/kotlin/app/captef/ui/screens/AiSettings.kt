@@ -244,7 +244,8 @@ private fun ProviderCard(
             PrimaryButton(if (id == ProviderId.OPENROUTER) tr("اتصال با یک دکمه", "Connect with one tap", "一键连接") else tr("ساخت کلید و برگشت", "Create a key and come back", "创建密钥后返回"), onClick = onConnect)
             if (id != ProviderId.OPENROUTER) AutoText(tr("صفحه‌ی ساخت کلید باز می‌شود؛ کلید بساز، Copy را بزن و به اپ برگرد. بقیه‌اش خودکار است.", "The key page opens. Create a key, tap Copy and come back to the app. The rest is automatic.", "将打开密钥页面。创建密钥，点击 Copy，然后回到应用。其余步骤自动完成。"),
                 Modifier.fillMaxWidth().padding(top = 4.dp), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            @OptIn(ExperimentalLayoutApi::class)
+            FlowRow(verticalArrangement = Arrangement.Center) {
                 TextButton(onClick = onPaste) { Text(tr("چسباندن کلید کپی‌شده", "Paste copied key", "粘贴已复制的密钥")) }
                 TextButton(onClick = { manual = !manual }) { Text(if (manual) tr("بستن", "Close", "关闭") else tr("وارد کردن دستی", "Enter manually", "手动输入")) }
             }

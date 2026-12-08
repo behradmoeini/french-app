@@ -15,6 +15,8 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
@@ -45,7 +47,7 @@ fun TopBar(title: String, onBack: (() -> Unit)? = null, actions: @Composable Row
     Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         if (onBack != null) IconButton(onClick = onBack) { Text(if (I18n.lang.rtl) "→" else "←", fontSize = 24.sp) }
         else Spacer(Modifier.width(16.dp))
-        Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge, maxLines = 1)
+        Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)
         actions()
     }
 }
@@ -86,7 +88,7 @@ fun HomeTab(updateBanner: @Composable () -> Unit) {
                 Text(if (log.xp >= goal) tr("هدف امروز کامل شد. آفرین!", "Today's goal is done. Well done!", "今天的目标完成了。真棒！") else tr("۵ دقیقه وقت داری؟ همین کافی است.", "Got 5 minutes? That's enough.", "有 5 分钟吗？这就够了。"),
                     style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            ProgressRing(log.xp.toFloat() / goal, size = 68.dp) {
+            ProgressRing(log.xp.toFloat() / goal, size = 68.dp * LocalDensity.current.fontScale.coerceAtLeast(1f)) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(faNum(log.xp), style = MaterialTheme.typography.titleMedium)
                     Text(tr("از ${faNum(goal)}", "of $goal", "/ $goal"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
