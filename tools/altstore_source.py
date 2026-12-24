@@ -7,9 +7,11 @@ https://github.com/<repo>/releases/download/altstore/altstore-source.json
 """
 import datetime
 import json
+import pathlib
 import sys
 
 version, build, ipa_url, size, repo = sys.argv[1:6]
+notes = (pathlib.Path(__file__).resolve().parent.parent / "release-notes.md").read_text(encoding="utf-8").strip()
 privacy = {
     "NSMicrophoneUsageDescription": "برای تمرین تلفظ و گفت‌وگو، صدای تو ضبط و تحلیل می‌شود.",
     "NSSpeechRecognitionUsageDescription": "برای اینکه بفهمیم چه گفتی و تلفظت را بسنجیم، گفتار تو به متن تبدیل می‌شود.",
@@ -32,6 +34,7 @@ source = {
             "version": version,
             "buildVersion": build,
             "date": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "localizedDescription": notes,
             "downloadURL": ipa_url,
             "size": int(size),
             "minOSVersion": "15.0",

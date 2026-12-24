@@ -185,3 +185,16 @@ gradle.taskGraph.whenReady {
         throw GradleException("Play upload key not found: $playUploadProps (see README, \"Google Play build\").")
     }
 }
+
+// A Play bundle needs its own "what's new" lines: stop before building if the app changed and release-notes.md did not.
+fun releaseNotesTool(vararg args: String): Pair<Int, String> {
+    val p = ProcessBuilder("python3", rootProject.file("tools/check_release_notes.py").path, *args).redirectErrorStream(true).start()
+    val out = p.inputStream.bufferedReader().readText().trim()
+    return p.waitFor() to out
+}
+gradle.taskGraph.whenReady {
+    if (allTasks.none { it.project == project && it.name == "bundlePlayRelease" }) return@whenReady
+    val (code, message) = releaseNotesTool("--play", "$playVersionCode")
+    if (code != 0) throw GradleException("$message (README, \"What's new\")")
+}
+tasks.matching { it.name == "bundlePlayRelease" }.configureEach { doLast { releaseNotesTool("--built", "$playVersionCode") } }

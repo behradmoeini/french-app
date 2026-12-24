@@ -27,6 +27,12 @@ class AndroidPlatform(context: Context) : Platform {
     private val app = context.applicationContext as Application
     override val os = "android"
     override val versionName: String = BuildConfig.VERSION_NAME
+    override val buildId: String = "${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})"
+    override val updatedInstall: Boolean? = try {
+        app.packageManager.getPackageInfo(app.packageName, 0).let { it.firstInstallTime != it.lastUpdateTime }
+    } catch (_: Exception) {
+        null
+    }
     override val githubRepo: String = BuildConfig.GITHUB_REPO
     override val updateAsset = ".apk"
     override val dataDir: String = app.filesDir.absolutePath

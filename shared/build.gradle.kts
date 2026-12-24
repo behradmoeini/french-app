@@ -8,6 +8,20 @@ plugins {
     alias(libs.plugins.kotlin.serialization)
 }
 
+// release-notes.md becomes a constant, so every build carries its own "what changed" lines, offline too.
+val releaseNotesSource = tasks.register("generateReleaseNotes") {
+    val notes = rootProject.file("release-notes.md")
+    val outDir = layout.buildDirectory.dir("generated/releaseNotes")
+    inputs.file(notes)
+    outputs.dir(outDir)
+    doLast {
+        val text = notes.readText().trim().replace("\\", "\\\\").replace("\"", "\\\"").replace("$", "\\$").replace("\r", "").replace("\n", "\\n")
+        outDir.get().file("ReleaseNotes.kt").asFile.writeText(
+            "package app.captef.update\n\n/** release-notes.md of this build. */\nconst val RELEASE_NOTES = \"$text\"\n"
+        )
+    }
+}
+
 kotlin {
     androidTarget {
         compilerOptions { jvmTarget.set(JvmTarget.JVM_17) }
@@ -30,6 +44,7 @@ kotlin {
     }
 
     sourceSets {
+        commonMain { kotlin.srcDir(releaseNotesSource) }
         commonMain.dependencies {
             implementation(compose.runtime)
             implementation(compose.foundation)

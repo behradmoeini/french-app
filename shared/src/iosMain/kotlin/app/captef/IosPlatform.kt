@@ -47,6 +47,7 @@ class IosPlatform : Platform {
     private val info = NSBundle.mainBundle.infoDictionary
     override val os = "ios"
     override val versionName: String = info?.get("CFBundleShortVersionString") as? String ?: "0.0.0-dev"
+    override val buildId: String = "$versionName (${info?.get("CFBundleVersion") as? String ?: "1"})"
     override val githubRepo: String = info?.get("CapTefRepo") as? String ?: "behradmoeini/french-app"
     override val updateAsset = ".ipa"
     override val dataDir: String = appSupportDir()

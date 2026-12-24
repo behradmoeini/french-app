@@ -1,3 +1,3 @@
-- رفع مشکل برداشتن کلید Gemini: کلیدهای جدید گوگل (که با AQ. شروع می‌شوند) حالا شناخته می‌شوند
-- روی اندروید، کلید کپی‌شده بعد از برگشت به اپ درست خوانده می‌شود
-- دکمه‌ی «چسباندن کلید کپی‌شده» برای وقتی که برداشتن خودکار انجام نشد
+- After an update, the app now tells you what changed.
+- Everything fits better on small phones, tablets and with large text.
+- You can pick the AI model from a list instead of typing its name.

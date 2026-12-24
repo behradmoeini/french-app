@@ -24,6 +24,10 @@ interface Platform {
     /** "android" or "ios". */
     val os: String
     val versionName: String
+    /** Tells two installed builds apart, also when the version name stays the same: name and build number. */
+    val buildId: String get() = versionName
+    /** True if this install was updated since it was first installed, false if it is new, null if the system does not say. */
+    val updatedInstall: Boolean? get() = null
     val githubRepo: String
     /** File suffix of this platform's build in a GitHub release (".apk" or ".ipa"). */
     val updateAsset: String

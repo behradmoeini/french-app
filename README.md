@@ -88,6 +88,22 @@ cp app/build/outputs/bundle/playRelease/app-play-release.aab release/play/CapTEF
   review, game or simulator screen is closed. Settings shows "Privacy options" when consent rules
   require it. iOS and the sideload build have no ads (`NoAds`).
 
+## What's new
+
+`release-notes.md` tells learners what an update changed. Rewrite it with every update (do not add to the old lines):
+
+- 1 to 5 lines, each starting with `- `, at most 120 characters, in plain English. Say what the learner notices, nothing
+  technical. For something tiny one line is enough, but say where: `- Small bug fixes in listening.`
+- The lines are built into the app, which shows them once on the first open after an update, whoever installed it
+  (`update/WhatsNew.kt`). They are also the text of the GitHub release, which the update prompt shows before
+  updating, and of the AltStore version.
+- Put the same lines in Google Play's "What's new" field when uploading the bundle.
+
+If the app's code changed and the lines did not, the release stops before anything is built: in GitHub Actions on the
+default branch (compared with the last `v*` tag) and in `bundlePlayRelease` (compared with the last bundle built on
+this computer, remembered in the local git ref `refs/play-builds/<versionCode>`). Check by hand with
+`python3 tools/check_release_notes.py`.
+
 ## Content
 
 Read `docs/CONTENT_GUIDE.md` before touching anything under `shared/src/commonMain/composeResources/files/content`. Units listed in

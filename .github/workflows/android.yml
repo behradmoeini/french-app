@@ -23,7 +23,23 @@ env:
   VERSION_NAME: 1.0.${{ github.run_number }}
 
 jobs:
+  # Nothing is built for a release whose app code changed while release-notes.md did not. Other branches only get a warning.
+  release-notes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the last release's tag is needed
+
+      - name: Check release-notes.md
+        env:
+          PUBLISHES: ${{ github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch }}
+        run: |
+          if [ "$PUBLISHES" = true ]; then python3 tools/check_release_notes.py
+          else python3 tools/check_release_notes.py --warn; fi
+
   android:
+    needs: release-notes
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -80,6 +96,7 @@ jobs:
             --target "$GITHUB_SHA"
 
   ios-device:
+    needs: release-notes
     runs-on: macos-15
     timeout-minutes: 60
     steps:
@@ -126,6 +143,7 @@ jobs:
           path: cap-tef-*.ipa
 
   ios-simulator:
+    needs: release-notes
     runs-on: macos-15
     timeout-minutes: 45
     steps:

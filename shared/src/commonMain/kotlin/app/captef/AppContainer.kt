@@ -16,6 +16,7 @@ import app.captef.resources.Res
 import app.captef.ui.Root
 import app.captef.ui.theme.CapTefTheme
 import app.captef.update.Updater
+import app.captef.update.WhatsNew
 import io.ktor.client.HttpClient
 import io.ktor.client.plugins.HttpTimeout
 import kotlinx.coroutines.CoroutineScope
@@ -57,6 +58,9 @@ class AppContainer(
     val openRouterAuth = OpenRouterAuth(http)
     val tutor = Tutor(ai)
     val updater = Updater(http, platform.githubRepo, platform.versionName, platform.updateAsset)
+
+    /** Decided once, when the process starts: before the first-run questions can be answered. */
+    val whatsNew = WhatsNew("${platform.secretsDir}/whats-new-seen".toPath(), platform.buildId, store.value.settings.onboarded, platform.updatedInstall)
 
     companion object {
         fun httpClient() = platformHttpClient {

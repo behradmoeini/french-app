@@ -2,11 +2,15 @@ package app.captef.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
@@ -14,6 +18,7 @@ import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.captef.LocalApp
 import app.captef.PlatformBackHandler
+import app.captef.domain.TextUtil
 import app.captef.nowMillis
 import app.captef.ui.components.*
 import app.captef.ui.screens.*
@@ -22,7 +27,9 @@ import app.captef.ui.theme.LocalExtra
 import app.captef.i18n.AppLang
 import app.captef.i18n.I18n
 import app.captef.i18n.tr
+import app.captef.update.RELEASE_NOTES
 import app.captef.update.ReleaseInfo
+import app.captef.update.WhatsNew
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -135,14 +142,18 @@ fun Root() {
             }
         } }
         val r = upd.release
-        if (upd.dialog && r != null) {
+        // Only over a menu, never over the first-run questions, a lesson or a simulator.
+        if (app.whatsNew.pending && ready && p.settings.onboarded && !nav.current.isActivity()) {
+            WhatsNewDialog(WhatsNew.lines(RELEASE_NOTES), onClose = app.whatsNew::close)
+        } else if (upd.dialog && r != null) {
             AlertDialog(
                 onDismissRequest = { if (upd.progress < 0f) upd.dialog = false },
                 title = { Text(tr("نسخه‌ی جدید ${r.version}", "New version ${r.version}", "新版本 ${r.version}")) },
                 text = {
-                    Column {
+                    Column(Modifier.verticalScroll(rememberScrollState())) {
                         Text(tr("نسخه‌ی فعلی: ${app.version}", "Current version: ${app.version}", "当前版本：${app.version}"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        if (r.notes.isNotBlank()) AutoText(r.notes.take(600), Modifier.fillMaxWidth().padding(top = 8.dp), style = MaterialTheme.typography.bodyMedium)
+                        Spacer(Modifier.height(8.dp))
+                        NoteLines(WhatsNew.lines(r.notes))
                         if (upd.progress >= 0f) { Spacer(Modifier.height(10.dp)); Bar(upd.progress) }
                         if (upd.status.isNotBlank()) Text(upd.status, Modifier.padding(top = 8.dp), style = MaterialTheme.typography.bodySmall)
                     }
@@ -151,6 +162,31 @@ fun Root() {
                 dismissButton = { TextButton(enabled = upd.progress < 0f, onClick = { upd.dialog = false }) { Text(tr("بعداً", "Later", "稍后")) } },
             )
         }
+    }
+}
+
+/** After an update: what changed, once, with one button. */
+@Composable
+fun WhatsNewDialog(lines: List<String>, onClose: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onClose,
+        title = { Text(tr("برنامه به‌روز شد", "The app was updated", "应用已更新")) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                Text(tr("چه چیزی عوض شده:", "What changed:", "更新内容："), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Spacer(Modifier.height(8.dp))
+                NoteLines(lines)
+            }
+        },
+        confirmButton = { TextButton(onClick = onClose) { Text(tr("باشه", "OK", "好的")) } },
+    )
+}
+
+/** Each line runs in the direction of its own language, bullet included: the notes are English in every interface language. */
+@Composable
+private fun NoteLines(lines: List<String>) {
+    for (line in lines) {
+        CompositionLocalProvider(LocalLayoutDirection provides if (TextUtil.isRtl(line)) LayoutDirection.Rtl else LayoutDirection.Ltr) { Bullet(line) }
     }
 }
 
