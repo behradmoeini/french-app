@@ -1,0 +1,212 @@
+name: Release
+
+# Builds the Android and iOS apps from their private code and publishes them here. Started by
+# scripts/release.sh in the private repo. Android is released as soon as it is built; the iOS build is
+# added once it is built and has started cleanly in the simulator.
+# Never add a pull_request trigger: this repo can read the private code.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "HEAD = the default branch, the only one that is published; else a branch or commit to try"
+        default: HEAD
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions: {}
+
+env:
+  LOG_KEY: ${{ secrets.LOG_KEY }}
+  CODE_REPO: behradmoeini/french-app-code
+  REF: ${{ inputs.ref }}
+
+jobs:
+  # Nothing is built for a release whose app code changed while release-notes.md did not.
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { contents: read }
+    outputs:
+      code: ${{ steps.v.outputs.code }}
+      name: ${{ steps.v.outputs.name }}
+      commit: ${{ steps.v.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - name: Fetch the code
+        env: { CODE_KEY: "${{ secrets.CODE_KEY }}", GH_TOKEN: "${{ github.token }}", FULL: "1" }
+        run: bash .github/scripts/fetch-code.sh "$REF"
+      - name: Version
+        id: v
+        run: |
+          # 1.0.4x were the last ones of the old workflow; the number only ever grows
+          N=$((60 + GITHUB_RUN_NUMBER))
+          { echo "code=$N"; echo "name=1.0.$N"; echo "commit=$(git -C code rev-parse HEAD)"; } >> "$GITHUB_OUTPUT"
+      - name: Check release-notes.md
+        working-directory: code
+        env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+        run: |
+          # The check compares with the newest v* tag: the commit the published version was built from
+          BASE="$(gh release download altstore -p code-commit.txt -O -)"
+          [[ "$BASE" =~ ^[0-9a-f]{40}$ ]]
+          git tag v0-published "$BASE"
+          if [ "$REF" = HEAD ]; then python3 tools/check_release_notes.py; else python3 tools/check_release_notes.py --warn; fi
+
+  android:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions: { contents: write }
+    env:
+      REF: ${{ needs.plan.outputs.commit }}
+      VERSION_CODE: ${{ needs.plan.outputs.code }}
+      VERSION_NAME: ${{ needs.plan.outputs.name }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - name: Fetch the code
+        env: { CODE_KEY: "${{ secrets.CODE_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash .github/scripts/fetch-code.sh "$REF"
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { add-job-summary: never }
+      - name: Test and build
+        working-directory: code
+        run: |
+          bash ../.github/scripts/quiet.sh content python3 tools/validate_content.py
+          bash ../.github/scripts/quiet.sh tests ./gradlew :app:testSideloadDebugUnitTest --console=plain
+          bash ../.github/scripts/quiet.sh apk ./gradlew :app:assembleSideloadRelease --console=plain
+          cp app/build/outputs/apk/sideload/release/app-sideload-release.apk "../cap-tef-$VERSION_NAME.apk"
+          "$(ls -d "$ANDROID_SDK_ROOT"/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs "../cap-tef-$VERSION_NAME.apk" | grep 'SHA-256 digest'
+      - uses: actions/upload-artifact@v4
+        with: { name: android, path: cap-tef-*.apk, retention-days: 3 }
+      # Android is published as soon as it is built; the iOS job adds its build to the same release.
+      - name: Publish
+        if: inputs.ref == 'HEAD'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release create "v$VERSION_NAME" "cap-tef-$VERSION_NAME.apk" --title "Cap TEF $VERSION_NAME" --notes-file code/release-notes.md
+          git -C code rev-parse HEAD > code-commit.txt
+          gh release upload altstore code-commit.txt --clobber
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with: { name: log-android, path: logs/, retention-days: 3, if-no-files-found: ignore }
+
+  ios-device:
+    needs: plan
+    runs-on: macos-15
+    timeout-minutes: 60
+    permissions: { contents: read }
+    env:
+      REF: ${{ needs.plan.outputs.commit }}
+      VERSION_CODE: ${{ needs.plan.outputs.code }}
+      VERSION_NAME: ${{ needs.plan.outputs.name }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - name: Fetch the code
+        env: { CODE_KEY: "${{ secrets.CODE_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash .github/scripts/fetch-code.sh "$REF"
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { add-job-summary: never }
+      # The Kotlin/Native compiler and its iOS libraries (~1 GB) are downloaded once and reused.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.konan
+          key: konan-${{ runner.os }}-${{ hashFiles('code/gradle/libs.versions.toml') }}
+      - name: Android SDK and Xcode project
+        working-directory: code
+        run: |
+          bash ../.github/scripts/quiet.sh android-sdk bash tools/setup-android-sdk.sh
+          if [ -d /Applications/Xcode_16.4.app ]; then sudo xcode-select -s /Applications/Xcode_16.4.app; fi
+          xcodebuild -version
+          bash ../.github/scripts/quiet.sh xcodegen bash -c 'brew install xcodegen && cd iosApp && xcodegen generate'
+      - name: Build the iPhone app (unsigned; AltStore or Sideloadly signs it on install)
+        working-directory: code/iosApp
+        run: |
+          bash ../../.github/scripts/quiet.sh ipa xcodebuild -project CapTef.xcodeproj -scheme CapTef -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build/dev \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            MARKETING_VERSION="$VERSION_NAME" CURRENT_PROJECT_VERSION="$VERSION_CODE" build
+          mkdir -p Payload "$GITHUB_WORKSPACE/ios"
+          cp -R build/dev/Build/Products/Release-iphoneos/CapTef.app Payload/
+          IPA="cap-tef-$VERSION_NAME.ipa"
+          zip -qry "$GITHUB_WORKSPACE/ios/$IPA" Payload
+          cd ..
+          python3 tools/altstore_source.py "$VERSION_NAME" "$VERSION_CODE" \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION_NAME/$IPA" \
+            "$(stat -f%z "$GITHUB_WORKSPACE/ios/$IPA")" "$GITHUB_REPOSITORY" > "$GITHUB_WORKSPACE/ios/altstore-source.json"
+      - uses: actions/upload-artifact@v4
+        with: { name: ios, path: ios/, retention-days: 3 }
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with: { name: log-ios-device, path: logs/, retention-days: 3, if-no-files-found: ignore }
+
+  ios-simulator:
+    needs: plan
+    runs-on: macos-15
+    timeout-minutes: 45
+    permissions: { contents: read }
+    env:
+      REF: ${{ needs.plan.outputs.commit }}
+      VERSION_CODE: ${{ needs.plan.outputs.code }}
+      VERSION_NAME: ${{ needs.plan.outputs.name }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - name: Fetch the code
+        env: { CODE_KEY: "${{ secrets.CODE_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash .github/scripts/fetch-code.sh "$REF"
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { add-job-summary: never }
+      # The Kotlin/Native compiler and its iOS libraries (~1 GB) are downloaded once and reused.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.konan
+          key: konan-${{ runner.os }}-${{ hashFiles('code/gradle/libs.versions.toml') }}
+      - name: Android SDK and Xcode project
+        working-directory: code
+        run: |
+          bash ../.github/scripts/quiet.sh android-sdk bash tools/setup-android-sdk.sh
+          if [ -d /Applications/Xcode_16.4.app ]; then sudo xcode-select -s /Applications/Xcode_16.4.app; fi
+          xcodebuild -version
+          bash ../.github/scripts/quiet.sh xcodegen bash -c 'brew install xcodegen && cd iosApp && xcodegen generate'
+      - name: Build and start in the simulator
+        working-directory: code/iosApp
+        run: |
+          bash ../../.github/scripts/quiet.sh simulator-build xcodebuild -project CapTef.xcodeproj -scheme CapTef -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build/sim ARCHS=arm64 ONLY_ACTIVE_ARCH=YES \
+            MARKETING_VERSION="$VERSION_NAME" CURRENT_PROJECT_VERSION="$VERSION_CODE" build
+          bash ../../.github/scripts/quiet.sh simulator-run bash ../../.github/scripts/simulator.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ios-screens, path: ios-screens, retention-days: 7, if-no-files-found: ignore }
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with: { name: log-ios-simulator, path: logs/, retention-days: 3, if-no-files-found: ignore }
+
+  publish-ios:
+    needs: [plan, android, ios-device, ios-simulator]
+    if: inputs.ref == 'HEAD'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: write }
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: ios, path: ios }
+      - name: Add the iOS build to the release
+        run: |
+          gh release upload "v${{ needs.plan.outputs.name }}" ios/* --clobber
+          # The fixed address AltStore / SideStore reads
+          gh release upload altstore ios/altstore-source.json --clobber
